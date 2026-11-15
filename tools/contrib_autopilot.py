@@ -25,6 +25,7 @@ import time
 import uuid
 
 from flow_state import atomic_write, state_lock
+import contributor_standing
 from contrib_screen import screen, screen_tree, STANDARD_HEADERS, MAX_BYTES
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -826,6 +827,13 @@ def process(runtime, state, pr, dry_run=False):
         revision.update(done=True, abandoned=True)
         state.save()
         return revision
+    if not revision.get('enqueued'):
+        current = contributor_standing.standing(contributor_standing.load(runtime.root), pr['author']['login'])
+        if not current['auto_merge_eligible']:
+            runtime.feedback(revision, 'strikes', 'needs-maintainer',
+                             'Three active contributor strikes; maintainer clearance required.')
+            state.save()
+            return revision
     # Once enqueued, settle only the frozen selection; new PR metadata cannot cancel a receipt.
     if not revision.get('enqueued') and (pr.get('baseRefName', 'main') != 'main' or selection_problem(pr.get('files', []))):
         runtime.feedback(revision, 'scope', 'needs-maintainer', 'Only reconstruction unit source PRs targeting main are eligible.')

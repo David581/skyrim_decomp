@@ -11,7 +11,7 @@ import flow as f
 
 # Deliberately closed set: no source, evidence, symbol map or acceptance record belongs here.
 DERIVED_FILES = frozenset({
-    'reconstruction/INDEX.md',
+    'reconstruction/INDEX.md', 'LEADERBOARD.md', 'data/contributors.json',
     'docs/progress.svg', 'docs/progress-map.svg',
     'docs/model-trend.svg', 'docs/progress-trend.svg',
 })
@@ -145,7 +145,7 @@ def merge(tree, revision, *, no_ff=True):
 
 def regenerate(tree, python):
     """Regenerate tracked views from the merged data using that tree's own generators."""
-    for tool in ('build_index.py', 'build_progress_svg.py', 'build_model_trend.py'):
+    for tool in ('build_index.py', 'build_progress_svg.py', 'build_model_trend.py', 'build_leaderboard.py'):
         f.run([python, 'tools/' + tool], tree, tool)
     paths = f.changed(tree, DERIVED_FILES | {'README.md'})
     if paths:

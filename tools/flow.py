@@ -2144,8 +2144,9 @@ def _legacy_integrate(root, fdir, name, branch='main', push=True, ci_wait=600, p
         refuse(files, 'nothing changed to commit')
         git(tree, 'add', '--', *files)
         commit_date = dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat()
+        run([python, 'tools/build_leaderboard.py'], tree, 'build_leaderboard.py')
         run([python, 'tools/build_model_trend.py', '--pending-date', commit_date], tree, 'build_model_trend.py')
-        trend_files = ['README.md', 'docs/model-trend.svg', 'docs/progress-trend.svg']
+        trend_files = ['README.md', 'docs/model-trend.svg', 'docs/progress-trend.svg', 'LEADERBOARD.md', 'data/contributors.json']
         git(tree, 'add', '--', *trend_files)
         files = sorted(set(files) | set(changed(tree, trend_files)))
         run([python, 'tools/check.py', '--staged'], tree, 'check.py --staged')
@@ -2336,8 +2337,9 @@ def _legacy_integrate_groups(root, fdir, names, batch_name, branch='main', push=
         refuse(files, 'nothing changed to commit')
         git(tree, 'add', '--', *files)
         commit_date = dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat()
+        run([python, 'tools/build_leaderboard.py'], tree, 'build_leaderboard.py')
         run([python, 'tools/build_model_trend.py', '--pending-date', commit_date], tree, 'build_model_trend.py')
-        trend = ['README.md', 'docs/model-trend.svg', 'docs/progress-trend.svg']
+        trend = ['README.md', 'docs/model-trend.svg', 'docs/progress-trend.svg', 'LEADERBOARD.md', 'data/contributors.json']
         git(tree, 'add', '--', *trend)
         files = sorted(set(files) | set(changed(tree, trend)))
         run([python, 'tools/check.py', '--staged'], tree, 'check.py --staged')

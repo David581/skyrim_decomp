@@ -13,7 +13,7 @@ and infrastructure CI does not verify Skyrim behavior or machine-code matches.
 [Step-by-step execution plan](docs/plan.md) ·
 [Progress report](https://awarebayes.github.io/skyrim-research/) ·
 [Work queue](https://github.com/awarebayes/skyrim-research/issues) ·
-[Contribution guide](CONTRIBUTING.md) · [Agent instructions](AGENTS.md)
+[Leaderboard](LEADERBOARD.md) · [Contribution guide](CONTRIBUTING.md) · [Agent instructions](AGENTS.md)
 
 ## Progress
 

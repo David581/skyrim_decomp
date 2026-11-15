@@ -118,6 +118,7 @@ class Selection(unittest.TestCase):
 
 class FakeRuntime:
     def __init__(self):
+        self.root = Path(tempfile.gettempdir()) / 'synthetic-contributor-standing-unused'
         self.calls, self.messages = [], []
         self.crash = None
         self.unsafe, self.reject, self.scope = False, False, False

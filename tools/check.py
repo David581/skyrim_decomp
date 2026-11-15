@@ -777,6 +777,11 @@ def check_progress_svg(root):
 COST_LEDGER = 'data/costs.json'
 
 
+def check_contributor_ledger(root):
+    from contributor_standing import load
+    load(root)
+
+
 def check_costs(root, data):
     """The cost ledger's schema and allocations (docs/costs.md), against this inventory.
 
@@ -806,6 +811,7 @@ def load(staged=False):
         lint(ROOT, sorted({n for n in names if n and (ROOT / n).is_file()}), skeleton_ok=set(untracked) - {''})
         check_index(ROOT, data)
         check_costs(ROOT, data)
+        check_contributor_ledger(ROOT)
         check_progress_svg(ROOT)
         return data
     # Match records, source and recipe are checked as staged too, so the index gets its own tree.
@@ -817,6 +823,7 @@ def load(staged=False):
         lint(root)
         check_index(root, data)
         check_costs(root, data)
+        check_contributor_ledger(root)
         check_progress_svg(root)
         return data
 
