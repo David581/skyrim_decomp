@@ -239,12 +239,9 @@ ShadowSceneNode::ShadowSceneNode(std::uint32_t a_addCapacity, std::uint32_t a_re
       particleNodes(a_particleCapacity),
       attachedNodes(a_attachedCapacity)
 {
-    {
-        BSFixedString name("ShadowSceneNode");
-        SetName(name);
-    }
+    SetName(BSFixedString("ShadowSceneNode"));
     activeLights.Clear(true);
-    unk219 = false;
+    disableLightUpdate = false;
     eyePosition = g_defaultLightPoint;
     portalGraph = nullptr;
     prevTransformIndex = 0;
@@ -267,7 +264,8 @@ ShadowSceneNode::ShadowSceneNode(std::uint32_t a_addCapacity, std::uint32_t a_re
     state->flags |= 1u << 11;
     state->fade = 1.0f;
     state->flags |= 1u << 13;
-    unk21A = 0;
+    wireframe = false;
+    opaqueWireframe = false;
     lightingOffset = g_defaultLightPoint;
     allowLightRemoveQueues = true;
     unk248 = 0;

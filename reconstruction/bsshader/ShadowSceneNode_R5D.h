@@ -15,7 +15,7 @@
 // Sibling source: momusdigital/f3_decomp@f5bac1b5 include/layout_support.h:375 (NiPointer constructor)
 // Sibling source: momusdigital/f3_decomp@f5bac1b5 src/gamebryo2.2/corelibs/niconsolerenderer/nid3dshaderconstantmap_decls.h:172 (NiPointer destructor)
 // ShadowSceneNode: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// activeLights, shadowCasterLights, sceneGraphIndex: CRASHLOGGER_PDB(59818@2026.10.24)
+// activeLights, shadowCasterLights, sceneGraphIndex, disableLightUpdate, wireframe, opaqueWireframe: CRASHLOGGER_PDB(59818@2026.10.24)
 // queue arrays, padding: GUESS(low); shapes measured from the listing
 // Code origin: original reconstruction from the pinned image listing; the sibling container shapes (BSTArray, NiPointer) are named in the units that include this
 // Adapted bodies: BSShaderAccumulator::operator new (momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_00680000_o2.cpp:17866, CC0-1.0), NiPointer::NiPointer (momusdigital/fnv_decomp@2b07cb3e src/bsmenu/tile3d.cpp:33, CC0-1.0)
@@ -1418,8 +1418,9 @@ public:
     BSLight* cloudLight;  // 208
     BSShadowDirectionalLight* shadowDirLight;  // 210
     std::uint8_t sceneGraphIndex;  // 218
-    bool unk219;  // 219
-    std::uint16_t unk21A;  // 21A
+    bool disableLightUpdate;  // 219
+    bool wireframe;  // 21A
+    bool opaqueWireframe;  // 21B
     std::uint8_t unknown21C[0x220 - 0x21C];
     NiPointer<FocusFrustum> focusFrustum;  // 220
     BSPortalGraph* portalGraph;  // 228
