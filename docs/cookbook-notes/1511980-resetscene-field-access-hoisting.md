@@ -19,6 +19,9 @@ which constants the compiler hoists out of the room loop. What still differs: th
 call) and keeps the minus-one constant in a callee-saved register for the whole room loop; the draft hoists the address and rematerialises minus one in a volatile
 register, so the room, counter and constant registers are permuted from there on.
 
+## Update
+The hoisted address is the base-class subobject of the removed-from array (the size field address), formed once before the size read and kept in a callee-saved register, which also costs the minus-one constant its register. Hand-expanding the removal at the call site with direct field reads, taking the size address in a local inside the else branch, and a free function over the array reference all gave the same bytes or worse (1414). In ProcessQueuedLights the same hoist vanished when the walk read the array fields directly instead of through inline member functions; there the array is a member of the scene, here it hangs off a loop-varying element pointer, which may be why the same lever does not move this one.
+
 ## Spellings tried that did not help
 - Removal as a member of the array base class (the move helper called on the base subobject of the derived array): no hoisting at all, 1381 bytes.
 - Signed index with the cmov written as `found = cond ? i : -1` inside a guard: the compiler folds the known guard into a conditional move on the old value, worse.

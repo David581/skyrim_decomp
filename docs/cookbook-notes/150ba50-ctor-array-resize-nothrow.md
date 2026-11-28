@@ -19,6 +19,9 @@ one eight-byte store), the three centre points through the member each time, wit
 float store (the target keeps one loaded copy and uses two single-bit sets; every spelling merges them into one OR on memory) and a register permutation (the target keeps
 the address of the first array in r12 and zero in r13; the draft swaps them).
 
+## Update
+Writing the two far focus limits through one local pointer (two loads of the member for the near pair and the far pair, one each) took the size from 1432 to 1425 against 1436; with that the only difference left is the flag word: the target keeps one loaded copy, sets two single bits and stores once around the fade float store, the draft merges the two sets into one memory OR (11 bytes). A local copy with a combined expression (`raised = flags | a; fade = 1; flags = raised | b`) merged as well.
+
 ## Spellings tried that did not help
 - Placement new for the cleared items: adds a null test per item.
 - Reading the focus constant three times: three loads instead of one hoisted load.
