@@ -2350,6 +2350,18 @@ def merge_header_additions(text, blocks):
     return '\n'.join(head + rest)
 
 
+def enginefixes_hints(repo, fns):
+    """Lines giving the name aers/EngineFixesSkyrim64 uses for a function, from the committed table
+    data/enginefixes-names.tsv; nothing, silently, when it is absent or knows none of them."""
+    try:
+        import enginefixes_names
+        table, _label = enginefixes_names.load(Path(repo) / 'data/enginefixes-names.tsv')
+        return [f'EngineFixes name for 0x{fn["rva"]:x}: {table[fn["rva"]][0]} (a community guess, not evidence; '
+                f'if you use it, label it {table[fn["rva"]][1]})' for fn in fns if fn['rva'] in table]
+    except Exception:  # an optional hint must never stop `start`
+        return []
+
+
 def pdb_hints(repo, fns):
     """Lines naming the CrashLogger-PDB layout header (and names) of the functions, from the committed
     reconstruction/generated output; nothing, silently, when that is absent or knows none of them."""
@@ -2745,7 +2757,7 @@ def start(ctx, args, quiet=False):
                     + (' and decomp.c (untrusted hint)' if (Path(p) / 'decomp.c').is_file() else ''))
         if sibling:
             ctx.say(f'sibling source pointers (FNV; shape and names only, never evidence): {tdir / "sibling.md"}')
-        for line in pdb_hints(ctx.repo, fns):
+        for line in pdb_hints(ctx.repo, fns) + enginefixes_hints(ctx.repo, fns):
             ctx.say(line)
         if cls:
             for line in symbol_name_hints(ctx.repo, cls, fns):

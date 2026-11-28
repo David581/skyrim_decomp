@@ -356,3 +356,8 @@ Third-party skills import (PR #572, recorded by an Engineer). lemiur, author of 
 - A finding may publish counts, types, formats and individual values read from the game's shipped plugin and archive files (plugin records, mesh and texture archives) where they explain behaviour.
 - Bulk tables, record-by-record listings and copies of file contents stay out, like any other dump.
 - Values are cited by file name, record or form type and field; no bytes are reproduced.
+
+**Visual Studio 2015 Community licence for the Havok toolchain (maintainer decision by awarebayes, 2026-11-28, given to the orchestrator and recorded here by an Engineer).**
+- The Visual Studio 2015 Community licence (Update 2, `cl` 19.00.23918) is accepted for the Havok toolchain, on the same basis as the already accepted Visual Studio 2017 Build Tools licence (Q1 of the external-contributor decisions above).
+- Context: Skyrim's Havok code was built with Visual Studio 2015 Update 2, and the per-unit `Recipe:` lines of the `msvc-19.00.23918` recipes (PR #1284) use it. Setup is `./sr setup --toolchain havok --accept-vs2015-license`; the compiler is fetched from Microsoft's official image by `tools/verifier/vs2015_u2.py` and never redistributed. A person still passes the licence flag themselves; this note records that the project accepts the licence, it does not accept it on anyone's behalf.
+- No exposure scope changes: nothing game-derived is published.

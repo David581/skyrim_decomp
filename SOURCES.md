@@ -39,6 +39,12 @@ reconstruction body close to a same-named body in the pinned community or FNV ch
   `b5039b37de51c78a04d0319fbdb4c436a339853a`: type archives and runtime research tooling.
   README reports MIT for toolkit/community headers and Apache-2.0 for the parser extension;
   verify actual license files and dependency revisions before importing. Not vendored here.
+- [aers/EngineFixesSkyrim64](https://github.com/aers/EngineFixesSkyrim64), pinned at
+  `b289e3deae71ce3915bb19c5faeeda8bf6c6a25c`: names read from its comments and hook names next to
+  Address Library ids, written to `data/enginefixes-names.tsv` by `tools/enginefixes_names.py`
+  (labels `COMMUNITY(aers/EngineFixesSkyrim64@b289e3d, MIT)`). Licence: MIT, verified from `LICENSE`
+  at that revision (Copyright 2025 aers). Names only; no source is vendored, built or executed, and
+  the names are community guesses, never evidence of identity.
 - [CharmedBaryon/CommonLibSSE-NG](https://github.com/CharmedBaryon/CommonLibSSE-NG), pinned at
   `b93280e832f263dbef44e44cbe2936622a02f91a`: reverse-engineered community declarations, the main
   naming source (labels `COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)`). Licence: MIT,
