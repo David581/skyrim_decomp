@@ -51,6 +51,7 @@ public:
         virtual ~IAllocatorFunctor() {}
     };
 
+    BSTArrayBase();
     ~BSTArrayBase();
     std::uint32_t AddUninitialized(const IAllocatorFunctor& a_allocator, std::uint32_t a_allocSize, std::uint32_t a_itemSize);
 
@@ -60,6 +61,7 @@ public:
 class BSTArrayHeapAllocator
 {
 public:
+    BSTArrayHeapAllocator();
     ~BSTArrayHeapAllocator();
     bool Allocate(std::uint32_t a_count, std::uint32_t a_itemSize);
     bool Reallocate(std::uint32_t a_newCount, std::uint32_t a_oldCount, std::uint32_t a_copyFrom, std::uint32_t a_copyCount, std::uint32_t a_itemSize);
@@ -346,6 +348,12 @@ public:
 
 // BSCullingProcess: GUESS(low); the lower slots are placeholders
 // ~BSCullingProcess at slot 15: CRASHLOGGER_PDB(59818@2026.10.24)
+// camera, unk11C, ignorePreprocess, cullMode: CRASHLOGGER_PDB(59818@2026.10.24)
+// unk301D4: GUESS(low)
+class NiCamera;
+class NiVisibleArray;
+inline void* AllocateGameObject(std::size_t a_size);
+
 class BSCullingProcess
 {
 public:
@@ -372,9 +380,25 @@ public:
     virtual void Unk_14();  // 14
     virtual ~BSCullingProcess();  // 15
 
-    std::uint8_t unknown08[0x30190 - 0x08];
+    // ClearCollectedGeometry: CRASHLOGGER_PDB(59818@2026.10.24)
+    void ClearCollectedGeometry();
+    explicit BSCullingProcess(NiVisibleArray* a_visibleSet);
+    static void* operator new(std::size_t a_size) throw() { return AllocateGameObject(a_size); }
+
+    std::uint8_t unknown08[0x18 - 0x08];
+    NiCamera* camera;  // 18
+    std::uint8_t unknown20[0x11C - 0x20];
+    std::uint8_t unk11C;  // 11C
+    std::uint8_t unknown11D;
+    bool ignorePreprocess;  // 11E
+    std::uint8_t unknown11F[0x30190 - 0x11F];
     void* unk30190;  // 30190
+    std::uint32_t cullMode;  // 30198
+    std::uint8_t unknown3019C[0x301D4 - 0x3019C];
+    std::uint8_t unk301D4;  // 301D4
+    std::uint8_t unknown301D5[0x301F8 - 0x301D5];
 };
+static_assert(sizeof(BSCullingProcess) == 0x301F8, "BSCullingProcess size");
 
 // NiPoint3: SIBLING(momusdigital/f3_decomp@f5bac1b5, CC0-1.0) STANDIN
 struct NiPoint3
@@ -409,7 +433,8 @@ struct NiFrustum
     float bottom;  // 0C
     float nearPlane;  // 10
     float farPlane;  // 14
-    std::uint32_t ortho;  // 18
+    bool ortho;  // 18
+    std::uint8_t pad19[3];
 };
 
 struct UpdateTimeFlags
@@ -447,9 +472,20 @@ inline void* AllocateGameObject(std::size_t a_size)
 }
 
 // NiCamera, BSShaderAccumulator, NiLight: GUESS(low); counted objects the descriptor holds, only the fields the shadow code reads are named
+// NiViewport: GUESS(low); the four-float port rectangle of a camera
+struct NiViewport
+{
+    float left;
+    float right;
+    float top;
+    float bottom;
+};
+
 class NiCamera : public NiRefCounted
 {
 public:
+    NiCamera();
+    static void* operator new(std::size_t a_size) throw() { return AllocateGameObject(a_size); }
     void SetFrustum(const NiFrustum& a_frustum);
     void UpdateObjectUpwards(UpdateTimeFlags* a_data);
 
@@ -460,8 +496,11 @@ public:
     NiPoint3 worldPosition;  // A0
     std::uint8_t unknownAC[0x150 - 0xAC];
     NiFrustum frustum;  // 150
-    std::uint8_t unknown16C[4];
+    std::uint8_t unknown16C[0x174 - 0x16C];
+    NiViewport port;  // 174
+    float unk184;  // 184
 };
+static_assert(sizeof(NiCamera) == 0x188, "NiCamera size");
 
 class BSShaderAccumulator : public NiRefCounted
 {
@@ -634,7 +673,9 @@ static_assert(sizeof(ShadowmapDescriptor) == 0xF0, "ShadowmapDescriptor size");
 struct ShadowLightTail
 {
     ~ShadowLightTail();
-    std::uint8_t unknown00[0x558 - 0x528];
+    std::uint8_t unknown00[0x540 - 0x528];
+    float unk540;  // 18
+    std::uint8_t unknown544[0x558 - 0x544];
     bool focusEnabled;  // 30
     std::uint8_t unknown31[0x560 - 0x559];
 };
@@ -660,7 +701,7 @@ public:
     std::uint8_t unk44;  // 44
     std::uint8_t unknown045;
     std::uint8_t unk46;  // 46
-    std::uint8_t unknown047;
+    std::uint8_t unk47;  // 47
     NiLight* light;  // 48
     NiPoint3 position;  // 50
     std::uint32_t frustumCull;  // 5C
@@ -676,6 +717,7 @@ static_assert(sizeof(BSLight) == 0x140, "BSLight size");
 class BSShadowLight : public BSLight
 {
 public:
+    BSShadowLight();
     ~BSShadowLight() override;  // 00
     virtual void Unk_04();  // 04
     virtual void Unk_05();  // 05
@@ -730,6 +772,7 @@ public:
 class BSShadowDirectionalLight : public BSShadowLight
 {
 public:
+    explicit BSShadowDirectionalLight(std::uint32_t a_shadowmapCount);
     ~BSShadowDirectionalLight() override;  // 00
     void Accumulate(const std::uint32_t* a_cascade);
     void Render(std::uint32_t* a_arg);
@@ -737,12 +780,17 @@ public:
     void SetupFocusShadowAccumulators();
     void TransformClipSpacePlanes(const void* a_arg1, const void* a_arg2);
     void UpdateSunDirection(NiPoint3* a_out);
+    // DirShadowLightCulling, BuildCascadeCameraCullingPlanes, SetupFocusShadowMaps, lastSunDirection, startSplitDistances, endSplitDistances: CRASHLOGGER_PDB(59818@2026.10.24)
+    void DirShadowLightCulling(void** a_volumes, BSTArray<NiPointer<NiAVObject>>* a_objects);
+    void BuildCascadeCameraCullingPlanes(NiFrustumPlanes& a_planes, const NiPoint3* a_points, const std::uint32_t* a_indices, std::uint32_t a_count, const NiPoint3& a_extent, const NiPoint3& a_offset, std::uint32_t a_index);
+    void SetupFocusShadowMaps(NiCamera* a_camera);
 
     NiPoint3 sunDirection;  // 560
-    std::uint8_t unknown56C[0x578 - 0x56C];
+    NiPoint3 lastSunDirection;  // 56C
     NiPointer<NiCamera> cascadeCamera;  // 578
     BSTArray<BSCullingProcess*> cullingProcesses;  // 580
-    std::uint8_t unknown598[0x5B0 - 0x598];
+    float startSplitDistances[3];  // 598
+    float endSplitDistances[3];  // 5A4
     float sunDirectionTime;  // 5B0
     std::uint32_t sunDirectionMode;  // 5B4
 };
