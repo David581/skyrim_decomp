@@ -27,7 +27,8 @@ void CalculateAndDrawShadowCasterLights()
     RenderTargetProperties mainAlpha = mainCopy;
     RenderTargetProperties scaled = { scaledWidth, scaledHeight, 0x1C, false, false, false, false, -1, 0, true, false };
     RenderTargetProperties normals = { width, height, 0x1C, false, false, false, false, -1, 0, true, false };
-    RenderTargetProperties main = { width, height, colorFormat, true, false, false, false, -1, 0, true, false };
+    RenderTargetProperties main = { width, height, colorFormat, false, false, false, false, -1, 0, true, false };
+    main.copyable = true;
     RenderTargetProperties quarterColor = { quarterWidth, quarterHeight, colorFormat, false, false, false, false, -1, 0, true, false };
     RenderTargetProperties quarterColorUav = { quarterWidth, quarterHeight, colorFormat, false, true, false, false, -1, 0, true, false };
     RenderTargetProperties lumaProps = { width, height, 0x36, false, true, false, false, -1, 0, true, false };
@@ -142,7 +143,7 @@ void CalculateAndDrawShadowCasterLights()
             g_mipLevelCount = i;
             break;
         }
-        RenderTargetProperties mipProps = { mipWidth ? mipWidth : 1, mipHeight ? mipHeight : 1, 0x29, false, true, false, false, static_cast<std::int32_t>(i), 0x31, true, false };
+        RenderTargetProperties mipProps = { mipWidth == 0 ? 1 : mipWidth, mipHeight == 0 ? 1 : mipHeight, 0x29, false, true, false, false, static_cast<std::int32_t>(i), 0x31, true, false };
         g_renderTargetTable.CreateRenderTarget(0x32 + i, &mipProps);
     }
 
@@ -186,11 +187,11 @@ void CalculateAndDrawShadowCasterLights()
     std::uint32_t mipHeight = height;
     std::uint32_t index = 0x1A;
     while (mipWidth > 2 || mipHeight > 2) {
-        mipWidth = (mipWidth & 3) ? mipWidth / 4 + 1 : mipWidth / 4;
+        mipWidth = (mipWidth & 3) == 0 ? mipWidth / 4 : mipWidth / 4 + 1;
         if (mipWidth < 2) {
             mipWidth = 2;
         }
-        mipHeight = (mipHeight & 3) ? mipHeight / 4 + 1 : mipHeight / 4;
+        mipHeight = (mipHeight & 3) == 0 ? mipHeight / 4 : mipHeight / 4 + 1;
         if (mipHeight < 2) {
             mipHeight = 2;
         }
@@ -210,20 +211,19 @@ void CalculateAndDrawShadowCasterLights()
     g_renderTargetTable.CreateRenderTarget(index, &lastProps);
     g_renderTargetTable.CreateRenderTarget(index + 2, &lastProps);
 
-    RenderTargetProperties aspectProps;
-    aspectProps.format = 0x1C;
-    aspectProps.copyable = true;
-    aspectProps.supportUnorderedAccess = false;
-    aspectProps.allowMipGeneration = false;
-    aspectProps.unk0F = true;
-    aspectProps.mipLevel = -1;
-    aspectProps.textureTarget = 0;
-    aspectProps.unk18 = true;
-    aspectProps.unk19 = false;
+    RenderTargetProperties aspectProps = { 0, 0, 0x1C, false, false, false, false, -1, 0, true, false };
     float aspect = static_cast<float>(g_renderHeight) / static_cast<float>(g_renderWidth);
     bool narrow = aspect < 0.75f;
-    aspectProps.width = narrow ? g_wideTargetWidth : g_defaultTargetWidth;
-    aspectProps.height = narrow ? g_wideTargetHeight : g_defaultTargetHeight;
+    std::uint32_t aspectWidth = g_defaultTargetWidth;
+    std::uint32_t aspectHeight = g_defaultTargetHeight;
+    if (narrow) {
+        aspectWidth = g_wideTargetWidth;
+        aspectHeight = g_wideTargetHeight;
+    }
+    aspectProps.width = aspectWidth;
+    aspectProps.height = aspectHeight;
+    aspectProps.copyable = true;
+    aspectProps.unk0F = true;
     g_renderTargetTable.CreateRenderTarget(0x4B, &aspectProps);
 
     {
