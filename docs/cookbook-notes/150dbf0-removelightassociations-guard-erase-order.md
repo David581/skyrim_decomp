@@ -19,6 +19,9 @@ lock address once, spills it, reloads it for the release); the inline-constructo
 register and moves this and the two small constants (zero and one) to other registers; the explicit lock and unlock form keeps the register of this but addresses the lock
 directly. The frame is also 16 bytes smaller than the target, which reserves two more eight-byte temporaries.
 
+## Update
+The inline-constructor guard (a scoped class whose constructor takes the lock inline and whose destructor releases without a null test) around the object loop reproduces the target's stack-resident lock pointer and size 1092/1094, but the callee-saved registers rotate (this moves, the constants zero and one land in other registers): alignment distance 55 against 45 for the explicit lock form, so the explicit form was kept. The target frame is 16 bytes larger than either draft, the same gap as in the queue pass.
+
 ## Spellings tried that did not help
 - Guard class with an inline constructor and destructor around the object loop: size 1092 but 500 aligned bytes (lock pointer pinned in a register).
 - A local pointer to the lock with explicit lock and unlock calls: same as the explicit form.
