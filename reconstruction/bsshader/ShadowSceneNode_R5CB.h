@@ -23,10 +23,10 @@
 // Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_004c0000_o2_2.cpp:1754 (NiPointer copy assignment)
 // Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_00660000_o2.cpp:35868 (NiCamera operator new: the class allocation forwarded to the engine allocator)
 // Shared by the shadow units: the light, array and scope classes below sit ahead of ShadowSceneNode
-// ShadowSceneNode_R5C: GUESS(low); the unit name only; the shadow declarations of the fifth round, batch C, a header of its own so the units merged against the earlier headers keep their closure
+// ShadowSceneNode_R5CB: GUESS(low); the unit name only; the shadow declarations of the fifth round, batch C, a header of its own so the units merged against the earlier headers keep their closure
 #pragma once
 
-class ShadowSceneNode_R5C
+class ShadowSceneNode_R5CB
 {
 };
 
