@@ -381,7 +381,13 @@ void ShadowSceneNode::ProcessQueuedLights(BSGeometryListCullingProcess* a_proces
                 if (light->portalGraph == portalGraph) {
                     light->ReleasePortalGraph();
                 }
-                it = activeLights.EraseOrdered(it);
+                std::uint32_t index = static_cast<std::uint32_t>(it.pCurrent - &activeLights[0]);
+                activeLights.RemoveItems(index, 1);
+                if (activeLights.iSize) {
+                    it = BSTArrayIterator<NiPointer<BSLight>>(&activeLights[index]);
+                } else {
+                    it = BSTArrayIterator<NiPointer<BSLight>>(0);
+                }
                 continue;
             }
             if (light->dynamic && light->unk44) {
