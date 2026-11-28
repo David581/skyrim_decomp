@@ -32,7 +32,6 @@ void CalculateAndDrawShadowCasterLights()
     RenderTargetProperties quarterColorUav = { quarterWidth, quarterHeight, colorFormat, false, true, false, false, -1, 0, true, false };
     RenderTargetProperties lumaProps = { width, height, 0x36, false, true, false, false, -1, 0, true, false };
     RenderTargetProperties quarterUav = { quarterWidth, quarterHeight, 0x1C, false, true, false, false, -1, 0, true, false };
-    RenderTargetProperties noiseProps = { g_noiseTextureWidth, 1, 0x1C, false, false, false, false, -1, 0, true, false };
     RenderTargetProperties motionProps;
     motionProps = { width, height, 0x31, false, false, false, false, -1, 0, true, false };
     RenderTargetProperties plainProps = { width, height, 0x1C, false, false, false, false, -1, 0, true, false };
@@ -42,6 +41,7 @@ void CalculateAndDrawShadowCasterLights()
     RenderTargetProperties halfBlurProps = { halfWidth, halfHeight, 0x1C, false, false, false, false, -1, 0, true, false };
     RenderTargetProperties squareProps = { height, height, 0x1C, false, false, false, false, -1, 0, true, false };
     RenderTargetProperties depthColorProps = { width, height, 0x22, false, false, false, false, -1, 0, true, false };
+    RenderTargetProperties noiseProps = { g_noiseTextureWidth, 1, 0x1C, false, false, false, false, -1, 0, true, false };
     RenderTargetProperties refractionProps = { width, height, 0x1C, false, false, false, false, -1, 0, true, false };
     RenderTargetProperties normalProps = { width, height, 0x1C, false, false, false, false, -1, 0, true, false };
     RenderTargetProperties uavColorProps = { width, height, 0x1A, false, true, false, false, -1, 0, true, false };
