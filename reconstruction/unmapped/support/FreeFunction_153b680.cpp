@@ -19,20 +19,19 @@ void CalculateAndDrawShadowCasterLights()
     std::uint32_t scaledWidth = g_resolutionScale * width >> 2;
     std::uint32_t scaledHeight = g_resolutionScale * height >> 2;
 
+    RenderTargetProperties normals = { width, height, 0x1C, false, false, false, false, -1, 0, true, false };
     RenderTargetProperties scaled = { scaledWidth, scaledHeight, 0x1C, false, false, false, false, -1, 0, true, false };
     std::uint32_t colorFormat = g_lowPrecisionTargets ? 0xA : 0x1A;
     RenderTargetProperties mainCopy = { width, height, colorFormat, false, false, false, false, -1, 0, true, false };
-    RenderTargetProperties mainAlpha = mainCopy;
-    RenderTargetProperties normals = { width, height, 0x1C, false, false, false, false, -1, 0, true, false };
     RenderTargetProperties main = { width, height, colorFormat, false, false, false, false, -1, 0, true, false };
     main.copyable = true;
+    RenderTargetProperties mainAlpha = mainCopy;
     std::uint32_t quarterWidth = width >> 2;
     std::uint32_t quarterHeight = height >> 2;
     RenderTargetProperties quarterColor = { quarterWidth, quarterHeight, colorFormat, false, false, false, false, -1, 0, true, false };
     RenderTargetProperties quarterColorUav = { quarterWidth, quarterHeight, colorFormat, false, true, false, false, -1, 0, true, false };
     RenderTargetProperties lumaProps = { width, height, 0x36, false, true, false, false, -1, 0, true, false };
     RenderTargetProperties quarterUav = { quarterWidth, quarterHeight, 0x1C, false, true, false, false, -1, 0, true, false };
-    RenderTargetProperties noiseProps = { g_noiseTextureWidth, 1, 0x1C, false, false, false, false, -1, 0, true, false };
     RenderTargetProperties motionProps;
     motionProps = { width, height, 0x31, false, false, false, false, -1, 0, true, false };
     RenderTargetProperties plainProps = { width, height, 0x1C, false, false, false, false, -1, 0, true, false };
@@ -42,6 +41,7 @@ void CalculateAndDrawShadowCasterLights()
     RenderTargetProperties halfBlurProps = { halfWidth, halfHeight, 0x1C, false, false, false, false, -1, 0, true, false };
     RenderTargetProperties squareProps = { height, height, 0x1C, false, false, false, false, -1, 0, true, false };
     RenderTargetProperties depthColorProps = { width, height, 0x22, false, false, false, false, -1, 0, true, false };
+    RenderTargetProperties noiseProps = { g_noiseTextureWidth, 1, 0x1C, false, false, false, false, -1, 0, true, false };
     RenderTargetProperties refractionProps = { width, height, 0x1C, false, false, false, false, -1, 0, true, false };
     RenderTargetProperties normalProps = { width, height, 0x1C, false, false, false, false, -1, 0, true, false };
     RenderTargetProperties uavColorProps = { width, height, 0x1A, false, true, false, false, -1, 0, true, false };
@@ -140,11 +140,14 @@ void CalculateAndDrawShadowCasterLights()
             g_mipLevelCount = i;
             break;
         }
-        RenderTargetProperties mipProps = { mipWidth == 0 ? 1 : mipWidth, mipHeight == 0 ? 1 : mipHeight, 0x29, false, true, false, false, static_cast<std::int32_t>(i), 0x31, true, false };
+        RenderTargetProperties mipProps = { mipWidth == 0 ? 1 : mipWidth, mipHeight == 0 ? 1 : mipHeight, 0x29, false, true, false, false, -1, 0, true, false };
+        mipProps.mipLevel = static_cast<std::int32_t>(i);
+        mipProps.textureTarget = 0x31;
         g_renderTargetTable.CreateRenderTarget(0x32 + i, &mipProps);
     }
 
-    DepthStencilTargetProperties mainDepth = { width, height, 1, true, true, false };
+    DepthStencilTargetProperties mainDepth = { width, height, 1, false, true, false };
+    mainDepth.unk0C = true;
     g_renderTargetTable.UpdateDepthStencilRenderTarget(0, &mainDepth);
     g_renderTargetTable.UpdateDepthStencilRenderTarget(1, &mainDepth);
 
@@ -162,7 +165,8 @@ void CalculateAndDrawShadowCasterLights()
         g_renderTargetTable.UpdateCubeMapRenderTarget(0, &cubeMap);
     }
     {
-        DepthStencilTargetProperties bookDepth = { 0x200, 0x200, 1, true, true, false };
+        DepthStencilTargetProperties bookDepth = { 0x200, 0x200, 1, false, true, false };
+        bookDepth.unk0C = true;
         g_renderTargetTable.UpdateDepthStencilRenderTarget(6, &bookDepth);
     }
     {
@@ -273,7 +277,8 @@ void CalculateAndDrawShadowCasterLights()
     }
 
     {
-        DepthStencilTargetProperties lensDepth = { height, height, 4, false, true, false };
+        DepthStencilTargetProperties lensDepth = { height, height, 1, false, true, false };
+        lensDepth.arraySize = 4;
         g_renderTargetTable.UpdateDepthStencilRenderTarget(9, &lensDepth);
     }
     for (std::uint32_t i = 0; i < 4; ++i) {

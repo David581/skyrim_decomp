@@ -41,3 +41,7 @@ The remaining difference is the vector temporary of the per-viewport rectangle b
 collects the lanes exchange two vector registers. Five reorderings of the loop body (the scale computed before the rectangle, the fields assigned
 in reverse order, the three scaled values named first, the multiply operands swapped, only the last value named) and a 401-candidate permuter run
 (best distance 1.0, unchanged) left the exchange as it is; one variant moved it to a four-register rotation (worse).
+
+## Fix round
+
+Only two independent instructions at the top of the per-descriptor loop remain out of order (the scaled element offset is computed before the buffer pointer is loaded in the target, after it in the draft); the loads' address operands already agree. Tried without effect: a const reference for the descriptor, declaring the reference before the scale, and an explicit byte offset added to the raw buffer (worse, 1437). Wall class: instruction order of two independent operations.

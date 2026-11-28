@@ -8,3 +8,10 @@ class BSShadowParabolicLight_E5R
 };
 
 #include "ShadowSceneNode_E5.h"
+
+// NiCameraWorld: GUESS(low); the world transform of a camera after its update, past the local transform the shared declaration names
+struct NiCameraWorld
+{
+    std::uint8_t unknown00[0x7C];
+    NiMatrix3 rotate;  // 7C
+};

@@ -1,6 +1,6 @@
 # 0x153b680 CalculateAndDrawShadowCasterLights
 
-<!-- tags: wall/register-schedule, construct/struct-init, wall/inlining -->
+<!-- tags: wall/register-schedule, wall/layout, wall/inlining -->
 
 - Function: 0x153b680 CalculateAndDrawShadowCasterLights
 - Label: CRASHLOGGER_PDB(59818@2026.10.24)
@@ -36,3 +36,7 @@ Partial: the frame layout and the temporaries matched once these were applied (2
 - Flag bytes assigned after the aggregate (`props.copyable = true;`) give separate byte stores like the target; a negated test in the ternary
   (`(w & 3) == 0 ? q : q + 1`) picks the target's default and conditional move.
 - `_rotl(bit, 1)` for the doubling in the mip count loops gives the target's rotate.
+
+## Fix round (4430 -> 4569 aligned)
+
+Statement order moved whole store groups, so each record's declaration position matters more than its contents: the normals record before the scaled one, the alpha copy of the main record after the main record, the noise record after the depth colour record (its tail stores then sink to the right place), the mip record's level and target assigned after the aggregate, and the three depth-stencil records written with the first flag assigned afterwards (they then store the flag byte separately and the other two as a word). The array size of the lens depth record is set after the aggregate in the same way. Remaining: the noise record's first field is stored early in the target and its other fields late (a single aggregate stores them together), the motion temporary uses the one-constant register for its flag word, and the aspect record selects its two sizes with both defaults loaded first. A branch form of that select made it worse (size 4715).
