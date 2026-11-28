@@ -24,3 +24,7 @@ locals sit in the other order in the frame, and the culling-check chain is laid 
 ## Spelling that fixed it
 
 none
+
+## Fix round
+
+Aligned bytes rose to 1098/1354 once the earlier drafter's frame changes were in; the remaining size gap (three bytes) is one instruction: the target clears the destination vector register before the square root of the squared length, which the compiler emits when the root's destination register differs from its source. In the draft both are the same register, and every later float register is then numbered differently. Spellings tried without effect: a named squared-length local, a named near-limit local computed before the root, and the root written inline instead of through the helper. Wall class: register allocation of one float temporary (destination not coalesced with the source).

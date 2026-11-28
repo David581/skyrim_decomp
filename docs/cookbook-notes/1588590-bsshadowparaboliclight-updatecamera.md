@@ -26,3 +26,7 @@ Size reaches 822/822 and the accumulator assignment matches when each accumulato
 ## Spelling that fixed it
 
 none. Pieces that closed other gaps: a scalar `-` on three elements of a copied 3x3 matrix compiles to the same shuffle and sign-mask sequence as the target when the three negated values are read into locals first (in the order 7, 4, 1) and then written back (1, 4, 7); a sphere constructor that assigns the centre member-wise (not as a block copy) gives three scalar copies; the first scene graph lookup must be its own local while the second is a plain local expression re-read after the first store, which fixed the evaluation order of the right-hand side.
+
+## Fix round (729 -> 769 aligned)
+
+The order in which the three coordinate differences are declared decides which vector registers the three light coordinates get. Declaring them x, y, z gave 737; declaring them y, z, x gave 769, leaving only the order of the z and y subtractions and the light-pointer register (the target uses the fifth scratch register, the draft the third, four bytes of prefix). Declaring z, y, x with the coordinate reads reordered fell to 729. A named copy of the light pointer at the top changed nothing. Wall class: register allocation.
