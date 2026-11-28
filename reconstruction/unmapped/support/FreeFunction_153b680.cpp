@@ -277,7 +277,8 @@ void CalculateAndDrawShadowCasterLights()
     }
 
     {
-        DepthStencilTargetProperties lensDepth = { height, height, 4, false, true, false };
+        DepthStencilTargetProperties lensDepth = { height, height, 1, false, true, false };
+        lensDepth.arraySize = 4;
         g_renderTargetTable.UpdateDepthStencilRenderTarget(9, &lensDepth);
     }
     for (std::uint32_t i = 0; i < 4; ++i) {
