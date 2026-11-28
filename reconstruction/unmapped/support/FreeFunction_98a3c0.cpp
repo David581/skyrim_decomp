@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Recipe: reconstruction/recipes/msvc-19.16.27054-o2-root-includes.json
 // 0x98a3c0 RenderVolumetricLightingShadowMaps
-// CI hash: 0x98a3c0 ?RenderVolumetricLightingShadowMaps@@YAXXZ
+// CI hash: 0x98a3c0 ?RenderVolumetricLightingShadowMaps@@YAXPEAX@Z
 // Adapted bodies: BSSpinLock::Lock, BSSpinLock::Unlock (CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/B/BSAtomic.cpp, MIT) inlined
 #include "FreeFunction_98a3c0.h"
 
@@ -71,7 +71,8 @@ static void SetRenderStateValue(std::uint32_t a_value)
 }
 
 // RenderVolumetricLightingShadowMaps: CRASHLOGGER_PDB(59818@2026.10.24)
-void RenderVolumetricLightingShadowMaps()
+// the argument: GUESS(low); never read, but its reserved home slot decides where the frame keeps the saved register and the locals
+void RenderVolumetricLightingShadowMaps(void*)
 {
     ClearBSShaders(0);
     g_renderTargetManager.SetDepthStencilRenderTarget(-1, 3, 0, false);

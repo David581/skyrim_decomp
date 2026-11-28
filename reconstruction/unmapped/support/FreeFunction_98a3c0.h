@@ -76,4 +76,4 @@ extern const std::uint32_t g_passTargetTable[];
 extern std::uint32_t g_renderStateValue;
 extern std::uint32_t g_renderDirtyFlags;
 
-void RenderVolumetricLightingShadowMaps();
+void RenderVolumetricLightingShadowMaps(void*);
