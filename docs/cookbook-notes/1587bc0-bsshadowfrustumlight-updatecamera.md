@@ -17,6 +17,10 @@ The camera refresh for a frustum light matches in structure. The target keeps th
 
 Hoisting the loads into named locals moved one load before the branch. A point copy of the light centre made the code larger. A separate local for the cull value shrank the code and lost bytes (792/805 on a retry). One permuter run kept the same distance.
 
+## Later round (size now exact, distance 6)
+
+Size reaches 805/805 and the stack slots, the light pointer register and the cull register all agree when the camera update is its own `if (unk46)` block that closes before the accumulator creation (the accumulator block and the three descriptor stores run whether or not the camera was updated), and the light is read through a local pointer at the top. What remains is the scheduling of the four light reads in the fade tail: the target loads the three light coordinates and the radius together before the visibility branch and subtracts the camera position after it; every spelling tried either moves all four loads into the branch or interleaves each load with its subtract (loads and subtracts before the branch: distance 6; named coordinate locals read before and subtracted inside the branch: size drops to 800 and the light pointer register changes, distance 13; a 12-byte point copy of the light centre spills to the stack). A 481-candidate permuter run stayed at distance 6.
+
 ## Spelling that fixed it
 
 None.

@@ -19,6 +19,10 @@ The dual-paraboloid camera refresh matches in structure after the work below. Wh
 - An accumulator pointer local reused for both statements: same bytes.
 - One permuter run reached distance 4 (draft 6.5) by declaring dy, dz, dx in that order and moving the squared-distance expression inside the fade test, but the target computes it before that test, so it was not taken.
 
+## Later round (size exact, distance 4.5)
+
+Size reaches 822/822 and the accumulator assignment matches when each accumulator's scene graph entry is read into its own local first (`SceneGraphEntry* mask = g_sceneGraphs[index];` then the store through the accumulator; the second one re-reads the index): the target evaluates the table read before the pointer chain. The table is an array of scene graph entries (entry, root holder, scene root), not plain masks. The remaining difference is the same as in the frustum light's camera update: the target loads the three light coordinates and the radius before the visibility branch and subtracts after it (here in z, y, x order), and the draft interleaves them. Reading the coordinates into locals before the branch gets the grouped loads but shortens the function by four bytes because the light pointer then lives in rdx instead of r8 from the top (distance 5).
+
 ## Spelling that fixed it
 
 none. Pieces that closed other gaps: a scalar `-` on three elements of a copied 3x3 matrix compiles to the same shuffle and sign-mask sequence as the target when the three negated values are read into locals first (in the order 7, 4, 1) and then written back (1, 4, 7); a sphere constructor that assigns the centre member-wise (not as a block copy) gives three scalar copies; the first scene graph lookup must be its own local while the second is a plain local expression re-read after the first store, which fixed the evaluation order of the right-hand side.
