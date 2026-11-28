@@ -1,6 +1,6 @@
 # 0x153b680 CalculateAndDrawShadowCasterLights
 
-<!-- tags: wall/register-schedule, construct/struct-init, wall/inlining -->
+<!-- tags: wall/register-schedule, wall/layout, wall/inlining -->
 
 - Function: 0x153b680 CalculateAndDrawShadowCasterLights
 - Label: CRASHLOGGER_PDB(59818@2026.10.24)
