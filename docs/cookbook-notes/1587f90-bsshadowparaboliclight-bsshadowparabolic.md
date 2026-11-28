@@ -27,6 +27,10 @@ Everything matches except four loads at the top of the per-descriptor loop (thre
 
 Computing the scaled element offset into a named local before the buffer pointer is read, and adding the buffer to it afterwards, flips the order of the operands in the loads that share the address; this fixed the four loads. Done in the accessor for every use it also flipped the later pointer-chasing group (which already agreed), and it changed which vector register the viewport temporary gets. Using the flipped accessor only through a const reference for the first group (the reads of the counts and the camera) fixed all address orders and left a single swapped register pair in the viewport build (distance 1). Writing the camera store through the non-const accessor or naming the three scaled values first made it worse.
 
+## Later round (rewritten from scratch, same wall)
+
+A fresh draft from the listing reached 1473/1473 in three attempts (distance 2): the ortho flag of the frustum is a bool (a byte store), the culling process object is 0x30230 bytes, the viewport is a four-float struct with a zero left edge declared inside the loop, and the viewport sits at 0x174 of the camera. The only remaining differences are the base and index operands of the four descriptor loads (`[offset + buffer]` in the target, `[buffer + offset]` in the draft). An element accessor that adds the buffer to a precomputed scaled offset, used through a const reference for the loads, did not move them and reversed the later camera-pointer loads that already agreed (distance 3).
+
 ## Spelling that fixed it
 
 none (the address order is controlled by the evaluation order of the offset; the last register pair is open)
@@ -37,3 +41,11 @@ The remaining difference is the vector temporary of the per-viewport rectangle b
 collects the lanes exchange two vector registers. Five reorderings of the loop body (the scale computed before the rectangle, the fields assigned
 in reverse order, the three scaled values named first, the multiply operands swapped, only the last value named) and a 401-candidate permuter run
 (best distance 1.0, unchanged) left the exchange as it is; one variant moved it to a four-register rotation (worse).
+
+## Fix round
+
+Only two independent instructions at the top of the per-descriptor loop remain out of order (the scaled element offset is computed before the buffer pointer is loaded in the target, after it in the draft); the loads' address operands already agree. Tried without effect: a const reference for the descriptor, declaring the reference before the scale, and an explicit byte offset added to the raw buffer (worse, 1437). Wall class: instruction order of two independent operations.
+
+## Pass 2 (unchanged 1460/1473)
+
+No new compare; the remaining difference is the order of the scaled-index computation and the buffer load at the top of the loop. The tie is decided by the order in which the front end emits the two operands, and every spelling that moves it (named offset, index first, const reference) also moves the following loads. Wall class: instruction order of two independent operations.

@@ -20,3 +20,11 @@ A byte local, an int local, a uint8 member with a direct ternary store (stores m
 ## Spelling that fixed it
 
 None.
+
+## Round: byte-wide zero still there (8 compares)
+
+Spellings tried and kept at 609 of 611: a bool-typed ternary, a direct ternary store into the byte member, a conjunction (`process && process->ignorePreprocess`), a compare against zero around the ternary, a byte-typed local. A local assigned in an `if` instead of a ternary moved the first difference earlier and lost 16 bytes. One 481-candidate permuter run (decl-move, decl-split, temp-inline, int-type, zero-form among the mutations) found nothing better than the draft. Wall class: integer width of a select result (the zero arm is created at the narrowed width).
+
+## Pass 2 (still 609/611)
+
+More spellings of the select at the culling-process flag, all leaving the byte-wide clear: a direct ternary with an unsigned literal zero into the byte member (the stores move into the arms and the first difference moves earlier, 583), a 16-bit local, an inline helper returning a 32-bit value (arms store separately, 583). A second 481-candidate permuter run (different seed) found nothing below the starting distance. The compiler narrows the zero constant when the select feeds a byte store whatever the local's width, so a source form that keeps the wide clear would need the value to have a wide second use; none was found in the listing. Wall class: integer width of a select result.
