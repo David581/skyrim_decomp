@@ -151,9 +151,10 @@ void ShadowSceneNode_SetShadowCasterLightArrayEntry(ShadowSceneNode* a_node, BSS
 
 // UpdateLightHavokCaster: CRASHLOGGER_PDB(59818@2026.10.24); the prototype there omits the light argument
 // Every child node of the scene node and every always-render object of the portal graph is attached to the light.
-static void AttachChildNodes(ShadowSceneNode* a_scene, BSLight* a_light)
+void ShadowSceneNode::UpdateLightHavokCaster(BSLight* a_light)
 {
-    NiNodeChildren& kids = static_cast<NiNodeView*>(static_cast<NiAVObject*>(a_scene))->children;
+    a_light->ClearGeometryList();
+    NiNodeChildren& kids = static_cast<NiNodeView*>(static_cast<NiAVObject*>(this))->children;
     for (std::uint32_t i = 0; i < kids.emptyRunStart; ++i) {
         NiAVObject* child = kids.data[i];
         if (child) {
@@ -163,23 +164,12 @@ static void AttachChildNodes(ShadowSceneNode* a_scene, BSLight* a_light)
             }
         }
     }
-}
-
-static void AttachAlwaysRenderObjects(ShadowSceneNode* a_scene, BSLight* a_light)
-{
-    if (a_scene->portalGraph) {
-        for (std::uint32_t i = 0; i < a_scene->portalGraph->GetAlwaysRenderCount(); ++i) {
-            NiAVObject* object = a_scene->portalGraph->GetAlwaysRenderAt(i);
+    if (portalGraph) {
+        for (std::uint32_t i = 0; i < portalGraph->GetAlwaysRenderCount(); ++i) {
+            NiAVObject* object = portalGraph->GetAlwaysRenderAt(i);
             if (object) {
                 a_light->AttachObject(object, false, false);
             }
         }
     }
-}
-
-void ShadowSceneNode::UpdateLightHavokCaster(BSLight* a_light)
-{
-    a_light->ClearGeometryList();
-    AttachChildNodes(this, a_light);
-    AttachAlwaysRenderObjects(this, a_light);
 }
