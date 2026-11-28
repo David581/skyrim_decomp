@@ -140,7 +140,9 @@ void CalculateAndDrawShadowCasterLights()
             g_mipLevelCount = i;
             break;
         }
-        RenderTargetProperties mipProps = { mipWidth == 0 ? 1 : mipWidth, mipHeight == 0 ? 1 : mipHeight, 0x29, false, true, false, false, static_cast<std::int32_t>(i), 0x31, true, false };
+        RenderTargetProperties mipProps = { mipWidth == 0 ? 1 : mipWidth, mipHeight == 0 ? 1 : mipHeight, 0x29, false, true, false, false, -1, 0, true, false };
+        mipProps.mipLevel = static_cast<std::int32_t>(i);
+        mipProps.textureTarget = 0x31;
         g_renderTargetTable.CreateRenderTarget(0x32 + i, &mipProps);
     }
 
