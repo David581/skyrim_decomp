@@ -21,9 +21,10 @@
 template <>
 void BSTArray<ShadowmapDescriptor, BSTArrayHeapAllocator>::ConstructDefaultItems(std::uint32_t aiStart, std::uint32_t aiCount)
 {
-    ShadowmapDescriptor* pBase = static_cast<ShadowmapDescriptor*>(QBuffer());
+    ShadowmapDescriptor* pBase = static_cast<ShadowmapDescriptor*>(QBuffer()) + aiStart;
     for (std::uint32_t i = 0; i < aiCount; ++i) {
-        new (pBase + aiStart + i) ShadowmapDescriptor;
+        ShadowmapDescriptor* pItem = pBase + i;
+        new (pItem) ShadowmapDescriptor;
     }
 }
 
