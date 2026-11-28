@@ -132,21 +132,21 @@ void ShadowSceneNode::ResetScene(BSPortalGraph* a_graph)
                     if (!room) {
                         continue;
                     }
-                    for (std::uint32_t i = 0; i < room->links.iSize; ++i) {
-                        room->links[i]->RemoveRoom(room);
+                    for (std::uint32_t i = 0; i < room->lights.iSize; ++i) {
+                        room->lights[i]->rooms.EraseItem(room);
                     }
-                    room->links.Clear(true);
+                    room->lights.Clear(true);
                     NiTListItem<BSPortal*>* pos = room->portals.head;
                     while (pos) {
                         BSPortal* portal = room->portals.GetNext(pos);
                         if (!portal) {
                             continue;
                         }
-                        std::int32_t count = portal->portalSharedNode->links.iSize;
+                        std::int32_t count = portal->portalSharedNode->lights.iSize;
                         for (std::int32_t i = 0; i < count; ++i) {
-                            portal->portalSharedNode->links[i]->RemovePortal(portal);
+                            portal->portalSharedNode->lights[i]->portals.EraseItem(portal);
                         }
-                        portal->portalSharedNode->links.Clear(true);
+                        portal->portalSharedNode->lights.Clear(true);
                     }
                 }
                 portalGraph->occlusionShapes.RemoveAll();
@@ -223,6 +223,142 @@ void ShadowSceneNode::RemoveLightAssociations(NiAVObject* a_object)
     }
 }
 
+// ProcessQueuedLights: CRASHLOGGER_PDB(59818@2026.10.24)
+// The per-object light attach walk the queued objects share; the second argument tells attached nodes from particle nodes.
+static inline void AttachListObject(ShadowSceneNode* a_scene, NiAVObject* a_object, bool a_attached)
+{
+    AVObjectView* view = reinterpret_cast<AVObjectView*>(a_object);
+    // negated >= : a NaN radius takes the room cull
+    if (a_object->AsNode() && !(view->boundRadius >= 150.0f)) {
+        CullRoomLights(a_object, a_scene, a_attached, true);
+        return;
+    }
+    NiNode* parentA = nullptr;
+    NiNode* parentB = nullptr;
+    NiNode* parent = view->parent;
+    if (parent) {
+        if (parent->GetRTTI() == &g_parentRttiA) {
+            parentA = parent;
+        } else if (parent->GetRTTI() == &g_parentRttiB) {
+            parentB = parent;
+        }
+    }
+    if (a_object->AsGeometry()) {
+        AttachNearbyLights(a_object, a_scene, a_attached, parentA, parentB);
+    } else {
+        AttachNearbyNodeLights(a_object, a_scene, a_attached, parentA, parentB);
+    }
+}
+
+void ShadowSceneNode::ProcessQueuedLights(BSGeometryListCullingProcess* a_process)
+{
+    BSAutoLock queueLock(&lightQueueLock);
+    for (auto it = queuedAdd.begin(); it != queuedAdd.end(); ++it) {
+        BSLight* light = *it;
+        if (!light) {
+            continue;
+        }
+        MemoryContextScope scope(0x1D);
+        BSTArray<NiPointer<BSLight>>& list = light->Unk_03() ? shadowLights : activeLights;
+        BSLight* existing = nullptr;
+        for (auto current = list.begin(); current != list.end(); ++current) {
+            BSLight* entry = *current;
+            if (entry && entry->light == light->light) {
+                existing = entry;
+                break;
+            }
+        }
+        if (existing) {
+            existing->dynamic = light->dynamic;
+            EnableLight(existing);
+        } else {
+            list.Add(light);
+            EnableLight(light);
+        }
+    }
+    for (auto it = lightQueueRemove.begin(); it != lightQueueRemove.end(); ++it) {
+        BSLight* light = *it;
+        if (light) {
+            EnableLight(light);
+        }
+    }
+    for (auto it = queuedRemove.begin(); it != queuedRemove.end(); ++it) {
+        BSLight* light = *it;
+        if (!light) {
+            continue;
+        }
+        NiPointer<BSLight> reference(light);
+        UnlinkLight(reference);
+    }
+
+    BSAutoLock objectLock(&objectListLock);
+    for (std::uint32_t i = 0; i < attachedNodes.iSize; ++i) {
+        NiAVObject* object = attachedNodes[i];
+        if (object) {
+            AttachListObject(this, object, true);
+        }
+    }
+    for (std::uint32_t i = 0; i < particleNodes.iSize; ++i) {
+        NiAVObject* object = particleNodes[i];
+        if (object) {
+            AttachListObject(this, object, false);
+        }
+    }
+    for (std::uint32_t i = 0; i < alwaysRenderObjects.iSize; ++i) {
+        NiAVObject* object = alwaysRenderObjects[i];
+        if (!object) {
+            continue;
+        }
+        if (object->AsGeometry()) {
+            ShaderPropertyView* property = static_cast<GeometryView*>(object)->shaderProperty;
+            if (property && property->lightData) {
+                property->lightData->RemoveGeometryFromLights(object);
+            }
+        } else {
+            NiNode* node = object->AsNode();
+            if (node) {
+                UnlinkChildLights(node);
+            }
+        }
+    }
+    queuedAdd.Clear(false);
+    queuedRemove.Clear(false);
+    lightQueueRemove.Clear(false);
+    particleNodes.Clear(false);
+    attachedNodes.Clear(false);
+    alwaysRenderObjects.Clear(false);
+    allowLightRemoveQueues = true;
+
+    if (!disableLightUpdate) {
+        for (auto it = activeLights.begin(); it != activeLights.end();) {
+            BSLight* light = *it;
+            if (!light) {
+                continue;
+            }
+            NiLight* niLight = light->light;
+            if (!niLight || niLight->GetRefCount() == 1) {
+                if (light->portalGraph == portalGraph) {
+                    light->ReleasePortalGraph();
+                }
+                it = activeLights.erase(it);
+                continue;
+            }
+            if (light->dynamic && light->unk44) {
+                if (niLight->flags & 1) {
+                    light->ClearGeometryList();
+                } else if (light->frustumCull != 0xFF) {
+                    light->position = niLight->boundCenter;
+                    EnableLight(light);
+                }
+            }
+            if (a_process) {
+                light->UpdateLODFadeAndCull(a_process);
+            }
+            ++it;
+        }
+    }
+}
+
 // g_defaultLightColor, g_defaultLightPoint, g_focusCentre, g_shadowCascadeCount: GUESS(low); data the constructor reads
 extern const NiColor g_defaultLightColor;
 extern const NiPoint3 g_defaultLightPoint;
@@ -275,8 +411,8 @@ ShadowSceneNode::ShadowSceneNode(std::uint32_t a_addCapacity, std::uint32_t a_re
     FocusFrustum* frustum = focusFrustum;
     frustum->limitA = 0.0f;
     frustum->limitB = 0.0f;
-    frustum->limitC = 500000.0f;
-    frustum->limitD = 500000.0f;
+    focusFrustum->limitC = 500000.0f;
+    focusFrustum->limitD = 500000.0f;
     float centre = g_focusCentre;
     focusFrustum->centreA = FocusPoint(centre, centre, 0.5f);
     focusFrustum->centreB = FocusPoint(centre, centre, 0.5f);

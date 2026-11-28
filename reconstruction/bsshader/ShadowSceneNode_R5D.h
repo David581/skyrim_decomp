@@ -39,8 +39,11 @@ class ShadowSceneNode_R5D
 class BSLight;
 class BSPortalGraph;
 class BSLensFlareRenderData;
+class BSMultiBoundRoom;
+class BSPortalSharedNode;
 struct BSPortal;
 class BSGeometryListCullingProcess;
+class ShadowSceneNode;
 struct NiRTTIView;
 
 // BSTArray, BSTArrayBase, BSTArrayHeapAllocator, BSTArrayAllocatorFunctor, BSTArrayIterator: SIBLING(fo4-private@1b765c70, author-permission) STANDIN; declarations
@@ -63,6 +66,7 @@ public:
 
     ~BSTArrayBase();
     std::uint32_t AddUninitialized(const IAllocatorFunctor& a_allocator, std::uint32_t a_allocSize, std::uint32_t a_itemSize);
+    void RemoveElements(void* a_data, std::uint32_t a_dst, std::uint32_t a_src, std::uint32_t a_count, std::uint32_t a_itemSize);
 
     std::uint32_t iSize;
 };
@@ -148,6 +152,7 @@ public:
         return index;
     }
     void Remove(std::uint32_t aiPos, std::uint32_t aiCount);
+    void EraseItem(T a_item);
     BSTArrayIterator<T> erase(BSTArrayIterator<T> a_pos)
     {
         const std::uint32_t index = static_cast<std::uint32_t>(a_pos.pCurrent - &(*this)[0]);
@@ -216,6 +221,29 @@ inline void BSTArray<T, A>::Remove(std::uint32_t aiPos, std::uint32_t aiCount)
     }
     ArrayRemoveElements(&this->iSize, A::QBuffer(), aiPos, this->iSize - moveCount, moveCount, sizeof(T));
     this->iSize -= aiCount;
+}
+
+// EraseItem: GUESS(low); finds the first equal item and removes it in order; a single remaining item is dropped by clearing the count
+template <class T, class A>
+inline void BSTArray<T, A>::EraseItem(T a_item)
+{
+    std::uint32_t count = this->iSize;
+    std::uint32_t found = 0xffffffff;
+    for (std::uint32_t i = 0; i < count && found == 0xffffffff; ++i) {
+        if ((*this)[i] == a_item) {
+            found = i;
+        }
+    }
+    if (found != 0xffffffff) {
+        if (count == 1) {
+            if (A::QBuffer()) {
+                this->iSize = 0;
+            }
+        } else {
+            BSTArrayBase::RemoveElements(A::QBuffer(), found, found + 1, count - found - 1, sizeof(T));
+            --this->iSize;
+        }
+    }
 }
 
 template <class T, class A>
@@ -817,6 +845,8 @@ public:
     void ClearGeometryList();
     void AttachObject(NiAVObject* a_object, bool a_arg2, bool a_arg3);
     void UpdateLODFadeAndCull(NiCamera* a_camera);
+    // UpdateLODFadeAndCull: GUESS(low); the queue pass hands the same call the culling process it was given
+    void UpdateLODFadeAndCull(BSGeometryListCullingProcess* a_process);
     void SetLight(NiLight* a_light);
     void ReleasePortalGraph();
     float GetLuminanceAtPoint(const NiPoint3& a_point, NiLight* a_ignore);
@@ -835,7 +865,10 @@ public:
     bool lodFade;  // 63
     std::uint8_t unknown064[0xD0 - 0x64];
     std::uint8_t unk0D0;  // D0
-    std::uint8_t unknown0D1[0x120 - 0xD1];
+    std::uint8_t unknown0D1[0xD8 - 0xD1];
+    BSTArray<BSMultiBoundRoom*> rooms;  // D8
+    BSTArray<BSPortal*> portals;  // F0
+    BSTArray<BSPortalSharedNode*> portalSharedNodes;  // 108
     BSPortalGraph* portalGraph;  // 120
     BSCullingProcess* cullingProcess;  // 128
     NiPointer<NiAVObject> objectNode;  // 130
@@ -1129,71 +1162,12 @@ public:
 };
 static_assert(sizeof(CullableObject) == 0x110, "CullableObject size");
 
-// RoomLinkOwner, PortalLinkOwner, PortalSharedNode: GUESS(low); objects that list the rooms or portals attached to them, seen through that list only
-// RoomLinkOwner, PortalLinkOwner, PortalSharedNode: GUESS(low); objects that list the rooms or portals attached to them, seen through that list only
-struct RoomLinkOwner
-{
-    void RemoveRoom(BSMultiBoundRoom* a_room)
-    {
-        std::uint32_t count = roomCount;
-        std::uint32_t found = 0xffffffff;
-        for (std::uint32_t i = 0; i < count && found == 0xffffffff; ++i) {
-            if (roomData[i] == a_room) {
-                found = i;
-            }
-        }
-        if (found != 0xffffffff) {
-            if (count == 1) {
-                if (roomData) {
-                    roomCount = 0;
-                }
-            } else {
-                ArrayRemoveElements(&roomCount, roomData, found, found + 1, count - found - 1, sizeof(BSMultiBoundRoom*));
-                --roomCount;
-            }
-        }
-    }
-
-    std::uint8_t unknown00[0xD8];
-    BSMultiBoundRoom** roomData;  // D8
-    std::uint32_t roomCapacity;  // E0
-    alignas(8) std::uint32_t roomCount;  // E8
-};
-
-struct PortalLinkOwner
-{
-    void RemovePortal(BSPortal* a_portal)
-    {
-        std::uint32_t count = portalCount;
-        std::uint32_t found = 0xffffffff;
-        for (std::uint32_t i = 0; i < count && found == 0xffffffff; ++i) {
-            if (portalData[i] == a_portal) {
-                found = i;
-            }
-        }
-        if (found != 0xffffffff) {
-            if (count == 1) {
-                if (portalData) {
-                    portalCount = 0;
-                }
-            } else {
-                ArrayRemoveElements(&portalCount, portalData, found, found + 1, count - found - 1, sizeof(BSPortal*));
-                --portalCount;
-            }
-        }
-    }
-
-    std::uint8_t unknown00[0xF0];
-    BSPortal** portalData;  // F0
-    std::uint32_t portalCapacity;  // F8
-    alignas(8) std::uint32_t portalCount;  // 100
-};
-
-class PortalSharedNode : public CullableObject
+// BSPortalSharedNode, BSMultiBoundRoom lights: CRASHLOGGER_PDB(59818@2026.10.24); the light lists a shared node and a room keep, read here only
+class BSPortalSharedNode : public CullableObject
 {
 public:
     std::uint8_t unknown110[0x128 - 0x110];
-    BSTArray<PortalLinkOwner*> links;  // 128
+    BSTArray<BSLight*> lights;  // 128
 };
 
 class BSMultiBoundRoom : public CullableObject
@@ -1202,7 +1176,7 @@ public:
     std::uint8_t unknown110[0x138 - 0x110];
     NiTPointerList<BSPortal*> portals;  // 138
     std::uint8_t unknown150[0x180 - 0x150];
-    BSTArray<RoomLinkOwner*> links;  // 180
+    BSTArray<BSLight*> lights;  // 180
 };
 
 struct BSPortalGraph
@@ -1340,6 +1314,24 @@ struct ObjectStateView
     std::uint32_t flags;  // F4
 };
 
+// AVObjectView: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT) STANDIN; the NiAVObject members the declaration kit keeps opaque (parent 30, bound radius F0, flags F4)
+struct AVObjectView
+{
+    std::uint8_t unknown00[0x30];
+    NiNode* parent;  // 30
+    std::uint8_t unknown38[0xF0 - 0x38];
+    float boundRadius;  // F0
+    std::uint32_t flags;  // F4
+};
+
+// g_parentRttiA, g_parentRttiB, AttachNearbyLights, CullRoomLights, AttachNearbyNodeLights: GUESS(low); the run-time types of the two parents the light walk
+// tells apart, and the per-object light attach helpers the queue pass calls (names after CRASHLOGGER_PDB(59818@2026.10.24) where it has one)
+extern NiRTTI g_parentRttiA;
+extern NiRTTI g_parentRttiB;
+void CullRoomLights(NiAVObject* a_object, ShadowSceneNode* a_scene, bool a_attached, bool a_flag);
+void AttachNearbyLights(NiAVObject* a_object, ShadowSceneNode* a_scene, bool a_attached, NiNode* a_parentA, NiNode* a_parentB);
+void AttachNearbyNodeLights(NiAVObject* a_object, ShadowSceneNode* a_scene, bool a_attached, NiNode* a_parentA, NiNode* a_parentB);
+
 class ShadowSceneNode : public NiNodeStandIn
 {
 public:
@@ -1462,5 +1454,5 @@ struct BSPortal
     std::uint8_t unknown00[0x118];
     BSMultiBoundRoom* entranceRoom;  // 118
     BSMultiBoundRoom* exitRoom;  // 120
-    PortalSharedNode* portalSharedNode;  // 128
+    BSPortalSharedNode* portalSharedNode;  // 128
 };
