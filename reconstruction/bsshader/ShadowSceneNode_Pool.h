@@ -726,6 +726,7 @@ public:
     void UpdateActiveLightsLODFadeAndCull(NiCamera* a_camera);
     void QueueLightRemoveByNode(NiLight* a_light);
     void QueueLightRemoveUnscoped(BSLight* a_light);
+    void UpdateLightHavokCaster(BSLight* a_light);
 
     std::uint8_t unknown128[8];
     BSTArray<NiPointer<BSLight>> activeLights;  // 130

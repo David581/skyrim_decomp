@@ -6,7 +6,13 @@
 // 0x150e090 ShadowSceneNode::ClearLightArrays
 // 0x150e680 ShadowSceneNode::QueueLightRemoveUnscoped
 // 0x150e5e0 ShadowSceneNode::QueueLightRemoveByNode
+// 0x150cf20 ShadowSceneNode::AttachObject
+// 0x150d120 ShadowSceneNode::QueueLightAdd
+// 0x150e330 ShadowSceneNode::QueueLightRemove
+// CI hash: 0x150cf20 ?AttachObject@ShadowSceneNode@@QEAAXPEAVNiAVObject@@@Z
+// CI hash: 0x150d120 ?QueueLightAdd@ShadowSceneNode@@QEAAXAEBV?$NiPointer@VBSLight@@@@@Z
 // CI hash: 0x150e090 ?ClearLightArrays@ShadowSceneNode@@QEAAXXZ
+// CI hash: 0x150e330 ?QueueLightRemove@ShadowSceneNode@@QEAAXPEAVBSLight@@@Z
 // CI hash: 0x150e5e0 ?QueueLightRemoveByNode@ShadowSceneNode@@QEAAXPEAVNiLight@@@Z
 // CI hash: 0x150e680 ?QueueLightRemoveUnscoped@ShadowSceneNode@@QEAAXPEAVBSLight@@@Z
 #include <intrin.h>
@@ -59,6 +65,28 @@ void ShadowSceneNode::QueueLightAdd(const NiPointer<BSLight>& a_light)
     }
 }
 
+// QueueLightRemove, AttachObject: CRASHLOGGER_PDB(59818@2026.10.24)
+void ShadowSceneNode::QueueLightRemove(BSLight* a_light)
+{
+    if (a_light) {
+        BSAutoLock lock(&lightQueueLock);
+        MemoryContextScope scope(0x41);
+        lightQueueRemove.Append(a_light);
+    }
+}
+
+void ShadowSceneNode::AttachObject(NiAVObject* a_object)
+{
+    if (a_object) {
+        // NiAVObject::flags at 0xF4: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+        if (!(a_object->unknown30[0xF4 - 0x30] & 1)) {
+            BSAutoLock lock(&objectListLock);
+            MemoryContextScope scope(0x20);
+            particleNodes.Append(a_object);
+        }
+    }
+}
+
 // ClearLightArrays: CRASHLOGGER_PDB(59818@2026.10.24)
 void ShadowSceneNode::ClearLightArrays()
 {
@@ -101,4 +129,57 @@ void ShadowSceneNode::QueueLightRemoveUnscoped(BSLight* a_light)
         BSAutoLock lock(&lightQueueLock);
         lightQueueRemove.Append(a_light);
     }
+}
+
+// ScrapArray: GUESS(low); the CrashLogger name for this address is RemoveLight_1
+template class ScrapArray<void*, BSScrapArrayAllocator>;
+
+// ShadowSceneNode_SetShadowCasterLightArrayEntry: CRASHLOGGER_PDB(59818@2026.10.24)
+// Every other occupied caster slot in the range is released and takes the given light.
+void ShadowSceneNode_SetShadowCasterLightArrayEntry(ShadowSceneNode* a_node, BSShadowLight* a_light, std::uint32_t a_start, std::uint32_t a_count)
+{
+    BSTArray<BSShadowLight*>& casters = a_node->shadowCasterLights;
+    std::uint32_t end = a_start + a_count;
+    for (std::uint32_t i = a_start; i < end; ++i) {
+        BSShadowLight* entry = casters[i];
+        if (entry && entry != a_light) {
+            entry->shadowmapIndex = 0xFF;
+            casters[i] = a_light;
+        }
+    }
+}
+
+// UpdateLightHavokCaster: CRASHLOGGER_PDB(59818@2026.10.24); the prototype there omits the light argument
+// Every child node of the scene node and every always-render object of the portal graph is attached to the light.
+static void AttachChildNodes(ShadowSceneNode* a_scene, BSLight* a_light)
+{
+    NiNodeChildren& kids = static_cast<NiNodeView*>(static_cast<NiAVObject*>(a_scene))->children;
+    for (std::uint32_t i = 0; i < kids.emptyRunStart; ++i) {
+        NiAVObject* child = kids.data[i];
+        if (child) {
+            NiNode* node = child->AsNode();
+            if (node) {
+                a_light->AttachObject(node, false, false);
+            }
+        }
+    }
+}
+
+static void AttachAlwaysRenderObjects(ShadowSceneNode* a_scene, BSLight* a_light)
+{
+    if (a_scene->portalGraph) {
+        for (std::uint32_t i = 0; i < a_scene->portalGraph->GetAlwaysRenderCount(); ++i) {
+            NiAVObject* object = a_scene->portalGraph->GetAlwaysRenderAt(i);
+            if (object) {
+                a_light->AttachObject(object, false, false);
+            }
+        }
+    }
+}
+
+void ShadowSceneNode::UpdateLightHavokCaster(BSLight* a_light)
+{
+    a_light->ClearGeometryList();
+    AttachChildNodes(this, a_light);
+    AttachAlwaysRenderObjects(this, a_light);
 }
