@@ -1,6 +1,6 @@
 // Source exposure: mixed (community headers; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing
-// SPDX-License-Identifier: CC0-1.0
+// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // CalculateAndDrawShadowCasterLights, CreateRenderTarget, UpdateDepthStencilRenderTarget, UpdateCubeMapRenderTarget: CRASHLOGGER_PDB(59818@2026.10.24); the body only fills render target tables
 // RenderTargetProperties, DepthStencilTargetProperties, CubeMapRenderTargetProperties: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT) OBSERVED; NG types the last two bytes as one word
 // RenderTargetTable, g_*, Function15550d0: GUESS(low); shapes measured from the listing

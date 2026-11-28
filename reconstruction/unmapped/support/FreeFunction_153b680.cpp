@@ -1,9 +1,10 @@
 // Source exposure: mixed (community headers; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing
-// SPDX-License-Identifier: CC0-1.0
+// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Recipe: reconstruction/recipes/o2-fpfast-root-includes.json
 // 0x153b680 CalculateAndDrawShadowCasterLights
 // CI hash: 0x153b680 ?CalculateAndDrawShadowCasterLights@@YAXXZ
+// The body only fills the render target tables; the published name is kept for the hash.
 // Adapted bodies: none
 #include <intrin.h>
 
