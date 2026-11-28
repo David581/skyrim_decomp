@@ -51,7 +51,6 @@ void ShadowSceneNode_AccumulateLight_1(ShadowSceneNode* a_scene, BSLight* a_ligh
         WorldTransformView* target = WorldTransformOf(camera);
         target->translate = a_light->light->boundCenter;
         target->rotate = source->rotate;
-        target->scale = source->scale;
         BSPortalGraphEntry* entry = GetProcessEntry(process);
         entry->ClearRoomAccumList();
         entry->ClearVisibility();
@@ -66,10 +65,10 @@ void ShadowSceneNode_AccumulateLight_1(ShadowSceneNode* a_scene, BSLight* a_ligh
             NiPoint3 point(nearPlane * target->rotate.entry[0] + target->translate.x, nearPlane * target->rotate.entry[3] + target->translate.y,
                 nearPlane * target->rotate.entry[6] + target->translate.z);
             if (room) {
-                if (static_cast<BSMultiBoundRoomEx*>(room.m_pObject)->ContainsPoint(&point)) {
-                    a_scene->PropagateRoomVisibility(room, process, GetProcessPlanes(process), true, !a_light->Unk_03());
-                } else {
+                if (!static_cast<BSMultiBoundRoomEx*>(room.m_pObject)->ContainsPoint(&point)) {
                     room = nullptr;
+                } else {
+                    a_scene->PropagateRoomVisibility(room, process, GetProcessPlanes(process), true, !a_light->Unk_03());
                 }
             }
             BSPortalGraph* graph = a_scene->portalGraph;
