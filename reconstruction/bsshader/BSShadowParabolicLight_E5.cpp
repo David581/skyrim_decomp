@@ -53,11 +53,14 @@ bool BSShadowParabolicLight::UpdateCamera(NiCamera* a_camera)
         bool visible = sphere.WithinFrustum(&culling.planes);
         frustumCull = visible ? 0 : 0xFF;
         float fade = lodDimmer;
-        float dx = light->boundCenter.x - a_camera->worldPosition.x;
-        float dy = light->boundCenter.y - a_camera->worldPosition.y;
-        float dz = light->boundCenter.z - a_camera->worldPosition.z;
+        float lx = light->boundCenter.x;
+        float ly = light->boundCenter.y;
+        float lz = light->boundCenter.z;
         float lightRadius = light->unknown128;
         if (visible) {
+            float dz = lz - a_camera->worldPosition.z;
+            float dy = ly - a_camera->worldPosition.y;
+            float dx = lx - a_camera->worldPosition.x;
             float score =(dx * dx + dy * dy + dz * dz - lightRadius * lightRadius) * a_camera->unk184;
             if (lodFade && score >= g_lodFadeLimit) {
                 fade = 0.0f;
