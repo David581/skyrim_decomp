@@ -1,7 +1,7 @@
 // Source exposure: mixed (community headers; the pinned image listing).
-// Code origin: original; the declarations come from ShadowSceneNode_R4.h
+// Code origin: original; the declarations come from ShadowSceneNode_R4Dir.h (a copy of ShadowSceneNode_R4.h for this unit)
 // Declarations derived from powerof3/CommonLibSSE are GPL-3.0 (its licence).
-// BSShadowDirectionalLight_R4: GUESS(low); the unit name only, the classes live in ShadowSceneNode_R4.h
+// BSShadowDirectionalLight_R4: GUESS(low); the unit name only, the classes live in ShadowSceneNode_R4Dir.h
 // CullDescriptor, DispatchCullAndAccumulate, SubmitCullResultsJob, FlushAlphaGroupQueueJob, BSScrapArrayAllocator, BSTArrayBase::InitialReserve: CRASHLOGGER_PDB(59818@2026.10.24)
 // ScrapArrayBase, BSScrapArray, JobList, SubmitJobDesc, CullRoot, CullVolume: GUESS(low); shapes measured from the listing
 #pragma once
@@ -10,7 +10,7 @@ class BSShadowDirectionalLight_R4
 {
 };
 
-#include "ShadowSceneNode_R4.h"
+#include "ShadowSceneNode_R4Dir.h"
 
 class ScrapHeap;
 
@@ -34,6 +34,7 @@ class ScrapArrayBase
 {
 public:
     ScrapArrayBase();
+    ~ScrapArrayBase();
     bool InitialReserve(const BSTArrayBase::IAllocatorFunctor& a_allocator, std::uint32_t a_count, std::uint32_t a_itemSize);
 
     std::uint32_t iSize;
@@ -43,6 +44,15 @@ template <class T>
 class BSScrapArray : public BSScrapArrayAllocator, public ScrapArrayBase
 {
 public:
+    // the reservation and the item construction run inside the constructor body
+    explicit BSScrapArray(std::uint32_t a_count)
+    {
+        iSize = 0;
+        if (InitialReserve(a_count) && a_count) {
+            ConstructDefaultItems(0, a_count);
+            iSize = a_count;
+        }
+    }
     // declared only: the engine's own instance for each element type is called
     ~BSScrapArray();
 

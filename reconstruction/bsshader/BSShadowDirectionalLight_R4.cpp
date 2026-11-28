@@ -27,27 +27,30 @@ BSShadowDirectionalLight::~BSShadowDirectionalLight()
     cascadeCamera = nullptr;
 }
 
+// the process is fetched before the mode value is built
+static void SetCullMode(BSCullingProcess* a_process, std::uint32_t a_mode)
+{
+    a_process->cullMode = a_mode;
+}
+
 // DirShadowLightCulling: CRASHLOGGER_PDB(59818@2026.10.24)
 void BSShadowDirectionalLight::DirShadowLightCulling(void** a_volumes, BSTArray<NiPointer<NiAVObject>>* a_objects)
 {
-    const std::uint32_t cascadeCount = g_cascadeCount;
-    BSScrapArray<CullDescriptor> descriptors;
-    descriptors.iSize = 0;
-    bool reserved = descriptors.InitialReserve(cascadeCount);
-    if (reserved && cascadeCount) {
-        descriptors.ConstructDefaultItems(0, cascadeCount);
-        descriptors.iSize = cascadeCount;
-    }
+    BSScrapArray<CullDescriptor> descriptors(g_cascadeCount);
 
     for (std::uint32_t i = 0; i < g_cascadeCount; ++i) {
         cullingProcesses[i]->ClearCollectedGeometry();
-        cullingProcesses[i]->cullMode = (unk47 != 0) + 3;
+        std::uint32_t mode = 3;
+        if (unk47) {
+            mode = 4;
+        }
+        SetCullMode(cullingProcesses[i], mode);
         cullingProcesses[i]->unk11C = 0;
         void* sharedGeometry = shadowmapDescriptors[0].cullingProcess->unk30190;
         cullingProcesses[i]->unk30190 = sharedGeometry;
         cullingProcesses[i]->camera = cascadeCamera;
         descriptors[i].geometryListProcess = cullingProcesses[i];
-        descriptors[i].camera = static_cast<NiCamera*>(cascadeCamera);
+        descriptors[i].camera = cascadeCamera;
         descriptors[i].lightData = &static_cast<CullVolume*>(*a_volumes)[i];
         descriptors[i].renderTargetIndex = i + 6;
         if (g_jobList) {
