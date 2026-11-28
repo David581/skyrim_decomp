@@ -3,7 +3,12 @@
 // SPDX-License-Identifier: CC0-1.0
 // BSShadowParabolicLight_RenderImpl, IsFocusShadowsEnabled, GetThreadRenderContextLock, ClearBSShaders, SetupAndDrawPass, ClearRenderPass, MakeRenderPass, SetDepthStencilRenderTarget, SetRenderTarget, BSRenderPass, passEnum, accumulationHint, extraParam, LODMode_raw: CRASHLOGGER_PDB(59818@2026.10.24)
 // RenderContextGuard, RenderTargetManager, RenderSingleton, g_*, g_shadowTargetTable, unk48: GUESS(low); shapes measured from the listing
+// BSShadowParabolicLight_1539b10: GUESS(low); the unit name only, the function is a free function
 #pragma once
+
+class BSShadowParabolicLight_1539b10
+{
+};
 
 #include "ShadowSceneNode_1539b10.h"
 
