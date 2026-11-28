@@ -54,8 +54,8 @@ void CalculateAndDrawShadowCasterLights()
 
     RenderTargetProperties downscaled = normalProps;
     downscaled.supportUnorderedAccess = true;
-    downscaled.height /= g_downscaleDivisor;
-    downscaled.width /= g_downscaleDivisor;
+    downscaled.height = normalProps.height / g_downscaleDivisor;
+    downscaled.width = normalProps.width / g_downscaleDivisor;
     g_renderTargetTable.CreateRenderTarget(6, &downscaled);
 
     g_renderTargetTable.CreateRenderTarget(7, &depthColorProps);
@@ -194,7 +194,7 @@ void CalculateAndDrawShadowCasterLights()
         if (mipHeight < 2) {
             mipHeight = 2;
         }
-        RenderTargetProperties chainProps = { mipWidth, mipHeight, colorFormat, false, true, false, false, -1, 0, true, false };
+        RenderTargetProperties chainProps = { mipWidth, mipHeight, mainCopy.format, false, true, false, false, -1, 0, true, false };
         g_renderTargetTable.CreateRenderTarget(index, &chainProps);
         if (mipHeight == 2 && mipWidth == 2) {
             g_renderTargetTable.CreateRenderTarget(index + 2, &chainProps);
@@ -206,11 +206,20 @@ void CalculateAndDrawShadowCasterLights()
         ++index;
     }
 
-    RenderTargetProperties lastProps = { 1, 1, colorFormat, false, false, false, false, -1, 0, true, false };
+    RenderTargetProperties lastProps = { 1, 1, mainCopy.format, false, false, false, false, -1, 0, true, false };
     g_renderTargetTable.CreateRenderTarget(index, &lastProps);
     g_renderTargetTable.CreateRenderTarget(index + 2, &lastProps);
 
-    RenderTargetProperties aspectProps = { 0, 0, 0x1C, true, false, false, true, -1, 0, true, false };
+    RenderTargetProperties aspectProps;
+    aspectProps.format = 0x1C;
+    aspectProps.copyable = true;
+    aspectProps.supportUnorderedAccess = false;
+    aspectProps.allowMipGeneration = false;
+    aspectProps.unk0F = true;
+    aspectProps.mipLevel = -1;
+    aspectProps.textureTarget = 0;
+    aspectProps.unk18 = true;
+    aspectProps.unk19 = false;
     float aspect = static_cast<float>(g_renderHeight) / static_cast<float>(g_renderWidth);
     bool narrow = aspect < 0.75f;
     aspectProps.width = narrow ? g_wideTargetWidth : g_defaultTargetWidth;
@@ -223,16 +232,12 @@ void CalculateAndDrawShadowCasterLights()
     }
 
     if (g_targetOptionF) {
-        {
-            RenderTargetProperties halfColor = { halfWidth, halfHeight, 0x1A, false, false, false, false, -1, 0, true, false };
-            g_renderTargetTable.CreateRenderTarget(0x4E, &halfColor);
-            g_renderTargetTable.CreateRenderTarget(0x4D, &halfColor);
-        }
-        {
-            RenderTargetProperties quarterColor2 = { halfWidth >> 1, halfHeight >> 1, 0x1A, false, false, false, false, -1, 0, true, false };
-            g_renderTargetTable.CreateRenderTarget(0x50, &quarterColor2);
-            g_renderTargetTable.CreateRenderTarget(0x4F, &quarterColor2);
-        }
+        RenderTargetProperties halfColor = { halfWidth, halfHeight, 0x1A, false, false, false, false, -1, 0, true, false };
+        g_renderTargetTable.CreateRenderTarget(0x4E, &halfColor);
+        g_renderTargetTable.CreateRenderTarget(0x4D, &halfColor);
+        RenderTargetProperties quarterColor2 = { halfWidth >> 1, halfHeight >> 1, 0x1A, false, false, false, false, -1, 0, true, false };
+        g_renderTargetTable.CreateRenderTarget(0x50, &quarterColor2);
+        g_renderTargetTable.CreateRenderTarget(0x4F, &quarterColor2);
     }
 
     {
