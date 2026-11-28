@@ -135,11 +135,13 @@ bool BSShadowDirectionalLight::UpdateCamera(NiCamera* a_camera)
         UpdateSunDirectionBlend(&sunDir, previousMoved);
     }
 
-    // light camera axes: right = sun x up, up = right x sun
-    NiPoint3 sunRight = Cross(sunDir, g_upAxis);
+    // light camera axes: right = sun x up, up = right x sun; each is built as the opposite cross product and negated
+    NiPoint3 sunRight = Cross(g_upAxis, sunDir);
     UnitizeLocal(sunRight);
-    NiPoint3 sunUp = Cross(sunRight, sunDir);
+    sunRight = NiPoint3(-sunRight.x, -sunRight.y, -sunRight.z);
+    NiPoint3 sunUp = Cross(sunDir, sunRight);
     UnitizeLocal(sunUp);
+    sunUp = NiPoint3(-sunUp.x, -sunUp.y, -sunUp.z);
     ProjectedPoint screenPoints[8];
     NiMatrix3 rotation;
     rotation.entry[0] = sunDir.x;
@@ -298,9 +300,7 @@ bool BSShadowDirectionalLight::UpdateCamera(NiCamera* a_camera)
             minZ = screenPoints[k].z < minZ ? screenPoints[k].z : minZ;
             windowMaxX = screenPoints[k].x > windowMaxX ? screenPoints[k].x : windowMaxX;
             windowMaxY = screenPoints[k].y > windowMaxY ? screenPoints[k].y : windowMaxY;
-            if (screenPoints[k].z > windowMaxZ) {
-                farthest = k;
-            }
+            farthest = screenPoints[k].z > windowMaxZ ? k : farthest;
             windowMaxZ = screenPoints[k].z > windowMaxZ ? screenPoints[k].z : windowMaxZ;
         }
         std::uint32_t* sliceHull = static_cast<std::uint32_t*>(sliceHeap->Allocate(8 * sizeof(std::uint32_t), 8));

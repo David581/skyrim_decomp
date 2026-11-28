@@ -365,10 +365,9 @@ public:
     // member-wise copy: the engine copies a plane one float at a time
     NiPlane& operator=(const NiPlane& a_plane)
     {
-        v[0] = a_plane.v[0];
-        v[1] = a_plane.v[1];
-        v[2] = a_plane.v[2];
-        v[3] = a_plane.v[3];
+        for (std::uint32_t i = 0; i < 4; ++i) {
+            v[i] = a_plane.v[i];
+        }
         return *this;
     }
 
@@ -383,9 +382,12 @@ public:
     NiFrustumPlanes() : activePlanes(0x3F), basePlaneStates(0x3F) {}
     NiFrustumPlanes& operator=(const NiFrustumPlanes& a_planes)
     {
-        for (std::uint32_t i = 0; i < 6; ++i) {
-            cullingPlanes[i] = a_planes.cullingPlanes[i];
-        }
+        cullingPlanes[0] = a_planes.cullingPlanes[0];
+        cullingPlanes[1] = a_planes.cullingPlanes[1];
+        cullingPlanes[2] = a_planes.cullingPlanes[2];
+        cullingPlanes[3] = a_planes.cullingPlanes[3];
+        cullingPlanes[4] = a_planes.cullingPlanes[4];
+        cullingPlanes[5] = a_planes.cullingPlanes[5];
         activePlanes = a_planes.activePlanes;
         basePlaneStates = a_planes.basePlaneStates;
         unk68 = a_planes.unk68;
