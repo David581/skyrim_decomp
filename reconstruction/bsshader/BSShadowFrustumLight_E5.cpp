@@ -41,14 +41,17 @@ bool BSShadowFrustumLight::UpdateCamera(NiCamera* a_camera)
         shadowmapDescriptors[0].unkD4 = g_shadowmapExtent;
         shadowmapDescriptors[0].unkD8 = g_shadowmapExtent;
         bool visible = Function1577a10(a_camera, shadowmapDescriptors[0].camera);
+        float fade = lodDimmer;
+        float lx = light->boundCenter.x;
+        float ly = light->boundCenter.y;
+        float lz = light->boundCenter.z;
+        float radius = light->unknown128;
         cull = visible ? 0 : 0xFF;
         frustumCull = cull;
-        float fade = lodDimmer;
-        float dx = light->boundCenter.x - a_camera->worldPosition.x;
-        float dy = light->boundCenter.y - a_camera->worldPosition.y;
-        float dz = light->boundCenter.z - a_camera->worldPosition.z;
-        float radius = light->unknown128;
         if (visible) {
+            float dx = lx - a_camera->worldPosition.x;
+            float dy = ly - a_camera->worldPosition.y;
+            float dz = lz - a_camera->worldPosition.z;
             if (lodFade && (dy * dy + dx * dx + dz * dz - radius * radius) * a_camera->unk184 >= g_lodFadeLimit) {
                 fade = 0.0f;
                 frustumCull = 0xFF;
