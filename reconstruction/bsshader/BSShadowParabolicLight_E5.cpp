@@ -87,13 +87,11 @@ void BSShadowParabolicLight::Accumulate(std::uint32_t* a_cascade, std::uint32_t 
     std::uint32_t cascade = *a_cascade;
     BSShaderAccumulator* accumulator = shadowmapDescriptors[0].shaderAccumulator;
     accumulator->passIndex = cascade + 1;
-    std::uint32_t mask;
     if (cascade <= 30) {
-        mask = 1 << cascade;
+        accumulator->passMask = 1 << cascade;
     } else {
-        mask = 0;
+        accumulator->passMask = 0;
     }
-    accumulator->passMask = mask;
     CullRoot* sceneRoot = g_sceneGraphs[tail.sceneGraphIndex]->rootHolder->sceneRoot;
     std::uint32_t queuedCount = tail.sceneAccumCount.iSize;
     if (shadowMapCount == 2) {
