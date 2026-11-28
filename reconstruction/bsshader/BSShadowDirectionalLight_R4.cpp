@@ -212,6 +212,7 @@ BSShadowDirectionalLight::BSShadowDirectionalLight(std::uint32_t a_shadowmapCoun
     MemoryContextScope scope(0x1D);
     // scalar zero register: the clamp below is branch-free like the engine's own
     __m128 zero = _mm_setzero_ps();
+    // vector compare: the cache test reads the same zero register as the clamp and keeps the not-a-number path
     if (!_mm_comige_ss(_mm_set_ss(g_sunCosineCache), zero)) {
         // scalar max and min keep the angle in range without a branch
         __m128 angle = _mm_min_ss(_mm_max_ss(_mm_set_ss(g_sunAngle), zero), _mm_set_ss(90.0f));
