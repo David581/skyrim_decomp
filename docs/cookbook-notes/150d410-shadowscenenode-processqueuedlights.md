@@ -24,3 +24,9 @@ The size gap closed (1987 to 2007) by writing the prune walk over the active lig
 
 ## Spelling that fixed it
 none.
+
+## Pass 2
+- The end of the active-light prune walk is the inline `end()` member again, while the begin stays a direct field read with an if on the size. The target forms the end pointer with the buffer in the first register and the size in the second, exactly as its first loop does, and a hand-written end with a local count swapped the two. Result: 1867 to 1903 aligned bytes, size 2004 of 2007. Reading begin through `begin()` too brings the whole-array address hoist back (1825).
+- With that, the only differences left are the frame (16 bytes short, so every home-slot displacement and the saved-register offset follow) and the order of one move against the compare at the start of the prune walk.
+- Tried without effect on the frame: the position as a named local; the removal as the member that returns the next iterator (the hoist returns, size 1997); dropping the user destructor and the copy constructor of the iterator class (no change here; this made 0x150dbf0 reach the target size).
+- Wall class: frame layout; two eight-byte objects reserved in the frame and never referenced, as in 0x150dbf0 (same gap, same two loops over the removal queue).

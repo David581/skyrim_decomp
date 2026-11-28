@@ -29,3 +29,9 @@ The inline-constructor guard (a scoped class whose constructor takes the lock in
 
 ## Spelling that fixed it
 none.
+
+## Pass 2
+- Removing the user-declared destructor of the array iterator class (a trivially destructible iterator, as in the community header) gives the target size, 1094 of 1094, with the explicit lock form; the comparator now stops at the unwind info. Aligned bytes 683 against 695 earlier, because the explicit form addresses the lock directly. The change is in the shared header and no other unit that includes it moved.
+- Frame: the target places the three address-taken locals (the first guard, the smart pointer, the second guard) in the home slots of the third argument, fourth argument and second argument, and has a frame 24 bytes larger than the explicit-lock draft and 16 bytes larger than the inline-guard draft, whose home slots are the same. The gap is the same two unreferenced eight-byte frame objects as in 0x150d410.
+- Tried without effect: the second guard as the inline-constructor class (size 1092, registers rotate), the smart pointer passed as a temporary argument (same bytes as the named local), a counted smart pointer taken straight from the queue element (1103 bytes).
+- Wall class: frame layout (two unreferenced eight-byte objects).

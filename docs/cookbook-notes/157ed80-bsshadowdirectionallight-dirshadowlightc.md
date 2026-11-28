@@ -29,3 +29,8 @@ none. Pieces that did help and are worth reusing: declare the array destructor w
 ## Round: only the frame slot of the scope object differs
 
 The compare now reports exactly two differing instructions and the size is equal (679). Both are the address of the job scope object: the target keeps it in the caller's home area of the third argument and the draft keeps it in the home area of the fourth. Giving the scope struct a second member makes the compiler move it into the ordinary frame (size 685), so the struct size is not the lever. The likely cause is another address-taken eight-byte local in the original that is optimised away but still reserves the higher slot. A 481-candidate permuter run (the mac host works if a copy of the runners file names it as the attempt host) kept the draft. Wall class: stack slot assignment.
+
+## Pass 2
+- Same two instructions differ. The home-slot rule that fixed 0x98a3c0 (a declared argument keeps its home slot out of reach of locals) was tested here: a fourth declared argument moves the scope object into the frame (size 685), so the target does not have more arguments; copying the third argument into a local first changed nothing.
+- Observation to carry: the register save sits in the home slot of the first argument in both draft and target; the draft places the scope in the fourth home slot, the target in the third. Only a source form with one more address-taken eight-byte object before the scope (eliminated later) would explain it; none was found.
+- Wall class: stack slot assignment.

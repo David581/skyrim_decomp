@@ -236,5 +236,6 @@ BSShadowDirectionalLight::BSShadowDirectionalLight(std::uint32_t a_shadowmapCoun
     }
     cascadeCamera = new NiCamera;
     tail.unk540 = 60.0f;
+    // the start and end split distances are adjacent; clearing both as one block frees the shared zero register
     memset(startSplitDistances, 0, sizeof(startSplitDistances) + sizeof(endSplitDistances));
 }

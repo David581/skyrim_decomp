@@ -28,3 +28,8 @@ none
 ## Fix round
 
 Aligned bytes rose to 1098/1354 once the earlier drafter's frame changes were in; the remaining size gap (three bytes) is one instruction: the target clears the destination vector register before the square root of the squared length, which the compiler emits when the root's destination register differs from its source. In the draft both are the same register, and every later float register is then numbered differently. Spellings tried without effect: a named squared-length local, a named near-limit local computed before the root, and the root written inline instead of through the helper. Wall class: register allocation of one float temporary (destination not coalesced with the source).
+
+## Pass 2
+- The square root through the SSE intrinsic (`_mm_sqrt_ss` on a scalar) instead of `sqrtf`: size 1373 and 917 aligned bytes, much worse (the intrinsic result is moved around). `sqrtf` stays.
+- Reading the target: the draft copies the squared length into a callee-saved vector register before the in-place root (`distance` lives there), the target roots into a volatile register with the dependency-breaking clear and keeps no copy; the draft therefore uses one more callee-saved vector register for the whole function, which shifts every later float register. The distance has no use after the bound call, so the pressure comes from the loop-invariant constants, not from the root itself.
+- Wall class: register allocation of one float temporary; not closed.
