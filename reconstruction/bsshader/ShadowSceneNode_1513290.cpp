@@ -70,8 +70,9 @@ void ShadowSceneNode_AccumulateLight_2(ShadowSceneNode* a_scene, BSLight* a_ligh
                 }
             }
             BSPortalGraph* graph = a_scene->portalGraph;
-            for (auto it = graph->rooms.begin(); it != graph->rooms.end(); ++it) {
+            for (auto it = graph->rooms.begin(); it != graph->rooms.end();) {
                 BSMultiBoundRoom* other = *it;
+                ++it;
                 if (!other || other == room) {
                     continue;
                 }
@@ -87,8 +88,9 @@ void ShadowSceneNode_AccumulateLight_2(ShadowSceneNode* a_scene, BSLight* a_ligh
                 a_scene->PropagateRoomVisibility(nullptr, process, GetProcessPlanes(process), true, !a_light->Unk_03());
             }
             GetProcessEntry(process)->SetRoomRoot(room);
-            for (auto it = graph->rooms.begin(); it != graph->rooms.end(); ++it) {
+            for (auto it = graph->rooms.begin(); it != graph->rooms.end();) {
                 BSMultiBoundRoom* other = *it;
+                ++it;
                 if (other && !GetProcessEntry(process)->FindVisibility(other)) {
                     RemoveLightRoom(a_light, GetProcessEntry(process), other);
                 }
@@ -100,8 +102,9 @@ void ShadowSceneNode_AccumulateLight_2(ShadowSceneNode* a_scene, BSLight* a_ligh
             bound.radius = LightRadiusOf(a_light->light);
             bound.center = a_light->light->boundCenter;
             BSPortalGraph* graph = a_scene->portalGraph;
-            for (auto it = graph->rooms.begin(); it != graph->rooms.end(); ++it) {
+            for (auto it = graph->rooms.begin(); it != graph->rooms.end();) {
                 BSMultiBoundRoom* other = *it;
+                ++it;
                 if (!other) {
                     continue;
                 }
@@ -174,7 +177,8 @@ void ShadowSceneNode_AccumulateLight_2(ShadowSceneNode* a_scene, BSLight* a_ligh
         if (GetProcessEntry(process)->openAllowed) {
             BSPortalGraphEx* graph = GetProcessEntry(process)->portalGraph;
             if (graph) {
-                for (std::uint32_t i = 0; i < graph->alwaysRenderCount; ++i) {
+                std::uint32_t count = graph->alwaysRenderCount;
+                for (std::uint32_t i = 0; i < count; ++i) {
                     AttachObjectToLight(a_light, graph->alwaysRender[i], process, a_flag);
                 }
             }
