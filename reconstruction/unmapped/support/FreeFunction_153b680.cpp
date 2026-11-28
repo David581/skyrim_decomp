@@ -17,16 +17,16 @@ void CalculateAndDrawShadowCasterLights()
     std::uint32_t height = g_renderHeight;
     std::uint32_t scaledWidth = g_resolutionScale * width >> 2;
     std::uint32_t scaledHeight = g_resolutionScale * height >> 2;
-    std::uint32_t quarterWidth = width >> 2;
-    std::uint32_t quarterHeight = height >> 2;
-    std::uint32_t colorFormat = g_lowPrecisionTargets ? 0xA : 0x1A;
 
     RenderTargetProperties scaled = { scaledWidth, scaledHeight, 0x1C, false, false, false, false, -1, 0, true, false };
+    std::uint32_t colorFormat = g_lowPrecisionTargets ? 0xA : 0x1A;
     RenderTargetProperties mainCopy = { width, height, colorFormat, false, false, false, false, -1, 0, true, false };
     RenderTargetProperties mainAlpha = mainCopy;
     RenderTargetProperties normals = { width, height, 0x1C, false, false, false, false, -1, 0, true, false };
     RenderTargetProperties main = { width, height, colorFormat, false, false, false, false, -1, 0, true, false };
     main.copyable = true;
+    std::uint32_t quarterWidth = width >> 2;
+    std::uint32_t quarterHeight = height >> 2;
     RenderTargetProperties quarterColor = { quarterWidth, quarterHeight, colorFormat, false, false, false, false, -1, 0, true, false };
     RenderTargetProperties quarterColorUav = { quarterWidth, quarterHeight, colorFormat, false, true, false, false, -1, 0, true, false };
     RenderTargetProperties lumaProps = { width, height, 0x36, false, true, false, false, -1, 0, true, false };
