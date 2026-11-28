@@ -1,10 +1,12 @@
 // Source exposure: mixed (community headers; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing
 // SPDX-License-Identifier: CC0-1.0
-// Recipe: reconstruction/recipes/msvc-19.16.27054-o2-root-includes.json
+// Recipe: reconstruction/recipes/o2-fpfast-root-includes.json
 // 0x153b680 CalculateAndDrawShadowCasterLights
 // CI hash: 0x153b680 ?CalculateAndDrawShadowCasterLights@@YAXXZ
 // Adapted bodies: none
+#include <intrin.h>
+
 #include "FreeFunction_153b680.h"
 
 // CalculateAndDrawShadowCasterLights: CRASHLOGGER_PDB(59818@2026.10.24)
@@ -31,7 +33,8 @@ void CalculateAndDrawShadowCasterLights()
     RenderTargetProperties lumaProps = { width, height, 0x36, false, true, false, false, -1, 0, true, false };
     RenderTargetProperties quarterUav = { quarterWidth, quarterHeight, 0x1C, false, true, false, false, -1, 0, true, false };
     RenderTargetProperties noiseProps = { g_noiseTextureWidth, 1, 0x1C, false, false, false, false, -1, 0, true, false };
-    RenderTargetProperties motionProps = { width, height, 0x31, false, false, false, false, -1, 0, true, false };
+    RenderTargetProperties motionProps;
+    motionProps = { width, height, 0x31, false, false, false, false, -1, 0, true, false };
     RenderTargetProperties plainProps = { width, height, 0x1C, false, false, false, false, -1, 0, true, false };
     RenderTargetProperties halfProps = { halfWidth, halfHeight, 0x1C, false, false, false, false, -1, 0, true, false };
     RenderTargetProperties halfBlurProps = { halfWidth, halfHeight, 0x1C, false, false, false, false, -1, 0, true, false };
@@ -114,7 +117,7 @@ void CalculateAndDrawShadowCasterLights()
         std::uint32_t bit = 1;
         do {
             ++mipLevels;
-            bit <<= 1;
+            bit = _rotl(bit, 1);  // doubling by rotation: the size is always below the top bit, so the loop ends
         } while (g_renderHeight >= bit);
     }
     std::uint32_t widthBits = 0;
@@ -122,7 +125,7 @@ void CalculateAndDrawShadowCasterLights()
         std::uint32_t bit = 1;
         do {
             ++widthBits;
-            bit <<= 1;
+            bit = _rotl(bit, 1);  // doubling by rotation: the size is always below the top bit, so the loop ends
         } while (g_renderWidth >= bit);
     }
     if (widthBits > mipLevels) {
@@ -148,9 +151,10 @@ void CalculateAndDrawShadowCasterLights()
     g_renderTargetTable.UpdateDepthStencilRenderTarget(1, &mainDepth);
 
     {
-        DepthStencilTargetProperties shadowDepth = { g_shadowMapResolution, g_shadowMapResolution, g_depthArraySize, false, false, g_depth16Bit };
+        std::uint32_t shadowSize = g_shadowMapResolution;
+        DepthStencilTargetProperties shadowDepth = { shadowSize, shadowSize, g_depthArraySize, false, false, g_depth16Bit };
         g_renderTargetTable.UpdateDepthStencilRenderTarget(2, &shadowDepth);
-        DepthStencilTargetProperties smallDepth = { g_shadowMapResolution >> 3, g_shadowMapResolution >> 3, g_depthArraySize, false, false, g_depth16Bit };
+        DepthStencilTargetProperties smallDepth = { shadowSize >> 3, shadowSize >> 3, g_depthArraySize, false, false, g_depth16Bit };
         g_renderTargetTable.UpdateDepthStencilRenderTarget(3, &smallDepth);
         shadowDepth.arraySize = 8;
         g_renderTargetTable.UpdateDepthStencilRenderTarget(4, &shadowDepth);
@@ -182,11 +186,11 @@ void CalculateAndDrawShadowCasterLights()
     std::uint32_t mipHeight = height;
     std::uint32_t index = 0x1A;
     while (mipWidth > 2 || mipHeight > 2) {
-        mipWidth = mipWidth / 4 + ((mipWidth & 3) ? 1 : 0);
+        mipWidth = (mipWidth & 3) ? mipWidth / 4 + 1 : mipWidth / 4;
         if (mipWidth < 2) {
             mipWidth = 2;
         }
-        mipHeight = mipHeight / 4 + ((mipHeight & 3) ? 1 : 0);
+        mipHeight = (mipHeight & 3) ? mipHeight / 4 + 1 : mipHeight / 4;
         if (mipHeight < 2) {
             mipHeight = 2;
         }
