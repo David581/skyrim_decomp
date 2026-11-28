@@ -223,6 +223,63 @@ void ShadowSceneNode::RemoveLightAssociations(NiAVObject* a_object)
     }
 }
 
+// AddOrUpdateActiveLight, UnlinkLight: CRASHLOGGER_PDB(59818@2026.10.24)
+// Callee bodies the queue pass expands or calls; the unit sees them so the optimiser makes the same inline choices as in the engine.
+BSLight* ShadowSceneNode::AddOrUpdateActiveLight(BSLight* a_light)
+{
+    MemoryContextScope scope(0x1D);
+    BSTArray<NiPointer<BSLight>>* lights = &activeLights;
+    if (a_light->Unk_03()) {
+        lights = &shadowLights;
+    }
+    for (auto it = lights->begin(); it != lights->end(); ++it) {
+        BSLight* entry = *it;
+        if (entry) {
+            NiLight* node = entry->light;
+            if (node == a_light->light) {
+                entry->dynamic = a_light->dynamic;
+                EnableLight(entry);
+                return entry;
+            }
+        }
+    }
+    lights->Add(a_light);
+    EnableLight(a_light);
+    return nullptr;
+}
+
+void ShadowSceneNode::UnlinkLight(const NiPointer<BSLight>& a_light)
+{
+    BSTArray<NiPointer<BSLight>>* lights = &activeLights;
+    if (a_light->Unk_03()) {
+        lights = &shadowLights;
+        for (std::uint32_t i = 0; i < shadowCasterLights.iSize; ++i) {
+            if (shadowCasterLights[i] == static_cast<BSShadowLight*>(a_light.m_pObject)) {
+                shadowCasterLights[i] = nullptr;
+            }
+        }
+    }
+    if (!a_light->objectNode && a_light->portalGraph == portalGraph && portalGraph) {
+        a_light->ReleasePortalGraph();
+    }
+    BSLensFlareRenderData* flare = a_light->lensFlareData;
+    if (flare) {
+        for (auto it = flare->sprites.begin(); it != flare->sprites.end(); ++it) {
+            BSLensFlareSpriteRenderData* sprite = *it;
+            sprite->texture = nullptr;
+        }
+    }
+    std::uint32_t index = 0xFFFFFFFF;
+    for (std::uint32_t i = 0; i < lights->iSize && index == 0xFFFFFFFF; ++i) {
+        if ((*lights)[i] == a_light) {
+            index = i;
+        }
+    }
+    if (index < lights->iSize) {
+        lights->Remove(index, 1);
+    }
+}
+
 // ProcessQueuedLights: CRASHLOGGER_PDB(59818@2026.10.24)
 // The per-object light attach walk the queued objects share; the second argument tells attached nodes from particle nodes.
 static inline void AttachListObject(ShadowSceneNode* a_scene, NiAVObject* a_object, bool a_attached)
@@ -258,23 +315,7 @@ void ShadowSceneNode::ProcessQueuedLights(BSGeometryListCullingProcess* a_proces
         if (!light) {
             continue;
         }
-        MemoryContextScope scope(0x1D);
-        BSTArray<NiPointer<BSLight>>& list = light->Unk_03() ? shadowLights : activeLights;
-        BSLight* existing = nullptr;
-        for (auto current = list.begin(); current != list.end(); ++current) {
-            BSLight* entry = *current;
-            if (entry && entry->light == light->light) {
-                existing = entry;
-                break;
-            }
-        }
-        if (existing) {
-            existing->dynamic = light->dynamic;
-            EnableLight(existing);
-        } else {
-            list.Add(light);
-            EnableLight(light);
-        }
+        AddOrUpdateActiveLight(light);
     }
     for (auto it = lightQueueRemove.begin(); it != lightQueueRemove.end(); ++it) {
         BSLight* light = *it;
