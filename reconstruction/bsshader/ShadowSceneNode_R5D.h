@@ -41,6 +41,8 @@ class BSPortalGraph;
 class BSLensFlareRenderData;
 class BSMultiBoundRoom;
 class BSPortalSharedNode;
+class BSOcclusionShape;
+class NiFrustumPlanes;
 struct BSPortal;
 class BSGeometryListCullingProcess;
 class ShadowSceneNode;
@@ -153,6 +155,8 @@ public:
     }
     void Remove(std::uint32_t aiPos, std::uint32_t aiCount);
     void EraseItem(T a_item);
+    // PopFront: GUESS(low); a first-in first-out queue read; the rest shifts down
+    T PopFront();
     // RemoveItems: GUESS(low); the engine's ordered removal of a run of items, kept out of line
     void RemoveItems(std::uint32_t aiPos, std::uint32_t aiCount);
     BSTArrayIterator<T> EraseOrdered(BSTArrayIterator<T> a_pos)
@@ -253,6 +257,19 @@ inline void BSTArray<T, A>::EraseItem(T a_item)
             --this->iSize;
         }
     }
+}
+
+template <class T, class A>
+inline T BSTArray<T, A>::PopFront()
+{
+    T item = (*this)[0];
+    if (this->iSize == 1) {
+        this->iSize = 0;
+    } else {
+        BSTArrayBase::RemoveElements(A::QBuffer(), 0, 1, this->iSize - 1, sizeof(T));
+        --this->iSize;
+    }
+    return item;
 }
 
 template <class T, class A>
@@ -363,6 +380,27 @@ private:
     std::uint32_t saved;
 };
 
+// BSScrapArrayAllocator: CRASHLOGGER_PDB(59818@2026.10.24); the scrap-heap allocator an array keeps its buffer in (heap, buffer, capacity)
+class ScrapHeap;
+
+class BSScrapArrayAllocator
+{
+public:
+    BSScrapArrayAllocator() : heap(nullptr), buffer(nullptr), capacity(0) {}
+    bool Allocate(std::uint32_t a_count, std::uint32_t a_itemSize);
+    bool Reallocate(std::uint32_t a_newCount, std::uint32_t a_oldCount, std::uint32_t a_copyFrom, std::uint32_t a_copyCount, std::uint32_t a_itemSize);
+    void Deallocate();
+    void* QBuffer() { return buffer; }
+    std::uint32_t QAllocSize() const { return capacity; }
+
+    ScrapHeap* heap;  // 00
+    void* buffer;  // 08
+    std::uint32_t capacity;  // 10
+};
+
+template <class T>
+using BSScrapArray = BSTArray<T, BSScrapArrayAllocator>;
+
 // NiPointer: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // m_pObject: SIBLING(momusdigital/f3_decomp@f5bac1b5, CC0-1.0)
 // Acquire, Release, copy shape: GUESS(low); two stores of the pointer in the copy constructor
@@ -455,7 +493,7 @@ class NiCamera;
 class BSMultiBoundRoom;
 class CullableObject;
 
-// BSCompoundFrustum: CRASHLOGGER_PDB(59818@2026.10.24); only the operator count is a member here, the methods are guesses
+// BSCompoundFrustum: CRASHLOGGER_PDB(59818@2026.10.24); only the operator count and the two flags are members here, the methods are guesses
 class BSCompoundFrustum
 {
 public:
@@ -468,10 +506,25 @@ public:
     void EndOperators();
     void BuildPlanes();
     void BuildOperators();
+    // The group and portal helpers the room propagation drives: CRASHLOGGER_PDB(59818@2026.10.24) names; the signatures are guesses
+    void Reset();
+    void Prethread();
+    bool ProcessPortal(const BSPortal* a_portal);
+    void StartGroupIntersection();
+    void PrependUnionGroupStart();
+    void Append(const BSCompoundFrustum* a_other);
+    void CopyForPortal(const BSCompoundFrustum* a_source, const BSPortal* a_portal);
+    void AddPortalOpening(const BSPortal* a_portal, std::uint32_t a_flags);
+    void AddOcclusionShapeToGroup(BSOcclusionShape* a_shape, NiFrustumPlanes* a_planes, bool& a_flag);
+    void AddOcclusionShapeIfVisible(BSOcclusionShape* a_shape, const BSCompoundFrustum* a_context);
+    void EndGroup();
 
     std::uint8_t unknown00[0xBC];
     std::uint32_t freeOp;  // BC
-    std::uint8_t unknownC0[8];
+    std::uint32_t firstOp;  // C0
+    bool skipViewFrustum;  // C4
+    bool prethreaded;  // C5
+    std::uint8_t unknownC6[2];
 };
 
 // BSCompoundFrustumCache: GUESS(low); a pointer-keyed table of shared frustums, then the frustum used for an open portal side
@@ -480,12 +533,13 @@ class BSCompoundFrustumCache
 public:
     BSCompoundFrustum* Find(const void* a_key);
     void Insert(const void* a_key, BSCompoundFrustum* a_frustum);
+    void AddRoomToAccumList(BSMultiBoundRoom* a_room);
 
     std::uint8_t unknown00[0x18];
     BSTArray<BSMultiBoundRoom*> rooms;  // 18
     std::uint8_t unknown30[0x68 - 0x30];
     BSCompoundFrustum openFrustum;  // 68
-    bool openAllowed;  // 130
+    bool openAllowed;  // 130; the visibleUnboundSpace flag of the CrashLogger layout
 };
 
 // BSCullingProcess: GUESS(low); the lower slots are placeholders
@@ -515,6 +569,12 @@ public:
     virtual void Unk_13();  // 13
     virtual void Unk_14();  // 14
     virtual ~BSCullingProcess();  // 15
+    virtual void Unk_16();  // 16
+    virtual void Unk_17();  // 17
+    virtual void Unk_18();  // 18
+    virtual void Unk_19();  // 19
+    virtual void Unk_1A();  // 1A
+    virtual bool TestPortal(const BSPortal* a_portal);  // 1B
 
     std::uint8_t unknown08[0x10];
     NiCamera* camera;  // 18
@@ -1184,7 +1244,8 @@ class BSMultiBoundRoom : public CullableObject
 public:
     std::uint8_t unknown110[0x138 - 0x110];
     NiTPointerList<BSPortal*> portals;  // 138
-    std::uint8_t unknown150[0x180 - 0x150];
+    NiTPointerList<BSOcclusionShape*> occluderList;  // 150
+    std::uint8_t unknown168[0x180 - 0x168];
     BSTArray<BSLight*> lights;  // 180
 };
 
@@ -1396,6 +1457,8 @@ public:
     void AttachObjectToList(NiAVObject* a_object, bool a_secondary);
     void UpdateAlwaysRenderObject(NiAVObject* a_object, bool a_notify, bool a_add);
     void ProcessQueuedLights(BSGeometryListCullingProcess* a_process);
+    // PropagateRoomVisibility: CRASHLOGGER_PDB(59818@2026.10.24) prototype
+    void PropagateRoomVisibility(BSMultiBoundRoom* a_room, BSCullingProcess* a_process, NiFrustumPlanes* a_planes, bool a_flag, bool a_bypassCompound);
     void OnVisible(BSCullingProcess& a_process, std::uint32_t a_flags);
     void BaseOnVisible(BSCullingProcess& a_process, std::uint32_t a_flags);
     BSCompoundFrustum* BuildSharedCompoundFrustum(BSCullingProcess* a_process, BSPortal* a_portal);
@@ -1438,6 +1501,9 @@ public:
 };
 static_assert(sizeof(ShadowSceneNode) == 0x308, "ShadowSceneNode size");
 
+// g_portalScratchFrustum: GUESS(low); the frustum the portal propagation builds a copy in before appending it
+extern BSCompoundFrustum g_portalScratchFrustum;
+
 // g_cullSceneGraphIndex, g_cullCamera, g_cullBlendEnd, g_cullBlendStart, g_cullBlendScale, g_cullBlendValue: GUESS(low); the culling globals the image sets for the pass
 extern std::uint8_t g_cullSceneGraphIndex;
 extern NiCamera* g_cullCamera;
@@ -1460,7 +1526,9 @@ void SetShadowSceneNode(std::uint32_t a_index, ShadowSceneNode* a_node);
 // BSPortal: GUESS(low); a portal seen from the culling code: its two rooms and the shared node
 struct BSPortal
 {
-    std::uint8_t unknown00[0x118];
+    std::uint8_t unknown00[0xF0];
+    std::uint8_t edgeClass[4];  // F0
+    std::uint8_t unknownF4[0x118 - 0xF4];
     BSMultiBoundRoom* entranceRoom;  // 118
     BSMultiBoundRoom* exitRoom;  // 120
     BSPortalSharedNode* portalSharedNode;  // 128
