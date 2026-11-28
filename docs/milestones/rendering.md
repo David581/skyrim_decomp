@@ -155,7 +155,7 @@ Build `sse-steam-1-7-104`. The published queue lists 18868 of 18868 ready functi
 | D: Image space, sky, water system | 735 | 646 | 87.9% | 1 | 13 | 75 | 0 | 63218 |
 | E: Shadows | 132 | 92 | 69.7% | 15 | 1 | 24 | 0 | 20778 |
 | **Total A-E** | 2069 | 1372 | 66.3% | 16 | 133 | 548 | 0 | 297331 |
-| Adjacent, not assigned | 1002 | 503 | 50.2% | 1 | 100 | 398 | 0 | 162080 |
+| Adjacent, not assigned | 1004 | 505 | 50.3% | 1 | 100 | 398 | 0 | 162080 |
 
 Known counts functions named in the CrashLogger tables or `data/progress.json`. Ready counts available functions in the published queue. Waiting covers give-ups, functions of unknown size and functions absent from the portion of the queue with complete coverage. Unlisted marks unknown readiness when the queue has incomplete coverage or is unavailable. Open bytes sum the sizes of the Ready, Waiting and Unlisted functions.
 
@@ -417,7 +417,7 @@ Scope: listed for context, owned by the general rounds.
 | X1 Particle systems and emitters | 563 | 301 | 1 | 52 | 209 | 0 | absent from the ready queue (202) | gamebryo |
 | X2 Scaleform UI renderer | 49 | 0 | 0 | 16 | 33 | 0 | absent from the ready queue (33) | - |
 | X3 Game cameras and camera states | 154 | 72 | 0 | 22 | 60 | 0 | absent from the ready queue (59) | skyrim |
-| X4 Render-related forms, decals, effects, grass and LOD | 236 | 130 | 0 | 10 | 96 | 0 | absent from the ready queue (96) | skyrim_shared |
+| X4 Render-related forms, decals, effects, grass and LOD | 238 | 132 | 0 | 10 | 96 | 0 | absent from the ready queue (96) | skyrim_shared |
 
 <details><summary>Classes of adjacent with unmatched functions</summary>
 
@@ -551,13 +551,13 @@ Scope: listed for context, owned by the general rounds.
 | BGSTextureSet | X4 | 11 | 3 | 0 | 2 | 6 | 0 | 0 |
 | BSTempEffectSimpleDecal | X4 | 11 | 6 | 0 | 0 | 5 | 0 | 36 |
 | GrassManager | X4 | 10 | 0 | 0 | 1 | 9 | 0 | 0 |
+| TESTexture | X4 | 10 | 9 | 0 | 0 | 1 | 0 | 0 |
 | BSTempEffectGeometryDecal | X4 | 9 | 4 | 0 | 1 | 4 | 0 | 0 |
-| TESTexture | X4 | 9 | 8 | 0 | 0 | 1 | 0 | 0 |
 | BGSMaterialObject | X4 | 8 | 3 | 0 | 0 | 5 | 0 | 0 |
 | BGSMaterialType | X4 | 8 | 1 | 0 | 0 | 7 | 0 | 0 |
 | BSTempEffectParticle | X4 | 8 | 2 | 0 | 0 | 6 | 0 | 0 |
 | BGSReferenceEffect | X4 | 7 | 4 | 0 | 0 | 3 | 0 | 0 |
-| BGSDecalNode | X4 | 5 | 3 | 0 | 0 | 2 | 0 | 20 |
+| BGSDecalNode | X4 | 6 | 4 | 0 | 0 | 2 | 0 | 20 |
 | BSDecalPlacementVectorExtraData | X4 | 5 | 0 | 0 | 3 | 2 | 0 | 0 |
 | BGSTerrainBlock | X4 | 4 | 3 | 0 | 0 | 1 | 0 | 0 |
 | BGSVolumetricLighting | X4 | 4 | 2 | 0 | 0 | 2 | 0 | 0 |
