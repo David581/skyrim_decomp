@@ -50,15 +50,14 @@ void ShadowSceneNode_AccumulateLight_1(ShadowSceneNode* a_scene, BSLight* a_ligh
         WorldTransformView* target = WorldTransformOf(camera);
         target->translate = a_light->light->boundCenter;
         target->rotate = source->rotate;
-        BSPortalGraphEntry* entry = GetProcessEntry(process);
-        entry->ClearRoomAccumList();
-        entry->ClearVisibility();
+        GetProcessEntry(process)->ClearRoomAccumList();
+        GetProcessEntry(process)->ClearVisibility();
         if (portalStrict) {
-            NiPointer<BSMultiBoundRoom> room = entry->root;
-            if (!PortalGraphIsCompatibleEntry(g_mainShadowSceneNode->portalGraph, entry)) {
+            NiPointer<BSMultiBoundRoom> room = GetProcessEntry(process)->root;
+            if (!PortalGraphIsCompatibleEntry(g_mainShadowSceneNode->portalGraph, GetProcessEntry(process))) {
                 room = nullptr;
-                entry->SetPortalGraph(g_mainShadowSceneNode->portalGraph);
-                entry->version = static_cast<BSPortalGraphEx*>(g_mainShadowSceneNode->portalGraph)->version;
+                GetProcessEntry(process)->SetPortalGraph(g_mainShadowSceneNode->portalGraph);
+                GetProcessEntry(process)->version = static_cast<BSPortalGraphEx*>(g_mainShadowSceneNode->portalGraph)->version;
             }
             float nearPlane = camera->frustum.nearPlane;
             NiPoint3 point(nearPlane * target->rotate.entry[0] + target->translate.x, nearPlane * target->rotate.entry[3] + target->translate.y,
@@ -71,8 +70,9 @@ void ShadowSceneNode_AccumulateLight_1(ShadowSceneNode* a_scene, BSLight* a_ligh
                 }
             }
             BSPortalGraph* graph = a_scene->portalGraph;
-            for (auto it = graph->rooms.begin(); it != graph->rooms.end(); ++it) {
+            for (auto it = graph->rooms.begin(); it != graph->rooms.end();) {
                 BSMultiBoundRoom* other = *it;
+                ++it;
                 if (!other || other == room) {
                     continue;
                 }
@@ -87,35 +87,37 @@ void ShadowSceneNode_AccumulateLight_1(ShadowSceneNode* a_scene, BSLight* a_ligh
             if (!room) {
                 a_scene->PropagateRoomVisibility(nullptr, process, GetProcessPlanes(process), true, !a_light->Unk_03());
             }
-            entry->SetRoomRoot(room);
-            for (auto it = graph->rooms.begin(); it != graph->rooms.end(); ++it) {
+            GetProcessEntry(process)->SetRoomRoot(room);
+            for (auto it = graph->rooms.begin(); it != graph->rooms.end();) {
                 BSMultiBoundRoom* other = *it;
-                if (other && !entry->FindVisibility(other)) {
-                    RemoveLightRoom(a_light, entry, other);
+                ++it;
+                if (other && !GetProcessEntry(process)->FindVisibility(other)) {
+                    RemoveLightRoom(a_light, GetProcessEntry(process), other);
                 }
             }
         } else {
-            entry->openAllowed = true;
-            entry->SetPortalGraph(a_scene->portalGraph);
+            GetProcessEntry(process)->openAllowed = true;
+            GetProcessEntry(process)->SetPortalGraph(a_scene->portalGraph);
             BoundView bound;
             bound.radius = LightRadiusOf(a_light->light);
             bound.center = a_light->light->boundCenter;
             BSPortalGraph* graph = a_scene->portalGraph;
-            for (auto it = graph->rooms.begin(); it != graph->rooms.end(); ++it) {
+            for (auto it = graph->rooms.begin(); it != graph->rooms.end();) {
                 BSMultiBoundRoom* other = *it;
+                ++it;
                 if (!other) {
                     continue;
                 }
                 if (static_cast<BSMultiBoundRoomEx*>(other)->IntersectsBound(&bound)) {
-                    AddLightRoom(a_light, entry, other, true);
+                    AddLightRoom(a_light, GetProcessEntry(process), other, true);
                 } else {
-                    RemoveLightRoom(a_light, entry, other);
+                    RemoveLightRoom(a_light, GetProcessEntry(process), other);
                 }
             }
         }
 
         a_light->portalSharedNodes.Clear(false);
-        for (auto roomIt = entry->rooms.begin(); roomIt != entry->rooms.end();) {
+        for (auto roomIt = GetProcessEntry(process)->rooms.begin(); roomIt != GetProcessEntry(process)->rooms.end();) {
             BSMultiBoundRoom* room = *roomIt;
             ++roomIt;
             if (!room) {
@@ -126,7 +128,7 @@ void ShadowSceneNode_AccumulateLight_1(ShadowSceneNode* a_scene, BSLight* a_ligh
                     AttachObjectToLight(a_light, ObjectOf(room), process, a_flag);
                 }
             } else {
-                if (!entry->FindVisibility(room)) {
+                if (!GetProcessEntry(process)->FindVisibility(room)) {
                     continue;
                 }
                 if (!a_list) {
@@ -158,7 +160,7 @@ void ShadowSceneNode_AccumulateLight_1(ShadowSceneNode* a_scene, BSLight* a_ligh
                 if (a_list) {
                     BSMultiBoundRoom* reached = FindPortalRoom(g_mainShadowSceneNode, process, portal);
                     if (reached) {
-                        entry->AddVisibilityToMap(portal->portalSharedNode, reached);
+                        GetProcessEntry(process)->AddVisibilityToMap(portal->portalSharedNode, reached);
                     }
                     AppendSharedNode(a_list, portal->portalSharedNode);
                 } else if (FindArrayIndex(a_light->portalSharedNodes, shared) == 0xFFFFFFFF) {
@@ -172,10 +174,11 @@ void ShadowSceneNode_AccumulateLight_1(ShadowSceneNode* a_scene, BSLight* a_ligh
             }
         }
 
-        if (entry->openAllowed) {
-            BSPortalGraphEx* graph = entry->portalGraph;
+        if (GetProcessEntry(process)->openAllowed) {
+            BSPortalGraphEx* graph = GetProcessEntry(process)->portalGraph;
             if (graph) {
-                for (std::uint32_t i = 0; i < graph->alwaysRenderCount; ++i) {
+                std::uint32_t count = graph->alwaysRenderCount;
+                for (std::uint32_t i = 0; i < count; ++i) {
                     AttachOrAppend(a_list, graph->alwaysRender[i], a_light, process, a_flag);
                 }
             }
