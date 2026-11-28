@@ -144,7 +144,8 @@ void CalculateAndDrawShadowCasterLights()
         g_renderTargetTable.CreateRenderTarget(0x32 + i, &mipProps);
     }
 
-    DepthStencilTargetProperties mainDepth = { width, height, 1, true, true, false };
+    DepthStencilTargetProperties mainDepth = { width, height, 1, false, true, false };
+    mainDepth.unk0C = true;
     g_renderTargetTable.UpdateDepthStencilRenderTarget(0, &mainDepth);
     g_renderTargetTable.UpdateDepthStencilRenderTarget(1, &mainDepth);
 
@@ -162,7 +163,8 @@ void CalculateAndDrawShadowCasterLights()
         g_renderTargetTable.UpdateCubeMapRenderTarget(0, &cubeMap);
     }
     {
-        DepthStencilTargetProperties bookDepth = { 0x200, 0x200, 1, true, true, false };
+        DepthStencilTargetProperties bookDepth = { 0x200, 0x200, 1, false, true, false };
+        bookDepth.unk0C = true;
         g_renderTargetTable.UpdateDepthStencilRenderTarget(6, &bookDepth);
     }
     {
