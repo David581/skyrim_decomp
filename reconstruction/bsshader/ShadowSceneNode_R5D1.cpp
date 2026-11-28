@@ -657,8 +657,9 @@ ShadowSceneNode::ShadowSceneNode(std::uint32_t a_addCapacity, std::uint32_t a_re
     FocusFrustum* frustum = focusFrustum;
     frustum->limitA = 0.0f;
     frustum->limitB = 0.0f;
-    focusFrustum->limitC = 500000.0f;
-    focusFrustum->limitD = 500000.0f;
+    FocusFrustum* farLimits = focusFrustum;
+    farLimits->limitC = 500000.0f;
+    farLimits->limitD = 500000.0f;
     float centre = g_focusCentre;
     focusFrustum->centreA = FocusPoint(centre, centre, 0.5f);
     focusFrustum->centreB = FocusPoint(centre, centre, 0.5f);
