@@ -508,7 +508,7 @@ struct UpdateTimeFlags
 };
 
 // MemoryManager: STANDIN GUESS(low); the allocator object the image reads at 0x369a810, with its once-init guard at 0x369ac98
-// ScrapHeap: CRASHLOGGER_PDB(59818@2026.10.24); the per-thread scratch allocator, only its allocate and deallocate pair is used
+// ScrapHeap: CRASHLOGGER_PDB(59818@2026.10.24); the per-thread scratch heap, only its block take and release pair is used
 class ScrapHeap
 {
 public:

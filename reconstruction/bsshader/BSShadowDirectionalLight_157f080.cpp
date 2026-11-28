@@ -2,7 +2,8 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Recipe: reconstruction/recipes/o2-fpfast-root-includes.json
 // Code origin: original reconstruction from the pinned image listing
-// Adapted bodies: none
+// Adapted bodies: Cross (momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_005c0000_o2_2.cpp:997, CC0-1.0)
+// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_005c0000_o2_2.cpp:997 (NiPoint3 cross product)
 // 0x157f080 BSShadowDirectionalLight::UpdateCamera
 #include <float.h>
 #include <math.h>
@@ -10,6 +11,7 @@
 
 #include "BSShadowDirectionalLight_157f080.h"
 
+// Cross, GetScrapHeap, UnitizeLocal, BuildSectionCorners, SnapToCell, StorePlane, ProjectedPoint: GUESS(low); helpers named by their role, Cross takes its body from the sibling listed above
 // g_activeShadowDistance, g_shadowMapResolution, g_sunTimerMode, g_realDeltaTime, fSunShadowUpdateTime: GUESS(low); the engine values the sun update reads
 // fShadowDistance, fFirstSliceDistance, fSplitOverlap, bDirShadowMapFullViewPort: GUESS(low); shadow settings read by their setting names
 // g_upAxis, g_screenPointInit, g_accumulatorMask: GUESS(low); the world up vector, the start value of a projected point and the shared accumulator value
