@@ -175,85 +175,86 @@ void ShadowSceneNode::UpdateLightHavokCaster(BSLight* a_light)
     }
 }
 
-// ShadowSceneNode_AddLight_1: CRASHLOGGER_PDB(59818@2026.10.24)
-// Each statistic of the light is formatted into a scratch line and appended to the sink.
-void ShadowSceneNode_AddLight_1(const LightDescView* a_light, LightDescSink* a_out)
+// ScriptStack_Dump: CRASHLOGGER_PDB(59818@2026.10.24); the address map names the first half ShadowSceneNode::AddLight_1 and the part from the
+// return register line on ShadowSceneNode::AddLight_2, but both are one function: the literals it prints describe a script stack.
+// Each statistic of the stack is formatted into a scratch line and appended to the sink.
+void ScriptStack_Dump(const ScriptStackView* a_stack, DumpSink* a_out)
 {
     char line[0x400];
-    char colorText[0x3F0];
+    char registerText[0x3F0];
 
-    FormatText(line, sizeof(line), "A %u", a_light->count80);
+    FormatText(line, sizeof(line), "Dumping stack %d:", a_stack->id);
     AppendText(a_out, line, 0);
 
-    FormatText(line, sizeof(line), "B %u %u", a_light->countB, a_light->countA);
+    FormatText(line, sizeof(line), "\tFrame count: %d (Page count: %d)", a_stack->frameCount, a_stack->pageCount);
     AppendText(a_out, line, 0);
 
-    const char* modeName = g_lightModeNames[3];
-    switch (a_light->mode) {
+    const char* freezeName = g_freezeStateNames[3];
+    switch (a_stack->freezeState) {
     case 0:
-        modeName = g_lightModeNames[0];
+        freezeName = g_freezeStateNames[0];
         break;
     case 1:
-        modeName = g_lightModeNames[1];
+        freezeName = g_freezeStateNames[1];
         break;
     case 2:
-        modeName = g_lightModeNames[2];
+        freezeName = g_freezeStateNames[2];
         break;
     }
-    const char* typeName = g_lightTypeNames[9];
-    switch (a_light->type) {
+    const char* stateName = g_stackStateNames[9];
+    switch (a_stack->state) {
     case 0:
-        typeName = g_lightTypeNames[0];
+        stateName = g_stackStateNames[0];
         break;
     case 1:
-        typeName = g_lightTypeNames[1];
+        stateName = g_stackStateNames[1];
         break;
     case 2:
-        typeName = g_lightTypeNames[2];
+        stateName = g_stackStateNames[2];
         break;
     case 3:
-        typeName = g_lightTypeNames[3];
+        stateName = g_stackStateNames[3];
         break;
     case 4:
-        typeName = g_lightTypeNames[4];
+        stateName = g_stackStateNames[4];
         break;
     case 5:
-        typeName = g_lightTypeNames[5];
+        stateName = g_stackStateNames[5];
         break;
     case 6:
-        typeName = g_lightTypeNames[6];
+        stateName = g_stackStateNames[6];
         break;
     case 7:
-        typeName = g_lightTypeNames[7];
+        stateName = g_stackStateNames[7];
         break;
     case 8:
-        typeName = g_lightTypeNames[8];
+        stateName = g_stackStateNames[8];
         break;
     }
-    FormatText(line, sizeof(line), "C %s %s", typeName, modeName);
+    FormatText(line, sizeof(line), "\tState: %s (Freeze state: %s)", stateName, freezeName);
     AppendText(a_out, line, 0);
 
-    const char* filterName = g_lightFilterNames[3];
-    switch (a_light->filter) {
+    const char* typeName = g_stackTypeNames[3];
+    switch (a_stack->type) {
     case 0:
-        filterName = g_lightFilterNames[0];
+        typeName = g_stackTypeNames[0];
         break;
     case 1:
-        filterName = g_lightFilterNames[1];
+        typeName = g_stackTypeNames[1];
         break;
     case 2:
-        filterName = g_lightFilterNames[2];
+        typeName = g_stackTypeNames[2];
         break;
     }
-    FormatText(line, sizeof(line), "D %s", filterName);
+    FormatText(line, sizeof(line), "\tType: %s", typeName);
     AppendText(a_out, line, 0);
 
-    char colorFormat[] = "E %s 12345678901";
-    const_cast<LightDescView*>(a_light)->color.ToText(colorText, sizeof(colorText) - 5, true, false);
-    FormatText(line, sizeof(line), colorFormat, colorText);
+    char registerFormat[] = "\tReturn register: %s";
+    a_stack->returnRegister.ToText(registerText, sizeof(registerText) - 5, true, false);
+    FormatText(line, sizeof(line), registerFormat, registerText);
     AppendText(a_out, line, 0);
 
-    FormatText(line, sizeof(line), "F %s", a_light->owner ? "Yes" : "No");
+    FormatText(line, sizeof(line), "\tHas stack callback: %s", a_stack->callback ? "Yes" : "No");
     AppendText(a_out, line, 0);
-    AppendText(a_out, "\n", 0);
+    AppendText(a_out, "\tStack trace:", 0);
 }

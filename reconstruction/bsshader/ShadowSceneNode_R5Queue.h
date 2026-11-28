@@ -9,6 +9,7 @@ class ShadowSceneNode_R5Queue
 {
 };
 
+#include <cstddef>
 #include "ShadowSceneNode_Pool.h"
 
 struct ScrapHeap;
@@ -40,38 +41,38 @@ public:
 // ShadowSceneNode_SetShadowCasterLightArrayEntry: CRASHLOGGER_PDB(59818@2026.10.24)
 void ShadowSceneNode_SetShadowCasterLightArrayEntry(ShadowSceneNode* a_node, BSShadowLight* a_light, std::uint32_t a_start, std::uint32_t a_count);
 
-// ShadowSceneNode_AddLight_1: CRASHLOGGER_PDB(59818@2026.10.24); the name only, the body writes a text description of a light record
-// LightDescView, LightDescSink, LightColorView, FormatText, AppendText, g_lightTypeNames, g_lightModeNames, g_lightFilterNames: GUESS(low)
-struct LightDescSink;
+// ScriptStack_Dump: CRASHLOGGER_PDB(59818@2026.10.24); the address map names the function ShadowSceneNode::AddLight_1, the body dumps a script stack
+// ScriptStackView, ScriptVariableView, DumpSink, FormatText, AppendText, the name tables: GUESS(low)
+struct DumpSink;
 
-struct LightColorView
+struct ScriptVariableView
 {
-    void ToText(char* a_out, std::uint32_t a_size, bool a_first, bool a_second);
+    void ToText(char* a_out, std::uint32_t a_size, bool a_first, bool a_second) const;
 };
 
-struct LightDescView
+struct ScriptStackView
 {
     std::uint8_t pad00[0x50];
-    std::uint32_t countA;  // 50
+    std::uint32_t pageCount;  // 50
     std::uint32_t pad54;
-    std::uint32_t countB;  // 58
+    std::uint32_t frameCount;  // 58
     std::uint8_t pad5C[0x0C];
-    std::int32_t type;  // 68
-    std::int32_t mode;  // 6C
-    LightColorView color;  // 70
+    std::int32_t state;  // 68
+    std::int32_t freezeState;  // 6C
+    ScriptVariableView returnRegister;  // 70
     std::uint8_t pad71[0x0F];
-    std::uint32_t count80;  // 80
-    std::int32_t filter;  // 84
+    std::uint32_t id;  // 80
+    std::int32_t type;  // 84
     std::uint8_t pad88[0x08];
-    void* owner;  // 90
+    void* callback;  // 90
 };
-static_assert(offsetof(LightDescView, color) == 0x70, "LightDescView color");
-static_assert(offsetof(LightDescView, owner) == 0x90, "LightDescView owner");
+static_assert(offsetof(ScriptStackView, returnRegister) == 0x70, "ScriptStackView returnRegister");
+static_assert(offsetof(ScriptStackView, callback) == 0x90, "ScriptStackView callback");
 
 int FormatText(char* a_buffer, std::uint32_t a_size, const char* a_format, ...);
-void AppendText(LightDescSink* a_out, const char* a_text, std::uint32_t a_flags);
-extern const char* g_lightTypeNames[10];
-extern const char* g_lightModeNames[4];
-extern const char* g_lightFilterNames[4];
+void AppendText(DumpSink* a_out, const char* a_text, std::uint32_t a_flags);
+extern const char* g_stackStateNames[10];
+extern const char* g_freezeStateNames[4];
+extern const char* g_stackTypeNames[4];
 
-void ShadowSceneNode_AddLight_1(const LightDescView* a_light, LightDescSink* a_out);
+void ScriptStack_Dump(const ScriptStackView* a_stack, DumpSink* a_out);
