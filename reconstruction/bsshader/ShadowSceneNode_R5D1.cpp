@@ -378,10 +378,11 @@ void ShadowSceneNode::ProcessQueuedLights(BSGeometryListCullingProcess* a_proces
         }
         for (;;) {
             LightIterator last(nullptr);
-            if (!activeLights.iSize) {
+            const std::uint32_t count = activeLights.iSize;
+            if (!count) {
                 last = LightIterator(nullptr);
             } else {
-                last = LightIterator(static_cast<NiPointer<BSLight>*>(activeLights.pBuffer) + activeLights.iSize);
+                last = LightIterator(&static_cast<NiPointer<BSLight>*>(activeLights.pBuffer)[count]);
             }
             if (!(it != last)) {
                 break;
@@ -397,10 +398,10 @@ void ShadowSceneNode::ProcessQueuedLights(BSGeometryListCullingProcess* a_proces
                 }
                 std::uint32_t index = static_cast<std::uint32_t>(it.pCurrent - static_cast<NiPointer<BSLight>*>(activeLights.pBuffer));
                 activeLights.RemoveItems(index, 1);
-                if (activeLights.iSize) {
-                    it = LightIterator(static_cast<NiPointer<BSLight>*>(activeLights.pBuffer) + index);
-                } else {
+                if (!activeLights.iSize) {
                     it = LightIterator(nullptr);
+                } else {
+                    it = LightIterator(static_cast<NiPointer<BSLight>*>(activeLights.pBuffer) + index);
                 }
                 continue;
             }
