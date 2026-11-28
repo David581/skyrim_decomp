@@ -77,6 +77,12 @@ __forceinline static void BuildSectionCorners(NiPoint3* a_corners, float a_dista
     a_corners[3] = NiPoint3(-right.x - up.x + centre.x, -right.y - up.y + centre.y, -right.z - up.z + centre.z);
 }
 
+// the position along an axis rounded down to a whole number of cells
+static float SnapToCell(const NiPoint3& a_axis, const NiPoint3& a_position, float a_cell, float a_inverseCell)
+{
+    return floorf((a_axis.x * a_position.x + a_axis.y * a_position.y + a_axis.z * a_position.z) * a_inverseCell) * a_cell;
+}
+
 static void StorePlane(NiPlane& a_dest, const PlaneValue* a_plane)
 {
     a_dest.v[0] = a_plane->v[0];
@@ -262,15 +268,33 @@ bool BSShadowDirectionalLight::UpdateCamera(NiCamera* a_camera)
 
         // the previous slice end is this slice's start
         memcpy(&corners[0], &corners[4], 4 * sizeof(NiPoint3));
-        BuildSectionCorners(&corners[4], endSplitDistances[i], forward, up, right);
+        float end = endSplitDistances[i];
+        NiPoint3 sliceCentre(forward.x * end, forward.y * end, forward.z * end);
+        NiPoint3 negRight(-right.x, -right.y, -right.z);
+        corners[4] = NiPoint3((right.x + up.x) * end + sliceCentre.x, (right.y + up.y) * end + sliceCentre.y, (right.z + up.z) * end + sliceCentre.z);
+        corners[5] = NiPoint3((up.x + negRight.x) * end + sliceCentre.x, (up.y + negRight.y) * end + sliceCentre.y, (up.z + negRight.z) * end + sliceCentre.z);
+        corners[6] = NiPoint3(right.x * end - up.x * end + sliceCentre.x, right.y * end - up.y * end + sliceCentre.y, right.z * end - up.z * end + sliceCentre.z);
+        corners[7] = NiPoint3(negRight.x * end - up.x * end + sliceCentre.x, negRight.y * end - up.y * end + sliceCentre.y, negRight.z * end - up.z * end + sliceCentre.z);
 
         // anchor the light camera on a grid of the cell size so the shadow does not crawl with the player
         float unitsPerTexel = shadowmapDescriptors[i].unkCC;
-        float step = unitsPerTexel >= 1.0f ? static_cast<float>(static_cast<std::uint32_t>(unitsPerTexel)) : 1.0f / static_cast<float>(static_cast<std::uint32_t>(1.0f / unitsPerTexel));
         const NiPoint3& cameraWorld = a_camera->worldPosition;
-        float rightSnap = floorf((sliceRight.x * cameraWorld.x + sliceRight.y * cameraWorld.y + sliceRight.z * cameraWorld.z) / step) * step;
-        float upSnap = floorf((sliceUp.x * cameraWorld.x + sliceUp.y * cameraWorld.y + sliceUp.z * cameraWorld.z) / step) * step;
-        float forwardSnap = floorf((sliceForward.x * cameraWorld.x + sliceForward.y * cameraWorld.y + sliceForward.z * cameraWorld.z) / step) * step;
+        float rightSnap;
+        float upSnap;
+        float forwardSnap;
+        if (unitsPerTexel < 1.0f) {
+            float count = static_cast<float>(static_cast<std::uint32_t>(1.0f / unitsPerTexel));
+            float cell = 1.0f / count;
+            rightSnap = SnapToCell(sliceRight, cameraWorld, cell, count);
+            upSnap = SnapToCell(sliceUp, cameraWorld, cell, count);
+            forwardSnap = SnapToCell(sliceForward, cameraWorld, cell, count);
+        } else {
+            float cell = static_cast<float>(static_cast<std::uint32_t>(unitsPerTexel));
+            float inverseCell = 1.0f / cell;
+            rightSnap = SnapToCell(sliceRight, cameraWorld, cell, inverseCell);
+            upSnap = SnapToCell(sliceUp, cameraWorld, cell, inverseCell);
+            forwardSnap = SnapToCell(sliceForward, cameraWorld, cell, inverseCell);
+        }
         NiPoint3 anchor(sliceRight.x * rightSnap + sliceUp.x * upSnap + sliceForward.x * forwardSnap,
                         sliceRight.y * rightSnap + sliceUp.y * upSnap + sliceForward.y * forwardSnap,
                         sliceRight.z * rightSnap + sliceUp.z * upSnap + sliceForward.z * forwardSnap);
