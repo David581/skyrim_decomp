@@ -45,3 +45,7 @@ in reverse order, the three scaled values named first, the multiply operands swa
 ## Fix round
 
 Only two independent instructions at the top of the per-descriptor loop remain out of order (the scaled element offset is computed before the buffer pointer is loaded in the target, after it in the draft); the loads' address operands already agree. Tried without effect: a const reference for the descriptor, declaring the reference before the scale, and an explicit byte offset added to the raw buffer (worse, 1437). Wall class: instruction order of two independent operations.
+
+## Pass 2 (unchanged 1460/1473)
+
+No new compare; the remaining difference is the order of the scaled-index computation and the buffer load at the top of the loop. The tie is decided by the order in which the front end emits the two operands, and every spelling that moves it (named offset, index first, const reference) also moves the following loads. Wall class: instruction order of two independent operations.

@@ -21,3 +21,7 @@ The draft has the right call set and the right reference-count releases: reset b
 ## Spelling that fixed it
 
 none (the source shape of the conditional second pointer (`cond ? accumulator : nullptr` into a smart pointer member) and the inline descriptor destructor are right; the zero-constant register plan is open)
+
+## Pass 2 (518 -> 528 aligned)
+
+Writing the pass mask as an if/else that stores in each arm (instead of a local assigned in both arms and stored after the join) matches the target's two stores and puts the zero store through the early zero register (+10 aligned bytes, size 929). A ternary stored straight into the member turns into a conditional move and does not match. The frame is still different because the target keeps the zero constant in a callee-saved register to the end (all the null arms, the conditional move and the flag word use it) and therefore spills the third parameter to its home slot; the draft rematerialises each zero and keeps the parameter in a register. No source form tried (null arms, bool initialisers) makes the compiler share one zero across the whole body. Wall class: register plan (constant kept live across the body).

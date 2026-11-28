@@ -4,9 +4,9 @@
 
 - Function: 0x1588590 BSShadowParabolicLight::UpdateCamera
 - Label: CRASHLOGGER_PDB(59818@2026.10.24)
-- Outcome: unsolved
+- Outcome: fixed
 - Cause: register-allocation
-- Best score: 818/822
+- Best score: 822/822 (passes)
 - Attempts: 10
 
 ## What differed
@@ -30,3 +30,12 @@ none. Pieces that closed other gaps: a scalar `-` on three elements of a copied 
 ## Fix round (729 -> 769 aligned)
 
 The order in which the three coordinate differences are declared decides which vector registers the three light coordinates get. Declaring them x, y, z gave 737; declaring them y, z, x gave 769, leaving only the order of the z and y subtractions and the light-pointer register (the target uses the fifth scratch register, the draft the third, four bytes of prefix). Declaring z, y, x with the coordinate reads reordered fell to 729. A named copy of the light pointer at the top changed nothing. Wall class: register allocation.
+
+## Pass 2 (fixed, 769 -> 822 and PASS)
+
+Spelling that fixed it: the three coordinate differences are one point subtraction. A unit-local helper takes two points and returns a point built from the three differences; the fade test builds the light centre from the three locals and reads the squared distance from the result's members:
+
+    NiPoint3 delta = SeparationBetween(NiPoint3(lx, ly, lz), a_camera->worldPosition);
+    float score = (delta.x * delta.x + delta.y * delta.y + delta.z * delta.z - lightRadius * lightRadius) * a_camera->unk184;
+
+The inline body is the same arithmetic as three named differences, but the compiler schedules the subtractions in z, y, x order with the loads in x, y, z registers (the target's order), and the light pointer moves to the fifth scratch register, so both remaining differences (the z/y order and the four-byte prefix) vanish together. Named differences in any declaration order could only give one of the two. The comparator reported an unresolved symbol until the sphere destructor was bound: the unwind funclet of the sphere jumps to its own destructor (found from the function's unwind map; it is a different address from the culling process destructor the normal path calls). Wall class was register allocation; the lever was a missing small inline helper boundary (a point difference), not a register hint.

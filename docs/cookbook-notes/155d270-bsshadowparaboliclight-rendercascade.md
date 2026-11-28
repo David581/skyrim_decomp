@@ -29,3 +29,7 @@ none (the constant depth-range struct is kept in the target as three scalar stor
 - The two matrices must be declared in the order the target loads them (the translation-row matrix first, the bias-multiplied one second).
 - A bias built with a vector element store per lane compiles to constant vector loads; plain float stores written in column order keep scalar stores that the compiler merges into pairs (row order gets vectorised again).
 - Remaining: the target keeps the second matrix's four rows in vector registers across the orthographic branch and saves one more vector register; the draft reloads them from the stack. Wall class: register plan of vector values live across a virtual call.
+
+## Pass 2 (no change)
+
+Declaring the two bias matrices as plain (non-const) globals, so their rows must be read before the virtual call rather than re-read after it, left the bytes exactly as they were. The register plan difference (one more saved vector register, the second matrix's rows kept across the branch) remains. Wall class: register plan of vector values live across a virtual call.

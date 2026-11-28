@@ -27,3 +27,7 @@ probably keeps both an explicitly advanced item pointer and a derived address of
 ## Round: where the item pointer comes from
 
 Taking the item address from a base that already includes the start offset (`pItem = (base + start) + i` inside the counted loop) keeps the size at 197 and lifts the aligned score from 94 to 104. The pointer-advancing form from the sibling library gives 205 bytes with no bias pointer at all; a `do`/`while` over a pointer with a remaining counter gives 188 bytes (smaller than the target, one pointer, no bias); iterating by `i` from the start index up to start plus count gives 213. None of the forms produces the target's pair of induction pointers (the item and the item plus a constant), a 64-bit down counter and the extra saved register. Wall class: induction-variable selection.
+
+## Pass 2 (still 197 of 199)
+
+Tried: the index form with a 64-bit index (same bytes as the 32-bit one), the pointer-increment form with a 32-bit counter (205 bytes, no biased pointer, field stores with 32-bit displacements), and a form that re-derives the item pointer from the base each iteration while advancing a separate pointer (243 bytes). The biased field pointer appears only in the index form; the target's second, plain item pointer would need a second per-iteration use of the item address that the draft does not have. Wall class: induction-variable selection.
