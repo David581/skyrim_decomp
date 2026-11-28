@@ -58,9 +58,9 @@ bool BSShadowParabolicLight::UpdateCamera(NiCamera* a_camera)
         float lz = light->boundCenter.z;
         float lightRadius = light->unknown128;
         if (visible) {
-            float dz = lz - a_camera->worldPosition.z;
-            float dy = ly - a_camera->worldPosition.y;
             float dx = lx - a_camera->worldPosition.x;
+            float dy = ly - a_camera->worldPosition.y;
+            float dz = lz - a_camera->worldPosition.z;
             float score =(dx * dx + dy * dy + dz * dz - lightRadius * lightRadius) * a_camera->unk184;
             if (lodFade && score >= g_lodFadeLimit) {
                 fade = 0.0f;
