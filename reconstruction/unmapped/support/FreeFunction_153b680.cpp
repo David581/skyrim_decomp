@@ -129,12 +129,8 @@ void CalculateAndDrawShadowCasterLights()
             bit = _rotl(bit, 1);  // doubling by rotation: the size is always below the top bit, so the loop ends
         } while (g_renderWidth >= bit);
     }
-    if (widthBits > mipLevels) {
-        mipLevels = widthBits;
-    }
-    if (mipLevels > 12) {
-        mipLevels = 12;
-    }
+    mipLevels = widthBits > mipLevels ? widthBits : mipLevels;
+    mipLevels = mipLevels > 12 ? 12 : mipLevels;
     g_mipLevelCount = mipLevels;
     for (std::uint32_t i = 0; i < g_mipLevelCount; ++i) {
         std::uint32_t mipWidth = width >> i;
@@ -214,14 +210,8 @@ void CalculateAndDrawShadowCasterLights()
     RenderTargetProperties aspectProps = { 0, 0, 0x1C, false, false, false, false, -1, 0, true, false };
     float aspect = static_cast<float>(g_renderHeight) / static_cast<float>(g_renderWidth);
     bool narrow = aspect < 0.75f;
-    std::uint32_t aspectWidth = g_defaultTargetWidth;
-    std::uint32_t aspectHeight = g_defaultTargetHeight;
-    if (narrow) {
-        aspectWidth = g_wideTargetWidth;
-        aspectHeight = g_wideTargetHeight;
-    }
-    aspectProps.width = aspectWidth;
-    aspectProps.height = aspectHeight;
+    aspectProps.width = narrow ? g_wideTargetWidth : g_defaultTargetWidth;
+    aspectProps.height = narrow ? g_wideTargetHeight : g_defaultTargetHeight;
     aspectProps.copyable = true;
     aspectProps.unk0F = true;
     g_renderTargetTable.CreateRenderTarget(0x4B, &aspectProps);
