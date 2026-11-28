@@ -150,11 +150,11 @@ Build `sse-steam-1-7-104`. The published queue lists 18868 of 18868 ready functi
 | Workstream | Known | Matched | Matched % | Claimed | Ready | Waiting | Unlisted | Open bytes |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
 | A: Foundation | 416 | 176 | 42.3% | 0 | 57 | 183 | 0 | 63833 |
-| B: Shaders and materials | 454 | 236 | 52.0% | 0 | 39 | 179 | 0 | 89783 |
+| B: Shaders and materials | 454 | 237 | 52.2% | 0 | 39 | 178 | 0 | 89698 |
 | C: Batching, passes, camera, culling | 332 | 221 | 66.6% | 0 | 23 | 88 | 0 | 59804 |
-| D: Image space, sky, water system | 733 | 644 | 87.9% | 1 | 13 | 75 | 0 | 63218 |
+| D: Image space, sky, water system | 735 | 646 | 87.9% | 1 | 13 | 75 | 0 | 63218 |
 | E: Shadows | 132 | 92 | 69.7% | 15 | 1 | 24 | 0 | 20778 |
-| **Total A-E** | 2067 | 1369 | 66.2% | 16 | 133 | 549 | 0 | 297416 |
+| **Total A-E** | 2069 | 1372 | 66.3% | 16 | 133 | 548 | 0 | 297331 |
 | Adjacent, not assigned | 1002 | 503 | 50.2% | 1 | 100 | 398 | 0 | 162080 |
 
 Known counts functions named in the CrashLogger tables or `data/progress.json`. Ready counts available functions in the published queue. Waiting covers give-ups, functions of unknown size and functions absent from the portion of the queue with complete coverage. Unlisted marks unknown readiness when the queue has incomplete coverage or is unavailable. Open bytes sum the sizes of the Ready, Waiting and Unlisted functions.
@@ -227,7 +227,7 @@ Scope: shader classes, shader properties, materials, sky and water shaders.
 |---|---:|---:|---:|---:|---:|---:|---|---|
 | B1 Shader classes (lighting, effect, grass, tree, blood, particle, utility) | 53 | 14 | 0 | 6 | 33 | 0 | absent from the ready queue (33) | bsshader |
 | B2 Shader properties and their controllers | 190 | 93 | 0 | 15 | 82 | 0 | absent from the ready queue (81) | bsshader |
-| B3 Shader materials and texture sets | 162 | 108 | 0 | 14 | 40 | 0 | absent from the ready queue (39) | bsshader |
+| B3 Shader materials and texture sets | 162 | 109 | 0 | 14 | 39 | 0 | absent from the ready queue (38) | bsshader |
 | B4 Sky and water shaders, properties and materials | 49 | 21 | 0 | 4 | 24 | 0 | absent from the ready queue (24) | bsshader |
 
 <details><summary>Classes of workstream B with unmatched functions</summary>
@@ -267,7 +267,7 @@ Scope: shader classes, shader properties, materials, sky and water shaders.
 | BSLightingShaderMaterialFacegen | B3 | 9 | 4 | 0 | 1 | 4 | 0 | 0 |
 | BSLightingShaderMaterialFacegenTint | B3 | 9 | 7 | 0 | 0 | 2 | 0 | 3 |
 | BSLightingShaderMaterialParallaxOcc | B3 | 9 | 4 | 0 | 2 | 3 | 0 | 14 |
-| BSShaderMaterial | B3 | 9 | 7 | 0 | 0 | 2 | 0 | 12 |
+| BSShaderMaterial | B3 | 9 | 8 | 0 | 0 | 1 | 0 | 12 |
 | BSEffectShaderMaterial | B3 | 8 | 3 | 0 | 1 | 4 | 0 | 13 |
 | BSLightingShaderMaterialHairTint | B3 | 8 | 6 | 0 | 0 | 2 | 0 | 5 |
 | BSLightingShaderMaterialLODLandscape | B3 | 8 | 5 | 0 | 1 | 2 | 0 | 10 |
@@ -334,7 +334,7 @@ Scope: image space, sky, weather, fog, water.
 | Group | Known | Matched | Claimed | Ready | Waiting | Unlisted | Main blocker | Unit area |
 |---|---:|---:|---:|---:|---:|---:|---|---|
 | D2 Image space: manager, effects and image-space shaders | 621 | 574 | 1 | 9 | 37 | 0 | absent from the ready queue (37) | bsshader |
-| D3 Sky, sun, clouds, weather and fog | 72 | 43 | 0 | 0 | 29 | 0 | absent from the ready queue (29) | skyrim_shared |
+| D3 Sky, sun, clouds, weather and fog | 74 | 45 | 0 | 0 | 29 | 0 | absent from the ready queue (29) | skyrim_shared |
 | D4 Water system, displacement and reflections | 40 | 27 | 0 | 4 | 9 | 0 | absent from the ready queue (9) | skyrim_shared |
 
 <details><summary>Classes of workstream D with unmatched functions</summary>
@@ -364,14 +364,14 @@ Scope: image space, sky, weather, fog, water.
 | ImageSpaceModifierInstanceDOF | D2 | 3 | 2 | 0 | 0 | 1 | 0 | 0 |
 | ImageSpaceEffectParam | D2 | 2 | 1 | 0 | 0 | 1 | 0 | 0 |
 | ImageSpaceEffectRadialBlur | D2 | 2 | 1 | 0 | 0 | 1 | 0 | 0 |
-| Sky | D3 | 31 | 17 | 0 | 0 | 14 | 0 | 145 |
+| Sky | D3 | 32 | 18 | 0 | 0 | 14 | 0 | 145 |
 | Sun | D3 | 6 | 5 | 0 | 0 | 1 | 0 | 0 |
 | TESWeather | D3 | 6 | 3 | 0 | 0 | 3 | 0 | 0 |
 | BSFogProperty | D3 | 5 | 3 | 0 | 0 | 2 | 0 | 0 |
 | Precipitation | D3 | 5 | 1 | 0 | 0 | 4 | 0 | 0 |
 | Atmosphere | D3 | 4 | 2 | 0 | 0 | 2 | 0 | 0 |
 | Clouds | D3 | 3 | 2 | 0 | 0 | 1 | 0 | 0 |
-| Stars | D3 | 2 | 1 | 0 | 0 | 1 | 0 | 0 |
+| Stars | D3 | 3 | 2 | 0 | 0 | 1 | 0 | 0 |
 | Precipitation::OcclusionMapData | D3 | 1 | 0 | 0 | 0 | 1 | 0 | 0 |
 | TESWaterForm | D4 | 16 | 13 | 0 | 2 | 1 | 0 | 134 |
 | TESWaterSystem | D4 | 15 | 10 | 0 | 1 | 4 | 0 | 0 |
