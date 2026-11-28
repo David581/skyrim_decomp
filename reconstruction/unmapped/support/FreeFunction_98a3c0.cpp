@@ -88,9 +88,9 @@ void RenderVolumetricLightingShadowMaps()
         g_shadowmapSize = static_cast<float>(static_cast<std::int32_t>(light->shadowmapDescriptors[0].shadowmapIndex));
         {
             RenderContextGuard guard(GetThreadRenderContextLock());
-            RenderSingleton* singleton = g_renderSingleton;
+            BSShaderProperty* property = g_renderSingleton->unk48;
             passFlags |= 0x2002;
-            BSRenderPass* pass = g_passShader->MakeRenderPass(nullptr, singleton->unk48, passFlags + 0x2B, true, &light);
+            BSRenderPass* pass = g_passShader->MakeRenderPass(nullptr, property, passFlags + 0x2B, true, &light);
             pass->extraParam = 0xFF;
             pass->LODMode_raw = 0;
             SetRenderStateValue(g_passTargetTable[light->shadowmapIndex]);
