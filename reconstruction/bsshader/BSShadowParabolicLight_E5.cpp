@@ -155,10 +155,11 @@ BSShadowParabolicLight::BSShadowParabolicLight(bool a_dual)
         NiViewport viewport;
         viewport.left = 0.0f;
         float scale = 1.0f / size;
-        viewport.right = shadowmapDescriptors[i].unkD4 * scale;
-        viewport.bottom = shadowmapDescriptors[i].unkDC * scale;
-        viewport.top = shadowmapDescriptors[i].unkD8 * scale;
-        shadowmapDescriptors[i].camera->viewport = viewport;
+        ShadowmapDescriptor& descriptor = shadowmapDescriptors[i];
+        viewport.right = descriptor.unkD4 * scale;
+        viewport.bottom = descriptor.unkDC * scale;
+        viewport.top = descriptor.unkD8 * scale;
+        descriptor.camera->viewport = viewport;
         shadowmapDescriptors[i].shaderAccumulator->unk12C = false;
         shadowmapDescriptors[i].shaderAccumulator->unk12D = true;
     }
