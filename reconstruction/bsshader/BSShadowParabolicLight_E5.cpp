@@ -8,6 +8,11 @@
 // 0x1587f90 BSShadowParabolicLight::BSShadowParabolicLight
 #include "BSShadowParabolicLight_E5.h"
 
+static NiPoint3 Difference(const NiPoint3& a_lhs, const NiPoint3& a_rhs)
+{
+    return NiPoint3(a_lhs.x - a_rhs.x, a_lhs.y - a_rhs.y, a_lhs.z - a_rhs.z);
+}
+
 // UpdateCamera: CRASHLOGGER_PDB(59818@2026.10.24)
 bool BSShadowParabolicLight::UpdateCamera(NiCamera* a_camera)
 {
@@ -58,10 +63,8 @@ bool BSShadowParabolicLight::UpdateCamera(NiCamera* a_camera)
         float lz = light->boundCenter.z;
         float lightRadius = light->unknown128;
         if (visible) {
-            float dy = ly - a_camera->worldPosition.y;
-            float dz = lz - a_camera->worldPosition.z;
-            float dx = lx - a_camera->worldPosition.x;
-            float score =(dx * dx + dy * dy + dz * dz - lightRadius * lightRadius) * a_camera->unk184;
+            NiPoint3 delta = Difference(NiPoint3(lx, ly, lz), a_camera->worldPosition);
+            float score = (delta.x * delta.x + delta.y * delta.y + delta.z * delta.z - lightRadius * lightRadius) * a_camera->unk184;
             if (lodFade && score >= g_lodFadeLimit) {
                 fade = 0.0f;
                 frustumCull = 0xFF;
