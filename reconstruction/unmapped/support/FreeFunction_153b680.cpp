@@ -19,8 +19,6 @@ void CalculateAndDrawShadowCasterLights()
     std::uint32_t scaledHeight = g_resolutionScale * height >> 2;
     std::uint32_t quarterWidth = width >> 2;
     std::uint32_t quarterHeight = height >> 2;
-    std::uint32_t halfWidth = width >> 1;
-    std::uint32_t halfHeight = height >> 1;
     std::uint32_t colorFormat = g_lowPrecisionTargets ? 0xA : 0x1A;
 
     RenderTargetProperties scaled = { scaledWidth, scaledHeight, 0x1C, false, false, false, false, -1, 0, true, false };
@@ -37,6 +35,8 @@ void CalculateAndDrawShadowCasterLights()
     RenderTargetProperties motionProps;
     motionProps = { width, height, 0x31, false, false, false, false, -1, 0, true, false };
     RenderTargetProperties plainProps = { width, height, 0x1C, false, false, false, false, -1, 0, true, false };
+    std::uint32_t halfWidth = width >> 1;
+    std::uint32_t halfHeight = height >> 1;
     RenderTargetProperties halfProps = { halfWidth, halfHeight, 0x1C, false, false, false, false, -1, 0, true, false };
     RenderTargetProperties halfBlurProps = { halfWidth, halfHeight, 0x1C, false, false, false, false, -1, 0, true, false };
     RenderTargetProperties squareProps = { height, height, 0x1C, false, false, false, false, -1, 0, true, false };
