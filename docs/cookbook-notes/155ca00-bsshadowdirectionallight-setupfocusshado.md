@@ -21,3 +21,7 @@ Everything outside the rebuilt rotation matrix matches. The target keeps the fir
 ## Spelling that fixed it
 
 none. Pieces worth reusing: declare the viewport local inside the loop so its two zero stores move to the loop preheader; read the scene root and the camera into locals before the translate; build the translate as one three-float temporary so the three stores come after the three computations; read the shadowmap-size limit into a local and write `limit < size ? limit : size`; the frustum fields in the order near, far, left, right, bottom, top; the frustum's orthographic flag must be a one-byte bool.
+
+## Round: operand order of products
+
+With the column loads in place the registers of the six rotation entries equal the target's. What remains is which operand of each product the compiler copies before multiplying (the target copies the rotation entry, the draft copies the radius, and the second pair of cross products is flipped the same way). Writing the factors in the other order in source changes nothing; the compiler canonicalises them. Reading the radius before the rotation entries makes the function ten bytes larger and scores 594. Wall class: commutative operand canonicalisation (register numbering).

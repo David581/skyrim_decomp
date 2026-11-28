@@ -26,3 +26,11 @@ The size matches and every instruction is present, but the callee-saved register
 ## Spelling that fixed it
 
 none
+
+## Round with the comparator's exception-table failure
+
+The failure named by the comparator (the exception-table entry for the first state change) is a consequence, not a separate problem: the code itself still differs from the target in register assignment and in one place of the clamp, so the size equality (1114 of 1114) says nothing about the bytes. The aligned score is 786 of 1114.
+
+What the register order says: the target hands the callee-saved registers out in the order zero constant, loop index, array address, thread-local pointer, minus-one constant, context offset. The draft gets loop index, minus-one, thread-local pointer, zero, context offset, array address. The zero constant has a long live range in the draft because the last statements of the constructor (six split-distance zeros) reuse it. In the target the zero register is reused as the result of the camera allocation, and the last zero stores clear a fresh register, so the zero constant dies at the camera allocation.
+
+Tried this round: a counted loop for the six final float zero stores (size grows to 1121, aligned score unchanged). Not tried: anything that changes the number of uses of the zero in the member initialisers, because it changes the stores the target has. Wall class: register-allocation priority (live range of a shared constant).

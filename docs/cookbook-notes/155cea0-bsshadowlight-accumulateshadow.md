@@ -20,3 +20,7 @@ A byte local, an int local, a uint8 member with a direct ternary store (stores m
 ## Spelling that fixed it
 
 None.
+
+## Round: byte-wide zero still there (8 compares)
+
+Spellings tried and kept at 609 of 611: a bool-typed ternary, a direct ternary store into the byte member, a conjunction (`process && process->ignorePreprocess`), a compare against zero around the ternary, a byte-typed local. A local assigned in an `if` instead of a ternary moved the first difference earlier and lost 16 bytes. One 481-candidate permuter run (decl-move, decl-split, temp-inline, int-type, zero-form among the mutations) found nothing better than the draft. Wall class: integer width of a select result (the zero arm is created at the narrowed width).

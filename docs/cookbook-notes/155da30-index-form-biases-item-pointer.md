@@ -23,3 +23,7 @@ keeps the zero constant in a third one, as if the same biased pointer had been p
 none. Writing the placement address as `base + start + i` makes the compiler create the biased pointer (197 bytes), but then
 it derives the item address from the bias inside the loop and has one induction variable where the target has two. The target
 probably keeps both an explicitly advanced item pointer and a derived address of a member.
+
+## Round: where the item pointer comes from
+
+Taking the item address from a base that already includes the start offset (`pItem = (base + start) + i` inside the counted loop) keeps the size at 197 and lifts the aligned score from 94 to 104. The pointer-advancing form from the sibling library gives 205 bytes with no bias pointer at all; a `do`/`while` over a pointer with a remaining counter gives 188 bytes (smaller than the target, one pointer, no bias); iterating by `i` from the start index up to start plus count gives 213. None of the forms produces the target's pair of induction pointers (the item and the item plus a constant), a 64-bit down counter and the extra saved register. Wall class: induction-variable selection.

@@ -25,3 +25,7 @@ The function builds a scrap-heap array of culling descriptors (one per cascade),
 ## Spelling that fixed it
 
 none. Pieces that did help and are worth reusing: declare the array destructor without a body so the engine's own instance is called, read the cascade count into a local before the array is declared, a separate statement for the reserve result, and an explicit zero of the count after the array is constructed (the target stores it after the base constructor call, and only a statement outside the constructor reproduces the unwind no-op there).
+
+## Round: only the frame slot of the scope object differs
+
+The compare now reports exactly two differing instructions and the size is equal (679). Both are the address of the job scope object: the target keeps it in the caller's home area of the third argument and the draft keeps it in the home area of the fourth. Giving the scope struct a second member makes the compiler move it into the ordinary frame (size 685), so the struct size is not the lever. The likely cause is another address-taken eight-byte local in the original that is optimised away but still reserves the higher slot. A 481-candidate permuter run (the mac host works if a copy of the runners file names it as the attempt host) kept the draft. Wall class: stack slot assignment.

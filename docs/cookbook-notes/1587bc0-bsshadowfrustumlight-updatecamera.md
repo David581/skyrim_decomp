@@ -24,3 +24,7 @@ Size reaches 805/805 and the stack slots, the light pointer register and the cul
 ## Spelling that fixed it
 
 None.
+
+## Round: store before the light reads
+
+Computing the cull value and storing it before reading the light fields (which is the target's order) makes the compiler push three of the four reads into the visible branch and the size drops to 800. Declaring the cull value before the light pointer changes nothing. The remaining differences are the register that carries the light pointer (the target keeps it in the first argument register and the cull value in the fifth, the draft swaps them) and the position of the cull store relative to the reads. Aligned score stays 718 of 805, size 804. Wall class: register allocation order of two early locals plus scheduling of loads against a store.
