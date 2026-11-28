@@ -8,9 +8,10 @@
 // 0x1587f90 BSShadowParabolicLight::BSShadowParabolicLight
 #include "BSShadowParabolicLight_E5.h"
 
-static NiPoint3 Difference(const NiPoint3& a_lhs, const NiPoint3& a_rhs)
+// The fade test subtracts all three coordinates as one point difference.
+static NiPoint3 SeparationBetween(const NiPoint3& a_from, const NiPoint3& a_to)
 {
-    return NiPoint3(a_lhs.x - a_rhs.x, a_lhs.y - a_rhs.y, a_lhs.z - a_rhs.z);
+    return NiPoint3(a_from.x - a_to.x, a_from.y - a_to.y, a_from.z - a_to.z);
 }
 
 // UpdateCamera: CRASHLOGGER_PDB(59818@2026.10.24)
@@ -63,7 +64,7 @@ bool BSShadowParabolicLight::UpdateCamera(NiCamera* a_camera)
         float lz = light->boundCenter.z;
         float lightRadius = light->unknown128;
         if (visible) {
-            NiPoint3 delta = Difference(NiPoint3(lx, ly, lz), a_camera->worldPosition);
+            NiPoint3 delta = SeparationBetween(NiPoint3(lx, ly, lz), a_camera->worldPosition);
             float score = (delta.x * delta.x + delta.y * delta.y + delta.z * delta.z - lightRadius * lightRadius) * a_camera->unk184;
             if (lodFade && score >= g_lodFadeLimit) {
                 fade = 0.0f;
