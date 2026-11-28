@@ -41,7 +41,6 @@ void CalculateAndDrawShadowCasterLights()
     RenderTargetProperties normalProps = { width, height, 0x1C, false, false, false, false, -1, 0, true, false };
     RenderTargetProperties uavColorProps = { width, height, 0x1A, false, true, false, false, -1, 0, true, false };
 
-    DepthStencilTargetProperties mainDepth = { width, height, 1, true, true, false };
     g_renderTargetTable.CreateRenderTarget(1, &main);
     g_renderTargetTable.CreateRenderTarget(0x70, &motionProps);
     g_renderTargetTable.CreateRenderTarget(0x71, &uavColorProps);
@@ -95,15 +94,19 @@ void CalculateAndDrawShadowCasterLights()
     g_renderTargetTable.CreateRenderTarget(0x40, &normals);
     g_renderTargetTable.CreateRenderTarget(0x42, &normals);
 
-    RenderTargetProperties ssrProps = { width, height, 0x29, true, true, true, false, -1, 0, true, false };
-    g_renderTargetTable.CreateRenderTarget(0x31, &ssrProps);
+    {
+        RenderTargetProperties ssrProps = { width, height, 0x29, false, true, true, false, -1, 0, true, false };
+        g_renderTargetTable.CreateRenderTarget(0x31, &ssrProps);
+    }
 
-    RenderTargetProperties cubeProps = { halfWidth, halfHeight, 0x1C, false, false, false, false, -1, 0, true, false };
-    if (g_targetOptionD || g_targetOptionAll) {
-        g_renderTargetTable.CreateRenderTarget(0x2F, &cubeProps);
-        g_renderTargetTable.CreateRenderTarget(0x3F, &cubeProps);
-        g_renderTargetTable.CreateRenderTarget(0x41, &cubeProps);
-        g_renderTargetTable.CreateRenderTarget(0x43, &cubeProps);
+    {
+        RenderTargetProperties cubeProps = { halfWidth, halfHeight, 0x1C, false, false, false, false, -1, 0, true, false };
+        if (g_targetOptionD || g_targetOptionAll) {
+            g_renderTargetTable.CreateRenderTarget(0x2F, &cubeProps);
+            g_renderTargetTable.CreateRenderTarget(0x3F, &cubeProps);
+            g_renderTargetTable.CreateRenderTarget(0x41, &cubeProps);
+            g_renderTargetTable.CreateRenderTarget(0x43, &cubeProps);
+        }
     }
 
     std::uint32_t mipLevels = 0;
@@ -140,31 +143,39 @@ void CalculateAndDrawShadowCasterLights()
         g_renderTargetTable.CreateRenderTarget(0x32 + i, &mipProps);
     }
 
+    DepthStencilTargetProperties mainDepth = { width, height, 1, true, true, false };
     g_renderTargetTable.UpdateDepthStencilRenderTarget(0, &mainDepth);
     g_renderTargetTable.UpdateDepthStencilRenderTarget(1, &mainDepth);
 
-    DepthStencilTargetProperties shadowDepth = { g_shadowMapResolution, g_shadowMapResolution, g_depthArraySize, false, false, g_depth16Bit };
-    g_renderTargetTable.UpdateDepthStencilRenderTarget(2, &shadowDepth);
-    DepthStencilTargetProperties smallDepth = { g_shadowMapResolution >> 3, g_shadowMapResolution >> 3, g_depthArraySize, false, false, g_depth16Bit };
-    g_renderTargetTable.UpdateDepthStencilRenderTarget(3, &smallDepth);
-    shadowDepth.arraySize = 8;
-    g_renderTargetTable.UpdateDepthStencilRenderTarget(4, &shadowDepth);
-
-    CubeMapRenderTargetProperties cubeMap = { 0x200, 0x200, 0xA };
-    g_renderTargetTable.UpdateCubeMapRenderTarget(0, &cubeMap);
-
-    DepthStencilTargetProperties bookDepth = { 0x200, 0x200, 1, true, true, false };
-    g_renderTargetTable.UpdateDepthStencilRenderTarget(6, &bookDepth);
-
-    RenderTargetProperties bookProps = { 0x200, 0x200, 0xA, false, false, false, false, -1, 0, true, false };
-    g_renderTargetTable.CreateRenderTarget(8, &bookProps);
-    g_renderTargetTable.CreateRenderTarget(9, &bookProps);
-
-    DepthStencilTargetProperties postDepth = { width, height, 1, false, true, false };
-    g_renderTargetTable.UpdateDepthStencilRenderTarget(7, &postDepth);
-
-    RenderTargetProperties halfProps2 = { halfWidth, halfHeight, 0x3D, false, false, false, false, -1, 0, true, false };
-    g_renderTargetTable.CreateRenderTarget(0xC, &halfProps2);
+    {
+        DepthStencilTargetProperties shadowDepth = { g_shadowMapResolution, g_shadowMapResolution, g_depthArraySize, false, false, g_depth16Bit };
+        g_renderTargetTable.UpdateDepthStencilRenderTarget(2, &shadowDepth);
+        DepthStencilTargetProperties smallDepth = { g_shadowMapResolution >> 3, g_shadowMapResolution >> 3, g_depthArraySize, false, false, g_depth16Bit };
+        g_renderTargetTable.UpdateDepthStencilRenderTarget(3, &smallDepth);
+        shadowDepth.arraySize = 8;
+        g_renderTargetTable.UpdateDepthStencilRenderTarget(4, &shadowDepth);
+    }
+    {
+        CubeMapRenderTargetProperties cubeMap = { 0x200, 0x200, 0xA };
+        g_renderTargetTable.UpdateCubeMapRenderTarget(0, &cubeMap);
+    }
+    {
+        DepthStencilTargetProperties bookDepth = { 0x200, 0x200, 1, true, true, false };
+        g_renderTargetTable.UpdateDepthStencilRenderTarget(6, &bookDepth);
+    }
+    {
+        RenderTargetProperties bookProps = { 0x200, 0x200, 0xA, false, false, false, false, -1, 0, true, false };
+        g_renderTargetTable.CreateRenderTarget(8, &bookProps);
+        g_renderTargetTable.CreateRenderTarget(9, &bookProps);
+    }
+    {
+        DepthStencilTargetProperties postDepth = { width, height, 1, false, true, false };
+        g_renderTargetTable.UpdateDepthStencilRenderTarget(7, &postDepth);
+    }
+    {
+        RenderTargetProperties halfProps2 = { halfWidth, halfHeight, 0x3D, false, false, false, false, -1, 0, true, false };
+        g_renderTargetTable.CreateRenderTarget(0xC, &halfProps2);
+    }
     g_renderTargetTable.CreateRenderTarget(0x19, &quarterUav);
 
     std::uint32_t mipWidth = width;
@@ -202,64 +213,82 @@ void CalculateAndDrawShadowCasterLights()
     aspectProps.height = narrow ? g_wideTargetHeight : g_defaultTargetHeight;
     g_renderTargetTable.CreateRenderTarget(0x4B, &aspectProps);
 
-    RenderTargetProperties skyProps = { width, height, 0x1C, false, false, false, true, -1, 0, true, true };
-    g_renderTargetTable.CreateRenderTarget(0x4C, &skyProps);
+    {
+        RenderTargetProperties skyProps = { width, height, 0x1C, false, false, false, true, -1, 0, true, true };
+        g_renderTargetTable.CreateRenderTarget(0x4C, &skyProps);
+    }
 
     if (g_targetOptionF) {
-        RenderTargetProperties halfColor = { halfWidth, halfHeight, 0x1A, false, false, false, false, -1, 0, true, false };
-        g_renderTargetTable.CreateRenderTarget(0x4E, &halfColor);
-        g_renderTargetTable.CreateRenderTarget(0x4D, &halfColor);
-        RenderTargetProperties quarterColor2 = { halfWidth >> 1, halfHeight >> 1, 0x1A, false, false, false, false, -1, 0, true, false };
-        g_renderTargetTable.CreateRenderTarget(0x50, &quarterColor2);
-        g_renderTargetTable.CreateRenderTarget(0x4F, &quarterColor2);
+        {
+            RenderTargetProperties halfColor = { halfWidth, halfHeight, 0x1A, false, false, false, false, -1, 0, true, false };
+            g_renderTargetTable.CreateRenderTarget(0x4E, &halfColor);
+            g_renderTargetTable.CreateRenderTarget(0x4D, &halfColor);
+        }
+        {
+            RenderTargetProperties quarterColor2 = { halfWidth >> 1, halfHeight >> 1, 0x1A, false, false, false, false, -1, 0, true, false };
+            g_renderTargetTable.CreateRenderTarget(0x50, &quarterColor2);
+            g_renderTargetTable.CreateRenderTarget(0x4F, &quarterColor2);
+        }
     }
 
-    RenderTargetProperties fullProps = { width, height, 0x1C, false, false, false, false, -1, 0, true, false };
-    g_renderTargetTable.CreateRenderTarget(0x51, &fullProps);
-    g_renderTargetTable.CreateRenderTarget(0x52, &fullProps);
-    g_renderTargetTable.CreateRenderTarget(0x53, &fullProps);
-    g_renderTargetTable.CreateRenderTarget(0x54, &fullProps);
-    if (g_targetOptionG || g_targetOptionAll) {
-        g_renderTargetTable.CreateRenderTarget(0x56, &fullProps);
-        g_renderTargetTable.CreateRenderTarget(0x57, &fullProps);
-        g_renderTargetTable.CreateRenderTarget(0x55, &motionProps);
+    {
+        RenderTargetProperties fullProps = { width, height, 0x1C, false, false, false, false, -1, 0, true, false };
+        g_renderTargetTable.CreateRenderTarget(0x51, &fullProps);
+        g_renderTargetTable.CreateRenderTarget(0x52, &fullProps);
+        g_renderTargetTable.CreateRenderTarget(0x53, &fullProps);
+        g_renderTargetTable.CreateRenderTarget(0x54, &fullProps);
+        if (g_targetOptionG || g_targetOptionAll) {
+            g_renderTargetTable.CreateRenderTarget(0x56, &fullProps);
+            g_renderTargetTable.CreateRenderTarget(0x57, &fullProps);
+            g_renderTargetTable.CreateRenderTarget(0x55, &motionProps);
+        }
     }
 
-    RenderTargetProperties snowProps = { width, height, 0x18, false, false, false, false, -1, 0, true, false };
-    g_renderTargetTable.CreateRenderTarget(0x58, &mainCopy);
-    g_renderTargetTable.CreateRenderTarget(0x59, &snowProps);
-    g_renderTargetTable.CreateRenderTarget(0x5A, &snowProps);
+    {
+        RenderTargetProperties snowProps = { width, height, 0x18, false, false, false, false, -1, 0, true, false };
+        g_renderTargetTable.CreateRenderTarget(0x58, &mainCopy);
+        g_renderTargetTable.CreateRenderTarget(0x59, &snowProps);
+        g_renderTargetTable.CreateRenderTarget(0x5A, &snowProps);
+    }
     g_renderTargetTable.CreateRenderTarget(0x5B, &quarterColor);
     g_renderTargetTable.CreateRenderTarget(0x5C, &quarterColorUav);
     g_renderTargetTable.CreateRenderTarget(0x5D, &quarterColorUav);
 
-    std::uint32_t sixteenthWidth = width >> 4;
-    RenderTargetProperties lensA = { sixteenthWidth, quarterHeight, colorFormat, false, false, false, false, -1, 0, true, false };
-    g_renderTargetTable.CreateRenderTarget(0x5E, &lensA);
-    g_renderTargetTable.CreateRenderTarget(0x5F, &lensA);
-    g_renderTargetTable.CreateRenderTarget(0x60, &lensA);
-    g_renderTargetTable.CreateRenderTarget(0x61, &lensA);
-    RenderTargetProperties lensB = { width >> 5, quarterHeight, colorFormat, false, false, false, false, -1, 0, true, false };
-    g_renderTargetTable.CreateRenderTarget(0x62, &lensB);
-    g_renderTargetTable.CreateRenderTarget(0x63, &lensB);
-    g_renderTargetTable.CreateRenderTarget(0x64, &lensB);
-    g_renderTargetTable.CreateRenderTarget(0x65, &lensB);
-    RenderTargetProperties lensC = { sixteenthWidth, height >> 4, colorFormat, false, false, false, false, -1, 0, true, false };
-    g_renderTargetTable.CreateRenderTarget(0x66, &lensC);
-    g_renderTargetTable.CreateRenderTarget(0x67, &lensC);
-    g_renderTargetTable.CreateRenderTarget(0x68, &lensC);
+    {
+        std::uint32_t sixteenthWidth = width >> 4;
+        RenderTargetProperties lensA = { sixteenthWidth, quarterHeight, colorFormat, false, false, false, false, -1, 0, true, false };
+        g_renderTargetTable.CreateRenderTarget(0x5E, &lensA);
+        g_renderTargetTable.CreateRenderTarget(0x5F, &lensA);
+        g_renderTargetTable.CreateRenderTarget(0x60, &lensA);
+        g_renderTargetTable.CreateRenderTarget(0x61, &lensA);
+        RenderTargetProperties lensB = { width >> 5, quarterHeight, colorFormat, false, false, false, false, -1, 0, true, false };
+        g_renderTargetTable.CreateRenderTarget(0x62, &lensB);
+        g_renderTargetTable.CreateRenderTarget(0x63, &lensB);
+        g_renderTargetTable.CreateRenderTarget(0x64, &lensB);
+        g_renderTargetTable.CreateRenderTarget(0x65, &lensB);
+        RenderTargetProperties lensC = { sixteenthWidth, height >> 4, colorFormat, false, false, false, false, -1, 0, true, false };
+        g_renderTargetTable.CreateRenderTarget(0x66, &lensC);
+        g_renderTargetTable.CreateRenderTarget(0x67, &lensC);
+        g_renderTargetTable.CreateRenderTarget(0x68, &lensC);
+    }
 
-    DepthStencilTargetProperties lensDepth = { height, height, 4, false, true, false };
-    g_renderTargetTable.UpdateDepthStencilRenderTarget(9, &lensDepth);
+    {
+        DepthStencilTargetProperties lensDepth = { height, height, 4, false, true, false };
+        g_renderTargetTable.UpdateDepthStencilRenderTarget(9, &lensDepth);
+    }
     for (std::uint32_t i = 0; i < 4; ++i) {
         g_renderTargetTable.CreateRenderTarget(0x69 + i, &squareProps);
     }
 
-    RenderTargetProperties reflectProps = { downscaled.width, downscaled.height, 0xA, false, true, false, false, -1, 0, true, false };
-    g_renderTargetTable.CreateRenderTarget(0x6D, &reflectProps);
-    g_renderTargetTable.CreateRenderTarget(0x6E, &reflectProps);
-    g_renderTargetTable.CreateRenderTarget(0x6F, &reflectProps);
+    {
+        RenderTargetProperties reflectProps = { downscaled.width, downscaled.height, 0xA, false, true, false, false, -1, 0, true, false };
+        g_renderTargetTable.CreateRenderTarget(0x6D, &reflectProps);
+        g_renderTargetTable.CreateRenderTarget(0x6E, &reflectProps);
+        g_renderTargetTable.CreateRenderTarget(0x6F, &reflectProps);
+    }
 
-    DepthStencilTargetProperties occlusionDepth = { 0x200, 0x200, 1, false, false, true };
-    g_renderTargetTable.UpdateDepthStencilRenderTarget(0xA, &occlusionDepth);
+    {
+        DepthStencilTargetProperties occlusionDepth = { 0x200, 0x200, 1, false, false, true };
+        g_renderTargetTable.UpdateDepthStencilRenderTarget(0xA, &occlusionDepth);
+    }
 }
