@@ -240,6 +240,8 @@ def runbook_checklist(root):
 # tools/verifier/attempt exit code for a unit whose include the recipe cannot resolve (not counted as an attempt).
 COMPILE_FAILED_EXIT = 3
 REFUSED_INCLUDE_EXIT = 4
+# The exits that mean the unit was compared (or refused for its own content); any other exit is the host's.
+COMPARE_EXITS = (0, 1, REFUSED_INCLUDE_EXIT, COMPILE_FAILED_EXIT)
 RECORD_CALL = """import json, sys
 sys.path.insert(0, sys.argv[1] + '/tools')
 import record
@@ -3006,12 +3008,20 @@ class Bot:
                 (task / 'bind-hints.json').write_text(json.dumps(hints, indent=1) + '\n')
         # Units are independent (each task directory has its own lock), and a PR near the function cap has
         # hundreds of them: one after another they outlast the head's chance to stay unchanged.
-        def attempt(task):
+        def attempt_once(task):
             try:
-                ran = self.run([sys.executable, 'tools/verifier/attempt', task, '--agent', 'tools/pr_bot.py', '--no-advisory'],
-                               cwd=self.tree, check=False, timeout=self.config['compare_timeout'])
+                return self.run([sys.executable, 'tools/verifier/attempt', task, '--agent', 'tools/pr_bot.py', '--no-advisory'],
+                                cwd=self.tree, check=False, timeout=self.config['compare_timeout'])
             except subprocess.TimeoutExpired:
                 raise HostFailure(f'verifier host timed out ({tid_of(task)})')
+
+        def attempt(task):
+            ran = attempt_once(task)
+            if ran.returncode not in COMPARE_EXITS:
+                # A host that drops out mid-run fails the units it held with an infrastructure exit. The
+                # second run probes the hosts again and skips the dead one; without it the single exit
+                # discards every other unit's finished comparison once the whole batch ends.
+                ran = attempt_once(task)
             if progress:
                 progress.advance(ran.returncode == 0)
             return ran
@@ -3030,7 +3040,7 @@ class Bot:
         retries = []
         for task, done in zip(tasks, finished):
             code = done.returncode
-            if code not in (0, 1, REFUSED_INCLUDE_EXIT, COMPILE_FAILED_EXIT):
+            if code not in COMPARE_EXITS:
                 # The tool's own last line says why (a bad task row, a missing toolchain); without it every
                 # failure looks the same in the service log.
                 lines = [l for l in done.stderr.decode(errors='replace').splitlines() if l.strip()]
@@ -3068,7 +3078,7 @@ class Bot:
             with ThreadPoolExecutor(max_workers=workers) as pool:
                 tried = pool.map(attempt, (retry for *_, retry in retries))
                 for (task, info, fn, rva, report_path, retry), done in zip(retries, tried):
-                    if done.returncode not in (0, 1, REFUSED_INCLUDE_EXIT, COMPILE_FAILED_EXIT):
+                    if done.returncode not in COMPARE_EXITS:
                         raise HostFailure(f'isolated verifier compare did not complete (exit {done.returncode}, {retry.name})')
                     if done.returncode:
                         shutil.rmtree(retry)

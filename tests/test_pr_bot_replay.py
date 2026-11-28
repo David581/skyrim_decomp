@@ -1313,6 +1313,23 @@ class ParallelCompareTests(Replay):
         with self.assertRaises(pr_bot.HostFailure):
             self.compare(6, attempt)
 
+    def test_a_unit_whose_host_dropped_is_run_again_before_the_compare_gives_up(self):
+        runs = {}
+
+        def attempt(task):
+            runs[task.name] = runs.get(task.name, 0) + 1
+            if task.name.endswith('-1') and runs[task.name] == 1:
+                return subprocess.CompletedProcess([], 2, b'', b'host went away\n')
+            rva = int(json.loads((task / 'task.json').read_text())['functions'][0]['rva'], 0)
+            report = task / 'attempts/0' / f'0x{rva:x}'
+            report.mkdir(parents=True)
+            (report / 'report.json').write_text(json.dumps(dict(result='pass')))
+            return subprocess.CompletedProcess([], 0, b'', b'')
+        result, rvas = self.compare(3, attempt)
+        self.assertEqual(sorted(result), rvas)
+        self.assertEqual(set(result.values()), {'pass'})
+        self.assertEqual(sorted(runs.values()), [1, 1, 2])
+
 
 class VftableCompareTests(Replay):
     def compare(self, retry_passes):

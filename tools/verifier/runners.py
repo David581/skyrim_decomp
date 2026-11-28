@@ -441,7 +441,10 @@ class SshTransport:
         # makes five. The socket path stays short (sockets are limited to about 100 bytes); ssh
         # creates it owner-only.
         self.base = ['-F', host['ssh_config'], '-o', 'BatchMode=yes', '-o', 'ControlMaster=auto',
-                     '-o', f'ControlPath={host.get("control_dir", "/tmp")}/sr-cm-%C', '-o', 'ControlPersist=120']
+                     '-o', f'ControlPath={host.get("control_dir", "/tmp")}/sr-cm-%C', '-o', 'ControlPersist=120',
+                     # A host that vanishes mid-transfer leaves scp waiting on a dead socket; ConnectTimeout
+                     # only covers the first connect, so the keepalive ends the wait in under a minute.
+                     '-o', 'ServerAliveInterval=15', '-o', 'ServerAliveCountMax=3']
         self.prepared = False
         self._lock = threading.Lock()
 

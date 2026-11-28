@@ -44,6 +44,15 @@ class Retry(unittest.TestCase):
     def events(self):
         return [json.loads(line) for line in (self.state / 'transport-errors.jsonl').read_text().splitlines()]
 
+    def test_every_ssh_and_scp_call_carries_a_keepalive_so_a_vanished_host_ends_the_wait(self):
+        with mock.patch.object(runners.subprocess, 'run', return_value=proc(0)) as call:
+            self.transport.put(['a.tar'], 'C:/test/work')
+            self.transport.run(['python3', 'run.py'], 10)
+        for invocation in call.call_args_list:
+            argv = invocation.args[0]
+            self.assertIn('ServerAliveInterval=15', argv)
+            self.assertIn('ServerAliveCountMax=3', argv)
+
     def test_ssh_connection_failure_retries_same_command_then_returns_mismatch_once(self):
         with mock.patch.object(runners.subprocess, 'run', side_effect=[proc(255), proc(1, 'connection reset')]) as call, \
                 mock.patch.object(runners.time, 'sleep') as sleep:
