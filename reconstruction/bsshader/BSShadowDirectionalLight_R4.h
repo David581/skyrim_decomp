@@ -106,20 +106,23 @@ void DispatchCullAndAccumulate(CullDescriptor* a_descriptor, std::int32_t a_mode
 void SubmitCullResultsJob(CullDescriptor* a_descriptor);
 void FlushAlphaGroupQueueJob(CullDescriptor* a_descriptor);
 
+class JobList;
+
 // A scope object around a job submission, its constructor and destructor are shared engine functions.
 struct SubmitJobDesc
 {
-    SubmitJobDesc();
+    explicit SubmitJobDesc(JobList* a_list);
     ~SubmitJobDesc();
 
-    void* unknown00;
+    JobList* list;
 };
 
 class JobList
 {
 public:
     void QueueJob(void (*a_job)(CullDescriptor*), CullDescriptor* a_argument, std::uint32_t a_flags);
-    void Submit(bool a_wait);
+    // a_flags: GUESS(low); the call passes a second zero argument
+    void Submit(bool a_wait, std::uint32_t a_flags);
     void Finish();
 };
 

@@ -51,10 +51,11 @@ void BSShadowDirectionalLight::DirShadowLightCulling(void** a_volumes, BSTArray<
         cullingProcesses[i]->camera = cascadeCamera;
         descriptors[i].geometryListProcess = cullingProcesses[i];
         descriptors[i].camera = cascadeCamera;
-        descriptors[i].lightData = &static_cast<CullVolume*>(*a_volumes)[i];
+        CullVolume* volumes = static_cast<CullVolume*>(*a_volumes);
+        descriptors[i].lightData = &volumes[i];
         descriptors[i].renderTargetIndex = i + 6;
         if (g_jobList) {
-            SubmitJobDesc scope;
+            SubmitJobDesc scope(g_jobList);
             g_jobList->QueueJob(SubmitCullResultsJob, &descriptors[i], 0);
         } else {
             SubmitCullResultsJob(&descriptors[i]);
@@ -62,7 +63,7 @@ void BSShadowDirectionalLight::DirShadowLightCulling(void** a_volumes, BSTArray<
     }
 
     if (g_jobList) {
-        g_jobList->Submit(false);
+        g_jobList->Submit(false, 0);
         g_jobList->Finish();
     }
     for (std::uint32_t i = 0; i < g_cascadeCount; ++i) {
@@ -161,13 +162,13 @@ void BSShadowDirectionalLight::SetupFocusShadowMaps(NiCamera* a_camera)
         camera->worldTranslate = NiPoint3(root->boundCenter.x - e0 * radius * 1.1f, root->boundCenter.y - e3 * radius * 1.1f, root->boundCenter.z - e6 * radius * 1.1f);
         NiMatrix3 rotation;
         rotation.entry[0] = e0;
-        rotation.entry[1] = e1;
-        rotation.entry[2] = e7 * e3 - e4 * e6;
         rotation.entry[3] = e3;
-        rotation.entry[4] = e4;
-        rotation.entry[5] = e6 * e1 - e0 * e7;
         rotation.entry[6] = e6;
+        rotation.entry[1] = e1;
+        rotation.entry[4] = e4;
         rotation.entry[7] = e7;
+        rotation.entry[2] = e7 * e3 - e4 * e6;
+        rotation.entry[5] = e6 * e1 - e0 * e7;
         rotation.entry[8] = e4 * e0 - e1 * e3;
         focus.camera->worldRotate = rotation;
         frustum.ortho = true;
