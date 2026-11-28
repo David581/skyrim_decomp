@@ -4,7 +4,6 @@
 // Code origin: original; the listing and community declarations
 // Adapted bodies: none
 // 0x1512540 ShadowSceneNode::AccumulateLight_se99752_ae106400
-// 0x1513290 ShadowSceneNode::AccumulateLight_se99753_ae106401
 #include "ShadowSceneNode_1512540.h"
 
 // ShadowSceneNode_AccumulateLight_1: CRASHLOGGER_PDB(59818@2026.10.24); the CrashLogger name is ShadowSceneNode::AccumulateLight_se99752_ae106400
