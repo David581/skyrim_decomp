@@ -371,7 +371,21 @@ void ShadowSceneNode::ProcessQueuedLights(BSGeometryListCullingProcess* a_proces
     allowLightRemoveQueues = true;
 
     if (!disableLightUpdate) {
-        for (auto it = activeLights.begin(); it != activeLights.end();) {
+        using LightIterator = BSTArrayIterator<NiPointer<BSLight>>;
+        LightIterator it(nullptr);
+        if (activeLights.iSize) {
+            it = LightIterator(static_cast<NiPointer<BSLight>*>(activeLights.pBuffer));
+        }
+        for (;;) {
+            LightIterator last(nullptr);
+            if (!activeLights.iSize) {
+                last = LightIterator(nullptr);
+            } else {
+                last = LightIterator(static_cast<NiPointer<BSLight>*>(activeLights.pBuffer) + activeLights.iSize);
+            }
+            if (!(it != last)) {
+                break;
+            }
             BSLight* light = *it;
             if (!light) {
                 continue;
@@ -381,12 +395,12 @@ void ShadowSceneNode::ProcessQueuedLights(BSGeometryListCullingProcess* a_proces
                 if (light->portalGraph == portalGraph) {
                     light->ReleasePortalGraph();
                 }
-                std::uint32_t index = static_cast<std::uint32_t>(it.pCurrent - &activeLights[0]);
+                std::uint32_t index = static_cast<std::uint32_t>(it.pCurrent - static_cast<NiPointer<BSLight>*>(activeLights.pBuffer));
                 activeLights.RemoveItems(index, 1);
                 if (activeLights.iSize) {
-                    it = BSTArrayIterator<NiPointer<BSLight>>(&activeLights[index]);
+                    it = LightIterator(static_cast<NiPointer<BSLight>*>(activeLights.pBuffer) + index);
                 } else {
-                    it = BSTArrayIterator<NiPointer<BSLight>>(0);
+                    it = LightIterator(nullptr);
                 }
                 continue;
             }

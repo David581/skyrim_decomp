@@ -253,7 +253,7 @@ inline void BSTArray<T, A>::EraseItem(T a_item)
                 this->iSize = 0;
             }
         } else {
-            BSTArrayBase::RemoveElements(A::QBuffer(), found, found + 1, count - found - 1, sizeof(T));
+            ArrayRemoveElements(&this->iSize, A::QBuffer(), found, found + 1, count - found - 1, sizeof(T));
             --this->iSize;
         }
     }
