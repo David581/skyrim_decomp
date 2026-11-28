@@ -45,9 +45,13 @@ struct NiRTTIView;
 
 // BSTArray, BSTArrayBase, BSTArrayHeapAllocator, BSTArrayAllocatorFunctor, BSTArrayIterator: SIBLING(fo4-private@1b765c70, author-permission) STANDIN; declarations
 // pBuffer, iAllocSize, iSize: GUESS(low)
+// ArrayRemoveElements: CRASHLOGGER_PDB(59818@2026.10.24); the engine's BSTArray::RemoveElements, taking the address of the size field
+void ArrayRemoveElements(std::uint32_t* a_size, void* a_data, std::uint32_t a_dst, std::uint32_t a_src, std::uint32_t a_count, std::uint32_t a_itemSize);
+
 class BSTArrayBase
 {
 public:
+    BSTArrayBase();
     class IAllocatorFunctor
     {
     public:
@@ -66,6 +70,7 @@ public:
 class BSTArrayHeapAllocator
 {
 public:
+    BSTArrayHeapAllocator();
     ~BSTArrayHeapAllocator();
     bool Allocate(std::uint32_t a_count, std::uint32_t a_itemSize);
     bool Reallocate(std::uint32_t a_newCount, std::uint32_t a_oldCount, std::uint32_t a_copyFrom, std::uint32_t a_copyCount, std::uint32_t a_itemSize);
@@ -114,6 +119,8 @@ template <class T, class A = BSTArrayHeapAllocator>
 class BSTArray : public A, public BSTArrayBase
 {
 public:
+    BSTArray() = default;
+    explicit BSTArray(std::uint32_t a_capacity) noexcept;
     ~BSTArray() { Clear(true); }
     BSTArrayIterator<T> begin()
     {
@@ -163,12 +170,28 @@ public:
             this->iSize = 0;
         }
     }
-    // noinline: the engine keeps SetSize as its own function that its callers call
-    __declspec(noinline) bool SetSize(std::uint32_t aiSize);
-    // noinline: the engine keeps this as its own function that SetSize calls
-    __declspec(noinline) void ConstructDefaultItems(std::uint32_t aiStart, std::uint32_t aiCount);
-    // noinline: the engine keeps this as its own function that SetSize calls
-    __declspec(noinline) void DestructItems(std::uint32_t aiStart, std::uint32_t aiCount);
+    // Resize: GUESS(low); grows the buffer when it is too small, then clears every item; meant for arrays of plain pointers
+    void Resize(std::uint32_t aiSize)
+    {
+        if (aiSize != 0 && aiSize != this->iSize && aiSize > QAllocSize()) {
+            bool grown;
+            if (!QAllocSize()) {
+                grown = A::Allocate(aiSize, sizeof(T));
+            } else {
+                grown = A::Reallocate(aiSize, this->iSize, 0, 0, sizeof(T));
+            }
+            if (!grown) {
+                return;
+            }
+        }
+        this->iSize = aiSize;
+        for (std::uint32_t i = 0; i < aiSize; ++i) {
+            (*this)[i] = T();
+        }
+    }
+    bool SetSize(std::uint32_t aiSize);
+    void ConstructDefaultItems(std::uint32_t aiStart, std::uint32_t aiCount);
+    void DestructItems(std::uint32_t aiStart, std::uint32_t aiCount);
     template <class U>
     void Add(U a_arg)
     {
@@ -180,12 +203,27 @@ public:
     }
 };
 
+// Remove: the engine's unordered removal; the tail items fill the gap
+template <class T, class A>
+inline void BSTArray<T, A>::Remove(std::uint32_t aiPos, std::uint32_t aiCount)
+{
+    std::uint32_t tail = this->iSize - aiPos - aiCount;
+    std::uint32_t moveCount = (tail < aiCount) ? tail : aiCount;
+    T* pItem = static_cast<T*>(A::QBuffer()) + aiPos;
+    for (std::uint32_t i = 0; i < aiCount; ++i) {
+        pItem->~T();
+        ++pItem;
+    }
+    ArrayRemoveElements(&this->iSize, A::QBuffer(), aiPos, this->iSize - moveCount, moveCount, sizeof(T));
+    this->iSize -= aiCount;
+}
+
 template <class T, class A>
 inline void BSTArray<T, A>::ConstructDefaultItems(std::uint32_t aiStart, std::uint32_t aiCount)
 {
     T* pItem = static_cast<T*>(A::QBuffer()) + aiStart;
     for (std::uint32_t i = 0; i < aiCount; ++i) {
-        new (pItem) T;
+        new (pItem) T();
         ++pItem;
     }
 }
@@ -237,10 +275,13 @@ inline bool BSTArray<T, A>::SetSize(std::uint32_t aiSize)
 
 // BSSpinLock: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 extern "C" __declspec(dllimport) unsigned long __stdcall GetCurrentThreadId();
+extern "C" __declspec(dllimport) void __stdcall Sleep(unsigned long a_milliseconds);
 
 class BSSpinLock
 {
 public:
+    BSSpinLock() : owningThread(0), lockCount(0) {}
+    void Lock();
     void Unlock();
 
     std::uint32_t owningThread;
@@ -258,6 +299,16 @@ public:
             lock->Unlock();
         }
     }
+
+    BSSpinLock* lock;
+};
+
+// BSAutoLockInline: GUESS(low); the scoped guard whose constructor takes the lock inline, next to the out-of-line BSAutoLock
+class BSAutoLockInline
+{
+public:
+    explicit BSAutoLockInline(BSSpinLock* a_lock) : lock(a_lock) { lock->Lock(); }
+    ~BSAutoLockInline() { lock->Unlock(); }
 
     BSSpinLock* lock;
 };
@@ -444,7 +495,7 @@ public:
 // NiPoint3: SIBLING(momusdigital/f3_decomp@f5bac1b5, CC0-1.0) STANDIN
 struct NiPoint3
 {
-    NiPoint3() = default;
+    NiPoint3() : x(0.0f), y(0.0f), z(0.0f) {}
     NiPoint3(float a_x, float a_y, float a_z) : x(a_x), y(a_y), z(a_z) {}
 
     NiPoint3& operator=(const NiPoint3& a_rhs)
@@ -656,10 +707,27 @@ struct NiTListItem
     T element;  // 10
 };
 
+// NiMemFree: CRASHLOGGER_PDB(59818@2026.10.24); the engine's sized release of a list node
+void NiMemFree(void* a_memory, std::size_t a_size);
+
 template <class T>
 class NiTPointerList
 {
 public:
+    void RemoveAll()
+    {
+        NiTListItem<T>* pos = head;
+        while (pos) {
+            NiTListItem<T>* next = pos->next;
+            pos->element = nullptr;
+            NiMemFree(pos, sizeof(NiTListItem<T>));
+            pos = next;
+        }
+        count = 0;
+        head = nullptr;
+        tail = nullptr;
+    }
+
     NiTListItem<T>* GetHeadPos() const { return head; }
     T& GetNext(NiTListItem<T>*& a_pos) const
     {
@@ -842,6 +910,9 @@ class BSShadowDirectionalLight : public BSShadowLight
 {
 public:
     ~BSShadowDirectionalLight() override;  // 00
+    explicit BSShadowDirectionalLight(std::uint32_t a_cascades);
+    void Unk_09() override;  // 09
+    void Unk_0A() override;  // 0A
     void Accumulate(const std::uint32_t* a_cascade);
     void Render(std::uint32_t* a_arg);
     void ReturnShadowmaps();
@@ -865,19 +936,17 @@ BSTArray<NiPointer<BSLight>, BSTArrayHeapAllocator>::~BSTArray();
 // ShadowLightArray: GUESS(low); the array of counted light references with an out-of-line append
 struct ShadowLightArray : public BSTArray<NiPointer<BSLight>>
 {
+    ShadowLightArray() = default;
+    explicit ShadowLightArray(std::uint32_t a_capacity) noexcept : BSTArray<NiPointer<BSLight>>(a_capacity) {}
     void Append(BSLight* a_light);
 };
 
-struct ShadowObjectArray
+struct ShadowObjectArray : public BSTArray<NiPointer<NiAVObject>>
 {
+    ShadowObjectArray() = default;
+    explicit ShadowObjectArray(std::uint32_t a_capacity) noexcept : BSTArray<NiPointer<NiAVObject>>(a_capacity) {}
     ~ShadowObjectArray();
     void Append(NiAVObject* a_object);
-
-    void* _data;
-    std::uint32_t _capacity;
-    std::uint32_t pad0C;
-    std::uint32_t _size;
-    std::uint32_t pad14;
 };
 
 struct BSShaderPropertyLightData
@@ -1060,11 +1129,80 @@ public:
 };
 static_assert(sizeof(CullableObject) == 0x110, "CullableObject size");
 
+// RoomLinkOwner, PortalLinkOwner, PortalSharedNode: GUESS(low); objects that list the rooms or portals attached to them, seen through that list only
+// RoomLinkOwner, PortalLinkOwner, PortalSharedNode: GUESS(low); objects that list the rooms or portals attached to them, seen through that list only
+struct RoomLinkOwner
+{
+    void RemoveRoom(BSMultiBoundRoom* a_room)
+    {
+        std::uint32_t count = roomCount;
+        std::uint32_t found = 0xffffffff;
+        for (std::uint32_t i = 0; i < count && found == 0xffffffff; ++i) {
+            if (roomData[i] == a_room) {
+                found = i;
+            }
+        }
+        if (found != 0xffffffff) {
+            if (count == 1) {
+                if (roomData) {
+                    roomCount = 0;
+                }
+            } else {
+                ArrayRemoveElements(&roomCount, roomData, found, found + 1, count - found - 1, sizeof(BSMultiBoundRoom*));
+                --roomCount;
+            }
+        }
+    }
+
+    std::uint8_t unknown00[0xD8];
+    BSMultiBoundRoom** roomData;  // D8
+    std::uint32_t roomCapacity;  // E0
+    alignas(8) std::uint32_t roomCount;  // E8
+};
+
+struct PortalLinkOwner
+{
+    void RemovePortal(BSPortal* a_portal)
+    {
+        std::uint32_t count = portalCount;
+        std::uint32_t found = 0xffffffff;
+        for (std::uint32_t i = 0; i < count && found == 0xffffffff; ++i) {
+            if (portalData[i] == a_portal) {
+                found = i;
+            }
+        }
+        if (found != 0xffffffff) {
+            if (count == 1) {
+                if (portalData) {
+                    portalCount = 0;
+                }
+            } else {
+                ArrayRemoveElements(&portalCount, portalData, found, found + 1, count - found - 1, sizeof(BSPortal*));
+                --portalCount;
+            }
+        }
+    }
+
+    std::uint8_t unknown00[0xF0];
+    BSPortal** portalData;  // F0
+    std::uint32_t portalCapacity;  // F8
+    alignas(8) std::uint32_t portalCount;  // 100
+};
+
+class PortalSharedNode : public CullableObject
+{
+public:
+    std::uint8_t unknown110[0x128 - 0x110];
+    BSTArray<PortalLinkOwner*> links;  // 128
+};
+
 class BSMultiBoundRoom : public CullableObject
 {
 public:
     std::uint8_t unknown110[0x138 - 0x110];
     NiTPointerList<BSPortal*> portals;  // 138
+    std::uint8_t unknown150[0x180 - 0x150];
+    BSTArray<RoomLinkOwner*> links;  // 180
 };
 
 struct BSPortalGraph
@@ -1081,6 +1219,7 @@ struct BSPortalGraph
 
     std::uint32_t GetAlwaysRenderCount();
     CullableObject* GetAlwaysRenderAt(std::uint32_t a_index);
+    void FlushAlwaysRenderChildAdds();
 };
 
 struct LIGHT_CREATE_PARAMS
@@ -1175,9 +1314,36 @@ struct CullGeometryView : public NiAVObject
     std::uint32_t visibilityStamp;  // 134
 };
 
-class ShadowSceneNode : public NiNode
+// BSFixedString: SIBLING(fo4-private@1b765c70, author-permission) STANDIN; the interned name handle, built and released out of line
+class BSFixedString
 {
 public:
+    BSFixedString(const char* a_data);
+    ~BSFixedString();
+
+    const char* data;
+};
+
+// NiNodeStandIn: GUESS(low); the node base with the constructor that takes a child capacity and the name setter, neither declared by the community header
+class NiNodeStandIn : public NiNode
+{
+public:
+    explicit NiNodeStandIn(std::uint32_t a_capacity);
+    void SetName(const BSFixedString& a_name);
+};
+
+// ObjectStateView: GUESS(low); the fade value and the flag word of a scene object, seen through their offsets
+struct ObjectStateView
+{
+    std::uint8_t unknown00[0xF0];
+    float fade;  // F0
+    std::uint32_t flags;  // F4
+};
+
+class ShadowSceneNode : public NiNodeStandIn
+{
+public:
+    ShadowSceneNode(std::uint32_t a_addCapacity, std::uint32_t a_removeCapacity, std::uint32_t a_removeQueueCapacity, std::uint32_t a_particleCapacity, std::uint32_t a_attachedCapacity, std::uint32_t a_alwaysRenderCapacity);
     ~ShadowSceneNode() override;
     void ClearShadowCasterArray();
     BSShadowLight* GetShadowCasterLightArrayEntry(std::uint32_t a_index);
@@ -1234,6 +1400,8 @@ public:
     BSCompoundFrustum* BuildSharedCompoundFrustum(BSCullingProcess* a_process, BSPortal* a_portal);
     BSLight* AddOrUpdateActiveLight(BSLight* a_light);
     void UnlinkLight(const NiPointer<BSLight>& a_light);
+    void ResetScene(BSPortalGraph* a_graph);
+    void RemoveLightAssociations(NiAVObject* a_object);
 
     std::uint8_t unknown128[8];
     BSTArray<NiPointer<BSLight>> activeLights;  // 130
@@ -1250,13 +1418,21 @@ public:
     BSLight* cloudLight;  // 208
     BSShadowDirectionalLight* shadowDirLight;  // 210
     std::uint8_t sceneGraphIndex;  // 218
-    std::uint8_t unknown219[0x220 - 0x219];
+    bool unk219;  // 219
+    std::uint16_t unk21A;  // 21A
+    std::uint8_t unknown21C[0x220 - 0x21C];
     NiPointer<FocusFrustum> focusFrustum;  // 220
     BSPortalGraph* portalGraph;  // 228
     BSTArray<BSShadowLight*> shadowCasterLights;  // 230
-    std::uint8_t unknown248[0x300 - 0x248];
+    std::uint32_t unk248;  // 248
+    std::uint8_t unknown24C[0x2CC - 0x24C];
+    NiPoint3 prevViewTranslate[2];  // 2CC
+    std::uint32_t prevTransformIndex;  // 2E4
+    NiPoint3 lightingOffset;  // 2E8
+    NiPoint3 eyePosition;  // 2F4
     bool allowLightRemoveQueues;  // 300
-    std::uint8_t unknown301[0x308 - 0x301];
+    std::uint8_t unknown301[3];
+    float unk304;  // 304
 };
 static_assert(sizeof(ShadowSceneNode) == 0x308, "ShadowSceneNode size");
 
@@ -1285,5 +1461,5 @@ struct BSPortal
     std::uint8_t unknown00[0x118];
     BSMultiBoundRoom* entranceRoom;  // 118
     BSMultiBoundRoom* exitRoom;  // 120
-    CullableObject* portalSharedNode;  // 128
+    PortalSharedNode* portalSharedNode;  // 128
 };
