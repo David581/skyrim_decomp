@@ -3,6 +3,7 @@
 // Recipe: reconstruction/recipes/msvc-19.16.27054-o2-root-includes.json
 // Code origin: original; the listing and community declarations, BSTArray and NiPointer shapes after the sibling
 // Adapted bodies: BSSpinLock::Unlock (CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/B/BSAtomic.cpp, MIT) inlined
+// 0x14a0ac0 ShadowSceneNode::AddLight_1
 // 0x150e090 ShadowSceneNode::ClearLightArrays
 // 0x150e680 ShadowSceneNode::QueueLightRemoveUnscoped
 // 0x150e5e0 ShadowSceneNode::QueueLightRemoveByNode
@@ -172,4 +173,87 @@ void ShadowSceneNode::UpdateLightHavokCaster(BSLight* a_light)
             }
         }
     }
+}
+
+// ShadowSceneNode_AddLight_1: CRASHLOGGER_PDB(59818@2026.10.24)
+// Each statistic of the light is formatted into a scratch line and appended to the sink.
+void ShadowSceneNode_AddLight_1(const LightDescView* a_light, LightDescSink* a_out)
+{
+    char line[0x400];
+    char colorText[0x3F0];
+
+    FormatText(line, sizeof(line), "A %u", a_light->count80);
+    AppendText(a_out, line, 0);
+
+    FormatText(line, sizeof(line), "B %u %u", a_light->countB, a_light->countA);
+    AppendText(a_out, line, 0);
+
+    const char* modeName = g_lightModeNames[3];
+    switch (a_light->mode) {
+    case 0:
+        modeName = g_lightModeNames[0];
+        break;
+    case 1:
+        modeName = g_lightModeNames[1];
+        break;
+    case 2:
+        modeName = g_lightModeNames[2];
+        break;
+    }
+    const char* typeName = g_lightTypeNames[9];
+    switch (a_light->type) {
+    case 0:
+        typeName = g_lightTypeNames[0];
+        break;
+    case 1:
+        typeName = g_lightTypeNames[1];
+        break;
+    case 2:
+        typeName = g_lightTypeNames[2];
+        break;
+    case 3:
+        typeName = g_lightTypeNames[3];
+        break;
+    case 4:
+        typeName = g_lightTypeNames[4];
+        break;
+    case 5:
+        typeName = g_lightTypeNames[5];
+        break;
+    case 6:
+        typeName = g_lightTypeNames[6];
+        break;
+    case 7:
+        typeName = g_lightTypeNames[7];
+        break;
+    case 8:
+        typeName = g_lightTypeNames[8];
+        break;
+    }
+    FormatText(line, sizeof(line), "C %s %s", typeName, modeName);
+    AppendText(a_out, line, 0);
+
+    const char* filterName = g_lightFilterNames[3];
+    switch (a_light->filter) {
+    case 0:
+        filterName = g_lightFilterNames[0];
+        break;
+    case 1:
+        filterName = g_lightFilterNames[1];
+        break;
+    case 2:
+        filterName = g_lightFilterNames[2];
+        break;
+    }
+    FormatText(line, sizeof(line), "D %s", filterName);
+    AppendText(a_out, line, 0);
+
+    char colorFormat[] = "E %s 12345678901";
+    const_cast<LightDescView*>(a_light)->color.ToText(colorText, sizeof(colorText) - 5, true, false);
+    FormatText(line, sizeof(line), colorFormat, colorText);
+    AppendText(a_out, line, 0);
+
+    FormatText(line, sizeof(line), "F %s", a_light->owner ? "Yes" : "No");
+    AppendText(a_out, line, 0);
+    AppendText(a_out, "\n", 0);
 }
