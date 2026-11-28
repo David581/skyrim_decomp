@@ -1,7 +1,7 @@
 // Source exposure: mixed (community headers; the pinned image listing).
 // Code origin: original; the declarations come from ShadowSceneNode_R5D.h
 // ShadowSceneNode_1512540: GUESS(low); the unit name only, the classes live in ShadowSceneNode_R5D.h
-// BSParabolicCullingProcess, BSPortalGraphEntry, BSPortalGraphEx, NiCameraObject, BSMultiBoundRoomEx, WorldTransformView, BoundView: STANDIN GUESS(low); the members and slots the light accumulation reads, the names after CRASHLOGGER_PDB(59818@2026.10.24) where it has one
+// BSParabolicCullingProcess, BSPortalGraphEntry, BSPortalGraphEx, NiCameraObject, BSMultiBoundRoomEx, WorldTransformView, BoundView: STANDIN GUESS(low); the members and slots the light accumulation reads
 // PushGeometryListFence, RemoveStaleGeometry, AttachObjectToLight, AttachCulledChildren, AddLightRoom, RemoveLightRoom, AttachOrAppend: CRASHLOGGER_PDB(59818@2026.10.24); the light and list helpers the accumulation calls, declared as free functions
 #pragma once
 
