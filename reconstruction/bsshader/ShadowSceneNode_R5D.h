@@ -153,6 +153,15 @@ public:
     }
     void Remove(std::uint32_t aiPos, std::uint32_t aiCount);
     void EraseItem(T a_item);
+    // RemoveItems: GUESS(low); the engine's ordered removal of a run of items, kept out of line
+    void RemoveItems(std::uint32_t aiPos, std::uint32_t aiCount);
+    BSTArrayIterator<T> EraseOrdered(BSTArrayIterator<T> a_pos)
+    {
+        const std::uint32_t index = static_cast<std::uint32_t>(a_pos.pCurrent - &(*this)[0]);
+        RemoveItems(index, 1);
+        if (!this->iSize) return BSTArrayIterator<T>(0);
+        return BSTArrayIterator<T>(&(*this)[index]);
+    }
     BSTArrayIterator<T> erase(BSTArrayIterator<T> a_pos)
     {
         const std::uint32_t index = static_cast<std::uint32_t>(a_pos.pCurrent - &(*this)[0]);

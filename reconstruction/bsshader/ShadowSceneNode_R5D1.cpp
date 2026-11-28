@@ -381,14 +381,14 @@ void ShadowSceneNode::ProcessQueuedLights(BSGeometryListCullingProcess* a_proces
                 if (light->portalGraph == portalGraph) {
                     light->ReleasePortalGraph();
                 }
-                it = activeLights.erase(it);
+                it = activeLights.EraseOrdered(it);
                 continue;
             }
             if (light->dynamic && light->unk44) {
                 if (niLight->flags & 1) {
                     light->ClearGeometryList();
                 } else if (light->frustumCull != 0xFF) {
-                    light->position = niLight->boundCenter;
+                    light->position = NiPoint3(niLight->boundCenter.x, niLight->boundCenter.y, niLight->boundCenter.z);
                     EnableLight(light);
                 }
             }
