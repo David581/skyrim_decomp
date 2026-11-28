@@ -1,5 +1,6 @@
 // Source exposure: mixed (community headers; the pinned image listing).
 // Code origin: original; the declarations come from ShadowSceneNode_R4.h
+// Declarations derived from powerof3/CommonLibSSE are GPL-3.0 (its licence).
 // BSShadowDirectionalLight_R4: GUESS(low); the unit name only, the classes live in ShadowSceneNode_R4.h
 // CullDescriptor, DispatchCullAndAccumulate, SubmitCullResultsJob, FlushAlphaGroupQueueJob, BSScrapArrayAllocator, BSTArrayBase::InitialReserve: CRASHLOGGER_PDB(59818@2026.10.24)
 // ScrapArrayBase, BSScrapArray, JobList, SubmitJobDesc, CullRoot, CullVolume: GUESS(low); shapes measured from the listing
@@ -46,6 +47,10 @@ public:
     ~BSScrapArray();
 
     T& operator[](std::uint32_t a_index) { return static_cast<T*>(pData)[a_index]; }
+    bool InitialReserve(std::uint32_t a_count)
+    {
+        return ScrapArrayBase::InitialReserve(BSTArrayAllocatorFunctor<BSScrapArrayAllocator>(this), a_count, sizeof(T));
+    }
     void ConstructDefaultItems(std::uint32_t a_start, std::uint32_t a_count)
     {
         T* item = static_cast<T*>(pData) + a_start;
@@ -150,7 +155,8 @@ extern float g_focusRange;
 extern std::uint32_t g_maxShadowmapSize;
 
 // BSGeometryListCullingProcess, ReserveObjectArray: CRASHLOGGER_PDB(59818@2026.10.24)
-// CullGeometryList, unk301F8: GUESS(low); the 0x140-byte object a culling process keeps at 30190 (the image names its constructor BSPortalGraphEntry) and the extra count of the derived process
+// CullGeometryList: GUESS(low); the 0x140-byte object a culling process keeps at 30190 (the image names its constructor BSPortalGraphEntry)
+// unk301F8: COMMUNITY(powerof3/CommonLibSSE@654e55f, GPL-3.0)
 struct CullGeometryList
 {
     CullGeometryList();

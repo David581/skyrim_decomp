@@ -20,6 +20,8 @@ The function builds a scrap-heap array of culling descriptors (one per cascade),
 - Removing the user-declared destructor of the derived functor, and defining it as an ordinary function of the unit instead of an inline member.
 - One permuter run (about 480 candidates): no change.
 
+- Second round, same 663 of 679 bytes: the reserve call wrapped in an inline member of the array type, the functor as a named local, in a block, as a temporary in an `&&` condition and as a temporary argument of the bool statement. The same temporary-argument shape does keep the reset in the light constructor's array append loop, so the missing piece is not the spelling of the functor itself.
+
 ## Spelling that fixed it
 
 none. Pieces that did help and are worth reusing: declare the array destructor without a body so the engine's own instance is called, read the cascade count into a local before the array is declared, a separate statement for the reserve result, and an explicit zero of the count after the array is constructed (the target stores it after the base constructor call, and only a statement outside the constructor reproduces the unwind no-op there).

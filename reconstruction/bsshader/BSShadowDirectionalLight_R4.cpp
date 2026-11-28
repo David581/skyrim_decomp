@@ -33,11 +33,7 @@ void BSShadowDirectionalLight::DirShadowLightCulling(void** a_volumes, BSTArray<
     const std::uint32_t cascadeCount = g_cascadeCount;
     BSScrapArray<CullDescriptor> descriptors;
     descriptors.iSize = 0;
-    bool reserved = false;
-    {
-        BSTArrayAllocatorFunctor<BSScrapArrayAllocator> allocator(&descriptors);
-        reserved = descriptors.InitialReserve(allocator, cascadeCount, sizeof(CullDescriptor));
-    }
+    bool reserved = descriptors.InitialReserve(cascadeCount);
     if (reserved && cascadeCount) {
         descriptors.ConstructDefaultItems(0, cascadeCount);
         descriptors.iSize = cascadeCount;
