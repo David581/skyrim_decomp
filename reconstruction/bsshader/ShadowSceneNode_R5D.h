@@ -113,7 +113,6 @@ class BSTArrayIterator
 public:
     BSTArrayIterator(T* a_current) : pCurrent(a_current) {}
     BSTArrayIterator(const BSTArrayIterator& a_other) : pCurrent(a_other.pCurrent) {}
-    ~BSTArrayIterator() {}
     T& operator*() const { return *pCurrent; }
     BSTArrayIterator& operator++() { ++pCurrent; return *this; }
     bool operator!=(const BSTArrayIterator& a_rhs) const { return pCurrent != a_rhs.pCurrent; }

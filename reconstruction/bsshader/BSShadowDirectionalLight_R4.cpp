@@ -10,6 +10,7 @@
 // CI hash: 0x1581e90 ??_GBSShadowDirectionalLight@@UEAAPEAXI@Z
 // Adapted bodies: none
 #include <math.h>
+#include <string.h>
 
 #include "BSShadowDirectionalLight_R4.h"
 
@@ -211,7 +212,7 @@ BSShadowDirectionalLight::BSShadowDirectionalLight(std::uint32_t a_shadowmapCoun
     MemoryContextScope scope(0x1D);
     // scalar zero register: the clamp below is branch-free like the engine's own
     __m128 zero = _mm_setzero_ps();
-    if (g_sunCosineCache < 0.0f) {
+    if (!_mm_comige_ss(_mm_set_ss(g_sunCosineCache), zero)) {
         // scalar max and min keep the angle in range without a branch
         __m128 angle = _mm_min_ss(_mm_max_ss(_mm_set_ss(g_sunAngle), zero), _mm_set_ss(90.0f));
         // scalar extract: the cosine takes the clamped degrees as radians
@@ -235,10 +236,5 @@ BSShadowDirectionalLight::BSShadowDirectionalLight(std::uint32_t a_shadowmapCoun
     }
     cascadeCamera = new NiCamera;
     tail.unk540 = 60.0f;
-    startSplitDistances[0] = 0.0f;
-    startSplitDistances[1] = 0.0f;
-    startSplitDistances[2] = 0.0f;
-    endSplitDistances[0] = 0.0f;
-    endSplitDistances[1] = 0.0f;
-    endSplitDistances[2] = 0.0f;
+    memset(startSplitDistances, 0, sizeof(startSplitDistances) + sizeof(endSplitDistances));
 }
