@@ -377,13 +377,7 @@ void ShadowSceneNode::ProcessQueuedLights(BSGeometryListCullingProcess* a_proces
             it = LightIterator(static_cast<NiPointer<BSLight>*>(activeLights.pBuffer));
         }
         for (;;) {
-            LightIterator last(nullptr);
-            const std::uint32_t count = activeLights.iSize;
-            if (!count) {
-                last = LightIterator(nullptr);
-            } else {
-                last = LightIterator(&static_cast<NiPointer<BSLight>*>(activeLights.pBuffer)[count]);
-            }
+            LightIterator last = activeLights.end();
             if (!(it != last)) {
                 break;
             }
