@@ -117,6 +117,35 @@ class TargetHashTest(unittest.TestCase):
             with self.subTest(index=index, size=size, length=len(code)):
                 self.assertEqual(h.layout(h.target_section(code, 0x1000, index, size)), [(2, 6, fx.REL32)])
 
+    def test_thread_local_offsets_survive_branches_and_calls_and_reach_every_addressing_form(self):
+        try:
+            import iced_x86  # noqa: F401
+        except ImportError:
+            self.skipTest('local generator dependency iced-x86==1.21.0 not installed')
+        # rcx = index; rax = gs:[58h]; rax = block; rbx = block (a non-volatile copy).
+        prefix = bytes.fromhex('8b0dfa0f0000' '65488b042558000000' '488b04c8' '4889c3')
+        index, size = 0x2000, 0x300
+        rel = (2, 6, fx.REL32)
+
+        def layout(code):
+            return h.layout(h.target_section(prefix + code, 0x1000, index, size))
+        # The offset register is the destination of the add, and a conditional branch and a call come between
+        # the load and the add; the call keeps rsi and rbx.
+        kept = bytes.fromhex('be54020000' '4885ff' '7401' '90' 'ffd7' '4801de' 'c3')
+        self.assertEqual(layout(kept), [rel, (23, 27, compare.SECREL)])
+        # rcx is volatile: a callee may change it, so an offset loaded there before the call is not known after.
+        lost = bytes.fromhex('b954020000' 'ffd7' '4801d9' 'c3')
+        self.assertEqual(layout(lost), [rel])
+        # An unconditional jump ends the straight-line run.
+        jumped = bytes.fromhex('be54020000' 'eb00' '4801de' 'c3')
+        self.assertEqual(layout(jumped), [rel])
+        # [block + offset register] with scale 1 and no displacement, here as a lea.
+        lea = bytes.fromhex('bd54020000' '488d142b' 'c3')
+        self.assertEqual(layout(lea), [rel, (23, 27, compare.SECREL)])
+        # The same immediate beyond the template is an ordinary constant.
+        outside = bytes.fromhex('be00040000' '4801de' 'c3')
+        self.assertEqual(layout(outside), [rel])
+
     def test_preparation_reads_blobs_never_executes_pr_and_rejects_symlinks(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp) / 'repo'

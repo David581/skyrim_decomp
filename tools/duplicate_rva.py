@@ -96,10 +96,14 @@ def against_main(root, main, head, *, incoming_only=False):
     added = set(git_lines(root, 'diff', '--no-renames', '--name-only', '--diff-filter=AM', base, head, *paths))
     gone = set(git_lines(root, 'diff', '--no-renames', '--name-only', '--diff-filter=D', base, head, *paths))
     on_main = revision_markers(root, main)
+    at_base = revision_markers(root, base)
+    at_head = revision_markers(root, head)
     found = {}
-    for rva, units in revision_markers(root, head).items():
+    for rva, units in at_head.items():
         mine = {u for u in units if u in added and u not in on_main.get(rva, ())}
-        others = set(on_main.get(rva, ())) - gone - mine
+        # A unit the PR edited to drop this marker (the marker moved to a new unit) no longer holds the RVA.
+        released = {u for u in at_base.get(rva, ()) if u not in units}
+        others = set(on_main.get(rva, ())) - gone - mine - released
         if mine and others:
             found[rva] = sorted(mine if incoming_only else mine | others)
     return dict(sorted(found.items()))

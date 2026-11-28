@@ -1009,6 +1009,21 @@ def for_confirm(config=None):
     return hosts
 
 
+def first_confirm_host(config=None):
+    """The registered first host of a CI-confirmed record, or None when no runner confirm is set.
+
+    It is the one confirm host that compiles itself (not the CI hash host). The record binds that
+    host's output, so a first-host run must use it and no other, whatever `attempt` prefers.
+    """
+    hosts = for_confirm(config)
+    if hosts is None:
+        return None
+    firsts = [h for h in hosts if h['backend'] != 'ci-hash']
+    if len(firsts) != 1:
+        raise RunnerError('runners config: CI confirmation needs exactly one registered first host')
+    return firsts[0]
+
+
 def independence_problem(hosts, facts=None):
     """Why these compile hosts do not meet the independence requirement, or None.
 

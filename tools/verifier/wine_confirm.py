@@ -13,7 +13,10 @@ import compare_batch
 def run(directory):
     task = pipeline.load_task(directory)
     files, _ = pipeline.unit_manifest(task)
-    host = runners.for_attempt()
+    # The record binds the registered first host's output. Another host (the attempt fallback while the
+    # first host is down) would leave a result the record refuses, so a down first host fails the run as
+    # infrastructure (exit 2, retried later) rather than turning into a refused function.
+    host = runners.first_confirm_host() or runners.for_attempt()
     kept = compare_batch.confirm_done(task['dir'], task, files, host and host.get('host_id'))
     if kept is not None:
         return kept  # an earlier run (batched or before a restart) already confirmed these exact sources

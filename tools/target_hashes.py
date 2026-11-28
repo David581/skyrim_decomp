@@ -19,6 +19,7 @@ from pecoff import CoffObject, PeImage, Reject, Reloc, Section
 
 ROOT = Path(__file__).resolve().parents[1]
 VERSION = 'relocation-masked-sha256-v1'
+LOAD_WINDOW = 8  # instructions an offset immediate may sit in a register before it is added to the block
 MANIFEST = 'data/target-hashes/sse-steam-1-7-104.json'
 OFFERED = 'data/target-hashes/contributor-targets.json'
 
@@ -63,6 +64,8 @@ def target_section(data, rva, tls_index=None, tls_size=None):
     """
     from iced_x86 import (Decoder, FlowControl, InstructionInfoFactory, Mnemonic, OpAccess,
                           OpKind, Register, RegisterExt)
+    CALL_CLOBBERED = (Register.RAX, Register.RCX, Register.RDX, Register.R8, Register.R9, Register.R10,
+                      Register.R11)
     decoder = Decoder(64, data, ip=rva)
     relocs = []
     secrel_fields = set()
@@ -105,7 +108,7 @@ def target_section(data, rva, tls_index=None, tls_size=None):
         if tls_array or index_load or tls_regs:
             base, index = ins.memory_base, ins.memory_index
             dest, rhs = full(ins.op0_register), full(ins.op1_register)
-            block = tls_regs.get(base) == 'block'
+            block = tls_regs.get(full(base)) == 'block'
             field = None
             # The section offset can be a disp32, or an imm32 added to the block.
             if (memory and ins.segment_prefix == Register.NONE and block and index == Register.NONE
@@ -116,8 +119,23 @@ def target_section(data, rva, tls_index=None, tls_size=None):
                     field = offset + fields.immediate_offset
                 elif ins.op1_kind == OpKind.REGISTER:
                     loaded = offset_loads.pop(rhs, None)
-                    if loaded and number - loaded[0] <= 8:
+                    if loaded and number - loaded[0] <= LOAD_WINDOW:
                         field = loaded[1]
+            elif (ins.mnemonic == Mnemonic.ADD and ins.op0_kind == OpKind.REGISTER
+                    and ins.op1_kind == OpKind.REGISTER and tls_regs.get(rhs) == 'block'):
+                # The offset register is the destination and the block the addend.
+                loaded = offset_loads.pop(dest, None)
+                if loaded and number - loaded[0] <= LOAD_WINDOW:
+                    field = loaded[1]
+            elif (memory and ins.segment_prefix == Register.NONE and base != Register.NONE
+                    and index != Register.NONE and ins.memory_index_scale == 1 and ins.memory_displacement == 0
+                    and not ins.is_ip_rel_memory_operand):
+                # [block + offset register], however the access uses it (lea, load, store, compare).
+                for held, other in ((base, index), (index, base)):
+                    loaded = offset_loads.get(full(other)) if tls_regs.get(full(held)) == 'block' else None
+                    if loaded and number - loaded[0] <= LOAD_WINDOW:
+                        field = loaded[1]
+                        break
             if field is not None:
                 secrel_fields.add(field)
 
@@ -145,7 +163,12 @@ def target_section(data, rva, tls_index=None, tls_size=None):
                 tls_regs[dest] = state
             if imm32_load and in_template(ins.immediate32):
                 offset_loads[dest] = (number, offset + fields.immediate_offset)
-            if ins.flow_control != FlowControl.NEXT:
+            if ins.flow_control in (FlowControl.CALL, FlowControl.INDIRECT_CALL):
+                # A callee keeps the non-volatile registers, so the block and offsets held there survive a call.
+                for reg in CALL_CLOBBERED:
+                    tls_regs.pop(reg, None)
+                    offset_loads.pop(reg, None)
+            elif ins.flow_control not in (FlowControl.NEXT, FlowControl.CONDITIONAL_BRANCH):
                 tls_regs.clear()
                 offset_loads.clear()
         if ins.is_ip_rel_memory_operand:

@@ -127,6 +127,19 @@ class AgainstMain(unittest.TestCase):
         head = self.commit('pr')
         self.assertEqual({}, duplicate_rva.against_main(self.root, 'main', head))
 
+    def test_moving_the_marker_out_of_the_unit_main_holds_is_not_a_repeat(self):
+        write(self.root, 'reconstruction/a/A.cpp', '// legacy draft; see C.cpp\n')
+        write(self.root, 'reconstruction/c/C.cpp', '// 0x1000 C::F\n')
+        head = self.commit('pr')
+        self.assertEqual({}, duplicate_rva.against_main(self.root, 'main', head))
+
+    def test_a_unit_that_still_marks_the_rva_after_an_edit_is_a_repeat(self):
+        write(self.root, 'reconstruction/a/A.cpp', '// 0x1000 A::F\n// 0x1001 A::G\n')
+        write(self.root, 'reconstruction/c/C.cpp', '// 0x1000 C::F\n')
+        head = self.commit('pr')
+        self.assertEqual({0x1000: ['reconstruction/a/A.cpp', 'reconstruction/c/C.cpp']},
+                         duplicate_rva.against_main(self.root, 'main', head))
+
     def test_marked_lists_every_rva_with_its_units(self):
         self.assertEqual({0x1000: ['reconstruction/a/A.cpp']}, duplicate_rva.marked(self.root))
 

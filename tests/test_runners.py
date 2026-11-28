@@ -215,6 +215,49 @@ class Independence(unittest.TestCase):
             runners.for_confirm(c)
 
 
+class FirstHost(unittest.TestCase):
+    """A CI-confirmed record binds the registered first host's output, so first-host runs use only that host."""
+
+    ci = dict(host_id='github-windows-native', backend='ci-hash', loader='native',
+              machine='github-hosted-windows', repository='Mudcrab-Team/skyrim_decomp')
+
+    def cfg(self, **over):
+        hosts = {'mac': host(), 'winpc': ssh_host(), 'ghci': self.ci}
+        return runners.validate(config(hosts=hosts, **over), root='/repo')
+
+    def test_the_first_host_is_the_confirm_host_that_compiles_itself(self):
+        c = self.cfg(attempt='mac', attempt_prefer=['winpc'], confirm=['winpc', 'ghci'])
+        with mock.patch.object(runners, 'with_image', side_effect=lambda h: h):
+            self.assertEqual(runners.first_confirm_host(c)['host_id'], 'winpc-native')
+            c['confirm'] = ['mac', 'ghci']
+            self.assertEqual(runners.first_confirm_host(c)['host_id'], 'mac-wine')
+
+    def test_no_confirm_setting_means_no_registered_first_host(self):
+        self.assertIsNone(runners.first_confirm_host(self.cfg(confirm=[])))
+
+    def test_wine_confirm_does_not_fall_back_to_the_attempt_host_when_the_first_host_is_down(self):
+        import wine_confirm
+        pc, mac = ssh_host(), host()
+        used = []
+
+        class Down:
+            def __init__(self, h, *args, **kw):
+                used.append(h['host_id'])
+
+            def run(self, *args, **kw):
+                raise runners.RunnerError('connection failed')
+
+        with mock.patch.object(wine_confirm.pipeline, 'load_task', return_value={'dir': Path('/nowhere')}), \
+                mock.patch.object(wine_confirm.pipeline, 'unit_manifest', return_value=({}, [])), \
+                mock.patch.object(wine_confirm.compare_batch, 'confirm_done', return_value=None), \
+                mock.patch.object(runners, 'first_confirm_host', return_value=pc), \
+                mock.patch.object(runners, 'for_attempt', return_value=mac), \
+                mock.patch.object(runners, 'AgentHost', Down):
+            with self.assertRaises(runners.RunnerError):
+                wine_confirm.run(Path('/nowhere'))
+        self.assertEqual(used, ['winpc-native'])  # a down first host is infrastructure; the Mac is not a stand-in
+
+
 class ReportedFacts(unittest.TestCase):
     """The hosts' own reports, not the config, decide loader and OS."""
 
