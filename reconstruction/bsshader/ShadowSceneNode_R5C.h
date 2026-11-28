@@ -147,8 +147,7 @@ public:
         if (!this->iSize) return BSTArrayIterator<T>(0);
         return BSTArrayIterator<T>(&(*this)[index]);
     }
-    // noinline: the engine keeps this as its own function that the destructor calls
-    __declspec(noinline) void Clear(bool abFree)
+    void Clear(bool abFree)
     {
         if (A::QBuffer()) {
             std::uint32_t count = this->iSize;
@@ -685,14 +684,8 @@ void DispatchCullAndAccumulate(CullDescriptor* a_descriptor, std::int32_t a_mode
 // unkBC, unkC0, unkC4, unkC8, unkCC, unkD0, unkD4, unkD8, unkDC, unkE8, unkE9: GUESS(low)
 struct ShadowmapDescriptor
 {
-    // inline: the engine builds descriptors inside the array's default construction
-    ShadowmapDescriptor()
-        : cullingMode(0xFFFFFFFF), renderTarget(-1), shadowmapIndex(0), unkBC(0x3F), unkC0(0x3F), unkCC(0.0f), unkD0(0),
-          unkD4(0), unkD8(0), unkDC(0), cullingProcess(nullptr), unkE8(0), unkE9(1)
-    {
-    }
-    // inline: the array's SetSize releases the two references itself
-    ~ShadowmapDescriptor() noexcept {}
+    ShadowmapDescriptor();
+    ~ShadowmapDescriptor() noexcept;
 
     float lightTransform[16];  // 00
     NiPointer<NiCamera> camera;  // 40
