@@ -86,17 +86,14 @@ void BSShadowParabolicLight_RenderImpl()
             BSRenderPass* pass = g_passShader->MakeRenderPass(nullptr, property, passFlags + 0x2B, true, &light);
             pass->extraParam = 0xFF;
             pass->LODMode_raw = 0;
-            SetRenderStateValue(g_passTargetTable[light->shadowmapIndex]);
+            SetRenderStateValue(g_shadowTargetTable[light->shadowmapIndex]);
             BSBatchRenderer::SetupAndDrawPass(pass, pass->passEnum, false, 0);
             BSRenderPass::ClearRenderPass(pass);
             ClearBSShaders(0);
         } else {
             std::uint32_t passFlags = 0x800000;
             if (light->Unk_05()) {
-                passFlags = 0x400100;
-                if (!light->tail.focusEnabled) {
-                    passFlags = 0x400000;
-                }
+                passFlags = !light->tail.focusEnabled ? 0x400000 : 0x400100;
             } else if (light->Unk_08()) {
                 passFlags = 0x1000000;
             }
@@ -106,7 +103,7 @@ void BSShadowParabolicLight_RenderImpl()
             BSRenderPass* pass = g_passShader->MakeRenderPass(nullptr, g_renderSingleton->unk48, passFlags + 0x2B, true, &light);
             pass->extraParam = 0xFF;
             pass->LODMode_raw = 0;
-            SetRenderStateValue(g_passTargetTable[light->shadowmapIndex]);
+            SetRenderStateValue(g_shadowTargetTable[light->shadowmapIndex]);
             BSBatchRenderer::SetupAndDrawPass(pass, pass->passEnum, false, 0);
             BSRenderPass::ClearRenderPass(pass);
             ClearBSShaders(0);

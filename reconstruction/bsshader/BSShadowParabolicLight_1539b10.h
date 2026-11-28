@@ -2,7 +2,7 @@
 // Code origin: original reconstruction from the pinned image listing; shadow classes come from ShadowSceneNode_1539b10.h
 // SPDX-License-Identifier: CC0-1.0
 // BSShadowParabolicLight_RenderImpl, IsFocusShadowsEnabled, GetThreadRenderContextLock, ClearBSShaders, SetupAndDrawPass, ClearRenderPass, MakeRenderPass, SetDepthStencilRenderTarget, SetRenderTarget, BSRenderPass, passEnum, accumulationHint, extraParam, LODMode_raw: CRASHLOGGER_PDB(59818@2026.10.24)
-// RenderContextGuard, RenderTargetManager, RenderSingleton, g_*, unk48: GUESS(low); shapes measured from the listing
+// RenderContextGuard, RenderTargetManager, RenderSingleton, g_*, g_shadowTargetTable, unk48: GUESS(low); shapes measured from the listing
 #pragma once
 
 #include "ShadowSceneNode_1539b10.h"
@@ -73,6 +73,7 @@ extern BSShader* g_passShader;
 extern BSGraphics::Renderer g_renderer;
 extern float g_shadowmapSize;
 extern const std::uint32_t g_passTargetTable[];
+extern const std::uint32_t g_shadowTargetTable[];
 extern std::uint32_t g_renderStateValue;
 extern std::uint32_t g_renderDirtyFlags;
 
