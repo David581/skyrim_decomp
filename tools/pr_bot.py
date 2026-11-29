@@ -4080,6 +4080,10 @@ class Bot:
             raise Stop('scope check has no run on this head yet')
         if run['status'] != 'completed':
             raise Waiting('scope check has not finished')
+        if run.get('conclusion') == 'cancelled':
+            # A superseded run (the workflow restarts when the PR is marked ready) ends cancelled while its
+            # replacement is about to start; judging the head now would block it for good, as the decision is cached.
+            raise Waiting('scope check was cancelled; waiting for its replacement run')
         if run.get('conclusion') != 'success':
             return dict(blocked, blocked='scope-ci')
         tip = self.run(['git', 'rev-parse', 'origin/main']).stdout.decode().strip()
