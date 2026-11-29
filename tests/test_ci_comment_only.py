@@ -57,6 +57,33 @@ class CommentOnlyTests(unittest.TestCase):
         changed = self.prepare(reconstruction__misc__Widget_cpp=SOURCE.replace('#include', '// more prose\n#include'))
         self.assertEqual(changed, [])
 
+    def with_inventory(self, status, targets):
+        """Rewrite the base so the unit's function has `status` in the inventory and `targets` published."""
+        path = self.root / 'data/progress.json'
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(json.dumps({'functions': [{'rva': 0x1000, 'status': status}]}), newline='\n')
+        run(self.root, 'add', '.')
+        run(self.root, 'commit', '-q', '-m', 'inventory')
+        self.base = run(self.root, 'rev-parse', 'HEAD')
+        self.targets = patch.object(ci, 'published_target_rvas', return_value=set(targets))
+        self.targets.start()
+        self.addCleanup(self.targets.stop)
+
+    def test_prose_only_change_to_an_unrecorded_function_with_a_target_still_asks(self):
+        self.with_inventory('mapped', {0x1000})
+        changed = self.prepare(reconstruction__misc__Widget_cpp=SOURCE.replace('#include', '// more prose\n#include'))
+        self.assertEqual(changed, [CPP])
+
+    def test_prose_only_change_to_a_matched_function_asks_for_nothing(self):
+        self.with_inventory('matched', {0x1000})
+        changed = self.prepare(reconstruction__misc__Widget_cpp=SOURCE.replace('#include', '// more prose\n#include'))
+        self.assertEqual(changed, [])
+
+    def test_prose_only_change_to_a_function_without_a_target_asks_for_nothing(self):
+        self.with_inventory('mapped', set())
+        changed = self.prepare(reconstruction__misc__Widget_cpp=SOURCE.replace('#include', '// more prose\n#include'))
+        self.assertEqual(changed, [])
+
     def test_code_change_still_asks(self):
         changed = self.prepare(reconstruction__misc__Widget_cpp=SOURCE.replace('return value', 'return value + 1'))
         self.assertEqual(changed, [CPP])

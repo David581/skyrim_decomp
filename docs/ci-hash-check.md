@@ -173,6 +173,8 @@ target's size, committed layout and digest fixed. CI uses the first recipe path 
 typically on the `Recipe:` line, and falls back to the default v141 recipe if the unit names none.
 The selected recipe must be approved by the trusted target-hash manifest. A recipe-only edit
 triggers a compile, and the regression check uses the declared recipe at each revision.
+A prose-only edit asks for no compile, except in a unit that claims a function with a published target that is not
+matched at base: that function has no accepted record to carry, so the unit is compiled and the function gets its row.
 Unknown or unsupported bindings remain `no-target`. A compact claim may also name the decorated
 symbol or the full template specialization. The checker tests that definition even when other
 definitions have the same hash. A claim that selects no matching definition or several identical

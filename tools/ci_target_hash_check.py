@@ -228,6 +228,7 @@ def prepare(root, base, head, work):
             raise ValueError('unit deletion would orphan an accepted function: ' + '; '.join(found))
     if not rows:
         return trusted, []
+    comment_only -= units_with_unrecorded_targets(root, trusted, merge_base, rows, comment_only)
     changed = [name for name, _ in rows if name not in comment_only]
     tree = overlay_source(root, base, rows, work, bool(changed))
     target = json.loads((trusted / 'builds/target.json').read_text())['build_id']
@@ -237,6 +238,49 @@ def prepare(root, base, head, work):
     # A file whose text differs from base only in comments (digest_v2.strip_comments) compiles to the
     # same code, so it asks for no compile of its own; it is still linted and still in the tree above.
     return tree, changed
+
+
+def published_target_rvas(trusted):
+    """RVAs with a published target row in the trusted tree's shards; empty when it has none."""
+    import target_hash_store
+    found = set()
+    for shard in sorted((Path(trusted) / 'data/target-hashes').glob('*-part-*')):
+        if shard.suffix in ('.json', '.thb'):
+            found.update(rva for rva, _size, _extraction in target_hash_store.facts(shard.read_bytes()))
+    return found
+
+
+def units_with_unrecorded_targets(root, trusted, merge_base, rows, comment_only):
+    """The comment-only units that claim a function with a published target that is not yet matched at base.
+
+    A comment-only unit asks for no compile because its code cannot differ, which is right for a function that
+    is already accepted (its record binds the digest). A function that was never accepted has nothing to carry:
+    without a compile it has no CI row, the bot reads that as a missing host result, and the function can never
+    be recorded by an edit that only explains it.
+    """
+    if not comment_only:
+        return set()
+    try:
+        inventory = json.loads((Path(trusted) / 'data/progress.json').read_text())
+    except (OSError, ValueError):
+        return set()
+    matched = {fn['rva'] for fn in inventory.get('functions', []) if fn.get('status') == 'matched'}
+    targets = published_target_rvas(trusted)
+    texts = dict(rows)
+    out = set()
+    for name in sorted(comment_only):
+        pair = [texts[name]]
+        header = str(Path(name).with_suffix('.h'))
+        other = texts.get(header)
+        if other is None:
+            shown = base_text(root, merge_base, header)
+            other = shown.encode() if shown is not None else None
+        if other is not None:
+            pair.append(other)
+        claimed = claimed_rvas([t.decode('utf-8-sig', 'replace') for t in pair])
+        if (set(claimed) & targets) - matched:
+            out.add(name)
+    return out
 
 
 def rebound_units(root, base, head):
