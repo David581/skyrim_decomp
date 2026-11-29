@@ -69,6 +69,14 @@ class CommentOnlyTests(unittest.TestCase):
         self.targets.start()
         self.addCleanup(self.targets.stop)
 
+    def test_published_targets_read_only_the_manifest_shards(self):
+        folder = self.root / 'data/target-hashes'
+        folder.mkdir(parents=True)
+        (folder / f'{BUILD}-part-001.json').write_text(json.dumps({'functions': [{'rva': 0x1000, 'extraction': 'masked'}]}))
+        (folder / 'contributor-target-facts-part-000.json').write_text(json.dumps({'facts': []}))
+        (folder / f'{BUILD}.json').write_text(json.dumps({'parts': []}))
+        self.assertEqual(ci.published_target_rvas(self.root), {0x1000})
+
     def test_prose_only_change_to_an_unrecorded_function_with_a_target_still_asks(self):
         self.with_inventory('mapped', {0x1000})
         changed = self.prepare(reconstruction__misc__Widget_cpp=SOURCE.replace('#include', '// more prose\n#include'))

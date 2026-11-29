@@ -243,8 +243,13 @@ def prepare(root, base, head, work):
 def published_target_rvas(trusted):
     """RVAs with a published target row in the trusted tree's shards; empty when it has none."""
     import target_hash_store
+    try:
+        build = json.loads((Path(trusted) / 'builds/target.json').read_text())['build_id']
+    except (OSError, ValueError, KeyError):
+        return set()
     found = set()
-    for shard in sorted((Path(trusted) / 'data/target-hashes').glob('*-part-*')):
+    # The folder also holds the contributor offer and facts files, which are not rows of the manifest.
+    for shard in sorted((Path(trusted) / 'data/target-hashes').glob(f'{build}-part-[0-9]*')):
         if shard.suffix in ('.json', '.thb'):
             found.update(rva for rva, _size, _extraction in target_hash_store.facts(shard.read_bytes()))
     return found
