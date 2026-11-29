@@ -59,7 +59,7 @@ void ShadowSceneNode::QueueLightAdd(const NiPointer<BSLight>& a_light)
     }
 }
 
-// QueueLightRemove, AttachObject: CRASHLOGGER_PDB(59818@2026.10.24)
+// QueueLightRemove, AttachObject: CRASHLOGGER_PDB(59818@2026.10.24); the PDB prototype for AttachObject omits the object argument it reads
 void ShadowSceneNode::QueueLightRemove(BSLight* a_light)
 {
     if (a_light) {

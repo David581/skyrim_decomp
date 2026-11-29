@@ -438019,12 +438019,13 @@
       "build_id": "sse-steam-1-7-104",
       "rva": 22578576,
       "size": 822,
-      "status": "mapped",
+      "status": "matched",
       "name": "BSShadowParabolicLight::UpdateCamera",
       "name_origin": "COMMUNITY",
       "name_source": "Community name, not verified: powerof3/CommonLibSSE commit 654e55f7979c1733033d5dbef176e43827bac944 (GPL-3.0), virtual slot comment of the class header, joined through the image RTTI vftable slot 16. RVA 0x1588590; size from the image's single .pdata entry.",
       "owner": "awarebayes",
-      "evidence": "findings/movement-unit-supply-selection.md"
+      "evidence": "reports/sse-steam-1-7-104/0x1588590.json",
+      "report": "reports/sse-steam-1-7-104/0x1588590.json"
     },
     {
       "id": "sse-steam-1-7-104-0x158e440",
@@ -609979,7 +609980,7 @@
     "notes": "Inventory and exclusions have not been established. No completion percentage is meaningful yet."
   },
   "target_build_id": "sse-steam-1-7-104",
-  "updated_at": "2026-11-29T00:06:34Z",
+  "updated_at": "2026-11-29T00:17:58Z",
   "work_items": [
     {
       "id": "pin-target",

@@ -12,7 +12,7 @@ static NiPoint3 SeparationBetween(const NiPoint3& a_from, const NiPoint3& a_to)
     return NiPoint3(a_from.x - a_to.x, a_from.y - a_to.y, a_from.z - a_to.z);
 }
 
-// UpdateCamera: CRASHLOGGER_PDB(59818@2026.10.24)
+// UpdateCamera: CRASHLOGGER_PDB(59818@2026.10.24); the PDB prototype omits the camera argument and the result, the function reads the camera and returns whether the light is visible
 bool BSShadowParabolicLight::UpdateCamera(NiCamera* a_camera)
 {
     frustumCull = 0xFF;

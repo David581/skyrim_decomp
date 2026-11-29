@@ -38498,7 +38498,7 @@ integrated source (`docs/verification.md`, "Stale acceptances and delta reviews"
 | `bsshader/BSShadowFrustumLight` | `BSShadowFrustumLight::Slot4` (GUESS) | `sse-steam-1-7-104` / `0x1587f70` / 3 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x1587f70.json` | matched | full | open |
 | `bsshader/BSShadowFrustumLight` | `BSShadowFrustumLight::GetIsFrustumLight` (COMMUNITY) | `sse-steam-1-7-104` / `0x1587f80` / 3 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x1587f80.json` | matched | full | open |
 | - | `Function1587f90` (GUESS) | `sse-steam-1-7-104` / `0x1587f90` / 1473 | - | - | mapped | - | - |
-| - | `BSShadowParabolicLight::UpdateCamera` (COMMUNITY) | `sse-steam-1-7-104` / `0x1588590` / 822 | - | - | mapped | - | - |
+| `bsshader/BSShadowParabolicLight_E5` | `BSShadowParabolicLight::UpdateCamera` (COMMUNITY) | `sse-steam-1-7-104` / `0x1588590` / 822 | `msvc-19.16.27054-o2-root-includes` | `reports/sse-steam-1-7-104/0x1588590.json` | matched | full | - |
 | `bsshader/BSShadowParabolicLight_Members` | `BSShadowParabolicLight::Function1588c80` (GUESS) | `sse-steam-1-7-104` / `0x1588c80` / 197 | `msvc-19.16.27054-o2-noeh-root-includes` | `reports/sse-steam-1-7-104/0x1588c80.json` | matched | full | - |
 | `bsshader/BSShadowParabolicLight` | `BSShadowParabolicLight::ReturnShadowmaps` (COMMUNITY) | `sse-steam-1-7-104` / `0x1588d50` / 31 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x1588d50.json` | matched | full | open |
 | `bsshader/BSShadowParabolicLight` | `BSShadowParabolicLight::Function1588da0` (GUESS) | `sse-steam-1-7-104` / `0x1588da0` / 18 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x1588da0.json` | matched | full | - |
