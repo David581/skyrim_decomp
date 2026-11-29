@@ -44,7 +44,8 @@ void ShadowSceneNode::OnVisible(BSCullingProcess& a_process, std::uint32_t a_fla
                 rooms = &portalGraph->rooms;
             }
             auto it = rooms->begin();
-            // built and destroyed around the walk; nothing reads it
+            // a scratch compound frustum is constructed before the room walk and destroyed after it; the construction and the
+            // destruction are part of the compared code, so the object stays although no statement here reads it
             BSCompoundFrustum frustum;
             while (it != rooms->end()) {
                 BSMultiBoundRoom* room = *it;

@@ -127,7 +127,8 @@ void ShadowSceneNode::EnableLight(BSLight* a_light)
     a_light->portalGraph = portalGraph;
     bool focus = a_light->unk46 && this == g_mainShadowSceneNode;
     if (a_light->Unk_03()) {
-        ShadowLightTail* tail = &static_cast<BSShadowLight*>(a_light)->tail;
+        // the light is checked once more before its tail member is taken; the check is part of the compared code
+        ShadowLightTail* tail = a_light ? &static_cast<BSShadowLight*>(a_light)->tail : nullptr;
         if (tail) {
             AttachShadowLight(a_light, tail, focus);
             return;

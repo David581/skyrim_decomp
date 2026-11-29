@@ -437447,12 +437447,13 @@
       "build_id": "sse-steam-1-7-104",
       "rva": 22078464,
       "size": 238,
-      "status": "mapped",
+      "status": "matched",
       "name": "ShadowSceneNode::Function150e400",
       "name_origin": "GUESS",
       "name_source": "GUESS(low): placeholder method name; class attribution only from a class-only placeholder of a community name list, unverified. No usable method name in the pinned sources. RVA 0x150e400; size from the 5 chained .pdata entries, equal to the Ghidra analysis body.",
       "owner": "awarebayes",
-      "evidence": "findings/movement-unit-supply-selection.md"
+      "evidence": "reports/sse-steam-1-7-104/0x150e400.json",
+      "report": "reports/sse-steam-1-7-104/0x150e400.json"
     },
     {
       "id": "sse-steam-1-7-104-0x150f3d0",
@@ -610006,7 +610007,7 @@
     "notes": "Inventory and exclusions have not been established. No completion percentage is meaningful yet."
   },
   "target_build_id": "sse-steam-1-7-104",
-  "updated_at": "2026-11-29T00:25:01Z",
+  "updated_at": "2026-11-29T01:01:10Z",
   "work_items": [
     {
       "id": "pin-target",

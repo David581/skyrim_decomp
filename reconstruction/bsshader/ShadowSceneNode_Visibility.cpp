@@ -12,8 +12,10 @@
 extern std::uint32_t g_visibilityStamp;
 
 // TestCachedAABBVisibility: CRASHLOGGER_PDB(59818@2026.10.24)
-// The cached bound state is 0 (unknown), 1 (visible) or 2 (hidden). A bound that sits inside the portal volumes is visible only while
-// every room of the active portal graph that shares its kind also overlaps it.
+// The cached bound state is 0 (unknown), 1 (visible) or 2 (hidden). An unknown bound is first stored as visible or hidden by whether it
+// lies inside the context bounds (the context's saved state is put back afterwards). A bound inside is then walked against every room of
+// the active portal graph that shares its kind and ends hidden at the first room it does not overlap. The closing store writes the walk's
+// result, so a bound outside the context bounds is written back as unknown (0), overwriting the hidden store made above.
 void ShadowSceneNode::TestCachedAABBVisibility(CullBound* a_bound, const void* a_box, PortalCullContext* a_context)
 {
     std::uint32_t state = a_bound->visibility;

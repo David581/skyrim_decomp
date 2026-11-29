@@ -12,6 +12,7 @@
 // BSShadowFrustumLight: CRASHLOGGER_PDB(59818@2026.10.24)
 BSShadowFrustumLight::BSShadowFrustumLight(float a_fov, float a_arg2, float a_nearPlane, float a_farPlane)
 {
+    // category 0x1D stays set for the allocations below and is restored when the constructor leaves
     MemoryContextScope scope(0x1D);
     SetShadowmapCount(1);
     shadowmapDescriptors[0].camera = new NiCamera;
