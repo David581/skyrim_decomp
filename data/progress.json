@@ -437984,12 +437984,13 @@
       "build_id": "sse-steam-1-7-104",
       "rva": 22573792,
       "size": 824,
-      "status": "mapped",
+      "status": "matched",
       "name": "BSShadowLight::Function15872e0",
       "name_origin": "GUESS",
       "name_source": "GUESS(low): placeholder method name; class attribution only from a class-only placeholder of a community name list, unverified. No usable method name in the pinned sources. RVA 0x15872e0; size from the image's single .pdata entry.",
       "owner": "awarebayes",
-      "evidence": "findings/movement-unit-supply-selection.md"
+      "evidence": "reports/sse-steam-1-7-104/0x15872e0.json",
+      "report": "reports/sse-steam-1-7-104/0x15872e0.json"
     },
     {
       "id": "sse-steam-1-7-104-0x1587bc0",
@@ -610056,6 +610057,32 @@
       "owner": "claim-time",
       "evidence": "reports/sse-steam-1-7-104/0x148ef60.json",
       "report": "reports/sse-steam-1-7-104/0x148ef60.json"
+    },
+    {
+      "id": "sse-steam-1-7-104-0x1510c90",
+      "build_id": "sse-steam-1-7-104",
+      "rva": 22088848,
+      "size": 277,
+      "status": "matched",
+      "name": "ShadowSceneNode::Function1510c90",
+      "name_origin": "GUESS",
+      "name_source": "GUESS(low): placeholder name from the RVA; the class is the vtable owner in the project function table. RVA 0x1510c90; size from the published function bounds.",
+      "owner": "claim-time",
+      "evidence": "reports/sse-steam-1-7-104/0x1510c90.json",
+      "report": "reports/sse-steam-1-7-104/0x1510c90.json"
+    },
+    {
+      "id": "sse-steam-1-7-104-0x1510db0",
+      "build_id": "sse-steam-1-7-104",
+      "rva": 22089136,
+      "size": 250,
+      "status": "matched",
+      "name": "ShadowSceneNode::Function1510db0",
+      "name_origin": "GUESS",
+      "name_source": "GUESS(low): placeholder name from the RVA; the class is the vtable owner in the project function table. RVA 0x1510db0; size from the published function bounds.",
+      "owner": "claim-time",
+      "evidence": "reports/sse-steam-1-7-104/0x1510db0.json",
+      "report": "reports/sse-steam-1-7-104/0x1510db0.json"
     }
   ],
   "milestones": [
@@ -610098,7 +610125,7 @@
     "notes": "Inventory and exclusions have not been established. No completion percentage is meaningful yet."
   },
   "target_build_id": "sse-steam-1-7-104",
-  "updated_at": "2026-11-29T01:45:23Z",
+  "updated_at": "2026-11-29T01:50:33Z",
   "work_items": [
     {
       "id": "pin-target",
