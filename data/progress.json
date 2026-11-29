@@ -610083,6 +610083,32 @@
       "owner": "claim-time",
       "evidence": "reports/sse-steam-1-7-104/0x1510db0.json",
       "report": "reports/sse-steam-1-7-104/0x1510db0.json"
+    },
+    {
+      "id": "sse-steam-1-7-104-0xaa26b0",
+      "build_id": "sse-steam-1-7-104",
+      "rva": 11151024,
+      "size": 178,
+      "status": "matched",
+      "name": "hkReferencedObject::Functionaa26b0",
+      "name_origin": "GUESS",
+      "name_source": "GUESS(low): placeholder name from the RVA; the class is the vtable owner in the project function table. RVA 0xaa26b0; size from the published function bounds.",
+      "owner": "claim-time",
+      "evidence": "reports/sse-steam-1-7-104/0xaa26b0.json",
+      "report": "reports/sse-steam-1-7-104/0xaa26b0.json"
+    },
+    {
+      "id": "sse-steam-1-7-104-0xaa2770",
+      "build_id": "sse-steam-1-7-104",
+      "rva": 11151216,
+      "size": 246,
+      "status": "matched",
+      "name": "hkReferencedObject::Functionaa2770",
+      "name_origin": "GUESS",
+      "name_source": "GUESS(low): placeholder name from the RVA; the class is the vtable owner in the project function table. RVA 0xaa2770; size from the published function bounds.",
+      "owner": "claim-time",
+      "evidence": "reports/sse-steam-1-7-104/0xaa2770.json",
+      "report": "reports/sse-steam-1-7-104/0xaa2770.json"
     }
   ],
   "milestones": [
@@ -610125,7 +610151,7 @@
     "notes": "Inventory and exclusions have not been established. No completion percentage is meaningful yet."
   },
   "target_build_id": "sse-steam-1-7-104",
-  "updated_at": "2026-11-29T01:50:33Z",
+  "updated_at": "2026-11-29T02:33:13Z",
   "work_items": [
     {
       "id": "pin-target",
