@@ -30,3 +30,9 @@ the draft moves both: the light goes to the first free scratch register and the 
 none. Both allocations depend on the allocator's tie-break between two values with the same number of weighted uses, and no source form tried changes the
 weights. Next idea: the real function probably calls a small inlined helper per element (so the walk is two helper expansions with their own temporaries),
 which would change the weights without changing the instructions.
+
+## Pass 2
+
+No change (203/203 bytes, same two-register swap). New observations from the sibling 0x1513290 work: the shared zero in the target is a function-scope counter that the compiler keeps live and uses as the zero operand of the first loop test, the copy for the first counter and the start of the second loop. Declaring that counter after the first call and continuing the second loop from it (`for (; j < count; ++j)`) compiles to identical bytes to the earlier shapes.
+The allocation order explains the swap: the target gives the first callee-saved register to `this`, then the light, then the first counter and last the shared zero; the draft gives the first to the shared zero and the last to `this`. Only the priority of `this` against the zero differs; nothing in the instruction mix distinguishes them.
+Wall class: register/schedule (priority tie). Not retried: permuter (480 candidates twice before, same distance).
