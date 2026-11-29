@@ -7,6 +7,8 @@
 // operator==: GUESS(low); inferred operation, target ownership is provisional
 #pragma once
 
+extern "C" __declspec(dllimport) int __cdecl _stricmp(const char* a_lhs, const char* a_rhs);
+
 class BSFixedString
 {
 public:

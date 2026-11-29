@@ -5,9 +5,9 @@
 // entry: GUESS(low); pointer storage at offset zero
 // operator!=: GUESS(low); inferred operation, target ownership is provisional
 // Adapted bodies: none; original spelling after inspecting community implementations.
+// CI hash: 0xeb12c0 ??9BSFixedString@@QEBA_NPEBD@Z
 // 0xeb12c0 BSFixedString::operator!=
 #include "BSFixedString_eb12c0.h"
-#include <cstring>
 
 bool BSFixedString::operator!=(const char* other) const
 {

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x148e250",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "do/while lock loop",
+        "for(;;) lock loop",
+        "OR with 64-bit or shifted constant",
+        "add instead of OR",
+        "_bittestandset intrinsic"
+      ],
+      "still_differs": "The lock bit is set with a bit-test-and-set in the target; the build uses a plain OR, two bytes longer",
+      "suspected_cause": "Compiler instruction selection for the lock-bit set",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}
