@@ -38151,6 +38151,7 @@ integrated source (`docs/verification.md`, "Stale acceptances and delta reviews"
 | `bsshader/BSShadowLight_R5CB` | `BSShadowLight::Function155c590` (GUESS) | `sse-steam-1-7-104` / `0x155c590` / 172 | `msvc-19.16.27054-o2-root-includes` | `reports/sse-steam-1-7-104/0x155c590.json` | matched | full | - |
 | `bsshader/BSShadowLight` | `BSShadowLight::Function155c650` (GUESS) | `sse-steam-1-7-104` / `0x155c650` / 13 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x155c650.json` | matched | full | - |
 | `bsshader/BSShadowLight_R5CB` | `BSShadowLight::Function155c750` (GUESS) | `sse-steam-1-7-104` / `0x155c750` / 242 | `msvc-19.16.27054-o2-root-includes` | `reports/sse-steam-1-7-104/0x155c750.json` | matched | full | - |
+| `bsshader/BSShadowLight_R5CB` | `BSShadowLight::Function155c850` (GUESS) | `sse-steam-1-7-104` / `0x155c850` / 310 | `msvc-19.16.27054-o2-root-includes` | `reports/sse-steam-1-7-104/0x155c850.json` | matched | full | - |
 | `bsshader/BSShadowLight_NoEH` | `BSShadowLight::Function155c990` (GUESS) | `sse-steam-1-7-104` / `0x155c990` / 105 | `msvc-19.16.27054-o2-noeh-root-includes` | `reports/sse-steam-1-7-104/0x155c990.json` | matched | full | - |
 | - | `BSShadowDirectionalLight::Function155ca00` (GUESS) | `sse-steam-1-7-104` / `0x155ca00` / 1165 | - | - | mapped | - | - |
 | `bsshader/BSShadowDirectionalLight_Focus` | `BSShadowDirectionalLight::Function155d110` (GUESS) | `sse-steam-1-7-104` / `0x155d110` / 340 | `msvc-19.16.27054-o2-root-includes` | `reports/sse-steam-1-7-104/0x155d110.json` | matched | full | - |
@@ -38167,6 +38168,7 @@ integrated source (`docs/verification.md`, "Stale acceptances and delta reviews"
 | `bsshader/BSShadowLight` | `BSShadowLight::Unk_03` (COMMUNITY) | `sse-steam-1-7-104` / `0x155dbd0` / 3 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x155dbd0.json` | matched | full | open |
 | `unmapped/leaves/ReturnLeaf155dbe0` | `ReturnLeaf155dbe0::Invoke` (GUESS) | `sse-steam-1-7-104` / `0x155dbe0` / 3 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x155dbe0.json` | matched | family | open |
 | `unmapped/leaves/ReturnLeaf155dbf0` | `ReturnLeaf155dbf0::Invoke` (GUESS) | `sse-steam-1-7-104` / `0x155dbf0` / 3 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x155dbf0.json` | matched | family | open |
+| `bsshader/BSShadowLight_R5CB` | `BSShadowLight::Function155dc00` (GUESS) | `sse-steam-1-7-104` / `0x155dc00` / 281 | `msvc-19.16.27054-o2-root-includes` | `reports/sse-steam-1-7-104/0x155dc00.json` | matched | full | - |
 | `unmapped/leaves/Leaf155dd20` | `Leaf155dd20::Invoke` (GUESS) | `sse-steam-1-7-104` / `0x155dd20` / 3 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x155dd20.json` | matched | family | open |
 | `bsshader/BSBatchRenderer_155dd40` | `Function155dd40` (GUESS) | `sse-steam-1-7-104` / `0x155dd40` / 40 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x155dd40.json` | matched | full | - |
 | `bsshader/BSBatchRenderer_155fed0` | `BSBatchRenderer::Function155fed0` (GUESS) | `sse-steam-1-7-104` / `0x155fed0` / 100 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x155fed0.json` | matched | full | - |

@@ -69,11 +69,18 @@ void ShadowSceneNode::QueueLightRemove(BSLight* a_light)
     }
 }
 
+// NiAVObjectFlagsView: GUESS(low); the listing only tests the low bit of NiAVObject::flags at 0xF4, which the shared stand-in keeps as opaque bytes
+// flags: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+struct NiAVObjectFlagsView
+{
+    std::uint8_t unknown00[0xF4];
+    std::uint8_t flags;  // F4
+};
+
 void ShadowSceneNode::AttachObject(NiAVObject* a_object)
 {
     if (a_object) {
-        // NiAVObject::flags at 0xF4: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-        if (!(a_object->unknown30[0xF4 - 0x30] & 1)) {
+        if (!(reinterpret_cast<const NiAVObjectFlagsView*>(a_object)->flags & 1)) {
             BSAutoLock lock(&objectListLock);
             MemoryContextScope scope(0x20);
             particleNodes.Append(a_object);
