@@ -5212,11 +5212,35 @@ class Bot:
                 shutil.rmtree(scratch, ignore_errors=True)
                 self.run(['git', 'worktree', 'prune'], check=False)
 
+    @staticmethod
+    def marker_only(scratch, name, rva):
+        """True when unit `name` marks `rva` without defining the function."""
+        path = scratch / name
+        if path.is_symlink() or not path.is_file():
+            return False
+        return pr_autofix.drop_bodyless_markers(path.read_bytes().decode('utf-8', 'replace'), {rva}) is not None
+
     def stage_duplicate_cleanup(self, scratch, main, head, git):
         """Drop only definitions introduced by the PR and confirm the staged tree adds no duplicate."""
         incoming = duplicate_rva.against_main(scratch, main, head, incoming_only=True)
         if not incoming:
             return False
+        # Main's copy that is only a marker (no definition behind it) yields to the PR's body.
+        everywhere = duplicate_rva.against_main(scratch, main, head)
+        bodyless = {}
+        for rva, mine in list(incoming.items()):
+            theirs = [u for u in everywhere.get(rva, ()) if u not in mine]
+            holds_body = any(not self.marker_only(scratch, u, rva) for u in mine)
+            if holds_body and theirs and all(self.marker_only(scratch, u, rva) for u in theirs):
+                for u in theirs:
+                    bodyless.setdefault(u, set()).add(rva)
+                del incoming[rva]
+        for name, rvas in bodyless.items():
+            new = pr_autofix.drop_bodyless_markers((scratch / name).read_bytes().decode('utf-8'), rvas)
+            if new is None:
+                return False
+            (scratch / name).write_bytes(new.encode('utf-8'))
+            self.run([*git, 'add', '--', name], cwd=scratch)
         units = {}
         for rva, paths in incoming.items():
             for name in paths:

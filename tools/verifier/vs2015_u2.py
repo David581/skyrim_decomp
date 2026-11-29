@@ -247,11 +247,21 @@ def fetch_packages(source, work):
     return expected
 
 
+def msiexec_command_line(msi, target):
+    """The Windows command line for an administrative extraction, as one string.
+
+    msiexec reads `TARGETDIR="<path>"` and rejects `"TARGETDIR=<path>"` (error 1639) when the path
+    holds a space, which is what quoting the whole argument produces; so the line is built by hand.
+    """
+    return (f'{subprocess.list2cmdline(["msiexec", "/a", str(msi), "/qn"])} '
+            f'TARGETDIR="{str(target).rstrip(chr(92) + "/")}"')
+
+
 def extract_msi(msi, target):
     """Administrative extraction of one MSI (its cabinets sit beside it) into `target`."""
     target.mkdir(parents=True, exist_ok=True)
     if sys.platform == 'win32':
-        cmd = ['msiexec', '/a', str(msi), '/qn', f'TARGETDIR={target}']
+        cmd = msiexec_command_line(msi, Path(target).resolve())
     else:
         cmd = ['msiextract', '-C', str(target), str(msi)]
     proc = subprocess.run(cmd, stdout=subprocess.DEVNULL, stderr=subprocess.PIPE, timeout=600)

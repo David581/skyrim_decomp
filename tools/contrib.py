@@ -2308,7 +2308,7 @@ def file_giveup(ctx, rva, args):
     config = load_config(ctx)
     model = model or config.get('model') or config.get('drafted_by') or 'unknown'
     rec = dict(category=args.category, tried=args.tried or [], still_differs=args.still_differs or '',
-               suspected_cause=args.suspected_cause or '', model=str(model)[:59], harness=ctx.cli.lstrip('./'),
+               suspected_cause=args.suspected_cause or '', model=str(model)[:59], harness=harness_label(ctx.cli),
                lane='contributor', best_code=dict(kind='note', ref=args.note) if args.note else dict(kind='none'))
     if distance is not None:
         rec['best_distance'] = distance
@@ -3278,6 +3278,11 @@ def pending_notes(ctx):
                   and (ctx.repo / n).is_file())
 
 
+def harness_label(cli):
+    """The launcher's file name as a give-up label: `./sr` and `.\\sr.cmd` both name the harness, not a path."""
+    return re.split(r'[\\/]', str(cli).strip())[-1] or 'sr'
+
+
 def cmd_note(ctx, args):
     """Write the lesson-note template for a function, pre-filled from the task, for the drafter to finish."""
     if getattr(args, 'draft_from', None):
@@ -3421,7 +3426,10 @@ def cmd_intake(ctx, args):
 
 def submission_files(ctx, base, unit, head='HEAD'):
     branch_rows = changed_files(ctx, base, head) if base != 'HEAD' else []
-    return list(dict.fromkeys([(s, n) for s, n in branch_rows if n not in unit] + [('M', n) for n in unit]))
+    # A tracked file deleted in the working tree or index is not in the committed diff, yet the real
+    # submit refuses it; listing it here lets a dry run report the same refusal.
+    gone = [(s, n) for s, n in changed_files(ctx, 'HEAD', None) if s == 'D' and n not in unit]
+    return list(dict.fromkeys([(s, n) for s, n in branch_rows if n not in unit] + gone + [('M', n) for n in unit]))
 
 
 def prune_unused_headers(ctx, tdir, task):

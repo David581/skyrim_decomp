@@ -92,7 +92,8 @@ def unit_findings(root, names, build_id):
     of the contributor before a review is paid for.
     """
     root = Path(root)
-    names = sorted({n for n in names if n.endswith(('.h', '.cpp'))})
+    # drafts/** is allowed in a PR and is checked by the draft rules (giveup.draft_problems), not as a unit.
+    names = sorted({n for n in names if n.endswith(('.h', '.cpp')) and n.startswith('reconstruction/')})
     found = []
     for name in names:
         try:

@@ -262,6 +262,26 @@ def drop_duplicate_functions(text, rvas):
     return text
 
 
+def drop_bodyless_markers(text, rvas):
+    """The text without the `// 0x<rva> <Name>` marker lines of `rvas`, or None unless each is only a marker.
+
+    A marker with no definition of its function behind it records a mapping and holds no match; when
+    another unit carries the body, the marker is the line to remove. A definition, an unreadable name,
+    or a repeated marker leaves the repair for a person.
+    """
+    seen = {}
+    for marker in MARKED_NAME.finditer(text):
+        if (rva := int(marker[1], 16)) in rvas:
+            if rva in seen or not SIMPLE_NAME.fullmatch(marker[2]) or function_span(text, marker[2]) is not None:
+                return None
+            seen[rva] = marker[0]
+    if seen.keys() != set(rvas):
+        return None
+    kept = [line for line in text.splitlines(keepends=True)
+            if not ((m := MARKED_NAME.match(line)) and int(m[1], 16) in rvas)]
+    return ''.join(kept)
+
+
 def fix_unit(name, text, main_text=None, accepted=None):
     """(new text, [kinds]) for one unit file; the text is unchanged and kinds empty when nothing applies.
 

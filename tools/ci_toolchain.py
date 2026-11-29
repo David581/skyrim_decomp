@@ -24,6 +24,7 @@ import zipfile
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'tools/verifier'))
 from recipe_pins import read_pins
+from vs2015_u2 import msiexec_command_line
 
 INDEX = 'tools/toolchain/v141-manifest.json'
 PLAN = 'tools/toolchain/v141-packages.json'
@@ -152,7 +153,7 @@ def fetch(repo, tree, scratch):
                     with archive.open(entry) as inp, open(path, 'wb') as out:
                         shutil.copyfileobj(inp, out)
         elif payload['kind'] == 'msi':
-            cmd = (['msiexec', '/a', str(source), '/qn', 'TARGETDIR=' + str(unpack.resolve())]
+            cmd = (msiexec_command_line(source, unpack.resolve())
                    if sys.platform == 'win32' else ['msiextract', '-C', str(unpack), str(source)])
             subprocess.run(cmd, check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, timeout=180)
     # Unix msiextract adds Program Files; Windows administrative extraction does not.

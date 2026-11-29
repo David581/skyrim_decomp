@@ -285,7 +285,7 @@ def draft_problems(name, blob, private=()):
     expected = '0x' + Path(name).stem
     if is_unit and [line[2:].strip() for line in COMPARED_LINE.findall(header)] != [expected]:
         return ['draft-rva']
-    exposure = re.search(r'^// Source exposure: ([a-z-]+)$', header, re.M)
+    exposure = re.search(r'^// Source exposure: ([a-z-]+)(?: \(.*)?$', header, re.M)
     if not exposure or exposure.group(1) not in EXPOSURE or len(source.splitlines()) <= len(header.split('\n')):
         return ['draft-header']
     codes = set(screen(blob, name, relative_include=draft_bundle.relative_include))
