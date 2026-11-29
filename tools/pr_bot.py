@@ -322,6 +322,24 @@ def recorded_symbol_hints(task, rvas):
             if rec.get('symbol') and str(rec.get('rva', '')).lower() in wanted}
 
 
+def publishable_finding(line):
+    """The finding as a public comment may carry it, or None when nothing publishable is left.
+
+    A lint or origin line quotes code now and then (a brace, a hex run, a path). Dropping the whole line left
+    the contributor with "N more finding(s) not shown" and no way to tell what to fix, so the offending
+    fragments are cut out and the rest of the sentence, with its "fix:" half, stays.
+    """
+    import check
+    text = line[:600]
+    if check.naming_finding_problem(text) is None:
+        return text
+    for pattern, _what in check.NAMING_FINDING_BANNED:
+        text = pattern.sub('...', text)
+    text = check.BYTE_RUN.sub('...', text)
+    text = re.sub(r'(?:\.\.\.[ ,;:-]*){2,}', '... ', text).strip()
+    return text if check.naming_finding_problem(text) is None and text.replace('.', '').strip() else None
+
+
 def scope_problem(files):
     """Reason code if any changed path (or rename origin) is outside reconstruction/ and the notes, else None."""
     if not files:
@@ -3941,8 +3959,14 @@ class Bot:
         safe = {}
         for rva, lines in out.items():
             # 220 cut the "fix:" half of a finding off, leaving the contributor the problem without the remedy.
-            shown = [l[:600] for l in dict.fromkeys(lines) if not check.naming_finding_problem(l[:600])]
-            hidden = len(set(lines)) - len(shown)
+            unique = list(dict.fromkeys(lines))
+            shown = [t for t in map(publishable_finding, unique) if t is not None]
+            hidden = len(unique) - len(shown)
+            for line in unique:
+                if publishable_finding(line) is None:
+                    # The comment can only count it; the bot's own log keeps the words for the operator.
+                    print(f'{stamp()} {tag}: precheck finding for 0x{rva:x} withheld from the comment: {line[:600]}',
+                          file=sys.stderr, flush=True)
             safe[rva] = shown + ([f'{hidden} more finding(s) not shown; run `python3 tools/prereview.py` locally']
                                  if hidden else [])
         return safe

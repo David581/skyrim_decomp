@@ -1252,6 +1252,13 @@ def signature_evidence(rva, refs, root=None):
     return lines, data
 
 
+def funclet_targets(img, rva, action):
+    """Direct call and jump targets of one unwind funclet, read from the image; [] when it cannot be read."""
+    entry = img.pdata_at.get(action)
+    size = (entry[0] - action) if entry else None
+    return list(dict.fromkeys(row['target'] for row in funclet_branch_refs(img, rva, [(action, size)])))
+
+
 def lifetime_outline(img, rva, root=None):
     """README lines and data for P6: the unwind-map states of a C++ EH function, the destructor
     each state's funclet calls, and the code offsets that run in each state."""
@@ -1287,7 +1294,12 @@ def lifetime_outline(img, rva, root=None):
     for s in o['states']:
         fn = fns.get(s['action']) if s['action'] else None
         calls = []
-        for callee in (fn or {}).get('callees', []) + (fn or {}).get('tail_callees', []):
+        callees = (fn or {}).get('callees', []) + (fn or {}).get('tail_callees', [])
+        if fn is None and s['action']:
+            # No function table row for the funclet (a checkout without the private analysis): its own
+            # direct calls and jumps name the destructor the state owns.
+            callees = funclet_targets(img, rva, s['action'])
+        for callee in callees:
             calls.append(f'0x{callee:x} {best_name(fns.get(callee)) or ""}'.strip())
         offs = ', '.join(f'+0x{a:x}..' + (f'+0x{b:x}' if b is not None and b >= 0 else 'end')
                          for a, b in ranges.get(s['state'], []) if a >= 0)

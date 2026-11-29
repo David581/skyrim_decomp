@@ -181,6 +181,20 @@ class PrecheckTests(WorkDir):
         evidence[0x10]['report'].unlink()
         self.assertEqual(self.run_precheck(evidence), {})
 
+    def test_quoted_code_is_cut_out_of_a_finding_instead_of_hiding_the_finding(self):
+        line = 'reconstruction/a/B.cpp: statement `x = {1}` left over; fix: remove it'
+        found = self.run_precheck(self.evidence(), findings=[('reconstruction/a/B.cpp', line)])
+        self.assertEqual(len(found[0x10]), 1)
+        self.assertIn('fix: remove it', found[0x10][0])
+        self.assertNotIn('{', found[0x10][0])
+        self.assertNotIn('more finding(s) not shown', found[0x10][0])
+
+    def test_a_private_path_is_cut_out_of_a_finding(self):
+        line = 'reconstruction/a/B.cpp: reads /Users/someone/x.cpp; fix: use a shared header'
+        found = self.run_precheck(self.evidence(), findings=[('reconstruction/a/B.cpp', line)])
+        self.assertNotIn('/Users/', found[0x10][0])
+        self.assertIn('fix: use a shared header', found[0x10][0])
+
     def test_text_the_publication_filter_refuses_is_counted_not_shown(self):
         found = self.run_precheck(self.evidence(), findings=[('reconstruction/a/B.cpp', 'reconstruction/a/B.cpp: ' + 'é' * 5)])
         self.assertEqual(found, {0x10: ['1 more finding(s) not shown; run `python3 tools/prereview.py` locally']})
