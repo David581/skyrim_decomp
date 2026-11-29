@@ -163,11 +163,11 @@ public:
             this->iSize = 0;
         }
     }
-    // noinline: the engine keeps SetSize as its own function that its callers call
+    // noinline: SetSize is its own function in the image (0x155dc00) and its callers call it there
     __declspec(noinline) bool SetSize(std::uint32_t aiSize);
-    // noinline: the engine keeps this as its own function that SetSize calls
+    // noinline: ConstructDefaultItems is its own function in the image (0x155da30) and SetSize calls it there
     __declspec(noinline) void ConstructDefaultItems(std::uint32_t aiStart, std::uint32_t aiCount);
-    // noinline: the engine keeps this as its own function that SetSize calls
+    // noinline: DestructItems is its own function in the image (0x155db00) and SetSize calls it there
     __declspec(noinline) void DestructItems(std::uint32_t aiStart, std::uint32_t aiCount);
     template <class U>
     void Add(U a_arg)
@@ -797,7 +797,7 @@ public:
     void ReturnShadowmaps();
     void AccumulateShadow(ShadowmapDescriptor* a_descriptor, std::uint32_t* a_counter, BSTArray<BSCullingProcess*>* a_processes, std::uint32_t a_renderTarget);
     void RenderShadowmap(ShadowmapDescriptor* a_descriptor, std::uint32_t* a_arg, std::uint32_t a_flags);
-    // noinline: the engine calls this out of line from SetShadowmapCount
+    // noinline: ReleaseShadowmapDescriptor is its own function in the image (0x155c750) and SetShadowmapCount calls it there
     __declspec(noinline) void ReleaseShadowmapDescriptor(std::uint32_t a_index);
     void SetShadowmapCount(std::uint32_t a_count);
 
