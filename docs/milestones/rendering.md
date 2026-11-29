@@ -145,17 +145,17 @@ The PR bot refreshes this block and the tracking and task issue bodies during ho
 
 <!-- inventory:start -->
 
-Build `sse-steam-1-7-104`. The published queue lists 18868 of 18868 ready functions. Matched functions come from `data/progress.json`, and functions under 8 open claim issues are counted as claimed.
+Build `sse-steam-1-7-104`. The published queue lists 18868 of 18868 ready functions. Matched functions come from `data/progress.json`, and functions under 7 open claim issues are counted as claimed.
 
 | Workstream | Known | Matched | Matched % | Claimed | Ready | Waiting | Unlisted | Open bytes |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
 | A: Foundation | 416 | 176 | 42.3% | 0 | 57 | 183 | 0 | 63833 |
 | B: Shaders and materials | 454 | 237 | 52.2% | 0 | 39 | 178 | 0 | 89698 |
 | C: Batching, passes, camera, culling | 332 | 221 | 66.6% | 0 | 23 | 88 | 0 | 59804 |
-| D: Image space, sky, water system | 735 | 646 | 87.9% | 1 | 13 | 75 | 0 | 63218 |
-| E: Shadows | 132 | 92 | 69.7% | 15 | 1 | 24 | 0 | 20778 |
-| **Total A-E** | 2069 | 1372 | 66.3% | 16 | 133 | 548 | 0 | 297331 |
-| Adjacent, not assigned | 1004 | 505 | 50.3% | 1 | 100 | 398 | 0 | 162080 |
+| D: Image space, sky, water system | 735 | 646 | 87.9% | 0 | 13 | 76 | 0 | 64561 |
+| E: Shadows | 132 | 103 | 78.0% | 13 | 0 | 16 | 0 | 17491 |
+| **Total A-E** | 2069 | 1383 | 66.8% | 13 | 132 | 541 | 0 | 295387 |
+| Adjacent, not assigned | 1004 | 505 | 50.3% | 0 | 101 | 398 | 0 | 162173 |
 
 Known counts functions named in the CrashLogger tables or `data/progress.json`. Ready counts available functions in the published queue. Waiting covers give-ups, functions of unknown size and functions absent from the portion of the queue with complete coverage. Unlisted marks unknown readiness when the queue has incomplete coverage or is unavailable. Open bytes sum the sizes of the Ready, Waiting and Unlisted functions.
 
@@ -333,7 +333,7 @@ Scope: image space, sky, weather, fog, water.
 
 | Group | Known | Matched | Claimed | Ready | Waiting | Unlisted | Main blocker | Unit area |
 |---|---:|---:|---:|---:|---:|---:|---|---|
-| D2 Image space: manager, effects and image-space shaders | 621 | 574 | 1 | 9 | 37 | 0 | absent from the ready queue (37) | bsshader |
+| D2 Image space: manager, effects and image-space shaders | 621 | 574 | 0 | 9 | 38 | 0 | absent from the ready queue (38) | bsshader |
 | D3 Sky, sun, clouds, weather and fog | 74 | 45 | 0 | 0 | 29 | 0 | absent from the ready queue (29) | skyrim_shared |
 | D4 Water system, displacement and reflections | 40 | 27 | 0 | 4 | 9 | 0 | absent from the ready queue (9) | skyrim_shared |
 
@@ -351,7 +351,7 @@ Scope: image space, sky, weather, fog, water.
 | ImageSpaceEffectGetHit | D2 | 6 | 5 | 0 | 0 | 1 | 0 | 0 |
 | ImageSpaceShaderParam | D2 | 6 | 3 | 0 | 1 | 2 | 0 | 0 |
 | TESImagespaceManager | D2 | 6 | 2 | 0 | 0 | 4 | 0 | 0 |
-| ImageSpaceEffectDepthOfField | D2 | 5 | 4 | 1 | 0 | 0 | 0 | 0 |
+| ImageSpaceEffectDepthOfField | D2 | 5 | 4 | 0 | 0 | 1 | 0 | 0 |
 | ImageSpaceEffectFullScreenBlur | D2 | 5 | 4 | 0 | 0 | 1 | 0 | 0 |
 | ImageSpaceEffectRefraction | D2 | 5 | 4 | 0 | 0 | 1 | 0 | 0 |
 | BSImagespaceShaderISLightingCompositeMenu | D2 | 4 | 3 | 0 | 1 | 0 | 0 | 0 |
@@ -387,22 +387,20 @@ Scope: shadow lights, shadow scene node, shadow-map setup and shadow passes.
 
 | Group | Known | Matched | Claimed | Ready | Waiting | Unlisted | Main blocker | Unit area |
 |---|---:|---:|---:|---:|---:|---:|---|---|
-| E1 Shadow lights, scene node, maps and passes | 132 | 92 | 15 | 1 | 24 | 0 | absent from the ready queue (24) | bsshader |
+| E1 Shadow lights, scene node, maps and passes | 132 | 103 | 13 | 0 | 16 | 0 | absent from the ready queue (16) | bsshader |
 
 <details><summary>Classes of workstream E with unmatched functions</summary>
 
 | Class | Group | Known | Matched | Claimed | Ready | Waiting | Unlisted | Sibling names not placed |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| ShadowSceneNode | E1 | 61 | 45 | 5 | 0 | 11 | 0 | 120 |
-| BSShadowLight | E1 | 19 | 13 | 1 | 1 | 4 | 0 | 55 |
+| ShadowSceneNode | E1 | 61 | 48 | 4 | 0 | 9 | 0 | 120 |
+| BSShadowLight | E1 | 19 | 17 | 1 | 0 | 1 | 0 | 55 |
 | BSShadowDirectionalLight | E1 | 18 | 13 | 3 | 0 | 2 | 0 | 10 |
-| BSShadowParabolicLight | E1 | 12 | 8 | 3 | 0 | 1 | 0 | 9 |
+| BSShadowParabolicLight | E1 | 12 | 9 | 2 | 0 | 1 | 0 | 9 |
 | BSShadowFrustumLight | E1 | 7 | 6 | 1 | 0 | 0 | 0 | 10 |
-| BSTArray_ShadowmapDescriptor_ | E1 | 3 | 1 | 0 | 0 | 2 | 0 | 0 |
-| BSShadowParabolicLight_RenderImpl | E1 | 1 | 0 | 0 | 0 | 1 | 0 | 0 |
+| BSTArray_ShadowmapDescriptor_ | E1 | 3 | 2 | 0 | 0 | 1 | 0 | 0 |
 | CalculateActiveShadowCasterLights | E1 | 1 | 0 | 1 | 0 | 0 | 0 | 0 |
 | CalculateAndDrawShadowCasterLights | E1 | 1 | 0 | 0 | 0 | 1 | 0 | 0 |
-| DrawWorld_RenderShadowCasters | E1 | 1 | 0 | 0 | 0 | 1 | 0 | 0 |
 | RenderVolumetricLightingShadowMaps | E1 | 1 | 0 | 0 | 0 | 1 | 0 | 0 |
 | ShadowSceneNode_SetShadowCasterLightArrayEntry | E1 | 1 | 0 | 1 | 0 | 0 | 0 | 0 |
 
@@ -414,7 +412,7 @@ Scope: listed for context, owned by the general rounds.
 
 | Group | Known | Matched | Claimed | Ready | Waiting | Unlisted | Main blocker | Unit area |
 |---|---:|---:|---:|---:|---:|---:|---|---|
-| X1 Particle systems and emitters | 563 | 301 | 1 | 52 | 209 | 0 | absent from the ready queue (202) | gamebryo |
+| X1 Particle systems and emitters | 563 | 301 | 0 | 53 | 209 | 0 | absent from the ready queue (202) | gamebryo |
 | X2 Scaleform UI renderer | 49 | 0 | 0 | 16 | 33 | 0 | absent from the ready queue (33) | - |
 | X3 Game cameras and camera states | 154 | 72 | 0 | 22 | 60 | 0 | absent from the ready queue (59) | skyrim |
 | X4 Render-related forms, decals, effects, grass and LOD | 238 | 132 | 0 | 10 | 96 | 0 | absent from the ready queue (96) | skyrim_shared |
@@ -467,7 +465,7 @@ Scope: listed for context, owned by the general rounds.
 | NiPSysGravityFieldModifier | X1 | 6 | 4 | 0 | 0 | 2 | 0 | 0 |
 | NiPSysSphericalCollider | X1 | 6 | 0 | 0 | 1 | 5 | 0 | 0 |
 | NiPSysUpdateCtlr | X1 | 6 | 2 | 0 | 1 | 3 | 0 | 0 |
-| NiParticleMeshes | X1 | 6 | 2 | 1 | 0 | 3 | 0 | 0 |
+| NiParticleMeshes | X1 | 6 | 2 | 0 | 1 | 3 | 0 | 0 |
 | NiParticleMeshesData | X1 | 6 | 0 | 0 | 3 | 3 | 0 | 0 |
 | BSPSysScaleModifier | X1 | 5 | 1 | 0 | 1 | 3 | 0 | 0 |
 | NiPSysModifierActiveCtlr | X1 | 5 | 3 | 0 | 0 | 2 | 0 | 14 |
@@ -648,7 +646,6 @@ Scope: listed for context, owned by the general rounds.
 
 | RVA | Name | Size | State | Callers unlocked |
 |---|---|---:|---|---:|
-| `0x155c750` | BSShadowLight::ReleaseShadowmapDescriptor | 242 | ready | 0 |
 
 </details>
 
