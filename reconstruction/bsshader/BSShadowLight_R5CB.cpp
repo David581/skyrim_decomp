@@ -5,10 +5,13 @@
 // 0x155c590 BSShadowLight::~BSShadowLight
 // CI hash: 0x155c590 ??1BSShadowLight@@UEAA@XZ
 // 0x155c750 BSShadowLight::ReleaseShadowmapDescriptor
+// CI hash: 0x155c750 ?ReleaseShadowmapDescriptor@BSShadowLight@@QEAAXI@Z
 // 0x155c850 BSShadowLight::SetShadowmapCount
+// CI hash: 0x155c850 ?SetShadowmapCount@BSShadowLight@@QEAAXI@Z
 // 0x155d890 BSShadowLight::dtor_deleting
 // CI hash: 0x155d890 ??_GBSShadowLight@@UEAAPEAXI@Z
 // 0x155dc00 BSTArray<ShadowmapDescriptor, BSTArrayHeapAllocator>::SetSize
+// CI hash: 0x155dc00 ?SetSize@?$BSTArray@UShadowmapDescriptor@@VBSTArrayHeapAllocator@@@@QEAA_NI@Z
 // 0x155dc00 is the SetSize instantiation of the shadowmap descriptor array; the PDB list names it Resize.
 // Sibling source: fo4-private@1b765c70 src/BSCore/BSTArray.h:425 (SetSize; already adapted in the shared header)
 // Adapted bodies: none
