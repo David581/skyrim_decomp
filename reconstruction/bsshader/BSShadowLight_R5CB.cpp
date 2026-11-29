@@ -9,6 +9,7 @@
 // 0x155d890 BSShadowLight::dtor_deleting
 // CI hash: 0x155d890 ??_GBSShadowLight@@UEAAPEAXI@Z
 // 0x155dc00 BSTArray<ShadowmapDescriptor, BSTArrayHeapAllocator>::SetSize
+// 0x155dc00 is the SetSize instantiation of the shadowmap descriptor array; the PDB list names it Resize.
 // Sibling source: fo4-private@1b765c70 src/BSCore/BSTArray.h:425 (SetSize; already adapted in the shared header)
 // Adapted bodies: none
 #include "BSShadowLight_R5CB.h"
