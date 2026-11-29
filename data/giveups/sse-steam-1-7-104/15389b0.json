@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x15389b0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Two bound points declared in the other order: same frame layout",
+        "Named squared-length local, named near-limit local, root written inline: no effect",
+        "Square root through the SSE intrinsic: size 1373 and 917 aligned bytes, much worse",
+        "Fast-float recipe so the square root is an inline instruction: kept"
+      ],
+      "still_differs": "The target roots into a volatile vector register after a dependency-breaking clear and keeps no copy; the draft copies the squared length into a callee-saved vector register before the in-place root, using one more callee-saved vector register and shifting every later float register.",
+      "suspected_cause": "Register allocation of one float temporary whose destination is not coalesced with its source; the pressure comes from the loop-invariant constants.",
+      "best_similarity": 81.09,
+      "similarity_basis": "aligned matching bytes of compare --draft",
+      "model": "Claude Sonnet 5.5",
+      "harness": "shadows E round",
+      "lane": "internal",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/15389b0.cpp"
+      }
+    }
+  ]
+}

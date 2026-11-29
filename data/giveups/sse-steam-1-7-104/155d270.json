@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x155d270",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Four explicit unaligned stores for the result rows: unrolled, 327 to 782 aligned bytes together with the bias and lane fixes",
+        "Fourth field of the depth-range struct as an unsigned integer: expected scalar stores absent, bytes fell 797 to 764",
+        "Queued-object release as a for over the count: gives the 64-bit subtract the target has",
+        "World rotation read through a unit-local view struct: fixed the rotation offsets, 797 to 871 aligned",
+        "Two matrices declared in the target load order, bias as plain float stores in column order: kept",
+        "Bias matrices as plain non-const globals: bytes unchanged"
+      ],
+      "still_differs": "The target keeps the four rows of the second matrix in vector registers across the orthographic branch and saves one more vector register; the draft reloads them from the stack and re-materialises the render-target manager pointer, and vectorises the depth-range struct where the target uses three scalar stores.",
+      "suspected_cause": "Register plan of vector values that stay live across a virtual call.",
+      "best_similarity": 64.61,
+      "similarity_basis": "aligned matching bytes of compare --draft",
+      "model": "Claude Sonnet 5.5",
+      "harness": "shadows E round",
+      "lane": "internal",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/155d270.cpp"
+      }
+    }
+  ]
+}

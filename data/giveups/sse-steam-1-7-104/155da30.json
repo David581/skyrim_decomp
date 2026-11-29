@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x155da30",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Pointer-increment loop from the pool header: no biased pointer, 205 bytes",
+        "Value initialisation, while over an end pointer, for over pointers, reference to the item: 204 to 222 bytes",
+        "Placement address as base plus start plus i: biased pointer appears, 197 bytes, one induction variable",
+        "Item address from a base that already includes the start: size 197, aligned score 94 to 104",
+        "Do while over a pointer with a remaining counter: 188 bytes, one pointer",
+        "Index form with a 64-bit index: same bytes",
+        "Pointer-increment form with a 32-bit counter: 205 bytes, 32-bit displacements",
+        "Item pointer re-derived from the base each iteration while a separate pointer advances: 243 bytes"
+      ],
+      "still_differs": "The target keeps two induction pointers (the item and the item plus a constant bias), a 64-bit down counter and one extra saved register so its field stores use 8-bit displacements; the draft has a single induction variable (197 of 199 bytes).",
+      "suspected_cause": "Induction variable selection: the original has a second per-iteration use of the item address that keeps both pointers live.",
+      "best_similarity": 52.26,
+      "similarity_basis": "aligned matching bytes of compare --draft",
+      "model": "Claude Sonnet 5.5",
+      "harness": "shadows E round",
+      "lane": "internal",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/155da30.cpp"
+      }
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x150dbf0",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "Delay as a variable set in an if else, and two sleep calls in a do-while: count update stays branch-free",
+        "Compare-exchange through a std atomic on a cast pointer: no stored flag either",
+        "By-value iterator for the removal: no change",
+        "Visible body for the callee that unlinks the light: removed a smart-pointer re-test, kept"
+      ],
+      "still_differs": "The target tests each compare-exchange through a stored flag and shares one sleep call whose delay is zero below the spin limit; the draft has direct flag branches and a branch-free count and delay (483 of 1094 aligned).",
+      "suspected_cause": "Shape of the inlined spin-lock acquire loop: stored success flag and one shared sleep call.",
+      "model": "Claude Sonnet 5.5",
+      "harness": "shadows E round",
+      "lane": "internal",
+      "best_code": {
+        "kind": "note",
+        "ref": "docs/cookbook-notes/150dbf0-removelightassociations-lock-acquire.md"
+      }
+    },
+    {
+      "category": "layout-unknown",
+      "tried": [
+        "Unordered erase computing the move count before releasing the smart pointer: 581 to 627 aligned bytes",
+        "Array iterator class without a user destructor: size exact 1094, comparator stops at the unwind info",
+        "Inline-constructor lock guard: size 1092 but the lock pointer is pinned in a register, 500 aligned",
+        "Explicit lock and unlock with a local lock pointer: same as the explicit form",
+        "Volatile lock count to drop the casts: bigger function",
+        "Second guard as the inline class, or smart pointer as a temporary argument: registers rotate or same bytes"
+      ],
+      "still_differs": "The target frame is 16 to 24 bytes larger than the drafts (two unreferenced eight-byte objects) and keeps three address-taken locals in argument home slots; with size exact the comparator stops at the unwind info.",
+      "suspected_cause": "Frame layout: two unreferenced eight-byte frame objects, the same gap as in ProcessQueuedLights.",
+      "best_similarity": 62.43,
+      "similarity_basis": "aligned matching bytes of compare --draft",
+      "model": "Claude Sonnet 5.5",
+      "harness": "shadows E round",
+      "lane": "internal",
+      "best_code": {
+        "kind": "note",
+        "ref": "docs/cookbook-notes/150dbf0-removelightassociations-guard-erase-order.md"
+      }
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x157ed80",
+  "records": [
+    {
+      "category": "layout-unknown",
+      "tried": [
+        "Functor as a temporary in an and condition, in its own statement, or as a named local in a block: reset dropped or larger",
+        "Removing the user destructor of the derived functor or defining it out of line: no change",
+        "Scope struct with a second member: moves into the ordinary frame, size 685",
+        "A fourth declared argument: moves the scope object into the frame, size 685",
+        "Third argument copied into a local first: no change",
+        "Permuter runs of about 480 candidates: no change",
+        "Array destructor declared without a body, cascade count read into a local first: kept, helped earlier gaps"
+      ],
+      "still_differs": "Size is equal (679) and two instructions differ: the target keeps the job scope object in the home area of the third argument, the draft in the home area of the fourth.",
+      "suspected_cause": "Another address-taken eight-byte local in the original that is optimised away but still reserves the higher stack slot.",
+      "best_similarity": 98.82,
+      "similarity_basis": "aligned matching bytes of compare --draft",
+      "model": "Claude Sonnet 5.5",
+      "harness": "shadows E round",
+      "lane": "internal",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/157ed80.cpp"
+      }
+    }
+  ]
+}

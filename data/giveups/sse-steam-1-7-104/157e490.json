@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x157e490",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Ternary clamp, std min and max, and the fast-float recipe: all kept compare-and-branch pairs",
+        "Intrinsic min and max chain with the multiply in the chain: same instructions as the target",
+        "Array allocator and base constructors declared out of line: size 1114 of 1114",
+        "Six final zero float stores as one memset over the adjacent split-distance arrays: 796 to 1001 aligned bytes",
+        "Cache test through the vector compare against the clamp zero vector: shares one zero register, 786 to 796",
+        "Float zero for the test with vector zero only for the max: zero in the right register but size 1116",
+        "Counted loop for the final zero stores, a named cosine vector copy, one shared loop index: no change",
+        "Permuter runs of 481 and 177 candidates: kept the draft as best"
+      ],
+      "still_differs": "The zero lives in a different vector register than the target and the callee-saved registers of the array address and the context offset are swapped; that swap alone costs three bytes (size 1111 of 1114).",
+      "suspected_cause": "Register allocation priority of two callee-saved registers and the live range of the shared zero constant.",
+      "best_similarity": 89.86,
+      "similarity_basis": "aligned matching bytes of compare --draft",
+      "model": "Claude Sonnet 5.5",
+      "harness": "shadows E round",
+      "lane": "internal",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/157e490.cpp"
+      }
+    }
+  ]
+}

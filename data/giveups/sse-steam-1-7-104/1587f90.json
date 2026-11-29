@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x1587f90",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Scale and viewport declared before the loop: hoisted divide ahead of the guard (56-byte miss), moved into the loop body and kept",
+        "Const reference to the element for the counts and camera: buffer load hoisted, byte count fell",
+        "Byte-offset arithmetic inside the element accessor, or pointer plus index written index first: same tree",
+        "Scaled offset computed into a named local before the buffer is read: fixed the four loads, flipped later groups",
+        "Flipped accessor through a const reference for the first group only: address orders fixed, one register pair swapped",
+        "Five reorderings of the viewport build and a 401-candidate permuter run: distance 1.0 unchanged",
+        "Explicit byte offset added to the raw buffer: worse, 1437 bytes"
+      ],
+      "still_differs": "Size is exact (1473); at the top of the per-descriptor loop the target computes the scaled element offset before loading the buffer pointer, the draft after it, and one temporary vector register pair of the viewport build is numbered the other way round.",
+      "suspected_cause": "Operand evaluation order of two independent operations decided by the front end; every spelling that moves it also moves the following loads.",
+      "best_similarity": 99.12,
+      "similarity_basis": "aligned matching bytes of compare --draft",
+      "model": "Claude Sonnet 5.5",
+      "harness": "shadows E round",
+      "lane": "internal",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/1587f90.cpp"
+      }
+    }
+  ]
+}

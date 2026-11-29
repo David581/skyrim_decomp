@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x150e500",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "One shared loop counter, two counters, counter declared first, an end local for the bound: same register swap",
+        "View pointer instead of the children reference, early return for a missing portal graph: same swap",
+        "Local copy of the portal graph pointer: one byte short; signed counter: 28 bytes too long; one-member class counter: 214 against 203",
+        "The two walks moved into two static helpers that get inlined: identical bytes",
+        "Shared zero declared after the first call with the second loop continuing from it: identical bytes",
+        "Permuter runs of about 480 candidates several times: best distance 1.0, its best states are the swap itself",
+        "Matcher lever checks clean: argument registers, store order, local lifetimes, no callee inlined"
+      ],
+      "still_differs": "Size is equal (203) and every instruction and offset agrees; the target gives the first callee-saved register to this and the last to the shared zero counter, the draft the other way round.",
+      "suspected_cause": "Allocator tie-break between two values with the same weighted use count; the original may call a small inlined helper per element, which would change the weights without changing instructions.",
+      "best_similarity": 67.0,
+      "similarity_basis": "aligned matching bytes of compare --draft",
+      "model": "Claude Sonnet 5.5",
+      "harness": "shadows E round",
+      "lane": "internal",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/150e500.cpp"
+      }
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x14a1250",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "Plain element type with the allocator left trivial",
+        "Empty user-provided destructor on the allocator class, inline or out of line: the compiler drops it",
+        "Element type with an empty user-provided destructor",
+        "Explicitly instantiated class template instead of a plain class: byte-identical",
+        "Array destructor declared noexcept(false): this is stored in its home slot, 55 bytes, 35 of 59 matching"
+      ],
+      "still_differs": "The target ends in one shared tail with a plain call to the empty base destructor followed by a nop; the draft tail-jumps to that destructor from two places and is six bytes longer (65 against 59).",
+      "suspected_cause": "An exception region still open at the last call although the unwind data has no handler; a base or member with a destructor that compiles to nothing is the only candidate.",
+      "best_similarity": 81.36,
+      "similarity_basis": "aligned matching bytes of compare --draft",
+      "model": "Claude Sonnet 5.5",
+      "harness": "shadows E round",
+      "lane": "internal",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/14a1250.cpp"
+      }
+    }
+  ]
+}

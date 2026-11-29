@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x153b680",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Block-scope records ordered so the slot with the most references gets the lowest address: 2285 to 4047 aligned bytes",
+        "Size and format locals declared at first use so the constant one stays in a callee-saved register: 4237 to 4430",
+        "Flag bytes assigned after the aggregate, negated ternary test, rotate left for the mip doubling: kept",
+        "Record declaration positions moved (normals before scaled, noise after depth colour): 4430 to 4569",
+        "Branch instead of the select for the wide-screen size: worse, size 4715",
+        "Noise width in a local, direct initialiser for the motion record, non-const noise width global: no gain or worse",
+        "Second permuter run of 481 candidates: distance unchanged"
+      ],
+      "still_differs": "Size is exact (4699); the target stores the noise record's width right after its load because it keeps the last twelve bytes of the motion temporary live until just before the first call, while the draft stores the motion tail immediately after loading it.",
+      "suspected_cause": "Register pressure effect: store sinking of a temporary's tail in the first part of the function.",
+      "best_similarity": 97.23,
+      "similarity_basis": "aligned matching bytes of compare --draft",
+      "model": "Claude Sonnet 5.5",
+      "harness": "shadows E round",
+      "lane": "internal",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/153b680.cpp"
+      }
+    }
+  ]
+}

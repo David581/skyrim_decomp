@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x1513290",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Body of the first variant copied: 1099 of 3374 aligned bytes; list branches removed: 1823",
+        "Room record cached in a local: 1823; read from the process at each use: 2256",
+        "Room iterator stepped at the loop end: 2256 against 2264 with the early step",
+        "Portal entry root as a counted pointer member copied into the room: 2323 to 2653",
+        "One function-scope counter after the camera setup used by the always-render and child loops: 2264 to 2322",
+        "Room count guard as size above zero, rotation copy rereading the light node: small gains",
+        "If around the first room walk with the iterator at the first element: loop head matches but 2632",
+        "Camera before the process, room through a helper cast, direct-init room, plain increment in the pointer copy: no gain"
+      ],
+      "still_differs": "The room pointer copy should store the member before the increment and reload it afterwards (about 7 bytes), and the flag, camera and memory-context pointer take the other of two spare callee-saved registers, a swap that runs through the first quarter.",
+      "suspected_cause": "Callee-saved register assignment and the order of the counted-pointer copy; the append-or-attach helper is a real call at its own address, not an inline candidate.",
+      "best_similarity": 78.63,
+      "similarity_basis": "aligned matching bytes of compare --draft",
+      "model": "Claude Sonnet 5.5",
+      "harness": "shadows E round",
+      "lane": "internal",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/1513290.cpp"
+      }
+    }
+  ]
+}

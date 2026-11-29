@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x155cea0",
+  "records": [
+    {
+      "category": "other",
+      "tried": [
+        "Byte, int, unsigned, 16-bit locals and a bool member with a bool local: all keep the byte-wide clear",
+        "Direct ternary store into the byte member: stores move into the arms, 583",
+        "Inline helper returning a 32-bit value: arms store separately, 583",
+        "Integer compare on a widened local: zero materialised from another register",
+        "Conjunction of the process and its flag, compare against zero around the ternary, explicit narrowing cast: byte-wide clear stays",
+        "Local assigned in an if instead of a ternary: first difference moves earlier, 16 bytes lost",
+        "Two permuter runs of 481 candidates: nothing below the starting distance"
+      ],
+      "still_differs": "Size is equal (611) and one zero in a select feeding a byte store differs: the target clears the full register before storing its low byte, the draft clears only the low byte.",
+      "suspected_cause": "The compiler narrows the zero constant when a select feeds a byte store; the original probably gives the value a wide second use.",
+      "best_similarity": 99.67,
+      "similarity_basis": "aligned matching bytes of compare --draft",
+      "model": "Claude Sonnet 5.5",
+      "harness": "shadows E round",
+      "lane": "internal",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/155cea0.cpp"
+      }
+    }
+  ]
+}

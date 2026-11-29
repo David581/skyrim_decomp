@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x15888d0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Root parameter tested as if not root else: the null path falls through like the target, 487 to 518 aligned",
+        "Pass mask as if else storing in each arm: matches the two stores, plus 10 aligned bytes, size 929",
+        "Ternary stored straight into the member: becomes a conditional move, no match",
+        "Named bool for the dispatch mode set in both arms: same code as writing it in the null arm only",
+        "Null arms and bool initialisers aimed at sharing one zero across the body: no form made the compiler share it"
+      ],
+      "still_differs": "The target keeps a zero constant in a callee-saved register for the whole body, spills the third parameter to its home slot and places the descriptor below the flag word; the draft rematerialises each zero and keeps the parameter in a register.",
+      "suspected_cause": "Register plan: a constant kept live across the whole body decides the frame and every later offset and register.",
+      "best_similarity": 57.2,
+      "similarity_basis": "aligned matching bytes of compare --draft",
+      "model": "Claude Sonnet 5.5",
+      "harness": "shadows E round",
+      "lane": "internal",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/15888d0.cpp"
+      }
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x150fe80",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Entry local with a combined test, swapped compare operands, nested tests: same role swap",
+        "End bound written inline, store before the shadowmap index write: same swap",
+        "Reference to the array slot: seven bytes short",
+        "Free function over the scene node, the CrashLogger spelling: same result as the method",
+        "Parameters used as the loop variables: different order from the first instruction, worse",
+        "Continue-style body with the index bumped after the load: eight bytes too long",
+        "Count-based loop: 96 against 85 bytes"
+      ],
+      "still_differs": "Size is equal (85) and instructions agree; in the target the light stays in its argument register and only the node moves to a scratch register, while the draft moves both and loads the entry into the light argument register.",
+      "suspected_cause": "Allocation-order effect of the loop counter being widened in place in the argument registers of the start and count, not of the statement shape.",
+      "best_similarity": 3.53,
+      "similarity_basis": "aligned matching bytes of compare --draft",
+      "model": "Claude Sonnet 5.5",
+      "harness": "shadows E round",
+      "lane": "internal",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/150fe80.cpp"
+      }
+    }
+  ]
+}

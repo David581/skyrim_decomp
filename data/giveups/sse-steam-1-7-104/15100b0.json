@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x15100b0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Call lists of both sides compared: 63 calls each, so no lookup call is missing",
+        "Open frustum pointer declared before the camera: ten bytes worse",
+        "No source form found that lowers the use weight of the last flag parameter"
+      ],
+      "still_differs": "The target reads the last flag parameter from its home slot at every use while the draft caches it in a callee-saved register, which rotates the room, process and constant registers through the body; size 2216 against 2180.",
+      "suspected_cause": "Register allocation priority of a parameter against a derived pointer; the use weight of the flag parameter.",
+      "best_similarity": 42.66,
+      "similarity_basis": "aligned matching bytes of compare --draft",
+      "model": "Claude Sonnet 5.5",
+      "harness": "shadows E round",
+      "lane": "internal",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/15100b0.cpp"
+      }
+    }
+  ]
+}

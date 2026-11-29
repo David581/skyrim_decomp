@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x155ca00",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Six rotation entries loaded in row-major order instead of column order: lower score",
+        "Matrix copied through a local matrix before the store: kept, matches the target double store",
+        "Factors of the products written in the other order: no change, the compiler canonicalises them",
+        "Radius read before the rotation entries: ten bytes larger, score 594",
+        "Viewport local declared inside the loop, translate built as one three-float temporary: kept, closed earlier gaps"
+      ],
+      "still_differs": "Everything outside the rebuilt rotation matrix matches; the target copies the rotation entry before each product while the draft copies the radius, and the vector registers of three entries are handed out in another order, costing one byte.",
+      "suspected_cause": "Commutative operand canonicalisation changing register numbering of the rotation entries.",
+      "best_similarity": 92.62,
+      "similarity_basis": "aligned matching bytes of compare --draft",
+      "model": "Claude Sonnet 5.5",
+      "harness": "shadows E round",
+      "lane": "internal",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/155ca00.cpp"
+      }
+    }
+  ]
+}

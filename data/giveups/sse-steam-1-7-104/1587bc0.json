@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x1587bc0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Camera update as its own if block closing before the accumulator creation: size exact 805",
+        "Cull store moved after the four light reads: aligned bytes 718 to 790 and no sunk loads",
+        "Named locals for the light coordinates: size drops to 800 and the light pointer register changes",
+        "Point copy of the light centre: spills to the stack and grows the code",
+        "Point-difference helper for the camera offset: no change in the bytes",
+        "Permuter run of 481 candidates: stays at distance 6"
+      ],
+      "still_differs": "The target stores the cull value before the light reads and keeps the light pointer in the first argument register; the draft swaps those two registers and goes through the accumulator register for the visibility call.",
+      "suspected_cause": "Register allocation order of two early locals plus scheduling of the single-use light reads against the cull store.",
+      "best_similarity": 98.14,
+      "similarity_basis": "aligned matching bytes of compare --draft",
+      "model": "Claude Sonnet 5.5",
+      "harness": "shadows E round",
+      "lane": "internal",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/1587bc0.cpp"
+      }
+    }
+  ]
+}

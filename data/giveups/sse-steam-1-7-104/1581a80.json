@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x1581a80",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Point table re-indexed at every use instead of references: function grew to 999 bytes",
+        "Reference to the edge end declared before the edge start with swapped sums: no change",
+        "A fourth three-float local for the edge difference: no change",
+        "Three points built as call argument temporaries with small operator helpers: size 934 of 938 but aligned score 444",
+        "Contiguous array of three points with named stores: 927 bytes, 548 aligned",
+        "Fast-float recipe, point locals declared third second first, signed shift, bounded five-entry search loop: kept"
+      ],
+      "still_differs": "The target keeps the edge start y and z in registers across the two point builds, reloads x from memory and saves one vector register, with its three points twelve bytes apart in the frame; the draft keeps all three coordinates in vector registers and saves two.",
+      "suspected_cause": "Register pressure and common-subexpression sharing across the point temporaries; the temporaries form is the likelier original shape but scores lower on aligned bytes.",
+      "best_similarity": 62.05,
+      "similarity_basis": "aligned matching bytes of compare --draft",
+      "model": "Claude Sonnet 5.5",
+      "harness": "shadows E round",
+      "lane": "internal",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/1581a80.cpp"
+      }
+    }
+  ]
+}

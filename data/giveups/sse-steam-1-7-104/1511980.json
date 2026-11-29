@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x1511980",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Find-and-remove helper in the out-of-line sibling spelling: target size, prologue and six array clears match",
+        "Searched arrays as plain fields of a small owner struct: changes which constants are hoisted",
+        "Removal as a member of the base class: no hoisting but 1381 bytes",
+        "Signed index with the conditional move written inside a guard: folded into a worse conditional move",
+        "Three fields as references to a free template function: 1462 bytes",
+        "Positive-guard signed count with an unsigned inner loop: 1335 bytes",
+        "Hand-expanded removal with direct field reads: same bytes or 1414",
+        "Walk iterator incremented right after the load: kept, matches the target"
+      ],
+      "still_differs": "The target forms the address of the size field only on the cold path and keeps the minus-one constant in a callee-saved register through the room loop; the draft hoists the address and rematerialises minus one, permuting the room, counter and constant registers.",
+      "suspected_cause": "Hoisting of the base-subobject address of the removed-from array by the inline helper; the lever that worked in ProcessQueuedLights does not apply to an array hanging off a loop-varying element pointer.",
+      "best_similarity": 74.17,
+      "similarity_basis": "aligned matching bytes of compare --draft",
+      "model": "Claude Sonnet 5.5",
+      "harness": "shadows E round",
+      "lane": "internal",
+      "best_code": {
+        "kind": "note",
+        "ref": "docs/cookbook-notes/1511980-resetscene-field-access-hoisting.md"
+      }
+    }
+  ]
+}

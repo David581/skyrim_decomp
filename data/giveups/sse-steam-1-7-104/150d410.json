@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x150d410",
+  "records": [
+    {
+      "category": "layout-unknown",
+      "tried": [
+        "Negated fade-limit test with the constant kept in a callee-saved register: adds the vector-register save to the frame",
+        "Body of the neighbouring UnlinkLight defined in the unit: smart-pointer copy survives the call",
+        "Prune walk with direct field reads for begin and size: size gap closed from 1987 to 2007",
+        "Prune walk end through the inline end member with direct begin: 1867 to 1903 aligned bytes, size 2004",
+        "Named extern float for the limit: loaded inside the loop instead of hoisted",
+        "Queued add through a smart-pointer temporary: 80 bytes larger",
+        "Named allocator functor, member EraseOrdered, two add sites: identical bytes or far worse",
+        "Position as a named local or next-iterator removal: frame unchanged"
+      ],
+      "still_differs": "The frame is 16 bytes smaller than the target, which reserves two unreferenced eight-byte objects, so every home-slot displacement follows; one move sits against the first compare of the prune walk.",
+      "suspected_cause": "Two eight-byte frame objects reserved and never referenced, the same gap as in RemoveLightAssociations; the literal fade limit may also bind differently.",
+      "best_similarity": 94.82,
+      "similarity_basis": "aligned matching bytes of compare --draft",
+      "model": "Claude Sonnet 5.5",
+      "harness": "shadows E round",
+      "lane": "internal",
+      "best_code": {
+        "kind": "note",
+        "ref": "docs/cookbook-notes/150d410-shadowscenenode-processqueuedlights.md"
+      }
+    }
+  ]
+}

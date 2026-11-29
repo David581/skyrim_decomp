@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x1512540",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Room record cached in a local: smaller, register swap stays",
+        "Helper appending a counted object to the list: outlined when two functions call it, 400 aligned bytes lost",
+        "Room record read from the process at every use, iterator stepped right after the element load, object count hoisted: gains",
+        "Counted root pointer in the portal entry: plus 251 aligned bytes; rotation read after the translation store and an above-zero guard: a few more",
+        "Shared function-scope counter as in the sibling variant: lost ten bytes here"
+      ],
+      "still_differs": "The draft keeps the flag parameter in a callee-saved register so the process, list and zero compete for the rest and the process is spilled after each memory-context read; the target keeps the scene there and reloads the flag from its home slot; the draft is 5 bytes longer from the start, about 80 by the child fallback.",
+      "suspected_cause": "Callee-saved allocation priority between the flag parameter and the scene; no source form found that changes the use count of the flag.",
+      "best_similarity": 58.4,
+      "similarity_basis": "aligned matching bytes of compare --draft",
+      "model": "Claude Sonnet 5.5",
+      "harness": "shadows E round",
+      "lane": "internal",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/1512540.cpp"
+      }
+    }
+  ]
+}

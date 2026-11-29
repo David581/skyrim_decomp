@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x150ba50",
+  "records": [
+    {
+      "category": "other",
+      "tried": [
+        "Capacity-taking array constructors declared noexcept: removes the unwind slot stores",
+        "Zeroing default constructor on the point type: value-initialised members merge into eight-byte zero stores",
+        "Shadow caster array grown only when the count is non-zero, differs and exceeds the allocation: 1260 to 1332 aligned bytes",
+        "Focus limits through one local pointer, centres through the member: size 1432 to 1425",
+        "Plain flag or, float store, flag or on the member: one OR on memory with a merged constant",
+        "Local copy of the flag word with or without a by-value bit-set helper: still merged",
+        "Bit-set intrinsic on a reference parameter: local spilled, worse",
+        "Bit-field struct for the flag word: same merged OR",
+        "Placement new for the cleared items: adds a null test per item"
+      ],
+      "still_differs": "The target loads the node flag word once, sets one bit, stores the float fade, sets the second bit and stores the word; every spelling merges the two sets into one memory OR (about 11 bytes) and the first-array and zero registers are swapped.",
+      "suspected_cause": "The compiler merges the two bit sets around the intervening float store; no source form tried keeps them separate.",
+      "best_similarity": 98.33,
+      "similarity_basis": "aligned matching bytes of compare --draft",
+      "model": "Claude Sonnet 5.5",
+      "harness": "shadows E round",
+      "lane": "internal",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/150ba50.cpp"
+      }
+    }
+  ]
+}

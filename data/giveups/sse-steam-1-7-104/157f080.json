@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x157f080",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Window minimum and maximum carried before the anchor math: size 9345 but matching bytes fell 3650 to 3528",
+        "Cull planes copied by a nested loop in a helper: stays rolled, size 8844, lower score",
+        "Cull planes copied through a member assignment operator: compiler forms this plus a short offset, other bytes",
+        "Sun axis cross product written in the natural order: target builds the opposite product, normalises, negates; negated form kept",
+        "Projected-point array declared where first used in the slice fit: plus 23 aligned bytes, frame 0x20 smaller",
+        "Camera up and right as 16-byte aligned types: compiler splits the aggregates, bytes identical",
+        "Forceinline on the four-corner helper, anchor snap as two branches, six explicit plane copies: kept"
+      ],
+      "still_differs": "The target keeps the three components of the sun direction in vector registers from the first copy on and spills the rest to sixteen-byte slots, with a 0x578-byte frame against 0x558; the draft keeps the sun direction in a stack triple, so every later displacement differs.",
+      "suspected_cause": "Register allocation and frame layout: the size of the locals decides every displacement after the first difference; the gaps open in the camera axis setup and the corner build.",
+      "best_similarity": 37.16,
+      "similarity_basis": "aligned matching bytes of compare --draft",
+      "model": "Claude Sonnet 5.5",
+      "harness": "shadows E round",
+      "lane": "internal",
+      "best_code": {
+        "kind": "note",
+        "ref": "docs/cookbook-notes/157f080-bsshadowdirectionallight-updatecamera.md"
+      }
+    }
+  ]
+}
