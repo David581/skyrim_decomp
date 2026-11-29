@@ -21,6 +21,7 @@ BSShadowFrustumLight::BSShadowFrustumLight(float a_fov, float a_arg2, float a_ne
     cullingProcess = shadowmapDescriptors[0].cullingProcess;
     shadowmapDescriptors[0].cullingProcess->unk30190 = new CullGeometryList;
     shadowmapDescriptors[0].cullingProcess->camera = shadowmapDescriptors[0].camera;
+    // the second argument is kept at one or above
     unk568 = a_arg2 > 1.0f ? a_arg2 : 1.0f;
     unk56C = a_nearPlane;
     unk570 = a_farPlane;

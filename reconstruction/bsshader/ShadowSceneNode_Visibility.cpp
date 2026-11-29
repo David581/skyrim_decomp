@@ -12,6 +12,7 @@
 extern std::uint32_t g_visibilityStamp;
 
 // TestCachedAABBVisibility: CRASHLOGGER_PDB(59818@2026.10.24)
+// The PDB prototype lists no parameters; the compared code reads three arguments: the bound, a box pointer and the cull context.
 // The cached bound state is 0 (unknown), 1 (visible) or 2 (hidden). An unknown bound is first stored as visible or hidden by whether it
 // lies inside the context bounds (the context's saved state is put back afterwards). A bound inside is then walked against every room of
 // the active portal graph that shares its kind and ends hidden at the first room it does not overlap. The closing store writes the walk's

@@ -10,6 +10,7 @@
 // OnVisible: CRASHLOGGER_PDB(59818@2026.10.24)
 void ShadowSceneNode::OnVisible(BSCullingProcess& a_process, std::uint32_t a_flags)
 {
+    // the culling process is prepared first; its camera becomes the frame's cull camera below
     a_process.Prepare();
     NiCamera* camera = a_process.camera;
     g_cullSceneGraphIndex = sceneGraphIndex;
