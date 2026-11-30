@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xaab0b0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "pointer-dereference form",
+        "reversed operand order with temporaries"
+      ],
+      "still_differs": "target folds the first matrix for columns 1-2; every spelling folds the second",
+      "suspected_cause": "commutative multiply canonicalisation, as setMul",
+      "model": "deepseek-flash",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

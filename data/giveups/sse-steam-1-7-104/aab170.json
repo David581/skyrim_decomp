@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xaab170",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "member lvalue form",
+        "pointer-dereference and explicit temporaries"
+      ],
+      "still_differs": "target stores each column before loading the next; every spelling sinks the first store past the second load",
+      "suspected_cause": "non-commutative subtract constrains the scheduler differently from add",
+      "model": "deepseek-flash",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

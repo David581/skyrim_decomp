@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xaab0f0",
+  "records": [
+    {
+      "category": "callee-missing",
+      "tried": [
+        "read both call targets",
+        "mapped the argument registers"
+      ],
+      "still_differs": "calls 0xaaaeb0 (0x98 bytes) then the same 0x53-byte helper mul uses, through a stack temporary",
+      "suspected_cause": "neither helper has a bindable name",
+      "model": "deepseek-flash",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}
