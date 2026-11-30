@@ -155,7 +155,7 @@ Build `sse-steam-1-7-104`. The published queue lists 18868 of 18868 ready functi
 | D: Image space, sky, water system | 735 | 646 | 87.9% | 0 | 13 | 76 | 0 | 64561 |
 | E: Shadows | 133 | 106 | 79.7% | 0 | 0 | 27 | 0 | 42637 |
 | **Total A-E** | 2070 | 1386 | 67.0% | 0 | 132 | 552 | 0 | 320533 |
-| Adjacent, not assigned | 1004 | 505 | 50.3% | 0 | 101 | 398 | 0 | 162173 |
+| Adjacent, not assigned | 1004 | 508 | 50.6% | 0 | 98 | 398 | 0 | 162132 |
 
 Known counts functions named in the CrashLogger tables or `data/progress.json`. Ready counts available functions in the published queue. Waiting covers give-ups, functions of unknown size and functions absent from the portion of the queue with complete coverage. Unlisted marks unknown readiness when the queue has incomplete coverage or is unavailable. Open bytes sum the sizes of the Ready, Waiting and Unlisted functions.
 
@@ -413,7 +413,7 @@ Scope: listed for context, owned by the general rounds.
 | Group | Known | Matched | Claimed | Ready | Waiting | Unlisted | Main blocker | Unit area |
 |---|---:|---:|---:|---:|---:|---:|---|---|
 | X1 Particle systems and emitters | 563 | 301 | 0 | 53 | 209 | 0 | absent from the ready queue (202) | gamebryo |
-| X2 Scaleform UI renderer | 49 | 0 | 0 | 16 | 33 | 0 | absent from the ready queue (33) | - |
+| X2 Scaleform UI renderer | 49 | 3 | 0 | 13 | 33 | 0 | absent from the ready queue (33) | bsscaleform |
 | X3 Game cameras and camera states | 154 | 72 | 0 | 22 | 60 | 0 | absent from the ready queue (59) | skyrim |
 | X4 Render-related forms, decals, effects, grass and LOD | 238 | 132 | 0 | 10 | 96 | 0 | absent from the ready queue (96) | skyrim_shared |
 
@@ -511,16 +511,13 @@ Scope: listed for context, owned by the general rounds.
 | Scaleform::Render::Text::Paragraph | X2 | 2 | 0 | 0 | 1 | 1 | 0 | 0 |
 | Scaleform::Render::Text::TextFormat | X2 | 2 | 0 | 0 | 0 | 2 | 0 | 0 |
 | Scaleform::Render::Cxform | X2 | 1 | 0 | 0 | 1 | 0 | 0 | 0 |
-| Scaleform::Render::D3D1x::ShaderManager | X2 | 1 | 0 | 0 | 1 | 0 | 0 | 0 |
 | Scaleform::Render::GlyphQueue | X2 | 1 | 0 | 0 | 1 | 0 | 0 | 0 |
 | Scaleform::Render::GradientData | X2 | 1 | 0 | 0 | 1 | 0 | 0 | 0 |
 | Scaleform::Render::Matrix2x4 | X2 | 1 | 0 | 0 | 0 | 1 | 0 | 0 |
 | Scaleform::Render::RBGenericImpl::DepthStencilBuffer | X2 | 1 | 0 | 0 | 0 | 1 | 0 | 0 |
 | Scaleform::Render::RBGenericImpl::RenderBufferManager | X2 | 1 | 0 | 0 | 0 | 1 | 0 | 0 |
 | Scaleform::Render::ScreenToWorld | X2 | 1 | 0 | 0 | 0 | 1 | 0 | 0 |
-| Scaleform::Render::Text::HighlighterPosIterator | X2 | 1 | 0 | 0 | 1 | 0 | 0 | 0 |
 | Scaleform::Render::Text::LineBuffer | X2 | 1 | 0 | 0 | 0 | 1 | 0 | 0 |
-| Scaleform::Render::Text::LineBuffer::Line | X2 | 1 | 0 | 0 | 1 | 0 | 0 | 0 |
 | Scaleform::Render::Text::Paragraph::CharactersIterator | X2 | 1 | 0 | 0 | 1 | 0 | 0 | 0 |
 | Scaleform::Render::Text::Paragraph::TextBuffer | X2 | 1 | 0 | 0 | 0 | 1 | 0 | 0 |
 | Scaleform::Render::Text::SGMLParser | X2 | 1 | 0 | 0 | 0 | 1 | 0 | 0 |
