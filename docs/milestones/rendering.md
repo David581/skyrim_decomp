@@ -145,7 +145,7 @@ The PR bot refreshes this block and the tracking and task issue bodies during ho
 
 <!-- inventory:start -->
 
-Build `sse-steam-1-7-104`. The published queue lists 18868 of 18868 ready functions. Matched functions come from `data/progress.json`, and functions under 6 open claim issues are counted as claimed.
+Build `sse-steam-1-7-104`. The published queue lists 18868 of 18868 ready functions. Matched functions come from `data/progress.json`, and functions under 0 open claim issues are counted as claimed.
 
 | Workstream | Known | Matched | Matched % | Claimed | Ready | Waiting | Unlisted | Open bytes |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
@@ -153,8 +153,8 @@ Build `sse-steam-1-7-104`. The published queue lists 18868 of 18868 ready functi
 | B: Shaders and materials | 454 | 237 | 52.2% | 0 | 39 | 178 | 0 | 89698 |
 | C: Batching, passes, camera, culling | 332 | 221 | 66.6% | 0 | 23 | 88 | 0 | 59804 |
 | D: Image space, sky, water system | 735 | 646 | 87.9% | 0 | 13 | 76 | 0 | 64561 |
-| E: Shadows | 133 | 106 | 79.7% | 12 | 0 | 15 | 0 | 17241 |
-| **Total A-E** | 2070 | 1386 | 67.0% | 12 | 132 | 540 | 0 | 295137 |
+| E: Shadows | 133 | 106 | 79.7% | 0 | 0 | 27 | 0 | 42637 |
+| **Total A-E** | 2070 | 1386 | 67.0% | 0 | 132 | 552 | 0 | 320533 |
 | Adjacent, not assigned | 1004 | 505 | 50.3% | 0 | 101 | 398 | 0 | 162173 |
 
 Known counts functions named in the CrashLogger tables or `data/progress.json`. Ready counts available functions in the published queue. Waiting covers give-ups, functions of unknown size and functions absent from the portion of the queue with complete coverage. Unlisted marks unknown readiness when the queue has incomplete coverage or is unavailable. Open bytes sum the sizes of the Ready, Waiting and Unlisted functions.
@@ -387,22 +387,22 @@ Scope: shadow lights, shadow scene node, shadow-map setup and shadow passes.
 
 | Group | Known | Matched | Claimed | Ready | Waiting | Unlisted | Main blocker | Unit area |
 |---|---:|---:|---:|---:|---:|---:|---|---|
-| E1 Shadow lights, scene node, maps and passes | 133 | 106 | 12 | 0 | 15 | 0 | absent from the ready queue (15) | bsshader |
+| E1 Shadow lights, scene node, maps and passes | 133 | 106 | 0 | 0 | 27 | 0 | give-up record, register-schedule (17) | bsshader |
 
 <details><summary>Classes of workstream E with unmatched functions</summary>
 
 | Class | Group | Known | Matched | Claimed | Ready | Waiting | Unlisted | Sibling names not placed |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| ShadowSceneNode | E1 | 62 | 50 | 4 | 0 | 8 | 0 | 120 |
+| ShadowSceneNode | E1 | 62 | 50 | 0 | 0 | 12 | 0 | 120 |
 | BSShadowLight | E1 | 19 | 18 | 0 | 0 | 1 | 0 | 55 |
-| BSShadowDirectionalLight | E1 | 18 | 13 | 3 | 0 | 2 | 0 | 10 |
-| BSShadowParabolicLight | E1 | 12 | 9 | 2 | 0 | 1 | 0 | 9 |
-| BSShadowFrustumLight | E1 | 7 | 6 | 1 | 0 | 0 | 0 | 10 |
+| BSShadowDirectionalLight | E1 | 18 | 13 | 0 | 0 | 5 | 0 | 10 |
+| BSShadowParabolicLight | E1 | 12 | 9 | 0 | 0 | 3 | 0 | 9 |
+| BSShadowFrustumLight | E1 | 7 | 6 | 0 | 0 | 1 | 0 | 10 |
 | BSTArray_ShadowmapDescriptor_ | E1 | 3 | 2 | 0 | 0 | 1 | 0 | 0 |
-| CalculateActiveShadowCasterLights | E1 | 1 | 0 | 1 | 0 | 0 | 0 | 0 |
+| CalculateActiveShadowCasterLights | E1 | 1 | 0 | 0 | 0 | 1 | 0 | 0 |
 | CalculateAndDrawShadowCasterLights | E1 | 1 | 0 | 0 | 0 | 1 | 0 | 0 |
 | RenderVolumetricLightingShadowMaps | E1 | 1 | 0 | 0 | 0 | 1 | 0 | 0 |
-| ShadowSceneNode_SetShadowCasterLightArrayEntry | E1 | 1 | 0 | 1 | 0 | 0 | 0 | 0 |
+| ShadowSceneNode_SetShadowCasterLightArrayEntry | E1 | 1 | 0 | 0 | 0 | 1 | 0 | 0 |
 
 </details>
 
