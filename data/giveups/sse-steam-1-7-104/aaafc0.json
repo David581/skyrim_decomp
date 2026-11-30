@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xaaafc0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "pointer-dereference form",
+        "explicit temporaries with reversed operand order"
+      ],
+      "still_differs": "target loads the second matrix column and folds the first into the multiply; every spelling folds the other way",
+      "suspected_cause": "commutative multiply is canonicalised to the first parameter",
+      "model": "deepseek-flash",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

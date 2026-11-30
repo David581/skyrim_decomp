@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xaab1a0",
+  "records": [
+    {
+      "category": "callee-missing",
+      "tried": [
+        "read the call target",
+        "measured the callee at 0x53 bytes"
+      ],
+      "still_differs": "body calls 0xaaae50 with a stack temporary then copies three columns back",
+      "suspected_cause": "the helper has no PDB name, so no symbol binds; needs a name before drafting",
+      "model": "deepseek-flash",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}
