@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x37b530",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "ternary select with a null default",
+        "null initializer then conditional assign"
+      ],
+      "still_differs": "the target keeps the call result in a merged local across a zero-setting arm and tests it once; the candidate tests the call result immediately after the call",
+      "suspected_cause": "the null default has to survive the merge as a value, so a plain conditional expression is folded away",
+      "best_similarity": 71.83,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "deepseek-flash",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

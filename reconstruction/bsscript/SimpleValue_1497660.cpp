@@ -1,0 +1,15 @@
+// Source exposure: mixed (community headers; the pinned image listing).
+// Code origin: original
+// SPDX-License-Identifier: CC0-1.0
+// Adapted bodies: none
+// 0x1497660 BSScript::BoundScript::SimpleValue::AsInt
+#include "SimpleValue_1497660.h"
+
+void BSScript::BoundScript::SimpleValue::AsInt(std::int32_t* a_out) const
+{
+    if (type == 3) {
+        *a_out = value;
+        return;
+    }
+    *a_out = 0;
+}
