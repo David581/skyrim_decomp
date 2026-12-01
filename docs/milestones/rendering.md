@@ -145,17 +145,17 @@ The PR bot refreshes this block and the tracking and task issue bodies during ho
 
 <!-- inventory:start -->
 
-Build `sse-steam-1-7-104`. The published queue lists 18868 of 18868 ready functions. Matched functions come from `data/progress.json`, and functions under 0 open claim issues are counted as claimed.
+Build `sse-steam-1-7-104`. The published queue lists 18868 of 18868 ready functions. Matched functions come from `data/progress.json`, and functions under 11 open claim issues are counted as claimed.
 
 | Workstream | Known | Matched | Matched % | Claimed | Ready | Waiting | Unlisted | Open bytes |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
 | A: Foundation | 416 | 176 | 42.3% | 0 | 57 | 183 | 0 | 63833 |
 | B: Shaders and materials | 454 | 237 | 52.2% | 0 | 39 | 178 | 0 | 89698 |
 | C: Batching, passes, camera, culling | 332 | 221 | 66.6% | 0 | 23 | 88 | 0 | 59804 |
-| D: Image space, sky, water system | 735 | 646 | 87.9% | 0 | 13 | 76 | 0 | 64561 |
+| D: Image space, sky, water system | 735 | 646 | 87.9% | 1 | 12 | 76 | 0 | 64511 |
 | E: Shadows | 133 | 106 | 79.7% | 0 | 0 | 27 | 0 | 42637 |
-| **Total A-E** | 2070 | 1386 | 67.0% | 0 | 132 | 552 | 0 | 320533 |
-| Adjacent, not assigned | 1004 | 508 | 50.6% | 0 | 98 | 398 | 0 | 162132 |
+| **Total A-E** | 2070 | 1386 | 67.0% | 1 | 131 | 552 | 0 | 320483 |
+| Adjacent, not assigned | 1004 | 508 | 50.6% | 8 | 90 | 398 | 0 | 162008 |
 
 Known counts functions named in the CrashLogger tables or `data/progress.json`. Ready counts available functions in the published queue. Waiting covers give-ups, functions of unknown size and functions absent from the portion of the queue with complete coverage. Unlisted marks unknown readiness when the queue has incomplete coverage or is unavailable. Open bytes sum the sizes of the Ready, Waiting and Unlisted functions.
 
@@ -333,7 +333,7 @@ Scope: image space, sky, weather, fog, water.
 
 | Group | Known | Matched | Claimed | Ready | Waiting | Unlisted | Main blocker | Unit area |
 |---|---:|---:|---:|---:|---:|---:|---|---|
-| D2 Image space: manager, effects and image-space shaders | 621 | 574 | 0 | 9 | 38 | 0 | absent from the ready queue (38) | bsshader |
+| D2 Image space: manager, effects and image-space shaders | 621 | 574 | 1 | 8 | 38 | 0 | absent from the ready queue (38) | bsshader |
 | D3 Sky, sun, clouds, weather and fog | 74 | 45 | 0 | 0 | 29 | 0 | absent from the ready queue (29) | skyrim_shared |
 | D4 Water system, displacement and reflections | 40 | 27 | 0 | 4 | 9 | 0 | absent from the ready queue (9) | skyrim_shared |
 
@@ -354,7 +354,7 @@ Scope: image space, sky, weather, fog, water.
 | ImageSpaceEffectDepthOfField | D2 | 5 | 4 | 0 | 0 | 1 | 0 | 0 |
 | ImageSpaceEffectFullScreenBlur | D2 | 5 | 4 | 0 | 0 | 1 | 0 | 0 |
 | ImageSpaceEffectRefraction | D2 | 5 | 4 | 0 | 0 | 1 | 0 | 0 |
-| BSImagespaceShaderISLightingCompositeMenu | D2 | 4 | 3 | 0 | 1 | 0 | 0 | 0 |
+| BSImagespaceShaderISLightingCompositeMenu | D2 | 4 | 3 | 1 | 0 | 0 | 0 | 0 |
 | ImageSpaceEffectHDR | D2 | 3 | 1 | 0 | 0 | 2 | 0 | 0 |
 | ImageSpaceEffectMap | D2 | 3 | 2 | 0 | 0 | 1 | 0 | 0 |
 | ImageSpaceEffectVolumetricLighting | D2 | 3 | 1 | 0 | 0 | 2 | 0 | 0 |
@@ -414,8 +414,8 @@ Scope: listed for context, owned by the general rounds.
 |---|---:|---:|---:|---:|---:|---:|---|---|
 | X1 Particle systems and emitters | 563 | 301 | 0 | 53 | 209 | 0 | absent from the ready queue (202) | gamebryo |
 | X2 Scaleform UI renderer | 49 | 3 | 0 | 13 | 33 | 0 | absent from the ready queue (33) | bsscaleform |
-| X3 Game cameras and camera states | 154 | 72 | 0 | 22 | 60 | 0 | absent from the ready queue (59) | skyrim |
-| X4 Render-related forms, decals, effects, grass and LOD | 238 | 132 | 0 | 10 | 96 | 0 | absent from the ready queue (96) | skyrim_shared |
+| X3 Game cameras and camera states | 154 | 72 | 7 | 15 | 60 | 0 | absent from the ready queue (59) | skyrim |
+| X4 Render-related forms, decals, effects, grass and LOD | 238 | 132 | 1 | 9 | 96 | 0 | absent from the ready queue (96) | skyrim_shared |
 
 <details><summary>Classes of adjacent with unmatched functions</summary>
 
@@ -523,19 +523,19 @@ Scope: listed for context, owned by the general rounds.
 | Scaleform::Render::Text::SGMLParser | X2 | 1 | 0 | 0 | 0 | 1 | 0 | 0 |
 | Scaleform::Render::Text::StyledText | X2 | 1 | 0 | 0 | 0 | 1 | 0 | 0 |
 | PlayerCamera | X3 | 53 | 31 | 0 | 3 | 19 | 0 | 144 |
-| DragonCameraState | X3 | 13 | 5 | 0 | 3 | 5 | 0 | 0 |
-| HorseCameraState | X3 | 13 | 5 | 0 | 1 | 7 | 0 | 6 |
-| LocalMapCamera | X3 | 11 | 5 | 0 | 1 | 5 | 0 | 0 |
+| DragonCameraState | X3 | 13 | 5 | 1 | 2 | 5 | 0 | 0 |
+| HorseCameraState | X3 | 13 | 5 | 1 | 0 | 7 | 0 | 6 |
+| LocalMapCamera | X3 | 11 | 5 | 1 | 0 | 5 | 0 | 0 |
 | FreeCameraState | X3 | 10 | 5 | 0 | 1 | 4 | 0 | 0 |
 | FurnitureCameraState | X3 | 8 | 2 | 0 | 1 | 5 | 0 | 0 |
-| TESCamera | X3 | 8 | 5 | 0 | 3 | 0 | 0 | 9 |
+| TESCamera | X3 | 8 | 5 | 1 | 2 | 0 | 0 | 9 |
 | TweenMenuCameraState | X3 | 8 | 4 | 0 | 2 | 2 | 0 | 0 |
-| VATSCameraState | X3 | 8 | 1 | 0 | 3 | 4 | 0 | 0 |
+| VATSCameraState | X3 | 8 | 1 | 2 | 1 | 4 | 0 | 0 |
 | PlayerCameraTransitionState | X3 | 6 | 1 | 0 | 2 | 3 | 0 | 0 |
-| BleedoutCameraState | X3 | 5 | 1 | 0 | 1 | 3 | 0 | 0 |
+| BleedoutCameraState | X3 | 5 | 1 | 1 | 0 | 3 | 0 | 0 |
 | MapCamera | X3 | 5 | 2 | 0 | 1 | 2 | 0 | 0 |
 | RaceSexCamera | X3 | 2 | 1 | 0 | 0 | 1 | 0 | 0 |
-| TESGrass | X4 | 29 | 27 | 0 | 1 | 1 | 0 | 22 |
+| TESGrass | X4 | 29 | 27 | 1 | 0 | 1 | 0 | 22 |
 | BGSLightingTemplate | X4 | 21 | 19 | 0 | 0 | 2 | 0 | 67 |
 | ReferenceEffect | X4 | 17 | 8 | 0 | 1 | 8 | 0 | 0 |
 | BSTerrainEffect | X4 | 16 | 6 | 0 | 0 | 10 | 0 | 0 |
@@ -626,7 +626,6 @@ Scope: listed for context, owned by the general rounds.
 | RVA | Name | Size | State | Callers unlocked |
 |---|---|---:|---|---:|
 | `0x2a8440` | TESImageSpaceModifier::MakeDefaultGetHit | 25 | ready | 0 |
-| `0x150a7e0` | BSImagespaceShaderISLightingCompositeMenu::Unk_0D | 50 | ready | 0 |
 | `0x2a6650` | TESImageSpace::InitializeData | 100 | ready | 0 |
 | `0x1585a20` | ImageSpaceEffectNoise::sub_14132B340 | 115 | ready | 1 |
 | `0x528ba0` | TESWaterNormals::ctor | 125 | ready | 0 |
