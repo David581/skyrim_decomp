@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xcd5ab0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Early-return clamp with a tail call per branch: 61 bytes against a 57-byte target, and the second test loaded its constant into a scratch register.",
+        "Negated low-bound test (not greater-or-equal): same length, 54 of 57 bytes aligned. Only the high-bound path differs.",
+        "High-bound path falling into a shared tail with the low-bound store nested inside: 36 of 57, worse.",
+        "High-bound path as an else branch with its own tail call: 54 of 57 again, same first mismatch.",
+        "nested with the virtual call in each branch gave the vtable load before the 1.0 store",
+        "early return after the high clamp, then the low clamp and a shared call, gave the same order",
+        "a single shared call after an chain gave the same order",
+        "Field declared volatile, else-if chain unchanged: same 54 of 57, vtable pointer still loaded before the 1.0 store."
+      ],
+      "still_differs": "Only the upper clamp path differs. The target stores 1.0 and then loads the vtable pointer. The candidate does it the other way round. The target looks like it duplicated the shared call tail into that path after scheduling, while the candidate duplicates it before scheduling.",
+      "suspected_cause": "The source probably keeps the call in a block separate from the clamp stores, perhaps through an inline wrapper around the virtual call or a callee with a different signature or return type, so the tail is duplicated only after scheduling; plain statement reordering does not reach this.",
+      "model": "claude-haiku-5-5+claude-sonnet-5-5+claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

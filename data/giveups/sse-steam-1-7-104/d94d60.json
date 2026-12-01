@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xd94d60",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Byte-width flag reads with shift and mask gave 48 bytes; target uses 16-bit shifts that add 2 bytes.",
+        "16-bit local variables with shift and mask still gave 48 bytes; compiler narrowed to byte ops.",
+        "16-bit compound shift assignments still gave 48 bytes; compiler narrowed to byte ops.",
+        "16-bit bitfield flag struct still gave 48 bytes; compiler narrowed to byte ops.",
+        "Bitfield flag members in a 16-bit word gave byte-width load and shift, 48 bytes against 50.",
+        "Plain 16-bit member with shift-and-mask in the return gave the same byte-width form.",
+        "Local 16-bit copy, shifted, then narrowed to a byte and masked gave the same byte-width form.",
+        "By-value bit-test helper taking a 16-bit word and a bit index gave a size mismatch again."
+      ],
+      "still_differs": "Control flow and the two pointer loads match. Both flag reads in the target use a 16-bit load and a 16-bit shift. The candidate narrows both to a byte load and byte shift, so it is 48 bytes instead of 50.",
+      "suspected_cause": "The flag word is probably wider than 16 bits in the source, or is reached through a wider-typed helper, so the compiler keeps the 16-bit operations. The member type or helper parameter type needs to differ.",
+      "model": "claude-haiku-5-5+claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}
