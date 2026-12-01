@@ -16946,6 +16946,7 @@ integrated source (`docs/verification.md`, "Stale acceptances and delta reviews"
 | `unmapped/leaves/Leaf4a2340` | `Leaf4a2340::Invoke` (GUESS) | `sse-steam-1-7-104` / `0x4a2340` / 3 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x4a2340.json` | matched | family | open |
 | `skyrim/ai/PackageList_4a2ff0` | `Function4a2ff0` (GUESS) | `sse-steam-1-7-104` / `0x4a2ff0` / 57 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x4a2ff0.json` | matched | full | - |
 | `skyrim/ai/Unlock4a3370` | `Function4a3370` (GUESS) | `sse-steam-1-7-104` / `0x4a3370` / 27 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x4a3370.json` | matched | full | - |
+| `skyrim/ai/PackageLocation_4a3460` | `PackageLocation::Function4a3460` (GUESS) | `sse-steam-1-7-104` / `0x4a3460` / 24 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x4a3460.json` | matched | full | - |
 | `skyrim/ai/PackageLocation_4a3480` | `PackageLocation::Function4a3480` (GUESS) | `sse-steam-1-7-104` / `0x4a3480` / 5 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x4a3480.json` | matched | full | - |
 | `skyrim/ai/PackageLocation_4a35f0` | `PackageLocation::Function4a35f0` (GUESS) | `sse-steam-1-7-104` / `0x4a35f0` / 14 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x4a35f0.json` | matched | full | - |
 | `skyrim/ai/PackageLocation_4a3670` | `PackageLocation::Function4a3670` (GUESS) | `sse-steam-1-7-104` / `0x4a3670` / 13 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x4a3670.json` | matched | full | - |
@@ -17179,6 +17180,7 @@ integrated source (`docs/verification.md`, "Stale acceptances and delta reviews"
 | `bscore/BSTArray_4d6730` | `Function4d6730` (GUESS) | `sse-steam-1-7-104` / `0x4d6730` / 49 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x4d6730.json` | matched | full | - |
 | `unmapped/storage/StorageInit4d6920` | `StorageInit4d6920::initialize` (GUESS) | `sse-steam-1-7-104` / `0x4d6920` / 63 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x4d6920.json` | matched | family | open |
 | `skyrim/magic/Owner4dad70` | `Pathing::Function4dad70` (GUESS) | `sse-steam-1-7-104` / `0x4dad70` / 9 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x4dad70.json` | matched | full | - |
+| `skyrim_shared/pathfinding/Pathing_4db6b0` | `Pathing::Function4db6b0` (GUESS) | `sse-steam-1-7-104` / `0x4db6b0` / 15 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x4db6b0.json` | matched | full | - |
 | `unmapped/leaves/LeafForward4de810` | `LeafForward4de810::Forward` (GUESS) | `sse-steam-1-7-104` / `0x4de810` / 5 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x4de810.json` | matched | family | open |
 | `unmapped/leaves/ThunkLeaf4de960` | `ThunkLeaf4de960::Forward` (GUESS) | `sse-steam-1-7-104` / `0x4de960` / 9 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x4de960.json` | matched | full | - |
 | `unmapped/leaves/ClearLeaf4dea60` | `Function4dea60` (GUESS) | `sse-steam-1-7-104` / `0x4dea60` / 12 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x4dea60.json` | matched | full | - |
