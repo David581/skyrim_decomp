@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xd94d30",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Bool return with a byte-width flag read: first path matched, second path loaded one byte instead of a word; 46 of 47 bytes.",
+        "Local 16-bit variable shifted then masked, bool return: still loaded one byte on the second path; no gain.",
+        "16-bit return type: word load and shift matched, 43 of 47 bytes, but the first path gained an extra zero-extend and the size became 52 bytes.",
+        "Bit-field flags with bool return: compile failed on offsetof; fixed afterwards but not compared.",
+        "Plain shift-and-mask on a 16-bit member; the compiler still loaded one byte and shifted the low byte.",
+        "Bitfield member in a 16-bit word; same byte load and byte shift.",
+        "By-value bit-index helper (cookbook rule 16), returning bool and then 16-bit; no change.",
+        "Helper that shifts its 16-bit parameter in place; no change."
+      ],
+      "still_differs": "Only the tail differs. The target loads a 16-bit word, shifts the word by 3 and masks the low bit. Mine loads one byte, shifts the byte and masks, so it is one byte shorter. The first branch (layout pointer) matches exactly.",
+      "suspected_cause": "The target's flag word is probably wider or accessed through a different type, such as a 32-bit field or a struct copy, so the compiler cannot narrow the load. Try a different member width or a whole-struct accessor.",
+      "model": "claude-haiku-5-5+claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x7ae170",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Null check first, flag compared to a literal zero: 23 bytes, 4 of 24 aligned.",
+        "Null check first, flag compared to a zero local: still 23 bytes, 4 of 24 aligned.",
+        "Non-null branch first with a zero local: 23 bytes, 7 of 24 aligned, best so far.",
+        "Bool result local with the compare folded into it: 23 bytes, 7 of 24 aligned, no gain.",
+        "Early return on null, then compare the flag byte with a zero local. The optimizer folded it to a compare with an immediate, giving 23 bytes.",
+        "Bool locals (zero-initialised, null-flag reuse, ternary). The same folding happened."
+      ],
+      "still_differs": "The target loads the pointer into the rdx register, zeroes eax, and compares the flag byte against al. Our code loads into rax and compares against an immediate zero, so it is 23 bytes against 24.",
+      "suspected_cause": "The zero is likely a live value the compiler cannot fold, such as an inlined helper's result or a field of another type. The compare against a register suggests a non-constant source.",
+      "model": "claude-haiku-5-5+claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

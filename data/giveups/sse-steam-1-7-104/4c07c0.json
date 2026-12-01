@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x4c07c0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Entry as 8-byte field plus 4-byte field; fails the 12-byte size assert because natural alignment makes it 16.",
+        "Three 4-byte fields with whole-entry assignment; 66 bytes, stack temporary for the 8-byte part.",
+        "Per-entry library clear call; 37 bytes, loop folded into a call; best count 22 of 49.",
+        "8-byte then 4-byte copies from zero local; right length, first mismatch at the store shape, 11 of 49.",
+        "Zero the three fields separately with a 64-bit loop counter: the size matches, but the pointer and counter registers are swapped.",
+        "Added an early return when the count is zero: same register swap as the first try.",
+        "Rewrote the loop as do-while with a 64-bit counter: still mismatches, now at the first pointer instruction.",
+        "For loop with 32-bit index and pointer increment: right length, pointer and counter registers swapped, 28 of 49 (best)."
+      ],
+      "still_differs": "Only the register choice differs. The target keeps the entry pointer in the object-pointer register and counts down in the accumulator; every try reverses them. Instruction order, the merged 8-then-4 zero stores, the stride and the zero register all match.",
+      "suspected_cause": "Probably the loop came from an inlined helper or a class-type pointer or counter local (rule 71 one-member wrapper), which changes allocation priority; the wrapper on the pointer has not been tried yet.",
+      "model": "claude-haiku-5-5+claude-sonnet-5-5+claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xfc7a30",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Null check on the child link, then two int field reads and a compare, with an out-of-line true return: 21 of 23 bytes, 1 aligned region.",
+        "Same, with a local copy of the child pointer: still 21 bytes, best 7 aligned bytes.",
+        "Same, with the trailing field read first into a local and the leading field read second: still 21 bytes, no gain.",
+        "Positive null test written as a not-equal check on the member directly: still 21 bytes, no gain.",
+        "Locals back then front, pointer in a local, early return on null; all gave 21 bytes with the pointer in the wrong register and the compare folded to memory.",
+        "Subtraction form (back minus front equals zero); same 21 bytes."
+      ],
+      "still_differs": "The target keeps the record pointer in the return register and loads both ints into registers before the compare. The compiler instead uses a scratch register for the pointer and compares one field straight from memory, which saves 2 bytes.",
+      "suspected_cause": "The field types or loads probably differ, for example unsigned or 64-bit-derived values, or the two reads come from separate accesses the compiler cannot fold. The record layout may be wrong.",
+      "model": "claude-haiku-5-5+claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}
