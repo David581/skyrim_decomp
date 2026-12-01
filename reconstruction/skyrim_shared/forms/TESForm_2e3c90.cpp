@@ -4,12 +4,12 @@
 // Adapted bodies: none
 #include "TESForm_2e3c90.h"
 
-// Reports bit 9 of the 32-bit word at 10 when the byte at 1A is 0x3E; otherwise false.
+// True when this is an actor form (type 0x3E) whose form flags have bit 9 set.
 bool TESForm::Function2e3c90() const
 {
-    const TESForm* target = (unk1A == 0x3E) ? this : nullptr;
-    if (target) {
-        return ((unk10 >> 9) & 1) != 0;
+    const TESForm* actor = AsActor();
+    if (actor) {
+        return (formFlags >> 9) & 1;
     }
     return false;
 }

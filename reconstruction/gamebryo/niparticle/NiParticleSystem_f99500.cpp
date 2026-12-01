@@ -4,10 +4,8 @@
 // Adapted bodies: none
 #include "NiParticleSystem_f99500.h"
 
-// Dispatches to virtual slot 57 of this object's vtable and returns its result.
+// Forwards to virtual slot 0x39 (vtable offset 0x1C8); the bytes show a tail jump.
 void NiParticleSystem::Functionf99500()
 {
-    using VirtualFn = void (*)(NiParticleSystem*);
-    VirtualFn* vtable = *reinterpret_cast<VirtualFn**>(this);
-    return vtable[57](this);
+    Vfunc39();
 }

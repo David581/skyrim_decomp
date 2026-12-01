@@ -1,13 +1,14 @@
 // Source exposure: binary-analysis (the pinned image listing).
 // Code origin: original, from the pinned image listing.
-// 0x272214 TESLevItem::Function272214
+// 0x272214 TESLevItem::dtor
+// CI hash: 0x272214 ??_ETESLevItem@@WDA@EAAPEAXI@Z
 // Adapted bodies: none
 #include "TESLevItem_272214.h"
 
-TESLevItemPrimary::~TESLevItemPrimary() {}
-TESLevItemSecondary::~TESLevItemSecondary() {}
+TESLevItemFormBase::~TESLevItemFormBase() {}
+TESLeveledList::~TESLeveledList() {}
 
 TESLevItem::TESLevItem() {}
 
-// Destructor of the combined form; the secondary base's entry adjusts this and jumps here.
+// The 9 bytes at this RVA are the TESLeveledList-base entry of the destructor: it adjusts this by -0x30 and jumps to the combined one.
 TESLevItem::~TESLevItem() {}

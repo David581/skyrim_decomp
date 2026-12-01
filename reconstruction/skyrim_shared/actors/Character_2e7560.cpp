@@ -4,8 +4,8 @@
 // Adapted bodies: none
 #include "Character_2e7560.h"
 
-// Forwards to the helper with a pointer to the subobject at offset 0x70 of this object.
+// Forwards to the helper on the subobject at offset 0x70 (a tail call in the bytes).
 void Character::Function2e7560()
 {
-    return Function164450(reinterpret_cast<std::uint8_t*>(this) + 0x70);
+    subobject70.Function164450();
 }

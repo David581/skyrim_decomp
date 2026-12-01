@@ -4,9 +4,8 @@
 // Adapted bodies: none
 #include "GFxASCharacter_d360f0.h"
 
-// Returns bit 15 of the 32-bit flags word stored at offset 0xE8 of this object.
+// Returns bit 15 of the flags word.
 std::uint8_t GFxASCharacter::Functiond360f0() const
 {
-    auto flags = *reinterpret_cast<const std::uint32_t*>(reinterpret_cast<const std::uint8_t*>(this) + 0xE8);
-    return static_cast<std::uint8_t>((flags >> 15) & 1u);
+    return (flags >> 15) & 1u;
 }
