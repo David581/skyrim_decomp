@@ -1,26 +1,58 @@
-// SPDX-License-Identifier: GPL-3.0-or-later (powerof3/CommonLibSSE declarations; full text: licenses/CommonLibSSE-GPL-3.0.txt)
-// Source exposure: mixed (community declarations and the pinned image listing).
-// Code origin: declarations from community headers; layout from the pinned image listing.
-// HighActorCuller, HighActorCuller::Function73c720: COMMUNITY(powerof3/CommonLibSSE@654e55f, GPL-3.0)
-// field28, field148: GUESS(low); members read and written by the compared function.
+// Source exposure: mixed (local pinned-image analysis and community-generated layout names).
+// Code origin: original reconstruction from local observations.
+// SPDX-License-Identifier: CC0-1.0
+// HighActorCuller, MobIterOperator, NiCullingProcess, BSFadeNodeCuller, NiCamera, NiFrustum, culler, camera, viewFrustum, multiBoundSphere: CRASHLOGGER_PDB(59818@2026.10.24)
+// Function73c720, CullerFallback, ApplyFrustum, CullerTail, g_cullerGlobal, unrecovered00, unrecovered20, unrecovered138: GUESS(low)
 #pragma once
 
-#include <cstdint>
 #include <cstddef>
-#include "generated/crashlogger_pdb/types/MobIterOperator.h"
+#include <cstdint>
 
-class Actor;
-
-class HighActorCuller : public MobIterOperator
+struct NiFrustum
 {
-public:
-    ~HighActorCuller();
-    void Operate(Actor* a_actor);
-    void Function73c720(void* a_arg);  // compared: 0x73c720
-
-    std::uint8_t unknown10[0x18];  // 10
-    void* field28;                 // 28
-    std::uint8_t unknown30[0x118]; // 30
-    void* field148;                // 148
+    std::uint8_t unrecovered00[0x1C];  // 00
 };
+
+struct NiCamera
+{
+    std::uint8_t unrecovered00[0x150];  // 00
+    NiFrustum viewFrustum;              // 150
+};
+static_assert(offsetof(NiCamera, viewFrustum) == 0x150, "NiCamera::viewFrustum offset");
+
+struct NiCullingProcess
+{
+    void ApplyFrustum(NiFrustum* a_frustum);
+
+    std::uint8_t unrecovered00[0x18];   // 00
+    NiCamera* camera;                   // 18
+    std::uint8_t unrecovered20[0x108];  // 20
+};
+static_assert(offsetof(NiCullingProcess, camera) == 0x18, "NiCullingProcess::camera offset");
+static_assert(sizeof(NiCullingProcess) == 0x128, "NiCullingProcess size");
+
+struct BSFadeNodeCuller : NiCullingProcess
+{
+};
+
+struct MobIterOperator
+{
+    std::uint8_t unrecovered00[0x10];  // 00
+};
+static_assert(sizeof(MobIterOperator) == 0x10, "MobIterOperator size");
+
+struct HighActorCuller : MobIterOperator
+{
+    void Function73c720(NiCamera* a_camera);  // compared: 0x73c720
+
+    BSFadeNodeCuller culler;           // 10
+    std::uint8_t unrecovered138[0x10]; // 138
+    void* multiBoundSphere;            // 148
+};
+static_assert(offsetof(HighActorCuller, culler) == 0x10, "HighActorCuller::culler offset");
+static_assert(offsetof(HighActorCuller, multiBoundSphere) == 0x148, "HighActorCuller::multiBoundSphere offset");
 static_assert(sizeof(HighActorCuller) == 0x150, "HighActorCuller size");
+
+void CullerFallback(HighActorCuller* a_self);
+void CullerTail(void* a_global, HighActorCuller* a_self);
+extern void* g_cullerGlobal;
