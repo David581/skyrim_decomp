@@ -21,7 +21,9 @@
 // 0xee0930 NiAVObject::UpdateObjectUpwards
 // 0xee0970 NiAVObject::UpdateSelectedObjectUpwards
 // 0xee0ef0 NiAVObject::SetParent
+// 0x1052030 NiAVObject::FindCollisionObjectRecursive
 // NiAVObject::UpdateObjectUpwards, NiAVObject::SetParent: CRASHLOGGER_PDB(59818@2026.10.24)
+// NiAVObject::FindCollisionObjectRecursive: CRASHLOGGER_PDB(59818@2026.10.24)
 // NiAVObject::UpdateSelectedObjectUpwards: GUESS(low)
 #include "NiAVObject.h"
 
@@ -181,4 +183,24 @@ void NiAVObject::SetParent(NiNode* a_parent)
         parent->DetachChild2(this);
     }
     parent = a_parent;
+}
+
+NiCollisionObject* NiAVObject::FindCollisionObjectRecursive(NiAVObject* a_object)
+{
+    NiCollisionObject* result;
+    if (a_object) {
+        result = a_object->collisionObject.pointer;
+        if (!result && a_object->AsNode()) {
+            NiNode* node = static_cast<NiNode*>(a_object);
+            for (std::uint32_t i = 0; i < node->childrenSize && !result; ++i) {
+                NiAVObject* child = node->children[i];
+                if (child) {
+                    result = FindCollisionObjectRecursive(child);
+                }
+            }
+        }
+    } else {
+        result = nullptr;
+    }
+    return result;
 }

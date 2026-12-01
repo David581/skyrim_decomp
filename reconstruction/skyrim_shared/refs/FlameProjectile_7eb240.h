@@ -50,7 +50,18 @@ public:
  std::uint64_t unk180,unk188;
  float power,speedMult,range,livingTime,weaponDamage,transparency,explosionTimer;
  std::uint32_t unk1AC; float unk1B0,unk1B4; void* weaponSource; void* ammoSource;
- float distanceMoved; std::uint32_t unk1CC; float scale; std::uint32_t flags;
+ float distanceMoved; std::uint32_t unk1CC; float scale;
+ union {
+  std::uint32_t flags;
+  struct {
+   std::uint32_t flag0 : 1;
+   std::uint32_t flag1 : 1;
+   std::uint32_t flag2 : 1;
+   std::uint32_t flag3 : 1;
+   std::uint32_t flag4 : 1;
+   std::uint32_t flag5 : 1;
+  };
+ };
  bool unk1D8,unk1D9;
 };
 static_assert(sizeof(Projectile)==0x1E0,"AE projectile size");
