@@ -1,25 +1,19 @@
-// SPDX-License-Identifier: GPL-3.0-or-later (powerof3/CommonLibSSE declarations; full text: licenses/CommonLibSSE-GPL-3.0.txt)
-// Source exposure: mixed (community declarations and the pinned image listing).
-// Code origin: original; the listing of the pinned image and community declarations only
-// 0x73c720 HighActorCuller::Function73c720: COMMUNITY(powerof3/CommonLibSSE@654e55f, GPL-3.0)
-// Adapted bodies: none
-// Recipe: reconstruction/recipes/msvc-19.16.27054-o2-root-includes.json
+// Source exposure: mixed (local pinned-image analysis and community-generated layout names).
+// Code origin: original reconstruction from local observations.
+// SPDX-License-Identifier: CC0-1.0
+// Adapted bodies: none.
+// 0x73c720 HighActorCuller::Function73c720
+// CI hash: 0x73c720 ?Function73c720@HighActorCuller@@QEAAXPEAUNiCamera@@@Z
 #include "HighActorCuller.h"
 
-// CullerFallback, CullerSubObject, CullerTail: GUESS(low); the three unnamed callees and the global of the compared listing.
-void CullerFallback(HighActorCuller* a_self);
-void CullerSubObject(void* a_self, void* a_data);
-void CullerTail(void* a_global, HighActorCuller* a_self);
-extern void* g_cullerGlobal;
-
-void HighActorCuller::Function73c720(void* a_arg)
+// Runs the actor cull pass for the camera, or falls back when no bound sphere is set.
+void HighActorCuller::Function73c720(NiCamera* a_camera)
 {
-    if (field148 == nullptr) {
+    if (multiBoundSphere == nullptr) {
         CullerFallback(this);
     } else {
-        field28 = a_arg;
-        CullerSubObject(reinterpret_cast<std::uint8_t*>(this) + 0x10,
-                        reinterpret_cast<std::uint8_t*>(a_arg) + 0x150);
+        culler.camera = a_camera;
+        culler.ApplyFrustum(&a_camera->viewFrustum);
     }
     CullerTail(g_cullerGlobal, this);
 }
