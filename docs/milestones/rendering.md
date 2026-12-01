@@ -145,16 +145,16 @@ The PR bot refreshes this block and the tracking and task issue bodies during ho
 
 <!-- inventory:start -->
 
-Build `sse-steam-1-7-104`. The published queue lists 18868 of 18868 ready functions. Matched functions come from `data/progress.json`, and functions under 27 open claim issues are counted as claimed.
+Build `sse-steam-1-7-104`. The published queue lists 18868 of 18868 ready functions. Matched functions come from `data/progress.json`, and functions under 26 open claim issues are counted as claimed.
 
 | Workstream | Known | Matched | Matched % | Claimed | Ready | Waiting | Unlisted | Open bytes |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
 | A: Foundation | 418 | 178 | 42.6% | 1 | 56 | 183 | 0 | 63813 |
 | B: Shaders and materials | 454 | 237 | 52.2% | 0 | 39 | 178 | 0 | 89698 |
-| C: Batching, passes, camera, culling | 332 | 235 | 70.8% | 51 | 2 | 44 | 0 | 39564 |
+| C: Batching, passes, camera, culling | 332 | 255 | 76.8% | 0 | 15 | 62 | 0 | 48422 |
 | D: Image space, sky, water system | 740 | 651 | 88.0% | 1 | 12 | 76 | 0 | 64511 |
 | E: Shadows | 133 | 106 | 79.7% | 0 | 0 | 27 | 0 | 42637 |
-| **Total A-E** | 2077 | 1407 | 67.7% | 53 | 109 | 508 | 0 | 300223 |
+| **Total A-E** | 2077 | 1427 | 68.7% | 2 | 122 | 526 | 0 | 309081 |
 | Adjacent, not assigned | 1016 | 525 | 51.7% | 9 | 84 | 398 | 0 | 161674 |
 
 Known counts functions named in the CrashLogger tables or `data/progress.json`. Ready counts available functions in the published queue. Waiting covers give-ups, functions of unknown size and functions absent from the portion of the queue with complete coverage. Unlisted marks unknown readiness when the queue has incomplete coverage or is unavailable. Open bytes sum the sizes of the Ready, Waiting and Unlisted functions.
@@ -290,35 +290,33 @@ Scope: render passes, batch renderer, accumulators, camera, frustum, culling, po
 
 | Group | Known | Matched | Claimed | Ready | Waiting | Unlisted | Main blocker | Unit area |
 |---|---:|---:|---:|---:|---:|---:|---|---|
-| C1 Render passes, batch renderer, accumulators | 127 | 92 | 19 | 0 | 16 | 0 | absent from the ready queue (16) | bsshader |
-| C2 Camera, frustum, culling, occlusion and portals | 205 | 143 | 32 | 2 | 28 | 0 | absent from the ready queue (28) | gamebryo |
+| C1 Render passes, batch renderer, accumulators | 127 | 98 | 0 | 1 | 28 | 0 | absent from the ready queue (28) | bsshader |
+| C2 Camera, frustum, culling, occlusion and portals | 205 | 157 | 0 | 14 | 34 | 0 | absent from the ready queue (34) | gamebryo |
 
 <details><summary>Classes of workstream C with unmatched functions</summary>
 
 | Class | Group | Known | Matched | Claimed | Ready | Waiting | Unlisted | Sibling names not placed |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| BSShaderAccumulator | C1 | 48 | 37 | 1 | 0 | 10 | 0 | 145 |
-| BSBatchRenderer | C1 | 31 | 14 | 13 | 0 | 4 | 0 | 0 |
+| BSShaderAccumulator | C1 | 48 | 37 | 0 | 0 | 11 | 0 | 145 |
+| BSBatchRenderer | C1 | 31 | 18 | 0 | 1 | 12 | 0 | 0 |
 | NiAlphaAccumulator | C1 | 10 | 9 | 0 | 0 | 1 | 0 | 12 |
-| BSShaderProperty::RenderPassArray | C1 | 7 | 6 | 1 | 0 | 0 | 0 | 0 |
+| BSShaderProperty::RenderPassArray | C1 | 7 | 6 | 0 | 0 | 1 | 0 | 0 |
 | AccumulateSceneGraphNode | C1 | 1 | 0 | 0 | 0 | 1 | 0 | 0 |
-| BSAccumProcess | C1 | 1 | 0 | 1 | 0 | 0 | 0 | 0 |
-| BSRenderPassCache | C1 | 1 | 0 | 1 | 0 | 0 | 0 | 0 |
-| CullJob_SetupDeferredAppend | C1 | 1 | 0 | 1 | 0 | 0 | 0 | 0 |
-| DrainRenderPassDeferredFreeQueue | C1 | 1 | 0 | 1 | 0 | 0 | 0 | 0 |
-| BSCompoundFrustum | C2 | 29 | 17 | 7 | 1 | 4 | 0 | 0 |
-| BSCullingProcess | C2 | 25 | 16 | 6 | 0 | 3 | 0 | 0 |
+| CullJob_SetupDeferredAppend | C1 | 1 | 0 | 0 | 0 | 1 | 0 | 0 |
+| DrainRenderPassDeferredFreeQueue | C1 | 1 | 0 | 0 | 0 | 1 | 0 | 0 |
+| BSCompoundFrustum | C2 | 29 | 21 | 0 | 4 | 4 | 0 | 0 |
+| BSCullingProcess | C2 | 25 | 18 | 0 | 2 | 5 | 0 | 0 |
 | NiCamera | C2 | 25 | 16 | 0 | 0 | 9 | 0 | 36 |
-| BSOcclusionPlane | C2 | 17 | 14 | 1 | 1 | 1 | 0 | 30 |
+| BSOcclusionPlane | C2 | 17 | 14 | 0 | 1 | 2 | 0 | 30 |
 | BSOcclusionBox | C2 | 15 | 12 | 0 | 0 | 3 | 0 | 19 |
-| BSPortalGraph | C2 | 15 | 9 | 6 | 0 | 0 | 0 | 0 |
-| BSParabolicCullingProcess | C2 | 14 | 9 | 5 | 0 | 0 | 0 | 0 |
-| BSPortalGraphEntry | C2 | 12 | 9 | 2 | 0 | 1 | 0 | 19 |
-| BSCubeMapCamera | C2 | 7 | 4 | 1 | 0 | 2 | 0 | 11 |
-| BSGeometryListCullingProcess | C2 | 6 | 5 | 1 | 0 | 0 | 0 | 0 |
+| BSPortalGraph | C2 | 15 | 12 | 0 | 2 | 1 | 0 | 0 |
+| BSParabolicCullingProcess | C2 | 14 | 11 | 0 | 2 | 1 | 0 | 0 |
+| BSPortalGraphEntry | C2 | 12 | 9 | 0 | 2 | 1 | 0 | 19 |
+| BSCubeMapCamera | C2 | 7 | 5 | 0 | 0 | 2 | 0 | 11 |
+| BSGeometryListCullingProcess | C2 | 6 | 5 | 0 | 0 | 1 | 0 | 0 |
 | BSFrustumFOVController | C2 | 4 | 3 | 0 | 0 | 1 | 0 | 0 |
-| BSPortal | C2 | 4 | 2 | 1 | 0 | 1 | 0 | 0 |
-| HighActorCuller | C2 | 4 | 2 | 2 | 0 | 0 | 0 | 3 |
+| BSPortal | C2 | 4 | 3 | 0 | 0 | 1 | 0 | 0 |
+| HighActorCuller | C2 | 4 | 3 | 0 | 1 | 0 | 0 | 3 |
 | NiFrustumPlanes | C2 | 2 | 1 | 0 | 0 | 1 | 0 | 0 |
 | PruneFrustumPlanes | C2 | 1 | 0 | 0 | 0 | 1 | 0 | 0 |
 | SetupCullingJobManager | C2 | 1 | 0 | 0 | 0 | 1 | 0 | 0 |
@@ -603,7 +601,20 @@ Scope: listed for context, owned by the general rounds.
 
 | RVA | Name | Size | State | Callers unlocked |
 |---|---|---:|---|---:|
+| `0xff91e0` | BSCompoundFrustum::GetActivePlaneState | 66 | ready | 0 |
+| `0xff9230` | BSCompoundFrustum::SetActivePlaneState | 67 | ready | 0 |
+| `0x152b6d0` | BSCullingProcess::InitCullDescriptor | 68 | ready | 0 |
+| `0x1587090` | BSParabolicCullingProcess::TestBaseVisibility2 | 72 | ready | 0 |
+| `0xfda080` | BSPortalGraph::AddRoom | 171 | ready | 0 |
+| `0x15617f0` | BSBatchRenderer::ComputeAlphaGroupDepth | 175 | ready | 0 |
+| `0xfd95c0` | BSPortalGraphEntry::AddRoomToAccumList | 203 | ready | 0 |
+| `0x1587150` | BSParabolicCullingProcess::GetHemisphereMask | 222 | ready | 1 |
+| `0xfdacc0` | BSPortalGraph::RemoveByPointer | 228 | ready | 0 |
+| `0xfd97a0` | BSPortalGraphEntry::HasSharedRoomVisibility | 250 | ready | 0 |
+| `0xf049c0` | BSCullingProcess::CullNodeAgainstFrustum | 273 | ready | 0 |
+| `0xff7ae0` | BSCompoundFrustum::ProcessMultiBoundShape | 274 | ready | 0 |
 | `0xfe8770` | BSOcclusionPlane::UpdateCorners | 327 | ready | 3 |
+| `0x73c1e0` | HighActorCuller::~HighActorCuller | 347 | ready | 0 |
 | `0xff7790` | BSCompoundFrustum::Process | 552 | ready | 0 |
 
 **Workstream D entry points** (names are CrashLogger-derived, CRASHLOGGER_PDB(59818@2026.10.24))
