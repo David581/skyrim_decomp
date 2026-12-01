@@ -11,7 +11,7 @@ void BSParabolicCullingProcess::Process1(NiAVObject* object, std::uint32_t alpha
         const std::uint32_t objFlags = object->flags;
         if (TestBit(objFlags, 12) && !ignorePreprocess) {
             if (!TestBit(objFlags, 20)) {
-                object->OnVisible(this, alphaGroupIndex);
+                object->methods->OnVisible(object, this, alphaGroupIndex);
                 if (updateAccumulateFlag) {
                     object->flags |= kAccumulated;
                 }
@@ -24,7 +24,7 @@ void BSParabolicCullingProcess::Process1(NiAVObject* object, std::uint32_t alpha
         if (compoundFrustum && compoundFrustum->freeOp != 0 &&
             mode != BSCPCullingType::kIgnoreMultiBounds) {
             if (TestBit(objFlags, 11)) {
-                object->OnVisible(this, alphaGroupIndex);
+                object->methods->OnVisible(object, this, alphaGroupIndex);
                 if (updateAccumulateFlag) {
                     object->flags |= kAccumulated;
                 }
@@ -43,7 +43,7 @@ void BSParabolicCullingProcess::Process1(NiAVObject* object, std::uint32_t alpha
                 const std::uint32_t mask = GetHemisphereMask(&object->worldBound);
                 if (mask != 0 && frustum->Process(object)) {
                     alphaGroupStopIndex = mask;
-                    object->OnVisible(this, alphaGroupIndex);
+                    object->methods->OnVisible(object, this, alphaGroupIndex);
                     if (updateAccumulateFlag) {
                         object->flags |= kAccumulated;
                     }
@@ -57,7 +57,7 @@ void BSParabolicCullingProcess::Process1(NiAVObject* object, std::uint32_t alpha
         }
 
         if (TestBit(objFlags, 11)) {
-            object->OnVisible(this, alphaGroupIndex);
+            object->methods->OnVisible(object, this, alphaGroupIndex);
             if (updateAccumulateFlag) {
                 object->flags |= kAccumulated;
             }
@@ -69,7 +69,7 @@ void BSParabolicCullingProcess::Process1(NiAVObject* object, std::uint32_t alpha
     }
 
     if (mode == BSCPCullingType::kAllPass) {
-        object->OnVisible(this, alphaGroupIndex);
+        object->methods->OnVisible(object, this, alphaGroupIndex);
         if (updateAccumulateFlag) {
             object->flags |= kAccumulated;
         }

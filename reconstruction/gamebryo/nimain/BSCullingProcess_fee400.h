@@ -1,10 +1,9 @@
 // Source exposure: mixed (local pinned-image analysis and community PDB facts).
 // Code origin: original reconstruction from the contributor-owned image.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// BSCullingProcess, NiCullingProcess, FlushAlphaGroupQueue, AppendNonAccum, PopFreeQueueEntry, PushQueueEntry, NiFrustum, NiFrustumPlanes, NiPlane, NiPoint3, NiCamera, NiVisibleArray, NiAVObject, BSPortalGraphEntry, BSCompoundFrustum, BSCPCullingType: CRASHLOGGER_PDB(59818@2026.10.24)
-// useVirtualAppend, visibleSet, camera, frustum, planes, customCullPlanes, cameraRelatedUpdates, updateAccumulateFlag, ignorePreprocess, doCustomCullPlanes, enablePlaneOptimization, unk121, objectArray, cullQueue, roomSharedMap, portalGraphEntry, cullMode, compoundFrustum, cullModeStack, cullModeStackIndex, recurseToGeometry, isGroupingAlphas, unk301D6, alphaGroups, alphaGroupIndex, alphaGroupStopIndex: CRASHLOGGER_PDB(59818@2026.10.24)
+// BSCullingProcess, FlushAlphaGroupQueue, AppendNonAccum, PopFreeQueueEntry, PushQueueEntry, NiAVObject, alphaGroups, alphaGroupIndex: CRASHLOGGER_PDB(59818@2026.10.24)
 // IAllocatorFunctor, Allocate, Reallocate, Deallocate: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// AlphaGroupChunk, AlphaGroupQueue, AlphaGroupArray, AlphaGroupArrayAllocator, ArraySize, CullQueueEntry, CullQueueRing, CullQueue, RoomSharedMap, ObjectArray, MemoryManager, memoryManagerState, memoryManagerInstance, EnsureInitialized, AllocChunk, AppendIndex, vslot00: GUESS(low) STANDIN
+// CullingMethods, preceding, methods, AlphaGroupChunk, AlphaGroupQueue, AlphaGroupArray, AlphaGroupArrayAllocator, ArraySize, CullQueueEntry, CullQueueRing, activeQueue, freeQueue, MemoryManager, memoryManagerState, memoryManagerInstance, EnsureInitialized, AllocChunk, AppendIndex, unrecovered00008, unrecovered30160: GUESS(low) STANDIN
 #pragma once
 
 #include <cstddef>
@@ -18,40 +17,8 @@ struct MemoryManager {
 extern std::uint32_t memoryManagerState;
 extern MemoryManager memoryManagerInstance;
 
-struct NiPoint3 {
-    float x;
-    float y;
-    float z;
-};
-
-struct NiPlane {
-    NiPoint3 normal;
-    float constant;
-};
-
-struct NiFrustum {
-    float fLeft;
-    float fRight;
-    float fTop;
-    float fBottom;
-    float fNear;
-    float fFar;
-    bool bOrtho;
-};
-
-struct NiFrustumPlanes {
-    NiPlane cullingPlanes[6];
-    std::uint32_t activePlanes;
-    std::uint32_t basePlaneStates;
-    std::uint32_t unk68;
-    std::uint32_t unk6C;
-};
-
-struct NiVisibleArray;
-struct NiCamera;
 struct NiAVObject;
-struct BSPortalGraphEntry;
-struct BSCompoundFrustum;
+struct BSCullingProcess;
 
 struct AlphaGroupChunk {
     NiAVObject* items[32];
@@ -159,14 +126,6 @@ struct AlphaGroupArray {
     }
 };
 
-struct ObjectArray {
-    NiAVObject** _data;
-    std::uint32_t _capacity;
-    std::uint32_t unk0C;
-    std::uint32_t _size;
-    std::uint32_t unk14;
-};
-
 struct CullQueueEntry {
     NiAVObject* object;
     int groupIndex;
@@ -183,82 +142,25 @@ struct CullQueueRing {
     std::uint32_t commitHead;
     std::uint32_t commitTail;
 };
+static_assert(sizeof(CullQueueRing) == 0x10010, "CullQueueRing size");
 
-struct CullQueue {
-    CullQueueEntry pool[4096];
-    CullQueueRing active;
-    CullQueueRing freeList;
+struct CullingMethods {
+    void* preceding[25];
+    void (*AppendNonAccum)(BSCullingProcess*, NiAVObject*, std::uint32_t);
 };
 
-struct RoomSharedMap {
-    std::uint64_t entries[6];
-};
-
-enum class BSCPCullingType : int {
-    kNormal = 0,
-    kAllPass = 1,
-    kAllFail = 2,
-    kIgnoreMultiBounds = 3,
-    kForceMultiBoundsNoUpdate = 4,
-};
-
-struct NiCullingProcess {
-    virtual void vslot00();
-    virtual void vslot01();
-    virtual void vslot02();
-    virtual void vslot03();
-    virtual void vslot04();
-    virtual void vslot05();
-    virtual void vslot06();
-    virtual void vslot07();
-    virtual void vslot08();
-    virtual void vslot09();
-    virtual void vslot10();
-    virtual void vslot11();
-    virtual void vslot12();
-    virtual void vslot13();
-    virtual void vslot14();
-    virtual void vslot15();
-    virtual void vslot16();
-    virtual void vslot17();
-    virtual void vslot18();
-    virtual void vslot19();
-    virtual void vslot20();
-    virtual ~NiCullingProcess();
-    virtual void vslot22();
-    virtual void vslot23();
-    virtual void vslot24();
-    virtual void AppendNonAccum(NiAVObject* object, std::uint32_t flags);
-
-    bool useVirtualAppend;
-    NiVisibleArray* visibleSet;
-    NiCamera* camera;
-    NiFrustum frustum;
-    NiFrustumPlanes planes;
-    NiFrustumPlanes customCullPlanes;
-    bool cameraRelatedUpdates;
-    bool updateAccumulateFlag;
-    bool ignorePreprocess;
-    bool doCustomCullPlanes;
-    bool enablePlaneOptimization;
-    std::uint8_t unk121;
-};
-
-struct BSCullingProcess : NiCullingProcess {
+struct BSCullingProcess {
     void FlushAlphaGroupQueue();
 
-    ObjectArray objectArray;
-    CullQueue cullQueue;
-    RoomSharedMap roomSharedMap;
-    BSPortalGraphEntry* portalGraphEntry;
-    BSCPCullingType cullMode;
-    BSCompoundFrustum* compoundFrustum;
-    BSCPCullingType cullModeStack[10];
-    std::uint32_t cullModeStackIndex;
-    bool recurseToGeometry;
-    bool isGroupingAlphas;
-    std::uint8_t unk301D6;
+    CullingMethods* methods;
+    std::uint8_t unrecovered00008[0x10138];
+    CullQueueRing activeQueue;
+    CullQueueRing freeQueue;
+    std::uint8_t unrecovered30160[0x78];
     AlphaGroupArray alphaGroups;
     int alphaGroupIndex;
-    std::uint32_t alphaGroupStopIndex;
 };
+static_assert(offsetof(BSCullingProcess, activeQueue) == 0x10140, "activeQueue offset");
+static_assert(offsetof(BSCullingProcess, freeQueue) == 0x20150, "freeQueue offset");
+static_assert(offsetof(BSCullingProcess, alphaGroups) == 0x301D8, "alphaGroups offset");
+static_assert(offsetof(BSCullingProcess, alphaGroupIndex) == 0x301F0, "alphaGroupIndex offset");

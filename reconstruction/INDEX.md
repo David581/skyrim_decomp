@@ -29533,6 +29533,7 @@ integrated source (`docs/verification.md`, "Stale acceptances and delta reviews"
 | `gamebryo/nimain/NiCamera_eef9a0` | `NiCamera::Functioneef9a0` (GUESS) | `sse-steam-1-7-104` / `0xeef9a0` / 268 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0xeef9a0.json` | matched | full | - |
 | `gamebryo/nimain/NiCamera` | `NiCamera::Functioneefac0` (GUESS) | `sse-steam-1-7-104` / `0xeefac0` / 15 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0xeefac0.json` | matched | full | - |
 | - | `Functionef04b0` (GUESS) | `sse-steam-1-7-104` / `0xef04b0` / 1206 | - | - | mapped | - | - |
+| `gamebryo/nimain/NiCamera_ef0df0` | `NiCamera::Functionef0df0` (GUESS) | `sse-steam-1-7-104` / `0xef0df0` / 437 | `o2-fpfast` | `reports/sse-steam-1-7-104/0xef0df0.json` | matched | full | - |
 | `gamebryo/nimain/NiCamera_ef1180` | `NiCamera::Functionef1180` (GUESS) | `sse-steam-1-7-104` / `0xef1180` / 380 | `o2-fpfast` | `reports/sse-steam-1-7-104/0xef1180.json` | matched | full | - |
 | `gamebryo/nimain/NiCamera` | `NiCamera::UpdateWorldData` (COMMUNITY) | `sse-steam-1-7-104` / `0xef1770` / 27 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0xef1770.json` | matched | full | open |
 | `gamebryo/nimain/NiCamera` | `NiCamera::UpdateWorldBound` (COMMUNITY) | `sse-steam-1-7-104` / `0xef1950` / 37 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0xef1950.json` | matched | full | open |
@@ -29717,6 +29718,7 @@ integrated source (`docs/verification.md`, "Stale acceptances and delta reviews"
 | `unmapped/leaves/TableStoreLeaff04720` | `TableStoreLeaff04720::~TableStoreLeaff04720` (GUESS) | `sse-steam-1-7-104` / `0xf04720` / 11 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0xf04720.json` | matched | family | open |
 | `unmapped/leaves/Leaff04840` | `Leaff04840::Invoke` (GUESS) | `sse-steam-1-7-104` / `0xf04840` / 3 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0xf04840.json` | matched | family | open |
 | `gamebryo/nimain/NiCullingProcess_f04850` | `NiCullingProcess::Functionf04850` (GUESS) | `sse-steam-1-7-104` / `0xf04850` / 76 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0xf04850.json` | matched | full | - |
+| `gamebryo/nimain/NiCullingProcess_f04ae0` | `NiCullingProcess::Functionf04ae0` (GUESS) | `sse-steam-1-7-104` / `0xf04ae0` / 408 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0xf04ae0.json` | matched | full | - |
 | - | `DeletingLeaff04c80::~DeletingLeaff04c80` (GUESS) | `sse-steam-1-7-104` / `0xf04c80` / 43 | - | - | mapped | - | - |
 | `unmapped/leaves/LeafAddressf04cb0` | `LeafAddressf04cb0::Address` (GUESS) | `sse-steam-1-7-104` / `0xf04cb0` / 8 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0xf04cb0.json` | matched | family | open |
 | `gamebryo/niparticle/NiParticles` | `NiParticles::RegisterStreamables` (COMMUNITY) | `sse-steam-1-7-104` / `0xf05220` / 53 | `msvc-19.16.27054-o2-root-includes` | `reports/sse-steam-1-7-104/0xf05220.json` | matched | full | - |
@@ -31943,9 +31945,12 @@ integrated source (`docs/verification.md`, "Stale acceptances and delta reviews"
 | `bscore/MapView_fed360` | `Functionfed360` (GUESS) | `sse-steam-1-7-104` / `0xfed360` / 163 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0xfed360.json` | matched | full | - |
 | `bscore/MapView_fed410` | `Functionfed410` (GUESS) | `sse-steam-1-7-104` / `0xfed410` / 163 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0xfed410.json` | matched | full | - |
 | `unmapped/leaves/Leaffed6d0` | `Leaffed6d0::Invoke` (GUESS) | `sse-steam-1-7-104` / `0xfed6d0` / 3 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0xfed6d0.json` | matched | family | open |
+| `gamebryo/nimain/BSCullingProcess_fed6e0` | `NiCullingProcess::Functionfed6e0` (GUESS) | `sse-steam-1-7-104` / `0xfed6e0` / 491 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0xfed6e0.json` | matched | full | - |
 | - | `Functionfeda70` (GUESS) | `sse-steam-1-7-104` / `0xfeda70` / 747 | - | - | mapped | - | - |
+| `gamebryo/nimain/BSCullingProcess_fedd70` | `BSCullingProcess::Functionfedd70` (GUESS) | `sse-steam-1-7-104` / `0xfedd70` / 463 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0xfedd70.json` | matched | full | - |
 | `gamebryo/nimain/BSCullingProcess_fedf50` | `BSCullingProcess::Functionfedf50` (GUESS) | `sse-steam-1-7-104` / `0xfedf50` / 106 | `msvc-19.16.27054-o2-root-includes` | `reports/sse-steam-1-7-104/0xfedf50.json` | matched | full | - |
 | `gamebryo/nimain/BSCullingProcess_fedfc0` | `BSCullingProcess::Functionfedfc0` (GUESS) | `sse-steam-1-7-104` / `0xfedfc0` / 128 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0xfedfc0.json` | matched | full | - |
+| `gamebryo/nimain/BSCullingProcess_fee400` | `BSCullingProcess::Functionfee400` (GUESS) | `sse-steam-1-7-104` / `0xfee400` / 494 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0xfee400.json` | matched | full | - |
 | `gamebryo/nimain/BSCullingProcess_fee940` | `BSCullingProcess::Functionfee940` (GUESS) | `sse-steam-1-7-104` / `0xfee940` / 198 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0xfee940.json` | matched | full | - |
 | `gamebryo/nimain/BSCullingProcess_feea10` | `Functionfeea10` (GUESS) | `sse-steam-1-7-104` / `0xfeea10` / 26 | `msvc-19.16.27054-o2-root-includes` | `reports/sse-steam-1-7-104/0xfeea10.json` | matched | full | - |
 | `gamebryo/nimain/BSCullingProcess_feea30` | `BSCullingProcess::Functionfeea30` (GUESS) | `sse-steam-1-7-104` / `0xfeea30` / 21 | `msvc-19.16.27054-o2-root-includes` | `reports/sse-steam-1-7-104/0xfeea30.json` | matched | full | - |
@@ -37971,16 +37976,19 @@ integrated source (`docs/verification.md`, "Stale acceptances and delta reviews"
 | `bsshader/BSShaderAccumulator_151e940` | `BSShaderAccumulator::Function151e940` (GUESS) | `sse-steam-1-7-104` / `0x151e940` / 111 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x151e940.json` | matched | full | - |
 | `bsshader/BSShaderAccumulator_151e9c0` | `BSShaderAccumulator::Function151e9c0` (GUESS) | `sse-steam-1-7-104` / `0x151e9c0` / 465 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x151e9c0.json` | matched | full | - |
 | `bsshader/BSShaderAccumulator_151eba0` | `BSShaderAccumulator::Function151eba0` (GUESS) | `sse-steam-1-7-104` / `0x151eba0` / 98 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x151eba0.json` | matched | full | - |
+| `bsshader/BSShaderAccumulator_151ec10` | `BSShaderAccumulator::Function151ec10` (GUESS) | `sse-steam-1-7-104` / `0x151ec10` / 294 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x151ec10.json` | matched | full | - |
 | `bsshader/BSShaderAccumulator_151ed40` | `BSShaderAccumulator::Function151ed40` (GUESS) | `sse-steam-1-7-104` / `0x151ed40` / 128 | `msvc-19.16.27054-o2-root-includes` | `reports/sse-steam-1-7-104/0x151ed40.json` | matched | full | - |
 | `bsshader/BSShaderAccumulator_151edd0` | `BSShaderAccumulator::Function151edd0` (GUESS) | `sse-steam-1-7-104` / `0x151edd0` / 116 | `msvc-19.16.27054-o2-root-includes` | `reports/sse-steam-1-7-104/0x151edd0.json` | matched | full | - |
 | `bsshader/BSShaderAccumulator_151ee60` | `BSShaderAccumulator::sub` (GUESS) | `sse-steam-1-7-104` / `0x151ee60` / 40 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x151ee60.json` | matched | full | open |
 | `bsshader/BSShaderAccumulator_151ee90` | `BSShaderAccumulator::Function151ee90` (GUESS) | `sse-steam-1-7-104` / `0x151ee90` / 103 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x151ee90.json` | matched | full | - |
 | `contrib_bsshaderaccumulator/BSShaderAccumulator` | `BSShaderAccumulator::FinishAccumulatingPostResolveDepth` (COMMUNITY) | `sse-steam-1-7-104` / `0x151ef00` / 49 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x151ef00.json` | matched | full | - |
 | - | `BSShaderAccumulator::Function151f540` (GUESS) | `sse-steam-1-7-104` / `0x151f540` / 1581 | - | - | mapped | - | - |
+| `bsshader/BSShaderAccumulator_151fd60` | `BSShaderAccumulator::Function151fd60` (GUESS) | `sse-steam-1-7-104` / `0x151fd60` / 395 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x151fd60.json` | matched | full | - |
 | `bsshader/BSShaderAccumulator_151ff00` | `BSShaderAccumulator::Function151ff00` (GUESS) | `sse-steam-1-7-104` / `0x151ff00` / 449 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x151ff00.json` | matched | full | - |
 | - | `Function15200d0` (GUESS) | `sse-steam-1-7-104` / `0x15200d0` / 1256 | - | - | mapped | - | - |
 | `bsshader/BSShaderAccumulator_15205c0` | `BSShaderAccumulator::Function15205c0` (GUESS) | `sse-steam-1-7-104` / `0x15205c0` / 50 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x15205c0.json` | matched | full | - |
 | `bsshader/BSShaderAccumulator_1520610` | `BSShaderAccumulator::Function1520610` (GUESS) | `sse-steam-1-7-104` / `0x1520610` / 136 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x1520610.json` | matched | full | - |
+| `bsshader/BSShaderAccumulator_15206a0` | `BSShaderAccumulator::Function15206a0` (GUESS) | `sse-steam-1-7-104` / `0x15206a0` / 386 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x15206a0.json` | matched | full | - |
 | `bsshader/BSShaderAccumulator_1520830` | `BSShaderAccumulator::Function1520830` (GUESS) | `sse-steam-1-7-104` / `0x1520830` / 187 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x1520830.json` | matched | full | - |
 | `bsshader/BSShaderAccumulator_1520900` | `BSShaderAccumulator::Function1520900` (GUESS) | `sse-steam-1-7-104` / `0x1520900` / 83 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x1520900.json` | matched | full | - |
 | `unmapped/leaves/Leaf1520960` | `Leaf1520960::Invoke` (GUESS) | `sse-steam-1-7-104` / `0x1520960` / 3 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x1520960.json` | matched | family | open |
@@ -37991,9 +37999,11 @@ integrated source (`docs/verification.md`, "Stale acceptances and delta reviews"
 | `bsshader/BSShaderAccumulator_1520cb0` | `BSShaderAccumulator::Function1520cb0` (GUESS) | `sse-steam-1-7-104` / `0x1520cb0` / 151 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x1520cb0.json` | matched | full | - |
 | `bsshader/BSShaderAccumulator` | `BSShaderAccumulator::StartGroupingAlphas` (COMMUNITY) | `sse-steam-1-7-104` / `0x1520d50` / 21 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x1520d50.json` | matched | label-only | checked |
 | `bsshader/BSShaderAccumulator_1520d70` | `BSShaderAccumulator::StopGroupingAlphas` (COMMUNITY) | `sse-steam-1-7-104` / `0x1520d70` / 12 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x1520d70.json` | matched | full | - |
+| `bsshader/BSShaderAccumulator_1520db0` | `BSShaderAccumulator::Function1520db0` (GUESS) | `sse-steam-1-7-104` / `0x1520db0` / 438 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x1520db0.json` | matched | full | - |
 | `bsshader/BSShaderAccumulator_15210e0` | `BSShaderAccumulator::Function15210e0` (GUESS) | `sse-steam-1-7-104` / `0x15210e0` / 96 | `msvc-19.16.27054-o2-root-includes` | `reports/sse-steam-1-7-104/0x15210e0.json` | matched | full | - |
 | `bsshader/BSShaderAccumulator` | `BSShaderAccumulator::ClearRenderPasses` (CRASHLOGGER_PDB) | `sse-steam-1-7-104` / `0x1521150` / 14 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x1521150.json` | matched | label-only | checked |
 | `bsshader/BSShaderAccumulator` | `BSShaderAccumulator::Function1521170` (GUESS) | `sse-steam-1-7-104` / `0x1521170` / 13 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x1521170.json` | matched | label-only | checked |
+| `bsshader/BSShaderAccumulator_1521190` | `BSShaderAccumulator::Function1521190` (GUESS) | `sse-steam-1-7-104` / `0x1521190` / 313 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x1521190.json` | matched | full | - |
 | `bsshader/BSShaderAccumulator_15212d0` | `BSShaderAccumulator::Function15212d0` (GUESS) | `sse-steam-1-7-104` / `0x15212d0` / 135 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x15212d0.json` | matched | full | - |
 | `bsshader/BSShaderAccumulator_1521360` | `BSShaderAccumulator::Function1521360` (GUESS) | `sse-steam-1-7-104` / `0x1521360` / 76 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x1521360.json` | matched | full | - |
 | `bsshader/BSShaderAccumulator` | `BSShaderAccumulator::Function15213e0` (GUESS) | `sse-steam-1-7-104` / `0x15213e0` / 19 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x15213e0.json` | matched | label-only | checked |
@@ -38134,7 +38144,7 @@ integrated source (`docs/verification.md`, "Stale acceptances and delta reviews"
 | `gamebryo/nimain/FreeFunction_152bad0` | `Function152bad0` (GUESS) | `sse-steam-1-7-104` / `0x152bad0` / 101 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x152bad0.json` | matched | full | - |
 | `skyrim_shared/extradata/Owner152bb40` | `Function152bb40` (GUESS) | `sse-steam-1-7-104` / `0x152bb40` / 9 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x152bb40.json` | matched | full | - |
 | `gamebryo/nimain/FreeFunction_152bb50` | `Function152bb50` (GUESS) | `sse-steam-1-7-104` / `0x152bb50` / 101 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x152bb50.json` | matched | full | - |
-| - | `Function152be10` (GUESS) | `sse-steam-1-7-104` / `0x152be10` / 479 | - | - | mapped | - | - |
+| `gamebryo/nimain/BSCullingProcess_152be10` | `Function152be10` (GUESS) | `sse-steam-1-7-104` / `0x152be10` / 479 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x152be10.json` | matched | full | - |
 | - | `Function152c280` (GUESS) | `sse-steam-1-7-104` / `0x152c280` / 219 | - | - | mapped | - | - |
 | `bsshader/BSWaterShaderProperty` | `BSWaterShaderProperty::LinkObject` (COMMUNITY) | `sse-steam-1-7-104` / `0x152c370` / 123 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x152c370.json` | matched | full | open |
 | `unmapped/leaves/LeafForward152c400` | `LeafForward152c400::Forward` (GUESS) | `sse-steam-1-7-104` / `0x152c400` / 5 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x152c400.json` | matched | family | open |
@@ -38193,6 +38203,7 @@ integrated source (`docs/verification.md`, "Stale acceptances and delta reviews"
 | `unmapped/leaves/LeafAddress1537410` | `LeafAddress1537410::Address` (GUESS) | `sse-steam-1-7-104` / `0x1537410` / 8 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x1537410.json` | matched | family | open |
 | - | `NiCamera::CalculateAndDrawShadowCasterLights` (COMMUNITY) | `sse-steam-1-7-104` / `0x1537fd0` / 1111 | - | - | mapped | - | - |
 | `unmapped/support/FreeFunction_1538430` | `Function1538430` (GUESS) | `sse-steam-1-7-104` / `0x1538430` / 604 | `msvc-19.16.27054-o2-root-includes` | `reports/sse-steam-1-7-104/0x1538430.json` | matched | full | - |
+| `bsshader/FreeFunction_15386a0` | `Function15386a0` (GUESS) | `sse-steam-1-7-104` / `0x15386a0` / 385 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x15386a0.json` | matched | full | - |
 | `skyrim/magic/Owner1538830` | `Function1538830` (GUESS) | `sse-steam-1-7-104` / `0x1538830` / 27 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x1538830.json` | matched | full | - |
 | `bsshader/ShadowSceneNode_R5B2CasterReset` | `ResetCalculatedShadowCasterLights` (COMMUNITY) | `sse-steam-1-7-104` / `0x1538860` / 328 | `msvc-19.16.27054-o2-root-includes` | `reports/sse-steam-1-7-104/0x1538860.json` | matched | full | - |
 | - | `CalculateActiveShadowCasterLights` (COMMUNITY) | `sse-steam-1-7-104` / `0x15389b0` / 1354 | - | - | mapped | - | - |
@@ -38677,7 +38688,9 @@ integrated source (`docs/verification.md`, "Stale acceptances and delta reviews"
 | `unmapped/leaves/ReturnLeaf1586690` | `ReturnLeaf1586690::Invoke` (GUESS) | `sse-steam-1-7-104` / `0x1586690` / 3 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x1586690.json` | matched | family | open |
 | `unmapped/leaves/Leaf15866a0` | `Leaf15866a0::Invoke` (GUESS) | `sse-steam-1-7-104` / `0x15866a0` / 3 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x15866a0.json` | matched | family | open |
 | `bsshader/BSImagespaceShaderWaterFlow_1586860` | `BSImagespaceShaderWaterFlow::Function1586860` (GUESS) | `sse-steam-1-7-104` / `0x1586860` / 122 | `msvc-19.16.27054-o2-root-includes` | `reports/sse-steam-1-7-104/0x1586860.json` | matched | full | - |
+| `gamebryo/nimain/BSParabolicCullingProcess_15868e0` | `Function15868e0` (GUESS) | `sse-steam-1-7-104` / `0x15868e0` / 139 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x15868e0.json` | matched | full | - |
 | `gamebryo/nimain/BSParabolicCullingProcess_1586980` | `BSParabolicCullingProcess::Function1586980` (GUESS) | `sse-steam-1-7-104` / `0x1586980` / 116 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x1586980.json` | matched | full | - |
+| `gamebryo/nimain/BSParabolicCullingProcess_1586a00` | `BSParabolicCullingProcess::Function1586a00` (GUESS) | `sse-steam-1-7-104` / `0x1586a00` / 491 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x1586a00.json` | matched | full | - |
 | `gamebryo/nimain/BSParabolicCullingProcess_1586c00` | `BSParabolicCullingProcess::Function1586c00` (GUESS) | `sse-steam-1-7-104` / `0x1586c00` / 123 | `msvc-19.16.27054-o2-root-includes` | `reports/sse-steam-1-7-104/0x1586c00.json` | matched | full | - |
 | `gamebryo/nimain/BSParabolicCullingProcess_1586c90` | `BSParabolicCullingProcess::Function1586c90` (GUESS) | `sse-steam-1-7-104` / `0x1586c90` / 223 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x1586c90.json` | matched | full | - |
 | `gamebryo/nimain/Owner1586d80` | `BSParabolicCullingProcess::Function1586d80` (GUESS) | `sse-steam-1-7-104` / `0x1586d80` / 59 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x1586d80.json` | matched | full | - |

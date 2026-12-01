@@ -25,7 +25,7 @@ void BSCullingProcess::Process2(NiCamera* camera, NiAVObject* scene, NiVisibleAr
     }
 
     if (!recurse) {
-        Process1(scene, 0xFFFFFFFFu);
+        methods->Process1(this, scene, 0xFFFFFFFFu);
     } else {
         scene->CullGeometry(this, 0xFFFFFFFFu);
     }
