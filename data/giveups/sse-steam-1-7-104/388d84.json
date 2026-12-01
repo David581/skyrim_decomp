@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x388d84",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "One draft as a member of a two-base class with virtual destructors; compare reported size 34 against target 9.",
+        "Pointer downcast in a static member gave a null check and 21 bytes instead of 9.",
+        "Reference downcast still gave the null check. Adding an assume of non-null fixed the size to 9 bytes."
+      ],
+      "still_differs": "Size now matches. The first instruction is encoded as an add of minus 0x20 to the register. The target encodes it as a subtract of 0x20, so the bytes differ from offset 2.",
+      "suspected_cause": "The target is probably a compiler-generated secondary-vtable destructor thunk, and it cannot be written as a plain function with the subtract encoding.",
+      "model": "claude-haiku-5-5+claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

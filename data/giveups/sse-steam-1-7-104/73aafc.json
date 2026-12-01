@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x73aafc",
+  "records": [
+    {
+      "category": "other",
+      "tried": [
+        "Cast this to integer, subtract 0xE0, cast back to the class, then tail call; compiler emitted add of negative 0xE0 bytes).",
+        "Subtract 0xE0 on a byte pointer, cast to the class, then tail call; same add form, still bytes."
+      ],
+      "still_differs": "comparator result: code-byte-mismatch",
+      "suspected_cause": "not identified by the automated drafts",
+      "model": "claude-haiku-5-5+claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

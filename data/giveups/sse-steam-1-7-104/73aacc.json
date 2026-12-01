@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x73aacc",
+  "records": [
+    {
+      "category": "other",
+      "tried": [
+        "Adjusted pointer via a byte-pointer cast: same length, first difference at byte 2 of the adjust instruction.",
+        "Same adjustment via an integer cast: still the wrong adjust form at byte 2; aligned bytes stayed at 5 of 12.",
+        "Direct return through the adjusted pointer: still the add-of-negative form, aligned bytes unchanged at 5 of 12.",
+        "Static member taking the interface by reference, downcast to Character, tail call: gave a null check (test, cmove), 24 bytes.",
+        "Marked Character final: same null-guarded downcast.",
+        "Made the callee a static taking Character by reference: still 24 bytes."
+      ],
+      "still_differs": "Target is a bare subtract of the base offset then a tail jump. Every candidate adds a null guard on the base-to-derived conversion (move, zero, add, test, conditional move) before the jump, so the size is 24 against 12.",
+      "suspected_cause": "The compiler guards the derived-from-secondary-base adjustment against null. The real thunk is probably a compiler-generated adjustor or a member of the secondary base's class that source cannot reproduce through a Character member.",
+      "model": "claude-haiku-5-5+claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

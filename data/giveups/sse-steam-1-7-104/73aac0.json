@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x73aac0",
+  "records": [
+    {
+      "category": "other",
+      "tried": [
+        "Pointer downcast from this inside a member function; candidate gets an extra null-guarded adjustment, 24 bytes against 12.",
+        "Reference downcast from this inside a member function; the null test is still emitted, 24 bytes.",
+        "Static member taking the object by reference; same null test and 24 bytes, decorated name changed.",
+        "Downcast to the primary class by pointer: adds a null test (6 instructions instead of 2).",
+        "Downcast by reference and pass a reference to the callee: same null test, still 24 bytes."
+      ],
+      "still_differs": "Target is a plain subtract of 0xa0 from the first argument, then a tail jump to the primary destructor. The candidate copies the argument, tests it for null and conditionally moves before the tail jump.",
+      "suspected_cause": "The compiler emits a null guard on a derived-from-secondary-base downcast; the original is probably a real adjustor thunk produced by a virtual destructor in a multi-base class, not a hand-written cast.",
+      "model": "claude-haiku-5-5+claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

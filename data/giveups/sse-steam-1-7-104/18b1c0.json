@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x18b1c0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "First draft loaded the rhs operand first: 23 bytes, 6 matching bytes.",
+        "Operand order fixed, flag set in branch: 23 bytes, 14 matching bytes.",
+        "Ternary form for the second compare, bool return: 23 bytes, 14 matching bytes, no gain.",
+        "Unsigned return type with ternary: 28 bytes, 16 matching bytes.",
+        "Return type uint32 with a bool-zero local gave a size mismatch; the best earlier score was 16 matching bytes.",
+        "Return type bool with a ternary gave a 23 byte result using a set-if-not-equal. The target is 37 bytes.",
+        "Return type uint8 with a zeroed byte local and a ternary on the second compare. It still failed with a size mismatch."
+      ],
+      "still_differs": "The target zeroes a byte register first, then makes a one-byte early return of 1 for the unique ID mismatch. For the base ID it uses a conditional move that selects between the zeroed byte and the constant 1. The candidate folds this into a plain set-if-not-equal, so it is shorter.",
+      "suspected_cause": "The original probably kept the zero value as a separate variable that the optimizer could not fold. The return type or the source expression is likely different, for example a small struct or an int-typed local converted to a byte.",
+      "model": "claude-haiku-5-5+claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

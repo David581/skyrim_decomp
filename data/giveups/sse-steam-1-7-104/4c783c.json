@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x4c783c",
+  "records": [
+    {
+      "category": "other",
+      "tried": [
+        "Pointer downcast to the owning class, then destructor call. Compiler added a null test and conditional move: 21 bytes against 9.",
+        "Same with a reference parameter and reference downcast. Still 21 bytes with the same null test.",
+        "Reference cast to owner class gave a null check and 21 bytes; the size mismatch.",
+        "Same cast with an assume of non-null gave 9 bytes, but the adjust is an add of minus 0x20, not a subtract.",
+        "Integer subtraction of the first base size then a member call gave the same add-negative encoding."
+      ],
+      "still_differs": "Only the first instruction's encoding differs. The target subtracts 0x20 from the pointer, and the candidate adds minus 0x20. The tail jump to the callee matches in shape and size.",
+      "suspected_cause": "The target looks like a compiler-generated this-adjusting thunk for a secondary-base virtual override, which uses the subtract form. Ordinary source pointer arithmetic gives the add form.",
+      "model": "claude-haiku-5-5+claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

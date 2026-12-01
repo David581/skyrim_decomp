@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x73aad8",
+  "records": [
+    {
+      "category": "other",
+      "tried": [
+        "Subtracting the offset from an integer-cast pointer compiled to an addition of a negative constant; mismatch at the second byte.",
+        "Subtracting the offset from a byte pointer gave the same addition and mismatch.",
+        "In-place subtraction on a byte pointer also gave the same addition and mismatch.",
+        "Pointer base-to-derived cast gave a null check, six instructions instead of two.",
+        "Reference parameter instead of pointer gave the same null check and still six instructions.",
+        "Byte-pointer subtraction (earlier draft) gave an add of a negative offset instead of a subtract."
+      ],
+      "still_differs": "The target is two instructions: subtract 0xC0 from the first argument, then a tail jump to 0x73abc0. Every spelling tried emits either an add of -0xC0 or a null-checked base-to-derived conversion with a conditional move.",
+      "suspected_cause": "It is probably a compiler-generated adjustor thunk for a secondary-base virtual destructor override. That needs the full base set, a vtable and a constructor in the unit (cookbook rule 25) and binding of the thunk's decorated name, which I did not attempt.",
+      "model": "claude-haiku-5-5+claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x4b8590",
+  "records": [
+    {
+      "category": "eh-frame",
+      "tried": [
+        "Member function storing the concrete vtable, calling the helper with zero, then storing the base vtable. One compare: 42 bytes, target 52.",
+        "A plain function that stores the vtable pointers directly gave 42 bytes, with no exception-state slot.",
+        "A derived destructor with an empty inline base destructor gave 51 bytes. Every instruction matched except one missing nop after the call.",
+        "The same destructor marked noexcept(false) gave 56 bytes, which is further off."
+      ],
+      "still_differs": "The target has a single padding nop between the helper call and the base vtable store. The best candidate omits it and is 51 bytes against 52. The prologue, the -2 slot, the helper call and both vtable stores all match.",
+      "suspected_cause": "The target has a cleanup-state boundary right after the call, probably from a base or member object with a destructor that the draft doesn't model. The draft's source shape for that state is not known.",
+      "model": "claude-haiku-5-5+claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

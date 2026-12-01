@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x191710",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Single chained equality test with one early false return; compiled to 45 bytes against 39, with an extra branch after each float compare.",
+        "Separate early return per component using not-equal tests; still 45 bytes, same extra branch after each float compare.",
+        "Comparisons written with not-equal and early returns, and with the component values read into locals first. The size was 45 bytes against 39.",
+        "Added the fast floating-point recipe line. The size then matched at 39 bytes, but the loads and compare operand order were swapped.",
+        "Single combined equality expression with the fast floating-point recipe. The left and right operands were still swapped.",
+        "Locals plus separate early returns with the fast floating-point recipe. This still differs from the first instruction on."
+      ],
+      "still_differs": "The target loads the y and z components of the second argument into registers before the first branch. It also loads the second argument's x first and compares it against memory from the first. The candidate loads from the first argument and does the compares one at a time.",
+      "suspected_cause": "The operand roles are probably the reverse of what I wrote, or the equality is a helper or operator taking its arguments in the other order, which would change both the load order and the scheduling.",
+      "model": "claude-haiku-5-5+claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}
