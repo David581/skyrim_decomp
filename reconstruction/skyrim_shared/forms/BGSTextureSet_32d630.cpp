@@ -1,19 +1,19 @@
-// Source exposure: mixed (pinned image listing; CrashLogger PDB names and layout).
-// Code origin: original, from the pinned image listing; names also from the CrashLogger PDB.
+// Source exposure: mixed (pinned image listing; CrashLogger PDB names and layout; community source).
+// Code origin: original, from the pinned image listing; class and member names from CrashLogger PDB and CommonLibSSE-NG.
+// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // 0x32d630 BGSTextureSet::GetTESTexture
+// CI hash: 0x32d630 ?GetTESTexture@BGSTextureSet@@QEAAPEAVTESTexture@@H@Z
 // Adapted bodies: none
 #include "BGSTextureSet_32d630.h"
 
-#include <cstddef>
-
-// Returns the texture slot for a_index, or null when the index is outside 0..7.
-// Owner: this is a member of BGSTextureSet, the class the CrashLogger PDB names for this
-// address; the eight 16-byte slots match the PDB's 128-byte textures array. The PDB
-// prototype (void, no index) does not match the bytes, which return a pointer.
-BGSTextureSetSlot* BGSTextureSet::GetTESTexture(int a_index)
+// Returns a pointer to textures[a_index] when a_index < 8, or nullptr when a_index >= 8
+// (signed upper-bound check only; negative indices are not excluded). The CrashLogger PDB
+// prototype (void, no parameters) is a placeholder stub and disagrees with the index parameter
+// and returned texture pointer.
+TESTexture* BGSTextureSet::GetTESTexture(int a_index)
 {
     if (a_index < 8) {
-        return &entries[static_cast<std::ptrdiff_t>(a_index) + 4];
+        return &textures[a_index];
     }
     return nullptr;
 }

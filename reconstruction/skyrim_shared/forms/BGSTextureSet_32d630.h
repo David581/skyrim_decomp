@@ -1,26 +1,38 @@
-// Source exposure: mixed (pinned image listing; CrashLogger PDB names and layout).
-// Code origin: original, from the pinned image listing; names also from the CrashLogger PDB.
+// Source exposure: mixed (pinned image listing; CrashLogger PDB names and layout; community source).
+// Code origin: original, from the pinned image listing; class and member names from CrashLogger PDB and CommonLibSSE-NG.
+// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // BGSTextureSet, GetTESTexture: CRASHLOGGER_PDB(59818@2026.10.24)
-// BGSTextureSetSlot, entries, unkC0, lo, hi: GUESS(low)
+// TESTexture, textures: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// unk00, unk08, unk10, unk18, unk20, unk28, unk30, unk38, unkC0: GUESS(low)
 #pragma once
 
 #include <cstddef>
 #include <cstdint>
 
-struct BGSTextureSetSlot
+class TESTexture
 {
-    std::uint64_t lo;  // 00
-    std::uint64_t hi;  // 08
+public:
+    virtual ~TESTexture();
+
+    std::uint64_t unk08;  // 08
 };
-static_assert(sizeof(BGSTextureSetSlot) == 0x10, "BGSTextureSetSlot size");
+static_assert(sizeof(TESTexture) == 0x10, "TESTexture size");
 
 class BGSTextureSet
 {
 public:
-    BGSTextureSetSlot* GetTESTexture(int a_index);  // slots 4..11 hold the textures
+    TESTexture* GetTESTexture(int a_index);
 
-    BGSTextureSetSlot entries[12];                 // 00
-    std::uint8_t      unkC0[0x130 - 0xC0];         // C0
+    std::uint64_t unk00;                   // 00
+    std::uint64_t unk08;                   // 08
+    std::uint64_t unk10;                   // 10
+    std::uint64_t unk18;                   // 18
+    std::uint64_t unk20;                   // 20
+    std::uint64_t unk28;                   // 28
+    std::uint64_t unk30;                   // 30
+    std::uint64_t unk38;                   // 38
+    TESTexture    textures[8];             // 40
+    std::uint8_t  unkC0[0x130 - 0xC0];     // C0
 };
+static_assert(offsetof(BGSTextureSet, textures) == 0x40, "BGSTextureSet::textures offset");
 static_assert(sizeof(BGSTextureSet) == 0x130, "BGSTextureSet size");
-static_assert(offsetof(BGSTextureSet, entries) == 0x00, "BGSTextureSet::entries offset");
