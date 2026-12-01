@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x2f1090",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Tried aggregate init of local Point3 struct copy of position and field-by-field copy in x-z-y order with both parameter and member y rule 42 store ordering)."
+      ],
+      "still_differs": "Same 52 bytes and same 11 instructions and registers, but the store to the member y coordinate is scheduled after copying x and z into the stack temporary instead of first before loading x and z.",
+      "suspected_cause": "MSVC floats the independent loads of x and z above the store to member y because it knows the member fields do not alias.",
+      "model": "gemini-4-neon-low",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

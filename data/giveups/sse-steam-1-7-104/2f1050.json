@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x2f1050",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "tried aggregate initialization of the temporary point whole-struct copy bytes), member-by-member copy with y, z, x order and reading back position.x for th..."
+      ],
+      "still_differs": "all 11 instructions and registers match, but the compiler sinks the store to the object's x coordinate below the y and z loads and stack stores instead of emitting it immediately after the stack allocation",
+      "suspected_cause": "MSVC instruction scheduling reorders the independent member store past the loads of the y and z members when they are accessed directly in the same function body, likely requiring an inlined helper or different temporary construction to anchor the store first.",
+      "model": "gemini-4-neon-low",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

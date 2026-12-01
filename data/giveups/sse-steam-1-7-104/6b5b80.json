@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x6b5b80",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Tried secondary base class override at offset 0xC0 with rule 16 by-value bit-index helper, negated helper, bit-field member, and inverted mask helper; best..."
+      ],
+      "still_differs": "Target computes the adjusted owner pointer into the second scratch register at entry and reuses the first register for the pointer chain, and emits a byte negation before testing bit 0 of the shifted flag word; candidate keeps the base pointer in the first register until the tail call and omits the byte negation.",
+      "suspected_cause": "Candidate did not trigger eager this-pointer adjustment into the secondary register or preserve the negated low-byte flag test before the branch.",
+      "model": "gemini-4-neon-low",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}
