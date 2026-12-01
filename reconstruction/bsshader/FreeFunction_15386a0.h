@@ -6,9 +6,8 @@
 // Sibling source: momusdigital/f3_decomp@f5bac1b5 src/bssystem/archive.cpp:7827 (NiRefObject::DecRefCount).
 // Sibling source: momusdigital/fnv_decomp@2b07cb3e src/bsmenu/debugtext_ob1_variant.cpp:1535 (NiPointer::~NiPointer).
 // SPDX-License-Identifier: CC0-1.0
-// FirstListAccumulationJob, CullDescriptor, SubmitCullResultsJob, FlushAlphaGroupQueueJob, BSCullingProcess, NiCullingProcess, NiFrustum, NiFrustumPlanes, NiPlane, NiPoint3, NiVisibleArray, BSCPCullingType, InitCullDescriptor, DispatchCullAndAccumulate, NiRefObject, NiCamera, NiAVObject, BSCompoundFrustum, BSPortalGraphEntry, BSPortalGraph, BSMultiBoundRoom, accumulator, unk08, camera, geometryListProcess, sceneRoot, lightData, renderTargetIndex, unk61, portalGraphEntry, compoundFrustum, portalGraph, multiBoundRoomAccumList, multiBoundRoomRoot, visibilityMap, visibleUnboundSpace, enableAccumulation, unk134, cellId: CRASHLOGGER_PDB(59818@2026.10.24)
-// useVirtualAppend, visibleSet, frustum, planes, customCullPlanes, cameraRelatedUpdates, updateAccumulateFlag, ignorePreprocess, doCustomCullPlanes, enablePlaneOptimization, unk121, objectArray, cullQueue, roomSharedMap, cullMode, cullModeStack, cullModeStackIndex, recurseToGeometry, isGroupingAlphas, unk301D6, alphaGroups, alphaGroupIndex, alphaGroupStopIndex, fLeft, fRight, fTop, fBottom, fNear, fFar, bOrtho, cullingPlanes, activePlanes, basePlaneStates, unk68, unk6C, normal, constant: CRASHLOGGER_PDB(59818@2026.10.24)
-// NiPointer, PortalGraphData, activeCullingProcess, defaultLightData, baseRenderTargetIndex, unk10, unk58, unk131, CullQueueEntry, CullQueueRing, CullQueue, RoomSharedMap, ArrayView, ScatterTableStorage, FrustumStorage, refCount, unk0C, unk14: GUESS(low)
+// FirstListAccumulationJob, CullDescriptor, SubmitCullResultsJob, FlushAlphaGroupQueueJob, BSCullingProcess, DispatchCullAndAccumulate, NiRefObject, NiCamera, NiAVObject, BSCompoundFrustum, BSPortalGraphEntry, accumulator, unk08, camera, geometryListProcess, sceneRoot, lightData, renderTargetIndex, unk61, portalGraphEntry, compoundFrustum: CRASHLOGGER_PDB(59818@2026.10.24)
+// NiPointer, PortalGraphData, activeCullingProcess, defaultLightData, baseRenderTargetIndex, unk10, unk58, unk131, refCount, unrecovered000, unrecovered018, unrecovered038, unrecovered050, unrecovered05C, unrecovered062, unrecovered30198: GUESS(low)
 #pragma once
 
 #include <cstddef>
@@ -67,35 +66,6 @@ public:
     T* ptr;
 };
 
-struct NiPoint3 {
-    float x;
-    float y;
-    float z;
-};
-
-struct NiPlane {
-    NiPoint3 normal;
-    float constant;
-};
-
-struct NiFrustum {
-    float fLeft;
-    float fRight;
-    float fTop;
-    float fBottom;
-    float fNear;
-    float fFar;
-    bool bOrtho;
-};
-
-struct NiFrustumPlanes {
-    NiPlane cullingPlanes[6];
-    std::uint32_t activePlanes;
-    std::uint32_t basePlaneStates;
-    std::uint32_t unk68;
-    std::uint32_t unk6C;
-};
-
 class NiCamera : public NiRefObject
 {
 };
@@ -104,118 +74,31 @@ class NiAVObject : public NiRefObject
 {
 };
 
-struct NiVisibleArray;
 struct BSCompoundFrustum;
-struct BSMultiBoundRoom;
-struct BSPortalGraph;
 
 struct PortalGraphData
 {
-    void* unrecovered000[11];
+    unsigned char unrecovered000[0x58];
     unsigned char unk58;
 };
+static_assert(offsetof(PortalGraphData, unk58) == 0x58, "unk58 offset");
 
-struct ArrayView {
-    void* data;
-    std::uint32_t capacity;
-    std::uint32_t unk0C;
-    std::uint32_t size;
-    std::uint32_t unk14;
-};
-
-struct ScatterTableStorage {
-    std::uint64_t words[6];
-};
-
-struct FrustumStorage {
-    ArrayView planes;
-    ArrayView functionOperators;
-    NiFrustumPlanes viewFrustum;
-    NiPoint3 viewPosition;
-    std::uint32_t unkAC;
-    NiCamera* camera;
-    std::uint32_t freePlane;
-    std::uint32_t freeOp;
-    std::uint32_t firstOp;
-    bool skipViewFrustum;
-    bool prethreaded;
-};
-
-struct BSPortalGraphEntry : NiRefObject
+struct BSPortalGraphEntry
 {
+    unsigned char unrecovered000[0x10];
     PortalGraphData* unk10;
-    ArrayView multiBoundRoomAccumList;
-    BSMultiBoundRoom* multiBoundRoomRoot;
-    ScatterTableStorage visibilityMap;
-    FrustumStorage compoundFrustum;
-    bool visibleUnboundSpace;
+    unsigned char unrecovered018[0x119];
     bool unk131;
-    std::uint32_t unk134;
-    std::uint32_t cellId;
 };
 static_assert(offsetof(BSPortalGraphEntry, unk10) == 0x10, "unk10 offset");
 static_assert(offsetof(BSPortalGraphEntry, unk131) == 0x131, "unk131 offset");
 
-struct CullQueueEntry {
-    NiAVObject* object;
-    int groupIndex;
-    std::uint32_t flags;
-};
-
-struct CullQueueRing {
-    CullQueueEntry* entries[8192];
-    std::uint32_t head;
-    std::uint32_t tail;
-    std::uint32_t commitHead;
-    std::uint32_t commitTail;
-};
-
-struct CullQueue {
-    CullQueueEntry pool[4096];
-    CullQueueRing active;
-    CullQueueRing freeList;
-};
-
-struct RoomSharedMap {
-    std::uint64_t words[6];
-};
-
-enum class BSCPCullingType : int {
-    kNormal = 0,
-};
-
-struct NiCullingProcess {
-    virtual ~NiCullingProcess();
-    bool useVirtualAppend;
-    NiVisibleArray* visibleSet;
-    NiCamera* camera;
-    NiFrustum frustum;
-    NiFrustumPlanes planes;
-    NiFrustumPlanes customCullPlanes;
-    bool cameraRelatedUpdates;
-    bool updateAccumulateFlag;
-    bool ignorePreprocess;
-    bool doCustomCullPlanes;
-    bool enablePlaneOptimization;
-    std::uint8_t unk121;
-};
-
-struct BSCullingProcess : NiCullingProcess
+struct BSCullingProcess
 {
-    ArrayView objectArray;
-    CullQueue cullQueue;
-    RoomSharedMap roomSharedMap;
+    unsigned char unrecovered000[0x30190];
     BSPortalGraphEntry* portalGraphEntry;
-    BSCPCullingType cullMode;
+    unsigned char unrecovered30198[0x8];
     BSCompoundFrustum* compoundFrustum;
-    BSCPCullingType cullModeStack[10];
-    std::uint32_t cullModeStackIndex;
-    bool recurseToGeometry;
-    bool isGroupingAlphas;
-    std::uint8_t unk301D6;
-    ArrayView alphaGroups;
-    int alphaGroupIndex;
-    std::uint32_t alphaGroupStopIndex;
 };
 static_assert(offsetof(BSCullingProcess, portalGraphEntry) == 0x30190, "portalGraphEntry offset");
 static_assert(offsetof(BSCullingProcess, compoundFrustum) == 0x301A0, "compoundFrustum offset");
@@ -227,22 +110,23 @@ struct CullDescriptor
     NiPointer<NiRefObject> accumulator;
     NiPointer<NiRefObject> unk08;
     NiPointer<NiCamera> camera;
-    void* unk18;
-    void* unk20;
-    void* unk28;
+    unsigned char unrecovered018[0x18];
     BSCullingProcess* geometryListProcess;
-    void* unk38;
+    unsigned char unrecovered038[0x8];
     NiPointer<NiAVObject> sceneRoot;
     void* lightData;
-    void* unk50;
+    unsigned char unrecovered050[0x8];
     int renderTargetIndex;
-    unsigned char ringSelect;
-    unsigned char unrecovered05D[3];
-    unsigned char unk60;
+    unsigned char unrecovered05C[0x5];
     bool unk61;
-    unsigned char unk62;
-    unsigned char unrecovered063[5];
+    unsigned char unrecovered062[0x6];
 };
+static_assert(offsetof(CullDescriptor, geometryListProcess) == 0x30, "geometryListProcess offset");
+static_assert(offsetof(CullDescriptor, sceneRoot) == 0x40, "sceneRoot offset");
+static_assert(offsetof(CullDescriptor, lightData) == 0x48, "lightData offset");
+static_assert(offsetof(CullDescriptor, renderTargetIndex) == 0x58, "renderTargetIndex offset");
+static_assert(offsetof(CullDescriptor, unk61) == 0x61, "unk61 offset");
+static_assert(sizeof(CullDescriptor) == 0x68, "CullDescriptor size");
 
 void SubmitCullResultsJob(CullDescriptor* descriptor);
 void FlushAlphaGroupQueueJob(CullDescriptor* descriptor);
@@ -250,5 +134,5 @@ void DispatchCullAndAccumulate(CullDescriptor* descriptor, unsigned int flag1, u
 void FirstListAccumulationJob(CullDescriptor* descriptor);
 
 extern BSCullingProcess** activeCullingProcess;
-extern int baseRenderTargetIndex;
 extern unsigned char defaultLightData;
+extern int baseRenderTargetIndex;

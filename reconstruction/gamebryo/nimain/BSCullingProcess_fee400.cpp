@@ -14,16 +14,16 @@ void BSCullingProcess::FlushAlphaGroupQueue()
 
     CullQueueEntry* entry;
     do {
-        entry = cullQueue.active.PopFreeQueueEntry();
+        entry = activeQueue.PopFreeQueueEntry();
         if (entry) {
             const int groupIndex = entry->groupIndex;
             if (groupIndex > -1) {
                 AlphaGroupQueue* queue = alphaGroups[static_cast<std::uint32_t>(groupIndex)];
                 queue->Push(entry->object);
-                cullQueue.freeList.PushQueueEntry(entry);
+                freeQueue.PushQueueEntry(entry);
             } else {
-                AppendNonAccum(entry->object, entry->flags);
-                cullQueue.freeList.PushQueueEntry(entry);
+                methods->AppendNonAccum(this, entry->object, entry->flags);
+                freeQueue.PushQueueEntry(entry);
             }
         }
     } while (entry != nullptr);

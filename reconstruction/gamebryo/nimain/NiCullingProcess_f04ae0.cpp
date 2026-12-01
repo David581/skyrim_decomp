@@ -9,7 +9,7 @@ void NiCullingProcess::Process1(NiAVObject* object, std::uint32_t alphaGroupInde
     const std::uint32_t objFlags = object->flags;
     if (TestBit(objFlags, 12) && !ignorePreprocess) {
         if (!TestBit(objFlags, 20)) {
-            object->OnVisible(this, alphaGroupIndex);
+            object->methods->OnVisible(object, this, alphaGroupIndex);
         }
         return;
     }
@@ -23,8 +23,7 @@ void NiCullingProcess::Process1(NiAVObject* object, std::uint32_t alphaGroupInde
 
             std::uint32_t planeIndex = 0;
             std::uint32_t bit = 1u;
-            // Rotate single-bit mask across the six frustum planes.
-            for (; planeIndex < 6; ++planeIndex, bit = _rotl(bit, 1)) {
+            for (; planeIndex < 6; ++planeIndex, bit = (bit << 1) | (bit >> 31)) {
                 if ((planes.activePlanes & bit) != 0) {
                     const NiPlane& plane = planes.cullingPlanes[planeIndex];
                     const float distance =
@@ -42,7 +41,7 @@ void NiCullingProcess::Process1(NiAVObject* object, std::uint32_t alphaGroupInde
             }
 
             if (planeIndex == 6) {
-                object->OnVisible(this, 0xFFFFFFFFu);
+                object->methods->OnVisible(object, this, 0xFFFFFFFFu);
                 if (updateAccumulateFlag) {
                     object->flags |= kAccumulated;
                 }
@@ -57,5 +56,5 @@ void NiCullingProcess::Process1(NiAVObject* object, std::uint32_t alphaGroupInde
         }
     }
 
-    object->OnVisible(this, alphaGroupIndex);
+    object->methods->OnVisible(object, this, alphaGroupIndex);
 }

@@ -1,47 +1,18 @@
 // Source exposure: mixed (local pinned-image analysis and community PDB facts).
 // Code origin: original reconstruction from the contributor-owned image.
-// BSCullingProcess, NiCullingProcess, NiFrustum, NiFrustumPlanes, NiPlane, NiPoint3, NiCamera, NiVisibleArray, NiAVObject, BSPortalGraphEntry, BSCompoundFrustum, BSCPCullingType: CRASHLOGGER_PDB(59818@2026.10.24)
-// useVirtualAppend, visibleSet, camera, frustum, planes, customCullPlanes, cameraRelatedUpdates, updateAccumulateFlag, ignorePreprocess, doCustomCullPlanes, enablePlaneOptimization, unk121, objectArray, cullQueue, roomSharedMap, portalGraphEntry, cullMode, compoundFrustum, cullModeStack, cullModeStackIndex, recurseToGeometry, isGroupingAlphas, unk301D6, alphaGroups, alphaGroupIndex, alphaGroupStopIndex: CRASHLOGGER_PDB(59818@2026.10.24)
-// ArrayHeapAllocator, ArrayBase, ObjectArray, AlphaGroupArray, CullQueueEntry, CullQueueRing, CullQueue, RoomSharedTable, RoomSharedMap, roomSharedSentinel: GUESS(low) STANDIN
+// BSCullingProcess, NiCullingProcess, NiVisibleArray, NiAVObject, BSPortalGraphEntry, BSCompoundFrustum: CRASHLOGGER_PDB(59818@2026.10.24)
+// objectArray, cullQueue, roomSharedMap, portalGraphEntry, compoundFrustum, cullModeStackIndex, recurseToGeometry, isGroupingAlphas, alphaGroups, alphaGroupIndex, alphaGroupStopIndex: CRASHLOGGER_PDB(59818@2026.10.24)
+// ArrayHeapAllocator, ArrayBase, ObjectArray, AlphaGroupArray, CullQueueEntry, CullQueueRing, CullQueue, RoomSharedTable, RoomSharedMap, roomSharedSentinel, unrecovered008, unrecovered30198, unrecovered301A8, unrecovered301D6: GUESS(low) STANDIN
 #pragma once
 
+#include <cstddef>
 #include <cstdint>
 #include <cstring>
 #include <intrin.h>
 
 extern "C" __declspec(dllimport) void __stdcall Sleep(unsigned long dwMilliseconds);
 
-struct NiPoint3 {
-    float x;
-    float y;
-    float z;
-};
-
-struct NiPlane {
-    NiPoint3 normal;
-    float constant;
-};
-
-struct NiFrustum {
-    float fLeft;
-    float fRight;
-    float fTop;
-    float fBottom;
-    float fNear;
-    float fFar;
-    bool bOrtho;
-};
-
-struct NiFrustumPlanes {
-    NiPlane cullingPlanes[6];
-    std::uint32_t activePlanes;
-    std::uint32_t basePlaneStates;
-    std::uint32_t unk68;
-    std::uint32_t unk6C;
-};
-
 struct NiVisibleArray;
-struct NiCamera;
 struct NiAVObject;
 struct BSPortalGraphEntry;
 struct BSCompoundFrustum;
@@ -50,27 +21,9 @@ struct NiCullingProcess {
     explicit NiCullingProcess(NiVisibleArray* visibleSet);
     virtual ~NiCullingProcess();
 
-    bool useVirtualAppend;
-    NiVisibleArray* visibleSet;
-    NiCamera* camera;
-    NiFrustum frustum;
-    NiFrustumPlanes planes;
-    NiFrustumPlanes customCullPlanes;
-    bool cameraRelatedUpdates;
-    bool updateAccumulateFlag;
-    bool ignorePreprocess;
-    bool doCustomCullPlanes;
-    bool enablePlaneOptimization;
-    std::uint8_t unk121;
+    std::uint8_t unrecovered008[0x120];
 };
-
-enum class BSCPCullingType : int {
-    kNormal = 0,
-    kAllPass = 1,
-    kAllFail = 2,
-    kIgnoreMultiBounds = 3,
-    kForceMultiBoundsNoUpdate = 4,
-};
+static_assert(sizeof(NiCullingProcess) == 0x128, "NiCullingProcess size");
 
 struct ArrayHeapAllocator {
     ArrayHeapAllocator();
@@ -191,6 +144,7 @@ struct RoomSharedMap {
 };
 
 struct BSCullingProcess : NiCullingProcess {
+    BSCullingProcess();
     explicit BSCullingProcess(NiVisibleArray* visibleSet);
     ~BSCullingProcess() override;
 
@@ -198,14 +152,19 @@ struct BSCullingProcess : NiCullingProcess {
     CullQueue cullQueue;
     RoomSharedMap roomSharedMap;
     BSPortalGraphEntry* portalGraphEntry;
-    BSCPCullingType cullMode;
+    std::uint8_t unrecovered30198[0x8];
     BSCompoundFrustum* compoundFrustum;
-    BSCPCullingType cullModeStack[10];
+    std::uint8_t unrecovered301A8[0x28];
     std::uint32_t cullModeStackIndex;
     bool recurseToGeometry;
     bool isGroupingAlphas;
-    std::uint8_t unk301D6;
+    std::uint8_t unrecovered301D6[0x2];
     AlphaGroupArray alphaGroups;
     int alphaGroupIndex;
     std::uint32_t alphaGroupStopIndex;
 };
+static_assert(offsetof(BSCullingProcess, portalGraphEntry) == 0x30190, "portalGraphEntry offset");
+static_assert(offsetof(BSCullingProcess, compoundFrustum) == 0x301A0, "compoundFrustum offset");
+static_assert(offsetof(BSCullingProcess, cullModeStackIndex) == 0x301D0, "cullModeStackIndex offset");
+static_assert(offsetof(BSCullingProcess, alphaGroups) == 0x301D8, "alphaGroups offset");
+static_assert(sizeof(BSCullingProcess) == 0x301F8, "BSCullingProcess size");

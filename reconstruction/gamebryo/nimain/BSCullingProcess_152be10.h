@@ -1,12 +1,14 @@
 // Source exposure: mixed (local pinned-image analysis and community PDB facts).
 // Code origin: original reconstruction from the contributor-owned image.
-// BSCullingProcess, BSParabolicCullingProcess, BSGeometryListCullingProcess, NiCullingProcess, SetupCullingProcess, UpdateLightPlanes, SetBackHemisphereAccumulator, SetFrustum, CullDescriptor, BSShaderAccumulator, NiCamera, NiAVObject, NiVisibleArray, NiFrustum, NiFrustumPlanes, NiPlane, NiPoint3, BSPortalGraphEntry, BSCompoundFrustum, BSCPCullingType: CRASHLOGGER_PDB(59818@2026.10.24)
-// useVirtualAppend, visibleSet, camera, frustum, planes, customCullPlanes, cameraRelatedUpdates, updateAccumulateFlag, ignorePreprocess, doCustomCullPlanes, enablePlaneOptimization, unk121, objectArray, cullQueue, roomSharedMap, portalGraphEntry, cullMode, compoundFrustum, cullModeStack, cullModeStackIndex, recurseToGeometry, isGroupingAlphas, unk301D6, alphaGroups, alphaGroupIndex, alphaGroupStopIndex: CRASHLOGGER_PDB(59818@2026.10.24)
-// accumulator, unk08, unk18, unk20, unk28, geometryListProcess, unk38, sceneRoot, lightData, renderTargetIndex, ringSelect, unk60, unk61, unk62, lightRadius: CRASHLOGGER_PDB(59818@2026.10.24)
-// BSTArrayHeapAllocator, BSTArray, CullQueueEntry, CullQueueRing, CullQueue, RoomSharedMap, unk5D, unk5E, unk5F: GUESS(low) STANDIN
+// BSCullingProcess, BSParabolicCullingProcess, BSGeometryListCullingProcess, SetupCullingProcess, UpdateLightPlanes, SetBackHemisphereAccumulator, SetFrustum, CullDescriptor, BSShaderAccumulator, NiCamera, NiFrustum, NiFrustumPlanes, NiPlane, NiPoint3, BSPortalGraphEntry, BSCompoundFrustum, BSCPCullingType: CRASHLOGGER_PDB(59818@2026.10.24)
+// camera, customCullPlanes, cameraRelatedUpdates, updateAccumulateFlag, ignorePreprocess, doCustomCullPlanes, unk121, portalGraphEntry, cullMode, compoundFrustum, accumulator, unk08, unk20, geometryListProcess, unk38, lightRadius, ringSelect, unk60, unk62: CRASHLOGGER_PDB(59818@2026.10.24)
+// unk5D, unk5E, unk5F, unrecovered000, unrecovered020, unrecovered040, unrecovered058, unrecovered061, unrecovered120, unrecovered122, unrecovered3019C: GUESS(low) STANDIN
 #pragma once
 
+#include <cstddef>
 #include <cstdint>
+#include "../../generated/crashlogger_pdb/types/NiFrustum.h"
+#include "../../generated/crashlogger_pdb/types/BSCPCullingType.h"
 
 struct NiPoint3 {
     float x;
@@ -17,16 +19,6 @@ struct NiPoint3 {
 struct NiPlane {
     NiPoint3 normal;
     float constant;
-};
-
-struct NiFrustum {
-    float fLeft;
-    float fRight;
-    float fTop;
-    float fBottom;
-    float fNear;
-    float fFar;
-    bool bOrtho;
 };
 
 struct NiFrustumPlanes {
@@ -51,20 +43,19 @@ struct NiFrustumPlanes {
         return *this;
     }
 };
+static_assert(sizeof(NiFrustumPlanes) == 0x70, "NiFrustumPlanes size");
 
-struct NiVisibleArray;
 struct NiCamera;
-struct NiAVObject;
 struct BSPortalGraphEntry;
 struct BSCompoundFrustum;
 struct BSGeometryListCullingProcess;
 struct BSCullingProcess;
 
 struct BSShaderAccumulator {
-    void* unk00;
-    void* unk08;
+    std::uint8_t unrecovered000[0x10];
     NiCamera* camera;
 };
+static_assert(offsetof(BSShaderAccumulator, camera) == 0x10, "camera offset");
 
 struct CullDescriptor {
     BSShaderAccumulator* accumulator;
@@ -75,99 +66,49 @@ struct CullDescriptor {
     BSPortalGraphEntry* portalGraphEntry;
     BSGeometryListCullingProcess* geometryListProcess;
     NiFrustumPlanes* unk38;
-    NiAVObject* sceneRoot;
-    void* lightData;
+    std::uint8_t unrecovered040[0x10];
     int cullMode;
     float lightRadius;
-    int renderTargetIndex;
+    std::uint8_t unrecovered058[0x4];
     bool ringSelect;
     std::uint8_t unk5D;
     bool unk5E;
     bool unk5F;
     bool unk60;
-    bool unk61;
+    std::uint8_t unrecovered061;
     bool unk62;
 };
+static_assert(offsetof(CullDescriptor, geometryListProcess) == 0x30, "geometryListProcess offset");
+static_assert(offsetof(CullDescriptor, cullMode) == 0x50, "cullMode offset");
+static_assert(offsetof(CullDescriptor, ringSelect) == 0x5C, "ringSelect offset");
+static_assert(offsetof(CullDescriptor, unk62) == 0x62, "unk62 offset");
 
-struct NiCullingProcess {
-    virtual ~NiCullingProcess();
+struct BSCullingProcess {
     void SetFrustum(const NiFrustum& view);
+    static BSCullingProcess* SetupCullingProcess(int passType, CullDescriptor* descriptor, BSCullingProcess* process);
 
-    bool useVirtualAppend;
-    NiVisibleArray* visibleSet;
+    std::uint8_t unrecovered000[0x18];
     NiCamera* camera;
-    NiFrustum frustum;
-    NiFrustumPlanes planes;
+    std::uint8_t unrecovered020[0x8C];
     NiFrustumPlanes customCullPlanes;
     bool cameraRelatedUpdates;
     bool updateAccumulateFlag;
     bool ignorePreprocess;
     bool doCustomCullPlanes;
-    bool enablePlaneOptimization;
+    std::uint8_t unrecovered120;
     std::uint8_t unk121;
-};
-
-enum class BSCPCullingType : int {
-    kNormal = 0,
-    kAllPass = 1,
-    kAllFail = 2,
-    kIgnoreMultiBounds = 3,
-    kForceMultiBoundsNoUpdate = 4,
-};
-
-template<class T>
-struct BSTArrayHeapAllocator {
-    T* data;
-    std::uint32_t capacity;
-};
-
-template<class T>
-struct BSTArray : BSTArrayHeapAllocator<T> {
-    std::uint32_t size;
-};
-
-struct CullQueueEntry {
-    NiAVObject* object;
-    int groupIndex;
-    std::uint32_t flags;
-};
-
-struct CullQueueRing {
-    CullQueueEntry* entries[8192];
-    std::uint32_t head;
-    std::uint32_t tail;
-    std::uint32_t commitHead;
-    std::uint32_t commitTail;
-};
-
-struct CullQueue {
-    CullQueueEntry pool[4096];
-    CullQueueRing active;
-    CullQueueRing freeList;
-};
-
-struct RoomSharedMap {
-    std::uint64_t entries[6];
-};
-
-struct BSCullingProcess : NiCullingProcess {
-    static BSCullingProcess* SetupCullingProcess(int passType, CullDescriptor* descriptor, BSCullingProcess* process);
-
-    BSTArray<NiAVObject*> objectArray;
-    CullQueue cullQueue;
-    RoomSharedMap roomSharedMap;
+    std::uint8_t unrecovered122[0x3006E];
     BSPortalGraphEntry* portalGraphEntry;
     BSCPCullingType cullMode;
+    std::uint32_t unrecovered3019C;
     BSCompoundFrustum* compoundFrustum;
-    BSCPCullingType cullModeStack[10];
-    std::uint32_t cullModeStackIndex;
-    bool recurseToGeometry;
-    bool isGroupingAlphas;
-    std::uint8_t unk301D6;
-    BSTArray<void*> alphaGroups;
-    int alphaGroupIndex;
-    std::uint32_t alphaGroupStopIndex;
 };
+static_assert(offsetof(BSCullingProcess, camera) == 0x18, "camera offset");
+static_assert(offsetof(BSCullingProcess, customCullPlanes) == 0xAC, "customCullPlanes offset");
+static_assert(offsetof(BSCullingProcess, unk121) == 0x121, "unk121 offset");
+static_assert(offsetof(BSCullingProcess, portalGraphEntry) == 0x30190, "portalGraphEntry offset");
+static_assert(offsetof(BSCullingProcess, cullMode) == 0x30198, "cullMode offset");
+static_assert(offsetof(BSCullingProcess, compoundFrustum) == 0x301A0, "compoundFrustum offset");
 
 struct BSGeometryListCullingProcess : BSCullingProcess {};
 

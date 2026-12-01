@@ -1,14 +1,15 @@
 // Source exposure: mixed (local pinned-image analysis and community PDB facts).
 // Code origin: original reconstruction from the contributor-owned image.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// BSCullingProcess, NiCullingProcess, Process1, Process2, SetFrustum, NiCamera, NiAVObject, NiVisibleArray, NiFrustum, NiFrustumPlanes, NiPlane, NiPoint3, BSPortalGraphEntry, BSCompoundFrustum, BSCPCullingType: CRASHLOGGER_PDB(59818@2026.10.24)
-// useVirtualAppend, visibleSet, camera, frustum, planes, customCullPlanes, cameraRelatedUpdates, updateAccumulateFlag, ignorePreprocess, doCustomCullPlanes, enablePlaneOptimization, unk121, viewFrustum: CRASHLOGGER_PDB(59818@2026.10.24)
-// objectArray, cullQueue, roomSharedMap, portalGraphEntry, cullMode, compoundFrustum, cullModeStack, cullModeStackIndex, recurseToGeometry, isGroupingAlphas, unk301D6, alphaGroups, alphaGroupIndex, alphaGroupStopIndex: CRASHLOGGER_PDB(59818@2026.10.24)
-// CullGeometry, BSTArrayHeapAllocator, BSTArray: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// CullQueueEntry, CullQueueRing, CullQueue, RoomSharedMap, vslot00: GUESS(low) STANDIN
+// BSCullingProcess, Process1, Process2, SetFrustum, NiCamera, NiAVObject, NiVisibleArray, NiFrustum, NiFrustumPlanes, NiPlane, NiPoint3: CRASHLOGGER_PDB(59818@2026.10.24)
+// visibleSet, camera, planes, customCullPlanes, doCustomCullPlanes, viewFrustum, recurseToGeometry: CRASHLOGGER_PDB(59818@2026.10.24)
+// CullGeometry: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// CullingMethods, preceding, methods, unrecovered000, unrecovered008, unrecovered020, unrecovered11C, unrecovered120: GUESS(low) STANDIN
 #pragma once
 
+#include <cstddef>
 #include <cstdint>
+#include "../../generated/crashlogger_pdb/types/NiFrustum.h"
 
 struct NiPoint3 {
     float x;
@@ -19,16 +20,6 @@ struct NiPoint3 {
 struct NiPlane {
     NiPoint3 normal;
     float constant;
-};
-
-struct NiFrustum {
-    float fLeft;
-    float fRight;
-    float fTop;
-    float fBottom;
-    float fNear;
-    float fFar;
-    bool bOrtho;
 };
 
 struct NiFrustumPlanes {
@@ -53,10 +44,9 @@ struct NiFrustumPlanes {
         return *this;
     }
 };
+static_assert(sizeof(NiFrustumPlanes) == 0x70, "NiFrustumPlanes size");
 
 struct NiVisibleArray;
-struct BSPortalGraphEntry;
-struct BSCompoundFrustum;
 struct BSCullingProcess;
 
 struct NiAVObject {
@@ -64,110 +54,35 @@ struct NiAVObject {
 };
 
 struct NiCamera {
-    std::uint64_t unk00[42];
+    std::uint8_t unrecovered000[0x150];
     NiFrustum viewFrustum;
 };
+static_assert(offsetof(NiCamera, viewFrustum) == 0x150, "viewFrustum offset");
 
-struct NiCullingProcess {
-    virtual void vslot00();
-    virtual void vslot01();
-    virtual void vslot02();
-    virtual void vslot03();
-    virtual void vslot04();
-    virtual void vslot05();
-    virtual void vslot06();
-    virtual void vslot07();
-    virtual void vslot08();
-    virtual void vslot09();
-    virtual void vslot10();
-    virtual void vslot11();
-    virtual void vslot12();
-    virtual void vslot13();
-    virtual void vslot14();
-    virtual void vslot15();
-    virtual void vslot16();
-    virtual void vslot17();
-    virtual void vslot18();
-    virtual void vslot19();
-    virtual void vslot20();
-    virtual ~NiCullingProcess();
-    virtual void Process1(NiAVObject* object, std::uint32_t alphaGroupIndex);
-    virtual void Process2(NiCamera* camera, NiAVObject* scene, NiVisibleArray* visibleSet);
+struct CullingMethods {
+    void* preceding[22];
+    void (*Process1)(BSCullingProcess*, NiAVObject*, std::uint32_t);
+};
 
+struct BSCullingProcess {
     void SetFrustum(const NiFrustum& view);
+    void Process2(NiCamera* camera, NiAVObject* scene, NiVisibleArray* visibleSet);
 
-    bool useVirtualAppend;
+    CullingMethods* methods;
+    std::uint8_t unrecovered008[0x8];
     NiVisibleArray* visibleSet;
     NiCamera* camera;
-    NiFrustum frustum;
+    std::uint8_t unrecovered020[0x1C];
     NiFrustumPlanes planes;
     NiFrustumPlanes customCullPlanes;
-    bool cameraRelatedUpdates;
-    bool updateAccumulateFlag;
-    bool ignorePreprocess;
+    std::uint8_t unrecovered11C[0x3];
     bool doCustomCullPlanes;
-    bool enablePlaneOptimization;
-    std::uint8_t unk121;
-};
-
-enum class BSCPCullingType : int {
-    kNormal = 0,
-    kAllPass = 1,
-    kAllFail = 2,
-    kIgnoreMultiBounds = 3,
-    kForceMultiBoundsNoUpdate = 4,
-};
-
-template<class T>
-struct BSTArrayHeapAllocator {
-    T* data;
-    std::uint32_t capacity;
-};
-
-template<class T>
-struct BSTArray : BSTArrayHeapAllocator<T> {
-    std::uint32_t size;
-};
-
-struct CullQueueEntry {
-    NiAVObject* object;
-    int groupIndex;
-    std::uint32_t flags;
-};
-
-struct CullQueueRing {
-    CullQueueEntry* entries[8192];
-    std::uint32_t head;
-    std::uint32_t tail;
-    std::uint32_t commitHead;
-    std::uint32_t commitTail;
-};
-
-struct CullQueue {
-    CullQueueEntry pool[4096];
-    CullQueueRing active;
-    CullQueueRing freeList;
-};
-
-struct RoomSharedMap {
-    std::uint64_t entries[6];
-};
-
-struct BSCullingProcess : NiCullingProcess {
-    void Process2(NiCamera* camera, NiAVObject* scene, NiVisibleArray* visibleSet) override;
-
-    BSTArray<NiAVObject*> objectArray;
-    CullQueue cullQueue;
-    RoomSharedMap roomSharedMap;
-    BSPortalGraphEntry* portalGraphEntry;
-    BSCPCullingType cullMode;
-    BSCompoundFrustum* compoundFrustum;
-    BSCPCullingType cullModeStack[10];
-    std::uint32_t cullModeStackIndex;
+    std::uint8_t unrecovered120[0x300B4];
     bool recurseToGeometry;
-    bool isGroupingAlphas;
-    std::uint8_t unk301D6;
-    BSTArray<void*> alphaGroups;
-    int alphaGroupIndex;
-    std::uint32_t alphaGroupStopIndex;
 };
+static_assert(offsetof(BSCullingProcess, visibleSet) == 0x10, "visibleSet offset");
+static_assert(offsetof(BSCullingProcess, camera) == 0x18, "camera offset");
+static_assert(offsetof(BSCullingProcess, planes) == 0x3C, "planes offset");
+static_assert(offsetof(BSCullingProcess, customCullPlanes) == 0xAC, "customCullPlanes offset");
+static_assert(offsetof(BSCullingProcess, doCustomCullPlanes) == 0x11F, "doCustomCullPlanes offset");
+static_assert(offsetof(BSCullingProcess, recurseToGeometry) == 0x301D4, "recurseToGeometry offset");

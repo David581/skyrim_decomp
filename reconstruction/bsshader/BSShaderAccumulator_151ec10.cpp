@@ -3,7 +3,7 @@
 // Adapted bodies: none.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // BSShaderAccumulator, BSGeometry, BSShaderProperty, BSRenderPass, RenderPassArray, NiAlphaProperty, FinishAccumulatingAppendPasses, AppendPassToGeometryGroup, flags, drawDecals, isShadowMapAccumulator, alphaProperty, renderMode, lastAccumulatedFrameCount, accumulationHint, batchRenderer, passEnum, next: CRASHLOGGER_PDB(59818@2026.10.24)
-// head, alphaFlags, GetRenderPasses: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// head, alphaFlags, BSShaderProperty::GetRenderPasses: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // g_frameCount, RegisterPassGeometryGroup: GUESS(low)
 // 0x151ec10 BSShaderAccumulator::FinishAccumulatingAppendPasses
 #include "BSShaderAccumulator_151ec10.h"
@@ -24,7 +24,7 @@ bool BSShaderAccumulator::FinishAccumulatingAppendPasses(BSGeometry* geometry, B
         }
     }
 
-    RenderPassArray* list = shaderProperty->GetRenderPasses(geometry, renderMode, this);
+    RenderPassArray* list = shaderProperty->methods->GetRenderPasses(shaderProperty, geometry, renderMode, this);
     shaderProperty->lastAccumulatedFrameCount = g_frameCount;
     if (list) {
         for (BSRenderPass* pass = list->head; pass != nullptr; pass = pass->next) {
@@ -38,7 +38,7 @@ bool BSShaderAccumulator::FinishAccumulatingAppendPasses(BSGeometry* geometry, B
             } else if (hint == 8) {
                 batchRenderer->AppendPassToGeometryGroup(pass, 15, false);
             } else {
-                batchRenderer->RegisterPassGeometryGroup(pass, pass->passEnum);
+                batchRenderer->methods->RegisterPassGeometryGroup(batchRenderer, pass, pass->passEnum);
             }
         }
     }
