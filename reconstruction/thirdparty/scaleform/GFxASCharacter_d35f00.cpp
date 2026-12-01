@@ -1,23 +1,23 @@
 // Source exposure: binary-analysis (the pinned image listing).
 // Code origin: original, from the pinned image listing.
-// 0xd35f00 GFxASCharacter::Functiond35f00
+// 0xd35f00 DisplayObjectBase::HasMatrix3D
 // Adapted bodies: none
 #include "GFxASCharacter_d35f00.h"
 
-// Walks the chain of parent links from this node when a_flag is set, and reports
-// whether a node with a non-null unk70 is found. Without the flag it checks this node only.
-bool GFxASCharacter::Functiond35f00(bool a_flag)
+// True when this object, or with a_checkParents any ancestor, has a 3D matrix.
+bool DisplayObjectBase::HasMatrix3D(bool a_checkParents)
 {
-    GFxASCharacter* node = this;
-    while (a_flag) {
-        if (node->unk70 != nullptr) {
+    DisplayObjectBase* node = this;
+    // climb to the first node with a matrix, or stop at the root
+    // (the closing test is the only test when a_checkParents is false; the bytes need this loop shape)
+    while (a_checkParents) {
+        if (node->matrix3D) {
             return true;
         }
-        GFxASCharacter* parent = node->unk30;
-        if (!parent) {
+        if (!node->parent) {
             break;
         }
-        node = parent;
+        node = node->parent;
     }
-    return node->unk70 != nullptr;
+    return node->matrix3D != nullptr;
 }

@@ -1,27 +1,38 @@
 // Source exposure: binary-analysis (the pinned image listing).
 // Code origin: original, from the pinned image listing.
-// GFxASCharacter, Functiond35f00: GUESS(low)
-// unk00, unk08, unk10, unk18, unk20, unk28, unk30, unk38, unk40, unk48, unk50, unk58, unk60, unk68, unk70: GUESS(low)
+// DisplayObjectBase, HasMatrix3D: CRASHLOGGER_PDB(59818@2026.10.24)
+// unk00, unk08, unk10, unk18, unk20, unk28, parent, unk38, unk40, unk48, unk50, unk58, unk60, unk68, matrix3D: GUESS(low)
 #pragma once
 
-class GFxASCharacter
+#include <cstddef>
+#include <cstdint>
+
+class DisplayObjectBase
 {
 public:
-    void* unk00;
-    void* unk08;
-    void* unk10;
-    void* unk18;
-    void* unk20;
-    void* unk28;
-    GFxASCharacter* unk30;
-    void* unk38;
-    void* unk40;
-    void* unk48;
-    void* unk50;
-    void* unk58;
-    void* unk60;
-    void* unk68;
-    void* unk70;
+    std::uint64_t unk00;
+    std::uint64_t unk08;
+    std::uint64_t unk10;
+    std::uint64_t unk18;
+    std::uint64_t unk20;
+    std::uint64_t unk28;
+    DisplayObjectBase* parent;
+    std::uint64_t unk38;
+    std::uint64_t unk40;
+    std::uint64_t unk48;
+    std::uint64_t unk50;
+    std::uint64_t unk58;
+    std::uint64_t unk60;
+    std::uint64_t unk68;
+    void* matrix3D;
 
-    bool Functiond35f00(bool a_flag);
+    bool HasMatrix3D(bool a_checkParents);
 };
+
+// Unit-name class required by the project layout; adds no members.
+class GFxASCharacter : public DisplayObjectBase
+{
+};
+
+static_assert(offsetof(DisplayObjectBase, parent) == 0x30, "parent offset");
+static_assert(offsetof(DisplayObjectBase, matrix3D) == 0x70, "matrix3D offset");

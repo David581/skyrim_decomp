@@ -1,6 +1,7 @@
 // Source exposure: binary-analysis (the pinned image listing).
 // Code origin: original, from the pinned image listing.
-// 0x270884 TESGrass::Function270884
+// 0x270884 TESGrass::dtor
+// CI hash: 0x270884 ??_ETESGrass@@WDA@EAAPEAXI@Z
 // Adapted bodies: none
 #include "TESGrass_270884.h"
 
@@ -10,5 +11,5 @@ TESGrassSecondaryBase::~TESGrassSecondaryBase() {}
 
 TESGrass::TESGrass() {}
 
-// Destroys the grass object; the secondary-base entry adjusts this by 0x30 and forwards here.
+// The compiler emits the secondary-base deleting-destructor thunk (this - 0x30) from this destructor.
 TESGrass::~TESGrass() {}
