@@ -1,20 +1,26 @@
-// Source exposure: mixed (pinned image listing; private decompiler hint for control flow).
-// Code origin: original, from the pinned image listing; control flow checked against the private hint.
-// ReferenceEffect, ~ReferenceEffect, ITempEffectFactory, Function4a97c0: GUESS(low)
+// Source exposure: mixed (pinned image listing; CrashLogger PDB names; sibling declarations).
+// Code origin: original, from the pinned image listing; factory names from the CrashLogger PDB and sibling declarations.
+// ITempEffectFactory, ConcreteTempEffectFactory, ReferenceEffect: CRASHLOGGER_PDB(59818@2026.10.24)
+// ITempEffectFactory::UnregisterFactory: SIBLING(fo4-private@1b765c70, author-permission)
+// TypeID: GUESS(low)
 #pragma once
 
 #include <cstdint>
 
-void Function4a97c0(std::uint8_t a_flag);
+class ReferenceEffect
+{
+};
 
 class ITempEffectFactory
 {
 public:
     virtual ~ITempEffectFactory() {}
+    static void UnregisterFactory(std::uint8_t a_type);
 };
 
-class ReferenceEffect : public ITempEffectFactory
+template <class T, std::uint8_t TypeID>
+class ConcreteTempEffectFactory : public ITempEffectFactory
 {
 public:
-    ~ReferenceEffect() override;
+    ~ConcreteTempEffectFactory() override;
 };

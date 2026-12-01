@@ -1,14 +1,15 @@
-// Source exposure: binary-analysis (the pinned image listing).
-// Code origin: original, from the pinned image listing.
-// 0xfce8e0 BSMultiBoundAABB::Functionfce8e0
+// Source exposure: mixed (pinned image listing; community source).
+// Code origin: original, from the pinned image listing; class hierarchy and member names from CommonLibSSE-NG.
+// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
+// 0xfce8e0 BSMultiBoundAABB::SaveBinary
+// CI hash: 0xfce8e0 ?SaveBinary@BSMultiBoundAABB@@UEAAXAEAVNiStream@@@Z
 // Adapted bodies: none
 #include "BSMultiBoundAABB_fce8e0.h"
 
-// Runs the leaf forward step, then passes the argument on to the two sub-objects
-// stored at offsets 1C and 2C.
-void BSMultiBoundAABB::Functionfce8e0(void* a_arg)
+// Saves the base bound shape, then writes the center and half-extent vectors to the stream.
+void BSMultiBoundAABB::SaveBinary(NiStream& a_stream)
 {
-    Forwardfe4f50();
-    Functionedc070(&unk1C, a_arg);
-    Functionedc070(&unk2C, a_arg);
+    BSMultiBoundShape::SaveBinary(a_stream);
+    center.SaveBinary(a_stream);
+    size.SaveBinary(a_stream);
 }
