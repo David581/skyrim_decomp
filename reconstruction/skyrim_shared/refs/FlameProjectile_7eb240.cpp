@@ -8,7 +8,13 @@
 // 0x7eb430 FlameProjectile::Handle3DLoaded
 // 0x7eb240 FlameProjectile::Revert
 #include "FlameProjectile_7eb240.h"
-void FlameProjectile::Handle3DLoaded() { flags = (flags & 0xffffffccu) | 8u; }
+void FlameProjectile::Handle3DLoaded() {
+    flag0 = 0;
+    flag1 = 0;
+    flag3 = 1;
+    flag4 = 0;
+    flag5 = 0;
+}
 void FlameProjectile::Revert(BGSLoadFormBuffer* buffer) {
     Projectile::Revert(buffer);
     timers.expirationTimer = 0;

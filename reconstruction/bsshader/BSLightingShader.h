@@ -4,7 +4,7 @@
 // Declarations derived from powerof3/CommonLibSSE are GPL-3.0 (its licence).
 // BSLightingShader, BSLightingShader::GetVertexTechnique: COMMUNITY(powerof3/CommonLibSSE@654e55f, GPL-3.0); signature from the community header
 // BSShader, BSShaderMaterial, BSRenderPass: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// Function154af70, refCountC8, unknown10, unknown90: GUESS(low)
+// Function154af70, Function154af80, g_bsLightingShader_tls_0x9ec, refCountC8, unknown10, unknown90: GUESS(low)
 #pragma once
 
 #include <cstdint>
@@ -16,6 +16,7 @@ class BSRenderPass;
 class ShaderPartnerManager;
 
 extern ShaderPartnerManager* g_shaderPartnerManager;
+extern __declspec(thread) bool g_bsLightingShader_tls_0x9ec;
 void SetShaderPartnerParameters(ShaderPartnerManager* a_partner, void* a_arg, void* a_first, void* a_second);
 
 class BSShader : public NiRefObject
@@ -41,6 +42,7 @@ class BSLightingShader : public BSShader
 public:
     static std::uint32_t GetVertexTechnique(std::uint32_t a_technique);  // compared: 0x15896a0
     void Function154af70();  // compared: 0x154af70
+    static void Function154af80();
     bool Function1547660(void* a_arg);
 
     std::uint8_t unknown90[0x38];  // 90

@@ -55,6 +55,8 @@
 // SetSelectiveUpdateFlags, UpdateDownwardPass, UpdateSelectedDownwardPass, UpdateRigidDownwardPass, UpdateWorldBound, UpdateWorldData, UpdateTransformAndBounds, PreAttachUpdate, PostAttachUpdate, OnVisible: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // NiNode::AttachChild, NiNode::InsertChildAt, NiNode::DetachChild1, NiNode::DetachChild2, NiNode::DetachChildAt1, NiNode::DetachChildAt2, NiNode::SetAt1, NiNode::SetAt2: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // NiAVObject::UpdateObjectUpwards, NiAVObject::SetParent: CRASHLOGGER_PDB(59818@2026.10.24)
+// NiAVObject::FindCollisionObjectRecursive: CRASHLOGGER_PDB(59818@2026.10.24)
+// NiNode::children, NiNode::childrenSize, NiNode::unk110, NiNode::unk120: GUESS(low)
 #pragma once
 
 #include "NiObject.h"
@@ -216,6 +218,7 @@ public:
 	void UpdateSelectedObjectUpwards(NiUpdateData& a_data);
 	void SetParent(NiNode* a_parent);
 	static NiAVObject* GetBoneFromName(NiAVObject* a_root, const BSFixedString& a_name, bool a_flag);
+	static NiCollisionObject* FindCollisionObjectRecursive(NiAVObject* a_object);
 
 	void SetCollisionLayer(COL_LAYER a_collisionLayer);
 	void SetCollisionLayerAndGroup(COL_LAYER a_collisionLayer, std::uint32_t a_group);
@@ -257,6 +260,11 @@ public:
     virtual void SetAt2(std::uint32_t a_index, NiAVObject* a_child);  // 3C
     // Parent update dispatch. The pinned callers supply only the receiver.
     virtual void Unk_1E8();  // 3D
+
+    std::uint64_t unk110;        // 110
+    NiAVObject**  children;      // 118
+    std::uint16_t unk120;        // 120
+    std::uint16_t childrenSize;  // 122
 };
 
 void ApplyCollisionLayer(NiAVObject* a_object, const COL_LAYER& a_layer);
