@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x55d444",
+  "records": [
+    {
+      "category": "other",
+      "tried": [
+        "Pointer cast, then minus 32, then tail call to the member: adjustment came out as plus-negative-32; mismatch at byte 2 of 9.",
+        "Integer-typed this adjustment with minus-assign, then tail call: same result; still plus-negative-32, 5 of 9 bytes aligned.",
+        "Byte-offset subtraction through an integer cast gave an add of minus 0x20 rather than the target's sub of 0x20.",
+        "Pointer downcast to an enclosing class through a secondary base added a null check, so the size was wrong.",
+        "Reference downcast gave the same null-check sequence.",
+        "Pointer arithmetic on 8-byte words gave the same add form as the first try."
+      ],
+      "still_differs": "The target steps this back with a sub of 0x20 and then tail-jumps. Every spelling tried gave either an add of minus 0x20, which is the same length but different bytes, or a null-checked downcast, which is the wrong size.",
+      "suspected_cause": "The target is probably a compiler-generated adjustor thunk for a virtual override in a secondary base, which source cannot spell directly. It needs the real class hierarchy and vtable so the compiler emits the thunk itself.",
+      "model": "claude-haiku-5-5+claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

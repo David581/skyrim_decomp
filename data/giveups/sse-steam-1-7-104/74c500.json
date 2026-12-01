@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x74c500",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Flag byte store first, then counter increment: target order emitted as increment first, 8 of 14 bytes match.",
+        "Counter increment first in source: same swapped order emitted, no change.",
+        "Counter written with plus-equals, flag store last: still increment first, no change.",
+        "Flag typed as bool instead of a byte: still increment first, no change.",
+        "Counter increment then flag store, in source order; the compiler emitted the same order as the other attempts.",
+        "Flag store then counter increment, with the flag typed as bool and as an unsigned byte; output was still increment first."
+      ],
+      "still_differs": "The target stores the flag byte first, then increments the counter. The candidate emits the increment first and the store second, whatever the source order or flag type. Size is the same (14 bytes).",
+      "suspected_cause": "The compiler schedules the read-modify-write ahead of the byte store. The original probably went through a differently typed field or a call that got inlined, so the field types or a helper may be wrong.",
+      "model": "claude-haiku-5-5+claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

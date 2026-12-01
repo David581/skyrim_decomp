@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x3c62f0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Flag test as a by-value bit helper; matched the flag-test shape, 15 of 51 bytes aligned.",
+        "Early-return ending with one call site; ending matches but size is 55 against 51.",
+        "Reordered reads and a fresh pointer variable; no gain, attempts 1 to 3 used."
+      ],
+      "still_differs": "The chained link pointer lives in a different working slot than the target's, so one extra copy precedes the callee call (55 bytes against 51). The callee reference is also unbound in the bind step, pending a bind-hints entry.",
+      "suspected_cause": "Re-deriving the chained pointer into a fresh local instead of reusing the parameter slot makes the compiler pick another register; I did not find a source form that changes that without a new theory.",
+      "model": "claude-haiku-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

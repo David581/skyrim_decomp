@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x248130",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "locals x,y,z loaded up front: 20 of 49 bytes, load registers swapped.",
+        "inline per-field subtraction: 25 of 49 bytes, loads interleaved with subtractions.",
+        "locals declared z,y,x: 20 of 49 bytes, same register mapping as first try.",
+        "temporaries computed z,y,x then stored in listing order: 20 of 49 bytes, no change.",
+        "Three separate float stores in order gave 25 of 49 bytes; the same through locals loaded in a different order.",
+        "Locals computed z, y, x then stored x, y, z gave 20 bytes; the load order stayed wrong.",
+        "A vector struct with operator minus gave a larger function with a stack spill and a packed store."
+      ],
+      "still_differs": "The target loads x, y, z into xmm2, xmm1, xmm0 in that order, subtracts, then stores x, y, z. My candidates load the three values in a different order or in different registers. Offsets and instruction count match.",
+      "suspected_cause": "The compiler's scheduling and register choice depend on a source shape I haven't found. The original may use a different parameter or struct type, or another expression order.",
+      "model": "claude-haiku-5-5+claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

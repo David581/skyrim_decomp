@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x8f763c",
+  "records": [
+    {
+      "category": "inline-set",
+      "tried": [
+        "Pointer cast to a byte pointer, then subtract 0x20 and forward: negated-add form emitted; 5 of 9 bytes match.",
+        "Integer address minus 0x20, cast back, then forward: same negated-add form; 5 of 9 bytes match.",
+        "Compound subtract on a byte pointer: same form again; no gain over 5 of 9.",
+        "Secondary base at offset 0x20 with a static downcast to an owner class: candidate became 21 bytes; 0 of 9.",
+        "Char-pointer subtraction then member call: compiler emits add of negative 0x20, not sub",
+        "Downcast from secondary base to the full class: adds a null check and conditional move, size mismatch",
+        "Integer address minus 0x20, cast to owner, call: two instructions but add form, mismatch at the first instruction"
+      ],
+      "still_differs": "The first instruction is an add of negative 0x20 where the target subtracts 0x20; the tail jump matches. Compare names the function as a destructor, so it is likely an adjustor thunk for a second base's deleting destructor.",
+      "suspected_cause": "It is probably a compiler-generated deleting-destructor adjustor thunk (cookbook rule 25) that needs the full base set, a real destructor and a bound thunk name, not a hand-written this-adjusting member.",
+      "model": "claude-haiku-5-5+claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

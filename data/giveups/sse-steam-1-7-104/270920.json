@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x270920",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Signed byte field read as a signed int, shifted as signed: 3 of 10 bytes match; the flag load and the shift differ.",
+        "Value converted to unsigned 32-bit before the shift: 3 of 10 bytes match; the load still zero-extends.",
+        "Unsigned 32-bit shift, result compared to zero for a bool return: 3 of 10 bytes match; no change.",
+        "Byte-sized return type with the sign-extended value: 3 of 10 bytes match; return type now binds, first difference unchanged.",
+        "Unsigned 32-bit widen of a signed byte field, shift, mask, byte return: the compiler narrowed to a byte load and byte shift.",
+        "Same with a bool return type: identical code to the byte-return version.",
+        "Signed byte bit-field with the bit read directly: byte load with an arithmetic byte shift."
+      ],
+      "still_differs": "Target sign-extends the byte into a 32-bit register and does a 32-bit logical shift, then masks the low byte. Every candidate narrows to a zero-extending load and an 8-bit shift. Only the load and shift differ. The mask and return match.",
+      "suspected_cause": "The original source probably widens the byte to a full int in a way the optimizer cannot narrow, such as a wider return type or an intermediate the optimizer must keep. I did not find that spelling in four compares.",
+      "model": "claude-haiku-5-5+claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}
