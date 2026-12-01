@@ -19407,6 +19407,7 @@ integrated source (`docs/verification.md`, "Stale acceptances and delta reviews"
 | `skyrim_shared/actors/ActorPass` | `P2061::Actor::Function690b20` (GUESS) | `sse-steam-1-7-104` / `0x690b20` / 46 | `msvc-19.16.27054-o2-reconstruction` | `reports/sse-steam-1-7-104/0x690b20.json` | mapped, record awaiting review | - | - |
 | `unmapped/support/Actor690be0` | `Actor::GetCollisionFilterInfo` (COMMUNITY) | `sse-steam-1-7-104` / `0x690be0` / 76 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x690be0.json` | matched | full | - |
 | `skyrim_shared/actors/Actor_690e50` | `Actor::SetDelete` (CRASHLOGGER_PDB) | `sse-steam-1-7-104` / `0x690e50` / 51 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x690e50.json` | matched | full | open |
+| `skyrim_shared/actors/PlayerCharacter_691a10` | `PlayerCharacter::Function691a10` (GUESS) | `sse-steam-1-7-104` / `0x691a10` / 27 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x691a10.json` | matched | full | - |
 | `skyrim_shared/actors/Actor_691cc0` | `Function691cc0` (GUESS) | `sse-steam-1-7-104` / `0x691cc0` / 149 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x691cc0.json` | matched | full | - |
 | `skyrim_shared/actors/Actor_674b70` | `Actor::Function692320` (GUESS) | `sse-steam-1-7-104` / `0x692320` / 17 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x692320.json` | matched | full | - |
 | `skyrim_shared/actors/Character_692580` | `Actor::Function692580` (GUESS) | `sse-steam-1-7-104` / `0x692580` / 98 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x692580.json` | matched | full | - |
@@ -28561,6 +28562,8 @@ integrated source (`docs/verification.md`, "Stale acceptances and delta reviews"
 | `unmapped/wrappers/HeapTripleTableDeallocators` | `Functiond11d70` (GUESS) | `sse-steam-1-7-104` / `0xd11d70` / 132 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0xd11d70.json` | matched | full | - |
 | `unmapped/support/Ownerd11e00_d11e00` | `Functiond11e00` (GUESS) | `sse-steam-1-7-104` / `0xd11e00` / 52 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0xd11e00.json` | matched | full | - |
 | `thirdparty/scaleform/GASObject` | `GASObject::Functiond12890` (GUESS) | `sse-steam-1-7-104` / `0xd12890` / 14 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0xd12890.json` | matched | full | - |
+| `thirdparty/scaleform/GASObject_d14730` | `GASObject::Functiond14730` (GUESS) | `sse-steam-1-7-104` / `0xd14730` / 44 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0xd14730.json` | matched | full | - |
+| `thirdparty/scaleform/GASObject_d14790` | `GASObject::Functiond14790` (GUESS) | `sse-steam-1-7-104` / `0xd14790` / 41 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0xd14790.json` | matched | full | - |
 | `thirdparty/scaleform/GASObject` | `GASObject::Functiond14810` (GUESS) | `sse-steam-1-7-104` / `0xd14810` / 41 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0xd14810.json` | matched | full | - |
 | `unmapped/wrappers/HeapDualTableDeallocators` | `Functiond16530` (GUESS) | `sse-steam-1-7-104` / `0xd16530` / 110 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0xd16530.json` | matched | full | - |
 | `unmapped/wrappers/HeapDualTableDeallocators` | `Functiond165a0` (GUESS) | `sse-steam-1-7-104` / `0xd165a0` / 110 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0xd165a0.json` | matched | full | - |
