@@ -610694,6 +610694,19 @@
       "owner": "claim-time",
       "evidence": "reports/sse-steam-1-7-104/0x14b01c0.json",
       "report": "reports/sse-steam-1-7-104/0x14b01c0.json"
+    },
+    {
+      "id": "sse-steam-1-7-104-0xaa3a70",
+      "build_id": "sse-steam-1-7-104",
+      "rva": 11156080,
+      "size": 32,
+      "status": "matched",
+      "name": "hkMemoryAllocator::Functionaa3a70",
+      "name_origin": "GUESS",
+      "name_source": "GUESS(low): placeholder name from the RVA; the class is the vtable owner in the project function table. RVA 0xaa3a70; size from the published function bounds.",
+      "owner": "claim-time",
+      "evidence": "reports/sse-steam-1-7-104/0xaa3a70.json",
+      "report": "reports/sse-steam-1-7-104/0xaa3a70.json"
     }
   ],
   "milestones": [
@@ -610736,7 +610749,7 @@
     "notes": "Inventory and exclusions have not been established. No completion percentage is meaningful yet."
   },
   "target_build_id": "sse-steam-1-7-104",
-  "updated_at": "2026-11-30T14:17:53Z",
+  "updated_at": "2026-12-01T03:02:18Z",
   "work_items": [
     {
       "id": "pin-target",
