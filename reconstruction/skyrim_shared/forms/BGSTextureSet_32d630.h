@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // BGSTextureSet, GetTESTexture: CRASHLOGGER_PDB(59818@2026.10.24)
 // TESTexture, textures: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// unk00, unk08, unk10, unk18, unk20, unk28, unk30, unk38, unkC0: GUESS(low)
+// unk00, unk08, unk10, base18, base1c, unk20, unk28, unk30, unk38, unkC0: GUESS(low)
 #pragma once
 
 #include <cstddef>
@@ -21,12 +21,13 @@ static_assert(sizeof(TESTexture) == 0x10, "TESTexture size");
 class BGSTextureSet
 {
 public:
-    TESTexture* GetTESTexture(int a_index);
+    TESTexture* GetTESTexture(int a_slot);
 
     std::uint64_t unk00;                   // 00
     std::uint64_t unk08;                   // 08
     std::uint64_t unk10;                   // 10
-    std::uint64_t unk18;                   // 18
+    std::uint32_t base18;                  // 18
+    std::uint32_t base1c;                  // 1C
     std::uint64_t unk20;                   // 20
     std::uint64_t unk28;                   // 28
     std::uint64_t unk30;                   // 30
