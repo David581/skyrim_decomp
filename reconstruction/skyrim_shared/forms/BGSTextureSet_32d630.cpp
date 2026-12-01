@@ -6,14 +6,16 @@
 // Adapted bodies: none
 #include "BGSTextureSet_32d630.h"
 
-// Returns a pointer to textures[a_index] when a_index < 8, or nullptr when a_index >= 8
-// (signed upper-bound check only; negative indices are not excluded). The CrashLogger PDB
-// prototype (void, no parameters) is a placeholder stub and disagrees with the index parameter
-// and returned texture pointer.
-TESTexture* BGSTextureSet::GetTESTexture(int a_index)
+// Looks up the texture entry for a_slot within the 8-element textures array at offset 0x40,
+// returning nullptr when a_slot >= 8 (signed upper-bound check only; negative values are not
+// filtered). The CrashLogger PDB prototype (void, 0 parameters) is a placeholder stub and
+// disagrees with the index parameter and returned TESTexture pointer.
+TESTexture* BGSTextureSet::GetTESTexture(int a_slot)
 {
-    if (a_index < 8) {
-        return &textures[a_index];
+    constexpr int kSlotLimit = 8;
+    TESTexture*   slot = nullptr;
+    if (a_slot < kSlotLimit) {
+        slot = textures + a_slot;
     }
-    return nullptr;
+    return slot;
 }
