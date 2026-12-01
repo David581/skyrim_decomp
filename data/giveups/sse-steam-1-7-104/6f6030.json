@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x6f6030",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Nested null checks with separate returns gave 48 bytes, one extra branch shape; size was wrong.",
+        "Folding the flag test into one or-expression fixed the size to 46; mismatch moved to byte 11, best 33 of 46.",
+        "Moving the second pointer read into a helper function gave the same mismatch at byte 11, no gain.",
+        "Moving the second pointer read into a local lambda gave the same mismatch at byte 11, no gain.",
+        "Early-return null checks with a struct chain: the block pointer lands in the accumulator, not in the argument register.",
+        "Local lambdas for the two reads with a bool result: the same register choice and the same first mismatch.",
+        "Inline accessor and flag-check methods on the structs, with early returns: the same register choice.",
+        "A ternary chain with a short-circuit return: the mismatch moved earlier, to the first conditional jump."
+      ],
+      "still_differs": "Size and branch layout match. The target loads the second object pointer into the register that held the incoming object pointer and tests and reads through it. Every form here loads it into the result register, so three instructions differ by register only.",
+      "suspected_cause": "The original probably reuses the incoming object register through an inline shape not yet found, perhaps the same wall as cookbook rule 55's unsolved null-checked chain case (parent pointer reusing the object register).",
+      "model": "claude-haiku-5-5+claude-sonnet-5-5+claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}
