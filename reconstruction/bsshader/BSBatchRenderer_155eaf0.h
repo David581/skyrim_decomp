@@ -1,8 +1,9 @@
 // Source exposure: mixed (pinned-image analysis and community-generated names and layouts).
-// Code origin: original reconstruction from local observations.
-// Adapted bodies: none.
+// Code origin: original reconstruction from local observations; GeometryGroup::~GeometryGroup matches FNV sibling (CC0-1.0).
+// Adapted bodies: BSBatchRenderer::GeometryGroup::~GeometryGroup (sibling CC0-1.0, cited in .cpp).
 // SPDX-License-Identifier: CC0-1.0
 // BSBatchRenderer, ClearAllRenderPasses, GeometryGroup, batchRenderer, geometryGroups, alphaGroup, renderPass, renderPassMap, activePassIndexList, AutoMemContext: CRASHLOGGER_PDB(59818@2026.10.24)
+// GeometryGroup::~GeometryGroup: SIBLING(momusdigital/fnv_decomp@2b07cb3e, CC0-1.0)
 // RenderPassArrayAllocator, RenderPassArrayBase, RenderPassArray, RenderPassMap, PassIndexList, PassIndexNode, Deallocate, data, size, pass, next, g_memoryContext, renderMemoryContext: GUESS(low)
 #pragma once
 

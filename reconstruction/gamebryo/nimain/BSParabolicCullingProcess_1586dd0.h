@@ -62,7 +62,7 @@ static_assert(sizeof(ObjectArray) == 0x18, "ObjectArray size");
 class BSSpinLock
 {
 public:
-    void Lock();
+    void Lock(std::uint32_t pauseAttempts = 0);
     void Unlock();
 
     std::uint32_t _owningThread;

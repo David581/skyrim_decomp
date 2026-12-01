@@ -24,23 +24,22 @@ void BSSpinLock::Unlock()
     }
 }
 
-RenderContextGuard::RenderContextGuard(BSSpinLock* lockPtr) : lock(lockPtr)
+void BSSpinLock::Lock(std::uint32_t pauseAttempts)
 {
-    const std::uint32_t pauseAttempts = 0;
     std::uint32_t myThreadID = GetCurrentThreadId();
 
     _mm_lfence();  // ordering: read the owner only after the thread id is known
-    if (lock->_owningThread == myThreadID) {
-        _InterlockedIncrement(reinterpret_cast<volatile long*>(&lock->_lockCount));  // atomic increment: the owner re-enters the lock
+    if (_owningThread == myThreadID) {
+        _InterlockedIncrement(reinterpret_cast<volatile long*>(&_lockCount));  // atomic increment: the owner re-enters the lock
     } else {
         std::uint32_t attempts = 0;
         std::uint32_t spinCount = 0;
-        bool acquired = _InterlockedCompareExchange(reinterpret_cast<volatile long*>(&lock->_lockCount), 1, 0) == 0;  // atomic acquire: take the count from zero to one
+        bool acquired = _InterlockedCompareExchange(reinterpret_cast<volatile long*>(&_lockCount), 1, 0) == 0;  // atomic acquire: take the count from zero to one
         if (!acquired) {
             do {
                 ++attempts;
                 _mm_pause();  // back off once before sleeping
-                acquired = _InterlockedCompareExchange(reinterpret_cast<volatile long*>(&lock->_lockCount), 1, 0) == 0;  // atomic acquire: retry after the pause
+                acquired = _InterlockedCompareExchange(reinterpret_cast<volatile long*>(&_lockCount), 1, 0) == 0;  // atomic acquire: retry after the pause
             } while (!acquired && attempts < pauseAttempts);
             while (!acquired) {
                 if (spinCount < 10000) {
@@ -49,14 +48,19 @@ RenderContextGuard::RenderContextGuard(BSSpinLock* lockPtr) : lock(lockPtr)
                 } else {
                     Sleep(1);
                 }
-                acquired = _InterlockedCompareExchange(reinterpret_cast<volatile long*>(&lock->_lockCount), 1, 0) == 0;  // atomic acquire: retry after each sleep
+                acquired = _InterlockedCompareExchange(reinterpret_cast<volatile long*>(&_lockCount), 1, 0) == 0;  // atomic acquire: retry after each sleep
             }
             _mm_lfence();  // ordering: later loads see the previous owner writes
         }
 
-        lock->_owningThread = myThreadID;
+        _owningThread = myThreadID;
         _mm_sfence();  // ordering: publish the owner
     }
+}
+
+RenderContextGuard::RenderContextGuard(BSSpinLock* lockPtr) : lock(lockPtr)
+{
+    lock->Lock(0);
 }
 
 inline void ObjectArray::Append(NiAVObject* object)
