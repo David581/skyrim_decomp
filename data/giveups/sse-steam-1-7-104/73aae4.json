@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x73aae4",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "Pointer minus a constant compiled to the add form, not the subtract form; first mismatch at the second byte of the function.",
+        "Integer-cast subtraction also compiled to the add form; no change in the compare result.",
+        "Downcast from an interface base to a derived class with a filler base gave the subtract form, but the pointer null check made the function 24 bytes.",
+        "Reference downcast removed the null check, but the function is still 24 bytes.",
+        "Pointer parameter, static_cast to Character, tail call: 24 bytes, adds a null check with a conditional move before the jump.",
+        "Reference parameter, taking the address of the cast reference: still 24 bytes with the same null check.",
+        "Reference parameter and a callee taking a Character reference: still 24 bytes."
+      ],
+      "still_differs": "The target is only a pointer adjustment of the first argument followed by a tail jump. My versions also copy the pointer and select null versus adjusted through a conditional move before the jump.",
+      "suspected_cause": "The target is probably a compiler-generated this-adjusting thunk for a virtual override in a second base, and a plain downcast function cannot reproduce it without the interface having a real vtable.",
+      "model": "claude-haiku-5-5+claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

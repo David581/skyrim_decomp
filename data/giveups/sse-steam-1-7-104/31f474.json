@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x31f474",
+  "records": [
+    {
+      "category": "other",
+      "tried": [
+        "Plain pointer downcast from this to the owning class, then call the owner's destructor: 21-byte candidate, with a null-preserving select the target lacks.",
+        "Reference downcast from the dereferenced this, then the same destructor call: still 21 bytes with the same null-preserving select.",
+        "Cast this to the owning class by reference and call a member on it. Gave a 21-byte body with a null check on the adjusted pointer.",
+        "Passed the cast reference to a static callee. Same 21 bytes with the null check.",
+        "Passed the address of the cast reference to a static callee taking a pointer. Same 21 bytes with the null check."
+      ],
+      "still_differs": "The target is a pointer step-back of 0x20 followed by a tail jump. The candidate adds a null test with a conditional move around the adjusted pointer. The tail call itself is correct.",
+      "suspected_cause": "The compiler emits a null guard for the base-to-derived conversion of the secondary base. The original likely reached the owner through a form with no conversion, for example a differently shaped class relation.",
+      "model": "claude-haiku-5-5+claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

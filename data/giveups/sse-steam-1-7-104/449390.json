@@ -18,6 +18,23 @@
         "kind": "draft",
         "ref": "drafts/sse-steam-1-7-104/449390.cpp"
       }
+    },
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Named locals for link, id, x, y then stores in listing order: 39 of 42 bytes, only the first two loads swapped.",
+        "Stores written directly from the members with the link local: 34 bytes, compare reuses the link value.",
+        "Reordered the local loads so the id comes first: it gave 38 of 42 bytes, worse.",
+        "Changed the link field to a pointer type, with the original load order: 39 of 42 bytes, same as before."
+      ],
+      "still_differs": "The target loads the 8-byte link word into the scratch register before the 4-byte id. The candidate loads the id first. All other instructions match, including the final compare and setne.",
+      "suspected_cause": "The compiler's load scheduling places the id before the link word whatever the source order. The original probably used a different field or member layout, or an inlined copy helper.",
+      "model": "claude-haiku-5-5+claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }

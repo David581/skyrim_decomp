@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xeb9e60",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Size read into a local, then passed to the allocator: 40 of 56 matching bytes, 54 bytes total.",
+        "Size tested and passed straight from the member: 45 of 56 matching bytes, still 54 bytes total.",
+        "Size member made unsigned with a cast at the call: 45 of 56 matching bytes, no change.",
+        "Read the size into a signed local int before the call: still 54 bytes, same register choice.",
+        "Used an unsigned local and an unsigned parameter: still 54 bytes.",
+        "Used a 64-bit unsigned local and parameter: 55 bytes, still one instruction short."
+      ],
+      "still_differs": "The target loads the size into the return register, tests it, then copies it into the argument register before the call. The candidate loads straight into the argument register, so it is one register copy short (two bytes with the original types, one byte with the 64-bit type).",
+      "suspected_cause": "The size value is probably used again after the zero test, or the callee takes a different parameter type or width, which forces the compiler to keep it in the return register.",
+      "model": "claude-haiku-5-5+claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

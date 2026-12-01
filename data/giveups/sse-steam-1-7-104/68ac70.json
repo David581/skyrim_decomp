@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x68ac70",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Two early returns for the flag checks: 32 of 57 bytes aligned, size 45 against 57.",
+        "Flag bit test negated with a second early return: 29 of 57, worse; the bit test became a signed byte compare.",
+        "One combined condition with a single trailing zero return: 32 of 57, size still 45.",
+        "Bit held in a named bool local: 32 of 57, size still 45, no change.",
+        "Bit-7 bitfield member; compiler used a signed compare and gave 45 bytes instead of 57.",
+        "Shift, invert, mask on a byte local; shape matched at 52 bytes with the same instruction count.",
+        "Reusing the force argument as the temporary for the inverted bit gave 52 bytes with no change."
+      ],
+      "still_differs": "The shift and invert temporary is placed in the accumulator register in my build, but the target uses the register that held the force argument. This changes the encoding of several instructions and the jump layout, so the size is 52 against 57 bytes.",
+      "suspected_cause": "The original probably has the inverted bit flowing through the force argument's variable (or a bool bitfield), so the register allocator reuses that register; I did not find the spelling.",
+      "model": "claude-haiku-5-5+claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

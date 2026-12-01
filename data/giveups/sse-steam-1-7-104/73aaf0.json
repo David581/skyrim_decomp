@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x73aaf0",
+  "records": [
+    {
+      "category": "signature-wrong",
+      "tried": [
+        "Pointer downcast from the secondary base to the full class and tail call: 24 bytes against 12; the candidate adds a null test and conditional move.",
+        "Reference downcast instead of pointer: still 24 bytes with the same null test.",
+        "Virtual override in a secondary base with empty constructor: thunk symbol not emitted, unbound.",
+        "Virtual destructors in both classes with empty bodies: two definitions share the name, binder cannot choose.",
+        "Pointer cast from the interface base to Character, calling the body method: 5 bytes, no this-adjust, because the vtable base was placed first.",
+        "Gave the 0xd8-byte pad base a virtual destructor so the interface base sits at 0xd8: 24 bytes, so a null check was emitted.",
+        "Switched to a reference cast to drop the null check: still 24 bytes."
+      ],
+      "still_differs": "The target is a 12-byte thunk that subtracts 0xd8 from the first argument and tail-jumps to the body. Mine is 24 bytes. It most likely keeps a null-conditional adjust before the jump, and the exact layout of the 0xd8-byte first base is unconfirmed.",
+      "suspected_cause": "The class layout or cast form probably does not make the compiler emit a plain adjuster thunk. Declaring the secondary base's virtual destructor as an override, so the compiler generates the thunk itself, may be the right shape.",
+      "model": "claude-haiku-5-5+claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

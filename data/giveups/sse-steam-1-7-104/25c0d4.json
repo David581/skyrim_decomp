@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x25c0d4",
+  "records": [
+    {
+      "category": "signature-wrong",
+      "tried": [
+        "Plain static_cast of this to the derived pointer, then tail call: 21 bytes, 0 of 9 matching, extra null-check sequence.",
+        "Same cast with address-of applied to a reference cast: 21 bytes, 5 of 9 matching, null-check sequence still present.",
+        "Passing the reference cast directly to a reference parameter: 21 bytes, 0 of 9 matching, worse; reverted.",
+        "Call through a pointer cast to the full node: the cast added a null check, giving 21 bytes against 9.",
+        "Call through a reference cast to the full node: the null check stayed, still 21 bytes."
+      ],
+      "still_differs": "The target is only a step back of 0x30 on the first argument followed by a tail jump to the full node's routine. The draft adds a null test and a conditional move around the downcast.",
+      "suspected_cause": "This is probably a compiler-generated this-adjusting thunk for a virtual override in the secondary base. It has no source body, so it needs a virtual declaration overridden in the full node, not a hand-written downcast.",
+      "model": "claude-haiku-5-5+claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

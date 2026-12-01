@@ -18,6 +18,27 @@
       "best_code": {
         "kind": "none"
       }
+    },
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Pointer-chain version with one shared null test and a bit-8 mask test: 53 bytes, first row differs.",
+        "Flag field as a 1-bit bitfield: still 53 bytes, side-by-side identical to the first try.",
+        "Flag value copied to a local before the link load: still 53 bytes, same side-by-side.",
+        "Explicit with a separate linked-record branch: still 53 bytes, null test still hoisted.",
+        "Plain shift-and-mask flag test with a nested link walk gave 53 bytes; the compiler used a direct bit test instead of shift then test.",
+        "A bitfield for flag bit 8 gave the same 53 bytes and the same direct bit test.",
+        "A byte-cast getter for the flag gave the shift-then-test form, but 55 bytes: the link went to RDX and needed an extra move before the tail jump.",
+        "Flipping the final test to if (target) return ...; return 0; gave 55 bytes again, with no change."
+      ],
+      "still_differs": "The shift-then-test flag form now matches. The link pointer is held in RDX instead of RCX, so the tail jump needs an extra register move. That adds 2 bytes to the target's 51 bytes.",
+      "suspected_cause": "The original probably walks the links by reassigning this or a same-typed local, so the link stays in RCX. My locals made the allocator pick another register.",
+      "model": "claude-haiku-5-5+claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }
