@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x6f6070",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "Two null checks on the state pointer with the value read after; compiler merged the second check, 52 bytes.",
+        "Signed flag arithmetic to match the add form; same 52 bytes, reload still merged.",
+        "Unsigned mask-and-add arithmetic gave the same 52 bytes.",
+        "Copying the state pointer into a local and re-testing it gave the same 52 bytes.",
+        "Re-reading the state through an inline accessor for both the check and the value gave the same 52 bytes."
+      ],
+      "still_differs": "The candidate is 52 bytes and the target is 61. The compiler merges the second load of the state pointer and its null test into the first, so one load and one test are missing. It also keeps the host in a different register and uses a subtract where the target adds.",
+      "suspected_cause": "The original probably reached the state through something the optimizer can't merge across, such as a non-inlined or differently shaped accessor. It may also be a separate inlined helper called twice.",
+      "model": "claude-haiku-5-5+claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

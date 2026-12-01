@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x8fc458",
+  "records": [
+    {
+      "category": "other",
+      "tried": [
+        "Member function stepping this back by a constant, then tail-calling a declared callee: first mismatch at the second byte of the thunk, 5 of 9 bytes match.",
+        "Same thunk with the step done through integer arithmetic on the pointer value: compiler folded it into the same wrong operation form, no gain.",
+        "Plain integer subtraction of 0x20 from this gave an add of -0x20 instead of a sub.",
+        "Stepping back one 0x20-byte struct by pointer arithmetic gave the same add of -0x20.",
+        "A downcast to an outer class with two bases gave a null-check sequence, so the function size was wrong.",
+        "A downcast through a reference gave the same null-check sequence."
+      ],
+      "still_differs": "The target is a plain subtract of 0x20 from the first argument, then a tail jump. Every spelling I tried gave either an add of -0x20 or a null-guarded adjustment that is several instructions longer. The tail jump itself binds correctly.",
+      "suspected_cause": "The compiler only emits a bare subtract for a compiler-generated adjustor thunk of a multiple-inheritance override. This function is probably such a thunk and can't be written as a hand-written member.",
+      "model": "claude-haiku-5-5+claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

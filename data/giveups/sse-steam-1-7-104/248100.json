@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x248100",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Plain constant added to the third component and stored last: 5 of 42 bytes, mismatch at byte 3.",
+        "Bias loaded into a local first, then summed: no change, same first mismatch.",
+        "Both component loads moved ahead of the bias sum: no change, same first mismatch.",
+        "Loaded x and y first, then stored the biased z, x, y. This gave the same instruction order as the target but different registers.",
+        "Computed the biased z first, then loaded x and y. The result was the same as the first try.",
+        "Stored x, y, then the biased z in source order. The function came out a different size and matched worse."
+      ],
+      "still_differs": "The instruction sequence and size match. Only the XMM register numbers differ. The target keeps the biased z in the third register, x in the first and y in the second. The candidate puts z in the first, x in the second and y in the third.",
+      "suspected_cause": "The original probably copied a small vector struct, or used a different expression shape, that makes the allocator number the registers differently. Source order alone did not change it.",
+      "model": "claude-haiku-5-5+claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

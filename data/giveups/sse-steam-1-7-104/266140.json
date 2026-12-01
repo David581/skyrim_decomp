@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x266140",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Ternary-free if chain with inline mask and 0x201 test: bytes, 41 vs 44 size mismatch.",
+        "Local kind temporary with same branch shape: still 41 vs 44 size mismatch.",
+        "Bool result variable with else-if: bytes, 54 bytes, worse; reverted.",
+        "Two if-returns on the masked kind: 41 bytes, same logic but the scratch register for the masked value is the return register.",
+        "A switch on the masked kind: 39 bytes, the compiler reordered the compares and folded the result into set-byte instructions.",
+        "A bool result local with an else-if chain: 54 bytes, worse than the first two."
+      ],
+      "still_differs": "The target keeps the masked value in the register that held the object pointer, tests the 0x20000 kind first and returns through two separate constant-return tails. The candidate uses the return register for the masked value and gets shorter jumps, so it comes out 3 bytes short.",
+      "suspected_cause": "The original is probably an inlined helper or a different branch shape that frees the pointer register and forces near jumps. A different source form or a tail layout would be needed.",
+      "model": "claude-haiku-5-5+claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x2709c0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Bool return with a 32-bit signed load and unsigned shift: first byte of the load mismatched, zero-extend chosen.",
+        "Uint8 return with the shift in a separate unsigned variable: return type changed the decorated name, load still zero-extended.",
+        "Bool return with the shift in a separate unsigned variable: same first mismatch, no gain.",
+        "Signed shift of the sign-extended value: first mismatch still at the load, no gain.",
+        "Unsigned 32-bit shift of the sign-extended byte, bool return: byte zero-extended, 8-bit shift.",
+        "Same with an 8-bit unsigned return type: same output as the first try.",
+        "Plain signed shift and mask on the signed byte: byte zero-extended, 8-bit arithmetic shift."
+      ],
+      "still_differs": "The target sign-extends the byte into a 32-bit register and does a 32-bit logical shift. The candidate zero-extends and shifts only the low byte. The mask and return match.",
+      "suspected_cause": "The compiler narrows the shift to 8 bits because only bit 1 is used. The target source probably keeps a wider value live, such as a wider field type or a different expression shape.",
+      "model": "claude-haiku-5-5+claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

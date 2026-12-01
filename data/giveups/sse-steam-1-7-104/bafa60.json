@@ -18,6 +18,27 @@
         "kind": "draft",
         "ref": "drafts/sse-steam-1-7-104/bafa60.cpp"
       }
+    },
+    {
+      "category": "control-flow",
+      "tried": [
+        "Plain if-else chain with a 1.0 default and a separate clamp: 56 bytes, size mismatch.",
+        "Switch on the mode field with a 1.0 start value and a clamp that returns 0 or 1: 58 bytes, mismatch at the early constant load.",
+        "Switch plus clamp that stores 1.0 before returning: 61 bytes, size mismatch.",
+        "Switch plus nested clamp returning 1.0 directly: 58 bytes, 45 of 58 match, still mismatch at the early constant load.",
+        "Switch with early-return default and nested clamp: 45 of 58 bytes matched, the check order differed.",
+        "Clamp rewritten as assignment to 1.0: compiler emitted a min instruction, so the size was wrong.",
+        "Two early-return clamp: same length, but the lower-bound comparison operands were swapped.",
+        "chain with the default branch returning inside the else: size mismatch."
+      ],
+      "still_differs": "The target loads 1.0 into the result register before the second mode test; mine does it after. The lower-bound test also compares in the opposite operand order and takes the opposite branch. The upper-bound clamp already matches.",
+      "suspected_cause": "The source likely has a different shape, such as a ternary or a helper clamp, that makes the compiler hoist the 1.0 copy and flip the zero-compare branch.",
+      "model": "claude-haiku-5-5+claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }

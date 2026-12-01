@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x282360",
+  "records": [
+    {
+      "category": "other",
+      "tried": [
+        "Adjusting this through a pointer-sized integer cast; the compiler emitted an add of the negated offset, 5 of 12 bytes matching.",
+        "Adjusting this through a byte pointer; same add form, still 5 of 12 bytes, no improvement.",
+        "Char-pointer subtraction of the offset gave an add of a negative constant instead of a subtract.",
+        "Same subtraction done on an unsigned integer address gave the identical add of a negative constant."
+      ],
+      "still_differs": "The tail jump to the callee matches. Only the first instruction differs: the target subtracts the offset from the first-argument register, while the candidate adds its negative. The two are the same length.",
+      "suspected_cause": "The target is probably a compiler-made adjustor thunk for a secondary base's destructor, which needs the full base set and vtable in the unit. A plain method cannot produce the subtract form.",
+      "model": "claude-haiku-5-5+claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

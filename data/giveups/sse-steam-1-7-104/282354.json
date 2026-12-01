@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x282354",
+  "records": [
+    {
+      "category": "other",
+      "tried": [
+        "Member that steps this back by a constant, then tail-calls the callee: 5 of 12 bytes match, first mismatch at the adjustment.",
+        "Same step done through an integer address minus a constant, cast back: still 5 of 12, compiler folds it to the same add form.",
+        "Pointer subtraction by 0xa0 through an integer cast. The compiler emitted an add of -0xa0 instead of a sub.",
+        "Base-to-derived static_cast with a pointer parameter. Output grew to 6 instructions because of a null check.",
+        "Same cast with a reference parameter. The null check and the add of a negative offset were still there."
+      ],
+      "still_differs": "The target is a bare subtract of 0xa0 from the first argument, then a jump to the primary function. Every spelling tried gave an add of a negative offset, and the cast forms added a null check and a conditional move.",
+      "suspected_cause": "The target looks like a compiler-generated this-adjusting thunk for a virtual override in a secondary base. It has no source-level spelling as a named member function.",
+      "model": "claude-haiku-5-5+claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

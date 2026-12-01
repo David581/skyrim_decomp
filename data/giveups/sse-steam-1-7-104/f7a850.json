@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xf7a850",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Plain return of a 16-bit compare against zero: 7 bytes, no zeroed register kept, 4 of 11 bytes match.",
+        "Local zero compared with the argument inside an if that sets a bool: 9 bytes, still folded to the same test form, 4 of 11 bytes match.",
+        "Zero held in a local and compared to the argument: 9 bytes, compiler reuses the cleared result register.",
+        "Zero read through a pointer to a local: still 9 bytes, folded away.",
+        "Zero as a loop counter: still 9 bytes. Swapping the compare operands gave 7 bytes (a plain test)."
+      ],
+      "still_differs": "The target clears a second register for the zero and compares its low 16 bits to the argument. Every candidate folds the zero into a plain self-test or reuses the cleared result register, so the output is 7 or 9 bytes instead of 11.",
+      "suspected_cause": "The original probably had an inlined comparison helper whose zero operand lived in its own register, but I did not find a source form that keeps it separate.",
+      "model": "claude-haiku-5-5+claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}
