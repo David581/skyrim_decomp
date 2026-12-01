@@ -21041,6 +21041,7 @@ integrated source (`docs/verification.md`, "Stale acceptances and delta reviews"
 | - | `PlayerControls::Ctor` (COMMUNITY) | `sse-steam-1-7-104` / `0x7ad450` / 642 | - | - | mapped | - | - |
 | - | `PlayerControls::ProcessEvent` (GUESS) | `sse-steam-1-7-104` / `0x7ad900` / 1405 | - | - | mapped | - | - |
 | `skyrim/controls/PlayerControls_7ae030` | `PlayerControls::Function7ae030` (GUESS) | `sse-steam-1-7-104` / `0x7ae030` / 71 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x7ae030.json` | matched | full | - |
+| `skyrim/controls/PlayerControls_7ae150` | `PlayerControls::Function7ae150` (GUESS) | `sse-steam-1-7-104` / `0x7ae150` / 19 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x7ae150.json` | matched | full | - |
 | - | `Function7ae440` (GUESS) | `sse-steam-1-7-104` / `0x7ae440` / 1097 | - | - | mapped | - | - |
 | - | `Function7aeba0` (GUESS) | `sse-steam-1-7-104` / `0x7aeba0` / 1279 | - | - | mapped | - | - |
 | - | `Function7af240` (GUESS) | `sse-steam-1-7-104` / `0x7af240` / 405 | - | - | mapped | - | - |
