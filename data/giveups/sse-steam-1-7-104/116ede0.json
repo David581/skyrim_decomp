@@ -19,6 +19,25 @@
       "best_code": {
         "kind": "none"
       }
+    },
+    {
+      "category": "inline-set",
+      "tried": [
+        "Direct member compare with nested null checks: 58 bytes, 54 of 62 aligned.",
+        "Request type read into a local, then compared: still 58 bytes; the local is folded away.",
+        "Early-return shape with separate null checks: still 58 bytes, no change in aligned count.",
+        "Switch on the request type with one case: still 58 bytes, no change in aligned count.",
+        "Compare with the type read into a local and no extra callee argument gave 58 bytes against 62 (the load before the compare was missing).",
+        "Passing the type as a second callee argument in an if or a switch gave 64 bytes, because the compiler folded the constant 6 in."
+      ],
+      "still_differs": "The target loads the request type into a scratch register, compares it with 6, and leaves it unused afterwards. My draft either skips that load (58 bytes) or turns it into a constant move (64 bytes).",
+      "suspected_cause": "The original most likely passes a third value the compiler cannot treat as the constant 6. It could be a different field, or the type tested through a form that isn't folded, such as a separate helper or a different comparison.",
+      "model": "claude-haiku-5-5+claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }
