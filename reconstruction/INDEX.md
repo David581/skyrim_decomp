@@ -18343,6 +18343,7 @@ integrated source (`docs/verification.md`, "Stale acceptances and delta reviews"
 | `skyrim/magic/MagicCaster_5cd1b0` | `MagicCaster::Function5d07f0` (GUESS) | `sse-steam-1-7-104` / `0x5d07f0` / 56 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x5d07f0.json` | matched | full | - |
 | - | `CheckCast` (COMMUNITY) | `sse-steam-1-7-104` / `0x5d0be0` / 56 | - | - | mapped | - | - |
 | `skyrim_shared/magic/MagicTarget_5d0d60` | `MagicTarget::Function5d0d60` (GUESS) | `sse-steam-1-7-104` / `0x5d0d60` / 67 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x5d0d60.json` | matched | full | - |
+| `skyrim_shared/magic/MagicItem` | `MagicItem::Function5d1470` (GUESS) | `sse-steam-1-7-104` / `0x5d1470` / 112 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x5d1470.json` | matched | full | - |
 | `unmapped/leaves/TableStoreLeaf5d1ac0` | `TableStoreLeaf5d1ac0::~TableStoreLeaf5d1ac0` (GUESS) | `sse-steam-1-7-104` / `0x5d1ac0` / 11 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x5d1ac0.json` | matched | family | open |
 | `skyrim_shared/magic/MagicTarget_5d26e0` | `MagicTarget::GetOwnerActor` (COMMUNITY) | `sse-steam-1-7-104` / `0x5d26e0` / 40 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x5d26e0.json` | matched | full | - |
 | `skyrim_shared/magic/MagicTarget_5d2710` | `MagicTarget::Function5d2710` (GUESS) | `sse-steam-1-7-104` / `0x5d2710` / 55 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x5d2710.json` | matched | full | - |
@@ -31842,6 +31843,7 @@ integrated source (`docs/verification.md`, "Stale acceptances and delta reviews"
 | `skyrim_shared/tempeffects/Ownerfe0080` | `Functionfe0080` (GUESS) | `sse-steam-1-7-104` / `0xfe0080` / 14 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0xfe0080.json` | matched | full | - |
 | `unmapped/support/BSDamageStage_fe0120` | `Functionfe0120` (GUESS) | `sse-steam-1-7-104` / `0xfe0120` / 52 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0xfe0120.json` | matched | full | - |
 | `unmapped/leaves/LeafAddressfe0160` | `LeafAddressfe0160::Address` (GUESS) | `sse-steam-1-7-104` / `0xfe0160` / 8 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0xfe0160.json` | matched | family | open |
+| `skyrim_shared/tempeffects/RefAttachTechniqueInput` | `RefAttachTechniqueInput::Functionfe0170` (GUESS) | `sse-steam-1-7-104` / `0xfe0170` / 103 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0xfe0170.json` | matched | full | - |
 | `unmapped/leaves/TableStoreLeaffe0250` | `TableStoreLeaffe0250::~TableStoreLeaffe0250` (GUESS) | `sse-steam-1-7-104` / `0xfe0250` / 11 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0xfe0250.json` | matched | full | checked |
 | `unmapped/leaves/ReturnLeaffe0270` | `ReturnLeaffe0270::Invoke` (GUESS) | `sse-steam-1-7-104` / `0xfe0270` / 3 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0xfe0270.json` | matched | family | open |
 | `unmapped/leaves/Leaffe0280` | `Leaffe0280::Invoke` (GUESS) | `sse-steam-1-7-104` / `0xfe0280` / 3 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0xfe0280.json` | matched | family | open |

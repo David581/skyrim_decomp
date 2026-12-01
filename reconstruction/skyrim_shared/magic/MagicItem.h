@@ -9,6 +9,9 @@
 // GetSpellType: CRASHLOGGER_PDB(59818@2026.10.24)
 // Unk_00..Unk_28, Unk_2A..Unk_52: GUESS(low); stand-in slots before the spell-type accessor
 // member, padding: GUESS(low); storage names invented for the measured member offset
+// MagicTarget, GetActiveEffectList, ActiveEffect: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// MagicTarget::sub_140552E80: CRASHLOGGER_PDB(59818@2026.10.24)
+// EffectNode, EffectVisitor, HasTargetVisitor, Accept, target, found: GUESS(low)
 #pragma once
 #include <cstdint>
 // IsValid: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
@@ -102,4 +105,43 @@ public:
     virtual std::uint32_t GetSpellType() const;  // 53
 
     bool IsValid() const;
+};
+
+class ActiveEffect;
+
+struct EffectNode
+{
+    ActiveEffect* item;
+    EffectNode* next;
+};
+
+class EffectVisitor
+{
+public:
+    virtual ~EffectVisitor() {}
+    virtual std::uint32_t Accept(ActiveEffect* a_effect) = 0;
+};
+
+class HasTargetVisitor : public EffectVisitor
+{
+public:
+    explicit HasTargetVisitor(void* a_target) : target(a_target), found(false) {}
+    std::uint32_t Accept(ActiveEffect* a_effect) override;
+    void* target;
+    bool found;
+};
+
+class MagicTarget
+{
+public:
+    virtual void Slot00() = 0;
+    virtual void Slot01() = 0;
+    virtual void Slot02() = 0;
+    virtual void Slot03() = 0;
+    virtual void Slot04() = 0;
+    virtual void Slot05() = 0;
+    virtual void Slot06() = 0;
+    virtual EffectNode* GetActiveEffectList() = 0;
+
+    bool sub_140552E80(void* a_target);
 };
