@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x671fa0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "tried aggregate initialization, value initialization, full-struct memset, and 16-byte subobject memset; all produced 50 bytes instead of 47 bytes with 38 o..."
+      ],
+      "still_differs": "the candidate zeroes the first 16 bytes of the local 24-byte context with two 8-byte scalar stores instead of a single 16-byte vector zero store",
+      "suspected_cause": "the local context struct likely has a different member layout or type that causes MSVC to emit a single 16-byte vector zero store for the first 16 bytes",
+      "model": "gemini-4-neon-low",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}
