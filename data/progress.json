@@ -619788,6 +619788,32 @@
       "owner": "claim-time",
       "evidence": "reports/sse-steam-1-7-104/0x1570c10.json",
       "report": "reports/sse-steam-1-7-104/0x1570c10.json"
+    },
+    {
+      "id": "sse-steam-1-7-104-0x5ca4c0",
+      "build_id": "sse-steam-1-7-104",
+      "rva": 6071488,
+      "size": 54,
+      "status": "matched",
+      "name": "MagicCaster::Function5ca4c0",
+      "name_origin": "GUESS",
+      "name_source": "GUESS(low): placeholder name from the RVA; the class is the vtable owner in the project function table. RVA 0x5ca4c0; size from the published function bounds.",
+      "owner": "claim-time",
+      "evidence": "reports/sse-steam-1-7-104/0x5ca4c0.json",
+      "report": "reports/sse-steam-1-7-104/0x5ca4c0.json"
+    },
+    {
+      "id": "sse-steam-1-7-104-0xf9e4d0",
+      "build_id": "sse-steam-1-7-104",
+      "rva": 16377040,
+      "size": 57,
+      "status": "matched",
+      "name": "NiParticleSystem::Functionf9e4d0",
+      "name_origin": "GUESS",
+      "name_source": "GUESS(low): placeholder name from the RVA; the class is the vtable owner in the project function table. RVA 0xf9e4d0; size from the published function bounds.",
+      "owner": "claim-time",
+      "evidence": "reports/sse-steam-1-7-104/0xf9e4d0.json",
+      "report": "reports/sse-steam-1-7-104/0xf9e4d0.json"
     }
   ],
   "milestones": [
@@ -619830,7 +619856,7 @@
     "notes": "Inventory and exclusions have not been established. No completion percentage is meaningful yet."
   },
   "target_build_id": "sse-steam-1-7-104",
-  "updated_at": "2026-12-02T18:26:23Z",
+  "updated_at": "2026-12-02T18:35:45Z",
   "work_items": [
     {
       "id": "pin-target",
