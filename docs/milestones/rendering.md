@@ -149,12 +149,12 @@ Build `sse-steam-1-7-104`. The published queue lists 18868 of 18868 ready functi
 
 | Workstream | Known | Matched | Matched % | Claimed | Ready | Waiting | Unlisted | Open bytes |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| A: Foundation | 419 | 182 | 43.4% | 2 | 55 | 180 | 0 | 63605 |
+| A: Foundation | 419 | 184 | 43.9% | 3 | 54 | 178 | 0 | 63469 |
 | B: Shaders and materials | 456 | 240 | 52.6% | 2 | 39 | 175 | 0 | 89624 |
 | C: Batching, passes, camera, culling | 347 | 284 | 81.8% | 0 | 14 | 49 | 0 | 37153 |
 | D: Image space, sky, water system | 751 | 662 | 88.1% | 0 | 13 | 76 | 0 | 64561 |
 | E: Shadows | 133 | 107 | 80.5% | 0 | 0 | 26 | 0 | 42578 |
-| **Total A-E** | 2106 | 1475 | 70.0% | 4 | 121 | 506 | 0 | 297521 |
+| **Total A-E** | 2106 | 1477 | 70.1% | 5 | 120 | 504 | 0 | 297385 |
 | Adjacent, not assigned | 1030 | 554 | 53.8% | 12 | 87 | 377 | 0 | 160965 |
 
 Known counts functions named in the CrashLogger tables or `data/progress.json`. Ready counts available functions in the published queue. Waiting covers give-ups, functions of unknown size and functions absent from the portion of the queue with complete coverage. Unlisted marks unknown readiness when the queue has incomplete coverage or is unavailable. Open bytes sum the sizes of the Ready, Waiting and Unlisted functions.
@@ -165,11 +165,11 @@ Scope: BSGraphics state, render targets, buffers, textures and resources, render
 
 | Group | Known | Matched | Claimed | Ready | Waiting | Unlisted | Main blocker | Unit area |
 |---|---:|---:|---:|---:|---:|---:|---|---|
-| A1 BSGraphics renderer and state | 65 | 12 | 1 | 17 | 35 | 0 | absent from the ready queue (34) | bsshader |
+| A1 BSGraphics renderer and state | 65 | 12 | 2 | 16 | 35 | 0 | absent from the ready queue (34) | bsshader |
 | A2 Render targets, buffers and depth-stencil | 9 | 3 | 0 | 3 | 3 | 0 | absent from the ready queue (3) | bsshader |
-| A3 Shader manager, shader resources and textures | 66 | 44 | 0 | 5 | 17 | 0 | absent from the ready queue (17) | bsshader |
+| A3 Shader manager, shader resources and textures | 66 | 45 | 0 | 5 | 16 | 0 | absent from the ready queue (16) | bsshader |
 | A4 Lights | 78 | 33 | 0 | 14 | 31 | 0 | absent from the ready queue (31) | gamebryo |
-| A5 Render geometry (shapes, skin instances) | 201 | 90 | 1 | 16 | 94 | 0 | absent from the ready queue (94) | gamebryo |
+| A5 Render geometry (shapes, skin instances) | 201 | 91 | 1 | 16 | 93 | 0 | absent from the ready queue (93) | gamebryo |
 
 <details><summary>Classes of workstream A with unmatched functions</summary>
 
@@ -177,7 +177,7 @@ Scope: BSGraphics state, render targets, buffers, textures and resources, render
 |---|---|---:|---:|---:|---:|---:|---:|---:|
 | BSGraphics::Renderer | A1 | 59 | 12 | 1 | 14 | 32 | 0 | 0 |
 | BSGraphics::State | A1 | 3 | 0 | 0 | 0 | 3 | 0 | 0 |
-| BSGraphics | A1 | 1 | 0 | 0 | 1 | 0 | 0 | 0 |
+| BSGraphics | A1 | 1 | 0 | 1 | 0 | 0 | 0 | 0 |
 | BSGraphics::Utility | A1 | 1 | 0 | 0 | 1 | 0 | 0 | 0 |
 | RendererShadowState | A1 | 1 | 0 | 0 | 1 | 0 | 0 | 0 |
 | BSGraphics::RenderTargetManager | A2 | 1 | 0 | 0 | 0 | 1 | 0 | 0 |
@@ -188,7 +188,7 @@ Scope: BSGraphics state, render targets, buffers, textures and resources, render
 | SetPSTextureFilterMode | A2 | 1 | 0 | 0 | 1 | 0 | 0 | 0 |
 | NiSourceTexture | A3 | 11 | 5 | 0 | 2 | 4 | 0 | 32 |
 | NiTexture | A3 | 10 | 5 | 0 | 2 | 3 | 0 | 56 |
-| BSScaleformExternalTexture | A3 | 6 | 2 | 0 | 0 | 4 | 0 | 0 |
+| BSScaleformExternalTexture | A3 | 6 | 3 | 0 | 0 | 3 | 0 | 0 |
 | BSShaderManager | A3 | 5 | 2 | 0 | 1 | 2 | 0 | 0 |
 | BSTextureDB__QueuedHandles__dtor | A3 | 2 | 0 | 0 | 0 | 2 | 0 | 0 |
 | BSTextureDB__anonymous_namespace__NiTextureDBForwarded | A3 | 1 | 0 | 0 | 0 | 1 | 0 | 0 |
@@ -210,7 +210,7 @@ Scope: BSGraphics state, render targets, buffers, textures and resources, render
 | NiSkinPartition | A5 | 16 | 5 | 0 | 3 | 8 | 0 | 0 |
 | BSLODTriShape | A5 | 13 | 5 | 0 | 4 | 4 | 0 | 0 |
 | NiGeometryData | A5 | 13 | 7 | 0 | 1 | 5 | 0 | 84 |
-| BSMeshLODTriShape | A5 | 11 | 1 | 0 | 2 | 8 | 0 | 0 |
+| BSMeshLODTriShape | A5 | 11 | 2 | 0 | 2 | 7 | 0 | 0 |
 | BSSubIndexTriShape | A5 | 11 | 5 | 0 | 0 | 6 | 0 | 21 |
 | BSMultiIndexTriShape | A5 | 9 | 5 | 1 | 0 | 3 | 0 | 23 |
 | NiSkinData | A5 | 7 | 2 | 0 | 0 | 5 | 0 | 0 |
@@ -570,11 +570,11 @@ Scope: listed for context, owned by the general rounds.
 | `0xf7e7d0` | NiLightColorController::ctor | 39 | ready | 0 |
 | `0xf7e5a0` | NiLightColorController::CopyMembers | 40 | ready | 0 |
 | `0x100fee0` | BSGraphics::Renderer_SetShader | 41 | ready | 0 |
-| `0x1555990` | BSGraphics::GetThreadRenderContextLock | 43 | ready | 0 |
 | `0x1245df0` | NiSkinPartition::NiSkinPartition | 46 | ready | 0 |
 | `0x153c900` | GetImageSpaceRenderTarget_TAAMASK_SSRMASK_SWAP | 46 | ready | 0 |
 | `0xf0f7e0` | NiAmbientLight::dtor_deleting | 52 | ready | 0 |
 | `0xf7e6c0` | NiLightColorController::IsEqual | 62 | ready | 0 |
+| `0x1010620` | Renderer::SetScissorRect | 63 | ready | 0 |
 
 **Workstream B entry points** (names are CrashLogger-derived, CRASHLOGGER_PDB(59818@2026.10.24))
 
