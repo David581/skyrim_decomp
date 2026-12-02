@@ -13070,6 +13070,7 @@ integrated source (`docs/verification.md`, "Stale acceptances and delta reviews"
 | - | `TESObjectLAND::Function2ad340` (GUESS) | `sse-steam-1-7-104` / `0x2ad340` / 89 | - | - | mapped | - | - |
 | `unmapped/support/Obj2ad3a0` | `TESObjectLAND::Function2ad3a0` (GUESS) | `sse-steam-1-7-104` / `0x2ad3a0` / 256 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x2ad3a0.json` | matched | full | - |
 | - | `TESGrassManager::BuildLayerRecords` (GUESS) | `sse-steam-1-7-104` / `0x2afb20` / 2131 | - | - | mapped | - | - |
+| `skyrim_shared/world/TESObjectLAND_2b0680` | `TESObjectLAND::Function2b0680` (GUESS) | `sse-steam-1-7-104` / `0x2b0680` / 54 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x2b0680.json` | matched | full | - |
 | `skyrim_shared/world/TESObjectLAND_2b09c0` | `TESObjectLAND::Function2b09c0` (GUESS) | `sse-steam-1-7-104` / `0x2b09c0` / 26 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x2b09c0.json` | matched | full | - |
 | `skyrim_shared/world/TESObjectLAND_2b0fc0` | `TESObjectLAND::Function2b0fc0` (GUESS) | `sse-steam-1-7-104` / `0x2b0fc0` / 44 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x2b0fc0.json` | matched | full | - |
 | `skyrim_shared/world/TESObjectLAND_2b2600` | `TESObjectLAND::Function2b2600` (GUESS) | `sse-steam-1-7-104` / `0x2b2600` / 10 | `msvc-19.16.27054-o2-root-includes` | `reports/sse-steam-1-7-104/0x2b2600.json` | matched | full | - |
