@@ -13,8 +13,8 @@ bool BSOcclusionPlane::TestViewPosition(const NiPoint3& a_viewPosition)
     if (!twoSided) {
         NiPoint3 localCorners[4];
         NiFrustumPlanes localPlanes;
-        BuildFrustumPlanes(a_viewPosition);
-        localPlanes = frustumPlanes;
+        // NOTE: original calls CopyFrustumPlanes here to refresh frustumPlanes into localPlanes even though only localCorners is tested below.
+        CopyFrustumPlanes(a_viewPosition, localPlanes);
         GetCorners(localCorners);
 
         const NiPlane facePlane(localCorners[0], localCorners[1], localCorners[2]);

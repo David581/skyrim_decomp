@@ -9,11 +9,11 @@
 // Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_005e0000_o2.cpp:27019 (allocation-context save and install).
 // Sibling source: momusdigital/f3_decomp@f5bac1b5 src/fallout/ai/combat/explosion_o2_variant.cpp:386 (allocation-context restore on scope exit).
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// BSShaderAccumulator, NiAlphaAccumulator, BSBatchRenderer, GeometryGroup, BSFadeNodeMap, NiRefObject, SunOcclusionTest, AutoMemContext, NiPoint3, MemoryManager, EnsureInit, Allocate, renderPass, renderPassMap, unk48, currentFirstPass, currentLastPass, activePassIndexList, groupingAlphasCount, autoClearPasses, geometryGroups, alphaGroup, unk0F8, unk100, useEqualDepthTest, sunPixelCount, waitingForSunQuery, percentSunOccludedStored, sunOcclusionTests, occlusionQuery, percentOccluded, pixelCount, frameCount, waiting, unkB8, noFade, unkBA, fadeNodeMap, hashSize, buckets, count, unk108, unk110, unk114, silhouetteColor, firstPerson, unk12A, drawDecals, isShadowMapAccumulator, isDirectionalShadowMap, batchRenderer, renderMode, unk158, flagOverrideMode, flagOverrideMask, shadowMapIndex, eyePosition: CRASHLOGGER_PDB(59818@2026.10.24)
+// BSShaderAccumulator, NiAlphaAccumulator, BSBatchRenderer, BSFadeNodeMap, NiRefObject, SunOcclusionTest, AutoMemContext, NiPoint3, MemoryManager, EnsureInit, Allocate, useEqualDepthTest, sunPixelCount, waitingForSunQuery, percentSunOccludedStored, sunOcclusionTests, occlusionQuery, percentOccluded, pixelCount, frameCount, waiting, unkB8, noFade, unkBA, fadeNodeMap, hashSize, buckets, count, unk108, unk110, unk114, silhouetteColor, firstPerson, unk12A, drawDecals, isShadowMapAccumulator, isDirectionalShadowMap, batchRenderer, renderMode, unk158, flagOverrideMode, flagOverrideMask, shadowMapIndex, eyePosition: CRASHLOGGER_PDB(59818@2026.10.24)
 // NiPointer, NiColorA, NiTMapBase, DeleteThis, DecRefCount, red, green, blue, alpha, x, y, z: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // NiPoint3::operator=, NiRefObject::DecRefCount, NiPointer::~NiPointer, AutoMemContext::AutoMemContext, AutoMemContext::~AutoMemContext: SIBLING(momusdigital/f3_decomp@f5bac1b5, CC0-1.0)
 // NiRefObject::DecRefCount, NiPointer::~NiPointer: SIBLING(momusdigital/fnv_decomp@2b07cb3e, CC0-1.0)
-// g_memoryContext, g_memoryManager, g_memoryManagerGuard, g_zeroPoint, Unk108Ref, Unk158Ref, refCount, ptr, RenderPassArrayLayout, RenderPassMapLayout, PassIndexListLayout, data, capacity, elementCount, entries, pass, next, unrecovered008, unrecovered00C, unrecovered014, unrecovered015, unrecovered058, unrecovered05D, unrecovered065, unrecovered06C, unrecovered06D, unrecovered0BB, unrecovered0F0, unrecovered115, unrecovered129, unrecovered12B, unrecovered12F, unrecovered138, unrecovered154, unrecovered178, unrecovered179: GUESS(low)
+// g_memoryContext, g_memoryManager, g_memoryManagerGuard, g_zeroPoint, Unk108Ref, Unk158Ref, refCount, ptr, crashlogger_layout, unrecovered008, unrecovered015, unrecovered058, unrecovered05D, unrecovered065, unrecovered06C, unrecovered0BB, unrecovered0F0, unrecovered115, unrecovered129, unrecovered12B, unrecovered12F, unrecovered138, unrecovered154, unrecovered178, unrecovered179: GUESS(low)
 #pragma once
 
 #include <cstddef>
@@ -22,7 +22,7 @@
 #include <intrin.h>
 #include <new>
 
-extern __declspec(thread) unsigned int g_memoryContext;
+extern __declspec(thread) std::uint32_t g_memoryContext;
 
 class MemoryManager
 {
@@ -171,36 +171,15 @@ public:
 };
 static_assert(sizeof(BSFadeNodeMap) == 0x20, "BSFadeNodeMap size");
 
-struct GeometryGroup;
-
-struct RenderPassArrayLayout
+namespace crashlogger_layout
 {
-    void* data;
-    std::uint32_t capacity;
-    std::uint32_t unrecovered00C;
-    std::uint32_t elementCount;
-    std::uint32_t unrecovered014;
-};
-static_assert(sizeof(RenderPassArrayLayout) == 0x18, "RenderPassArrayLayout size");
+#include "../generated/crashlogger_pdb/types/BSBatchRenderer.h"
+}  // namespace crashlogger_layout
 
-struct RenderPassMapLayout
-{
-    void* entries[5];
-};
-static_assert(sizeof(RenderPassMapLayout) == 0x28, "RenderPassMapLayout size");
-
-struct PassIndexListLayout
-{
-    std::uint32_t pass;
-    void* next;
-};
-static_assert(sizeof(PassIndexListLayout) == 0x10, "PassIndexListLayout size");
-
-class BSBatchRenderer
+class BSBatchRenderer : public crashlogger_layout::BSBatchRenderer
 {
 public:
     explicit BSBatchRenderer(unsigned int maxBatchCount);
-    virtual ~BSBatchRenderer();
 
     static void* operator new(std::size_t size)
     {
@@ -209,20 +188,6 @@ public:
         }
         return g_memoryManager.Allocate(static_cast<std::uint32_t>(size), 0, false);
     }
-
-    RenderPassArrayLayout renderPass;
-    RenderPassMapLayout renderPassMap;
-    std::uint64_t unk48;
-    std::uint32_t currentFirstPass;
-    std::uint32_t currentLastPass;
-    PassIndexListLayout activePassIndexList;
-    std::uint32_t groupingAlphasCount;
-    bool autoClearPasses;
-    unsigned char unrecovered06D[3];
-    GeometryGroup* geometryGroups[16];
-    GeometryGroup* alphaGroup;
-    void* unk0F8;
-    void* unk100;
 };
 static_assert(sizeof(BSBatchRenderer) == 0x108, "BSBatchRenderer size");
 

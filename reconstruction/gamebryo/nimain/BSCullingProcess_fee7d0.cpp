@@ -5,6 +5,7 @@
 // Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_005e0000_o2.cpp:27019 (allocation-context save and install)
 // Sibling source: momusdigital/f3_decomp@f5bac1b5 src/fallout/ai/combat/explosion_o2_variant.cpp:386 (allocation-context restore)
 // 0xfee7d0 BSCullingProcess::TryInsertRoomShared
+// CI hash: 0xfee7d0 ?TryInsertRoomShared@BSCullingProcess@@QEAA_NPEAUNiAVObject@@@Z
 #include "BSCullingProcess_fee7d0.h"
 
 namespace {

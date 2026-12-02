@@ -2,7 +2,7 @@
 // Code origin: original reconstruction from local observations.
 // Adapted bodies: none.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// BSOcclusionPlane, BuildFrustumPlanes, UpdateCorners, GetCorners, NiFrustumPlanes, NiPlane, NiPoint3, frustumPlanes, corners, edgeFlags, twoSided: CRASHLOGGER_PDB(59818@2026.10.24)
+// BSOcclusionPlane, BuildFrustumPlanes, CopyFrustumPlanes, UpdateCorners, GetCorners, NiFrustumPlanes, NiPlane, NiPoint3, frustumPlanes, corners, edgeFlags, twoSided: CRASHLOGGER_PDB(59818@2026.10.24)
 // normal, constant, cullingPlanes, activePlanes, basePlaneStates, unk68, unk6C: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // TestViewPosition, WhichSide, kNoSide, kPositiveSide, kNegativeSide, unrecovered00: GUESS(low)
 #pragma once
@@ -81,6 +81,13 @@ public:
     void UpdateCorners();
     void BuildFrustumPlanes(const NiPoint3& a_viewPosition);
     bool TestViewPosition(const NiPoint3& a_viewPosition);  // compared: 0xfe99a0
+
+    // Rebuilds the plane frustum for the view position and copies it to the caller's buffer.
+    void CopyFrustumPlanes(const NiPoint3& a_viewPosition, NiFrustumPlanes& a_result)
+    {
+        BuildFrustumPlanes(a_viewPosition);
+        a_result = frustumPlanes;
+    }
 
     // Refreshes the cached corners and copies them to the caller's buffer.
     void GetCorners(NiPoint3* a_destination)
