@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x8693f0",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "Tried taking the address of a third parameter (24 bytes), an uninitialized 64-bit local (19 bytes), an uninitialized 32-bit local with void return (19 byte..."
+      ],
+      "still_differs": "The target is a 10-byte tail-call thunk that loads the fourth home slot address into the fourth argument register and jumps directly, whereas every standalone-compiled candidate allocates a stack frame and emits a normal call instead of a tail jump.",
+      "suspected_cause": "Without interprocedural visibility into the callee, MSVC refuses to tail-call when passing the address of a stack slot in the caller frame or home space.",
+      "model": "gemini-4-neon-low",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

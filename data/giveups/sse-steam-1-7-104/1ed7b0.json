@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x1ed7b0",
+  "records": [
+    {
+      "category": "eh-frame",
+      "tried": [
+        "Tried direct BSFixedString local with out-of-line destructor, renamed to BSFixedStringCS to force fresh position binding to 0xeb1100, and tried inline dest..."
+      ],
+      "still_differs": "Main function body is identical bytes, but the EH unwind funclet REL32 target at +0x8 does not match the RVA bound to the destructor called at +0x31.",
+      "suspected_cause": "The target binary's EH unwind funclet jumps to a different RVA than the 0xeb1100 cleanup function called on the normal exit path, likely due to COMDAT folding or a separate destructor symbol.",
+      "model": "gemini-4-neon-low",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}
