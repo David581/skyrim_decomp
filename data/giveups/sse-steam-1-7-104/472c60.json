@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x472c60",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "Early return of zero on null, then tail virtual call (no rule named): 41 of 48 bytes, branch sense wrong at offset 30.",
+        "Non-null branch first, zero after (rule 2): 36 of 48, copy and vtable registers differ at offset 25.",
+        "Same as previous as a ternary (rule 56): identical code, 36 of 48.",
+        "Local copy of the handler before the early return (rule 55): back to 41 of 48, branch sense wrong at offset 30.",
+        "Early return on a null result with the zero return value (rule 34). The branch sense was inverted and the code carried a separate zero return.",
+        "Non-null test first with a pointer return type. The target's copy of the result into the call-argument register came after the test in my code, not before.",
+        "Copy the result to a local, test the local, return the original pointer when null. The copy moved before the test, but the branch direction was still inver...",
+        "Same local copy with the non-null test first. The copy-before-test order was lost again."
+      ],
+      "still_differs": "Early-return forms give the target's copy-before-test and vtable-in-accumulator schedule but place the zero exit inline. Guard-first forms place the zero exit at the shared end but copy after the test. No form tried gives both.",
+      "suspected_cause": "The null test probably sits inside an inline helper or accessor (rule 40, or a templated typed lookup wrapper) that returns early on null, so the caller's layout differs from any flat source shape tried here.",
+      "model": "claude-haiku-5-5+claude-sonnet-5-5+claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

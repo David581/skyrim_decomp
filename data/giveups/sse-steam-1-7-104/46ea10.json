@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x46ea10",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Lookup result passed straight into the lookup call, no named manager local: rose from 29 to 36 of 48 bytes.",
+        "Named manager local before the lookup call: 29 of 48 bytes, the prologue did not match.",
+        "Bool flag holding the non-null result before the test: no change, still 36 of 48.",
+        "Copy of the object into a second pointer before the null test: no change, still 36 of 48.",
+        "Plain null test then a virtual call through the pointer. The compiler tests first and loads the vtable into a different scratch register.",
+        "Inline helper with its own null test (rule 40 or 61 style). Same output as the plain version.",
+        "Took a reference to the object before the null test (rule 23 style). Same output again.",
+        "Slot returns a pointer, function returns it or null (no rule fits, return value kept in result register): no change, 36 of 48."
+      ],
+      "still_differs": "The target copies the lookup result into the first argument register before the null test, then loads the vtable into the result register and tail-jumps through slot 1. Ours tests first, loads the vtable into the second scratch register and copies the argument after the load. First mismatch at +0x19.",
+      "suspected_cause": "Probably a compiler register-allocation choice that no source spelling tried so far controls (rule 55 family); a permuter or an unexpected static type for the object may be needed.",
+      "model": "claude-haiku-5-5+claude-sonnet-5-5+claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

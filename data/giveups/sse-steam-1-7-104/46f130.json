@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x46f130",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Null test, early return of the null pointer, forward call otherwise. 41 of 48 bytes; branch direction at the null test differs.",
+        "Same shape with an explicit nullptr return. Also 41 of 48; same branch mismatch.",
+        "Void return with a forward call. Decorated name changed to void return; 36 of 48, mismatch earlier.",
+        "Non-null path inside the if, null path returns the pointer. 36 of 48; mismatch at the test, worse.",
+        "Early return on null, then if (obj) return Run(); the compare then differed from byte 0x19 (test before the register copy).",
+        "Typed helper return (ProcedureTarget*) with obj->Run() and return nullptr; same differing bytes.",
+        "Ternary obj ? obj->Run() : nullptr, and a result local set to null and assigned in the if; both gave the same bytes. I didn't test the cookbook's rule 34,...",
+        "Bool return with obj and Run joined by logical and: no tail call, 56 bytes against 48, 36 matching (rule 46 shape)."
+      ],
+      "still_differs": "The target copies the found pointer into the first-argument register before the null test, then loads the vtable pointer into the return register and tail-jumps. The candidate tests first, loads the vtable pointer into the second-argument register and copies the object after the test.",
+      "suspected_cause": "Probably the first-argument value is fixed before the test by something in the callee's signature or call setup, such as a this-adjusting cast, a member function call or a different owner. Plain local, helper and wrapper shapes do not change the schedule.",
+      "model": "claude-haiku-5-5+claude-sonnet-5-5+claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}
