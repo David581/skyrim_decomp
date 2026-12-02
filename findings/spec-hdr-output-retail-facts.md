@@ -165,8 +165,10 @@ This section repeats the SPEC-1 composite. The SAO term `AO` and the screen-spac
 |---|---|---|
 | 53 SAO + fog (default) | `bSAOEnable` and fog (fog property present and `bSAOApplyFog`) | formula below |
 | 51 fog only | fog, SAO off | the formula with `AO = 1` |
-| 49 SAO only | no fog | `sat(AO × C)` — **no `k`** |
-| generic copy effect | both off | not decoded (U) |
+| 49 SAO only | AO enabled and effective fog off | `sat(AO × C)` — **no `k`** |
+| Slot 34, `ISCopy` | both off | Copy filled target 113 to target 1 |
+
+**Amendment (2026-12-02, UNREVIEWED).** Record 49 applies eligible reflection and snow terms before multiplying by AO. The both-off draw uses the copy class from §14 C1. [SPEC-5](spec-sao-composite-retail-facts.md)
 
 ```text
 C    = scene copy (kMAIN before the composite)

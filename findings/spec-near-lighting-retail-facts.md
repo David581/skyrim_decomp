@@ -416,7 +416,7 @@ With `F = 0` and `L > B/k = 1.2`, the first-stage one-stage output is `B + (1−
 
 `D`, `Ci` and `Em` are the section 2 values (`Ci` = `cb2[22+i]` = colour × fade × dimmer, with the emittance factor). `max(·,0)` stands for the unsigned target format (**I**; not for the 16-bit float target). `g` is the snow term. `d` and `Fc` are in section 8; `R`, `A` and `curve` in section 10. `round` is the assumed UNORM8 conversion (**I**).
 
-Consequences (arithmetic): with `Fc = 0`, `AO = 1`, `g = 0` and `d < 0.999999` the composite stores `min(1, k × O)`. Without specular and with `k × M ≤ B`, `O = L`, so it stores `min(1, 0.8333333 × L)`. A specular pixel stores `min(1, k × O)` where `O` includes `Spec`. Record 49 (no fog) has no `k`.
+Consequences (arithmetic): with `Fc = 0`, `AO = 1`, `g = 0` and `d < 0.999999` the composite stores `min(1, k × O)`. Without specular and with `k × M ≤ B`, `O = L`, so it stores `min(1, 0.8333333 × L)`. A specular pixel stores `min(1, k × O)` where `O` includes `Spec`. Record 49 (AO enabled and effective fog off) has no `k`.
 
 ## 8. Depth, fog composite and the HDR input
 
@@ -446,10 +446,12 @@ All **V2** (#812, #1077, #1080 and the runs of this file). No SkyScale, sun dire
 |---|---|---|
 | 53 SAO + fog | `bSAOEnable` and fog (fog property present and `bSAOApplyFog`) | below |
 | 51 fog only | fog, SAO off | same without `AO` |
-| 49 SAO only | no fog | `sat(AO × C)`: **no `k`**, no fog |
-| generic effect `0x22` | both off | not decoded |
+| 49 SAO only | AO enabled and effective fog off | `sat(AO × C)`: **no `k`**, no fog |
+| Slot 34 (`0x22`), `ISCopy` | both off | Copy filled target 113 to target 1 |
 
-Compiled `bSAOEnable` = 1 and `bSAOApplyFog` = 1; the shipped presets keep `bSAOEnable` = 1. So record 53 is the default in exterior and interior. `ToggleFog` flips the fog flag. **V2** (selection by record ordinal: medium-high).
+**Amendment (2026-12-02, UNREVIEWED).** Record 49 applies eligible reflection and snow terms before multiplying by AO. The both-off draw uses slot 34. [SPEC-5](spec-sao-composite-retail-facts.md)
+
+Compiled `bSAOEnable` = 1 and `bSAOApplyFog` = 1; the shipped presets keep `bSAOEnable` = 1. So record 53 is the default in exterior and interior. `ToggleFog` flips the fog flag. **V2** for the effect gates and shader behavior by content. The exact native lookup by record ordinal is **V1** (SPEC-5 L01a).
 
 ```text
 C    = scene copy (kMAIN before the composite)

@@ -98,7 +98,7 @@ So the composite runs once per run of `0x1539f10`, after the first accumulator s
 | 1 | 1 | `ISSAOCompositeSAOFog` (object `+0x28`, upload `0x158bd80`) | record 53 |
 | 0 | 1 | `ISSAOCompositeFog` (object `+0x20`, upload `0x158bc40`) | record 51 |
 | 1 | 0 | `ISSAOCompositeSAO` (object `+0x18`, upload `0x158bb00`) | record 49. No fog. No `k`. |
-| 0 | 0 | a generic manager effect, index `0x22` (`0x15431f8–0x1543211`) | not decoded |
+| 0 | 0 | Manager slot 34 (`0x22`), `ISCopy` (`0x15431f8–0x1543211`) | Group 10 key 0 in the pre-tail package |
 
 `dl` is 1 when the scene has a fog property (`0x14ec040` at `0x1542c66`) and byte `0x343639b` is non-zero. Byte `0x343639b` is a copy of `bSAOApplyFog:Display`, written at `0x1541f0a–0x1541f11`. The console command `ToggleFog` (short `tfog`, help text "Toggles the fog on or off") also flips it. Its handler at `0x37d490` stores the inverse of the byte at `0x37d4b5`. The command table names the handler. So `ToggleFog` switches this composite fog on and off. Byte `+0x50` is a copy of `bSAOEnable:Display` (`0x1541ea3`, `0x1541eea`). Compiled defaults: `bSAOEnable` = 1 and `bSAOApplyFog` = 1 (read from the image). With defaults the pass is `ISSAOCompositeSAOFog`.
 
@@ -108,7 +108,9 @@ So the composite runs once per run of `0x1539f10`, after the first accumulator s
 
 ### G05. The composite shader arithmetic (records 49, 51, 53)
 
-**Verified.** The three pixel records are at file offsets 67672140 (record 49, 6296 bytes), 67678920 (record 51, 6692 bytes) and 67686096 (record 53, 6952 bytes) of the member `shaders011.fxp`. Each has 80 header bytes before the DXBC. Their constant buffer 2 has 11 float4 entries, which equals the `0xb0` bytes the native upload copies (`0x158bd80` copies `0xb0`). Among the 93 trailing records, the only pixel records that contain both a log and an exp instruction are records 49, 51, 53 and two screen-space reflection records (59, 61). The other trailing records are vertex and compute shaders and further pixel records.
+**Verified.** The three pixel records are at file offsets 67672140 (record 49, 6296 bytes), 67678920 (record 51, 6692 bytes) and 67686096 (record 53, 6952 bytes) of the member `shaders011.fxp`. Each has 80 header bytes before the DXBC. Their constant buffer 2 has 11 float4 entries, which equals the `0xb0` bytes the native upload copies (`0x158bd80` copies `0xb0`). Among the 93 trailing records, the only pixel records that contain both a log and an exp instruction are records 49, 51, 53 and two raw AO variants (59, 61). The other trailing records are vertex and compute shaders and further pixel records.
+
+**Amendment (2026-12-02, UNREVIEWED).** Records 59 and 61 produce temporal and non-temporal raw AO. Record 36 traces screen-space reflections. The both-off branch in G04 copies filled target 113 to target 1. [SPEC-5](spec-sao-composite-retail-facts.md)
 
 Per channel, record 53 (`ISSAOCompositeSAOFog`):
 
