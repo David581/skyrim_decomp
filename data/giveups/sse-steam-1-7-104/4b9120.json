@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x4b9120",
+  "records": [
+    {
+      "category": "layout-unknown",
+      "tried": [
+        "No draft: the only field read lies before the object start, so no legal member access exists. No compare run.",
+        "Cast down from the NavMesh sub-object to a stand-in owner and read its first member; the compiler added a null guard (16 bytes against 4).",
+        "Same downcast through a reference, then an intermediate base reference; the null guard was still emitted."
+      ],
+      "still_differs": "The target only loads a 32-bit value at a fixed negative offset from the incoming pointer and returns. Every candidate also computes the adjusted pointer with a null test and a conditional move.",
+      "suspected_cause": "The owner is unknown, so the negative-offset read can't be expressed as a plain member of the file's class without a base-to-derived adjustment that the compiler guards against null.",
+      "model": "claude-haiku-5-5+claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

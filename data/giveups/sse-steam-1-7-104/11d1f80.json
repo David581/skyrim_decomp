@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x11d1f80",
+  "records": [
+    {
+      "category": "callee-missing",
+      "tried": [
+        "No compare run. Every legal spelling needs the count at a negative offset from this, which a member of the file's class cannot name without an invented bas...",
+        "Sub-object member casting this back to a derived owner, with an interlocked increment of the first dword. The object defined no symbol under the task name.",
+        "Added a CI hash line with the guessed plain mangled name. Bind said the name was not defined in the compiled object, so the symbol still did not exist."
+      ],
+      "still_differs": "No bytes were compared because the compiled object defined nothing under the task name. The target is a lone locked increment at a negative offset from this, then a return.",
+      "suspected_cause": "The member is probably emitted under a different decorated name, or the compile dropped it. A real owner class with a base at offset 0x30 and a counter in its primary base is likely needed, and the compiled object's symbol list should be checked.",
+      "model": "claude-haiku-5-5+claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}
