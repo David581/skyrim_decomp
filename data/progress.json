@@ -86203,12 +86203,13 @@
       "build_id": "sse-steam-1-7-104",
       "rva": 2778704,
       "size": 100,
-      "status": "mapped",
+      "status": "matched",
       "name": "TESImageSpace::InitializeData",
       "name_origin": "COMMUNITY",
       "name_source": "Community name, not verified: CharmedBaryon/CommonLibSSE-NG commit b93280e832f263dbef44e44cbe2936622a02f91a (MIT), virtual slot comment of the class header, joined through the image RTTI vftable slot 4. RVA 0x2a6650; size from the comparator v2 extent.",
       "owner": "awarebayes",
-      "evidence": "findings/p92-unit-supply-selection.md"
+      "evidence": "reports/sse-steam-1-7-104/0x2a6650.json",
+      "report": "reports/sse-steam-1-7-104/0x2a6650.json"
     },
     {
       "id": "sse-steam-1-7-104-0x2a67e0",
@@ -433617,12 +433618,13 @@
       "build_id": "sse-steam-1-7-104",
       "rva": 3175520,
       "size": 865,
-      "status": "mapped",
+      "status": "matched",
       "name": "TESWaterForm::Function307460",
       "name_origin": "GUESS",
       "name_source": "GUESS(low): placeholder method name; class attribution only from a class-only placeholder of a community name list, unverified. No usable method name in the pinned sources. RVA 0x307460; size from the image's single .pdata entry.",
       "owner": "awarebayes",
-      "evidence": "findings/movement-unit-supply-selection.md"
+      "evidence": "reports/sse-steam-1-7-104/0x307460.json",
+      "report": "reports/sse-steam-1-7-104/0x307460.json"
     },
     {
       "id": "sse-steam-1-7-104-0x37ac30",
@@ -440507,12 +440509,13 @@
       "build_id": "sse-steam-1-7-104",
       "rva": 22244464,
       "size": 524,
-      "status": "mapped",
+      "status": "matched",
       "name": "Function1536c70",
       "name_origin": "GUESS",
       "name_source": "GUESS(low): placeholder name from the RVA; no owner or signature claimed. RVA 0x1536c70; size from the image function table.",
       "owner": "awarebayes",
-      "evidence": "findings/contributor-address-list-313.md"
+      "evidence": "reports/sse-steam-1-7-104/0x1536c70.json",
+      "report": "reports/sse-steam-1-7-104/0x1536c70.json"
     },
     {
       "id": "sse-steam-1-7-104-0x1547d20",
@@ -619918,6 +619921,32 @@
       "owner": "claim-time",
       "evidence": "reports/sse-steam-1-7-104/0x10193a0.json",
       "report": "reports/sse-steam-1-7-104/0x10193a0.json"
+    },
+    {
+      "id": "sse-steam-1-7-104-0x1e50c0",
+      "build_id": "sse-steam-1-7-104",
+      "rva": 1986752,
+      "size": 211,
+      "status": "matched",
+      "name": "TESWaterForm::Function1e50c0",
+      "name_origin": "GUESS",
+      "name_source": "GUESS(low): placeholder name from the RVA; the class is the vtable owner in the project function table. RVA 0x1e50c0; size from the published function bounds.",
+      "owner": "claim-time",
+      "evidence": "reports/sse-steam-1-7-104/0x1e50c0.json",
+      "report": "reports/sse-steam-1-7-104/0x1e50c0.json"
+    },
+    {
+      "id": "sse-steam-1-7-104-0x415440",
+      "build_id": "sse-steam-1-7-104",
+      "rva": 4281408,
+      "size": 112,
+      "status": "matched",
+      "name": "Sky::Function415440",
+      "name_origin": "GUESS",
+      "name_source": "GUESS(low): placeholder name from the RVA; the class is the vtable owner in the project function table. RVA 0x415440; size from the published function bounds.",
+      "owner": "claim-time",
+      "evidence": "reports/sse-steam-1-7-104/0x415440.json",
+      "report": "reports/sse-steam-1-7-104/0x415440.json"
     }
   ],
   "milestones": [
@@ -619960,7 +619989,7 @@
     "notes": "Inventory and exclusions have not been established. No completion percentage is meaningful yet."
   },
   "target_build_id": "sse-steam-1-7-104",
-  "updated_at": "2026-12-02T19:18:57Z",
+  "updated_at": "2026-12-02T19:33:44Z",
   "work_items": [
     {
       "id": "pin-target",
