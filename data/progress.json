@@ -72396,7 +72396,7 @@
       "name_origin": "COMMUNITY",
       "name_source": "Community name, not verified: CharmedBaryon/CommonLibSSE-NG commit b93280e832f263dbef44e44cbe2936622a02f91a (MIT), virtual slot comment of the class header, joined through the image RTTI vftable slot 2. RVA 0x17ee10; size from the comparator v2 extent.",
       "owner": "awarebayes",
-      "evidence": "findings/p92-unit-supply-selection.md",
+      "evidence": "reports/sse-steam-1-7-104/0x17ee10.json",
       "report": "reports/sse-steam-1-7-104/0x17ee10.json"
     },
     {
@@ -72410,7 +72410,7 @@
       "name_origin": "COMMUNITY",
       "name_source": "Community name, not verified: CharmedBaryon/CommonLibSSE-NG commit b93280e832f263dbef44e44cbe2936622a02f91a (MIT), virtual slot comment of the class header, joined through the image RTTI vftable slot 4. RVA 0x17ee30; size from the comparator v2 extent.",
       "owner": "awarebayes",
-      "evidence": "findings/p92-unit-supply-selection.md",
+      "evidence": "reports/sse-steam-1-7-104/0x17ee30.json",
       "report": "reports/sse-steam-1-7-104/0x17ee30.json"
     },
     {
@@ -72424,7 +72424,7 @@
       "name_origin": "COMMUNITY",
       "name_source": "Community name, not verified: CharmedBaryon/CommonLibSSE-NG commit b93280e832f263dbef44e44cbe2936622a02f91a (MIT), virtual slot comment of the class header, joined through the image RTTI vftable slot 3. RVA 0x17eea0; size from the comparator v2 extent.",
       "owner": "awarebayes",
-      "evidence": "findings/p92-unit-supply-selection.md",
+      "evidence": "reports/sse-steam-1-7-104/0x17eea0.json",
       "report": "reports/sse-steam-1-7-104/0x17eea0.json"
     },
     {
@@ -186830,7 +186830,7 @@
       "name_origin": "GUESS",
       "name_source": "GUESS(low): method spelling invented from RTTI/vtable owner NiUnionBV and slot 3; no public method symbol verified.",
       "owner": "awarebayes",
-      "evidence": "findings/generator-leaves-selection.md",
+      "evidence": "reports/sse-steam-1-7-104/0xf3e460.json",
       "report": "reports/sse-steam-1-7-104/0xf3e460.json"
     },
     {
@@ -416626,7 +416626,7 @@
       "name": "Sky::ReleaseWeatherOverride",
       "name_origin": "GUESS",
       "owner": "awarebayes",
-      "evidence": "findings/ghidra-import.md",
+      "evidence": "reports/sse-steam-1-7-104/0x4155f0.json",
       "report": "reports/sse-steam-1-7-104/0x4155f0.json",
       "drafter_model": "gpt-6.1-sol",
       "name_source": "SIBLING(fo4-private@1b765c70, author-permission): exact qualified-name hint; original Skyrim spelling and signature unverified."
@@ -619814,6 +619814,58 @@
       "owner": "claim-time",
       "evidence": "reports/sse-steam-1-7-104/0xf9e4d0.json",
       "report": "reports/sse-steam-1-7-104/0xf9e4d0.json"
+    },
+    {
+      "id": "sse-steam-1-7-104-0x418580",
+      "build_id": "sse-steam-1-7-104",
+      "rva": 4294016,
+      "size": 145,
+      "status": "matched",
+      "name": "Sky::Function418580",
+      "name_origin": "GUESS",
+      "name_source": "GUESS(low): placeholder name from the RVA; the class is the vtable owner in the project function table. RVA 0x418580; size from the published function bounds.",
+      "owner": "claim-time",
+      "evidence": "reports/sse-steam-1-7-104/0x418580.json",
+      "report": "reports/sse-steam-1-7-104/0x418580.json"
+    },
+    {
+      "id": "sse-steam-1-7-104-0x5d0e30",
+      "build_id": "sse-steam-1-7-104",
+      "rva": 6098480,
+      "size": 148,
+      "status": "matched",
+      "name": "MagicTarget::Function5d0e30",
+      "name_origin": "GUESS",
+      "name_source": "GUESS(low): placeholder name from the RVA; the class is the vtable owner in the project function table. RVA 0x5d0e30; size from the published function bounds.",
+      "owner": "claim-time",
+      "evidence": "reports/sse-steam-1-7-104/0x5d0e30.json",
+      "report": "reports/sse-steam-1-7-104/0x5d0e30.json"
+    },
+    {
+      "id": "sse-steam-1-7-104-0x697450",
+      "build_id": "sse-steam-1-7-104",
+      "rva": 6911056,
+      "size": 185,
+      "status": "matched",
+      "name": "PlayerCharacter::Function697450",
+      "name_origin": "GUESS",
+      "name_source": "GUESS(low): placeholder name from the RVA; the class is the vtable owner in the project function table. RVA 0x697450; size from the published function bounds.",
+      "owner": "claim-time",
+      "evidence": "reports/sse-steam-1-7-104/0x697450.json",
+      "report": "reports/sse-steam-1-7-104/0x697450.json"
+    },
+    {
+      "id": "sse-steam-1-7-104-0xf3e360",
+      "build_id": "sse-steam-1-7-104",
+      "rva": 15983456,
+      "size": 242,
+      "status": "matched",
+      "name": "NiUnionBV::Functionf3e360",
+      "name_origin": "GUESS",
+      "name_source": "GUESS(low): placeholder name from the RVA; the class is the vtable owner in the project function table. RVA 0xf3e360; size from the published function bounds.",
+      "owner": "claim-time",
+      "evidence": "reports/sse-steam-1-7-104/0xf3e360.json",
+      "report": "reports/sse-steam-1-7-104/0xf3e360.json"
     }
   ],
   "milestones": [
@@ -619856,7 +619908,7 @@
     "notes": "Inventory and exclusions have not been established. No completion percentage is meaningful yet."
   },
   "target_build_id": "sse-steam-1-7-104",
-  "updated_at": "2026-12-02T18:35:45Z",
+  "updated_at": "2026-12-02T19:09:39Z",
   "work_items": [
     {
       "id": "pin-target",
