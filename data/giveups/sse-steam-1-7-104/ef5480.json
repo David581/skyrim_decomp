@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xef5480",
+  "records": [
+    {
+      "category": "eh-frame",
+      "tried": [
+        "member destructor (tail-called, rule 46), explicit call in destructor body (tail-duplicated, rule 58), inline member destructor calling non-noexcept Invoke..."
+      ],
+      "still_differs": "code bytes match on the inline member destructor variant, only FuncInfo.n_ip_map differs",
+      "suspected_cause": "the inline member destructor adds or omits an EH IP-to-state map entry compared to the target's exception-handling state transitions",
+      "model": "gemini-4-neon-low",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}
