@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x27edf0",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "Tried if-chain bytes), switch with default bytes, B), switch without default bytes, B), and nested if-not-equal bytes, B); did not yet try rule 34 (single..."
+      ],
+      "still_differs": "Candidate is 33 bytes vs 31 bytes; in the switch form the second branch falls through to the -1 return instead of the 11 return, and in the nested-if form the second branch lowers to a conditional move instead of a branch.",
+      "suspected_cause": "The compiler chooses a different fallthrough block on the second compare (11 vs -1), preventing the shorter 3-byte address-form constant computation for 11.",
+      "model": "gemini-4-neon-low",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}
