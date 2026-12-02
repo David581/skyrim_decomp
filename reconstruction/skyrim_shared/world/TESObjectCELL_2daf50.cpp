@@ -6,15 +6,16 @@
 #include "TESObjectCELL_2daf50.h"
 
 // Runs one list operation on the reference list head under the reference-list lock, passing a
-// flag that starts cleared, then releases the lock. The flag lives in its own block so that it
-// is out of scope at the final call.
+// flag that starts cleared, then releases the lock.
 void TESObjectCELL::Function2daf50()
 {
     EnterReferenceListLock();
     {
-        std::uint8_t flag = 0;
+        // The target ends in a tail jump to the lock release; the compiler only emits that when
+        // the flag's address has gone out of scope, so the flag gets its own block.
+        std::uint8_t  flag    = 0;
         std::uint8_t* flagPtr = &flag;
         Function2dbbe0(&refListHead, &flagPtr);
     }
-    return ExitReferenceListLock();
+    ExitReferenceListLock();
 }
