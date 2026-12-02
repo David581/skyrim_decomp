@@ -19,6 +19,26 @@
         "ref": "drafts/sse-steam-1-7-104/312ed0.cpp"
       },
       "similarity_basis": "comparator exact byte coverage"
+    },
+    {
+      "category": "control-flow",
+      "tried": [
+        "combined or-condition",
+        "two separate early returns",
+        "inline static helper for the second test",
+        "switch with a default tail call"
+      ],
+      "still_differs": "the shared return-true block sits after the tail call instead of right after the first test",
+      "suspected_cause": "the original likely called a separate world-child helper or was a virtual override, changing block layout",
+      "best_similarity": 66.7,
+      "similarity_basis": "aligned_matching_bytes 14/21",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/312ed0.cpp"
+      }
     }
   ]
 }
