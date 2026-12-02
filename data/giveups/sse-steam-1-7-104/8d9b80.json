@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x8d9b80",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Table index plus member read passed straight to the callee: 22 of 31 bytes match, first mismatch unchanged. No rule applied.",
+        "Table entry held in a local pointer before the call: still 22 of 31, same mismatch. Rule 55 tried, no effect.",
+        "Table entry read through a small inline accessor: still 22 of 31, same mismatch. Rule 61 tried, no effect.",
+        "Table declared const: still 22 of 31, same mismatch, bind changes only. Reverted to non-const.",
+        "Read the float into a named local before the call; same bytes, same register choice.",
+        "Moved the table read and float load into an inline helper that returns a float; no change.",
+        "Declared the pointer table as a const array; no change.",
+        "Entry as a class with a virtual destructor and a float in a union at 8, read via an inline accessor: still 22 of 31, same register."
+      ],
+      "still_differs": "Only the destination register of the table-entry load differs. The target reuses the register that held the sign-extended index; the candidate reuses the one that held the table address. Size, order, offsets and both references match.",
+      "suspected_cause": "The table is probably a member of a larger global object or a class-type container with its own index operator, which changes how the allocator breaks the tie; I had no compare left to test that.",
+      "model": "claude-haiku-5-5+claude-sonnet-5-5+claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x44d7e0",
+  "records": [
+    {
+      "category": "other",
+      "tried": [
+        "Kept the draft as a BGSPackageDataBool member with the bit helper; it matched earlier but the lint objected to the owner contradicting the PDB name.",
+        "Did not try a Projectile-member rewrite: the function's cast target and bit copy contradict the Projectile name and its return type.",
+        "Re-checked the owner: the cast target, the field at offset 8 and the map's object file all point to package data, not Projectile",
+        "Did not rebind to Projectile: its return type and its layout at offset 8 contradict the listing; the bytes still match as BGSPackageDataBool"
+      ],
+      "still_differs": "No bytes differ. The only objection is the lint and reviewer rule that the owner must match the CrashLogger name, Projectile, which contradicts the listing and the map's object file.",
+      "suspected_cause": "The CrashLogger name for this address looks wrong or merged; a person must decide whether the PDB owner overrides the listing and map evidence.",
+      "model": "claude-haiku-5-5+claude-sonnet-5-5+claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xb4af40",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "rule while loop, then if index equals count set -1: 83 bytes, extra compare and conditional move after the loop.",
+        "rule 34: helper returns index or -1, caller stores: 85 bytes, saves a callee-saved register, 16-bit count compare.",
+        "rule 34 again with the count in an int32 local: same code, 85 bytes, no change.",
+        "rule 20: pointer-walking loop with break, then fixup to -1: 71 bytes, missing the OR -1 fall-through into the store.",
+        "Inline find helper with an early return, 64-bit loop counter, unsigned 16-bit count read directly. It gave 77 bytes against 75, with the count in r10 and t...",
+        "Same helper with the count copied into a signed 32-bit local first. It stayed at 77 bytes, 26 of 75 aligned.",
+        "A found flag in the loop condition gave 131 bytes. An early return inside the loop with no helper gave 87 bytes.",
+        "rule 71: class-type small array member with a plain early-return index search: 85 bytes, 16-bit compare, zero kept in a saved register."
+      ],
+      "still_differs": "In the 77-byte form, the target tests the count with a signed less-or-equal branch and sets -1 with an OR (2 bytes shorter). Mine knows the count is not negative, tests only for zero and loads -1 with a full move. Registers differ (the count's register is reused as the bound).",
+      "suspected_cause": "The target's compiler did not know the end bound was non-negative. That suggests the bound reaches the loop through a path that hides that it came from a 16-bit field, perhaps an out-of-line size accessor or a different array base type.",
+      "model": "claude-haiku-5-5+claude-sonnet-5-5+claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}
