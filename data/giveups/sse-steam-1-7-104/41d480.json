@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x41d480",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "Four-way switch with default inside switch bytes, same size), four-way switch with return after switch bytes, identical), if-chain bytes), and three-way sw..."
+      ],
+      "still_differs": "The final branch of the four-way switch is inverted so the default 1.0f return falls through and case 3 is jumped to instead of case 3 falling through and default being jumped to",
+      "suspected_cause": "MSVC lays out the last switch case and default return in the opposite order for a plain four-case switch returning float globals",
+      "model": "gemini-4-neon-low",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

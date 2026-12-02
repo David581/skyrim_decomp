@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x404350",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Tried inline helper vs direct body, ternary before vs after field stores, and reading the stored member directly instead of a local; best reached 40 of 64..."
+      ],
+      "still_differs": "Candidate is 67 bytes instead of 64 because the clamped slot uses a high register instead of the accumulator, and the global table pointer load is scheduled before the sign-extension of the slot index.",
+      "suspected_cause": "Register allocation and instruction scheduling between the clamped slot computation and the member store differ slightly, likely due to how the clamped slot or table setter is structured or inlined.",
+      "model": "gemini-4-neon-low",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}
