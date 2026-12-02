@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x7b4e20",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Plain 16-bit field cleared from a zeroed register: 23 bytes, the 16-bit store uses the zero register instead of an immediate.",
+        "Two byte members for the 16-bit pair (rule 32, adjacent bytes): pair becomes an immediate, 32-bit store also becomes an immediate; 27 bytes.",
+        "Same as previous with two bool members: still 27 bytes, no change.",
+        "Early return plus a local zero stored to the dword at 0xBC. Still 27 bytes, with immediate stores and no xor of eax.",
+        "Merged the two bytes at into one 16-bit member. This gave 23 bytes: one word-immediate and one dword-immediate store, still no xor.",
+        "Rule 63, memset of the dword at 0xBC after the 16-bit store. Also 23 bytes, so the zero register is still not produced."
+      ],
+      "still_differs": "The target xors eax first, then does the word-immediate store at 0xBA, then stores eax to 0xBC. The jne to the final ret already lines up. The candidate stores an immediate zero to 0xBC and has no xor, so it is 2 bytes short.",
+      "suspected_cause": "The dword at 0xBC is probably a different type, or a value the compiler holds in a zeroed register, such as a small struct, a float, or a cleared field shared with another store. Plain integer zero assignment gives an immediate store.",
+      "model": "claude-haiku-5-5+claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}
