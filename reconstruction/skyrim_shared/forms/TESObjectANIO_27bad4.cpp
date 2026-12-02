@@ -9,6 +9,6 @@
 // Owner is TESObjectANIO, the same class as the file name: the thunk's only call goes to
 // TESObjectANIO's deleting destructor, so it is that class's destructor path.
 // The thunk is compiler-generated for the TESModelTextureSwap vtable: it moves this back by
-// 0x20 and jumps to the deleting destructor. The empty constructor makes the compiler emit
+// offset 0x20 and jumps to the deleting destructor. The empty constructor makes the compiler emit
 // the vtables that contain it.
 TESObjectANIO::TESObjectANIO() {}
