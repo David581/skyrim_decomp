@@ -5,16 +5,13 @@
 // Adapted bodies: none
 #include "MagicTarget_5d2e80.h"
 
-// Looks up a form by numeric ID, converts it to a reference, and returns its MagicTarget if present.
-// Differs from the CrashLogger PDB prototype (thiscall void) because the listing passes the first
-// argument directly to TESForm::LookupFormById_140194230 and returns the MagicTarget pointer in RAX.
+// Prototype differs from the PDB (thiscall, no parameter, void): the bytes take a 32-bit ID in the
+// first argument register with no object pointer, and return a pointer, matching the CI hash name
+// (static, one unsigned parameter, pointer result).
 MagicTarget* MagicTarget::GetMagicTargetByNumericID(std::uint32_t a_formID) {
-    TESForm* form = TESForm::LookupFormById_140194230(a_formID);
-    if (form) {
-        TESObjectREFR* refr = form->AsReference();
-        if (refr) {
-            return refr->GetMagicTarget();
-        }
+    TESObjectREFR* refr = nullptr;
+    if (TESForm* form = TESForm::LookupFormById_140194230(a_formID)) {
+        refr = form->AsReference();
     }
-    return nullptr;
+    return refr ? refr->GetMagicTarget() : nullptr;
 }

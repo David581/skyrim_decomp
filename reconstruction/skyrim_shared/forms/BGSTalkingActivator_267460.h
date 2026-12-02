@@ -6,7 +6,6 @@
 
 #include <cstddef>
 #include <cstdint>
-#include <cstring>
 
 class BGSVoiceType;
 class BGSSaveFormBuffer;
@@ -31,25 +30,22 @@ public:
 };
 static_assert(sizeof(BGSSaveGameBuffer) == 0x18, "BGSSaveGameBuffer size");
 
+#pragma pack(push, 1)
 class BGSSaveFormBuffer : public BGSSaveGameBuffer {
 public:
     std::uint16_t unk18;        // 18
     std::uint8_t  unk1A;        // 1A
-    std::uint8_t  changeFlags;  // 1B
-    std::uint8_t  unk1C;        // 1C
-    std::uint8_t  unk1D;        // 1D
-    std::uint8_t  unk1E;        // 1E
+    std::uint32_t changeFlags;  // 1B (unaligned: the bytes read a dword here)
     std::uint8_t  unk1F;        // 1F
     std::uint64_t unk20;        // 20
     TESForm*      form;         // 28
 
     std::uint32_t GetChangeFlags() const
     {
-        std::uint32_t flags;
-        std::memcpy(&flags, &changeFlags, sizeof(flags));
-        return flags;
+        return changeFlags;
     }
 };
+#pragma pack(pop)
 static_assert(offsetof(BGSSaveFormBuffer, changeFlags) == 0x1B, "BGSSaveFormBuffer::changeFlags offset");
 static_assert(sizeof(BGSSaveFormBuffer) == 0x30, "BGSSaveFormBuffer size");
 

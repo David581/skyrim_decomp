@@ -136,10 +136,12 @@ public:
     virtual void VSlot125();
     virtual NiAVObject* Get3D(bool a_firstPerson);  // 0x3F0
 
+    // Non-virtual, called directly; PDB name Actor::DetachArrow_140624280.
     void DetachArrow(NiAVObject* a_root);
 };
 
 class PlayerCharacter : public Actor {
 public:
+    // Named without the PDB's address suffix (DetachArrow_1406D1B40), which only disambiguates overloads.
     void DetachArrow();
 };
