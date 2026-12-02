@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x908980",
+  "records": [
+    {
+      "category": "eh-frame",
+      "tried": [
+        "Plain function that reads the held pointer and releases it inline: 40 bytes, state store and call missing.",
+        "Local guard with noexcept destructor, holding the object pointer: 57 bytes, one extra byte from the scratch register choice.",
+        "Guard reads the object through a local reference: 56 bytes, scratch register still differs at the first load.",
+        "Guard holds the owner and reads the object pointer in its destructor: 56 of 56 bytes, unwind info at entry differs.",
+        "Original draft with noexcept constructor and destructor on the guard: code bytes matched 56 of 56, unwind info differed.",
+        "Removed noexcept from the guard and kept the slot 1 call throwing (rule 13): same unwind-info mismatch, so the exception handler is probably still emitted.",
+        "Made slot 1 noexcept as well (rule 13): the exception-state store disappeared and the function came out 39 bytes, not 56.",
+        "Rule 13 family: static member taking a guard by value with a declared copy constructor; all 56 code bytes match, unwind header differs."
+      ],
+      "still_differs": "Code and the unwind header match. The target has a C++ handler, and only its exception tables differ: the max state count in FuncInfo is not the same.",
+      "suspected_cause": "The target's state count suggests a by-value argument destroyed under a noexcept function with one more or one fewer cleanup state, perhaps a destructor-bearing base or member of the holder, or a guard local in place of the by-value argument.",
+      "model": "claude-haiku-5-5+claude-sonnet-5-5+claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

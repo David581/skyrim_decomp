@@ -16,6 +16,26 @@
       "best_code": {
         "kind": "none"
       }
+    },
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Clamp as greater-than 26 test, clear store first, bit word in a local: 27 of 64 bytes, candidate 60 bytes (rule 34 not yet tried).",
+        "Clamp as at-or-above 27 test with a local bit word: 23 of 64 bytes, still 60 bytes.",
+        "Clamp computed before the clear store: 16 of 64 bytes, candidate 63 bytes; the compare moved earlier but the layout got worse.",
+        "Retry of the first shape: identical bytes to the first try, 27 of 64 again.",
+        "Clamped slot computed after the member stores: 60 bytes, compare against 0x27 emitted after the stores instead of first.",
+        "Clamped slot computed first, before the stores: compare is first, but the slot lands in r9 and the size is 63.",
+        "Slot first plus a separate masked bit-index local: still 63 bytes."
+      ],
+      "still_differs": "The target loads the value, copies it to r8d, stores it, then puts the clamped slot in the accumulator. The candidate puts the slot in r9d and keeps the value in the accumulator, so the register picks and the size differ.",
+      "suspected_cause": "The target probably keeps the stored value and the bit index as separate values, for example through an inlined helper that takes the value by value. That frees the accumulator for the slot.",
+      "model": "claude-haiku-5-5+claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }

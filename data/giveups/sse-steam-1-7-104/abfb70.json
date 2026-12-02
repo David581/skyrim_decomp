@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xabfb70",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "none: no draft written, owner needed a base class not in the evidence, so no compare was run",
+        "Rule 14 shape: base destructor call, then a sized delete when the flag bits are both set, with return this. 48 of 55 bytes matched; only the epilogue order...",
+        "Rule 34: one result local with a single return. The output was the same.",
+        "Return type void* instead of the class pointer. The output was the same.",
+        "noexcept on the class delete function. The output was the same.",
+        "Rule 14 real deleting destructor with an inline derived destructor: the target's epilogue order, but an extra vptr store and two delete paths",
+        "Explicit member with nested bit 0 then bit 2 tests calling a sized delete: 48 of 55, same last-two-instruction swap as before",
+        "Rule 14 with implicit derived destructor and empty placement class delete: vptr store gone, single global delete path, still swapped"
+      ],
+      "still_differs": "Only the last two instructions before the stack adjust differ. The target sets the return register from the saved this-pointer before restoring the saved callee register; every candidate so far restores first. Calls, flag test and sizes all match.",
+      "suspected_cause": "The target's deleting destructor probably keeps a second, merged exit (the class delete path, or the destructor not inlined, as in rule 18), and that shared tail decides the epilogue order. A single-path body always schedules the restore first.",
+      "model": "claude-haiku-5-5+claude-sonnet-5-5+claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

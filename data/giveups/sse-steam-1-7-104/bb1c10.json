@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xbb1c10",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Returned a local pointer set before the calls (one result, one return): still 45 of 52 bytes, same mismatch point.",
+        "Took the flag as a one-byte integer: size became 53 bytes, worse (43 of 52).",
+        "Early return when the flag is clear, plus a second return: back to 45 of 52, same mismatch point.",
+        "Single result local with one return (cookbook rule 34): same exit order as the draft, with the stack-slot load before the move of this into the result regi...",
+        "Rewrote it as the class's real deleting destructor (rules 14 and 18): a defined constructor, an undeclared-body virtual destructor and a CI hash line. It n...",
+        "Rules 14 and 18 with an implicit destructor whose plain body is the base destructor at bb1c00: still 45 of 52, same end order.",
+        "Rule 10 with a class-level delete that forwards to the global sized delete: 78 bytes, much worse (19 of 52).",
+        "A static hand-written member that destroys, frees 8 bytes and returns the object: identical 45 of 52 bytes, same end order."
+      ],
+      "still_differs": "Only the last two instructions before the stack cleanup are swapped. The target sets the return value from the object pointer before reloading the saved register; every candidate does it the other way round. All calls, the flag test and the frame match.",
+      "suspected_cause": "The same compiler gives the same end order for every source form tried, so this unit was likely built with the older Havok-area compiler (19.00), which is not installed on this host.",
+      "model": "claude-haiku-5-5+claude-sonnet-5-5+claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}
