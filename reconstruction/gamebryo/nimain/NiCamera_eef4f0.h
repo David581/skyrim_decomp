@@ -1,7 +1,7 @@
 // Source exposure: mixed (local pinned-image analysis and labelled declarations).
-// Code origin: original reconstruction from the pinned image listing and labelled declarations.
-// Adapted bodies: NiBinaryStream::Write (sibling similarity cited below, CC0-1.0).
-// Sibling source: momusdigital/fnv_decomp@2b07cb3e src/gamebryo2.2/corelibs/nimain/nitransform.cpp:25
+// Code origin: reconstructed from the local listing and the sources named below.
+// Adapted bodies: NiBinaryStream::WriteField (momusdigital/fnv_decomp@2b07cb3e src/gamebryo2.2/corelibs/nimain/nitransform.cpp:25, CC0-1.0).
+// Sibling source: momusdigital/fnv_decomp@2b07cb3e src/gamebryo2.2/corelibs/nimain/nitransform.cpp:25 (NiBinaryStream write helper).
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // NiCamera, NiAVObject, NiStream, NiFrustum, fLeft, fRight, fTop, fBottom, fNear, fFar, bOrtho, viewFrustum, port, lodAdjust: CRASHLOGGER_PDB(59818@2026.10.24)
 // NiRect, NiBinaryStream, SaveBinary, oStr, _absoluteCurrentPos, _writeFn: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)

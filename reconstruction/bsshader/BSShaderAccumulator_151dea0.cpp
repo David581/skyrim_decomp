@@ -34,6 +34,9 @@ private:
     unsigned int previous;
 };
 
+// Constructs a shader accumulator, initializing occlusion tests, fade map, and batch renderer.
+// CrashLogger PDB lists a 0-parameter constructor prototype (`NiBoneMatrixSetterI_cb2536df*(...)`),
+// omitting the `maxBatchCount` parameter passed in `edx` and forwarded to `new BSBatchRenderer(maxBatchCount)`.
 BSShaderAccumulator::BSShaderAccumulator(unsigned int maxBatchCount)
     : NiAlphaAccumulator()
     , unrecovered178(false)
