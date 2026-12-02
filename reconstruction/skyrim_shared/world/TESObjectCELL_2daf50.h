@@ -1,6 +1,7 @@
 // Source exposure: mixed (pinned image listing; the sibling unit header TESObjectCELL.h for the lock declarations).
 // Code origin: original, from the pinned image listing; lock names as declared in the sibling unit header.
-// TESObjectCELL, refListHead: GUESS(low)
+// TESObjectCELL, refListHead, RunReferenceListPass: GUESS(low)
+// unk00, unk08, unk10, unk18, unk20, unk28, unk30, unk38, unk40, unk48, unk50, unk58, unk60, unk68, unk70, unk78, unk80, unk88: GUESS(low); unknown fields named by their offsets
 // EnterReferenceListLock, ExitReferenceListLock: COMMUNITY(meh321/AddressLibraryDatabase@0379cb6, permission)
 // Function2dbbe0: GUESS(low); list operation taking the list head and the address of a flag pointer.
 #pragma once
@@ -35,5 +36,8 @@ public:
     std::uint64_t unk80;  // 80
     std::uint64_t unk88;  // 88
     void*         refListHead;  // 90
+
+private:
+    void RunReferenceListPass();
 };
 static_assert(offsetof(TESObjectCELL, refListHead) == 0x90, "refListHead offset");
