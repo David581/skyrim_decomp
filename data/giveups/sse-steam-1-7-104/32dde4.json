@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x32dde4",
+  "records": [
+    {
+      "category": "signature-wrong",
+      "tried": [
+        "Applied cookbook rule 25 with BGSTextureSet inheriting TESBoundObject (size 0x30) and BSTextureSet and a constructor to emit the BSTextureSet vtable; MSVC..."
+      ],
+      "still_differs": "Symbol is unbound in compare because the task expects class BSTextureSet while the true owner class of the adjustor thunk is BGSTextureSet.",
+      "suspected_cause": "The task metadata names the function under the wrong class (BSTextureSet instead of BGSTextureSet), so the comparator cannot auto-bind the BGSTextureSet adjustor thunk without a bind-hints entry or a task class fix.",
+      "model": "gemini-4-neon-low",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

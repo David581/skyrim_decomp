@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x68c020",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "rule 16 by-value HasFlagBit helper bytes, aligned), negated branch on HasFlagBit bytes), 1-bit bitfield member bytes), inverted mask in HasFlagBit bytes)"
+      ],
+      "still_differs": "target has a 2-byte bytewise bitwise-not before testing bit 0 and branching on non-zero, whereas candidate tests bit 0 directly and branches on zero",
+      "suspected_cause": "MSVC optimized away the bitwise inversion in the inline helper rather than keeping the bytewise inversion before the low-bit test",
+      "model": "gemini-4-neon-low",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

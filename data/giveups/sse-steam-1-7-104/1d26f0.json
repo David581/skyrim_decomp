@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x1d26f0",
+  "records": [
+    {
+      "category": "eh-frame",
+      "tried": [
+        "Tried delete with class operator delete (rule 10), inline DestructibleObjectData destructor, and direct Destroy(1) call; reached bytes under default recipe..."
+      ],
+      "still_differs": "Candidate is 72 bytes vs 62 bytes under default recipe due to EH frame around the non-noexcept call.",
+      "suspected_cause": "Declaring DestructibleObjectData::Destroy as noexcept or using the o2-noeh recipe removes the EH unwind frame and yields an exact match.",
+      "model": "gemini-4-neon-low",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}
