@@ -47,7 +47,7 @@ public:
 };
 static_assert(sizeof(BSTEventSourceBSMusicEvent) == 0x58, "BSTEventSourceBSMusicEvent size");
 
-// The sink base sits at 0x58, so its vtable slot 0 is the adjustor thunk (SUB RCX, 58h; JMP dtor_deleting).
+// The sink base sits at 0x58, so its vtable slot 0 is a compiler-generated adjustor thunk to the deleting destructor.
 class BGSMoviePlayer : public MoviePlayer, public BSTEventSinkInputEvent, public BSTEventSourceBSMusicEvent
 {
 public:
