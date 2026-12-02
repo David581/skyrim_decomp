@@ -5,18 +5,10 @@
 // Adapted bodies: none
 #include "TESObjectCELL_2daf50.h"
 
-// One list operation on the reference list head, with a result flag that starts cleared.
-inline void TESObjectCELL::RunReferenceListPass()
-{
-    std::uint8_t  flag    = 0;
-    std::uint8_t* flagPtr = &flag;
-    Function2dbbe0(&refListHead, &flagPtr);
-}
-
-// Runs the reference-list pass while holding the reference-list lock.
+// Visits every reference in the cell's reference set while holding the reference-list lock.
 void TESObjectCELL::Function2daf50()
 {
     EnterReferenceListLock();
-    RunReferenceListPass();
+    referenceTable.ForEach(ReferenceVisit());
     ExitReferenceListLock();
 }
