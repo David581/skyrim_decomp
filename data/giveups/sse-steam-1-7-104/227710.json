@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x227710",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Tried inline ternary helper B, aligned), reordered multiply-add (same B), local slot initialized to null before if B, aligned, instructions matching tail c..."
+      ],
+      "still_differs": "With the ternary or if-else slot lookup, the compiler keeps the first argument register free and emits a shorter conditional tail jump (45 B vs 53 B); with the null-initialized local slot, the compiler matches the 18-instruction shape and tail jump but hoists the null initialization ahead of the bounds checks (55 B vs 53 B).",
+      "suspected_cause": "Register allocation and null-slot placement around the inlined bounds-checked grid cell slot lookup differ between the form and the pre-initialized local form.",
+      "model": "gemini-4-neon-low",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

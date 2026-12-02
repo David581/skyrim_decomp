@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x6b5b00",
+  "records": [
+    {
+      "category": "signature-wrong",
+      "tried": [
+        "Tried ActorState member casting this to Actor via pointer and reference, and flag checks (reached 44 of 48 matching bytes; rule 25 adjustor thunk suspected)."
+      ],
+      "still_differs": "Candidate emits a null-preserving base-to-derived pointer adjustment and loads the process pointer from the adjusted Actor pointer instead of directly from the incoming base pointer.",
+      "suspected_cause": "The target appears to be an inlined adjustor thunk for an Actor virtual override of an ActorState method at offset 0xC0, which non-LTCG static_cast cannot replicate without a null check.",
+      "model": "gemini-4-neon-low",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}
