@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xd5de10",
+  "records": [
+    {
+      "category": "inline-set",
+      "tried": [
+        "Tried uint8_t bitfields, bool bitfields, and rule 16 by-value bit-index helper HasFlagBit with uint8_t and uint32_t bit index; inverting the branch order r..."
+      ],
+      "still_differs": "Candidate folds the bit 4 test on the byte at offset 0x96 into a single memory test instruction (54 bytes total), whereas target loads the byte, shifts right by 4, and tests bit 0 (59 bytes total).",
+      "suspected_cause": "MSVC folds direct bitfield and inline helper bit tests on a byte member into a memory test instead of emitting a load, shift, and low-bit test; likely needs a wider flag word or a non-folding accessor shape.",
+      "model": "gemini-4-neon-low",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

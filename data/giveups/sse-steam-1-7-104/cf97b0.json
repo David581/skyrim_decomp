@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xcf97b0",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "Tried early-return negated early-return false, single boolean return expression (all bytes with aligned matching bytes), and rule 34 single result local by..."
+      ],
+      "still_differs": "The two epilogue blocks are swapped: the target places the return-true epilogue first as the fallthrough after the virtual call test and the return-false epilogue second, whereas the candidate places return-false first and return-true second.",
+      "suspected_cause": "MSVC 14.16 canonicalizes the short-circuit boolean control flow with the false epilogue as fallthrough, likely because the original source checks an inlined helper or structures the branch polarity differently.",
+      "model": "gemini-4-neon-low",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

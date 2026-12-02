@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xcf97f0",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "Tried early-return branches, inverted early-return, single boolean expression, and rule 34 single result local matching bytes, exact 58-byte size)"
+      ],
+      "still_differs": "The true and false return epilogue blocks are swapped in layout order so the conditional jump targets and final branch sense differ",
+      "suspected_cause": "MSVC places the false epilogue first for all four direct boolean control-flow forms, so an inline helper or different branch structure is needed to make the true epilogue fall through first",
+      "model": "gemini-4-neon-low",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}
