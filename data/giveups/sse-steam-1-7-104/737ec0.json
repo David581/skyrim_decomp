@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x737ec0",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "Rule 47 early return false on null, separate exits: 37 bytes, one byte short; null path used a constant zero.",
+        "Rule 40 bool local from the pointer test, returned on null path: 37 bytes; compiler folded the local.",
+        "Rule 34 single result with short-circuit test: 38 bytes, best 30 of 38; mismatch at the branch after the call.",
+        "Rule 34 bool from pointer, refined only when non-null: 36 bytes, worse; restored attempt 3 in the file.",
+        "Single && expression (the earlier draft's shape): the null path was xor al,al, shared with the false exit, so the target's separate null exit wasn't reprod...",
+        "A pointer-select assigned to a local, then != nullptr (cookbook rule 40): it correct the branch layout but added a redundant on the null path (size mismatch).",
+        "A bool local set from the null test, then reassigned inside if (rule 34): the compiler emitted setne before the null test and merged the exits.",
+        "Early if (target == nullptr) return target != nullptr; (rule 8): the sizes matched, but the null return was laid out first and the branch sense was inverted."
+      ],
+      "still_differs": "The target branches on null straight to a short tail that returns the low byte of the already-zero pointer register. The non-null path calls virtual slot 3, then returns setne. The candidates either merged the two exits or put the null return before the call path.",
+      "suspected_cause": "The null tail seems to come from an inlined accessor that returns the zero pointer register as a bool. I didn't find the source form that puts it after the call path.",
+      "model": "claude-haiku-5-5+claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

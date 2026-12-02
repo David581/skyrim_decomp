@@ -19,6 +19,26 @@
         "ref": "drafts/sse-steam-1-7-104/7b3930.cpp"
       },
       "similarity_basis": "aligned matching bytes"
+    },
+    {
+      "category": "control-flow",
+      "tried": [
+        "Default recipe, nested value and held-duration tests, one shared flip: 58 bytes against 43, no byte match. Recipe not yet applied.",
+        "Rule 48: fast-float recipe named in the unit: 50 bytes, 19 of 43 aligned matching bytes.",
+        "Rule 42: held-duration negative test written with zero on the left: still 50 bytes, 19 of 43.",
+        "Rule 41: value test repeated, with a shared toggle flag and one flip: still 50 bytes, 19 of 43.",
+        "Locals plus two sequential guarded early returns gave 54 bytes, worse than the earlier draft.",
+        "One ternary condition (value zero selects the negative-duration test, otherwise a nonzero-duration test) gave 44 bytes, the closest; it loads the duration...",
+        "Combined condition, nested and sequential guards with the zero-first operand order each gave 50 bytes."
+      ],
+      "still_differs": "The target tests the value for zero first and jumps to the toggle when the duration is zero. Only when that fails does it test the value for nonzero a second time and return. The negative-duration check is a direct above-branch. My closest version loads the duration first and materializes a bool, so it is one byte too long.",
+      "suspected_cause": "The target source probably has a redundant second value test that the compiler keeps (for example, a value-tested helper called twice). My plain conditions fold it away or build a bool.",
+      "model": "claude-haiku-5-5+claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }

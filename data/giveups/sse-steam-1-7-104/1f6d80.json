@@ -18,6 +18,24 @@
         "kind": "draft",
         "ref": "drafts/sse-steam-1-7-104/1f6d80.cpp"
       }
+    },
+    {
+      "category": "eh-frame",
+      "tried": [
+        "Static member; local frame object whose inline destructor calls the import; destructor marked noexcept. Gave 32 of 42 bytes, 1 matching.",
+        "Same, destructor not noexcept. Still 32 bytes; 14 matching; unwind state store still missing.",
+        "Non-static member with unused this pointer. 32 bytes, 7 matching; worse, reverted to static.",
+        "Local frame object with a virtual method and a destructor calling the standin; the earlier best was 14 of 42 bytes.",
+        "Placement-new of the frame into a second by-value parameter, to get the vptr into the caller's home slot; gave 37 bytes, no unwind store, 7 of 42 matching."
+      ],
+      "still_differs": "The target stores the vtable pointer in the caller's home area of the second argument, not in a local. It also sets the exception state slot and calls the standin through an import pointer. My placement-new version lost the exception frame.",
+      "suspected_cause": "The frame object is probably an inlined, address-taken parameter-slot object whose destructor adds exception state. I did not find a plain spelling that produces both the exception state and the home-slot placement.",
+      "model": "claude-haiku-5-5+claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }

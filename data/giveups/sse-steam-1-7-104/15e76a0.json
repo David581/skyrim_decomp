@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x15e76a0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Rule 45, loads before stores; four locals in listing order, reference parameter. 34 of 36 bytes; the middle float went through an integer register.",
+        "Rule 42, first dword read before the floats; same 34 bytes and same mismatch shape.",
+        "No rule; pointer parameter instead of reference. Still 34 bytes, same code hash as the first try; reverted.",
+        "Locals in reverse load order with a trailing integer copy of the first field: 34 bytes, the first field loaded early into a scratch register.",
+        "Direct member-to-member copies with no locals: 24 bytes, because the compiler merged the copy into fewer moves.",
+        "Float locals for the three floats and a direct copy of the first field: 32 bytes, all integer moves with no float registers."
+      ],
+      "still_differs": "The target loads the last three floats into float registers in reverse order, loads the first word into an integer register, then stores the floats and the word. Every variant I tried schedules the loads and stores differently, and sizes were 24, 32 and 34 against 36.",
+      "suspected_cause": "The source probably passes the values through float-typed operations or a helper that forces float registers for the three floats. I could not find the type or statement shape that does this in the compares I had.",
+      "model": "claude-haiku-5-5+claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

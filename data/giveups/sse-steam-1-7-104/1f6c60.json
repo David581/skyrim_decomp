@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x1f6c60",
+  "records": [
+    {
+      "category": "signature-wrong",
+      "tried": [
+        "Rule none: a local DetachPolicy plus a declared static helper call. Gave 41 bytes; the helper was unbound and the target has no such call.",
+        "Rule 13: local DetachPolicy with a noexcept destructor and no other call. Gave 31 bytes; the exception-state store is missing.",
+        "Rules 13 and 67: same body with the destructor and function not noexcept. Still 31 bytes; the exception-state store is still missing.",
+        "Local DetachPolicy with a noexcept virtual destructor gave 31 bytes, the same as the draft (no cookbook rule applied).",
+        "Imported non-virtual destructor plus an extra virtual slot gave 32 bytes, still short of 42 (no cookbook rule applied)."
+      ],
+      "still_differs": "The target stores the object's vtable pointer into the caller's argument home area, not a local frame slot. Its destructor call goes through an indirect pointer, and it writes the -2 exception-state slot. The candidate does none of these three.",
+      "suspected_cause": "The object is probably a by-value or out parameter, not a local. The destructor is probably reached through an import-style pointer, so the owner or signature is likely wrong.",
+      "model": "claude-haiku-5-5+claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}
