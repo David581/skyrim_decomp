@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x2f62e0",
+  "records": [
+    {
+      "category": "signature-wrong",
+      "tried": [
+        "Scratch as a 24-byte uint64 array, uint64 return. Compare gave unwind-info mismatch at +0.",
+        "Scratch as a named three-field struct, uint64 return. Still same unwind mismatch.",
+        "Same as the struct try but void return. Still decorated name changed, so reverted.",
+        "Local 24-byte scratch struct as the last argument. The frame came out 0x20 too big and the last argument was at the wrong stack offset (unwind mismatch).",
+        "Pass the address of the second parameter (pointer-to-pointer out argument). The frame and call now match, but one extra spill store of the second argument..."
+      ],
+      "still_differs": "The target passes a pointer to the second parameter's home slot as the last argument without ever storing the register there. The candidate emits a spill store first, so it is one instruction and 4 bytes longer.",
+      "suspected_cause": "The second parameter is probably not a plain pointer the callee reads through. It may be a different kind of argument, or the function may be a wrapper whose real signature leaves that slot unwritten. The CrashLogger name hkbGenerator::Deactivate hints the owner is not TESObjectREFR.",
+      "model": "claude-haiku-5-5+claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

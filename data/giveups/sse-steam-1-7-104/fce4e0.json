@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xfce4e0",
+  "records": [
+    {
+      "category": "eh-frame",
+      "tried": [
+        "Plain void member forwarding to the callee; candidate 5 bytes vs target 24, no frame.",
+        "Local empty guard with implicit noexcept destructor plus call; still 5 bytes, guard optimized away.",
+        "Local guard with noexcept(false) destructor plus call; still 5 bytes, no frame emitted.",
+        "Volatile local guard with noexcept(false) destructor plus call; still 5 bytes. Rule 13 and rule 67 were applied in spirit only.",
+        "around the call with an empty handler: right size (24 bytes), but the EH state count differs (rule",
+        "the same with throw; in the handler: same EH state-count mismatch",
+        "a second empty after the call: same mismatch, so extra empty scopes don't help",
+        "Function marked noexcept, plain call: all 24 code bytes match; EH max state still differs (rule 13 noexcept-boundary hypothesis)"
+      ],
+      "still_differs": "Code bytes all match. With noexcept and a nullable local guard, the max state matches too. Only the state of the first entry in the IP-to-state map differs, so the unwind state probably starts or ends at a different point than in the target.",
+      "suspected_cause": "The target's one unwind state probably starts at a different point, such as an object made by the call itself or one alive from entry like a by-value parameter, rather than a default-built local guard.",
+      "model": "claude-haiku-5-5+claude-sonnet-5-5+claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}
