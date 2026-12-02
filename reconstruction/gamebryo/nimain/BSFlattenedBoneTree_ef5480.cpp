@@ -6,7 +6,6 @@
 // Adapted bodies: none
 #include "BSFlattenedBoneTree_ef5480.h"
 
-// Releases the scrap-heap allocation if present, zeroes the element count, and destroys the array base.
-// The inventory guessed BSFlattenedBoneTree for this address; the callees (BSScrapArrayAllocator::Deallocate
-// and BSTArrayBase::~BSTArrayBase) identify it as a BSScrapArray destructor.
+// Calls Deallocate and clears the size when the data pointer is set, then runs the base destructor.
+// BSScrapArray: GUESS(low); class name not confirmed by the bytes.
 BSScrapArray::~BSScrapArray() noexcept = default;

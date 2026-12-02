@@ -69,12 +69,11 @@ class TESObjectACTI :
     public BGSKeywordForm
 {
 public:
+    TESObjectACTI();
     virtual ~TESObjectACTI();
 };
 
+// Declared for the unit name only; the function here is a TESObjectACTI member.
 class TESFlora : public TESObjectACTI
 {
-public:
-    TESFlora();
-    virtual ~TESFlora();
 };

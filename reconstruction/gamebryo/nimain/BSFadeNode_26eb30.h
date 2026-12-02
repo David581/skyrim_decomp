@@ -41,7 +41,8 @@ public:
 class BSFadeNode : public NiAVObject
 {
 public:
-    MarkerEntryff13a0* GetFurnitureMarkerAt(std::uint32_t a_index);
+    // Static form: the bytes accept a null node, which a member function cannot express.
+    static MarkerEntryff13a0* GetFurnitureMarkerAt(BSFadeNode* a_node, std::uint32_t a_index);
 };
 
 extern BSFixedString g_furnitureMarkerName;

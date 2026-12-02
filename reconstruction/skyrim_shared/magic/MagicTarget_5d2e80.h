@@ -115,5 +115,6 @@ public:
 
 class MagicTarget {
 public:
+    // Static with one ID parameter and a pointer result, unlike the PDB prototype; the bytes require this.
     static MagicTarget* GetMagicTargetByNumericID(std::uint32_t a_formID);
 };

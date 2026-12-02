@@ -9,7 +9,7 @@
 #include <cstring>
 
 // Resets FirstPersonState camera offsets, bounds, and state flags to defaults.
-void FirstPersonState::Revert(void*)
+void FirstPersonState::Revert(BGSLoadFormBuffer*)
 {
     unk6C = 1.0f;
     std::memset(&unk68, 0, sizeof(unk68));

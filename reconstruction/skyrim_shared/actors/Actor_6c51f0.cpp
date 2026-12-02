@@ -6,7 +6,7 @@
 #include "Actor_6c51f0.h"
 #include <new>
 
-// Emit the Actor vtable so MSVC generates the ActorValueOwner adjustor thunk for Actor::ModActorValue.
+// Constructing an Actor makes the compiler emit its vtable and the adjusting override.
 Actor* MakeActor(Actor* a_actor)
 {
 	return new (a_actor) Actor();

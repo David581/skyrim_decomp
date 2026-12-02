@@ -1,7 +1,7 @@
 // Source exposure: mixed (pinned image listing; CrashLogger PDB names).
 // Code origin: original, from the pinned image listing; names and layout from the CrashLogger PDB.
-// BSFile, BSFile::FileExists, useAuxBuffer, auxBuffer, auxTrueFilePos, auxBufferMinIndex, auxBufferMaxIndex, fileName: CRASHLOGGER_PDB(59818@2026.10.24)
-// unk00..unk40, unk49, unk4A, unk4C (filler before the named fields): GUESS(low)
+// BSFile, BSFile::FileExists, fileName: CRASHLOGGER_PDB(59818@2026.10.24)
+// unk00..unk60 (filler before fileName): GUESS(low)
 // Archive: GUESS(low)
 // _access: GUESS(low)
 #pragma once
@@ -26,15 +26,11 @@ struct BSFile
     std::uint64_t unk30;  // 30
     std::uint64_t unk38;  // 38
     std::uint64_t unk40;  // 40
-    bool          useAuxBuffer;       // 48
-    std::uint8_t  unk49;              // 49
-    std::uint16_t unk4A;              // 4A
-    std::uint32_t unk4C;              // 4C
-    void*         auxBuffer;          // 50
-    std::int32_t  auxTrueFilePos;     // 58
-    std::uint32_t auxBufferMinIndex;  // 5C
-    std::uint32_t auxBufferMaxIndex;  // 60
-    char          fileName[260];      // 64
+    std::uint64_t unk48;  // 48
+    std::uint64_t unk50;  // 50
+    std::uint64_t unk58;  // 58
+    std::uint32_t unk60;  // 60
+    char          fileName[260];  // 64
 
     bool FileExists();
 };

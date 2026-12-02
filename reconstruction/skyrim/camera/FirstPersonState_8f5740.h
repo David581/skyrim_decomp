@@ -15,6 +15,8 @@ struct NiPoint3
     float z;
 };
 
+class BGSLoadFormBuffer;
+
 class FirstPersonState
 {
 public:
@@ -25,7 +27,7 @@ public:
     virtual void Unk_04();
     virtual void Unk_05();
     virtual void Unk_06();
-    virtual void Revert(void* a_buf);
+    virtual void Revert(BGSLoadFormBuffer* a_buf);
 
     std::uint64_t unk08;  // 08
     std::uint64_t unk10;  // 10
@@ -38,7 +40,7 @@ public:
     std::uint64_t unk50;  // 50
     std::uint64_t unk58;  // 58
     std::uint64_t unk60;  // 60
-    float unk68;          // 68
+    float unk68;         // 68
     float unk6C;          // 6C
     float unk70;          // 70
     std::uint32_t unk74;  // 74
