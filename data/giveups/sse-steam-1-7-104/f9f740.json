@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xf9f740",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Zero field set in the constructor body after the base call: zero stored before the vtable store, 41 bytes, 33 of 39 aligned.",
+        "Zero field as a class-typed member with a null default member initializer: vtable store now right, zero still an immediate store, 41 bytes, 33 of 39.",
+        "Same class plus a noexcept destructor: identical bytes to the previous try, no change.",
+        "Rule 31: field slot with its own constructor and destructor setting null; gave an immediate zero store, 41 bytes.",
+        "Rule 31: plain member with default initializer and no user constructor; same immediate store, 41 bytes.",
+        "Rule 31: slot constructor plus assignment of null in the constructor body; same output.",
+        "Rule 31: assigning from a local null pointer in the body; same output, 41 bytes."
+      ],
+      "still_differs": "The target zeroes a register, stores it to the field at offset 0x78, then copies this into the result register. The candidate copies this first and stores an immediate zero, so it is 2 bytes longer and the tail order differs.",
+      "suspected_cause": "The zero probably comes from an inlined sub-object constructor or helper whose result register is reused as the zero source, so the field type is likely not a plain pointer wrapper.",
+      "model": "claude-haiku-5-5+claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}
