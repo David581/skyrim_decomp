@@ -5,8 +5,8 @@
 // Adapted bodies: none
 #include "TESObjectCELL_2be6d0.h"
 
-// Clears the owner form of the cell's extra list, then hands 8 to virtual slot 0A.
-// The pinned listing passes only the list pointer to SetOwnerForm, so no argument is shown here.
+// Calls SetOwnerForm on the cell's extra list, then calls virtual slot 0A with 8.
+// Only the list itself is passed to SetOwnerForm; what it does with the owner is not known here.
 void TESObjectCELL::Function2be6d0()
 {
     extraList.SetOwnerForm();
