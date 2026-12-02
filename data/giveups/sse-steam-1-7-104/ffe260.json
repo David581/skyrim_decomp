@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xffe260",
+  "records": [
+    {
+      "category": "eh-frame",
+      "tried": [
+        "Plain call to a parameterless helper in a static member, no local object: 5 bytes, no frame, no exception-state store.",
+        "Local scope object with an empty inline destructor (noexcept): optimised away, still 5 bytes.",
+        "Local scope object with an out-of-line destructor bound as the callee: 19 of 24 bytes, one byte matches.",
+        "Marked the scope destructor as possibly throwing (rule idea); still 19 bytes, no exception-state store.",
+        "Added an out-of-line scope constructor; gave 29 bytes because of a second call.",
+        "Added an inline empty constructor; still 19 bytes.",
+        "Inline constructor and destructor both possibly throwing; still 19 bytes."
+      ],
+      "still_differs": "The target is 24 bytes and stores the exception-state marker at the start before its single call. Every candidate with one call compiles to 19 bytes with no marker.",
+      "suspected_cause": "The original local probably has some state that keeps exception tracking alive, such as a member with a non-trivial inlined constructor or a different class, and an empty scope object does not reproduce it.",
+      "model": "claude-haiku-5-5+claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}
