@@ -15,12 +15,13 @@
 // NiRefObject::DecRefCount, NiPointer::~NiPointer: SIBLING(momusdigital/fnv_decomp@2b07cb3e, CC0-1.0)
 // g_memoryContext, g_memoryManager, g_memoryManagerGuard, g_zeroPoint, unrecovered178: GUESS(low)
 // 0x151dea0 BSShaderAccumulator::BSShaderAccumulator
+// CI hash: 0x151dea0 ??0BSShaderAccumulator@@QEAA@I@Z
 #include "BSShaderAccumulator_151dea0.h"
 
 class AutoMemContext
 {
 public:
-    explicit AutoMemContext(unsigned int context) : previous(g_memoryContext)
+    explicit AutoMemContext(std::uint32_t context) : previous(g_memoryContext)
     {
         g_memoryContext = context;
     }
@@ -31,7 +32,7 @@ public:
     }
 
 private:
-    unsigned int previous;
+    std::uint32_t previous;
 };
 
 // Constructs a shader accumulator, initializing occlusion tests, fade map, and batch renderer.

@@ -19,13 +19,14 @@
 
 extern __declspec(thread) std::uint32_t g_memoryContext;
 
-struct MemoryManager {
-    void EnsureInit(std::uint32_t* guard);
-    void* Allocate(std::size_t size, std::int32_t alignment, bool alignmentRequired);
+class MemoryManager {
+public:
+    void EnsureInit(std::int32_t* guard);
+    void* Allocate(std::uint32_t size, std::int32_t alignment, bool alignmentRequired);
 };
 
 extern MemoryManager g_memoryManager;
-extern std::uint32_t g_memoryManagerGuard;
+extern std::int32_t g_memoryManagerGuard;
 
 struct NiPoint3 {
     float x;
@@ -100,10 +101,10 @@ public:
     // Allocates an NiObject-derived instance from the game's MemoryManager.
     static void* operator new(std::size_t size) throw()
     {
-        if (g_memoryManagerGuard != 2u) {
+        if (g_memoryManagerGuard != 2) {
             g_memoryManager.EnsureInit(&g_memoryManagerGuard);
         }
-        return g_memoryManager.Allocate(size, 0, false);
+        return g_memoryManager.Allocate(static_cast<std::uint32_t>(size), 0, false);
     }
 };
 static_assert(sizeof(NiObject) == 0x10, "NiObject size");

@@ -5,6 +5,7 @@
 // Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_005e0000_o2.cpp:27019 (allocation-context save and install)
 // Sibling source: momusdigital/f3_decomp@f5bac1b5 src/fallout/ai/combat/explosion_o2_variant.cpp:386 (allocation-context restore)
 // 0x73c350 HighActorCuller::Initialize
+// CI hash: 0x73c350 ?Initialize@HighActorCuller@@QEAAXPEAUNiCamera@@@Z
 #include "HighActorCuller_73c350.h"
 
 namespace {

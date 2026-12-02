@@ -1,24 +1,29 @@
-// Source exposure: binary-analysis
-// Code origin: original; pinned-image observations, inferred ownership
-// Adapted bodies: none
-// NiCamera: GUESS(low) STANDIN; owner inferred from nearby named functions and body shape
-// Functioneefae0: GUESS(low); provisional member name
+// Source exposure: mixed (local pinned-image analysis and labelled declarations).
+// Code origin: original reconstruction from local observations.
+// Adapted bodies: none.
+// SPDX-License-Identifier: CC0-1.0
+// NiCamera, NiFrustum, viewFrustum, minNearPlaneDist, maxFarNearRatio, fLeft, fRight, fTop, fBottom, fNear, fFar, bOrtho: CRASHLOGGER_PDB(59818@2026.10.24)
+// SetViewFrustum: GUESS(low) STANDIN
 // Recipe: reconstruction/recipes/o2-fpfast.json
-// 0xeefae0 NiCamera::Functioneefae0
-// CI hash: 0xeefae0 ?Functioneefae0@NiCamera@@QEAAXAEBUFrustumeefae0@@@Z
+// 0xeefae0 NiCamera::SetViewFrustum
+// CI hash: 0xeefae0 ?SetViewFrustum@NiCamera@@QEAAXAEBUNiFrustum@@@Z
 #include "NiCamera_eefae0.h"
 
-// Guess: Set the camera frustum while enforcing the near-plane bounds.
-void NiCamera::Functioneefae0(const Frustumeefae0& frustum)
+// Copy the view frustum into the camera while clamping the near plane to valid limits.
+void NiCamera::SetViewFrustum(const NiFrustum& frustum)
 {
-    nearPlane = frustum.nearPlane;
-    float requiredNear = frustum.farPlane / maxFarNearRatio;
-    if (nearPlane < requiredNear) { nearPlane = requiredNear; }
-    if (nearPlane < minNearPlaneDist) { nearPlane = minNearPlaneDist; }
-    left = frustum.left;
-    right = frustum.right;
-    top = frustum.top;
-    bottom = frustum.bottom;
-    farPlane = frustum.farPlane;
-    ortho = frustum.ortho;
+    viewFrustum.fNear = frustum.fNear;
+    const float ratioNear = frustum.fFar / maxFarNearRatio;
+    if (viewFrustum.fNear < ratioNear) {
+        viewFrustum.fNear = ratioNear;
+    }
+    if (viewFrustum.fNear < minNearPlaneDist) {
+        viewFrustum.fNear = minNearPlaneDist;
+    }
+    viewFrustum.fLeft = frustum.fLeft;
+    viewFrustum.fRight = frustum.fRight;
+    viewFrustum.fTop = frustum.fTop;
+    viewFrustum.fBottom = frustum.fBottom;
+    viewFrustum.fFar = frustum.fFar;
+    viewFrustum.bOrtho = frustum.bOrtho;
 }
