@@ -149,13 +149,13 @@ Build `sse-steam-1-7-104`. The published queue lists 18868 of 18868 ready functi
 
 | Workstream | Known | Matched | Matched % | Claimed | Ready | Waiting | Unlisted | Open bytes |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| A: Foundation | 419 | 181 | 43.2% | 3 | 55 | 180 | 0 | 63605 |
+| A: Foundation | 419 | 182 | 43.4% | 2 | 55 | 180 | 0 | 63605 |
 | B: Shaders and materials | 456 | 240 | 52.6% | 2 | 39 | 175 | 0 | 89624 |
 | C: Batching, passes, camera, culling | 347 | 284 | 81.8% | 0 | 14 | 49 | 0 | 37153 |
 | D: Image space, sky, water system | 751 | 662 | 88.1% | 0 | 13 | 76 | 0 | 64561 |
 | E: Shadows | 133 | 107 | 80.5% | 0 | 0 | 26 | 0 | 42578 |
-| **Total A-E** | 2106 | 1474 | 70.0% | 5 | 121 | 506 | 0 | 297521 |
-| Adjacent, not assigned | 1030 | 553 | 53.7% | 12 | 87 | 378 | 0 | 161020 |
+| **Total A-E** | 2106 | 1475 | 70.0% | 4 | 121 | 506 | 0 | 297521 |
+| Adjacent, not assigned | 1030 | 554 | 53.8% | 12 | 87 | 377 | 0 | 160965 |
 
 Known counts functions named in the CrashLogger tables or `data/progress.json`. Ready counts available functions in the published queue. Waiting covers give-ups, functions of unknown size and functions absent from the portion of the queue with complete coverage. Unlisted marks unknown readiness when the queue has incomplete coverage or is unavailable. Open bytes sum the sizes of the Ready, Waiting and Unlisted functions.
 
@@ -165,7 +165,7 @@ Scope: BSGraphics state, render targets, buffers, textures and resources, render
 
 | Group | Known | Matched | Claimed | Ready | Waiting | Unlisted | Main blocker | Unit area |
 |---|---:|---:|---:|---:|---:|---:|---|---|
-| A1 BSGraphics renderer and state | 65 | 11 | 2 | 17 | 35 | 0 | absent from the ready queue (34) | bsshader |
+| A1 BSGraphics renderer and state | 65 | 12 | 1 | 17 | 35 | 0 | absent from the ready queue (34) | bsshader |
 | A2 Render targets, buffers and depth-stencil | 9 | 3 | 0 | 3 | 3 | 0 | absent from the ready queue (3) | bsshader |
 | A3 Shader manager, shader resources and textures | 66 | 44 | 0 | 5 | 17 | 0 | absent from the ready queue (17) | bsshader |
 | A4 Lights | 78 | 33 | 0 | 14 | 31 | 0 | absent from the ready queue (31) | gamebryo |
@@ -175,7 +175,7 @@ Scope: BSGraphics state, render targets, buffers, textures and resources, render
 
 | Class | Group | Known | Matched | Claimed | Ready | Waiting | Unlisted | Sibling names not placed |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| BSGraphics::Renderer | A1 | 59 | 11 | 2 | 14 | 32 | 0 | 0 |
+| BSGraphics::Renderer | A1 | 59 | 12 | 1 | 14 | 32 | 0 | 0 |
 | BSGraphics::State | A1 | 3 | 0 | 0 | 0 | 3 | 0 | 0 |
 | BSGraphics | A1 | 1 | 0 | 0 | 1 | 0 | 0 | 0 |
 | BSGraphics::Utility | A1 | 1 | 0 | 0 | 1 | 0 | 0 | 0 |
@@ -407,7 +407,7 @@ Scope: listed for context, owned by the general rounds.
 
 | Group | Known | Matched | Claimed | Ready | Waiting | Unlisted | Main blocker | Unit area |
 |---|---:|---:|---:|---:|---:|---:|---|---|
-| X1 Particle systems and emitters | 581 | 332 | 4 | 51 | 194 | 0 | absent from the ready queue (187) | gamebryo |
+| X1 Particle systems and emitters | 581 | 333 | 4 | 51 | 193 | 0 | absent from the ready queue (186) | gamebryo |
 | X2 Scaleform UI renderer | 49 | 3 | 0 | 13 | 33 | 0 | absent from the ready queue (33) | bsscaleform |
 | X3 Game cameras and camera states | 155 | 76 | 4 | 15 | 60 | 0 | absent from the ready queue (58) | skyrim |
 | X4 Render-related forms, decals, effects, grass and LOD | 245 | 142 | 4 | 8 | 91 | 0 | absent from the ready queue (91) | skyrim_shared |
@@ -422,7 +422,7 @@ Scope: listed for context, owned by the general rounds.
 | NiPSysBombModifier | X1 | 17 | 13 | 0 | 0 | 4 | 0 | 0 |
 | BSParticleSystemManager | X1 | 14 | 6 | 1 | 0 | 7 | 0 | 0 |
 | BSPSysHavokUpdateModifier | X1 | 13 | 7 | 0 | 2 | 4 | 0 | 0 |
-| NiPSysData | X1 | 13 | 2 | 0 | 4 | 7 | 0 | 22 |
+| NiPSysData | X1 | 13 | 3 | 0 | 4 | 6 | 0 | 22 |
 | NiPSysGravityModifier | X1 | 13 | 8 | 0 | 1 | 4 | 0 | 0 |
 | NiPSysMeshEmitter | X1 | 13 | 3 | 0 | 2 | 8 | 0 | 33 |
 | NiParticles | X1 | 13 | 7 | 0 | 0 | 6 | 0 | 24 |
