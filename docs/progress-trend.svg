@@ -7,20 +7,20 @@
 <path d="M55 180h330" stroke="#30363d"/>
 <path d="M55 140h330" stroke="#30363d"/>
 <path d="M55 100h330" stroke="#30363d"/>
-<polyline points="55.0,260.0 71.5,259.1 88.0,217.2 104.5,179.7 121.0,172.3 137.5,169.8 154.0,169.4 170.5,169.0 187.0,167.7 203.5,163.2 220.0,162.6 236.5,160.9 253.0,156.5 269.5,131.0 286.0,121.5 302.5,120.8 319.0,117.6 335.5,111.5 352.0,111.1 368.5,111.0 385.0,110.0" fill="none" stroke="#3fb950" stroke-width="3"/>
+<polyline points="55.0,260.0 70.7,259.1 86.4,217.2 102.1,179.7 117.9,172.4 133.6,169.8 149.3,169.5 165.0,169.0 180.7,167.8 196.4,163.3 212.1,162.6 227.9,160.9 243.6,156.5 259.3,131.1 275.0,121.6 290.7,120.8 306.4,117.7 322.1,111.6 337.9,111.2 353.6,111.1 369.3,110.1 385.0,110.0" fill="none" stroke="#3fb950" stroke-width="3"/>
 <circle cx="385.0" cy="110.0" r="4" fill="#3fb950"/>
-<text x="385.0" y="100.0" text-anchor="end" fill="#3fb950" font-size="13">2,503,162</text>
+<text x="385.0" y="100.0" text-anchor="end" fill="#3fb950" font-size="13">2,504,425</text>
 <text x="55.0" y="284" fill="#9ba3ad" font-size="11" text-anchor="middle">2026-11-11</text>
-<text x="385.0" y="284" fill="#9ba3ad" font-size="11" text-anchor="middle">2026-12-01</text>
+<text x="385.0" y="284" fill="#9ba3ad" font-size="11" text-anchor="middle">2026-12-02</text>
 <text x="465" y="65" fill="#e6edf3" font-size="14">Functions matched, cumulative</text>
 <path d="M465 260h330" stroke="#30363d"/>
 <path d="M465 220h330" stroke="#30363d"/>
 <path d="M465 180h330" stroke="#30363d"/>
 <path d="M465 140h330" stroke="#30363d"/>
 <path d="M465 100h330" stroke="#30363d"/>
-<polyline points="465.0,260.0 481.5,259.2 498.0,207.7 514.5,178.3 531.0,163.2 547.5,158.4 564.0,158.2 580.5,157.7 597.0,155.6 613.5,148.0 630.0,147.0 646.5,144.9 663.0,141.7 679.5,126.3 696.0,116.2 712.5,115.7 729.0,114.6 745.5,110.9 762.0,110.8 778.5,110.7 795.0,110.0" fill="none" stroke="#58a6ff" stroke-width="3"/>
+<polyline points="465.0,260.0 480.7,259.2 496.4,207.7 512.1,178.3 527.9,163.2 543.6,158.5 559.3,158.3 575.0,157.7 590.7,155.7 606.4,148.1 622.1,147.1 637.9,145.0 653.6,141.8 669.3,126.4 685.0,116.3 700.7,115.8 716.4,114.7 732.1,111.0 747.9,110.9 763.6,110.8 779.3,110.1 795.0,110.0" fill="none" stroke="#58a6ff" stroke-width="3"/>
 <circle cx="795.0" cy="110.0" r="4" fill="#58a6ff"/>
-<text x="795.0" y="100.0" text-anchor="end" fill="#58a6ff" font-size="13">43,987</text>
+<text x="795.0" y="100.0" text-anchor="end" fill="#58a6ff" font-size="13">44,016</text>
 <text x="465.0" y="284" fill="#9ba3ad" font-size="11" text-anchor="middle">2026-11-11</text>
-<text x="795.0" y="284" fill="#9ba3ad" font-size="11" text-anchor="middle">2026-12-01</text>
+<text x="795.0" y="284" fill="#9ba3ad" font-size="11" text-anchor="middle">2026-12-02</text>
 </g></svg>
