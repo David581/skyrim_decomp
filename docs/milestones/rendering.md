@@ -145,17 +145,17 @@ The PR bot refreshes this block and the tracking and task issue bodies during ho
 
 <!-- inventory:start -->
 
-Build `sse-steam-1-7-104`. The published queue lists 18868 of 18868 ready functions. Matched functions come from `data/progress.json`, and functions under 61 open claim issues are counted as claimed.
+Build `sse-steam-1-7-104`. The published queue lists 18868 of 18868 ready functions. Matched functions come from `data/progress.json`, and functions under 62 open claim issues are counted as claimed.
 
 | Workstream | Known | Matched | Matched % | Claimed | Ready | Waiting | Unlisted | Open bytes |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
 | A: Foundation | 419 | 187 | 44.6% | 9 | 45 | 178 | 0 | 62943 |
-| B: Shaders and materials | 456 | 240 | 52.6% | 2 | 39 | 175 | 0 | 89624 |
+| B: Shaders and materials | 456 | 241 | 52.9% | 2 | 38 | 175 | 0 | 89611 |
 | C: Batching, passes, camera, culling | 353 | 291 | 82.4% | 0 | 13 | 49 | 0 | 36806 |
 | D: Image space, sky, water system | 752 | 668 | 88.8% | 0 | 9 | 75 | 0 | 62749 |
 | E: Shadows | 133 | 107 | 80.5% | 0 | 0 | 26 | 0 | 42578 |
-| **Total A-E** | 2113 | 1493 | 70.7% | 11 | 106 | 503 | 0 | 294700 |
-| Adjacent, not assigned | 1031 | 555 | 53.8% | 12 | 87 | 377 | 0 | 160965 |
+| **Total A-E** | 2113 | 1494 | 70.7% | 11 | 105 | 503 | 0 | 294687 |
+| Adjacent, not assigned | 1031 | 558 | 54.1% | 9 | 87 | 377 | 0 | 160965 |
 
 Known counts functions named in the CrashLogger tables or `data/progress.json`. Ready counts available functions in the published queue. Waiting covers give-ups, functions of unknown size and functions absent from the portion of the queue with complete coverage. Unlisted marks unknown readiness when the queue has incomplete coverage or is unavailable. Open bytes sum the sizes of the Ready, Waiting and Unlisted functions.
 
@@ -224,7 +224,7 @@ Scope: shader classes, shader properties, materials, sky and water shaders.
 
 | Group | Known | Matched | Claimed | Ready | Waiting | Unlisted | Main blocker | Unit area |
 |---|---:|---:|---:|---:|---:|---:|---|---|
-| B1 Shader classes (lighting, effect, grass, tree, blood, particle, utility) | 54 | 16 | 0 | 6 | 32 | 0 | absent from the ready queue (32) | bsshader |
+| B1 Shader classes (lighting, effect, grass, tree, blood, particle, utility) | 54 | 17 | 0 | 5 | 32 | 0 | absent from the ready queue (32) | bsshader |
 | B2 Shader properties and their controllers | 191 | 94 | 1 | 15 | 81 | 0 | absent from the ready queue (80) | bsshader |
 | B3 Shader materials and texture sets | 162 | 109 | 1 | 14 | 38 | 0 | absent from the ready queue (37) | bsshader |
 | B4 Sky and water shaders, properties and materials | 49 | 21 | 0 | 4 | 24 | 0 | absent from the ready queue (24) | bsshader |
@@ -242,7 +242,6 @@ Scope: shader classes, shader properties, materials, sky and water shaders.
 | BSShader | B1 | 4 | 1 | 0 | 2 | 1 | 0 | 0 |
 | BSComputeShader | B1 | 3 | 1 | 0 | 0 | 2 | 0 | 5 |
 | BSBloodSplatterShader | B1 | 2 | 1 | 0 | 0 | 1 | 0 | 0 |
-| BSParticleShaderMacros | B1 | 1 | 0 | 0 | 1 | 0 | 0 | 0 |
 | GetLightingShaderDefines | B1 | 1 | 0 | 0 | 0 | 1 | 0 | 0 |
 | BSEffectShaderProperty | B2 | 57 | 13 | 0 | 6 | 38 | 0 | 55 |
 | BSLightingShaderProperty | B2 | 25 | 12 | 0 | 2 | 11 | 0 | 97 |
@@ -407,8 +406,8 @@ Scope: listed for context, owned by the general rounds.
 |---|---:|---:|---:|---:|---:|---:|---|---|
 | X1 Particle systems and emitters | 582 | 334 | 4 | 51 | 193 | 0 | absent from the ready queue (186) | gamebryo |
 | X2 Scaleform UI renderer | 49 | 3 | 0 | 13 | 33 | 0 | absent from the ready queue (33) | bsscaleform |
-| X3 Game cameras and camera states | 155 | 76 | 4 | 15 | 60 | 0 | absent from the ready queue (58) | skyrim |
-| X4 Render-related forms, decals, effects, grass and LOD | 245 | 142 | 4 | 8 | 91 | 0 | absent from the ready queue (91) | skyrim_shared |
+| X3 Game cameras and camera states | 155 | 78 | 2 | 15 | 60 | 0 | absent from the ready queue (58) | skyrim |
+| X4 Render-related forms, decals, effects, grass and LOD | 245 | 143 | 3 | 8 | 91 | 0 | absent from the ready queue (91) | skyrim_shared |
 
 <details><summary>Classes of adjacent with unmatched functions</summary>
 
@@ -516,7 +515,7 @@ Scope: listed for context, owned by the general rounds.
 | Scaleform::Render::Text::SGMLParser | X2 | 1 | 0 | 0 | 0 | 1 | 0 | 0 |
 | Scaleform::Render::Text::StyledText | X2 | 1 | 0 | 0 | 0 | 1 | 0 | 0 |
 | PlayerCamera | X3 | 53 | 31 | 0 | 3 | 19 | 0 | 144 |
-| DragonCameraState | X3 | 13 | 6 | 1 | 1 | 5 | 0 | 0 |
+| DragonCameraState | X3 | 13 | 7 | 0 | 1 | 5 | 0 | 0 |
 | HorseCameraState | X3 | 13 | 5 | 1 | 0 | 7 | 0 | 6 |
 | LocalMapCamera | X3 | 11 | 5 | 0 | 0 | 6 | 0 | 0 |
 | FreeCameraState | X3 | 10 | 5 | 1 | 1 | 3 | 0 | 0 |
@@ -525,7 +524,7 @@ Scope: listed for context, owned by the general rounds.
 | TESCamera | X3 | 8 | 5 | 0 | 3 | 0 | 0 | 9 |
 | TweenMenuCameraState | X3 | 8 | 4 | 0 | 2 | 2 | 0 | 0 |
 | PlayerCameraTransitionState | X3 | 6 | 1 | 0 | 2 | 3 | 0 | 0 |
-| BleedoutCameraState | X3 | 5 | 1 | 1 | 0 | 3 | 0 | 0 |
+| BleedoutCameraState | X3 | 5 | 2 | 0 | 0 | 3 | 0 | 0 |
 | MapCamera | X3 | 5 | 3 | 0 | 0 | 2 | 0 | 0 |
 | RaceSexCamera | X3 | 2 | 1 | 0 | 0 | 1 | 0 | 0 |
 | TESGrass | X4 | 30 | 29 | 0 | 0 | 1 | 0 | 22 |
@@ -533,7 +532,7 @@ Scope: listed for context, owned by the general rounds.
 | ReferenceEffect | X4 | 19 | 10 | 0 | 1 | 8 | 0 | 0 |
 | BSTerrainEffect | X4 | 17 | 7 | 1 | 0 | 9 | 0 | 0 |
 | ShaderReferenceEffect | X4 | 16 | 7 | 0 | 0 | 9 | 0 | 0 |
-| TESLandTexture | X4 | 14 | 8 | 1 | 0 | 5 | 0 | 0 |
+| TESLandTexture | X4 | 14 | 9 | 0 | 0 | 5 | 0 | 0 |
 | TESEffectShader | X4 | 12 | 7 | 0 | 0 | 5 | 0 | 83 |
 | BGSTerrainManager | X4 | 11 | 9 | 1 | 1 | 0 | 0 | 0 |
 | BGSTextureSet | X4 | 11 | 4 | 0 | 1 | 6 | 0 | 0 |
@@ -578,7 +577,6 @@ Scope: listed for context, owned by the general rounds.
 
 | RVA | Name | Size | State | Callers unlocked |
 |---|---|---:|---|---:|
-| `0x1594070` | BSParticleShaderMacros::GetVertexShaderID | 13 | ready | 0 |
 | `0x1578930` | BSEffectShader::SetAlphaTestRef | 72 | ready | 0 |
 | `0xd6e480` | BSEffectShaderProperty::CreateClone | 90 | ready | 0 |
 | `0x154c9a0` | BSLightingShader::SetupTexture | 94 | ready | 0 |
@@ -593,6 +591,7 @@ Scope: listed for context, owned by the general rounds.
 | `0x15286c0` | BSLightingShaderMaterialMultiLayerParallax::ClearTextures | 155 | ready | 0 |
 | `0x1578980` | BSShader::ctor | 163 | ready | 8 |
 | `0x1526cd0` | BSLightingShaderMaterialFacegen::ReceiveValuesFromRootMaterial | 163 | ready | 0 |
+| `0x1569260` | BSShaderPropertyLightData::RemoveLight | 164 | ready | 0 |
 
 **Workstream C entry points** (names are CrashLogger-derived, CRASHLOGGER_PDB(59818@2026.10.24))
 
