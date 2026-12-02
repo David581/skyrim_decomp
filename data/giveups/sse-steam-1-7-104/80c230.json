@@ -19,6 +19,25 @@
         "kind": "draft",
         "ref": "drafts/sse-steam-1-7-104/80c230.cpp"
       }
+    },
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Plain flag field with compound assignments, floats and constant store in listing order; 94 bytes, 31 of 90 matching.",
+        "Flag field declared volatile; 103 bytes, 39 of 90 matching; each flag update became load, modify, store through a register.",
+        "Flag bits as a bit-field struct; 94 bytes, 39 of 90 matching; flag word again cached in a register across the float stores.",
+        "Read the offset vector in z, x, y order into locals before the adds; the float order did not change the flag handling or the size mismatch.",
+        "Flag word as a plain 32-bit member with and-not, or, or compound statements; the compiler still merges them into one register edit, 94 bytes.",
+        "Marked the flag word volatile to force memory updates; it got worse at 103 bytes."
+      ],
+      "still_differs": "The target updates the flag word with three separate in-memory edits (clear, set, final set). The candidate loads it once, edits it in a register and stores it once. This costs 3 extra instructions and 4 bytes.",
+      "suspected_cause": "The flag edits probably come from separate inlined helpers acting on a sub-object or through another pointer, so the compiler cannot merge them. Sibling notes list the same wall.",
+      "model": "claude-haiku-5-5+claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }
