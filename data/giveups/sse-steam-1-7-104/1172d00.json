@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x1172d00",
+  "records": [
+    {
+      "category": "inline-set",
+      "tried": [
+        "Explicit zero stores in constructor body, separate base and member stores: 15 of 62 bytes match, 52 bytes long. Rule 31 considered, not applied.",
+        "Zero defaults as member initializers, empty constructor body: 29 of 62 bytes, same length, first byte differs.",
+        "Zero defaults removed from the four middle fields: 31 of 62 bytes, 54 bytes long. Best state kept.",
+        "Added a virtual slot to the derived class to force its own vtable: identical code to the previous try, no change.",
+        "Single class with a base constructor setting the field to 5 and the reference count; the size was 54, not 62, and the constructor store order was wrong.",
+        "Moved the 5 store into a non-polymorphic state base and set the count in the middle class body; the store order now matches up to the second vptr store."
+      ],
+      "still_differs": "The target stores the middle-class vptr, then the reference count, then the final vptr. The candidate drops the middle vptr store, so it is 8 bytes short. The trailing clears are also scheduled differently.",
+      "suspected_cause": "The middle base constructor probably keeps its own vptr store because of how it initializes the count, for example a member initializer in a polymorphic base with the count as its own member. Layout must still put the 5 store first.",
+      "model": "claude-haiku-5-5+claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

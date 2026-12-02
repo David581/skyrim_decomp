@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xab5400",
+  "records": [
+    {
+      "category": "other",
+      "tried": [
+        "Plain 16-byte member and a 16-byte pointer out-parameter, copied by assignment: unaligned move form at the load (cookbook rule 51)",
+        "Same, with the class declared 16-byte aligned: still unaligned move form at the load and the store (rule 51)",
+        "Aligned float array at offset 0x40 with aligned load and store intrinsics: still unaligned move form (rule 51)",
+        "16-byte member passed straight to the aligned store intrinsic, class aligned: still unaligned move form (rule 51)",
+        "Plain __m128 member and __m128* out-parameter with struct assignment (rule 51); the compiler still emitted unaligned moves.",
+        "Float-pointer out-parameter with a direct aligned-store intrinsic; still unaligned moves.",
+        "Member and out-parameter wrapped in a one-row struct (rule 51); function size changed, so worse.",
+        "Explicit aligned-load intrinsic on the member plus aligned-store intrinsic; still unaligned moves."
+      ],
+      "still_differs": "The target uses aligned 16-byte moves for the load and the store. Earlier builds with the default compiler always gave unaligned moves. The length, the offset and the shape already agree.",
+      "suspected_cause": "The default newer compiler always emits the unaligned form, while the Havok code was built with the older compiler, whose recipe is not installed here.",
+      "model": "claude-haiku-5-5+claude-sonnet-5-5+claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

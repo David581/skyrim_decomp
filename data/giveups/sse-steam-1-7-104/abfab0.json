@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xabfab0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Plain return of minus one (no rule): gave a 5-byte constant load plus return, 6 bytes total.",
+        "Uninitialised result local OR-ed with minus one (rule 9): folded to the same constant load, 6 bytes.",
+        "8-bit flag local OR-ed with 0xFF, then widened (rule 68): folded to a constant, 6 bytes.",
+        "Returned plain -1 as a signed int from a static member; the compiler emitted the 5-byte immediate move, 6 bytes in all.",
+        "Returned ~0u as an unsigned int; the result was the same 6-byte form."
+      ],
+      "still_differs": "The target is the 3-byte or-with-minus-one form plus the return, 4 bytes in all. Every constant-return spelling I tried gives the 5-byte immediate move, so the size is 6 against 4.",
+      "suspected_cause": "The original probably came from a unit built to optimise for size, or from a constant folded out of an inlined expression. Plain constant returns do not reach the or-form under this recipe.",
+      "model": "claude-haiku-5-5+claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}
