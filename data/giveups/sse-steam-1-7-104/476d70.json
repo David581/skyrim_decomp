@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x476d70",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Rule 42, plain locals: the key load came before the manager move. Gave",
+        "Rule 42, nested call as the first argument: argument order matched. Gave the tail still differs.",
+        "Rule 55, positive null test (if entry != nullptr around the virtual call): no change,",
+        "Void pointer local with a cast at the call: no change, Not a named cookbook rule.",
+        "Rule 55: changed the callee to return a typed entry pointer instead of a raw pointer; same bytes as before.",
+        "Rule 40: passed the pointer through a null-checking ternary before the call; the compiler folded it away, no change.",
+        "Used an early return after the call, and took a reference before the null test; neither changed the order.",
+        "Inline helper taking the found pointer and doing the null test before the virtual call: no change,"
+      ],
+      "still_differs": "Only the tail after the find call. The target copies the found pointer into the first-argument register before the null test, then loads the vtable into the result register and jumps through slot 1. The candidate tests first, loads the vtable into the second scratch register and copies the pointer last.",
+      "suspected_cause": "Probably a declaration detail of the slot 1 virtual or of the entry class, such as another signature, a base class or multiple bases, or a different callee return type, rather than the statement shape; this is a candidate for the rule 76 permuter pool.",
+      "model": "claude-haiku-5-5+claude-sonnet-5-5+claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}
