@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xf26290",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Rule 55: direct virtual call in tail form, void return: 4 of 11 bytes, mismatch at offset 4.",
+        "Rule 34: pointer return type on both functions: same 4 of 11, changed the decorated name, reverted.",
+        "Rule 55: local subobject pointer, then virtual call: same 4 of 11 bytes.",
+        "Rule 55: reference through the dereferenced pointer, then virtual call: same 4 of 11 bytes.",
+        "Rule 55: made the slot call return a 64-bit value instead of void; the vtable register stayed the same and the mismatch stayed at the same spot.",
+        "Rule 55: passed two unused arguments through the member and the slot call; still the wrong scratch register.",
+        "Made the function a virtual member of the root class, with a vptr at 0 and the pointer at 0x10; no change.",
+        "Went back to void with no arguments and a direct call through the pointer; no change."
+      ],
+      "still_differs": "Only the scratch register that holds the loaded vtable pointer differs, in the load at offset 4 and in the jump through slot 4 at offset 7. The size and the first load of the member at 0x10 match. It does not change with return type, argument count or kind, or a smart-pointer accessor.",
+      "suspected_cause": "The pinned compiler always picks the first free scratch register here. The target's use of a later register probably comes from a source shape not yet tried, such as a call through a plain function-pointer table, a different build setting for this unit, or a different real owner class.",
+      "model": "claude-haiku-5-5+claude-sonnet-5-5+claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}
