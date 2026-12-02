@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xd810f0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "direct pointer chain, inline accessor on LoadTaskData (rule 61), union string wrapper with inline ToCStr (rule 55 and rule 61), and NRVO local with GFxMovi..."
+      ],
+      "still_differs": "the first pointer load from this and the subsequent member load use a different scratch register than the target",
+      "suspected_cause": "MSVC allocates a different volatile scratch register for the intermediate pointer load in the dereference chain despite identical IR across inline accessor and NRVO variants.",
+      "model": "gemini-4-neon-low",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}
