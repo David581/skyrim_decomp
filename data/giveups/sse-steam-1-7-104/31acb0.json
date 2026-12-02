@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x31acb0",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "Tried destructor with implicit BSTArrayBase destructor (rule 13, bytes, tail-called base destructor), noexcept(false) base destructor bytes, lost noexcept..."
+      ],
+      "still_differs": "Candidate duplicates the final call and epilogue on both branches of the null check (69 bytes) instead of merging both branches into a single shared call and epilogue (59 bytes).",
+      "suspected_cause": "MSVC tail-duplicates the post-branch call and epilogue into both arms of the null check instead of emitting a jump to a shared tail.",
+      "model": "gemini-4-neon-low",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}
