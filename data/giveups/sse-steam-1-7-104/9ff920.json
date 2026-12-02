@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x9ff920",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Null test as an early exit, trace after: 23 of 61 aligned bytes, size 60 against 61.",
+        "Null test inverted so the tail call comes first, cookbook rule 55 tried: 54 of 61 aligned bytes.",
+        "VM passed by reference, cookbook rule 55 tried: still 54, decorated name changed, reverted.",
+        "Rule 34, one bool result local with a single return. The size stayed at 60 and the vtable load stayed in the first scratch register.",
+        "Rule 55, early return on a null keyword with the trace call made through a reference to the virtual machine. The result was the same.",
+        "Declared the trace call as returning a value instead of void. The result was unchanged, so I reverted it."
+      ],
+      "still_differs": "On the null-keyword path the target loads the virtual machine's vtable pointer into the tenth scratch register and calls through it, which is one byte longer. The candidate uses the accumulator register.",
+      "suspected_cause": "The target likely reaches the trace call through a different inlined wrapper or a different virtual machine type. That would keep the accumulator register reserved for something else when the vtable is loaded.",
+      "model": "claude-haiku-5-5+claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}
