@@ -5,8 +5,10 @@
 // 0xf5b4e0 NiControllerSequence::~NiControllerSequence
 // Adapted bodies: none
 // 0xf5a030 NiControllerSequence::Functionf5a030
-// Drafted by v-macrev, assisted by claude-sonnet-5-5.
+// 0xf57cb0 NiControllerSequence::Functionf57cb0
+// Cookbook: 0xf57cb0 29
 #include "NiControllerSequence.h"
+#include <intrin.h>
 
 // Not compared: defined so that the compiler emits the vftable and, beside it, the
 // deleting destructor that is compared (cookbook rule 14).
@@ -17,6 +19,7 @@ NiControllerSequence::NiControllerSequence()
 // ~NiControllerSequence stays declared but undefined: the compared deleting destructor
 // calls the complete destructor out of line (cookbook rule 18).
 
+// Return whether this sequence is absent from the partner chain starting at a_other.
 bool NiControllerSequence::Functionf5a030(NiControllerSequence* a_other)
 {
     for (NiControllerSequence* cur = a_other->link; cur; cur = cur->link) {
@@ -25,4 +28,24 @@ bool NiControllerSequence::Functionf5a030(NiControllerSequence* a_other)
         }
     }
     return true;
+}
+
+// Deactivate sequence if active and clear temporary interpolator controller and blend references.
+void NiControllerSequence::Functionf57cb0()
+{
+    if (state != 0) {
+        Deactivate(0.0f, false);
+    }
+    for (std::uint32_t i = 0; i < arraySize; ++i) {
+        NiObject* ctlr = interpArray[i].interpCtlr;
+        if (ctlr) {
+            interpArray[i].interpCtlr = nullptr;
+            // Atomic reference count decrement on intrusive NiRefObject.
+            long count = _InterlockedDecrement(reinterpret_cast<volatile long*>(ctlr->unknown08));
+            if (count == 0) {
+                ctlr->DeleteThis();
+            }
+        }
+        interpArray[i].blendInterp = nullptr;
+    }
 }
