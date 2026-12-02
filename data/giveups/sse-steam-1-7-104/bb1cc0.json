@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xbb1cc0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "No compare run. The base-destructor call needs a base class; the owner evidence does not support one, so no valid draft was written.",
+        "Explicit deleting-destructor member with a plain call, a flag test, a sized delete and return this. Everything matched except the order of two end instruct...",
+        "Real virtual destructor left undefined, plus a defined creator so the compiler emits the deleting destructor (rule 18). It gave the same order.",
+        "delete this in place of the explicit delete call, then a separate result local (rule 34). Both gave the same order.",
+        "Derived class with an out-of-line empty destructor: it stored the vtable pointer, 62 bytes instead of 52",
+        "Implicit destructor and a defined constructor (note 0x1508380): base call binds, but the same two end instructions are swapped",
+        "Older VS2015 recipe (rule 48 idea): not run, because that compiler is not installed on this host"
+      ],
+      "still_differs": "Only the order of two instructions after the delete call: the target copies the object pointer into the return register before restoring the saved register. Every source shape tried, including the compiler-generated deleting destructor, restores first.",
+      "suspected_cause": "Even the compiler's own deleting destructor gives the other order, so this unit was probably built with an older compiler such as the VS2015 one used for the Havok units; it needs that toolchain installed to test.",
+      "model": "claude-haiku-5-5+claude-sonnet-5-5+claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

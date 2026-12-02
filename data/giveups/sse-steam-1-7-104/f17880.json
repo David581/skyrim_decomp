@@ -18,6 +18,26 @@
         "kind": "draft",
         "ref": "drafts/sse-steam-1-7-104/f17880.cpp"
       }
+    },
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Plain indexed reads from the table member and three stores: 60 bytes, 6 matching; table pointer reloaded before each read.",
+        "Table pointer copied to a local first: 48 bytes, 19 matching; the next index reuses the base register.",
+        "Next index kept as a local, computed after the first store: 48 bytes, 23 matching; best draft, kept in the file.",
+        "First value loaded into a local before the next index is computed: 48 bytes, 20 matching; worse, reverted.",
+        "Post-increment of one unsigned index across the three loads; gave the same 48 bytes and the same register choice as the earlier draft.",
+        "Computed both following indices before the first load; worse, 20 of 50 matching bytes.",
+        "Store the first output, then name only the second index and add one for the third; back to 23 of 50."
+      ],
+      "still_differs": "The target holds the table in one high scratch register and puts the second index in a fresh register, so the base index stays live and the third index comes from the second. Mine keeps the table in the lower scratch register and overwrites the base index in place, which is two bytes shorter.",
+      "suspected_cause": "The target's allocator likely treats the base index as live past its last visible use, possibly because an inlined accessor or a differently typed index was used in the original source.",
+      "model": "claude-haiku-5-5+claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }

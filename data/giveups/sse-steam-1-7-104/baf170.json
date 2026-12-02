@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xbaf170",
+  "records": [
+    {
+      "category": "eh-frame",
+      "tried": [
+        "Read the listing, the hint, both callee stand-ins and the layout header; no draft written, so no compare run (0 of 4 used).",
+        "Derived class over the 0xbaf0e0 destructor class with an empty destructor body: size is 18 instructions against 16, because an extra vtable store is emitted.",
+        "Same, plus a CI hash line binding the deleting destructor symbol: the symbol binds, but the extra vtable store remains.",
+        "Rule 18, no base class, destructor declared but not defined, with an inline constructor: the call to the plain destructor disappears and the result is 13 i...",
+        "Rule 18 with the base class and an undefined destructor: same as the first try, 18 instructions, vtable store still present."
+      ],
+      "still_differs": "The target deleting destructor has no vtable store of its own. It calls 0xbaf0e0, tests the flag, calls the sized delete at 0xf8 forward (size 8), and returns this. Every candidate stores the class vtable first, or drops the plain-destructor call.",
+      "suspected_cause": "The owner is probably a class whose plain destructor is the callee at 0xbaf0e0, bound through a bind hint to an undefined destructor. That hint file is local and I could not edit it.",
+      "model": "claude-haiku-5-5+claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

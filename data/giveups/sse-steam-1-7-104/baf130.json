@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xbaf130",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Typed pointer return with plain this return and rbx restored at the end: 45 of 52 bytes; first mismatch at +0x28. (attempt 1)",
+        "Rule 34, one result local and one return: still 45 of 52 bytes; the epilogue order did not change. (attempt 2)",
+        "void pointer return type with the same body: 45 of 52 bytes; the bound decorated name changed. Reverted to the typed pointer. (attempt 3)",
+        "Hand-written member with a result local, then returning this directly (rule 34). Same bytes, the epilogue order did not change.",
+        "Compiler-generated deleting destructor from a derived class with an inline destructor, using a static object (rule 14). It bound to the base's deleting des...",
+        "Same compiler-generated shape with the CI hash: bind line for the base deleting destructor (rule 18). The same epilogue order, so no gain.",
+        "Base destructor defined in the unit as noinline (callee defined versus declared): same 45 of 52, epilogue order unchanged.",
+        "Base destructor declared noexcept false, compiler-generated deleting destructor via a defined constructor: same 45 of 52."
+      ],
+      "still_differs": "The target copies the saved this register into the return register before restoring the callee-saved register from its home slot; every candidate restores first and copies after. All 16 instructions otherwise identical; both calls bind.",
+      "suspected_cause": "Probably a code-generation difference outside the source, such as whole-program optimisation or another compiler build, since every source shape, explicit or compiler-generated, gives the same epilogue order.",
+      "model": "claude-haiku-5-5+claude-sonnet-5-5+claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

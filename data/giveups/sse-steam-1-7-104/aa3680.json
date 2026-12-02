@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xaa3680",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "No try made; stopped before the first compare because the owner class cannot be placed within the two editable files.",
+        "One result local assigned first and returned once (rule 34); the instructions still came out in the wrong order.",
+        "Early return on the flag test being false, then the delete call and a second return; no change.",
+        "Declared the size-release callee as returning void instead of a pointer; no change.",
+        "Rule 34 shape: single if around the release call and one return of this; exit order unchanged.",
+        "Result local of class pointer type assigned before the base destructor call, returned at the end; no change.",
+        "Function and release callee both marked noexcept; no change.",
+        "Baseline early-return draft recompiled to confirm: 48 of 55 bytes, only the exit order differs."
+      ],
+      "still_differs": "Only the exit differs. The target copies the object pointer into the return register before restoring the saved register; every hand-written member version restores first. The call, the flag mask of 5 with its byte compare and the release with size 8 all match.",
+      "suspected_cause": "This is most likely a compiler-generated scalar deleting destructor (the PDB says dtor; a size-8 release follows the destructor call). A real virtual destructor declared but not defined, with a class sized operator delete, needs bind hints for both callees, which the two files alone cannot give.",
+      "model": "claude-haiku-5-5+claude-sonnet-5-5+claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

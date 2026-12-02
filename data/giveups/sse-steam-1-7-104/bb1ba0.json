@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xbb1ba0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Derived class with own deleting destructor plus a class-specific operator delete: binds, 88 bytes against 52, no byte comparison.",
+        "Added a CI hash line for the deleting destructor symbol: binds, still 88 bytes; kept the operator delete.",
+        "Dropped the class-specific operator delete, so the global delete is used (target calls it): 62 bytes, 45 of 52 bytes match.",
+        "Rewrote the unit as a standalone 8-byte class with a vftable-anchoring constructor and a declared-only destructor (rule 18). Size now matches at 52 bytes.",
+        "Marked the constructor and destructor noexcept. The bytes were identical to the first try.",
+        "Declared a class-specific operator delete (rule 10). That grew the function to 78 bytes with an unbound reference, so I reverted it.",
+        "Rule 14 shape written out by hand as a member that runs the plain destructor, deletes on flag bit 0, returns this: identical bytes, 45 of 52.",
+        "Same, but the free goes through a declared, undefined static helper instead of global delete (rule 46 callee idea): identical bytes, 45 of 52."
+      ],
+      "still_differs": "Only the epilogue order differs: the target sets the return value from the saved object pointer before restoring the callee-saved register; the candidate restores first. Everything else matches at 52 bytes, calls included.",
+      "suspected_cause": "The order probably comes from compiler options or a toolset version different from the pinned recipe, not from the source shape, because the generated and hand-written versions compile the same; a permuter or a recipe check is the next step.",
+      "model": "claude-haiku-5-5+claude-sonnet-5-5+claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

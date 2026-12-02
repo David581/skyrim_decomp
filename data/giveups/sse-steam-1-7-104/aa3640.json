@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xaa3640",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "No compare was run. Writing the function in the file's class needs a base class that the evidence does not establish.",
+        "Plain return this after the base destructor call and a flag-gated Forward call (rule 14 shape): the return-value move comes after the saved-register reload.",
+        "Result local holding this (rule 34), typed as the class pointer: same order as the plain version.",
+        "Result local typed void* (rule 34), with the function returning void*: same order as the plain version.",
+        "Declared Forward as returning void in the header (rule 42): same order as the plain version.",
+        "Derived class with empty destructor and empty class delete (rule 14): leaves an extra vtable store, 10 bytes too long.",
+        "Destructor declared not defined, constructor defined, empty unsized class delete (rules 14, 18): exact size, only the epilogue swap differs.",
+        "Same as above with an empty sized class delete: identical code to the unsized form."
+      ],
+      "still_differs": "Only the last two instructions before the stack adjustment. The target copies the saved this into the result register, then reloads the saved callee register. The candidate reloads first. Everything else matches, including the call to the plain destructor, the flag test for both bits, the 0x50 size and the delete call.",
+      "suspected_cause": "Hand-written and compiler-generated versions give the same order, so the swap likely comes from the target's delete callee or its context, perhaps a call straight to the global sized delete instead of the compiler's own global-delete helper.",
+      "model": "claude-haiku-5-5+claude-sonnet-5-5+claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

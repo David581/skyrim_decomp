@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x1509cf0",
+  "records": [
+    {
+      "category": "signature-wrong",
+      "tried": [
+        "Read listing and hint; wrote a constructor with four vtable pointers and two zeroed fields; no compare run because the bases are unidentified.",
+        "Declared the class with unnamed qword members at 00 to 28 and checked offsets 20 and 28 with static_asserts; no definition, so no compare.",
+        "Wrote a static member that builds the object with placement new over four single-virtual bases (rule 14 style layout); the object defined no bindable symbol.",
+        "Added a CI hash line with a guessed mangled name for the static member; compare ignored it because the object does not define that name."
+      ],
+      "still_differs": "No byte comparison happened. The compiled object never exposed a symbol for this function, so the comparator reported the symbol missing. The target takes the object in its second argument, stores four vtable pointers, zeroes two words, and returns it.",
+      "suspected_cause": "The real name or mangling is probably a constructor-like or different-signature symbol. The compiler may have emitted the function under a name I could not see, because I could not read the object's symbol list.",
+      "model": "claude-haiku-5-5+claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}
