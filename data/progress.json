@@ -99708,12 +99708,13 @@
       "build_id": "sse-steam-1-7-104",
       "rva": 4512192,
       "size": 85,
-      "status": "mapped",
+      "status": "matched",
       "name": "BGSPackageDataBool::LoadBuffer",
       "name_origin": "COMMUNITY",
       "name_source": "Community name, not verified: CharmedBaryon/CommonLibSSE-NG commit b93280e832f263dbef44e44cbe2936622a02f91a (MIT), virtual slot comment of the class header, joined through the image RTTI vftable slot 8. RVA 0x44d9c0; size from the comparator v2 extent.",
       "owner": "awarebayes",
-      "evidence": "findings/queue-normal-selection.md"
+      "evidence": "reports/sse-steam-1-7-104/0x44d9c0.json",
+      "report": "reports/sse-steam-1-7-104/0x44d9c0.json"
     },
     {
       "id": "sse-steam-1-7-104-0x44da20",
@@ -620483,7 +620484,7 @@
     "notes": "Inventory and exclusions have not been established. No completion percentage is meaningful yet."
   },
   "target_build_id": "sse-steam-1-7-104",
-  "updated_at": "2026-12-02T20:02:16Z",
+  "updated_at": "2026-12-02T20:19:20Z",
   "work_items": [
     {
       "id": "pin-target",
