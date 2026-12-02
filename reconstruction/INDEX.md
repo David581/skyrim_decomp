@@ -28621,6 +28621,7 @@ integrated source (`docs/verification.md`, "Stale acceptances and delta reviews"
 | `unmapped/leaves/Leafcd34f0` | `Leafcd34f0::Invoke` (GUESS) | `sse-steam-1-7-104` / `0xcd34f0` / 3 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0xcd34f0.json` | matched | family | open |
 | `unmapped/leaves/Leafcd3500` | `Leafcd3500::Invoke` (GUESS) | `sse-steam-1-7-104` / `0xcd3500` / 3 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0xcd3500.json` | matched | family | open |
 | `unmapped/leaves/Leafcd3510` | `Leafcd3510::Invoke` (GUESS) | `sse-steam-1-7-104` / `0xcd3510` / 3 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0xcd3510.json` | matched | family | open |
+| `bsaudio/BSAudioUtil` | `Functioncd4860` (GUESS) | `sse-steam-1-7-104` / `0xcd4860` / 23 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0xcd4860.json` | matched | full | - |
 | `bscore/Unlockcd48e0` | `Functioncd48e0` (GUESS) | `sse-steam-1-7-104` / `0xcd48e0` / 7 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0xcd48e0.json` | matched | full | - |
 | `bsaudio/BSAudio` | `BSAudio::Init` (COMMUNITY) | `sse-steam-1-7-104` / `0xcd4b60` / 7 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0xcd4b60.json` | matched | full | open |
 | `bsaudio/BSAudio` | `BSAudio::Shutdown` (COMMUNITY) | `sse-steam-1-7-104` / `0xcd4b70` / 5 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0xcd4b70.json` | matched | full | open |
