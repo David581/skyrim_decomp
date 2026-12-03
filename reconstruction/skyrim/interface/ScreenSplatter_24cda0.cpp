@@ -8,8 +8,10 @@
 // Detaches all children of root and zeroes count, but only while enabled is set.
 void ScreenSplatter::Clear()
 {
-    if (enabled) {
-        root->DetachAllChildren();
-        count = 0;
+    if (!enabled) {
+        return;
     }
+    NiNode& node = *root;
+    node.DetachAllChildren();
+    count = 0;
 }

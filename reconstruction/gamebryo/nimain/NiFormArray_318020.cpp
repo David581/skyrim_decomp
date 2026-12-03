@@ -5,11 +5,11 @@
 // Adapted bodies: none
 #include "NiFormArray_318020.h"
 
-// Passes the stored 16-bit index (widened to 32 bits) and the address of a_form to the slot object's member;
+// Passes the member's own 16-bit field (widened to 32 bits) and the address of a_form to the slot object's member;
 // does nothing when a_form is null.
 void NiFormArray::Function318020(void* a_form)
 {
     if (a_form) {
-        slots.Function318540(unk32, &a_form);
+        slots.Function318540(slots.unk12, &a_form);
     }
 }

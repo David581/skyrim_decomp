@@ -10,6 +10,7 @@
 // register, so it is a non-static member that does not read this.
 bool DeathStopHandler::executeHandler(DeathStopTarget* a_target)
 {
-    a_target->Slot170();
+    DeathStopTarget& target = *a_target;
+    target.Slot170();
     return true;
 }

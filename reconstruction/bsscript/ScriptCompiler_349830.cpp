@@ -9,5 +9,7 @@
 // Forwards its four arguments unchanged to sub_140349870 with two false flags.
 void ScriptCompiler::MessageCompile(void* a_arg0, void* a_arg1, void* a_arg2, void* a_arg3)
 {
-    sub_140349870(a_arg0, a_arg1, a_arg2, a_arg3, false, false);
+    const bool messageBox = false;
+    const bool oldStyle = false;
+    sub_140349870(a_arg0, a_arg1, a_arg2, a_arg3, messageBox, oldStyle);
 }

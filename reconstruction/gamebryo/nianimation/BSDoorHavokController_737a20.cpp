@@ -9,7 +9,8 @@
 // Constructs the door havok controller: runs the NiTimeController constructor, then clears
 // the bFirst flag at offset 0x48. The owner is this class, as the CrashLogger name and the
 // NiTimeController base call show.
-BSDoorHavokController::BSDoorHavokController() : NiTimeController()
+BSDoorHavokController::BSDoorHavokController() :
+    NiTimeController(),
+    bFirst(false)
 {
-    bFirst = false;
 }

@@ -21,6 +21,6 @@ static_assert(offsetof(TESIdleRecord, looseIdleArray) == 0x20, "looseIdleArray o
 class TESIdleManager
 {
 public:
-    TESIdleRecord* FindRecord();                          // 00
+    TESIdleRecord* FindRecord(const void* a_key);         // 00
     std::uint64_t* GetLooseIdleArray(const void* a_key);  // 01
 };

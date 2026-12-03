@@ -9,7 +9,8 @@
 // is kept as the CrashLogger name's class (Script); the function never reads a Script object.
 bool Script::ReleaseWeatherOverride()
 {
-    Sky* sky = GetSky();
-    sky->ReleaseWeatherOverride();
-    return true;
+    Sky& sky = *GetSky();
+    sky.ReleaseWeatherOverride();
+    const bool handled = true;
+    return handled;
 }

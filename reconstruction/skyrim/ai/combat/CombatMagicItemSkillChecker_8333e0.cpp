@@ -9,6 +9,7 @@
 // The CrashLogger prototype shows void, but the function returns the bValid byte, so it is declared bool.
 bool CombatMagicItemSkillChecker::CheckValid()
 {
-    pMagic->VisitEffects(this);
+    MagicItem& item = *pMagic;
+    item.VisitEffects(this);   // this checker is the visitor; it sets bValid
     return bValid;
 }

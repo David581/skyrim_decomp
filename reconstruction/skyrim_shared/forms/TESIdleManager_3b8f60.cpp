@@ -6,14 +6,14 @@
 #include "TESIdleManager_3b8f60.h"
 
 // TESIdleManager::GetLooseIdleArray: CRASHLOGGER_PDB(59818@2026.10.24)
-// Returns the address of the looseIdleArray field of the record FindRecord yields,
-// or null when a_key is null or FindRecord yields null.
+// Looks up the record for a_key and returns the address of its looseIdleArray field,
+// or null when a_key is null or no record is found.
 std::uint64_t* TESIdleManager::GetLooseIdleArray(const void* a_key)
 {
     if (a_key == nullptr) {
         return nullptr;
     }
-    TESIdleRecord* record = FindRecord();
+    TESIdleRecord* record = FindRecord(a_key);
     if (record != nullptr) {
         return &record->looseIdleArray;
     }

@@ -6,9 +6,9 @@
 #include "BGSProcedureHoverExecState_475600.h"
 
 // Constructor: clears the target location, the path request pointer and the path request flag.
-BGSProcedureHoverExecState::BGSProcedureHoverExecState()
+BGSProcedureHoverExecState::BGSProcedureHoverExecState() :
+    pTargetLocation(nullptr),
+    spPathRequest(nullptr),
+    bHasPathingRequest(false)
 {
-    pTargetLocation = nullptr;
-    spPathRequest = nullptr;
-    bHasPathingRequest = false;
 }

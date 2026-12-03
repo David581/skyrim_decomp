@@ -8,8 +8,8 @@
 // Constructor: the list head clears its two words, then the ownership argument is stored and the count starts at zero.
 // The CrashLogger prototype names a different first-parameter type; the listing takes the object and one byte argument.
 TESRegionGrassObjectList::TESRegionGrassObjectList(bool a_ownsMemory) :
-    GrassObjectNode()
+    GrassObjectNode(),
+    bOwnsTESRegionGrassObjectMemory(a_ownsMemory),
+    iCount(0)
 {
-    bOwnsTESRegionGrassObjectMemory = a_ownsMemory;
-    iCount = 0;
 }

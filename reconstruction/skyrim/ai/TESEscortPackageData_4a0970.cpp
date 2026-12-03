@@ -7,8 +7,8 @@
 
 // Constructs the escort package data: clears the search location pointer and stores a_radius
 // as the follow radius.
-TESEscortPackageData::TESEscortPackageData(const std::int32_t& a_radius)
+TESEscortPackageData::TESEscortPackageData(const std::int32_t& a_radius) :
+    pSearchLocation(nullptr),
+    iFollowPackRadius(a_radius)
 {
-    pSearchLocation = nullptr;
-    iFollowPackRadius = a_radius;
 }

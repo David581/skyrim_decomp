@@ -2,7 +2,7 @@
 // Code origin: original, from the pinned image listing; names also from the PDB facts.
 // CombatBehaviorFollowPath, CombatBehaviorFollowPath::CombatBehaviorFollowPath: CRASHLOGGER_PDB(59818@2026.10.24)
 // spPath: SYMBOLS(fo4-pdb)
-// NiRefObjectStandIn, NiPointerStandIn, refCount, ptr: GUESS(low)
+// NiRefObjectStandIn, NiPointerStandIn, NiPointerStandIn::Attach, refCount, ptr: GUESS(low)
 #pragma once
 
 #include <cstdint>
@@ -22,15 +22,20 @@ template <class T>
 class NiPointerStandIn
 {
 public:
-    NiPointerStandIn(const NiPointerStandIn& a_rhs)
+    NiPointerStandIn(const NiPointerStandIn& a_rhs) :
+        ptr(a_rhs.ptr)
     {
-        ptr = a_rhs.ptr;
-        T* incoming = a_rhs.ptr;
-        if (incoming) {
+        Attach(a_rhs.ptr);
+    }
+
+    // Takes a reference on a_target and holds it; shared with assignment.
+    void Attach(T* a_target)
+    {
+        if (a_target) {
             // Interlocked increment: the reference count is shared between threads.
-            _InterlockedIncrement(&incoming->refCount);
+            _InterlockedIncrement(&a_target->refCount);
         }
-        ptr = incoming;
+        ptr = a_target;
     }
 
     T* ptr;  // offset 00

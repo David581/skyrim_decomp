@@ -8,5 +8,5 @@
 class AbstractHeap
 {
 public:
-    static std::uint32_t GetLargeFreeTreeForSize(std::uint64_t a_size);
+    static unsigned long GetLargeFreeTreeForSize(std::uint64_t a_size);
 };

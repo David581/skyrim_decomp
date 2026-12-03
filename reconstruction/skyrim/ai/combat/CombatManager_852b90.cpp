@@ -10,5 +10,5 @@
 void CombatManager::NotifyCombatGroupAddedMember(void* a_group, void* a_member)
 {
     sub_853180(a_member);
-    ++unk5c;
+    unk5c = unk5c + 1;
 }

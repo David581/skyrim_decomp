@@ -11,5 +11,7 @@ std::int32_t ConsoleLog::Function90f1b0(const char* a_fmt, ...)
 {
     std::va_list args;
     va_start(args, a_fmt);
-    return VPrint(a_fmt, args);
+    const std::int32_t result = VPrint(a_fmt, args);
+    va_end(args);
+    return result;
 }

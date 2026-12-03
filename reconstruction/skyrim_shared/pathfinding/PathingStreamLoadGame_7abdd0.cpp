@@ -9,6 +9,8 @@
 // result flag in *a_out, and returns true.
 bool PathingStreamLoadGame::DoReadNumericID(std::uint32_t& a_formID, bool* a_out)
 {
-    *a_out = apLoadGameBuffer->ReadFormID(a_formID);
+    BGSLoadGameBuffer* const buffer = apLoadGameBuffer;
+    const bool read = buffer->ReadFormID(a_formID);
+    *a_out = read;
     return true;
 }

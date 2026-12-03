@@ -5,13 +5,12 @@
 // Adapted bodies: none
 #include "CombatBehaviorIdle_871190.h"
 
-#include <cstring>
 
-// Constructor with a float argument: the first word is zeroed and then its first
-// float is set to the default value, and the argument is stored in the second float.
+// Constructor with a float argument. The timer starts zeroed by its member initializers (the
+// two zero floats are stored as one 8-byte zero); the constructor then sets its first float to
+// the default value and its second to a_value.
 CombatBehaviorIdle::CombatBehaviorIdle(float a_value)
 {
-    std::memset(&unk00Ptr, 0, sizeof(unk00Ptr));
     timer.value00 = kDefaultValue;
     timer.unk04 = a_value;
 }

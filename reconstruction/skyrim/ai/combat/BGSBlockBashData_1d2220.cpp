@@ -8,8 +8,8 @@
 // Constructor: the vtable is stored first, then the fields at offsets 08 and 10 are set to zero.
 // The owner is the file's class: the CrashLogger name is BGSBlockBashData::ctor, and the
 // listing shows no other class.
-BGSBlockBashData::BGSBlockBashData()
+BGSBlockBashData::BGSBlockBashData() :
+    unk08(0),
+    unk10(0)
 {
-    unk08 = 0;
-    unk10 = 0;
 }

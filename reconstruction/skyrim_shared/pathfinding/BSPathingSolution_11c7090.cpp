@@ -8,8 +8,8 @@
 // Returns the last element of the node array, or null when the count is zero.
 BSPathingNode* BSPathingSolution::GetLastNode()
 {
-    if (count == 0) {
+    if (currentPathingNodes.size == 0) {
         return nullptr;
     }
-    return nodes + (count - 1);
+    return currentPathingNodes.data + (currentPathingNodes.size - 1);
 }

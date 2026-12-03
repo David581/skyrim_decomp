@@ -1,5 +1,6 @@
 // Source exposure: mixed (pinned image listing; CrashLogger PDB names and layout).
 // Code origin: original, from the pinned image listing; names and offsets from the CrashLogger PDB.
+// Recipe: reconstruction/recipes/msvc-19.16.27054-o2-reconstruction.json
 // 0x6259e0 BGSSaveLoadManager::Function6259e0
 // CI hash: 0x6259e0 ?Function6259e0@BGSSaveLoadManager@@QEAAXAEAPEAUSaveLoadRecord@@@Z
 // Adapted bodies: none
