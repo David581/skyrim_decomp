@@ -1,0 +1,52 @@
+// Source exposure: mixed (community headers; sibling symbol data; sibling game-code body through a repository header; the pinned image listing).
+// Code origin: original reconstruction from the pinned image listing; call shape follows the Fallout 4 symbol data; free-slot search from the included "bscore" header. tools/twins stamp of the local-pass exemplar 0x14a7900; names replaced by placeholders.
+// SPDX-License-Identifier: CC0-1.0
+// Sibling source: fo4-private@1b765c70 src/BSCore/BSTScatterTable.h:228
+// 0x1f4020 ScatterTable_1f4020::SetAtImpl
+// CI hash: 0x1f4020 ??$SetAtImpl@UNoOpPreviousValueFunctor_1f4020@@@ScatterTable_1f4020@@QEAA_NAEBUFixedString_1f4020@@AEBQEAXAEAUNoOpPreviousValueFunctor_1f4020@@@Z
+// Adapted bodies: none here; BSTScatterTableKernel::GetNewEntry is included, not copied.
+#include "ScatterTable_1f4020.h"
+
+// guess: inserts a key into a chained scatter table, replacing any value already stored for it.
+template <class F>
+bool ScatterTable_1f4020::SetAtImpl(const FixedString_1f4020& arKey, void* const& arValue, F& arPreviousValue)
+{
+    const std::uint32_t uiHash = CRC_1f4020(arKey);
+    for (;;) {
+        if (Entry_1f4020* const pEntries = pTable) {
+            Entry_1f4020* pEntry = &pEntries[uiHash & (uiSize - 1)];
+            if (!pEntry->pNext) {
+                ::new (pEntry) Entry_1f4020(arKey, arValue, pSentinel);
+                --uiFree;
+                return true;
+            }
+            Entry_1f4020* pIter = pEntry;
+            do {
+                if (pIter->Key == arKey) {
+                    pIter->Value = arValue;
+                    return true;
+                }
+                pIter = pIter->pNext;
+            } while (pIter != pSentinel);
+            if (Entry_1f4020* pFree = GetNewEntry(pEntries)) {
+                Entry_1f4020* pIdeal = &pEntries[CRC_1f4020(pEntry->Key) & (uiSize - 1)];
+                if (pEntry == pIdeal) {
+                    ::new (pFree) Entry_1f4020(arKey, arValue, pEntry->pNext);
+                    pEntry->pNext = pFree;
+                } else {
+                    while (pIdeal->pNext != pEntry) {
+                        pIdeal = pIdeal->pNext;
+                    }
+                    std::memcpy(pFree, pEntry, sizeof(Entry_1f4020));
+                    pIdeal->pNext = pFree;
+                    ::new (pEntry) Entry_1f4020(arKey, arValue, pSentinel);
+                }
+                return true;
+            }
+        }
+        Grow();
+    }
+}
+
+template bool ScatterTable_1f4020::SetAtImpl<NoOpPreviousValueFunctor_1f4020>(
+    const FixedString_1f4020&, void* const&, NoOpPreviousValueFunctor_1f4020&);
