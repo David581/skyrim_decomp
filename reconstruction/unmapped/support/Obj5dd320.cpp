@@ -1,0 +1,11 @@
+// Source exposure: binary-analysis
+// Code origin: original; written from the pinned image listing Stamped as a twin of matched 0x29e620 (unmapped/support/Obj29e620): source copied, names replaced by placeholders.
+// SPDX-License-Identifier: CC0-1.0
+// 0x5dd320 Obj5dd320::~Obj5dd320
+#include "Obj5dd320.h"
+
+// Runs object cleanup before chaining to the base destructor.
+Obj5dd320::~Obj5dd320()
+{
+    Cleanup();
+}
