@@ -439052,12 +439052,13 @@
       "build_id": "sse-steam-1-7-104",
       "rva": 4241744,
       "size": 720,
-      "status": "mapped",
+      "status": "matched",
       "name": "Function40b950",
       "name_origin": "GUESS",
       "name_source": "GUESS(low): placeholder name from the RVA; no owner or signature claimed. RVA 0x40b950; size from the image function table.",
       "owner": "awarebayes",
-      "evidence": "findings/contributor-address-list-313.md"
+      "evidence": "reports/sse-steam-1-7-104/0x40b950.json",
+      "report": "reports/sse-steam-1-7-104/0x40b950.json"
     },
     {
       "id": "sse-steam-1-7-104-0x412df0",
@@ -632955,6 +632956,123 @@
       "owner": "claim-time",
       "evidence": "reports/sse-steam-1-7-104/0x4b9050.json",
       "report": "reports/sse-steam-1-7-104/0x4b9050.json"
+    },
+    {
+      "id": "sse-steam-1-7-104-0x2a4400",
+      "build_id": "sse-steam-1-7-104",
+      "rva": 2769920,
+      "size": 313,
+      "status": "matched",
+      "name": "ImageSpaceModifierInstanceForm::Function2a4400",
+      "name_origin": "GUESS",
+      "name_source": "GUESS(low): placeholder name from the RVA; the class is the vtable owner in the project function table. RVA 0x2a4400; size from the published function bounds.",
+      "owner": "claim-time",
+      "evidence": "reports/sse-steam-1-7-104/0x2a4400.json",
+      "report": "reports/sse-steam-1-7-104/0x2a4400.json"
+    },
+    {
+      "id": "sse-steam-1-7-104-0x414f00",
+      "build_id": "sse-steam-1-7-104",
+      "rva": 4280064,
+      "size": 206,
+      "status": "matched",
+      "name": "Sky::Function414f00",
+      "name_origin": "GUESS",
+      "name_source": "GUESS(low): placeholder name from the RVA; the class is the vtable owner in the project function table. RVA 0x414f00; size from the published function bounds.",
+      "owner": "claim-time",
+      "evidence": "reports/sse-steam-1-7-104/0x414f00.json",
+      "report": "reports/sse-steam-1-7-104/0x414f00.json"
+    },
+    {
+      "id": "sse-steam-1-7-104-0x527fe0",
+      "build_id": "sse-steam-1-7-104",
+      "rva": 5406688,
+      "size": 502,
+      "status": "matched",
+      "name": "Function527fe0",
+      "name_origin": "GUESS",
+      "name_source": "GUESS(low): placeholder name from the RVA; no class claimed. RVA 0x527fe0; size from the published function bounds.",
+      "owner": "claim-time",
+      "evidence": "reports/sse-steam-1-7-104/0x527fe0.json",
+      "report": "reports/sse-steam-1-7-104/0x527fe0.json"
+    },
+    {
+      "id": "sse-steam-1-7-104-0x52daa0",
+      "build_id": "sse-steam-1-7-104",
+      "rva": 5429920,
+      "size": 335,
+      "status": "matched",
+      "name": "Function52daa0",
+      "name_origin": "GUESS",
+      "name_source": "GUESS(low): placeholder name from the RVA; no class claimed. RVA 0x52daa0; size from the published function bounds.",
+      "owner": "claim-time",
+      "evidence": "reports/sse-steam-1-7-104/0x52daa0.json",
+      "report": "reports/sse-steam-1-7-104/0x52daa0.json"
+    },
+    {
+      "id": "sse-steam-1-7-104-0x121d7b0",
+      "build_id": "sse-steam-1-7-104",
+      "rva": 18995120,
+      "size": 231,
+      "status": "matched",
+      "name": "Function121d7b0",
+      "name_origin": "GUESS",
+      "name_source": "GUESS(low): placeholder name from the RVA; no class claimed. RVA 0x121d7b0; size from the published function bounds.",
+      "owner": "claim-time",
+      "evidence": "reports/sse-steam-1-7-104/0x121d7b0.json",
+      "report": "reports/sse-steam-1-7-104/0x121d7b0.json"
+    },
+    {
+      "id": "sse-steam-1-7-104-0x152afd0",
+      "build_id": "sse-steam-1-7-104",
+      "rva": 22196176,
+      "size": 172,
+      "status": "matched",
+      "name": "ImageSpaceShaderParam::Function152afd0",
+      "name_origin": "GUESS",
+      "name_source": "GUESS(low): placeholder name from the RVA; the class is the vtable owner in the project function table. RVA 0x152afd0; size from the published function bounds.",
+      "owner": "claim-time",
+      "evidence": "reports/sse-steam-1-7-104/0x152afd0.json",
+      "report": "reports/sse-steam-1-7-104/0x152afd0.json"
+    },
+    {
+      "id": "sse-steam-1-7-104-0x152db90",
+      "build_id": "sse-steam-1-7-104",
+      "rva": 22207376,
+      "size": 90,
+      "status": "matched",
+      "name": "Function152db90",
+      "name_origin": "GUESS",
+      "name_source": "GUESS(low): placeholder name from the RVA; no class claimed. RVA 0x152db90; size from the published function bounds.",
+      "owner": "claim-time",
+      "evidence": "reports/sse-steam-1-7-104/0x152db90.json",
+      "report": "reports/sse-steam-1-7-104/0x152db90.json"
+    },
+    {
+      "id": "sse-steam-1-7-104-0x1553b90",
+      "build_id": "sse-steam-1-7-104",
+      "rva": 22363024,
+      "size": 269,
+      "status": "matched",
+      "name": "ImageSpaceEffect::Function1553b90",
+      "name_origin": "GUESS",
+      "name_source": "GUESS(low): placeholder name from the RVA; the class is the vtable owner in the project function table. RVA 0x1553b90; size from the published function bounds.",
+      "owner": "claim-time",
+      "evidence": "reports/sse-steam-1-7-104/0x1553b90.json",
+      "report": "reports/sse-steam-1-7-104/0x1553b90.json"
+    },
+    {
+      "id": "sse-steam-1-7-104-0x155c300",
+      "build_id": "sse-steam-1-7-104",
+      "rva": 22397696,
+      "size": 229,
+      "status": "matched",
+      "name": "BSFogProperty::Function155c300",
+      "name_origin": "GUESS",
+      "name_source": "GUESS(low): placeholder name from the RVA; the class is the vtable owner in the project function table. RVA 0x155c300; size from the published function bounds.",
+      "owner": "claim-time",
+      "evidence": "reports/sse-steam-1-7-104/0x155c300.json",
+      "report": "reports/sse-steam-1-7-104/0x155c300.json"
     }
   ],
   "milestones": [
@@ -632997,7 +633115,7 @@
     "notes": "Inventory and exclusions have not been established. No completion percentage is meaningful yet."
   },
   "target_build_id": "sse-steam-1-7-104",
-  "updated_at": "2026-12-03T08:53:41Z",
+  "updated_at": "2026-12-03T08:55:55Z",
   "work_items": [
     {
       "id": "pin-target",
