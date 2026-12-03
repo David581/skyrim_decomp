@@ -252,10 +252,10 @@ The post-accumulation function is `0x151f540` (rows 1 to 8). The rest of the fra
 
 | # | Draw | Blend mode / write mask | Adds light | Mark |
 |---|---|---|---|---|
-| 1 | Only when the water state `0x20d69d8` is 2 (fully under water, name I; one run read its writer `0x5299b0` as 0 above, 1 partly, 2 fully under): the sorted list of row 7 runs here instead | per draw | per draw | order V2; state values V1 |
+| 1 | Only when the water state `0x20d69d8` is 2 (fully under water, name I; one run read its writer `0x5299b0` as 0 above, 1 partly, 2 fully under): the sorted list of row 7 runs here instead | per draw | per draw | order and state values V2 |
 | 2 | Geometry group 10 | mode 0 stored just before | U | order V2; contents U |
-| 3 | **Water colour passes** (pass ids `0x5c000071` to `0x5c006071`; the first stage draws other water ids, and #1077 shows that the water shader applies fog itself) | Write mask 1. The water setup stores mode 2 when `((pass id − 0x5c000071) >> 11) & 15` is 1 to 7; else it stores no mode | mode-2 passes add (**I**: extra light passes) | V2 |
-| 3a | Water resolve (`0x15466e0`, object mgr `+0x200`, called with target 88), only when byte `0x3436469` is set | not read | U | order V2; content U |
+| 3 | **Water colour passes** (pass ids `0x5c000071` to `0x5c006071`; the first stage draws other water ids, and #1077 shows that the water shader applies fog itself) | Write mask 1. The water setup stores mode 2 when `((pass id − 0x5c000071) >> 11) & 15` is 1 to 7; else it stores no mode | mode 2 adds the combined point-light pass (2026-12-02 amendment) | V2 |
+| 3a | Water resolve (`0x15466e0`, object mgr `+0x200`, called with target 88), only when byte `0x3436469` is set | blend off; main RGB and history RGBA (2026-12-02 amendment) | resolves the water colour and history | V2 |
 | 4 | Geometry group 11, then group 12 | write mask 0, then mask 1 | group 11 writes no colour | order and masks V2; contents U |
 | 5 | Geometry group 7 | mode 1 and mask 11 stored; the per-draw routine can change the mode | per draw | V2; contents U |
 | 6 | **No draw.** When byte `+8` of the object at mgr `+0x168` is set and render flag `0x40` is on: target 3 is bound to output slot 2 and target 85 to slot 1, and the multi-target flag is 1 for row 7. After row 7 they are released and the flag returns to 0. Otherwise write mask 11 is stored | — | — | V2 |
@@ -647,9 +647,9 @@ byte = round(255·o)
 | P1 | SAO generation, its value on sky pixels, screen-space reflection and sparkle terms, snow subsurface pass. |
 | P2 | Contents of geometry groups 7, 10, 11 and 12. One run traced their sources with low confidence (**V1**): group 10 from water-property passes when water flag bit 0 (property `+0x88`) is set (`0x152ca62`); group 11 from utility-shader passes (`0x151afa7`, `0x151b14c`); group 12 from lighting passes moved when the property has an effect-shader data block with a texture (`0x151b0f0`); group 7 from lighting passes (`0x151aca4`) and effect-property pass copies (`0x1529fef`). Their gameplay meaning is unverified. |
 | P3 | The second accumulator; the first-person draw state; whether first-person pixels get any fog or SAO. |
-| P4 | Water pass internals and which water passes add light; inputs and outputs of the water resolve; the retail value of byte `0x3436469`; the condition of the particle mode-2 store; the sort key of the sorted list. |
+| P4 | Remaining water pass internals and resolve shader IDs; live water resolve selection and history reset; the condition of the particle blend-mode-2 store; the sort key of the sorted list. See the 2026-12-02 amendment. |
 | P5 | Render target of the lens flare sprites; place of the blood effect draw; indirect lighting pass state; whether the mode-4 compute SAO copy (`0x1543550`) can run. |
-| P6 | Internals of volumetric lighting, image-based lens flare, depth of field (including dynamic focus and the mode word), radial blur, full-screen blur, double vision, refraction, FXAA and dynamic-resolution upsample. (Temporal anti-aliasing internals are out of scope.) |
+| P6 | Internals of volumetric lighting, image-based lens flare, remaining depth-of-field internals (see the 2026-12-02 amendment and SPEC-7), radial blur, full-screen blur, double vision, refraction, FXAA and dynamic-resolution upsample. (Temporal anti-aliasing internals are out of scope.) |
 | P7 | Who sets the world-map and refraction activity bytes; which weather data gate volumetrics; community names behind the interior byte rule. |
 | P8 | Modifier instance curves and weights; the meaning of the modifier value at struct `+0x94`. |
 | P9 | Order of the sky update against the frame-start copy (the weather block can be one frame old). |
@@ -806,3 +806,9 @@ Transfer status: UNREVIEWED. Static only. This item comes from the SPEC-4 runs (
 Published: "Clear to `k × fog far colour`".
 
 Corrected: the clear colour is the fog far colour × the **literal 0.83332998** (constant at `0x1869de8`), not `k`. All three sky update paths that write the clear-colour globals use the literal (`0x412253`, `0x412699`, `0x4127a9`); the frame start reads them (`0x656d8b`). With the file value of `k` the difference is about 3.3 × 10⁻⁶ of the colour value. After the console command `sfbr`, `k` changes and the clear colour does not. The rest of the row is unchanged. **V2**.
+
+## Amendment (2026-12-02, from SPEC-7) — Water colour, resolve and underwater mode
+
+Transfer status: UNREVIEWED. V2 static. In §4.3 row 3 the traced ordinary water builder emits the base draw and at most one additive light draw. The light list has up to six point lights in addition to the directional slot. The prepass uses mask 9 from §4.1. The later water colour uses mask 1.
+
+For row 3a, the water mode, camera height, TAA state, render flags and local-map flag govern the separate water route. The resolve combines target 88 with the previous water history, current mask, motion and hardware depth. It writes main RGB and the alternate RGBA history. The three water modes come from the near-plane height interval. The mode-2 particle stencil override is a separate state from the particle blend-mode store in row 7. See [SPEC-7 §§4–5](spec-water-retail-facts.md#4-reflection-surface-inputs-and-lights).
