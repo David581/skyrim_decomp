@@ -4,7 +4,7 @@
 // PlayerCharacter, NiRefObject, BSLight: EXE_RTTI
 // NiRefObject::DeleteThis, NiRefObject::IncRefCount, NiRefObject::DecRefCount, NiPointer, firstPersonLight, thirdPersonLight: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); light offsets are the community SE offsets moved by 0x10
 // PlayerCharacter::Function755000, PlayerCharacter::pad00, NiRefObject::pad0C, NiPointer::object: GUESS(low)
-// Adapted bodies: none. The origin check reports NiRefObject::DecRefCount, NiRefObject::IncRefCount as similar to bodies cited below (sibling files, CC0-1.0); ours are short forms written from the pinned image listing.
+// Adapted bodies: NiRefObject::IncRefCount and NiRefObject::DecRefCount resemble the sibling bodies cited below (CC0-1.0). The drafting transcript shows those files were not read; the bodies were written from the pinned image listing following cookbook rule 29.
 // Sibling source: momusdigital/f3_decomp@f5bac1b5 src/bsshader/distantlodshader_decls.h:21
 // Sibling source: momusdigital/f3_decomp@f5bac1b5 src/bsshader/distantlodshader_decls.h:25
 // Sibling source: momusdigital/fnv_decomp@2b07cb3e src/bsshader/boltshader.cpp:27
