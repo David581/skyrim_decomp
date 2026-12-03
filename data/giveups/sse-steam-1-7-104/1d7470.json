@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x1d7470",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Owner TESBoundObject, null test then virtual tail call (rules 55, 1): first difference at the object copy before the test.",
+        "Ternary null select form (rule 47): same first difference.",
+        "Early return on null, then tail call (rule 2): best, first difference at the null-branch sense.",
+        "Non-null tail call with else return (rule 2 reorder): worse than the best.",
+        "Null test first with an early return of null (rule 34 style): matches 26 bytes, but the null exit is placed before the call path and the target's is after it.",
+        "Early return of the object itself on the null path (rule 40): the register copy of the object moves after the test, 21 bytes.",
+        "Ternary with a null test first (rule 47): same 26-byte result as the first try.",
+        "One result local set to null, then assigned in the if, with a single return (rule 34): 21 bytes, the copy order is wrong again."
+      ],
+      "still_differs": "The block order and length now match. The target copies the returned object into the first argument register before the null test and loads the vtable into the return register; the draft loads the vtable into a different scratch register after the test, then copies the object.",
+      "suspected_cause": "Probably a scratch-register choice like rule 55, perhaps decided by the callee's return type (a base or component class rather than the bound object) or by a class-type local wrapping the pointer (rule 71); neither was tested.",
+      "model": "claude-haiku-5-5+claude-sonnet-5-5+claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}
