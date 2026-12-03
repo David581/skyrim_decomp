@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // TESRace, TESModel, GetModel, SetModel, model, BSFixedString, skeletonModels, SEX, kMale, kFemale, kTotal, BSFixedString::data: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // BSFixedString::HasValue: CRASHLOGGER_PDB(59818@2026.10.24)
-// TESRace::Function3e3650, TESModel::Slot01..Slot03, TESModel::pad10, pad000: GUESS(low)
+// TESRace::Function3e3650, TESModel::Slot01..Slot03, TESModel::pad10, pad000, ModelPathOf: GUESS(low)
 #pragma once
 
 #include <cstdint>
