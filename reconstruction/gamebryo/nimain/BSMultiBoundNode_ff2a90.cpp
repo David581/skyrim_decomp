@@ -1,0 +1,12 @@
+// Source exposure: mixed (community headers; CrashLogger PDB names; the pinned image listing).
+// Code origin: original reconstruction from the pinned image listing; names as labelled below
+// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
+// 0xff2a90 BSMultiBoundNode::LinkObject
+// Adapted bodies: none
+#include "BSMultiBoundNode_ff2a90.h"
+
+void BSMultiBoundNode::LinkObject(NiStream& a_stream)
+{
+    NiNode::LinkObject(a_stream);
+    multiBound = static_cast<BSMultiBound*>(a_stream.GetObjectFromLinkID());
+}
