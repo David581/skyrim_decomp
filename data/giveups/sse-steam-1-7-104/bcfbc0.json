@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xbcfbc0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "rule 43, std::max for both clamps: 47 bytes, branchy, wrong shape (1 compare).",
+        "rule 43, ternary clamp with a greater-than zero test: 43 bytes, a compare and branch appeared (2 compares).",
+        "rule 42, ternary clamp with the zero on the left of the test: 39 bytes, 12 of 39 bytes match (3 compares).",
+        "rule 42, same clamp with the zero held in a const local: unchanged, 12 of 39 bytes match (4 compares).",
+        "Rule 12: max against the stored floats, then a clamp with a literal zero, written as \"greater than\" ternaries. That compiled to compare-and-branch and came...",
+        "Rule 12: \"less than\" ternaries for both maxes with a literal zero. The size matched at 39 bytes, but the two scratch registers were swapped.",
+        "Rule 12: a named const zero local declared before the first max. The result was the same register swap.",
+        "rule 42, clamp written as zero-less-than-value ternary with a literal zero: 43 bytes, compare and branch instead of a max"
+      ],
+      "still_differs": "Same 39 bytes and same instruction order. Only the clamp in the less-than shape produces a max instruction, and the compiler then always makes the zero register the destination. The target makes the loaded value register the destination, so the two scratch registers come out swapped.",
+      "suspected_cause": "The target's clamp probably comes from an intrinsic or a helper returning by value (for example a max taking the value first), not from a plain ternary or if, since every plain spelling either branches or puts the zero in the destination.",
+      "model": "claude-haiku-5-5+claude-sonnet-5-5+claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

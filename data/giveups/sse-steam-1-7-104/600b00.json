@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x600b00",
+  "records": [
+    {
+      "category": "eh-frame",
+      "tried": [
+        "Plain call through the function pointer stored at offset 08, void return. The first compile failed on my private-member offsetof; fixed by making the membe...",
+        "Same, with the CI hash line from the compare output. Name binds; still 10 bytes, so the compiler tail-jumps and emits no frame.",
+        "Added a local with an empty inline destructor before the call to force a non-tail call (rule 46 family). Still 10 bytes. Four compares used, the last one t...",
+        "A plain call through the stored function pointer gave a 10-byte function with no exception frame.",
+        "A local with an empty inline destructor was elided and gave the same 10 bytes.",
+        "A try block around the call with a catch-all that rethrows gave all 28 bytes matching, but the unwind info differed and the rethrow import was unbound.",
+        "The same try block with the catch-all returning gave 23 of 28 bytes and the same unwind mismatch."
+      ],
+      "still_differs": "The instruction bytes match, but the unwind data differs from the target. The target has an exception-state store and no further call after the function-pointer call. The candidate's handler data is different, and the rethrow call is unbound.",
+      "suspected_cause": "The target probably has a local object with a destructor that does nothing in this build, or a different exception specification. That would give the same frame setup with different handler data and no rethrow call.",
+      "model": "claude-haiku-5-5+claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}
