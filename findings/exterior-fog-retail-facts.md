@@ -121,6 +121,8 @@ For these object vertices and the two ordinary comparison vertices, the fog leng
 
 **Verified, static only.** Terrain techniques 9 (`LODLANDSCAPE`) and 18 (`LODLANDNOISE`) use the same constant locations and fog expressions. Their four vertex entries are `09000004, 09040004, 12000004, 12040004`. Their four pixel entries are `09000005, 09040005, 12000005, 12040005`. These lists cover both terrain techniques in group 6. Terrain can adjust vertex Z before projection, so that adjustment contributes to the projected XYZ used for fog. A separate post-projection bias changes emitted `SV_Position.z`. For finite pre-bias clip Z, that bias is `0.5 × saturate((z−70000) × 0.0001)`. The fog length uses pre-bias clip Z.
 
+**2026-12-02 amendment.** See [SPEC-8](spec-lod-distance-retail-facts.md#2026-12-02-amendment-for-terrain-lod-lowering-and-depth) for the overlap coordinate spaces, block-width scale and clip-Z bias.
+
 **Inferred.** The common Lighting setup and constant locations support a shared scene fog source for these ordinary, object LOD, and terrain LOD techniques. **Unverified.** Active shader pairings and constants at particular draws. The ordinary sample covers two of the 20 VS and one of the 2292 PS records with technique high byte zero. Other techniques, shader groups, packages, and sky-family passes remain unverified. The sky, cloud, sun and moon fog formulas remain unverified.
 
 **Confidence: high** for the enumerated records and **medium** for the active binding. A draw capture could establish the binding and effective values for each mesh class.

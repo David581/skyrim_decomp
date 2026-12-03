@@ -232,6 +232,8 @@ The full projected normal blend is in corrected #822 G06. The map writer and bin
 
 **Inferred.** The two LOD-only depth adjustments can affect which terrain surface is visible in an overlap. **Confidence: high** for the material branches, PS alpha, rectangle writer and shader depth rules. **Confidence: medium** for the visibility inference. **Unverified:** effective render states and draw visibility at the reported seam.
 
+**2026-12-02 amendment.** See [SPEC-8](spec-lod-distance-retail-facts.md#2026-12-02-amendment-for-terrain-lod-lowering-and-depth) for the overlap coordinate spaces, block-width scale and clip-Z bias.
+
 ## Interpretation and alternatives
 
 **Inferred.** A near vertex tint below one, or a shadow attenuation present on the near draw, can lower a near diffuse term when the corresponding LOD term uses white tint or no mask. This conclusion is conditional on the selected key and the sampler and constant values. Neither condition is established for the maintainer's seam.

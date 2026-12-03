@@ -128,6 +128,8 @@ Interpolate from `C` toward those targets by `0.30 + 0.20h`. The blue upper-bran
 
 **Inferred.** Lowering the LOD terrain can let detailed land cover it in the rectangle. **Confidence: high** for the bound and shader arithmetic, **medium** for this interpretation. The land predicate's live readiness meaning, BTR admission, ordering and final stencil and blend state remain **unverified**.
 
+**2026-12-02 amendment.** See [SPEC-8](spec-lod-distance-retail-facts.md#2026-12-02-amendment-for-terrain-lod-lowering-and-depth) for the overlap coordinate spaces, block-width scale and clip-Z bias.
+
 ### G08. Settings and defaults
 
 **Verified.** The pinned image initializes these settings. Among these keys, the five shipped INI templates contain only the four `fSplitDistanceMult` entries listed below.

@@ -117,6 +117,8 @@ The ordinary update passes the camera's world translation via SceneGraph `+0x128
 
 **Confidence: high** for water indices and attach-state eligibility, the finite rectangle predicate and the shader adjustment. **Confidence: medium** for the visibility interpretation. A paired frame trace would resolve effective render states and per-draw coverage.
 
+**2026-12-02 amendment.** See [SPEC-8](spec-lod-distance-retail-facts.md#2026-12-02-amendment-for-terrain-lod-lowering-and-depth) for the overlap coordinate spaces, block-width scale and clip-Z bias.
+
 ### G04. Technique 19 and 18 resource producers and mip limits
 
 **Verified.** The near updater queries the effective terrain manager at the individual near cell's centre (`0x2b2c60 → 0x5166e0 → 0x518ad0`). The lookup first requires the point to lie in the inclusive node box. It returns the ordinary handle's block when node bit 3 is clear and `state & 0x70000000` is `0x30000000` or `0x40000000`. Otherwise it searches children in order and returns the first nonnull result. The near call leaves the alternate map handle disabled. The texture getter at `0x511520`, with selector 0, returns the eligible block's Lighting diffuse at material `+0x48`. The updater supplies that texture to the eligible near quadrant's material field `+0xf8`. An existing nondefault overlay skips the quadrant refresh, including the noise and UV updates (`0x2b2d3c–0x2b2f99`). #947 G02 gives the node-relative UV origin and separate distance origin.

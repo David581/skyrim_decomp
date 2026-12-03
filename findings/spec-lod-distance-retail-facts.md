@@ -82,13 +82,23 @@ The pass routes through category 7 and group 1. The batched path uses bucket 1. 
 
 | Answer | Confidence | Evidence state |
 |---|---|---|
-| Terrain can use the shared default for both colour and normal when the loaders return no texture. Width-4 terrain water uses per-cell index ranges. Coarser water uses whole shapes. Level-32 terrain is active beyond its split radius. The 230-unit land lowering is local to the near overlap. | High for the native branches and archive counts. Medium for a particular live bind or draw. | V2 static for the default, water eligibility, range census and terrain split. V1 static for the shader depth adjustments. Needs capture for live fallback and water visibility. |
+| Terrain can use the shared default for both colour and normal when the loaders return no texture. Width-4 terrain water uses per-cell index ranges. Coarser water uses whole shapes. Level-32 terrain is active beyond its split radius. The near-overlap land drop is in model space, so block width scales the world-space drop. | High for the static paths and archive counts. Medium for a particular live bind or draw. | V2 static. Needs capture for live fallback, overlap draws and water visibility. See the [2026-12-02 amendment](#2026-12-02-amendment-for-terrain-lod-lowering-and-depth). |
 
 The same initialized texture described in #983 appears lavender when sampled as terrain colour. Its channels decode as an approximately up-facing terrain normal when sampled as a normal. A failed texture lookup does not exclude the land block from submission. A live missing-asset check must establish the resource returned and whether the block draws.
 
 A census parsed 9,791 BTRs across 93 installed archives. It found 6,208 water shapes. The loader configures water properties at attachment and registers water when enabled. Of 4,509 width-4 shapes, 4,508 contain 16 range slots and one contains 14. There were 62,200 nonempty slots and 9,942 empty slots. The parser reads the auxiliary index count before the range count and checks each range list against its triangle count. The width-4 water filter can suppress an overlapping cell range when its full-detail cell is attached or attaching. Coarser shapes pass through the whole-shape path. The census found 1,240 width-8 shapes, 351 width-16 shapes and 108 width-32 shapes. The water shader uses its own depth adjustment and has no land lowering. A live capture must establish whether the whole-list override is active. Choosing whole-shape submission when segment data is unavailable is an interim Mudcrab choice.
 
 At a split multiplier of 1.5, the level-32 split threshold is about 139,023 units from the block center, subject to coverage and traversal state. Ordinary terrain traversal has no separate maximum-distance setting. Levels can extend to the camera frustum. Lower land vertices only inside the active near-grid coverage rectangle. Leave distant level-32 land and water at their respective traced heights outside that condition. [Terrain block edges](terrain-block-edges-retail-facts.md) and [placed LOD statics](placed-lod-statics-retail-facts.md).
+
+### 2026-12-02 amendment for terrain LOD lowering and depth
+
+**V2 static, high confidence.** Codex (gpt-6.2-sol) and Claude Sonnet 5.5 independently read the pinned shaders and traced the native matrix setup. The installed land meshes and the world transform upload establish the width scale on the ordinary draw path.
+
+All four Lighting land LOD vertex permutations test the original vertex's render-relative world XY against the near-overlap rectangle. The vertex must be strictly inside on both axes. The shader subtracts `230 + transformedZ / 1e9` from model Z before the world transform. Here `transformedZ` is the original vertex's render-relative world Z. The draw's uniform world scale equals its block width in cells. The world-space drop is width times the full expression. The 230 term gives **920, 1,840, 3,680 and 7,360 world units** for widths **4, 8, 16 and 32**, respectively, when the block draws and the vertex passes the test.
+
+All four Lighting land LOD vertex records and all 2,172 checked Water vertex records add a positive bias to pre-divide clip Z above 70,000. The bias leaves clip W unchanged and has no shape-scale multiplier. Water applies only the clip-Z bias. The ordinary retail projection uses forward-Z, so the positive bias increases projected depth. See [the projection finding](object-lod-frame-flags-retail-facts.md#g07-projection-depth-convention-and-sources-of-n-and-f).
+
+**Needs capture.** Verify the live shader keys and constants and which block widths draw in the overlap during grid changes and handover. Capture draw order, depth and stencil state, and surviving pixels.
 
 ## Mudcrab #957 · Far plane and fog
 
