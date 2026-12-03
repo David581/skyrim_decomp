@@ -1,0 +1,24 @@
+// Source exposure: binary-analysis (the pinned image listing).
+// Code origin: original reconstruction written from the pinned image listing. Stamped as a twin of matched 0x24a6c0 (unmapped/support/Obj24a6c0): source copied, names replaced by placeholders.
+// SPDX-License-Identifier: CC0-1.0
+// Obj7a1ed0, Part7a1ed0, first, second: GUESS(low) STANDIN; original owner is unknown
+#pragma once
+#include <cstdint>
+
+// A member type with its own out-of-line destructor.
+class Part7a1ed0
+{
+public:
+    ~Part7a1ed0();
+
+    std::uint64_t unk00;  // 00
+};
+
+class Obj7a1ed0
+{
+public:
+    ~Obj7a1ed0();
+
+    Part7a1ed0 first;   // 00
+    Part7a1ed0 second;  // 08
+};
