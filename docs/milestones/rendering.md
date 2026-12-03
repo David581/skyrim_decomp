@@ -145,16 +145,16 @@ The PR bot refreshes this block and the tracking and task issue bodies during ho
 
 <!-- inventory:start -->
 
-Build `sse-steam-1-7-104`. The published queue lists 18868 of 18868 ready functions. Matched functions come from `data/progress.json`, and functions under 58 open claim issues are counted as claimed.
+Build `sse-steam-1-7-104`. The published queue lists 18868 of 18868 ready functions. Matched functions come from `data/progress.json`, and functions under 52 open claim issues are counted as claimed.
 
 | Workstream | Known | Matched | Matched % | Claimed | Ready | Waiting | Unlisted | Open bytes |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| A: Foundation | 421 | 195 | 46.3% | 16 | 36 | 174 | 0 | 62097 |
+| A: Foundation | 421 | 195 | 46.3% | 10 | 42 | 174 | 0 | 62519 |
 | B: Shaders and materials | 457 | 244 | 53.4% | 2 | 38 | 173 | 0 | 88874 |
 | C: Batching, passes, camera, culling | 353 | 291 | 82.4% | 1 | 12 | 49 | 0 | 36734 |
 | D: Image space, sky, water system | 765 | 698 | 91.2% | 10 | 8 | 49 | 0 | 51748 |
 | E: Shadows | 133 | 107 | 80.5% | 0 | 0 | 26 | 0 | 42578 |
-| **Total A-E** | 2129 | 1535 | 72.1% | 29 | 94 | 471 | 0 | 282031 |
+| **Total A-E** | 2129 | 1535 | 72.1% | 23 | 100 | 471 | 0 | 282453 |
 | Adjacent, not assigned | 1039 | 580 | 55.8% | 8 | 75 | 376 | 0 | 159914 |
 
 Known counts functions named in the CrashLogger tables or `data/progress.json`. Ready counts available functions in the published queue. Waiting covers give-ups, functions of unknown size and functions absent from the portion of the queue with complete coverage. Unlisted marks unknown readiness when the queue has incomplete coverage or is unavailable. Open bytes sum the sizes of the Ready, Waiting and Unlisted functions.
@@ -165,7 +165,7 @@ Scope: BSGraphics state, render targets, buffers, textures and resources, render
 
 | Group | Known | Matched | Claimed | Ready | Waiting | Unlisted | Main blocker | Unit area |
 |---|---:|---:|---:|---:|---:|---:|---|---|
-| A1 BSGraphics renderer and state | 65 | 16 | 9 | 6 | 34 | 0 | absent from the ready queue (33) | bsshader |
+| A1 BSGraphics renderer and state | 65 | 16 | 3 | 12 | 34 | 0 | absent from the ready queue (33) | bsshader |
 | A2 Render targets, buffers and depth-stencil | 9 | 3 | 1 | 2 | 3 | 0 | absent from the ready queue (3) | bsshader |
 | A3 Shader manager, shader resources and textures | 66 | 47 | 0 | 4 | 15 | 0 | absent from the ready queue (15) | bsshader |
 | A4 Lights | 78 | 35 | 1 | 12 | 30 | 0 | absent from the ready queue (30) | gamebryo |
@@ -175,7 +175,7 @@ Scope: BSGraphics state, render targets, buffers, textures and resources, render
 
 | Class | Group | Known | Matched | Claimed | Ready | Waiting | Unlisted | Sibling names not placed |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| BSGraphics::Renderer | A1 | 59 | 14 | 9 | 5 | 31 | 0 | 0 |
+| BSGraphics::Renderer | A1 | 59 | 14 | 3 | 11 | 31 | 0 | 0 |
 | BSGraphics::State | A1 | 3 | 0 | 0 | 0 | 3 | 0 | 0 |
 | RendererShadowState | A1 | 1 | 0 | 0 | 1 | 0 | 0 | 0 |
 | BSGraphics::RenderTargetManager | A2 | 1 | 0 | 0 | 0 | 1 | 0 | 0 |
@@ -553,20 +553,20 @@ Scope: listed for context, owned by the general rounds.
 | RVA | Name | Size | State | Callers unlocked |
 |---|---|---:|---|---:|
 | `0x101d730` | RendererShadowState::GetViewDepthRange | 16 | ready | 0 |
+| `0x100c6f0` | BSGraphics::Renderer::UnmapDynamicBuffer | 34 | ready | 0 |
+| `0x1010290` | BSGraphics::Renderer_SetPixelShader | 36 | ready | 0 |
+| `0x100fee0` | BSGraphics::Renderer_SetShader | 41 | ready | 0 |
 | `0x1245df0` | NiSkinPartition::NiSkinPartition | 46 | ready | 0 |
 | `0x153c900` | GetImageSpaceRenderTarget_TAAMASK_SSRMASK_SWAP | 46 | ready | 0 |
 | `0xf0f7e0` | NiAmbientLight::dtor_deleting | 52 | ready | 0 |
 | `0xf7e6c0` | NiLightColorController::IsEqual | 62 | ready | 0 |
 | `0x1010620` | Renderer::SetScissorRect | 63 | ready | 0 |
+| `0x1009ab0` | BSGraphics::Renderer::SetMinandMaxViewportDepth | 66 | ready | 1 |
 | `0x14ec290` | BSShaderManager::SetRenderMode | 76 | ready | 0 |
 | `0xf7e5d0` | NiLightColorController::LoadBinary | 79 | ready | 0 |
 | `0xf7e660` | NiLightColorController::SaveBinary | 79 | ready | 0 |
 | `0x154cbf0` | NiSourceTexture::sub_1412F57E0 | 79 | ready | 0 |
 | `0xf7eaf0` | NiLightColorController::Func61_140CEB130 | 94 | ready | 0 |
-| `0x154cc50` | NiSourceTexture::sub_1412F5840 | 97 | ready | 0 |
-| `0xefc980` | BSGeometry::OnVisible_140C71820 | 102 | ready | 1 |
-| `0x1577100` | BSLight::PushGeometryListFence | 104 | ready | 0 |
-| `0x158a590` | BSTriShape::sub_141330500 | 104 | ready | 0 |
 
 **Workstream B entry points** (names are CrashLogger-derived, CRASHLOGGER_PDB(59818@2026.10.24))
 
