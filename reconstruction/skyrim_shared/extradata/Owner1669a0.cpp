@@ -1,0 +1,13 @@
+// Source exposure: binary-analysis
+// Code origin: original; pinned-image observations, inferred ownership. Stamped as a twin of matched 0x164e80 (skyrim_shared/extradata/ExtraDataList_164e80): source copied, names replaced by placeholders. Loose twin: constants differ from the exemplar and follow this function's code.
+// 0x1669a0 Owner1669a0::Function1669a0
+// CI hash: 0x1669a0 ?Function1669a0@Owner1669a0@@QEAAPEAXXZ
+#include "Owner1669a0.h"
+
+// Guess: Retrieve the pointer carried by the selected extra-data kind.
+void* Owner1669a0::Function1669a0()
+{
+    auto* data = static_cast<Payload164e80*>(GetByType(3));
+    if (data) { return data->value; }
+    return nullptr;
+}
