@@ -88,6 +88,8 @@ LF_UNION, LF_ENUM = 0x1506, 0x1507
 LF_MEMBER, LF_ENUMERATE, LF_INDEX, LF_BCLASS, LF_VFUNCTAB = 0x150D, 0x1502, 0x1404, 0x1400, 0x1409
 LF_STMEMBER, LF_NESTTYPE, LF_METHOD, LF_ONEMETHOD = 0x150E, 0x1510, 0x150F, 0x1511
 LF_VBCLASS, LF_IVBCLASS = 0x1401, 0x1402
+# Symbol kinds. 0x1111 is S_REGREL32 (a register-relative local variable), not a procedure.
+S_PUB32, S_LPROC32, S_GPROC32 = 0x110E, 0x110F, 0x1110
 NUMERIC = {0x8000: '<b', 0x8001: '<h', 0x8002: '<H', 0x8003: '<i', 0x8004: '<I', 0x8009: '<q', 0x800A: '<Q'}
 
 SIMPLE = {
@@ -239,7 +241,7 @@ def read_symbols(msf):
     pos = 0
     while pos + 4 <= len(syms):
         length, kind = struct.unpack_from('<HH', syms, pos)
-        if kind == 0x110E:  # S_PUB32
+        if kind == S_PUB32:
             flags, offset, segment = struct.unpack_from('<IIH', syms, pos + 4)
             name = cstring(syms, pos + 14)[0]
             if flags & 2 and 0 < segment <= len(sections):
@@ -261,7 +263,7 @@ def read_symbols(msf):
         p = 0
         while p + 4 <= len(data):
             length, kind = struct.unpack_from('<HH', data, p)
-            if kind in (0x1110, 0x1111):
+            if kind in (S_LPROC32, S_GPROC32):
                 size = struct.unpack_from('<I', data, p + 4 + 12)[0]
                 type_index, offset, segment = struct.unpack_from('<IIH', data, p + 4 + 24)
                 if 0 < segment <= len(sections):

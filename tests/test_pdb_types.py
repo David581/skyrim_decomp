@@ -67,7 +67,7 @@ def build_msf(streams, block=512):
     return bytes(data)
 
 
-def build_pdb():
+def build_pdb(extra_module_records=b''):
     """A PDB whose names, offsets and sizes are all made up."""
     ptr_void = record(P.LF_POINTER, struct.pack('<II', 3, 0x0C | (8 << 13)))             # 0x1000
     gizmo_fields = fieldlist([(0, 0x1000, 'vtable'), (8, 0x74, 'gizmoId')])               # 0x1001
@@ -106,6 +106,7 @@ def build_pdb():
     gproc = lambda name, size, ti, off: record(0x1110, struct.pack('<IIIIIIIIHB', 0, 0, 0, size, 0, 0, ti, off, 1, 0)  # noqa: E731
                                                + name.encode() + b'\0')
     module = struct.pack('<I', 4) + gproc('Widget::Update', 16, 0x1012, 0x100) + gproc('Widget::Stub', 4, 0x1014, 0x400)
+    module += extra_module_records
     info = bytearray(64)
     struct.pack_into('<H', info, 34, 5)               # the module's symbol stream
     struct.pack_into('<I', info, 36, len(module))     # its symbol byte count
@@ -119,6 +120,24 @@ def build_pdb():
     pdb_stream = struct.pack('<III', 20000404, 1, 1) + bytes(range(16))
     streams = [b'', pdb_stream, tpi, bytes(dbi) + mod_info + dbg, syms, module, section]
     return build_msf(streams)
+
+
+class SymbolKindTest(unittest.TestCase):
+    """Only the procedure kinds of a module symbol stream are procedures."""
+
+    def procs(self, extra):
+        return P.read_symbols(P.Msf(build_pdb(extra)))[2]
+
+    def test_local_procedure_is_read(self):
+        body = struct.pack('<IIIIIIIIHB', 0, 0, 0, 8, 0, 0, 0x1012, 0x500, 1, 0) + b'Widget::Helper\0'
+        self.assertIn((0x1500, 'Widget::Helper', 0x1012, 8), self.procs(record(0x110F, body)))
+
+    def test_register_relative_local_is_not_a_procedure(self):
+        # S_REGREL32: offset, type, register, name. Much shorter than a procedure record.
+        local = record(0x1111, struct.pack('<IIH', 0x20, 0x74, 335) + b'n\0')
+        plain = self.procs(b'')
+        self.assertEqual(self.procs(local), plain)       # last record: nothing to read past it
+        self.assertEqual(self.procs(local * 8), plain)   # followed by others: no phantom procedure
 
 
 class PdbTypesTest(unittest.TestCase):
