@@ -1,0 +1,12 @@
+// Source exposure: binary-analysis (the pinned image listing).
+// Code origin: original reconstruction written from the pinned image listing. Stamped as a twin of matched 0xd2b810 (unmapped/support/Objd2b810): source copied, names replaced by placeholders.
+// SPDX-License-Identifier: CC0-1.0
+// Objd2b830, Functiond2b830: GUESS(low) STANDIN; original owner is unknown
+#pragma once
+#include <cstdarg>
+
+class Objd2b830
+{
+public:
+    static void Functiond2b830(void* a_context, const char* a_format, ...);
+};
