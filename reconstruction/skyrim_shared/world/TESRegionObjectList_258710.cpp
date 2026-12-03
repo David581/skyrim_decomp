@@ -5,11 +5,12 @@
 // Adapted bodies: none
 #include "TESRegionObjectList_258710.h"
 
-// Constructor: the list node base clears its two words, then the ownership flag is stored and the count starts at zero.
+// An empty list: the node base clears its two words, the list records whether it owns its objects,
+// and it starts with no entries.
 // The CrashLogger prototype names a different class for the object and the return value; the listing takes the object and one byte argument and returns the object.
 TESRegionObjectList::TESRegionObjectList(bool a_ownsMemory) :
-    TESRegionObjectNode()
+    TESRegionObjectNode(),
+    bOwnsTESRegionObjectMemory(a_ownsMemory),
+    iCount(0)
 {
-    bOwnsTESRegionObjectMemory = a_ownsMemory;
-    iCount = 0;
 }

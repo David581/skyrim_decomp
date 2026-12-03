@@ -5,12 +5,10 @@
 // Adapted bodies: none
 #include "FreeFunction_6e6200.h"
 
-// Calls the job-event helper with slot index 1 and event index 8, then with slot index 1
-// and event index 9. Each slot index is the event index minus a fixed offset (7, then 8).
+// Ends the job list: reports event 8 and then event 9 to the job-event helper, both for slot 1.
+// The compiler derives the slot constant from the event constant with lea; that is its own choice.
 void Job_JobListEnd_140640EB0(void)
 {
-    std::uint32_t eventIndex = 8;
-    Functionec1dd0(eventIndex - 7, eventIndex);
-    eventIndex = 9;
-    Functionec1dd0(eventIndex - 8, eventIndex);
+    Functionec1dd0(1, 8);
+    Functionec1dd0(1, 9);
 }

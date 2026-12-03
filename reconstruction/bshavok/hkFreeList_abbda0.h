@@ -1,5 +1,5 @@
-// Source exposure: mixed (pinned image listing; CrashLogger PDB names; fo4 symbol-file layout names).
-// Code origin: original, from the pinned image listing; names also from the CrashLogger PDB.
+// Source exposure: mixed (the sibling decompilation for the body; pinned image listing; CrashLogger PDB names; fo4 symbol-file layout names).
+// Code origin: adapted from the sibling decompilation (the freeAllFreeBlocks body), checked against the pinned image listing; names also from the CrashLogger PDB.
 // hkFreeList, freeAllFreeBlocks: CRASHLOGGER_PDB(59818@2026.10.24)
 // m_freeBlocks: SYMBOLS(fo4-pdb)
 // freeAllFreeBlocks body: SIBLING(momusdigital/fnv_decomp@2b07cb3e, CC0-1.0)

@@ -6,9 +6,8 @@
 // Adapted bodies: none
 #include "hkOArchive_ab7970.h"
 
-// Hands the address of a_value, the count 2 and the value 1 to sub_1409DBC90.
+// Writes one 16-bit value: hands its address to sub_1409DBC90 as one element of 2 bytes.
 void hkOArchive::sub_1409DB9D0(std::uint16_t a_value)
 {
-    std::int32_t count = 1;
-    sub_1409DBC90(&a_value, count + 1, count);
+    sub_1409DBC90(&a_value, 2, 1);
 }

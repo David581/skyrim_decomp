@@ -1,5 +1,5 @@
-// Source exposure: mixed (pinned image listing; CrashLogger PDB names; fo4 symbol-file layout names).
-// Code origin: original, from the pinned image listing; names also from the CrashLogger PDB.
+// Source exposure: mixed (the sibling decompilation for the body; pinned image listing; CrashLogger PDB names; fo4 symbol-file layout names).
+// Code origin: adapted from the sibling decompilation (the freeAllFreeBlocks body), checked against the pinned image listing; names also from the CrashLogger PDB.
 // Recipe: reconstruction/recipes/msvc-19.00.23918-o2.json
 // 0xabbda0 hkFreeList::freeAllFreeBlocks
 // CI hash: 0xabbda0 ?freeAllFreeBlocks@hkFreeList@@QEAAXXZ

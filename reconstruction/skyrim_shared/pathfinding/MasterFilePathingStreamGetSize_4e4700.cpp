@@ -5,12 +5,13 @@
 // Adapted bodies: none
 #include "MasterFilePathingStreamGetSize_4e4700.h"
 
-// Adds 4 to iSize, then adds the value returned by the argument's call and returns true.
-// The owner is MasterFilePathingStreamGetSize as named by the CrashLogger PDB; the
-// listing shows no vtable store or destruction that would indicate another owner.
+// Counts the bytes this stream would write: a 32-bit field of its own, then whatever the object
+// reports for itself. Always succeeds. The owner is MasterFilePathingStreamGetSize as named by the
+// CrashLogger PDB; the listing shows no vtable store or destruction that would indicate another owner.
 bool MasterFilePathingStreamGetSize::DoWrite(Unlockeb1380* a_obj)
 {
-    iSize += 4;
-    iSize += a_obj->Functioneb1380();
+    iSize += sizeof(std::uint32_t);
+    const std::uint32_t written = a_obj->Functioneb1380();
+    iSize += written;
     return true;
 }
