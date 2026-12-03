@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x600b20",
+  "records": [
+    {
+      "category": "eh-frame",
+      "tried": [
+        "Virtual-slot call, plain: 9 bytes, wrong call shape. The target calls a function-pointer member, not a vtable slot.",
+        "Function-pointer member plus an empty scope object: still 9 bytes. The empty destructor is folded, so the call becomes a tail jump (rule 13).",
+        "Function-pointer member in a try block with a rethrowing catch (rule 13): bytes, unwind info mismatch at the entry."
+      ],
+      "still_differs": "With the variant, bytes match but unwind info differs at the entry. The target keeps the exception-state slot with no handler; the adds a handler.",
+      "suspected_cause": "The target keeps exception state around the call with no handler, and the compiler drops a plain scope object's cleanup. The source form that keeps the state without a handler is unknown (rule 13, unsolved).",
+      "model": "claude-haiku-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}
