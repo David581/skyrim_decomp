@@ -30,6 +30,12 @@ public:
     std::uint8_t  pad10[0x18];
 };
 
+// Whether an optional model has a path set; an absent model has none.
+inline std::int32_t HasModelPath(const TESModel* a_model)
+{
+    return a_model ? a_model->model.HasValue() : 0;
+}
+
 enum class SEX : std::int32_t
 {
     kMale = 0,

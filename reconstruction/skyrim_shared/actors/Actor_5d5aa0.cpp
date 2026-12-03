@@ -2,6 +2,7 @@
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // 0x5d5aa0 Actor::DispelWornItemEnchantments
+// CI hash: 0x5d5aa0 ?DispelWornItemEnchantments@Actor@@QEAAXXZ
 // Adapted bodies: none
 #include "Actor_5d5aa0.h"
 

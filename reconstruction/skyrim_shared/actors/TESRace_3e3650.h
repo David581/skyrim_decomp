@@ -30,6 +30,12 @@ public:
     std::uint8_t  pad10[0x18];
 };
 
+// Path of an optional model, or null when there is no model.
+inline const char* ModelPathOf(const TESModel* a_model)
+{
+    return a_model ? a_model->GetModel() : nullptr;
+}
+
 enum class SEX : std::int32_t
 {
     kMale = 0,
