@@ -1,6 +1,6 @@
 // Source exposure: mixed (pinned image listing; CrashLogger PDB names).
 // Code origin: original, from the pinned image listing; names also from the CrashLogger PDB.
-// MapCameraStates::Transition, OnEnterState: CRASHLOGGER_PDB(59818@2026.10.24)
+// MapCameraStates__Transition, OnEnterState: CRASHLOGGER_PDB(59818@2026.10.24)
 // TransitionState, TransitionState::OnEnterState: CRASHLOGGER_PDB(59818@2026.10.24)
 // unk00..unk78, flag7c: GUESS(low)
 #pragma once
@@ -48,18 +48,12 @@ public:
 };
 static_assert(sizeof(TransitionState) == 0x7c, "TransitionState size");
 
-// The file name's class; the function's real owner is MapCameraStates::Transition (CrashLogger name) below.
-class MapCameraStates__Transition
+// The CrashLogger names file writes this nested class as MapCameraStates__Transition; merged units keep
+// that spelling as the class name (Tile__Extra_3f93d0).
+class MapCameraStates__Transition : public TransitionState
 {
+public:
+    void OnEnterState();
+
+    bool flag7c;  // 7c
 };
-
-namespace MapCameraStates
-{
-    class Transition : public TransitionState
-    {
-    public:
-        void OnEnterState();
-
-        bool flag7c;  // 7c
-    };
-}
