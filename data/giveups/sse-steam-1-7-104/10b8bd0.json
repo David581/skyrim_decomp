@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x10b8bd0",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "Virtual destructor calling the callee with zero, with CI hash line (rule 46 not yet applied); bytes, final call became a jump.",
+        "Rule 46: added an empty-destructor member in the class; still 34 bytes, same tail jump.",
+        "Rule 46: moved the empty-destructor object to a local in the body; still 34 bytes, same tail jump.",
+        "Rule 46: a local with an empty destructor in scope before the call; it still compiled to a tail jump (34 bytes).",
+        "Rule 46: made that local's destructor noexcept(false); still a tail jump.",
+        "Rule 46: a no-op method call on the local after the call; still a tail jump.",
+        "Rule 46: moved the empty-destructor object to a data member of the class; still a tail jump.",
+        "Layout from matched siblings (rule 46): inline destructor passes a null data pointer to the setter; still tail jump, 34 bytes"
+      ],
+      "still_differs": "The exception-state store, vtable store and zero argument all match. The target keeps the final call, then a nop and a normal return; the candidate turns the call into a jump and comes out 2 bytes short.",
+      "suspected_cause": "Identical copies at 0x3f9190, 0x10550d0, 0x1080cb0 and 0x7f51c0 are the same inline destructor, and the matched sibling 0x3f9490 used compiler 19.16, so the forced VS 2015 recipe for this task is probably wrong.",
+      "model": "claude-haiku-5-5+claude-sonnet-5-5+claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

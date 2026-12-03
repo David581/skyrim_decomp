@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xaa58f0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "plain index loop with a ternary on mismatch: 56 bytes, 2 matching bytes.",
+        "base difference used as an offset, do-while on the byte, ternary with a second read: 42 bytes, 8 matching (best).",
+        "same as the best try, with the other byte in a local: 56 bytes, 8 matching, no gain.",
+        "same as the best try, with a result local, break and one return: 42 bytes, 8 matching, no gain.",
+        "Early return with a ternary of -1 or 1: compiler used a conditional move, 42 bytes (target 27).",
+        "Loaded the right-hand byte into a local and returned a negated compare ORed with 1: 55 bytes, two extra loads and a loop-top nop pad.",
+        "Same negated-compare form with the right byte indexed directly: 39 bytes, it builds the result with a set-on-below and a negate."
+      ],
+      "still_differs": "The target keeps the loop byte in the return register and compares it straight against memory. On the mismatch path it turns the flags from that same compare into -1 or 1 with a subtract-with-borrow and an OR. Every spelling instead re-compares or uses a conditional move or set-on-condition, and uses another register for the loop byte.",
+      "suspected_cause": "The original likely used a three-way compare that the older compiler lowers to a borrow-based form from the loop's own flags, perhaps with the byte typed as plain char or a differently shaped loop. I did not find the source spelling that produces it.",
+      "model": "claude-haiku-5-5+claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

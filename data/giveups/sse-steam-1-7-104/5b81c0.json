@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x5b81c0",
+  "records": [
+    {
+      "category": "eh-frame",
+      "tried": [
+        "No rule: plain call through the function-pointer member at offset 8: 9 of 27 bytes, no frame or unwind state.",
+        "Rule 67: empty scope guard object; the compiler dropped the frame and state, still 9 of 27 bytes.",
+        "Rule 67: nullable holder with a release call in its destructor: 27 of 27 aligned bytes, 36 total (dead null store, out-of-line destructor).",
+        "Rule 67: stateless holder whose destructor tests a constant false: 27 of 27 bytes, exception table max state differs."
+      ],
+      "still_differs": "All 27 code bytes match on the last try. The exception table differs only in the maximum state count (FuncInfo.max_state). Nothing else is reported.",
+      "suspected_cause": "The target's cleanup object has a different number of unwind states than my holder, and I could not work out which cleanup shape gives that count without another compare; I had none left.",
+      "model": "claude-haiku-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}
