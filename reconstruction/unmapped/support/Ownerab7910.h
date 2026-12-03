@@ -1,7 +1,7 @@
 // Source exposure: binary-analysis (the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing. Stamped as a twin of matched 0xab7940 (unmapped/support/StreamWriterAb7940): source copied, names replaced by placeholders.
 // SPDX-License-Identifier: CC0-1.0
-// 0xab7940
+// 0xab7910
 // ByteStreamAb7940: GUESS(low) STANDIN
 // Functionab7910, Ownerab7910: GUESS(low) STANDIN
 #pragma once
