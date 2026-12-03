@@ -1,0 +1,14 @@
+// Source exposure: binary-analysis
+// Code origin: Original reconstruction from pinned-image observations. Stamped as a twin of matched 0x4a67f0 (skyrim/ai/Unlock4a67f0): source copied, names replaced by placeholders.
+// Unlock8daf40: GUESS(low) STANDIN; original owner is unknown
+// Function8daf40: GUESS(low); provisional entry name
+// 0x8daf40 Unlock8daf40::Function8daf40
+// CI hash: 0x8daf40 ?Function8daf40@Unlock8daf40@@SAPEAXPEAPEAX@Z
+#include "Unlock8daf40.h"
+
+// guess: same compiled code as matched 0x4a67f0 apart from relocated fields; its role here is not established.
+void* Unlock8daf40::Function8daf40(void** value)
+{
+    *value = nullptr;
+    return value;
+}
