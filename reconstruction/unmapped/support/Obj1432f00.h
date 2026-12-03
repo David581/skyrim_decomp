@@ -1,0 +1,62 @@
+// Source exposure: binary-analysis (the pinned image listing).
+// Code origin: original reconstruction written from the pinned image listing. Stamped as a twin of matched 0x125a5a0 (unmapped/support/Obj125a5a0): source copied, names replaced by placeholders.
+// SPDX-License-Identifier: CC0-1.0
+// Obj1432f00, Function1432f00, object, Source1432f00, Holder1432f00, Base1432f00, Item1432f00, data, release, Make1432f00: GUESS(low) STANDIN; original owner is unknown
+#pragma once
+#include <cstdint>
+
+// A typed pointer and the function that releases it; the destructor runs the function once.
+// A holder of a derived type converts to a holder of its base by handing both over.
+template <class T>
+class Holder1432f00
+{
+public:
+    using Release = void (*)(void*);
+
+    template <class U>
+    Holder1432f00(Holder1432f00<U>&& a_other) noexcept :
+        data(a_other.data),
+        release(a_other.release)
+    {
+        a_other.data = nullptr;
+        a_other.release = nullptr;
+    }
+
+    ~Holder1432f00()
+    {
+        if (release)
+            release(data);
+        data = nullptr;
+    }
+
+    T*      data;     // 00
+    Release release;  // 08
+};
+
+// What the caller receives, and the derived type the helper makes.
+class Base1432f00
+{
+};
+
+class Item1432f00 : public Base1432f00
+{
+};
+
+static_assert(sizeof(Holder1432f00<Base1432f00>) == 0x10, "Holder1432f00 size");
+
+// A reference to the object the holder is made from, built here from a raw pointer.
+struct Source1432f00
+{
+    void* object;  // 00
+};
+
+Holder1432f00<Item1432f00> Make1432f00(const Source1432f00& a_source);
+
+class Obj1432f00
+{
+public:
+    Holder1432f00<Base1432f00> Function1432f00() const;
+
+    std::uint64_t unk00;   // 00
+    void*         object;  // 08
+};
