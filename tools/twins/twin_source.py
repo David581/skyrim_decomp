@@ -9,6 +9,9 @@ from dataclasses import dataclass, field
 import re
 
 IDENT = re.compile(r'[A-Za-z_]\w*')
+DECLSPEC = re.compile(r'\b__declspec\s*\((?:[^()]|\([^()]*\))*\)')
+USING_ALIAS = re.compile(r'^(?:template\s*<.*>\s*)?using ([A-Za-z_]\w*) ?=')
+LINKAGE_BLOCK = re.compile(r'^extern ?" *"$')     # `extern "C" {` in masked text
 HEADER_LINE = re.compile(r'^//[ \t]*0x([0-9a-fA-F]+)[ \t]+(.+?)[ \t]*$')
 KEYWORDS = frozenset('''alignas alignof auto bool break case catch char class const constexpr continue default delete do
 double else enum explicit extern false float for friend goto if inline int long mutable namespace new noexcept nullptr
@@ -51,7 +54,7 @@ class Segment:
     start: int
     end: int
     text: str
-    kind: str = 'decl'          # decl | function | class | namespace | other
+    kind: str = 'decl'          # decl | function | class | namespace | linkage | other
     name: str = ''              # declared or defined (qualified) name where recognised
     mentions: frozenset = field(default_factory=frozenset)
     lead: str = ''              # comment lines directly above the segment
@@ -61,6 +64,12 @@ def declared_name(masked):
     """Best-effort declared name of one masked segment (qualified for definitions)."""
     head = masked.split('{', 1)[0]
     head = re.sub(r'\s+', ' ', head).strip()
+    if '{' in masked and LINKAGE_BLOCK.match(head):
+        return '', 'linkage'
+    head = re.sub(r'\s+', ' ', DECLSPEC.sub(' ', head)).strip()
+    m = USING_ALIAS.match(head)
+    if m:                                       # the declared name is the alias, not what it names
+        return m.group(1), 'decl'
     m = re.match(r'^(?:template\s*<.*?>\s*)?(?:class|struct|union|enum(?:\s+class)?)\s+(?:alignas\([^)]*\)\s*)?([A-Za-z_]\w*)', head)
     if m:
         return m.group(1), 'class'
@@ -143,6 +152,14 @@ def segments(text):
         out.append(seg)
         i = j
     return out
+
+
+def provides(segment):
+    """The names a segment declares: its own, or those inside an `extern "C" { ... }` block."""
+    if segment.kind != 'linkage':
+        return [segment.name] if segment.name else []
+    inner = segment.text[segment.text.index('{') + 1:segment.text.rindex('}')]
+    return [n for s in segments(inner) for n in provides(s)]
 
 
 def split_header(text):

@@ -219,7 +219,7 @@ def reachable(segs, roots):
         for i, s in enumerate(segs):
             if i in kept:
                 continue
-            hit = (s.name and (s.name in needed or S.simple_name(s.name) in needed))
+            hit = any(n in needed or S.simple_name(n) in needed for n in S.provides(s))
             if not hit and s.text.lstrip().startswith('static_assert'):
                 hit = any(j in kept and segs[j].name and segs[j].name in s.mentions for j in range(len(segs)))
             if hit:
@@ -319,6 +319,9 @@ def standin_externs(ex, segs):
             continue
         flat = re.sub(r'\s+', ' ', S.mask_text(s.text))
         if flat.lstrip().startswith(('using', 'typedef', 'static_assert', 'static', 'constexpr', 'const ')):
+            continue
+        # an import, or a name reserved to the compiler and CRT, is not a stand-in: renaming it changes the symbol
+        if re.search(r'__declspec\s*\(\s*dllimport\b', flat) or re.match(r'_[_A-Z]', s.name):
             continue
         if '=' in flat.split('(')[0] and 'extern' not in flat:
             continue
@@ -431,6 +434,20 @@ def owner_class_segment(root, ex):
     return None, None, []
 
 
+def standin_symbol(symbol, owner, new_owner, method, new_method):
+    """The decorated symbol of the stand-in's compared function, from the exemplar's, or None.
+
+    Handles a member of `owner` (`?method@owner@@...`) and its special members (`??0owner@@...`,
+    `??1owner@@...`, `??_Gowner@@...`). Later spellings of the owner (template arguments, which start
+    a new back-reference context) are renamed too, as the twin's source renames them."""
+    m = re.match(r'(\?\?(?:_[0-9A-Z]|[0-9A-Z])|\?%s@)%s@@(.*)\Z' % (re.escape(method), re.escape(owner)), symbol)
+    if not m:
+        return None
+    prefix = m.group(1) if m.group(1).startswith('??') else '?%s@' % new_method
+    rest = re.sub(r'(?<=[VUT@?$0-9])%s(?=@)|(?<=W4)%s(?=@)' % (re.escape(owner), re.escape(owner)), new_owner, m.group(2))
+    return prefix + new_owner + '@@' + rest
+
+
 def build_standin(root, ex, twin, keep, kept_text, pre, cpp_head, note):
     rva, new_hex = twin.rva, '%x' % twin.rva
     owner = S.simple_name(ex.owner)
@@ -503,7 +520,11 @@ def build_standin(root, ex, twin, keep, kept_text, pre, cpp_head, note):
             raise Unsupported('deleting-symbol-owner')
         cc.append('// CI hash: 0x%x %s' % (rva, '??_G' + new_owner + ex.deleting_symbol[4 + len(owner):]))
     elif ex.ci_hash:
-        cc.append('// CI hash: 0x%x %s' % (rva, ex.ci_hash.replace(ex.hex, new_hex)))
+        symbol = standin_symbol(ex.ci_hash, owner, new_owner, method, 'Function' + new_hex if plain else method)
+        if symbol:
+            cc.append('// CI hash: 0x%x %s' % (rva, symbol))
+        else:
+            twin.notes.append('no CI hash line: the stand-in symbol cannot be derived from %s' % ex.ci_hash)
     cpp_lines = ['#include "%s"' % h_name]
     for l in pre:
         m = re.match(r'#\s*include\s+"([^"]+)"', l)

@@ -82,6 +82,55 @@ std::uint32_t Widget::GetMode() const
 """
 
 
+IMPORTS_H = """// Source exposure: binary-analysis (synthetic).
+// Code origin: original stand-in.
+// Leaf111111: GUESS(low) STANDIN
+#pragma once
+
+extern "C" {
+void SyntheticBegin(int value);
+long _SyntheticIntrinsic(long volatile* value);
+}
+
+extern "C" __declspec(dllimport) void __stdcall SyntheticImport(void* handle);
+
+extern "C" {
+void SyntheticUnused(void);
+}
+
+using Count111111 = unsigned int;
+using Callback = void (*)(Count111111);
+
+struct Leaf111111
+{
+    void Run();
+    long volatile uses;
+    Callback callback;
+};
+"""
+IMPORTS_CPP = """// Source exposure: binary-analysis (synthetic).
+// Code origin: original stand-in.
+// 0x111111 Leaf111111::Run
+#include "Leaf111111.h"
+
+using Handle = void*;
+
+void Leaf111111::Run()
+{
+    Handle handle = this;
+    SyntheticBegin(static_cast<int>(_SyntheticIntrinsic(&uses)));
+    SyntheticImport(handle);
+    callback(1);
+}
+"""
+STANDIN_IMPORT_CPP = REAL_CPP.replace('''// helper_hash: GUESS(low)''', '''using Total = std::uint32_t;
+extern "C" __declspec(dllimport) Total __stdcall SyntheticTotal();
+extern "C" long _SyntheticIntrinsic(long value);
+
+// helper_hash: GUESS(low)''').replace('return mode + 5 + helper_hash;',
+                                     'return SyntheticTotal() + _SyntheticIntrinsic(mode) + helper_hash;')
+
+
 class SourceTests(unittest.TestCase):
     def test_segments_and_names(self):
         segs = S.segments(STAMPED_CPP.split('#include "Leaf111111.h"')[1])
@@ -94,6 +143,13 @@ class SourceTests(unittest.TestCase):
 
     def test_compared_lines(self):
         self.assertEqual(S.compared(STAMPED_CPP), [(0x111111, 'Leaf111111::~Leaf111111'), (0x222222, 'Other222222::Get')])
+
+    def test_using_and_linkage_declarations_are_named(self):
+        segs = S.segments('using Callback = void (*)(int);\nusing Id = std::uint32_t;\n'
+                          'extern "C" __declspec(dllimport) void __stdcall SyntheticImport(void*);\n'
+                          'extern "C" {\nvoid First(int);\nint Second;\n}')
+        self.assertEqual([S.provides(s) for s in segs],
+                         [['Callback'], ['Id'], ['SyntheticImport'], ['First', 'Second']])
 
     def test_rename_identifiers_whole_words(self):
         self.assertEqual(S.rename_identifiers('Widget WidgetX Widget::f', {'Widget': 'Owner1'}), 'Owner1 WidgetX Owner1::f')
@@ -148,6 +204,51 @@ class UnitTests(unittest.TestCase):
         twin = U.build(tmp.name, ex, 0x444444)
         self.assertIn('// CI hash: 0x444444 ??_GLeaf444444@@UEAAPEAXI@Z', twin.files[twin.stem + '.cpp'])
         self.assertIn('Leaf444444::~Leaf444444()', twin.files[twin.stem + '.cpp'])
+
+    def test_stamped_header_keeps_the_imported_declarations_and_aliases_it_uses(self):
+        tmp = self.fixture({'unmapped/Leaf111111.h': IMPORTS_H, 'unmapped/Leaf111111.cpp': IMPORTS_CPP})
+        twin = U.build(tmp.name, U.load_exemplar(tmp.name, 0x111111, 'unmapped/Leaf111111'), 0x444444)
+        header, cpp = twin.files['unmapped/Leaf444444.h'], twin.files['unmapped/Leaf444444.cpp']
+        for text in ('void SyntheticBegin(int value);', 'long _SyntheticIntrinsic(long volatile* value);',
+                     'extern "C" __declspec(dllimport) void __stdcall SyntheticImport(void* handle);',
+                     'using Count444444 = unsigned int;', 'using Callback = void (*)(Count444444);'):
+            self.assertIn(text, header)
+        self.assertNotIn('SyntheticUnused', header)
+        self.assertIn('using Handle = void*;', cpp)
+
+    def test_standin_keeps_aliases_and_does_not_rename_imports(self):
+        tmp = self.fixture({'unmapped/Widget.h': REAL_H, 'unmapped/Widget.cpp': STANDIN_IMPORT_CPP})
+        twin = U.build(tmp.name, U.load_exemplar(tmp.name, 0x333333, 'unmapped/Widget'), 0x555555)
+        cpp = twin.files['unmapped/Owner555555.cpp']
+        for text in ('using Total = std::uint32_t;', '__stdcall SyntheticTotal();', 'long _SyntheticIntrinsic(long value);',
+                     'return SyntheticTotal() + _SyntheticIntrinsic(mode) + helper_hash_555555;'):
+            self.assertIn(text, cpp)
+        self.assertNotIn('__declspec_555555', cpp)
+
+    def test_standin_ci_hash_names_the_standin(self):
+        cpp = REAL_CPP.replace('// 0x333333 Widget::GetMode\n',
+                               '// 0x333333 Widget::GetMode\n// CI hash: 0x333333 ?GetMode@Widget@@QEBAIXZ\n')
+        tmp = self.fixture({'unmapped/Widget.h': REAL_H, 'unmapped/Widget.cpp': cpp})
+        twin = U.build(tmp.name, U.load_exemplar(tmp.name, 0x333333, 'unmapped/Widget'), 0x555555)
+        self.assertIn('// CI hash: 0x555555 ?Function555555@Owner555555@@QEBAIXZ\n', twin.files[twin.stem + '.cpp'])
+
+    def test_standin_symbol_forms(self):
+        def symbol(text, method, new_method):
+            return U.standin_symbol(text, 'Widget', 'Owner5', method, new_method)
+        self.assertEqual(symbol('?Draw@Widget@@UEAAXXZ', 'Draw', 'Draw'), '?Draw@Owner5@@UEAAXXZ')
+        self.assertEqual(symbol('??1Widget@@UEAA@XZ', '~Widget', '~Owner5'), '??1Owner5@@UEAA@XZ')
+        self.assertEqual(symbol('??0Widget@@QEAA@AEBV0@@Z', 'Widget', 'Owner5'), '??0Owner5@@QEAA@AEBV0@@Z')
+        self.assertEqual(symbol('?Add@Widget@@QEAAXPEAV?$List@VWidget@@@@PEAVBigWidget@@@Z', 'Add', 'Function5'),
+                         '?Function5@Owner5@@QEAAXPEAV?$List@VOwner5@@@@PEAVBigWidget@@@Z')
+        self.assertIsNone(symbol('?Other@Gadget@@QEAAXXZ', 'Other', 'Function5'))
+
+    def test_standin_without_a_derivable_symbol_writes_no_ci_hash(self):
+        cpp = REAL_CPP.replace('// 0x333333 Widget::GetMode\n',
+                               '// 0x333333 Widget::GetMode\n// CI hash: 0x333333 SyntheticPlainName\n')
+        tmp = self.fixture({'unmapped/Widget.h': REAL_H, 'unmapped/Widget.cpp': cpp})
+        twin = U.build(tmp.name, U.load_exemplar(tmp.name, 0x333333, 'unmapped/Widget'), 0x555555)
+        self.assertNotIn('CI hash', twin.files[twin.stem + '.cpp'])
+        self.assertTrue(any(n.startswith('no CI hash line') for n in twin.notes))
 
     def test_constants_substitute_in_the_function_only(self):
         tmp = self.fixture({'unmapped/Widget.h': REAL_H, 'unmapped/Widget.cpp': REAL_CPP})
