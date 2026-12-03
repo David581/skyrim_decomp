@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x3f9190",
+  "records": [
+    {
+      "category": "eh-frame",
+      "tried": [
+        "Plain destructor storing the vtable then calling the setter with null (rule 46): 34 bytes, the call became a tail jump.",
+        "One destructor-bearing holder local (rule 46): bytes, EH FuncInfo.max_state differs.",
+        "Same holder with the callee marked noexcept (rule 13): back to a tail jump, 34 bytes.",
+        "Two chained holder locals (rules 13, 67): bytes, max_state still differs.",
+        "Single reference-holder local around the null-data call (rule all 36 bytes match, but the exception-state count differs.",
+        "Plain call with null and no holder: 34 bytes, no exception-state store, so no match.",
+        "Marked the holder's release callee noexcept: the frame was dropped again and the function came out 34 bytes.",
+        "Member holder at offset 8 with an empty inline destructor, plain setter call with null: frame dropped, tail jump, 34 bytes."
+      ],
+      "still_differs": "All 36 code bytes match with any holder whose cleanup is dropped at compile time, either a named local or a temporary, and including derived and constructed forms. Only the exception table's maximum state differs. A member with an empty destructor drops the frame entirely. The report never shows the target's count.",
+      "suspected_cause": "The target likely needs a state count none of these single or chained holder shapes give. The next drafter needs to read the target's count first, for example from a diagnostics output, before drafting another variant.",
+      "model": "claude-haiku-5-5+claude-sonnet-5-5+claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

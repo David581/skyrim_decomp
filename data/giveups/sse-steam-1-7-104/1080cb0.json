@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x1080cb0",
+  "records": [
+    {
+      "category": "eh-frame",
+      "tried": [
+        "Destructor with vptr store and call with flag 0, CI hash for plain destructor: 34 of 36 bytes; the final call became a tail jump.",
+        "Same, plus an empty local scope object before the call (rule 46): still 34 bytes, still a tail jump.",
+        "Used the callee's result in a comparison (rule 46); the final call stayed a tail jump and the size stayed 34.",
+        "Added a local guard with an empty destructor (rule 46); the compiler dropped it and the output was unchanged.",
+        "Destructor marked noexcept explicitly (rule 67 idea): no change, still 34 bytes and a tail jump.",
+        "Polymorphic base with an empty inline virtual destructor (rule the exception state and padding appear, but the base vtable store is added (52 bytes).",
+        "Member object with an empty user-provided destructor (rule 67): the state is dropped, 34 bytes and a tail jump.",
+        "Non-polymorphic base with an empty user-provided destructor (rule 67): the state is dropped, 34 bytes."
+      ],
+      "still_differs": "The target has one exception state covering the cleanup call, with an unwind action that calls nothing, and nothing runs after the call on the normal path. Candidates either have no state (tail jump, 2 bytes short) or keep the state only when a base destructor stores its own vtable afterwards.",
+      "suspected_cause": "The class probably has a base or member whose destruction does work only on the unwind path, such as a base vtable reset that this compiler drops on the normal path. No stand-in I tried reproduces that, so the real base set of the Havok class is needed.",
+      "model": "claude-haiku-5-5+claude-sonnet-5-5+claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}
