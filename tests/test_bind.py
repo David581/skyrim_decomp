@@ -4,6 +4,7 @@ import json
 from pathlib import Path
 import sys
 import os
+import struct
 import shutil
 import tempfile
 from types import SimpleNamespace
@@ -633,6 +634,8 @@ class OverloadAndOrderTests(unittest.TestCase):
 class FuncletTests(unittest.TestCase):
     """References made only from funclets, on the synthetic catch unit (catch$0 and dtor$0)."""
 
+    ip_map = True
+
     def setUp(self):
         self.tmp = tempfile.TemporaryDirectory()
         self.root = Path(self.tmp.name)
@@ -643,6 +646,11 @@ class FuncletTests(unittest.TestCase):
         x = next(i for i, sec in enumerate(unit.sections, 1) if sec[0] == '.text$x')
         unit.sections[x - 1][2] = [(o, DTOR if o == 0x29 else sym, k) for o, sym, k in unit.sections[x - 1][2]]
         unit.external(DTOR)
+        if not self.ip_map:
+            # FuncInfo with nIPMapEntries 0 and no `$ip2state`: only the unwind info names it.
+            number = next(s for s in unit.symbols if s[0] == '$cppxdata$SyntheticCatch')[2]
+            struct.pack_into('<I', unit.sections[number - 1][1], 0x14, 0)
+            unit.sections[number - 1][2] = [r for r in unit.sections[number - 1][2] if r[0] != 0x18]
         self.unit = unit
         self.externals = fx.image_externals(**{DTOR: DTOR_RVA})
         self.image = unit.link(self.externals)
@@ -796,6 +804,20 @@ class FuncletTests(unittest.TestCase):
         got = {r['symbol']: r['how'] for r in report['references']}
         self.assertEqual(got[fx.CALLEE], 'position')
         self.assertEqual(got[DTOR], 'object lifetime position')
+
+
+class NoIpMapFuncletTests(FuncletTests):
+    """The same funclet rules when the FuncInfo has no IP-to-state map."""
+
+    ip_map = False
+
+    def test_another_functions_unwind_info_does_not_claim_the_funcinfo(self):
+        obj = bind.CoffObject(self.unit.coff())
+        funcinfo = next(s for s in obj.symbols.values() if s.name == '$cppxdata$SyntheticCatch')
+        defined = bind.defined_functions(obj)
+        self.assertTrue(bind._reaches(obj, funcinfo, defined[fx.CATCH_FUNCTION]))
+        other = next(i for i, sec in enumerate(self.unit.sections, 1) if sec[0] == '.data$r')
+        self.assertFalse(bind._reaches(obj, funcinfo, other))
 
 
 class PublicMapBindTests(BindTests):

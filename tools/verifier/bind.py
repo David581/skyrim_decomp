@@ -130,7 +130,8 @@ import sys
 HERE = Path(__file__).resolve().parent
 REPO = HERE.parents[1]
 sys.path.insert(0, str(REPO / 'tools'))
-from pecoff import CoffObject, PeImage, Reject, SCN_CNT_CODE, STORAGE_EXTERNAL, SYM_UNDEFINED  # noqa: E402
+from pecoff import (CoffObject, PeImage, Reject, SCN_CNT_CODE, STORAGE_EXTERNAL, SYM_UNDEFINED,  # noqa: E402
+                    UNW_FLAG_EHANDLER, UNW_FLAG_UHANDLER, unwind_header)
 import local_load  # noqa: E402
 import symbol_map as symbol_maps  # noqa: E402
 
@@ -348,13 +349,44 @@ def unwind_actions(obj, section):
 
 
 def _reaches(obj, cppxdata, section):
-    """Whether the FuncInfo `cppxdata` belongs to the function in `section` (its IP map starts there)."""
+    """Whether the FuncInfo `cppxdata` belongs to the function in `section`: its IP map starts there,
+    or, for a FuncInfo without one (nIPMapEntries 0, so no `$ip2state`), the handler data of the
+    function's own unwind info names it."""
     info = obj.section(cppxdata.section)
     rels = {r.offset: obj.symbols[r.symbol] for r in info.relocs}
     ipmap = rels.get(cppxdata.value + 24)
-    if ipmap is None or ipmap.section <= 0:
+    if ipmap is None:
+        return _handler_data_names(obj, section, cppxdata)
+    if ipmap.section <= 0:
         return False
     return any(obj.symbols[r.symbol].section == section for r in obj.section(ipmap.section).relocs)
+
+
+def _handler_data_names(obj, section, target):
+    """Whether the handler data of an unwind info of the function in `section` refers to `target`."""
+    for pdata in obj.sections:
+        if not pdata.name.startswith('.pdata') or pdata.data is None:
+            continue
+        rels = {r.offset: obj.symbols[r.symbol] for r in pdata.relocs}
+        for base, begin in rels.items():
+            unwind = rels.get(base + 8)
+            if base % 12 or begin.section != section or unwind is None or unwind.section <= 0:
+                continue
+            xdata = obj.section(unwind.section)
+            try:
+                at = unwind.value + struct.unpack_from('<I', pdata.data, base + 8)[0]
+                flags, length = unwind_header(xdata.data[at:at + 4], 'unwind info')
+                if not flags & (UNW_FLAG_EHANDLER | UNW_FLAG_UHANDLER):
+                    continue
+                field = at + length + 4  # after the handler RVA
+                addend = struct.unpack_from('<I', xdata.data, field)[0]
+            except (Reject, struct.error, TypeError):
+                continue
+            for rel in xdata.relocs:
+                symbol = obj.symbols[rel.symbol]
+                if rel.offset == field and (symbol.section, symbol.value + addend) == (target.section, target.value):
+                    return True
+    return False
 
 
 def lifetime_calls(repo, fn):
