@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x41cd30",
+  "records": [
+    {
+      "category": "other",
+      "tried": [
+        "Ternary of exterior multiplier times max distance or max distance: the max-distance load hoisted above the branch, 70 of 80 long.",
+        "if/else assigning the same expressions: same.",
+        "Settings modelled as setting objects read through an inline float getter: same, two references unbound.",
+        "Default to max, then overwrite in the exterior branch: same."
+      ],
+      "still_differs": "The target loads the max-distance setting separately in each branch, the multiplier first in the exterior branch. The candidate loads it once before the test and multiplies conditionally, ten bytes shorter. The flying checks and final multiply match.",
+      "suspected_cause": "An unknown spelling stops the compiler treating the two loads as one value.",
+      "best_similarity": 55.0,
+      "similarity_basis": "aligned_matching_bytes 44/80 alone, 60/80 in task",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/41cd30.cpp"
+      }
+    }
+  ]
+}

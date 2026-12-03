@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x2c4c60",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Nested ifs on record type and id: shared tail, size mismatch.",
+        "Two inline helpers with returns: same.",
+        "Switch on the id: worse."
+      ],
+      "still_differs": "The target keeps the record type and the id in two different registers, so its two range tests are separate. The candidate uses one register for both and the compiler merges the shared range test, seven bytes shorter.",
+      "suspected_cause": "Register choice for the two record fields; the source shape is unknown.",
+      "best_similarity": 35.1,
+      "similarity_basis": "aligned_matching_bytes 27/77 alone, 32/77 in task",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/2c4c60.cpp"
+      }
+    }
+  ]
+}

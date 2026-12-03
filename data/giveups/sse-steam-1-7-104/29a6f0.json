@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x29a6f0",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "Range loop with break and a found pointer: the pointer folded away, 20 bytes short.",
+        "Found pointer initialised before the empty check: same.",
+        "Find helper returning a pointer or null: same."
+      ],
+      "still_differs": "The target zeroes the result pointer before the loop, sets it only on a match and tests it for null after the loop. The candidate returns straight from the match and drops the null test.",
+      "suspected_cause": "A find idiom that keeps the result live, such as an iterator compared against the end; not found.",
+      "best_similarity": 38.6,
+      "similarity_basis": "aligned_matching_bytes 32/83",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/29a6f0.cpp"
+      }
+    }
+  ]
+}

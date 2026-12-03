@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x2aaf00",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Direct three-level index of the percents table: 94 bytes long, one short.",
+        "Reference to the quadrant row, then two indexes: same.",
+        "Inline per-percent accessor taking quadrant, vertex and layer: same.",
+        "Inline accessor returning the quadrant row or null, checked after the bounds checks: 101 bytes."
+      ],
+      "still_differs": "The target copies the vertex argument to a scratch register at entry, keeps the data pointer in the vertex register, and adds the table base to the quadrant row product before adding the vertex, one byte longer. The candidate copies the layer instead and adds the base to the vertex first.",
+      "suspected_cause": "Allocator and reassociation choice driven by an unknown spelling of the index expression.",
+      "best_similarity": 48.4,
+      "similarity_basis": "aligned_matching_bytes 46/95 alone, 54/95 in task",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/2aaf00.cpp"
+      }
+    }
+  ]
+}

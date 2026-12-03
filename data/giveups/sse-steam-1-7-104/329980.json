@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x329980",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "Early return of 4000 on the flag bits, then the clamp: the 4000 exit laid out first, 40 of 76.",
+        "Flag test as an if block with a result local preset to 10000, assigned if the total is at most 10000: a conditional move at the clamp, 69 of 76.",
+        "Same if block with an early return of 10000: the null-parent path changed, 51 of 76.",
+        "Result preset to 4000 then 10000 with an early return of the total: 32 of 76."
+      ],
+      "still_differs": "At the 10000 cap the target branches: above the cap it jumps to the shared epilogue of the 4000 exit with 10000 already in the return register, otherwise it returns the total. The candidate uses a conditional move and its own epilogue, one byte shorter.",
+      "suspected_cause": "The known null-parent ternary wall; cookbook rules 43 and 76 list this function.",
+      "best_similarity": 90.8,
+      "similarity_basis": "aligned_matching_bytes 69/76",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/329980.cpp"
+      }
+    }
+  ]
+}

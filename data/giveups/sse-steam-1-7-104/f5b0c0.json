@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xf5b0c0",
+  "records": [
+    {
+      "category": "eh-frame",
+      "tried": [
+        "Plain call freeing the first member: size mismatch, the candidate has no exception-handling frame.",
+        "try with catch-all around the call: every code byte matched but the handler table's maximum state differs; reverted, the catch has no evidence."
+      ],
+      "still_differs": "The target has an unwind-help slot and a handler table although no cleanup appears to need them. A plain body has no exception state at all, and a catch-all adds one state too many.",
+      "suspected_cause": "Cookbook rule 13 shape: exception state kept after its cleanup was removed; the source construct is unknown.",
+      "best_similarity": 11.1,
+      "similarity_basis": "aligned_matching_bytes 3/27",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/f5b0c0.cpp"
+      }
+    }
+  ]
+}

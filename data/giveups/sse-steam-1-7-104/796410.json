@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x796410",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Void slot and void method with a plain if and call: no tail call, 55 of 66 aligned.",
+        "Slot returning bool, method still void: no change.",
+        "Compared method made virtual: no change.",
+        "Returning the slot call from a void method: no change.",
+        "Template QueryInterface helper with an if-init: no change.",
+        "Method and slot both returning bool, return the call else false: tail jump appears, same length, bytes differ after the null test."
+      ],
+      "still_differs": "Length and tail jump now match. The target moves the returned interface pointer into the first-argument register before the null test and reads its virtual table into the return register; the candidate tests first and reads the table into the second-argument register after the test.",
+      "suspected_cause": "The order of the pointer move relative to the null test; a ternary return of the call or false is untried.",
+      "best_similarity": 74.2,
+      "similarity_basis": "aligned_matching_bytes 49/66 alone, 54/66 in task",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/796410.cpp"
+      }
+    }
+  ]
+}

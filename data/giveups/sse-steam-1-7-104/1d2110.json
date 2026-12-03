@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x1d2110",
+  "records": [
+    {
+      "category": "other",
+      "tried": [
+        "Struct copy of two 32-bit fields: a 64-bit integer move.",
+        "Members wrapped in an enumeration-style struct: same.",
+        "Field-by-field copy: two 32-bit moves, worse.",
+        "enum class members: 64-bit integer move."
+      ],
+      "still_differs": "The target copies the 8-byte biped model record through a vector register as a 64-bit scalar; every candidate copies it through a general-purpose register. Everything else matches.",
+      "suspected_cause": "The member type differs from the community declaration (perhaps a floating or vector-typed member) or the copy construct differs; unknown.",
+      "best_similarity": 70.8,
+      "similarity_basis": "aligned_matching_bytes 46/65 alone, 53/65 in task",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/1d2110.cpp"
+      }
+    }
+  ]
+}

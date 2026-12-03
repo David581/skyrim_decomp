@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x674f90",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Nested if with separate day-stamp globals: size mismatch.",
+        "Struct-held stamp with an inline getter: same.",
+        "Early-return form: same."
+      ],
+      "still_differs": "At entry the target copies this into a second register and builds the current day stamp in another one, then clears the stamp through the copy. The candidate keeps this in its incoming register, so it is one instruction shorter.",
+      "suspected_cause": "An unknown inline helper or call shape for the day-stamp computation.",
+      "best_similarity": 18.8,
+      "similarity_basis": "aligned_matching_bytes 15/80 alone, 22/80 in task",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/674f90.cpp"
+      }
+    }
+  ]
+}

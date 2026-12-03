@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x6bdec0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Ternary pointer select with the lane sum added as y plus x then z: pointer and result land in different registers than the target.",
+        "Lane sum added as x plus y then z: an extra register copy, worse.",
+        "if/else pointer select: same as the ternary.",
+        "Struct holding the vector with an inline squared-length helper, chosen by const reference: identical to the first spelling."
+      ],
+      "still_differs": "Control flow agrees; the candidate is two bytes shorter. The target keeps the vector pointer and the partial sum in different registers than the candidate and copies the sum into the return register at the end; the candidate builds the sum directly in the return register.",
+      "suspected_cause": "The original wraps the result in a return type or helper that changes register assignment; not found.",
+      "best_similarity": 9.9,
+      "similarity_basis": "aligned_matching_bytes 7/71",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/6bdec0.cpp"
+      }
+    }
+  ]
+}

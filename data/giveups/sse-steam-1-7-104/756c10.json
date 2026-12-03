@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x756c10",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "Negated AND of the three flag bits passed as the argument: a set-on-equal, no branch.",
+        "if any flag set pass false else true: branch polarity inverted.",
+        "if no flag set pass true else false: same.",
+        "Early return form: same."
+      ],
+      "still_differs": "The target branches to the call with true when the flag mask is zero and falls through to the call with false. The candidate does the reverse; the two tail-call blocks are swapped.",
+      "suspected_cause": "The original condition or helper shape decides block order; not found.",
+      "best_similarity": 91.2,
+      "similarity_basis": "aligned_matching_bytes 62/68",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/756c10.cpp"
+      }
+    }
+  ]
+}

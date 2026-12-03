@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x6eb430",
+  "records": [
+    {
+      "category": "other",
+      "tried": [
+        "Inline Clear (free the data if present, size zero) then two null stores: alignment padding before the cold exit, 107 bytes long.",
+        "Range-for over the hands array: became a block fill, 93 bytes, 26 of 95 aligned.",
+        "Index loop over the hands: same as the first version.",
+        "Allocator base with a QData accessor, like the merged BSImagespaceShader array: same padding."
+      ],
+      "still_differs": "Every instruction matches. The candidate adds twelve bytes of alignment padding before the duplicated array-empty exit block, which shifts that block's offsets.",
+      "suspected_cause": "Block alignment chosen for a tail-duplicated exit; the source shape that avoids it is unknown.",
+      "best_similarity": 92.6,
+      "similarity_basis": "aligned_matching_bytes 88/95 alone, 93/95 in task",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/6eb430.cpp"
+      }
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xf0a720",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Early return of -1, then a ternary: the constant is duplicated.",
+        "Result variable with nested ifs: single exit, registers swapped.",
+        "Early return, then resetting the index: constant not shared.",
+        "Result variable with an early return: registers swapped."
+      ],
+      "still_differs": "The target loads -1 into a register at entry and uses it both for the out-of-range return and in a conditional move on the index. The candidates either rematerialise the constant or swap the pointer and member registers.",
+      "suspected_cause": "The original names the invalid index once, as a local or constant, in a shape not found.",
+      "best_similarity": 21.3,
+      "similarity_basis": "aligned_matching_bytes 16/75",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/f0a720.cpp"
+      }
+    }
+  ]
+}

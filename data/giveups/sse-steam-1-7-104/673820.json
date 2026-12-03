@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x673820",
+  "records": [
+    {
+      "category": "inline-set",
+      "tried": [
+        "Direct shift and mask of the race flags: folded into a memory bit test.",
+        "Cookbook rule 16 TestBit helper returning bool with a not-equal-zero compare: shift kept, but a test instead of a mask.",
+        "Same helper returning the masked value without the compare: same.",
+        "Helper returning a 32-bit value: folded back into a memory bit test."
+      ],
+      "still_differs": "The target loads the race flags, shifts right by nine, then masks with one, which sets the branch flags. The candidate does the same load and shift but tests with one instead of masking: one differing instruction.",
+      "suspected_cause": "The engine's bit accessor returns its value in a form that keeps the mask, perhaps a bool stored and reloaded; not found.",
+      "best_similarity": 80.0,
+      "similarity_basis": "aligned_matching_bytes 72/90 alone, 88/90 in task",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/673820.cpp"
+      }
+    }
+  ]
+}

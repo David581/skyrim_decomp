@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x6ff0e0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "32-bit for loop from the procedure type down to zero: pointer strength-reduced with a not-equal exit, 37 bytes long.",
+        "64-bit index for loop returning the index cast to int: single counter, 37 bytes long.",
+        "For loop with a separate 32-bit result decremented beside a 64-bit index: counters swapped, extra copy at the found exit, 42 bytes.",
+        "Do-while with a 32-bit type and a 64-bit index copy (cookbook rule 44): the same swap, 42 bytes."
+      ],
+      "still_differs": "The target keeps two counters, a 32-bit result in the return register and a 64-bit index in another register, each decremented. The best version has one 64-bit counter and is two bytes shorter; the two-counter versions put the roles in the other registers and add a copy before the found return.",
+      "suspected_cause": "The allocator ranks the result and index counters the other way round; cookbook rules 12 and 44 list this function as unsolved.",
+      "best_similarity": 28.2,
+      "similarity_basis": "aligned_matching_bytes 11/39",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/6ff0e0.cpp"
+      }
+    }
+  ]
+}

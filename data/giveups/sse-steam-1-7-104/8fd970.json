@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x8fd970",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Field stores in each branch: loads and stores interleaved.",
+        "Point constructor assignment: stack temporary, worse.",
+        "Locals assigned x, y, z and x, z, y: registers follow assignment order.",
+        "Locals assigned z, y, x: registers right, load order wrong.",
+        "Per-component ternaries: worse."
+      ],
+      "still_differs": "The target loads x, then z, then y (address order) into three registers in a fixed pattern. The best candidate has the same register assignment but loads z, then y, then x; only the order of the three loads differs, in both branches.",
+      "suspected_cause": "Load order follows source order while register numbers follow another order, likely the order of later use; the exact shape was not found.",
+      "best_similarity": 49.4,
+      "similarity_basis": "aligned_matching_bytes 39/79",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/8fd970.cpp"
+      }
+    }
+  ]
+}
