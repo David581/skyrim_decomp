@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x86e340",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Plain for loop with a thread local, returning it on match. 43 bytes, matching. No cookbook rule consulted.",
+        "Returning the array element read directly in the loop. Same 43 bytes, same 16 matching. Closest to the scratch-register rule, not verified.",
+        "Index kept outside a while loop. Same 43 bytes, same 16 matching. No rule identified.",
+        "Count copied to a local before the for loop. Same 43 bytes, same 16 matching. No rule identified.",
+        "Early return inside a for loop using a count local; the compiler put the index in the accumulator register and added a nop plus a separate found-exit (43 b...",
+        "Same loop re-reading the members each iteration, and a do-while behind a nonzero-count test; both gave the same 43-byte shape.",
+        "A result local assigned from the array element then returned, and a while loop with a separate increment; no change in the output."
+      ],
+      "still_differs": "The target keeps the loop index in a scratch register and the loaded element in the return register, so the found path jumps straight to the final return. The candidate puts the index in the return register, adds a nop, and ends with a separate block that moves the element into the return register.",
+      "suspected_cause": "The original probably indexes through a different element or index type, such as a 64-bit index or an inline array accessor, or the function was built with another compiler.",
+      "model": "claude-haiku-5-5+claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}
