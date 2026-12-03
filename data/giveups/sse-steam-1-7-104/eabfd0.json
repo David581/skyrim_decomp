@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xeabfd0",
+  "records": [
+    {
+      "category": "inline-set",
+      "tried": [
+        "Null check, memset of the whole block (0x94 bytes), then store 0 to the first field. Gave 42 bytes vs 38; memset moved to offset 4 with size 0x90.",
+        "Pointer to the first field taken before memset, memset cast to void*, store through the pointer. Same 42 bytes; no change.",
+        "Rule 63: zero-filled the whole 0x94-byte block, then stored zero to the first field. The compiler dropped the overwritten first 4 bytes from the fill, so t...",
+        "Declared the first field as a 32-bit bit-field. The output was unchanged, 42 bytes.",
+        "Filled through a local alias pointer with a separate whole-block type, then stored the field. The output was unchanged, 42 bytes."
+      ],
+      "still_differs": "The target fills the full 0x94 bytes from the object start, with the object pointer saved after the size is loaded. It then stores zero to the first field. The candidate shrinks the fill to start at offset 4 and length 0x90, so it is 4 bytes longer, and its instruction order differs.",
+      "suspected_cause": "The original probably keeps the final store from being treated as dead, for example through another inlined helper or a different field type. I could not find a plain spelling that does that.",
+      "model": "claude-haiku-5-5+claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x275ac0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Plain null-checked virtual tail call, no rule: bytes; vtable load lands in the wrong scratch register.",
+        "Rule 55, early-return null check: worse; mismatch moves to the call-target load.",
+        "Rule 61, null test in an inline static accessor: same mismatch as the first try.",
+        "Early test with if-then-return; the target copies the object pointer into the argument register before the null test and loads the vtable through the old r...",
+        "Ternary with the null case first (rule 47): the argument copy came out right, but the default-label block was placed ahead of the virtual jump, which is sw...",
+        "Ternary with the non-null case first, and a single result local (rule 34): both gave the same layout as the first try, 28 of 40 bytes aligned.",
+        "Form-type parameter passed to a factory lookup, plain if then virtual call: vtable load still in another scratch register.",
+        "Same body under the VS 2015 compiler recipe: identical code bytes, recipe line removed."
+      ],
+      "still_differs": "The target copies the returned factory pointer into the argument register before the null test and loads the vtable through the original return register. Every candidate tests first, loads the vtable into a different scratch register, then copies the pointer.",
+      "suspected_cause": "The pointer probably goes through a conversion or an inline accessor that creates a separate value before the test (for example, the lookup returns a derived factory type that is converted to its base), which a plain base-pointer local does not reproduce.",
+      "model": "claude-haiku-5-5+claude-sonnet-5-5+claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

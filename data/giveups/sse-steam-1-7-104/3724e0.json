@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x3724e0",
+  "records": [
+    {
+      "category": "other",
+      "tried": [
+        "No compare run: every draft must pass a fixed text argument to the logging callee, and writing that text is forbidden, so no honest draft exists yet.",
+        "No new compare: the only matching draft passes the message text copied from the image, and the lint and reviewer block that."
+      ],
+      "still_differs": "Only the text argument to the logging call. The logic, the flag store on the global object and the true return all matched earlier, but only with the copied text.",
+      "suspected_cause": "The original source passes a fixed message literal to the console log function, and the rules forbid writing that text from the image.",
+      "model": "claude-haiku-5-5+claude-sonnet-5-5+claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}
