@@ -2,6 +2,7 @@
 // Code origin: original reconstruction written from the pinned image listing.
 // SPDX-License-Identifier: CC0-1.0
 // 0x1282ba0 Obj1282ba0::`scalar deleting destructor'
+// CI hash: 0x1282ba0 ??_GObj1282ba0@@UEAAPEAXI@Z
 // Adapted bodies: none.
 #include "Obj1282ba0.h"
 

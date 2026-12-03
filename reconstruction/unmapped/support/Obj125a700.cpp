@@ -2,14 +2,12 @@
 // Code origin: original reconstruction written from the pinned image listing.
 // SPDX-License-Identifier: CC0-1.0
 // 0x125a700 Obj125a700::Function125a700
+// CI hash: 0x125a700 ?Function125a700@Obj125a700@@QEBA?AV?$Holder125a700@VBase125a700@@@@XZ
 // Adapted bodies: none.
 #include "Obj125a700.h"
 
-#include <utility>
-
-// Makes a holder from the source member and moves it out of the helper's temporary to the
-// caller, rather than building it in place.
-Holder125a700 Obj125a700::Function125a700() const
+// Makes an item from the source member and hands it to the caller as a holder of its base.
+Holder125a700<Base125a700> Obj125a700::Function125a700() const
 {
-    return std::move(Make125a700(source));
+    return Make125a700(source);
 }
