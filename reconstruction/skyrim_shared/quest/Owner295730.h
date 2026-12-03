@@ -1,24 +1,20 @@
-// Source exposure: mixed (community headers and the pinned image).
-// Code origin: existing unit plus original reconstruction of Function3ab500. Stamped as a twin of matched 0x3ab280 (skyrim_shared/quest/BGSSceneActionDialogue): source copied, names replaced by placeholders.
-// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
+// Source exposure: binary-analysis
+// Code origin: Stamped as a twin of matched 0x3ab280 (skyrim_shared/quest/BGSSceneActionDialogue); the stand-in declares its own layout so the field the function reads is a named member at its offset.
 // EmotionType: GUESS(low)
-// Owner295730: GUESS(low) STANDIN
-// GetType, GetEmotionType, GetEmotionValue, Loops, FacesTarget, Unk_0B, BGSSceneActionBase, Function3ab500: GUESS(low) STANDIN
+// Owner295730, GetEmotionType, emotion: GUESS(low) STANDIN; original owner is unknown
 #pragma once
+#include <cstddef>
+#include <cstdint>
 #include "BGSSceneActionDialogue.h"
 
-class Owner295730 : public BGSSceneActionBase
+class Owner295730
 {
 public:
-    Owner295730();
-    enum class Type : std::uint32_t {};
-    virtual Type GetType() const;
-    virtual EmotionType GetEmotionType() const;
-    virtual std::uint32_t GetEmotionValue() const;
-    virtual bool Loops() const;
-    virtual bool FacesTarget() const;
-    virtual void Unk_0B();
-    virtual ~Owner295730() {}
-    void Function3ab500();
+    virtual EmotionType GetEmotionType() const;  // compared: 0x295730
+
+    std::uint8_t pad08[0x30];  // 08, not read here
+    EmotionType emotion;       // 38
+    std::uint32_t pad3C;       // 3C
 };
+static_assert(offsetof(Owner295730, emotion) == 0x38, "Owner295730::emotion offset");
 static_assert(sizeof(Owner295730) == 0x40, "Owner295730 size");
