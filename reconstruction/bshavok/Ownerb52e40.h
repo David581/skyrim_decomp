@@ -7,6 +7,6 @@
 class Ownerb52e40
 {
 public:
-    static std::uint64_t Functionb52e40();  // 0xaaa520
+    static std::uint64_t Functionb52e40();  // 0xb52e40
 };
 

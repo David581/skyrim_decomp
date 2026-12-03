@@ -11,6 +11,6 @@ public:
     std::uint8_t unk00[0x60];  // 00
     void*        unk60;        // 60
 
-    void* Function112f140();    // 0xaaa4a0
+    void* Function112f140();    // 0x112f140
 };
 static_assert(offsetof(Owner112f140, unk60) == 0x60, "Owner112f140::unk60 offset");

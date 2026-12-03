@@ -7,6 +7,6 @@
 class Ownerc2cce0
 {
 public:
-    static std::uint64_t Functionc2cce0();  // 0xaaa520
+    static std::uint64_t Functionc2cce0();  // 0xc2cce0
 };
 

@@ -7,6 +7,6 @@
 class Ownerb9c8d0
 {
 public:
-    static std::uint64_t Functionb9c8d0();  // 0xaaa520
+    static std::uint64_t Functionb9c8d0();  // 0xb9c8d0
 };
 

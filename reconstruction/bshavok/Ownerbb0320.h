@@ -7,6 +7,6 @@
 class Ownerbb0320
 {
 public:
-    static std::uint64_t Functionbb0320();  // 0xaaa520
+    static std::uint64_t Functionbb0320();  // 0xbb0320
 };
 
