@@ -13483,6 +13483,7 @@ integrated source (`docs/verification.md`, "Stale acceptances and delta reviews"
 | - | `Function2d9100` (GUESS) | `sse-steam-1-7-104` / `0x2d9100` / 375 | - | - | mapped | - | - |
 | `skyrim_shared/world/TESObjectCELL_2b9710` | `TESObjectCELL::Function2da3b0` (GUESS) | `sse-steam-1-7-104` / `0x2da3b0` / 20 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x2da3b0.json` | matched | full | - |
 | - | `Function2da8d0` (GUESS) | `sse-steam-1-7-104` / `0x2da8d0` / 417 | - | - | mapped | - | - |
+| `skyrim_shared/world/TESObjectCELL_2daf50` | `TESObjectCELL::Function2daf50` (GUESS) | `sse-steam-1-7-104` / `0x2daf50` / 59 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x2daf50.json` | matched | full | - |
 | `skyrim_shared/world/TESObjectCELL_2b9710` | `TESObjectCELL::Function2db270` (GUESS) | `sse-steam-1-7-104` / `0x2db270` / 8 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x2db270.json` | matched | full | - |
 | `skyrim_shared/actors/Owner2db7a0` | `Function2db7a0` (GUESS) | `sse-steam-1-7-104` / `0x2db7a0` / 21 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x2db7a0.json` | matched | full | - |
 | `unmapped/wrappers/BSTArrayFindEraseOrdered` | `Function2dc170` (GUESS) | `sse-steam-1-7-104` / `0x2dc170` / 163 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x2dc170.json` | matched | full | - |

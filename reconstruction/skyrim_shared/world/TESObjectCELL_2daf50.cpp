@@ -5,17 +5,11 @@
 // Adapted bodies: none
 #include "TESObjectCELL_2daf50.h"
 
-// Runs one list operation on the reference list head under the reference-list lock, passing a
-// flag that starts cleared, then releases the lock.
+// Runs the visitor over every reference in the cell's reference set while holding the reference-list
+// lock. What the visitor does per reference is described at ReferenceVisit; the walker's result is unused.
 void TESObjectCELL::Function2daf50()
 {
     EnterReferenceListLock();
-    {
-        // The target ends in a tail jump to the lock release; the compiler only emits that when
-        // the flag's address has gone out of scope, so the flag gets its own block.
-        std::uint8_t  flag    = 0;
-        std::uint8_t* flagPtr = &flag;
-        Function2dbbe0(&refListHead, &flagPtr);
-    }
+    referenceTable.ForEach(ReferenceVisit());
     ExitReferenceListLock();
 }
