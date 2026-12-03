@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // TESRace, TESModel, GetModel, SetModel, model, BSFixedString, skeletonModels, SEX, kMale, kFemale, kTotal, BSFixedString::data: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // BSFixedString::HasValue: CRASHLOGGER_PDB(59818@2026.10.24)
-// TESRace::Function3e35f0, TESModel::Slot01..Slot03, TESModel::pad10, pad000: GUESS(low)
+// TESRace::Function3e35f0, TESModel::Slot01..Slot03, TESModel::pad10, pad000, HasModelPath: GUESS(low)
 #pragma once
 
 #include <cstdint>
@@ -29,6 +29,12 @@ public:
     BSFixedString model;  // 08
     std::uint8_t  pad10[0x18];
 };
+
+// Whether an optional model has a path set; an absent model has none.
+inline std::int32_t HasModelPath(const TESModel* a_model)
+{
+    return a_model ? a_model->model.HasValue() : 0;
+}
 
 enum class SEX : std::int32_t
 {

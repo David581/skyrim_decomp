@@ -12,7 +12,5 @@ std::int32_t TESRace::Function3e35f0(SEX a_sex) const
     if (!skeleton->model.HasValue()) {
         skeleton = &skeletonModels[static_cast<std::int32_t>(SEX::kMale)];
     }
-    // Both skeleton models are members, so the chosen one is never null; the image still tests it
-    // before use (a defensive check the compiled code keeps), and this line reproduces that test.
-    return skeleton ? skeleton->model.HasValue() : 0;
+    return HasModelPath(skeleton);
 }
