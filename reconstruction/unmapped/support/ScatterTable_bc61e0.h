@@ -2,31 +2,13 @@
 // Code origin: original reconstruction from the pinned image listing; names as labelled below. Twin of the local-pass exemplar 0xef54c0 (unmapped/support/ScatterTable_ef54c0): source copied, names replaced by placeholders.
 // SPDX-License-Identifier: CC0-1.0
 // BSFixedString: SYMBOLS(fo4-pdb) STANDIN
-// Instance, Deallocate: SYMBOLS(fo4-pdb) STANDIN
-// MemoryManager_bc61e0, EnsureInit, storage, BSFixedString_bc61e0, BSTScatterTableEntry_bc61e0, ScatterTable_bc61e0, DestroyValue, data, unk00, uiSize, uiFree, uiLastFree, pSentinel, unk18, pTable, Key, Value, pNext: GUESS(low)
+// MemoryManager_bc61e0, BSFixedString_bc61e0, BSTScatterTableEntry_bc61e0, ScatterTable_bc61e0, DestroyValue, data, unk00, uiSize, uiFree, uiLastFree, pSentinel, unk18, pTable, Key, Value, pNext: GUESS(low)
 #pragma once
 #include <cstddef>
 #include <cstdint>
+#include "../../bscore/MemoryManager.h"
 
-class MemoryManager_bc61e0
-{
-public:
-    static MemoryManager_bc61e0& Instance();
-    static void EnsureInit(void* a_storage, std::uint32_t* a_fence);
-    void Deallocate(void* a_ptr, bool a_aligned);
-
-    std::uint8_t storage[1160];
-};
-
-inline MemoryManager_bc61e0& MemoryManager_bc61e0::Instance()
-{
-    static char cbuffer[sizeof(MemoryManager_bc61e0)];
-    static std::uint32_t uiinitFence;
-    if (uiinitFence != 2) {
-        EnsureInit(cbuffer, &uiinitFence);
-    }
-    return *reinterpret_cast<MemoryManager_bc61e0*>(cbuffer);
-}
+using MemoryManager_bc61e0 = MemoryManager;
 
 struct BSFixedString_bc61e0
 {
