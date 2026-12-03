@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x148380",
+  "records": [
+    {
+      "category": "eh-frame",
+      "tried": [
+        "Plain member call then tail call through a pointer cast to the list type; candidate 31 bytes against 41 (frame and exception-state slot missing).",
+        "Same plus a local scope object with an empty inline destructor; still 31 bytes, the object was removed.",
+        "Same scope object with a noexcept(false) destructor; no change, still 31 bytes.",
+        "Empty scope guard with a destructor that may throw gave 31 bytes and no exception-state store (rule 13).",
+        "Guard destructor that calls an out-of-line release when a null pointer is non-null gave 51 bytes, with a destructor call the target lacks (rule 67).",
+        "Same guard with the release function marked noexcept gave 51 bytes, unchanged."
+      ],
+      "still_differs": "The target stores the exception-state marker, calls the clear function, has a nop, then tail-jumps to the second function. It has no destructor call and no handler. My drafts either drop the marker (31 bytes) or add a destructor call (51 bytes).",
+      "suspected_cause": "The original likely has a local with a throwing cleanup that is optimised away after the frame is laid out, which is the open rule 13 case, and no source spelling I tried reproduces that.",
+      "model": "claude-haiku-5-5+claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}
