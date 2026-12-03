@@ -22,6 +22,25 @@
       "best_code": {
         "kind": "none"
       }
+    },
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Cookbook rule 16 helper TestBit taking unsigned 32-bit word and bit, called on the signed byte flag field: still a zero-extending byte load and byte shift.",
+        "Signed one-bit bit-fields in a signed byte, returned as bool: an 8-bit mask then shift, further from the target.",
+        "Same helper taking a signed 32-bit word: an arithmetic byte shift, still narrowed to 8 bits."
+      ],
+      "still_differs": "Best draft (3 of 9 bytes): the target sign-extends the flag byte to 32 bits, shifts it right as a 32-bit value and keeps the low bit. Every candidate narrows the load to a zero-extending byte read with an 8-bit shift. The mask and return match.",
+      "suspected_cause": "Something in the original keeps the sign-extended 32-bit value live, perhaps a flag field of a signed enum type read through a by-value accessor returning a 32-bit int.",
+      "best_similarity": 33.3,
+      "similarity_basis": "aligned_matching_bytes 3/9",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/2709c0.cpp"
+      }
     }
   ]
 }

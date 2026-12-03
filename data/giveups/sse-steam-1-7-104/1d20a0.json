@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x1d20a0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Armor type then slot mask assigned in the constructor body: both zero and type become immediate stores and the zero lands late; two bytes longer.",
+        "Member initializer list with slots(0) and armorType(kClothing): same code as the body assignments.",
+        "Value-initialized 8-byte member struct, armor type assigned after: one 8-byte register zero over both fields, then the type; one byte longer.",
+        "Member struct constructor value-initializing a 4-byte slot wrapper, type assigned in its body: right length and register zero, stores swapped."
+      ],
+      "still_differs": "Best draft (19 of 26 bytes): the length and the zero taken from a cleared register are right, but the slot-mask zero is written before the armor type. The target writes the armor type (clothing) first and the slot-mask zero second.",
+      "suspected_cause": "The original member struct constructor likely sets the armor type before its slot wrapper is cleared, for example by declaration order or an initializer on the type field.",
+      "best_similarity": 73.1,
+      "similarity_basis": "aligned_matching_bytes 19/26",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/1d20a0.cpp"
+      }
+    }
+  ]
+}
