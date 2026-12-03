@@ -1,0 +1,35 @@
+// Source exposure: mixed (community headers; the pinned image listing).
+// Code origin: original reconstruction from the pinned image listing; names and prototypes as labelled below. Stamped as a twin of exemplar 0xfca3b0 (unmapped/support/Owner_fca3b0): source copied, names replaced by placeholders.
+// SPDX-License-Identifier: CC0-1.0
+// Labels: v2
+// 0x42a500 Owner_42a500::~Owner_42a500
+// CI hash: 0x42a500 ??1Owner_42a500@@QEAA@XZ
+#include "Owner_42a500.h"
+
+// guess: same compiled code as exemplar 0x42a500 apart from relocated fields; its role here is not established.
+Owner_42a500::~Owner_42a500()
+{
+    if (entries) {
+        auto count = capacity;
+        if (count) {
+            auto* it = entries;
+            do {
+                --count;
+                if (it->next != nullptr) {
+                    Func42edc0(it, &it->value);
+                    it->next = nullptr;
+                }
+                ++it;
+            } while (count);
+        }
+        Func42c690(entries);
+        capacity = 0;
+        freeCount = 0;
+        entries = nullptr;
+        freeOffset = 0;
+    } else {
+        capacity = 0;
+        freeCount = 0;
+        freeOffset = 0;
+    }
+}

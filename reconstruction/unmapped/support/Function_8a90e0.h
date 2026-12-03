@@ -1,0 +1,42 @@
+// Source exposure: mixed (community headers; compared functions from the pinned image).
+// Code origin: reconstruction from pinned image listing; external callees declared by position. Stamped as a twin of exemplar 0x8932d0 (unmapped/support/Function_8932d0): source copied, names replaced by placeholders.
+// SPDX-License-Identifier: CC0-1.0
+// Labels: v2
+// Function_8a90e0, Function8a90e0, NodeWrapper8a90e0, Node8a90e0, Thread8a90e0, tlsThread8a90e0: GUESS(low)
+#pragma once
+#include <cstdint>
+#include <cstddef>
+
+struct Node8a90e0
+{
+    std::uint8_t  unk00[0x14];  // 00
+    std::uint32_t state;        // 14
+};
+
+struct NodeWrapper8a90e0
+{
+    Node8a90e0* node;  // 00
+};
+
+struct Thread8a90e0
+{
+    std::uint8_t* buffer;       // 000
+    std::uint8_t  unk08[0x118]; // 008
+    std::uint32_t stackPos;     // 120
+};
+
+static_assert(offsetof(Thread8a90e0, stackPos) == 0x120, "Thread8a90e0::stackPos offset");
+
+void Function8d8da0(Node8a90e0* a_node);
+
+void Function8732d0(Thread8a90e0* a_thread, bool a_failed);
+
+void Function872fa0(Thread8a90e0* a_thread);
+
+class Function_8a90e0
+{
+public:
+    void Function8a90e0(Thread8a90e0* a_thread) const;  // compared: 0x8a90e0
+};
+
+extern thread_local Thread8a90e0* tlsThread8a90e0;
