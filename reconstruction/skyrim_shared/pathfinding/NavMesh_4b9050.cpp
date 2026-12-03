@@ -5,7 +5,7 @@
 // Adapted bodies: none
 #include "NavMesh_4b9050.h"
 
-void NavMesh::Function4b9050()
+PathingCell* NavMesh::Function4b9050()
 {
-    g_pathing->Function4db6b0(data130);
+    return g_pathing->Function4db6b0(data130);
 }

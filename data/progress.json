@@ -632929,6 +632929,32 @@
       "owner": "claim-time",
       "evidence": "reports/sse-steam-1-7-104/0x156ac80.json",
       "report": "reports/sse-steam-1-7-104/0x156ac80.json"
+    },
+    {
+      "id": "sse-steam-1-7-104-0x435b70",
+      "build_id": "sse-steam-1-7-104",
+      "rva": 4414320,
+      "size": 18,
+      "status": "matched",
+      "name": "BSFaceGenModelExtraData::Function435b70",
+      "name_origin": "GUESS",
+      "name_source": "GUESS(low): placeholder name from the RVA; the class is the vtable owner in the project function table. RVA 0x435b70; size from the published function bounds.",
+      "owner": "claim-time",
+      "evidence": "reports/sse-steam-1-7-104/0x435b70.json",
+      "report": "reports/sse-steam-1-7-104/0x435b70.json"
+    },
+    {
+      "id": "sse-steam-1-7-104-0x4b9050",
+      "build_id": "sse-steam-1-7-104",
+      "rva": 4952144,
+      "size": 19,
+      "status": "matched",
+      "name": "NavMesh::Function4b9050",
+      "name_origin": "GUESS",
+      "name_source": "GUESS(low): placeholder name from the RVA; the class is the vtable owner in the project function table. RVA 0x4b9050; size from the published function bounds.",
+      "owner": "claim-time",
+      "evidence": "reports/sse-steam-1-7-104/0x4b9050.json",
+      "report": "reports/sse-steam-1-7-104/0x4b9050.json"
     }
   ],
   "milestones": [
@@ -632971,7 +632997,7 @@
     "notes": "Inventory and exclusions have not been established. No completion percentage is meaningful yet."
   },
   "target_build_id": "sse-steam-1-7-104",
-  "updated_at": "2026-12-03T08:51:25Z",
+  "updated_at": "2026-12-03T08:53:41Z",
   "work_items": [
     {
       "id": "pin-target",
