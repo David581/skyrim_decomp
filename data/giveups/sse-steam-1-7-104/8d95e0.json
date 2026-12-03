@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x8d95e0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Rule 64 (index held in a 64-bit local before the store): mismatch still at the index extension, which lands after the store.",
+        "Rule 4 (table entry loaded before the store): function 34 bytes, the table load moved above the check.",
+        "Rule 64 (index local declared before the equality check): same mismatch at the index extension.",
+        "Read the table entry before the speed store; this gave a 34-byte function, one byte too long (rule 42).",
+        "Sign-extended 64-bit index local before the store, with the compare written as equal-return and as not-equal-branch; both kept the store first.",
+        "Single-expression table lookup after the store, with no index local; same order as the earlier tries.",
+        "Same body built with the VS 2015 compiler recipe: the store still comes before the index extension.",
+        "64-bit index local used for both the narrowed member store and the table index: same order."
+      ],
+      "still_differs": "The target sign-extends the argument into the index register and then stores the new speed. Every candidate stores first and extends afterwards. The other 30 bytes match, including the compare, early return, table load and tail jump.",
+      "suspected_cause": "The index probably goes through a typed accessor or an enum or table type in the original source, which keeps the extension ahead of the store; none of the local-variable, pointer or compiler-version forms reproduced that order.",
+      "model": "claude-haiku-5-5+claude-sonnet-5-5+claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}
