@@ -21,6 +21,22 @@
       "best_code": {
         "kind": "none"
       }
+    },
+    {
+      "category": "register-schedule",
+      "tried": [
+        "fast-fp chained equality; locals first; swapped operands; bitwise and"
+      ],
+      "still_differs": "target loads the three right-hand floats into xmm0/xmm2/xmm1 before the first branch and compares against rcx memory",
+      "suspected_cause": "the receiver is the right-hand argument, so the source is a comparison whose first parameter is compared against memory in the other direction",
+      "best_similarity": 2.56,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "DeepSeek V4.1 Flash 1017",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }

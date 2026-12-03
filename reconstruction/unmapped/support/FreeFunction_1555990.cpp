@@ -5,7 +5,7 @@
 // Adapted bodies: none
 #include "FreeFunction_1555990.h"
 
-RenderContextLock* GetThreadRenderContextLock()
+BSSpinLock* GetThreadRenderContextLock()
 {
-    return &g_threadRenderContexts[g_renderContextIndex];
+    return &reinterpret_cast<RenderContext*>(g_threadRenderContexts)[g_renderContextIndex].lock;
 }

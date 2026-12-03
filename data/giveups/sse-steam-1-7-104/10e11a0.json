@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x10e11a0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "member order, statement order, local copies, swapped parameter order"
+      ],
+      "still_differs": "size and pointer stores in opposite order at +0x5",
+      "suspected_cause": "target stores the pointer then the size; every C++ spelling I tried emits them the other way, so a member between the two or an inline setter owns the order",
+      "best_similarity": 82.61,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "DeepSeek V4.1 Flash 1017",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

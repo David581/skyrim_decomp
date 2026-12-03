@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x10e1030",
+  "records": [
+    {
+      "category": "signature-wrong",
+      "tried": [
+        "member function in the class unit"
+      ],
+      "still_differs": "comparator cannot bind the symbol at all",
+      "suspected_cause": "no decorated-name match for blockFreeBatch; the receiver or class spelling differs from the PDB",
+      "model": "DeepSeek V4.1 Flash 1017",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

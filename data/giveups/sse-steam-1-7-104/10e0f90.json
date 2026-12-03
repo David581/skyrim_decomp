@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x10e0f90",
+  "records": [
+    {
+      "category": "signature-wrong",
+      "tried": [
+        "member member, free function"
+      ],
+      "still_differs": "comparator cannot bind the symbol at all",
+      "suspected_cause": "the PDB name blockAllocBatch_140E364D0 has no real member behind it; needs the internal name the engine exports",
+      "model": "DeepSeek V4.1 Flash 1017",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

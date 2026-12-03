@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x8fe830",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "straight-line body with fabsf; std::fabs; _mm_and_ps abs mask; members re-read instead of cached; displacement as six separate locals; displacement pairs"
+      ],
+      "still_differs": "candidate 764-769 B vs 699, frame sub rsp,0xa0 vs 0x70; displacement block allocates xmm8-xmm13 (six saves) where the target uses xmm8 and xmm10 only; best 100 of 699 matching bytes at run 14",
+      "suspected_cause": "the target reuses each displacement delta register for both the scaled term (xmm8) and the unscaled term it squares; my spelling keeps scaled and unscaled as separate live values, which forces the extra callee-saved XMM registers and the wider frame. The abs idiom is resolved (ANDPS with a 0x7fffffff mask, not fabsf)",
+      "best_similarity": 13.02,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "DeepSeek V4.1 Flash 1017",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}
