@@ -145,17 +145,17 @@ The PR bot refreshes this block and the tracking and task issue bodies during ho
 
 <!-- inventory:start -->
 
-Build `sse-steam-1-7-104`. The published queue lists 18868 of 18868 ready functions. Matched functions come from `data/progress.json`, and functions under 52 open claim issues are counted as claimed.
+Build `sse-steam-1-7-104`. The published queue lists 18868 of 18868 ready functions. Matched functions come from `data/progress.json`, and functions under 40 open claim issues are counted as claimed.
 
 | Workstream | Known | Matched | Matched % | Claimed | Ready | Waiting | Unlisted | Open bytes |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| A: Foundation | 421 | 195 | 46.3% | 10 | 42 | 174 | 0 | 62519 |
+| A: Foundation | 421 | 195 | 46.3% | 9 | 42 | 175 | 0 | 62561 |
 | B: Shaders and materials | 457 | 244 | 53.4% | 2 | 38 | 173 | 0 | 88874 |
-| C: Batching, passes, camera, culling | 353 | 291 | 82.4% | 1 | 12 | 49 | 0 | 36734 |
+| C: Batching, passes, camera, culling | 353 | 291 | 82.4% | 24 | 12 | 26 | 0 | 14805 |
 | D: Image space, sky, water system | 765 | 698 | 91.2% | 10 | 8 | 49 | 0 | 51748 |
 | E: Shadows | 133 | 107 | 80.5% | 0 | 0 | 26 | 0 | 42578 |
-| **Total A-E** | 2129 | 1535 | 72.1% | 23 | 100 | 471 | 0 | 282453 |
-| Adjacent, not assigned | 1039 | 580 | 55.8% | 8 | 75 | 376 | 0 | 159914 |
+| **Total A-E** | 2129 | 1535 | 72.1% | 45 | 100 | 449 | 0 | 260566 |
+| Adjacent, not assigned | 1039 | 580 | 55.8% | 7 | 76 | 376 | 0 | 159924 |
 
 Known counts functions named in the CrashLogger tables or `data/progress.json`. Ready counts available functions in the published queue. Waiting covers give-ups, functions of unknown size and functions absent from the portion of the queue with complete coverage. Unlisted marks unknown readiness when the queue has incomplete coverage or is unavailable. Open bytes sum the sizes of the Ready, Waiting and Unlisted functions.
 
@@ -165,7 +165,7 @@ Scope: BSGraphics state, render targets, buffers, textures and resources, render
 
 | Group | Known | Matched | Claimed | Ready | Waiting | Unlisted | Main blocker | Unit area |
 |---|---:|---:|---:|---:|---:|---:|---|---|
-| A1 BSGraphics renderer and state | 65 | 16 | 3 | 12 | 34 | 0 | absent from the ready queue (33) | bsshader |
+| A1 BSGraphics renderer and state | 65 | 16 | 2 | 12 | 35 | 0 | absent from the ready queue (34) | bsshader |
 | A2 Render targets, buffers and depth-stencil | 9 | 3 | 1 | 2 | 3 | 0 | absent from the ready queue (3) | bsshader |
 | A3 Shader manager, shader resources and textures | 66 | 47 | 0 | 4 | 15 | 0 | absent from the ready queue (15) | bsshader |
 | A4 Lights | 78 | 35 | 1 | 12 | 30 | 0 | absent from the ready queue (30) | gamebryo |
@@ -175,7 +175,7 @@ Scope: BSGraphics state, render targets, buffers, textures and resources, render
 
 | Class | Group | Known | Matched | Claimed | Ready | Waiting | Unlisted | Sibling names not placed |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| BSGraphics::Renderer | A1 | 59 | 14 | 3 | 11 | 31 | 0 | 0 |
+| BSGraphics::Renderer | A1 | 59 | 14 | 2 | 11 | 32 | 0 | 0 |
 | BSGraphics::State | A1 | 3 | 0 | 0 | 0 | 3 | 0 | 0 |
 | RendererShadowState | A1 | 1 | 0 | 0 | 1 | 0 | 0 | 0 |
 | BSGraphics::RenderTargetManager | A2 | 1 | 0 | 0 | 0 | 1 | 0 | 0 |
@@ -287,33 +287,33 @@ Scope: render passes, batch renderer, accumulators, camera, frustum, culling, po
 
 | Group | Known | Matched | Claimed | Ready | Waiting | Unlisted | Main blocker | Unit area |
 |---|---:|---:|---:|---:|---:|---:|---|---|
-| C1 Render passes, batch renderer, accumulators | 132 | 108 | 0 | 1 | 23 | 0 | absent from the ready queue (23) | bsshader |
-| C2 Camera, frustum, culling, occlusion and portals | 221 | 183 | 1 | 11 | 26 | 0 | absent from the ready queue (26) | gamebryo |
+| C1 Render passes, batch renderer, accumulators | 132 | 108 | 10 | 1 | 13 | 0 | absent from the ready queue (13) | bsshader |
+| C2 Camera, frustum, culling, occlusion and portals | 221 | 183 | 14 | 11 | 13 | 0 | absent from the ready queue (13) | gamebryo |
 
 <details><summary>Classes of workstream C with unmatched functions</summary>
 
 | Class | Group | Known | Matched | Claimed | Ready | Waiting | Unlisted | Sibling names not placed |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| BSShaderAccumulator | C1 | 48 | 40 | 0 | 0 | 8 | 0 | 145 |
-| BSBatchRenderer | C1 | 36 | 25 | 0 | 1 | 10 | 0 | 0 |
+| BSShaderAccumulator | C1 | 48 | 40 | 6 | 0 | 2 | 0 | 145 |
+| BSBatchRenderer | C1 | 36 | 25 | 3 | 1 | 7 | 0 | 0 |
 | NiAlphaAccumulator | C1 | 10 | 9 | 0 | 0 | 1 | 0 | 12 |
 | BSShaderProperty::RenderPassArray | C1 | 7 | 6 | 0 | 0 | 1 | 0 | 0 |
 | AccumulateSceneGraphNode | C1 | 1 | 0 | 0 | 0 | 1 | 0 | 0 |
 | CullJob_SetupDeferredAppend | C1 | 1 | 0 | 0 | 0 | 1 | 0 | 0 |
-| DrainRenderPassDeferredFreeQueue | C1 | 1 | 0 | 0 | 0 | 1 | 0 | 0 |
+| DrainRenderPassDeferredFreeQueue | C1 | 1 | 0 | 1 | 0 | 0 | 0 | 0 |
 | NiCamera | C2 | 31 | 25 | 0 | 0 | 6 | 0 | 36 |
 | BSCompoundFrustum | C2 | 29 | 22 | 0 | 4 | 3 | 0 | 0 |
-| BSCullingProcess | C2 | 27 | 22 | 0 | 1 | 4 | 0 | 0 |
-| BSPortalGraph | C2 | 21 | 18 | 0 | 2 | 1 | 0 | 0 |
-| BSOcclusionPlane | C2 | 18 | 16 | 0 | 1 | 1 | 0 | 30 |
-| BSOcclusionBox | C2 | 16 | 13 | 0 | 0 | 3 | 0 | 19 |
+| BSCullingProcess | C2 | 27 | 22 | 3 | 1 | 1 | 0 | 0 |
+| BSPortalGraph | C2 | 21 | 18 | 1 | 2 | 0 | 0 | 0 |
+| BSOcclusionPlane | C2 | 18 | 16 | 1 | 1 | 0 | 0 | 30 |
+| BSOcclusionBox | C2 | 16 | 13 | 3 | 0 | 0 | 0 | 19 |
 | BSParabolicCullingProcess | C2 | 14 | 12 | 1 | 1 | 0 | 0 | 0 |
-| BSPortalGraphEntry | C2 | 12 | 9 | 0 | 2 | 1 | 0 | 19 |
-| BSCubeMapCamera | C2 | 7 | 5 | 0 | 0 | 2 | 0 | 11 |
+| BSPortalGraphEntry | C2 | 12 | 9 | 1 | 2 | 0 | 0 | 19 |
+| BSCubeMapCamera | C2 | 7 | 5 | 1 | 0 | 1 | 0 | 11 |
 | BSGeometryListCullingProcess | C2 | 6 | 5 | 0 | 0 | 1 | 0 | 0 |
-| BSPortal | C2 | 4 | 3 | 0 | 0 | 1 | 0 | 0 |
-| NiFrustumPlanes | C2 | 2 | 1 | 0 | 0 | 1 | 0 | 0 |
-| PruneFrustumPlanes | C2 | 1 | 0 | 0 | 0 | 1 | 0 | 0 |
+| BSPortal | C2 | 4 | 3 | 1 | 0 | 0 | 0 | 0 |
+| NiFrustumPlanes | C2 | 2 | 1 | 1 | 0 | 0 | 0 | 0 |
+| PruneFrustumPlanes | C2 | 1 | 0 | 1 | 0 | 0 | 0 | 0 |
 | SetupCullingJobManager | C2 | 1 | 0 | 0 | 0 | 1 | 0 | 0 |
 
 </details>
@@ -402,7 +402,7 @@ Scope: listed for context, owned by the general rounds.
 |---|---:|---:|---:|---:|---:|---:|---|---|
 | X1 Particle systems and emitters | 590 | 348 | 3 | 44 | 195 | 0 | absent from the ready queue (188) | gamebryo |
 | X2 Scaleform UI renderer | 49 | 5 | 1 | 12 | 31 | 0 | absent from the ready queue (31) | bsscaleform |
-| X3 Game cameras and camera states | 155 | 82 | 2 | 12 | 59 | 0 | absent from the ready queue (58) | skyrim |
+| X3 Game cameras and camera states | 155 | 82 | 1 | 13 | 59 | 0 | absent from the ready queue (58) | skyrim |
 | X4 Render-related forms, decals, effects, grass and LOD | 245 | 145 | 2 | 7 | 91 | 0 | absent from the ready queue (91) | skyrim_shared |
 
 <details><summary>Classes of adjacent with unmatched functions</summary>
@@ -516,7 +516,7 @@ Scope: listed for context, owned by the general rounds.
 | FreeCameraState | X3 | 10 | 5 | 0 | 1 | 4 | 0 | 0 |
 | VATSCameraState | X3 | 9 | 5 | 0 | 1 | 3 | 0 | 0 |
 | FurnitureCameraState | X3 | 8 | 2 | 0 | 1 | 5 | 0 | 0 |
-| TESCamera | X3 | 8 | 6 | 1 | 1 | 0 | 0 | 9 |
+| TESCamera | X3 | 8 | 6 | 0 | 2 | 0 | 0 | 9 |
 | TweenMenuCameraState | X3 | 8 | 4 | 0 | 2 | 2 | 0 | 0 |
 | PlayerCameraTransitionState | X3 | 6 | 1 | 0 | 2 | 3 | 0 | 0 |
 | BleedoutCameraState | X3 | 5 | 2 | 0 | 0 | 3 | 0 | 0 |
