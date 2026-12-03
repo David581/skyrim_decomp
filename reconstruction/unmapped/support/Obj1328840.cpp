@@ -3,6 +3,7 @@
 // SPDX-License-Identifier: CC0-1.0
 // 0x1328320 Obj1328840::~Obj1328840
 // 0x1328840 Obj1328840::`scalar deleting destructor'
+// CI hash: 0x1328840 ??_GObj1328840@@UEAAPEAXI@Z
 // Adapted bodies: none.
 #include "Obj1328840.h"
 
