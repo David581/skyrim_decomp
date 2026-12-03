@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x7f51c0",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "Plain virtual destructor stores the vtable, calls the member with flag 0: 34 of 36 bytes, final call became a jump; 29 matching bytes (best).",
+        "Same with noexcept(false) on the destructor: 17 bytes, exception state lost; reverted to the default noexcept.",
+        "Plain void callee called with zero in the destructor body (cookbook rule 46): the final call became a tail jump, 34 of 36 bytes.",
+        "Callee declared as returning bool, result kept in an unused local (rule 46): still a tail jump, 34 of 36 bytes.",
+        "Member whose destructor is empty and inline (rule 46, destructor-bearing member): still a tail jump, 34 of 36 bytes.",
+        "Helper takes a small by-value class with a destructor, passed null: still a tail jump, 34 of 36 bytes.",
+        "Derive from a Havok base object with an inline empty virtual destructor: call and nop appear, but the base vtable store is added, 52 bytes.",
+        "Same base marked so its vtable is never installed: tail jump returns, 34 of 36 bytes."
+      ],
+      "still_differs": "The target calls the helper, then a nop and the normal epilogue. Every plain form jumps to the helper instead. A base subobject with an empty destructor keeps the call but also restores the base vtable afterwards, which the target does not do.",
+      "suspected_cause": "Probably a base or member is destroyed after the call and its destructor leaves no code. A base with a virtual destructor gives the right call shape but adds its own vtable store, so the real base likely has no vtable of its own or its cleanup is removed later in compilation.",
+      "model": "claude-haiku-5-5+claude-sonnet-5-5+claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x10550d0",
+  "records": [
+    {
+      "category": "other",
+      "tried": [
+        "Plain destructor, deleting-destructor symbol missing; fixed by the CI hash line for the plain destructor (compare 1).",
+        "Destructor with the CI hash line; 34 bytes, call-then-return lost to a tail jump (rule 46) (compare 2).",
+        "Added an empty nested guard struct as a local so the call is not last; still a tail jump, guard folded away (compare 3).",
+        "Not tried: a destructor-bearing local with a real, non-empty destructor, which would be an invented type.",
+        "Plain destructor whose only statement calls the callee with 0 gave a tail jump (34 of 36 bytes; prologue, vtable store and argument match).",
+        "Callee returning an int that the destructor ignores through a local (rule 46) still gave a tail jump, same 34 bytes.",
+        "Base with an empty inline destructor around the setter call with null: the call still became a tail jump, 34 of 36 bytes.",
+        "Inline virtual base destructor folded into an implicit derived destructor: all 36 bytes identical, comparator says overlapping-function."
+      ],
+      "still_differs": "No code byte differs. The comparator rejects the candidate because it reads the terminate entry of the noexcept destructor's exception table as an overlapping funclet. The owning derived class is unknown; the name used is a guess.",
+      "suspected_cause": "This is the hkConstraintCinfo destructor folded into some derived class's implicit destructor (same body at three addresses); the comparator mishandles its terminate entry and the derived owner is unidentified.",
+      "model": "claude-haiku-5-5+claude-sonnet-5-5+claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}
