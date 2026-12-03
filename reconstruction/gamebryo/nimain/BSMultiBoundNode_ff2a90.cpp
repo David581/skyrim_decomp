@@ -2,7 +2,7 @@
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // 0xff2a90 BSMultiBoundNode::LinkObject
-// Adapted bodies: none
+// Adapted bodies: none in this file; the header states which of its bodies resemble sibling code.
 #include "BSMultiBoundNode_ff2a90.h"
 
 void BSMultiBoundNode::LinkObject(NiStream& a_stream)

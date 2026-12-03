@@ -5,7 +5,7 @@
 // NiPSysModifier::CopyMembers: CRASHLOGGER_PDB(59818@2026.10.24)
 // NiRefObject, ~NiRefObject, DeleteThis, IncRefCount, DecRefCount, _refCount, NiPointer, _ptr, NiCloningProcess: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // BSPSysScaleModifier::CopyMembers, pad0C, NiPSysModifier::pad10, scaleData: GUESS(low); the class is named CopyMembers after the base call it makes
-// Adapted bodies: none. The origin check reports NiRefObject::IncRefCount as similar to bodies cited below (sibling files, CC0-1.0); ours are short forms written from the pinned image listing.
+// Adapted bodies: NiRefObject::IncRefCount resembles the sibling bodies cited below (CC0-1.0), which were not opened. The drafter did read CommonLibSSE-NG's BSIntrusiveRefCounted::IncRef body (an atomic_ref increment returning the count) and NiRefObject's declarations; ours is a void intrinsic increment written from the pinned image listing and does not follow that body.
 // Sibling source: momusdigital/f3_decomp@f5bac1b5 src/bsshader/distantlodshader_decls.h:21
 // Sibling source: momusdigital/fnv_decomp@2b07cb3e src/bsshader/boltshader.cpp:27
 #pragma once

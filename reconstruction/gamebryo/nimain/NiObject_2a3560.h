@@ -5,7 +5,7 @@
 // NiObject::NiObject: CRASHLOGGER_PDB(59818@2026.10.24); CrashLogger files this function as the placeholder NiObject::sub_14024C4A0
 // NiPointer, strength, target, age, flags, imod, unk30, unk38, unk3C, unk40, unk48: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // ImageSpaceModifierInstance::flag10, ImageSpaceModifierInstance::pad11, ImageSpaceModifierInstanceForm::pad4C, NiObject::pad08, NiPointer::object: GUESS(low); the community headers declare a 4-byte unk10 where this constructor writes one byte
-// Adapted bodies: none. The origin check reports ImageSpaceModifierInstanceForm::ImageSpaceModifierInstanceForm as similar to the sibling body cited below (CC0-1.0), a file not read for this unit; ours zero-initialises the members in declaration order, written from the pinned image listing.
+// Adapted bodies: ImageSpaceModifierInstanceForm::ImageSpaceModifierInstanceForm resembles the sibling body cited below (CC0-1.0). The drafting transcript shows that file was not opened; the drafter read only CommonLibSSE-NG's member declarations for these classes and wrote the constructor from the pinned image listing, members zeroed in declaration order.
 // Sibling source: momusdigital/fnv_decomp@2b07cb3e src/fallout_shared/imagespacemodifierinstance.cpp:500
 #pragma once
 

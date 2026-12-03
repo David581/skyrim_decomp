@@ -5,7 +5,7 @@
 // pMasterParticleSystem, BSMasterParticleSystem: SYMBOLS(fo4-pdb)
 // NiRefObject::DeleteThis, NiPointer: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // NiPSysModifierCtlr::pad08, NiPSysEmitterCtlr::visibilityInterpolator, NiPSysEmitterCtlr::pad68, BSPSysMultiTargetEmitterCtlr::pad78, BSPSysMultiTargetEmitterCtlr::emitterStorage, BSPSysMultiTargetEmitterCtlr::pad88, NiRefObject::pad0C, NiPointer::object, EmitterStorageff5240, EmitterStorageff5240::data, FreeStorageeaca30: GUESS(low); the callee at 0xeaca30 releases a heap block
-// Adapted bodies: none. The origin check reports NiPointer::~NiPointer, NiRefObject::DecRefCount as similar to bodies cited below (sibling files, CC0-1.0); ours are short forms written from the pinned image listing.
+// Adapted bodies: NiPointer::~NiPointer and NiRefObject::DecRefCount resemble the sibling bodies cited below (CC0-1.0). The drafting transcript shows no sibling file and no community body for them was opened for this unit; they were written from the pinned image listing, with the named count of cookbook rule 29.
 // Sibling source: momusdigital/f3_decomp@f5bac1b5 src/bsshader/bsshaderpplightingproperty.cpp:2278
 // Sibling source: momusdigital/f3_decomp@f5bac1b5 src/bsshader/distantlodshader_decls.h:25
 // Sibling source: momusdigital/fnv_decomp@2b07cb3e src/bsmenu/debugtext_ob1_variant.cpp:1535

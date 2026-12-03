@@ -5,7 +5,7 @@
 // BSMultiBoundNode::LinkObject, NiNode::LinkObject, NiStream::GetObjectFromLinkID: CRASHLOGGER_PDB(59818@2026.10.24)
 // NiStream, NiRefObject::DeleteThis, IncRefCount, DecRefCount, NiPointer, multiBound: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // NiNode::pad08, NiRefObject::pad0C, NiPointer::object: GUESS(low)
-// Adapted bodies: none. The origin check reports NiRefObject::IncRefCount as similar to bodies cited below (sibling files, CC0-1.0); ours are short forms written from the pinned image listing.
+// Adapted bodies: NiRefObject::IncRefCount resembles the sibling bodies cited below (CC0-1.0). The drafting transcript shows no sibling file and no community body for it was opened for this unit; it was written from the pinned image listing after reading the matching cookbook.
 // Sibling source: momusdigital/f3_decomp@f5bac1b5 src/bsshader/distantlodshader_decls.h:21
 // Sibling source: momusdigital/fnv_decomp@2b07cb3e src/bsshader/boltshader.cpp:27
 // NiRefObject::refCount: GUESS(low); NG names this counter _refCount
