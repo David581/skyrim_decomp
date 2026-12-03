@@ -4,6 +4,7 @@ No game data: every listing, header and table row below is invented for the test
 from pathlib import Path
 import sys
 import unittest
+from unittest import mock
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'tools'))
@@ -261,6 +262,18 @@ class ScopeTests(unittest.TestCase):
                                                          'basis': 'measured'})
         self.assertEqual(blocks['havok']['treatment'], 'out_of_scope')
         self.assertEqual(blocks['unattributed']['adjacent_estimate']['functions'], 1)
+
+
+class CommandLineTests(unittest.TestCase):
+    def test_main_reaches_the_private_config(self):
+        class Stop(Exception):
+            pass
+
+        for argv, want in (([], ROOT / '.local/config/export_pack.json'),
+                           (['--config', 'other.json'], Path('other.json'))):
+            with mock.patch.object(bft.ep, 'load_config', side_effect=Stop) as load, self.assertRaises(Stop):
+                bft.main(argv)
+            self.assertEqual(Path(load.call_args.args[0]), want)
 
 
 class _FakeImg:

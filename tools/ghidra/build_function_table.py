@@ -1293,7 +1293,7 @@ def write_scope(path, rows, classes, meta):
 
 def main(argv=None):
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    p.add_argument('--config', default=str(ep.DEFAULT_CONFIG))
+    p.add_argument('--config', default=str(REPO / '.local/config/export_pack.json'))
     p.add_argument('--ghidra-dir', default=None, help='Default: <out>/cache/ghidra-all')
     p.add_argument('--out', default=str(REPO / '.local/analysis'))
     p.add_argument('--rerun-ghidra', action='store_true')
