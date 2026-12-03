@@ -5,7 +5,8 @@
 // Adapted bodies: none
 #include "TESObjectCELL_2daf50.h"
 
-// Visits every reference in the cell's reference set while holding the reference-list lock.
+// Runs the visitor over every reference in the cell's reference set while holding the reference-list
+// lock. What the visitor does per reference is described at ReferenceVisit; the walker's result is unused.
 void TESObjectCELL::Function2daf50()
 {
     EnterReferenceListLock();
