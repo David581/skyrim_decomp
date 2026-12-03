@@ -25665,6 +25665,7 @@ integrated source (`docs/verification.md`, "Stale acceptances and delta reviews"
 | `skyrim_shared/actors/Character_8f22d0` | `Character::Function8f22d0` (GUESS) | `sse-steam-1-7-104` / `0x8f22d0` / 50 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x8f22d0.json` | matched | full | - |
 | `skyrim_shared/actors/Character_8f2310` | `Character::Function8f2310` (GUESS) | `sse-steam-1-7-104` / `0x8f2310` / 42 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x8f2310.json` | matched | full | - |
 | `skyrim_shared/actors/Character_8f2340` | `Character::Function8f2340` (GUESS) | `sse-steam-1-7-104` / `0x8f2340` / 39 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x8f2340.json` | matched | full | - |
+| `skyrim_shared/actors/Character_8f2370` | `Character::Function8f2370` (GUESS) | `sse-steam-1-7-104` / `0x8f2370` / 58 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x8f2370.json` | matched | full | - |
 | `skyrim_shared/actors/Character_8f23b0` | `Character::Function8f23b0` (GUESS) | `sse-steam-1-7-104` / `0x8f23b0` / 42 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x8f23b0.json` | matched | full | - |
 | `skyrim_shared/actors/Character_8f2420` | `Character::Function8f2420` (GUESS) | `sse-steam-1-7-104` / `0x8f2420` / 42 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x8f2420.json` | matched | full | - |
 | `skyrim_shared/actors/Character_8f2490` | `Character::Function8f2490` (GUESS) | `sse-steam-1-7-104` / `0x8f2490` / 42 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x8f2490.json` | matched | full | - |

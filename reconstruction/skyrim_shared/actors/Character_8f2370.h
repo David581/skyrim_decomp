@@ -1,44 +1,41 @@
-// Source exposure: binary-analysis (the pinned image listing).
-// Code origin: original, from the pinned image listing.
-// Character, Function8f2370: GUESS(low); no owner is identified, so the file's placeholder class is kept
-// Interpolate: GUESS(low); the same member as Character::Interpolate at 0x8f1b70
-// Unlock6c8000, Function6c8000: GUESS(low) STANDIN; the unit Unlock6c8000 declares this member non-static
-// Object8f2370, unk00..unk80, unk88: GUESS(low); fields of the object returned by Function6c8000, named by offset
+// Source exposure: mixed (pinned image listing; CrashLogger PDB names; cited public declarations).
+// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
+// Code origin: original, from the pinned image listing; the combat style layout follows the cited declaration.
+// Character::GetCombatStyle, CombatAIFormulas::Interpolate: CRASHLOGGER_PDB(59818@2026.10.24)
+// TESCombatStyle, CombatStyleFlightData, flightData, hoverChance, diveBombChance, groundAttackChance, hoverTimeMult, groundAttackTimeMult, perchAttackChance, perchAttackTimeMult, flyingAttackChance: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// Character, Function8f2370, unk00: GUESS(low)
 // g_const20a27e8, g_const20a2800: GUESS(low); float constants read by the function
-// Function1d6e40: GUESS(low); tail-called callee
+// Function1d6e40: GUESS(low); the callee the result is passed on to
 #pragma once
 
 #include <cstddef>
 #include <cstdint>
 
-class Unlock6c8000
+struct CombatStyleFlightData  // CSFL
+{
+    float hoverChance;           // 00
+    float diveBombChance;        // 04
+    float groundAttackChance;    // 08
+    float hoverTimeMult;         // 0C
+    float groundAttackTimeMult;  // 10
+    float perchAttackChance;     // 14
+    float perchAttackTimeMult;   // 18
+    float flyingAttackChance;    // 1C
+};
+static_assert(sizeof(CombatStyleFlightData) == 0x20, "CombatStyleFlightData size");
+
+class TESCombatStyle
 {
 public:
-    static void* Function6c8000();  // compared: 0x6c8000
+    std::uint8_t          unk00[0x7C];  // 00, the form header and the earlier data blocks; not read here
+    CombatStyleFlightData flightData;   // 7C
 };
+static_assert(offsetof(TESCombatStyle, flightData) == 0x7C, "TESCombatStyle::flightData offset");
 
-struct Object8f2370
+struct CombatAIFormulas
 {
-    std::uint64_t unk00;  // 00
-    std::uint64_t unk08;  // 08
-    std::uint64_t unk10;  // 10
-    std::uint64_t unk18;  // 18
-    std::uint64_t unk20;  // 20
-    std::uint64_t unk28;  // 28
-    std::uint64_t unk30;  // 30
-    std::uint64_t unk38;  // 38
-    std::uint64_t unk40;  // 40
-    std::uint64_t unk48;  // 48
-    std::uint64_t unk50;  // 50
-    std::uint64_t unk58;  // 58
-    std::uint64_t unk60;  // 60
-    std::uint64_t unk68;  // 68
-    std::uint64_t unk70;  // 70
-    std::uint64_t unk78;  // 78
-    std::uint64_t unk80;  // 80
-    float         unk88;  // 88
+    static float Interpolate(float a_value, float a_from, float a_to);  // compared: 0x8f1b70
 };
-static_assert(offsetof(Object8f2370, unk88) == 0x88, "Object8f2370::unk88 offset");
 
 extern const float g_const20a27e8;
 extern const float g_const20a2800;
@@ -48,7 +45,7 @@ extern void Function1d6e40(float a_v0, float a_v1);  // compared: 0x1d6e40
 class Character
 {
 public:
-    static float Interpolate(float a_t, float a_from, float a_to);  // compared: 0x8f1b70
+    TESCombatStyle* GetCombatStyle();  // compared: 0x6c8000
 
-    static void Function8f2370();
+    void Function8f2370();
 };
