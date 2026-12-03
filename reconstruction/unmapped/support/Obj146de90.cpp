@@ -1,0 +1,16 @@
+// Source exposure: binary-analysis (the pinned image listing).
+// Code origin: original reconstruction written from the pinned image listing. Stamped as a twin of matched 0x1307060 (unmapped/support/Obj1307060): source copied, names replaced by placeholders.
+// SPDX-License-Identifier: CC0-1.0
+// Adapted bodies: none.
+// 0x146de90 Obj146de90::Function146de90
+// CI hash: 0x146de90 ?Function146de90@Obj146de90@@SAXPEAVObject146de90@@@Z
+#include "Obj146de90.h"
+
+// Destroys the object and gives its memory back to the global free function.
+void Obj146de90::Function146de90(Object146de90* a_object) noexcept
+{
+    if (a_object) {
+        a_object->~Object146de90();
+    }
+    Free146de90(a_object);
+}
