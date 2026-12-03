@@ -21,6 +21,22 @@
       "best_code": {
         "kind": "none"
       }
+    },
+    {
+      "category": "register-schedule",
+      "tried": [
+        "direct stores; three locals; shared reference; load floats then store; deferred member access"
+      ],
+      "still_differs": "target defers the base pointer load until after the z add",
+      "suspected_cause": "the source reads the extent through a shape that computes the z sum before touching the object",
+      "best_similarity": 2.38,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "DeepSeek V4.1 Flash 1017",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }

@@ -22,6 +22,22 @@
       "best_code": {
         "kind": "none"
       }
+    },
+    {
+      "category": "register-schedule",
+      "tried": [
+        "listing order; locals then stores; shared references; vector struct; per-field subtraction"
+      ],
+      "still_differs": "xmm lane permutation differs by one cycle",
+      "suspected_cause": "MSVC assigns xmm lanes by the copy lane order my straight-line code does not reach",
+      "best_similarity": 10.2,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "DeepSeek V4.1 Flash 1017",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }

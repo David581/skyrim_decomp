@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x31aa50",
+  "records": [
+    {
+      "category": "other",
+      "tried": [
+        "none"
+      ],
+      "still_differs": "unit already passes on origin/main",
+      "suspected_cause": "not a target; the class unit on main already holds this function",
+      "best_similarity": 100.0,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "DeepSeek V4.1 Flash 1017",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

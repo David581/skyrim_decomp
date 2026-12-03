@@ -22,6 +22,22 @@
       "best_code": {
         "kind": "none"
       }
+    },
+    {
+      "category": "register-schedule",
+      "tried": [
+        "operator direct; byte local; uint8 result; int local; bool differs plus sameUnique; ternary"
+      ],
+      "still_differs": "target zeroes r8b before the uniqueID compare and later cmovne selects it against 1; every spelling gives setne",
+      "suspected_cause": "the flag must be initialised before the compare and survive the branch, which no bool spelling reached",
+      "best_similarity": 16.22,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "DeepSeek V4.1 Flash 1017",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }
