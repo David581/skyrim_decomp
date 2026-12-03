@@ -18,6 +18,22 @@
       "best_code": {
         "kind": "none"
       }
+    },
+    {
+      "category": "register-schedule",
+      "tried": [
+        "abs mask hoisted to one local; shared frame-delta global; predicate helpers called twice; literal speeds; in-place scaling; members re-read"
+      ],
+      "still_differs": "candidate emits pitch first and yaw at +0x7e; the target emits yaw first at +0x6 and interleaves its register saves after that compare",
+      "suspected_cause": "no data dependency exists between the blocks (the yaw block writes only currentYaw), so MSVC orders them by cost model. The target put yaw first and hoisted its saves into it, which happens when yaw is the first block needing those registers",
+      "best_similarity": 12.3,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "DeepSeek V4.1 Flash 1017",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }

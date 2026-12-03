@@ -649953,6 +649953,19 @@
       "owner": "claim-time",
       "evidence": "reports/sse-steam-1-7-104/0x158c820.json",
       "report": "reports/sse-steam-1-7-104/0x158c820.json"
+    },
+    {
+      "id": "sse-steam-1-7-104-0xf61da0",
+      "build_id": "sse-steam-1-7-104",
+      "rva": 16129440,
+      "size": 140,
+      "status": "matched",
+      "name": "NiColorData::Functionf61da0",
+      "name_origin": "GUESS",
+      "name_source": "GUESS(low): placeholder name from the RVA; the class is the vtable owner in the project function table. RVA 0xf61da0; size from the published function bounds.",
+      "owner": "claim-time",
+      "evidence": "reports/sse-steam-1-7-104/0xf61da0.json",
+      "report": "reports/sse-steam-1-7-104/0xf61da0.json"
     }
   ],
   "milestones": [
@@ -649995,7 +650008,7 @@
     "notes": "Inventory and exclusions have not been established. No completion percentage is meaningful yet."
   },
   "target_build_id": "sse-steam-1-7-104",
-  "updated_at": "2026-12-03T12:56:57Z",
+  "updated_at": "2026-12-03T12:59:46Z",
   "work_items": [
     {
       "id": "pin-target",
