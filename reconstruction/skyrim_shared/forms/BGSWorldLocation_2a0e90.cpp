@@ -5,15 +5,15 @@
 // Adapted bodies: none
 #include "BGSWorldLocation_2a0e90.h"
 
-// Looks up an argument object for this location. When the lookup finds one, the result
-// of the global world object's Function1a2200 for that object is returned; otherwise false.
-// The CrashLogger prototype says void; the listing returns a value, so this returns bool.
-// The owner stays BGSWorldLocation: the entry object is passed to the lookup, not the world object.
+// Whether this location is loaded: false when the location has no entry object, otherwise the world's
+// answer for that entry. IsLocationLoaded and its sibling differ only in the flag passed to the world.
+// The CrashLogger prototype says void; the listing returns the world's bool, so this returns bool.
 bool BGSWorldLocation::IsLocationLoaded()
 {
-    Function1a2200Arg* arg = Function2a0cf0();
-    if (arg == nullptr) {
+    const bool requireAttached = false;
+    const Function1a2200Arg* const entry = Function2a0cf0();
+    if (entry == nullptr) {
         return false;
     }
-    return g_tesWorld->Function1a2200(arg, false);
+    return g_tesWorld->Function1a2200(entry, requireAttached);
 }

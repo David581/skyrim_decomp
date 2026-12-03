@@ -5,15 +5,15 @@
 // Adapted bodies: none
 #include "BGSWorldLocation_2a0ec0.h"
 
-// Owner: BGSWorldLocation per the CrashLogger name; the class is kept as the file's class.
-// Returns false when Function2a0cf0 gives no argument object. Otherwise returns the bool
-// result of g_tesWorld->Function1a2200 for that object with the flag set.
-// Return type is bool, not the PDB prototype's void, because the non-null path returns that bool.
+// Whether this location is attached: false when the location has no entry object, otherwise the world's
+// answer for that entry. IsLocationAttached and its sibling differ only in the flag passed to the world.
+// The CrashLogger prototype says void; the listing returns the world's bool, so this returns bool.
 bool BGSWorldLocation::IsLocationAttached()
 {
-    Function1a2200Arg* arg = Function2a0cf0();
-    if (arg == nullptr) {
+    const bool requireAttached = true;
+    const Function1a2200Arg* const entry = Function2a0cf0();
+    if (entry == nullptr) {
         return false;
     }
-    return g_tesWorld->Function1a2200(arg, true);
+    return g_tesWorld->Function1a2200(entry, requireAttached);
 }
