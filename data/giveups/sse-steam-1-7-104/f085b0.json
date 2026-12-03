@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xf085b0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "byte pointer index; struct array member; do/while; counter declared before guard; hoisted count"
+      ],
+      "still_differs": "84/84 bytes with every instruction identical; the count and loop counter land in r10/r9 in the target and r9/eax in the candidate",
+      "suspected_cause": "loop counter and count register allocation; the addressing and body order already match",
+      "best_similarity": 11.9,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "DeepSeek V4.1 Flash 1017",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    },
+    {
+      "category": "register-schedule",
+      "tried": [
+        "byte pointer index; struct array member; do/while; counter before guard; hoisted count"
+      ],
+      "still_differs": "84/84 bytes with every instruction identical; count and counter land in r10/r9 in the target, r9/eax in the candidate",
+      "suspected_cause": "loop counter and count register allocation",
+      "best_similarity": 11.9,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "DeepSeek V4.1 Flash 1017",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

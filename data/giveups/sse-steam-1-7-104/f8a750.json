@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xf8a750",
+  "records": [
+    {
+      "category": "other",
+      "tried": [
+        "none"
+      ],
+      "still_differs": "not attempted this session",
+      "suspected_cause": "batch released to keep the close-out small",
+      "model": "DeepSeek V4.1 Flash 1017",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xfd8cb0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "direct comparison; swapped operands; bool accumulator; else-return; o2-fpfast recipe"
+      ],
+      "still_differs": "62/62 bytes, every instruction matches; the cold block emits xor al,al then the rbx restore in the target, the restore then xor in the candidate",
+      "suspected_cause": "the o2-fpfast recipe fixed the parity branch (rule 48) and the size exactly; only the order of the false-return path's two instructions differs",
+      "best_similarity": 85.48,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "DeepSeek V4.1 Flash 1017",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    },
+    {
+      "category": "register-schedule",
+      "tried": [
+        "direct compare; swapped operands; bool accumulator; else-return; o2-fpfast"
+      ],
+      "still_differs": "62/62 bytes, every instruction matches; cold block emits xor al,al before the rbx restore in the target, after it in the candidate",
+      "suspected_cause": "o2-fpfast fixed the parity branch and the size; only the two-instruction cold path order differs",
+      "best_similarity": 85.48,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "DeepSeek V4.1 Flash 1017",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

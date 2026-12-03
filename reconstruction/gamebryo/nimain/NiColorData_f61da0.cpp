@@ -5,6 +5,8 @@
 // Sibling source: momusdigital/fnv_decomp@2b07cb3e src/gamebryo2.2/corelibs/nianimation/nifloatdata.cpp:159
 // Sibling source: momusdigital/fnv_decomp@2b07cb3e src/gamebryo2.2/corelibs/nianimation/nifloatdata.cpp:165
 // Adapted helpers: Write, GetWriter
+// 0xf61ff0 NiColorData::SetKeys
+// CI hash: 0xf61ff0 ?SetKeys@NiColorData@@QEAAXPEAUNiColorKey@@II@Z
 #include "NiColorData_f61da0.h"
 
 bool Func00a3cd40_cls::Func00a3cd40(NiFloatData* other)
@@ -41,4 +43,20 @@ bool Func00a3cd40_cls::Func00a3cd40(NiFloatData* other)
         } while (iKeyIndex < m_uiNumKeys);
     }
     return true;
+}
+
+// NiColorData::SetKeys: the listing stores the key array, count, type and the table's key size.
+void NiColorData::SetKeys(NiColorKey* a_keys, unsigned int a_numKeys, int a_type)
+{
+    if (a_keys == nullptr || a_numKeys == 0) {
+        keySize = 0;
+        numKeys = 0;
+        keys = nullptr;
+        type = 0;
+        return;
+    }
+    keySize = g_colorKeySize[a_type];
+    numKeys = a_numKeys;
+    keys = a_keys;
+    type = a_type;
 }
