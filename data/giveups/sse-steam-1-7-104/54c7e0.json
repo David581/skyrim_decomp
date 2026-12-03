@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x54c7e0",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "Nested casts with a select form, 38 bytes, matching (rule 43 spelling).",
+        "Explicit null branch with a store on each path, 49 bytes, matching (rule 34 shape); the kept version.",
+        "Shared store through a holder local, 39 bytes, select form again, matching (rule 47 spelling).",
+        "Base constructor sets the singleton pointer under a null test, with the derived vtable stored after it. This gave the right size, 32 of 34 bytes. Only the...",
+        "Unconditional store of the secondary-to-derived cast result, in the base constructor body and with the secondary pointer passed in. This gave a conditional..."
+      ],
+      "still_differs": "The target branches on the secondary-base pointer being null and skips only the pointer adjustment. The store of the singleton pointer is always executed, with zero on the null path. My branch version skipped the store, and my store-always version used a conditional move.",
+      "suspected_cause": "The original probably has a cast helper with its own null test, followed by an unconditional store. I did not find a spelling that keeps the branch while the store stays unconditional.",
+      "model": "claude-haiku-5-5+claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

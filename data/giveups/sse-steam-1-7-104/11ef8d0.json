@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x11ef8d0",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "Store this into the static pointer and write the vptr only: 21 bytes vs 34, 7 aligned bytes matching.",
+        "Add an unk08 member and null-test its address before the store: 39 bytes, 11 aligned bytes, 4 matching regions.",
+        "Class with a plain base at offset 8, setting the instance pointer through a downcast of the base. This gave a conditional-move form and the vptr store came...",
+        "Same, with the base constructor defined inline in the header after the class. This was 38 bytes, still with the conditional move and the vptr store at the...",
+        "Added an explicit null test on the downcast result inside the base constructor. This was 52 bytes, because a second conditional move was added."
+      ],
+      "still_differs": "The target tests the address of the offset-8 subobject, branches over the instance store, stores the instance pointer, and only then stores the vptr. Every spelling I tried either stored the vptr first or used conditional moves.",
+      "suspected_cause": "The target is probably a derived constructor whose inlined base constructor does if (base) s_instance = static_cast<Derived*>(base) as one branch. I didn't get a spelling that gives that branch instead of the select. A helper taking the base pointer is the next thing to try.",
+      "model": "claude-haiku-5-5+claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}
