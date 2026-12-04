@@ -4,6 +4,8 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // ResetCenter, GetCellSlot, IsCellAttached, GridCenter, position: GUESS(low)
 // SetCenter, Detach, ClearItem: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// TESObjectCELL::IsReferenceListLocked: CRASHLOGGER_PDB(59818@2026.10.24)
+// TESObjectCELL::Function2bfb10: GUESS(low)
 #pragma once
 
 #include "GridArray_226c60.h"
@@ -18,6 +20,9 @@ public:
 
     std::uint8_t unknown00[0x44];
     CellState cellState;
+
+    void Function2bfb10();
+    bool IsReferenceListLocked();
 };
 
 struct GridCenter

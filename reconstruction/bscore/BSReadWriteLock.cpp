@@ -1,5 +1,6 @@
 // Source exposure: mixed. Drafted by claude-sonnet-5-5 from local instruction listings of the
 // pinned image, with the class layout from the header beside this file.
+// Code origin: original reconstruction from the pinned image listing; names from the labelled header.
 // 0xce3510 BSReadWriteLock::UnlockForRead
 // 0xce3520 BSReadWriteLock::UnlockForWrite
 #include "BSReadWriteLock.h"

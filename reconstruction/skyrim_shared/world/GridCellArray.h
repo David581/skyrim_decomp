@@ -5,12 +5,20 @@
 // Sibling source: fo4-private@1b765c70 src/Shared/Misc/GridCell.cpp:140
 // names: GUESS(low); unknown member and method names are tentative.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
+// TESObjectLAND, TESObjectLAND::BuildLand3D, JobList: CRASHLOGGER_PDB(59818@2026.10.24)
+// TESObjectCELL::Function2b9a00, TESObjectCELL::Function2bcbf0, TESObjectCELL::Function2be9d0, GridCellArray::Function227510, GridCellArray::Function227750: GUESS(low)
 #pragma once
+
+class TESObjectLAND;
+class JobList;
 
 class TESObjectCELL
 {
 public:
 	static void KillStatics();
+	TESObjectLAND* Function2bcbf0();
+	void Function2b9a00(float a_value);
+	void Function2be9d0();
 	// DetachAll: GUESS(low); no public name for the per-cell callee, placeholder name.
 	void DetachAll();
 	// unknown00: GUESS(low); unread bytes before the cell state.
@@ -67,6 +75,8 @@ public:
 	Point3 position;           // 20
 	bool land3DAttached;       // 2C
 	bool Function227210();
+	void Function227510();
+	void Function227750(float a_value, JobList* a_jobList);
 	void KillAll();
 	// DetachAll: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e832f263dbef44e44cbe2936622a02f91a, MIT); the name is the GridArray base declaration, the body is independently written.
 	void DetachAll();

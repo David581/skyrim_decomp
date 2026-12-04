@@ -1,9 +1,13 @@
 // Source exposure: mixed (binary-analysis of the pinned image, community-headers).
+// Code origin: declarations follow CommonLibSSE-NG as labelled below; the volatile choice is from the pinned image listing.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// Adapted bodies: none declared; tools/check_origin.py reports none above its threshold (0.75)
-// at CommonLibSSE-NG b93280e, powerof3/CommonLibSSE 654e55f and momusdigital/fnv_decomp 91e1b6e8.
+// Adapted bodies: BSReadLockGuard and BSWriteLockGuard follow CommonLibSSE-NG@b93280e src/RE/B/BSAtomic.cpp (MIT),
+// with a pointer member and a null test; no other body.
 // BSReadWriteLock, BSReadWriteLock::_writerThread, ::_lock, ::UnlockForRead, ::UnlockForWrite: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // BSReadWriteLock::kLockWrite, ::kLockCountMask: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// ::LockForRead, ::LockForWrite: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// BSReadLockGuard, BSWriteLockGuard: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// _lockObject: GUESS(low)
 #pragma once
 
 #include <cstdint>
@@ -15,6 +19,8 @@ public:
         kLockCountMask = 0xFFFFFFF
     };
 
+    void LockForRead();
+    void LockForWrite();
     void UnlockForRead();
     void UnlockForWrite();
 
@@ -23,4 +29,34 @@ private:
     // the lock and compared against the current thread id, so no reload semantics are needed.
     std::uint32_t _writerThread;  // 00
     volatile std::uint32_t _lock; // 04
+};
+
+// Holds the read side of a lock for the length of a scope.
+class BSReadLockGuard {
+public:
+    explicit BSReadLockGuard(BSReadWriteLock& a_lock) : _lockObject(&a_lock) { _lockObject->LockForRead(); }
+    ~BSReadLockGuard()
+    {
+        if (_lockObject) {
+            _lockObject->UnlockForRead();
+        }
+    }
+
+private:
+    BSReadWriteLock* _lockObject;
+};
+
+// Holds the write side of a lock for the length of a scope.
+class BSWriteLockGuard {
+public:
+    explicit BSWriteLockGuard(BSReadWriteLock& a_lock) : _lockObject(&a_lock) { _lockObject->LockForWrite(); }
+    ~BSWriteLockGuard()
+    {
+        if (_lockObject) {
+            _lockObject->UnlockForWrite();
+        }
+    }
+
+private:
+    BSReadWriteLock* _lockObject;
 };
