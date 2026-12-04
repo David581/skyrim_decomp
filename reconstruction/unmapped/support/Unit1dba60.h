@@ -1,7 +1,9 @@
 // Source exposure: binary-analysis (pinned image listing).
 // Code origin: original; written from the pinned image listing.
 // SPDX-License-Identifier: CC0-1.0
-// TargetObject1dba60, BaseObject1dba60, DerivedObject1dba60, Unit1dba60, GetName1dba60, inner, GetDisplayString: GUESS(low)
+// TargetObject1dba60, Unit1dba60, GetName1dba60, inner, GetDisplayString: GUESS(low)
+// TESForm, BGSSkinForm: STANDIN EXE_RTTI; type names from the dynamic_cast descriptors in the image; only the members the compared code uses are declared
+// BaseObject1dba60: GUESS(low) STANDIN; a view of TESForm that keeps the signature type of this unit
 #pragma once
 
 class TargetObject1dba60
@@ -23,15 +25,21 @@ public:
     virtual const char* GetDisplayString();
 };
 
-class BaseObject1dba60
+class TESForm
 {
 public:
-    virtual ~BaseObject1dba60();
+    virtual ~TESForm();
 };
 
-class DerivedObject1dba60 : public BaseObject1dba60
+class BaseObject1dba60 : public TESForm
+{
+};
+
+class BGSSkinForm
 {
 public:
+    virtual ~BGSSkinForm();
+
     TargetObject1dba60* inner;  // 08
 };
 

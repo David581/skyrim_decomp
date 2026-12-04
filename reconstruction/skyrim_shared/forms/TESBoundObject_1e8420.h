@@ -3,23 +3,28 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Adapted bodies: none
 // TESBoundObject, TESBoundObject::sub_140196DD0: CRASHLOGGER_PDB(59818@2026.10.24)
-// BoundObjectCastTarget: GUESS(low) STANDIN
+// TESForm, TESFullName: STANDIN EXE_RTTI; the cast source and target in the image descriptors, only the members the compared code uses are declared
+// Slot04: GUESS(low)
 #pragma once
 
-class BoundObjectCastTarget
+class TESFullName
 {
 public:
-    virtual ~BoundObjectCastTarget();
+    virtual ~TESFullName();
     virtual void Unk_01();
     virtual void Unk_02();
     virtual void Unk_03();
-    virtual void ClearObject();
+    virtual void Slot04();
 };
 
-class TESBoundObject
+class TESForm
 {
 public:
-    virtual ~TESBoundObject();
+    virtual ~TESForm();
+};
 
+class TESBoundObject : public TESForm
+{
+public:
     void sub_140196DD0();
 };

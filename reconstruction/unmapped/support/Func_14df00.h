@@ -1,18 +1,21 @@
-// Source exposure: binary-analysis (the pinned image listing).
+// Source exposure: mixed (community headers; the pinned image listing).
 // Code origin: original; written from the pinned image listing
-// SPDX-License-Identifier: CC0-1.0
-// FormBase14df00: GUESS(low)
-// FormDerived14df00: GUESS(low)
+// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
+// TESBoundObject, TESEnchantableForm: STANDIN EXE_RTTI; type names from the dynamic_cast descriptors in the image; only the members the compared code uses are declared
+// formType: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// byte19D: GUESS(low)
 // EffectTableEntry14df00: GUESS(low)
 // Effect14df00: GUESS(low)
 // Func_14df00: GUESS(low)
+// FormBase14df00: GUESS(low) STANDIN; a view of TESBoundObject that keeps the signature type of this unit
 #pragma once
 
 #include <cstdint>
 
-struct FormBase14df00
+class TESBoundObject
 {
-    virtual ~FormBase14df00() {}
+public:
+    virtual ~TESBoundObject() {}
 
     std::uint8_t unk08[0x12];
     std::uint8_t formType;
@@ -20,9 +23,14 @@ struct FormBase14df00
     std::uint8_t byte19D;
 };
 
-struct FormDerived14df00 : FormBase14df00
+struct FormBase14df00 : TESBoundObject
 {
-    ~FormDerived14df00() override {}
+};
+
+class TESEnchantableForm
+{
+public:
+    virtual ~TESEnchantableForm() {}
 };
 
 struct EffectTableEntry14df00

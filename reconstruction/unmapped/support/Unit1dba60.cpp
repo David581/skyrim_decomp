@@ -8,7 +8,7 @@
 // Casts the object dynamically and queries its inner target's display string, falling back to empty.
 const char* Unit1dba60::GetName1dba60(BaseObject1dba60* a_object)
 {
-    DerivedObject1dba60* derived = dynamic_cast<DerivedObject1dba60*>(a_object);
+    BGSSkinForm* derived = dynamic_cast<BGSSkinForm*>(static_cast<TESForm*>(a_object));
     if (derived && derived->inner) {
         return derived->inner->GetDisplayString();
     }

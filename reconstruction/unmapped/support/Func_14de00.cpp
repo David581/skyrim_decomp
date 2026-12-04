@@ -6,10 +6,10 @@
 // Adapted bodies: none
 #include "Func_14de00.h"
 
-static inline bool CanApplyForm14de00(FormBase14de00* form, void* actor, Effect14de00* effect)
+static inline bool CanApplyForm14de00(TESBoundObject* form, void* actor, Effect14de00* effect)
 {
     bool result = true;
-    if (form && effect && dynamic_cast<FormDerived14de00*>(form) != nullptr)
+    if (form && effect && dynamic_cast<TESEnchantableForm*>(form) != nullptr)
     {
         switch (static_cast<std::uint32_t>(form->formType))
         {

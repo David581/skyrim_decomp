@@ -1,9 +1,12 @@
-// Source exposure: mixed (pinned image listing; sibling source).
+// Source exposure: mixed (community headers; pinned image listing; sibling source).
 // Code origin: written from the pinned image listing; see Adapted bodies.
 // Adapted bodies: TestBit, treated as adapted: shaped like TestBit in the sibling source cited below (CC0-1.0).
 // Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_004e0000_o2.cpp:49422
-// SPDX-License-Identifier: CC0-1.0
-// ModelData258470, BaseForm258470, BoundObject258470, ModelForm258470, Obj258470, HasModel, ValidateForm, flags, formType, modelData: GUESS(low)
+// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
+// ModelData258470, Obj258470, HasModel, ValidateForm, flags, modelData: GUESS(low)
+// formType: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// TESForm, TESBoundObject, TESModel: STANDIN EXE_RTTI; type names from the dynamic_cast descriptors in the image; only the members the compared code uses are declared
+// BaseForm258470: GUESS(low) STANDIN; a view of TESForm that keeps the signature type of this unit
 #pragma once
 
 #include <cstdint>
@@ -13,9 +16,10 @@ struct ModelData258470
     std::uint32_t HasModel() const;
 };
 
-struct BaseForm258470
+class TESForm
 {
-    virtual ~BaseForm258470();
+public:
+    virtual ~TESForm();
 
     std::uint64_t unk08;     // 08
     std::uint32_t flags;     // 10
@@ -23,13 +27,18 @@ struct BaseForm258470
     std::uint8_t formType;   // 1A
 };
 
-struct BoundObject258470 : BaseForm258470
+class TESBoundObject : public TESForm
 {
 };
 
-struct ModelForm258470
+struct BaseForm258470 : TESForm
 {
-    virtual ~ModelForm258470();
+};
+
+class TESModel
+{
+public:
+    virtual ~TESModel();
 
     ModelData258470 modelData;  // 08
 };

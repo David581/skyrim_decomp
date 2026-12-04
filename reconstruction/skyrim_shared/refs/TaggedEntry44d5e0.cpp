@@ -4,10 +4,10 @@
 // 0x44d5e0 TaggedEntry44d5e0::DiffersFrom (inventory/PDB guess: Projectile::RemoveItem)
 #include "TaggedEntry44d5e0.h"
 
-// Return true if the other object does not cast to this type or differs in the upper 62 bits of field08.
+// Return true if the other object does not cast to BGSNamedPackageData<IPackageData> or differs in the upper 62 bits of field08.
 bool TaggedEntry44d5e0::DiffersFrom(PolymorphicBase* other) const
 {
-    auto* rhs = dynamic_cast<TaggedEntry44d5e0*>(other);
+    auto* rhs = dynamic_cast<BGSNamedPackageData<IPackageData>*>(static_cast<IPackageData*>(other));
     if (!rhs) {
         return true;
     }

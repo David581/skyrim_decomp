@@ -1,8 +1,9 @@
-// Source exposure: binary-analysis (the pinned image listing).
+// Source exposure: mixed (community headers; the pinned image listing).
 // Code origin: original; written from the pinned image listing
-// SPDX-License-Identifier: CC0-1.0
-// FormBase14de00: GUESS(low)
-// FormDerived14de00: GUESS(low)
+// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
+// TESBoundObject, TESEnchantableForm: STANDIN EXE_RTTI; type names from the dynamic_cast descriptors in the image; only the members the compared code uses are declared
+// formType: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// byte19D: GUESS(low)
 // EffectTableEntry14de00: GUESS(low)
 // Effect14de00: GUESS(low)
 // TargetWrapper14de00: GUESS(low)
@@ -11,9 +12,10 @@
 
 #include <cstdint>
 
-struct FormBase14de00
+class TESBoundObject
 {
-    virtual ~FormBase14de00() {}
+public:
+    virtual ~TESBoundObject() {}
 
     std::uint8_t unk08[0x12];
     std::uint8_t formType;
@@ -21,9 +23,10 @@ struct FormBase14de00
     std::uint8_t byte19D;
 };
 
-struct FormDerived14de00 : FormBase14de00
+class TESEnchantableForm
 {
-    ~FormDerived14de00() override {}
+public:
+    virtual ~TESEnchantableForm() {}
 };
 
 struct EffectTableEntry14de00
@@ -50,7 +53,7 @@ extern bool CheckActor14de00(void* actor);
 
 struct TargetWrapper14de00
 {
-    FormBase14de00* form;
+    TESBoundObject* form;
     void** actorSlot;
 };
 

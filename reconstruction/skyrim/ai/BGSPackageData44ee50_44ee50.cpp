@@ -4,10 +4,10 @@
 // 0x44ee50 BGSPackageData44ee50::Assign
 #include "BGSPackageData44ee50_44ee50.h"
 
-// Copies the source value when the input package data converts to PackageDataSource44ee50.
+// Copies the source value when the input package data converts to the reference BGSPackageDataBasicTemplate specialisation.
 void BGSPackageData44ee50::Assign(IPackageData* source)
 {
-    PackageDataSource44ee50* castSource = dynamic_cast<PackageDataSource44ee50*>(source);
+    PackageDataRef44ee50* castSource = dynamic_cast<PackageDataRef44ee50*>(source);
     if (castSource)
     {
         value = castSource->sourceValue;

@@ -31,12 +31,12 @@ std::uint32_t Obj258470::ValidateForm(BaseForm258470* form)
     {
         return 0;
     }
-    if (dynamic_cast<BoundObject258470*>(form) == nullptr)
+    if (dynamic_cast<TESBoundObject*>(static_cast<TESForm*>(form)) == nullptr)
     {
         return 5;
     }
 
-    ModelForm258470* modelForm = dynamic_cast<ModelForm258470*>(form);
+    TESModel* modelForm = dynamic_cast<TESModel*>(static_cast<TESForm*>(form));
     if (!modelForm && form->formType != 0x0F)
     {
         return 6;

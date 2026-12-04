@@ -9,7 +9,7 @@
 // inferred from the body and is a guess.
 bool BGSPackageData44ee90::IsNotEqual(IPackageData* other) const
 {
-    PackageDataPrimary44ee90* primary = dynamic_cast<PackageDataPrimary44ee90*>(other);
+    BGSNamedPackageData<IAITarget>* primary = dynamic_cast<BGSNamedPackageData<IAITarget>*>(other);
     if (!primary)
     {
         return true;
@@ -18,7 +18,7 @@ bool BGSPackageData44ee90::IsNotEqual(IPackageData* other) const
     {
         return true;
     }
-    PackageDataSecondary44ee90* secondary = dynamic_cast<PackageDataSecondary44ee90*>(other);
+    PackageDataRef44ee90* secondary = dynamic_cast<PackageDataRef44ee90*>(other);
     if (!secondary)
     {
         return true;

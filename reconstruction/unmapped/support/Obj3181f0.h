@@ -1,22 +1,28 @@
 // Source exposure: binary-analysis
 // Code origin: original; pinned-image listing only
 // SPDX-License-Identifier: CC0-1.0
-// Base3181f0, Derived3181f0, SubObj3181f0, Obj3181f0, Obj3181f0::ClearAll, gActive3181f0: GUESS(low)
+// SubObj3181f0, Obj3181f0, Obj3181f0::ClearAll, gActive3181f0: GUESS(low)
+// TESForm, BGSCameraPath: STANDIN EXE_RTTI; type names from the dynamic_cast descriptors in the image; only the members the compared code uses are declared
+// Base3181f0: GUESS(low) STANDIN; a view of TESForm that keeps the signature type of this unit
 #pragma once
 
 #include <cstddef>
 #include <cstdint>
 
-class Base3181f0
+class TESForm
 {
 public:
-    virtual ~Base3181f0();
+    virtual ~TESForm();
 };
 
-class Derived3181f0 : public Base3181f0
+class BGSCameraPath : public TESForm
 {
 public:
-    virtual ~Derived3181f0();
+    virtual ~BGSCameraPath();
+};
+
+class Base3181f0 : public TESForm
+{
 };
 
 class SubObj3181f0

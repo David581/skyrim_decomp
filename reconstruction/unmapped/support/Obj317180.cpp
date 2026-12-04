@@ -10,7 +10,7 @@ Derived317180* Obj317180::GetDerived() const
 {
     if (m_holder)
     {
-        return dynamic_cast<Derived317180*>(m_holder->GetObject());
+        return static_cast<Derived317180*>(dynamic_cast<BGSCameraPath*>(static_cast<TESForm*>(m_holder->GetObject())));
     }
     return nullptr;
 }

@@ -5,14 +5,14 @@
 // Adapted bodies: none
 #include "Unit1eb490.h"
 
-// Dynamically casts the object to PathOwner1eb490, copies its path, and replaces its extension.
+// Dynamically casts the object to TESModel, copies its path, and replaces its extension.
 void Unit1eb490::BuildObjectPath1eb490(char* a_buffer, BaseObject1eb490* a_object)
 {
     if (!a_object) {
         return;
     }
 
-    PathOwner1eb490* owner = dynamic_cast<PathOwner1eb490*>(a_object);
+    TESModel* owner = dynamic_cast<TESModel*>(static_cast<TESForm*>(a_object));
     if (owner) {
         strcpy_s(a_buffer, 260, owner->GetPath());
         char* dot = strrchr(a_buffer, '.');

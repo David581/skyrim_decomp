@@ -11,7 +11,7 @@ void Obj3181f0::ClearAll()
     const std::uint32_t count = m_count;
     for (std::uint32_t i = 0; i < count; ++i)
     {
-        Derived3181f0* obj = dynamic_cast<Derived3181f0*>(GetAt(i));
+        BGSCameraPath* obj = dynamic_cast<BGSCameraPath*>(static_cast<TESForm*>(GetAt(i)));
         delete obj;
     }
 

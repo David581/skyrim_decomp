@@ -11,13 +11,13 @@ NodeItem258ea0* Obj258ea0::FindInvalidEntry(ListOwner258ea0* owner, NodeItem258e
     for (Node258ea0* node = owner ? &owner->head : nullptr; node && node->item; node = node->next)
     {
         NodeItem258ea0* entry = node->item;
-        if (entry->form && dynamic_cast<BoundObject258ea0*>(entry->form) != nullptr)
+        if (entry->form && dynamic_cast<TESBoundObject*>(entry->form) != nullptr)
         {
             if (entry->unk1A == 0)
             {
                 return entry;
             }
-            if (parent && parent->form && dynamic_cast<BoundObject258ea0*>(parent->form) != nullptr && entry->unk18 == 0)
+            if (parent && parent->form && dynamic_cast<TESBoundObject*>(parent->form) != nullptr && entry->unk18 == 0)
             {
                 return entry;
             }
