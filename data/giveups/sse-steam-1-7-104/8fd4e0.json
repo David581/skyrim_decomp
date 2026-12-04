@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x8fd4e0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Block-local copies of the two restored floats: changed the register order, not the slot.",
+        "A keep bool set before the flag branch and read after it: swapped the two arms.",
+        "Early return when the global is null: dropped the guard the target has.",
+        "The first callee returning an int compared with minus one: changed the code, not the slot.",
+        "An aliased global pointer local without a guard: reserved the slot early but lost the guard.",
+        "A reference-counted pointer copy: reintroduced the temporaries the release had removed.",
+        "An int result consumed later through a second called helper: slot unchanged.",
+        "A owned-zero first argument through another helper: converted to a call and changed the shape."
+      ],
+      "still_differs": "One prologue store only: the target saves the register for the second call's first argument to the higher incoming home slot, the candidate to the lower one, and the single trailing load reads back from the matching slot.",
+      "suspected_cause": "The slot follows from how the first call's parameters are set up. Across dozens of compilations of the same shape, the runs that reserved it did so for unrelated reasons and broke other rows, so a matching declaration for the global and the first callee is the lever I could not reproduce.",
+      "model": "DeepSeek V4.1 Flash 1017",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}
