@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1595 340" role="img" aria-label="Gross accepted bytes per UTC day by model family">
-<rect width="1595" height="340" rx="12" fill="#0d1117"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1660 340" role="img" aria-label="Gross accepted bytes per UTC day by model family">
+<rect width="1660" height="340" rx="12" fill="#0d1117"/>
 <g font-family="sans-serif"><text x="24" y="32" fill="#e6edf3" font-size="18">New accepted bytes by model family</text>
 <text x="24" y="52" fill="#9ba3ad" font-size="12">Gross acceptances · KiB · UTC</text>
 <rect x="24" y="60" width="10" height="10" fill="#e5796b"/>
@@ -14,15 +14,15 @@
 <text x="299" y="84" fill="#c9d1d9" font-size="11">Scripts and tools</text>
 <rect x="544" y="74" width="10" height="10" fill="#6e7681"/>
 <text x="559" y="84" fill="#c9d1d9" font-size="11">Not reported</text>
-<path d="M65 250H1570" stroke="#30363d"/>
+<path d="M65 250H1635" stroke="#30363d"/>
 <text x="57" y="254" fill="#9ba3ad" font-size="11" text-anchor="end">0.0</text>
-<path d="M65 213H1570" stroke="#30363d"/>
+<path d="M65 213H1635" stroke="#30363d"/>
 <text x="57" y="217" fill="#9ba3ad" font-size="11" text-anchor="end">170.8</text>
-<path d="M65 176H1570" stroke="#30363d"/>
+<path d="M65 176H1635" stroke="#30363d"/>
 <text x="57" y="180" fill="#9ba3ad" font-size="11" text-anchor="end">341.7</text>
-<path d="M65 139H1570" stroke="#30363d"/>
+<path d="M65 139H1635" stroke="#30363d"/>
 <text x="57" y="143" fill="#9ba3ad" font-size="11" text-anchor="end">512.5</text>
-<path d="M65 102H1570" stroke="#30363d"/>
+<path d="M65 102H1635" stroke="#30363d"/>
 <text x="57" y="106" fill="#9ba3ad" font-size="11" text-anchor="end">683.3</text>
 <rect x="78.50" y="249.86" width="38.00" height="0.14" fill="#e5796b"/>
 <text x="97.50" y="272" fill="#9ba3ad" font-size="11" text-anchor="middle">11-11</text>
@@ -131,4 +131,7 @@
 <rect x="1508.50" y="147.76" width="38.00" height="102.24" fill="#6e7681"/>
 <text x="1527.50" y="272" fill="#9ba3ad" font-size="11" text-anchor="middle">12-03</text>
 <text x="1527.50" y="296" fill="#c9d1d9" font-size="11" text-anchor="middle">0</text>
+<rect x="1573.50" y="249.09" width="38.00" height="0.91" fill="#6e7681"/>
+<text x="1592.50" y="272" fill="#9ba3ad" font-size="11" text-anchor="middle">12-04</text>
+<text x="1592.50" y="296" fill="#c9d1d9" font-size="11" text-anchor="middle">0</text>
 <text x="24" y="296" fill="#9ba3ad" font-size="11">Models</text></g></svg>
