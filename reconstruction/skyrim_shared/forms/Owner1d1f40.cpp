@@ -11,10 +11,10 @@
 // guess: same compiled code as matched 0x1db8f0 apart from relocated fields; its role here is not established.
 void Owner1d1f40::CopyComponent(BaseFormComponent *apCopyFC)
 {
-    Owner1d1f40 *pSkinForm = dynamic_cast<Owner1d1f40 *>(apCopyFC);
-    if (pSkinForm)
+    BGSBipedModelList *pSource = dynamic_cast<BGSBipedModelList *>(apCopyFC);
+    if (pSource)
     {
-        pFormSkin = pSkinForm->pFormSkin;
+        unk08 = pSource->unk08;
     }
 
 }

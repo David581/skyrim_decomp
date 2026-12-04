@@ -7,10 +7,10 @@
 // Return true if the base tagged field differs or the other object does not match this derived 32-bit field.
 bool ValueEntry44e9e0::DiffersFrom(PolymorphicBase* other) const
 {
-    if (TaggedBase44e9e0::IsBaseDifferent(other)) {
+    if (IsBaseDifferent(other)) {
         return true;
     }
-    auto* rhs = dynamic_cast<ValueEntry44e9e0*>(other);
+    auto* rhs = dynamic_cast<PackageDataInt44e9e0*>(static_cast<IPackageData*>(other));
     if (!rhs || field10 != rhs->field10) {
         return true;
     }

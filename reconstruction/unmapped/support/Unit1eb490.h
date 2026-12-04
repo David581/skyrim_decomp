@@ -1,7 +1,9 @@
 // Source exposure: binary-analysis (pinned image listing).
 // Code origin: original; written from the pinned image listing.
 // SPDX-License-Identifier: CC0-1.0
-// BaseObject1eb490, PathOwner1eb490, Unit1eb490, g_extension1eb490, BuildObjectPath1eb490, Slot1, Slot2, Slot3, GetPath: GUESS(low)
+// Unit1eb490, g_extension1eb490, BuildObjectPath1eb490, Slot1, Slot2, Slot3, GetPath: GUESS(low)
+// TESForm, TESModel: STANDIN EXE_RTTI; type names from the dynamic_cast descriptors in the image; only the members the compared code uses are declared
+// BaseObject1eb490: GUESS(low) STANDIN; a view of TESForm that keeps the signature type of this unit
 #pragma once
 
 #include <cstddef>
@@ -11,15 +13,20 @@ extern "C" char* __cdecl strrchr(const char* a_str, int a_ch);
 
 extern const char g_extension1eb490[];
 
-class BaseObject1eb490
+class TESForm
 {
 public:
-    virtual ~BaseObject1eb490();
+    virtual ~TESForm();
 };
 
-class PathOwner1eb490 : public BaseObject1eb490
+class BaseObject1eb490 : public TESForm
+{
+};
+
+class TESModel
 {
 public:
+    virtual ~TESModel();
     virtual void Slot1();
     virtual void Slot2();
     virtual void Slot3();

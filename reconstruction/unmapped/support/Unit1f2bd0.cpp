@@ -7,10 +7,10 @@
 
 extern "C" __declspec(dllimport) int __cdecl _stricmp(const char* a_lhs, const char* a_rhs);
 
-// Compares this object's string against another Base1f2bd0 instance after dynamic_cast.
+// Compares this object's string against another instance, taken as a BaseFormComponent and dynamically cast to TESTexture.
 bool Unit1f2bd0::Differs1f2bd0(const Base1f2bd0* a_other) const
 {
-    const auto* other = dynamic_cast<const Unit1f2bd0*>(a_other);
+    const auto* other = dynamic_cast<const TESTexture*>(static_cast<const BaseFormComponent*>(a_other));
     if (!other) {
         return true;
     }

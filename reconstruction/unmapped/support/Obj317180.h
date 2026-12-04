@@ -1,22 +1,33 @@
 // Source exposure: binary-analysis
 // Code origin: original; pinned-image listing only
 // SPDX-License-Identifier: CC0-1.0
-// Base317180, Derived317180, Holder317180, Obj317180, Obj317180::GetDerived: GUESS(low)
+// Holder317180, Obj317180, Obj317180::GetDerived: GUESS(low)
+// TESForm, BGSCameraPath: STANDIN EXE_RTTI; type names from the dynamic_cast descriptors in the image; only the members the compared code uses are declared
+// Base317180: GUESS(low) STANDIN; a view of TESForm that keeps the signature type of this unit
+// Derived317180: GUESS(low) STANDIN; a view of BGSCameraPath that keeps the signature type of this unit
 #pragma once
 
 #include <cstddef>
 #include <cstdint>
 
-class Base317180
+class TESForm
 {
 public:
-    virtual ~Base317180();
+    virtual ~TESForm();
 };
 
-class Derived317180 : public Base317180
+class Base317180 : public TESForm
+{
+};
+
+class BGSCameraPath : public TESForm
 {
 public:
-    ~Derived317180() override;
+    ~BGSCameraPath() override;
+};
+
+class Derived317180 : public BGSCameraPath
+{
 };
 
 class Holder317180

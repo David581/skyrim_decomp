@@ -5,10 +5,10 @@
 // Adapted bodies: none
 #include "Unit1ef670.h"
 
-// Copies the 32-bit value field when the source component dynamically casts to Unit1ef670.
+// Copies the 32-bit value field when the source component dynamically casts to TESQualityForm.
 void Unit1ef670::CopyFrom1ef670(BaseComponent1ef670* a_source)
 {
-    Unit1ef670* source = dynamic_cast<Unit1ef670*>(a_source);
+    TESQualityForm* source = dynamic_cast<TESQualityForm*>(static_cast<BaseFormComponent*>(a_source));
     if (source) {
         value = source->value;
     }

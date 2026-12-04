@@ -8,10 +8,10 @@
 // Return true if the base tagged field differs or the other object does not match this derived float field.
 bool FloatEntry44e700::DiffersFrom(PolymorphicBase* other) const
 {
-    if (TaggedBase44e700::IsBaseDifferent(other)) {
+    if (IsBaseDifferent(other)) {
         return true;
     }
-    auto* rhs = dynamic_cast<FloatEntry44e700*>(other);
+    auto* rhs = dynamic_cast<PackageDataFloat44e700*>(static_cast<IPackageData*>(other));
     if (!rhs || field10 != rhs->field10) {
         return true;
     }

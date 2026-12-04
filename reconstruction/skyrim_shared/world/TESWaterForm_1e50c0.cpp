@@ -8,9 +8,9 @@
 std::uint32_t TESForm::sub_140193D00()
 {
     auto* target1 = dynamic_cast<TESValueForm*>(this);
-    auto* target2 = dynamic_cast<CastTarget2_1e50c0*>(this);
+    auto* target2 = dynamic_cast<TESHealthForm*>(this);
     auto* target3 = dynamic_cast<TESWeightForm*>(this);
-    auto* target4 = dynamic_cast<CastTarget4_1e50c0*>(this);
+    auto* target4 = dynamic_cast<TESAttackDamageForm*>(this);
     std::uint32_t total = 0;
     if (target1)
     {

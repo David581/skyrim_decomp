@@ -4,13 +4,13 @@
 // the compared functions from the pinned image).
 // IPackageData: STANDIN EXE_RTTI
 // BSString, BGSLoadFormBuffer, BGSSaveGameBuffer, TESFile: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); only the members the compared code calls are declared
-// BGSNamedPackageData_VIPackageData::LoadPackage: GUESS(low); the base load the image calls first, the name is invented
+// BGSNamedPackageData::LoadPackage: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); the base load the image calls first, that the call is this member is inferred
 // Owner44d730: GUESS(low) STANDIN
-// GetDataAsString, Unk_07, LoadBuffer, LoadPackage, BGSNamedPackageData_VIPackageData: GUESS(low) STANDIN
+// GetDataAsString, Unk_07, LoadBuffer, LoadPackage: GUESS(low) STANDIN
 #pragma once
 #include "BGSPackageDataBool.h"
 
-class Owner44d730 : public BGSNamedPackageData_VIPackageData
+class Owner44d730 : public BGSNamedPackageData<IPackageData>
 {
 public:
     virtual std::uint8_t Unk_05() const;

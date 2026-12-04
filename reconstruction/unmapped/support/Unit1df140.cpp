@@ -8,7 +8,7 @@
 // Dynamically casts the object and returns its slot 4 word value, or 0 if not matching.
 std::uint16_t Unit1df140::QueryValue1df140(BaseObject1df140* a_object)
 {
-    DerivedObject1df140* derived = dynamic_cast<DerivedObject1df140*>(a_object);
+    TESAttackDamageForm* derived = dynamic_cast<TESAttackDamageForm*>(static_cast<TESForm*>(a_object));
     if (derived) {
         return derived->GetWordValue();
     }

@@ -4,11 +4,11 @@
 // the compared functions from the pinned image).
 // BGSPackageDataBool: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT) EXE_RTTI
 // GetDataAsString, Unk_07, LoadBuffer, LoadPackage: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// IPackageData, BGSNamedPackageData_VIPackageData: STANDIN EXE_RTTI
+// IPackageData, BGSNamedPackageData: STANDIN EXE_RTTI
 // BSString, BGSLoadFormBuffer, BGSSaveGameBuffer, TESFile: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); only the members the compared code calls are declared
 // TESFile::GetCurrentSubRecordType, TESFile::ReadData, TESFile::SeekNextSubrecord, BGSLoadGameBuffer::LoadDataEndian, BGSSaveGameBuffer::SaveDataEndian: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // flags08: GUESS(low); bit one holds the boolean value, the image reads and writes it as a qword at 0x08
-// BGSNamedPackageData_VIPackageData::LoadPackage: GUESS(low); the base load the image calls first, the name is invented
+// BGSNamedPackageData::LoadPackage: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); the base load the image calls first, that the call is this member is inferred
 // SetStringLiteral: GUESS(low); the image calls it with the destination, a text and a zero flag
 // IPackageData::~IPackageData, unknown08: GUESS(low)
 #pragma once
@@ -61,10 +61,11 @@ public:
 };
 static_assert(sizeof(IPackageData) == 0x8, "IPackageData size");
 
-class BGSNamedPackageData_VIPackageData : public IPackageData
+template <class T>
+class BGSNamedPackageData : public T
 {
 public:
-    // LoadPackage: GUESS(low); the base load that BGSPackageDataBool calls first, declared without a body
+    // LoadPackage: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); the base load that BGSPackageDataBool calls first, declared without a body
     void LoadPackage(TESFile* a_mod);
 
     // PackedName, bits: GUESS(low)
@@ -84,9 +85,9 @@ public:
     // flags08: GUESS(low); bit one holds the boolean value, read and written as a qword by the compared code
     PackedName flags08;  // 08
 };
-static_assert(sizeof(BGSNamedPackageData_VIPackageData) == 0x10, "BGSNamedPackageData_VIPackageData size");
+static_assert(sizeof(BGSNamedPackageData<IPackageData>) == 0x10, "BGSNamedPackageData size");
 
-class BGSPackageDataBool : public BGSNamedPackageData_VIPackageData
+class BGSPackageDataBool : public BGSNamedPackageData<IPackageData>
 {
 public:
     virtual std::uint8_t Unk_05() const;

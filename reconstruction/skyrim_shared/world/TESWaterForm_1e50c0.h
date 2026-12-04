@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // BaseFormComponent, TESForm, TESValueForm, TESWeightForm, TESWaterForm: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // TESForm::sub_140193D00: CRASHLOGGER_PDB(59818@2026.10.24); CrashLogger PDB names TESWaterForm as `this`, while the source RTTI descriptor is TESForm
-// CastTarget2_1e50c0, CastTarget4_1e50c0: GUESS(low); dynamic_cast target classes
+// TESHealthForm, TESAttackDamageForm: STANDIN EXE_RTTI; dynamic_cast target classes, names from the descriptors in the image
 #pragma once
 
 #include <cstdint>
@@ -27,10 +27,10 @@ public:
     ~TESValueForm() override;
 };
 
-class CastTarget2_1e50c0 : public BaseFormComponent
+class TESHealthForm : public BaseFormComponent
 {
 public:
-    ~CastTarget2_1e50c0() override;
+    ~TESHealthForm() override;
 };
 
 class TESWeightForm : public BaseFormComponent
@@ -39,10 +39,10 @@ public:
     ~TESWeightForm() override;
 };
 
-class CastTarget4_1e50c0 : public BaseFormComponent
+class TESAttackDamageForm : public BaseFormComponent
 {
 public:
-    ~CastTarget4_1e50c0() override;
+    ~TESAttackDamageForm() override;
 };
 
 class TESWaterForm : public TESForm

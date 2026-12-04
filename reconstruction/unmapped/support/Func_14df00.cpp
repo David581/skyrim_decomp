@@ -10,7 +10,7 @@
 bool Func_14df00::CanApply(FormBase14df00* form, void* actor, Effect14df00* effect)
 {
     bool result = true;
-    if (form && effect && dynamic_cast<FormDerived14df00*>(form) != nullptr)
+    if (form && effect && dynamic_cast<TESEnchantableForm*>(static_cast<TESBoundObject*>(form)) != nullptr)
     {
         switch (static_cast<std::uint32_t>(form->formType))
         {

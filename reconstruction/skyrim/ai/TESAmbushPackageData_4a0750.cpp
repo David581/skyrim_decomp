@@ -8,15 +8,15 @@
 
 bool TESAmbushPackageData::Compare(TESPackageData* a_other)
 {
-    TESAmbushPackageData* other = dynamic_cast<TESAmbushPackageData*>(a_other);
+    TESEatPackageData* other = dynamic_cast<TESEatPackageData*>(a_other);
     if (!other)
         return true;
     if (pAmbushLocation)
     {
-        if (pAmbushLocation->Compare(other->pAmbushLocation))
+        if (pAmbushLocation->Compare(other->pLocation))
             return true;
     }
-    else if (other->pAmbushLocation)
+    else if (other->pLocation)
     {
         return true;
     }

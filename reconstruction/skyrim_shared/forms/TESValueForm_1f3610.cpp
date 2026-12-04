@@ -9,7 +9,7 @@
 void TESValueForm::sub_1401A1590(std::int32_t a_value)
 {
     value = a_value;
-    TESForm1f3610* form = dynamic_cast<TESForm1f3610*>(this);
+    TESForm* form = dynamic_cast<TESForm*>(this);
     if (form) {
         form->AddChange(2);
     }

@@ -27,7 +27,7 @@ void BGSPackageDataBool::Unk_07(BGSSaveGameBuffer* a_buf)
 // RVA 0x44d8e0, 107 bytes
 void BGSPackageDataBool::LoadPackage(TESFile* a_mod)
 {
-    BGSNamedPackageData_VIPackageData::LoadPackage(a_mod);
+    BGSNamedPackageData<IPackageData>::LoadPackage(a_mod);
     // subrecord type "CNAM" read as a little-endian uint32
     if (a_mod->GetCurrentSubRecordType() == 0x4d414e43) {
         bool value = false;
@@ -44,7 +44,7 @@ void BGSPackageDataBool::LoadPackage(TESFile* a_mod)
 // RVA 0x44d840, 151 bytes
 bool BGSPackageDataBool::IsNotEqual(IPackageData* a_other) const
 {
-    auto* named = dynamic_cast<BGSNamedPackageData_VIPackageData*>(a_other);
+    auto* named = dynamic_cast<BGSNamedPackageData<IPackageData>*>(a_other);
     if (!named || ((named->flags08 ^ flags08) & ~std::uint64_t{3}) != 0) {
         return true;
     }
