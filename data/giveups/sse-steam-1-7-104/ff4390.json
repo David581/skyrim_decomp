@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xff4390",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "plain calls",
+        "a const point save method",
+        "free inline save helpers taking the stream and the value",
+        "a stream member save template",
+        "a virtual save method with override"
+      ],
+      "still_differs": "a pure swap of the two callee saved registers holding this and the stream; the argument setup order before the point save differs to match; every instruction is otherwise equal",
+      "suspected_cause": "a register allocation wall (cookbook rule 12); a candidate for a permuter run",
+      "best_distance": 1.5,
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/ff4390.cpp"
+      }
+    }
+  ]
+}

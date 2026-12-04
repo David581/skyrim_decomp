@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x1c2170",
+  "records": [
+    {
+      "category": "eh-frame",
+      "tried": [
+        "a reference local to the array: end not inlined",
+        "indexing the array directly in the loop (best): all code bytes match",
+        "a named element local inside the loop",
+        "a range for loop: larger",
+        "a small iterator class",
+        "an array accessor",
+        "a while loop",
+        "an iterator with a user declared copy constructor"
+      ],
+      "still_differs": "every code byte matches; only the unwind information differs: the target saves its one callee saved register in the second home slot and leaves the first unused, ours uses the first",
+      "suspected_cause": "a local in the original that took the first home slot and was later optimised away (the family of cookbook rule 29); no construct found that reproduces it",
+      "best_distance": 1.0,
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/1c2170.cpp"
+      }
+    }
+  ]
+}

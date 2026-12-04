@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x96b480",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "an else if chain",
+        "separate ifs with an early return",
+        "a cached x local with an else if chain",
+        "a cached x local with an early return",
+        "separate ifs without a return (best, with the o2-fpfast recipe)",
+        "separate ifs with a cached x local"
+      ],
+      "still_differs": "the target caches x across the store and returns right after setting the flag, yet still tests x again on the paths where y or the time ratio failed; our spellings either thread every path or read x again after the store; one pair of float registers is also swapped",
+      "suspected_cause": "the original control flow shape, perhaps an inlined helper or another statement split, that stops jump threading only on those paths",
+      "best_distance": 8.5,
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/96b480.cpp"
+      }
+    }
+  ]
+}

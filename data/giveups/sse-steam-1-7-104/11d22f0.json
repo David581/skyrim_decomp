@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x11d22f0",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "a for loop with a conditional result",
+        "a while loop over a copied index with a conditional result (best)",
+        "the null first conditional",
+        "a for loop with the null first conditional",
+        "an array index accessor",
+        "an if and else assignment"
+      ],
+      "still_differs": "the target keeps the not found value in a callee saved register and selects it by a conditional move from a separately copied index; ours drops the select because the loop condition already proves the result, so one register save is missing and the size differs",
+      "suspected_cause": "an unknown source shape, perhaps an inlined helper or another loop form, that hides from the compiler that the result is still the not found value",
+      "best_distance": 9.5,
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/11d22f0.cpp"
+      }
+    }
+  ]
+}

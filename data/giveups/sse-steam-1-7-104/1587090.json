@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x1587090",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "a struct copy of the centre plus a max helper",
+        "a field by field copy plus a greater than select",
+        "a bound constructor",
+        "the centre first, then the radius",
+        "the max helper with swapped operands",
+        "the o2-fpfast recipe with the max helper (best)"
+      ],
+      "still_differs": "the same instructions, but the y and z loads and stores and the max are scheduled in another order, and the max operands are swapped under the fast float recipe",
+      "suspected_cause": "the original builds the bound another way (a constructor or helper shape not recovered), or a permuter run is needed",
+      "best_distance": 6.0,
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/1587090.cpp"
+      }
+    }
+  ]
+}

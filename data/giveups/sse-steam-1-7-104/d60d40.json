@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xd60d40",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "member-wise corner stores",
+        "struct assignments with braces",
+        "rect accessors returning corner points",
+        "a point constructor",
+        "stores written in the target's order: worse",
+        "the o2-fpfast recipe"
+      ],
+      "still_differs": "the order of the eight float stores into the output: ours groups stores by loaded value, the target interleaves them, y before x for the first three corners; same size",
+      "suspected_cause": "an unknown helper or point type shape that fixes the store schedule",
+      "best_distance": 1.5,
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/d60d40.cpp"
+      }
+    }
+  ]
+}

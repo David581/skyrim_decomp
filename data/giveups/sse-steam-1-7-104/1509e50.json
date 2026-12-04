@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x1509e50",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "a by value return with a brace initialiser",
+        "a local result with member stores in order",
+        "an output pointer parameter with member stores (best)",
+        "aggregate assignment per entry",
+        "an empty string literal instead of the shared empty text",
+        "a pointer walk over the entries"
+      ],
+      "still_differs": "every instruction is the same, but the store of the shared empty text into the second entry is scheduled early and the third entry's empty store is sunk after the return value move; the target stores strictly in address order",
+      "suspected_cause": "the scheduler treats the shared empty text address as available early; the original string literal or type form is unknown",
+      "best_distance": 1.0,
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/1509e50.cpp"
+      }
+    }
+  ]
+}
