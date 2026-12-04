@@ -1,9 +1,12 @@
 // Source exposure: mixed (binary-analysis of the pinned image, community-headers).
+// Code origin: original reconstruction from the pinned image listing; member names from the cited community header.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // BGSStoryManagerEventNode, ::InitializeData, ::GetFormEditorID, ::event: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // BGSRegisteredStoryEvent: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); NG's struct is 0x28 bytes, only the name accessor is declared
 // BGSRegisteredStoryEvent::GetName: GUESS(low); the target tail-jumps (0x532f30) with the event pointer as this; NG reads event->name.c_str() inline
 // TestBit: GUESS(low); a flag-word bit test by bit index, taking the word by value (the listing loads, shifts and tests the low byte)
+// Adapted bodies: TestBit (momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_004e0000_o2.cpp:49422, CC0-1.0).
+// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_004e0000_o2.cpp:49422 (bit-test helper).
 // BGSStoryManagerBranchNode, ::QChildCount, ::GetChild, ::children: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // BGSStoryManagerNodeBase, ::Flags, ::parent, ::previousSibling, ::maxQuests, ::flags, ::conditions, ::QConditions, ::InitializeData: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // BGSStoryManagerNodeBase::Flags::nodeFlags, ::questFags: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); plain 16-bit integers here
@@ -56,6 +59,7 @@ public:
     static_assert(sizeof(Flags) == 0x4, "layout");
 
     void          InitializeData() override;  // 04
+    void          ClearData() override;       // 0x536120
     TESCondition* QConditions() override;     // 3D
 
     // members
@@ -101,6 +105,7 @@ inline bool TestBit(std::uint32_t a_flags, std::uint32_t a_bit)
 class BGSStoryManagerEventNode : public BGSStoryManagerBranchNode {
 public:
     void        InitializeData() override;         // 04
+    virtual ~BGSStoryManagerEventNode();
     const char* GetFormEditorID() const override;  // 32
 
     // members

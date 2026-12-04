@@ -113967,7 +113967,7 @@
       "name_origin": "COMMUNITY",
       "name_source": "Community name, not verified: CharmedBaryon/CommonLibSSE-NG commit b93280e832f263dbef44e44cbe2936622a02f91a (MIT), virtual slot comment of the class header, joined through the image RTTI vftable slot 4. RVA 0x535c10; size from the comparator v2 extent.",
       "owner": "awarebayes",
-      "evidence": "findings/fifth-batch-selection.md",
+      "evidence": "reports/sse-steam-1-7-104/0x535c10.json",
       "report": "reports/sse-steam-1-7-104/0x535c10.json"
     },
     {
@@ -114019,7 +114019,7 @@
       "name_origin": "COMMUNITY",
       "name_source": "Community name, not verified: CharmedBaryon/CommonLibSSE-NG commit b93280e832f263dbef44e44cbe2936622a02f91a (MIT), virtual slot comment of the class header, joined through the image RTTI vftable slot 50. RVA 0x535d60; size from the comparator v2 extent.",
       "owner": "awarebayes",
-      "evidence": "findings/fifth-batch-selection.md",
+      "evidence": "reports/sse-steam-1-7-104/0x535d60.json",
       "report": "reports/sse-steam-1-7-104/0x535d60.json"
     },
     {
@@ -114027,12 +114027,13 @@
       "build_id": "sse-steam-1-7-104",
       "rva": 5463440,
       "size": 83,
-      "status": "mapped",
+      "status": "matched",
       "name": "BGSStoryManagerEventNode::~BGSStoryManagerEventNode",
       "name_origin": "COMMUNITY",
       "name_source": "Community name, not verified: CharmedBaryon/CommonLibSSE-NG commit b93280e832f263dbef44e44cbe2936622a02f91a (MIT), virtual slot comment of the class header, joined through the image RTTI vftable slot 0. RVA 0x535d90; size from the comparator v2 extent.",
       "owner": "awarebayes",
-      "evidence": "findings/p92-unit-supply-selection.md"
+      "evidence": "reports/sse-steam-1-7-104/0x535d90.json",
+      "report": "reports/sse-steam-1-7-104/0x535d90.json"
     },
     {
       "id": "sse-steam-1-7-104-0x535ee0",
@@ -688608,7 +688609,7 @@
     "notes": "Inventory and exclusions have not been established. No completion percentage is meaningful yet."
   },
   "target_build_id": "sse-steam-1-7-104",
-  "updated_at": "2026-12-04T07:46:34Z",
+  "updated_at": "2026-12-04T07:48:02Z",
   "work_items": [
     {
       "id": "pin-target",

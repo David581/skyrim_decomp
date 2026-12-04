@@ -18896,7 +18896,7 @@ integrated source (`docs/verification.md`, "Stale acceptances and delta reviews"
 | - | `BGSStoryManagerEventNode::Load` (COMMUNITY) | `sse-steam-1-7-104` / `0x535c50` / 126 | - | - | mapped | - | - |
 | - | `BGSStoryManagerEventNode::InitItemImpl` (COMMUNITY) | `sse-steam-1-7-104` / `0x535ce0` / 122 | - | - | mapped | - | - |
 | `skyrim_shared/quest/BGSStoryManagerEventNode` | `BGSStoryManagerEventNode::GetFormEditorID` (COMMUNITY) | `sse-steam-1-7-104` / `0x535d60` / 39 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x535d60.json` | matched | full | open |
-| - | `BGSStoryManagerEventNode::~BGSStoryManagerEventNode` (COMMUNITY) | `sse-steam-1-7-104` / `0x535d90` / 83 | - | - | mapped | - | - |
+| `skyrim_shared/quest/BGSStoryManagerEventNode` | `BGSStoryManagerEventNode::~BGSStoryManagerEventNode` (COMMUNITY) | `sse-steam-1-7-104` / `0x535d90` / 83 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x535d90.json` | matched | full | - |
 | `unmapped/fields/FieldLeaf535ed0` | `FieldLeaf535ed0::Read` (GUESS) | `sse-steam-1-7-104` / `0x535ed0` / 5 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x535ed0.json` | matched | full | open |
 | `unmapped/leaves/Leaf535ee0` | `Leaf535ee0::Invoke` (GUESS) | `sse-steam-1-7-104` / `0x535ee0` / 6 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x535ee0.json` | matched | family | open |
 | `skyrim_shared/forms/ConcreteFormFactory_3e2f00` | `Function535ef0` (GUESS) | `sse-steam-1-7-104` / `0x535ef0` / 86 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x535ef0.json` | matched | full | - |
