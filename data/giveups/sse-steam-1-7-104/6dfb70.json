@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x6dfb70",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Plain constructor: store the static slot with this, clear the callback, 8-byte unk08 member. Gave 29 of 42 bytes; the offset-8 null test is missing.",
+        "Put the static-slot store in the body after the vptr store: wrong order, and the null select came out as a conditional move.",
+        "Moved that store into a non-polymorphic base constructor at offset 8 with a downcast: store order now right, still a conditional move and a different regis...",
+        "Wrote the null test as an explicit if with early return: same bytes as the plain downcast.",
+        "Template singleton base with an 8-byte member: right size and store order, but a conditional move with a zero register shared with the callback store",
+        "Callback set by a default member initializer, or wrapped in a struct with its own constructor (rule 31): the code bytes are the same as before",
+        "VS 2015 compiler: the null test becomes a branch, but the shared zero splits the tail into two copies, 65 bytes against 42"
+      ],
+      "still_differs": "The target subtracts 8 only when the pointer is not null and stores the result, using no separate zero, then stores the vtable and clears the callback with an immediate zero. Ours keeps a zero in a register, uses it for the null case through a conditional move, and stores the callback from that register.",
+      "suspected_cause": "The base-to-derived conversion is probably spelled differently in the original, or the callback zero is not visible when the conversion is compiled, so the compiler has no zero register to select from and keeps the branch.",
+      "model": "claude-haiku-5-5+claude-sonnet-5-5+claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

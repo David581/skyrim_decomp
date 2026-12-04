@@ -19,6 +19,26 @@
         "ref": "drafts/sse-steam-1-7-104/f9ba70.cpp"
       },
       "similarity_basis": "aligned matching bytes"
+    },
+    {
+      "category": "eh-frame",
+      "tried": [
+        "plain members, pair default-constructed in the initializer list, no rule: 70 bytes, aligned",
+        "rule 31, pair left out of the initializer list, noexcept destructor (rule 13): 70 bytes, no unwind-state store",
+        "rule 13, pair destructor without noexcept: 70 bytes, still no unwind-state store",
+        "rule 31, float set in the body after the zero fields: 70 bytes, float still stored before the vtable",
+        "Rule gave the member an out-of-line destructor. Still 70 bytes, with no exception frame.",
+        "Rule 67: gave the member a nullable constructor that calls a declared Assign helper on a non-null source. This added the exception frame and the nop, and t...",
+        "Moved the lowest-float store into the initializer list. This was still 80 bytes, and the order of the member stores differs."
+      ],
+      "still_differs": "The target keeps the address of the last member in a stack slot, then zeroes it through that address. The candidate zeroes the member directly. The target also stores the float member before the member at offset 0x74, and the candidate puts it after. The result is 5 bytes short.",
+      "suspected_cause": "The last member is probably built by an out-of-line-shaped constructor, or a smart-pointer-like member, that takes its own address. Its construction order relative to the float store also needs to match.",
+      "model": "claude-haiku-5-5+claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }

@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x5fde80",
+  "records": [
+    {
+      "category": "eh-frame",
+      "tried": [
+        "Member form, call through the member at offset 8 (rule 55): 42 bytes, one over; the candidate pushes a callee-saved register for the object pointer.",
+        "Static member taking the object as first parameter (rule 55): still 42 bytes; the decorated name changed, so reverted.",
+        "Member form, handle dereferenced into a local before the call (rule 42): still 42 bytes; reverted as unexplained.",
+        "Pointer parameters with a plain callback member call; gave 42 bytes against 41, with the object pointer saved in a callee-saved register.",
+        "Reference parameters instead of pointers; same code and size. Marking the callback type noexcept does not compile in a typedef.",
+        "Rule 13 idea, by-value 8-byte argument object with an empty destructor; 38 bytes, passed in a register and spilled, no exception state",
+        "Rule idea, by-value 16-byte argument object passed by address with an empty destructor; 22 bytes, a tail jump with no exception state"
+      ],
+      "still_differs": "The target stores the exception-state slot, copies its three incoming arguments into scratch registers, makes a real call through the pointer at offset 8 with three arguments (the third passed through), then a no-op and a full epilogue. Earlier drafts faked the state value as a fifth call argument.",
+      "suspected_cause": "A cleanup that the compiler removes only after laying out the frame, probably a generic call wrapper with a by-value or forwarded argument; no plain spelling found keeps the exception-state store without a handler (rule 13, open).",
+      "model": "claude-haiku-5-5+claude-sonnet-5-5+claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

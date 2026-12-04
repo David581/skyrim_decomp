@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x5fddc0",
+  "records": [
+    {
+      "category": "eh-frame",
+      "tried": [
+        "Forwarder through function-pointer member at offset 8, bound by CrashLogger name: symbol missing (rule 14 name check, no shape change)",
+        "Same forwarder with CI hash line for the defined symbol: 22 of 41 bytes; candidate tail-jumps, target calls with unwind slot (rules 13, 46)",
+        "Result held in a local then returned (rule 34): still 22 of 41 bytes, no change",
+        "Plain void call through the stored pointer (earlier draft returned a value): 22 bytes, missing the exception-state slot store.",
+        "Void call wrapped in try with catch-all that rethrows: bytes identical, but unwind info differs and a throw helper reference is unbound."
+      ],
+      "still_differs": "Code bytes match once the call is wrapped in a rethrowing try. The unwind info still differs, because the target has no handler but the candidate has one. The rethrow also adds an unbound throw reference.",
+      "suspected_cause": "The target stores the exception-state marker with no handler, the unsolved cookbook rule 13 shape; a hidden destructor-bearing object whose throwing path folds away is likely.",
+      "model": "claude-haiku-5-5+claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}
