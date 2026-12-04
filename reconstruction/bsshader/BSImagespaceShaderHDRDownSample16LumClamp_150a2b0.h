@@ -1,7 +1,7 @@
 // Source exposure: mixed (the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: CC0-1.0
-// BSImagespaceShaderHDRDownSample16LumClamp, GetShaderDefines, ShaderDefine, Set, name, value, ShaderDefineList, defines: GUESS(low)
+// BSImagespaceShaderHDRDownSample16LumClamp, GetShaderDefines, ShaderDefine, Set, name, value, ShaderDefineList, defines, kDownSampleMacroName, kDownSample16Value, kLumClampMacroName, kEmptyMacroValue, kLumMacroName: GUESS(low)
 #pragma once
 
 // ShaderDefine: one preprocessor define handed to the shader compiler; a null name ends a list.
@@ -21,6 +21,13 @@ struct ShaderDefineList
 {
     ShaderDefine defines[4];  // 00
 };
+
+// Define names and values in the image's read only data; only their addresses are used here.
+extern const char kDownSampleMacroName[];
+extern const char kDownSample16Value[];
+extern const char kLumClampMacroName[];
+extern const char kEmptyMacroValue[];
+extern const char kLumMacroName[];
 
 class BSImagespaceShaderHDRDownSample16LumClamp
 {

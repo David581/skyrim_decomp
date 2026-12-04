@@ -2,62 +2,30 @@
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // NiObject, NiRefObject, GetGroup, SetGroup: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// NiGeometryData, NiTriBasedGeomData, NiBound, NiPoint3, NiColorA, NiPoint2, NiAdditionalGeometryData: CRASHLOGGER_PDB(59818@2026.10.24)
-// vertices, id, dirtyFlags, dataFlags, bound, center, radius, vertex, normal, color, texture, unk48, unk4C, unk50, unk54, additionalGeomData: CRASHLOGGER_PDB(59818@2026.10.24)
-// keepFlags, compressFlags, unk62, unk63, unk64, unk65, hasGeoData, unk67, numTriangles, activeTriangles: CRASHLOGGER_PDB(59818@2026.10.24)
-// NiPoint3::x, NiPoint3::y, NiPoint3::z: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// pad6C: GUESS(low)
+// NiGeometryData, NiTriBasedGeomData: CRASHLOGGER_PDB(59818@2026.10.24)
 // NiTriStripsData, NiTriStripsData::numStrips, NiTriStripsData::stripLengths, NiTriStripsData::stripLists: CRASHLOGGER_PDB(59818@2026.10.24)
-// NiTriStripsData::ReplaceStrips, NiTriStripsData::pad72: GUESS(low)
+// unk10, unk18, unk20, unk28, unk30, unk38, unk40, unk48, unk50, unk58, unk60, unk68, NiTriStripsData::ReplaceStrips, NiTriStripsData::pad72: GUESS(low)
 #pragma once
 
 #include <cstddef>
 #include <cstdint>
 #include "declarations/NiObject.h"
 
-class NiAdditionalGeometryData;
-class NiColorA;
-class NiPoint2;
-
-struct NiPoint3
-{
-    float x;  // 0
-    float y;  // 4
-    float z;  // 8
-};
-
-struct NiBound
-{
-    NiPoint3 center;  // 00
-    float    radius;  // 0C
-};
-static_assert(sizeof(NiBound) == 0x10, "NiBound size");
-
 class NiGeometryData : public NiObject
 {
 public:
-    std::uint16_t             vertices;            // 10
-    std::uint16_t             id;                  // 12
-    std::uint16_t             dirtyFlags;          // 14
-    std::uint16_t             dataFlags;           // 16
-    NiBound                   bound;               // 18
-    NiPoint3*                 vertex;              // 28
-    NiPoint3*                 normal;              // 30
-    NiColorA*                 color;               // 38
-    NiPoint2*                 texture;             // 40
-    std::uint32_t             unk48;               // 48
-    std::uint32_t             unk4C;               // 4C
-    std::uint32_t             unk50;               // 50
-    std::uint32_t             unk54;               // 54
-    NiAdditionalGeometryData* additionalGeomData;  // 58
-    std::uint8_t              keepFlags;           // 60
-    std::uint8_t              compressFlags;       // 61
-    std::uint8_t              unk62;               // 62
-    std::uint8_t              unk63;               // 63
-    std::uint8_t              unk64;               // 64
-    std::uint8_t              unk65;               // 65
-    bool                      hasGeoData;          // 66
-    std::uint8_t              unk67;               // 67
+    // Only the size of the base geometry state matters to these functions.
+    std::uint64_t unk10;  // 10
+    std::uint64_t unk18;  // 18
+    std::uint64_t unk20;  // 20
+    std::uint64_t unk28;  // 28
+    std::uint64_t unk30;  // 30
+    std::uint64_t unk38;  // 38
+    std::uint64_t unk40;  // 40
+    std::uint64_t unk48;  // 48
+    std::uint64_t unk50;  // 50
+    std::uint64_t unk58;  // 58
+    std::uint64_t unk60;  // 60
 };
 static_assert(sizeof(NiGeometryData) == 0x68, "NiGeometryData size");
 
@@ -66,9 +34,7 @@ class NiTriBasedGeomData : public NiGeometryData
 public:
     ~NiTriBasedGeomData() override;
 
-    std::uint16_t numTriangles;     // 68
-    std::uint16_t activeTriangles;  // 6A
-    std::uint8_t  pad6C[4];         // 6C
+    std::uint64_t unk68;  // 68
 };
 static_assert(sizeof(NiTriBasedGeomData) == 0x70, "NiTriBasedGeomData size");
 

@@ -1,7 +1,7 @@
 // Source exposure: mixed (the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: CC0-1.0
-// BSImagespaceShaderBrightPassBlur11, GetShaderDefines, ShaderDefine, Set, name, value, ShaderDefineList, defines: GUESS(low)
+// BSImagespaceShaderBrightPassBlur11, GetShaderDefines, ShaderDefine, Set, name, value, ShaderDefineList, defines, kTapCountMacroName, kTapCount11Value, kBrightPassMacroName, kEmptyMacroValue, kColorRangeMacroName: GUESS(low)
 #pragma once
 
 // ShaderDefine: one preprocessor define handed to the shader compiler; a null name ends a list.
@@ -21,6 +21,13 @@ struct ShaderDefineList
 {
     ShaderDefine defines[4];  // 00
 };
+
+// Define names and values in the image's read only data; only their addresses are used here.
+extern const char kTapCountMacroName[];
+extern const char kTapCount11Value[];
+extern const char kBrightPassMacroName[];
+extern const char kEmptyMacroValue[];
+extern const char kColorRangeMacroName[];
 
 class BSImagespaceShaderBrightPassBlur11
 {

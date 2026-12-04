@@ -8,9 +8,9 @@
 ShaderDefineList BSImagespaceShaderHDRDownSample16LumClamp::GetShaderDefines() const
 {
     ShaderDefineList list;
-    list.defines[0].Set("DOWNSAMPLE", "16");
-    list.defines[1].Set("LUMCLAMP", "");
-    list.defines[2].Set("LUM", "");
+    list.defines[0].Set(kDownSampleMacroName, kDownSample16Value);
+    list.defines[1].Set(kLumClampMacroName, kEmptyMacroValue);
+    list.defines[2].Set(kLumMacroName, kEmptyMacroValue);
     list.defines[3].Set(nullptr, nullptr);
     return list;
 }

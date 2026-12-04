@@ -2,7 +2,7 @@
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: CC0-1.0
 // BSImagespaceShaderDistantBlurMaskedFogged: EXE_RTTI
-// GetShaderMacros, ShaderMacro, Set, defineName, defineValue, ShaderMacroList, macros: GUESS(low)
+// GetShaderMacros, ShaderMacro, Set, defineName, defineValue, ShaderMacroList, macros, kDistantMacroName, kEmptyMacroValue, kFoggedMacroName, kMaskedMacroName: GUESS(low)
 #pragma once
 
 // ShaderMacro: one preprocessor define handed to the shader compiler; a null name ends a list.
@@ -22,6 +22,12 @@ struct ShaderMacroList
 {
     ShaderMacro macros[4];  // 00
 };
+
+// Define names and values in the image's read only data; only their addresses are used here.
+extern const char kDistantMacroName[];
+extern const char kEmptyMacroValue[];
+extern const char kFoggedMacroName[];
+extern const char kMaskedMacroName[];
 
 class BSImagespaceShaderDistantBlurMaskedFogged
 {

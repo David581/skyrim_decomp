@@ -8,9 +8,9 @@
 ShaderDefineList BSImagespaceShaderBrightPassBlur5::GetShaderDefines() const
 {
     ShaderDefineList list;
-    list.defines[0].Set("TEXTAP", "5");
-    list.defines[1].Set("BRIGHTPASS", "");
-    list.defines[2].Set("COLORRANGE", "");
+    list.defines[0].Set(kTapCountMacroName, kTapCount5Value);
+    list.defines[1].Set(kBrightPassMacroName, kEmptyMacroValue);
+    list.defines[2].Set(kColorRangeMacroName, kEmptyMacroValue);
     list.defines[3].Set(nullptr, nullptr);
     return list;
 }

@@ -8,9 +8,9 @@
 ShaderMacroList BSImagespaceShaderBrightPassBlur3::GetShaderMacros() const
 {
     ShaderMacroList list;
-    list.macros[0].Set("TEXTAP", "3");
-    list.macros[1].Set("BRIGHTPASS", "");
-    list.macros[2].Set("COLORRANGE", "");
+    list.macros[0].Set(kTapCountMacroName, kTapCount3Value);
+    list.macros[1].Set(kBrightPassMacroName, kEmptyMacroValue);
+    list.macros[2].Set(kColorRangeMacroName, kEmptyMacroValue);
     list.macros[3].Set(nullptr, nullptr);
     return list;
 }

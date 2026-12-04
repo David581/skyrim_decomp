@@ -8,9 +8,9 @@
 ShaderMacroList BSImagespaceShaderHDRDownSample16LightAdapt::GetShaderMacros() const
 {
     ShaderMacroList list;
-    list.macros[0].Set("DOWNSAMPLE", "16");
-    list.macros[1].Set("DOWNADAPT", "");
-    list.macros[2].Set("LUM", "");
+    list.macros[0].Set(kDownSampleMacroName, kDownSample16Value);
+    list.macros[1].Set(kDownAdaptMacroName, kEmptyMacroValue);
+    list.macros[2].Set(kLumMacroName, kEmptyMacroValue);
     list.macros[3].Set(nullptr, nullptr);
     return list;
 }

@@ -8,9 +8,9 @@
 ShaderMacroList BSImagespaceShaderDistantBlurMaskedFogged::GetShaderMacros() const
 {
     ShaderMacroList list;
-    list.macros[0].Set("DISTANT", "");
-    list.macros[1].Set("FOGGED", "");
-    list.macros[2].Set("MASKED", "");
+    list.macros[0].Set(kDistantMacroName, kEmptyMacroValue);
+    list.macros[1].Set(kFoggedMacroName, kEmptyMacroValue);
+    list.macros[2].Set(kMaskedMacroName, kEmptyMacroValue);
     list.macros[3].Set(nullptr, nullptr);
     return list;
 }
