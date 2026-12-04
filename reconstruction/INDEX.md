@@ -30954,9 +30954,11 @@ integrated source (`docs/verification.md`, "Stale acceptances and delta reviews"
 | `bsaudio/BSSoundHandle_cc9760` | `BSSoundHandle::Functioncc9760` (GUESS) | `sse-steam-1-7-104` / `0xcc9760` / 41 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0xcc9760.json` | matched | full | - |
 | `bsaudio/BSSoundHandle_cc97e0` | `BSSoundHandle::Functioncc97e0` (GUESS) | `sse-steam-1-7-104` / `0xcc97e0` / 54 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0xcc97e0.json` | matched | full | - |
 | `bsaudio/BSSoundHandle_cc9820` | `BSSoundHandle::Functioncc9820` (GUESS) | `sse-steam-1-7-104` / `0xcc9820` / 42 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0xcc9820.json` | matched | full | - |
+| `bsaudio/BSSoundHandle_cc9990` | `BSSoundHandle::Functioncc9990` (GUESS) | `sse-steam-1-7-104` / `0xcc9990` / 41 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0xcc9990.json` | matched | full | - |
 | `bsaudio/BSSoundHandle_cc9b70` | `BSSoundHandle::Functioncc9b70` (GUESS) | `sse-steam-1-7-104` / `0xcc9b70` / 50 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0xcc9b70.json` | matched | full | - |
 | `bsaudio/BSSoundHandle_cc9c10` | `BSSoundHandle::Functioncc9c10` (GUESS) | `sse-steam-1-7-104` / `0xcc9c10` / 39 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0xcc9c10.json` | matched | full | - |
 | `bsaudio/BSSoundHandle_cc9c40` | `BSSoundHandle::Functioncc9c40` (GUESS) | `sse-steam-1-7-104` / `0xcc9c40` / 48 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0xcc9c40.json` | matched | full | - |
+| `bsaudio/BSSoundHandle_cc9c80` | `BSSoundHandle::Functioncc9c80` (GUESS) | `sse-steam-1-7-104` / `0xcc9c80` / 41 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0xcc9c80.json` | matched | full | - |
 | `bsaudio/BSSoundHandle_cc9cb0` | `BSSoundHandle::Functioncc9cb0` (GUESS) | `sse-steam-1-7-104` / `0xcc9cb0` / 50 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0xcc9cb0.json` | matched | full | - |
 | `bsaudio/Ownercc9f60` | `Functioncc9f60` (GUESS) | `sse-steam-1-7-104` / `0xcc9f60` / 48 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0xcc9f60.json` | matched | full | - |
 | `leaves/StaticDataReaders` | `BSAudioManager::Functioncca610` (GUESS) | `sse-steam-1-7-104` / `0xcca610` / 8 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0xcca610.json` | matched | full | - |
@@ -34070,6 +34072,7 @@ integrated source (`docs/verification.md`, "Stale acceptances and delta reviews"
 | `gamebryo/nianimation/BSAnimNote_f8a6a0` | `BSAnimNote::Functionf8a6a0` (GUESS) | `sse-steam-1-7-104` / `0xf8a6a0` / 19 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0xf8a6a0.json` | matched | full | - |
 | `gamebryo/nianimation/BSAnimNote_f8a6c0` | `BSAnimNote::Functionf8a6c0` (GUESS) | `sse-steam-1-7-104` / `0xf8a6c0` / 136 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0xf8a6c0.json` | matched | full | - |
 | `unmapped/leaves/ReturnLeaff8a7a0` | `ReturnLeaff8a7a0::Invoke` (GUESS) | `sse-steam-1-7-104` / `0xf8a7a0` / 4 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0xf8a7a0.json` | matched | family | open |
+| `gamebryo/nianimation/BSAnimNote_f8a7b0` | `BSAnimNote::Functionf8a7b0` (GUESS) | `sse-steam-1-7-104` / `0xf8a7b0` / 44 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0xf8a7b0.json` | matched | full | - |
 | `gamebryo/nianimation/Ownerf8a7f0` | `BSAnimNote::Functionf8a7f0` (GUESS) | `sse-steam-1-7-104` / `0xf8a7f0` / 18 | `msvc-19.16.27054-o2-root-includes` | `reports/sse-steam-1-7-104/0xf8a7f0.json` | matched | full | - |
 | `gamebryo/nianimation/BSAnimNote_f8a810` | `BSAnimNote::Functionf8a810` (GUESS) | `sse-steam-1-7-104` / `0xf8a810` / 8 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0xf8a810.json` | matched | full | - |
 | `gamebryo/nianimation/AnimNotesLinkLeaff8a900_f8a900` | `Functionf8a900` (GUESS) | `sse-steam-1-7-104` / `0xf8a900` / 111 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0xf8a900.json` | matched | full | - |

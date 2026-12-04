@@ -689659,6 +689659,45 @@
       "owner": "claim-time",
       "evidence": "reports/sse-steam-1-7-104/0x15e7870.json",
       "report": "reports/sse-steam-1-7-104/0x15e7870.json"
+    },
+    {
+      "id": "sse-steam-1-7-104-0xcc9990",
+      "build_id": "sse-steam-1-7-104",
+      "rva": 13408656,
+      "size": 41,
+      "status": "matched",
+      "name": "BSSoundHandle::Functioncc9990",
+      "name_origin": "GUESS",
+      "name_source": "GUESS(low): placeholder name from the RVA; the class is the vtable owner in the project function table. RVA 0xcc9990; size from the published function bounds.",
+      "owner": "claim-time",
+      "evidence": "reports/sse-steam-1-7-104/0xcc9990.json",
+      "report": "reports/sse-steam-1-7-104/0xcc9990.json"
+    },
+    {
+      "id": "sse-steam-1-7-104-0xcc9c80",
+      "build_id": "sse-steam-1-7-104",
+      "rva": 13409408,
+      "size": 41,
+      "status": "matched",
+      "name": "BSSoundHandle::Functioncc9c80",
+      "name_origin": "GUESS",
+      "name_source": "GUESS(low): placeholder name from the RVA; the class is the vtable owner in the project function table. RVA 0xcc9c80; size from the published function bounds.",
+      "owner": "claim-time",
+      "evidence": "reports/sse-steam-1-7-104/0xcc9c80.json",
+      "report": "reports/sse-steam-1-7-104/0xcc9c80.json"
+    },
+    {
+      "id": "sse-steam-1-7-104-0xf8a7b0",
+      "build_id": "sse-steam-1-7-104",
+      "rva": 16295856,
+      "size": 44,
+      "status": "matched",
+      "name": "BSAnimNote::Functionf8a7b0",
+      "name_origin": "GUESS",
+      "name_source": "GUESS(low): placeholder name from the RVA; the class is the vtable owner in the project function table. RVA 0xf8a7b0; size from the published function bounds.",
+      "owner": "claim-time",
+      "evidence": "reports/sse-steam-1-7-104/0xf8a7b0.json",
+      "report": "reports/sse-steam-1-7-104/0xf8a7b0.json"
     }
   ],
   "milestones": [
@@ -689701,7 +689740,7 @@
     "notes": "Inventory and exclusions have not been established. No completion percentage is meaningful yet."
   },
   "target_build_id": "sse-steam-1-7-104",
-  "updated_at": "2026-12-04T08:57:56Z",
+  "updated_at": "2026-12-04T09:07:05Z",
   "work_items": [
     {
       "id": "pin-target",
