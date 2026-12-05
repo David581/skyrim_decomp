@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xbb76e0",
+  "records": [
+    {
+      "category": "other",
+      "tried": [
+        "No compare run. The match needs a string literal from the image, which must not be copied; the rule for this case is to give up as other."
+      ],
+      "still_differs": "Not measured: no candidate was compared, because the function needs a string literal from the image.",
+      "suspected_cause": "The function needs a string literal that must not be copied, so no candidate can be built from the project's inputs.",
+      "model": "claude-haiku-5-5+claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}
