@@ -69,6 +69,33 @@ def attempt(root, tdir, env=None, timeout=1500):
     return {'status': 'error', 'reason': reason, 'sizes': None, 'exit': proc.returncode, 'output': out}
 
 
+def mismatched_literals(names, symbols, image):
+    """The literals among `names` whose address in `symbols` holds other bytes than the name spells."""
+    import bind
+    out = []
+    for name in sorted(set(names)):
+        want = bind.pool_constant_bytes(name) or (bind.string_literal_bytes(name) or (None,))[0]
+        rva = (symbols.get(name) or {}).get('rva')
+        if want is not None and rva is not None and not bind.constant_at(image, rva, want):
+            out.append(name)
+    return out
+
+
+def literal_mismatches(tdir, image_bytes):
+    """`mismatched_literals` of the last compiled object of a task.
+
+    A string or pool constant spells its value in its name. A reference bound by position or by an alignment
+    hint takes the address the target uses, so a twin whose target loads another message can still compare
+    equal. A twin run counts such a result as a failure."""
+    from pecoff import CoffObject, PeImage
+    objects = sorted(Path(tdir).glob('attempts/[0-9][0-9][0-9]/candidate.obj'))
+    if not objects:
+        return []
+    names = [s.name for s in CoffObject(objects[-1].read_bytes()).symbols.values()]
+    symbols = json.loads((Path(tdir) / 'symbols.json').read_text(encoding='utf-8'))['symbols']
+    return mismatched_literals(names, symbols, PeImage(image_bytes))
+
+
 def run_many(root, tdirs, jobs=4, env=None, on_result=None):
     results = {}
     with cf.ThreadPoolExecutor(jobs) as pool:

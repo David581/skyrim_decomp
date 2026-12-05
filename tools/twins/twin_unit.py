@@ -8,6 +8,8 @@ with names replaced by stand-ins that claim nothing:
   stamped    the exemplar's own class name carries its RVA (a placeholder class): the RVA in every
              identifier, file name and header line becomes the twin's; the unit's own header is
              copied, keeping only the declarations the kept source reaches.
+  instantiation  the compared body comes from a compiler header (see twin_template.py): one more
+             explicit instantiation over a placeholder element type.
   stand-in   the exemplar's owner is a real class: the twin's header includes the exemplar's
              header and adds a copy of the owner declaration named `Owner<rva>` (method
              `Function<rva>`), labelled GUESS(low) STANDIN; nothing else about the owner is claimed.
@@ -76,6 +78,7 @@ class Twin:
     files: dict = field(default_factory=dict)   # reconstruction-relative path -> text
     name: str = ''
     notes: list = field(default_factory=list)
+    element: str = ''                           # placeholder element type of an instantiation twin
 
 
 def resolve_include(root, unit_dir, name):
@@ -348,6 +351,9 @@ def build(root, ex, rva, note=None):
     pre = preprocessor_lines(cpp_body)
     check_preprocessor(pre)
     segs = S.segments(cpp_body)
+    import twin_template
+    if twin_template.applies(ex, segs):
+        return twin_template.build(root, ex, rva, note)
     keep, _needed = keep_segments(ex, segs)
     for s in keep:
         if s.kind == 'function' and s.name == ex.name and not s.lead.strip():
@@ -547,6 +553,9 @@ def apply_constants(twin, imap):
 
     Raises Unsupported when a changed value is not spelled as a literal of that function."""
     import twin_subst as subst
+    if twin.mode == 'instantiation':
+        import twin_template
+        return twin_template.apply_constants(twin, imap)
     path = twin.stem + '.cpp'
     text = twin.files[path]
     head, body = S.split_header(text)

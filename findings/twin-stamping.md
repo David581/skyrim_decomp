@@ -96,3 +96,27 @@ had a unit. A bounded source-permutation run on the closest near-miss (call targ
 reference) scored 459 candidates and stayed at its starting distance, as expected for a reference
 that no spelling can reach.
 
+## Template instantiation exemplars
+
+An exemplar whose compared function is a standard template body has no definition in its unit: the unit holds
+an explicit instantiation and an element type, and the compiler header supplies the body. `tools/twins/twin_template.py`
+stamps such a twin as one more explicit instantiation over a placeholder element type that carries the twin's
+RVA. No library body is restated, and the real element type stays unknown. The exemplar needs one compared
+`std::` function, a `// CI hash:` line and a header struct named after its RVA. Where the exemplar instantiates
+`std::vector` over a builtin type, the twin uses that struct instead and the decorated symbol is rewritten.
+
+Loose twins differ in the element size. Two forms are derived: the size is an immediate and the element is one
+byte array of that size, or, for `std::_Tree`, the immediate is the node allocator's `max_size` bound and the
+element is padded by the difference of the node sizes. The padded size is one value that gives the bound, not a
+measured type.
+
+Local comparator results on a Mac under Wine (2026-12-03), exemplars `std::vector<int>::_Xlength`,
+`std::_Tree<>::_Insert_at` and `std::vector<T>::_Change_array`: 121 twins generated, 121 comparator passes
+(116 strict, 5 loose), 5 of the passes rejected by the literal check below, 116 kept.
+
+**Literal pitfall.** A string literal spells its value in its decorated name, but a reference that is bound by
+position or by an alignment hint takes the address the target uses. The 5 rejected passes were strict twins of
+`_Xlength` whose targets load another message (a different container's `_Xlength`). `twins.py stamp` now reads the
+bytes at every bound literal of the compiled object and records a mismatch as `literal-value-mismatch`. This
+check is local to the generator; `tools/verifier/` is unchanged and a hand-run compare does not make it.
+

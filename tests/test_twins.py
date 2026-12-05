@@ -11,9 +11,11 @@ sys.path.insert(0, str(ROOT / 'tools'))
 import twin_layout as layout  # noqa: E402
 import twin_callees as callees  # noqa: E402
 import twin_names as names  # noqa: E402
+import twin_runner as runner  # noqa: E402
 import twin_shapes as shapes  # noqa: E402
 import twin_source as S  # noqa: E402
 import twin_subst as subst  # noqa: E402
+import twin_template as template  # noqa: E402
 import twin_unit as U  # noqa: E402
 
 STAMPED_H = """// Source exposure: binary-analysis (synthetic).
@@ -371,6 +373,121 @@ class ShapeTests(unittest.TestCase):
         self.assertEqual(shapes.diff(a, [(1, 4, 9, 'disp'), (5, 4, 1, 'imm')]), [(0, 5, 9, 'disp', 4)])
         self.assertIsNone(shapes.diff(a, a[:1]))
         self.assertIsNone(shapes.diff(a, [(1, 4, 5, 'imm'), (5, 4, 1, 'imm')]))
+
+
+VECTOR_H = """// Source exposure: binary-analysis (synthetic).
+// Code origin: original; explicit instantiation of std::vector over a stand-in element type
+// SPDX-License-Identifier: CC0-1.0
+// Elem111111: GUESS(low) STANDIN
+#pragma once
+
+#include <vector>
+
+struct Elem111111
+{
+};
+"""
+VECTOR_CPP = """// Source exposure: binary-analysis (synthetic).
+// Code origin: original; explicit instantiation of std::vector over int
+// SPDX-License-Identifier: CC0-1.0
+// 0x111111 std::vector<int>::_Xlength
+// CI hash: 0x111111 ?_Xlength@?$vector@HV?$allocator@H@std@@@std@@CAXXZ
+#include "Elem111111.h"
+
+template class std::vector<int>;
+"""
+SIZED_H = VECTOR_H.replace("""struct Elem111111
+{
+};""", """struct Elem111111
+{
+    ~Elem111111();
+    unsigned char unk00[0xF8];
+};
+static_assert(sizeof(Elem111111) == 0xF8, "Elem111111 size");""")
+SIZED_CPP = """// Source exposure: binary-analysis (synthetic).
+// Code origin: original; explicit instantiation of std::vector over Elem111111
+// 0x111111 std::vector<Elem111111>::_Change_array
+// CI hash: 0x111111 ?_Change_array@?$vector@UElem111111@@@std@@AEAAXXZ
+#include "Elem111111.h"
+
+template class std::vector<Elem111111>;
+"""
+TREE_H = VECTOR_H.replace("#include <vector>", "#include <map>").replace("""struct Elem111111
+{
+};""", """struct Elem111111
+{
+    int a, b;
+};""")
+TREE_CPP = """// Source exposure: binary-analysis (synthetic).
+// Code origin: original; explicit instantiation of std::map over a stand-in element type
+// 0x111111 std::_Tree<>::_Insert_at
+// CI hash: 0x111111 ??$_Insert_at@XX@?$_Tree@UElem111111@@@std@@QEAAXXZ
+#include "Elem111111.h"
+
+template class std::map<Elem111111, Elem111111>;
+"""
+
+
+class LiteralTests(unittest.TestCase):
+    def test_a_string_bound_to_other_text_is_reported(self):
+        name = '??_C@_05AAAAAAAA@hello@'
+        class Image:
+            def read(self, rva, size, why):
+                return None, {0x10: b'hello\0', 0x20: b'world\0'}[rva][:size]
+        self.assertEqual(runner.mismatched_literals([name], {name: {'rva': 0x10}}, Image()), [])
+        self.assertEqual(runner.mismatched_literals([name, 'plain'], {name: {'rva': 0x20}, 'plain': {'rva': 0x20}},
+                                                    Image()), [name])
+
+
+class InstantiationTests(unittest.TestCase):
+    fixture = lambda self, header, cpp: UnitTests.fixture(self, {'std/Elem111111.h': header, 'std/Elem111111.cpp': cpp})
+
+    def twin(self, header, cpp):
+        tmp = self.fixture(header, cpp)
+        return U.build(tmp.name, U.load_exemplar(tmp.name, 0x111111, 'std/Elem111111'), 0x444444)
+
+    def test_builtin_element_becomes_the_placeholder_struct(self):
+        twin = self.twin(VECTOR_H, VECTOR_CPP)
+        cpp, header = twin.files['std/Elem444444.cpp'], twin.files['std/Elem444444.h']
+        self.assertEqual(twin.mode, 'instantiation')
+        self.assertIn('// 0x444444 std::vector<Elem444444>::_Xlength', cpp)
+        self.assertIn('// CI hash: 0x444444 ?_Xlength@?$vector@UElem444444@@V?$allocator@UElem444444@@@std@@@std@@CAXXZ', cpp)
+        self.assertIn('template class std::vector<Elem444444>;', cpp)
+        self.assertIn('#include "Elem444444.h"', cpp)
+        self.assertIn('struct Elem444444', header)
+        self.assertIn('element type is unknown', header)
+        self.assertIn('// Elem444444: GUESS(low) STANDIN', header)
+        self.assertNotIn('Elem111111', cpp.replace('(std/Elem111111)', '') + header.replace('(std/Elem111111)', ''))
+        self.assertEqual(S.compared(cpp), [(0x444444, 'std::vector<Elem444444>::_Xlength')])
+
+    def test_sized_element_follows_the_immediate(self):
+        twin = self.twin(SIZED_H, SIZED_CPP)
+        U.apply_constants(twin, {0xF8: (0x170, 4), 7: (8, 1)})
+        header = twin.files['std/Elem444444.h']
+        self.assertIn('unk00[0x170]', header)
+        self.assertIn('sizeof(Elem444444) == 0x170', header)
+
+    def test_tree_element_grows_by_the_node_size_difference(self):
+        twin = self.twin(TREE_H, TREE_CPP)
+        top = (1 << 64) - 1
+        U.apply_constants(twin, {top // 48 - 1: (top // 72 - 1, 8)})
+        self.assertIn('unsigned char unkPad[0xc];', twin.files['std/Elem444444.h'])
+        self.assertIn('Elem444444, unkPad: GUESS(low) STANDIN', twin.files['std/Elem444444.h'])
+
+    def test_unexplained_constant_is_refused(self):
+        twin = self.twin(TREE_H, TREE_CPP)
+        with self.assertRaisesRegex(U.Unsupported, 'instantiation-constant'):
+            U.apply_constants(twin, {12345: (6789, 4)})
+
+    def test_without_a_decorated_symbol_is_refused(self):
+        with self.assertRaisesRegex(U.Unsupported, 'instantiation-without-ci-hash'):
+            self.twin(VECTOR_H, '\n'.join(l for l in VECTOR_CPP.split('\n') if 'CI hash' not in l))
+
+    def test_a_defined_std_function_still_takes_the_slicing_path(self):
+        tmp = self.fixture(VECTOR_H, VECTOR_CPP)
+        ex = U.load_exemplar(tmp.name, 0x111111, 'std/Elem111111')
+        defined = S.segments('void std::vector<int>::_Xlength() {}\ntemplate class std::vector<int>;')
+        self.assertFalse(template.applies(ex, defined))
 
 
 if __name__ == '__main__':

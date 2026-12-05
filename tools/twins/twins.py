@@ -10,6 +10,7 @@
 Everything game-derived (the index, the plan, task directories and compare output) stays under `.local/`;
 the units written under reconstruction/ are this repository's own sources with placeholder names.
 Only the comparator decides a pass, and a pass here is a candidate for the normal two-host review route.
+A comparator pass whose string or pool constant is bound to other bytes is recorded as a failure.
 Run from a repository checkout; set SR_RUNNERS_CONFIG to pick the runner host and its slot cap.
 """
 import argparse
@@ -246,6 +247,8 @@ def cmd_stamp(a):
                 res = runner.attempt(ROOT, tasks / name)
                 if res['reason'] != 'compile-failed':
                     break
+        if res['status'] == 'pass' and runner.literal_mismatches(tasks / name, image):
+            res = dict(res, status='fail', reason='literal-value-mismatch')
         rec = {'rva': row['rva'], 'exemplar': row['exemplar'], 'level': a.level, 'mode': row['mode'], 'stem': twin.stem,
                'status': res['status'], 'reason': res['reason'], 'sizes': res['sizes']}
         if 'source_revision' in res:
