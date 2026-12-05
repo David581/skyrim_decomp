@@ -74,6 +74,11 @@ decoded target is a function start of the private function table (`SR_FUNCTION_T
    string only, the one place in the image's data that holds exactly that text (preceded by a NUL).
    The comparator still checks the binding, so a wrong choice fails with relocation-target-mismatch.
 
+Content check (tools/literal_content.py), on every rule above, hints included: a string literal,
+pool constant or COMDAT data of the object is never bound to an address where the image holds other
+data. A refused binding stays unbound and is listed as `literal-content-mismatch`; so is an entry
+already in the map that fails the check (it is left in place, and the comparison fails on it).
+
 Hint keys may be decorated names, qualified names or, for a thread-local or data variable, its bare
 member name (`g_tlsErrorContext`) when no other referenced symbol has that member name. A hint that
 names no symbol of the object is listed by name as unused; every unbound reference is listed by name
@@ -132,6 +137,7 @@ REPO = HERE.parents[1]
 sys.path.insert(0, str(REPO / 'tools'))
 from pecoff import (CoffObject, PeImage, Reject, SCN_CNT_CODE, STORAGE_EXTERNAL, SYM_UNDEFINED,  # noqa: E402
                     UNW_FLAG_EHANDLER, UNW_FLAG_UHANDLER, unwind_header)
+import literal_content  # noqa: E402
 import local_load  # noqa: E402
 import symbol_map as symbol_maps  # noqa: E402
 
@@ -467,28 +473,22 @@ def by_position(image, fn_rva, rel):
     return None
 
 
-POOL_CONSTANT = re.compile(r'__(?:real|xmm)@([0-9a-fA-F]+)\Z')
+pool_constant_bytes = literal_content.pool_constant
 
 
-def pool_constant_bytes(name):
-    """The bytes a compiler-made `__real@<hex>` / `__xmm@<hex>` constant holds (little-endian value), or None."""
-    m = POOL_CONSTANT.fullmatch(name or '')
-    if not m or len(m.group(1)) not in (8, 16, 32):
-        return None
-    return int(m.group(1), 16).to_bytes(len(m.group(1)) // 2, 'little')
-
-
-STRING_LITERAL = re.compile(r'\?\?_C@_0(?:([0-9])|([A-P]+)@)[0-9A-Z]{8}@(.*)@\Z')
+# The CRC between the length and the text has as many digits as its value needs, often fewer than eight.
+STRING_LITERAL = re.compile(r'\?\?_C@_0(?:([0-9])|([A-P]+)@)(?:[0-9]|[A-P]{1,8}@)(.*)@\Z')
 LITERAL_ESCAPES = dict(zip('0123456789', ',/\\:. \n\t\'-'))
 
 
 def string_literal_bytes(name):
     """(bytes, complete) a narrow string literal's decorated name spells, or None.
 
-    `??_C@_0<length><hash>@<text>@`: the length counts the terminating NUL; 1 to 10 is one digit 0 to 9,
-    anything longer is base 16 with digits A to P ended by `@`; the text is spelled out for the first 32
-    characters (`?<digit>` for punctuation, `?<letter>` for lower case, `?$<two letters>` for any other
-    byte). `complete` is False when the literal is longer than what the name spells.
+    `??_C@_0<length><hash><text>@`: the length counts the terminating NUL; it and the hash are MSVC
+    numbers (1 to 10 is one digit 0 to 9, anything else base 16 with digits A to P ended by `@`).
+    The text is spelled out for the first 32 characters (`?<digit>` for punctuation, `?<letter>` for
+    lower case, `?$<two letters>` for any other byte). `complete` is False when the literal is longer
+    than what the name spells.
     """
     m = STRING_LITERAL.fullmatch(name or '')
     if not m:
@@ -1342,7 +1342,21 @@ def bind(task_dir, obj_path, image_path=None, objdump=None, repo=REPO, *, source
     names.load(list(defined) + [s.name for s in obj.symbols.values()] + list(hints) + list(tls_hints))
     report = {'functions': [], 'references': [], 'unbound_functions': [], 'unbound_references': [],
               'unbound_thread_locals': [], 'unused_hints': [],
-              'renamed': [], 'ignored_hints': [], 'destructor_choices': [], 'warnings': [], 'changed': False}
+              'renamed': [], 'ignored_hints': [], 'destructor_choices': [], 'warnings': [], 'changed': False,
+              'content_mismatches': []}
+    refused = {}  # symbol name -> the first address refused for what the image holds there
+
+    def contradicts(sym, rva, how):
+        """True, and noted, when the image at `rva` holds other data than the candidate's symbol `sym`."""
+        problem = literal_content.mismatch(obj, sym, image, rva) if image is not None else None
+        if problem is None:
+            return False
+        refused.setdefault(sym.name, dict(problem, symbol=sym.name, rva=hex(rva), how=how))
+        return True
+
+    def holds(sym, rva):
+        return literal_content.mismatch(obj, sym, image, rva) is None
+
     if image is not None and any(s.name == '__std_terminate' and s.section == SYM_UNDEFINED
                                  for s in obj.symbols.values()):
         from compare_runtime import termination_thunk
@@ -1542,8 +1556,12 @@ def bind(task_dir, obj_path, image_path=None, objdump=None, repo=REPO, *, source
                                                  **({'from': 'funclet'} if is_funclet else {})})
                     report['changed'] = True
                     continue
+                held = symbols.get(ref)
+                if isinstance(held, dict) and isinstance(held.get('rva'), int):
+                    contradicts(target, held['rva'], 'map entry')
                 hinted = hint_for(ref)
-                if ref in symbols and hinted is not None and symbols[ref].get('rva') != hinted:
+                if ref in symbols and hinted is not None and symbols[ref].get('rva') != hinted \
+                        and not contradicts(target, hinted, 'hint'):
                     # An entry bound earlier by position from a misaligned candidate can name another
                     # listed target; the Drafter's hint is the later, explicit statement.
                     report['references'].append({'symbol': ref, 'rva': hex(hinted), 'how': 'hint, replaced '
@@ -1560,6 +1578,8 @@ def bind(task_dir, obj_path, image_path=None, objdump=None, repo=REPO, *, source
                 how, value = None, hint_for(ref)
                 if value is not None:
                     how = 'hint'
+                    if contradicts(target, value, how):
+                        how, value = None, None
                 accept = known | life_known if is_funclet else known
                 contradicted = False
                 pos, addend = None, 0
@@ -1571,8 +1591,9 @@ def bind(task_dir, obj_path, image_path=None, objdump=None, repo=REPO, *, source
                     addend = field_addend(obj, index, rel) if pos is not None else 0
                     if pos is not None and (pos in accept or pos - addend in accept):
                         shown = pos if pos in accept else pos - addend
-                        how, value = ('object lifetime position' if shown in life_known and shown not in known
-                                      else 'position'), pos - addend
+                        label = 'object lifetime position' if shown in life_known and shown not in known else 'position'
+                        if not contradicts(target, pos - addend, label):
+                            how, value = label, pos - addend
                     elif (pos is not None and is_funclet and state is not None and rel.kind in REL32_TAIL
                           and starts is not None and pos in starts):
                         # The compiler's own destructor of a local is a function of the image the pack
@@ -1584,16 +1605,19 @@ def bind(task_dir, obj_path, image_path=None, objdump=None, repo=REPO, *, source
                     # A float, vector or string literal: its name spells the value, so the bytes at the
                     # target's own field (when the candidate's code lines up) or at the one address the
                     # pack lists for the function that holds exactly that value is the evidence.
-                    if pos is not None and constant_at(image, pos - addend, want):
+                    # `want` is what the name spells, which for a long literal is its start only;
+                    # every candidate address is also checked against the whole data.
+                    if pos is not None and constant_at(image, pos - addend, want) \
+                            and not contradicts(target, pos - addend, 'literal value at position'):
                         how, value, contradicted = 'literal value at position', pos - addend, False
                     else:
-                        hits = sorted(r for r in accept if constant_at(image, r, want))
+                        hits = sorted(r for r in accept if constant_at(image, r, want) and holds(target, r))
                         if len(hits) == 1:
                             how, value, contradicted = 'literal value among the pack references', hits[0], False
                         elif not hits and (string_literal_bytes(ref) or (None, False))[1]:
                             # Last resort, for a string the pack does not list: the one place in the image's
                             # data that holds exactly that text. The comparator still checks the binding.
-                            found_at = find_literal(image, want)
+                            found_at = [r for r in find_literal(image, want) if holds(target, r)]
                             if len(found_at) == 1:
                                 how, value = 'literal value, the only such string in the image', found_at[0]
                 if value is None:
@@ -1604,8 +1628,10 @@ def bind(task_dir, obj_path, image_path=None, objdump=None, repo=REPO, *, source
                             continue
                         hits = {r for r, cns in pool for c in cns if (c == key if key == q else member(c) == key)}
                         if len(hits) == 1:
-                            how, value = ('community name' if key == q else 'member name'), hits.pop()
-                            break
+                            label, hit = ('community name' if key == q else 'member name'), hits.pop()
+                            if not contradicts(target, hit, label):
+                                how, value = label, hit
+                                break
                 if value is None and is_funclet and state is not None and not contradicted:
                     # An unwind funclet destroys what its state owns: when the pack lists exactly one
                     # destructor call for that state and the funclet leaves exactly one name unbound,
@@ -1613,7 +1639,9 @@ def bind(task_dir, obj_path, image_path=None, objdump=None, repo=REPO, *, source
                     targets = {r for r, _ in calls.get(state, [])}
                     names_left = {t.name for _, t in pending if t.name not in symbols and hint_for(t.name) is None}
                     if len(targets) == 1 and names_left == {ref}:
-                        how, value = 'object lifetime', targets.pop()
+                        hit = targets.pop()
+                        if not contradicts(target, hit, 'object lifetime'):
+                            how, value = 'object lifetime', hit
                 if value is None:
                     if ref not in report['unbound_references']:
                         report['unbound_references'].append(ref)
@@ -1634,6 +1662,15 @@ def bind(task_dir, obj_path, image_path=None, objdump=None, repo=REPO, *, source
     report['unused_hints'] = sorted(h for h, r in hints.items() if h not in in_object and r not in compared_rvas)
     for key in ('unbound_references', 'unbound_thread_locals'):
         report[key] = [name for name in report[key] if name not in symbols]
+    for name, entry in refused.items():
+        # Another rule may have bound the name to the right data; what is left is a name that stays
+        # unbound, or a map entry that still names the refused address.
+        if name not in symbols:
+            report['content_mismatches'].append(dict(entry, in_map=False))
+        elif symbols[name].get('rva') == int(entry['rva'], 16):
+            report['content_mismatches'].append(dict(entry, in_map=True))
+        elif entry['how'] == 'hint':
+            report['content_mismatches'].append(dict(entry, in_map=False))
     if report['changed']:
         if public:
             publish(Path(repo), map_name, smap, before, found)
@@ -1682,6 +1719,11 @@ def describe(report, task_dir):
                      + ', '.join(f'{x["symbol"]} {x["size"]} B' for x in c['candidates']))
     for w in report.get('warnings', []):
         lines.append(f'  WARNING {w}')
+    for m in report.get('content_mismatches', []):
+        size = 'unverifiable data' if m['bytes'] is None else f'{m["bytes"]} bytes'
+        lines.append(f'  {literal_content.REASON}: {m["kind"]} ({size}) at {m["rva"]} ({m["how"]}): the target holds '
+                     'other data there; ' + ('the map entry cannot pass' if m['in_map'] else 'not bound')
+                     + '. Fix the value in the source.')
     for h in report.get('ignored_hints', []):
         lines.append(f'  WARNING bind hint {h["hint"]} -> {h["rva"]} ignored: {h["reason"]}')
     for f in report['unbound_functions']:

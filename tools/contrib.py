@@ -2861,6 +2861,7 @@ def compare_with_local_dir(ctx, task_file, built, exe, report_path, diagnostics)
     unchanged; contributors with an override use the same engine and report validator here.
     """
     import compare_runtime
+    import literal_content
     import verify_function
     from pecoff import Reject
     task, recipe, symbols, manifest = verify_function.load_task_file(task_file)
@@ -2872,11 +2873,13 @@ def compare_with_local_dir(ctx, task_file, built, exe, report_path, diagnostics)
         if stale.exists():
             stale.unlink()
     try:
+        object_blob, image_blob, symbols_blob = built['object'].read_bytes(), Path(exe).read_bytes(), symbols.read_bytes()
         report = compare_runtime.compare(
             task, json.loads(manifest.read_text()), recipe.read_bytes(),
-            json.loads(built['build_record'].read_text()), built['object'].read_bytes(),
-            Path(exe).read_bytes(), symbols.read_bytes(), diagnostics=diagnostics, private_root=ctx.local)
-        report = verify_function.check_report(report)
+            json.loads(built['build_record'].read_text()), object_blob,
+            image_blob, symbols_blob, diagnostics=diagnostics, private_root=ctx.local)
+        report = verify_function.check_report(
+            literal_content.gate_report(report, task, object_blob, image_blob, symbols_blob))
     except (OSError, ValueError, Reject) as exc:
         report = verify_function.error_record(task, 2, str(exc))
         report_path.write_text(json.dumps(report, indent=2) + '\n')

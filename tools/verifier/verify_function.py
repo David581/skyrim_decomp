@@ -10,8 +10,11 @@ A task description file (JSON) bundles what stays fixed across reconstruction at
      "manifest": null}                 # null or absent: builds/target.json of this checkout
 
 The candidate object, its build record and the target image are given per run. The wrapper
-calls tools/compare.py unchanged, so every decision is the comparator's; the wrapper only
-checks that what comes back is a sanitized report and refuses to summarize anything else.
+calls the comparator unchanged and checks that what comes back is a sanitized report; it refuses
+to summarize anything else. It adds one check the comparator does not make: the string literals,
+pool constants and COMDAT data the candidate binds to target addresses must hold what the image
+holds there (tools/literal_content.py). That check only turns a pass into a failure, or names the
+cause of a failure; it never makes a pass.
 
 Outputs: the comparator's sanitized JSON report at --report, raw byte-level diagnostics only
 under the checkout's .local/ directory, and a one-screen summary on stdout that never contains
@@ -76,6 +79,8 @@ HINTS = {
     'object-provenance-mismatch': 'The build record names a different object than the one given.',
     'stale-source-revision': 'The build record names another source revision than the task.',
     'stale-recipe': 'The recipe file or build record differs from the recipe the task pins.',
+    'literal-content-mismatch': 'A string literal, constant or COMDAT data differs from what the target holds at '
+                                'that address. Fix the value in the source; a placeholder cannot pass.',
 }
 
 
@@ -181,6 +186,16 @@ def error_record(task, exit_code, stderr):
             'detail': mask(stderr.strip())[-400:]}
 
 
+def content_gate(report, task, obj, image, symbols_blob):
+    """tools/literal_content.gate_report over the files of one comparison."""
+    if report.get('result') != 'pass' and report.get('reason') != 'unresolved-symbol':
+        return report
+    if str(REPO / 'tools') not in sys.path:
+        sys.path.insert(0, str(REPO / 'tools'))
+    import literal_content
+    return literal_content.gate_report(report, task, Path(obj).read_bytes(), Path(image).read_bytes(), symbols_blob)
+
+
 def run(task_file, obj, build_record, image, report_path, diagnostics=None, python=sys.executable):
     """Return (exit status, summary text). Writes the report (or an error record) to report_path."""
     task, recipe, symbols, manifest = load_task_file(task_file)
@@ -227,6 +242,9 @@ def run(task_file, obj, build_record, image, report_path, diagnostics=None, pyth
            '--image', str(image), '--symbols', str(symbols), '--report', str(report_path),
            '--diagnostics', str(diagnostics)]
     proc = subprocess.run(cmd, capture_output=True, text=True)
+    symbols_blob = None
+    if proc.returncode in (0, 1):
+        symbols_blob = symbols.read_bytes()
     if unpacked is not None:
         unpacked.unlink(missing_ok=True)
     if proc.returncode not in (0, 1) or not report_path.exists():
@@ -238,6 +256,11 @@ def run(task_file, obj, build_record, image, report_path, diagnostics=None, pyth
     expected = 0 if report['result'] == 'pass' else 1
     if proc.returncode != expected:
         raise ValueError(f'comparator exit {proc.returncode} disagrees with result {report["result"]}')
+    checked = content_gate(report, task, obj, image, symbols_blob)
+    if checked is not report:
+        report = check_report(checked)
+        report_path.write_text(json.dumps(report, indent=2, sort_keys=True) + '\n')
+        expected = 1
     return expected, summarize(report, report_path, diagnostics)
 
 

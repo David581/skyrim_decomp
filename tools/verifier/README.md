@@ -185,7 +185,11 @@ objects, validates records before publication, and refuses to overwrite records 
   object and altered maps or images fail. Metadata output only.
 - `synthetic/`: original test sources. No third-party code.
 - `verify_function.py`: runs `tools/compare.py` for one candidate function from a task
-  description file and prints a sanitized summary.
+  description file and prints a sanitized summary. It then applies `tools/literal_content.py`: a pass
+  whose string literals, pool constants or COMDAT data differ from the image at the bound address
+  becomes `literal-content-mismatch`. `bind.py` and `auto_hints.py` use the same check and never bind
+  such an address. `tools/literal_check.py --image <exe>` (local only) lists matched records whose
+  bound literals or pool constants differ; it prints RVAs, lengths and counts.
 - `tu_task.py`: writes that task description and the build record for a compiled
   translation unit under `reconstruction/`. It takes identity from the inventory and
   `builds/target.json`, and the source revision from `tools/source_digest.py`.

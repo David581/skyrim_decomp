@@ -12,7 +12,9 @@ the candidate stores). A symbol gets a hint when
 1. the votes agree: one value, or one value with more votes than all others together;
 2. the value is something the project already knows about the function: a reference of its pack, a
    destructor call of its object lifetimes, or a function start of the private function table;
-3. no hint of that name exists yet (a person's hint is never replaced).
+3. no hint of that name exists yet (a person's hint is never replaced);
+4. for a string literal, pool constant or COMDAT data of the object, the image holds that data at the
+   value (tools/literal_content.py); otherwise the name is skipped as `literal-content-mismatch`.
 
 The same votes catch a binding that is wrong: bind binds by position when the target's own field at the
 same offset is one of the pack's references, and a candidate whose code is shifted can take another
@@ -39,6 +41,7 @@ HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 import align  # noqa: E402
 import bind  # noqa: E402
+import literal_content  # noqa: E402
 
 DERIVED_NOTE = '_derived'
 
@@ -110,8 +113,26 @@ def choose(votes, allowed=None):
 
 
 def value_named(name):
-    """True for a name that spells its own value (a pool constant, a string literal): bind checks those against the image."""
-    return bind.pool_constant_bytes(name) is not None or bind.string_literal_bytes(name) is not None
+    """True for a name the compiler derives from the data's value (a pool constant, a string literal)."""
+    return literal_content.value_kind(name) is not None
+
+
+def content_check(dest, config):
+    """A predicate (name, RVA): the image holds other data there than the candidate's symbol of that name.
+
+    Without a candidate object or an image it is always False; bind and the comparison check again.
+    """
+    image_path, obj_path = config.get('image'), Path(dest) / 'candidate.obj'
+    if not image_path or not Path(image_path).is_file() or not obj_path.is_file():
+        return lambda name, value: False
+    try:
+        obj = bind.CoffObject(obj_path.read_bytes())
+        image = bind.PeImage(Path(image_path).read_bytes())
+    except (OSError, bind.Reject):
+        return lambda name, value: False
+    symbols = {s.name: s for s in obj.symbols.values()}
+    return lambda name, value: (name in symbols
+                                and literal_content.mismatch(obj, symbols[name], image, value) is not None)
 
 
 def tls_extent(image):
@@ -156,13 +177,17 @@ def derive(task_dir, dest, report, config=None, repo=bind.REPO, correct=False):
         return value not in definitions and (value in known or (starts is not None and value in starts))
 
     added, skipped = {}, {}
+    other_data = content_check(dest, config)
     for name in wanted:
         value, why = choose(refs.get(name, {}), listed)
         if value is None:
             if name in unbound:
                 skipped[name] = why or 'no aligned instruction'
         elif name in unbound or value != mapped.get(name):
-            added[name] = f'0x{value:x}'
+            if other_data(name, value):
+                skipped[name] = f'{literal_content.REASON}: the target holds other data at the address the alignment names'
+            else:
+                added[name] = f'0x{value:x}'
     extent = None
     if wanted_tls:
         image_path = config.get('image')

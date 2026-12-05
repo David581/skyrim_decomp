@@ -585,6 +585,16 @@ stated here; changing any of them is a contract change.
    `pass` still implies complete coverage and the gate checks the same fields as before.
 6. **Referenced data.** It says data references are checked, which versions 1 and 2 do as addresses
    only. Whether referenced constants must also match is not stated.
+   The verifier now checks content outside the comparator (issue #1663,
+   `tools/literal_content.py`). `verify_function.py` and the other compare paths turn a `pass`
+   into a `fail` with reason `literal-content-mismatch` where a `??_C@` string literal, a
+   `__real@`/`__xmm@`/`__ymm@`/`__mask@` constant or other initialised COMDAT data of the object,
+   referenced by the function or its funclets, differs from the image at the bound RVA (relocated
+   fields left out). Not covered: data that is not COMDAT, uninitialised data, what a pointer inside
+   referenced data points to, and imports. Running a comparator directly does not apply the check,
+   and `tools/check.py` cannot, having no image; `tools/literal_check.py --image <exe>` reads
+   existing records for literals and pool constants. Whether the check belongs in a contract
+   version stays open.
 
 
 ## Ordinary functions with CRT termination actions
