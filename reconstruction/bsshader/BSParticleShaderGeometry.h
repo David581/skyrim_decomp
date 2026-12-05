@@ -6,16 +6,10 @@
 // BSParticleShaderGeometry::~BSParticleShaderGeometry: COMMUNITY(meh321/AddressLibraryDatabase@0379cb6, permission)
 #pragma once
 
+#include "../bscore/BSSpinLock.h"
 #include <cstdint>
 
-// BSSpinLock, value160, spinLock: GUESS(low); names invented, offsets read from the listing.
-class BSSpinLock
-{
-public:
-    void Lock(unsigned int a_flag);
-    std::uint32_t value;
-};
-
+// value160, spinLock: GUESS(low); names invented, offsets read from the listing.
 class BSParticleShaderGeometry
 {
 public:
@@ -27,6 +21,6 @@ private:
     std::uint8_t padding08[0x158];  // 08
     void* value160;                 // 160
     BSSpinLock spinLock;            // 168
-    std::uint8_t padding16C[0x14];  // 16C
+    std::uint8_t padding170[0x10];  // 170
 };
 static_assert(sizeof(BSParticleShaderGeometry) == 0x180, "measured allocation size");
