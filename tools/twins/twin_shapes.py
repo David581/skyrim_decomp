@@ -8,6 +8,9 @@ reference fields share a target:
   pattern  first-seen index of each reference target, in field order; two functions are strict
            twins only when masked and pattern both agree, because source names one symbol per
            distinct target
+  eh_states  the state count of a C++ exception FuncInfo (None without one): the digests see only
+           whether a handler exists, and a twin with another state count fails the comparator
+           with `FuncInfo.max_state differs` (a body with one more object to destroy on unwind)
 
 The cache is keyed by RVA, so a rerun analyses only functions it has not seen. Only counts
 and RVAs are ever printed; the cache itself stays under `.local/`.
@@ -25,7 +28,7 @@ for sub in ('analysis', 'ghidra', ''):
 import imagemodel  # noqa: E402
 
 KINDS = ('ordinary', 'static-initializer', 'teardown', 'thunk')
-VERSION = 1
+VERSION = 2  # 2: eh_states
 _IMAGE = None
 
 
@@ -36,12 +39,30 @@ def pattern_of(targets):
     return hashlib.blake2b(repr(out).encode(), digest_size=6).hexdigest()
 
 
-def record(result):
+def eh_states(img, rva):
+    """The FuncInfo state count of the C++ exception data of the function at `rva`, or None."""
+    import struct
+    from pecoff import FUNCINFO_MAGIC, unwind_header
+    entry = img.pdata_at.get(rva)
+    if not entry:
+        return None
+    try:
+        flags, length = unwind_header(img.read(entry[1], 4), 'unwind info')
+        if not flags & 3:
+            return None
+        (funcinfo,) = struct.unpack('<I', img.read(entry[1] + length + 4, 4))
+        magic, states = struct.unpack('<Ii', img.read(funcinfo, 8))
+    except Exception:  # handler data of another form (a GS cookie offset, SEH scope table)
+        return None
+    return states if FUNCINFO_MAGIC - 2 <= magic <= FUNCINFO_MAGIC else None
+
+
+def record(result, states=None):
     return {'rva': result['rva'], 'size': result['size'], 'masked': result['masked'],
             'pattern': pattern_of(result['targets']), 'shape': result['shape'], 'exact': result['exact'],
             'nfields': result['nfields'], 'ntargets': len({t for _, _, t in result['targets']}),
             'nops': len(result['operands']), 'eh': result['eh'], 'flags': result['flags'],
-            'targets': [list(t) for t in result['targets']]}
+            'targets': [list(t) for t in result['targets']], 'eh_states': states}
 
 
 def _init(config, export):
@@ -53,7 +74,7 @@ def _work(i):
     result = _IMAGE.analyse(i)
     if 'error' in result:
         return {'rva': _IMAGE.funcs[i][0], 'error': result['error'].split(':')[0]}
-    return record(result)
+    return record(result, eh_states(_IMAGE.img, result['rva']))
 
 
 def read_table(path):

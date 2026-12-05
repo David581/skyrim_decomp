@@ -46,7 +46,9 @@ def strong_name(names):
     return any(not (n.get('how') == 'placeholder' and n.get('source') == 'meh321') for n in names)
 
 
-KEYS = {'strict': lambda r: (r['masked'], r['pattern']), 'loose': lambda r: (r['shape'], r['pattern'])}
+# the unwind-state count is part of both keys (twin_shapes: the digests see only whether a handler exists)
+KEYS = {'strict': lambda r: (r['masked'], r['pattern'], r.get('eh_states')),
+        'loose': lambda r: (r['shape'], r['pattern'], r.get('eh_states'))}
 
 
 def groups(index, level):

@@ -154,8 +154,65 @@ def fix_checks(checks, name, size, offsets):
                           lambda m: m[1] + value(m[2], size), check)) for check in checks]
 
 
-def relocate(cls_text, moves, check_texts=(), *, headers=()):
-    """Apply (exemplar offset, twin offset) pairs; keep existing bases and check the final layout."""
+def opaque_array(decl, name, lay):
+    """(count, element size) of an opaque array member (`unknown00[6]`, `pad08[0x10]`), else None."""
+    count = re.fullmatch(rf'{re.escape(name)}\s*\[\s*(0[xX][0-9a-fA-F]+|[1-9][0-9]*)\s*\]', decl)
+    if not count or not PAD_NAME.fullmatch(name) or name not in lay.sizes:
+        return None
+    n = int(count[1], 0)
+    return (n, lay.sizes[name] // n) if n and lay.sizes[name] % n == 0 else None
+
+
+def remove_decl(text, start, end):
+    """`text` without the declaration at [start, end); a line left holding only its comment goes too."""
+    line_start = text.rfind('\n', 0, start) + 1
+    line_end = text.find('\n', end)
+    line_end = len(text) if line_end < 0 else line_end
+    if not text[line_start:start].strip() and re.fullmatch(r'\s*(?://[^\n]*)?', text[end:line_end]):
+        return text[:line_start] + text[line_end + 1:]
+    return text[:start] + text[end:]
+
+
+def set_count(text, decl, name, count):
+    """`name[...]` declared with `count` elements; the declaration is removed when `count` is 0."""
+    start, match = member_at(text, decl, name)
+    if not count:
+        return remove_decl(text, start, match.end())
+    old = text[match.start():match.end()]
+    new = re.sub(r'\[\s*([^\]]+)\s*\]',
+                 lambda m: '[' + (hex(count) if m[1].strip().lower().startswith('0x') else str(count)) + ']', old)
+    return text[:match.start()] + new + text[match.end():]
+
+
+def shrink_before(text, before, by_name, lay, need, keep):
+    """Take `need` bytes out of the opaque arrays directly in front of a member, nearest first.
+
+    Only a contiguous run of opaque arrays that the function does not read (`keep` holds the names it
+    uses or moves) is shrunk, by whole elements from its end, so every element still read keeps its
+    offset. Raises layout-cannot-shrink when the run is too short."""
+    edits = []
+    for name in reversed(before):
+        if not need:
+            break
+        found = opaque_array(by_name[name][1], name, lay) if name not in keep else None
+        if not found:
+            break
+        count, size = found
+        take = min(count, need // size)
+        if take:
+            edits.append((name, count - take))
+            need -= take * size
+    if need:
+        raise Unsupported('layout-cannot-shrink')
+    for name, count in edits:
+        text = set_count(text, by_name[name][1], name, count)
+    return text
+
+
+def relocate(cls_text, moves, check_texts=(), *, headers=(), used=()):
+    """Apply (exemplar offset, twin offset) pairs; keep existing bases and check the final layout.
+
+    `used` names the identifiers the twin's code mentions: their arrays are never shrunk."""
     rec, original = compute(cls_text, headers)
     by_name = {member[2]: member for member in rec.members}
     pads = {name for _, decl, name, _ in rec.members if is_pad(decl, name, original)}
@@ -194,7 +251,7 @@ def relocate(cls_text, moves, check_texts=(), *, headers=()):
                              lambda m: '[' + (hex(count) if m[1].strip().lower().startswith('0x') else str(count)) + ']', old)
                 text = text[:match.start()] + new + text[match.end():]
             else:
-                text = text[:start] + text[match.end():]
+                text = remove_decl(text, start, match.end())
         elif delta > 0:
             start, _ = member_at(text, by_name[name][1], name)
             padding = f'unsigned char padTwin{original.offsets[name]:X}[{delta}];'
@@ -203,8 +260,41 @@ def relocate(cls_text, moves, check_texts=(), *, headers=()):
             separator = '\n' + indent if not indent.strip() else ' '
             text = text[:start] + padding + separator + text[start:]
         else:
-            raise Unsupported('layout-cannot-shrink')
+            # nothing directly in front grows or shrinks enough: shrink a run of unread opaque arrays
+            text = shrink_before(text, names[:index], by_name, lay, -delta, set(used) | set(requested))
         _, lay = compute(text, headers)
     if any(lay.offsets.get(name) != target for name, target in requested.items()):
         raise Unsupported('layout-offset-alignment')
-    return text, lay.size - original.size, fix_checks(check_texts, rec.name, lay.size, lay.offsets)
+    moved = {name: (original.offsets[name], lay.offsets[name]) for name in lay.offsets
+             if name in original.offsets and original.offsets[name] != lay.offsets[name]}
+    checks = [retag_message(check, rec.name, moved) for check in fix_checks(check_texts, rec.name, lay.size, lay.offsets)]
+    return retag_comments(text, moved), lay.size - original.size, checks
+
+
+def hex_like(old, value):
+    """`value` in hex, spelled like `old` (prefix, case, zero padding)."""
+    digits = old[2:] if old.lower().startswith('0x') else old
+    out = '%0*x' % (len(digits), value)
+    if digits.isdigit() or digits != digits.lower():
+        out = out.upper()
+    return (old[:2] if old.lower().startswith('0x') else '') + out
+
+
+def retag_comments(text, moved):
+    """Trailing `// <offset>` comments of moved members follow the move (only a comment that gave the old offset)."""
+    for name, (old, new) in moved.items():
+        pattern = re.compile(r'(?m)^(?P<decl>[^\n]*(?<![\w.])' + re.escape(name)
+                             + r'\s*(?:\[[^\]\n]*\])?\s*;\s*//\s*)(?P<off>(?:0[xX])?[0-9A-Fa-f]+)\b')
+        text = pattern.sub(lambda m: m['decl'] + (hex_like(m['off'], new) if int(m['off'], 16) == old else m['off']), text)
+    return text
+
+
+def retag_message(check, owner, moved):
+    """An offset quoted in the message of `static_assert(offsetof(owner, member) == ...)` follows the move."""
+    m = re.search(rf'offsetof\(\s*{re.escape(owner)}\s*,\s*({IDENT})\s*\)', check)
+    if not m or m[1] not in moved:
+        return check
+    old, new = moved[m[1]]
+    return re.sub(r'"[^"]*"', lambda s: re.sub(r'\b0[xX]([0-9A-Fa-f]+)\b',
+                                               lambda h: hex_like(h[0], new) if int(h[1], 16) == old else h[0], s[0]),
+                  check)

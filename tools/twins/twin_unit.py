@@ -17,6 +17,7 @@ with names replaced by stand-ins that claim nothing:
 Unsupported shapes raise `Unsupported` with a short reason; the planner counts them by reason.
 """
 from dataclasses import dataclass, field
+import collections
 import json
 from pathlib import Path
 import re
@@ -29,7 +30,8 @@ from source_digest import include_closure  # noqa: E402
 import twin_source as S  # noqa: E402
 
 HEADER_LIMIT = 6
-DROP_PREFIXES = ('// Drafted by', '// Task', '// Evidence', '// Labels', '// Cookbook:', '// Adapted bodies')
+GUESS_LEAD = 'same compiled code as matched 0x%x apart from relocated fields'
+DROP_PREFIXES = ('// Drafted by', '// Task', '// Evidence', '// Labels', '// Cookbook:')
 LABEL_WORD = re.compile(r'\b(COMMUNITY|SIBLING|GUESS|EXE_RTTI|OBSERVED|STANDIN|CRASHLOGGER_PDB|SYMBOLS)\b')
 LABEL_LINE = re.compile(r'^//\s*(?P<names>\S.*?)\s*:\s*(?P<labels>(?:COMMUNITY|SIBLING|CRASHLOGGER_PDB|SYMBOLS|GUESS|EXE_RTTI|STANDIN|OBSERVED).*)$')
 INCLUDE = re.compile(r'^\s*#\s*include\s+"([^"]+)"', re.M)
@@ -185,6 +187,11 @@ def keep_segments(ex, segs):
         raise Unsupported('no-definition-for-compared-symbol')
     if ex.deleting_symbol and not any(id(s) in chosen and S.simple_name(s.name) == '~' + simple_owner for s in defs):
         raise Unsupported('no-destructor-definition')
+    # A stamped twin also keeps the destructors its kept code runs without naming them: those of
+    # its owners' bases (run after a derived destructor body) and of the classes it names (`delete
+    # p` runs `~T`). Without them the twin calls what the exemplar inlined. A stand-in twin does
+    # not: there they are definitions of the exemplar's real classes, which belong to its unit.
+    bases = class_bases((ex.header or '') + '\n' + ex.cpp) if is_stamped(ex) else None
     changed = True
     while changed:
         changed = False
@@ -192,8 +199,12 @@ def keep_segments(ex, segs):
         for s in defs:
             if id(s) in chosen:
                 wanted |= set(s.mentions)
+        implied = set()
+        if bases is not None:
+            implied = implied_destructors([S.owner_of(s.name) for s in defs if id(s) in chosen], wanted, bases)
         for s in defs:
-            if id(s) not in chosen and (S.simple_name(s.name) in wanted or s.name in wanted):
+            if id(s) not in chosen and (S.simple_name(s.name) in wanted or s.name in wanted
+                                        or is_destructor_of(s.name, implied)):
                 chosen.add(id(s))
                 changed = True
     wanted = set()
@@ -210,6 +221,35 @@ def keep_segments(ex, segs):
                 kept_rest.add(id(s))
     keep = [s for s in segs if id(s) in chosen or id(s) in kept_rest]
     return keep, wanted
+
+
+CLASS_HEAD = re.compile(r'\b(?:class|struct)\s+(\w+)\s*(?:final\s*)?:\s*([^{;]+)\{')
+
+
+def class_bases(text):
+    """{class simple name: [base simple names]} of the derived class declarations in `text`."""
+    out = {}
+    for m in CLASS_HEAD.finditer(S.mask_text(text)):
+        names = [re.sub(r'\b(?:public|protected|private|virtual)\b', '', b).strip() for b in m.group(2).split(',')]
+        out[m.group(1)] = [S.simple_name(re.sub(r'<.*', '', n)).strip() for n in names if n]
+    return out
+
+
+def implied_destructors(owners, mentioned, bases):
+    """Simple class names whose destructors the kept code runs: owners, named classes and their bases."""
+    todo = [S.simple_name(o) for o in owners if o] + [n for n in mentioned if n]
+    seen = set()
+    while todo:
+        name = todo.pop()
+        if name not in seen:
+            seen.add(name)
+            todo += bases.get(name, [])
+    return seen
+
+
+def is_destructor_of(name, classes):
+    owner, method = S.simple_name(S.owner_of(name)), S.simple_name(name)
+    return bool(owner) and method == '~' + owner and owner in classes
 
 
 def reachable(segs, roots):
@@ -278,11 +318,18 @@ def build_header_comment(ex, lines, mapping, twin, body_text, note):
     lines = [l for l in lines if l.strip() and not l.startswith(DROP_PREFIXES)]
     lines = [l for l in lines if not S.HEADER_LINE.match(l.strip()) and not CI_HASH.match(l.strip())]
     lines, standins = label_rewrite(lines, mapping, body_text)
+    # `Adapted bodies:` and `Sibling source:` lines are carried as written: they cite the upstream file,
+    # revision and licence of a body the twin keeps (a reviewer rejects an adapted body without them),
+    # and the names they cite are upstream names, never renamed here. A stamped twin's RVA rename
+    # (applied by the caller) still reaches the exemplar's own placeholder names in them.
     out, seen = [], False
     for l in lines:
         if l.startswith('// Code origin:') and not seen:
-            l = l.rstrip() + note
+            l = l.rstrip()
+            l = (l if l.endswith(('.', ':')) else l + '.') + note
             seen = True
+        if l in out:
+            continue  # an exemplar line repeated verbatim (a second SPDX line) is written once
         out.append(l)
     if not seen:
         pos = next((i + 1 for i, l in enumerate(out) if l.startswith('// Source exposure')), 0)
@@ -308,7 +355,8 @@ def relabel_body(text, mapping, drop_hex=None):
 
 def counted(lines):
     return [l for l in lines if l.strip() and l.strip() != '//' and not LABEL_WORD.search(l)
-            and 'Sibling source:' not in l and not S.HEADER_LINE.match(l.strip()) and not CI_HASH.match(l.strip())
+            and 'Sibling source:' not in l and 'Adapted bodies:' not in l
+            and not S.HEADER_LINE.match(l.strip()) and not CI_HASH.match(l.strip())
             and 'SPDX-License-Identifier' not in l]
 
 
@@ -340,6 +388,14 @@ def twin_stem(ex, rva):
     return (Path(stem).parent / ('%s_%x' % (Path(stem).name, rva))).as_posix()
 
 
+def shared_classes(ex, keep, header_text, new_hex):
+    """{class: class + new_hex} for classes declared in `header_text`, without the exemplar RVA in their
+    name, that own a function definition the twin keeps."""
+    declared = set(re.findall(r'\b(?:class|struct)\s+(\w+)\s*(?:final\s*)?[:{]', S.mask_text(header_text)))
+    owners = {S.simple_name(S.owner_of(s.name)) for s in keep if s.kind == 'function' and S.owner_of(s.name)}
+    return {c: c + new_hex for c in sorted(owners & declared) if ex.hex not in c}
+
+
 def is_stamped(ex):
     return bool(ex.owner) and ex.hex in ex.owner or (not ex.owner and ex.hex in ex.name)
 
@@ -367,7 +423,7 @@ def build(root, ex, rva, note=None):
     kept_text = S.render(keep)
     if mode == 'stamped':
         mapping = {}
-        sub = lambda t: t.replace(ex.hex, new_hex)
+        sub = lambda t: S.rename_identifiers(t.replace(ex.hex, new_hex), mapping)
         files_h = None
         if ex.header_path:
             hh, hb = S.split_header(ex.header)
@@ -379,8 +435,16 @@ def build(root, ex, rva, note=None):
             if not hkeep:
                 raise Unsupported('no-declarations-reached')
             h_text = S.render(hkeep)
+            # a class of the unit's own header whose members the twin defines, but whose name carries no
+            # RVA, gets the twin's RVA too: otherwise every twin would define the same symbols
+            mapping.update(shared_classes(ex, keep, h_text, new_hex))
             hc, hs = build_header_comment(ex, hh, {}, twin, h_text, note)
             hc = [sub(l) if 'Stamped as a twin of' not in l else sub(l.split(' Stamped as a twin of')[0]) + ' Stamped as a twin of' + l.split(' Stamped as a twin of')[1] for l in hc]
+            if not any(LABEL_LINE.match(l.strip()) for l in hc):
+                # the exemplar's label lines named nothing the twin keeps: label what it declares
+                declared = sorted({sub(n) for s in hkeep for n in S.provides(s) if n})
+                pos = next((i + 1 for i, l in enumerate(hc) if l.startswith('// Code origin')), len(hc))
+                hc.insert(pos, '// %s: GUESS(low) STANDIN; original owner is unknown' % ', '.join(declared))
             if len(counted(hc)) > HEADER_LIMIT:
                 raise Unsupported('header-budget')
             body = '\n'.join(l for l in hpre if l.startswith('#pragma') or l.startswith('#include')) + '\n\n' + sub(h_text) + '\n'
@@ -405,7 +469,9 @@ def build(root, ex, rva, note=None):
         if len(counted(cc)) > HEADER_LIMIT:
             raise Unsupported('header-budget')
         twin.name = name
-        twin.files[stem + '.cpp'] = '\n'.join(cc) + '\n' + '\n'.join(cpp_lines) + '\n\n' + sub(kept_text) + '\n'
+        # the renaming above also rewrote the exemplar RVA the guess comment cites; it names the exemplar
+        body = sub(kept_text).replace(GUESS_LEAD % rva, GUESS_LEAD % ex.rva)
+        twin.files[stem + '.cpp'] = '\n'.join(cc) + '\n' + '\n'.join(cpp_lines) + '\n\n' + body + '\n'
         twin.files = strip_foreign_claims(twin.files, rva)
         return twin
     return build_standin(root, ex, twin, keep, kept_text, pre, cpp_head, note)
@@ -577,21 +643,50 @@ def apply_constants(twin, imap):
 
 
 def apply_layout(twin, moves, *, headers=()):
-    """Loose twin: re-lay out the stand-in owner so members sit at the twin's displacements."""
+    """Loose twin: re-lay out the owner so members sit at the twin's displacements.
+
+    A stand-in twin edits its cloned owner. A stamped twin edits one of the placeholder classes of its own
+    header (those carrying the twin's RVA): the one in which every moved offset falls on a member. When none
+    or more than one does, the twin is refused, since the code does not say which object it reads."""
     import twin_layout as layout
-    if twin.mode != 'standin':
-        raise Unsupported('layout-of-stamped-unit')
-    path = twin.stem + '.h'
+    if twin.mode == 'standin':
+        path = twin.stem + '.h'
+        if path not in twin.files:
+            raise Unsupported('owner-not-in-header')
+        owners = [S.simple_name(twin.name.split('::')[0])]
+    else:
+        own_headers = [p for p in twin.files if p.endswith('.h')]
+        if len(own_headers) != 1:
+            raise Unsupported('layout-of-stamped-unit')
+        path = own_headers[0]
+        owners = None
     text = twin.files[path]
     head, body = S.split_header(text)
     segs = S.segments(body)
-    owner = S.simple_name(twin.name.split('::')[0])
-    cls = [s for s in segs if s.kind == 'class' and s.name == owner and '{' in s.text]
-    if not cls:
-        raise Unsupported('owner-not-in-header')
-    checks = [s for s in segs if s.text.lstrip().startswith('static_assert') and owner in s.mentions]
-    new_cls, delta, new_checks = layout.relocate(cls[0].text, moves, [c.text for c in checks], headers=headers)
-    pieces = [(cls[0], new_cls)] + list(zip(checks, new_checks))
+    if owners is None:
+        mark = '%x' % twin.rva
+        owners = [s.name for s in segs if s.kind == 'class' and '{' in s.text and mark in s.name]
+    # a name that appears beyond its one declaration is read somewhere (or asserted): never shrink it
+    words = collections.Counter(w for t in twin.files.values() for w in S.IDENT.findall(S.mask_text(t)))
+    used = {w for w, n in words.items() if n > 1}
+    results, last = [], None
+    for owner in owners:
+        cls = [s for s in segs if s.kind == 'class' and s.name == owner and '{' in s.text]
+        if not cls:
+            continue
+        checks = [s for s in segs if s.text.lstrip().startswith('static_assert') and owner in s.mentions]
+        try:
+            relocated = layout.relocate(cls[0].text, moves, [c.text for c in checks], headers=headers, used=used)
+        except Unsupported as exc:
+            last = exc
+            continue
+        results.append((cls[0], checks, relocated))
+    if not results:
+        raise last or Unsupported('owner-not-in-header')
+    if len(results) > 1:
+        raise Unsupported('layout-ambiguous-class')
+    cls_seg, checks, (new_cls, delta, new_checks) = results[0]
+    pieces = [(cls_seg, new_cls)] + list(zip(checks, new_checks))
     for seg, new in sorted(pieces, key=lambda p: -p[0].start):
         body = body[:seg.start] + new + body[seg.end:]
     twin.files[path] = '\n'.join(head) + '\n' + body
