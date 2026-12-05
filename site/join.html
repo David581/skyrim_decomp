@@ -2,17 +2,57 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="How to match one function of Skyrim Special Edition with your own game copy and a coding agent.">
-<title>Skyrim Research — Join</title>
-<link rel="stylesheet" href="style.css">
+<meta name="description" content="How to join the Skyrim Special Edition matching decompilation: give your coding agent one line, or match a function by hand.">
+<title>How to join · Skyrim SE Decompilation</title>
+<link rel="icon" href="ui/knot-end.svg">
+<link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="style.css">
+$speculation
 </head>
-<body>
-<header class="masthead"><a class="wordmark" href="index.html">SKYRIM / RESEARCH</a><nav aria-label="Main navigation"><a href="index.html">Report</a><a href="#steps">Steps</a><a href="#after">After you submit</a><a href="https://github.com/Mudcrab-Team/skyrim_decomp">GitHub ↗</a></nav></header>
+<body class="journal-page">
+$compass
 <main>
-<section class="hero"><div><p class="eyebrow">Join · Match one function</p><h1>Write the C++.<br><em>Let the bytes decide.</em></h1><p class="intro">Each function of the game is rebuilt in C++ until the same Microsoft compiler produces exactly its bytes. A coding agent can do the work; you supply your own copy of the game and approve the personal setup steps.</p></div><aside class="fieldnote"><p class="eyebrow">Where we are</p><h2>$matched accepted</h2><p>$mapped functions mapped and waiting, $inventory inventoried. Scope is not yet measured, so there is no completion percentage.</p><dl><div><dt>Target build</dt><dd>$target</dd></div><div><dt>Data updated</dt><dd>$updated</dd></div></dl></aside></section>
-<section class="section" id="needs"><p class="eyebrow">01 / What you need</p><h2>Your game, a computer, a GitHub account.</h2><p>Windows, macOS or Linux with Python 3.11+ and git. Your own Skyrim Special Edition $version from Steam (the helper checks the exact file). The measured macOS setup occupies about 5.1 GiB plus temporary space. Wine, LLVM and the pinned Microsoft compiler are installed for you, the compiler from Microsoft's own servers. See the <a href="https://github.com/Mudcrab-Team/skyrim_decomp/blob/main/docs/contributor-platforms.md">platform and disk record</a> for measured setup and local comparison results; live outside intake is unproven.</p></section>
-<section class="section" id="steps"><p class="eyebrow">02 / Three commands</p><h2>Set up, compare, submit.</h2><p><a href="https://github.com/Mudcrab-Team/skyrim_decomp/issues?q=is:open+label:claim">Claim issues</a> show functions and classes already taken by contributors and the project. The helper skips other people’s live batch and range claims.</p><ol class="timeline"><li><time>1</time><div><h3><code>./sr go</code></h3><p>Checks your machine, installs what is missing, proves the setup on a function already matched, picks a small unclaimed function, claims it on GitHub and creates its source file. It may need your SkyrimSE.exe path, Microsoft compiler licence acceptance, and GitHub account or fork setup; your system may also ask for your password or, on Apple silicon, to install Rosetta 2.</p></div></li><li><time>2</time><div><h3><code>./sr compare</code></h3><p>Compiles your C++ and compares it with the function in your own copy of the game, on your machine. Repeat until it says PASS.</p></div></li><li><time>3</time><div><h3><code>./sr submit --dry-run</code>, then <code>./sr submit</code></h3><p>Runs the checks and opens a pull request with your source and a summary of hashes and counts. No game bytes ever leave your machine through this tool.</p></div></li></ol><p>On Windows use <code>.\sr.cmd</code> in place of <code>./sr</code>. With a coding agent: open it in the cloned repository and say “help me match one function; follow docs/contributing-agent.md”.</p></section>
-<section class="section method" id="after"><div><p class="eyebrow">03 / After you submit</p><h2>Your pass is checked again.</h2><p>The project compiles and compares your source on two of its own machines, and a Reviewer checks that it is plausible source with honest provenance. Then the function counts as matched and the commit credits you. If not, the reasons come back on your pull request. The service is operated by the maintainer, has no promised turnaround and may take days. As of 2026-11-15 it has never processed an outside PR through acceptance; follow PR labels and comments for status.</p><a href="https://github.com/Mudcrab-Team/skyrim_decomp/blob/main/CONTRIBUTING.md">Full contribution guide ↗</a></div></section>
-<aside class="legal"><p class="eyebrow">Research only · No game downloads</p><p>Independent fan research, unaffiliated with Bethesda, ZeniMax or Microsoft. Use only your own legally obtained copy through Valve's official clients. Never post game files, bytes, listings or decompiler output. <a href="https://github.com/Mudcrab-Team/skyrim_decomp/blob/main/LEGAL.md">Legal & publication policy ↗</a></p></aside>
-</main><footer><p>Data updated <time>$updated</time><br>Source revision <code>$revision</code></p><p>No analytics. No third-party scripts.</p></footer>
+<section class="screen journal" aria-labelledby="journal-h">
+<h1 id="journal-h" class="sr">How to join</h1>
+<div class="world" aria-hidden="true"></div>
+<div class="tabbar"><a href="join.html" aria-current="page">How to join</a><a href="index.html#stats">General stats</a><a href="index.html#system">Project</a><a href="leaderboard.html">Leaderboard</a></div>
+<div class="frame quests">
+<div class="cats" role="group" aria-label="Topics"><button type="button" data-cat="go" aria-pressed="true">Say go</button><button type="button" data-cat="hand" aria-pressed="false">Match one by hand</button><button type="button" data-cat="star" aria-pressed="false">Choose a class</button><button type="button" data-cat="after" aria-pressed="false">After you submit</button><button type="button" data-cat="names" aria-pressed="false">Names and labels</button><button type="button" data-cat="broken" aria-pressed="false">When a step breaks</button></div>
+<div class="pane" tabindex="0" role="region" aria-label="Instructions">
+<article data-view="go" id="go"><h2 class="quest-title"><span>Say go</span></h2>
+<p>Each function of the game is rebuilt in C++ until the same Microsoft compiler produces exactly its bytes. Your coding agent can do the work. You bring your own copy of the game and make the decisions that are yours.</p>
+<div class="say"><code id="go-words">$go_words</code><button type="button" data-copy="#go-words">Copy</button></div>
+<p class="note">Already inside a clone of the repository? Say <b>go</b>.</p>
+<h3 class="rule-title"><span>Objectives</span></h3>
+<ul class="objectives"><li class="you">(You) Own Skyrim Special Edition $version on Steam</li><li class="you">(You) Give your agent the words above</li><li class="you">(You) Answer its questions: AI reading your listings, GitHub actions, your credit name, how far to go</li><li class="you">(You) Read Microsoft's compiler licence and accept it, or stop there</li><li>The agent installs the toolchain and proves it on an accepted function</li><li>It claims a function and writes the C++</li><li>It compares against your copy until the result is PASS</li><li>It opens the pull request, then continues as far as you told it to</li></ul></article>
+<article data-view="hand" id="hand"><h2 class="quest-title"><span>Match one by hand</span></h2>
+<p>You need Windows, macOS or Linux with Python 3.11 or newer and git, a GitHub account, and your own Skyrim Special Edition $version from Steam. The helper checks the exact file. The measured macOS setup uses about 5.1 GiB plus temporary space. <a href="https://github.com/Mudcrab-Team/skyrim_decomp/blob/main/docs/contributor-platforms.md">Platform and disk record</a></p>
+<h3 class="rule-title"><span>Objectives</span></h3>
+<ul class="objectives steps"><li><code>./sr go</code><p>Checks your machine, installs what is missing, picks a small unclaimed function, claims it on GitHub and creates its source file. It may ask for your SkyrimSE.exe path, licence acceptance and GitHub sign-in. Your system may ask for a password or, on Apple silicon, to install Rosetta 2.</p></li><li><code>./sr compare</code><p>Compiles your C++ and compares it with the function in your own copy, on your machine. Repeat until it says PASS.</p></li><li><code>./sr submit --dry-run</code><p>Runs the checks and lists anything that blocks the pull request.</p></li><li><code>./sr submit</code><p>Opens the pull request with your source and a summary of hashes and counts.</p></li></ul>
+<p class="note">On Windows use <code>.\sr.cmd</code> in place of <code>./sr</code>.</p></article>
+<article data-view="star" id="star"><h2 class="quest-title"><span>Choose a class</span></h2>
+<p>You do not have to take the next function in line. Open the <a href="index.html#skills">Classes screen</a>, pick a class that is still dim, and copy its words. Your agent lists the unclaimed functions of that class and works through them.</p>
+<h3 class="rule-title"><span>Objectives</span></h3>
+<ul class="objectives"><li class="you">(You) Pick a class on the Classes screen</li><li>The agent lists what is unclaimed with <code>./sr next --class</code></li><li>It claims a batch, matches it and sends one pull request</li></ul></article>
+<article data-view="after" id="after"><h2 class="quest-title"><span>After you submit</span></h2>
+<p>Your pass is checked again. Checks compile your source on a second host and compare it, and a Reviewer reads it for plausible source and honest provenance. Then the function counts as matched and the commit credits you. If not, the reasons come back on your pull request. There is no promised turnaround; follow the labels and comments.</p>
+<h3 class="rule-title"><span>Objectives</span></h3>
+<ul class="objectives"><li>A path and leak scan, and a Windows compile checked against published hashes</li><li>A comparison on the project's own host and one review</li><li>Merge, with your credit, and a place on the <a href="leaderboard.html">leaderboard</a></li></ul>
+<p><a href="https://github.com/Mudcrab-Team/skyrim_decomp/blob/main/CONTRIBUTING.md">Full contribution guide</a></p></article>
+<article data-view="names" id="names"><h2 class="quest-title"><span>Names and labels</span></h2>
+<p>Matched functions whose names or labels still have open findings show <code>open</code> in the names column of <code>reconstruction/INDEX.md</code>. Fixing them, or replacing offset casts and padding members with real types, makes the source readable.</p>
+<h3 class="rule-title"><span>Objectives</span></h3>
+<ul class="objectives"><li>(Optional) Fix a label comment against the pinned community headers</li><li>(Optional) Clear a finding from <code>tools/check_code_rules.py</code></li><li>(Optional) Send a lesson note for a function that fought back</li></ul></article>
+<article data-view="broken" id="broken"><h2 class="quest-title"><span>When a step breaks</span></h2>
+<p>A failing setup or an unclear page is a bug. Run <code>./sr --redact doctor</code> and open an issue with its output, or ask in the <a href="https://discord.gg/tbXD8gwgjJ">project Discord</a>.</p>
+<h3 class="rule-title"><span>Objectives</span></h3>
+<ul class="objectives"><li>(Optional) <a href="https://github.com/Mudcrab-Team/skyrim_decomp/issues">Report the step that failed</a></li><li>Never post game files, bytes, listings or decompiler output anywhere</li></ul></article>
+</div>
+</div>
+<div class="bottombar"><div class="level"><span class="k">So far</span> <b>$matched accepted</b> <small>$mapped mapped and waiting, $inventory inventoried</small></div><p class="date">$date</p></div>
+</section>
+</main>
+$back
+$legal
+<div class="notice" role="status" aria-live="polite"></div>
+<script src="app.js" defer></script>
 </body></html>

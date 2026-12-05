@@ -39,8 +39,9 @@ Then write the function (or ask your agent to) and run:
 ./sr submit            # commit, push to your fork, open the pull request
 ```
 
-**With a coding agent:** open your agent in the cloned folder and say *"Help me match one function
-in this repository. Follow docs/contributing-agent.md."* It runs the commands above itself.
+**With a coding agent:** open your agent in the cloned folder and say *"go"*. It follows
+[docs/go.md](docs/go.md): it asks you once for the decisions that are yours, then runs the commands
+above itself and continues as far as you told it to.
 
 **What happens after you submit.** Your pull request carries only your source files and a
 sanitized summary (pass/fail, sizes, hashes). A local pass is not yet a match: the project

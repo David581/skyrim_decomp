@@ -2,23 +2,60 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Independent Skyrim engine research. Public evidence, work queue and verified progress.">
-<title>Skyrim Research — Field report</title>
-<link rel="stylesheet" href="style.css">
+<meta name="description" content="A matching decompilation of Skyrim Special Edition. Give your coding agent one line and it starts matching functions.">
+<title>Skyrim SE Decompilation</title>
+<link rel="icon" href="ui/knot-end.svg">
+<link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="style.css">
+<link rel="preload" href="ui/emblem.svg" as="image"><link rel="preload" href="ui/smoke.svg" as="image">
+$speculation
 </head>
-<body>
-<header class="masthead"><a class="wordmark" href="#">SKYRIM / RESEARCH</a><nav aria-label="Main navigation"><a href="join.html">Join</a><a href="#work">Work queue</a><a href="leaderboard.html">Leaderboard</a><a href="#method">Method</a><a href="https://github.com/Mudcrab-Team/skyrim_decomp">GitHub ↗</a></nav></header>
+<body class="home">
+$compass
 <main>
-<section class="hero"><div><p class="eyebrow">Independent engine research · Field report 001</p><h1>Understand the engine.<br><em>Prove the details.</em></h1><p class="intro">An evidence-led investigation of Skyrim Special Edition. Recover behavior, test hypotheses, and work toward reproducible source reconstruction.</p><a class="button" href="join.html">Start contributing <span>→</span></a></div><aside class="fieldnote"><p class="eyebrow">Current phase</p><h2>$phase</h2><p>$phase_blurb</p><dl><div><dt>Target build</dt><dd>$target</dd></div><div><dt>Completion</dt><dd>Not measured</dd></div><div><dt>Maintainer</dt><dd><a href="https://github.com/awarebayes">@awarebayes</a></dd></div></dl></aside></section>
+<section class="screen mainmenu" id="menu" aria-label="Main menu">
+<div class="smoke" aria-hidden="true"></div>
+<div class="mark"><img src="ui/emblem.svg" alt="" width="400" height="600"><h1>Skyrim <span>Decompilation</span></h1><p>Every function of Skyrim Special Edition, rewritten in C++ until it compiles to the original bytes.</p></div>
+<nav class="menu" aria-label="Main menu"><a href="#say" data-open="say-box" data-hint="One line for your coding agent. It does the rest.">Say go</a><a href="join.html" data-hint="How to join, step by step: with an agent or by hand.">How to join</a><a href="#skills" data-hint="Each engine area as a constellation. A dim star is open work.">Classes</a><a href="#stats" data-hint="Accepted matches, the pipeline, daily progress and costs.">General stats</a><a href="leaderboard.html" data-hint="Contributors credited with accepted functions.">Leaderboard</a><a href="https://github.com/Mudcrab-Team/skyrim_decomp" data-hint="The repository, its issues and pull requests.">GitHub</a><a href="https://discord.gg/tbXD8gwgjJ" data-hint="Ask questions and talk with the team.">Discord</a><a href="#credits" data-open="credits-box" data-hint="Legal notes and what this site holds.">Credits</a><p class="hint" aria-hidden="true"></p></nav>
+<div class="prompt" id="say"><p>Give these words to your coding agent</p><div class="say"><code id="go-words">$go_words</code><button type="button" data-copy="#go-words">Copy</button></div><p class="small">It asks you what only you can decide, then works on its own. You need your own copy of the game. <a href="join.html">What happens next</a></p></div>
+<button type="button" class="motion">Pause motion</button>
+<p class="disclaimer">Unofficial fan research, unaffiliated with Bethesda.</p>
+<p class="version">Build $version<br>$revision</p>
+</section>
+$skills
+<section class="screen journal" id="stats" aria-labelledby="stats-h">
+<h1 id="stats-h" class="sr">General stats</h1>
+<div class="world" aria-hidden="true"></div>
+<div class="tabbar"><a href="join.html">How to join</a><button type="button" data-tab="general" aria-pressed="true">General stats</button><button type="button" data-tab="system" aria-pressed="false">Project</button><a href="leaderboard.html">Leaderboard</a></div>
+<div class="frame" data-panel="general">
+<div class="cats" role="group" aria-label="Statistics"><button type="button" data-cat="progress" aria-pressed="true">General</button><button type="button" data-cat="pipeline" aria-pressed="false">Pipeline</button><button type="button" data-cat="map" aria-pressed="false">Areas</button><button type="button" data-cat="daily" aria-pressed="false">Daily</button><button type="button" data-cat="costs" aria-pressed="false">Costs</button></div>
+<div class="pane" tabindex="0" role="region" aria-label="General statistics">
+<div data-view="progress"><h2 class="rule-title"><span>General</span></h2>
 <section class="metrics" aria-label="Verified reconstruction progress"><div><p>Accepted byte matches</p><strong>$matched</strong><small>$matched_note</small></div><div><p>Accepted matched bytes</p><strong>$matched_bytes</strong><small>$matched_bytes_note</small></div><div><p>Inventoried functions</p><strong>$inventory</strong><small>$scope_note</small></div></section>
-<section class="section progress" aria-label="Progress picture"><img src="progress.svg" alt="Progress summary: accepted byte matches, code in the executable by scope, functions by status and by area"><img src="progress-map.svg" alt="Class map: one cell per function, grouped by area and class, accepted functions in green"></section>
 <p class="scope"><span>Scope note</span> $scope</p>
-$costs
-<section class="section" id="work"><div class="section-head"><div><p class="eyebrow">01 / Work queue</p><h2>From setup to the first proof.</h2></div><a href="https://github.com/Mudcrab-Team/skyrim_decomp/issues">Discuss on GitHub ↗</a></div><p class="task-counts">$planned planned <span>·</span> $active active <span>·</span> $blocked blocked <span>·</span> $done done</p><div class="work-grid">$work</div></section>
-$trends
-<section class="section method" id="method"><div><p class="eyebrow">02 / Evidence standard</p><h2>A good explanation<br>is a starting point.</h2><p>A function only becomes a byte match after compilation, comparison against a pinned executable, reference checks, and review. A plausible name or a passing infrastructure check does not establish a match.</p><a href="https://github.com/Mudcrab-Team/skyrim_decomp/blob/main/docs/verification.md">Read the verification policy ↗</a></div><div class="pipeline"><p class="eyebrow">Current function inventory by stage</p><ol>$pipeline</ol><p class="caption">Mutually exclusive stages. These are tracked functions, not a percentage of the game. A function counts as byte matched only when the validator accepts its reproduced comparator pass and Reviewer approve.</p></div></section>
-<section class="section"><p class="eyebrow">03 / Research log</p><h2>Milestones, with a paper trail.</h2><ol class="timeline">$events</ol></section>
-<section class="section references"><div><p class="eyebrow">04 / Standing on community work</p><h2>Related projects.</h2><p>Methods and infrastructure that inform this investigation. Linked for reference; no endorsement or reuse permission is implied.</p></div><ul><li><a href="https://www.fnvdecomp.com/">Fallout: New Vegas report ↗</a><small>Matching methodology & public reporting</small></li><li><a href="https://f3decomp.com/">Fallout 3 report ↗</a><small>Active reconstruction & research coordination</small></li><li><a href="https://github.com/ByteBard97/skyrim-re-toolkit">Skyrim RE Toolkit ↗</a><small>Community types & runtime inspection</small></li><li><a href="https://github.com/momusdigital/fnv_decomp_exe">FNV executable tools ↗</a><small>Separate local building workflow</small></li><li><a href="https://github.com/Mudcrab-Team/mudcrab">Mudcrab ↗</a><small>Independent Skyrim engine implementation</small></li></ul></section>
-<aside class="legal"><p class="eyebrow">Research only · No game downloads</p><p>Independent fan research, unaffiliated with Bethesda, ZeniMax or Microsoft. Skyrim and related marks belong to their owners. Supply your own legally obtained game. This site publishes project metadata, not game files, assets, executables or raw analysis exports.</p><p>A separate repository does not establish clean-room independence. Original infrastructure has a scoped MIT license; no general license is granted to research or reconstructed implementations. <a href="https://github.com/Mudcrab-Team/skyrim_decomp/blob/main/LEGAL.md">Legal & publication policy ↗</a></p></aside>
-</main><footer><p>Data updated <time>$updated</time><br>Source revision <code>$revision</code></p><p>No analytics. No third-party scripts.<br><a href="progress.json">Public metadata JSON ↗</a></p></footer>
+<dl class="facts"><div><dt>Target build</dt><dd>$target</dd></div><div><dt>Whole-game completion</dt><dd>Not measured</dd></div><div><dt>Maintainer</dt><dd><a href="https://github.com/awarebayes">@awarebayes</a></dd></div></dl></div>
+<div data-view="pipeline"><h2 class="rule-title"><span>Pipeline</span></h2><ol class="pipeline">$pipeline</ol><p class="note">Mutually exclusive stages of tracked functions, not a percentage of the game. A function counts as byte matched only when the validator accepts its reproduced comparator pass and Reviewer approve.</p></div>
+<div data-view="map"><h2 class="rule-title"><span>Where the work stands</span></h2>$standing</div>
+<div data-view="daily">$trends</div>
+<div data-view="costs"><h2 class="rule-title"><span>Costs</span></h2>$costs</div>
+</div>
+</div>
+<div class="frame" data-panel="system">
+<div class="cats" role="group" aria-label="Project"><button type="button" data-cat="phase" aria-pressed="true">Phase</button><button type="button" data-cat="work" aria-pressed="false">Work</button><button type="button" data-cat="log" aria-pressed="false">History</button><button type="button" data-cat="proof" aria-pressed="false">Verification</button><button type="button" data-cat="kin" aria-pressed="false">Related</button></div>
+<div class="pane" tabindex="0" role="region" aria-label="Project">
+<div data-view="phase"><h2 class="rule-title"><span>$phase</span></h2><p>$phase_blurb</p></div>
+<div data-view="work"><h2 class="rule-title"><span>Work queue</span></h2><p class="note">$planned planned, $active active, $blocked blocked, $done done. <a href="https://github.com/Mudcrab-Team/skyrim_decomp/issues">Discuss on GitHub</a></p><div class="works">$work</div></div>
+<div data-view="log"><h2 class="rule-title"><span>History</span></h2><ol class="timeline">$events</ol></div>
+<div data-view="proof"><h2 class="rule-title"><span>How a match is judged</span></h2><p>A function becomes a byte match only after compilation, comparison against a pinned executable on two hosts, reference checks and one review. A plausible name or a passing infrastructure check does not establish a match.</p><p><a href="https://github.com/Mudcrab-Team/skyrim_decomp/blob/main/docs/verification.md">Read the verification policy</a></p></div>
+<div data-view="kin"><h2 class="rule-title"><span>Related projects</span></h2><p class="note">Methods and infrastructure that inform this work. Linked for reference; no endorsement or reuse permission is implied.</p><ul class="kin"><li><a href="https://www.fnvdecomp.com/">Fallout: New Vegas report</a><small>Matching method and public reporting</small></li><li><a href="https://f3decomp.com/">Fallout 3 report</a><small>Reconstruction and research coordination</small></li><li><a href="https://github.com/ByteBard97/skyrim-re-toolkit">Skyrim RE Toolkit</a><small>Community types and runtime inspection</small></li><li><a href="https://github.com/momusdigital/fnv_decomp_exe">FNV executable tools</a><small>Separate local building workflow</small></li><li><a href="https://github.com/Mudcrab-Team/mudcrab">Mudcrab</a><small>Independent Skyrim engine implementation</small></li><li><a href="progress.json">Public metadata</a><small>The data behind these screens</small></li></ul></div>
+</div>
+</div>
+<div class="bottombar"><div class="level"><span class="k">Matched</span> <b>$matched_level</b>$level_bar</div><p class="date">$date</p></div>
+</section>
+</main>
+<nav aria-label="Back"><a class="back" href="#menu"><kbd>Esc</kbd>Main menu</a></nav>
+$legal
+<dialog class="msgbox" id="credits-box" aria-label="Credits">$legal<div class="choices"><button type="button" data-close autofocus>Back</button></div></dialog>
+<dialog class="msgbox" id="say-box" aria-labelledby="say-box-h"><p id="say-box-h">Give these words to your coding agent.</p><code id="box-words">$go_words</code><div class="choices"><button type="button" data-copy="#box-words" autofocus>Copy</button><a href="agents.md">Read them first</a><a href="join.html">What happens next</a><button type="button" data-close>Back</button></div></dialog>
+<div class="notice" role="status" aria-live="polite"></div>
+<script src="app.js"></script>
 </body></html>

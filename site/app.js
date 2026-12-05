@@ -1,0 +1,383 @@
+/* The report site's own behaviour: menu keys, journal tabs, the skills screen and copy buttons.
+   Every page reads without it; it only decides which panel is showing. */
+(function () {
+  'use strict';
+  var $ = function (q, root) { return (root || document).querySelector(q); };
+  var $$ = function (q, root) { return Array.prototype.slice.call((root || document).querySelectorAll(q)); };
+  document.documentElement.classList.add('js');
+  var home = document.body.classList.contains('home');
+
+  /* The address remembers the open tab or category, so a reload or a shared link opens it again.
+     replaceState adds no history entry and fires no hashchange. */
+  var remember = function (key) {
+    if (history.replaceState && location.hash !== '#' + key) history.replaceState(null, '', '#' + key);
+  };
+
+  var noticeTimer;
+  function notify(text) {
+    var box = $('.notice');
+    if (!box) return;
+    box.textContent = text;
+    box.classList.remove('ask');
+    box.classList.add('on');
+    clearTimeout(noticeTimer);
+    noticeTimer = setTimeout(function () { box.classList.remove('on'); }, 3200);
+  }
+
+  /* The drifting smoke can be stopped; the choice is kept on this device. */
+  var motion = $('.motion');
+  var still = false;
+  try { still = localStorage.getItem('motion') === 'off'; } catch (e) { /* storage may be blocked */ }
+  var applyMotion = function () {
+    document.documentElement.setAttribute('data-motion', still ? 'off' : 'on');
+    if (motion) motion.textContent = still ? 'Play motion' : 'Pause motion';
+  };
+  if (motion) motion.addEventListener('click', function () {
+    still = !still;
+    applyMotion();
+    try { localStorage.setItem('motion', still ? 'off' : 'on'); } catch (e) { /* kept for this visit only */ }
+  });
+  applyMotion();
+
+  function select(node) {
+    var range = document.createRange();
+    range.selectNodeContents(node);
+    getSelection().removeAllRanges();
+    getSelection().addRange(range);
+  }
+
+  $$('[data-copy]').forEach(function (button) {
+    button.addEventListener('click', function () {
+      var source = $(button.getAttribute('data-copy'));
+      var fail = function () { select(source); notify('Words selected. Press Ctrl+C or Command+C.'); };
+      if (!navigator.clipboard) return fail();
+      navigator.clipboard.writeText(source.textContent).then(function () {
+        button.textContent = 'Copied';
+        notify('Words copied. Give them to your agent.');
+        setTimeout(function () { button.textContent = 'Copy'; }, 2400);
+      }, fail);
+    });
+  });
+
+  /* Message box */
+  $$('[data-open]').forEach(function (link) {
+    var box = document.getElementById(link.getAttribute('data-open'));
+    if (!box || !box.showModal) return;
+    link.addEventListener('click', function (event) { event.preventDefault(); box.showModal(); });
+  });
+  $$('dialog').forEach(function (box) {
+    box.addEventListener('click', function (event) {
+      if (event.target === box || event.target.hasAttribute('data-close')) box.close();
+    });
+  });
+
+  /* Main menu: one entry is always lit; arrows move it and Enter takes it, as on the title screen.
+     The line under the menu says where the lit entry leads. */
+  var entries = $$('.menu a');
+  var hint = $('.menu .hint');
+  function light(index, focus) {
+    entries.forEach(function (a, i) { a.classList.toggle('lit', i === index); });
+    if (hint) hint.textContent = entries[index].getAttribute('data-hint') || '';
+    if (focus) entries[index].focus({ preventScroll: true });
+  }
+  if (entries.length) {
+    light(0);
+    entries.forEach(function (a, i) {
+      a.addEventListener('mouseenter', function () { light(i); });
+      a.addEventListener('focus', function () { light(i); });
+    });
+    document.addEventListener('keydown', function (event) {
+      if ($('.mainmenu').hidden || $('dialog[open]') || event.altKey || event.ctrlKey || event.metaKey) return;
+      var now = entries.findIndex(function (a) { return a.classList.contains('lit'); });
+      var loose = !document.activeElement || document.activeElement === document.body;
+      if (event.key === 'Enter' && loose) { event.preventDefault(); entries[now].click(); return; }
+      var step = event.key === 'ArrowDown' ? 1 : event.key === 'ArrowUp' ? -1 : 0;
+      if (!step) return;
+      event.preventDefault();
+      light((now + step + entries.length) % entries.length, true);
+    });
+  }
+
+  /* Buttons that show one of several sibling panels. */
+  function switcher(buttons, panels, key, attribute, onPick) {
+    function show(value) {
+      buttons.forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute(key) === value)); });
+      panels.forEach(function (p) { p.hidden = p.getAttribute(attribute) !== value; });
+    }
+    buttons.forEach(function (b) {
+      b.addEventListener('click', function () { show(b.getAttribute(key)); if (onPick) onPick(b.getAttribute(key)); });
+    });
+    if (buttons.length) {
+      var first = buttons.find(function (b) { return b.getAttribute('aria-pressed') === 'true'; }) || buttons[0];
+      show(first.getAttribute(key));
+    }
+    return show;
+  }
+  var showTab = switcher($$('.tabbar [data-tab]'), $$('[data-panel]'), 'data-tab', 'data-panel', function (tab) {
+    remember(tab === 'general' ? 'stats' : tab);
+  });
+  $$('.frame').forEach(function (frame) {
+    var buttons = $$('.cats [data-cat]', frame);
+    var show = switcher(buttons, $$('.pane > [data-view]', frame), 'data-cat', 'data-view', function (cat) {
+      remember(cat);
+      var pane = $('.pane', frame);
+      if (pane) pane.scrollTop = 0;
+    });
+    var fromHash = function () {
+      var wanted = location.hash.slice(1);
+      if (buttons.some(function (b) { return b.getAttribute('data-cat') === wanted; })) show(wanted);
+    };
+    addEventListener('hashchange', fromHash);
+    fromHash();
+    /* Arrow keys walk the categories, as the journal's list does. */
+    var list = $('.cats', frame);
+    if (list) list.addEventListener('keydown', function (event) {
+      var step = { ArrowDown: 1, ArrowRight: 1, ArrowUp: -1, ArrowLeft: -1 }[event.key];
+      var at = buttons.indexOf(event.target);
+      if (!step || at < 0) return;
+      event.preventDefault();
+      event.stopPropagation();
+      var next = buttons[(at + step + buttons.length) % buttons.length];
+      next.focus();
+      next.click();
+    });
+  });
+
+  /* Charts: pointing at a plate, or walking it with the arrow keys, reads out one day. */
+  $$('.plot').forEach(function (plot) {
+    var marks = $$('[data-read]', plot);
+    var out = $('.readout', plot);
+    var at = marks.length - 1;
+    var read = function (index) {
+      at = Math.max(0, Math.min(marks.length - 1, index));
+      marks.forEach(function (m, i) { m.classList.toggle('on', i === at); });
+      out.textContent = marks[at].getAttribute('data-read');
+    };
+    var point = function (event) {
+      var best = 0, gap = Infinity;
+      marks.forEach(function (m, i) {
+        var box = m.getBoundingClientRect();
+        var away = Math.abs(event.clientX - box.left - box.width / 2);
+        if (away < gap) { gap = away; best = i; }
+      });
+      if (best !== at || !marks[at].classList.contains('on')) read(best);
+    };
+    var area = $('.area', plot);
+    area.addEventListener('pointermove', point);
+    area.addEventListener('pointerdown', point);
+    plot.addEventListener('keydown', function (event) {
+      var step = { ArrowLeft: -1, ArrowRight: 1, Home: -marks.length, End: marks.length }[event.key];
+      if (!step) return;
+      event.preventDefault();
+      event.stopPropagation();
+      read(at + step);
+    });
+  });
+
+  /* Skills screen */
+  var skills = $('.skills');
+  if (skills) {
+    var perk = $('.perk', skills);
+    var choose = function (star) {
+      $$('.star.chosen', skills).forEach(function (s) { s.classList.remove('chosen'); s.setAttribute('aria-pressed', 'false'); });
+      star.classList.add('chosen');
+      star.setAttribute('aria-pressed', 'true');
+      var name = star.getAttribute('data-name');
+      var done = Number(star.getAttribute('data-done')), total = Number(star.getAttribute('data-total'));
+      perk.hidden = false;
+      $('h2', perk).textContent = name;
+      $('.count', perk).textContent = done >= total
+        ? 'All ' + total.toLocaleString('en-US') + ' functions matched. Pick a dimmer star.'
+        : done.toLocaleString('en-US') + ' of ' + total.toLocaleString('en-US') + ' functions matched.';
+      $('.say', perk).hidden = done >= total;
+      $('code', perk).textContent = perk.getAttribute('data-words') + name + '.';
+    };
+    var views = $$('.skill-view', skills);
+    var tabs = $$('.skill', skills);
+    var current = 0;
+    var open = function (index, scroll) {
+      current = (index + tabs.length) % tabs.length;
+      var key = tabs[current].getAttribute('data-skill');
+      tabs.forEach(function (t, i) { t.setAttribute('aria-pressed', String(i === current)); });
+      views.forEach(function (v) { v.hidden = v.getAttribute('data-view') !== key; });
+      /* Centre the area in the strip. From the address the screen is not shown yet, so wait a frame. */
+      var centre = function (behavior) {
+        var strip = tabs[current].parentNode;
+        strip.scrollTo({ left: tabs[current].offsetLeft - (strip.clientWidth - tabs[current].offsetWidth) / 2, behavior: behavior });
+      };
+      if (scroll === 'later') requestAnimationFrame(function () { centre('auto'); });
+      else if (scroll) centre('smooth');
+      var stars = $$('.star', views[current]);
+      /* Suggest an ordinary class first: templates are a harder place to start. */
+      var plain = stars.filter(function (s) { return s.getAttribute('data-name').indexOf('<') < 0; });
+      var has = function (kind) { return plain.filter(function (s) { return s.classList.contains(kind); })[0]; };
+      var pick = has('begun') || has('unlit') || stars[0];
+      if (pick) choose(pick);
+    };
+    var pickArea = function (index) {
+      open(index, true);
+      remember('sky-' + tabs[current].getAttribute('data-skill'));
+    };
+    tabs.forEach(function (t, i) { t.addEventListener('click', function () { pickArea(i); }); });
+    $$('.star', skills).forEach(function (star) {
+      star.addEventListener('click', function () { choose(star); });
+      star.addEventListener('focus', function () { choose(star); });
+      star.addEventListener('keydown', function (event) {
+        if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); choose(star); }
+      });
+    });
+    /* The class list does what the stars do, with targets large enough for any hand. */
+    $$('.pick', skills).forEach(function (button) {
+      button.addEventListener('click', function () {
+        var name = button.getAttribute('data-pick');
+        var star = $$('.star', button.closest('.skill-view')).filter(function (s) { return s.getAttribute('data-name') === name; })[0];
+        if (!star) return;
+        choose(star);
+        if (!$('.say', perk).hidden) $('[data-copy]', perk).focus();
+        notify(name + ' chosen. ' + $('.count', perk).textContent);
+      });
+    });
+    skills.addEventListener('keydown', function (event) {
+      if (event.target.closest('details')) return;
+      if (event.key === 'ArrowLeft') { pickArea(current - 1); event.preventDefault(); }
+      if (event.key === 'ArrowRight') { pickArea(current + 1); event.preventDefault(); }
+    });
+    /* #sky-forms and the like open that area. */
+    var skyFromHash = function () {
+      var at = tabs.findIndex(function (t) { return '#sky-' + t.getAttribute('data-skill') === location.hash; });
+      if (at >= 0 && at !== current) open(at, 'later');
+    };
+    addEventListener('hashchange', skyFromHash);
+    open(0);
+    skyFromHash();
+  }
+
+  /* The title page is a set of screens, one at a time, as the game's menus are. The address
+     names the screen, so the browser's Back button and shared links work. */
+  var back = $('.back');
+  if (home) {
+    var screens = $$('main > .screen');
+    var compass = $('.compass');
+    var baseTitle = document.title;
+    var shown = screens[0];
+    /* True when the screen showing was opened from the main menu in this visit, so leaving it is
+       the browser's Back and the history does not fill with menu entries. */
+    var fromMenu = false;
+    var screenFor = function (key) {
+      var target = key && document.getElementById(key);
+      var screen = target && target.closest('main > .screen');
+      if (screen) return screen;
+      /* The address may also name a journal tab or category. */
+      var button = $$('.journal [data-tab], .journal [data-cat]').filter(function (b) {
+        return (b.getAttribute('data-tab') || b.getAttribute('data-cat')) === key;
+      })[0];
+      if (!button) return screens[0];
+      var panel = button.closest('[data-panel]');
+      showTab(panel ? panel.getAttribute('data-panel') : key);
+      return button.closest('.screen');
+    };
+    var route = function (event) {
+      var screen = screenFor(location.hash.slice(1));
+      var onMenu = screen === screens[0];
+      var moved = screen !== shown;
+      if (moved) fromMenu = Boolean(event) && shown === screens[0];
+      shown = screen;
+      screens.forEach(function (s) { s.hidden = s !== screen; });
+      compass.classList.toggle('away', onMenu);
+      back.hidden = onMenu;
+      var label = '';
+      $$('a', compass).forEach(function (a) {
+        if (a.getAttribute('href') === '#' + screen.id) { a.setAttribute('aria-current', 'page'); label = a.textContent; }
+        else a.removeAttribute('aria-current');
+      });
+      document.title = onMenu || !label ? baseTitle : label + ' · ' + baseTitle;
+      window.scrollTo(0, 0);
+      if (!event || !moved) return;
+      screen.scrollTop = 0;
+      if (onMenu) {
+        var lit = $('.menu a.lit');
+        if (lit) lit.focus({ preventScroll: true });
+      } else {
+        screen.setAttribute('tabindex', '-1');
+        screen.focus({ preventScroll: true });
+      }
+    };
+    var toMenu = function () {
+      if (fromMenu) history.back();
+      else location.hash = 'menu';
+    };
+    addEventListener('hashchange', route);
+    back.addEventListener('click', function (event) { event.preventDefault(); toMenu(); });
+    document.addEventListener('keydown', function (event) {
+      if (event.key !== 'Escape' || $('dialog[open]') || !screens[0].hidden) return;
+      event.preventDefault();
+      toMenu();
+    });
+    route();
+    /* A link straight to #credits or #say opens its message box over the menu. */
+    var opener = $$('.menu [data-open]').filter(function (a) { return a.getAttribute('href') === location.hash; })[0];
+    if (opener && location.hash) opener.click();
+    /* The browser may scroll to the element the address names after the script ran. A screen
+       opens at its top and the page itself never scrolls. */
+    addEventListener('load', function () {
+      requestAnimationFrame(function () { window.scrollTo(0, 0); shown.scrollTop = 0; });
+    });
+  } else if (back) {
+    /* The journal and ledger pages: Esc leaves for the main menu, as it closes the game's journal. */
+    document.addEventListener('keydown', function (event) {
+      if (event.key !== 'Escape' || $('dialog[open]')) return;
+      event.preventDefault();
+      location.href = back.href;
+    });
+    /* A category named in the address is shown in its frame; the page stays at its top. */
+    if ($$('.cats [data-cat]').some(function (b) { return '#' + b.getAttribute('data-cat') === location.hash; })) {
+      addEventListener('load', function () { window.scrollTo(0, 0); });
+    }
+  }
+
+  /* Background preloading. Once this page is up, every other page and picture is fetched and
+     cached (sw.js), and the art of screens not yet shown is decoded ahead of time. A visitor who
+     asked their browser to save data gets none of it. */
+  var net = navigator.connection;
+  var frugal = Boolean(net && (net.saveData || /(^|-)2g$/.test(net.effectiveType)));
+  var decoded = [];
+  var warm = function () {
+    $$('img[loading=lazy]').forEach(function (img) { img.loading = 'eager'; });
+    ['nebula', 'world', 'frame', 'tabbar', 'box', 'bar', 'compass', 'flourish', 'knot-end'].forEach(function (name) {
+      var img = new Image();
+      img.src = 'ui/' + name + '.svg';
+      if (img.decode) img.decode().catch(function () { /* drawn when first shown instead */ });
+      decoded.push(img);
+    });
+  };
+  var worker = navigator.serviceWorker;
+  if (!frugal) {
+    var preload = function () {
+      (window.requestIdleCallback || function (f) { setTimeout(f, 200); })(warm);
+      if (worker) worker.register('sw.js').catch(function () { /* the pages work without it */ });
+    };
+    if (document.readyState === 'complete') preload();
+    else addEventListener('load', preload);
+  }
+  if (worker) {
+    var controlled = Boolean(worker.controller);
+    /* A newer build has replaced the cached one while this page was open. */
+    worker.addEventListener('controllerchange', function () {
+      var box = $('.notice');
+      if (controlled && box) {
+        clearTimeout(noticeTimer);
+        box.textContent = 'A newer version of this site is ready.';
+        var reload = document.createElement('button');
+        reload.type = 'button';
+        reload.textContent = 'Reload';
+        reload.addEventListener('click', function () { location.reload(); });
+        box.appendChild(reload);
+        box.classList.add('on', 'ask');
+      }
+      controlled = true;
+    });
+    document.addEventListener('visibilitychange', function () {
+      if (document.visibilityState === 'visible') worker.getRegistration().then(function (r) { if (r) r.update(); }).catch(function () {});
+    });
+  }
+})();

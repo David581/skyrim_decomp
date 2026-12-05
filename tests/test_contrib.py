@@ -1383,7 +1383,7 @@ class JoinPageTests(unittest.TestCase):
         data = contrib.inventory(ROOT)
         page = render_join(data, 'synthetic-revision')
         matched = sum(f['status'] == 'matched' for f in data['functions'])
-        self.assertIn(f'{matched} accepted', page)
+        self.assertIn(f'{matched:,} accepted', page)
         self.assertNotIn('%', page.split('<main>')[1].split('</main>')[0].replace('100%', ''))
 
 

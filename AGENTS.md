@@ -1,5 +1,8 @@
 # Agent entry point
 
+**Told only "go"** (or "start", "contribute", "help out"), with no internal role brief? You are an
+external contributor: follow [docs/go.md](docs/go.md) now.
+
 **External contributor:** follow [docs/contributing-agent.md](docs/contributing-agent.md) and
 [the contributor card](docs/contributor-card.md). Use `tools/contrib.py` on your own machine.
 Read the common publication and evidence rules below. Internal runners, queues and role briefs

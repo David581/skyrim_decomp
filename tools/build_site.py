@@ -1,8 +1,11 @@
 """Generate an offline-capable report from validated public metadata."""
 import argparse
 from collections import Counter
+import hashlib
 from html import escape
 import json
+import re
+import shutil
 from string import Template
 import subprocess
 from check import ROOT, load, check_git
@@ -11,6 +14,9 @@ import sparse_checkouts as sparse
 import cost_ledger
 import build_model_trend
 import build_leaderboard
+import site_charts
+import site_chrome as chrome
+import site_sky
 
 
 def plural(n, word, many=None):
@@ -50,7 +56,7 @@ def cost_section(data, costs):
     note = ''
     if s['average']:
         avg = s['average']
-        note = (f'Average direct cost per accepted function ({s["accepted"]}): {avg["input"]:,.0f} input tokens '
+        note = (f'Average direct cost per accepted function ({s["accepted"]:,}): {avg["input"]:,.0f} input tokens '
                 f'incl. cache, {avg["output"]:,.0f} output tokens, {avg["boat_seconds"]:,.0f} s Boat; shared '
                 'tooling and review overhead excluded. ')
     who = 'subagents and the orchestrator session' if s['orchestrator'] else 'subagents only; orchestrator tokens are not captured'
@@ -71,18 +77,29 @@ def trend_section(rows):
         count = sum(model not in ('Not reported', 'Scripts and tools') for model in row['models'])
         details.append(f'<tr><td>{day}</td><td>{sum(row["families"].values()):,}</td>'
                        f'<td>{row["functions"]:,}</td><td>{models}</td><td>{count}</td></tr>')
-    return ('<section class="section"><h2>Daily accepted code</h2>'
-            '<img src="progress-trend.svg" alt="Cumulative matched bytes and functions">'
-            '<img src="model-trend.svg" alt="Gross accepted bytes by model family">'
+    return ('<div class="section"><h2 class="rule-title"><span>Daily accepted code</span></h2>'
+            + site_charts.daily(rows) +
             '<p>Gross acceptances by accepting commit date (UTC). Attribution is a recorded claim '
             'about the Drafter or generating tool, not proof of authorship; review and acceptance '
             'models are not counted. Counts exclude tools and unreported models.</p>'
-            '<div style="overflow-x:auto"><table><thead><tr><th>UTC date</th><th>Bytes</th>'
+            '<div style="overflow-x:auto" tabindex="0" role="region" aria-label="Daily figures table"><table><thead><tr><th>UTC date</th><th>Bytes</th>'
             '<th>Functions</th><th>Bytes per individual model or tool</th><th>Distinct models</th>'
-            '</tr></thead><tbody>' + ''.join(details) + '</tbody></table></div></section>')
+            '</tr></thead><tbody>' + ''.join(details) + '</tbody></table></div></div>')
 
 
-def render(data, revision, costs=None, trends=None):
+def target_version(data):
+    """The pinned executable's version, or the build id when the manifest describes another build."""
+    try:
+        target = json.loads((ROOT / 'builds/target.json').read_text(encoding='utf-8'))
+    except (OSError, ValueError):
+        target = {}
+    if target.get('build_id') == data.get('target_build_id') and target.get('version'):
+        return target['version']
+    return data.get('target_build_id') or 'unknown'
+
+
+def render(data, revision, costs=None, trends=None, scope=None):
+    """The title screen, skills sky and journal. `scope` adds the sky; without it no ratio is drawn."""
     counts = Counter(fn['status'] for fn in data['functions'])
     pipeline = ''.join(f'<li><span>{label}</span><strong>{counts[state]:,}</strong></li>' for state, label in
                        [('mapped', 'Mapped'), ('analyzed', 'Analyzed'), ('reconstructed', 'Reconstructed'), ('matched', 'Byte matched')])
@@ -109,12 +126,21 @@ def render(data, revision, costs=None, trends=None):
     phase_blurb = phase_summary(data, counts, tasks)
     scope_note = ('Scope remains unknown; no completion percentage' if data['scope']['functions'] is None
                   else f'{data["scope"]["functions"]:,} functions in measured scope')
+    version = target_version(data)
+    skills = site_sky.render(data, scope, ROOT, version)
+    level_bar = ''
+    if skills:
+        level_bar = site_sky.bar('level', matched, scope['denominators']['functions_excluding_funclets_and_thunks']['functions'])
     return Template((ROOT / 'site/index.html').read_text(encoding='utf-8')).substitute(
+        compass=chrome.compass('menu'), legal=chrome.legal(), go_words=escape(chrome.GO_WORDS), version=escape(version),
+        speculation=chrome.speculation('index.html'),
+        standing=site_charts.standing(data, scope, ROOT) or '<p class="note">No class map for the pinned build.</p>',
+        skills=skills, matched_level=f'{matched:,}', level_bar=level_bar, date=chrome.journal_date(data['updated_at']),
         costs=cost_section(data, costs), trends=trend_section(trends or {}),
-        phase=escape(data['phase']), phase_blurb=escape(phase_blurb), updated=escape(data['updated_at']), revision=escape(revision),
-        target=escape(data['target_build_id'] or 'Not pinned'), inventory=len(data['functions']),
-        matched=matched, matched_note=escape(matched_note), matched_bytes_note=escape(matched_bytes_note),
-        scope_note=escape(scope_note), matched_bytes=sum(fn['size'] for fn in data['functions'] if fn['status'] == 'matched'),
+        phase=escape(data['phase']), phase_blurb=escape(phase_blurb), revision=escape(revision),
+        target=escape(data['target_build_id'] or 'Not pinned'), inventory=f'{len(data["functions"]):,}',
+        matched=f'{matched:,}', matched_note=escape(matched_note), matched_bytes_note=escape(matched_bytes_note),
+        scope_note=escape(scope_note), matched_bytes=f'{sum(fn["size"] for fn in data["functions"] if fn["status"] == "matched"):,}',
         scope=escape(data['scope']['notes']), pipeline=pipeline, work=''.join(items), events=events,
         planned=tasks['planned'], active=tasks['active'], blocked=tasks['blocked'], done=tasks['done'])
 
@@ -124,9 +150,10 @@ def render_join(data, revision):
     counts = Counter(fn['status'] for fn in data['functions'])
     target = json.loads((ROOT / 'builds/target.json').read_text(encoding='utf-8'))
     return Template((ROOT / 'site/join.html').read_text(encoding='utf-8')).substitute(
-        matched=counts['matched'], mapped=counts['mapped'], inventory=len(data['functions']),
-        target=escape(data['target_build_id'] or 'Not pinned'), version=escape(target.get('version') or 'unknown'),
-        updated=escape(data['updated_at']), revision=escape(revision))
+        compass=chrome.compass('journal'), back=chrome.back(), legal=chrome.legal(), go_words=escape(chrome.GO_WORDS),
+        speculation=chrome.speculation('join.html'),
+        date=chrome.journal_date(data['updated_at']), matched=f"{counts['matched']:,}", mapped=f"{counts['mapped']:,}",
+        inventory=f"{len(data['functions']):,}", version=escape(target.get('version') or 'unknown'))
 
 
 def validated_data():
@@ -140,6 +167,34 @@ def validated_data():
         content = []
         check_git(ROOT, content_revision=content)
         return load(publication_revision=content[0])
+
+
+def agent_page(text):
+    """docs/go.md as the site serves it: relative links become repository links."""
+    def absolute(match):
+        target = match[1]
+        path = target[3:] if target.startswith('../') else 'docs/' + target
+        return f']({chrome.REPO}/blob/main/{path})'
+    return re.sub(r'\]\((?!https?:|#)([^)\s]+)\)', absolute, text)
+
+
+PRECACHE = ('index.html', 'join.html', 'leaderboard.html', 'agents.md', 'style.css', 'fonts.css', 'app.js',
+            'progress-map.svg')
+
+
+def offline(output):
+    """sw.js: every page and picture the site shows, downloaded in the background and cached together
+    under the hash of their content. The full metadata download, progress.json, is never preloaded."""
+    template = ROOT / 'site/sw.js'
+    if not template.exists():
+        return
+    names = [name for name in PRECACHE if (output / name).is_file()]
+    names += sorted(f'ui/{path.name}' for path in (ROOT / 'site/ui').glob('*.svg'))
+    digest = hashlib.sha256()
+    for name in names:
+        digest.update(name.encode() + b'\0' + (output / name).read_bytes())
+    (output / 'sw.js').write_text(Template(template.read_text(encoding='utf-8')).substitute(
+        version=digest.hexdigest()[:16], files=json.dumps(names)), encoding='utf-8')
 
 
 def build(data, trends_file=None):
@@ -162,11 +217,19 @@ def build(data, trends_file=None):
             trends, _ = build_model_trend.history('HEAD', blobs)
         finally:
             blobs.close()
-    (output / 'index.html').write_text(render(data, revision, costs, trends), encoding='utf-8')
+    scope_file = ROOT / 'data/scope.json'
+    scope = json.loads(scope_file.read_text(encoding='utf-8')) if scope_file.exists() else None
+    (output / 'index.html').write_text(render(data, revision, costs, trends, scope), encoding='utf-8')
     (output / 'join.html').write_text(render_join(data, revision), encoding='utf-8')
     leaderboard = build_leaderboard.standings(ROOT, data)
     (output / 'leaderboard.html').write_text(build_leaderboard.html(leaderboard, build_leaderboard.window_counts(ROOT)), encoding='utf-8')
-    (output / 'style.css').write_text((ROOT / 'site/style.css').read_text(encoding='utf-8'))
+    for name in ('style.css', 'fonts.css', 'app.js'):
+        if (ROOT / 'site' / name).exists():
+            (output / name).write_text((ROOT / 'site' / name).read_text(encoding='utf-8'), encoding='utf-8')
+    if (ROOT / 'site/ui').is_dir():
+        shutil.copytree(ROOT / 'site/ui', output / 'ui', dirs_exist_ok=True)
+    if (ROOT / 'docs/go.md').exists():
+        (output / 'agents.md').write_text(agent_page((ROOT / 'docs/go.md').read_text(encoding='utf-8')), encoding='utf-8')
     (output / 'model-trend.svg').write_text(build_model_trend.render(trends), encoding='utf-8')
     (output / 'progress-trend.svg').write_text(build_model_trend.render_cumulative(trends), encoding='utf-8')
     for name in ('progress.svg', 'progress-map.svg'):
@@ -175,6 +238,7 @@ def build(data, trends_file=None):
             (output / name).write_text(graphic.read_text(encoding='utf-8'))
     (output / 'progress.json').write_text(json.dumps(data, indent=2) + '\n', encoding='utf-8')
     (output / '.nojekyll').touch()
+    offline(output)
     print(f'Built {output / "index.html"}; source {revision}; no game data included.')
 
 

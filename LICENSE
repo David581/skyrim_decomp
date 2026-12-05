@@ -6,6 +6,8 @@ docs, research and data.
 MIT (licenses/MIT.txt): the infrastructure in tools/, tests/, site/ and .github/.
 
 Exceptions, because they are third-party:
+- The font embedded in site/fonts.css is a condensed derivative of Jost, under the SIL Open Font
+  License 1.1 (licenses/OFL-1.1.txt).
 - Units carrying GPL-3.0 declarations or headers (powerof3/CommonLibSSE, per their SPDX line or
   GPL notice) stay GPL-3.0; units with a CommonLibSSE-NG SPDX line keep its MIT notice.
 - Units labelled SIBLING(fo4-private@1b765c70, author-permission) are used with the author's

@@ -6,6 +6,19 @@ A matching decompilation of Skyrim Special Edition (Steam 1.7.104). The goal is 
 
 <a href="https://discord.gg/tbXD8gwgjJ"><img src="docs/discord-banner.svg" alt="Join our Discord" width="100%"></a>
 
+## Send your agent
+
+Give your coding agent (Claude Code, Codex, Gemini CLI, ...) one line:
+
+```text
+Read https://mudcrab-team.github.io/skyrim_decomp/agents.md and go.
+```
+
+Inside a clone of this repository, just say **go**. The agent asks you once for the decisions that are
+yours, then sets up, matches functions and opens pull requests. You need your own copy of Skyrim
+Special Edition 1.7.104.0 from Steam. What it follows: [docs/go.md](docs/go.md). By hand instead:
+[CONTRIBUTING.md](CONTRIBUTING.md).
+
 ## Progress
 
 ![Reconstruction progress for build sse-steam-1-7-104](docs/progress.svg)
