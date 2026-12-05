@@ -1,0 +1,11 @@
+// Source exposure: mixed (community declarations; pinned-image observations).
+// Code origin: original reconstruction from the pinned-image listing and CrashLogger PDB names
+// 0x1001190 NiAVObject::CacheDecalPlacementVectorGroup
+// Adapted bodies: none
+#include "NiAVObject_1001190.h"
+
+void NiAVObject::CacheDecalPlacementVectorGroup()
+{
+    DecalGroupArgs1001190 args(this);
+    ApplyDecalGroup1001190(&args);
+}

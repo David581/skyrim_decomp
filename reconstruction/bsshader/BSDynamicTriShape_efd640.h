@@ -1,0 +1,52 @@
+// Source exposure: mixed (the pinned image listing).
+// Code origin: original reconstruction from the pinned image listing; names as labelled below
+// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
+// BSDynamicTriShape, BSTriShape: EXE_RTTI
+// dynamicData: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// RendererService, RendererService::ReleaseGeometry, g_rendererService331d7c0, FreeDynamicData, vertexBlock, unk*: GUESS(low)
+#pragma once
+
+#include <cstddef>
+#include <cstdint>
+
+class RendererService
+{
+public:
+    virtual void Slot00();
+    virtual void Slot01();
+    virtual void Slot02();
+    virtual void Slot03();
+    virtual void Slot04();
+    virtual void Slot05();
+    virtual void Slot06();
+    virtual void Slot07();
+    virtual void Slot08();
+    virtual void Slot09();
+    virtual void Slot0A();
+    virtual void ReleaseGeometry(void* block);
+};
+
+extern RendererService* g_rendererService331d7c0;
+
+void FreeDynamicData(void* block);
+
+class BSTriShape
+{
+public:
+    virtual ~BSTriShape();
+
+    std::uint8_t unk08[0x130];
+    void*        vertexBlock;
+    std::uint8_t unk140[0x20];
+};
+static_assert(sizeof(BSTriShape) == 0x160, "tri shape size");
+
+class BSDynamicTriShape : public BSTriShape
+{
+public:
+    ~BSDynamicTriShape() override;
+
+    void*         dynamicData;
+    std::uint8_t  unk168[0x18];
+};
+static_assert(sizeof(BSDynamicTriShape) == 0x180, "dynamic tri shape size");

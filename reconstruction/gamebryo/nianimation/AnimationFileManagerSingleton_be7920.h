@@ -1,0 +1,73 @@
+// Source exposure: mixed (community headers; CrashLogger PDB names; the pinned image listing).
+// Code origin: original reconstruction from the pinned image listing; names as labelled below
+// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
+// AnimationFileManagerSingleton, AnimationFileManagerSingleton::lockA: CRASHLOGGER_PDB(59818@2026.10.24)
+// BSSpinLock, Lock, Unlock, _owningThread, _lockCount: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// AnimationFileManagerSingleton::Functionbe7920, AnimationFileManagerSingleton::Functionbe8c20, BSAutoLock, held, request, gap00, unk14: GUESS(low)
+// GetCurrentThreadId: OBSERVED; kernel32 import called by the target
+// Adapted bodies: none copied. BSSpinLock::Unlock resembles, same shape, CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/B/BSAtomic.cpp:54 (BSSpinLock::Unlock) (MIT), which was not opened; it was written from the pinned image listing. The nullable guard follows the batch unit reconstruction/bsscript/SkyrimVM_9daee0.h.
+#pragma once
+
+#include <cstddef>
+#include <cstdint>
+#include <intrin.h>
+
+extern "C" __declspec(dllimport) unsigned long __stdcall GetCurrentThreadId();
+
+class BSSpinLock
+{
+public:
+    void Lock(std::uint32_t pauseCount = 0) noexcept;
+
+    void Unlock()
+    {
+        // read the owner only after the lock was taken
+        _mm_lfence();
+        if (_owningThread == GetCurrentThreadId()) {
+            if (_lockCount == 1) {
+                _owningThread = 0;
+                // the owner reset is visible before the count drops
+                _mm_mfence();
+                _InterlockedCompareExchange(&_lockCount, 0, 1);  // drop the last hold atomically
+            } else {
+                _InterlockedDecrement(&_lockCount);  // nested holds remain taken
+            }
+        }
+    }
+
+    std::uint32_t _owningThread;
+    long          _lockCount;
+};
+
+template <class T>
+class BSAutoLock
+{
+public:
+    explicit BSAutoLock(T& lockToHold) : held(&lockToHold) { held->Lock(); }
+    ~BSAutoLock()
+    {
+        if (held) {
+            held->Unlock();
+        }
+    }
+
+private:
+    T* held;
+};
+
+class AnimationFileManagerSingleton
+{
+public:
+    // Runs the request step while holding the manager's first lock.
+    void Functionbe7920(void* request);  // compared: 0xbe7920
+
+    void Functionbe8c20(void* request);
+
+    std::uint8_t gap00[0xC];
+    // 0C
+    BSSpinLock   lockA;
+    // 14
+    std::uint8_t unk14[0x8C];
+};
+static_assert(offsetof(AnimationFileManagerSingleton, lockA) == 0xC, "the first lock sits after the singleton bases");
+static_assert(0xA0 == sizeof(AnimationFileManagerSingleton), "manager size from the layout");
