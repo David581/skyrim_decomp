@@ -1,0 +1,99 @@
+// Source exposure: mixed (community declarations; the pinned image listing).
+// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
+// Code origin: original reconstruction from the pinned image listing; names as labelled below
+// Script: EXE_RTTI
+// BSSimpleList, BSSimpleList::head: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// ScriptVariable, Script::CopyVariableList, ScriptVariable::id, ::value, ::isInteger, ::nameText, ::nameLength, ::nameRoom, BSSimpleList::Entry, ::value, ::link, ::IsBare, ::Append: GUESS(low)
+// RefListHeap, RefListHeap::Allocate, RefListHeapEnsure_cde810, g_refListHeap369a810, g_refListHeapState369ac98: GUESS(low)
+// Sibling source: momusdigital/fnv_decomp@2b07cb3e src/fallout_shared/tesscript.cpp:1281 and :1599 (file opened while drafting, before this unit was written)
+#pragma once
+
+#include <cstddef>
+#include <cstdint>
+
+class RefListHeap
+{
+public:
+    void* Allocate(std::size_t a_bytes, std::uint32_t a_alignment, bool a_aligned);
+};
+
+extern RefListHeap   g_refListHeap369a810;
+extern std::uint32_t g_refListHeapState369ac98;
+void                 RefListHeapEnsure_cde810(RefListHeap* a_heap, std::uint32_t* a_state);
+
+// The game heap, set up on first use.
+inline RefListHeap* GetRefListHeap()
+{
+    if (g_refListHeapState369ac98 != 2) {
+        RefListHeapEnsure_cde810(&g_refListHeap369a810, &g_refListHeapState369ac98);
+    }
+    return &g_refListHeap369a810;
+}
+
+// Objects of these types are allocated on the game heap; a failed construction
+// frees the block through the global sized operator delete.
+struct HeapObject344620
+{
+    static void* operator new(std::size_t a_bytes) { return GetRefListHeap()->Allocate(a_bytes, 0, false); }
+};
+
+class ScriptVariable : public HeapObject344620
+{
+public:
+    ScriptVariable(const ScriptVariable& a_other);
+
+    // 00
+    std::uint32_t id;
+    // 08
+    double value;
+    // 10
+    bool isInteger;
+    // 18
+    char* nameText;
+    // 20
+    std::uint16_t nameLength;
+    // 22
+    std::uint16_t nameRoom;
+};
+static_assert(0x28 == sizeof(ScriptVariable), "variable record is five words");
+
+template <class T>
+class BSSimpleList
+{
+public:
+    struct Entry : public HeapObject344620
+    {
+        explicit Entry(T a_value) :
+            value(a_value), link(nullptr) {}
+
+        T      value;
+        Entry* link;
+    };
+
+    // An entry holding nothing and leading nowhere marks the end.
+    static bool IsBare(const Entry* a_entry) { return a_entry->link == nullptr && a_entry->value == nullptr; }
+
+    void Append(T a_value)
+    {
+        if (a_value) {
+            Entry* last = &head;
+            while (last->link) {
+                last = last->link;
+            }
+            if (last->value) {
+                last->link = new Entry(a_value);
+            } else {
+                last->value = a_value;
+            }
+        }
+    }
+
+    Entry head;
+};
+
+class Script
+{
+public:
+    // Appends a heap copy of every variable in a_from to a_to.
+    static void CopyVariableList(BSSimpleList<ScriptVariable*>* a_from, BSSimpleList<ScriptVariable*>* a_to, Script* a_owner);
+};
