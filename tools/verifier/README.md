@@ -27,7 +27,11 @@ tools/verifier/confirm --session <task-dir>... [--out DIR] # confirm a batch
 names the hosts. Supported operation uses `local` (a local
 compiler installation, no network) and `ssh` (a host reached with its own private ssh_config).
 `"attempt"` picks the host `attempt` uses; `"confirm"` lists the compile hosts of a runner confirm
-(two machines, two loaders). Configure these explicitly; the historical Boat fallback is retired.
+(two machines, two loaders). Configure these explicitly. Boat is retired: without this file `attempt`
+and `confirm` refuse to run and name the path they read (`SR_RUNNERS_CONFIG` selects another).
+`attempt` also needs the target image on the calling machine, for name binding:
+`.local/verifier/config.json` `"image"`, else the `"image"` of a `local` attempt host. With neither
+it refuses before compiling.
 
 A local or ssh run uploads one archive (the unit's include closure, the comparator and host
 scripts, the spec) and `host_agent.py`; the command line holds only paths and fixed options. The

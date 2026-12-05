@@ -76,7 +76,7 @@ def main():
     a = p.parse_args()
     try:
         if a.cmd == 'up':
-            if runners.for_attempt() is not None and not a.boat:
+            if not a.boat and runners.for_attempt() is not None:
                 print('session: attempts run on a runner host (.local/verifier/runners.json); Boat is not the '
                       'default. `session up --boat` brings Boat up anyway (it spends starts).', file=sys.stderr)
                 return 2

@@ -6,6 +6,7 @@ import shutil
 import sys
 import tempfile
 import unittest
+from unittest.mock import patch
 
 from repo_fixture import rmtree
 
@@ -165,6 +166,67 @@ class TaskFiles(unittest.TestCase):
         self.assertIn('/home/user/private/sse-steam-1-7-104/SkyrimSE.exe', script)
         blob = script.split('printf %s ')[1].split(' ')[0]
         self.assertEqual(json.loads(base64.b64decode(blob))['files'], spec['files'])
+
+
+class BindingImage(unittest.TestCase):
+    """attempt binds names against a local image; without one it must refuse, not bind blind."""
+
+    def setUp(self):
+        self.tmp = Path(tempfile.mkdtemp()).resolve()
+        self.task = self.tmp / '.local/tasks/u1'
+        self.task.mkdir(parents=True)
+        self.image = self.tmp / 'synthetic.bin'
+        self.image.write_bytes(b'synthetic')
+
+    def tearDown(self):
+        shutil.rmtree(self.tmp)
+
+    def resolve(self, config, runner=None):
+        return pipeline.binding_image(self.task, config, runner, repo=self.tmp / 'checkout')
+
+    def local(self, image):
+        return dict(backend='local', host_id='synthetic-local', image=str(image))
+
+    def test_the_configured_image_is_used(self):
+        config = dict(image=str(self.image), objdump='x')
+        self.assertEqual(self.resolve(config, self.local(self.tmp / 'other')), (config, None))
+
+    def test_a_local_runner_image_fills_a_missing_config(self):
+        config, note = self.resolve(dict(objdump='x'), self.local(self.image))
+        self.assertEqual(config, dict(objdump='x', image=str(self.image)))
+        self.assertIn('synthetic-local', note)
+
+    def test_no_image_anywhere_is_refused_and_names_the_files(self):
+        ssh = dict(backend='ssh', host_id='synthetic-ssh', image=str(self.image))
+        for runner in (None, ssh, self.local(self.tmp / 'absent')):
+            with self.subTest(runner=runner), self.assertRaises(pipeline.PipelineError) as cm:
+                self.resolve({}, runner)
+            self.assertIn(str(self.tmp / '.local/verifier/config.json'), str(cm.exception))
+            self.assertIn(str(self.tmp / 'checkout/.local/verifier/config.json'), str(cm.exception))
+
+    def test_a_configured_image_that_is_not_a_file_is_refused(self):
+        with self.assertRaisesRegex(pipeline.PipelineError, 'not a file'):
+            self.resolve(dict(image=str(self.tmp / 'absent')), self.local(self.image))
+
+    def test_attempt_refuses_before_any_machine_or_compile_and_logs_nothing(self):
+        attempt = load_script('attempt')
+        (self.task / 'task.json').write_text('{"drafter_model": "synthetic-model"}')
+        task = dict(dir=self.task, task_id='u1', compiled='reconstruction/misc/Gadget.cpp', max_attempts=3)
+        ssh = dict(backend='ssh', host_id='synthetic-ssh', image='C:/example/image')
+        for runner in (None, ssh):
+            never = AssertionError('used a verifier without a binding image')
+            with self.subTest(runner=runner), patch.object(attempt.pipeline, 'load_task', return_value=task), \
+                    patch.object(attempt.pipeline, 'lock'), patch.object(attempt.pipeline, 'load_config', return_value={}), \
+                    patch.object(attempt.pipeline, 'unit_manifest', return_value=({}, [])), \
+                    patch.object(attempt.pipeline, 'compiler_include_problem', return_value=None), \
+                    patch('draft_worktrees.route_attempt'), patch.object(attempt, 'missing_source_message', return_value=None), \
+                    patch.object(attempt.runners, 'for_attempt', return_value=runner), \
+                    patch.object(attempt.pipeline, 'ensure_standing', side_effect=never), \
+                    patch.object(attempt, 'run_once', side_effect=never):
+                with self.assertRaisesRegex(pipeline.PipelineError, 'no target image'):
+                    attempt.attempt(self.task)
+            self.assertFalse((self.task / 'attempts.jsonl').exists())
+            self.assertFalse((self.task / 'attempts').exists())
 
 
 class SideBySide(unittest.TestCase):

@@ -23,10 +23,10 @@ tools/verifier/runners.example.json is the tracked example. An optional `compare
 (ssh hosts) is the PR bot's host for its bulk compare: tools/verifier/compare_batch.py uploads
 the units in batches there when one answers (SR_COMPARE_HOST overrides; `attempt` disables) and the
 ordinary `attempt` host takes over when none does; an ssh host may set `wake_mac` so an unreachable one
-is sent a Wake-on-LAN packet without being waited for. Without it, or with `"attempt":
-"boat"`, everything behaves as before. A host is named in records only by its `host_id`, with
-the OS, loader and compiler hashes it reports; private paths, user names and addresses stay in
-the config.
+is sent a Wake-on-LAN packet without being waited for. Without a config file, attempt and confirm
+refuse to run: Boat is retired and is used only when a config names it. A host is named in records
+only by its `host_id`, with the OS, loader and compiler hashes it reports; private paths, user names
+and addresses stay in the config.
 
 Orchestrator-only machine: a top-level `local_max_heavy` (default: no cap) limits the heavy local jobs of
 every checkout sharing this state directory (tools/local_load.py); `attempt` then prefers a reachable
@@ -257,8 +257,16 @@ def validate(raw, root=None):
             'prep': prep, 'hosts': out, local_load.KEY: cap}
 
 
+def missing_config():
+    """The refusal for a missing config file: Boat is retired, so there is no host to fall back to."""
+    named = ' (named by SR_RUNNERS_CONFIG)' if os.environ.get('SR_RUNNERS_CONFIG') else ''
+    return RunnerError(f'no runners config at {config_path()}{named}. Boat is retired, so there is no default '
+                       'verifier host: copy tools/verifier/runners.example.json there, or set SR_RUNNERS_CONFIG to '
+                       'your config, and name a local or ssh host in "attempt" and "confirm"')
+
+
 def load(path=None, root=None):
-    """The validated config, or None when there is no config file (Boat behaviour)."""
+    """The validated config, or None when there is no config file (for_attempt and for_confirm refuse that)."""
     path = Path(path) if path else config_path()
     if not path.is_file():
         return None
@@ -960,13 +968,14 @@ def for_toolset(config, host, toolset, probe_fn=None):
 
 
 def for_attempt(config=None, report=None, toolset=None):
-    """The host dict attempts run on, or None for the Boat path (no config, or attempt = a boat host).
+    """The host dict attempts run on, or None for the Boat path (a config whose attempt host is a boat host).
 
     `report`, if given, receives the config path, its origin and the chosen host, plus warnings.
+    A missing config file raises: it never selects Boat.
     """
     config = config if config is not None else load()
     if config is None:
-        return None
+        raise missing_config()
     name, warnings = choose_attempt(config)
     host = config['hosts'][name]
     if report:
@@ -1001,9 +1010,13 @@ def with_image(host):
 
 
 def for_confirm(config=None):
-    """The confirm hosts (at least two), checked for independence; None when no runner confirm is set."""
+    """The confirm hosts (at least two), checked for independence; None when the config sets no runner confirm.
+
+    A missing config file raises: it never selects the Boat session."""
     config = config if config is not None else load()
-    if config is None or not config['confirm']:
+    if config is None:
+        raise missing_config()
+    if not config['confirm']:
         return None
     hosts = [with_image(config['hosts'][name]) for name in config['confirm']]
     problem = independence_problem(hosts)
@@ -1082,8 +1095,8 @@ def independence_problem(hosts, facts=None):
 def status(config=None, log=print, probe_fn=probe):
     config = config if config is not None else load()
     if config is None:
-        log(f'runners: no config at {config_path()}; attempt and confirm use Boat')
-        return 0
+        log(f'runners: {missing_config()}')
+        return 1
     log(f'runners: attempt on {config["attempt"]}; confirm on {", ".join(config["confirm"]) or "(Boat session)"}')
     cap = local_load.limit(configured=config.get(local_load.KEY))
     if cap:
@@ -1119,8 +1132,7 @@ def main():
         if a.command == 'check-config':
             config = load()
             if config is None:
-                print(f'no config at {config_path()} (Boat behaviour)')
-                return 0
+                raise missing_config()
             print(f'ok: attempt on {config["attempt"]}; confirm on {", ".join(config["confirm"]) or "(Boat session)"}; '
                   + '; '.join(describe(h) if h['backend'] != 'boat' else f'{n} boat'
                               for n, h in config['hosts'].items()))

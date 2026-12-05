@@ -100,9 +100,27 @@ class Config(unittest.TestCase):
                 runners.validate(raw, root='/repo')
             self.assertIn(words, str(cm.exception))
 
-    def test_missing_file_means_boat(self):
+    def test_missing_file_is_refused_not_sent_to_boat(self):
         with tempfile.TemporaryDirectory() as tmp:
-            self.assertIsNone(runners.load(Path(tmp) / 'runners.json'))
+            path = Path(tmp) / 'runners.json'
+            self.assertIsNone(runners.load(path))
+            with mock.patch.dict(os.environ, {'SR_RUNNERS_CONFIG': str(path)}):
+                for select in (runners.for_attempt, runners.for_confirm, runners.first_confirm_host):
+                    with self.subTest(select=select.__name__), self.assertRaises(runners.RunnerError) as cm:
+                        select()
+                    for words in (str(path), 'SR_RUNNERS_CONFIG', 'Boat is retired', 'runners.example.json'):
+                        self.assertIn(words, str(cm.exception))
+                lines = []
+                self.assertEqual(runners.status(log=lines.append), 1)
+                self.assertIn('no runners config', lines[0])
+                for command in ('status', 'check-config'):
+                    run = subprocess.run([sys.executable, str(ROOT / 'tools/verifier/runners.py'), command],
+                                         env=dict(os.environ), capture_output=True, text=True, timeout=60)
+                    self.assertNotEqual(run.returncode, 0, command)
+                    self.assertIn('Boat is retired', run.stdout + run.stderr)
+
+    def test_a_config_may_still_name_boat(self):
+        with tempfile.TemporaryDirectory() as tmp:
             path = Path(tmp) / 'runners.json'
             path.write_text(json.dumps(config(attempt='boat')))
             self.assertIsNone(runners.for_attempt(runners.load(path, root=tmp)))

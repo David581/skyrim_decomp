@@ -201,6 +201,7 @@ class Progress(unittest.TestCase):
                  patch.object(attempt.pipeline, 'lock'), patch.object(attempt.pipeline, 'unit_manifest', return_value=({}, [])), \
                  patch.object(attempt.pipeline, 'compiler_include_problem', return_value=None), \
                  patch.object(attempt.pipeline, 'load_config', return_value={}), \
+                 patch.object(attempt.pipeline, 'binding_image', return_value=({}, None)), \
                  patch('draft_worktrees.route_attempt'), patch.object(attempt, 'missing_source_message', return_value=None), \
                  patch.object(attempt.runners, 'for_attempt', return_value=dict(host_id='synthetic-host')), \
                  patch.object(attempt.runners, 'AgentHost') as host, patch.object(attempt.runners, 'describe', return_value='synthetic-host'), \

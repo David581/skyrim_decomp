@@ -85,6 +85,27 @@ def load_config(task_dir, repo=REPO):
     return {}
 
 
+def binding_image(task_dir, config, runner=None, repo=REPO):
+    """(`config` with an "image" that is a file on this machine, note or None).
+
+    Name binding and the diagnostics read the target image here. Without it they derive fewer names
+    and report differences the source does not have, so a missing image is refused. A local runner
+    host is this machine: its runners config image serves when verifier/config.json names none."""
+    image = config.get('image')
+    if image:
+        if Path(image).is_file():
+            return config, None
+        raise PipelineError(f'no target image for name binding: verifier/config.json "image" is not a file: {image}')
+    if runner and runner.get('backend') == 'local' and runner.get('image') and Path(runner['image']).is_file():
+        return dict(config, image=runner['image']), (
+            f'binding image: from runners config host {runner["host_id"]} (verifier/config.json names none)')
+    looked = dict.fromkeys(str(root / 'verifier' / 'config.json')
+                           for root in (private_root(task_dir), Path(repo) / '.local'))
+    raise PipelineError('no target image for name binding: set "image": "<local SkyrimSE.exe>" in '
+                        + ' or '.join(looked) + ', or attempt on a local runner host whose runners config '
+                        'names a readable "image"')
+
+
 def cost_targets(task):
     """Functions a verifier run spends compute on, as '<build id>:0x<rva>' for the cost ledger."""
     return [f'{task["build_id"]}:0x{fn["rva"]:x}' for fn in task['functions']]
