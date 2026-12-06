@@ -18,21 +18,24 @@ jobs:
     timeout-minutes: 5
     outputs:
       mapping: ${{ steps.shape.outputs.mapping }}
+      tooling: ${{ steps.shape.outputs.tooling }}
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
           ref: ${{ github.event.pull_request.base.sha }}
           persist-credentials: false
-          fetch-depth: 0
-      - name: Fetch PR head
+          sparse-checkout: .github/workflows
+      - name: Fetch PR ancestry
         env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
           PR_HEAD: ${{ github.event.pull_request.head.sha }}
-        run: git fetch --no-tags origin "$PR_HEAD"
+        run: git fetch --no-tags --unshallow --filter=blob:none origin "$BASE_SHA" "$PR_HEAD"
       - id: shape
         env:
           BASE_SHA: ${{ github.event.pull_request.base.sha }}
           PR_HEAD: ${{ github.event.pull_request.head.sha }}
         run: |
+          set -o pipefail
           # Only decides the lane; the mapping job re-checks the shape strictly and fails closed.
           mapping=$(git diff --no-renames --name-status "$BASE_SHA...$PR_HEAD" | awk -F'\t' '
             $1=="M" && $2=="data/progress.json" {p=1; next}
@@ -40,6 +43,12 @@ jobs:
             {bad=1}
             END {print (p && !bad) ? "true" : "false"}')
           echo "mapping=$mapping" >> "$GITHUB_OUTPUT"
+          # A tooling-only change has no unit for the trusted-base hash job to compile.
+          # The scope job still reports paths outside the contributor lane.
+          tooling=$(git diff --no-renames --name-only -z "$BASE_SHA...$PR_HEAD" | awk -v RS='\0' '
+            $0 !~ /^(tools\/|tests\/|\.github\/workflows\/)/ {other=1}
+            END {print (NR && !other) ? "true" : "false"}')
+          echo "tooling=$tooling" >> "$GITHUB_OUTPUT"
   mapping:
     needs: shape
     if: needs.shape.outputs.mapping == 'true'
@@ -50,11 +59,12 @@ jobs:
         with:
           ref: ${{ github.event.pull_request.base.sha }}
           persist-credentials: false
-          fetch-depth: 0
-      - name: Fetch PR head
+          sparse-checkout: tools
+      - name: Fetch PR ancestry
         env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
           PR_HEAD: ${{ github.event.pull_request.head.sha }}
-        run: git fetch --no-tags origin "$PR_HEAD"
+        run: git fetch --no-tags --unshallow --filter=blob:none origin "$BASE_SHA" "$PR_HEAD"
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
         with:
           python-version: '3.13'
@@ -75,6 +85,8 @@ jobs:
         with:
           ref: ${{ github.event.pull_request.base.sha }}
           persist-credentials: false
+          # The duplicate-RVA scan greps both revisions' source blobs. Fetch them in
+          # the initial checkout pack to avoid a second large download or lazy fetches.
           fetch-depth: 0
       - name: Fetch PR head
         env:
@@ -90,7 +102,7 @@ jobs:
         run: python tools/scope_check.py --base "$BASE_SHA" --head "$PR_HEAD"
   hash:
     needs: shape
-    if: needs.shape.outputs.mapping != 'true'
+    if: needs.shape.outputs.mapping != 'true' && needs.shape.outputs.tooling != 'true'
     runs-on: windows-2022
     timeout-minutes: 35
     steps:

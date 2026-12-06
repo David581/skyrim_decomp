@@ -901,7 +901,7 @@ class IntegratedRecordTests(unittest.TestCase):
             for path in records:
                 source = json.loads(record_store.read_text(path))['source']
                 self.assertEqual(include_closure(root, source['compiled']), sorted(source['translation_unit']))
-                self.assertEqual(digest_v2.tu_digest(root, source['translation_unit'], source['digest_method']),
+                self.assertEqual(check.tu_digest(root, source['translation_unit'], source['digest_method']),
                                  source['digest'])
 
 

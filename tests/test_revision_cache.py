@@ -313,7 +313,10 @@ class RevisionTests(unittest.TestCase):
         self.write('data/progress.json', '{}')
         self.write('builds/target.json', '{}')
         for _ in range(2):
-            with patch.object(check, 'ROOT', self.root), patch.object(check, 'validate', side_effect=validate):
+            # This fixture checks the read scope, so it need not compete for the host's
+            # shared heavy-job slots. test_check_parallel covers the forked path.
+            with patch.dict(os.environ, SR_CHECK_JOBS='1'), patch.object(check, 'ROOT', self.root), \
+                    patch.object(check, 'validate', side_effect=validate):
                 with self.assertRaisesRegex(ValueError, 'synthetic validation refusal'):
                     check.load()
             self.assertIsNone(validation_reads._READS.get())

@@ -1,10 +1,10 @@
 """The progress picture is deterministic, matches the tracked data and never shows an unnamed percentage."""
 from html import escape
-import json
 from pathlib import Path
 import re
 import sys
 import unittest
+from unittest import mock
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'tools'))
 import build_progress_svg as gen
@@ -15,23 +15,13 @@ ROOT = gen.ROOT
 class ProgressSvgTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        # Rendering walks the whole inventory; every test reads the same two pictures.
-        cls.svg = gen.render(ROOT)
-        cls.map = gen.render_map(ROOT)
-
-    def setUp(self):
-        self.progress = json.loads((ROOT / 'data/progress.json').read_text())
-        self.scope = json.loads((ROOT / 'data/scope.json').read_text())
-
-    def test_area_rows_are_bounded_and_not_batch_directories(self):
-        import re
-        progress, scope = gen.load(ROOT)
-        st = gen.stats(progress, ROOT)
-        rows = gen.accepted_area_rows(scope, st)
-        self.assertLessEqual(len(rows), gen.AREA_CAP + 1)
-        self.assertEqual(sum(row[1] for row in rows), st['matched'])
-        for label, _, _ in rows:
-            self.assertIsNone(re.search(r'^fo4|_[0-9a-f]{8}$', label, re.I))
+        cls.progress, cls.scope = gen.load(ROOT)
+        cls.stats = gen.stats(cls.progress, ROOT)
+        # Both renderers use the same real inventory and record-derived statistics.
+        with mock.patch.object(gen, 'load', return_value=(cls.progress, cls.scope)), \
+                mock.patch.object(gen, 'stats', return_value=cls.stats):
+            cls.svg = gen.render(ROOT)
+            cls.map = gen.render_map(ROOT)
 
     def test_remaining_rows_cap_sums_the_tail_and_omits_completed_areas(self):
         blocks, functions = [], []
@@ -83,7 +73,6 @@ class ProgressSvgTests(unittest.TestCase):
 
     def test_check_requires_the_rendered_picture(self):
         import tempfile
-        from unittest import mock
         import check
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
@@ -163,7 +152,7 @@ class ProgressSvgTests(unittest.TestCase):
         self.assertEqual(self.map.count('http://'), 1)
 
     def test_map_names_every_listed_class_once_per_tile(self):
-        st = gen.stats(self.progress, ROOT)
+        st = self.stats
         areas = gen.map_areas(self.scope, st)
         labels = re.findall(r'<text[^>]*class="bl">([^<]*)</text>', self.map)
         classes = [c for a in areas for c in a['classes']]

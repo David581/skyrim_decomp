@@ -10,8 +10,9 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'tools'))
 import merge_tooling_pr as m  # noqa: E402
 
 
-def job(name, conclusion='SUCCESS'):
-    return dict(name=name, workflowName='Infrastructure checks', conclusion=conclusion, status='COMPLETED')
+def job(name, conclusion='SUCCESS', *, run=1, job_id=1, status='COMPLETED'):
+    return dict(name=name, workflowName='Infrastructure checks', conclusion=conclusion, status=status,
+                detailsUrl=f'https://github.com/example/repo/actions/runs/{run}/job/{job_id}')
 
 
 class JobTests(unittest.TestCase):
@@ -30,6 +31,19 @@ class JobTests(unittest.TestCase):
     def test_missing_or_pending_refuses(self):
         self.assertTrue(m.job_problems([job('check')]))
         self.assertTrue(m.job_problems([job('check'), dict(job('tests (0)'), conclusion=None, status='IN_PROGRESS')]))
+
+    def test_newest_run_wins_even_if_the_old_job_started_later(self):
+        old = dict(job('check', None, run=10, job_id=101, status='IN_PROGRESS'), startedAt='2026-01-02T00:00:00Z')
+        new = dict(job('check', run=11, job_id=100), startedAt='2026-01-01T00:00:00Z')
+        self.assertEqual(m.job_problems([new, job('tests (0)'), old]), [])
+        self.assertEqual(m.job_problems([old, job('tests (0)'), new]), [])
+
+    def test_newer_failure_or_pending_rerun_blocks_older_pass(self):
+        for conclusion, status in [('FAILURE', 'COMPLETED'), (None, 'QUEUED')]:
+            with self.subTest(status=status):
+                latest = job('tests (1)', conclusion, run=10, job_id=202, status=status)
+                self.assertEqual(m.job_problems([job('check'), latest, job('tests (1)', run=10, job_id=201)]),
+                                 [f'tests (1): {conclusion or status}'])
 
 
 class ClobberTests(unittest.TestCase):

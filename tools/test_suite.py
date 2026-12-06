@@ -12,6 +12,18 @@ import time
 import unittest
 
 
+# Whole-tree fixtures, mutation sweeps and bot replays take more time per test than
+# the usual small synthetic cases. Keep their observed costs spread across runners.
+SHARD_WEIGHTS = {
+    'test_pr_bot_replay': 360,
+    'test_match_gate': 290,
+    'test_review_mutations': 240,
+    'test_family_review': 230,
+    'test_progress_svg': 150,
+    'test_draft_worktrees': 125,
+}
+
+
 def flatten(suite):
     for item in suite:
         if isinstance(item, unittest.TestSuite):
@@ -48,7 +60,16 @@ def shard_modules(modules, index, count):
     """Partition whole modules so their fixtures and test order remain unchanged."""
     if count < 1 or not 0 <= index < count:
         raise ValueError('require --shard-count > 0 and 0 <= --shard-index < --shard-count')
-    return {name: modules[name] for offset, name in enumerate(sorted(modules)) if offset % count == index}
+    if count == 1:
+        return modules
+    shards = [{} for _ in range(count)]
+    weights = [0] * count
+    estimates = {name: max(len(ids), SHARD_WEIGHTS.get(name, 0)) + 5 for name, ids in modules.items()}
+    for name in sorted(modules, key=lambda name: (-estimates[name], name)):
+        shard = min(range(count), key=weights.__getitem__)
+        shards[shard][name] = modules[name]
+        weights[shard] += estimates[name]
+    return shards[index]
 
 
 def run(root, jobs, listing=False, shard_index=0, shard_count=1):

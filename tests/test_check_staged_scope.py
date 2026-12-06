@@ -112,7 +112,9 @@ class ScopedStagedTests(unittest.TestCase):
         self.stage()
         git(self.root, 'commit', '-qm', 'unit')
         self.stage(cpp=self.cpp.replace('// Code origin: original toy implementation\n', ''))
+        scan = check.check_git
         with mock.patch.object(check, 'ROOT', self.root), \
+                mock.patch.object(check, 'check_git', side_effect=lambda **kwargs: scan(self.root, **kwargs)), \
                 mock.patch.object(check, 'load', side_effect=AssertionError('metadata validation')):
             with self.assertRaisesRegex(ValueError, 'missing reconstruction origin statement'):
                 check.run(staged=True)
