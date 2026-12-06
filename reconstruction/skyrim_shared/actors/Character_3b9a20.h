@@ -5,7 +5,7 @@
 // BSTArrayBase, BSTArrayBase::BSTArrayBase, ::~BSTArrayBase, BSTArray, BSScrapArray, BSFixedString, ScrapHeap: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // BSTArrayBase::InitialReserve, BSScrapArrayAllocator::Deallocate: CRASHLOGGER_PDB(59818@2026.10.24)
 // Character::Function3b9a20, Character::Function547910, NameSource3b9a20, NameSource3b9a20::CollectNames, ::unk00, ::nameCount, BSFixedString::text, BSTArrayBase::used: GUESS(low)
-// IAllocatorFunctor::Grow, ::Regrow, ::Release, BSTArrayAllocatorFunctor::owner, BSScrapArrayAllocator::Allocate, ::Reallocate, ::heap, ::block, ::room, ::pad14, BSTArray::Items, ::DestroyItems: GUESS(low)
+// IAllocatorFunctor::Grow, ::Regrow, ::Release, BSTArrayAllocatorFunctor::owner, BSScrapArrayAllocator::Allocate, ::Reallocate, ::heap, ::block, ::room, ::unk14, BSTArray::Items, ::DestroyItems: GUESS(low)
 #pragma once
 
 #include <cstddef>
@@ -57,7 +57,7 @@ public:
     // 10
     std::uint32_t room = 0;
     // 14
-    std::uint32_t pad14;
+    std::uint32_t unk14;
 };
 static_assert(0x18 == sizeof(BSScrapArrayAllocator), "scrap allocator size");
 

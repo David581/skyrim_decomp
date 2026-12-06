@@ -1,4 +1,4 @@
-// Source exposure: mixed (the pinned image listing; community declarations; project cell units).
+// Source exposure: mixed (the pinned image listing; community declarations; CrashLogger PDB names; project cell units).
 // Code origin: original reconstruction from the pinned image listing; the spin lock follows the merged cell header TESObjectCELL.h.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // 0x2c2e60 TESObjectCELL::VisitReferencesInRange2c2e60

@@ -6,8 +6,8 @@
 // 0x416e30 Sky::Function416e30
 #include "Sky_416e30.h"
 
-// Fast floating point (cookbook rules 48 and 77): only under it do the range tests below keep
-// the shipped operand order of their compares.
+// Fast floating point (cookbook rules 48 and 77): a guess that the original file was built
+// with this setting; the range tests below are written as plain comparisons.
 
 void Sky::Function416e30(const BGSLightingTemplate* lighting, float& nearDistance, float& farDistance,
     float& power, float& clamp)

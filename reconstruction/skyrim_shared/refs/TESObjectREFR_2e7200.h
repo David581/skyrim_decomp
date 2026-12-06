@@ -2,8 +2,9 @@
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // TESObjectREFR, TESObjectCELL, TESWorldSpace, BGSLocation, PlayerCharacter, ExtraDataList: EXE_RTTI
-// TESObjectREFR::SetStartingPosition, TESObjectCELL::GetLocation, TESWorldSpace::GetLocationFromPosition, ExtraDataList::SetStartingPosition: CRASHLOGGER_PDB(59818@2026.10.24); the PDB name of this function carries an address suffix, left out here
-// ExtraDataList::Function16a1f0: GUESS(low); the PDB name BSExtraDataList::GetLocation, renamed so a binder does not confuse it with the cell's member
+// TESObjectREFR::SetStartingPosition, TESObjectCELL::GetLocation, TESWorldSpace::GetLocationFromPosition, ExtraDataList::SetStartingPosition: CRASHLOGGER_PDB(59818@2026.10.24); the CrashLogger name of this function carries an address suffix, left out here
+// ExtraDataList::Function16a1f0: GUESS(low); placeholder, used instead of the CrashLogger name below so a binder does not confuse it with the cell's member
+// BSExtraDataList::GetLocation: CRASHLOGGER_PDB(59818@2026.10.24); the CrashLogger name of the callee at 0x16a1f0, cited in this comment only
 // TESObjectREFR::GetSaveParentCell, ::data, ::parentCell, ::extraList, ::formID, OBJ_REFR, OBJ_REFR::angle, OBJ_REFR::location, TESObjectCELL::cellFlags, ::worldSpace, NiPoint3, x, y, z: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // niPointZero, g_player3230778, PlayerCharacter::cachedLocation, kPlayerRefID, kStartingPositionContext, TESObjectREFR::Cell, SlotNN, unkNN: GUESS(low)
 #pragma once
@@ -50,7 +51,7 @@ static_assert(offsetof(TESObjectCELL, worldSpace) == 0x128, "world space offset"
 class ExtraDataList
 {
 public:
-    // the PDB names this callee BSExtraDataList::GetLocation
+    // CrashLogger names this callee BSExtraDataList::GetLocation (see the header's name lines)
     BGSLocation* Function16a1f0();
     void SetStartingPosition(TESObjectREFR* reference, const NiPoint3& position, const NiPoint3& angle, BGSLocation* location);
 

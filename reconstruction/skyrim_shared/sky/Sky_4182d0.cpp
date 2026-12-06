@@ -7,8 +7,8 @@
 // Cookbook: 0x4182d0 29, 48
 #include "Sky_4182d0.h"
 
-// Fast floating point (cookbook rules 48 and 77): only under it do the share tests keep the
-// shipped operand order of their compares.
+// Fast floating point (cookbook rules 48 and 77): a guess that the original file was built
+// with this setting; the share tests below are written as plain comparisons.
 
 // Hands the weather's reference effect over when the weather changes, starts the current one
 // once the transition is far enough along and drops the previous one when it has faded.

@@ -1,8 +1,9 @@
-// Source exposure: mixed (the pinned image listing; community declarations; project cell units).
+// Source exposure: mixed (the pinned image listing; community declarations; CrashLogger PDB names; project cell units).
 // Code origin: original reconstruction from the pinned image listing; the spin lock follows the merged cell header TESObjectCELL.h.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // TESObjectCELL, TESObjectCELL::spinLock, BSSpinLock, BSSpinLock::Lock, BSSpinLock::Unlock, NiPoint3, TESObjectREFR: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // GetCurrentThreadId: OBSERVED; the lock reads the calling thread through the import
+// TESObjectCELL as the owner of 0x2c2e60 (CrashLogger gives only a placeholder method name): CRASHLOGGER_PDB(59818@2026.10.24)
 // TESObjectCELL::VisitReferencesInRange2c2e60, ReferenceSet, ReferenceSet::Walk2ce880, RangeVisit, RangeVisitRef, RangeQuery, RangeFilter, RangeCallback: GUESS(low)
 // origin, radius, query, matchAll, callback, recurse, result, visit, owningThread, lockCount, referenceTable, threadID: GUESS(low)
 // unk00, unk08, unk98: GUESS(low)
@@ -85,7 +86,8 @@ public:
 class TESObjectCELL
 {
 public:
-    // CrashLogger records no parameters here; the listing passes six arguments and returns the flag.
+    // Owner from CrashLogger, which records no parameters; the method name, the six parameters and the
+    // bool result are guesses inferred from how the body uses them.
     bool VisitReferencesInRange2c2e60(const NiPoint3& origin, float radius, const RangeQuery& query, bool matchAll,
                                       RangeCallback* callback, bool recurse);
 

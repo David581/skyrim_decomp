@@ -91,6 +91,7 @@ public:
     virtual ~NiRefObject();
     virtual void DeleteThis();
 
+    // volatile: updated with an interlocked decrement in this unit's DecRefCount
     volatile long refWord;
     std::uint32_t unk0C;
 };

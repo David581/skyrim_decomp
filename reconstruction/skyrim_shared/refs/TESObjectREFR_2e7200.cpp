@@ -4,7 +4,8 @@
 // 0x2e7200 TESObjectREFR::SetStartingPosition
 // Adapted bodies: none known. The header's NiPoint3 comparison follows, same shape, CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/N/NiPoint3.cpp:17 (MIT); that body was not opened.
 // Recipe: reconstruction/recipes/o2-fpfast.json
-// The fast floating point recipe fits: the point comparison has no unordered (parity) branch.
+// Fast floating point (cookbook rules 48 and 77): a guess that the original file was built
+// with this setting; the point comparison is written as a plain equality test.
 #include "TESObjectREFR_2e7200.h"
 
 // Records the starting position (this reference's own position when given the zero point), its

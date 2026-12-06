@@ -1,10 +1,12 @@
-// Source exposure: mixed (community declarations; the pinned image listing).
+// Source exposure: mixed (community declarations; the pinned image listing; the FNV sibling decompilation).
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// Code origin: original reconstruction from the pinned image listing; names as labelled below
+// Code origin: adapted from the cited sibling body (treated as adapted; see the body label) and the pinned image listing; names as labelled below
 // Script: EXE_RTTI
 // BSSimpleList, BSSimpleList::head: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // ScriptVariable, Script::CopyVariableList, ScriptVariable::id, ::value, ::isInteger, ::nameText, ::nameLength, ::nameRoom, BSSimpleList::Entry, ::value, ::link, ::IsBare, ::Append: GUESS(low)
 // RefListHeap, RefListHeap::Allocate, RefListHeapEnsure_cde810, g_refListHeap369a810, g_refListHeapState369ac98: GUESS(low)
+// Adapted bodies: Script::CopyVariableList
+// body: SIBLING(momusdigital/fnv_decomp@2b07cb3e, CC0-1.0); adapted body provenance only: the cited sibling file was opened while drafting, so the Script::CopyVariableList body is treated as adapted from it
 // Sibling source: momusdigital/fnv_decomp@2b07cb3e src/fallout_shared/tesscript.cpp:1281 and :1599 (file opened while drafting, before this unit was written)
 #pragma once
 

@@ -1,6 +1,6 @@
-// Source exposure: mixed (community declarations; CrashLogger PDB names; the pinned image listing).
+// Source exposure: mixed (community declarations; CrashLogger PDB names; the pinned image listing; the FNV sibling decompilation).
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// Code origin: original reconstruction from the pinned image listing; names as labelled below
+// Code origin: adapted from the cited sibling body (treated as adapted; see the body label) and the pinned image listing; names as labelled below
 // Script: EXE_RTTI
 // Script::InitItemImpl, Script::SetAltered, Script::SetDelete, Script::SetFormEditorID, Script::header, Script::data, Script::refObjects, Script::variables, SCRIPT_REFERENCED_OBJECT, ScriptVariable, BSSimpleList, BSSimpleList::head: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // SCRIPT_HEADER, SCRIPT_HEADER::refObjectCount, SCRIPT_HEADER::dataSize: CRASHLOGGER_PDB(59818@2026.10.24)
@@ -8,6 +8,8 @@
 // Script::unk08, ::unk10, ::unk14, ::unk18, ::unk38, ::unk48, SCRIPT_HEADER::unk00, ::unk0C, ::unk10: GUESS(low)
 // ScriptCompileData, ScriptCompileData::unk00, ::name, ::unk20, ::code, ::unk38, ::header, ::variables, ::refObjects: GUESS(low)
 // BSString, BSString::text, ::length, ::room, ::CharCount, ::Text, BSSimpleList::Entry, ::value, ::link, g_emptyText1b58020: GUESS(low)
+// Adapted bodies: Script::ApplyCompileData
+// body: SIBLING(momusdigital/fnv_decomp@2b07cb3e, CC0-1.0); adapted body provenance only: the cited sibling file was opened while drafting, so the Script::ApplyCompileData body is treated as adapted from it
 // Sibling source: momusdigital/fnv_decomp@2b07cb3e src/fallout_shared/tesscript.cpp:1281 and :1599 (file opened while drafting, before this unit was written)
 #pragma once
 
