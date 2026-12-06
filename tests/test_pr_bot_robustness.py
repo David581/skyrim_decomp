@@ -13,6 +13,8 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'tools'))
 sys.path.insert(0, str(ROOT / 'tests'))
 import pr_bot  # noqa: E402
+
+LEGACY_LOGIN = next(iter(pr_bot.repo_slug.LEGACY_MAINTAINERS))
 import prereview  # noqa: E402
 from test_pr_bot import FakeBot, HEAD, PR, ReviewContextTests  # noqa: E402
 
@@ -565,7 +567,7 @@ class PoolTests(WorkDir):
             release.wait(5)
         rows = self.prs(1, 2, 3)
         for row in rows[:2]:
-            row['author'] = {'login': pr_bot.OWNER}
+            row['author'] = {'login': LEGACY_LOGIN}
         rows[2]['author'] = {'login': 'carol'}
         listing.extend(rows[:2])
         bot = self.pool_bot(lambda *a: listing + ([rows[2]] if len(ticks) >= 2 else []), arrived)
@@ -592,7 +594,7 @@ class PoolTests(WorkDir):
             release.wait(5)
         rows = self.prs(1, 2, 3)
         for row in rows[:2]:
-            row['author'] = {'login': pr_bot.OWNER}
+            row['author'] = {'login': LEGACY_LOGIN}
         rows[2]['author'] = {'login': 'carol'}
         bot = self.pool_bot(lambda *a: rows, arrived)
         bot.demand = [0]
@@ -629,7 +631,7 @@ class PoolTests(WorkDir):
         rows = self.prs(1, 2, 9)
         for row in rows[:2]:
             row['author'] = {'login': 'carol'}
-        rows[2].update(author={'login': pr_bot.OWNER}, mergeable='MERGEABLE')
+        rows[2].update(author={'login': LEGACY_LOGIN}, mergeable='MERGEABLE')
         bot = self.pool_bot(lambda *a: rows, arrived)
         bot.demand = [0]
         pr_bot.State(self.work / 'state', 9, rows[2]['headRefOid']).set(
@@ -649,26 +651,26 @@ class PoolTests(WorkDir):
         self.assertEqual(sorted(n for n, _ in calls[:3]), [1, 2, 9])
 
     def test_merge_ready_needs_every_function_matched_and_an_open_head(self):
-        owner = {'author': {'login': pr_bot.OWNER}, 'mergeable': 'MERGEABLE'}
+        owner = {'author': {'login': LEGACY_LOGIN}, 'mergeable': 'MERGEABLE'}
         state = pr_bot.State(self.work / 'state', 5, 'b' * 40)
-        self.assertFalse(pr_bot.merge_ready(state, owner))
+        self.assertFalse(pr_bot.merge_ready(state, owner, pr_bot.repo_slug.LEGACY_MAINTAINERS))
         state.set('decision', dict(merge=True, blocked=None, verdicts={'16': 'matched', '32': 'fail:host2'}))
-        self.assertFalse(pr_bot.merge_ready(state, owner))
+        self.assertFalse(pr_bot.merge_ready(state, owner, pr_bot.repo_slug.LEGACY_MAINTAINERS))
         state.set('decision', dict(merge=True, blocked=None, verdicts={'16': 'matched'}))
-        self.assertTrue(pr_bot.merge_ready(state, owner))
+        self.assertTrue(pr_bot.merge_ready(state, owner, pr_bot.repo_slug.LEGACY_MAINTAINERS))
         state.set('decision', dict(merge=True, blocked=None, verdicts={'16': 'matched', '32': 'fail:review'}))
-        self.assertTrue(pr_bot.merge_ready(state, owner))
+        self.assertTrue(pr_bot.merge_ready(state, owner, pr_bot.repo_slug.LEGACY_MAINTAINERS))
         state.set('decision', dict(merge=True, blocked=None, verdicts={'16': 'matched', '32': 'fail:record'}))
-        self.assertFalse(pr_bot.merge_ready(state, owner))
+        self.assertFalse(pr_bot.merge_ready(state, owner, pr_bot.repo_slug.LEGACY_MAINTAINERS))
         state.set('decision', dict(merge=True, blocked=None, verdicts={'32': 'fail:review'}))
-        self.assertFalse(pr_bot.merge_ready(state, owner))
+        self.assertFalse(pr_bot.merge_ready(state, owner, pr_bot.repo_slug.LEGACY_MAINTAINERS))
         state.set('decision', dict(merge=True, blocked='companion', verdicts={'16': 'matched', '32': 'fail:review'}))
-        self.assertFalse(pr_bot.merge_ready(state, owner))
+        self.assertFalse(pr_bot.merge_ready(state, owner, pr_bot.repo_slug.LEGACY_MAINTAINERS))
         state.set('decision', dict(merge=True, blocked=None, verdicts={'16': 'matched'}))
-        self.assertFalse(pr_bot.merge_ready(state, dict(owner, author={'login': 'carol'})))
-        self.assertFalse(pr_bot.merge_ready(state, dict(owner, mergeable='CONFLICTING')))
+        self.assertFalse(pr_bot.merge_ready(state, dict(owner, author={'login': 'carol'}), pr_bot.repo_slug.LEGACY_MAINTAINERS))
+        self.assertFalse(pr_bot.merge_ready(state, dict(owner, mergeable='CONFLICTING'), pr_bot.repo_slug.LEGACY_MAINTAINERS))
         state.set('merged', True)
-        self.assertFalse(pr_bot.merge_ready(state, owner))
+        self.assertFalse(pr_bot.merge_ready(state, owner, pr_bot.repo_slug.LEGACY_MAINTAINERS))
 
     def test_a_pr_waiting_on_the_hash_check_gives_its_slot_up_when_another_pr_is_ready(self):
         bot = FakeBot(self.work)
@@ -915,6 +917,7 @@ class PoolTests(WorkDir):
                 return super().attempt(pr, now)
         bot = Hanging(self.work)
         bot.release = threading.Event()
+        bot.warm = lambda pr: None
         bot.arrived = lambda pr, tree: seen.append(('pr', pr['number']))
         bot.gh_json = lambda *a: self.prs(3) if a[:2] == ('pr', 'list') else dict(
             self.prs(3)[0], state='OPEN', mergeable='MERGEABLE')

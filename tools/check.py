@@ -26,6 +26,7 @@ import local_load
 import revision_cache
 from validation_reads import read_bytes, read_text, read_once
 import record_store
+import repo_slug
 import target_hash_store
 import symbol_map as symbol_maps
 import sparse_checkouts as sparse
@@ -890,8 +891,8 @@ def validate(data, target, root=None, stale_ok=False, *, staged=False):
         require(item['status'] in {'planned', 'active', 'blocked', 'done'}, 'Invalid task state')
         require(all(text(item[k]) for k in ('title', 'owner', 'acceptance')), 'Incomplete work item')
         url = item['issue_url']
-        require(url is None or (isinstance(url, str) and re.fullmatch(
-            r'https://github\.com/awarebayes/skyrim-research/issues/[1-9][0-9]*', url)), 'Invalid issue URL')
+        issue = re.fullmatch(r'https://github\.com/([^/]+/[^/]+)/issues/[1-9][0-9]*', url) if isinstance(url, str) else None
+        require(url is None or (issue and issue[1].casefold() in repo_slug.aliases()), 'Invalid issue URL')
     for event in data['milestones']:
         require(datetime.fromisoformat(event['date']).date().isoformat() == event['date'], 'Invalid date')
         require(text(event['title']) and text(event['detail']), 'Incomplete milestone')

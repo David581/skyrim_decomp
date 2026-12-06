@@ -363,12 +363,13 @@ class BlockCommentFindingsTests(unittest.TestCase):
 
 
 class OutsideFirstTests(unittest.TestCase):
-    def test_outside_prs_are_submitted_before_the_owners_and_the_owners_oldest_first(self):
+    def test_outside_prs_are_submitted_before_maintainers_and_maintainers_oldest_first(self):
         def pr(number, login):
             return {'number': number, 'author': {'login': login}}
-        listed = [pr(582, pr_bot.OWNER), pr(579, pr_bot.OWNER.upper()), pr(574, 'aivv73'), pr(570, pr_bot.OWNER),
+        maintainers = frozenset({'first-maintainer', 'second-maintainer'})
+        listed = [pr(582, 'first-maintainer'), pr(579, 'SECOND-MAINTAINER'), pr(574, 'aivv73'), pr(570, 'first-maintainer'),
                   pr(550, 'eclepso')]
-        self.assertEqual([p['number'] for p in pr_bot.outside_first(listed)], [574, 550, 570, 579, 582])
+        self.assertEqual([p['number'] for p in pr_bot.outside_first(listed, maintainers)], [574, 550, 570, 579, 582])
 
 
 class RepublishRowsTests(unittest.TestCase):

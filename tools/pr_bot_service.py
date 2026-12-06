@@ -1,0 +1,491 @@
+#!/usr/bin/env python3
+"""Install, inspect, or run the PR bot under the current account's service manager."""
+import argparse
+from dataclasses import dataclass, replace
+import hashlib
+import json
+import os
+from pathlib import Path
+import plistlib
+import re
+import shutil
+import subprocess
+import sys
+import time
+import tomllib
+import xml.etree.ElementTree as ET
+
+import repo_slug
+
+
+SCRIPT = Path(__file__).resolve()
+ROOT = SCRIPT.parents[1]
+REPOSITORY = repo_slug.DEFAULT_SLUG
+DELAY = 30
+SHA = re.compile(r'[0-9a-f]{40}')
+LOGIN = re.compile(r'[a-zA-Z0-9][a-zA-Z0-9-]*')
+
+
+@dataclass(frozen=True)
+class Config:
+    path: Path
+    login: str
+    root: Path
+    source: Path
+    runners: Path
+    image: Path
+    table: Path
+    auto_deploy: bool
+    sample_limit: int
+    low_disk_hook: list
+    extra_env: dict
+
+    @property
+    def work(self):
+        return self.root / '.local/pr-bot'
+
+    @property
+    def pin(self):
+        return self.path.with_name('approved-revision')
+
+    @property
+    def log(self):
+        return self.work / 'service.log'
+
+    @property
+    def name(self):
+        suffix = hashlib.sha256(os.fsencode(self.path)).hexdigest()[:12]
+        return f'skyrim-pr-bot-{suffix}'
+
+    def env(self):
+        env = {**os.environ, **self.extra_env}
+        env.update(SR_BOT_LOGIN=self.login, SR_BOT_ROOT=str(self.root), SR_BOT_SRC=str(self.source),
+                   SR_BOT_PIN=str(self.pin), SR_BOT_PYTHON=sys.executable, SR_BOT_DRY_RUN_LIMIT=str(self.sample_limit),
+                   SR_RUNNERS_CONFIG=str(self.runners), SR_TARGET_IMAGE=str(self.image),
+                   SR_FUNCTION_TABLE=str(self.table), PYTHONUNBUFFERED='1', PYTHONIOENCODING='utf-8',
+                   GH_HOST='github.com')
+        env.setdefault('SR_VERIFIER_STATE', str(self.root / '.local/verifier'))
+        return env
+
+
+def load_config(path):
+    with path.open('rb') as handle:
+        raw = tomllib.load(handle)
+
+    def text(key):
+        value = raw.get(key)
+        if not isinstance(value, str) or not value.strip():
+            raise ValueError(f'service config needs {key}')
+        return value
+
+    login = text('login')
+    if not LOGIN.fullmatch(login):
+        raise ValueError('login must be a GitHub account name')
+    root = (path.parent / Path(text('checkout')).expanduser()).resolve()
+
+    def at_root(key):
+        return (root / Path(text(key)).expanduser()).resolve()
+
+    source = at_root('bot_source')
+    auto_deploy = raw.get('auto_deploy', False)
+    if not isinstance(auto_deploy, bool):
+        raise ValueError('auto_deploy must be true or false')
+    if auto_deploy and source == root:
+        raise ValueError('auto_deploy requires a separate bot_source checkout')
+    limit = raw.get('dry_run_sample', 10)
+    if type(limit) is not int or limit < 1:
+        raise ValueError('dry_run_sample must be a positive integer')
+    hook, extra = raw.get('low_disk_hook', []), raw.get('extra_env', {})
+    if not isinstance(hook, list) or any(not isinstance(arg, str) or not arg for arg in hook):
+        raise ValueError('low_disk_hook must be an argument list')
+    if not isinstance(extra, dict) or any(not isinstance(value, str) for value in extra.values()):
+        raise ValueError('extra_env must map names to strings')
+    return Config(path, login, root, source, at_root('runners_config'), at_root('target_image'),
+                  at_root('function_table'), auto_deploy, limit, hook, extra)
+
+
+def runners_template(platform):
+    windows = platform == 'win32'
+    host = dict(backend='local', host_id='local-native' if windows else 'local-wine',
+                machine='operator-workstation', loader='native' if windows else 'wine',
+                msvc=('.local/toolchains/msvc-19.16.27054' if platform.startswith('linux') else '.local/contrib/msvc'),
+                work='.local/verifier/hosts/local/work',
+                max_parallel=2)
+    if not windows:
+        host['wineprefix'] = '.local/verifier/hosts/local/wineprefix'
+    if platform == 'darwin':
+        host['wine_bin'] = '.local/contrib/wine/Wine Stable.app/Contents/Resources/wine/bin'
+    return dict(runners_schema=1, attempt='local', confirm=['local', 'ci'],
+                hosts={'local': host, 'ci': dict(backend='ci-hash', host_id='github-windows-native',
+                                                machine='github-hosted-windows', loader='native',
+                                                repository=REPOSITORY)})
+
+
+def private_write(path, contents):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    fd = os.open(path, os.O_WRONLY | os.O_CREAT | os.O_EXCL, 0o600)
+    with os.fdopen(fd, 'wb') as handle:
+        handle.write(contents.encode('utf-8') if isinstance(contents, str) else contents)
+
+
+def init(path, root=ROOT, platform=sys.platform):
+    runners_path = path.with_name('service-runners.json')
+    if path.exists() or runners_path.exists():
+        raise ValueError('service config or runners template already exists')
+    template = f'''# Private per-operator settings. Paths other than checkout are relative to checkout.
+login = ""  # GitHub login pinned for the bot
+checkout = {json.dumps(str(root), ensure_ascii=False)}
+bot_source = "."  # use a separate Git checkout if enabling auto_deploy
+runners_config = {json.dumps(str(runners_path), ensure_ascii=False)}
+target_image = ""  # your legally obtained, pinned image
+function_table = ".local/analysis/functions.jsonl"
+auto_deploy = false
+dry_run_sample = 10
+# Optional local command and arguments to run before startup.
+low_disk_hook = []
+
+[extra_env]
+# PATH = "..."  # absolute executable search path if the service manager's PATH is insufficient
+'''
+    private_write(path, template)
+    try:
+        private_write(runners_path, json.dumps(runners_template(platform), indent=2) + '\n')
+    except OSError:
+        path.unlink()
+        raise
+    print(f'Wrote {path} and {runners_path}')
+
+
+def pin_identity(login, env, run=subprocess.run):
+    # Read the named credential without inheriting a token selected by another session.
+    unpinned = {k: v for k, v in env.items() if k not in {'GH_TOKEN', 'GITHUB_TOKEN'}}
+    gh = shutil.which('gh', path=env.get('PATH')) or 'gh'
+    try:
+        token = run([gh, 'auth', 'token', '--hostname', 'github.com', '--user', login],
+                    env=unpinned, capture_output=True, text=True, timeout=30)
+        if token.returncode or not token.stdout.strip():
+            raise ValueError('named token unavailable')
+        pinned = {**unpinned, 'GH_TOKEN': token.stdout.strip(), 'GH_HOST': 'github.com', 'SR_BOT_LOGIN': login}
+        user = run([gh, 'api', 'user', '--hostname', 'github.com', '--jq', '.login'],
+                   env=pinned, capture_output=True, text=True, timeout=30)
+    except (OSError, subprocess.SubprocessError, ValueError):
+        raise ValueError(f'GitHub credential unavailable for {login}; check gh auth login') from None
+    if user.returncode or user.stdout.strip().casefold() != login.casefold():
+        raise ValueError(f'GitHub identity does not match the service login pin {login}')
+    return pinned
+
+
+def check(config, platform=sys.platform, run=subprocess.run, which=shutil.which):
+    problems, env = [], config.env()
+    if not (config.root / '.git').exists():
+        problems.append('checkout must be a Git checkout')
+    if not (config.source / 'tools/pr_bot.py').is_file() or not (config.source / '.git').exists():
+        problems.append('bot_source must be a checkout containing tools/pr_bot.py')
+    if not config.image.is_file():
+        problems.append('target_image is missing')
+    if not config.table.is_file():
+        problems.append('function_table is missing')
+    if not (config.root / '.local/config/export_pack.json').is_file():
+        problems.append('the local Ghidra export configuration is missing')
+    if not which('git', path=env.get('PATH')):
+        problems.append('Git is missing from the service PATH')
+    if not any(which(cli, path=env.get('PATH')) for cli in ('codex', 'claude')):
+        problems.append('a reviewer CLI (codex or claude) is missing from the service PATH')
+    try:
+        pin_identity(config.login, env, run)
+    except ValueError as exc:
+        problems.append(str(exc))
+    try:
+        data = json.loads(config.runners.read_text(encoding='utf-8'))
+        host = data['hosts'][data['attempt']]
+        first = [data['hosts'][name] for name in data['confirm'] if data['hosts'][name]['backend'] != 'ci-hash']
+        ci = [data['hosts'][name] for name in data['confirm'] if data['hosts'][name]['backend'] == 'ci-hash']
+        loader = 'native' if platform == 'win32' else 'wine'
+        if (data.get('runners_schema') != 1 or first != [host] or len(ci) != 1
+                or host['backend'] != 'local' or host['loader'] != loader
+                or not repo_slug.same_repo(ci[0].get('repository'), REPOSITORY)
+                or (ci[0].get('host_id'), ci[0].get('machine'), ci[0].get('loader'))
+                != ('github-windows-native', 'github-hosted-windows', 'native')
+                or host.get('machine') in (None, ci[0]['machine'])
+                or host.get('host_id') in (None, ci[0]['host_id'])):
+            raise ValueError(f'expected local {loader} attempt and confirmation with CI hash')
+        msvc = config.root / Path(host['msvc']).expanduser()
+        if host.get('image') and (config.root / host['image']).resolve() != config.image:
+            raise ValueError('the local runner image differs from target_image')
+    except (OSError, KeyError, TypeError, ValueError) as exc:
+        problems.append(f'check runners_config: {exc}')
+        return problems
+    if platform == 'win32':
+        compilers = sorted(msvc.glob('VC/Tools/MSVC/*/bin/Hostx64/x64/cl.exe'))
+        if len(compilers) != 1:
+            problems.append('the native MSVC toolchain needs one x64 cl.exe')
+        else:
+            try:
+                result = run([str(compilers[0]), '/?'], env=env, capture_output=True, timeout=30)
+                if result.returncode:
+                    raise OSError('cl.exe failed')
+            except (OSError, subprocess.SubprocessError):
+                problems.append('the configured cl.exe could not run natively')
+        if not (msvc / 'Windows Kits/10/Include').is_dir():
+            problems.append('the pinned Windows SDK include tree is missing from the toolchain')
+    else:
+        wine_bin = host.get('wine_bin')
+        path = os.pathsep.join([str(config.root / wine_bin), env.get('PATH', '')]) if wine_bin else env.get('PATH')
+        if (platform == 'darwin' and not wine_bin) or not any(which(exe, path=path) for exe in ('wine', 'wine64')):
+            problems.append('Wine is missing from the configured runner or service PATH')
+        if not (msvc / 'bin/x64/cl').is_file() or not (msvc / 'bin/x64/msvcenv.sh').is_file():
+            problems.append('the MSVC Wine wrapper is missing from the toolchain')
+    return problems
+
+
+def service_definition(platform, name, argv, identity=''):
+    """The platform service definition. Arguments are kept out of a shell."""
+    if platform == 'darwin':
+        return plistlib.dumps(dict(Label=name, ProgramArguments=argv, RunAtLoad=True,
+                                   KeepAlive=True, ThrottleInterval=DELAY))
+    if platform.startswith('linux'):
+        args = ' '.join(json.dumps(arg, ensure_ascii=False).replace('%', '%%').replace('$', '$$') for arg in argv)
+        return (
+            '[Unit]\nDescription=Skyrim PR bot\nStartLimitIntervalSec=0\n\n'
+            f'[Service]\nType=simple\nExecStart={args}\nRestart=always\nRestartSec={DELAY}s\n\n'
+            '[Install]\nWantedBy=default.target\n'
+        ).encode('utf-8')
+    if platform != 'win32':
+        raise ValueError(f'unsupported service platform: {platform}')
+    task = ET.Element('Task', version='1.2', xmlns='http://schemas.microsoft.com/windows/2004/02/mit/task')
+    def fields(node, **values):
+        for tag, value in values.items():
+            ET.SubElement(node, tag).text = value
+    logon = ET.SubElement(ET.SubElement(task, 'Triggers'), 'LogonTrigger')
+    fields(logon, Enabled='true', UserId=identity, Delay='PT30S')
+    principal = ET.SubElement(ET.SubElement(task, 'Principals'), 'Principal', id='Operator')
+    fields(principal, UserId=identity, LogonType='InteractiveToken', RunLevel='LeastPrivilege')
+    settings = ET.SubElement(task, 'Settings')
+    fields(settings, MultipleInstancesPolicy='IgnoreNew', DisallowStartIfOnBatteries='false',
+           StopIfGoingOnBatteries='false', ExecutionTimeLimit='PT0S')
+    # Task Scheduler's restart interval has a one-minute floor. The wrapper retries in 30 seconds.
+    fields(ET.SubElement(settings, 'RestartOnFailure'), Interval='PT1M', Count='999')
+    action = ET.SubElement(ET.SubElement(task, 'Actions', Context='Operator'), 'Exec')
+    fields(action, Command=argv[0], Arguments=subprocess.list2cmdline(argv[1:]))
+    return ET.tostring(task, encoding='utf-16', xml_declaration=True)
+
+
+def service_commands(config, platform=sys.platform):
+    name = config.name
+    if platform == 'darwin':
+        domain = f'gui/{os.getuid()}'
+        path = Path.home() / 'Library/LaunchAgents' / f'{name}.plist'
+        target = f'{domain}/{name}'
+        return path, [['launchctl', 'bootstrap', domain, str(path)]], [['launchctl', 'bootout', target]], [
+            'launchctl', 'print', target]
+    if platform.startswith('linux'):
+        unit = f'{name}.service'
+        config_home = Path(os.environ.get('XDG_CONFIG_HOME') or Path.home() / '.config')
+        path = config_home / 'systemd/user' / unit
+        systemctl = ['systemctl', '--user']
+        return path, [systemctl + ['daemon-reload'], systemctl + ['enable', '--now', unit]], [
+            systemctl + ['disable', '--now', unit]], systemctl + ['show', '--property=LoadState,MainPID', unit]
+    if platform == 'win32':
+        path = config.path.with_name(f'{name}.xml')
+        script = (f"$task = Get-ScheduledTask -TaskName '{name}' -ErrorAction Stop; "
+                  '[Console]::WriteLine([int]$task.State)')
+        return path, [['schtasks.exe', '/create', '/tn', name, '/xml', str(path)],
+                      ['schtasks.exe', '/run', '/tn', name]], [
+            ['schtasks.exe', '/end', '/tn', name], ['schtasks.exe', '/delete', '/tn', name, '/f']], [
+            'powershell.exe', '-NoProfile', '-NonInteractive', '-Command', script]
+    raise ValueError(f'unsupported service platform: {platform}')
+
+
+def service_status(command, platform=sys.platform):
+    result = subprocess.run(command, capture_output=True, text=True, timeout=30)
+    if result.returncode:
+        return False, False
+    out = result.stdout.strip()
+    if platform == 'win32':
+        return out in {'0', '1', '2', '3', '4'}, out == '4'
+    if platform == 'darwin':
+        return True, bool(re.search(r'(?m)^\s*pid = [1-9][0-9]*$', out))
+    return 'LoadState=loaded' in out, bool(re.search(r'(?m)^MainPID=[1-9][0-9]*$', out))
+
+
+def install(config, path, commands):
+    problems = check(config)
+    if problems:
+        raise ValueError('\n'.join(problems))
+    identity = (subprocess.check_output(['whoami.exe'], text=True, timeout=30).strip()
+                if sys.platform == 'win32' else '')
+    argv = [sys.executable, '-u', str(SCRIPT), '--config', str(config.path),
+            '--service-path', config.env().get('PATH', os.defpath), 'run']
+    payload = service_definition(sys.platform, config.name, argv, identity)
+    private_write(path, payload)
+    for command in commands:
+        subprocess.run(command, check=True, timeout=30)
+    print('PR bot service installed')
+
+
+def uninstall(path, commands, status):
+    loaded, alive = service_status(status)
+    if loaded:
+        for command in commands:
+            if not alive and command[1:2] == ['/end']:
+                continue
+            subprocess.run(command, check=True, timeout=30)
+    path.unlink(missing_ok=True)
+    if sys.platform.startswith('linux'):
+        subprocess.run(['systemctl', '--user', 'daemon-reload'], check=True, timeout=30)
+    print('PR bot service uninstalled')
+
+
+def set_running(config, unit, status, running, platform=sys.platform):
+    loaded, alive = service_status(status, platform)
+    if running and not unit.is_file():
+        raise ValueError('PR bot service is not installed; run install')
+    if not running and not loaded and not unit.is_file():
+        print('PR bot service is already stopped')
+        return
+
+    if platform == 'darwin':
+        target = status[-1]
+        commands = [['launchctl', 'enable' if running else 'disable', target]]
+        if running and not loaded:
+            commands.append(['launchctl', 'bootstrap', target.rsplit('/', 1)[0], str(unit)])
+        elif running and not alive:
+            commands.append(['launchctl', 'kickstart', target])
+        elif not running and loaded:
+            commands.append(['launchctl', 'bootout', target])
+    elif platform.startswith('linux'):
+        commands = [['systemctl', '--user', 'enable' if running else 'disable', '--now', unit.name]]
+    else:
+        commands = [['schtasks.exe', '/change', '/tn', config.name, '/enable' if running else '/disable']]
+        if running != alive:
+            commands.append(['schtasks.exe', '/run' if running else '/end', '/tn', config.name])
+    for command in commands:
+        subprocess.run(command, check=True, timeout=30)
+    if not running and service_status(status, platform)[1]:
+        raise ValueError('the service is still running; confirm it has stopped before handing over claims')
+    print(f'PR bot service {"start requested" if running else "stopped"}')
+
+
+def show_status(config, command, unit):
+    loaded, alive = service_status(command)
+    print(f'Service installed: {"yes" if loaded or unit.is_file() else "no"}')
+    print(f'Service loaded: {"yes" if loaded else "no"}; process alive: {"yes" if alive else "no"}')
+    try:
+        sticky = json.loads((config.work / 'last-sticky-edit.json').read_text(encoding='utf-8'))
+        print(f'Last recorded sticky edit: PR #{sticky["pr"]} at {sticky["time"]}')
+    except (OSError, ValueError, KeyError):
+        print('Last recorded sticky edit: unavailable')
+    try:
+        with config.log.open('rb') as handle:
+            end = handle.seek(0, os.SEEK_END)
+            handle.seek(max(0, end - 8192))
+            lines = handle.read().decode('utf-8', errors='replace').strip().splitlines()
+        if lines:
+            print(f'Last log line: {lines[-1]}')
+    except OSError:
+        print('Service log is unavailable')
+    return 0 if loaded and alive else 1
+
+
+def start_command(config, env):
+    executable = shutil.which('git', path=env.get('PATH')) or 'git'
+
+    def git(*args):
+        return subprocess.check_output([executable, '-C', str(config.source), *args], env=env, text=True,
+                                       stderr=subprocess.PIPE, timeout=120).strip()
+
+    if config.low_disk_hook:
+        subprocess.run(config.low_disk_hook, cwd=config.root, env=env, check=True, timeout=300)
+    if git('status', '--porcelain', '--untracked-files=no'):
+        raise ValueError('bot_source has tracked edits; use a clean checkout')
+    pin = config.pin.read_text(encoding='utf-8').strip() if config.pin.is_file() else None
+    if pin is not None and not SHA.fullmatch(pin):
+        raise ValueError('the approved revision pin is invalid')
+    if config.auto_deploy:
+        try:
+            git('fetch', '--quiet', 'origin', 'main')
+            candidate = git('rev-parse', 'refs/remotes/origin/main')
+            if candidate != pin:
+                subprocess.run([sys.executable, str(SCRIPT.with_name('pr_bot_deploy.py')), candidate],
+                               cwd=config.root, env=env, check=True, timeout=3900,
+                               stdout=sys.stdout, stderr=sys.stderr)
+                pin = config.pin.read_text(encoding='utf-8').strip()
+        except (OSError, subprocess.SubprocessError):
+            if pin is None:
+                raise ValueError('auto-deploy failed before a revision could be approved') from None
+            print('auto-deploy failed; starting the previous approved revision', flush=True)
+    if pin is not None and not SHA.fullmatch(pin):
+        raise ValueError('the approved revision pin is invalid')
+    if pin is not None and pin != git('rev-parse', 'HEAD'):
+        git('checkout', '--quiet', '--detach', pin)
+    return [sys.executable, str(config.source / 'tools/pr_bot.py'), '--poll', '--interval', '60',
+            '--restart-after', '3600', '--restart-on', str(config.pin), '--root', str(config.root)]
+
+
+def run_service(config, platform=sys.platform, sleep=time.sleep, run=subprocess.run, replace=os.execve):
+    while True:
+        try:
+            env = pin_identity(config.login, config.env(), run)
+            argv = start_command(config, env)
+        except (OSError, ValueError, subprocess.SubprocessError) as exc:
+            print(f'pr-bot service startup refused: {exc}', file=sys.stderr, flush=True)
+            sleep(DELAY)
+            return 1
+        if platform != 'win32':
+            replace(argv[0], argv, env)
+            return 0
+        # Keep the registered task's process alive even when the worker exits for a scheduled restart.
+        done = run(argv, cwd=config.root, env=env, stdout=sys.stdout, stderr=sys.stderr)
+        print(f'PR bot exited {done.returncode}; restarting in {DELAY}s', flush=True)
+        sleep(DELAY)
+
+
+def main(argv=None):
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--config', type=Path, default=Path(os.environ.get('SR_BOT_SERVICE_CONFIG')
+                                                          or ROOT / '.local/pr-bot/service.toml'))
+    parser.add_argument('--service-path', help=argparse.SUPPRESS)
+    parser.add_argument('command', choices=['init', 'check', 'install', 'start', 'stop', 'uninstall', 'status', 'run'])
+    args = parser.parse_intermixed_args(argv)
+    try:
+        if sys.version_info < (3, 13):
+            raise ValueError('the service requires Python 3.13 or newer')
+        path = args.config.expanduser().resolve()
+        if args.command == 'init':
+            init(path)
+            return 0
+        config = load_config(path)
+        operator = os.environ.get('SR_BOT_LOGIN', '').strip()
+        if args.command != 'run' and operator and operator.casefold() != config.login.casefold():
+            raise ValueError(f'SR_BOT_LOGIN pins {operator}, but this service belongs to {config.login}')
+        if args.command == 'run':
+            if args.service_path is not None:
+                config = replace(config, extra_env={'PATH': args.service_path, **config.extra_env})
+            config.log.parent.mkdir(parents=True, exist_ok=True)
+            with config.log.open('ab', buffering=0) as handle:
+                os.dup2(handle.fileno(), sys.stdout.fileno())
+                os.dup2(handle.fileno(), sys.stderr.fileno())
+                return run_service(config)
+        if args.command == 'check':
+            problems = check(config)
+            if problems:
+                raise ValueError('\n'.join(problems))
+            print('PR bot service configuration passed')
+            return 0
+        unit, install_commands, uninstall_commands, status_command = service_commands(config)
+        if args.command == 'install':
+            install(config, unit, install_commands)
+        elif args.command in ('start', 'stop'):
+            set_running(config, unit, status_command, args.command == 'start')
+        elif args.command == 'uninstall':
+            uninstall(unit, uninstall_commands, status_command)
+        else:
+            return show_status(config, status_command, unit)
+    except (OSError, ValueError, subprocess.SubprocessError) as exc:
+        print(f'pr-bot service: {exc}', file=sys.stderr)
+        return 1
+    return 0
+
+
+if __name__ == '__main__':
+    raise SystemExit(main())

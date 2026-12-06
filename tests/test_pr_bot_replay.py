@@ -24,6 +24,8 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'tools'))
 import pr_bot  # noqa: E402
 
+LEGACY_LOGIN = next(iter(pr_bot.repo_slug.LEGACY_MAINTAINERS))
+
 REAL_RUN = subprocess.run  # captured before any test patches it, for the scripted git
 IDENTITY = {'GIT_AUTHOR_NAME': 'fixture', 'GIT_AUTHOR_EMAIL': 'fixture@example.invalid',
             'GIT_COMMITTER_NAME': 'fixture', 'GIT_COMMITTER_EMAIL': 'fixture@example.invalid'}
@@ -114,9 +116,14 @@ class FakeGitHub:
         m = re.search(r'pulls/(\d+)/files', line)
         if m:
             return self.ok([w.files_of(int(m[1]))])
-        m = re.search(r'issues/(\d+)/comments', line)
-        if m and a[0] == 'api' and '-X' not in a:
-            return self.ok(''.join(json.dumps(c) + '\n' for c in self.comments.get(int(m[1]), [])).encode())
+        m = re.search(r'issues/(\d+)/comments\?per_page=100$', line)
+        if m and a[:3] == ['api', '--paginate', '--slurp']:
+            pr = self.prs[int(m[1])]
+            return self.ok([[dict(user=dict(login=pr['author'], type='User'),
+                                  body=f'<!-- self-review v1 head={pr["head"]} -->\nready\nFindings\n- None.')]])
+        if a[:3] == ['api', 'graphql', '--paginate']:
+            number = int(a[-1].split('=', 1)[1])
+            return self.ok(''.join(json.dumps(c) + '\n' for c in self.comments.get(number, [])).encode())
         if a[:2] == ['api', '-X'] and a[2] == 'PATCH' and 'issues/comments/' in line:
             cid = int(a[3].rsplit('/', 1)[1])
             for rows in self.comments.values():
@@ -126,7 +133,7 @@ class FakeGitHub:
             return self.ok()
         if a[:2] == ['pr', 'comment']:
             rows = self.comments.setdefault(int(a[2]), [])
-            rows.append(dict(id=900 + sum(map(len, self.comments.values())), login=pr_bot.OWNER, body=a[-1]))
+            rows.append(dict(id=900 + sum(map(len, self.comments.values())), login=LEGACY_LOGIN, body=a[-1]))
             return self.ok()
         if a[:2] == ['pr', 'edit']:
             self.prs[int(a[2])].setdefault('labels', []).append(a[a.index('--add-label') + 1])
@@ -474,6 +481,7 @@ class ReplayBot(pr_bot.Bot):
 
     def __init__(self, world, dry_run=False, config=None):
         super().__init__(root=world.root, work=world.dir / 'work', dry_run=dry_run, config=config)
+        self.login = LEGACY_LOGIN
         self.world = world
         self.history_note = None
 
@@ -660,7 +668,7 @@ class ConflictRecheckTests(Replay):
         head = self.w.github.prs[9]['head']
         self.w.github.prs[9]['mergeable'] = 'CONFLICTING'
         body = pr_bot.sticky_body(head, pr_bot.CONFLICT_COMMENT)
-        self.w.github.comments[9] = [dict(id=900, login=pr_bot.OWNER, body=body)]
+        self.w.github.comments[9] = [dict(id=900, login=LEGACY_LOGIN, body=body)]
         state = self.w.state(self.bot, 9)
         state.set('summary', dict(pr=9, head=head, blocked='conflict', merge=False, verdicts={}))
         state.set('commented', True)
@@ -1535,20 +1543,20 @@ class IncludeRefusalTests(Replay):
 
 class OwnerAndScopeTests(Replay):
     def test_an_owner_pr_that_changes_only_reconstruction_is_processed_without_a_label(self):
-        self.w.make_pr(7, {unit_path(0x1000): unit(0x1000)}, author=pr_bot.OWNER)
+        self.w.make_pr(7, {unit_path(0x1000): unit(0x1000)}, author=LEGACY_LOGIN)
         log = self.w.poll(self.bot)
         self.assertTrue(self.merged(7), log)
 
     def test_an_owner_pr_that_touches_anything_else_is_left_alone(self):
-        self.w.make_pr(7, {'tools/x.py': 'print(1)\n'}, author=pr_bot.OWNER)
-        self.w.make_pr(8, {unit_path(0x2000): unit(0x2000), 'docs/x.md': 'x\n'}, author=pr_bot.OWNER)
+        self.w.make_pr(7, {'tools/x.py': 'print(1)\n'}, author=LEGACY_LOGIN)
+        self.w.make_pr(8, {unit_path(0x2000): unit(0x2000), 'docs/x.md': 'x\n'}, author=LEGACY_LOGIN)
         self.w.poll(self.bot, times=2)
         self.assertEqual((self.merged(7), self.merged(8)), (False, False))
         self.assertEqual(self.w.sticky(7) + self.w.sticky(8), [])
         self.assertEqual(self.w.reviewers.calls, [])
 
     def test_a_labelled_owner_pr_is_processed_even_with_other_files(self):
-        self.w.make_pr(7, {'tools/x.py': 'print(1)\n'}, author=pr_bot.OWNER, labels=[pr_bot.OPT_IN_LABEL])
+        self.w.make_pr(7, {'tools/x.py': 'print(1)\n'}, author=LEGACY_LOGIN, labels=[pr_bot.OPT_IN_LABEL])
         self.w.poll(self.bot)
         self.assertIn(pr_bot.TOOLING_LABEL, self.w.github.prs[7]['labels'])
 
@@ -1588,7 +1596,7 @@ class CarriedRecordsTests(Replay):
             started_at=OLD, details_url='https://ci.invalid/runs/1'))
 
     def test_the_poll_takes_an_owner_pr_with_records_and_merges_it_with_no_compile_or_review(self):
-        self.w.make_pr(7, self.carried_files(), author=pr_bot.OWNER)
+        self.w.make_pr(7, self.carried_files(), author=LEGACY_LOGIN)
         self.add_check(7)
         log = self.w.poll(self.bot)
         self.assertTrue(self.merged(7), log)
@@ -1596,7 +1604,7 @@ class CarriedRecordsTests(Replay):
         self.assertTrue(self.w.main_log()[0].startswith('Land 1 carried match record'))
 
     def test_a_missing_review_record_blocks_the_merge_and_says_which(self):
-        self.w.make_pr(7, self.carried_files(review=False), author=pr_bot.OWNER)
+        self.w.make_pr(7, self.carried_files(review=False), author=LEGACY_LOGIN)
         self.add_check(7)
         self.w.poll(self.bot)
         self.assertFalse(self.merged(7))
@@ -1608,20 +1616,20 @@ class CarriedRecordsTests(Replay):
         files['data/progress.json'] = json.dumps({'functions': [
             dict(build_id=BUILD, rva=0x1000, status='matched', report=f'reports/{BUILD}/0x1000.json'),
             dict(build_id=BUILD, rva=0x2000, status='matched', report=f'reports/{BUILD}/0x2000.json')]})
-        self.w.make_pr(7, files, author=pr_bot.OWNER)
+        self.w.make_pr(7, files, author=LEGACY_LOGIN)
         self.add_check(7)
         self.w.poll(self.bot)
         self.assertFalse(self.merged(7))
         self.assertIn('0x2000 is newly matched', ' '.join(self.w.state(self.bot, 7).get('decision')['problems']))
 
     def test_an_unapproved_review_record_blocks_the_merge(self):
-        self.w.make_pr(7, self.carried_files(verdict='reject'), author=pr_bot.OWNER)
+        self.w.make_pr(7, self.carried_files(verdict='reject'), author=LEGACY_LOGIN)
         self.add_check(7)
         self.w.poll(self.bot)
         self.assertFalse(self.merged(7))
 
     def test_a_failed_check_job_blocks_the_merge(self):
-        self.w.make_pr(7, self.carried_files(), author=pr_bot.OWNER)
+        self.w.make_pr(7, self.carried_files(), author=LEGACY_LOGIN)
         self.add_check(7, conclusion='failure')
         self.w.poll(self.bot)
         self.assertFalse(self.merged(7))
@@ -1632,7 +1640,7 @@ class CarriedRecordsTests(Replay):
         files = self.carried_files()
         files[f'reports/{BUILD}/0x1000.json'] = json.dumps(dict(
             function_id=f'{BUILD}-0x1000', source=dict(compiled=unit_path(0x1000)), code_section_sha256=digest))
-        head = self.w.make_pr(7, files, author=pr_bot.OWNER)
+        head = self.w.make_pr(7, files, author=LEGACY_LOGIN)
         base = self.w.github.prs[7]['base']
         # the bot's checkout needs the PR's objects, as the lane's own fetch gives it
         git(self.w.root, 'fetch', '-q', 'origin', 'refs/pull/7/head')
@@ -1663,7 +1671,7 @@ class CommentOnlyLaneTests(Replay):
             started_at=OLD, details_url='https://ci.invalid/runs/1'))
 
     def test_a_comment_only_change_to_a_header_with_no_function_merges_with_no_compile_or_review(self):
-        self.w.make_pr(7, {self.HEADER: '// noinline: reworded note\nint helper;\n'}, author=pr_bot.OWNER)
+        self.w.make_pr(7, {self.HEADER: '// noinline: reworded note\nint helper;\n'}, author=LEGACY_LOGIN)
         self.add_check(7)
         log = self.w.poll(self.bot)
         self.assertTrue(self.merged(7), log)
@@ -1671,7 +1679,7 @@ class CommentOnlyLaneTests(Replay):
         self.assertTrue(self.w.main_log()[0].startswith('Comment-only change to 1 reconstruction file'))
 
     def test_a_code_change_is_not_in_the_lane(self):
-        self.w.make_pr(7, {self.HEADER: '// note\nint helper2;\n'}, author=pr_bot.OWNER)
+        self.w.make_pr(7, {self.HEADER: '// note\nint helper2;\n'}, author=LEGACY_LOGIN)
         self.w.poll(self.bot)
         self.assertFalse(self.merged(7))
         self.assertEqual(self.w.reviewers.calls, [])
@@ -1682,7 +1690,7 @@ class CommentOnlyLaneTests(Replay):
         self.assertFalse(self.merged(7))
 
     def test_a_failed_hash_job_blocks_the_merge(self):
-        self.w.make_pr(7, {self.HEADER: '// reworded\nint helper;\n'}, author=pr_bot.OWNER, ci='fail')
+        self.w.make_pr(7, {self.HEADER: '// reworded\nint helper;\n'}, author=LEGACY_LOGIN, ci='fail')
         self.add_check(7)
         self.w.poll(self.bot)
         self.assertFalse(self.merged(7))
@@ -1705,7 +1713,7 @@ class IncludeRespellLaneTests(Replay):
             started_at=OLD, details_url='https://ci.invalid/runs/1'))
 
     def test_a_respelled_include_in_a_file_that_claims_a_function_merges_without_a_compile(self):
-        self.w.make_pr(7, {self.UNIT: '#include "core/Dep.h"\n' + unit(0x1000)}, author=pr_bot.OWNER)
+        self.w.make_pr(7, {self.UNIT: '#include "core/Dep.h"\n' + unit(0x1000)}, author=LEGACY_LOGIN)
         self.add_check(7)
         log = self.w.poll(self.bot)
         self.assertTrue(self.merged(7), log)
@@ -1715,14 +1723,14 @@ class IncludeRespellLaneTests(Replay):
     def test_an_include_that_reaches_another_file_is_not_in_the_lane(self):
         self.w.make_pr(7, {self.UNIT: '#include "../core/Other.h"\n' + unit(0x1000),
                            'reconstruction/core/Other.h': '// other\nstruct Other { int y; };\n'},
-                       author=pr_bot.OWNER)
+                       author=LEGACY_LOGIN)
         self.add_check(7)
         self.w.poll(self.bot)
         self.assertFalse(self.merged(7))
 
     def test_a_code_change_next_to_the_respelling_is_not_in_the_lane(self):
         self.w.make_pr(7, {self.UNIT: '#include "core/Dep.h"\n' + unit(0x1000).replace('return 1', 'return 2')},
-                       author=pr_bot.OWNER)
+                       author=LEGACY_LOGIN)
         self.add_check(7)
         self.w.poll(self.bot)
         self.assertFalse(self.merged(7))

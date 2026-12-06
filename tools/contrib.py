@@ -3937,6 +3937,51 @@ def cmd_feedback(ctx, args):
         if count else None)
 
 
+def cmd_self_review(ctx, args):
+    from contrib_feedback import Reader, Unavailable
+    import self_review
+
+    if args.pr < 1:
+        raise Stop(USAGE, 'give a positive PR number')
+    try:
+        reader = Reader(ctx.github())
+        endpoint = f'repos/{reader.repo}/pulls/{args.pr}'
+        head = reader.read(endpoint)['head']['sha']
+        if not re.fullmatch(r'[0-9a-f]{40}', head):
+            raise ValueError('invalid head')
+        if args.post is None:
+            brief = self_review.brief(reader.repo, args.pr, head)
+        else:
+            body = args.post.read_text(encoding='utf-8')
+            result = self_review.parse(body)
+            if result is None:
+                raise Stop(USAGE, 'invalid self-review format; use the exact marker, verdict and findings list in the brief')
+            if result[0] != head:
+                raise Stop(FAILED, 'self-review head differs from the current PR head; start a new self-review')
+            hits = self_review.leak_hits(body, head, ctx.local / 'leakgrep-private.txt')
+            if hits:
+                raise Stop(FAILED, 'self-review comment refused by leakgrep: ' + ', '.join(hits))
+            if reader.read(endpoint)['head']['sha'] != head:
+                raise Stop(FAILED, 'PR head moved; start a new self-review')
+            posted = ctx.run([reader.gh, 'pr', 'comment', str(args.pr), '--repo', reader.repo,
+                              '--body-file', '-'], input=body, capture_output=True, text=True,
+                             encoding='utf-8', timeout=20)
+            if posted.returncode:
+                raise Stop(NETWORK, 'could not post the self-review; check GitHub access')
+    except Unavailable as exc:
+        raise Stop(NETWORK, str(exc)) from None
+    except (OSError, ValueError, KeyError, TypeError, subprocess.SubprocessError):
+        raise Stop(FAILED, 'could not read the self-review file or confirm GitHub PR details') from None
+    data = dict(pr=args.pr, head=head)
+    if args.post is None:
+        if not ctx.as_json:
+            ctx.say(brief)
+        return OK, dict(data, brief=brief), None
+    url = posted.stdout.strip()
+    ctx.say(f'self-review posted: {url}')
+    return OK, dict(data, verdict=result[1], url=url), None
+
+
 def feedback_hint(ctx):
     """An advisory read must never prevent local work or submission while offline."""
     import contrib_feedback
@@ -4054,6 +4099,10 @@ def parser():
     s.add_argument('pr', nargs='?', type=int)
     s.add_argument('--json', action='store_true', default=argparse.SUPPRESS,
                    help='one JSON object on stdout; also accepted before feedback')
+    s = sub.add_parser('self-review', help='print the fresh-context brief or post its result')
+    s.add_argument('pr', type=int)
+    s.add_argument('--post', type=Path, metavar='FILE')
+    s.add_argument('--json', action='store_true', default=argparse.SUPPRESS, help='one JSON object on stdout')
     s = sub.add_parser('setup')
     s.add_argument('--decompiler', action=argparse.BooleanOptionalAction, default=True,
                    help='recommended private Ghidra view (default on; --no-decompiler skips it)')
@@ -4179,7 +4228,8 @@ def parser():
 COMMANDS = {'sheet': cmd_sheet, 'lessons': cmd_lessons, 'doctor': cmd_doctor, 'setup': cmd_setup, 'next': cmd_next, 'claim': cmd_claim, 'release': cmd_release,
             'start': cmd_start, 'facts': cmd_facts, 'decomp': cmd_decomp, 'compare': cmd_compare, 'bind': cmd_bind,
             'note': cmd_note, 'lesson': cmd_lesson, 'submit': cmd_submit,
-            'preflight': cmd_preflight, 'intake': cmd_intake, 'go': cmd_go, 'feedback': cmd_feedback}
+            'preflight': cmd_preflight, 'intake': cmd_intake, 'go': cmd_go, 'feedback': cmd_feedback,
+            'self-review': cmd_self_review}
 
 
 def main(argv=None, ctx=None):

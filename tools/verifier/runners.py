@@ -1000,7 +1000,7 @@ def with_image(host):
     if host['backend'] == 'ci-hash':
         return host
     if host['backend'] == 'local' and not host.get('image'):
-        image = legacy_image()
+        image = os.environ.get('SR_TARGET_IMAGE') or legacy_image()
         if not image:
             raise RunnerError(f'{host["host_id"]}: no image (runners.json "image" or .local/verifier/config.json)')
         host = dict(host, image=image)

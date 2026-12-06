@@ -29,9 +29,9 @@ The same error (by type, message and raising function) on one head three times i
 head: the state records `blocked: bot-error` with the signature, one log line says so, and the sticky comment says
 the bot hit an internal error and a maintainer agent will look, never a stack trace. A new head or a new code
 revision starts the count again. Waiting for CI and verifier-host failures have their own backoff and never count.
-`pr_bot.py --dry-run` alone runs the code once over every open PR with all writes refused (no push, comment, merge,
+`pr_bot.py --dry-run` replays open PRs with all writes refused (no push, comment, merge,
 label, probe or live state write) and exits non-zero on any exception; a stage that would pay for a compile or a
-review ends that PR's run. `tools/pr_bot_deploy.sh SHA` does this for a revision in a temporary checkout and only on
+review ends that PR's run. `tools/pr_bot_deploy.py SHA` samples recent PRs and saved bot-error heads in a temporary checkout and only on
 success checks the SHA out in the service checkout and restarts the service (see the script header for the
 environment). A service wrapper that refreshes its checkout from main on every restart must honour the pin file
 the deploy writes, or it undoes the deploy. tests/test_pr_bot_replay.py replays the poll, review, hash-check and
@@ -52,6 +52,7 @@ import collections
 from concurrent.futures import ThreadPoolExecutor
 import contextlib
 import copy
+import functools
 import hashlib
 import json
 import os
@@ -86,14 +87,15 @@ import giveup  # noqa: E402
 from contrib_publication import MAX_FUNCTIONS  # noqa: E402
 import lint_reconstruction  # noqa: E402
 import mapping_check  # noqa: E402
+import pr_claims  # noqa: E402
 import pr_autofix  # noqa: E402
 import rva_headers  # noqa: E402
 import repo_slug  # noqa: E402
+import self_review  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 REPOSITORY = repo_slug.current_slug()
-OWNER = repo_slug.MAINTAINER_LOGIN
-# An owner PR is skipped unless it carries this label, which asks for the same acceptance as an outside PR.
+# A maintainer PR outside the automatic lanes needs this label.
 OPT_IN_LABEL = 'bot-process'
 SHA = re.compile(r'[0-9a-f]{40}')
 SCOPE_PREFIX = 'reconstruction/'
@@ -143,8 +145,18 @@ GROUND_LABELS = {
 }
 # The one bot comment per PR starts with this marker; older bot comments used `<!-- pr-bot sha=...`, and
 # the prefix match lets the bot adopt one of those instead of adding another.
-STICKY = '<!-- pr-bot -->'
-STICKY_PREFIX = '<!-- pr-bot'
+STICKY = pr_claims.STICKY
+STICKY_QUERY = """query($owner:String!, $repo:String!, $number:Int!, $endCursor:String) {
+  repository(owner:$owner, name:$repo) { pullRequest(number:$number) {
+    comments(first:100, after:$endCursor) {
+      nodes { id fullDatabaseId body isMinimized author { login } }
+      pageInfo { hasNextPage endCursor }
+    }
+  } }
+}"""
+MINIMIZE_STICKY = """mutation($id:ID!) {
+  minimizeComment(input:{subjectId:$id, classifier:OUTDATED}) { minimizedComment { isMinimized } }
+}"""
 # Small in both ways: a large single function must never be asked to batch, so an unknown size never asks.
 BATCH_MIN, BATCH_BYTES = 10, 2048
 BATCH_LINE = ('Small request: please batch 50 to 200 functions in one PR next time, one PR per family is ideal and '
@@ -266,6 +278,10 @@ class Stop(Exception):
 
 class Waiting(Stop):
     """An external job has not finished yet. A long queue is not a fault, so the error breaker never counts it."""
+
+
+class SelfReviewHold(Exception):
+    """The author needs to post a ready self-review before review can start."""
 
 
 class WouldSpend(Exception):
@@ -653,6 +669,8 @@ def is_write(argv):
         if names[1:2] and names[1] in GH_STATEFUL and names[2:3] and names[2] not in GH_READ_VERBS:
             return True
         if names[1:2] == ['api']:
+            if names[2:3] == ['graphql'] and f'query={STICKY_QUERY}' in names:
+                return False  # GraphQL transport uses POST for this paginated read.
             method = next((names[i + 1].upper() for i, a in enumerate(names[:-1]) if a in ('-X', '--method')), None)
             fields = any(a in ('-f', '-F', '--field', '--raw-field', '--input') for a in names)
             return method not in (None, 'GET') or (method is None and fields)
@@ -1882,15 +1900,22 @@ TERMINATING = threading.Event()
 
 
 def kill_live_groups():
-    """SIGKILL every export process group still running; the bot is about to exit."""
+    """Stop every export process tree still running; the bot is about to exit."""
     TERMINATING.set()
     with LIVE_GROUPS_LOCK:
         groups = list(LIVE_GROUPS)
     for group in groups:
-        try:
-            os.killpg(group, signal.SIGKILL)
-        except OSError:
-            pass
+        kill_export(group)
+
+
+def kill_export(pid):
+    try:
+        if os.name == 'nt':
+            subprocess.run(['taskkill.exe', '/PID', str(pid), '/T', '/F'], capture_output=True, timeout=15)
+        else:
+            os.killpg(pid, signal.SIGKILL)
+    except (OSError, subprocess.SubprocessError):
+        pass
 
 
 def stop_on_sigterm(signum=None, frame=None):
@@ -1906,18 +1931,19 @@ def run_in_group(argv, cwd, input, timeout):
     The exporter starts headless Ghidra as a child; killing only the exporter would leave Ghidra
     holding the project lock and fail every later export.
     """
+    group = ({'creationflags': subprocess.CREATE_NEW_PROCESS_GROUP} if os.name == 'nt'
+             else {'start_new_session': True})
     proc = subprocess.Popen(argv, cwd=cwd, stdin=subprocess.PIPE, stdout=subprocess.PIPE,
-                            stderr=subprocess.PIPE, start_new_session=True)
+                            stderr=subprocess.PIPE, **group)
     with LIVE_GROUPS_LOCK:
         LIVE_GROUPS.add(proc.pid)
     try:
         out, err = proc.communicate(input, timeout=timeout)
     except BaseException:
-        try:
-            os.killpg(proc.pid, signal.SIGKILL)
-        except OSError:
-            pass
-        proc.communicate()
+        kill_export(proc.pid)
+        if os.name == 'nt' and proc.poll() is None:
+            proc.kill()
+        proc.communicate(timeout=15)
         raise
     finally:
         with LIVE_GROUPS_LOCK:
@@ -1927,13 +1953,52 @@ def run_in_group(argv, cwd, input, timeout):
     return subprocess.CompletedProcess(argv, proc.returncode, out, err)
 
 
+def operator_login(run, env=None):
+    """Freeze gh's token before asking GitHub which account it authenticates as."""
+    env = os.environ if env is None else env
+    token = env.get('GH_TOKEN') or env.get('GITHUB_TOKEN')
+    if not token:
+        token = run(['gh', 'auth', 'token', '--hostname', 'github.com'], timeout=30).stdout.decode().strip()
+    if not token:
+        raise Stop('GitHub authentication requires GH_TOKEN or gh auth login')
+    env['GH_TOKEN'] = token
+    env['GH_HOST'] = 'github.com'
+    login = run(['gh', 'api', 'user', '--hostname', 'github.com', '--jq', '.login'],
+                timeout=30).stdout.decode().strip()
+    if not re.fullmatch(r'[a-zA-Z0-9][a-zA-Z0-9-]*', login):
+        raise Stop('GitHub did not return an authenticated login')
+    pin = env.get('SR_BOT_LOGIN', '').strip()
+    if pin and login.casefold() != pin.casefold():
+        raise Stop(f'SR_BOT_LOGIN pins {pin}, but GitHub authenticated as {login}')
+    return login.casefold()
+
+
+def pin_git_credentials(env):
+    """GitHub pushes, including record.py's, use the same HTTPS credential as gh."""
+    settings = [('credential.https://github.com.helper', ''),
+                ('credential.https://github.com.helper', '!gh auth git-credential'),
+                ('url.https://github.com/.insteadOf', 'git@github.com:'),
+                ('url.https://github.com/.insteadOf', 'ssh://git@github.com/')]
+    start = int(env.get('GIT_CONFIG_COUNT', '0'))
+    for i, (key, value) in enumerate(settings, start):
+        env[f'GIT_CONFIG_KEY_{i}'], env[f'GIT_CONFIG_VALUE_{i}'] = key, value
+    env['GIT_CONFIG_COUNT'] = str(start + len(settings))
+    env['GIT_TERMINAL_PROMPT'] = '0'
+
+
 class Bot:
     def __init__(self, root=ROOT, work=None, dry_run=False, host1='check-run', config=None):
         self.root = Path(root)
         self.work = Path(work or self.root / '.local/pr-bot')
         self.dry_run = dry_run
         self.host1_mode = host1
+        self.login = None
+        self.github_env = None
+        self.maintainers = repo_slug.fallback_maintainers(REPOSITORY)
+        self.pr_claims = None
+        self.active_claim = None  # per scratch slot, also visible to its compare and CI threads
         self.config = {**dict(model_timeout=3000, review_effort='high', review_chunk=REVIEW_CHUNK_FUNCTIONS,
+                            require_self_review=os.environ.get('SR_REQUIRE_SELF_REVIEW', '1') != '0',
                             review_workers=REVIEW_CHUNK_WORKERS, compare_workers=COMPARE_WORKERS, compare_timeout=5400, hash_wait=1800, max_functions=MAX_FUNCTIONS),
                        **(config or {})}
         self.tree = self.work / 'tree'
@@ -1989,7 +2054,65 @@ class Bot:
         """A copy of this bot with its own scratch tree, sharing the locks, so two PRs never share a checkout."""
         other = copy.copy(self)
         other.tree = self.work / ('tree' if slot == 0 else f'tree-{slot}')
+        other.active_claim = None
         return other
+
+    def identify(self):
+        self.github_env = dict(os.environ)
+        self.login = operator_login(self.run, self.github_env)
+
+    def resolve_maintainers(self):
+        override = repo_slug.configured_maintainers(self.github_env)
+        if override is not None:
+            self.maintainers = override
+        else:
+            try:
+                pages = self.gh_json('api', '--paginate', '--slurp',
+                                     f'repos/{REPOSITORY}/collaborators?per_page=100', timeout=30)
+                self.maintainers = repo_slug.collaborator_maintainers(row for page in pages for row in page)
+            except (Stop, OSError, subprocess.SubprocessError, ValueError, KeyError, TypeError):
+                print('GitHub collaborators lookup failed; using the legacy maintainer set. '
+                      'Set SR_MAINTAINERS if needed.', file=sys.stderr)
+
+    def authenticate(self):
+        self.identify()
+        pin_git_credentials(self.github_env)
+        self.resolve_maintainers()
+        if not self.dry_run:
+            if self.login not in self.maintainers:
+                raise Stop(f'{self.login} is outside the maintainer set (check SR_MAINTAINERS and repository access)')
+            cap = int(self.github_env.get('SR_PR_CLAIM_LIMIT', '10'))
+            if cap < 1:
+                raise Stop('SR_PR_CLAIM_LIMIT must be a positive integer')
+            self.pr_claims = pr_claims.Claims(self.claim_api, REPOSITORY, self.login, self.maintainers, cap=cap)
+
+    def claim_api(self, *args):
+        """Claim control is separate from the actions it protects. GitHub DELETE can return no body."""
+        done = self.run(['gh', *args], timeout=30, claim_control=True)
+        return json.loads(done.stdout) if done.stdout.strip() else None
+
+    @contextlib.contextmanager
+    def claim_pr(self, pr, *, steal=False, acquired=None):
+        if self.pr_claims is None:
+            yield
+            return
+        number = pr['number']
+        claim, lapsed = acquired or self.pr_claims.take(number, steal=steal)
+        self.active_claim = (number, claim)
+        try:
+            if lapsed:
+                self.note_claim_activity(number, lapsed=True)
+            yield
+        finally:
+            self.active_claim = None
+
+    def require_claim(self, number=None):
+        if self.pr_claims is None:
+            return
+        active = self.active_claim
+        if active is None or (number is not None and number != active[0]):
+            raise pr_claims.ClaimError(f'PR #{number} has no active local claim')
+        self.pr_claims.require(*active)
 
     @contextlib.contextmanager
     def pr_lock(self, number):
@@ -2007,17 +2130,25 @@ class Bot:
             finally:
                 fcntl.flock(handle, fcntl.LOCK_UN)
 
-    def run(self, argv, cwd=None, input=None, timeout=None, check=True, own_group=False):
+    def run(self, argv, cwd=None, input=None, timeout=None, check=True, own_group=False,
+            claim_control=False, pr_number=None):
         name = Path(str(argv[0])).name
-        if self.dry_run and is_write(argv):
+        writes = is_write(argv)
+        if self.dry_run and writes:
             self.blocked_writes.append(' '.join(str(a) for a in argv[:4]))
             return subprocess.CompletedProcess([str(a) for a in argv], 0, b'', b'')
+        active_claim = getattr(self, 'active_claim', None)
+        if writes and not claim_control and (pr_number is not None or active_claim):
+            self.require_claim(pr_number)
+        if os.name == 'nt' and name == 'codex':
+            argv = [shutil.which(name) or name, *argv[1:]]
         try:
             if own_group:
                 result = run_in_group([str(a) for a in argv], cwd or self.root, input, timeout)
             else:
+                env = getattr(self, 'github_env', None) if name in ('gh', 'git') or writes else None
                 result = subprocess.run([str(a) for a in argv], cwd=cwd or self.root, input=input,
-                                        capture_output=True, timeout=timeout)
+                                        capture_output=True, timeout=timeout, env=env)
         except subprocess.TimeoutExpired:
             if name == 'gh':
                 raise GhFailure('gh timed out')
@@ -2083,18 +2214,63 @@ class Bot:
         self.used.reviewer = reviewer
         return text
 
-    def reviewed(self, state, key, fn):
+    def reviewed(self, state, key, fn, pr=None):
         """state.once for a review text, also recording which reviewer produced it."""
         # Reset on every call: a review cached by an earlier process is not run here, and `used` is thread-local,
         # so a worker that never ran a review has no attribute to read.
         self.used.reviewer = None
-        text = state.once(key, fn)
+        def review():
+            if pr is not None:
+                self.check_self_review(pr)
+            active = self.active_claim
+            if active:
+                self.note_claim_activity(active[0])
+            return fn()
+
+        text = state.once(key, review)
         if self.used.reviewer:
             state.set('reviewer', self.used.reviewer)
         return text
 
-    def gh_json(self, *args):
-        return json.loads(self.run(['gh', *args]).stdout)
+    def gh_json(self, *args, **kwargs):
+        return json.loads(self.run(['gh', *args], **kwargs).stdout)
+
+    def self_review_status(self, pr):
+        number, head = pr['number'], pr['headRefOid']
+        pages = self.gh_json('api', '--paginate', '--slurp',
+                             f'repos/{REPOSITORY}/issues/{number}/comments?per_page=100', timeout=30)
+        authors = self.maintainers | {pr_claims.login(pr.get('author'))}
+
+        def carries(older):
+            with self.root_lock:
+                if self.run(['git', 'cat-file', '-e', head], check=False).returncode:
+                    self.run(['git', 'fetch', '--quiet', 'origin', f'pull/{number}/head'])
+                if self.run(['git', 'merge-base', '--is-ancestor', older, head], check=False).returncode:
+                    return False
+                # Inspect each commit, so a reconstruction edit followed by a revert is still stale.
+                history = self.run(['git', 'log', '--format=', '--name-only', '--no-renames',
+                                    '--full-history', '--diff-merges=first-parent',
+                                    f'{older}..{head}', '--', 'reconstruction/', 'drafts/'], check=False)
+                return history.returncode == 0 and not history.stdout.strip()
+
+        return self_review.status([row for page in pages for row in page], head, authors, carries)
+
+    def check_self_review(self, pr):
+        if self.config['require_self_review']:
+            verdict = self.self_review_status(pr)
+            if verdict != 'ready':
+                raise SelfReviewHold(verdict)
+
+    def hold_for_self_review(self, pr, status):
+        number, head = pr['number'], pr['headRefOid']
+        state = State(self.work / ('dry' if self.dry_run else 'state'), number, head)
+        summary = dict(pr=number, head=head, blocked='self-review', self_review=status, merge=False, verdicts={})
+        state.set('summary', summary)
+        if not self.dry_run:
+            self.say(number, sticky_body(head, f'The author’s self-review is {status}. '
+                                        'Post a separate ready self-review for this head before review. '
+                                        f'Run `python3 tools/contrib.py self-review {number}` for the brief.'))
+        return summary
 
     def check_head(self, number, head, stage):
         """Raise HeadMoved when the PR's head is no longer `head`; one REST call, made before an expensive stage.
@@ -2164,26 +2340,71 @@ class Bot:
         red = self.main_watch.red_sha()
         if red:
             raise Waiting(f'main red at {red}; holding merges')
-        return self.run(merge_command(number, head, subject, body), check=check)
+        return self.run(merge_command(number, head, subject, body), check=check, pr_number=number)
 
     def bot_comments(self, number):
-        """The PR's issue comments the bot wrote: the owner's account, starting with the marker prefix."""
-        out = self.run(['gh', 'api', '--paginate', '--jq', '.[] | {id, login: .user.login, body}',
-                        f'repos/{REPOSITORY}/issues/{number}/comments']).stdout
+        """Live, marked comments from maintainers, oldest first."""
+        owner, repo = REPOSITORY.split('/')
+        out = self.run(['gh', 'api', 'graphql', '--paginate', '--jq',
+                        '.data.repository.pullRequest.comments.nodes[] | select(.isMinimized | not) '
+                        '| {id: .fullDatabaseId, node_id: .id, login: .author.login, body}',
+                        '-f', f'query={STICKY_QUERY}', '-f', f'owner={owner}', '-f', f'repo={repo}',
+                        '-F', f'number={number}']).stdout
         rows = [json.loads(line) for line in out.decode().splitlines() if line.strip()]
-        return [r for r in rows if (r.get('login') or '').casefold() == OWNER.casefold()
-                and (r.get('body') or '').lstrip().startswith(STICKY_PREFIX)]
+        return [r for r in rows if (r.get('login') or '').casefold() in self.maintainers
+                and pr_claims.STICKY_MARKER.match(r.get('body') or '')]
 
     def say(self, number, body, create=True):
-        """Edit the PR's one bot comment to `body`, or post it if there is none and `create` is set."""
-        mine = self.bot_comments(number)
-        if mine:
-            last = mine[-1]
-            if last.get('body') != body:
-                self.run(['gh', 'api', '-X', 'PATCH', f'repos/{REPOSITORY}/issues/comments/{last["id"]}',
-                          '-f', f'body={body}'])
-        elif create:
-            self.run(['gh', 'pr', 'comment', str(number), '-R', REPOSITORY, '--body', body])
+        """Update the one live sticky, retaining any claim note."""
+        comments = self.bot_comments(number)
+        if comments:
+            previous = comments[-1]['body']
+            if pr_claims.LAPSED_COMMENT in previous:
+                body += '\n\n' + pr_claims.LAPSED_COMMENT
+            activity = pr_claims.ACTIVITY.search(previous)
+            if activity:
+                body += activity[0]
+        self.write_sticky(number, comments, body, create)
+
+    def note_claim_activity(self, number, *, lapsed=False):
+        comments = self.bot_comments(number)
+        body = (pr_claims.ACTIVITY.sub('', comments[-1]['body']) if comments else
+                STICKY + '\n\nPR claim active. Bot results pending.')
+        if lapsed and pr_claims.LAPSED_COMMENT not in body:
+            body += '\n\n' + pr_claims.LAPSED_COMMENT
+        body += f'\n<!-- pr-claim activity={time.time_ns()} -->'
+        self.write_sticky(number, comments, body, create=True)
+
+    def write_sticky(self, number, comments, body, create):
+        current = comments[-1] if comments else None
+        edited = False
+        if current and (current.get('login') or '').casefold() == self.login:
+            if current.get('body') != body:
+                self.run(['gh', 'api', '-X', 'PATCH', f'repos/{REPOSITORY}/issues/comments/{current["id"]}',
+                          '-f', f'body={body}'], pr_number=number)
+                edited = True
+            obsolete = comments[:-1]
+        elif current or create:
+            self.run(['gh', 'pr', 'comment', str(number), '-R', REPOSITORY, '--body', body], pr_number=number)
+            edited = True
+            obsolete = comments
+        else:
+            return
+        if edited and not self.dry_run and self.github_env is not None:
+            try:
+                write_json_atomic(self.work / 'last-sticky-edit.json', {'pr': number, 'time': stamp()})
+            except OSError:
+                print(f'{stamp()} pr {number}: could not save the service liveness timestamp', file=sys.stderr)
+        for old in obsolete:
+            if old.get('node_id'):
+                out = self.run(['gh', 'api', 'graphql', '-f', f'query={MINIMIZE_STICKY}',
+                                '-f', f'id={old["node_id"]}'], pr_number=number, check=False)
+                if out.returncode == 0:
+                    continue
+            out = self.run(['gh', 'api', '-X', 'DELETE', f'repos/{REPOSITORY}/issues/comments/{old["id"]}'],
+                           pr_number=number, check=False)
+            if out.returncode:
+                print(f'{stamp()} pr {number}: could not hide or delete an older bot sticky', file=sys.stderr, flush=True)
 
     def header_sizes(self, units):
         """{rva: bytes} from the `// RVA 0x..., N bytes` unit headers in the prepared tree."""
@@ -2224,7 +2445,19 @@ class Bot:
         own = {'tasks', 'pr-bot', 'wt', 'flow', 'queue', 'worktrees', 'briefs', 'contrib-autopilot'}
         for entry in shared.iterdir():
             if entry.is_dir() and entry.name not in own and not (local / entry.name).exists():
-                (local / entry.name).symlink_to(entry, target_is_directory=True)
+                link = local / entry.name
+                try:
+                    link.symlink_to(entry, target_is_directory=True)
+                except OSError:
+                    if os.name != 'nt':
+                        raise
+                    # A directory junction works without the Windows symlink privilege.
+                    done = subprocess.run('cmd.exe /d /v:off /c mklink /J "%SR_BOT_LINK%" "%SR_BOT_TARGET%"',
+                                          env=dict(os.environ, SR_BOT_LINK=str(link.resolve()),
+                                                   SR_BOT_TARGET=str(entry.resolve())),
+                                          capture_output=True, timeout=30)
+                    if done.returncode:
+                        raise Stop('could not link private directories into the bot scratch checkout')
 
     def maintenance_tree(self):
         """The bot for the housekeeping jobs: a scratch tree of their own, so no PR slot's checkout is touched."""
@@ -2431,7 +2664,8 @@ class Bot:
             self.run(['git', 'fetch', '--quiet', 'origin', 'main'], cwd=self.tree)
             self.run(['git', 'checkout', '--quiet', '--force', '--detach', 'origin/main'], cwd=self.tree)
             self.run(['git', 'merge', '-s', 'ours', '--no-ff', '-m', message, head], cwd=self.tree)
-            if self.run(['git', 'push', '--quiet', 'origin', 'HEAD:main'], cwd=self.tree, check=False).returncode == 0:
+            if self.run(['git', 'push', '--quiet', 'origin', 'HEAD:main'], cwd=self.tree,
+                        check=False, pr_number=number).returncode == 0:
                 return 'merged'
         raise Stop('push of the merge kept losing the race; retry next tick')
 
@@ -3371,6 +3605,8 @@ class Bot:
         self.probe_hash_run(number, head)
 
     def drop_probe(self, number):
+        if self.pr_claims is not None:
+            return  # The sweeper checks the probe PR's own claim before deleting its branch.
         # Deleting the head branch ends the probe PR; the bot has no code path that closes a PR itself.
         self.run(['gh', 'api', '-X', 'DELETE', f'repos/{REPOSITORY}/git/refs/heads/probe/pr-{number}'], check=False)
 
@@ -3387,7 +3623,7 @@ class Bot:
         closed = []
         for probe in listed:
             named = PROBE_TITLE.fullmatch(probe['title'])
-            if (not named or probe['author']['login'].casefold() != OWNER.casefold()
+            if (not named or not is_maintainer(probe, self.maintainers)
                     or probe['headRefName'] != f'probe/pr-{named.group(1)}'):
                 continue
             number = int(named.group(1))
@@ -3397,8 +3633,14 @@ class Bot:
             if target['state'] == 'OPEN' and target['headRefOid'] == head and not (
                     state.get('done') or state.get('ci') or self.hash_run_completed(head)):
                 continue
-            self.run(['gh', 'pr', 'close', str(probe['number']), '-R', REPOSITORY, '--delete-branch'], check=False)
-            closed.append(probe['number'])
+            try:
+                with self.claim_pr(probe):
+                    done = self.run(['gh', 'pr', 'close', str(probe['number']), '-R', REPOSITORY, '--delete-branch'],
+                                    check=False, pr_number=probe['number'])
+                    if done.returncode == 0:
+                        closed.append(probe['number'])
+            except pr_claims.ClaimError as exc:
+                print(f'{stamp()} probe sweep: {exc}', flush=True)
         return closed
 
     def hash_run_completed(self, head):
@@ -3581,6 +3823,8 @@ class Bot:
                 state = State(self.work / 'state', pr['number'], pr['headRefOid'])
                 state.set('rejected', dict(reason=str(exc), code=self.code_sha))
             raise
+        except SelfReviewHold as exc:
+            return self.hold_for_self_review(pr, str(exc))
 
     def bot_error_blocked(self, pr):
         """True when this head hit the same bot error BREAKER_THRESHOLD times on this revision of the code.
@@ -3639,7 +3883,7 @@ class Bot:
                 return None
             try:
                 result = self.process(pr)
-            except (GhFailure, WouldSpend):
+            except (GhFailure, WouldSpend, pr_claims.ClaimError):
                 raise
             except Stop as exc:
                 state = State(directory, number, head)  # process may have rewritten it
@@ -3705,6 +3949,9 @@ class Bot:
             return self.conflicting(pr, state)
         started = time.time()
         files = state.once('scope', lambda: self.changed_files(number))
+        if any((f.get(field) or '').startswith(SCOPE_PREFIX)
+               for f in files for field in ('filename', 'previous_filename')):
+            self.check_self_review(pr)
         if mapping_lane(files):
             return self.process_mapping(pr, state, files, started)
         if notes_lane(files):
@@ -3715,7 +3962,7 @@ class Bot:
             return self.process_findings(pr, state, files, started)
         if tooling_lane(files):
             return self.process_tooling(pr, state, started, files)
-        if pr['author']['login'].casefold() == OWNER.casefold() and carried_lane(files):
+        if is_maintainer(pr, self.maintainers) and carried_lane(files):
             return self.process_carried(pr, state, files, started)
         if scope_problem(files) not in (None, 'empty'):
             decision = dict(blocked='scope', merge=False, verdicts={})
@@ -3848,7 +4095,7 @@ class Bot:
             evidence = self.review_evidence(tag, passed, host1, host2, state)
             text = self.reviewed(state, 'review_text' + sfx, lambda: self.review(
                 number, head, base, passed, grep, check_units, evidence, {f['filename'] for f in files}, extra,
-                state, sfx))
+                state, sfx), pr=pr)
             leak, verdict = parse_review(text, passed)
             notes = review_notes(text, passed)
             grounds = review_grounds(text, passed)
@@ -4321,7 +4568,8 @@ class Bot:
             if found:
                 decision = dict(blocked, blocked='deletion', problems=found)
             else:
-                text = self.reviewed(state, 'review_text', lambda: self.deletion_review(number, head, base, names))
+                text = self.reviewed(state, 'review_text', lambda: self.deletion_review(number, head, base, names),
+                                     pr=pr)
                 leak, verdict, notes = parse_mapping_review(text)
                 if leak != 'no':
                     decision = dict(blocked, blocked='leak', notes=notes, leak_source='review' if leak == 'yes'
@@ -4458,7 +4706,7 @@ class Bot:
         The leak scan and the CI `check` and `hash` jobs on the head still decide the merge.
         """
         from digest_v2 import same_code, same_code_resolved
-        if pr['author']['login'].casefold() != OWNER.casefold() or not files:
+        if not is_maintainer(pr, self.maintainers) or not files:
             return False
         for item in files:
             name = item.get('filename', '')
@@ -4827,11 +5075,15 @@ class Bot:
         print(f'{stamp()} published again the target rows for {", ".join(hex(r) for r in got)}', flush=True)
         return got
 
+    def github_issues(self):
+        import claims
+        return claims.GitHub(self.tree, runner=functools.partial(subprocess.run, env=self.github_env))
+
     def close_done_claims(self):
         """Close claim issues that are fully matched on origin/main or have lapsed. Returns (matched, lapsed)."""
         import claims
         self.run(['git', 'fetch', '--quiet', 'origin', 'main'], cwd=self.tree)
-        return claims.sweep(claims.GitHub(self.tree), claims.git_json(self.tree, 'origin/main'))
+        return claims.sweep(self.github_issues(), claims.git_json(self.tree, 'origin/main'))
 
     def refresh_rendering(self):
         """Publish the rendering milestone from main when the public progress inventory changes."""
@@ -4851,7 +5103,8 @@ class Bot:
         state['attempted_at'] = now
         write_json_atomic(state_path, state)
         self.run(['git', 'checkout', '--quiet', '--force', '--detach', main], cwd=self.tree)
-        inv = render_inventory.build(self.tree, render_inventory.fetch_claims(self.tree))
+        gh = self.github_issues()
+        inv = render_inventory.build(self.tree, render_inventory.fetch_claims(self.tree, gh))
         doc = 'docs/milestones/rendering.md'
         changed = render_inventory.update_doc(self.tree / doc, inv)
         if changed:
@@ -4859,7 +5112,7 @@ class Bot:
                 self.run(['git', 'commit', '--quiet', '-m', 'Refresh rendering milestone [skip ci]', '--', doc],
                          cwd=self.tree)
                 self.run(['git', 'push', '--quiet', 'origin', 'HEAD:main'], cwd=self.tree)
-        issues = render_inventory.update_issues(self.tree, inv)
+        issues = render_inventory.update_issues(self.tree, inv, gh)
         state['progress_blob'] = blob
         write_json_atomic(state_path, state)
         if changed or issues:
@@ -5143,7 +5396,7 @@ class Bot:
             return None
         url = branch_url(owner['login'], repo['name'])
         scratch = self.work / 'merge-scratch' / f'pr{number}'
-        git = ['git', '-c', 'core.hooksPath=/dev/null', '-c', 'merge.conflictStyle=diff3']
+        git = ['git', '-c', f'core.hooksPath={os.devnull}', '-c', 'merge.conflictStyle=diff3']
         with self.root_lock:
             self.run(['git', 'fetch', '--quiet', 'origin', 'main', f'pull/{number}/head'], check=False)
             if self.run(['git', 'cat-file', '-e', head], check=False).returncode:
@@ -5204,7 +5457,9 @@ class Bot:
             # and the fresh head is looked at on the next tick. gh's credentials, since a fork needs them.
             pushed = self.run([*git, '-c', 'credential.helper=', '-c', 'credential.helper=!gh auth git-credential',
                                'push', '--quiet', url, f'HEAD:refs/heads/{info["headRefName"]}'], cwd=scratch,
-                              check=False)
+                              check=False, pr_number=number)
+            if pushed.returncode == 0 and self.pr_claims is not None:
+                self.note_claim_activity(number)
             return sha if pushed.returncode == 0 else None
         finally:
             with self.root_lock:
@@ -5390,9 +5645,10 @@ class Bot:
             if contrib_screen.screen_tree(scratch, cpp):
                 return False
             ctx = contrib.Ctx(repo=self.root, interactive=False)
-            if not ctx.windows and (prefix := ctx.local / 'wineprefix').is_dir():
-                ctx.env.setdefault('WINEPREFIX', str(prefix))
-            contrib.apply_wine_env(ctx)
+            if not ctx.windows:
+                if (prefix := ctx.local / 'wineprefix').is_dir():
+                    ctx.env.setdefault('WINEPREFIX', str(prefix))
+                contrib.apply_wine_env(ctx)
             tool = contrib.check_toolchain(ctx, self.tree, recipe)
             built = contrib.compile_unit(ctx, scratch, cpp, recipe, out, tool)
             return set(files).issubset(built['closure'])
@@ -5438,7 +5694,7 @@ class Bot:
             return None, {}
         url = branch_url(owner['login'], repo['name'])
         scratch = self.work / 'merge-scratch' / f'fix{number}'
-        git = ['git', '-c', 'core.hooksPath=/dev/null']
+        git = ['git', '-c', f'core.hooksPath={os.devnull}']
         with self.root_lock:
             self.run(['git', 'worktree', 'prune'], check=False)
             if scratch.exists():
@@ -5460,7 +5716,9 @@ class Bot:
             sha = self.run([*git, 'rev-parse', 'HEAD'], cwd=scratch).stdout.decode().strip()
             pushed = self.run([*git, '-c', 'credential.helper=', '-c', 'credential.helper=!gh auth git-credential',
                                'push', '--quiet', url, f'HEAD:refs/heads/{info["headRefName"]}'], cwd=scratch,
-                              check=False)
+                              check=False, pr_number=number)
+            if pushed.returncode == 0 and self.pr_claims is not None:
+                self.note_claim_activity(number)
             return (sha, edits) if pushed.returncode == 0 else (None, {})
         finally:
             with self.root_lock:
@@ -5550,8 +5808,8 @@ class Bot:
             return False
         tree = self.tree
 
-        def git(*args, check=True):
-            return self.run(['git', *args], cwd=tree, check=check)
+        def git(*args, check=True, pr_number=None):
+            return self.run(['git', *args], cwd=tree, check=check, pr_number=pr_number)
 
         def abandon():
             git('reset', '--quiet', '--hard', check=False)
@@ -5607,7 +5865,7 @@ class Bot:
                 f'Merge contributor PR #{number} from {pr["author"]["login"]}\n\n'
                 f'The squash above already holds this PR\'s changes and records; this merge marks the PR '
                 f'merged and leaves the tree as it is.', head)
-            if git('push', '--quiet', 'origin', 'HEAD:main', check=False).returncode == 0:
+            if git('push', '--quiet', 'origin', 'HEAD:main', check=False, pr_number=number).returncode == 0:
                 return True
             # Lost the race to another push: rebuild on the new main rather than rebasing a record.
         return abandon()
@@ -5710,14 +5968,14 @@ def merged_unrecorded(directory, now, max_age=RECORD_RETRY_WINDOW):
     return [row[1:] for row in sorted(found, reverse=True)]
 
 
-def pollable(prs):
+def pollable(prs, maintainers):
     """The open PRs the poll loop processes: outside PRs, owner PRs that opted in with the label, and owner PRs
     whose head the poll found to change only reconstruction/, or reconstruction/ plus the records it carries (the
     same gate applies, or the carried-records checks)."""
     def opted_in(pr):
         return (any(label.get('name') == OPT_IN_LABEL for label in pr.get('labels') or [])
                 or (bool(pr.get('reconstruction_head')) and pr['reconstruction_head'] == pr.get('headRefOid')))
-    return [pr for pr in prs if (pr['author']['login'].casefold() != OWNER.casefold() or opted_in(pr))
+    return [pr for pr in prs if (not is_maintainer(pr, maintainers) or opted_in(pr))
             and pr['baseRefName'] == 'main' and not pr['isDraft']]
 
 
@@ -5738,7 +5996,7 @@ def mark_owner_reconstruction(bot, prs, known):
     listed again. Tooling, mapping and mixed PRs stay opt-in: nothing else of the owner's is merged by the bot.
     """
     for pr in prs:
-        if (pr['author']['login'].casefold() != OWNER.casefold() or pr['baseRefName'] != 'main' or pr['isDraft']
+        if (not is_maintainer(pr, bot.maintainers) or pr['baseRefName'] != 'main' or pr['isDraft']
                 or any(label.get('name') == OPT_IN_LABEL for label in pr.get('labels') or [])):
             continue
         key = (pr['number'], pr['headRefOid'])
@@ -5761,7 +6019,7 @@ def slot_free(running, workers, load=None, cores=None):
     if load is None:
         try:
             load = os.getloadavg()[0]
-        except OSError:
+        except (AttributeError, OSError):
             return False
     return load <= EXTRA_SLOT_LOAD_FACTOR * (cores or os.cpu_count() or 1)
 
@@ -5770,7 +6028,7 @@ def slot_free(running, workers, load=None, cores=None):
 MERGE_LANE_FINAL = frozenset({'fail:review'})
 
 
-def merge_ready(state, pr):
+def merge_ready(state, pr, maintainers):
     """True for an owner PR whose head already has a merge decision and nothing left to compute but the merge.
 
     Every verdict is `matched` or a final failure (a review rejection is a paid judgement that a retry does not
@@ -5781,17 +6039,17 @@ def merge_ready(state, pr):
     """
     decision = state.get('decision') or {}
     verdicts = decision.get('verdicts') or {}
-    return (is_owner(pr) and decision.get('merge') is True and not decision.get('blocked') and bool(verdicts)
+    return (is_maintainer(pr, maintainers) and decision.get('merge') is True and not decision.get('blocked') and bool(verdicts)
             and all(v == 'matched' or v in MERGE_LANE_FINAL for v in verdicts.values())
             and 'matched' in verdicts.values() and not state.get('merged') and not state.get('done')
             and not state.get('rejected') and pr.get('mergeable') == 'MERGEABLE')
 
 
-def is_owner(pr):
-    return pr['author']['login'].casefold() == OWNER.casefold()
+def is_maintainer(pr, maintainers):
+    return pr_claims.login(pr.get('author')) in maintainers
 
 
-def outside_first(prs):
+def outside_first(prs, maintainers):
     """The PRs with outside contributors' first, in the order GitHub listed them, then the owner's oldest first.
 
     The pool takes work in submission order, so a contributor's PR must not queue behind the owner's own
@@ -5799,8 +6057,7 @@ def outside_first(prs):
     a newer owner PR that keeps coming back (a head waiting on CI, a new push) would starve an older one
     for hours; the owner's PRs therefore run in number order.
     """
-    return sorted(prs, key=lambda pr: (pr['author']['login'].casefold() == OWNER.casefold(),
-                                       pr['number'] if pr['author']['login'].casefold() == OWNER.casefold() else 0))
+    return sorted(prs, key=lambda pr: (1, pr['number']) if is_maintainer(pr, maintainers) else (0, 0))
 
 
 def outcome(result, pr):
@@ -5834,10 +6091,10 @@ def current(slot, pr):
     if live.pop('state', None) != 'OPEN':
         return None
     fresh = {**pr, **live}
-    return fresh if pollable([fresh]) else None
+    return fresh if pollable([fresh], slot.maintainers) else None
 
 
-def work_one(slots, gh, pr, only_conflicting=False):
+def work_one(slots, gh, pr, only_conflicting=False, acquired=None):
     """One PR on a free slot; the printed line is the outcome, a failure goes to its own ledger.
 
     With `only_conflicting` the slot is the conflict lane's, which has no scratch tree of its own: a PR that
@@ -5848,7 +6105,14 @@ def work_one(slots, gh, pr, only_conflicting=False):
         pr = current(slot, pr)
         if pr is None or (only_conflicting and pr.get('mergeable') != 'CONFLICTING'):
             return
-        result = slot.attempt(pr)
+        with slot.claim_pr(pr, acquired=acquired):
+            try:
+                slot.warm(pr)
+            except (GhFailure, pr_claims.ClaimError):
+                raise
+            except (Stop, subprocess.SubprocessError, OSError, ValueError, KeyError) as exc:
+                print(f'{stamp()} pr {pr["number"]}: warm: {type(exc).__name__}: {exc}', file=sys.stderr, flush=True)
+            result = slot.attempt(pr)
         if result is not None:
             gh.succeeded()
             # The state of a finished PR is large and was printed again every tick; the summary says what happened.
@@ -5857,6 +6121,8 @@ def work_one(slots, gh, pr, only_conflicting=False):
         delay = gh.failed()
         print(f'{stamp()} pr {pr["number"]}: gh failed ({exc}); GitHub calls back off for {delay:.0f}s',
               file=sys.stderr, flush=True)
+    except pr_claims.ClaimError as exc:
+        print(f'{stamp()} poll: {exc}', flush=True)
     except (Stop, Rejected, subprocess.SubprocessError, OSError, ValueError) as exc:
         print(f'{stamp()} pr {pr["number"]}: {type(exc).__name__}: {exc}', file=sys.stderr, flush=True)
     except Exception as exc:  # a worker thread's exception would otherwise vanish with its future
@@ -5983,6 +6249,7 @@ def _poll(bot, interval, restart_after, workers, gh, sleep, rounds, refill_every
     for index in range(workers):
         slots.put(bot.for_slot(index))
     inflight = {}  # PR number -> future
+    fast_lanes = {}  # PR number -> executor for the single-slot conflict and merge lanes
     on_pool = set()  # the inflight PRs that hold one of the `workers` slots (the conflict lane has its own)
     owner_on_pool = set()  # those of them that are the owner's
     # A conflicting PR is answered from a scratch worktree without touching a slot's tree; its own lane keeps
@@ -6007,6 +6274,7 @@ def _poll(bot, interval, restart_after, workers, gh, sleep, rounds, refill_every
             turn += 1
             for number in [n for n, f in inflight.items() if f.done()]:
                 del inflight[number]
+                fast_lanes.pop(number, None)
                 on_pool.discard(number)
                 owner_on_pool.discard(number)
             if maint is not None and maint.done():
@@ -6048,7 +6316,7 @@ def _poll(bot, interval, restart_after, workers, gh, sleep, rounds, refill_every
                         maint.result()
             try:
                 prs = bot.gh_json('pr', 'list', '-R', REPOSITORY, '--state', 'open', '--json',
-                                  'number,headRefOid,author,baseRefName,isDraft,mergeable,labels')
+                                  'number,headRefOid,author,baseRefName,isDraft,mergeable,labels,assignees')
                 gh.succeeded()
             except (Stop, subprocess.SubprocessError, ValueError) as exc:
                 delay = gh.failed()
@@ -6065,7 +6333,10 @@ def _poll(bot, interval, restart_after, workers, gh, sleep, rounds, refill_every
             now = time.time()
             bot.demand[0] = 0
             leak_policy = bot.leak_policy
-            for pr in outside_first(pollable(prs)):
+            at_claim_limit = False
+            for pr in outside_first(pollable(prs, bot.maintainers), bot.maintainers):
+                if at_claim_limit and not any(pr_claims.login(who) == bot.login for who in pr.get('assignees') or []):
+                    continue
                 state = State(directory, pr['number'], pr['headRefOid'])
                 ledger = state.get('failure') or {}
                 # Rejections by this revision skip warming and queueing to avoid redundant GitHub calls.
@@ -6073,38 +6344,77 @@ def _poll(bot, interval, restart_after, workers, gh, sleep, rounds, refill_every
                         or ledger.get('next', 0) > now
                         or bot.already_rejected(pr) or bot.bot_error_blocked(pr)):
                     continue
-                try:
-                    bot.warm(pr)
-                except GhFailure as exc:
-                    delay = gh.failed()
-                    print(f'{stamp()} pr {pr["number"]}: warm: gh failed ({exc}); GitHub calls back off for {delay:.0f}s',
-                          file=sys.stderr, flush=True)
-                    break
-                except (Stop, subprocess.SubprocessError, OSError, ValueError, KeyError) as exc:
-                    print(f'{stamp()} pr {pr["number"]}: warm: {type(exc).__name__}: {exc}', file=sys.stderr, flush=True)
+                number = pr['number']
+                internal = is_maintainer(pr, bot.maintainers)
                 if pr.get('mergeable') == 'CONFLICTING':
-                    inflight[pr['number']] = conflict_pool.submit(work_one, conflict_slots, gh, pr, True)
-                elif merge_ready(state, pr):
-                    inflight[pr['number']] = merge_pool.submit(work_one, merge_slots, gh, pr)
-                elif slot_free(len(on_pool), workers) and (not is_owner(pr) or len(owner_on_pool) < max(1, workers - 1)):
-                    # Submitting everything would queue first-come first-served inside the pool, so a contributor's
-                    # PR listed after the owner's would wait behind them; each tick instead fills only free slots,
-                    # in outside-first order. The owner's PRs never take the last slot: they run for hours, and an
-                    # outside PR that arrives meanwhile must start at once, not after one of them finishes.
-                    inflight[pr['number']] = pool.submit(work_one, slots, gh, pr)
-                    on_pool.add(pr['number'])
-                    if is_owner(pr):
-                        owner_on_pool.add(pr['number'])
+                    executor, lane = conflict_pool, conflict_slots
+                elif merge_ready(state, pr, bot.maintainers):
+                    executor, lane = merge_pool, merge_slots
+                elif (slot_free(len(on_pool), workers) and
+                      (not internal or len(owner_on_pool) < max(1, workers - 1))):
+                    executor, lane = pool, slots
                 else:
                     bot.demand[0] += 1
+                    continue
+                if executor in fast_lanes.values():
+                    continue
+                try:
+                    acquired = bot.pr_claims.take(number) if bot.pr_claims is not None else None
+                except pr_claims.ClaimLimit as exc:
+                    at_claim_limit = True
+                    print(f'{stamp()} poll: {exc}', flush=True)
+                    continue
+                except pr_claims.ClaimError as exc:
+                    print(f'{stamp()} poll: {exc}', flush=True)
+                    continue
+                except (Stop, subprocess.SubprocessError, OSError, ValueError, KeyError) as exc:
+                    delay = gh.failed()
+                    print(f'{stamp()} poll: PR #{number} claim lookup failed ({exc}); retry in {delay:.0f}s',
+                          file=sys.stderr, flush=True)
+                    break
+                inflight[number] = executor.submit(work_one, lane, gh, pr, executor == conflict_pool, acquired)
+                if executor == pool:
+                    on_pool.add(number)
+                    if internal:
+                        owner_on_pool.add(number)
+                else:
+                    fast_lanes[number] = executor
             sleep(interval)
         for future in list(inflight.values()):
             future.result()
     return 0
 
 
-def dry_run_open_prs(bot, seed=None):
-    """Run the bot's code once over every PR it would poll, with every write refused; the failure count.
+def dry_run_sample(bot, directory, limit):
+    """The most recently updated open PRs the bot would process, plus heads with a saved bot error."""
+    pages = bot.gh_json('api', '--paginate', '--slurp',
+                        f'repos/{REPOSITORY}/pulls?state=open&sort=updated&direction=desc&per_page=100')
+    selected, recent, known, seen = [], 0, {}, set()
+    for row in (row for page in pages for row in page):
+        number, head = row['number'], row['head']['sha']
+        key = directory / f'pr{number}-{head[:12]}.json'
+        blocked = (read_json(key) or {}).get('blocked') == 'bot-error'
+        if number in seen or (recent >= limit and not blocked):
+            continue
+        pr = dict(number=number, headRefOid=head, author=row.get('user'), baseRefName=row['base']['ref'],
+                  isDraft=row.get('draft'), labels=row.get('labels'))
+        mark_owner_reconstruction(bot, [pr], known)
+        eligible = bool(pollable([pr], bot.maintainers))
+        if not blocked and not eligible:
+            continue
+        # The paginated REST listing is ordered but omits mergeability.
+        live = bot.gh_json('pr', 'view', str(number), '-R', REPOSITORY, '--json',
+                           'number,headRefOid,author,baseRefName,isDraft,mergeable,labels,state')
+        if live.pop('state', None) != 'OPEN' or live['headRefOid'] != head:
+            continue
+        selected.append({**pr, **live})
+        seen.add(number)
+        recent += eligible
+    return selected
+
+
+def dry_run_open_prs(bot, seed=None, sample_limit=None):
+    """Replay open PRs without writes or paid work. Return the number of unexpected failures.
 
     State goes to the bot's own scratch directory, optionally seeded with copies of the live per-head files so
     cached stages run the code paths a live tick would. A stage that would pay for a compile or a review ends that
@@ -6114,11 +6424,17 @@ def dry_run_open_prs(bot, seed=None):
     directory.mkdir(parents=True, exist_ok=True)
     for path in Path(seed).glob('pr*-*.json') if seed else ():
         shutil.copy2(path, directory / path.name)
-    prs = bot.gh_json('pr', 'list', '-R', REPOSITORY, '--state', 'open', '--json',
-                      'number,headRefOid,author,baseRefName,isDraft,mergeable,labels')
-    mark_owner_reconstruction(bot, prs, {})
+    if sample_limit is None:
+        prs = bot.gh_json('pr', 'list', '-R', REPOSITORY, '--state', 'open', '--json',
+                          'number,headRefOid,author,baseRefName,isDraft,mergeable,labels')
+        mark_owner_reconstruction(bot, prs, {})
+        prs = pollable(prs, bot.maintainers)
+    else:
+        prs = dry_run_sample(bot, directory, sample_limit)
+        print(f'{stamp()} dry run: selected {len(prs)} PR(s), up to {sample_limit} recent plus saved bot errors',
+              flush=True)
     failures = 0
-    for pr in outside_first(pollable(prs)):
+    for pr in outside_first(prs, bot.maintainers):
         try:
             result = bot.process(pr)
             verdict = 'ok' if not isinstance(result, dict) or not result.get('blocked') else f'ok, blocked {result["blocked"]}'
@@ -6136,6 +6452,111 @@ def dry_run_open_prs(bot, seed=None):
     return failures
 
 
+def claims_whoami(bot):
+    """Read-only permission check for the watch skills."""
+    try:
+        bot.identify()
+    except (OSError, GhFailure, subprocess.SubprocessError):
+        print('GitHub authentication could not be verified. Run gh auth login or check your connection.',
+              file=sys.stderr)
+        return 1
+    except Stop as exc:
+        print(f'{exc}. Check SR_BOT_LOGIN or switch accounts with gh auth switch.', file=sys.stderr)
+        return 1
+
+    try:
+        access = bot.gh_json('api', f'repos/{REPOSITORY}/collaborators/{bot.login}/permission', timeout=30)
+        permission = access['permission']
+    except (Stop, OSError, subprocess.SubprocessError, ValueError, KeyError, TypeError):
+        print(f'Login {bot.login} | permission unavailable | maintainer no')
+        print('GitHub did not confirm repository access. Check your token or ask for maintain rights.',
+              file=sys.stderr)
+        return 1
+    # GitHub reports the Maintain role as the legacy Write permission plus role_name=maintain.
+    if permission == 'write' and access.get('role_name') == 'maintain':
+        permission = 'maintain'
+    if permission not in ('admin', 'maintain'):
+        print(f'Login {bot.login} | permission {permission} | maintainer no')
+        print('Switch to a maintainer account with gh auth switch or ask for maintain rights.', file=sys.stderr)
+        return 1
+    bot.resolve_maintainers()
+    member = bot.login in bot.maintainers
+    print(f'Login {bot.login} | permission {permission} | maintainer {"yes" if member else "no"}')
+    if not member:
+        print('This login is outside the bot maintainer set. Check SR_MAINTAINERS and collaborator access.',
+              file=sys.stderr)
+        return 1
+
+    env = {key: value for key, value in bot.github_env.items() if key not in ('GH_TOKEN', 'GITHUB_TOKEN')}
+    try:
+        accounts = subprocess.run(['gh', 'auth', 'status', '--hostname', 'github.com',
+                                   '--json', 'hosts', '--jq', '.hosts["github.com"] | length'],
+                                  env=env, capture_output=True, timeout=30)
+        if accounts.returncode == 0 and int(accounts.stdout) > 1:
+            print('Multiple GitHub accounts are signed in. Pin SR_BOT_LOGIN and GH_TOKEN for the bot.',
+                  file=sys.stderr)
+    except (OSError, subprocess.SubprocessError, ValueError):
+        pass
+    return 0
+
+
+def claims_cli(argv=None):
+    parser = argparse.ArgumentParser(description=pr_claims.__doc__)
+    parser.add_argument('command', choices=['whoami', 'list', 'release', 'claim'])
+    parser.add_argument('number', type=int, nargs='?')
+    parser.add_argument('--steal', action='store_true', help='claim a PR even when another maintainer holds it')
+    parser.add_argument('--mine', action='store_true', help='list or release your own open PR assignments')
+    args = parser.parse_intermixed_args(argv)
+    if args.mine and (args.command not in ('list', 'release') or args.number is not None):
+        parser.error('--mine requires list or release without a PR number')
+    if args.command in ('claim', 'release') and not args.mine and not args.number:
+        parser.error(f'{args.command} requires a PR number')
+    if args.command == 'whoami' and args.number is not None:
+        parser.error('whoami takes no PR number')
+    if args.steal and args.command != 'claim':
+        parser.error('--steal requires claim')
+    bot = Bot()
+    try:
+        if args.command == 'whoami':
+            return claims_whoami(bot)
+        bot.authenticate()
+        number = args.number
+        if args.command == 'release':
+            if args.mine:
+                released = False
+                for held in bot.pr_claims.release_mine():
+                    print(f'Released PR #{held} for handover')
+                    released = True
+                if not released:
+                    print('No open PR claims to release')
+            else:
+                bot.pr_claims.release(number)
+                print(f'Released PR #{number}')
+            return 0
+        if args.command == 'claim':
+            with bot.claim_pr({'number': number}, steal=args.steal):
+                bot.note_claim_activity(number)
+        rows = ([(number, bot.pr_claims.inspect(number)[1])] if number
+                else bot.pr_claims.list(bot.login if args.mine else '*'))
+        if args.mine:
+            rows = [(number, owned) for number, claims in rows
+                    if (owned := [claim for claim in claims if claim.holder == bot.login])]
+        now = bot.pr_claims.clock()
+        for number, claims in rows:
+            if not claims:
+                print(f'PR #{number} is unclaimed')
+            for claim in claims:
+                age = int(max(0, (now - claim.assigned).total_seconds()) // 60)
+                state = 'lapsed' if claim.expires <= now else 'lapses'
+                print(f'PR #{number} {claim.holder}, assigned {age} min ago, {state} at {claim.expires.isoformat()}')
+        if not rows:
+            print('No assigned open PRs')
+    except (Stop, pr_claims.ClaimError, OSError, subprocess.SubprocessError, ValueError, KeyError) as exc:
+        print(f'pr-claims: {exc}', file=sys.stderr)
+        return 1
+    return 0
+
+
 def main(argv=None):
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument('command', nargs='?', choices=['pr', 'status'])
@@ -6149,6 +6570,7 @@ def main(argv=None):
                    help='no merge, push, comment, label or live state write; alone, run every open PR once and '
                         'exit non-zero on any exception')
     p.add_argument('--seed-state', type=Path, help='--dry-run: copy this state directory in first')
+    p.add_argument('--sample-limit', type=int, help='--dry-run: replay this many recent PRs plus saved bot-error heads')
     p.add_argument('--head')
     p.add_argument('--base')
     p.add_argument('--root', type=Path, default=ROOT, help='checkout holding .local and origin')
@@ -6157,20 +6579,27 @@ def main(argv=None):
     a = p.parse_intermixed_args(argv)
     if a.host1 == 'assume-pass' and not a.dry_run:
         p.error('--host1 assume-pass is for dry-run replays only; a live run needs the hash check')
+    if a.sample_limit is not None and (a.sample_limit < 1 or not a.dry_run or a.command or a.poll):
+        p.error('--sample-limit requires a positive count and a standalone dry run')
     if a.command == 'status':
         for line in progress_lines(Path(a.work or a.root / '.local/pr-bot') / 'state'):
             print(line)
         return 0
+    if not a.poll and not (a.dry_run and a.command is None) and (a.command != 'pr' or not a.number):
+        p.error('give `pr NUMBER` or --poll')
     bot = Bot(root=a.root, work=a.work, dry_run=a.dry_run, host1=a.host1)
+    try:
+        bot.authenticate()
+    except (Stop, OSError, subprocess.SubprocessError, ValueError) as exc:
+        print(f'pr-bot: {exc}', file=sys.stderr)
+        return 1
     bot.work.mkdir(parents=True, exist_ok=True)
     if a.poll:
         signal.signal(signal.SIGTERM, stop_on_sigterm)
         return poll(bot, a.interval, a.restart_after, refill_every=REFILL_EVERY,
                     restart_on=a.restart_on)
     if a.dry_run and a.command is None:
-        return 1 if dry_run_open_prs(bot, a.seed_state) else 0
-    if a.command != 'pr' or not a.number:
-        p.error('give `pr NUMBER` or --poll')
+        return 1 if dry_run_open_prs(bot, a.seed_state, a.sample_limit) else 0
     pr = bot.gh_json('pr', 'view', str(a.number), '-R', REPOSITORY, '--json', 'number,headRefOid,author')
     if a.head:
         pr['headRefOid'] = a.head
@@ -6178,7 +6607,12 @@ def main(argv=None):
         if not mine:
             print(f'pr {a.number} is being processed by another run', file=sys.stderr)
             return 1
-        print(json.dumps(bot.process(pr, base=a.base), indent=1))
+        try:
+            with bot.claim_pr(pr):
+                print(json.dumps(bot.process(pr, base=a.base), indent=1))
+        except pr_claims.ClaimError as exc:
+            print(f'pr-bot: {exc}', file=sys.stderr)
+            return 1
     return 0
 
 

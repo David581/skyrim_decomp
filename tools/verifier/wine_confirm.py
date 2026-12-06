@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Prepare private Wine comparator output with fresh toolchain checks for CI confirmation."""
+"""Prepare the registered first host's comparator output with fresh checks for CI confirmation."""
 import argparse
 from pathlib import Path
 import sys
@@ -20,10 +20,9 @@ def run(directory):
     kept = compare_batch.confirm_done(task['dir'], task, files, host and host.get('host_id'))
     if kept is not None:
         return kept  # an earlier run (batched or before a restart) already confirmed these exact sources
-    if not host or not ((host.get('backend'), host.get('loader'), host.get('host_id')) ==
-                        ('local', 'wine', 'mac-wine') or
-                        (host.get('backend'), host.get('loader')) == ('ssh', 'native')):
-        raise runners.RunnerError('CI first-host preparation requires a configured Wine or native SSH host')
+    local_loader = 'native' if sys.platform == 'win32' else 'wine'
+    if not host or (host.get('backend'), host.get('loader')) not in {('local', local_loader), ('ssh', 'native')}:
+        raise runners.RunnerError('CI first-host preparation requires the configured local or native SSH runner')
     worker = runners.AgentHost(host, task, log=print, fresh_prep=True)
     code, _ = worker.run(files, task['dir'] / '.confirm-stage' / host['host_id'])
     worker.fetch(task['dir'] / 'confirm' / host['host_id'])
@@ -38,7 +37,7 @@ def main():
     try:
         return run(args.task)
     except Exception:
-        print('ERROR: Wine preparation infrastructure failed; see private runner diagnostics.')
+        print('ERROR: first-host preparation infrastructure failed; see private runner diagnostics.')
         return 2
 
 

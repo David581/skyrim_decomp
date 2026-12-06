@@ -272,7 +272,7 @@ class LandWithRecordsTests(WorkDir):
         git(self.tree, 'remote', 'set-url', 'origin', str(self.origin))
         self.bot = FakeBot(self.dir / 'work')
         self.bot.tree, self.bot.root = self.tree, self.root
-        self.bot.run = lambda argv, cwd=None, input=None, timeout=None, check=True: self.sh(argv, cwd, check)
+        self.bot.run = lambda argv, cwd=None, check=True, **kwargs: self.sh(argv, cwd, check)
         self.bot.gh_json = lambda *a: {'headRefOid': self.head, 'state': 'OPEN'}
         self.bot.history_problem = lambda base, head: None
         self.pr = dict(PR, headRefOid=self.head)

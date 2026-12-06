@@ -3,6 +3,9 @@
 Use `./sr` (Windows: `.\sr.cmd`) in your own clone: `go --drafted-by "<person>, assisted by
 <model>"`, edit the two source files it creates, `compare`, then `submit --dry-run` and `submit`.
 Open a PR that touches only `reconstruction/**`, `docs/cookbook-notes/**`, `data/giveups/**` and `drafts/**`; checks run; the bot reviews and merges.
+
+Follow [Self-review before any review](../AGENTS.md#self-review-before-any-review) and use [the fresh-context brief](self-review.md).
+
 A PR that touches only `findings/*.md` (static research prose: settings, values and rules in words, no bytes,
 disassembly or decompiler text) takes the same bot route after a leak scan, the `check` job and one review.
 Before drafting, read `docs/cookbook-notes/` for your function's class or cause, and look the shape up in

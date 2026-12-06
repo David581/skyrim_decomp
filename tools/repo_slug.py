@@ -7,8 +7,7 @@ import os
 
 DEFAULT_SLUG = 'Mudcrab-Team/skyrim_decomp'
 LEGACY_SLUGS = ('awarebayes/skyrim_decomp', 'awarebayes/skyrim-research')
-# The maintainer is a person; bot comments and author checks use this login.
-MAINTAINER_LOGIN = 'awarebayes'
+LEGACY_MAINTAINERS = frozenset({'awarebayes'})
 
 
 def current_slug(env=None):
@@ -34,3 +33,18 @@ def same_repo(a, b):
 def aliases(slug=None):
     """Every lower-cased name that denotes the project repository."""
     return {DEFAULT_SLUG.lower(), *(s.lower() for s in LEGACY_SLUGS), (slug or current_slug()).lower()}
+
+
+def configured_maintainers(env):
+    value = env.get('SR_MAINTAINERS')
+    return None if value is None else frozenset(login.strip().casefold() for login in value.split(',') if login.strip())
+
+
+def collaborator_maintainers(rows):
+    """GitHub's effective maintain/admin base permissions, including through organization teams."""
+    return frozenset(row['login'].casefold() for row in rows
+                     if any(row['permissions'].get(role) is True for role in ('maintain', 'admin')))
+
+
+def fallback_maintainers(slug):
+    return LEGACY_MAINTAINERS if same_repo(slug, DEFAULT_SLUG) else frozenset({slug.split('/')[0].casefold()})

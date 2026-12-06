@@ -4,6 +4,8 @@ For project workers operating the shared research/acceptance pipeline. External 
 [the contributor guide](contributing-agent.md). The common rules in [AGENTS.md](../AGENTS.md)
 apply here too. No authorization gate or acceptance requirement is changed by this split.
 
+Follow [Self-review before any review](../AGENTS.md#self-review-before-any-review) and use [the fresh-context brief](self-review.md).
+
 ## Current flow
 
 Function work goes through a pull request. A Drafter or generator works in a plain git worktree

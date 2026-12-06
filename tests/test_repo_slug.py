@@ -19,7 +19,7 @@ class RepoSlugTests(unittest.TestCase):
         self.assertFalse(repo_slug.same_repo('', ''))
 
     def test_maintainer_is_a_person(self):
-        self.assertNotEqual(repo_slug.MAINTAINER_LOGIN.lower(), repo_slug.DEFAULT_SLUG.split('/')[0].lower())
+        self.assertNotIn(repo_slug.DEFAULT_SLUG.split('/')[0].lower(), repo_slug.LEGACY_MAINTAINERS)
 
 
 if __name__ == '__main__':

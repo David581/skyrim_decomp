@@ -4,6 +4,7 @@ import json
 import re
 import subprocess
 
+import pr_claims
 import repo_slug
 
 
@@ -249,7 +250,8 @@ def parse_sticky(body):
     if status:
         rest = rest[:status.start()] + rest[status.end():]
     batch = bool(BATCH_REQUEST.search(rest))
-    text = BATCH_REQUEST.sub('', rest).strip()
+    text = pr_claims.ACTIVITY.sub('', BATCH_REQUEST.sub('', rest))
+    text = text.removesuffix(pr_claims.LAPSED_COMMENT).strip()
     needs = []
     for line in text.splitlines():
         if line.startswith('- '):
@@ -268,10 +270,14 @@ def collect_outcome(github, number):
     pr = reader.read(f'repos/{reader.repo}/pulls/{number}')
     head = pr['head']['sha']
     comments = reader.pages(f'repos/{reader.repo}/issues/{number}/comments')
-    # The bot comments as the maintainer's account; the official repo is owned by an organisation.
-    owner = (repo_slug.MAINTAINER_LOGIN if repo_slug.same_repo(reader.repo, repo_slug.DEFAULT_SLUG)
-             else reader.repo.split('/')[0]).casefold()
-    stickies = [(row, parse_sticky(row.get('body') or '')) for row in comments if author(row).casefold() == owner]
+    maintainers = repo_slug.configured_maintainers(reader.ctx.env)
+    if maintainers is None:
+        try:
+            maintainers = repo_slug.collaborator_maintainers(reader.pages(f'repos/{reader.repo}/collaborators'))
+        except (Unavailable, ValueError, KeyError, TypeError):
+            maintainers = repo_slug.fallback_maintainers(reader.repo)
+    stickies = [(row, parse_sticky(row.get('body') or '')) for row in comments
+                if author(row).casefold() in maintainers]
     stickies = [(row, sticky) for row, sticky in stickies if sticky]
     if not stickies:
         raise Unavailable('Bot feedback is unavailable for this PR: the bot has not commented on it.')

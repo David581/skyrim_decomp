@@ -16,6 +16,9 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'tools'))
 import pr_bot  # noqa: E402
 
+LEGACY_LOGIN = next(iter(pr_bot.repo_slug.LEGACY_MAINTAINERS))
+MAINTAINERS = frozenset({LEGACY_LOGIN, 'second-maintainer'})
+
 HEAD = 'a' * 40
 BASE = 'b' * 40
 PR = {'number': 7, 'headRefOid': HEAD, 'author': {'login': 'alice'}}
@@ -46,16 +49,18 @@ class PollableTests(unittest.TestCase):
                 'labels': [{'name': n} for n in labels]}
 
     def test_owner_pr_is_skipped_unless_it_carries_the_opt_in_label(self):
-        owner = pr_bot.OWNER
-        self.assertEqual(pr_bot.pollable([self.pr(owner), self.pr(owner, ['other'])]), [])
+        owner = LEGACY_LOGIN
+        self.assertEqual(pr_bot.pollable([self.pr(owner), self.pr('Second-Maintainer', ['other'])], MAINTAINERS), [])
         opted = self.pr(owner, [pr_bot.OPT_IN_LABEL])
-        self.assertEqual(pr_bot.pollable([opted]), [opted])
+        self.assertEqual(pr_bot.pollable([opted], MAINTAINERS), [opted])
 
     def test_an_owner_pr_of_reconstruction_files_only_is_polled_for_its_own_head(self):
-        owner = pr_bot.OWNER
+        owner = LEGACY_LOGIN
         calls = []
 
         class Bot:
+            maintainers = MAINTAINERS
+
             def changed_files(self, number):
                 calls.append(number)
                 return [{'filename': 'reconstruction/a/B.cpp'}] if number == 1 else [{'filename': 'tools/x.py'}]
@@ -65,16 +70,16 @@ class PollableTests(unittest.TestCase):
         pr_bot.mark_owner_reconstruction(Bot(), [recon, mixed], known)
         pr_bot.mark_owner_reconstruction(Bot(), [recon, mixed], known)
         self.assertEqual(calls, [1, 2])  # each head is listed once
-        self.assertEqual(pr_bot.pollable([recon, mixed]), [recon])
+        self.assertEqual(pr_bot.pollable([recon, mixed], MAINTAINERS), [recon])
         # a push moves the head; the tag does not follow it
-        self.assertEqual(pr_bot.pollable([dict(recon, headRefOid='c' * 40)]), [])
+        self.assertEqual(pr_bot.pollable([dict(recon, headRefOid='c' * 40)], MAINTAINERS), [])
 
     def test_outside_pr_needs_no_label_but_drafts_and_other_bases_stay_out(self):
         outside = self.pr('alice')
         self.assertEqual(pr_bot.pollable([outside, self.pr('alice', draft=True), self.pr('alice', base='dev'),
-                                          self.pr(pr_bot.OWNER, [pr_bot.OPT_IN_LABEL], draft=True)]), [outside])
+                                          self.pr(LEGACY_LOGIN, [pr_bot.OPT_IN_LABEL], draft=True)], MAINTAINERS), [outside])
         self.assertEqual(pr_bot.pollable([{'number': 2, 'author': {'login': 'bob'}, 'baseRefName': 'main',
-                                           'isDraft': False}]), [{'number': 2, 'author': {'login': 'bob'},
+                                           'isDraft': False}], MAINTAINERS), [{'number': 2, 'author': {'login': 'bob'},
                                                                   'baseRefName': 'main', 'isDraft': False}])
 
 
@@ -303,7 +308,9 @@ class RemovedAcceptedTests(unittest.TestCase):
 
 class FakeBot(pr_bot.Bot):
     def __init__(self, work, files=None, h1=None, h2=None, review=GOOD, grep=(False, []), **kw):
-        super().__init__(root=ROOT, work=work, **kw)
+        config = {'require_self_review': False, **(kw.pop('config', None) or {})}
+        super().__init__(root=ROOT, work=work, config=config, **kw)
+        self.login = LEGACY_LOGIN
         self.calls, self.files = [], files or [{'filename': 'reconstruction/a/B.cpp', 'status': 'added'}]
         self.h1 = h1 or {0x10: 'pass', 0x20: 'pass'}
         self.h2 = h2 or {0x10: 'pass', 0x20: 'pass'}
@@ -328,9 +335,13 @@ class FakeBot(pr_bot.Bot):
         self.calls.append(argv)
         out = BASE.encode() if argv[:2] == ['git', 'merge-base'] else b''
         if argv[:3] == ['gh', 'pr', 'comment']:
-            self.comments.append({'id': 1000 + len(self.comments), 'login': pr_bot.OWNER, 'body': argv[-1]})
-        elif argv[:3] == ['gh', 'api', '--paginate'] and argv[-1].endswith('/comments'):
-            out = ''.join(json.dumps(c) + '\n' for c in self.comments).encode()
+            self.comments.append({'id': 1000 + len(self.comments), 'login': LEGACY_LOGIN, 'body': argv[-1]})
+        elif argv[:4] == ['gh', 'api', 'graphql', '--paginate']:
+            out = ''.join(json.dumps(c) + '\n' for c in self.comments if not c.get('minimized')).encode()
+        elif argv[:3] == ['gh', 'api', 'graphql'] and f'query={pr_bot.MINIMIZE_STICKY}' in argv:
+            for c in self.comments:
+                if c.get('node_id') == argv[-1].split('=', 1)[1]:
+                    c['minimized'] = True
         elif argv[:4] == ['gh', 'api', '-X', 'PATCH']:
             cid = int(argv[4].rsplit('/', 1)[1])
             for c in self.comments:
@@ -1249,12 +1260,20 @@ class StaleListingTests(unittest.TestCase):
     LISTED, LIVE = 'a' * 40, 'b' * 40
 
     class Slot:
+        maintainers = MAINTAINERS
+
         def __init__(self, live):
             self.live, self.seen, self.asked = live, [], []
 
         def gh_json(self, *args):
             self.asked.append(args)
             return dict(self.live)
+
+        def claim_pr(self, pr, **kwargs):
+            return contextlib.nullcontext()
+
+        def warm(self, pr):
+            pass
 
         def attempt(self, pr):
             self.seen.append(pr)
@@ -1506,7 +1525,7 @@ class Host1Tests(unittest.TestCase):
     def probe(self, number=50, target=7, **over):
         return dict({'number': number, 'title': f'pr-check run for the head of #{target}',
                      'headRefName': f'probe/pr-{target}', 'headRefOid': HEAD,
-                     'author': {'login': pr_bot.OWNER}}, **over)
+                     'author': {'login': LEGACY_LOGIN}}, **over)
 
     def test_a_probe_with_a_running_hash_for_an_open_target_is_left_alone(self):
         got, calls = self.sweep([self.probe()], {7: {'headRefOid': HEAD, 'state': 'OPEN'}})
@@ -2370,8 +2389,8 @@ class StickyCommentTests(unittest.TestCase):
     def test_a_legacy_bot_comment_is_adopted_and_other_comments_are_left_alone(self):
         bot = FakeBot(self.work, h2={0x10: 'fail', 0x20: 'fail'})
         bot.comments = [{'id': 1, 'login': 'alice', 'body': '<!-- pr-bot --> not the bot'},
-                        {'id': 2, 'login': pr_bot.OWNER, 'body': '<!-- pr-bot sha=' + 'e' * 40 + ' -->\nold'},
-                        {'id': 3, 'login': pr_bot.OWNER, 'body': 'A note from the maintainer.'}]
+                        {'id': 2, 'login': LEGACY_LOGIN, 'body': '<!-- pr-bot sha=' + 'e' * 40 + ' -->\nold'},
+                        {'id': 3, 'login': LEGACY_LOGIN, 'body': 'A note from the maintainer.'}]
         bot.process(PR)
         self.assertEqual(bot.seen('gh', 'pr', 'comment'), [])
         patch = bot.seen('gh', 'api', '-X', 'PATCH')
@@ -2384,7 +2403,7 @@ class StickyCommentTests(unittest.TestCase):
         bot.process(PR)
         self.assertEqual((bot.comments, bot.seen('gh', 'api', '-X', 'PATCH')), ([], []))
         other = FakeBot(self.work / 'n')
-        other.comments = [{'id': 5, 'login': pr_bot.OWNER, 'body': pr_bot.STICKY + '\nNot accepted yet'}]
+        other.comments = [{'id': 5, 'login': LEGACY_LOGIN, 'body': pr_bot.STICKY + '\nNot accepted yet'}]
         other.process(PR)
         self.assertEqual(other.seen('gh', 'pr', 'comment'), [])
         self.assertIn('Merged and recorded: 0x10, 0x20.', other.comments[0]['body'])
@@ -2432,7 +2451,7 @@ class StickyCommentTests(unittest.TestCase):
     def test_a_rejection_edits_the_existing_comment_in_place(self):
         bot = FakeBot(self.work)
         bot.config['max_functions'] = 1
-        bot.comments = [{'id': 5, 'login': pr_bot.OWNER, 'body': pr_bot.STICKY + '\nold'}]
+        bot.comments = [{'id': 5, 'login': LEGACY_LOGIN, 'body': pr_bot.STICKY + '\nold'}]
         with self.assertRaises(pr_bot.Rejected):
             bot.process(PR)
         self.assertEqual(bot.seen('gh', 'pr', 'comment'), [])

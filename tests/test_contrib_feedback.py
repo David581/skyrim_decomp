@@ -199,6 +199,10 @@ class GhTests(unittest.TestCase):
                 value = self.prs if path.endswith('page=1') else []
             elif path == 'repos/example/project/pulls/1':
                 value = pr()
+            elif path.startswith('repos/example/project/collaborators?'):
+                value = [dict(login='example', permissions={'admin': True}),
+                         dict(login='other-maintainer', permissions={'maintain': True}),
+                         dict(login='write-only', permissions={'push': True})]
             elif '/pulls/1/reviews?' in path:
                 value = self.reviews if path.endswith('page=1') else []
             elif '/issues/1/comments?' in path:
@@ -352,10 +356,11 @@ class GhTests(unittest.TestCase):
             code = contrib.main(['--json', 'feedback', '1'], ctx=self.ctx)
         return code, json.loads(output.getvalue())
 
-    def test_outcome_reads_the_owner_sticky_for_the_current_head(self):
+    def test_outcome_reads_a_second_maintainers_sticky_for_the_current_head(self):
         self.comments = [comment('example', body=sticky(OLD[:8], '- 0x1000: old')),
                          comment('outsider', body=sticky(HEAD[:8], '- 0x1000: spoofed'), association='NONE'),
-                         comment('example', body=sticky(HEAD[:8], '- 0x1000: the review did not approve it'))]
+                         comment('other-maintainer', body=sticky(HEAD[:8], '- 0x1000: the review did not approve it')),
+                         comment('write-only', body=sticky(HEAD[:8], '- 0x1000: spoofed'))]
         code, data = self.outcome()
         self.assertEqual(code, contrib.OK)
         self.assertEqual(data['what_needs_changing'], ['0x1000: the review did not approve it'])
@@ -376,6 +381,42 @@ class GhTests(unittest.TestCase):
                 code, data = self.outcome()
                 self.assertEqual(code, contrib.NETWORK)
                 self.assertIn(words, data['error'])
+
+    def test_self_review_prints_the_pinned_brief(self):
+        code, data = self.invoke(('self-review', '1', '--json'))
+        self.assertEqual(code, contrib.OK)
+        self.assertIn(f'PR 1 in example/project at head {HEAD}', data['brief'])
+        self.assertIn(f'<!-- self-review v1 head={HEAD} -->', data['brief'])
+        self.assertIn('Do not edit code', data['brief'])
+
+    def test_self_review_post_validates_and_scans_without_disclosing_rejected_content(self):
+        path = Path(self.tmp.name) / 'self-review.txt'
+        posts = []
+
+        def posting(argv, **kw):
+            if argv[1:3] == ['pr', 'comment']:
+                posts.append(kw['input'])
+                return subprocess.CompletedProcess(argv, 0, URL + '\n', '')
+            return self.run_gh(argv, **kw)
+
+        self.ctx.runner = posting
+        for body, error in (
+                ('ready', 'invalid self-review format'),
+                (f'<!-- self-review v1 head={OLD} -->\nready\nFindings\n- None.', 'differs'),
+                (f'<!-- self-review v1 head={HEAD} -->\nnot-ready\nFindings\n- Rename FUN_12345678.', 'leakgrep')):
+            with self.subTest(error=error):
+                path.write_text(body)
+                code, data = self.invoke(('self-review', '1', '--post', str(path), '--json'))
+                self.assertNotEqual(code, contrib.OK)
+                self.assertIn(error, data['error'])
+                self.assertNotIn('FUN_12345678', json.dumps(data))
+        self.assertEqual(posts, [])
+        safe = f'<!-- self-review v1 head={HEAD} -->\nready\nFindings\n- None.\n'
+        path.write_text(safe)
+        code, data = self.invoke(('self-review', '1', '--post', str(path), '--json'))
+        self.assertEqual(code, contrib.OK)
+        self.assertEqual(posts, [safe])
+        self.assertEqual(data['verdict'], 'ready')
 
     def test_go_and_submit_print_advisory_without_changing_their_result(self):
         for command in ('go', 'submit'):

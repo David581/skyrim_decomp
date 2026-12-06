@@ -5,6 +5,34 @@ periodic watch over outside contributions. It is generic: hosts, paths and sched
 in your private `.local/` notes, never here. The bot's behaviour is defined in `tools/pr_bot.py`;
 the acceptance rule in [verification.md](verification.md).
 
+## Running the bot as any maintainer
+
+See [service setup for Windows, Linux and macOS](pr-bot-service.md) for an always-on bot.
+Use `/pr-watch` to check access and triage the queue, or `/pr-stop-watch` to stop and hand over claims.
+
+Give the bot a fixed GitHub token in `GH_TOKEN`. Both `gh` and its HTTPS Git credential helper
+honour it. Set `SR_BOT_LOGIN` to your GitHub login so startup refuses a token for a different
+account. The bot loads the repository's maintain and admin collaborators at startup. Set
+`SR_MAINTAINERS` to the comma-separated maintainer logins to override that list, including when
+the token cannot list collaborators and discovery falls back to the legacy maintainer.
+
+Run one bot process per GitHub login. The bot self-assigns when it starts work on a PR.
+For manual work, self-assign in GitHub before writing to the PR.
+Only a maintainer assignment counts, and each bot skips PRs held by another maintainer.
+The default cap is 10 open claims per operator. Set `SR_PR_CLAIM_LIMIT` to change it.
+The assignment lapses after 24 hours without activity from its holder. A sticky edit, a bot
+review run or a bot branch push renews it. GitHub reviews and visible push activity count too.
+GitHub can delay ordinary push events, so use `claim N` to renew immediately after a manual push.
+A takeover after lapse leaves a note in the single bot sticky.
+
+Use `python3 tools/pr_claims.py list` or `list N` to see claim holders, age and lapse time. For a handover,
+let the current worker finish or stop it, then unassign yourself in GitHub or run
+`tools/pr_claims.py release N`. The next maintainer can self-assign or run
+`tools/pr_claims.py claim N`. Use `claim N --steal` for a deliberate takeover of a live claim.
+Keep one maintainer assignee per PR so the bot can verify ownership before it writes or merges.
+Use `release --mine` to hand over all open PR claims for your verified login. GitHub records
+the unassignment on each PR timeline.
+
 ## Each tick (about every 30 minutes)
 
 1. Open outside PRs: their checks, the pr-bot sticky comment and labels.
@@ -18,6 +46,11 @@ If nothing changed, write one line ("nothing stuck") and stop. Do not re-audit p
 
 The bot keeps one sticky comment per PR head and edits it in place.
 
+Follow [Self-review before any review](../AGENTS.md#self-review-before-any-review) and use [the fresh-context brief](self-review.md).
+
+- **self-review** waits for the author's separate `ready` comment before review. Run
+  `python3 tools/contrib.py self-review N` for the brief. The bot checks again on the next tick.
+  `SR_REQUIRE_SELF_REVIEW=0` disables the bot check. The contributor and reviewer rule still applies.
 - **header**: a changed unit header breaks the compact-header budget; the comment names file, lines
   over and which lines count. Held before any compile. Small: fix it on the branch yourself.
 - **stale**: an already accepted function's record binds the unit text, and this PR's edit outdates it.
@@ -65,7 +98,7 @@ three times backs that head off; read the bot's log before re-triggering.
   pinned recipe. If the compile gate fails, the bot drops the unit's repairs and proceeds with the
   repairs that pass.
 - Fix the bot, not the PR: if a verdict is wrong, land a tooling PR; do not patch around it.
-- Post no PR comments beyond the bot's one sticky comment.
+- Post the author's self-review as its own comment. Use the bot's single sticky for intake status.
 - Never `--admin` merge a PR that touches `reconstruction/**`; only the bot merges those, because the
   merge path is what enforces the stale and companion-record gates (the `check` job is skipped for
   mapping-only PRs by design). If the bot is down, wait or restore it.

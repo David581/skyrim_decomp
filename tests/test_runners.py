@@ -253,6 +253,23 @@ class FirstHost(unittest.TestCase):
     def test_no_confirm_setting_means_no_registered_first_host(self):
         self.assertIsNone(runners.first_confirm_host(self.cfg(confirm=[])))
 
+    def test_first_host_confirmation_uses_a_local_native_windows_runner(self):
+        import wine_confirm
+        task = {'dir': Path('/fake-task')}
+        native = host(host_id='local-native', machine='separate-windows', loader='native')
+        worker = mock.Mock()
+        worker.run.return_value = (0, '')
+        with mock.patch.object(wine_confirm.sys, 'platform', 'win32'), \
+                mock.patch.object(wine_confirm.pipeline, 'load_task', return_value=task), \
+                mock.patch.object(wine_confirm.pipeline, 'unit_manifest', return_value=({}, [])), \
+                mock.patch.object(wine_confirm.compare_batch, 'confirm_done', return_value=None), \
+                mock.patch.object(wine_confirm.compare_batch, 'mark_confirm') as mark, \
+                mock.patch.object(runners, 'first_confirm_host', return_value=native), \
+                mock.patch.object(runners, 'AgentHost', return_value=worker) as agent:
+            self.assertEqual(wine_confirm.run(task['dir']), 0)
+        self.assertEqual(agent.call_args.args[0]['loader'], 'native')
+        mark.assert_called_once_with(task['dir'], task, {}, 'local-native', 0)
+
     def test_wine_confirm_does_not_fall_back_to_the_attempt_host_when_the_first_host_is_down(self):
         import wine_confirm
         pc, mac = ssh_host(), host()
