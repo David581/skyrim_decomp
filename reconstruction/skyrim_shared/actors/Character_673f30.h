@@ -1,15 +1,40 @@
 // Source exposure: mixed (community headers; CrashLogger PDB names; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// TESObjectREFR, MagicTarget, ActorValueOwner, ActorState, Actor, Character, TESBoundObject, TESActorBaseData, TESActorBase, ExtraDataList: EXE_RTTI
+// TESObjectREFR, MagicTarget, ActorValueOwner, ActorState, Actor, Character, TESBoundObject, TESActorBaseData, TESActorBase, ExtraDataList, BaseExtraList, BSExtraData: EXE_RTTI
 // ExtraDataList::GetLeveledNPC: CRASHLOGGER_PDB(59818@2026.10.24); prototype read from the listing
 // ACTOR_LIFE_STATE, ACTOR_LIFE_STATE::kReanimate, ActorState::ActorState1, ActorState::actorState1, ActorState::actorState2, ActorState1::lifeState: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // Actor::boolFlags, Actor::BOOL_FLAGS, Actor::kEssential, Actor::kProtected, TESActorBaseData::actorData, ACTOR_BASE_DATA, ACTOR_BASE_DATA::actorBaseFlags: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// ACTOR_BASE_DATA::kEssential, ACTOR_BASE_DATA::kProtected, TESObjectREFR::extraList: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// ACTOR_BASE_DATA::kEssential, ACTOR_BASE_DATA::kProtected, TESObjectREFR::extraList, ExtraDataList::_extraData, ExtraDataList::_lock: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// BaseExtraList::data, BaseExtraList::presence, BaseExtraList::PresenceBitfield, BSReadWriteLock, BSReadWriteLock::_writerThread, BSReadWriteLock::_lock: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // Character::Function673f30, ExtraDataList::Function172ec0, ExtraDataList::Function172ef0, TESObjectREFR::baseObject, unk*, pad*: GUESS(low)
 #pragma once
 
 #include <cstdint>
+
+class BSExtraData;
+
+class BSReadWriteLock
+{
+public:
+    // 00
+    std::uint32_t _writerThread;
+    // 04
+    std::uint32_t _lock;
+};
+
+class BaseExtraList
+{
+public:
+    struct PresenceBitfield;
+
+    virtual ~BaseExtraList();
+
+    // 08: head of the extra data chain
+    BSExtraData* data;
+    // 10: one bit per extra data type present
+    PresenceBitfield* presence;
+};
 
 class ExtraDataList
 {
@@ -20,8 +45,11 @@ public:
     bool Function172ef0();
 
     // 00
-    std::uint8_t unk00[0x18];
+    BaseExtraList _extraData;
+    // 18
+    BSReadWriteLock _lock;
 };
+static_assert(0x20 == sizeof(ExtraDataList), "the extra data list spans 0x20 bytes in this build");
 
 class TESBoundObject
 {
@@ -70,8 +98,8 @@ public:
     std::uint8_t unk48[0x28];
     // 70
     ExtraDataList extraList;
-    // 88
-    std::uint8_t unk88[0x18];
+    // 90
+    std::uint8_t unk90[0x10];
 };
 
 class MagicTarget

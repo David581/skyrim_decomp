@@ -3,8 +3,8 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // TESObjectCELL, TESObjectCELL::spinLock, TESObjectCELL::references, BSSpinLock, BSSpinLock::Lock, BSSpinLock::Unlock, TESObjectREFR: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // GetCurrentThreadId: OBSERVED; the lock reads the calling thread through the import
-// TESObjectCELL::FindReference2c4f50, ReferenceTable, ReferenceTable::entries, ReferenceEntries, ReferenceEntries::Walk2cf710: GUESS(low)
-// FindVisit, FindVisitRef, found, visit, owningThread, lockCount, threadID, unk00, unk08, unk88, unkB8: GUESS(low)
+// TESObjectCELL::FindReference2c4f50, ReferenceTable, ReferenceTable::entries, ReferenceEntries, ReferenceEntries::Walk2cf710, ReferenceSlot, ReferenceSlot::reference, ReferenceSlot::next, ReferenceSlotBlock, ReferenceSlotBlock::blockHeader, ReferenceSlotBlock::slots, slotCount, freeCount, lastFree, chainEnd, block: GUESS(low)
+// FindVisit, FindVisitRef, found, visit, owningThread, lockCount, threadID, unk00, unkB8: GUESS(low)
 #pragma once
 
 #include <cstddef>
@@ -59,16 +59,49 @@ struct FindVisitRef
     const FindVisit* visit;
 };
 
-// The entry storage the walker runs over sits eight bytes into the reference table.
+// One slot of the reference set: the reference and the next slot in its chain.
+struct ReferenceSlot
+{
+    // 00
+    TESObjectREFR* reference;
+    // 08
+    ReferenceSlot* next;
+};
+
+// The heap allocator part of the set: the slot block.
+struct ReferenceSlotBlock
+{
+    // 00
+    std::uint64_t blockHeader;
+    // 08
+    ReferenceSlot* slots;
+};
+
+// The set's counters, end marker and slot block; the walker takes this part, eight bytes into the table.
 struct ReferenceEntries
 {
     void Walk2cf710(const FindVisitRef& visit);
 
-    std::uint8_t unk00[0x28];
+    // 00 (table +08)
+    std::uint32_t unk00;
+    // 04 (table +0C): number of slots, a power of two
+    std::uint32_t slotCount;
+    // 08 (table +10): number of free slots
+    std::uint32_t freeCount;
+    // 0C (table +14): last free index
+    std::uint32_t lastFree;
+    // 10 (table +18): the chain end marker
+    const ReferenceSlot* chainEnd;
+    // 18 (table +20)
+    ReferenceSlotBlock block;
 };
+static_assert(0x28 == sizeof(ReferenceEntries), "the walked part of the set spans 0x28 bytes");
 
+// The cell's reference set: a scatter table of counted reference pointers in the game, modelled
+// here only as far as its layout; the counters follow the community scatter table's layout.
 struct ReferenceTable
 {
+    // 00
     std::uint64_t unk00;
     // 08
     ReferenceEntries entries;

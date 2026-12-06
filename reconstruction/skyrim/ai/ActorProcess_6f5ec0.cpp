@@ -4,7 +4,7 @@
 // 0x6f5ec0 ActorProcess::RefreshHavokState6f5ec0
 // Adapted bodies: none
 // Recipe: reconstruction/recipes/o2-fpfast.json
-// Fast floating point: the wrap test compares in the operand order the target shows (cookbook rule 48).
+// Fast floating point: the hour gap test compares in the operand order the target shows (cookbook rule 48).
 #include "ActorProcess_6f5ec0.h"
 
 void ActorProcess::RefreshHavokState6f5ec0(Actor* actor)
