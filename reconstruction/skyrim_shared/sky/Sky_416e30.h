@@ -2,9 +2,10 @@
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Adapted bodies: none
+// TES::GetSingleton resembles CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/T/TES.cpp:12 (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 // Sky, Sky::extLightingOverride, BGSLightingTemplate, TESObjectCELL, TES, GetSky: CRASHLOGGER_PDB(59818@2026.10.24)
 // TES::GetSingleton, TES::interiorCell, Sky::fogNear, Sky::fogFar, Sky::fogPower, Sky::fogClamp: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// g_tes, TES::CurrentInterior, Sky::Function416e30, BGSLightingTemplate::Function295880, Function2958a0, Function2958c0, Function2958e0, TESObjectCELL::Function2bc310, Function2bc380, Function2bc3f0, Function2bc460, g_fogNearRatio1869ddc, gap00, gap30, gap19C, gapC8: GUESS(low)
+// g_tes, TES::CurrentInterior, Sky::Function416e30, BGSLightingTemplate::Function295880, Function2958a0, Function2958c0, Function2958e0, TESObjectCELL::Function2bc310, Function2bc380, Function2bc3f0, Function2bc460, g_fogNearRatio1869ddc, unk00, unk30, unknown19C: GUESS(low)
 #pragma once
 
 #include <cstddef>
@@ -39,7 +40,7 @@ public:
     static TES* GetSingleton() { return g_tes; }
     TESObjectCELL* CurrentInterior() const { return interiorCell; }
 
-    std::uint8_t gapC8[0xC0];
+    std::uint8_t unk00[0xC0];
     // C0
     TESObjectCELL* interiorCell;
 };
@@ -56,15 +57,15 @@ public:
     void Function416e30(const BGSLightingTemplate* lighting, float& nearDistance, float& farDistance,
         float& power, float& clamp);  // compared: 0x416e30
 
-    std::uint8_t gap00[0x28];
+    std::uint8_t unk00[0x28];
     // 028
     BGSLightingTemplate* extLightingOverride;
-    std::uint8_t gap30[0x194 - 0x30];
+    std::uint8_t unk30[0x194 - 0x30];
     // 194
     float fogNear;
     // 198
     float fogFar;
-    std::uint8_t gap19C[0x1A8 - 0x19C];
+    std::uint8_t unknown19C[0x1A8 - 0x19C];
     // 1A8
     float fogPower;
     // 1AC

@@ -1,5 +1,7 @@
 // Source exposure: mixed (community headers; CrashLogger PDB names; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
+// Adapted bodies: none
+// NiPoint3::operator== resembles CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/N/NiPoint3.cpp:17 (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // TESObjectREFR, TESObjectCELL, TESWorldSpace, BGSLocation, PlayerCharacter, ExtraDataList: EXE_RTTI
 // TESObjectREFR::SetStartingPosition, TESObjectCELL::GetLocation, TESWorldSpace::GetLocationFromPosition, ExtraDataList::SetStartingPosition: CRASHLOGGER_PDB(59818@2026.10.24); the CrashLogger name of this function carries an address suffix, left out here

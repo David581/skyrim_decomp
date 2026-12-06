@@ -57,7 +57,7 @@ struct SCRIPT_REFERENCED_OBJECT
     TESForm* form;
 };
 
-class ScriptVariable
+struct ScriptVariable
 {
 public:
     // True when the two variables are declared differently.

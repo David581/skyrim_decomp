@@ -4,8 +4,8 @@
 // Character, Actor, TESObjectREFR, TESNPC, TESAIForm, TESBoundObject: EXE_RTTI
 // TESObjectREFR::data, OBJ_REFR, OBJ_REFR::objectReference, OBJ_REFR::location, NiPoint3, NiPoint3::x, ::y, ::z, Actor::currentProcess, Actor::boolFlags, OBJ_REFR::angle: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // ActorProcess, ActorProcess::IsDoingFavor, ActorProcess::GetCurrentPackage, ActorPackage, ActorPackage::package, ActorPackage::modifiedInterruptFlag, TESAIForm::HasAnAggroRadius: CRASHLOGGER_PDB(59818@2026.10.24)
-// Character::Function6a41c0, TESAIForm::AggroRadiusOf, TESNPC::aiComponent, ActorProcess::GetRunningPackage, ActorProcess::unk00, ActorPackage::unk00, ::gap10, ::unk2A, Actor::IsGuardDuty, Actor::unk100, Actor::unk208: GUESS(low)
-// TESObjectREFR::unk08, ::unk60, TESNPC::unk00, NiPoint3::SquaredDistance, FlagBitSet: GUESS(low)
+// Character::Function6a41c0, TESAIForm::AggroRadiusOf, TESNPC::aiComponent, ActorProcess::GetRunningPackage, ActorProcess::unk00, ActorPackage::unk00, ::unknown10, ::unk2A, Actor::IsGuardDuty, Actor::unk100, Actor::unk208: GUESS(low)
+// TESObjectREFR::unk00, ::unk60, TESNPC::unk00, NiPoint3::SquaredDistance, FlagBitSet: GUESS(low)
 #pragma once
 
 #include <cstddef>
@@ -61,7 +61,7 @@ struct ActorPackage
     // 08
     TESPackage* package;
     // 10
-    std::uint8_t gap10[0x18];
+    std::uint8_t unknown10[0x18];
     // 28
     std::uint16_t modifiedInterruptFlag;
     // 2A
@@ -95,7 +95,7 @@ class TESObjectREFR
 {
 public:
     // 00
-    std::uint64_t unk08[0x8];
+    std::uint64_t unk00[0x8];
     // 40
     OBJ_REFR data;
     // 60

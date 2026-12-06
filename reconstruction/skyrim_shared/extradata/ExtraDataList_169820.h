@@ -1,11 +1,11 @@
-// Source exposure: mixed (the pinned image listing; community declarations).
+// Source exposure: mixed (the pinned image listing; community declarations; CrashLogger PDB names).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // ExtraDataList, ExtraDetachTime, BSExtraData: EXE_RTTI
 // ExtraDataList::GetByType, ExtraDataList::Add, ExtraDataType, ExtraDataType::kDetachTime, ExtraDataList::RemoveByType, _lock: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // BSReadWriteLock, LockForWrite, UnlockForWrite, BSWriteLockGuard, next: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // MemoryManager, MemoryManager::EnsureInit, MemoryManager::Allocate: CRASHLOGGER_PDB(59818@2026.10.24)
-// ExtraDataList::Function169820, ExtraDetachTime::detachTime, list, writerOwner, readerCount, held, alignment, alignedBlock, block: GUESS(low)
+// ExtraDataList::Function169820, ExtraDetachTime::detachTime, list, writerOwner, readerCount, held, alignment, alignedBlock: GUESS(low)
 // g_memoryManager369a810, g_memoryManagerState369ac98: GUESS(low)
 #pragma once
 
@@ -32,7 +32,8 @@ extern std::int32_t  g_memoryManagerState369ac98;
 class BSExtraData
 {
 public:
-    // Extra-data records live on the game heap.
+    // Extra-data records live on the game heap. There is no class operator delete: a failed
+    // constructor frees the block through the global sized operator delete.
     static void* operator new(std::size_t size)
     {
         if (g_memoryManagerState369ac98 != 2) {
@@ -40,7 +41,6 @@ public:
         }
         return g_memoryManager369a810.Allocate(static_cast<std::uint32_t>(size), 0, false);
     }
-    static void operator delete(void* block);
 
     BSExtraData() : next(nullptr) {}
     virtual ~BSExtraData();

@@ -2,10 +2,10 @@
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // 0x2e7200 TESObjectREFR::SetStartingPosition
-// Adapted bodies: none known. The header's NiPoint3 comparison follows, same shape, CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/N/NiPoint3.cpp:17 (MIT); that body was not opened.
+// Adapted bodies: none
+// NiPoint3::operator== resembles CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/N/NiPoint3.cpp:17 (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 // Recipe: reconstruction/recipes/o2-fpfast.json
-// Fast floating point (cookbook rules 48 and 77): a guess that the original file was built
-// with this setting; the point comparison is written as a plain equality test.
+// Fast floating point (cookbook rules 48 and 77): a guess that the original file was built with it.
 #include "TESObjectREFR_2e7200.h"
 
 // Records the starting position (this reference's own position when given the zero point), its

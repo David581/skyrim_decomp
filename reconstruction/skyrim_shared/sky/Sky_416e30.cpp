@@ -2,12 +2,12 @@
 // Code origin: original reconstruction from the pinned image listing; names as labelled in the header
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Recipe: reconstruction/recipes/o2-fpfast.json
-// Adapted bodies: none known. The header's TES::GetSingleton follows, same shape, CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/T/TES.cpp:12 (MIT); that body was not opened.
+// Adapted bodies: none
+// TES::GetSingleton resembles CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/T/TES.cpp:12 (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 // 0x416e30 Sky::Function416e30
 #include "Sky_416e30.h"
 
-// Fast floating point (cookbook rules 48 and 77): a guess that the original file was built
-// with this setting; the range tests below are written as plain comparisons.
+// Fast floating point (cookbook rules 48 and 77): a guess that the original file was built with it.
 
 void Sky::Function416e30(const BGSLightingTemplate* lighting, float& nearDistance, float& farDistance,
     float& power, float& clamp)

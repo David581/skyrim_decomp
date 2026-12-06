@@ -4,7 +4,7 @@
 // Adapted bodies: none
 // TES, TES::gridCells, TES::worldSpace, GridCellArray, GridCellArray::Get, TESObjectCELL, TESObjectCELL::ClearGrassFade, TESWorldSpace: CRASHLOGGER_PDB(59818@2026.10.24)
 // TESDataHandler, TESObjectCELL::cellState: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// TES::Function1a82b0, TESWorldSpace::Function30db20, g_dataHandler219ded8, g_gridsToLoad2079eb0, SetGridIndex, kAnyIndex, kNoCoordinate, kStateLeaving, gap..: GUESS(low)
+// TES::Function1a82b0, TESWorldSpace::Function30db20, g_dataHandler219ded8, g_gridsToLoad2079eb0, SetGridIndex, kAnyIndex, kNoCoordinate, kStateLeaving, unk..: GUESS(low)
 #pragma once
 
 #include <cstddef>
@@ -26,8 +26,8 @@ public:
     // callee at 0x2cb4f0, not compared here
     void ClearGrassFade();
 
-    void* gap00[0x8];
-    std::uint32_t gap40;
+    void* unk00[0x8];
+    std::uint32_t unk40;
     // 44
     std::uint8_t cellState;
 };
@@ -71,10 +71,10 @@ public:
     // Clears the grass fade of every leaving cell in the chosen grid row and column.
     void Function1a82b0(std::int32_t x, std::int32_t y);  // compared: 0x1a82b0
 
-    void* gap00[0xF];
+    void* unk00[0xF];
     // 78
     GridCellArray* gridCells;
-    std::uint8_t gap80[0x148 - 0x80];
+    std::uint8_t unk80[0x148 - 0x80];
     // 148
     TESWorldSpace* worldSpace;
 };

@@ -1,11 +1,11 @@
-// Source exposure: mixed (the pinned image listing; community declarations).
+// Source exposure: mixed (the pinned image listing; community declarations; CrashLogger PDB names).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // ExtraDataList, ExtraScriptedAnimDependence, BSExtraData, TESObjectREFR: EXE_RTTI
 // ExtraDataList::GetByType, ExtraDataList::Add, ExtraDataType, ExtraDataType::kScriptedAnimDependence, ExtraScriptedAnimDependence::dependentManagers, TESObjectREFR::CreateRefHandle, _lock: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // BSReadWriteLock, LockForWrite, UnlockForWrite, BSWriteLockGuard, next: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // MemoryManager, MemoryManager::EnsureInit, MemoryManager::Allocate: CRASHLOGGER_PDB(59818@2026.10.24)
-// ExtraDataList::Function15f490, ExtraScriptedAnimDependence::AddDependent, ObjectRefHandle, ObjectRefHandle::raw, list, writerOwner, readerCount, held, alignment, alignedBlock, block: GUESS(low)
+// ExtraDataList::Function15f490, ExtraScriptedAnimDependence::AddDependent, ObjectRefHandle, ObjectRefHandle::raw, list, writerOwner, readerCount, held, alignment, alignedBlock: GUESS(low)
 // g_memoryManager369a810, g_memoryManagerState369ac98: GUESS(low)
 #pragma once
 
@@ -49,12 +49,9 @@ public:
     BSExtraData* next;
 };
 
-// A user-written copy constructor makes the handle non-trivially copyable, so a function that
-// returns one by value fills a caller slot.
 struct ObjectRefHandle
 {
     ObjectRefHandle() = default;
-    ObjectRefHandle(const ObjectRefHandle& other) : raw(other.raw) {}
 
     std::uint32_t raw;
 };

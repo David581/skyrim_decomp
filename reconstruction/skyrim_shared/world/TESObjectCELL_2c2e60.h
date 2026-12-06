@@ -54,8 +54,8 @@ class TESObjectREFR;
 struct RangeQuery;
 struct RangeCallback;
 
-// The per-reference test. The walker at 0x2ce880 is specialised for it and inlines its body,
-// so only the captured state is known here.
+// The per-reference test. Its body belongs to the walker at 0x2ce880, which is not reconstructed
+// here, so only the captured state is known.
 struct RangeVisit
 {
     bool operator()(TESObjectREFR* reference) const;

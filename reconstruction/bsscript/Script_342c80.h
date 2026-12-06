@@ -50,7 +50,7 @@ static_assert(0x14 == sizeof(SCRIPT_HEADER), "script header is five dwords");
 
 struct SCRIPT_REFERENCED_OBJECT;
 
-class ScriptVariable;
+struct ScriptVariable;
 
 template <class T>
 class BSSimpleList

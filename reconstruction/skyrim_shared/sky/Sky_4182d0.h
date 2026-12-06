@@ -2,10 +2,11 @@
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Adapted bodies: none
+// Resembles CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/N/NiRefObject.cpp:22 (NiRefObject::IncRefCount), src/RE/N/NiRefObject.cpp:28 (NiRefObject::DecRefCount), include/RE/N/NiSmartPointer.h:78 (NiPointer::operator=) (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 // Sky, Sky::currentWeather, Sky::lastWeather, Sky::currentWeatherPct, Sky::mode, Sky::flags, Sky::currentReferenceEffect, Sky::lastReferenceEffect, Sky::effectController, Sky::Mode, kFull, TESWeather, ReferenceEffect, ReferenceEffectController, GetHitEffectArt, NiPointer, NiRefObject, BSSimpleList: CRASHLOGGER_PDB(59818@2026.10.24)
 // SkyEffectController: EXE_RTTI
 // ReferenceEffect::controller, NiRefObject::DeleteThis, NiPointer::_ptr: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// Sky::Function4182d0, SkyEffectController::Function5db1a0, NiPointer::Assign, NiRefObject::AddReference, NiRefObject::DropReference, TESWeather::effectStartShade, TESWeather::effectEndShade, BSSimpleList::firstItem, BSSimpleList::nextNode, refCount, Slot00..Slot0B, gap00, gap10, gap38, gap58, gap675, gap1C0, gap1E0, gap280: GUESS(low)
+// Sky::Function4182d0, SkyEffectController::Function5db1a0, NiPointer::Assign, NiRefObject::AddReference, NiRefObject::DropReference, TESWeather::effectStartShade, TESWeather::effectEndShade, BSSimpleList::firstItem, BSSimpleList::nextNode, refCount, Slot00..Slot0B, unk00, unk10, unk58, unk1C0, unk1E0: GUESS(low)
 #pragma once
 
 #include <cstddef>
@@ -81,7 +82,7 @@ class ReferenceEffectController;
 class ReferenceEffect : public NiRefObject
 {
 public:
-    std::uint8_t gap10[0x30 - 0x10];
+    std::uint8_t unk10[0x30 - 0x10];
     // 30
     ReferenceEffectController* controller;
 };
@@ -120,14 +121,14 @@ public:
 class SkyEffectController : public ReferenceEffectController
 {
 public:
-    // callee at 0x5db1a0, not compared here; gathers the effects for the hit art
+    // callee at 0x5db1a0, not compared here; guessed to gather the effects for the hit art
     void Function5db1a0(BSSimpleList<ReferenceEffect*>& effects);
 };
 
 class TESWeather
 {
 public:
-    std::uint8_t gap00[0x673];
+    std::uint8_t unk00[0x673];
     // 673
     std::uint8_t effectStartShade;
     // 674
@@ -144,20 +145,20 @@ public:
 
     void Function4182d0();  // compared: 0x4182d0
 
-    void* gap00[0x9];
+    void* unk00[0x9];
     // 048
     TESWeather* currentWeather;
     // 050
     TESWeather* lastWeather;
-    std::uint8_t gap58[0x1B8 - 0x58];
+    std::uint8_t unk58[0x1B8 - 0x58];
     // 1B8
     float currentWeatherPct;
     // 1BC
     Mode mode;
-    std::uint8_t gap1C0[0x1DC - 0x1C0];
+    std::uint8_t unk1C0[0x1DC - 0x1C0];
     // 1DC
     std::uint32_t flags;
-    std::uint8_t gap1E0[0x268 - 0x1E0];
+    std::uint8_t unk1E0[0x268 - 0x1E0];
     // 268
     NiPointer<ReferenceEffect> currentReferenceEffect;
     // 270

@@ -1,10 +1,10 @@
-// Source exposure: mixed (binary-analysis of the pinned image listing, CrashLogger PDB names, community headers).
+// Source exposure: mixed (binary-analysis of the pinned image listing, CrashLogger PDB names).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
-// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
+// SPDX-License-Identifier: CC0-1.0
 // Adapted bodies: none
 // Sky, TESWeather: CRASHLOGGER_PDB(59818@2026.10.24)
 // TESWeather::Function3081f0, TESWeather::Function308250, Sky::Function416a90: GUESS(low); names come from the inventory addresses
-// CloudLayerBlend, CloudLayerBlend::currentStart, currentEnd, previousStart, previousEnd, startShare, endShare, previousStartShare, previousEndShare: GUESS(low); the block is made up from the stores
+// CloudLayerBlend, CloudLayerBlend::currentStart, currentEnd, previousStart, previousEnd, startShare, endShare, previousStartShare, previousEndShare: GUESS(low); a guessed grouping of the fields the body writes
 #pragma once
 
 #include <cstddef>

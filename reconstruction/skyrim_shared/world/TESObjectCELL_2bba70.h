@@ -1,4 +1,4 @@
-// Source exposure: mixed (the pinned image listing; community declarations; project form and cell units).
+// Source exposure: mixed (the pinned image listing; community declarations; CrashLogger PDB names; project form and cell units).
 // Code origin: original reconstruction from the pinned image listing; names and layouts as labelled below.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // TESObjectCELL::GetFormDetailedString: CRASHLOGGER_PDB(59818@2026.10.24)
@@ -17,7 +17,7 @@ std::int32_t FormatString(char* text, std::size_t textSize, const char* format, 
 
 extern const char g_interiorFormat1824600[];
 extern const char g_persistentPrefix1824610[];
-extern const char g_emptyText1b58020[];
+extern const char g_emptyText1b58020[1];
 extern const char g_exteriorFormat1824628[];
 extern const char g_noWorldFormat1824660[];
 

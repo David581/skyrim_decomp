@@ -5,9 +5,10 @@
 // Actor::GetMountedBy, Actor::race: CRASHLOGGER_PDB(59818@2026.10.24)
 // TESObjectREFR::HasKeywordHelper, BGSDefaultObjectManager, BGSDefaultObjectManager::GetSingleton, ::objects, ::objectInit, NiPointer, DeleteThis, DecRefCount: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // Actor::Function6ab990, PlayerCharacter::Function75dc60, PlayerCharacter::Function756bf0, g_player3230778, g_actor31df300, kKeyword155, LookupDefault, TESRace::flags164, NiPointer::pointee, refWord, unk0C, unk08, unk160, SlotNN: GUESS(low)
-// Adapted bodies: the NiPointer destructor resembles the sibling bodies cited below (CC0-1.0); those files were not opened.
-// Sibling source: momusdigital/fnv_decomp@2b07cb3e src/bsmenu/debugtext_ob1_variant.cpp:1535
-// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/bssystem/archive.cpp:2513
+// Adapted bodies: none
+// Sibling source: momusdigital/fnv_decomp@2b07cb3e src/bsmenu/debugtext_ob1_variant.cpp:1535; NiPointer::~NiPointer resembles it (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
+// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/bssystem/archive.cpp:2513; NiPointer::~NiPointer resembles it (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
+// Resembles CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/B/BSHandleRefObject.cpp:12 (BSHandleRefObject::DecRefCount), include/RE/N/NiSmartPointer.h:75 (NiPointer::~NiPointer), src/RE/B/BGSDefaultObjectManager.cpp:26 (BGSDefaultObjectManager::GetObject) (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 #pragma once
 
 #include <cstddef>

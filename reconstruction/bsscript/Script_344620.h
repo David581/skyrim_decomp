@@ -39,7 +39,7 @@ struct HeapObject344620
     static void* operator new(std::size_t a_bytes) { return GetRefListHeap()->Allocate(a_bytes, 0, false); }
 };
 
-class ScriptVariable : public HeapObject344620
+struct ScriptVariable : public HeapObject344620
 {
 public:
     ScriptVariable(const ScriptVariable& a_other);

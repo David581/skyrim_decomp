@@ -1,6 +1,6 @@
-// Source exposure: mixed (binary-analysis of the pinned image listing, CrashLogger PDB names, community headers).
+// Source exposure: mixed (binary-analysis of the pinned image listing, CrashLogger PDB names).
 // Code origin: original reconstruction from the pinned image listing; names as labelled in the header
-// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
+// SPDX-License-Identifier: CC0-1.0
 // Adapted bodies: none
 // 0x416a90 Sky::Function416a90
 #include "Sky_416a90.h"

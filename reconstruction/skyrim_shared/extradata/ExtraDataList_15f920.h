@@ -1,11 +1,11 @@
-// Source exposure: mixed (the pinned image listing; community declarations).
+// Source exposure: mixed (the pinned image listing; community declarations; CrashLogger PDB names).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // ExtraDataList, ExtraLock, BSExtraData: EXE_RTTI
 // ExtraDataList::GetByType, ExtraDataList::Add, ExtraDataType, ExtraDataType::kLock, ExtraLock::lock, REFR_LOCK, REFR_LOCK::key, _lock: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // BSReadWriteLock, LockForWrite, UnlockForWrite, BSWriteLockGuard, next: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // MemoryManager, MemoryManager::EnsureInit, MemoryManager::Allocate: CRASHLOGGER_PDB(59818@2026.10.24)
-// ExtraDataList::Function15f920, REFR_LOCK::unk00, ::unk10, list, writerOwner, readerCount, held, alignment, alignedBlock, block: GUESS(low)
+// ExtraDataList::Function15f920, REFR_LOCK::unk00, ::unk10, list, writerOwner, readerCount, held, alignment, alignedBlock: GUESS(low)
 // g_memoryManager369a810, g_memoryManagerState369ac98: GUESS(low)
 #pragma once
 

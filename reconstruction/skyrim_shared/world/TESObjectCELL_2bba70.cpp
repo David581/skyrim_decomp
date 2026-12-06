@@ -1,4 +1,4 @@
-// Source exposure: mixed (the pinned image listing; community declarations; project form and cell units).
+// Source exposure: mixed (the pinned image listing; community declarations; CrashLogger PDB names; project form and cell units).
 // Code origin: original reconstruction from the pinned image listing; names and layouts as labelled in the header.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // 0x2bba70 TESObjectCELL::GetFormDetailedString

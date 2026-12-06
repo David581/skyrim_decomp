@@ -34,6 +34,8 @@ inline PathHeap8ed500* GetPathHeap()
 
 struct NiPoint3
 {
+    // A user-written copy constructor, as the merged NiPoint3 stand-ins declare it
+    // (for example reconstruction/gamebryo/nimain/BSOcclusionBox_fe5e90.h).
     NiPoint3(const NiPoint3& a_from) :
         x(a_from.x), y(a_from.y), z(a_from.z) {}
 

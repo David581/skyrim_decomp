@@ -1,12 +1,13 @@
 // Source exposure: mixed (binary-analysis of the pinned image listing, CrashLogger PDB names, community headers).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// Adapted bodies: none known. The origin check reports NiPointer::~NiPointer as similar to the sibling bodies cited below (CC0-1.0); ours is written from the pinned image listing.
-// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/bssystem/archive.cpp:2513
-// Sibling source: momusdigital/fnv_decomp@2b07cb3e src/bsmenu/debugtext_ob1_variant.cpp:1535
+// Adapted bodies: none
+// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/bssystem/archive.cpp:2513; NiPointer::~NiPointer resembles it (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
+// Sibling source: momusdigital/fnv_decomp@2b07cb3e src/bsmenu/debugtext_ob1_variant.cpp:1535; NiPointer::~NiPointer resembles it (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
+// Resembles CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/N/NiRefObject.cpp:22 (NiRefObject::IncRefCount), src/RE/N/NiRefObject.cpp:28 (NiRefObject::DecRefCount), include/RE/N/NiSmartPointer.h:17 (NiPointer::NiPointer), include/RE/N/NiSmartPointer.h:75 (NiPointer::~NiPointer) (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 // TES, TES::ResetOcclusionVisibility, BSCullingProcess, BSCullingProcess::portalGraphEntry, BSPortalGraphEntry, BSPortalGraphEntry::ClearRoomAccumList, BSPortalGraph, BSPortalGraph::occlusionShapes, BSPortalGraph::rooms, BSMultiBoundRoom, BSMultiBoundRoom::occluderList, BSOcclusionShape, BSOcclusionShape::visibilityState, ShadowSceneNode, ShadowSceneNode::portalGraph, NiTListItem, NiPointer, NiRefObject: CRASHLOGGER_PDB(59818@2026.10.24)
 // NiRefObject::DeleteThis, NiPointer::_ptr, NiTListItem::element: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// g_shadowSceneNode20d68b0, NiTListItem::following, NiTListItem::preceding, OcclusionList, OcclusionList::first, TakeAndAdvance, ClearVisibility, RoomArray, RoomArray::items, RoomArray::count, RoomArray::capacity, BSPortalGraph::RoomPointers, NiRefObject::AddReference, NiRefObject::DropReference, Slot02..Slot2F, refCount, gap..: GUESS(low)
+// g_shadowSceneNode20d68b0, NiTListItem::following, NiTListItem::preceding, OcclusionList, OcclusionList::first, TakeAndAdvance, ClearVisibility, RoomArray, RoomArray::items, RoomArray::count, RoomArray::capacity, BSPortalGraph::RoomPointers, NiRefObject::AddReference, NiRefObject::DropReference, Slot02..Slot2F, refCount, unk..: GUESS(low)
 #pragma once
 
 #include <cstddef>
@@ -66,7 +67,7 @@ public:
 class BSOcclusionShape
 {
 public:
-    void* gap00[0x8];
+    void* unk00[0x8];
     // 40
     std::uint32_t visibilityState;
 };
@@ -85,7 +86,7 @@ struct OcclusionList
 {
     NiTListItem<T>* first;
     NiTListItem<T>* last;
-    void* gap10;
+    void* unk10;
 };
 
 // Hands back the element at the position and moves the position on.
@@ -159,7 +160,7 @@ public:
     virtual void Slot2E();
     virtual void Slot2F();
 
-    std::uint8_t gap10[0x150 - 0x10];
+    std::uint8_t unk10[0x150 - 0x10];
     // 150
     OcclusionList<BSOcclusionShape*> occluderList;
 };
@@ -170,9 +171,9 @@ struct RoomArray
 {
     T* items;
     std::uint32_t capacity;
-    std::uint32_t gap0C;
+    std::uint32_t unk0C;
     std::uint32_t count;
-    std::uint32_t gap14;
+    std::uint32_t unk14;
 };
 
 class BSPortalGraph
@@ -180,10 +181,10 @@ class BSPortalGraph
 public:
     using RoomPointers = RoomArray<NiPointer<BSMultiBoundRoom>>;
 
-    void* gap00[0x2];
+    void* unk00[0x2];
     // 10
     OcclusionList<BSOcclusionShape*> occlusionShapes;
-    std::uint8_t gap28[0x18];
+    std::uint8_t unk28[0x18];
     // 40
     RoomPointers rooms;
 };
@@ -192,7 +193,7 @@ static_assert(offsetof(BSPortalGraph, rooms) == 0x40, "rooms sit at 40");
 class ShadowSceneNode
 {
 public:
-    std::uint8_t gap00[0x228];
+    std::uint8_t unk00[0x228];
     // 228
     BSPortalGraph* portalGraph;
 };
@@ -209,7 +210,7 @@ public:
 class BSCullingProcess
 {
 public:
-    std::uint8_t gap00[0x30190];
+    std::uint8_t unk00[0x30190];
     // 30190
     BSPortalGraphEntry* portalGraphEntry;
 };
