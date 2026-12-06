@@ -37,9 +37,9 @@ public:
 
     BSSimpleList<REF_ACTIVATE_DATA*> parents;  // 10
     std::uint8_t activateFlags;                // 20
-    std::uint8_t pad21;                        // 21
-    std::uint16_t pad22;                       // 22
-    std::uint32_t pad24;                       // 24
+    std::uint8_t unk21;                        // 21
+    std::uint16_t unk22;                       // 22
+    std::uint32_t unk24;                       // 24
 };
 static_assert(sizeof(ExtraActivateRef) == 0x28, "ExtraActivateRef size");
 static_assert(offsetof(ExtraActivateRef, parents) == 0x10, "ExtraActivateRef::parents position");

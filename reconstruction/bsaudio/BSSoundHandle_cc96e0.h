@@ -1,4 +1,4 @@
-// Source exposure: binary-analysis
+// Source exposure: mixed (CrashLogger PDB names; the pinned image listing).
 // Code origin: original; pinned-image observations, inferred ownership
 // Adapted bodies: none
 // BSSoundHandle::IsPlaying: CRASHLOGGER_PDB(59818@2026.10.24)

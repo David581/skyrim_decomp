@@ -1,7 +1,7 @@
-// Source exposure: binary-analysis (pinned image listing).
+// Source exposure: mixed (CrashLogger PDB names; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names and prototypes as labelled below
 // SPDX-License-Identifier: CC0-1.0
-// ExtraAttachedArrows3D: GUESS(low); the owner class is taken from the CrashLogger name, this function stores no vtable
+// ExtraAttachedArrows3D: CRASHLOGGER_PDB(59818@2026.10.24); the owner class is taken from the PDB name of this address, this function stores no vtable
 // ExtraAttachedArrows3D::Add, ExtraAttachedArrows3D::Function18a010: CRASHLOGGER_PDB(59818@2026.10.24); size only
 // ArrowSlot, ArrowSlot::Function18a750, ArrowModel, ArrowProjectile, entries, count, head, tail: GUESS(low)
 // unk00, unk08, unk18, unk24: GUESS(low)

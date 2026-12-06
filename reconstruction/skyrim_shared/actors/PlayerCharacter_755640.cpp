@@ -1,4 +1,4 @@
-// Source exposure: mixed (community declarations; the pinned image listing).
+// Source exposure: mixed (CrashLogger PDB names; the pinned image listing).
 // SPDX-License-Identifier: CC0-1.0
 // Code origin: original reconstruction from the pinned image listing
 // 0x755640 PlayerCharacter::Function755640

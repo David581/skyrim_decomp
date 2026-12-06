@@ -1,4 +1,4 @@
-// Source exposure: mixed (the pinned image listing; CommonLibSSE-NG declarations).
+// Source exposure: mixed (community declarations; CrashLogger PDB names; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // PeakValueModifierEffect, ValueModifierEffect, ActiveEffect: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT) EXE_RTTI

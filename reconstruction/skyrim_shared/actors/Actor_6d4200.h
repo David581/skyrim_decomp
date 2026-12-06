@@ -1,10 +1,10 @@
-// Source exposure: mixed (community headers; the pinned image listing).
+// Source exposure: mixed (CrashLogger PDB names; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Actor: EXE_RTTI
-// Actor::AddShout: CRASHLOGGER_PDB(59818@2026.10.24) STANDIN; the PDB records no parameter and this body reads like a post-add refresh
+// Actor::Function6d4200: GUESS(low); placeholder name
 // FormBase6d4200, FormBase6d4200::AddChange, Actor::baseForm, SpellList6d4200, SpellList6d4200::Function1f18e0, LinkedObject6d4200, LinkedObject6d4200::Function561c00, Actor::linked160, Slot01 to Slot09: GUESS(low)
-// The PDB gives AddShout a void prototype, but the listing returns the first call's result, so it is declared bool here; the name is kept as the PDB gives it and is not evidence of the role.
+// AddShout: CRASHLOGGER_PDB(59818@2026.10.24); the PDB's name for this address, not used because the PDB gives it no parameter and no result, while this body returns the first call's result and looks like a refresh after an add, a guess
 #pragma once
 
 #include <cstdint>
@@ -49,12 +49,12 @@ class Actor
 {
 public:
     // Marks the base form changed when its spell list accepts, then refreshes the linked object.
-    bool AddShout();  // compared: 0x6d4200
+    bool Function6d4200();  // compared: 0x6d4200
 
-    std::uint8_t pad00[0x40];
+    std::uint8_t unk00[0x40];
     // 0x40
     FormBase6d4200* baseForm;
-    std::uint8_t pad48[0x118];
+    std::uint8_t unk48[0x118];
     // 0x160
     LinkedObject6d4200* linked160;
 };

@@ -1,4 +1,4 @@
-// Source exposure: binary-analysis (the pinned image listing; community declarations).
+// Source exposure: mixed (community declarations; CrashLogger PDB names; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // FixedStrings, GetSingleton, quiver, BSFixedString, NiAVObject, AIProcess::middleHigh, unk148: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); stand-ins with only the members this function uses
@@ -36,7 +36,7 @@ static_assert(offsetof(FixedStrings, quiver) == 0xF0, "FixedStrings member posit
 struct NodeHolder
 {
     std::uint32_t refCount;
-    std::uint32_t pad04;
+    std::uint32_t unk04;
     NiAVObject* node;
 };
 

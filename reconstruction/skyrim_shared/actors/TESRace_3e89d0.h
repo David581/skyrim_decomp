@@ -1,4 +1,4 @@
-// Source exposure: binary-analysis
+// Source exposure: mixed (CrashLogger PDB names; the pinned image listing).
 // Code origin: original; pinned-image observations, inferred ownership
 // Adapted bodies: none
 // TESRace::Function3e89d0: CRASHLOGGER_PDB(59818@2026.10.24)

@@ -1,4 +1,4 @@
-// Source exposure: binary-analysis (pinned image listing).
+// Source exposure: mixed (CrashLogger PDB names; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names and prototypes as labelled in the header
 // SPDX-License-Identifier: CC0-1.0
 // 0x18a010 ExtraAttachedArrows3D::Function18a010

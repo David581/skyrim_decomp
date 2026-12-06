@@ -1,4 +1,4 @@
-// Source exposure: mixed (CrashLogger layouts; the pinned image listing)
+// Source exposure: mixed (community declarations; CrashLogger PDB names and layout; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // BSInputDevice, BSIInputDevice: EXE_RTTI

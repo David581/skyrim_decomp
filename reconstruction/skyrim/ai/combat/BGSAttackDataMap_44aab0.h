@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // BGSAttackDataMap::attackDataMap, BGSAttackDataMap, BGSAttackData, BSFixedString, NiRefObject, NiPointer, DeleteThis, DecRefCount: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT) STANDIN
 // BGSAttackDataMap: EXE_RTTI
-// Function44aab0, Function44b0a0, AttackDataTable44aab0, refCount, pad0C, a_name: GUESS(low)
+// Function44aab0, Function44b0a0, AttackDataTable44aab0, refCount, unk0C, a_name: GUESS(low)
 #pragma once
 #include <cstddef>
 #include <cstdint>
@@ -26,7 +26,7 @@ public:
     // 08
     long          refCount;
     // 0C
-    std::uint32_t pad0C;
+    std::uint32_t unk0C;
 };
 
 template <class T>

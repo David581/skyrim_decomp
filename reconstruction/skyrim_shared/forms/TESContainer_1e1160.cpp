@@ -13,7 +13,7 @@ TESContainer::TESContainer()
 {
     ownedEntries = nullptr;
     entryCount = 0;
-    pad14 = 0;
+    unk14 = 0;
 }
 
 // Defined here so the deleting destructor is emitted beside the vftable.

@@ -1,4 +1,4 @@
-// Source exposure: mixed (community headers; the pinned image listing).
+// Source exposure: mixed (community declarations; CrashLogger PDB names; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // DualValueModifierEffect, ValueModifierEffect, ActiveEffect: EXE_RTTI
@@ -46,6 +46,6 @@ public:
 
     // 0x98
     float secondaryAVWeight;
-    std::uint32_t pad9C;
+    std::uint32_t unk9C;
 };
 static_assert(offsetof(DualValueModifierEffect, secondaryAVWeight) == 0x98, "secondaryAVWeight offset");

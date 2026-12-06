@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Cookbook: 0x154940 16
 // 0x154940 ScrollItem::Function154940
-// Adapted bodies: none in this file; the header's TestBit follows the sibling named there
+// Adapted bodies: none; the header's TestBit is the cookbook flag-test helper (see the header)
 #include "ScrollItem_154940.h"
 
 void ScrollItem::Function154940()

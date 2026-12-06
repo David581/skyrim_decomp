@@ -34,6 +34,6 @@ struct Array76b060
 
     void*           data;      // 00
     std::uint32_t   capacity;  // 08
-    std::uint32_t   pad0C;     // 0C
+    std::uint32_t   unk0C;     // 0C
     ArrayBase76b060 base;      // 10
 };

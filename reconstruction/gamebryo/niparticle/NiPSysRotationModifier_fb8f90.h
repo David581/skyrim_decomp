@@ -4,7 +4,7 @@
 // NiPSysRotationModifier, NiPSysModifier: EXE_RTTI
 // NiPSysRotationModifier::NiPSysRotationModifier: CRASHLOGGER_PDB(59818@2026.10.24)
 // NiRefObject, ~NiRefObject, DeleteThis, _refCount: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// NiPoint3Stand, kAxisDefaultfb8f90, pad0C, pad10, speed, speedVariation, angle, angleVariation, axis, flagA, flagB: GUESS(low); the global holds the axis the constructor copies
+// NiPoint3Stand, kAxisDefaultfb8f90, unk0C, unk10, speed, speedVariation, angle, angleVariation, axis, flagA, flagB: GUESS(low); the global holds the axis the constructor copies
 #pragma once
 
 #include <cstdint>
@@ -25,7 +25,7 @@ public:
     virtual void DeleteThis();
 
     std::uint32_t _refCount;
-    std::uint32_t pad0C;
+    std::uint32_t unk0C;
 };
 
 class NiPSysModifier : public NiRefObject
@@ -33,7 +33,7 @@ class NiPSysModifier : public NiRefObject
 public:
     NiPSysModifier();
 
-    std::uint8_t pad10[0x20];
+    std::uint8_t unk10[0x20];
 };
 
 class NiPSysRotationModifier : public NiPSysModifier
@@ -48,6 +48,6 @@ public:
     NiPoint3Stand axis;
     bool          flagA;
     bool          flagB;
-    std::uint16_t pad4E;
+    std::uint16_t unk4E;
 };
 static_assert(sizeof(NiPSysRotationModifier) == 0x50, "rotation modifier size");

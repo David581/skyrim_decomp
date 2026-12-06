@@ -24,7 +24,7 @@ public:
     void Function6741b0(const Actor* other);  // compared: 0x6741b0
     void Function6740b0(float amount);
 
-    std::uint8_t pad00[0x54];
+    std::uint8_t unk00[0x54];
     // 0x54
     Vec3f6741b0 worldPos;
 };

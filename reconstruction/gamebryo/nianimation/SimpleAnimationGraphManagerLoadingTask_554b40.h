@@ -1,4 +1,4 @@
-// Source exposure: binary-analysis
+// Source exposure: mixed (CrashLogger PDB names; the pinned image listing).
 // Code origin: original; pinned-image observations, inferred ownership
 // Adapted bodies: none
 // SimpleAnimationGraphManagerLoadingTask: EXE_RTTI

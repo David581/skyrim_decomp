@@ -1,8 +1,8 @@
 // Source exposure: mixed (community headers; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// Adapted bodies: TestBit (momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_004e0000_o2.cpp:49422, CC0-1.0).
-// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_004e0000_o2.cpp:49422 (bit-test helper).
+// Adapted bodies: none; TestBit is the flag-test helper of docs/matching-cookbook.md (rule 16), written from the cookbook.
+// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_004e0000_o2.cpp:49422 (TestBit resembles it; found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 // ScrollItem, SpellItem, TESModelTextureSwap, BGSDestructibleObjectForm, BGSPickupPutdownSounds: EXE_RTTI
 // formFlags: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // ScrollItem::Function154940, SpellItem::Function155260, TESModelTextureSwap::Function1ed110, BGSDestructibleObjectForm::Function1d2dc0, BGSPickupPutdownSounds::Function1db770, TestBit, modelSwap, destructible, pickupSounds, unk00, unk08, unk14: GUESS(low); the components are members here although the image makes them bases

@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: CC0-1.0
 // BSIsActiveModifier: EXE_RTTI
 // BSIsActiveModifier::BSIsActiveModifier: CRASHLOGGER_PDB(59818@2026.10.24)
-// Functionbb85d0, gAllocatorTlsIndex, TlsGetValue, ThreadAllocatorData, ThreadHeap, Allocate, sizeTag, operator new, unk00, unk10, heap: GUESS(low)
+// Functionbb85d0, gAllocatorTlsIndex, TlsGetValue, ThreadAllocatorData, ThreadHeap, Allocate, sizeTag, AllocatedBlockbb85d0, operator new, unk00, unk10, heap: GUESS(low)
 #pragma once
 
 #include <cstddef>
@@ -26,6 +26,14 @@ struct ThreadAllocatorData
     ThreadHeap*  heap;  // 58
 };
 
+// The start of a freshly allocated block, as operator new sees it: the size is recorded at 0x08.
+struct AllocatedBlockbb85d0
+{
+    std::uint8_t  unk00[0x8];
+    std::uint16_t sizeTag;  // 08
+};
+static_assert(offsetof(AllocatedBlockbb85d0, sizeTag) == 0x8, "sizeTag position");
+
 class BSIsActiveModifier
 {
 public:
@@ -36,7 +44,7 @@ public:
     {
         auto* data = static_cast<ThreadAllocatorData*>(TlsGetValue(gAllocatorTlsIndex));
         void* block = data->heap->Allocate(a_size);
-        *reinterpret_cast<std::uint16_t*>(static_cast<std::uint8_t*>(block) + 8) = static_cast<std::uint16_t>(a_size);
+        static_cast<AllocatedBlockbb85d0*>(block)->sizeTag = static_cast<std::uint16_t>(a_size);
         return block;
     }
 

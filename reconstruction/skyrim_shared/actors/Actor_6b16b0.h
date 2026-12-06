@@ -1,4 +1,4 @@
-// Source exposure: mixed (community headers; the pinned image listing).
+// Source exposure: mixed (community declarations; CrashLogger PDB names; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Actor: EXE_RTTI
@@ -30,7 +30,7 @@ public:
     // The PDB records no parameter; the NG declaration takes the feedback pair by reference.
     bool UpdateFeedbackGraphSpeedAndDirection(const MotionFeedback6b16b0& feedback);  // compared: 0x6b16b0
 
-    std::uint8_t pad00[0xF8];
+    std::uint8_t unk00[0xF8];
     // 0xf8
     AIProcess* currentProcess;
 };

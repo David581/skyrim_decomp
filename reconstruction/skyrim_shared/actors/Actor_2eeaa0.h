@@ -241,7 +241,7 @@ public:
     // Applies the NPC base's biped setup when a biped exists, else defers to the base form's slot 0x44.
     bool Function2eeaa0();  // compared: 0x2eeaa0
 
-    std::uint8_t pad08[0x38];
+    std::uint8_t unk08[0x38];
     // 0x40
     FormBase2eeaa0* baseForm;
 };

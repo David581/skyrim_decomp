@@ -20,10 +20,11 @@ public:
     }
     virtual void DeleteThis();  // 01
 
+    // volatile: updated with interlocked operations in this unit's destructor, which take a volatile long*
     static volatile long ms_totalObjects;
 
     std::uint32_t _refCount{ 0 };  // 08
-    std::uint32_t _pad0C;          // 0C
+    std::uint32_t unk0C;          // 0C
 };
 
 void EntryCleanup(void* a_entry);

@@ -35,7 +35,7 @@ public:
 
     void Function67f7b0(std::uint32_t first, std::uint32_t second);
 
-    std::uint8_t pad00[0xF8];
+    std::uint8_t unk00[0xF8];
     // 0xf8
     ProcessSlice9ffdd0* processPtr;
 };

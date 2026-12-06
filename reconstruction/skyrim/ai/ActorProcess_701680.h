@@ -17,7 +17,7 @@ struct HighProcessData
 {
     std::uint8_t  gap00[0xE0];
     std::uint32_t reanimateHandle;  // E0
-    std::uint32_t padE4;
+    std::uint32_t unkE4;
     void*         reanimateData;    // E8
 };
 static_assert(offsetof(HighProcessData, reanimateData) == 0xE8, "reanimateData offset");

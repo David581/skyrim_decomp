@@ -2,9 +2,9 @@
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // BSFaceGenModel, NiRefObject: EXE_RTTI
-// BSFaceGenModel::modelMeshData, BSFaceGenModel::unk18, BSFaceGenModel::pad1C: CRASHLOGGER_PDB(59818@2026.10.24)
+// BSFaceGenModel::modelMeshData, BSFaceGenModel::unk18: CRASHLOGGER_PDB(59818@2026.10.24)
 // NiRefObject::~NiRefObject, NiRefObject::DeleteThis: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// ms_totalObjects, ReleaseFaceMesh434fc0, FaceMeshHandle434fc0, FaceMeshData434fc0, data, pad0C, a_rhs, count: GUESS(low)
+// ms_totalObjects, ReleaseFaceMesh434fc0, FaceMeshHandle434fc0, FaceMeshData434fc0, data, unk0C, unk1C, a_rhs, count: GUESS(low)
 // Adapted bodies: none known. The release helper has the shape of NiRefObject::DecRefCount in CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/N/NiRefObject.cpp:28 (decrement, then release at zero; MIT), which was not opened; it was written from the pinned image listing.
 #pragma once
 #include <cstddef>
@@ -26,7 +26,7 @@ public:
     // 08
     long          refCount;
     // 0C
-    std::uint32_t pad0C;
+    std::uint32_t unk0C;
 };
 
 class FaceMeshData434fc0;
@@ -65,6 +65,6 @@ public:
     // 18
     std::uint32_t        unk18;
     // 1C
-    std::uint32_t        pad1C;
+    std::uint32_t        unk1C;
 };
 static_assert(0x20 == sizeof(BSFaceGenModel), "BSFaceGenModel size");

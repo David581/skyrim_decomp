@@ -3,7 +3,7 @@
 // Code origin: original reconstruction from the pinned image listing, with one adapted community accessor; names as labelled below
 // Adapted bodies: BSTSmallArrayHeapAllocator::Storage, adapted from the inline accessor CharmedBaryon/CommonLibSSE-NG@b93280e include/RE/B/BSTArray.h:190 (MIT); the inline storage test is checked against the pinned image listing.
 // BSTArrayBase, BSTSmallArrayHeapAllocator, BSTArray, size, capacity, local, heap: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// SmallArrayHolder7a4ce0, Function7a4ce0, SmallArray7a4ce0, Deallocate, Storage, unk00, unkIsLocal, array, pad04: GUESS(low)
+// SmallArrayHolder7a4ce0, Function7a4ce0, SmallArray7a4ce0, Deallocate, Storage, unk00, unkIsLocal, array, unk04: GUESS(low)
 #pragma once
 
 #include <cstddef>
@@ -27,7 +27,7 @@ struct BSTSmallArrayHeapAllocator
     }
 
     std::int32_t capacity;  // 00
-    std::uint32_t pad04;    // 04
+    std::uint32_t unk04;    // 04
     union
     {
         void*        heap;

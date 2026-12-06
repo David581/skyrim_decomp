@@ -1,10 +1,10 @@
-// Source exposure: mixed (community headers; the pinned image listing).
+// Source exposure: mixed (community declarations; CrashLogger PDB names; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // BGSColorForm, TESForm, TESFullName, BaseFormComponent: EXE_RTTI
 // BGSColorForm::dtor_deleting: CRASHLOGGER_PDB(59818@2026.10.24)
 // TESFullName::fullName, BGSColorForm::color: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// TESForm::unk08, TESForm::unk10, TESForm::unk18, NameString31b770, NameString31b770::entry, BGSColorForm::pad34: GUESS(low)
+// TESForm::unk08, TESForm::unk10, TESForm::unk18, NameString31b770, NameString31b770::entry, BGSColorForm::unk34: GUESS(low)
 #pragma once
 
 #include <cstddef>
@@ -49,6 +49,6 @@ public:
     BGSColorForm();
 
     std::uint32_t color;
-    std::uint32_t pad34;
+    std::uint32_t unk34;
 };
 static_assert(sizeof(BGSColorForm) == 0x38, "BGSColorForm size");

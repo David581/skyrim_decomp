@@ -4,7 +4,7 @@
 // Explosion: EXE_RTTI
 // NiRefObject, NiPointer, BSLight, ShadowSceneNode, DeleteThis, DecRefCount: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // ShadowSceneNode::AddLight: CRASHLOGGER_PDB(59818@2026.10.24); the call here drops the attachedLight, the PDB name is kept as recorded
-// Function7e8670, attachedLight, unk00, g_shadowScene20d68b0, refCount, pad0C: GUESS(low)
+// Function7e8670, attachedLight, unk00, g_shadowScene20d68b0, refCount, unk0C: GUESS(low)
 // 0x7e8670 Explosion::Function7e8670
 // Adapted bodies: NiRefObject::DecRefCount (decrement, then DeleteThis at zero) has the shape of CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/N/NiRefObject.cpp:28; that file was not opened.
 // NiPointer::operator= resembles the sibling body cited below (CC0-1.0), which was not opened; it was written from the pinned image listing.

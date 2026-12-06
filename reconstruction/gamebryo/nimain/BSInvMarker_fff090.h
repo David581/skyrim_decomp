@@ -3,8 +3,8 @@
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // BSInvMarker, NiExtraData: EXE_RTTI
 // NiRefObject, NiObject, BSFixedString, NiExtraData::name, SetName, _refCount, _data, ~NiRefObject, DeleteThis, ~NiObject, ~NiExtraData: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// zoom, rotationX, rotationY, rotationZ, pad22: CRASHLOGGER_PDB(59818@2026.10.24)
-// gInvMarkerName, pad0C: GUESS(low)
+// zoom, rotationX, rotationY, rotationZ: CRASHLOGGER_PDB(59818@2026.10.24)
+// gInvMarkerName, unk0C, unk22: GUESS(low)
 #pragma once
 
 #include <cstdint>
@@ -16,7 +16,7 @@ public:
     virtual void DeleteThis();  // 01
 
     std::uint32_t _refCount;  // 08
-    std::uint32_t pad0C;      // 0C
+    std::uint32_t unk0C;      // 0C
 };
 
 class NiObject : public NiRefObject
@@ -61,6 +61,6 @@ public:
     // at 20
     std::uint16_t rotationZ;
     // at 22
-    std::uint8_t pad22[0x6];
+    std::uint8_t unk22[0x6];
 };
 static_assert(0x28 == sizeof(BSInvMarker), "the marker occupies 0x28 bytes");

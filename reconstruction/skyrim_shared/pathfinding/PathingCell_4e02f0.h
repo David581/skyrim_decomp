@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: CC0-1.0
 // PathingCell, BSPathingCell: EXE_RTTI
 // PathingCell::GetExteriorCell, PathingCell::worldSpaceID, PathingCell::cellID: CRASHLOGGER_PDB(59818@2026.10.24)
-// TESForm, TESWorldSpace, TESObjectCELL, Pathing, Pathing::LookupForm, TESWorldSpace::Function4e08c0, gPathing4e02f0, kWorldSpaceFormType, BSPathingCell::refCount, BSPathingCell::pad0C: GUESS(low)
+// TESForm, TESWorldSpace, TESObjectCELL, Pathing, Pathing::LookupForm, TESWorldSpace::Function4e08c0, gPathing4e02f0, kWorldSpaceFormType, BSPathingCell::refCount, BSPathingCell::unk0C: GUESS(low)
 #pragma once
 
 #include <cstdint>
@@ -39,7 +39,7 @@ public:
     virtual ~BSPathingCell();
 
     std::uint32_t refCount;  // 08
-    std::uint32_t pad0C;     // 0C
+    std::uint32_t unk0C;     // 0C
 };
 
 class PathingCell : public BSPathingCell

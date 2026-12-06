@@ -2,7 +2,7 @@
 // Code origin: original reconstruction from the pinned image listing.
 // SPDX-License-Identifier: CC0-1.0
 // BSTArrayAllocatorFunctor, BSScrapArrayAllocator: EXE_RTTI
-// Array76b010, ArrayBase76b010, pad14, Function76b010, Function0ce0ab0, owner, unk00, count, a_newCapacity, a_functor: GUESS(low)
+// Array76b010, ArrayBase76b010, unk14, Function76b010, Function0ce0ab0, owner, unk00, count, a_newCapacity, a_functor: GUESS(low)
 #pragma once
 
 #include <cstdint>
@@ -35,6 +35,6 @@ struct Array76b010
     std::uint64_t   unk00;     // 00
     void*           data;      // 08
     std::uint32_t   capacity;  // 10
-    std::uint32_t   pad14;     // 14
+    std::uint32_t   unk14;     // 14
     ArrayBase76b010 base;      // 18
 };

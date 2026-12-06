@@ -19,7 +19,7 @@ struct SmallPointerArray
     }
 
     std::int32_t  capacity;  // 00
-    std::uint32_t pad04;     // 04
+    std::uint32_t unk04;     // 04
     union
     {
         T*  heap;

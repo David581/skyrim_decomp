@@ -10,11 +10,11 @@
 // Raises a global counter around the call and keeps the counter from staying negative.
 void TESRegionDataWeather::Function253bc0()
 {
-    // Atomic increment of the shared counter, as the image does with a locked instruction.
+    // Raised atomically; a guess is that the counter is shared between threads.
     _InterlockedIncrement(&g_activeScopeCount);
     g_activeScopeCount = g_activeScopeCount < 0 ? 0 : g_activeScopeCount;
     weatherEntries.Function30a5d0();
-    // Atomic decrement of the shared counter, as the image does with a locked instruction.
+    // Lowered atomically as well.
     _InterlockedDecrement(&g_activeScopeCount);
     g_activeScopeCount = g_activeScopeCount < 0 ? 0 : g_activeScopeCount;
 }

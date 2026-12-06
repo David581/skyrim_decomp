@@ -1,10 +1,10 @@
-// Source exposure: mixed (the pinned image listing; names from CrashLogger output and RTTI).
+// Source exposure: mixed (community declarations; CrashLogger PDB names; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // ExtraTextDisplayData, BSExtraData: EXE_RTTI
 // ExtraTextDisplayData::displayName, ExtraTextDisplayData::displayNameText, ExtraTextDisplayData::ownerQuest, ExtraTextDisplayData::ownerInstance, ExtraTextDisplayData::temperFactor, ExtraTextDisplayData::customNameLength, BSFixedString, BGSMessage, TESQuest: CRASHLOGGER_PDB(59818@2026.10.24)
-// kCustomName, ExtraTextDisplayData::pad32, ExtraTextDisplayData::pad34: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// ExtraTextDisplayData::Function189870, BSFixedString::Function1eb1430, BSExtraData::nextExtra: GUESS(low)
+// kCustomName: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// ExtraTextDisplayData::Function189870, ExtraTextDisplayData::unk32, ExtraTextDisplayData::unk34, BSFixedString::Function1eb1430, BSExtraData::nextExtra: GUESS(low)
 #pragma once
 
 #include <cstddef>
@@ -49,7 +49,7 @@ public:
     float temperFactor;
     // 0x30
     std::uint16_t customNameLength;
-    std::uint16_t pad32;
-    std::uint32_t pad34;
+    std::uint16_t unk32;
+    std::uint32_t unk34;
 };
 static_assert(sizeof(ExtraTextDisplayData) == 0x38, "text display record size");

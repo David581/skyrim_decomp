@@ -33,7 +33,7 @@ public:
 
     TESPackage00790* Function67f680();
 
-    std::uint8_t pad00[0x70];
+    std::uint8_t unk00[0x70];
     // 0x70
     ExtraList00790 extraData70;
 };

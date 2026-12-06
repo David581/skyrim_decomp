@@ -4,7 +4,7 @@
 // Explosion: EXE_RTTI
 // NiRefObject, NiPointer, BSLight, ShadowSceneNode, DeleteThis, DecRefCount: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // ShadowSceneNode::AddLight: CRASHLOGGER_PDB(59818@2026.10.24); the call here drops the attachedLight, the PDB name is kept as recorded
-// Function7e8670, attachedLight, unk00, g_shadowScene20d68b0, refCount, pad0C: GUESS(low)
+// Function7e8670, attachedLight, unk00, g_shadowScene20d68b0, refCount, unk0C: GUESS(low)
 // NiPointer::operator= resembles the sibling body cited below (CC0-1.0), which was not opened; it was written from the pinned image listing.
 // Sibling source: momusdigital/f3_decomp@f5bac1b5 src/bsshader/imagespaceshadermenuunpack.cpp:52
 #pragma once
@@ -28,7 +28,7 @@ public:
     // 08
     long          refCount;
     // 0C
-    std::uint32_t pad0C;
+    std::uint32_t unk0C;
 };
 
 class BSLight : public NiRefObject

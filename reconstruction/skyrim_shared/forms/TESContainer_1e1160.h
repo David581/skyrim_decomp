@@ -30,6 +30,6 @@ public:
     // 0x08
     void* ownedEntries;
     std::uint32_t entryCount;
-    std::uint32_t pad14;
+    std::uint32_t unk14;
 };
 static_assert(sizeof(TESContainer) == 0x18, "TESContainer record size");

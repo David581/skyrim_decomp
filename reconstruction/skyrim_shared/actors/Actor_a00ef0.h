@@ -29,7 +29,7 @@ public:
 
     std::int32_t CalcDetection6a2520(Actor* target, std::uint32_t level);
 
-    std::uint8_t pad00[0xF8];
+    std::uint8_t unk00[0xF8];
     // 0xf8
     AIProcess* processPtr;
 };

@@ -26,7 +26,7 @@ public:
     virtual ~NiRefObject();  // 00
 
     std::uint32_t _refCount;  // 08
-    std::uint32_t pad0C;      // 0C
+    std::uint32_t unk0C;      // 0C
 };
 
 class NiObject : public NiRefObject

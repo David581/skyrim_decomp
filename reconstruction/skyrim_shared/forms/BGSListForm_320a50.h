@@ -1,10 +1,10 @@
-// Source exposure: binary-analysis
+// Source exposure: mixed (community declarations; the pinned image listing).
 // Code origin: original; pinned-image observations, inferred ownership
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Adapted bodies: none
 // BGSListForm: EXE_RTTI
 // TESForm, TESForm::LookupByID: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT) STANDIN
-// Function320a50, FormPtrArray320a50, FormIdArray320a50, Count, At, entries, extraForms, data, capacity, size, a_slot, a_pos, unk00, pad0C, pad14: GUESS(low); provisional names and shapes
+// Function320a50, FormPtrArray320a50, FormIdArray320a50, Count, At, entries, extraForms, data, capacity, size, a_slot, a_pos, unk00, unk0C, unk14: GUESS(low); provisional names and shapes
 #pragma once
 #include <cstdint>
 
@@ -24,11 +24,11 @@ struct FormIdArray320a50
     // 08
     std::uint32_t  capacity;
     // 0C
-    std::uint32_t  pad0C;
+    std::uint32_t  unk0C;
     // 10
     std::uint32_t  size;
     // 14
-    std::uint32_t  pad14;
+    std::uint32_t  unk14;
 };
 
 struct FormPtrArray320a50
@@ -41,11 +41,11 @@ struct FormPtrArray320a50
     // 08
     std::uint32_t capacity;
     // 0C
-    std::uint32_t pad0C;
+    std::uint32_t unk0C;
     // 10
     std::uint32_t size;
     // 14
-    std::uint32_t pad14;
+    std::uint32_t unk14;
 };
 
 class BGSListForm

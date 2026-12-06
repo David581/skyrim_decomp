@@ -1,8 +1,8 @@
-// Source exposure: mixed (community headers; CrashLogger PDB layout; the pinned image listing).
+// Source exposure: mixed (community declarations; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // BSLeafAnimNode, BSFadeNode, NiNode: EXE_RTTI
-// BSLeafAnimNode::CopyMembers, NiNode::CopyMembers: GUESS(low); the PDB calls the first CopyCloneData and the callee CopyChildTransformsAndCollision
+// BSLeafAnimNode::CopyMembers, NiNode::CopyMembers: GUESS(low); placeholder names for the copy step and its callee
 // NiNode::flags, NiCloningProcess: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); flags belongs to NiAVObject in the community layout
 // BSFadeNode::unk128, unk12C, unk154: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); placeholder names at the community's offsets
 // lowNibble, highNibble, unk130, unk158, unk00, unk0F8: GUESS(low); the three BSFadeNode fields are copied here although the owner of this function may be BSFadeNode

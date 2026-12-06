@@ -31,7 +31,7 @@ public:
 
     void*         keywords;     // 08
     std::uint32_t numKeywords;  // 10
-    std::uint32_t pad14;
+    std::uint32_t unk14;
 };
 
 class BGSDefaultObjectManager

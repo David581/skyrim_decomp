@@ -14,7 +14,7 @@ struct KeyframeView43a110
     std::uint8_t  unkPrefix[0x10];  // 00
     float*        values;           // 10
     std::uint32_t count;            // 18
-    std::uint32_t pad1C;            // 1C
+    std::uint32_t unk1C;            // 1C
 };
 
 class BSFaceGenAnimationData

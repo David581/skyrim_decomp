@@ -2,10 +2,10 @@
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // BSMultiIndexTriShape, BSTriShape: EXE_RTTI
-// BSMultiIndexTriShape::altIndexBuffer, altPrimCount, materialProjection, additionalShaderProperty, useAdditionalTriList, materialParams, pad1AC, pad1B9, pad1BA, BSGeometry::type: CRASHLOGGER_PDB(59818@2026.10.24)
+// BSMultiIndexTriShape::altIndexBuffer, altPrimCount, materialProjection, additionalShaderProperty, useAdditionalTriList, materialParams, BSGeometry::type: CRASHLOGGER_PDB(59818@2026.10.24)
 // BSMultiIndexTriShape::BSMultiIndexTriShape, BSTriShape::BSTriShape: CRASHLOGGER_PDB(59818@2026.10.24)
 // NiRefObject, NiPointer, DeleteThis: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT) STANDIN
-// BSGeometryType, kMultiIndexTriShape, IndexBuffer, BSShaderProperty, MaterialColor1575190, ColorValues1575190, unk08, unk151, refCount, r, g, b, a: GUESS(low)
+// BSGeometryType, kMultiIndexTriShape, IndexBuffer, BSShaderProperty, MaterialColor1575190, ColorValues1575190, unk08, unk151, unk1AC, unk1B9, unk1BA, refCount, r, g, b, a: GUESS(low)
 // Adapted bodies: none known. The release helper has the shape of NiRefObject::DecRefCount in CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/N/NiRefObject.cpp:28 (decrement, then release at zero; MIT), which was not opened; it was written from the pinned image listing.
 #pragma once
 #include <cstdint>
@@ -22,7 +22,7 @@ public:
     // 08
     long          refCount;
     // 0C
-    std::uint32_t pad0C;
+    std::uint32_t unk0C;
 };
 
 class BSShaderProperty : public NiRefObject
@@ -109,15 +109,15 @@ public:
     // 16C
     float                materialProjection[0x10];
     // 1AC
-    std::uint32_t        pad1AC;
+    std::uint32_t        unk1AC;
     // 1B0
     NiPointer<BSShaderProperty> additionalShaderProperty;
     // 1B8
     bool                 useAdditionalTriList;
     // 1B9
-    std::uint8_t         pad1B9;
+    std::uint8_t         unk1B9;
     // 1BA
-    std::uint16_t        pad1BA;
+    std::uint16_t        unk1BA;
     // 1BC
     MaterialColor1575190 materialParams;
     // 1CC

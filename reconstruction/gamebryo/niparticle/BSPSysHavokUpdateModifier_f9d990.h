@@ -4,7 +4,7 @@
 // BSPSysHavokUpdateModifier, NiPSysMeshUpdateModifier: EXE_RTTI
 // NiPSysMeshUpdateModifier::LinkObject, NiStream::GetObjectFromLinkID: CRASHLOGGER_PDB(59818@2026.10.24)
 // NiRefObject, DeleteThis, IncRefCount, DecRefCount, _refCount, NiObject, NiPointer, _ptr, NiStream, LinkObject: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// BSPSysHavokUpdateModifier::linkedObject50, NiPSysMeshUpdateModifier::pad10, NiObject::Slot02 to Slot18: GUESS(low)
+// BSPSysHavokUpdateModifier::linkedObject50, NiPSysMeshUpdateModifier::unk10, NiObject::Slot02 to Slot18: GUESS(low)
 // Adapted bodies: NiRefObject::DecRefCount follows CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/N/NiRefObject.cpp:28 (DecRefCount), MIT; that file was not opened for this unit, but the body has the same shape (decrement, then DeleteThis at zero). NiRefObject::IncRefCount resembles the sibling bodies cited below (CC0-1.0), which were not opened.
 // Sibling source: momusdigital/f3_decomp@f5bac1b5 src/bsshader/distantlodshader_decls.h:21
 // Sibling source: momusdigital/fnv_decomp@2b07cb3e src/bsshader/boltshader.cpp:27
@@ -32,8 +32,9 @@ public:
         }
     }
 
+    // volatile: updated with interlocked operations in this unit's IncRefCount and DecRefCount, which take a volatile long*
     volatile std::uint32_t _refCount;
-    std::uint32_t          pad0C;
+    std::uint32_t          unk0C;
 };
 
 class NiStream;
@@ -82,7 +83,7 @@ class NiPSysMeshUpdateModifier : public NiObject
 public:
     void LinkObject(NiStream& stream) override;
 
-    std::uint8_t pad10[0x40];
+    std::uint8_t unk10[0x40];
 };
 
 class BSPSysHavokUpdateModifier : public NiPSysMeshUpdateModifier

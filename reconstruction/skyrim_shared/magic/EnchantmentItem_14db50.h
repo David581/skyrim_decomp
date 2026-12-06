@@ -3,7 +3,7 @@
 // Code origin: original reconstruction from the pinned image listing; class layout from community declarations
 // EnchantmentItem: EXE_RTTI
 // MagicItem, TESBoundObject, TESFullName, BGSKeywordForm, BaseFormComponent: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); only the destructors and sizes this function needs
-// Function151700, padding: GUESS(low); the helper the destructor runs before the base destructor
+// Function151700, unk08, unk58: GUESS(low); the helper the destructor runs before the base destructor
 #pragma once
 
 #include <cstdint>
@@ -21,7 +21,7 @@ public:
     ~TESBoundObject() override;
 
 private:
-    std::uint8_t padding[0x28];
+    std::uint8_t unk08[0x28];
 };
 static_assert(sizeof(TESBoundObject) == 0x30, "bound object prefix size");
 
@@ -31,7 +31,7 @@ public:
     ~TESFullName() override;
 
 private:
-    std::uint8_t padding[0x8];
+    std::uint8_t unk08[0x8];
 };
 
 class BGSKeywordForm : public BaseFormComponent
@@ -40,7 +40,7 @@ public:
     ~BGSKeywordForm() override;
 
 private:
-    std::uint8_t padding[0x10];
+    std::uint8_t unk08[0x10];
 };
 
 class MagicItem :
@@ -54,7 +54,7 @@ public:
     void Function151700();
 
 protected:
-    std::uint8_t padding[0x38];
+    std::uint8_t unk58[0x38];
 };
 
 class EnchantmentItem : public MagicItem

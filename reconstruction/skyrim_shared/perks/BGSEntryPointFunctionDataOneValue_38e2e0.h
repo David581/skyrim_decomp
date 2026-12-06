@@ -32,6 +32,6 @@ public:
     // 08
     std::uint32_t data;
     // 0C
-    std::uint32_t pad0C;
+    std::uint32_t unk0C;
 };
 static_assert(sizeof(BGSEntryPointFunctionDataOneValue) == 0x10, "one value payload size");

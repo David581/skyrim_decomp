@@ -1,4 +1,4 @@
-// Source exposure: mixed (community headers; the pinned image listing).
+// Source exposure: binary-analysis (the pinned image listing).
 // Code origin: original; pinned-image observations, community declarations
 // Adapted bodies: none known. The origin check reports TestBit as similar to the sibling body cited below (CC0-1.0), which was not opened; the helper was written from cookbook rule 16 and the pinned image listing.
 // Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_004e0000_o2.cpp:49422

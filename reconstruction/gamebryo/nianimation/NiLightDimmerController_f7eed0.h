@@ -28,6 +28,7 @@ public:
         }
     }
 
+    // volatile: updated with interlocked operations in this unit's ReleaseRef, which take a volatile long*
     volatile long _refCount;  // 08
 };
 
