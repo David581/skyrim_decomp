@@ -1,8 +1,8 @@
 // Source exposure: mixed (the executable's RTTI; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: CC0-1.0
-// ImageSpaceModifierInstanceRB, PrintInfo: EXE_RTTI
-// FormatBuffer118990, g_printInfoFormat181ee00, unk00, unk14, unk18, unk4C, unk50, unk54, unk58: GUESS(low)
+// ImageSpaceModifierInstanceRB: EXE_RTTI
+// PrintInfo, FormatBuffer118990, g_printInfoFormat181ee00, unk00, unk14, unk18, unk4C, unk50, unk54, unk58: GUESS(low)
 #pragma once
 
 #include <cstddef>
