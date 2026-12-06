@@ -1,6 +1,6 @@
-// Source exposure: mixed (binary-analysis of the pinned image listing, CrashLogger PDB names, sibling decompilation names, merged units of this project).
+// Source exposure: mixed (binary-analysis of the pinned image listing, CrashLogger PDB names, community headers, merged units of this project).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below.
-// SPDX-License-Identifier: CC0-1.0
+// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // 0x637f50 BGSLoadGameBuffer::LoadPackedRotation
 // CI hash: 0x637f50 ?LoadPackedRotation@BGSLoadGameBuffer@@QEAAXAEAUNiMatrix3@@@Z
 // Adapted bodies: none

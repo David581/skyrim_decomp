@@ -1,10 +1,10 @@
-// Source exposure: mixed (binary-analysis of the pinned image listing, CrashLogger PDB names, sibling decompilation names, merged units of this project).
+// Source exposure: mixed (binary-analysis of the pinned image listing, CrashLogger PDB names, community headers, merged units of this project).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below.
 // Adapted bodies: none
-// SPDX-License-Identifier: CC0-1.0
+// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // BGSLoadGameBuffer: EXE_RTTI
 // HalfToFloat, buffer, bufferPosition: CRASHLOGGER_PDB(59818@2026.10.24)
-// NiQuaternion, NiMatrix3: SIBLING(momusdigital/f3_decomp@f5bac1b5, CC0-1.0); the type names the merged unit reconstruction/gamebryo/nimain/NiQuaternion_2fbdf0.h uses for the callee
+// NiQuaternion, NiMatrix3: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // BGSLoadGameBuffer::LoadPackedRotation, NiQuaternion::FillRotation, BGSLoadGameBuffer::ReadHalf, BGSLoadGameBuffer::ReadBytes, destination, byteCount, i, entries, components, rotation, half, raw, gap10, gap18, gap1C, gap20: GUESS(low)
 #pragma once
 
