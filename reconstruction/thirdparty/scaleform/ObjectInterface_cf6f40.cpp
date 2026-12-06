@@ -7,11 +7,9 @@
 
 // Removes elements from the array that holds the data; a negative count means all from the index on,
 // and the count is clamped to what remains. Fails when the index is past the end.
-bool ObjectInterface::RemoveElements(void* a_holder, std::uint32_t a_index, std::int32_t a_removeCount)
+bool ObjectInterface::RemoveElements(ArrayPart6f40* a_holder, std::uint32_t a_index, std::int32_t a_removeCount)
 {
-    char* base = static_cast<char*>(a_holder) - 0x20;
-    void* holder = a_holder == nullptr ? nullptr : base;
-    ArrayObject6f40* owner = static_cast<ArrayObject6f40*>(holder);
+    ArrayObject6f40* owner = static_cast<ArrayObject6f40*>(a_holder);
     std::uint32_t size = owner->count;
     if (a_index >= size) {
         return false;

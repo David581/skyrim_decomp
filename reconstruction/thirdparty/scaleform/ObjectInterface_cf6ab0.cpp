@@ -6,13 +6,11 @@
 #include "ObjectInterface_cf6ab0.h"
 
 // Converts the value, appends it to the array object that holds the data, and always reports success.
-bool ObjectInterface::PushBack(void* a_data, const GFxValue& a_value)
+bool ObjectInterface::PushBack(ArrayPartCf6ab0* a_data, const GFxValue& a_value)
 {
     ASValue converted;
     ConvertValue(movieRoot, &a_value, &converted);
-    char* base = static_cast<char*>(a_data) - 0x20;
-    void* owner = a_data == nullptr ? nullptr : base;
-    ObjectPushBack(owner, &converted);
+    ObjectPushBack(static_cast<ArrayObjectCf6ab0*>(a_data), &converted);
     ReleaseValue(&converted);
     return true;
 }
