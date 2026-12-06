@@ -9,7 +9,7 @@
 #include <cstddef>
 #include <cstdint>
 
-// The count is not atomic; it is volatile so each change is a plain load and store.
+// The count is not atomic.
 class GRefCountNTSImpl
 {
 public:
@@ -18,6 +18,7 @@ public:
 
     std::uint8_t unk00[0x8];
     // 08
+    // volatile: CommonLibSSE-NG (CharmedBaryon/CommonLibSSE-NG@b93280e, MIT, labelled above) declares this count volatile in GRefCountImplCore, the base of GRefCountNTSImpl
     volatile std::int32_t refCount;
 };
 

@@ -2,8 +2,8 @@
 // Code origin: original reconstruction from the pinned image listing.
 // SPDX-License-Identifier: CC0-1.0
 // Actor::SetPlayerIsResistingArrestFromMyFaction: CRASHLOGGER_PDB(59818@2026.10.24)
-// Actor, TESFaction, PlayerCharacter, Unk6eb4f0: EXE_RTTI
-// TESFaction::Function3b4b40, TESFaction::Function3b5520, TESFaction::Function3b5570, Unk6eb4f0::Function6eb4f0, Unk6eb4f0::Function6fdd60, PlayerCharacter::singleton, PlayerCharacter::aiProcess6844b0, PlayerCharacter::head00, Actor::head00: GUESS(low)
+// Actor, TESFaction, PlayerCharacter: EXE_RTTI
+// Unk6eb4f0, TESFaction::Function3b4b40, TESFaction::Function3b5520, TESFaction::Function3b5570, Unk6eb4f0::Function6eb4f0, Unk6eb4f0::Function6fdd60, PlayerCharacter::singleton, PlayerCharacter::aiProcess6844b0, PlayerCharacter::head00, Actor::head00: GUESS(low)
 #pragma once
 
 #include <cstddef>

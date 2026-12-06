@@ -1,8 +1,8 @@
 // Source exposure: binary-analysis (the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names and prototypes as labelled below
-// ActorMagicCaster, ActorMagicCaster::Function5c2b90: CRASHLOGGER_PDB(59818@2026.10.24)
+// ActorMagicCaster, ActorMagicCaster::Function5c2b90: STANDIN GUESS(low); placeholder owner kept from the task's file name, real owner unknown
 // BlockPool5c2b90, gBlockPool5c2b90, gBlockPoolState5c2b90, InitBlockPool5c2b90, PooledBlock5c2b90, Free, block, unk00: GUESS(low)
-// The first word of the receiver is a pointer to a pooled block, not a vtable, so the receiver is probably not an ActorMagicCaster; this unit keeps the task's file name.
+// Guessed: the receiver's first member owns a pooled block and is not a vtable pointer, so the real owner is probably not ActorMagicCaster.
 #pragma once
 
 #include <cstddef>
