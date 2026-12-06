@@ -1,5 +1,5 @@
 // Source exposure: mixed (community declarations; the pinned image listing).
-// Code origin: original; the listing and community declarations only; see Adapted bodies
+// Code origin: original reconstruction from the pinned image listing; names as labelled below
 // Adapted bodies: none
 // NiRefObject::DecRefCount resembles CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/N/NiRefObject.cpp:28 (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 // Sibling source: momusdigital/fnv_decomp@2b07cb3e src/bsmenu/debugtext_ob1_variant.cpp:1535 (NiPointer::~NiPointer resembles it; found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)

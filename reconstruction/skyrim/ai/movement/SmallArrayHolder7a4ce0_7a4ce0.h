@@ -1,7 +1,7 @@
 // Source exposure: mixed (community declarations; the pinned image listing).
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Code origin: original reconstruction from the pinned image listing, with one adapted community accessor; names as labelled below
-// Adapted bodies: BSTSmallArrayHeapAllocator::Storage, adapted from the inline accessor CharmedBaryon/CommonLibSSE-NG@b93280e include/RE/B/BSTArray.h:190 (MIT); the inline storage test is checked against the pinned image listing.
+// Adapted bodies: BSTSmallArrayHeapAllocator::Storage, adapted from the inline accessor CharmedBaryon/CommonLibSSE-NG@b93280e include/RE/B/BSTArray.h:190 (MIT; the body is adapted, the name Storage is our guess and not taken from it); the inline storage test is checked against the pinned image listing.
 // BSTArrayBase, BSTSmallArrayHeapAllocator, BSTArray, size, capacity, local, heap: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // SmallArrayHolder7a4ce0, Function7a4ce0, SmallArray7a4ce0, Deallocate, Storage, unk00, unkIsLocal, array, unk04: GUESS(low)
 #pragma once
