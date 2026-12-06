@@ -4,7 +4,7 @@
 // MovementControllerAI, IMovementControllerRegisterInterface, BSIntrusiveRefCounted: EXE_RTTI
 // ~MovementControllerAI, ~IMovementControllerRegisterInterface: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // arbiters, agents: CRASHLOGGER_PDB(59818@2026.10.24)
-// BSIntrusiveRefCounted::refCount, pad0C, MovementControllerAI::ReleaseAll, ArbiterList, AgentList, ControllerExtra, storage, unk48: GUESS(low)
+// BSIntrusiveRefCounted::refCount, unk04, MovementControllerAI::ReleaseAll, ArbiterList, AgentList, ControllerExtra, storage, unk48: GUESS(low)
 #pragma once
 
 #include <cstdint>
@@ -12,8 +12,8 @@
 class BSIntrusiveRefCounted
 {
 public:
-    volatile std::uint32_t refCount;  // 0
-    std::uint32_t          pad0C;     // 4
+    std::uint32_t refCount;  // 0
+    std::uint32_t unk04;     // 4
 };
 
 class IMovementControllerRegisterInterface

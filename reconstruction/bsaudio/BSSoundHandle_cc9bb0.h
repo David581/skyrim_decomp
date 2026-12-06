@@ -30,4 +30,4 @@ public:
     // 08
     std::uint32_t unk08;
 };
-static_assert(0xC == sizeof(BSSoundHandle), "handle is twelve bytes in the PDB layout");
+static_assert(0xC == sizeof(BSSoundHandle), "handle spans 0xC bytes");

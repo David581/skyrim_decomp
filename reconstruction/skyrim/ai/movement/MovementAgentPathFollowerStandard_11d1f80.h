@@ -12,6 +12,7 @@ class MovementAgent
 public:
     virtual ~MovementAgent();  // 00
 
+    // volatile: changed with _InterlockedIncrement in this unit's IncRef
     volatile std::uint32_t refCount;  // 08
     void*                  state;     // 10
 };

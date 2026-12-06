@@ -56,5 +56,5 @@ public:
     // 174
     std::uint32_t unk174[0x3];
 };
-static_assert(0x180 == sizeof(BSFile), "file object is 0x180 bytes in the PDB layout");
+static_assert(0x180 == sizeof(BSFile), "file object spans 0x180 bytes");
 

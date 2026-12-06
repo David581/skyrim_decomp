@@ -37,7 +37,7 @@ class MovementMessage
 public:
     virtual ~MovementMessage();  // 00
 
-    volatile std::uint32_t refCount;  // 08
+    std::uint32_t refCount;  // 08
     std::uint32_t          unk0C;     // 0C
 };
 

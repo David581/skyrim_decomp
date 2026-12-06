@@ -54,7 +54,7 @@ class MovementAgent
 public:
     virtual ~MovementAgent();  // 00
 
-    volatile std::uint32_t refCount;  // 08
+    std::uint32_t refCount;  // 08
     std::uint32_t          unk0C;     // 0C
     IMovementState*        state;     // 10
 };

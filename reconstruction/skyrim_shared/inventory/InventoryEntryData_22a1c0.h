@@ -2,7 +2,7 @@
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // InventoryEntryData, ExtraDataList, AlchemyItem, TESBoundObject: EXE_RTTI
-// InventoryEntryData::PoisonObject, BSSimpleList, Node, item, _listHead, pad14: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// InventoryEntryData::PoisonObject, BSSimpleList, Node, item, _listHead: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // object, extraLists, countDelta, ExtraDataList::GetPoison: CRASHLOGGER_PDB(59818@2026.10.24)
 // ExtraDataList::ApplyPoison, link, ExtraPoison: GUESS(low)
 #pragma once
@@ -45,7 +45,5 @@ public:
     BSSimpleList<ExtraDataList*>* extraLists;
     // 10
     std::int32_t countDelta;
-    // 14
-    std::uint32_t pad14;
 };
 static_assert(0x18 == sizeof(InventoryEntryData), "entry is an object, its lists and a count");

@@ -30,7 +30,7 @@ extern TES* gTES;
 struct BSIntrusiveRefCounted
 {
     // 00
-    volatile std::uint32_t refCount;
+    std::uint32_t refCount;
 };
 
 class BSNavmesh : public BSIntrusiveRefCounted

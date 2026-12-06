@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // ActorKnowledge, NiRefObject, DetectionState: EXE_RTTI
 // owner, target, factionFightReaction, shouldAttackTargetTimeStamp, detectionState, listeners, flags, detectionQueuedTimeStamp, NiPointer: CRASHLOGGER_PDB(59818@2026.10.24)
-// ActorKnowledge::SetDetectionState, ActorKnowledge::NotifyListeners, NiRefObject::Destroy, AddReference, DropReference, references, pad0C, Assign, pointee, ListenerArray7c4030, items, capacity, pad34, count, pad3C, shouldAttackAt, queuedAt: GUESS(low)
+// ActorKnowledge::SetDetectionState, ActorKnowledge::NotifyListeners, NiRefObject::Destroy, AddReference, DropReference, references, Assign, pointee, ListenerArray7c4030, items, capacity, unk0C, count, unk14, shouldAttackAt, queuedAt: GUESS(low)
 #pragma once
 
 #include <cstdint>
@@ -27,8 +27,8 @@ public:
         }
     }
 
+    // volatile: changed with _InterlockedIncrement and _InterlockedDecrement in AddReference and DropReference above
     volatile std::uint32_t references;  // 08
-    std::uint32_t          pad0C;       // 0C
 };
 
 class DetectionState : public NiRefObject
@@ -60,9 +60,9 @@ struct ListenerArray7c4030
 {
     void**        items;
     std::uint32_t capacity;
-    std::uint32_t pad34;
+    std::uint32_t unk0C;
     std::uint32_t count;
-    std::uint32_t pad3C;
+    std::uint32_t unk14;
 };
 
 class ActorKnowledge : public NiRefObject

@@ -4,7 +4,7 @@
 // UISaveLoadManager: EXE_RTTI
 // GFxValue, GFxValue::ObjectInterface, ObjectRelease: CRASHLOGGER_PDB(59818@2026.10.24)
 // kManagedBit: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// UISaveLoadManager::ResetRequest, unk08, gap48, pendingEntry, pendingTarget, flag60, requestActive, unk62, callback, GFxValue::DropHeldObject, iface, kind, pad0C, object, BitIsSet, kManagedBitIndex, kUndefinedKind, SaveLoadNotifier, ClearStateBits, kResetStateBits98f410, g_saveLoadNotifier3223e60: GUESS(low)
+// UISaveLoadManager::ResetRequest, unk08, gap48, pendingEntry, pendingTarget, flag60, requestActive, unk62, callback, GFxValue::DropHeldObject, iface, kind, object, BitIsSet, kManagedBitIndex, kUndefinedKind, SaveLoadNotifier, ClearStateBits, kResetStateBits98f410, g_saveLoadNotifier3223e60: GUESS(low)
 #pragma once
 
 #include <cstdint>
@@ -40,7 +40,6 @@ public:
     ObjectInterface* iface;
     // 08
     std::uint32_t kind;
-    std::uint32_t pad0C;
     // 10
     void* object;
 };

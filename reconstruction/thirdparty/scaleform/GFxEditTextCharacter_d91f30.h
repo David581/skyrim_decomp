@@ -1,7 +1,7 @@
 // Source exposure: mixed (community headers; CrashLogger PDB names; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing and declarations only; no Scaleform SDK source was used; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// GRefCountImplCore, GRefCountNTSImpl, AddRef, Release, _refCount, _pad0C: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// GRefCountImplCore, GRefCountNTSImpl, AddRef, Release, _refCount: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // GRefCountNTSImpl::Release, Scaleform::GFx::Text::EditorKit: CRASHLOGGER_PDB(59818@2026.10.24)
 // GFxEditTextCharacter, GFxEditTextCharacter::Functiond91f30, document, editorKit, shared, TextDocViewd91f30, SharedTextd91f30, SharedTextd91f30::content, TextContentd91f30, TextContentd91f30::Functione40870: GUESS(low); the image carries no RTTI for these classes
 // unk00, unk10, unk000: GUESS(low)
@@ -15,15 +15,14 @@ public:
     virtual ~GRefCountImplCore();
 
     // 08
+    // volatile: CommonLibSSE-NG (CharmedBaryon/CommonLibSSE-NG@b93280e, MIT, labelled above) declares this count volatile in GRefCountImplCore
     volatile std::uint32_t _refCount;
-    // 0C
-    std::uint32_t _pad0C;
 };
 
 class GRefCountNTSImpl : public GRefCountImplCore
 {
 public:
-    // Single-threaded count: a plain increment.
+    // Not thread-safe: a plain increment, no interlocked operation.
     void AddRef() { ++_refCount; }
     void Release();
 };

@@ -1,9 +1,9 @@
 // Source exposure: mixed (community headers; CrashLogger PDB names; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; the smart-pointer assignment resembles community code as stated in the .cpp; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// GRefCountNTSImpl::AddRef, BSScaleformManager, GFxLoader, BSScaleformRenderer, GFxDrawTextManager, BSScaleformImageLoader, GPtr, loader, renderer, textManager, imageLoader: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// GRefCountImplCore, GRefCountNTSImpl::AddRef, BSScaleformManager, GFxLoader, BSScaleformRenderer, GFxDrawTextManager, BSScaleformImageLoader, GPtr, loader, renderer, textManager, imageLoader: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // GRefCountImplCore, GRefCountNTSImpl, GRefCountNTSImpl::Release: CRASHLOGGER_PDB(59818@2026.10.24)
-// BSScaleformManager::CopyTextManager, GRefCountImplCore::refs, GPtr::object, unk01, unk28: GUESS(low)
+// BSScaleformManager::CopyTextManager, GRefCountImplCore::refs, GPtr::object, unk00, unk28: GUESS(low)
 #pragma once
 
 #include <cstdint>
@@ -13,10 +13,9 @@ class GRefCountImplCore
 public:
     virtual ~GRefCountImplCore();
 
-    // 08: shared count, read and written in memory on every change
+    // 08
+    // volatile: CommonLibSSE-NG (CharmedBaryon/CommonLibSSE-NG@b93280e, MIT, labelled above) declares this count volatile in GRefCountImplCore
     volatile std::int32_t refs;
-    // 0C
-    std::uint32_t pad0C;
 };
 
 class GRefCountNTSImpl : public GRefCountImplCore
@@ -60,8 +59,8 @@ class BSScaleformManager
 public:
     void CopyTextManager(GPtr<GFxDrawTextManager>& target);
 
-    // 00: empty singleton base and padding
-    std::uint8_t unk01[0x8];
+    // 00
+    std::uint8_t unk00[0x8];
     // 08
     GFxLoader* loader;
     // 10

@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // BSTArrayAllocatorFunctor, BSTArrayHeapAllocator, IAllocatorFunctor: EXE_RTTI
 // IAllocatorFunctor::Allocate, IAllocatorFunctor::Reallocate: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// BSFaceGenAnimationData, BSFaceGenAnimationData::ReserveSharedList, ArrayCore, ArrayCore::ReserveFirst, SharedList423c60, SharedList423c60::Reserve, Release, owner, block, blockCapacity, pad0C, count, pad14, kInitialEntries423c60, g_faceGenShared31e1128: GUESS(low)
+// BSFaceGenAnimationData, BSFaceGenAnimationData::ReserveSharedList, ArrayCore, ArrayCore::ReserveFirst, SharedList423c60, SharedList423c60::Reserve, Release, owner, block, blockCapacity, count, kInitialEntries423c60, g_faceGenShared31e1128: GUESS(low)
 #pragma once
 
 #include <cstdint>
@@ -21,7 +21,6 @@ class BSTArrayHeapAllocator
 public:
     void*         block;
     std::uint32_t blockCapacity;
-    std::uint32_t pad0C;
 };
 
 template <class Allocator>
@@ -45,7 +44,6 @@ public:
     bool ReserveFirst(IAllocatorFunctor& functor, std::uint32_t capacity, std::uint32_t entries, std::uint32_t entrySize);
 
     std::uint32_t count;
-    std::uint32_t pad14;
 };
 
 // A pointer list whose storage comes from the heap allocator in front of the count.

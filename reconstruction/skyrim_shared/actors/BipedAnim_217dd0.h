@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // BipedAnim, BIPOBJECT: CRASHLOGGER_PDB(59818@2026.10.24)
 // root, objects, bufferedObjects, actorRef: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// BIPOBJECT::unk00, refCount, pad04, NiNode, kBipedSlotCount, actorRefBits, unk2774, BipedAnim::RefreshAllParts, BipedAnim::RefreshPart, rebuild, owner, g_bipedRefreshBlocked31df320: GUESS(low)
+// BIPOBJECT::unk00, refCount, NiNode, kBipedSlotCount, actorRefBits, unk2774, BipedAnim::RefreshAllParts, BipedAnim::RefreshPart, rebuild, owner, g_bipedRefreshBlocked31df320: GUESS(low)
 #pragma once
 
 #include <cstdint>
@@ -26,8 +26,8 @@ public:
     void RefreshAllParts();  // compared: 0x217dd0
     void RefreshPart(BIPOBJECT& object, bool rebuild, void* owner);
 
-    volatile std::uint32_t refCount;
-    std::uint32_t          pad04;
+    // 0000
+    std::uint32_t refCount;
     // 0008
     NiNode* root;
     // 0010

@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // ModManagerMenu, IMenu, MenuEventHandler, GFxFunctionHandler, GFxMovieView: EXE_RTTI
 // ModManagerMenu::ProcessMessage, useTransparentBackground, UIMessage: CRASHLOGGER_PDB(59818@2026.10.24)
-// IMenu::ProcessMessage, SetBackgroundAlpha, uiMovie, UI_MESSAGE_RESULTS, kHandled, IUIMessageData, ModManagerMenu::pad51, ModManagerMenu::pad52, ModManagerMenu::pad54: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// IMenu::ProcessMessage, SetBackgroundAlpha, uiMovie, UI_MESSAGE_RESULTS, kHandled, IUIMessageData: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // Slot01 to Slot2A, Slot01 to Slot03, unk00, messageTag, unk0C, IMenu::unk08, MenuEventHandler::unk08, GFxFunctionHandler::unk08, unk18, unk30, unk40, ModManagerOpenData, transparentBackground, messageType, payload, kShowMessage, kBackgroundAlpha5af230: GUESS(low)
 #pragma once
 
@@ -97,9 +97,6 @@ public:
     UI_MESSAGE_RESULTS ProcessMessage(UIMessage& message) override;  // compared: 0x5af230
 
     // 50
-    bool          useTransparentBackground;
-    std::uint8_t  pad51;
-    std::uint16_t pad52;
-    std::uint32_t pad54;
+    bool useTransparentBackground;
 };
 static_assert(0x58 == sizeof(ModManagerMenu), "menu spans 0x58 bytes");
