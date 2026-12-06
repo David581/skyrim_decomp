@@ -2,8 +2,8 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Code origin: original; the listing and community declarations only
 // PlayerCharacter, TESFaction: EXE_RTTI
-// CRC32Calculator, SizeOf64: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// PlayerCharacter::GetCrimeGoldThirdValue759540, CrimeGold759540, CrimeGoldEntry759540, CrimeGoldTable759540, CrimeGoldTable759540::Find, PlayerCharacter::GetCrimeGold, violent, nonViolent, thirdValue, unk0C, creditor, gold, next, pad00, pad08, capacity, freeCount, freeIndex, sentinel, allocPad, entries, crimeGold, owner, hash, entry, result, gap000: GUESS(low)
+// CRC32Calculator, SizeOf64, crimeGoldMap: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// PlayerCharacter::GetCrimeGoldThirdValue759540, CrimeGold759540, CrimeGoldEntry759540, CrimeGoldTable759540, CrimeGoldTable759540::Lookup, violent, nonViolent, unk08, unk0C, creditor, gold, next, pad00, pad08, capacity, freeCount, freeIndex, sentinel, allocPad, entries, owner, hash, entry, found, gap000: GUESS(low)
 #pragma once
 
 #include <cstdint>
@@ -20,7 +20,7 @@ struct CrimeGold759540
 {
     std::uint32_t violent;
     std::uint32_t nonViolent;
-    std::uint32_t thirdValue;
+    std::uint32_t unk08;
     std::uint32_t unk0C;
 };
 
@@ -33,29 +33,30 @@ struct CrimeGoldEntry759540
     CrimeGoldEntry759540* next;
 };
 
-// hash table from creditor to the gold owed to it
+// hash table from creditor faction to the gold owed to it
 class CrimeGoldTable759540
 {
 public:
-    // the entry kept for the creditor, or null when there is none
-    const CrimeGoldEntry759540* Find(const TESFaction* owner) const
+    // copies the creditor's record into found and reports whether one is kept
+    bool Lookup(const TESFaction* owner, CrimeGold759540& found) const
     {
         std::uint32_t hash;
         CRC32Calculator::SizeOf64(hash, owner);
         if (!entries) {
-            return nullptr;
+            return false;
         }
         const CrimeGoldEntry759540* entry = &entries[hash & (capacity - 1)];
         if (!entry->next) {
-            return nullptr;
+            return false;
         }
         do {
             if (entry->creditor == owner) {
-                return entry;
+                found = entry->gold;
+                return true;
             }
             entry = entry->next;
         } while (entry != sentinel);
-        return nullptr;
+        return false;
     }
 
     std::uint64_t pad00;
@@ -78,22 +79,10 @@ public:
 class PlayerCharacter
 {
 public:
-    // Violent crime gold the player owes the creditor, zero when none is recorded.
+    // Third crime counter kept for the creditor, zero when none is recorded.
     std::uint32_t GetCrimeGoldThirdValue759540(const TESFaction* creditor) const;
-
-    // the record kept for the creditor, all zero when there is none
-    CrimeGold759540 GetCrimeGold(const TESFaction* creditor) const
-    {
-        CrimeGold759540 gold = {};
-        if (creditor) {
-            if (const CrimeGoldEntry759540* entry = crimeGold.Find(creditor)) {
-                gold = entry->gold;
-            }
-        }
-        return gold;
-    }
 
     std::uint8_t gap000[0x3F0];
     // 0x3F0
-    CrimeGoldTable759540 crimeGold;
+    CrimeGoldTable759540 crimeGoldMap;
 };
