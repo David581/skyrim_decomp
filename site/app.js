@@ -435,6 +435,25 @@
     if (document.readyState === 'complete') preload();
     else addEventListener('load', preload);
   }
+  /* Hover preloading. Pointing at, focusing or touching a link to another page asks the browser for
+     that page at once, so the click finds it already fetched. Same save-data rule as above. */
+  if (!frugal) {
+    var asked = {};
+    var ask = function (event) {
+      var link = event.target.closest && event.target.closest('a[href]');
+      if (!link || link.origin !== location.origin || !/(\.html|\/)$/.test(link.pathname) ||
+          link.pathname === location.pathname || asked[link.pathname]) return;
+      asked[link.pathname] = true;
+      var hint = document.createElement('link');
+      hint.rel = 'prefetch';
+      hint.as = 'document';
+      hint.href = link.pathname;
+      document.head.appendChild(hint);
+    };
+    ['pointerover', 'focusin', 'touchstart'].forEach(function (name) {
+      document.addEventListener(name, ask, { capture: true, passive: true });
+    });
+  }
   if (worker) {
     var controlled = Boolean(worker.controller);
     /* A newer build has replaced the cached one while this page was open. */
