@@ -18,9 +18,9 @@ public:
     void* Functionefd6e0();  // compared: 0xefd6e0
 
 private:
-    std::uint8_t padding08[0x158];  // 08
+    std::uint8_t unk08[0x158];      // 08
     void* value160;                 // 160
     BSSpinLock spinLock;            // 168
-    std::uint8_t padding170[0x10];  // 170
+    std::uint8_t unk170[0x10];      // 170
 };
 static_assert(sizeof(BSParticleShaderGeometry) == 0x180, "measured allocation size");
