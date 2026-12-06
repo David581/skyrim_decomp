@@ -29,8 +29,7 @@ ActorHandle CreateRefHandleId(Actor* a_actor);
 class PlayerCharacter
 {
 public:
-    // The PDB prototype has no argument, but the actor arrives in the second
-    // argument register and is passed straight on to the handle lookup.
+    // a_target: OBSERVED; the actor whose handle it stores (the CrashLogger prototype has no argument)
     void SetLightTarget(Actor* a_target);
 
     std::uint8_t unk000[0x928];

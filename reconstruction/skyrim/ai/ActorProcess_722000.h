@@ -15,8 +15,8 @@ class TESPackage;
 class BSSpinLock
 {
 public:
-    volatile std::uint32_t _owningThread;  // 0
-    volatile std::uint32_t _lockCount;     // 4
+    std::uint32_t _owningThread;  // 0
+    std::uint32_t _lockCount;     // 4
 };
 
 class ActorPackage

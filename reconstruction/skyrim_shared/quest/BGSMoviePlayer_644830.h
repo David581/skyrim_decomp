@@ -2,9 +2,9 @@
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // BGSMoviePlayer, BGSSoundCategory, TESForm, TESFullName, BSISoundCategory, BaseFormComponent: EXE_RTTI
-// BGSDefaultObjectManager, DEFAULT_OBJECTS, DEFAULT_OBJECT, kMasterSoundCategory, sourceFiles, formFlags, formID, inGameFormFlags, formType, pad1B, pad1C, fullName: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// BGSDefaultObjectManager, DEFAULT_OBJECTS, DEFAULT_OBJECT, kMasterSoundCategory, sourceFiles, formFlags, formID, inGameFormFlags, formType, fullName: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // BGSDefaultObjectManager::GetDefaultObject: COMMUNITY(meh321/AddressLibraryDatabase@0379cb6, permission); the bound name of the indexed lookup
-// BGSMoviePlayer::Function644830, SoundCategoryHandle, SoundCategoryHandle::category, SoundCategoryHandle::Functioncd4940, a_category, a_value, master, handle: GUESS(low)
+// BGSMoviePlayer::Function644830, SoundCategoryHandle, SoundCategoryHandle::category, SoundCategoryHandle::Functioncd4940, a_category, a_value, master, handle, unk1B, unk1C: GUESS(low)
 #pragma once
 
 #include <cstdint>
@@ -23,8 +23,8 @@ public:
     std::uint32_t formID;           // 14
     std::uint16_t inGameFormFlags;  // 18
     std::uint8_t  formType;         // 1A
-    std::uint8_t  pad1B;            // 1B
-    std::uint32_t pad1C;            // 1C
+    std::uint8_t  unk1B;            // 1B
+    std::uint32_t unk1C;            // 1C
 };
 
 class TESFullName : public BaseFormComponent
@@ -70,6 +70,6 @@ public:
 class BGSMoviePlayer
 {
 public:
-    // A member that does not read the player: its first argument slot stays reserved for the object.
+    // Function644830 as a member: GUESS; its body never uses its object
     void Function644830();  // compared: 0x644830
 };

@@ -5,8 +5,8 @@
 // NiPSysVortexFieldModifier::CopyMembers, NiPSysFieldModifier::CopyMembers: CRASHLOGGER_PDB(59818@2026.10.24)
 // m_kDirection, m_pkFieldObj, m_fMagnitude, m_fAttenuation, m_bUseMaxDistance, m_fMaxDistance, m_fMaxDistanceSqr: SYMBOLS(fo4-pdb)
 // NiPoint3, NiPoint3::x, NiPoint3::y, NiPoint3::z, NiCloningProcess: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// Adapted bodies: none copied; NiPoint3::operator= resembles the sibling body cited below (CC0-1.0), which was not opened.
-// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_008e0000_o2.cpp:22380
+// Adapted bodies: none
+// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_008e0000_o2.cpp:22380 (NiPoint3::operator= resembles it; found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 #pragma once
 
 #include <cstddef>

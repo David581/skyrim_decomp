@@ -3,9 +3,10 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // TESTopicInfo, TESForm, BaseFormComponent, TESTopic: EXE_RTTI
 // TESTopicInfo::ClearData: CRASHLOGGER_PDB(59818@2026.10.24)
-// TESCondition, head, sourceFiles, formFlags, formID, inGameFormFlags, formType, pad1B, pad1C, parentTopic, dataInfo, objConditions: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// TESCondition, head, sourceFiles, formFlags, formID, inGameFormFlags, formType, parentTopic, dataInfo, objConditions: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // TESCondition::~TESCondition, TESTopicInfo::~TESTopicInfo, TESForm::~TESForm, BaseFormComponent::~BaseFormComponent: EXE_RTTI; a destructor takes its class name
-// TESConditionItem: GUESS(low)
+// TESConditionItem, unk1B, unk1C: GUESS(low)
+// Sibling source: momusdigital/fnv_decomp@2b07cb3e src/fallout_shared/testopicinfo.cpp:1044 (resembles it; found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 #pragma once
 
 #include <cstdint>
@@ -37,8 +38,8 @@ public:
     std::uint32_t formID;           // 14
     std::uint16_t inGameFormFlags;  // 18
     std::uint8_t  formType;         // 1A
-    std::uint8_t  pad1B;            // 1B
-    std::uint32_t pad1C;            // 1C
+    std::uint8_t  unk1B;            // 1B
+    std::uint32_t unk1C;            // 1C
 };
 
 class TESTopicInfo : public TESForm

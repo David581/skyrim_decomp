@@ -49,6 +49,6 @@ public:
 class BGSProcedureTreeConditionalItem : public IProcedureTreeItem
 {
 public:
-    // The PDB prototype returns void; the listing hands the creator's result back.
+    // CreateExecState return value: OBSERVED; the creator's new state (the CrashLogger prototype returns void)
     ProcedureExecState* CreateExecState();
 };

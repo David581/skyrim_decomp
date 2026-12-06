@@ -37,7 +37,6 @@ static_assert(offsetof(TESObjectREFR, extraList) == 0x70, "TESObjectREFR::extraL
 class PlayerCharacter : public TESObjectREFR
 {
 public:
-    // The PDB prototype has only the object; the listing forwards two more arguments
-    // to the player's inventory changes, after the player itself.
+    // a_forwarded, a_quantity: OBSERVED; handed on, with the player, to its inventory changes (the CrashLogger prototype has neither)
     void sub_1405E5DD0(void* a_forwarded, std::uint32_t a_quantity);
 };

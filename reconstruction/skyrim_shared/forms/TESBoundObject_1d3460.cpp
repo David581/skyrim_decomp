@@ -5,7 +5,7 @@
 // Adapted bodies: none
 #include "TESBoundObject_1d3460.h"
 
-// The CrashLogger prototype says void; the listing returns the stored health, so this returns it.
+// GetObjectHealth return value: OBSERVED; the stored health (the CrashLogger prototype returns void)
 std::uint32_t BGSDestructibleObjectForm::GetObjectHealth(TESBoundObject* a_object)
 {
     BGSDestructibleObjectForm* const form = a_object->GetDestructibleForm();

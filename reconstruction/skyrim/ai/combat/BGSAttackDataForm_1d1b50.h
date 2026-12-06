@@ -37,7 +37,7 @@ public:
 class BGSAttackDataForm : public BaseFormComponent
 {
 public:
-    // The PDB prototype has only the object; the listing forwards two more arguments.
+    // a_form, a_file: OBSERVED; both passed on to the attack data map (the CrashLogger prototype has neither)
     void Load(TESForm* a_form, TESFile* a_file);
     // Makes sure an attack data map exists before it is filled.
     void EnsureAttackDataMap();
