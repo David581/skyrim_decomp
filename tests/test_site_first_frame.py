@@ -29,6 +29,18 @@ class FirstFrameTests(unittest.TestCase):
             self.assertIn('document.documentElement.classList.add', page, name)
             self.assertIn(first_frame.FONT_TAGS, page.split('</head>')[0], name)
 
+    def test_a_paint_before_the_stylesheet_is_black(self):
+        sheet = (ROOT / 'site/style.css').read_text(encoding='utf-8')
+        self.assertIn('html{scroll-behavior:smooth;background:#000}', sheet)
+        self.assertIn('background:#000', first_frame.EARLY)
+        page = first_frame.seal('<html><head><meta charset="utf-8"><link rel="stylesheet" href="style.css"></head>'
+                                '<body></body></html>')
+        self.assertIn(first_frame.CHARSET + first_frame.EARLY + '<link rel="stylesheet"', page)
+        late = page.replace(first_frame.EARLY, '').replace('</head>', first_frame.EARLY + '</head>')
+        found = first_frame.problems({'x.html': late}, {})
+        self.assertEqual(len(found), 1)
+        self.assertIn('right after the charset', found[0])
+
     def test_every_face_is_built_before_the_first_frame(self):
         css = (ROOT / 'site/fonts.css').read_text(encoding='utf-8')
         script = first_frame.font_script(css)

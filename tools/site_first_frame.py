@@ -17,7 +17,12 @@ LATE_SCRIPTS = ('smoke.js',)
 FIRST_SCRIPT = 'fonts.js'
 STYLESHEETS = ('style.css',)
 END = '<div id="page-end"></div>'
-HEAD = '<meta name="color-scheme" content="dark"><link rel="expect" href="#page-end" blocking="render">'
+HEAD = '<link rel="expect" href="#page-end" blocking="render">'
+# First thing in the head, before any stylesheet or script. A browser that cannot hold the first frame
+# (Firefox) may still paint the new page before style.css is in; that frame must be the page's own black,
+# not the browser's default dark grey.
+EARLY = '<meta name="color-scheme" content="dark"><style>html,body{background:#000}</style>'
+CHARSET = '<meta charset="utf-8">'
 FONT_LINK = '<link rel="stylesheet" href="fonts.css">'
 # Without scripts the same letters come from the stylesheet.
 FONT_TAGS = f'<script src="{FIRST_SCRIPT}"></script><noscript>{FONT_LINK}</noscript>'
@@ -53,6 +58,7 @@ def seal(page):
     page = re.sub(r'<script src="app\.js"(?: defer)?></script>', lambda _: f'<script>\n{script}</script>', page)
     page = re.sub(r'(<img\b[^>]*?\ssrc=)"(ui/[\w-]+\.svg)"', lambda m: f'{m[1]}"{data_uri(m[2])}" decoding="sync"', page)
     page = page.replace(FONT_LINK, FONT_TAGS, 1)
+    page = page.replace(CHARSET, CHARSET + EARLY, 1)
     return page.replace('</head>', HEAD + '</head>', 1).replace('</body>', END + '</body>', 1)
 
 
@@ -90,4 +96,7 @@ def problems(pages, sheets):
                 found.append(f'{name}: stylesheet {sheet} is outside the rule')
         if '<html' in page and (HEAD not in page or END not in page):
             found.append(f'{name}: not sealed, so the first frame is not held until the page is complete')
+        elif '<html' in page and not head.startswith(f'{CHARSET}{EARLY}', head.find(CHARSET)) :
+            found.append(f'{name}: the black background and color scheme must come right after the charset, '
+                         'so a first paint before style.css is black')
     return found
