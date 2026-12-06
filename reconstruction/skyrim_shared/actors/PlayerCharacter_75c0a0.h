@@ -1,11 +1,13 @@
-// Source exposure: mixed (community headers; CrashLogger PDB names; the pinned image listing).
+// Source exposure: mixed (community headers; CrashLogger PDB names; permitted sibling game code; the pinned image listing).
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// Code origin: original; the listing and community declarations only
+// Code origin: original; the listing, community declarations and one sibling helper cited below
 // PlayerCharacter, Actor, ActorValueOwner: EXE_RTTI
 // PlayerCharacter::CheckClampDamageModifier, Actor::CheckClampDamageModifier: CRASHLOGGER_PDB(59818@2026.10.24)
 // ActorValue, kHealth, ActorValueList, ActorValueInfo, actorValues, GetActorValue: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // TestBit, g_godMode3244c87, g_immortalMode3244c86, g_actorValueList219dec8, kNoDamageBelowZeroBit, noChange, healthAfter, info, flagWord, bitIndex, stat, amount, gap00, gap000, gap08, gap0B8, Slot00, unk08: GUESS(low)
-// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_004e0000_o2.cpp:49422 (TestBit resemblance only; file not opened)
+// Fallout 4 CheckClampDamageModifier prototype (an ActorValueInfo reference and a float): SYMBOLS(fo4-pdb); not followed, see the definition
+// Adapted bodies: TestBit (momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_004e0000_o2.cpp:49422, CC0-1.0); the same one-line bit test by index as that sibling helper.
+// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_004e0000_o2.cpp:49422 (TestBit)
 #pragma once
 
 #include <cstdint>

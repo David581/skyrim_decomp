@@ -4,7 +4,7 @@
 // ActorProcess, Actor, NiAVObject, Calendar, ExtraDataList, TESObjectREFR: EXE_RTTI
 // NiAVObject::CountActiveRigidBodiesRecursive, Calendar::GetHour: CRASHLOGGER_PDB(59818@2026.10.24)
 // extraList: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// ActorProcess::RefreshHavokState6f5ec0, Actor::Get3DNode2ebce0, Actor::Function6a1170, Actor::Function1e5f50, Actor::Slot65, ExtraDataList::Function161fb0, Calendar::GetTimeRate646160, g_calendar21a05d0, HoursSince6f5ec0, IsWithinRate6f5ec0, lastCheckHour48, actor, owner, stamp, hour, root, recursive, activeOnly, enable, recentlyDone, gap00, gap08, gap18: GUESS(low)
+// ActorProcess::RefreshHavokState6f5ec0, Actor::Get3DNode2ebce0, Actor::Function6a1170, Actor::Function1e5f50, Actor::Slot65, ExtraDataList::Function161fb0, Calendar::GetTimeRate646160, g_calendar21a05d0, HourGap6f5ec0, IsWithinRate6f5ec0, lastCheckHour48, actor, owner, stamp, hour, root, recursive, activeOnly, enable, recentlyDone, gap00, gap08, gap18: GUESS(low)
 // Slot00 to Slot64: GUESS(low); placeholders for the virtual slots before the one this unit calls
 // high: GUESS(low); the community header declares a pointer at this offset in AIProcess, the community name of this class
 #pragma once
@@ -147,23 +147,24 @@ public:
 
 extern Calendar* g_calendar21a05d0;
 
-// game hours since the given hour of day, wrapping past midnight
-inline float HoursSince6f5ec0(float stamp)
+// the gap between the current hour of day and the stamp as this code computes it: hour minus stamp,
+// or stamp plus 23 minus hour when the stamp is later in the day (not a true elapsed time past midnight)
+inline float HourGap6f5ec0(float stamp)
 {
     const float hour = g_calendar21a05d0->GetHour();
     return hour < stamp ? stamp + 23.0f - hour : hour - stamp;
 }
 
-// true while fewer game hours than the rate allows have passed since the stamp
+// true while that gap is below the time rate times 0.0005
 inline bool IsWithinRate6f5ec0(float stamp)
 {
-    return HoursSince6f5ec0(stamp) < g_calendar21a05d0->GetTimeRate646160() * 0.0005f;
+    return HourGap6f5ec0(stamp) < g_calendar21a05d0->GetTimeRate646160() * 0.0005f;
 }
 
 class ActorProcess
 {
 public:
-    // Refreshes the actor's physics state, at most once per short game-time interval while bodies are active.
+    // Refreshes the actor's physics state, unless it has active bodies and the hour gap test passes.
     void RefreshHavokState6f5ec0(Actor* actor);
 
     std::uint8_t gap00[0x10];

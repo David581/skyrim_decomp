@@ -1,12 +1,13 @@
 // Source exposure: mixed (community headers; CrashLogger PDB names; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// TESObjectREFR, TESBoundObject, NiAVObject, ExtraDataList: EXE_RTTI
+// TESObjectREFR, TESBoundObject, NiAVObject, ExtraDataList, BaseExtraList, BSExtraData: EXE_RTTI
 // NiAVObject::HasExternalEmittanceRecursive: CRASHLOGGER_PDB(59818@2026.10.24)
-// TESObjectREFR::Get3D2, TESObjectREFR::extraList, TESForm::formType, FormType, FormType::Light: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// TESObjectREFR::Get3D2, TESObjectREFR::extraList, TESForm::formType, FormType, FormType::Light, ExtraDataList::_extraData, ExtraDataList::_lock, BaseExtraList::data, BaseExtraList::presence, BaseExtraList::PresenceBitfield, BSReadWriteLock, BSReadWriteLock::_writerThread, BSReadWriteLock::_lock: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // TESObjectREFR::Function301f60, TESObjectREFR::baseObject, ExtraDataList::Function16a4c0, Slot*, unk*, pad*: GUESS(low)
 #pragma once
 
+#include <cstddef>
 #include <cstdint>
 
 enum class FormType : std::uint8_t
@@ -33,6 +34,30 @@ public:
     bool HasExternalEmittanceRecursive();
 };
 
+class BSExtraData;
+
+class BSReadWriteLock
+{
+public:
+    // 00
+    std::uint32_t _writerThread;
+    // 04
+    std::uint32_t _lock;
+};
+
+class BaseExtraList
+{
+public:
+    struct PresenceBitfield;
+
+    virtual ~BaseExtraList();
+
+    // 08: head of the extra data chain
+    BSExtraData* data;
+    // 10: one bit per extra data type present
+    PresenceBitfield* presence;
+};
+
 class ExtraDataList
 {
 public:
@@ -40,8 +65,11 @@ public:
     void* Function16a4c0();
 
     // 00
-    std::uint8_t unk00[0x18];
+    BaseExtraList _extraData;
+    // 18
+    BSReadWriteLock _lock;
 };
+static_assert(0x20 == sizeof(ExtraDataList), "the extra data list spans 0x20 bytes in this build");
 
 class TESObjectREFR
 {
@@ -79,3 +107,4 @@ public:
     // 70
     ExtraDataList extraList;
 };
+static_assert(0x70 == offsetof(TESObjectREFR, extraList), "the reference's extra data list sits at 0x70");
