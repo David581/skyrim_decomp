@@ -6,8 +6,8 @@
 // Adapted bodies: none
 #include "NiObject_edc970.h"
 
-// Returns the clone this cloning pass already made of the object, or makes
-// one now.
+// Looks the object up in this cloning pass's clone map; returns false when no
+// clone was made yet.
 static bool FindClone(const CloneMap& map, NiObject* original, NiObject*& clone)
 {
     // The table hashes the key pointer as a 64-bit number.
@@ -29,6 +29,8 @@ static bool FindClone(const CloneMap& map, NiObject* original, NiObject*& clone)
     return false;
 }
 
+// Returns the clone this cloning pass already made of the object, or makes
+// one now.
 NiObject* NiObject::GetOrCreateClone(NiCloningProcess& cloning)
 {
     NiObject* clone;
