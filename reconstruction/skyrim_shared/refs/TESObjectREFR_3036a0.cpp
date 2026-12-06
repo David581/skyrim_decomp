@@ -4,7 +4,8 @@
 // Recipe: reconstruction/recipes/o2-fpfast.json
 // 0x3036a0 TESObjectREFR::Function3036a0
 // Cookbook: 0x3036a0 48
-// Adapted bodies: none known. The header's DecRefCount and NiPointer destructor follow, same shape, CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/B/BSHandleRefObject.cpp:12 (BSHandleRefObject::DecRefCount), include/RE/N/NiSmartPointer.h:75 (NiPointer::~NiPointer) (MIT); those bodies were not opened.
+// Adapted bodies: none
+// Community resemblance: Resembles CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/B/BSHandleRefObject.cpp:12 (BSHandleRefObject::DecRefCount) and include/RE/N/NiSmartPointer.h:75 (NiPointer::~NiPointer) (found by the author's similarity scan after drafting; the bodies were not opened while drafting; nothing was adapted from them)
 #include "TESObjectREFR_3036a0.h"
 
 // When the reference named by the extra data has 3D, detaches this reference's 3D from its parent,

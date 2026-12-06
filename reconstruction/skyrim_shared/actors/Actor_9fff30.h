@@ -1,10 +1,10 @@
-// Source exposure: mixed (community headers; the pinned image listing).
+// Source exposure: mixed (community headers; CrashLogger PDB names; the pinned image listing).
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// Code origin: original; the listing and community declarations only
+// Code origin: original; the listing, community declarations and CrashLogger PDB names only
 // Actor: EXE_RTTI
 // PapyrusDamageActorValue: CRASHLOGGER_PDB(59818@2026.10.24)
-// ActorValueOwner, RestoreActorValue, HandleHealthDamage, AsActorValueOwner: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// ScriptVM9fff30, FixedName9fff30, ActorValueInfo9fff30, ActorValueTable9fff30, g_actorValueTable9fff30, Function443320, ReportActorValueErrora0e650, g_missingValueText9fff30, g_lockedValueText9fff30, IsChildActor, IsFlagSet9fff30, Slot000 to Slot259, unk01 to unk05, gap00, entries, flags, text: GUESS(low)
+// ActorValueOwner, RestoreActorValue, HandleHealthDamage: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// ScriptVM9fff30, FixedName9fff30, ActorValueInfo9fff30, ActorValueTable9fff30, g_actorValueTable9fff30, Function443320, ReportActorValueErrora0e650, g_missingValueText9fff30, g_lockedValueText9fff30, IsChildActor, IsFlagSet9fff30, ActorBase9fff30, Slot001 to Slot259, unk01 to unk05, unk08, gap00, entries, flags, text: GUESS(low)
 #pragma once
 
 #include <cmath>
@@ -60,13 +60,24 @@ public:
     virtual void RestoreActorValue(std::int32_t modifier, std::int32_t av, float amount);
 };
 
-// Only the slots this function calls and the ActorValueOwner part at 0xB8.
-class Actor
+// The part of Actor before its ActorValueOwner base; the slot-0 destructor stands in for the
+// first virtual of the primary table.
+class ActorBase9fff30
+{
+public:
+    virtual ~ActorBase9fff30();
+
+    std::uint8_t unk08[0xB0];
+};
+static_assert(0xB8 == sizeof(ActorBase9fff30), "the ActorValueOwner part starts at 0xB8");
+
+// Only the slots this function calls and the ActorValueOwner base at 0xB8.
+class Actor : public ActorBase9fff30, public ActorValueOwner
 {
 public:
     static void PapyrusDamageActorValue(ScriptVM9fff30* vm, std::uint32_t stackId, Actor* actor, const FixedName9fff30& valueName, float amount);
 
-    virtual void Slot000(); virtual void Slot001(); virtual void Slot002(); virtual void Slot003();
+    virtual void Slot001(); virtual void Slot002(); virtual void Slot003();
     virtual void Slot004(); virtual void Slot005(); virtual void Slot006(); virtual void Slot007();
     virtual void Slot008(); virtual void Slot009(); virtual void Slot010(); virtual void Slot011();
     virtual void Slot012(); virtual void Slot013(); virtual void Slot014(); virtual void Slot015();
@@ -136,9 +147,4 @@ public:
     virtual void Slot259();
     // slot 260
     virtual void HandleHealthDamage(Actor* attacker, float damage);
-
-    ActorValueOwner* AsActorValueOwner()
-    {
-        return reinterpret_cast<ActorValueOwner*>(reinterpret_cast<std::uint8_t*>(this) + 0xB8);
-    }
 };

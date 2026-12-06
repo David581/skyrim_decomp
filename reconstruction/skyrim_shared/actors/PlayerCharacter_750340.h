@@ -3,7 +3,7 @@
 // Code origin: original; the listing and community declarations only
 // PlayerCharacter, Character, Actor, TESForm, DialoguePackage: EXE_RTTI
 // ActorValueOwner, GetActorValue, LookupByID, HandleEntryPoint, AsActorValueOwner: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// PlayerCharacter::Function750340, Character::Function73a890, SaveLoadGame750340, RemapFormID, g_saveLoadGame3223e18, PackageRef750340, package, savedFormID, g_baseValue20ab378, g_valueScale20aac88, kGateValue750340, kEntryPoint750340, gap00, gap6C8, gap6D8, firstPackage, secondPackage, scaledValue, savedID, id, entryPoint, perkOwner, av: GUESS(low)
+// PlayerCharacter::Function750340, Character::Function73a890, SaveLoadGame750340, RemapFormID, g_saveLoadGame3223e18, PackageRef750340, package, savedFormID, g_baseValue20ab378, g_valueScale20aac88, kGateValue750340, kEntryPoint750340, ActorBase750340, unk08, gapC0, gap6C8, gap6D8, firstPackage, secondPackage, scaledValue, savedID, id, entryPoint, perkOwner, av: GUESS(low)
 #pragma once
 
 #include <cstdint>
@@ -38,12 +38,22 @@ public:
     virtual float GetActorValue(std::int32_t av);
 };
 
-class Actor
+// The part of Actor before its ActorValueOwner base.
+class ActorBase750340
+{
+public:
+    virtual ~ActorBase750340();
+
+    std::uint8_t unk08[0xB0];
+};
+static_assert(0xB8 == sizeof(ActorBase750340), "the ActorValueOwner part starts at 0xB8");
+
+class Actor : public ActorBase750340, public ActorValueOwner
 {
 public:
     ActorValueOwner* AsActorValueOwner()
     {
-        return reinterpret_cast<ActorValueOwner*>(reinterpret_cast<std::uint8_t*>(this) + 0xB8);
+        return this;
     }
 };
 
@@ -70,7 +80,8 @@ public:
 
     void Function750340();
 
-    std::uint8_t gap00[0x6C0];
+    // 0xC0
+    std::uint8_t gapC0[0x600];
     // 0x6C0
     PackageRef750340 firstPackage;
     std::uint8_t gap6C8[0x8];

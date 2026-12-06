@@ -4,7 +4,7 @@
 // PlayerCharacter, TESImageSpaceModifier, ImageSpaceModifierInstanceForm: EXE_RTTI
 // TESImageSpaceModifier::Apply, TESImageSpaceModifier::Remove, LookupByEditorID: CRASHLOGGER_PDB(59818@2026.10.24)
 // strength: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// PlayerCharacter::Function746cb0, PointerArray746cb0, g_imodNameFormat746cb0, g_imodThreshold17ed698, IsStrong746cb0, data, capacity, pad0C, size, pad14, gap00, gap18, animationImods, animationImodInstances, imodIndex, amount, editorID, strengthValue, attachTo, instance, imod, imods: GUESS(low)
+// PlayerCharacter::Function746cb0, PointerArray746cb0, g_imodNameFormat746cb0, g_imodThreshold17ed698, IsStrong746cb0, data, capacity, unk0C, size, unk14, gap00, gap18, animationImods, animationImodInstances, imodIndex, amount, editorID, strengthValue, attachTo, instance, imod, imods: GUESS(low)
 #pragma once
 
 #include <cmath>
@@ -44,9 +44,9 @@ struct PointerArray746cb0
 {
     T** data;
     std::uint32_t capacity;
-    std::uint32_t pad0C;
+    std::uint32_t unk0C;
     std::uint32_t size;
-    std::uint32_t pad14;
+    std::uint32_t unk14;
 };
 
 class PlayerCharacter

@@ -1,12 +1,12 @@
 // Source exposure: mixed (community headers; CrashLogger PDB names; sibling body shape; the pinned image listing).
-// Code origin: original reconstruction from the pinned image listing, body shaped after the cited sibling; names as labelled below
+// Code origin: adapted from the cited sibling body (key generation steps), fitted to the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // NiObject, NiObjectNET, NiAVObject, NiExtraData: EXE_RTTI
 // InsertExtraDataSorted, BSFixedString::BSFixedString: CRASHLOGGER_PDB(59818@2026.10.24)
 // NiRTTI, BSFixedString: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// GetRTTI, AddExtraData, GetName, SetName, name, empty, extra, extraDataSize, maxSize, pad2C, baseRTTI, _data: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// GetRTTI, AddExtraData, GetName, SetName, name, empty, extra, extraDataSize, maxSize, baseRTTI, _data: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // AddExtraData shape (a key built from the type name before its extra-data word plus a numbered suffix): SIBLING(momusdigital/fnv_decomp@2b07cb3e, CC0-1.0)
-// BSFixedString::~BSFixedString, FormatTexteebce0, AllocateBytesEac790, FreeBytesEaca30, keySuffixFormat1a47ac0, extraDataWord1a47ac8, Slot01, gap08, gap10: GUESS(low)
+// BSFixedString::~BSFixedString, FormatTexteebce0, AllocateBytesEac790, FreeBytesEaca30, keySuffixFormat1a47ac0, extraDataWord1a47ac8, Slot01, gap08, gap10, unk2C: GUESS(low)
 // Sibling source: momusdigital/fnv_decomp@2b07cb3e src/gamebryo2.2/corelibs/nimain/niobjectnet.cpp:1227
 #pragma once
 
@@ -73,7 +73,7 @@ public:
     // 28
     std::uint16_t extraDataSize;
     std::uint16_t maxSize;
-    std::uint32_t pad2C;
+    std::uint32_t unk2C;
 };
 static_assert(0x30 == sizeof(NiObjectNET), "named object part ends at 0x30");
 

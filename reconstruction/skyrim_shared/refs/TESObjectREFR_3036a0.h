@@ -5,10 +5,9 @@
 // TESObjectREFR::GetRotationMatrix, TESObjectCELL::AttachReference3D: CRASHLOGGER_PDB(59818@2026.10.24)
 // TESObjectREFR::Get3D2, TESObjectREFR::GetScale, ::data, ::parentCell, ::extraList, OBJ_REFR, OBJ_REFR::objectReference, OBJ_REFR::angle, OBJ_REFR::location, NiPoint3, NiMatrix3, NiMatrix3::entry, NiTransform, rotate, translate, scale, NiAVObject::parent, NiAVObject::local, NiNode::DetachChild2, NiPointer, DeleteThis, DecRefCount: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // TESObjectREFR::Function3036a0, ExtraDataList::Function165bb0, NiPointer::pointee, refWord, source, linked, rotation, root, placedRef, deferred, SlotNN, unkNN: GUESS(low)
-// Adapted bodies: NiPoint3::operator= and the NiPointer destructor resemble the sibling bodies cited below (CC0-1.0); those files were not opened.
-// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_008e0000_o2.cpp:22380
-// Sibling source: momusdigital/fnv_decomp@2b07cb3e src/bsmenu/debugtext_ob1_variant.cpp:1535
-// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/bssystem/archive.cpp:2513
+// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_008e0000_o2.cpp:22380 (resembles this unit's NiPoint3::operator=; found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
+// Sibling source: momusdigital/fnv_decomp@2b07cb3e src/bsmenu/debugtext_ob1_variant.cpp:1535 (resembles this unit's NiPointer::~NiPointer; found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
+// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/bssystem/archive.cpp:2513 (resembles this unit's NiPointer::~NiPointer; found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 #pragma once
 
 #include <cmath>
@@ -139,6 +138,7 @@ public:
     virtual ~NiRefObject();
     virtual void DeleteThis();
 
+    // volatile: updated with an interlocked operation in this unit's BSHandleRefObject::DecRefCount
     volatile long refWord;
     std::uint32_t unk0C;
 };

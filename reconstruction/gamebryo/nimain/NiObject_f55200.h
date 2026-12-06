@@ -4,8 +4,8 @@
 // NiControllerSequence, NiObject, NiRefObject: EXE_RTTI
 // NiObject::NiObject, BSFixedString::Copy, MemoryManager::EnsureInit, MemoryManager::Allocate: CRASHLOGGER_PDB(59818@2026.10.24)
 // BSFixedString, NiPointer, MemoryManager, InterpArrayItem, IDTag, NiInterpolator, NiInterpController, NiBlendInterpolator, NiTextKeyExtraData, NiControllerManager, NiAVObject, NiStringPalette, BSAnimNote: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// NiPointer::NiPointer, NiPointer::~NiPointer, BSFixedString::BSFixedString, BSFixedString::~BSFixedString, _ptr, _data, interpolator, interpCtlr, blendInterp, blendIdx, pad19, pad1A, pad1C, avObjectName, propertyType, ctlrType, ctlrID, interpolatorID, name, arraySize, arrayGrowBy, interpArray, idTagArray, seqWeight, pad34, textKeys, cycleType, frequency, beginKeyTime, endKeyTime, lastTime, weightedLastTime, lastScaledTime, pad5C, owner, state, offset, startTime, endTime, destFrame, pad7C, partnerSequence, accumRootName, accumRoot, deprecatedStringPalette, curAnimNIdx, unkA2, unkA4, animNotes, numNotes, removableObjects, unkB3, unkB4: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// SequenceHeapObject, g_memoryManager, g_memoryManagerState, kFloatLowest, kFloatHighest, kNoAnimNote: GUESS(low)
+// NiPointer::NiPointer, NiPointer::~NiPointer, BSFixedString::BSFixedString, BSFixedString::~BSFixedString, _ptr, _data, _refCount, interpolator, interpCtlr, blendInterp, blendIdx, avObjectName, propertyType, ctlrType, ctlrID, interpolatorID, name, arraySize, arrayGrowBy, interpArray, idTagArray, seqWeight, textKeys, cycleType, frequency, beginKeyTime, endKeyTime, lastTime, weightedLastTime, lastScaledTime, owner, state, offset, startTime, endTime, destFrame, partnerSequence, accumRootName, accumRoot, deprecatedStringPalette, curAnimNIdx, unkA2, unkA4, animNotes, numNotes, removableObjects, unkB3, unkB4: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// SequenceHeapObject, g_memoryManager, g_memoryManagerState, kFloatLowest, kFloatHighest, kNoAnimNote, unk0C, unk19, unk1A, unk1C, unk34, unk5C, unk7C: GUESS(low)
 #pragma once
 
 #include <cstddef>
@@ -53,8 +53,9 @@ public:
     virtual ~NiRefObject();
     virtual void DeleteThis();
 
+    // volatile: declared volatile in the labelled community declaration of NiRefObject::_refCount
     volatile long _refCount;
-    std::uint32_t pad0C;
+    std::uint32_t unk0C;
 };
 
 class NiObject : public NiRefObject
@@ -94,9 +95,9 @@ public:
         NiPointer<NiInterpController> interpCtlr;
         NiBlendInterpolator*          blendInterp;
         std::uint8_t                  blendIdx;
-        std::uint8_t                  pad19;
-        std::uint16_t                 pad1A;
-        std::uint32_t                 pad1C;
+        std::uint8_t                  unk19;
+        std::uint16_t                 unk1A;
+        std::uint32_t                 unk1C;
     };
     static_assert(0x20 == sizeof(InterpArrayItem), "one interpolator slot");
 
@@ -123,7 +124,7 @@ public:
     IDTag*           idTagArray;
     // 30
     float         seqWeight;
-    std::uint32_t pad34;
+    std::uint32_t unk34;
     // 38
     NiPointer<NiTextKeyExtraData> textKeys;
     // 40
@@ -135,7 +136,7 @@ public:
     float         lastTime;
     float         weightedLastTime;
     float         lastScaledTime;
-    std::uint32_t pad5C;
+    std::uint32_t unk5C;
     // 60
     NiControllerManager* owner;
     // 68
@@ -145,7 +146,7 @@ public:
     float         startTime;
     float         endTime;
     float         destFrame;
-    std::uint32_t pad7C;
+    std::uint32_t unk7C;
     // 80
     NiControllerSequence* partnerSequence;
     BSFixedString         accumRootName;

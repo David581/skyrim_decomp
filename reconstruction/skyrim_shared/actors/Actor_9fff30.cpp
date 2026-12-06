@@ -1,6 +1,6 @@
-// Source exposure: mixed (community headers; the pinned image listing).
+// Source exposure: mixed (community headers; CrashLogger PDB names; the pinned image listing).
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// Code origin: original; the listing and community declarations only
+// Code origin: original; the listing, community declarations and CrashLogger PDB names only
 // Recipe: reconstruction/recipes/o2-fpfast.json (the float absolute value is a single mask with no double round trip)
 // 0x9fff30 Actor::PapyrusDamageActorValue
 // Adapted bodies: none
@@ -21,7 +21,7 @@ void Actor::PapyrusDamageActorValue(ScriptVM9fff30* vm, std::uint32_t stackId, A
             if (av == 0x18 && actor->IsChildActor()) {
                 actor->HandleHealthDamage(nullptr, delta);
             } else {
-                actor->AsActorValueOwner()->RestoreActorValue(2, av, delta);
+                actor->RestoreActorValue(2, av, delta);
             }
         } else {
             ReportActorValueErrora0e650(valueName.text, g_lockedValueText9fff30, vm, stackId);

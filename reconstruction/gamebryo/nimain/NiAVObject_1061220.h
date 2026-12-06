@@ -1,4 +1,4 @@
-// Source exposure: mixed (community headers; CrashLogger PDB names; the 2013 map; the pinned image listing).
+// Source exposure: mixed (community headers; the 2013 map; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // NiObject, NiAVObject, NiNode, NiCollisionObject, bhkNiCollisionObject, bhkWorldObject, bhkRigidBody: EXE_RTTI
@@ -6,7 +6,7 @@
 // GetRTTI, AsNode, AsBhkBlendCollisionObject, GetCollisionObject, name, baseRTTI, _ptr, body, children, _data, _capacity, _freeIdx, kContinue, kStop: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // NiAVObject::GetCollisionObject: SYMBOLS(tesv-2013-map)
 // NiAVObject::VisitRigidBodies1061220, RigidBodyVisitor1061220, ApplyToBody1061c50, IsKindOf, rigidBodyRtti3337678, sceneData, firstArgument, secondArgument, arrayVtable, Slot01, Slot04..Slot12, gap08, gap10, gap14, gap18: GUESS(low)
-// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_007c0000_o2.cpp:13697 (resemblance only; file not opened)
+// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_007c0000_o2.cpp:13697 (resembles this unit; found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 #pragma once
 
 #include <cstddef>

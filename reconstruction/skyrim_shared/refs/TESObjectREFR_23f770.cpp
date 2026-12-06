@@ -5,8 +5,10 @@
 // Adapted bodies: none
 #include "TESObjectREFR_23f770.h"
 
-// Hands the first worn instance of the entry to the per-item handler, trying right-hand wear
-// first and then either hand, and refreshes the wearer's process and inventory display for it.
+// Hands the first worn instance of the entry to the per-item handler, and refreshes the wearer's
+// process and inventory display for it. guess: the first pass looks for an instance worn in the
+// right hand and the second for one worn in the left hand (IsWorn's leftHand set, eitherHand
+// always false), and the handler is told which pass found it.
 void TESObjectREFR::Function23f770(InventoryEntryData* entry, TESForm* sourceForm, bool* handled)
 {
     *handled = false;

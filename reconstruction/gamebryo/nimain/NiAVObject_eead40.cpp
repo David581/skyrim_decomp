@@ -1,5 +1,5 @@
 // Source exposure: mixed (community headers; CrashLogger PDB names; sibling body shape; the pinned image listing).
-// Code origin: original reconstruction from the pinned image listing, body shaped after the cited sibling; names as labelled below
+// Code origin: adapted from the cited sibling body (key generation steps), fitted to the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // 0xeead40 NiObjectNET::AddExtraData
 // Adapted bodies: NiObjectNET::AddExtraData adapted from momusdigital/fnv_decomp@2b07cb3e src/gamebryo2.2/corelibs/nimain/niobjectnet.cpp:1227 (key generation steps; CC0-1.0). It also follows, same shape, CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/N/NiObjectNET.cpp:31 (NiObjectNET::AddExtraData, MIT); that body was not opened.
