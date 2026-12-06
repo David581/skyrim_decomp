@@ -19,6 +19,8 @@ bool TESObjectREFR::IsInsideRegion301960(PointRegion301960* region, bool wholeBo
     } else if (wholeBound) {
         return false;
     }
+    // NOTE: original asks for the 3D again here and does not use the answer (the compared function
+    // makes this call); the source construct that produced it is not established.
     Get3D2();
     return false;
 }

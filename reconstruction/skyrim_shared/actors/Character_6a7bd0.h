@@ -283,5 +283,5 @@ static_assert(offsetof(PlayerCharacter, eyeLevelScale908) == 0x908, "the eye lev
 
 extern PlayerCharacter* g_player6a7bd0;
 
-// The share of the bound height at which a standing actor's eyes sit.
+// Guess: the share of the bound height at which a standing actor's eyes sit.
 constexpr float kStandingEyeFraction6a7bd0 = 0.75f;

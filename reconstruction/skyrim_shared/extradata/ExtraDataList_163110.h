@@ -1,4 +1,4 @@
-// Source exposure: mixed (community declarations; the pinned image listing).
+// Source exposure: mixed (community declarations; CrashLogger PDB names; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; reduced CommonLibSSE-NG declarations.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // ExtraDataList, BSExtraData, ExtraTextDisplayData, displayName, displayNameText, ownerQuest, BGSMessage, TESQuest: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
@@ -36,7 +36,7 @@ public:
 };
 static_assert(offsetof(ExtraTextDisplayData, ownerQuest) == 0x20, "owner quest place");
 
-// Allocation context the target switches to while it edits the display name entry.
+// Allocation context this function switches to while it edits the display name entry.
 constexpr std::uint32_t kTextDisplayMemContext = 0x61;
 
 class ExtraDataList

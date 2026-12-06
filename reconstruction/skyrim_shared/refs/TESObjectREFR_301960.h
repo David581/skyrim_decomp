@@ -22,7 +22,8 @@ struct NiBound
 {
     // 00
     NiPoint3 center;
-    // 0C; tested as a word against zero, so also seen as an integer
+    // 0C; a guess: the radius is read as an integer when it is checked for zero, so a union of
+    // float and integer is assumed; whether the original used a union or a cast is not established
     union
     {
         float radius;
@@ -42,7 +43,7 @@ public:
 };
 static_assert(offsetof(NiAVObject, worldBound) == 0xE4, "the world bound sits at 0xE4");
 
-// Tests a bound against a volume; the result 2 means the bound lies wholly inside.
+// Tests a bound against a volume; guess: the result 2 means the bound lies wholly inside.
 class BoundTester301960
 {
 public:

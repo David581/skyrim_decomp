@@ -36,7 +36,6 @@ class Sun : public SkyObject
 {
 };
 
-// The constant the sky colour below is scaled by (a float in read-only data).
 // A copy of the colour with every channel multiplied by factor.
 inline NiColor operator*(NiColor color, const float& factor)
 {
@@ -46,6 +45,7 @@ inline NiColor operator*(NiColor color, const float& factor)
     return color;
 }
 
+// The read-only constant the sky colour below is scaled by.
 extern const float g_skyColorScale1869de8;
 // A scaled copy of one sky colour kept for other systems (a data global of the image).
 extern NiColor g_scaledSkyColor33d3e70;

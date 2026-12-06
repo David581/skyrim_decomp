@@ -21,6 +21,8 @@ inline bool TESBitTest2e3de0(std::uint32_t word, std::uint32_t bit)
 class TESDataHandler
 {
 public:
+    // Owner unresolved: TESObjectREFR_2f0670 calls the same method at 0x1c2280 on a stand-in class
+    // of its own. Which class owns it, and what it tests, are guesses in both units.
     bool IsBlocked1c2280();
     bool IsFormIDCreated(std::uint32_t formId);
 };

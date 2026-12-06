@@ -1,4 +1,4 @@
-// Source exposure: mixed (community declarations; permitted sibling game code; pinned-image observations).
+// Source exposure: mixed (community declarations; CrashLogger PDB names; permitted sibling game code; pinned-image observations).
 // Code origin: adapted from the cited sibling body; declarations from labelled sources and pinned-image observations.
 // Adapted bodies: NiAVObject::UpdateRigidDownwardPass save, set and restore of the controller bit around the controller pass, then the guarded world update (momusdigital/fnv_decomp@2b07cb3e src/gamebryo2.2/corelibs/nimain/niavobject.cpp:1137, CC0-1.0); names come from CommonLibSSE-NG or are our own; none are taken from the sibling.
 // Sibling source: momusdigital/fnv_decomp@2b07cb3e src/gamebryo2.2/corelibs/nimain/niavobject.cpp:1137 (rigid downward pass: controllers under the object's selective bit, world data unless the caller skips it).

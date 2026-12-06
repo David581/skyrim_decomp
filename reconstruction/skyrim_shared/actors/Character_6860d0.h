@@ -1,6 +1,6 @@
-// Source exposure: mixed (community headers; CrashLogger PDB names; the pinned image listing).
+// Source exposure: mixed (CrashLogger PDB names; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
-// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
+// SPDX-License-Identifier: CC0-1.0
 // TESObjectREFR, ActorState, Actor, Character: EXE_RTTI
 // ActorState::DoGetMoveModeBits: CRASHLOGGER_PDB(59818@2026.10.24); its parameter type follows the merged ActorState unit
 // Character::GetStrideScale6860d0, Character::GetMoveModeScale6860d0, kMoveBit80, kMoveBit1000, kMoveBit2000, g_firstStrideBonus20a03e8, g_strideBonus20a0400, unk*: GUESS(low)

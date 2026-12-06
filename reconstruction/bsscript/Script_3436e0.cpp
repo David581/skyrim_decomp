@@ -1,4 +1,4 @@
-// Source exposure: mixed (community declarations; permitted sibling game code; the pinned image listing).
+// Source exposure: mixed (community declarations; CrashLogger PDB names; permitted sibling game code; the pinned image listing).
 // Code origin: adapted from the cited sibling bodies; declarations from labelled sources and the pinned image listing.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // 0x3436e0 Script::MakeLocals

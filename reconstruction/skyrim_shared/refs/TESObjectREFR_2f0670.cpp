@@ -16,12 +16,12 @@ const char* TESObjectREFR::GetFormEditorID() const
         if (own) {
             const std::uint32_t length = static_cast<std::uint32_t>(std::strlen(own));
             if (length != 0) {
-                return g_emptyEditorId2f0670;
+                return g_editorIdResult2f0670;
             }
         }
     }
     if (!data.objectReference || !g_editorIdGate2f0670 || g_editorIdGate2f0670->IsClosed1c2280()) {
-        return g_emptyEditorId2f0670;
+        return g_editorIdResult2f0670;
     }
     const char* id = data.objectReference->GetFormEditorID();
     if (!id || !*id) {

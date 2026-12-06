@@ -1,4 +1,4 @@
-// Source exposure: mixed (community declarations; pinned-image observations).
+// Source exposure: mixed (community declarations; CrashLogger PDB names; pinned-image observations).
 // Code origin: original reconstruction from the pinned-image listing and labelled declarations
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // 0x21cc90 NiAVObject::CollectShaderFlagBits

@@ -1,4 +1,4 @@
-// Source exposure: mixed (community declarations; pinned-image observations).
+// Source exposure: mixed (CrashLogger PDB names; pinned-image observations).
 // Code origin: original reconstruction from the pinned-image listing and labelled declarations
 // SPDX-License-Identifier: CC0-1.0
 // NiAVObject, NiNode, NiParticles, NiUpdateData, time, flags, AsNode, AsParticlesGeom, UpdateObjectUpwards: CRASHLOGGER_PDB(59818@2026.10.24)
