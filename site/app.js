@@ -71,13 +71,102 @@
     });
   });
 
-  /* Main menu: one entry is always lit; arrows move it and Enter takes it, as on the title screen.
-     The line under the menu says where the lit entry leads. */
+  /* Fine print becomes a tooltip: a small mark beside the thing it explains, or on the control
+     itself. Without scripts every explanation stays on the page as text. */
+  var shownTip = null, tipTimer, tipCount = 0;
+  function hideTip() {
+    clearTimeout(tipTimer);
+    if (!shownTip) return;
+    shownTip.bubble.classList.remove('open');
+    shownTip.pinned = false;
+    shownTip = null;
+  }
+  function placeTip() {
+    if (!shownTip) return;
+    var at = shownTip.trigger.getBoundingClientRect(), box = shownTip.bubble;
+    var left = Math.max(12, Math.min(at.left + at.width / 2 - box.offsetWidth / 2, window.innerWidth - box.offsetWidth - 12));
+    var top = at.bottom + 8;
+    if (top + box.offsetHeight > window.innerHeight - 8) top = Math.max(8, at.top - box.offsetHeight - 8);
+    box.style.left = left + 'px';
+    box.style.top = top + 'px';
+  }
+  function showTip(tip) {
+    clearTimeout(tipTimer);
+    if (shownTip !== tip) hideTip();
+    shownTip = tip;
+    tip.bubble.classList.add('open');
+    placeTip();
+  }
+  function bindTip(note, trigger, home, mark) {
+    var tip = { trigger: trigger, bubble: document.createElement('span'), pinned: false };
+    tip.bubble.className = 'bubble';
+    tip.bubble.id = 'tip-' + (++tipCount);
+    tip.bubble.setAttribute('role', 'tooltip');
+    while (note.firstChild) tip.bubble.appendChild(note.firstChild);
+    note.parentNode.removeChild(note);
+    home.appendChild(tip.bubble);
+    trigger.setAttribute('aria-describedby', tip.bubble.id);
+    var leave = function () {
+      if (shownTip === tip && !tip.pinned) tipTimer = setTimeout(hideTip, 160);
+    };
+    /* The pointer may cross onto the tooltip and stay there. */
+    [trigger, tip.bubble].forEach(function (part) {
+      part.addEventListener('pointerenter', function (event) { if (mark || event.pointerType === 'mouse') showTip(tip); });
+      part.addEventListener('pointerleave', leave);
+    });
+    trigger.addEventListener('focus', function () { if (mark || trigger.matches(':focus-visible')) showTip(tip); });
+    trigger.addEventListener('blur', function () { if (shownTip === tip) hideTip(); });
+    if (mark) trigger.addEventListener('click', function (event) {
+      event.preventDefault();
+      if (shownTip === tip && tip.pinned) { hideTip(); return; }
+      showTip(tip);
+      tip.pinned = true;
+    });
+  }
+  function markTip(note, anchor, about, after) {
+    var wrap = document.createElement('span');
+    var button = document.createElement('button');
+    wrap.className = 'tip';
+    button.type = 'button';
+    button.className = 'info';
+    button.textContent = '?';
+    button.setAttribute('aria-label', about);
+    wrap.appendChild(button);
+    if (after) anchor.parentNode.insertBefore(wrap, anchor.nextSibling);
+    else anchor.appendChild(wrap);
+    bindTip(note, button, wrap, true);
+  }
+  $$('[data-tip]').forEach(function (note) {
+    var at = note.getAttribute('data-at');
+    var anchor = at ? $(at, note.closest('[data-view], section')) : note.previousElementSibling;
+    if (anchor) markTip(note, anchor, note.getAttribute('data-tip'), note.hasAttribute('data-after'));
+  });
+  $$('.metrics small').forEach(function (note) {
+    var label = $('p', note.parentNode);
+    if (label) markTip(note, label, 'About ' + label.textContent.toLowerCase(), false);
+  });
+  $$('[data-hover]').forEach(function (note) {
+    var trigger = $(note.getAttribute('data-hover'));
+    if (trigger) bindTip(note, trigger, trigger.closest('section'), false);
+  });
+  /* Esc closes an open tooltip before it does anything else. */
+  document.addEventListener('keydown', function (event) {
+    if (event.key !== 'Escape' || !shownTip) return;
+    event.preventDefault();
+    event.stopPropagation();
+    hideTip();
+  }, true);
+  document.addEventListener('click', function (event) {
+    if (shownTip && !shownTip.bubble.contains(event.target) && !shownTip.trigger.contains(event.target)) hideTip();
+  });
+  document.addEventListener('scroll', placeTip, true);
+  addEventListener('resize', hideTip);
+  addEventListener('hashchange', hideTip);
+
+  /* Main menu: one entry is always lit; arrows move it and Enter takes it, as on the title screen. */
   var entries = $$('.menu a');
-  var hint = $('.menu .hint');
   function light(index, focus) {
     entries.forEach(function (a, i) { a.classList.toggle('lit', i === index); });
-    if (hint) hint.textContent = entries[index].getAttribute('data-hint') || '';
     if (focus) entries[index].focus({ preventScroll: true });
   }
   if (entries.length) {
@@ -331,31 +420,18 @@
     });
     /* A category named in the address is shown in its frame; the page stays at its top. */
     if ($$('.cats [data-cat]').some(function (b) { return '#' + b.getAttribute('data-cat') === location.hash; })) {
-      addEventListener('load', function () { window.scrollTo(0, 0); });
+      addEventListener('load', function () { requestAnimationFrame(function () { window.scrollTo(0, 0); }); });
     }
   }
 
-  /* Background preloading. Once this page is up, every other page and picture is fetched and
-     cached (sw.js), and the art of screens not yet shown is decoded ahead of time. A visitor who
-     asked their browser to save data gets none of it. */
+  /* Background preloading. Once this page is up, every other page and file is fetched and cached
+     (sw.js); the artwork needs none of it, being inside the stylesheet. A visitor who asked their
+     browser to save data gets none of it. */
   var net = navigator.connection;
   var frugal = Boolean(net && (net.saveData || /(^|-)2g$/.test(net.effectiveType)));
-  var decoded = [];
-  var warm = function () {
-    $$('img[loading=lazy]').forEach(function (img) { img.loading = 'eager'; });
-    ['nebula', 'world', 'frame', 'tabbar', 'box', 'bar', 'compass', 'flourish', 'knot-end'].forEach(function (name) {
-      var img = new Image();
-      img.src = 'ui/' + name + '.svg';
-      if (img.decode) img.decode().catch(function () { /* drawn when first shown instead */ });
-      decoded.push(img);
-    });
-  };
   var worker = navigator.serviceWorker;
-  if (!frugal) {
-    var preload = function () {
-      (window.requestIdleCallback || function (f) { setTimeout(f, 200); })(warm);
-      if (worker) worker.register('sw.js').catch(function () { /* the pages work without it */ });
-    };
+  if (!frugal && worker) {
+    var preload = function () { worker.register('sw.js').catch(function () { /* the pages work without it */ }); };
     if (document.readyState === 'complete') preload();
     else addEventListener('load', preload);
   }

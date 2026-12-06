@@ -5,9 +5,7 @@
 <meta name="description" content="A matching decompilation of Skyrim Special Edition. Give your coding agent one line and it starts matching functions.">
 <title>Skyrim SE Decompilation</title>
 <link rel="icon" href="ui/knot-end.svg">
-<link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="style.css">
-<link rel="preload" href="ui/emblem.svg" as="image"><link rel="preload" href="ui/smoke.svg" as="image">
-$speculation
+<link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="style.css">$speculation
 </head>
 <body class="home">
 $compass
@@ -15,8 +13,8 @@ $compass
 <section class="screen mainmenu" id="menu" aria-label="Main menu">
 <div class="smoke" aria-hidden="true"></div>
 <div class="mark"><img src="ui/emblem.svg" alt="" width="400" height="600"><h1>Skyrim <span>Decompilation</span></h1><p>Every function of Skyrim Special Edition, rewritten in C++ until it compiles to the original bytes.</p></div>
-<nav class="menu" aria-label="Main menu"><a href="#say" data-open="say-box" data-hint="One line for your coding agent. It does the rest.">Say go</a><a href="join.html" data-hint="How to join, step by step: with an agent or by hand.">How to join</a><a href="#skills" data-hint="Each engine area as a constellation. A dim star is open work.">Classes</a><a href="#stats" data-hint="Accepted matches, the pipeline, daily progress and costs.">General stats</a><a href="leaderboard.html" data-hint="Contributors credited with accepted functions.">Leaderboard</a><a href="https://github.com/Mudcrab-Team/skyrim_decomp" data-hint="The repository, its issues and pull requests.">GitHub</a><a href="https://discord.gg/tbXD8gwgjJ" data-hint="Ask questions and talk with the team.">Discord</a><a href="#credits" data-open="credits-box" data-hint="Legal notes and what this site holds.">Credits</a><p class="hint" aria-hidden="true"></p></nav>
-<div class="prompt" id="say"><p>Give these words to your coding agent</p><div class="say"><code id="go-words">$go_words</code><button type="button" data-copy="#go-words">Copy</button></div><p class="small">It asks you what only you can decide, then works on its own. You need your own copy of the game. <a href="join.html">What happens next</a></p></div>
+<nav class="menu" aria-label="Main menu"><a href="#say" data-open="say-box">Join</a><a href="#skills">Find work</a><a href="#stats">General stats</a><a href="leaderboard.html">Leaderboard</a><a href="https://github.com/Mudcrab-Team/mudcrab">Mudcrab engine</a><a href="https://github.com/Mudcrab-Team/skyrim_decomp">GitHub</a><a href="https://discord.gg/tbXD8gwgjJ">Discord</a><a href="#credits" data-open="credits-box">Credits</a></nav>
+<div class="prompt" id="say"><p>Give these words to your coding agent</p><div class="say"><code id="go-words">$go_words</code><button type="button" data-copy="#go-words">Copy</button></div><p class="small">You need your own copy of the game. <a href="join.html">Read the full guide</a></p></div>
 <button type="button" class="motion">Pause motion</button>
 <p class="disclaimer">Unofficial fan research, unaffiliated with Bethesda.</p>
 <p class="version">Build $version<br>$revision</p>
@@ -25,15 +23,15 @@ $skills
 <section class="screen journal" id="stats" aria-labelledby="stats-h">
 <h1 id="stats-h" class="sr">General stats</h1>
 <div class="world" aria-hidden="true"></div>
-<div class="tabbar"><a href="join.html">How to join</a><button type="button" data-tab="general" aria-pressed="true">General stats</button><button type="button" data-tab="system" aria-pressed="false">Project</button><a href="leaderboard.html">Leaderboard</a></div>
+<div class="tabbar"><a href="join.html">Join</a><button type="button" data-tab="general" aria-pressed="true">General stats</button><button type="button" data-tab="system" aria-pressed="false">Project</button><a href="leaderboard.html">Leaderboard</a></div>
 <div class="frame" data-panel="general">
 <div class="cats" role="group" aria-label="Statistics"><button type="button" data-cat="progress" aria-pressed="true">General</button><button type="button" data-cat="pipeline" aria-pressed="false">Pipeline</button><button type="button" data-cat="map" aria-pressed="false">Areas</button><button type="button" data-cat="daily" aria-pressed="false">Daily</button><button type="button" data-cat="costs" aria-pressed="false">Costs</button></div>
 <div class="pane" tabindex="0" role="region" aria-label="General statistics">
 <div data-view="progress"><h2 class="rule-title"><span>General</span></h2>
 <section class="metrics" aria-label="Verified reconstruction progress"><div><p>Accepted byte matches</p><strong>$matched</strong><small>$matched_note</small></div><div><p>Accepted matched bytes</p><strong>$matched_bytes</strong><small>$matched_bytes_note</small></div><div><p>Inventoried functions</p><strong>$inventory</strong><small>$scope_note</small></div></section>
-<p class="scope"><span>Scope note</span> $scope</p>
+<p class="scope" data-tip="About the scope" data-at="h2"><span>Scope note</span> $scope</p>
 <dl class="facts"><div><dt>Target build</dt><dd>$target</dd></div><div><dt>Whole-game completion</dt><dd>Not measured</dd></div><div><dt>Maintainer</dt><dd><a href="https://github.com/awarebayes">@awarebayes</a></dd></div></dl></div>
-<div data-view="pipeline"><h2 class="rule-title"><span>Pipeline</span></h2><ol class="pipeline">$pipeline</ol><p class="note">Mutually exclusive stages of tracked functions, not a percentage of the game. A function counts as byte matched only when the validator accepts its reproduced comparator pass and Reviewer approve.</p></div>
+<div data-view="pipeline"><h2 class="rule-title"><span>Pipeline</span></h2><ol class="pipeline">$pipeline</ol><p class="note" data-tip="About these stages" data-at="h2">Mutually exclusive stages of tracked functions, not a percentage of the game. A function counts as byte matched only when the validator accepts its reproduced comparator pass and Reviewer approve.</p></div>
 <div data-view="map"><h2 class="rule-title"><span>Where the work stands</span></h2>$standing</div>
 <div data-view="daily">$trends</div>
 <div data-view="costs"><h2 class="rule-title"><span>Costs</span></h2>$costs</div>
@@ -46,7 +44,7 @@ $skills
 <div data-view="work"><h2 class="rule-title"><span>Work queue</span></h2><p class="note">$planned planned, $active active, $blocked blocked, $done done. <a href="https://github.com/Mudcrab-Team/skyrim_decomp/issues">Discuss on GitHub</a></p><div class="works">$work</div></div>
 <div data-view="log"><h2 class="rule-title"><span>History</span></h2><ol class="timeline">$events</ol></div>
 <div data-view="proof"><h2 class="rule-title"><span>How a match is judged</span></h2><p>A function becomes a byte match only after compilation, comparison against a pinned executable on two hosts, reference checks and one review. A plausible name or a passing infrastructure check does not establish a match.</p><p><a href="https://github.com/Mudcrab-Team/skyrim_decomp/blob/main/docs/verification.md">Read the verification policy</a></p></div>
-<div data-view="kin"><h2 class="rule-title"><span>Related projects</span></h2><p class="note">Methods and infrastructure that inform this work. Linked for reference; no endorsement or reuse permission is implied.</p><ul class="kin"><li><a href="https://www.fnvdecomp.com/">Fallout: New Vegas report</a><small>Matching method and public reporting</small></li><li><a href="https://f3decomp.com/">Fallout 3 report</a><small>Reconstruction and research coordination</small></li><li><a href="https://github.com/ByteBard97/skyrim-re-toolkit">Skyrim RE Toolkit</a><small>Community types and runtime inspection</small></li><li><a href="https://github.com/momusdigital/fnv_decomp_exe">FNV executable tools</a><small>Separate local building workflow</small></li><li><a href="https://github.com/Mudcrab-Team/mudcrab">Mudcrab</a><small>Independent Skyrim engine implementation</small></li><li><a href="progress.json">Public metadata</a><small>The data behind these screens</small></li></ul></div>
+<div data-view="kin"><h2 class="rule-title"><span>Related projects</span></h2><p>Partner project: <a href="https://github.com/Mudcrab-Team/mudcrab">Mudcrab</a>, an open-source rewrite of Skyrim in Rust.</p><p class="note" data-tip="About these links" data-at="h2">Methods and infrastructure that inform this work. Linked for reference; no endorsement or reuse permission is implied.</p><ul class="kin"><li><a href="https://www.fnvdecomp.com/">Fallout: New Vegas report</a><small>Matching method and public reporting</small></li><li><a href="https://f3decomp.com/">Fallout 3 report</a><small>Reconstruction and research coordination</small></li><li><a href="https://github.com/ByteBard97/skyrim-re-toolkit">Skyrim RE Toolkit</a><small>Community types and runtime inspection</small></li><li><a href="https://github.com/momusdigital/fnv_decomp_exe">FNV executable tools</a><small>Separate local building workflow</small></li><li><a href="progress.json">Public metadata</a><small>The data behind these screens</small></li></ul></div>
 </div>
 </div>
 <div class="bottombar"><div class="level"><span class="k">Matched</span> <b>$matched_level</b>$level_bar</div><p class="date">$date</p></div>
@@ -55,7 +53,7 @@ $skills
 <nav aria-label="Back"><a class="back" href="#menu"><kbd>Esc</kbd>Main menu</a></nav>
 $legal
 <dialog class="msgbox" id="credits-box" aria-label="Credits">$legal<div class="choices"><button type="button" data-close autofocus>Back</button></div></dialog>
-<dialog class="msgbox" id="say-box" aria-labelledby="say-box-h"><p id="say-box-h">Give these words to your coding agent.</p><code id="box-words">$go_words</code><div class="choices"><button type="button" data-copy="#box-words" autofocus>Copy</button><a href="agents.md">Read them first</a><a href="join.html">What happens next</a><button type="button" data-close>Back</button></div></dialog>
+<dialog class="msgbox" id="say-box" aria-labelledby="say-box-h"><p id="say-box-h">Give these words to your coding agent.</p><code id="box-words">$go_words</code><div class="choices"><button type="button" data-copy="#box-words" autofocus>Copy</button><a href="agents.md">Read them first</a><a href="join.html">Read the full guide</a><button type="button" data-close>Back</button></div></dialog>
 <div class="notice" role="status" aria-live="polite"></div>
-<script src="app.js"></script>
+<script src="app.js"></script><script src="smoke.js" defer></script>
 </body></html>

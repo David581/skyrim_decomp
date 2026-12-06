@@ -23,9 +23,10 @@ def day_name(stamp):
 
 def plot(title, note, field, dates, readings, extra=''):
     """A framed chart: heading, drawing, first and last day, and a line that reads out one day."""
+    small = f'<small>{escape(note)}</small>' if note else ''
     return (f'<figure class="plot" tabindex="0" role="group" aria-label="{escape(title)}. '
             'Left and right arrow keys read each day.">'
-            f'<figcaption><span>{escape(title)}</span> <small>{escape(note)}</small></figcaption>{extra}{field}'
+            f'<figcaption><span>{escape(title)}</span> {small}</figcaption>{extra}{field}'
             f'<div class="xaxis" aria-hidden="true"><span>{day_name(dates[0])}</span><span>{day_name(dates[-1])}</span></div>'
             f'<p class="readout" aria-live="polite">{escape(readings[-1])}</p></figure>')
 
@@ -46,7 +47,7 @@ def line(title, dates, values, unit):
              f'<path class="stroke" d="M{path}" vector-effect="non-scaling-stroke"/></svg>'
              f'<i class="end" style="left:{points[-1][0]:.2f}%;top:{points[-1][1] / .4:.2f}%"></i>'
              f'<div class="days">{days}</div></div></div>')
-    return plot(title, f'{values[-1]:,} {unit} so far', field, dates, readings)
+    return plot(title, '', field, dates, readings)
 
 
 def families(rows):
@@ -75,7 +76,7 @@ def families(rows):
                      for name, colour in FAMILIES)
     field = (f'<div class="field bars" aria-hidden="true"><span class="ymax">{round(limit):,}</span><span class="ymin">0</span>'
              f'<div class="area">{"".join(columns)}</div></div>')
-    note = 'bytes per day, UTC' + ('; a day marked ▲ is taller than the chart' if any(t > limit for t in totals) else '')
+    note = 'per day, UTC' + ('; ▲ is taller than the chart' if any(t > limit for t in totals) else '')
     return plot('New accepted bytes by model family', note, field, dates, readings, f'<ul class="legend">{legend}</ul>')
 
 
@@ -96,7 +97,7 @@ def meters(title, rows, note=''):
         name = f'<a href="{link}">{escape(label)}</a>' if link else escape(label)
         items.append(f'<li><span class="what">{name}</span> <span class="much">{escape(text)}</span>'
                      f'{site_sky.bar("level", value, whole)}</li>')
-    explain = f'<p class="note">{escape(note)}</p>' if note else ''
+    explain = f'<p class="note" data-tip="About: {escape(title)}">{escape(note)}</p>' if note else ''
     return f'<h3 class="subhead">{escape(title)}</h3>{explain}<ul class="meters">{"".join(items)}</ul>'
 
 
@@ -122,10 +123,10 @@ def standing(data, scope, root):
         areas.append((area['label'], link, done, total or 1, f'{done:,} of {total:,}'))
     left = [(label, None, accepted, accepted + remaining, f'{remaining:,} left, {accepted:,} accepted')
             for label, remaining, accepted in progress_svg.remaining_area_rows(scope, data)]
-    return (meters('Code in the executable, by size', code, 'Each bar is that group’s share of the code bytes.')
+    return (meters('Code in the executable, by size', code)
             + meters('Tracked functions, by status', status,
                      'Tracked functions are those entered in the project’s records, not the whole game.')
-            + meters('Accepted functions in named classes, by area', areas, 'Select an area to see its classes.')
+            + meters('Accepted functions in named classes, by area', areas)
             + meters('Tracked functions left, by area', left,
                      'Each bar is the accepted share of that area’s tracked functions. The untracked remainder is unknown.')
             + '<p class="full"><a href="progress-map.svg">Open the detailed class map</a></p>')

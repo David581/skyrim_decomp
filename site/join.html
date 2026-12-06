@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="How to join the Skyrim Special Edition matching decompilation: give your coding agent one line, or match a function by hand.">
-<title>How to join · Skyrim SE Decompilation</title>
+<title>Join · Skyrim SE Decompilation</title>
 <link rel="icon" href="ui/knot-end.svg">
 <link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="style.css">
 $speculation
@@ -12,9 +12,9 @@ $speculation
 $compass
 <main>
 <section class="screen journal" aria-labelledby="journal-h">
-<h1 id="journal-h" class="sr">How to join</h1>
+<h1 id="journal-h" class="sr">Join the project</h1>
 <div class="world" aria-hidden="true"></div>
-<div class="tabbar"><a href="join.html" aria-current="page">How to join</a><a href="index.html#stats">General stats</a><a href="index.html#system">Project</a><a href="leaderboard.html">Leaderboard</a></div>
+<div class="tabbar"><a href="join.html" aria-current="page">Join</a><a href="index.html#stats">General stats</a><a href="index.html#system">Project</a><a href="leaderboard.html">Leaderboard</a></div>
 <div class="frame quests">
 <div class="cats" role="group" aria-label="Topics"><button type="button" data-cat="go" aria-pressed="true">Say go</button><button type="button" data-cat="hand" aria-pressed="false">Match one by hand</button><button type="button" data-cat="star" aria-pressed="false">Choose a class</button><button type="button" data-cat="after" aria-pressed="false">After you submit</button><button type="button" data-cat="names" aria-pressed="false">Names and labels</button><button type="button" data-cat="broken" aria-pressed="false">When a step breaks</button></div>
 <div class="pane" tabindex="0" role="region" aria-label="Instructions">
@@ -30,9 +30,9 @@ $compass
 <ul class="objectives steps"><li><code>./sr go</code><p>Checks your machine, installs what is missing, picks a small unclaimed function, claims it on GitHub and creates its source file. It may ask for your SkyrimSE.exe path, licence acceptance and GitHub sign-in. Your system may ask for a password or, on Apple silicon, to install Rosetta 2.</p></li><li><code>./sr compare</code><p>Compiles your C++ and compares it with the function in your own copy, on your machine. Repeat until it says PASS.</p></li><li><code>./sr submit --dry-run</code><p>Runs the checks and lists anything that blocks the pull request.</p></li><li><code>./sr submit</code><p>Opens the pull request with your source and a summary of hashes and counts.</p></li></ul>
 <p class="note">On Windows use <code>.\sr.cmd</code> in place of <code>./sr</code>.</p></article>
 <article data-view="star" id="star"><h2 class="quest-title"><span>Choose a class</span></h2>
-<p>You do not have to take the next function in line. Open the <a href="index.html#skills">Classes screen</a>, pick a class that is still dim, and copy its words. Your agent lists the unclaimed functions of that class and works through them.</p>
+<p>You do not have to take the next function in line. Open the <a href="index.html#skills">Find work</a> screen, pick a class that is still dim, and copy its words. Your agent lists the unclaimed functions of that class and works through them.</p>
 <h3 class="rule-title"><span>Objectives</span></h3>
-<ul class="objectives"><li class="you">(You) Pick a class on the Classes screen</li><li>The agent lists what is unclaimed with <code>./sr next --class</code></li><li>It claims a batch, matches it and sends one pull request</li></ul></article>
+<ul class="objectives"><li class="you">(You) Pick a class on the Find work screen</li><li>The agent lists what is unclaimed with <code>./sr next --class</code></li><li>It claims a batch, matches it and sends one pull request</li></ul></article>
 <article data-view="after" id="after"><h2 class="quest-title"><span>After you submit</span></h2>
 <p>Your pass is checked again. Checks compile your source on a second host and compare it, and a Reviewer reads it for plausible source and honest provenance. Then the function counts as matched and the commit credits you. If not, the reasons come back on your pull request. There is no promised turnaround; follow the labels and comments.</p>
 <h3 class="rule-title"><span>Objectives</span></h3>
@@ -48,7 +48,7 @@ $compass
 <ul class="objectives"><li>(Optional) <a href="https://github.com/Mudcrab-Team/skyrim_decomp/issues">Report the step that failed</a></li><li>Never post game files, bytes, listings or decompiler output anywhere</li></ul></article>
 </div>
 </div>
-<div class="bottombar"><div class="level"><span class="k">So far</span> <b>$matched accepted</b> <small>$mapped mapped and waiting, $inventory inventoried</small></div><p class="date">$date</p></div>
+<div class="bottombar"><div class="level"><span class="k">So far</span> <b>$matched accepted</b></div><p class="date">$date</p></div>
 </section>
 </main>
 $back

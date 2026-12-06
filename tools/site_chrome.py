@@ -30,17 +30,12 @@ def journal_date(stamp):
 def compass(current):
     # On the title page its own screens are same-document links.
     home = '' if current == 'menu' else 'index.html'
-    marks = (('menu', f'{home}#menu', 'Main menu'), ('skills', f'{home}#skills', 'Classes'), 'N',
+    marks = (('menu', f'{home}#menu', 'Main menu'), ('skills', f'{home}#skills', 'Find work'),
              ('stats', f'{home}#stats', 'Stats'), ('journal', 'join.html', 'Join'), ('ledger', 'leaderboard.html', 'Leaderboard'))
-    out = ['<span class="point" aria-hidden="true">W</span>']
-    for mark in marks:
-        if mark == 'N':
-            out.append('<span class="point" aria-hidden="true">N</span>')
-            continue
-        key, href, label = mark
+    out = []
+    for key, href, label in marks:
         here = ' aria-current="page"' if key == current else ''
         out.append(f'<a href="{href}"{here}>{label}</a>')
-    out.append('<span class="point" aria-hidden="true">E</span>')
     return f'<nav class="compass" aria-label="Pages"><div>{"".join(out)}</div></nav>'
 
 

@@ -16,6 +16,7 @@ import build_model_trend
 import build_leaderboard
 import site_charts
 import site_chrome as chrome
+import site_first_frame as first_frame
 import site_sky
 
 
@@ -67,7 +68,7 @@ def cost_section(data, costs):
     metrics = ''.join(f'<div><p>{escape(a)}</p><strong>{escape(b)}</strong><small>{escape(c)}</small></div>'
                       for a, b, c in cells)
     return (f'<section class="metrics" id="costs" aria-label="Cost so far">{metrics}</section>'
-            f'<p class="scope"><span>Cost so far</span> {escape(note)}</p>')
+            f'<p class="scope" data-tip="About the cost figures" data-at="h2"><span>Cost so far</span> {escape(note)}</p>')
 
 
 def trend_section(rows):
@@ -79,7 +80,7 @@ def trend_section(rows):
                        f'<td>{row["functions"]:,}</td><td>{models}</td><td>{count}</td></tr>')
     return ('<div class="section"><h2 class="rule-title"><span>Daily accepted code</span></h2>'
             + site_charts.daily(rows) +
-            '<p>Gross acceptances by accepting commit date (UTC). Attribution is a recorded claim '
+            '<p data-tip="About the daily figures" data-at="h2">Gross acceptances by accepting commit date (UTC). Attribution is a recorded claim '
             'about the Drafter or generating tool, not proof of authorship; review and acceptance '
             'models are not counted. Counts exclude tools and unreported models.</p>'
             '<div style="overflow-x:auto" tabindex="0" role="region" aria-label="Daily figures table"><table><thead><tr><th>UTC date</th><th>Bytes</th>'
@@ -178,18 +179,17 @@ def agent_page(text):
     return re.sub(r'\]\((?!https?:|#)([^)\s]+)\)', absolute, text)
 
 
-PRECACHE = ('index.html', 'join.html', 'leaderboard.html', 'agents.md', 'style.css', 'fonts.css', 'app.js',
-            'progress-map.svg')
+PRECACHE = ('index.html', 'join.html', 'leaderboard.html', 'agents.md', 'style.css', 'fonts.js',
+            'smoke.js', 'ui/knot-end.svg', 'progress-map.svg')
 
 
 def offline(output):
-    """sw.js: every page and picture the site shows, downloaded in the background and cached together
+    """sw.js: every page and file the site asks for, downloaded in the background and cached together
     under the hash of their content. The full metadata download, progress.json, is never preloaded."""
     template = ROOT / 'site/sw.js'
     if not template.exists():
         return
     names = [name for name in PRECACHE if (output / name).is_file()]
-    names += sorted(f'ui/{path.name}' for path in (ROOT / 'site/ui').glob('*.svg'))
     digest = hashlib.sha256()
     for name in names:
         digest.update(name.encode() + b'\0' + (output / name).read_bytes())
@@ -219,13 +219,23 @@ def build(data, trends_file=None):
             blobs.close()
     scope_file = ROOT / 'data/scope.json'
     scope = json.loads(scope_file.read_text(encoding='utf-8')) if scope_file.exists() else None
-    (output / 'index.html').write_text(render(data, revision, costs, trends, scope), encoding='utf-8')
-    (output / 'join.html').write_text(render_join(data, revision), encoding='utf-8')
     leaderboard = build_leaderboard.standings(ROOT, data)
-    (output / 'leaderboard.html').write_text(build_leaderboard.html(leaderboard, build_leaderboard.window_counts(ROOT)), encoding='utf-8')
-    for name in ('style.css', 'fonts.css', 'app.js'):
-        if (ROOT / 'site' / name).exists():
-            (output / name).write_text((ROOT / 'site' / name).read_text(encoding='utf-8'), encoding='utf-8')
+    pages = {'index.html': render(data, revision, costs, trends, scope), 'join.html': render_join(data, revision),
+             'leaderboard.html': build_leaderboard.html(leaderboard, build_leaderboard.window_counts(ROOT))}
+    pages = {name: first_frame.seal(page) for name, page in pages.items()}
+    sheets = {name: first_frame.inline_art((ROOT / 'site' / name).read_text(encoding='utf-8'))
+              for name in first_frame.STYLESHEETS if (ROOT / 'site' / name).is_file()}
+    late = first_frame.problems(pages, sheets)
+    if late:
+        raise SystemExit('The first-frame rule is broken (tools/site_first_frame.py):\n' + '\n'.join(late))
+    for name, text in {**pages, **sheets}.items():
+        (output / name).write_text(text, encoding='utf-8')
+    fonts = ROOT / 'site/fonts.css'
+    if fonts.is_file():
+        (output / 'fonts.css').write_text(fonts.read_text(encoding='utf-8'), encoding='utf-8')
+        (output / 'fonts.js').write_text(first_frame.font_script(fonts.read_text(encoding='utf-8')), encoding='utf-8')
+    if (ROOT / 'site/smoke.js').is_file():
+        (output / 'smoke.js').write_text((ROOT / 'site/smoke.js').read_text(encoding='utf-8'), encoding='utf-8')
     if (ROOT / 'site/ui').is_dir():
         shutil.copytree(ROOT / 'site/ui', output / 'ui', dirs_exist_ok=True)
     if (ROOT / 'docs/go.md').exists():

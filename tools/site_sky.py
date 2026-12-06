@@ -122,7 +122,6 @@ def render(data, scope, root, version):
         return ''
     st = progress_svg.stats(data, root)
     den = scope['denominators']['functions_excluding_funclets_and_thunks']
-    waiting = st['tracked'] - st['matched']
     figures, strip = [], []
     for n, area in enumerate(found):
         key = area['id']
@@ -132,7 +131,7 @@ def render(data, scope, root, version):
         rows = ''.join(f'<tr><td><button type="button" class="pick" data-pick="{escape(c["name"], quote=True)}">'
                        f'{escape(c["name"])}</button></td><td>{c["done"]:,} of {c["functions"]:,}</td></tr>' for c in area['classes'])
         figures.append(f'<div class="skill-view" id="sky-{key}" data-view="{key}">{constellation(key, area["classes"])}'
-                       f'<p class="about"><strong>{short}.</strong> {escape(about)} {done:,} of {total:,} functions matched in its '
+                       f'<p class="about" data-hover=".skill[data-skill={key}]"><strong>{short}.</strong> {escape(about)} {done:,} of {total:,} functions matched in its '
                        f'{len(area["classes"])} largest classes.</p>'
                        f'<details><summary>List these classes</summary><table><thead><tr><th scope="col">Class (select one)</th>'
                        f'<th scope="col">Matched</th></tr></thead><tbody>{rows}</tbody></table></details></div>')
@@ -142,16 +141,16 @@ def render(data, scope, root, version):
               + vital('Bytes', 'health', st['matched_bytes'], den['bytes'],
                       f'{st["matched_bytes"] / 1e6:.2f}/{den["bytes"] / 1e6:.2f} MB')
               + vital('Names checked', 'stamina', st['named'], st['matched'], f'{st["named"]:,}/{st["matched"]:,}'))
-    return ('<section class="screen skills" id="skills" aria-labelledby="skills-h"><h1 id="skills-h" class="sr">Classes: matched functions by engine area</h1>'
+    return ('<section class="screen skills" id="skills" aria-labelledby="skills-h"><h1 id="skills-h" class="sr">Find work: C++ classes by engine area</h1>'
             '<div class="topbar"><div class="plate"><div><span class="k">Name</span> <b>Skyrim SE</b></div>'
             f'<div><span class="k">Matched</span> <b>{st["matched"]:,}</b>{bar("level", st["matched"], den["functions"])}</div>'
             f'<div><span class="k">Build</span> <b>{escape(version)}</b></div></div>'
-            f'<p class="tray">Mapped, waiting for a match: {waiting:,}</p></div>'
+            f'<p class="tray">Pick a star to find work</p><p class="how" data-tip="About this screen" data-at=".tray" data-after>Each star is a C++ class in the game’s code. A bright gold star is finished; any other star may still be open.</p></div>'
             f'<div class="views">{"".join(figures)}</div>'
             f'<div class="strip" role="group" aria-label="Engine areas">{"".join(strip)}</div>'
             f'<div class="perk" data-words="Read {chrome.SITE}agents.md and go on class " hidden><h2></h2><p class="count"></p><div class="say"><code id="perk-words"></code>'
             f'<button type="button" data-copy="#perk-words">Copy</button></div></div>'
             f'<div class="vitals">{vitals}</div>'
-            '<p class="denom">Functions and bytes are measured against every function in the image except exception-handling '
+            '<p class="denom" data-tip="About these totals" data-at=".vitals">Functions and bytes are measured against every function in the image except exception-handling '
             'funclets and thunks. A byte match is not yet readable source.</p></section>')
 
