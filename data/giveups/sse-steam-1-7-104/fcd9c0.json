@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xfcd9c0",
+  "records": [
+    {
+      "category": "eh-frame",
+      "tried": [
+        "Implemented BSMultiBound::Functionfcd9c0 as new BSMultiBound() with inline operator new calling MemoryManager::GetSingleton()->Allocate and declared operat..."
+      ],
+      "still_differs": "Code bytes match but the target pdata entry extends beyond the 94-byte task range and operator delete in the EH funclet is unbound.",
+      "suspected_cause": "The task range cuts through a target pdata entry so unwind verification cannot pass without fixing the task range.",
+      "model": "gemini-4-neon-low",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

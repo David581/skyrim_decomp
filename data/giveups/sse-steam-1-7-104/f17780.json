@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xf17780",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Tried member initializers vs constructor body assignments, unsigned vs signed 32-bit triangle count, 16-bit triangle count B), and uint32_t vs enum class f..."
+      ],
+      "still_differs": "Before the base constructor call, the candidate zeroes an extra scratch register for the four stack zero arguments and schedules saving the this pointer later, whereas the target zeroes the fourth argument register once and reuses it for all five zero arguments.",
+      "suspected_cause": "MSVC register allocation and instruction scheduling choose a separate zeroed scratch register for the stacked zero arguments instead of reusing the fourth argument register after saving the incoming triangle count.",
+      "model": "gemini-4-neon-low",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x1001ee0",
+  "records": [
+    {
+      "category": "eh-frame",
+      "tried": [
+        "Implemented inline operator new with MemoryManager::EnsureInit and Allocate plus operator delete; achieved matching code bytes, failed with unwind-entry-cr..."
+      ],
+      "still_differs": "Zero code-byte differences matched); comparator rejects the task range because the target pdata entry extends past the 94-byte function boundary and the EH cleanup funclet reference to operator delete is unbound",
+      "suspected_cause": "The configured 94-byte task range cuts through the target pdata entry and excludes the EH cleanup funclet.",
+      "model": "gemini-4-neon-low",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xd4fc20",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "direct delete this B, aligned); local pointer copy delete self per rule 39 inverse B, aligned); inline delete helper B, aligned); out-of-line virtual destr..."
+      ],
+      "still_differs": "The B candidate matches every instruction except a 5-byte null test and branch on the object pointer right before the virtual deleting destructor call.",
+      "suspected_cause": "MSVC eliminates the null test before deleting this (and copies or inline helpers taking this) inside a member function, whereas the target retains that null check without adding an exception-handling frame.",
+      "model": "gemini-4-neon-low",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

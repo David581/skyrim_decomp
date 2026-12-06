@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x10019c0",
+  "records": [
+    {
+      "category": "eh-frame",
+      "tried": [
+        "Implemented CreateObject using custom operator new and operator delete; achieved aligned matching code bytes on attempt 1, blocked by unwind-entry-crosses-..."
+      ],
+      "still_differs": "Code bytes match but the target unwind entry extends past the task range and the EH funclet delete reference is unbound",
+      "suspected_cause": "The task range cuts through the target function's .pdata unwind entry, which cannot be fixed from the unit source files.",
+      "model": "gemini-4-neon-low",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

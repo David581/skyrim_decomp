@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xf14f80",
+  "records": [
+    {
+      "category": "eh-frame",
+      "tried": [
+        "Class operator new with MemoryManager singleton init check and declared operator delete matched code bytes (rule 67), but compare failed with unwind-entry-..."
+      ],
+      "still_differs": "Code bytes match but the target pdata entry extends beyond the 92-byte task range and the EH funclet reference to operator delete cannot be bound within the range",
+      "suspected_cause": "The task range cuts through the target function's pdata entry, which includes its EH unwind funclet outside the 92-byte body.",
+      "model": "gemini-4-neon-low",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

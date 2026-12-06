@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x160aa20",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "body assignments vs member initializer list rule 31 default-constructed smart pointer at offset 0x30 fixed tail store ordering); intermediate base class fo..."
+      ],
+      "still_differs": "exact bytes with only two adjacent instructions swapped at +0x24 (the 16-bit store to offset 0x08 vs loading the vtable address before storing it to offset 0x00)",
+      "suspected_cause": "the two adjacent flag bytes at offset 0x08 are likely initialized in a novtable intermediate base class or subobject whose constructor runs before the derived vtable address load without shifting offset 0x0C",
+      "model": "gemini-4-neon-low",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}
