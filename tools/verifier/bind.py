@@ -284,6 +284,14 @@ def outgoing(obj, section):
     return out
 
 
+def is_branch(obj, section, rel):
+    """Whether the relocated field is the operand of a call or jump (direct, or through an import slot)."""
+    data = obj.section(section).data
+    if REL32_TAIL.get(rel.kind) != 0 or data is None or rel.offset < 1:
+        return False
+    return data[rel.offset - 1] in (0xE8, 0xE9) or data[max(rel.offset - 2, 0):rel.offset] in (b'\xff\x15', b'\xff\x25')
+
+
 EH_DATA_SECTIONS = ('.pdata', '.xdata', '.rdata', '.data$r')
 
 
@@ -1632,13 +1640,19 @@ def bind(task_dir, obj_path, image_path=None, objdump=None, repo=REPO, *, source
                             if not contradicts(target, hit, label):
                                 how, value = label, hit
                                 break
-                if value is None and is_funclet and state is not None and not contradicted:
+                if value is None and is_funclet and state is not None and not contradicted and is_branch(obj, index, rel):
                     # An unwind funclet destroys what its state owns: when the pack lists exactly one
                     # destructor call for that state and the funclet leaves exactly one name unbound,
-                    # that is the call. The comparator still checks the encoded address.
+                    # that is the call. Only a call or jump operand can be that callee: a data operand
+                    # (the static-initialisation guard that `_Init_thread_abort` is given) is not. A
+                    # call another callee of the funclet is already bound or hinted to is spoken for,
+                    # and then nothing binds: a state that lists two or more calls stays ambiguous,
+                    # never decided by elimination. The comparator still checks the encoded address.
+                    others = {t.name for o, t in outgoing(obj, index) if t.name != ref and is_branch(obj, index, o)}
+                    spoken = {symbols[n].get('rva') if n in symbols else hint_for(n) for n in others}
                     targets = {r for r, _ in calls.get(state, [])}
                     names_left = {t.name for _, t in pending if t.name not in symbols and hint_for(t.name) is None}
-                    if len(targets) == 1 and names_left == {ref}:
+                    if len(targets) == 1 and not targets & spoken and names_left == {ref}:
                         hit = targets.pop()
                         if not contradicts(target, hit, 'object lifetime'):
                             how, value = 'object lifetime', hit
