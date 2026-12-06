@@ -1,6 +1,6 @@
 // Source exposure: mixed (community headers; CrashLogger PDB names; the pinned image listing).
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// Code origin: original; the listing and community declarations only
+// Code origin: original; the listing, community declarations and CrashLogger PDB names only
 // Adapted bodies: none.
 // Resembles CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/N/NiRefObject.cpp:28, src/RE/N/NiRefObject.cpp:22, include/RE/N/NiSmartPointer.h:78 and include/RE/B/BSTSmartPointer.h:203 (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 // Sibling source: momusdigital/f3_decomp@f5bac1b5 src/bsshader/distantlodshader_decls.h:21

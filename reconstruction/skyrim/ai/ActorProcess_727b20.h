@@ -1,6 +1,6 @@
 // Source exposure: mixed (community headers; CrashLogger PDB names; the pinned image listing).
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// Code origin: original; the listing and community declarations only
+// Code origin: original; the listing, community declarations and CrashLogger PDB names only
 // ActorProcess, Actor, TESObjectREFR, ActorValueOwner: EXE_RTTI
 // ExtraDataList::IsGhost: CRASHLOGGER_PDB(59818@2026.10.24)
 // ExtraDataList, MiddleHighProcessData, CachedValues, GetActorValue, GetPermanentActorValue, extraList: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)

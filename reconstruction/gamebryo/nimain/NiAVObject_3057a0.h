@@ -1,6 +1,6 @@
-// Source exposure: mixed (community declarations; the pinned image listing).
+// Source exposure: mixed (community declarations; CrashLogger PDB names; the pinned image listing).
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// Code origin: original reconstruction from the pinned image listing and community declarations
+// Code origin: original reconstruction from the pinned image listing, CrashLogger PDB names and community declarations
 // NiAVObject, NiNode: CRASHLOGGER_PDB(59818@2026.10.24)
 // AsNode, children: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // ChildArray, entries, capacity, firstFree, used, growBy, gap08, Slot01, Slot02, VisitResult, kKeepGoing, kHalt, kPrune, VisitFunction, VisitSubtree: GUESS(low) STANDIN

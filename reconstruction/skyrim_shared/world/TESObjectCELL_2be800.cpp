@@ -2,7 +2,8 @@
 // Code origin: original reconstruction from the pinned image listing; declarations follow the merged unit TESObjectCELL_2be7c0.h.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // 0x2be800 TESObjectCELL::IsOnLockList2be800
-// Adapted bodies: none known. The header's BSTArray begin and end accessors follow, same shape, CharmedBaryon/CommonLibSSE-NG@b93280e include/RE/B/BSTArray.h:489 (BSTArray::begin) and include/RE/B/BSTArray.h:493 (BSTArray::end) (MIT); those bodies were not opened.
+// Adapted bodies: none.
+// Resembles CharmedBaryon/CommonLibSSE-NG@b93280e include/RE/B/BSTArray.h:489 and include/RE/B/BSTArray.h:493 (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 #include "TESObjectCELL_2be800.h"
 
 // Guess: whether the reference's base object is named by the cell's lock list, either as the

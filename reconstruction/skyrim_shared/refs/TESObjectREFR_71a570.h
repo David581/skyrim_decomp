@@ -1,4 +1,4 @@
-// Source exposure: mixed (community headers; CrashLogger PDB names; the pinned image listing).
+// Source exposure: mixed (community headers; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // TESForm, TESBoundObject, TESObjectREFR, BSTArrayAllocatorFunctor: EXE_RTTI
@@ -8,7 +8,7 @@
 // IAllocatorFunctor::Allocate, IAllocatorFunctor::Reallocate, IAllocatorFunctor::Deallocate: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // TESForm::unk00, TESForm::unk14, TESForm::unk1B, OBJ_REFR::unk08, TESObjectREFR::unk20, TESObjectREFR::kSkippedFlags, TESObjectREFR::kDoorFormType: GUESS(low)
 // TESObjectREFR::CollectTeleportDoor71a570, BSTArrayBase::Functionce0a20, BSTArrayBase::count, BSScrapArrayAllocator::heap, BSScrapArrayAllocator::buffer, BSScrapArrayAllocator::bufferCapacity: GUESS(low)
-// BSTArrayAllocatorFunctor::owner, BSScrapArray::Append, placed, doors, itemCount, itemSize, wanted, kept, front, shift, back, target: GUESS(low)
+// BSTArrayAllocatorFunctor::owner, BSScrapArray::Append, placed, doors, itemCount, itemSize, wanted, front, shift, back, target: GUESS(low)
 #pragma once
 
 #include <cstddef>

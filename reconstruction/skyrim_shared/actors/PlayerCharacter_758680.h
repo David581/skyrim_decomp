@@ -1,5 +1,5 @@
-// Source exposure: mixed (community declarations; the pinned image listing).
-// Code origin: original; the listing and community declarations only
+// Source exposure: mixed (CrashLogger PDB names; the pinned image listing).
+// Code origin: original; the listing and CrashLogger PDB names only
 // SPDX-License-Identifier: CC0-1.0
 // PlayerCharacter, Character, Actor, TESNPC: EXE_RTTI
 // BGSRelationship, BGSRelationship::GetRelationshipLevel: CRASHLOGGER_PDB(59818@2026.10.24)

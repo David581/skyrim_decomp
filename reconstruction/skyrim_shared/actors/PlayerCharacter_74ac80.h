@@ -4,7 +4,7 @@
 // PlayerCharacter, Character, Actor, TESQuest: EXE_RTTI
 // BGSQuestObjective, BGSInstancedQuestObjective: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // ownerQuest, IsActive, instanceID: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// PlayerCharacter::HasShownObjective74ac80, ObjectiveList74ac80, entries, capacity, count, empty, begin, end, objective, state, OwningQuest, kMiscQuestType, questType, kDisplayedState, g_flag3258d90, gap00, gap000, gap10, gap0E0, gap5A4, result, instance, quest: GUESS(low)
+// PlayerCharacter::HasShownObjective74ac80, ObjectiveList74ac80, entries, capacity, count, empty, begin, end, objective, state, OwningQuest, kMiscQuestType, questType, kDisplayedState, g_flag3258d90, gap00, gap000, gap0C, result, instance: GUESS(low)
 #pragma once
 
 #include <cstddef>

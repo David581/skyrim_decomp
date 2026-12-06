@@ -1,10 +1,10 @@
 // Source exposure: mixed (community declarations; CrashLogger PDB names; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below.
-// Adapted bodies: none in this header; the shared header it includes names its own.
+// Adapted bodies: none in this header. AutoMemContext comes from the merged header bscore/AutoMemContext.h, whose own header lines label it.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // TESObjectCELL, LOADED_CELL_DATA, loadedData, unk130, BSTArrayBase, BSTArray, capacity, size, data: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // RemoveElements: CRASHLOGGER_PDB(59818@2026.10.24)
-// RemoveLoadedEntry2da1f0, RemoveUnordered, IndexOf, entries, count, length, entry, unk00, unk120, unk138: GUESS(low)
+// RemoveLoadedEntry2da1f0, RemoveUnordered, IndexOf, entries, count, length, entry, unk00: GUESS(low)
 #pragma once
 
 #include <cstddef>

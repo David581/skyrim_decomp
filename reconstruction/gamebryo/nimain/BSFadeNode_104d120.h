@@ -1,4 +1,4 @@
-// Source exposure: mixed (sibling decompilation; community declarations; the pinned image listing).
+// Source exposure: mixed (sibling decompilation; community declarations; CrashLogger PDB names; the pinned image listing).
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Code origin: adapted from the cited sibling body; names, fields and constants from the pinned image listing
 // Sibling source: momusdigital/fnv_decomp@2b07cb3e src/fallout_shared/globalfunc_o2_variant.cpp:1261
@@ -6,7 +6,7 @@
 // CollisionVisitorData, VisitCallback, bhkWorldObject, current, intoChildren, command, option, unk14, unk18, unk20, unk28, gap00: GUESS(low) STANDIN
 // value: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // RunCollisionCommandE, collisionCommandCallback20d1720, kHavokFlag, kCommandE, HavokFlagOf, issued: GUESS(low)
-// body shape (flag helper, force or flagged object, context, guarded callback): SIBLING(momusdigital/fnv_decomp@2b07cb3e, CC0-1.0)
+// body shape (flag helper, force or flagged object, context, guarded callback; body adapted, name not taken from it): SIBLING(momusdigital/fnv_decomp@2b07cb3e, CC0-1.0)
 #pragma once
 
 #include <cstddef>

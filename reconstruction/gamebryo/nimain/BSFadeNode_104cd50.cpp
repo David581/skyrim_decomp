@@ -1,4 +1,4 @@
-// Source exposure: mixed (sibling decompilation; community declarations; the pinned image listing).
+// Source exposure: mixed (sibling decompilation; community declarations; CrashLogger PDB names; the pinned image listing).
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Code origin: adapted from the cited sibling body; names, fields and constants from the pinned image listing
 // Sibling source: momusdigital/fnv_decomp@2b07cb3e src/fallout_shared/globalfunc_o2_variant.cpp:1261

@@ -1,4 +1,4 @@
-// Source exposure: mixed (pinned image listing; CrashLogger PDB names).
+// Source exposure: binary-analysis (the pinned image listing only).
 // Code origin: original, from the pinned image listing; names as labelled below.
 // SPDX-License-Identifier: CC0-1.0
 // PlayerCharacter, Character, Actor, TESObjectREFR, TESForm: EXE_RTTI

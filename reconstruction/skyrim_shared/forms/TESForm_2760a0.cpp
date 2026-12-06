@@ -19,5 +19,7 @@ void TESForm::FormatModelScaleKey(TESObjectREFR* placed, char* output)
             model = GetMeshNameWithoutPrefix(this);
         }
     }
+    // NOTE: original reads the reference's scale without the null check made above, so a null
+    // reference reaches this call.
     sprintf_s(output, 0x104, kModelScaleKeyFormat1814e80, model, placed->GetScale());
 }
