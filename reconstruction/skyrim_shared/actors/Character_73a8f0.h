@@ -1,4 +1,4 @@
-// Source exposure: mixed (community declarations; compared functions from the pinned image).
+// Source exposure: mixed (community declarations; CrashLogger PDB names; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names and prototypes as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Character: STANDIN GUESS(low); placeholder class, the function reads no member of it

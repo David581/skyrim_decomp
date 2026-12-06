@@ -1,7 +1,7 @@
-// Source exposure: mixed (community headers; CrashLogger PDB names; sibling symbol names; the pinned image listing).
+// Source exposure: mixed (community headers; CrashLogger PDB names; 2013 linker map names; the pinned image listing).
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// Code origin: original; the listing and community declarations only
-// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_008e0000_o2.cpp:22380 (resemblance only; not opened)
+// Code origin: original; written from the listing, with names from community declarations, the CrashLogger PDB and the 2013 linker map as labelled
+// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_008e0000_o2.cpp:22380 (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 // AIProcess, SetActorsDetectionEvent, high, HighProcessData, actorsGeneratedDetectionEvent, Actor, TESObjectREFR, NiPoint3, x, y, z, CreateRefHandle: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // AIProcess::SetActorsDetectionEvent: SYMBOLS(tesv-2013-map)
 // DetectionEvent, actionValue, location, timeStamp, ref, AITimeStamp, MemoryManager, MemoryManager::Allocate, MemoryManager::EnsureInit: CRASHLOGGER_PDB(59818@2026.10.24)
@@ -155,7 +155,8 @@ public:
 class AIProcess
 {
 public:
-    // Records a noise or sighting the actor caused at the given place, for detection by others.
+    // Fills the actor's detection event with the given place, loudness and source. Guess: other
+    // actors use it to notice a noise or sighting the actor caused.
     void SetActorsDetectionEvent(Actor* actor, const NiPoint3& origin, std::int32_t loudness, TESObjectREFR* source);
 
     std::uint8_t gap00[0x10];

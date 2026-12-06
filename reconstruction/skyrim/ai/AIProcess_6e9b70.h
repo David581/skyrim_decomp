@@ -1,12 +1,12 @@
-// Source exposure: mixed (community headers; CrashLogger PDB names; sibling symbol names; the pinned image listing).
+// Source exposure: mixed (community headers; CrashLogger PDB names; 2013 linker map names; the pinned image listing).
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// Code origin: original; the listing and community declarations only
+// Code origin: original; written from the listing, with names from community declarations, the CrashLogger PDB and the 2013 linker map as labelled
 // AIProcess, middleHigh, currentPackage, lowProcessFlags, ActorPackage, package, currentProcedureIndex, TESPackage, procedureType, Actor, MiddleHighProcessData: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // AIProcess::AddToProcedureIndexRunning, AIProcess::SetProcedureIndexRunning, TESPackage::IsInterruptPackage, TESObjectREFR::SetCurrentSceneActionComplete: CRASHLOGGER_PDB(59818@2026.10.24)
 // AIProcess::AddToProcedureIndexRunning, AIProcess::GetPackageThatIsRunning, AIProcess::GetProcedureIndexRunning, AIProcess::GetRunOncePackage, AIProcess::GetRunOnceProcedureIndex: SYMBOLS(tesv-2013-map)
 // AIProcess::AddToRunOnceProcedureIndex, AIProcess::AddToCurrentProcedureIndex, AIProcess::GetCurrentProcedureIndex: SYMBOLS(tesv-2013-map)
 // AIProcess::Function7035c0, AIProcess::Function6fd710, TESPackage::Function4973d0, TESPackage::GetProcedureCount779d70, g_packageProcedures20b7dc0, kProcedure36, kProcedure36Handled: GUESS(low)
-// owner, steps, index, flag, stage, packageType, running, runOnce, count, gap00, unk00, unk10, unk18, unk20, unk28, gap000, gap10, gap48, gap0E0: GUESS(low)
+// owner, steps, actor, delta, index, flag, stage, packageType, running, runOnce, count, gap00, unk00, unk10, unk18, unk20, unk28, gap000, gap10, gap48, gap0E0: GUESS(low)
 #pragma once
 
 #include <cstdint>
@@ -66,9 +66,9 @@ public:
     // lowProcessFlags bit set once that notification was sent
     static constexpr std::uint8_t kProcedure36Handled = 0x20;
 
-    // Moves the running package by steps procedure steps, keeps the index in range and
+    // Moves the running package by delta procedure steps, keeps the index in range and
     // handles the package reaching its notifying step.
-    void AddToProcedureIndexRunning(Actor* owner, std::int32_t steps);
+    void AddToProcedureIndexRunning(Actor* actor, std::int32_t delta);
 
     void SetProcedureIndexRunning(std::int32_t index);
     void Function7035c0(bool flag);

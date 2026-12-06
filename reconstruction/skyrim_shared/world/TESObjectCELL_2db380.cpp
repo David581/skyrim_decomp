@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // 0x2db380 TESObjectCELL::FindReference2db380
 // CI hash: 0x2db380 ?FindReference2db380@TESObjectCELL@@QEAAPEAVTESObjectREFR@@PEAVTESForm@@_N@Z
-// Adapted bodies: none known. The header's BSHandleRefObject release and NiPointer constructor, destructor and get follows, same shape, CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/B/BSHandleRefObject.cpp:12 (BSHandleRefObject::DecRefCount), include/RE/N/NiSmartPointer.h:17 (NiPointer::NiPointer), include/RE/N/NiSmartPointer.h:75 (NiPointer::~NiPointer), include/RE/N/NiSmartPointer.h:149 (NiPointer::get) (MIT); those bodies were not opened. The destructor also resembles the sibling bodies named in the header (CC0-1.0), which were not opened either.
+// Adapted bodies: none. The header's BSHandleRefObject release and NiPointer constructor, destructor and get resembles CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/B/BSHandleRefObject.cpp:12 (BSHandleRefObject::DecRefCount), include/RE/N/NiSmartPointer.h:17 (NiPointer::NiPointer), include/RE/N/NiSmartPointer.h:75 (NiPointer::~NiPointer), include/RE/N/NiSmartPointer.h:149 (NiPointer::get) (MIT); found by the author's similarity scan after drafting; those bodies were not opened while drafting and nothing was adapted from them. The destructor also resembles the sibling bodies named in the header (CC0-1.0), which were not opened either.
 #include "TESObjectCELL_2db380.h"
 
 // Guess: for a given form, walks the cell's references under the reference list lock and returns the one the visitor keeps.

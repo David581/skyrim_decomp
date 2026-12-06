@@ -1,11 +1,11 @@
-// Source exposure: mixed (community headers; compared functions from the pinned image).
+// Source exposure: mixed (community headers; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names and prototypes as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Character: EXE_RTTI; derives from Actor, no member of its own is read
 // Actor: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); only the members and the virtual slot the function uses
 // IsDead, boolBits, boolFlags, BOOL_BITS, kParalyzed: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT) OBSERVED; IsDead is virtual slot 0x99, boolBits at 0xe8, boolFlags at 0x204 in this build
 // ActorState1, actorState1, lifeState, knockState, ACTOR_LIFE_STATE, kUnconcious, KNOCK_STATE_ENUM, kNormal, GetKnockState, GetLifeState, IsUnconscious: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); the state word at 0xc8, bits 21-24 and 25-27
-// Character::UpdateMobileFlag6aff70, IsParalyzed, SetBoolFlag, kMobile6aff70, Slot000 to Slot098, unk008, unk0CC, unk0EC, unk208: GUESS(low); the flag bit 13 and its meaning are unknown
+// Character::UpdateMobileFlag6aff70, IsParalyzed, SetBoolFlag, kMobile6aff70, Slot000 to Slot098, unk008, unk0CC, unk0EC, unk208: GUESS(low); the meaning of bit 13 is unknown, and the Mobile names are a guess from the conditions that clear it
 #pragma once
 
 #include <cstddef>
@@ -37,7 +37,8 @@ public:
         kParalyzed = 1u << 31,
     };
 
-    // bit 13 of boolFlags; its meaning is not known
+    // bit 13 of boolFlags. Guess: it marks the actor as able to move (hence the name); the real
+    // meaning is not known.
     static constexpr std::uint32_t kMobile6aff70 = 1u << 13;
 
     virtual void Slot000();
@@ -228,5 +229,7 @@ static_assert(offsetof(Actor, boolFlags) == 0x204, "bool flags sit at 0x204");
 class Character : public Actor
 {
 public:
+    // Sets bit 13 of boolFlags unless the actor is paralyzed, dead, knocked out of the normal
+    // knock state or unconscious, and clears it otherwise. Guess: the bit means "can move".
     void UpdateMobileFlag6aff70();  // compared: 0x6aff70
 };

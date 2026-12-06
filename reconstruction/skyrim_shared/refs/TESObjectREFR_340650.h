@@ -1,4 +1,4 @@
-// Source exposure: mixed (CrashLogger PDB names; compared functions from the pinned image).
+// Source exposure: binary-analysis of the pinned image listing.
 // Code origin: original reconstruction from the pinned image listing; names and prototypes as labelled below
 // SPDX-License-Identifier: CC0-1.0
 // TESObjectREFR, BGSLocation, BGSKeyword: EXE_RTTI

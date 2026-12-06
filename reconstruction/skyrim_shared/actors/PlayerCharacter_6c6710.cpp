@@ -1,6 +1,6 @@
 // Source exposure: mixed (community headers; CrashLogger PDB names; the pinned image listing).
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// Code origin: original; the listing and community declarations only
+// Code origin: original; written from the listing, with names from community declarations and the CrashLogger PDB as labelled
 // 0x6c6710 PlayerCharacter::ChangeValue6c6710
 // Adapted bodies: none
 #include "PlayerCharacter_6c6710.h"

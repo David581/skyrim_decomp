@@ -5,10 +5,10 @@
 // TESObjectCELL::extraList, ExtraDataList, NiRefObject::DeleteThis, NiRefObject::IncRefCount, NiRefObject::DecRefCount, NiPointer: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // TESObjectCELL::UnloadCellMopp, ExtraDataList::GetCellMopp, CellMopp, CellMopp::rigidBodies, QueueNiRefObjectForDeferredRelease, bhkRigidBody: CRASHLOGGER_PDB(59818@2026.10.24)
 // RigidBodyArray2be380, RigidBodyArray2be380::size, RigidBodyArray2be380::operator[], RigidBodyArray2be380::entries, RigidBodyArray2be380::capacity, RigidBodyArray2be380::usedCount, RigidBodyArray2be380::unkEC, RigidBodyArray2be380::unkEE, bhkRigidBody::Function1047f70, NiPointer::pointee, NiRefObject::refCount, NiRefObject::unk0C, CellMopp::unk10, CellMopp::weldingStorage, ExtraDataList::unk00, ExtraDataList::unk08, ExtraDataList::unk10, TESForm::unk08, TESForm::unk10, TESForm::unk14, TESForm::unk18, TESObjectCELL::unk20, index, held, release, first, second, count: GUESS(low)
-// Sibling source: momusdigital/fnv_decomp@2b07cb3e src/bsshader/boltshader.cpp:27
-// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/bsshader/distantlodshader_decls.h:21
-// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/bssystem/archive.cpp:2513
-// Sibling source: momusdigital/fnv_decomp@2b07cb3e src/bsmenu/debugtext_ob1_variant.cpp:1535
+// Sibling source: momusdigital/fnv_decomp@2b07cb3e src/bsshader/boltshader.cpp:27 (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
+// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/bsshader/distantlodshader_decls.h:21 (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
+// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/bssystem/archive.cpp:2513 (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
+// Sibling source: momusdigital/fnv_decomp@2b07cb3e src/bsmenu/debugtext_ob1_variant.cpp:1535 (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 #pragma once
 
 #include <intrin.h>

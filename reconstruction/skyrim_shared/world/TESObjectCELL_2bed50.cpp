@@ -1,9 +1,9 @@
-// Source exposure: mixed (community declarations; CrashLogger PDB names; the pinned image listing; merged units of this project).
+// Source exposure: mixed (community declarations; the pinned image listing; merged units of this project).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // 0x2bed50 TESObjectCELL::SetRegionList2bed50
 // CI hash: 0x2bed50 ?SetRegionList2bed50@TESObjectCELL@@QEAAXPEAVTESRegionList@@@Z
-// Adapted bodies: none known. The header's TESObjectCELL::IsInteriorCell follows, same shape, CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/T/TESObjectCELL.cpp:140 (MIT); that body was not opened.
+// Adapted bodies: none. The header's TESObjectCELL::IsInteriorCell resembles CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/T/TESObjectCELL.cpp:140 (MIT); found by the author's similarity scan after drafting; that body was not opened while drafting and nothing was adapted from it.
 #include "TESObjectCELL_2bed50.h"
 
 // Guess: an exterior cell replaces its region list, freeing the one it held.

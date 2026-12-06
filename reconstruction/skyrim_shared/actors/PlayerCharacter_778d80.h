@@ -1,6 +1,6 @@
 // Source exposure: mixed (community headers; CrashLogger PDB names; the pinned image listing).
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// Code origin: original; the listing and community declarations only
+// Code origin: original; written from the listing, with names from community declarations and the CrashLogger PDB as labelled
 // PlayerCharacter, Character, Actor: EXE_RTTI
 // AIProcess, currentProcess, InventoryEntryData, object, extraLists, countDelta, IsWorn, GetDisplayName, TESBoundObject, ExtraDataList, Unk_105: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // GetWornExtraDataList, SetCount, ShowHUDAmmo: CRASHLOGGER_PDB(59818@2026.10.24)
@@ -39,13 +39,15 @@ public:
     InventoryEntryData* GetHandsEntry7206a0() const;
 };
 
-// Updates the ammunition count shown on the HUD.
+// Takes a display name and a count; the name comes from the CrashLogger PDB. Guess: it
+// refreshes the ammunition count shown on the HUD.
 void ShowHUDAmmo(const char* name, std::int32_t shownCount, bool quiet);
 
 class Actor
 {
 public:
-    // Called with an ammunition object the actor gets back.
+    // Unnamed virtual slot taking a bound object. Guess: it is called with ammunition the
+    // actor gets back.
     virtual void Unk_105(TESBoundObject* ammo);
 
     // the actor's process data
@@ -66,7 +68,9 @@ class Character : public Actor
 class PlayerCharacter : public Character
 {
 public:
-    // Adds the recovered ammunition to the equipped stack and refreshes its count on the HUD.
+    // Calls the Actor version, then, when the hands entry holds the given object, adds one to
+    // its count, updates the worn stack's count, and calls ShowHUDAmmo with the new count.
+    // Guess: the object is recovered ammunition.
     void Unk_105(TESBoundObject* ammo) override;
 };
 

@@ -1,7 +1,7 @@
-// Source exposure: mixed (community headers; CrashLogger PDB names; the pinned image listing).
+// Source exposure: mixed (community headers; the pinned image listing).
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Code origin: original; the listing and community declarations only
-// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_008e0000_o2.cpp:22380 (resemblance only; not opened)
+// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_008e0000_o2.cpp:22380 (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 // PlayerCharacter, Character, Actor, TESObjectREFR, PlayerCamera: EXE_RTTI
 // NiPoint3, x, y, z, GetLookingAtLocation: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // IsSeenInThirdPerson, PlayerCamera::GetFirstPersonLookPoint8f89b0, g_playerCamera31a5478, g_pointZero331c458, g_firstPersonLookHeight20b74f0, point: GUESS(low)

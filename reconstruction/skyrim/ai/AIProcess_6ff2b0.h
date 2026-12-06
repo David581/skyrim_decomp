@@ -1,6 +1,6 @@
 // Source exposure: mixed (community headers; CrashLogger PDB names; the pinned image listing).
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// Code origin: original; the listing and community declarations only
+// Code origin: original; written from the listing, with names from community declarations and the CrashLogger PDB as labelled
 // AIProcess, high, HighProcessData, muzzleFlash, MuzzleFlash, Projectile, Actor: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // MemoryManager, MemoryManager::Allocate, MemoryManager::EnsureInit: CRASHLOGGER_PDB(59818@2026.10.24)
 // AIProcess::CreateMuzzleFlash6ff2b0, MemoryManager::Instance369a810, g_memoryManager369a810, g_memoryManagerState369ac98, projectile, shooter, state, byteCount, alignment, alignedBlock, gap00, gap000, flashData: GUESS(low)
@@ -58,7 +58,7 @@ public:
 class AIProcess
 {
 public:
-    // Gives the high process a muzzle flash for the shot when it has none yet.
+    // Guess: gives the high process a muzzle flash for the shot when it has none yet.
     void CreateMuzzleFlash6ff2b0(Projectile* projectile, Actor* shooter);
 
     std::uint8_t gap00[0x10];

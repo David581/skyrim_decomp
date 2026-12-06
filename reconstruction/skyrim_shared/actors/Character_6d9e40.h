@@ -1,4 +1,4 @@
-// Source exposure: binary-analysis of the pinned image listing.
+// Source exposure: mixed (the pinned image listing; merged units of this project).
 // Code origin: original reconstruction from the pinned image listing; names and prototypes as labelled below
 // SPDX-License-Identifier: CC0-1.0
 // Character: STANDIN GUESS(low); placeholder class, a view of one list head only

@@ -1,8 +1,8 @@
-// Source exposure: mixed (community headers; the pinned image listing).
+// Source exposure: mixed (community headers; CrashLogger PDB names; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names and prototypes as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // 0x86b1b0 TESForm::IsHostileUse86b1b0
-// Adapted bodies: none known. The header's hostile and staff tests follows, same shape, CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/M/MagicItem.cpp:83 (MagicItem::IsHostile), src/RE/T/TESObjectWEAP.cpp:127 (TESObjectWEAP::IsStaff) (MIT); those bodies were not opened.
+// Adapted bodies: none. The header's hostile and staff tests resembles CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/M/MagicItem.cpp:83 (MagicItem::IsHostile), src/RE/T/TESObjectWEAP.cpp:127 (TESObjectWEAP::IsStaff) (MIT); found by the author's similarity scan after drafting; those bodies were not opened while drafting and nothing was adapted from them.
 #include "TESObjectREFR_86b1b0.h"
 
 bool TESForm::IsHostileUse86b1b0()

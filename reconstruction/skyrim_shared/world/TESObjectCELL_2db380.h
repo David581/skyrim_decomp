@@ -5,8 +5,8 @@
 // TESObjectCELL::EnterReferenceListLock, TESObjectCELL::ExitReferenceListLock: CRASHLOGGER_PDB(59818@2026.10.24)
 // TESObjectCELL::FindReference2db380, ReferenceTable, ReferenceTable::entries, ReferenceEntries, ReferenceEntries::Walk2dba60, FindVisit2db380, FindVisit2db380::found, FindVisit2db380::searchedForm, FindVisit2db380::matchFlag, FindVisitRef2db380, FindVisitRef2db380::visit: GUESS(low)
 // BSHandleRefObject::ReleaseHandleReference, NiRefObject::refCount, NiRefObject::unk0C, NiPointer::pointee, TESForm::unk08, TESForm::unk10, TESForm::unk18, ReferenceTable::unk00, ReferenceEntries::unk00, TESObjectCELL::unk00, searchedForm, matchFlag, reference, remaining: GUESS(low)
-// Sibling source: momusdigital/fnv_decomp@2b07cb3e src/bsmenu/debugtext_ob1_variant.cpp:1535
-// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/bssystem/archive.cpp:2513
+// Sibling source: momusdigital/fnv_decomp@2b07cb3e src/bsmenu/debugtext_ob1_variant.cpp:1535 (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
+// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/bssystem/archive.cpp:2513 (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 #pragma once
 
 #include <intrin.h>
