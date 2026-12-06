@@ -145,16 +145,16 @@ The PR bot refreshes this block and the tracking and task issue bodies during ho
 
 <!-- inventory:start -->
 
-Build `sse-steam-1-7-104`. The published queue lists 18868 of 18868 ready functions. Matched functions come from `data/progress.json`, and functions under 46 open claim issues are counted as claimed.
+Build `sse-steam-1-7-104`. The published queue lists 18868 of 18868 ready functions. Matched functions come from `data/progress.json`, and functions under 37 open claim issues are counted as claimed.
 
 | Workstream | Known | Matched | Matched % | Claimed | Ready | Waiting | Unlisted | Open bytes |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| A: Foundation | 424 | 204 | 48.1% | 30 | 37 | 153 | 0 | 55812 |
+| A: Foundation | 424 | 207 | 48.8% | 30 | 37 | 150 | 0 | 55226 |
 | B: Shaders and materials | 457 | 244 | 53.4% | 11 | 37 | 165 | 0 | 88051 |
-| C: Batching, passes, camera, culling | 353 | 291 | 82.4% | 11 | 12 | 39 | 0 | 29483 |
+| C: Batching, passes, camera, culling | 353 | 293 | 83.0% | 11 | 12 | 37 | 0 | 29179 |
 | D: Image space, sky, water system | 774 | 707 | 91.3% | 0 | 9 | 58 | 0 | 55839 |
 | E: Shadows | 133 | 107 | 80.5% | 0 | 0 | 26 | 0 | 42578 |
-| **Total A-E** | 2141 | 1553 | 72.5% | 52 | 95 | 441 | 0 | 271763 |
+| **Total A-E** | 2141 | 1558 | 72.8% | 52 | 95 | 436 | 0 | 270873 |
 | Adjacent, not assigned | 1045 | 589 | 56.4% | 28 | 75 | 353 | 0 | 157817 |
 
 Known counts functions named in the CrashLogger tables or `data/progress.json`. Ready counts available functions in the published queue. Waiting covers give-ups, functions of unknown size and functions absent from the portion of the queue with complete coverage. Unlisted marks unknown readiness when the queue has incomplete coverage or is unavailable. Open bytes sum the sizes of the Ready, Waiting and Unlisted functions.
@@ -169,7 +169,7 @@ Scope: BSGraphics state, render targets, buffers, textures and resources, render
 | A2 Render targets, buffers and depth-stencil | 9 | 4 | 0 | 3 | 2 | 0 | absent from the ready queue (2) | bsshader |
 | A3 Shader manager, shader resources and textures | 66 | 47 | 1 | 4 | 14 | 0 | absent from the ready queue (14) | bsshader |
 | A4 Lights | 78 | 35 | 1 | 12 | 30 | 0 | absent from the ready queue (30) | gamebryo |
-| A5 Render geometry (shapes, skin instances) | 204 | 98 | 26 | 7 | 73 | 0 | absent from the ready queue (72) | gamebryo |
+| A5 Render geometry (shapes, skin instances) | 204 | 101 | 26 | 7 | 70 | 0 | absent from the ready queue (69) | gamebryo |
 
 <details><summary>Classes of workstream A with unmatched functions</summary>
 
@@ -200,9 +200,9 @@ Scope: BSGraphics state, render targets, buffers, textures and resources, render
 | NiAmbientLight | A4 | 4 | 2 | 0 | 1 | 1 | 0 | 0 |
 | CalculateActiveNonShadowCasterLights | A4 | 1 | 0 | 0 | 0 | 1 | 0 | 0 |
 | NiGeometry | A5 | 28 | 20 | 4 | 0 | 4 | 0 | 48 |
-| BSGeometry | A5 | 26 | 14 | 2 | 0 | 10 | 0 | 52 |
+| BSGeometry | A5 | 26 | 16 | 2 | 0 | 8 | 0 | 52 |
 | BSDynamicTriShape | A5 | 21 | 9 | 0 | 0 | 12 | 0 | 24 |
-| BSTriShape | A5 | 18 | 8 | 0 | 2 | 8 | 0 | 13 |
+| BSTriShape | A5 | 18 | 9 | 0 | 2 | 7 | 0 | 13 |
 | NiSkinInstance | A5 | 18 | 10 | 2 | 0 | 6 | 0 | 31 |
 | NiSkinPartition | A5 | 17 | 6 | 7 | 1 | 3 | 0 | 0 |
 | BSLODTriShape | A5 | 13 | 8 | 0 | 1 | 4 | 0 | 0 |
@@ -287,7 +287,7 @@ Scope: render passes, batch renderer, accumulators, camera, frustum, culling, po
 | Group | Known | Matched | Claimed | Ready | Waiting | Unlisted | Main blocker | Unit area |
 |---|---:|---:|---:|---:|---:|---:|---|---|
 | C1 Render passes, batch renderer, accumulators | 132 | 108 | 6 | 1 | 17 | 0 | absent from the ready queue (17) | bsshader |
-| C2 Camera, frustum, culling, occlusion and portals | 221 | 183 | 5 | 11 | 22 | 0 | absent from the ready queue (22) | gamebryo |
+| C2 Camera, frustum, culling, occlusion and portals | 221 | 185 | 5 | 11 | 20 | 0 | absent from the ready queue (20) | gamebryo |
 
 <details><summary>Classes of workstream C with unmatched functions</summary>
 
@@ -300,7 +300,7 @@ Scope: render passes, batch renderer, accumulators, camera, frustum, culling, po
 | AccumulateSceneGraphNode | C1 | 1 | 0 | 0 | 0 | 1 | 0 | 0 |
 | CullJob_SetupDeferredAppend | C1 | 1 | 0 | 0 | 0 | 1 | 0 | 0 |
 | DrainRenderPassDeferredFreeQueue | C1 | 1 | 0 | 1 | 0 | 0 | 0 | 0 |
-| NiCamera | C2 | 31 | 25 | 0 | 0 | 6 | 0 | 36 |
+| NiCamera | C2 | 31 | 27 | 0 | 0 | 4 | 0 | 36 |
 | BSCompoundFrustum | C2 | 29 | 22 | 0 | 4 | 3 | 0 | 0 |
 | BSCullingProcess | C2 | 27 | 22 | 1 | 1 | 3 | 0 | 0 |
 | BSPortalGraph | C2 | 21 | 18 | 0 | 2 | 1 | 0 | 0 |
