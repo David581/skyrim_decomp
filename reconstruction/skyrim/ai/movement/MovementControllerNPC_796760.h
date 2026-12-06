@@ -2,7 +2,7 @@
 // Code origin: original reconstruction from the pinned image listing; names and layout as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // MovementControllerNPC, MovementControllerAI, IMovementMessageInterface, IMovementMotionDrivenControl, Unk_01, Unk_02, Unk_03: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// Function798500, pendingFlag1C9, IMovementControllerRegisterInterface, ThreadScope, g_threadScopeValue, saved, pad008, pad130, pad1C6: GUESS(low)
+// Function798500, pendingFlag1C9, IMovementControllerRegisterInterface, ThreadScope, g_threadScopeValue, saved: GUESS(low)
 #pragma once
 
 #include <cstdint>
@@ -19,8 +19,7 @@ public:
         g_threadScopeValue = scopeValue;
     }
 
-    // the restore is inlined at every exit of the guarded scope, as the target does
-    __forceinline ~ThreadScope()
+    ~ThreadScope()
     {
         g_threadScopeValue = saved;
     }
@@ -37,7 +36,7 @@ public:
 class MovementControllerAI : public IMovementControllerRegisterInterface
 {
 public:
-    std::uint8_t pad008[0x118];
+    std::uint8_t unk008[0x118];
 };
 
 class IMovementMessageInterface
@@ -66,6 +65,6 @@ public:
 
     void Function798500();
 
-    std::uint8_t pad130[0x1C9 - 0x130];
+    std::uint8_t unk130[0x1C9 - 0x130];
     std::uint8_t pendingFlag1C9;
 };

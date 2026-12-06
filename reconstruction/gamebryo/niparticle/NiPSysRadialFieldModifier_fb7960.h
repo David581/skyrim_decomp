@@ -1,6 +1,6 @@
-// Source exposure: mixed (community declarations; the pinned image listing).
-// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// Code origin: original reconstruction from the listing and community declarations only
+// Source exposure: binary-analysis (the pinned image listing).
+// SPDX-License-Identifier: CC0-1.0
+// Code origin: original reconstruction from the listing only
 // NiPSysRadialFieldModifier, NiPSysFieldModifier: EXE_RTTI
 // unk08, magnitudeA, flagB, magnitudeC, radialFactor: GUESS(low)
 #pragma once

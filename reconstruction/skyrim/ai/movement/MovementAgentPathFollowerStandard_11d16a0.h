@@ -1,6 +1,6 @@
-// Source exposure: mixed (community headers; the pinned image listing).
+// Source exposure: binary-analysis (the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
-// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
+// SPDX-License-Identifier: CC0-1.0
 // MovementAgentPathFollowerStandard, MovementAgent, BSIntrusiveRefCounted, IMovementPlannerAgent, IMovementPathManagerAgent, IMovementQueryPathFollowing, IPipelineStageInterface, IMovementInterface: EXE_RTTI
 // MovementAgentPathFollowerStandard::Function11d16a0, MovementAgentPathFollowerStandard::Function11d1bb0, MovementAgentPathFollowerStandard::controller, IMovementQueryPathFollowing::Query08, MovementInterfaceKey, g_movementInterfaceKey3350908, MovementOwner, MovementOwner::QueryInterface, PathInterface3350908, PathInterface3350908::Slot01, PathTarget, PathTarget::Flag12442c0, references, owner, key, Unk01, Unk02, Slot01 to Slot07, pad0C, gap30, gap110: GUESS(low)
 #pragma once

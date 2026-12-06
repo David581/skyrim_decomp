@@ -1,6 +1,6 @@
-// Source exposure: mixed (community headers; CrashLogger PDB names; the pinned image listing).
+// Source exposure: mixed (CrashLogger PDB names; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
-// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
+// SPDX-License-Identifier: CC0-1.0
 // BSStripPSysData, NiPSysData, NiObject: EXE_RTTI
 // NiPSysData::~NiPSysData: CRASHLOGGER_PDB(59818@2026.10.24)
 // NiFree, block, StripTrail, points, trailCount, trails, unk*: GUESS(low)

@@ -1,6 +1,6 @@
-// Source exposure: mixed (community headers; CrashLogger PDB names; the pinned image listing).
-// Code origin: original reconstruction from the pinned image listing and community declarations; names as labelled below
-// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
+// Source exposure: mixed (CrashLogger PDB names; the pinned image listing).
+// Code origin: original reconstruction from the pinned image listing; names as labelled below
+// SPDX-License-Identifier: CC0-1.0
 // NiFloatsExtraDataController, NiExtraDataController, NiFloatsExtraData, NiExtraData, NiFloatInterpolator, NiInterpolator, NiRefObject: EXE_RTTI
 // NiFloatsExtraDataController::CreatePoseInterpolator, NiFloatsExtraData::GetValue: CRASHLOGGER_PDB(59818@2026.10.24)
 // NiMemoryManager369a810, Allocate, g_niMemoryManager369a810, g_niMemoryManagerState369ac98, InitNiMemoryManager, poseValue, slotIndex, valueIndex, controlledData, floatsIndex, unk0C, unk10, unk18, unk2C, unk50, unk64: GUESS(low)

@@ -1,4 +1,4 @@
-// Source exposure: mixed (CrashLogger PDB names; a Fallout 4 symbol file member name; the pinned image listing).
+// Source exposure: mixed (a Fallout 4 symbol file member name; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: CC0-1.0
 // BSLODMultiIndexTriShape: EXE_RTTI

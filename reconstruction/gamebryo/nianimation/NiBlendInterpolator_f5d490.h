@@ -1,7 +1,8 @@
-// Source exposure: mixed (community headers; CrashLogger PDB names; the pinned image listing).
+// Source exposure: mixed (community headers; CrashLogger PDB size; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // NiBlendInterpolator, NiInterpolator, NiObject, NiRefObject: EXE_RTTI
+// NiBlendInterpolator size: CRASHLOGGER_PDB(59818@2026.10.24); 0x48 bytes, as in the generated layout
 // DeleteThis, DecRefCount, _refCount, NiPointer, _ptr: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // BlendSlot, BlendSlot::dtor_vector, interpArray, source, cachedInterpolator, unk0C, unk10, unk18, unk1C, unk30, slotWeight, slotNormalized, slotPriority, slotEase, slotTime, slotPad: GUESS(low)
 // Adapted bodies: NiRefObject::DecRefCount and the NiPointer destructor have the shape of CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/N/NiRefObject.cpp:28 and include/RE/N/NiSmartPointer.h (release when set), MIT; neither body was opened for this unit. The NiPointer destructor also resembles the sibling bodies cited below (CC0-1.0), which were not opened.

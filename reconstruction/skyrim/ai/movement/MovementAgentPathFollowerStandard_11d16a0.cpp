@@ -1,6 +1,6 @@
-// Source exposure: mixed (community headers; the pinned image listing).
+// Source exposure: binary-analysis (the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
-// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
+// SPDX-License-Identifier: CC0-1.0
 // 0x11d16a0 MovementAgentPathFollowerStandard::Function11d16a0
 // Adapted bodies: none
 #include "MovementAgentPathFollowerStandard_11d16a0.h"

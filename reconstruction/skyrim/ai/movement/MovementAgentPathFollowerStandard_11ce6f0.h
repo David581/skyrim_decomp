@@ -1,7 +1,8 @@
-// Source exposure: mixed (community headers; CrashLogger PDB names; the pinned image listing; the executable's RTTI).
+// Source exposure: mixed (community headers; CrashLogger PDB size; the pinned image listing; the executable's RTTI).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // MovementAgentPathFollowerStandard, MovementAgent, BSIntrusiveRefCounted, IMovementPlannerAgent, IMovementPathManagerAgent, IMovementQueryPathFollowing, IMovementSetPathFollowing, IMovementPlayIdleResult, IMovementHandlerAgent: EXE_RTTI; bases at the offsets RTTI gives
+// MovementAgent size: CRASHLOGGER_PDB(59818@2026.10.24); 0x18 bytes, as in the generated layout
 // BSReadWriteLock, BSReadWriteLock::LockForRead, BSReadWriteLock::UnlockForRead, BSReadLockGuard: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // ReadPathState11ce6f0, QueryPath11d2170, g_pathQueryDefaults331c458, PathDataHolder11ce6f0, guardedLock, uses, spare0C, unk10, readers, writer, unk48, pathLock, unk118, pathData, unk00, query: GUESS(low)
 // Adapted bodies: none copied. The read lock guard follows, same shape, CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/B/BSAtomic.cpp:114 and :120 (BSReadLockGuard constructor and destructor, MIT), which was not opened; it was written from the pinned image listing.

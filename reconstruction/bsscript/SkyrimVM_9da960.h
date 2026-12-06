@@ -1,7 +1,8 @@
-// Source exposure: mixed (community headers; the pinned image listing).
+// Source exposure: mixed (community headers; CrashLogger PDB size; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // SkyrimVM: EXE_RTTI
+// SkyrimVM size: CRASHLOGGER_PDB(59818@2026.10.24); 0x8988 bytes, as in the generated layout
 // BSSpinLock, Lock, Unlock, _owningThread, _lockCount, VMHandle: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // SkyrimVM::ClearInventoryFilters, inventoryFilterLock, inventoryFilters, InventoryFilterTable, RemoveEntry, BSAutoLock, held, pauseCount, scriptHandle, unk0000: GUESS(low)
 // GetCurrentThreadId: OBSERVED; kernel32 import called by the target

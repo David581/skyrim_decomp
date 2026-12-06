@@ -1,9 +1,10 @@
 // Source exposure: mixed (community headers; the pinned image listing).
-// Code origin: original reconstruction from the pinned image listing; names as labelled below
+// Code origin: original reconstruction from the pinned image listing, except SettingMap::Lookup, adapted from the cited community header body; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // GameSettingCollection, Setting, TESFile: EXE_RTTI
 // ReadSetting, subKey, handle, settings: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// GameSettingCollection::LoadFromFile, SettingMap, hash_function, key_eq, _capacity, _data, next, first, second, SettingMap::Lookup, Slot01, Slot02, Slot03, Slot05, FinishRead, unk0c, unk130: GUESS(low)
+// GameSettingCollection::LoadFromFile, SettingMap, hash_function, key_eq, _capacity, _data, next, first, second, Slot01, Slot02, Slot03, Slot05, FinishRead, unk0c, unk130: GUESS(low)
+// SettingMap::Lookup: GUESS(low); the name is invented, the body is the community one named on the Adapted bodies line
 // Adapted bodies: SettingMap::Lookup is adapted from CharmedBaryon/CommonLibSSE-NG@b93280e include/RE/N/NiTMapBase.h:353 to 363 (MIT); those body lines were seen during a declaration search.
 #pragma once
 

@@ -2,6 +2,7 @@
 // Code origin: original reconstruction from the pinned image listing.
 // SPDX-License-Identifier: CC0-1.0
 // BSMultiBoundAABB: EXE_RTTI
+// BSMultiBoundAABB size: CRASHLOGGER_PDB(59818@2026.10.24); 0x40 bytes, as in the generated layout
 // BSMultiBoundAABB::Create, BSMultiBoundAABB::data00, g_heapGuard369ac98, g_heapStorage369a810, InitHeap_cde810, AllocateFromHeap_cde250: GUESS(low)
 #pragma once
 

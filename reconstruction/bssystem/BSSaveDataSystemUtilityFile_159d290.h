@@ -1,6 +1,6 @@
-// Source exposure: mixed (community headers; CrashLogger PDB names; the pinned image listing).
+// Source exposure: mixed (CrashLogger PDB names; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
-// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
+// SPDX-License-Identifier: CC0-1.0
 // BSSaveDataSystemUtilityFile, BSFile: EXE_RTTI
 // BSSaveDataSystemUtilityFile::~BSSaveDataSystemUtilityFile: CRASHLOGGER_PDB(59818@2026.10.24)
 // FixedTextBuffer, FixedTextBuffer::text, FixedTextBuffer::Release, FixedTextBuffer::Clear, FixedTextBuffer::lengths, BSSaveDataSystemUtilityFile::unk180, unk290, unk320, unk730, unk840, unk968, unk0A90, fileName280, displayName310, slotPath720, profilePath830, savePath958, backupPath0A80, tempPath0BB0: GUESS(low)
