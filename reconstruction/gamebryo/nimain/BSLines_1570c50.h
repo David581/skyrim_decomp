@@ -4,7 +4,7 @@
 // BSLines, BSGeometry, NiAVObject, NiObjectNET, NiObject, NiRefObject: EXE_RTTI; BSLines derives from BSGeometry and the Gamebryo chain
 // BSGeometry::rendererData: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // TriShape: CRASHLOGGER_PDB(59818@2026.10.24)
-// GeometryReleaser331d7c0, GeometryReleaser331d7c0::ReleaseGeometry, geometryReleaser331d7c0, Slot00 to Slot22, refs, gap0C, unk10, unk30, unk110, gap140, gap148, gap150, unk158: GUESS(low)
+// GeometryReleaser331d7c0, GeometryReleaser331d7c0::ReleaseGeometry, geometryReleaser331d7c0, Slot00 to Slot22, refs, unk0C, unk10, unk30, unk110, unknown140, unknown148, unknown150, unk158: GUESS(low)
 #pragma once
 
 #include <cstdint>
@@ -51,7 +51,7 @@ public:
     // 08
     std::uint32_t refs;
     // 0C
-    std::uint32_t gap0C;
+    std::uint32_t unk0C;
 };
 
 class NiObject : public NiRefObject
@@ -82,11 +82,11 @@ public:
     // 138
     TriShape* rendererData;
     // 140
-    std::uint64_t gap140;
+    std::uint64_t unknown140;
     // 148
-    std::uint64_t gap148;
+    std::uint64_t unknown148;
     // 150
-    std::uint64_t gap150;
+    std::uint64_t unknown150;
 };
 static_assert(0x158 == sizeof(BSGeometry), "geometry base is 0x158 bytes");
 

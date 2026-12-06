@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // GASObject, GASObjectInterface, GASRefCountBase, GASEnvironment, GASStringContext, GASString, globalContext, unk08, unk18, unk38: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // GFxSprite: STANDIN GUESS(low); placeholder for the queued owner, the function's real owner is SpriteObjectd661f0
-// SpriteObjectd661f0, SpriteObjectd661f0::SetMember, SpriteObjectd661f0::Functiond66250, GASPropFlags, GASObject::SetMember (CrashLogger calls its target SetMemberFallback), stringContext: GUESS(low)
+// SpriteObjectd661f0, SpriteObjectd661f0::SetMember, SpriteObjectd661f0::Functiond66250, GASPropFlags, GASObject::SetMember, stringContext: GUESS(low)
 // Slot00, Slot01, InterfaceSlot01, unk000, unk10: GUESS(low)
 // GASValue: CRASHLOGGER_PDB(59818@2026.10.24)
 #pragma once

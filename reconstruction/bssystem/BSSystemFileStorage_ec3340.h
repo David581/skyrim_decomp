@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // BSStorage, BSSystemFileStorage, BSSystemFile, GetSize, attributes, goodForRead, unk30, unk31: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // BSSystemFile::DoGetSize, Attributes, Attributes::lastError, Attributes::handle: CRASHLOGGER_PDB(59818@2026.10.24)
-// BSStorage::Slot02, Slot03, Slot04, Slot05, BSStorage::gap08, BSSystemFile::gap04, BSSystemFile::RecordError, kStickyBits, gap33: GUESS(low)
+// BSStorage::Slot02, Slot03, Slot04, Slot05, BSStorage::unknown08, BSSystemFile::unk04, BSSystemFile::RecordError, kStickyBits, unk33: GUESS(low)
 #pragma once
 
 #include <cstdint>
@@ -21,7 +21,7 @@ public:
     // 00
     std::uint32_t lastError;
     // 04
-    std::uint32_t gap04;
+    std::uint32_t unk04;
     // 08
     void* handle;
 };
@@ -37,7 +37,7 @@ public:
     virtual void Slot05();
 
     // 08
-    std::uint64_t gap08[0x3];
+    std::uint64_t unknown08[0x3];
 };
 
 class BSSystemFileStorage : public BSStorage
@@ -55,6 +55,6 @@ public:
     // 32
     bool goodForRead;
     // 33
-    std::uint8_t gap33[0x5];
+    std::uint8_t unk33[0x5];
 };
 static_assert(0x38 == sizeof(BSSystemFileStorage), "file storage is 0x38 bytes");

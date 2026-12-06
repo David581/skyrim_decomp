@@ -4,7 +4,7 @@
 // NiTriBasedGeomData, NiGeometryData, NiStream, NiBinaryStream: EXE_RTTI; NiTriBasedGeomData derives from NiGeometryData
 // NiStream::oStr: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // NiGeometryData::SaveBinary, NiTriBasedGeomData::SaveBinary, NiTriBasedGeomData::numTriangles, NiTriBasedGeomData::activeTriangles: CRASHLOGGER_PDB(59818@2026.10.24)
-// NiBinaryStream::PushBytes, NiBinaryStream::writeHandler, NiBinaryStream::position, NiBinaryStream::gap0C, NiBinaryStream::unk10, WriteHandler, NiStream::unk08, NiStream::unk298, NiGeometryData::unk08, gap6c: GUESS(low)
+// NiBinaryStream::PushBytes, NiBinaryStream::writeHandler, NiBinaryStream::position, NiBinaryStream::unk0C, NiBinaryStream::unk10, WriteHandler, NiStream::unk08, NiStream::unk298, NiGeometryData::unk08, unk6c: GUESS(low)
 #pragma once
 
 #include <cstdint>
@@ -27,7 +27,7 @@ public:
     // 08
     std::uint32_t position;
     // 0C
-    std::uint32_t gap0C;
+    std::uint32_t unk0C;
     // 10
     void* unk10;
     // 18
@@ -68,6 +68,6 @@ public:
     // 6A
     std::uint16_t activeTriangles;
     // 6C
-    std::uint32_t gap6c;
+    std::uint32_t unk6c;
 };
 static_assert(0x70 == sizeof(NiTriBasedGeomData), "triangle geometry data is 0x70 bytes");

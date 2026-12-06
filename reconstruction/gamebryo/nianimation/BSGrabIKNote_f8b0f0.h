@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // BSGrabIKNote, BSAnimNote, NiObject, NiRefObject: EXE_RTTI; BSGrabIKNote derives from BSAnimNote, NiObject and NiRefObject
 // NiObject::IsEqual, BSAnimNote::IsEqual: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// BSGrabIKNote::IsEqual, NiRefObject::refs, NiRefObject::gap0C, BSAnimNote::unk10, BSGrabIKNote::grabbed, BSGrabIKNote::weight, BSGrabIKNote::side: GUESS(low)
+// BSGrabIKNote::IsEqual, NiRefObject::refs, NiRefObject::unk0C, BSAnimNote::unk10, BSGrabIKNote::grabbed, BSGrabIKNote::weight, BSGrabIKNote::side: GUESS(low)
 #pragma once
 
 #include <cstdint>
@@ -16,7 +16,7 @@ public:
     // 08
     std::uint32_t refs;
     // 0C
-    std::uint32_t gap0C;
+    std::uint32_t unk0C;
 };
 
 class NiObject : public NiRefObject

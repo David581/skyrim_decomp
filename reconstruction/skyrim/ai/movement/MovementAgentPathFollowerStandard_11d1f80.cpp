@@ -9,5 +9,5 @@
 
 void MovementAgentPathFollowerStandard::IncRef()
 {
-    _InterlockedIncrement(reinterpret_cast<volatile long*>(&refCount));  // the reference count is an interlocked counter
+    _InterlockedIncrement(&refCount);  // the reference count is an interlocked counter
 }

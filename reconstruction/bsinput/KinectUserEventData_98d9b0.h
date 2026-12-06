@@ -4,7 +4,7 @@
 // KinectUserEventData, IUIMessageData: EXE_RTTI; KinectUserEventData derives from IUIMessageData
 // IUIMessageData::unk08, KinectUserEventData::unk10, KinectUserEventData::unk18, BSFixedString: CRASHLOGGER_PDB(59818@2026.10.24)
 // BSFixedString::~BSFixedString: GUESS(medium); the string release at 0xeb1100, bound by position
-// BSFixedString::text, IUIMessageData::gap0A, IUIMessageData::gap0C: GUESS(low)
+// BSFixedString::text, IUIMessageData::unk0A, IUIMessageData::unk0C: GUESS(low)
 #pragma once
 
 #include <cstdint>
@@ -26,9 +26,9 @@ public:
     // 08
     std::uint16_t unk08;
     // 0A
-    std::uint16_t gap0A;
+    std::uint16_t unk0A;
     // 0C
-    std::uint32_t gap0C;
+    std::uint32_t unk0C;
 };
 static_assert(0x10 == sizeof(IUIMessageData), "message base is sixteen bytes");
 

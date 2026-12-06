@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // BSScript::Stack, Stack::GetStackFrameVariable, Stack::policy, Stack::profilePolicy, Stack::pages, StackFrame, Variable, IMemoryPagePolicy, IProfilePolicy, MemoryPage, MemoryPage::buf, MemoryPageData, MemoryPageData::page, BSTAutoPointer: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // Stack::frames, BSTSmallArrayHeapAllocator: CRASHLOGGER_PDB(59818@2026.10.24)
-// BSScriptStack, BSScriptStackBase, Stack::LocateVariable14a04e0, Stack::refs, Stack::gap04, Stack::unk5c, MemoryPage::byteCount, MemoryPageData::unk08, PageList, PageList::count, PageList::slots, PageList::heapPages, PageList::localPages, PageList::inlineFlag, PageList::capacity, PageList::gap04, PageList::gap3c, PageList::Data, BSTAutoPointer::object: GUESS(low)
+// BSScriptStack, BSScriptStackBase, Stack::LocateVariable14a04e0, Stack::refs, Stack::unk04, Stack::unk5c, MemoryPage::byteCount, MemoryPageData::unk08, PageList, PageList::count, PageList::slots, PageList::heapPages, PageList::localPages, PageList::inlineFlag, PageList::capacity, PageList::unk04, PageList::unk3c, PageList::Data, BSTAutoPointer::object: GUESS(low)
 #pragma once
 
 #include <cstdint>
@@ -48,7 +48,7 @@ namespace BSScript
         std::uint32_t capacity : 31;
         std::uint32_t inlineFlag : 1;
         // 04
-        std::uint32_t gap04;
+        std::uint32_t unk04;
         // 08
         union
         {
@@ -58,7 +58,7 @@ namespace BSScript
         // 38
         std::uint32_t count;
         // 3C
-        std::uint32_t gap3c;
+        std::uint32_t unk3c;
     };
 
     class Stack
@@ -71,7 +71,7 @@ namespace BSScript
         // 00
         std::uint32_t refs;
         // 04
-        std::uint32_t gap04;
+        std::uint32_t unk04;
         // 08
         IMemoryPagePolicy* policy;
         // 10

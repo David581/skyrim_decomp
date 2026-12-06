@@ -17,18 +17,17 @@ public:
 
     void AddReference()
     {
-        _InterlockedIncrement(reinterpret_cast<volatile long*>(&references));  // interlocked reference counter
+        _InterlockedIncrement(&references);  // interlocked reference counter
     }
 
     void DropReference()
     {
-        if (_InterlockedDecrement(reinterpret_cast<volatile long*>(&references)) == 0) {  // interlocked reference counter
+        if (_InterlockedDecrement(&references) == 0) {  // interlocked reference counter
             Destroy();
         }
     }
 
-    // volatile: changed with _InterlockedIncrement and _InterlockedDecrement in AddReference and DropReference above
-    volatile std::uint32_t references;  // 08
+    long references;  // 08
 };
 
 class DetectionState : public NiRefObject

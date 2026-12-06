@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // TESCustomPackageData, TESPackageData: EXE_RTTI
 // BGSPackageDataNameMap, BGSPackageDataNameMap::nameMap, NameMapData, BSTSmartPointer, BSTArray, TESCustomPackageData::nameMap: CRASHLOGGER_PDB(59818@2026.10.24)
-// BGSPackageDataNameMap::refs, BGSPackageDataNameMap::gap04, BGSPackageDataNameMap::Retain, BGSPackageDataNameMap::Drop, BSTSmartPointer::object, BSTArray::cells, BSTArray::unk08, TESCustomPackageData::unk08, TESCustomPackageData::unk30: GUESS(low)
+// BGSPackageDataNameMap::refs, BGSPackageDataNameMap::unk04, BGSPackageDataNameMap::Retain, BGSPackageDataNameMap::Drop, BSTSmartPointer::object, BSTArray::cells, BSTArray::unk08, TESCustomPackageData::unk08, TESCustomPackageData::unk30: GUESS(low)
 #pragma once
 
 #include <cstdint>
@@ -33,7 +33,7 @@ public:
     // 00
     long refs;
     // 04
-    std::uint32_t gap04;
+    std::uint32_t unk04;
     // 08
     BSTArray<NameMapData> nameMap;
 };
