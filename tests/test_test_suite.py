@@ -45,6 +45,18 @@ class T(unittest.TestCase):
                 self.fixture(root, 'test_failure', text)
                 self.assertNotEqual(self.run_suite(root).returncode, 0)
 
+    def test_a_worker_exit_still_runs_the_other_modules(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            self.fixture(root, 'test_exit', 'import os, unittest\nclass T(unittest.TestCase):\n'
+                         ' def test_exit(self): os._exit(3)\n')
+            self.fixture(root, 'test_other', 'import unittest\nclass T(unittest.TestCase):\n'
+                         ' def test_other(self): self.assertTrue(True)\n')
+            run = self.run_suite(root)
+            self.assertNotEqual(run.returncode, 0)
+            self.assertIn('test_exit: worker exit 3', run.stdout)
+            self.assertIn('test_other (test_other.T.test_other) ... ok', run.stdout)
+
     def test_undecodable_worker_output_does_not_abort_the_run(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
@@ -113,6 +125,20 @@ class T(unittest.TestCase):
             self.fixture(root, 'test_b', 'import unittest\nclass T(unittest.TestCase):\n def test_ok(self): pass\n')
             self.assertNotEqual(self.run_suite(root, '--shard-index', '0', '--shard-count', '2').returncode, 0)
             self.assertEqual(self.run_suite(root, '--shard-index', '1', '--shard-count', '2').returncode, 0)
+
+    def test_class_grouping_is_opt_in_and_keeps_module_fixtures_together(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            classes = ('import unittest\nSHARD_TEST_CLASSES = True\n'
+                       'class A(unittest.TestCase):\n def test_a(self): pass\n'
+                       'class B(unittest.TestCase):\n def test_b(self): pass\n')
+            self.fixture(root, 'test_classes', classes)
+            self.fixture(root, 'test_module', classes + 'def setUpModule(): pass\n')
+            result = self.run_suite(root, '--list')
+            self.assertEqual(result.returncode, 0, result.stderr)
+            groups = json.loads(result.stdout)
+            self.assertEqual({name: len(ids) for name, ids in groups.items()},
+                             {'test_classes.A': 1, 'test_classes.B': 1, 'test_module': 2})
 
     def test_invalid_shards_are_refused(self):
         with tempfile.TemporaryDirectory() as tmp:

@@ -25,6 +25,8 @@ import contrib  # noqa: E402
 import lint_reconstruction  # noqa: E402
 import synthetic_pecoff as sp  # noqa: E402
 
+SHARD_TEST_CLASSES = True
+
 STUB = json.dumps([sys.executable, str(ROOT / 'tests' / 'stub_cl.py')])
 TARGET = json.loads((ROOT / 'builds/target.json').read_text())
 # A function still open for claims; the inventory changes as functions are accepted.

@@ -8,6 +8,7 @@ from unittest import mock
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'tools'))
 import build_progress_svg as gen
+import record_store
 
 ROOT = gen.ROOT
 
@@ -16,7 +17,12 @@ class ProgressSvgTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.progress, cls.scope = gen.load(ROOT)
-        cls.stats = gen.stats(cls.progress, ROOT)
+        # The published inventory can revisit more than 64 shards in function order.
+        # Keep its immutable match shards warm for this fixture instead of decompressing
+        # the same blocks over and over. Reads still use record_store's ordinary checks.
+        shards = sum(1 for _ in (ROOT / 'reports').glob('*/packs/match-*.xz'))
+        with mock.patch.object(record_store, 'CACHE_SHARDS', max(record_store.CACHE_SHARDS, shards)):
+            cls.stats = gen.stats(cls.progress, ROOT)
         # Both renderers use the same real inventory and record-derived statistics.
         with mock.patch.object(gen, 'load', return_value=(cls.progress, cls.scope)), \
                 mock.patch.object(gen, 'stats', return_value=cls.stats):

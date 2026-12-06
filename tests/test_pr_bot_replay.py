@@ -24,6 +24,8 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'tools'))
 import pr_bot  # noqa: E402
 
+SHARD_TEST_CLASSES = True
+
 LEGACY_LOGIN = next(iter(pr_bot.repo_slug.LEGACY_MAINTAINERS))
 
 REAL_RUN = subprocess.run  # captured before any test patches it, for the scripted git

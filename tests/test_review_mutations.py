@@ -49,7 +49,7 @@ a reject.
 
 Mutation test
 -------------
-`MutationTests` builds a valid review: header, an approve block for the fixture function with two
+The mutation fixture builds a valid review: header, an approve block for the fixture function with two
 naming findings (one wrapped) and a wrapped `reasons`, a reject block for the second inventory
 function with one blocking finding, and a commentary section. It is accepted. Each mutant changes one
 structural token of it: title, heading and commentary heading words, `#`/`##`, `0x`, the RVA and
@@ -80,6 +80,8 @@ import build_index  # noqa: E402
 from test_acceptance_flow import WHEN  # noqa: E402
 from test_match_gate import CPP, HDR, RECORD, REVIEW  # noqa: E402
 from test_two_tier import TwoTierFixture  # noqa: E402
+
+SHARD_TEST_CLASSES = True
 
 FINDING_A = 'unk020 is an NG name without a label line'
 FINDING_B = 'the pointer name is a guess'
@@ -280,7 +282,7 @@ class ReviewFixture(TwoTierFixture):
         (self.root / '.local/reviews').mkdir(parents=True, exist_ok=True)
 
 
-class MutationTests(ReviewFixture, unittest.TestCase):
+class MutationTests(ReviewFixture):
     def snapshot(self):
         names = ('data/progress.json', REVIEW, build_index.INDEX)
         return {p: (self.root / p).read_bytes() if (self.root / p).exists() else None for p in names}
@@ -318,7 +320,9 @@ class MutationTests(ReviewFixture, unittest.TestCase):
         self.assertEqual(len(want), 3)   # header and both function blocks
         counts = {'mutants': 0, 'refused': 0, 'accepted_identical': 0, 'accepted_different': 0}
         different = []
-        for text in mutants(original):
+        variants = mutants(original)
+        self.assertGreater(len(variants), 1000)
+        for text in variants[self.half::2]:
             counts['mutants'] += 1
             path.write_bytes((text).encode('utf-8'))
             outcomes = []
@@ -344,8 +348,15 @@ class MutationTests(ReviewFixture, unittest.TestCase):
                                                                     lineterm='', n=0) if line[:1] in '+-')
                    for text in different]
         self.assertEqual(changed, [], 'accepted mutants that change a verdict, check, binding or finding')
-        self.assertGreater(counts['mutants'], 1000)
         self.assertGreater(counts['refused'], counts['mutants'] // 2)
+
+
+class MutationFirst(MutationTests, unittest.TestCase):
+    half = 0
+
+
+class MutationSecond(MutationTests, unittest.TestCase):
+    half = 1
 
 
 class HeadingTests(ReviewFixture, unittest.TestCase):

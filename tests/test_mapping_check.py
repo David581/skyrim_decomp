@@ -183,8 +183,8 @@ class MappingCheckTests(unittest.TestCase):
     @unittest.skipIf(sys.platform == 'win32', 'the workflow filter is awk, which a Windows host does not have')
     def test_workflow_shape_filter_agrees_with_the_python_shape(self):
         """The awk that picks the lane in both workflows must accept exactly what shape() accepts."""
-        text = (ROOT / '.github/workflows/pr-check.yml').read_text()
-        start = text.index("awk -F'\\t' '", text.index('id: shape'))
+        text = (ROOT / '.github/workflows/pr-paths.yml').read_text()
+        start = text.index("awk -F'\\t' '", text.index('id: git'))
         program = text[start:text.index("}')", start) + 2].replace("awk -F'\\t' '", '', 1).rstrip("'")
         cases = [[('M', 'data/progress.json')], [('M', 'data/progress.json'), ('A', 'findings/a.md')],
                  [('M', 'data/progress.json'), ('A', 'docs/progress.svg')], [('A', 'findings/a.md')],

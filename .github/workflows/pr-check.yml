@@ -14,41 +14,7 @@ jobs:
   # A PR that only appends `mapped` inventory entries (and new findings) takes the mapping lane:
   # no unit source, so no scope or hash run; tools/mapping_check.py is its whole gate.
   shape:
-    runs-on: ubuntu-latest
-    timeout-minutes: 5
-    outputs:
-      mapping: ${{ steps.shape.outputs.mapping }}
-      tooling: ${{ steps.shape.outputs.tooling }}
-    steps:
-      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
-        with:
-          ref: ${{ github.event.pull_request.base.sha }}
-          persist-credentials: false
-          sparse-checkout: .github/workflows
-      - name: Fetch PR ancestry
-        env:
-          BASE_SHA: ${{ github.event.pull_request.base.sha }}
-          PR_HEAD: ${{ github.event.pull_request.head.sha }}
-        run: git fetch --no-tags --unshallow --filter=blob:none origin "$BASE_SHA" "$PR_HEAD"
-      - id: shape
-        env:
-          BASE_SHA: ${{ github.event.pull_request.base.sha }}
-          PR_HEAD: ${{ github.event.pull_request.head.sha }}
-        run: |
-          set -o pipefail
-          # Only decides the lane; the mapping job re-checks the shape strictly and fails closed.
-          mapping=$(git diff --no-renames --name-status "$BASE_SHA...$PR_HEAD" | awk -F'\t' '
-            $1=="M" && $2=="data/progress.json" {p=1; next}
-            $1=="A" && $2 ~ /^findings\/[^\/]+\.md$/ {next}
-            {bad=1}
-            END {print (p && !bad) ? "true" : "false"}')
-          echo "mapping=$mapping" >> "$GITHUB_OUTPUT"
-          # A tooling-only change has no unit for the trusted-base hash job to compile.
-          # The scope job still reports paths outside the contributor lane.
-          tooling=$(git diff --no-renames --name-only -z "$BASE_SHA...$PR_HEAD" | awk -v RS='\0' '
-            $0 !~ /^(tools\/|tests\/|\.github\/workflows\/)/ {other=1}
-            END {print (NR && !other) ? "true" : "false"}')
-          echo "tooling=$tooling" >> "$GITHUB_OUTPUT"
+    uses: ./.github/workflows/pr-paths.yml
   mapping:
     needs: shape
     if: needs.shape.outputs.mapping == 'true'

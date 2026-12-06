@@ -15,43 +15,7 @@ permissions:
   contents: read
 jobs:
   changes:
-    runs-on: ubuntu-latest
-    timeout-minutes: 5
-    outputs:
-      code: ${{ steps.diff.outputs.code }}
-      mapping: ${{ steps.diff.outputs.mapping }}
-    steps:
-      # Only a pull request diffs anything; a push answers from the event name alone.
-      - if: github.event_name == 'pull_request'
-        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
-        with:
-          ref: ${{ github.event.pull_request.base.sha }}
-          sparse-checkout: .github/workflows
-          persist-credentials: false
-      - id: diff
-        env:
-          EVENT: ${{ github.event_name }}
-          BASE: ${{ github.event.pull_request.base.sha }}
-          HEAD: ${{ github.event.pull_request.head.sha }}
-        run: |
-          set -o pipefail
-          if [ "$EVENT" != pull_request ]; then echo code=true >> "$GITHUB_OUTPUT"; echo mapping=false >> "$GITHUB_OUTPUT"; exit 0; fi
-          git fetch --no-tags --unshallow --filter=blob:none origin "$BASE" "$HEAD"
-          # A mapping-only PR omits the generated index and pictures, which the bot regenerates after the
-          # merge, so the full check would fail it on staleness; the mapping job of pr-check is its gate.
-          mapping=$(git diff --no-renames --name-status "$BASE...$HEAD" | awk -F'\t' '
-            $1=="M" && $2=="data/progress.json" {p=1; next}
-            $1=="A" && $2 ~ /^findings\/[^\/]+\.md$/ {next}
-            {bad=1}
-            END {print (p && !bad) ? "true" : "false"}')
-          echo "mapping=$mapping" >> "$GITHUB_OUTPUT"
-          # Function PRs already have their own gates. Tooling PRs need tests on their
-          # one PR run, including docs-only changes that used to get them on push.
-          if [ "$mapping" != true ] && git diff --name-only -z "$BASE...$HEAD" | grep -zvE '^(reconstruction/|docs/cookbook-notes/|data/giveups/|drafts/)' >/dev/null; then
-            echo code=true >> "$GITHUB_OUTPUT"
-          else
-            echo code=false >> "$GITHUB_OUTPUT"
-          fi
+    uses: ./.github/workflows/pr-paths.yml
   check:
     needs: changes
     if: needs.changes.outputs.mapping != 'true'
@@ -133,10 +97,11 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     strategy:
-      # Every shard runs even if another fails. The suite balances whole modules by cost.
+      # Every shard runs even if another fails. Keep six runners on main and give
+      # latency-sensitive PRs more room to spread out their longest fixtures.
       fail-fast: false
       matrix:
-        shard: [0, 1, 2, 3, 4, 5]
+        shard: ${{ fromJSON(github.event_name == 'push' && '[0,1,2,3,4,5]' || '[0,1,2,3,4,5,6,7,8,9]') }}
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
@@ -144,4 +109,7 @@ jobs:
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
         with:
           python-version: '3.13'
-      - run: python3 tools/test_suite.py --jobs 2 --shard-index ${{ matrix.shard }} --shard-count 6
+      - run: python3 tools/test_suite.py --jobs "$SHARD_WORKERS" --shard-index ${{ matrix.shard }} --shard-count "$SHARD_COUNT"
+        env:
+          SHARD_COUNT: ${{ strategy.job-total }}
+          SHARD_WORKERS: ${{ github.event_name == 'push' && '2' || '3' }}

@@ -14,7 +14,12 @@ class PrCheckWorkflow(unittest.TestCase):
         self.assertNotIn('secrets.', self.text)
 
     def test_trusted_tools_come_from_the_base_revision(self):
-        self.assertEqual(self.text.count('ref: ${{ github.event.pull_request.base.sha }}'), 4)
+        base = 'ref: ${{ github.event.pull_request.base.sha }}'
+        shared = 'uses: ./.github/workflows/pr-paths.yml'
+        self.assertEqual(self.text.count(base), 3)
+        self.assertIn(shared, self.text)
+        self.assertIn(shared, (WORKFLOWS / 'check.yml').read_text())
+        self.assertEqual((WORKFLOWS / 'pr-paths.yml').read_text().count(base), 1)
 
     def test_both_jobs_exist_and_hash_blocks_only_through_regress(self):
         self.assertIn('\n  scope:', self.text)

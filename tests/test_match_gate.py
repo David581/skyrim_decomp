@@ -24,6 +24,8 @@ from source_digest import tu_digest
 import digest_v2
 import synthetic_pecoff as fx
 
+SHARD_TEST_CLASSES = True
+
 CPP = 'reconstruction/synthetic/SyntheticSum.cpp'
 HDR = 'reconstruction/synthetic/SyntheticSum.h'
 EXTRA = 'reconstruction/synthetic/SyntheticExtra.h'
@@ -882,27 +884,55 @@ class RecipeFlagTests(unittest.TestCase):
             self.assertIsNotNone(recipe_flag_problem(flags), flags)
 
 
-class IntegratedRecordTests(unittest.TestCase):
-    """Every record in the tree lists exactly its include closure and its digest is unchanged."""
+def inventory_record_paths(root):
+    return sorted(root / f['report'] for f in json.loads((root / 'data/progress.json').read_text())['functions']
+                  if f.get('report'))
 
-    def test_records_in_tree_still_bind_their_closure(self):
-        from check_source_digest import include_closure, source_digest_cache
+
+class IntegratedRecordTests(unittest.TestCase):
+    def test_every_record_is_named_by_an_inventory_entry(self):
         root = TOOLS.parent
         import record_store
         records = sorted(build / name for build in record_store.build_dirs(root)
                          for name in record_store.names(build, 'match'))
-        named = sorted(root / f['report'] for f in json.loads((root / 'data/progress.json').read_text())['functions']
-                       if f.get('report'))
-        self.assertEqual(records, named, 'every record in the tree is named by its inventory entry')
+        self.assertEqual(records, inventory_record_paths(root), 'every record in the tree is named by its inventory entry')
+
+
+class IntegratedRecordSlice:
+    """Each slice independently verifies the closure and digest of its records."""
+
+    def test_records_in_tree_still_bind_their_closure(self):
+        from check_source_digest import include_closure, source_digest_cache
+        import record_store
+
+        root = TOOLS.parent
+        records = inventory_record_paths(root)
         if not records:
             self.skipTest('no match records in the tree')
-        # The committed records and include namespace stay frozen during this scan.
+        first = len(records) * self.quarter // 4
+        last = len(records) * (self.quarter + 1) // 4
         with source_digest_cache():
-            for path in records:
+            for path in records[first:last]:
                 source = json.loads(record_store.read_text(path))['source']
                 self.assertEqual(include_closure(root, source['compiled']), sorted(source['translation_unit']))
                 self.assertEqual(check.tu_digest(root, source['translation_unit'], source['digest_method']),
                                  source['digest'])
+
+
+class IntegratedRecordFirst(IntegratedRecordSlice, unittest.TestCase):
+    quarter = 0
+
+
+class IntegratedRecordSecond(IntegratedRecordSlice, unittest.TestCase):
+    quarter = 1
+
+
+class IntegratedRecordThird(IntegratedRecordSlice, unittest.TestCase):
+    quarter = 2
+
+
+class IntegratedRecordFourth(IntegratedRecordSlice, unittest.TestCase):
+    quarter = 3
 
 
 class SourceDigestTests(unittest.TestCase):
