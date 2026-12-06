@@ -1,4 +1,4 @@
-// Source exposure: binary-analysis.
+// Source exposure: mixed (CrashLogger PDB names, the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: CC0-1.0
 // 0x3b9be0 NiFormArray::Function3b9be0

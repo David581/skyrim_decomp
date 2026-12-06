@@ -1,4 +1,4 @@
-// Source exposure: binary-analysis.
+// Source exposure: mixed (CrashLogger PDB names, the pinned image listing).
 // Code origin: original reconstruction from pinned-image observations; names as labelled below
 // SPDX-License-Identifier: CC0-1.0
 // 0xec5ba0 BSWin32TaskletGroupData::WaitForCompletion
