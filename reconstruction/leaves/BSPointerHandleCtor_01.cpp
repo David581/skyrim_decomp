@@ -1,8 +1,9 @@
 // Source exposure: binary-analysis
 // Code origin: original reconstruction from the pinned image listing
-// BSPointerHandleCtor_01: GUESS(low); standin BSPointerHandle constructor and setter shard
-// 0x4a5c40 BSPointerHandleCtor_01_ns::HC_4a5c40
-// CI hash: 0x4a5c40 ?Set@HC_4a5c40@BSPointerHandleCtor_01_ns@@QEAAXPEAURefObj@2@@Z
+// BSPointerHandleCtor_01: GUESS(low) STANDIN; standin BSPointerHandle constructor and setter shard
+// PackageTarget, PackageTarget::SetTargReference, BGSJailEvent, BGSJailEvent::BGSJailEvent: CRASHLOGGER_PDB(59818@2026.10.24) STANDIN; partial stand-in layouts
+// 0x4a5c40 BSPointerHandleCtor_01_ns::PackageTarget::SetTargReference
+// CI hash: 0x4a5c40 ?SetTargReference@PackageTarget@BSPointerHandleCtor_01_ns@@QEAAXPEAURefObj@2@@Z
 // 0x5dc360 BSPointerHandleCtor_01_ns::HC_5dc360
 // CI hash: 0x5dc360 ?Set@HC_5dc360@BSPointerHandleCtor_01_ns@@QEAAXPEAURefObj@2@@Z
 // 0x7bad70 BSPointerHandleCtor_01_ns::HC_7bad70
@@ -27,8 +28,8 @@
 // CI hash: 0x530710 ??0HC_530710@BSPointerHandleCtor_01_ns@@QEAA@PEAURefObj@1@PEAX1@Z
 // 0x530a70 BSPointerHandleCtor_01_ns::HC_530a70
 // CI hash: 0x530a70 ??0HC_530a70@BSPointerHandleCtor_01_ns@@QEAA@PEAURefObj@1@I@Z
-// 0x530c20 BSPointerHandleCtor_01_ns::HC_530c20
-// CI hash: 0x530c20 ??0HC_530c20@BSPointerHandleCtor_01_ns@@QEAA@PEAURefObj@1@IPEAX1@Z
+// 0x530c20 BSPointerHandleCtor_01_ns::BGSJailEvent::BGSJailEvent
+// CI hash: 0x530c20 ??0BGSJailEvent@BSPointerHandleCtor_01_ns@@QEAA@PEAURefObj@1@IPEAX1@Z
 // 0x530780 BSPointerHandleCtor_01_ns::HC_530780
 // CI hash: 0x530780 ??0HC_530780@BSPointerHandleCtor_01_ns@@QEAA@PEAURefObj@1@0@Z
 // 0x5303c0 BSPointerHandleCtor_01_ns::HC_5303c0
@@ -64,7 +65,7 @@
 
 namespace BSPointerHandleCtor_01_ns {
 
-void HC_4a5c40::Set(RefObj* a) { std::uint32_t h = Handle::Make(a); if (!flag) h8 = h; }
+void PackageTarget::SetTargReference(RefObj* a) { std::uint32_t h = Handle::Make(a); if (!flag) h8 = h; }
 
 void HC_5dc360::Set(RefObj* a) { h.SetBranch(a); }
 
@@ -90,7 +91,7 @@ HC_530710::HC_530710(RefObj* a, void* b, void* c) { h0.val = Handle::Make(a); f8
 
 HC_530a70::HC_530a70(RefObj* a, std::uint32_t b) { h0.SetBranch(a); f4 = b; }
 
-HC_530c20::HC_530c20(RefObj* a, std::uint32_t b, void* c, void* d) { h0.val = Handle::Make(a); f10 = d; f18 = b; f8 = c; }
+BGSJailEvent::BGSJailEvent(RefObj* a, std::uint32_t b, void* c, void* d) { h0.val = Handle::Make(a); f10 = d; f18 = b; f8 = c; }
 
 HC_530780::HC_530780(RefObj* a, RefObj* b) { h0.val = Handle::Make(a); h4.SetBranch(b); }
 
