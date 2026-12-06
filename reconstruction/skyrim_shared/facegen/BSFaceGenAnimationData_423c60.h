@@ -1,4 +1,4 @@
-// Source exposure: mixed (community headers; class names from the image's RTTI; the pinned image listing).
+// Source exposure: mixed (image RTTI; community headers; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // BSTArrayAllocatorFunctor, BSTArrayHeapAllocator, IAllocatorFunctor: EXE_RTTI

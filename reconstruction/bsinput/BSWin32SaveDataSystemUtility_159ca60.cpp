@@ -1,4 +1,4 @@
-// Source exposure: mixed (CrashLogger PDB names; image RTTI; the pinned image listing).
+// Source exposure: mixed (image RTTI; CrashLogger PDB names; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: CC0-1.0
 // 0x159ca60 BSWin32SaveDataSystemUtility::CreateSaveDirectory

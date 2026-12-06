@@ -1,4 +1,4 @@
-// Source exposure: mixed (community headers; the pinned image listing).
+// Source exposure: mixed (image RTTI; community headers; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // NavMesh, TESForm, TESChildCell, BSNavmesh, BSIntrusiveRefCounted: EXE_RTTI
@@ -49,8 +49,7 @@ public:
 class NavMesh : public TESForm, public TESChildCell, public BSNavmesh
 {
 public:
-    // The navmesh is identified by its form ID. Called through the BSNavmesh table,
-    // so the compiled body reads the form ID back from the BSNavmesh sub-object.
+    // The navmesh is identified by its form ID; this overrides the BSNavmesh virtual.
     std::uint32_t QNavmeshID() override;  // compared: 0x4b9120
 };
 static_assert(0x28 == sizeof(TESForm) + sizeof(TESChildCell), "BSNavmesh part starts at 0x28");

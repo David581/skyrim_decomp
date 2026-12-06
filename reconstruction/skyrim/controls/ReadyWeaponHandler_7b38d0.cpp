@@ -1,7 +1,7 @@
 // Recipe: reconstruction/recipes/o2-fpfast.json
-// Source exposure: mixed (community headers; CrashLogger PDB names; the pinned image listing).
+// Source exposure: mixed (image RTTI; community headers; CrashLogger PDB names; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
-// SPDX-License-Identifier: CC0-1.0
+// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // 0x7b38d0 ReadyWeaponHandler::ProcessButton
 // Adapted bodies: none
 #include "ReadyWeaponHandler_7b38d0.h"

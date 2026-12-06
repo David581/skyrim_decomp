@@ -1,4 +1,4 @@
-// Source exposure: mixed (class names from the image's RTTI; the pinned image listing).
+// Source exposure: mixed (image RTTI; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: CC0-1.0
 // UI_Text2, UI_element2, UI_element: EXE_RTTI

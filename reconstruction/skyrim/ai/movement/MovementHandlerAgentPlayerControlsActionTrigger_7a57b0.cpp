@@ -1,6 +1,6 @@
-// Source exposure: mixed (CrashLogger PDB names; a Fallout 4 symbol layout for a member name; the pinned image listing).
+// Source exposure: mixed (image RTTI; community headers; CrashLogger PDB names; Fallout 4 PDB names; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
-// SPDX-License-Identifier: CC0-1.0
+// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // 0x7a57b0 MovementHandlerAgentPlayerControlsActionTrigger::Activate
 // Adapted bodies: none
 #include "MovementHandlerAgentPlayerControlsActionTrigger_7a57b0.h"

@@ -1,4 +1,4 @@
-// Source exposure: mixed (the pinned image listing; a Fallout 4 symbol layout for member names).
+// Source exposure: mixed (image RTTI; Fallout 4 PDB names; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: CC0-1.0
 // 0x11d0530 MovementAgentPathFollowerStandard::EnterKeepLastDirection11d0530

@@ -1,4 +1,4 @@
-// Source exposure: mixed (CrashLogger PDB names; the pinned image listing).
+// Source exposure: mixed (image RTTI; CrashLogger PDB names; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; the reference-count helpers resemble community code as stated in the unit; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // ActorKnowledge, NiRefObject, DetectionState: EXE_RTTI

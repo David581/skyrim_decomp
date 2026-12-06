@@ -2,7 +2,7 @@
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // 0x149e860 BSScript::Stack::GetStackFrameVariable
-// Adapted bodies: none known. The header's PageList::Data (inline records or the heap block, chosen by the top bit) follows, same shape, CharmedBaryon/CommonLibSSE-NG@b93280e include/RE/B/BSTArray.h:190 (MIT); that body was not opened.
+// Adapted bodies: none. The header's PageList::Data (inline records or the heap block, chosen by the top bit) resembles CharmedBaryon/CommonLibSSE-NG@b93280e include/RE/B/BSTArray.h:190 (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it).
 #include "BSScriptStack_149e860.h"
 
 #include <cstddef>

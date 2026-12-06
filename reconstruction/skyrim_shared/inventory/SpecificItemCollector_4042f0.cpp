@@ -1,5 +1,5 @@
-// Source exposure: mixed (CrashLogger PDB names; Fallout 4 PDB names; the pinned image listing).
-// Code origin: original reconstruction from the pinned image listing and declarations only; names as labelled below
+// Source exposure: mixed (image RTTI; CrashLogger PDB names; Fallout 4 PDB names; the pinned image listing).
+// Code origin: original reconstruction from the pinned image listing and declarations only; no Havok SDK source was used; names as labelled below
 // SPDX-License-Identifier: CC0-1.0
 // 0x4042f0 SpecificItemCollector::AddRayHit
 // Adapted bodies: none

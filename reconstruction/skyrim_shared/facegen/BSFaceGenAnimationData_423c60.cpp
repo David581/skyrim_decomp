@@ -1,6 +1,6 @@
-// Source exposure: mixed (class names from the image's RTTI; the pinned image listing).
+// Source exposure: mixed (image RTTI; community headers; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
-// SPDX-License-Identifier: CC0-1.0
+// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // 0x423c60 BSFaceGenAnimationData::ReserveSharedList
 // Adapted bodies: none
 #include "BSFaceGenAnimationData_423c60.h"

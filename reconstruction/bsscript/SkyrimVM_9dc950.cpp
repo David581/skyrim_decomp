@@ -1,6 +1,6 @@
 // Source exposure: mixed (image RTTI; community headers; CrashLogger PDB names; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
-// SPDX-License-Identifier: CC0-1.0
+// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // 0x9dc950 SkyrimVM::ProcessEvent
 // CI hash: 0x9dc950 ?ProcessEvent@SkyrimVM@@UEAA?AW4BSEventNotifyControl@@PEBUTESFormDeleteEvent@@PEAV?$BSTEventSource@UTESFormDeleteEvent@@@@@Z
 // Adapted bodies: none

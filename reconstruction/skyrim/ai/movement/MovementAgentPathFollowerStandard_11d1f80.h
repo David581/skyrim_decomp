@@ -1,4 +1,4 @@
-// Source exposure: mixed (the pinned image listing; the in-repo movement prefix layout for the base order).
+// Source exposure: mixed (image RTTI; the in-repo movement prefix layout for the base order; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // MovementAgentPathFollowerStandard, MovementAgent, IMovementPlannerAgent, IMovementPathManagerAgent, IMovementQueryPathFollowing, IMovementSetPathFollowing, IMovementPlayIdleResult: EXE_RTTI
