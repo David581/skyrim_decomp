@@ -1,4 +1,4 @@
-// Source exposure: mixed (the pinned image listing).
+// Source exposure: mixed (a community name list, the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing
 // SPDX-License-Identifier: CC0-1.0
 // 0xeaf820 NiStandardAllocator::Deallocate

@@ -1,4 +1,4 @@
-// Source exposure: mixed (community declarations; pinned-image observations).
+// Source exposure: mixed (community declarations, pinned-image observations, CrashLogger PDB names).
 // Code origin: original reconstruction from the pinned-image listing and CrashLogger PDB names
 // 0x1001190 NiAVObject::CacheDecalPlacementVectorGroup
 // Adapted bodies: none

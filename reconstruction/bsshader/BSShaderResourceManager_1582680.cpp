@@ -1,4 +1,4 @@
-// Source exposure: binary-analysis (the pinned image listing).
+// Source exposure: mixed (CrashLogger PDB names, the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names and prototypes as labelled below
 // 0x1582680 BSShaderResourceManager::Function1582680
 // Adapted bodies: none

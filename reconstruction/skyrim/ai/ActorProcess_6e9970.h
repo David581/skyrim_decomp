@@ -1,4 +1,4 @@
-// Source exposure: binary-analysis (the pinned image listing).
+// Source exposure: mixed (CrashLogger PDB names, the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names and prototypes as labelled below
 // ActorProcess: CRASHLOGGER_PDB(59818@2026.10.24)
 // ActorProcess::Function6e9970, SubjectInfo6e9970, ContextInfo6e9970, LookupEntry6e9970, MemberBlock6e9970, ContextBlock6e9970, FindEntry6e9970, StoreEntry6e9970, ResetBlock6e9970, ApplyMode6e9970, members and parameter names: GUESS(low)

@@ -1,4 +1,4 @@
-// Source exposure: binary-analysis (the pinned image listing).
+// Source exposure: mixed (CrashLogger PDB names, the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names and prototypes as labelled below
 // BSEffectShaderMaterial: CRASHLOGGER_PDB(59818@2026.10.24)
 // BSEffectShaderMaterial::Function1556200, EffectMaterialPool1556200, gEffectMaterialPool1556200, gEffectMaterialPoolState1556200, InitEffectMaterialPool1556200, Allocate, unk00: GUESS(low)

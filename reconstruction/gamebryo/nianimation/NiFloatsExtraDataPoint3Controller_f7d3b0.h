@@ -1,4 +1,4 @@
-// Source exposure: mixed (community headers; the pinned image listing; the executable's RTTI).
+// Source exposure: mixed (community headers, the executable's RTTI, CrashLogger PDB names, the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // NiFloatsExtraDataPoint3Controller, NiBlendPoint3Interpolator, NiBlendInterpolator, NiInterpolator, NiObject, NiRefObject: EXE_RTTI

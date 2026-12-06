@@ -1,4 +1,4 @@
-// Source exposure: mixed (pinned image listing and community declarations).
+// Source exposure: mixed (CrashLogger PDB names, pinned image listing and community declarations).
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Code origin: original reconstruction from the pinned image listing; layouts follow the labelled declarations
 // BSLightingShaderPropertyFloatController, NiFloatInterpController, NiSingleInterpController, NiInterpController, NiTimeController, NiInterpolator: EXE_RTTI

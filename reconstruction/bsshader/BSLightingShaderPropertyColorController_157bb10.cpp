@@ -1,4 +1,4 @@
-// Source exposure: mixed (pinned image listing and community declarations).
+// Source exposure: mixed (CrashLogger PDB names, pinned image listing and community declarations).
 // Code origin: original reconstruction from the pinned image listing
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // 0x157bb10 BSLightingShaderPropertyColorController::dtor_deleting

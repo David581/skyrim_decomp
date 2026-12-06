@@ -1,4 +1,4 @@
-// Source exposure: binary-analysis (the pinned image listing).
+// Source exposure: mixed (CrashLogger PDB names, the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names and prototypes as labelled below
 // BGSProcedureTreeProcedure, BGSProcedureTreeProcedure::Unk_01: CRASHLOGGER_PDB(59818@2026.10.24)
 // ProcedureHeader48a490, ProcedureHeader48a490::CopyFrom, Slot00, Slot02 to Slot1D, GetProcedureInfo, CreateProcedure472700, header08, child10, unk00: GUESS(low)

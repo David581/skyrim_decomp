@@ -1,4 +1,4 @@
-// Source exposure: mixed (the pinned image listing; CrashLogger names).
+// Source exposure: mixed (CrashLogger names, community declarations, the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: CC0-1.0
 // BSMultiBoundCapsule: STANDIN CRASHLOGGER_PDB(59818@2026.10.24)
