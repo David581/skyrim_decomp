@@ -4,7 +4,7 @@
 // TESObjectCELL, TESForm, NiRefObject: EXE_RTTI
 // TESObjectCELL::extraList, ExtraDataList, NiRefObject::DeleteThis, NiRefObject::IncRefCount, NiRefObject::DecRefCount, NiPointer: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // TESObjectCELL::UnloadCellMopp, ExtraDataList::GetCellMopp, CellMopp, CellMopp::rigidBodies, QueueNiRefObjectForDeferredRelease, bhkRigidBody: CRASHLOGGER_PDB(59818@2026.10.24)
-// RigidBodyArray2be380, RigidBodyArray2be380::size, RigidBodyArray2be380::operator[], RigidBodyArray2be380::entries, RigidBodyArray2be380::capacity, RigidBodyArray2be380::usedCount, RigidBodyArray2be380::unkEC, RigidBodyArray2be380::unkEE, bhkRigidBody::Function1047f70, NiPointer::pointee, NiRefObject::refCount, NiRefObject::pad0C, CellMopp::unk10, CellMopp::weldingStorage, ExtraDataList::unk00, ExtraDataList::unk08, ExtraDataList::unk10, TESForm::unk08, TESForm::unk10, TESForm::unk14, TESForm::unk18, TESObjectCELL::unk20, index, held, release, first, second, count: GUESS(low)
+// RigidBodyArray2be380, RigidBodyArray2be380::size, RigidBodyArray2be380::operator[], RigidBodyArray2be380::entries, RigidBodyArray2be380::capacity, RigidBodyArray2be380::usedCount, RigidBodyArray2be380::unkEC, RigidBodyArray2be380::unkEE, bhkRigidBody::Function1047f70, NiPointer::pointee, NiRefObject::refCount, NiRefObject::unk0C, CellMopp::unk10, CellMopp::weldingStorage, ExtraDataList::unk00, ExtraDataList::unk08, ExtraDataList::unk10, TESForm::unk08, TESForm::unk10, TESForm::unk14, TESForm::unk18, TESObjectCELL::unk20, index, held, release, first, second, count: GUESS(low)
 // Sibling source: momusdigital/fnv_decomp@2b07cb3e src/bsshader/boltshader.cpp:27
 // Sibling source: momusdigital/f3_decomp@f5bac1b5 src/bsshader/distantlodshader_decls.h:21
 // Sibling source: momusdigital/f3_decomp@f5bac1b5 src/bssystem/archive.cpp:2513
@@ -22,18 +22,18 @@ public:
     virtual ~NiRefObject();
     virtual void DeleteThis();
 
-    void IncRefCount() { _InterlockedIncrement(reinterpret_cast<volatile long*>(&refCount)); }  // the reference count is shared between threads
+    void IncRefCount() { _InterlockedIncrement(reinterpret_cast<volatile long*>(&refCount)); }  // volatile: the interlocked intrinsic takes a volatile long pointer; the count is updated atomically as other threads share it
 
     void DecRefCount()
     {
-        const std::uint32_t count = _InterlockedDecrement(reinterpret_cast<volatile long*>(&refCount));  // the reference count is shared between threads
+        const std::uint32_t count = _InterlockedDecrement(reinterpret_cast<volatile long*>(&refCount));  // volatile: the interlocked intrinsic takes a volatile long pointer; the count is updated atomically as other threads share it
         if (count == 0) {
             DeleteThis();
         }
     }
 
     std::uint32_t refCount;
-    std::uint32_t pad0C;
+    std::uint32_t unk0C;
 };
 
 template <class T>

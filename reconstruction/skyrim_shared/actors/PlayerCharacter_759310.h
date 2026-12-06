@@ -3,7 +3,7 @@
 // Code origin: original; the listing and community declarations only
 // PlayerCharacter, TESFaction: EXE_RTTI
 // CRC32Calculator, SizeOf64, crimeGoldMap: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// PlayerCharacter::GetNonViolentCrimeGold759310, CrimeGold759310, CrimeGoldEntry759310, CrimeGoldTable759310, CrimeGoldTable759310::Lookup, violent, nonViolent, unk08, unk0C, creditor, gold, next, pad00, pad08, capacity, freeCount, freeIndex, sentinel, allocPad, entries, owner, hash, entry, found, gap000: GUESS(low)
+// PlayerCharacter::GetNonViolentCrimeGold759310, CrimeGold759310, CrimeGoldEntry759310, CrimeGoldTable759310, CrimeGoldTable759310::Lookup, violent, nonViolent, unk08, unk0C, creditor, gold, next, unk00, capacity, freeCount, freeIndex, sentinel, unk20, entries, owner, hash, entry, found, gap000: GUESS(low)
 #pragma once
 
 #include <cstdint>
@@ -59,9 +59,9 @@ public:
         return false;
     }
 
-    std::uint64_t pad00;
+    std::uint64_t unk00;
     // 0x08
-    std::uint32_t pad08;
+    std::uint32_t unk08;
     // 0x0C
     std::uint32_t capacity;
     // 0x10
@@ -71,7 +71,7 @@ public:
     // 0x18
     CrimeGoldEntry759310* sentinel;
     // 0x20
-    std::uint64_t allocPad;
+    std::uint64_t unk20;
     // 0x28
     CrimeGoldEntry759310* entries;
 };

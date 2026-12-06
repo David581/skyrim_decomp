@@ -3,7 +3,7 @@
 // Code origin: original; the listing and community declarations only
 // PlayerCharacter, TESFaction: EXE_RTTI
 // CRC32Calculator, SizeOf64, StolenItemValueStruct, unwitnessed, witnessed, stolenItemValueMap: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// PlayerCharacter::GetWitnessedStolenValue759680, StolenValueEntry759680, StolenValueTable759680, StolenValueTable759680::Lookup, robbed, value, next, pad00, pad08, capacity, freeCount, freeIndex, sentinel, allocPad, entries, owner, hash, entry, found, gap000: GUESS(low)
+// PlayerCharacter::GetWitnessedStolenValue759680, StolenValueEntry759680, StolenValueTable759680, StolenValueTable759680::Lookup, robbed, value, next, unk00, unk08, capacity, freeCount, freeIndex, sentinel, unk20, entries, owner, hash, entry, found, gap000: GUESS(low)
 #pragma once
 
 #include <cstdint>
@@ -57,9 +57,9 @@ public:
         return false;
     }
 
-    std::uint64_t pad00;
+    std::uint64_t unk00;
     // 0x08
-    std::uint32_t pad08;
+    std::uint32_t unk08;
     // 0x0C
     std::uint32_t capacity;
     // 0x10
@@ -69,7 +69,7 @@ public:
     // 0x18
     StolenValueEntry759680* sentinel;
     // 0x20
-    std::uint64_t allocPad;
+    std::uint64_t unk20;
     // 0x28
     StolenValueEntry759680* entries;
 };

@@ -4,7 +4,7 @@
 // Character: STANDIN GUESS(low); placeholder class, a view of the movement-controller member only
 // Character::NotifyMovementInterface6adf80: GUESS(low)
 // movementController, MovementControllerNPC, BSTSmartPointer: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT) OBSERVED; NG's Actor member at 0x148, 8 bytes later in this build
-// ControllerHandle6adf80, AddUse, DropUse, useCount, IMovementQuery6adf80, Lookup, Notify, InterfaceId6adf80, interfaceId3350a38: GUESS(low)
+// ControllerHandle6adf80, AddUse, DropUse, useCount, unk000, IMovementQuery6adf80, Lookup, Notify, InterfaceId6adf80, interfaceId3350a38: GUESS(low)
 #pragma once
 
 #include <intrin.h>
@@ -41,6 +41,7 @@ public:
     }
 
     // 0x8
+    // volatile: updated only with interlocked operations in AddUse and DropUse above
     volatile long useCount;
 };
 
@@ -73,7 +74,7 @@ class Character
 public:
     void NotifyMovementInterface6adf80();  // compared: 0x6adf80
 
-    char pad000[0x150];
+    char unk000[0x150];
     // 0x150
     BSTSmartPointer<MovementControllerNPC> movementController;
 };

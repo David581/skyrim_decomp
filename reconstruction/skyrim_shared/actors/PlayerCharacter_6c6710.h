@@ -80,8 +80,9 @@ public:
 class PlayerCharacter : public Character
 {
 public:
-    // Applies a change to one of the player's values and shows the encumbrance notice when the
-    // change carries the inventory past the carry weight.
+    // Applies a change to one of the player's values, refreshes the cached values, and calls
+    // UpdateEncumbrance74ce20 when a positive change takes the value from at or below the carry
+    // weight to above it. Guess: that callee updates the encumbrance state.
     void ChangeValue6c6710(ActorValue valueId, float before, float change);
 
     void UpdateEncumbrance74ce20(bool immediately);

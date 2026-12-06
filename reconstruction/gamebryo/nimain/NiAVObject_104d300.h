@@ -1,10 +1,11 @@
-// Source exposure: mixed (CrashLogger PDB names; pinned-image observations).
-// Code origin: original reconstruction from the pinned-image listing and CrashLogger PDB names
+// Source exposure: mixed (CrashLogger PDB names; FNV sibling body shape; pinned-image observations).
+// Code origin: adapted from the cited sibling body; checked against the pinned-image listing; CrashLogger PDB names
 // SPDX-License-Identifier: CC0-1.0
 // Sibling source: momusdigital/fnv_decomp@2b07cb3e src/fallout_shared/globalfunc_o2_variant.cpp:1261
 // NiAVObject, BSXFlags, NiIntegerExtraData: EXE_RTTI
 // PropagateActiveRigidBodyFlagRecursive, GetBSXFlags, VisitCollisionObjectTree: CRASHLOGGER_PDB(59818@2026.10.24)
 // ActiveFlagWalkParams, ActiveFlagWalkCallback, g_activeFlagWalkCallback20d1738, context, recurse, mode, active, gap09, gap14, flagWord, kHasHavokBit, gap08, top, includeChildren, force, bsx, params, HasHavokFlag, walked: GUESS(low)
+// NiAVObject::PropagateActiveRigidBodyFlagRecursive (body shape only; no names taken): SIBLING(momusdigital/fnv_decomp@2b07cb3e, CC0-1.0)
 #pragma once
 
 #include <cstddef>

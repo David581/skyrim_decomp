@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Character: STANDIN GUESS(low); placeholder class, a view of the caster array only
 // magicCasters, ActorMagicCaster, MagicCaster, GetCastingSource, currentSpell, MagicItem: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT) OBSERVED; NG's Actor member at 0x1a0, 8 bytes later in this build; GetCastingSource is slot 0x15
-// Character::NoCasterBusy6d6890, player31df300, castCheckSkip20a9710, Slot01 to Slot14, gap08: GUESS(low)
+// Character::NoCasterBusy6d6890, player31df300, castCheckSkip20a9710, Slot01 to Slot14, gap08, unk000: GUESS(low)
 #pragma once
 
 #include <cstddef>
@@ -59,7 +59,7 @@ class Character
 public:
     bool NoCasterBusy6d6890();  // compared: 0x6d6890
 
-    std::uint8_t pad000[0x1A8];
+    std::uint8_t unk000[0x1A8];
     // 0x1a8
     ActorMagicCaster* magicCasters[0x4];
 };

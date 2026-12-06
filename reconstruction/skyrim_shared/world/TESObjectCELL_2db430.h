@@ -4,7 +4,7 @@
 // TESObjectCELL, TESObjectCELL::references, TESObjectREFR, TESForm, BSHandleRefObject, NiRefObject, NiRefObject::DeleteThis, NiPointer, NiPointer::get: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // TESObjectCELL::EnterReferenceListLock, TESObjectCELL::ExitReferenceListLock: CRASHLOGGER_PDB(59818@2026.10.24)
 // TESObjectCELL::FindReference2db430, ReferenceTable, ReferenceTable::entries, ReferenceEntries, ReferenceEntries::Walk2dbd40, FindVisit2db430, FindVisit2db430::found, FindVisit2db430::firstFlag, FindVisit2db430::secondFlag, FindVisitRef2db430, FindVisitRef2db430::visit: GUESS(low)
-// BSHandleRefObject::ReleaseHandleReference, NiRefObject::refCount, NiRefObject::pad0C, NiPointer::pointee, TESForm::unk08, TESForm::unk10, TESForm::unk18, ReferenceTable::unk00, ReferenceEntries::unk00, TESObjectCELL::unk00, firstFlag, secondFlag, reference, remaining: GUESS(low)
+// BSHandleRefObject::ReleaseHandleReference, NiRefObject::refCount, NiRefObject::unk0C, NiPointer::pointee, TESForm::unk08, TESForm::unk10, TESForm::unk18, ReferenceTable::unk00, ReferenceEntries::unk00, TESObjectCELL::unk00, firstFlag, secondFlag, reference, remaining: GUESS(low)
 // Sibling source: momusdigital/fnv_decomp@2b07cb3e src/bsmenu/debugtext_ob1_variant.cpp:1535
 // Sibling source: momusdigital/f3_decomp@f5bac1b5 src/bssystem/archive.cpp:2513
 #pragma once
@@ -21,7 +21,7 @@ public:
     virtual void DeleteThis();
 
     std::uint32_t refCount;
-    std::uint32_t pad0C;
+    std::uint32_t unk0C;
 };
 
 // A reference count shared with the handle table; the low ten bits count the strong holders.
@@ -30,7 +30,7 @@ class BSHandleRefObject : public NiRefObject
 public:
     void ReleaseHandleReference()
     {
-        const std::uint32_t remaining = _InterlockedDecrement(reinterpret_cast<volatile long*>(&refCount));  // holders on other threads release too
+        const std::uint32_t remaining = _InterlockedDecrement(reinterpret_cast<volatile long*>(&refCount));  // volatile: the interlocked intrinsic takes a volatile long pointer; holders on other threads release too
         if ((remaining & 0x3FF) == 0) {
             DeleteThis();
         }
@@ -71,8 +71,8 @@ public:
     T* pointee;
 };
 
-// The per-reference test; the walker at 0x2dbd40 is specialised for it and inlines its body,
-// so only the captured state is known here.
+// The per-reference test handed to the reference walker at 0x2dbd40; its body is not part of this
+// unit, so only the captured state is known here.
 struct FindVisit2db430
 {
     bool operator()(TESObjectREFR* reference) const;

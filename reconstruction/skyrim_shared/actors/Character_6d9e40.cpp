@@ -1,4 +1,4 @@
-// Source exposure: mixed (binary-analysis of the pinned image listing, FO4 PDB hints, sibling sources).
+// Source exposure: binary-analysis of the pinned image listing.
 // Code origin: original reconstruction from the pinned image listing; names and prototypes as labelled below
 // SPDX-License-Identifier: CC0-1.0
 // Recipe: reconstruction/recipes/o2-fpfast.json (the expiry test is a fast-math float compare, cookbook rule 48)

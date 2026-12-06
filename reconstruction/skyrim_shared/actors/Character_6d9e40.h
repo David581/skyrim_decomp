@@ -1,8 +1,8 @@
-// Source exposure: mixed (binary-analysis of the pinned image listing, FO4 PDB hints, sibling sources).
+// Source exposure: binary-analysis of the pinned image listing.
 // Code origin: original reconstruction from the pinned image listing; names and prototypes as labelled below
 // SPDX-License-Identifier: CC0-1.0
 // Character: STANDIN GUESS(low); placeholder class, a view of one list head only
-// Character::AgeTimedEntries6d9e40, TimedEntry6d9e40, payload, remaining, next, timedEntries: GUESS(low); a singly linked list of 0x18 byte records with a countdown
+// Character::AgeTimedEntries6d9e40, TimedEntry6d9e40, payload, remaining, next, timedEntries, unk000: GUESS(low); a singly linked list of 0x18 byte records with a countdown
 #pragma once
 
 #include <cstddef>
@@ -25,7 +25,7 @@ class Character
 public:
     void AgeTimedEntries6d9e40(float elapsed);  // compared: 0x6d9e40
 
-    std::uint8_t pad000[0x188];
+    std::uint8_t unk000[0x188];
     // 0x188
     TimedEntry6d9e40* timedEntries;
 };
