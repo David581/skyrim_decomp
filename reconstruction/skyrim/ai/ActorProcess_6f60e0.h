@@ -4,6 +4,7 @@
 // HighProcessData, unk3B8, unk3C0: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); HighProcessData is a stand-in with only these members
 // ActorProcess, high: CRASHLOGGER_PDB(59818@2026.10.24); layout reduced to the members this function uses
 // Function6f60e0, LipObject, LipOwner, ReleaseLipObject: GUESS(low)
+// LipOwner::ptr: GUESS(low); names not taken from a source
 #pragma once
 
 #include <cstdint>

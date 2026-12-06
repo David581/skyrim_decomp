@@ -11,7 +11,7 @@ std::int32_t Actor::Functiona009d0(IVirtualMachine* a_vm, std::uint32_t a_stackI
     if (a_faction) {
         result = a_self->Function69d3c0(a_faction, a_self == gPlayera009d0);
     } else {
-        a_vm->TraceStack(kNullFactiona009d0, a_stackID, 2);
+        a_vm->Slot02(kNullFactiona009d0, a_stackID, 2);
     }
     return result;
 }

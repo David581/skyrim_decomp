@@ -4,6 +4,7 @@
 // FreeCameraState: EXE_RTTI
 // FreeCameraState::SetRotationFromMatrix, FreeCameraState::rotation, BSTPoint2_float: CRASHLOGGER_PDB(59818@2026.10.24)
 // FreeCameraState::unk00, FreeCameraState::unk48, NiMatrix3::ToEulerAngles8f60c0, Orientation8f60c0, ToMatrix8f60c0, NiMatrix3::m: GUESS(low)
+// BSTPoint2_float::x, BSTPoint2_float::y: GUESS(low); names not taken from a source
 #pragma once
 
 #include <cstdint>

@@ -5,6 +5,7 @@
 // BSPSysArrayEmitter::ctor, NiPSysVolumeEmitter::ctor: CRASHLOGGER_PDB(59818@2026.10.24)
 // NiPSysVolumeEmitter, NiAVObject, NiPointer, NiTPrimitiveArray, NiTArray: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // unk08, unk78, emitterObjects, data, maxCount, usedCount, activeCount, growthSize, a_capacity, a_growth: GUESS(low)
+// NiPointer::ptr: GUESS(low); names not taken from a source
 #pragma once
 #include <cstddef>
 #include <cstdint>

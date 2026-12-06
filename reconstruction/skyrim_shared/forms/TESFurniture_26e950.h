@@ -5,6 +5,7 @@
 // GetDefaultObject: COMMUNITY(meh321/AddressLibraryDatabase@0379cb6, permission)
 // Function26e950, unk00, TESFurniturePrefix, Slot1, Slot2, Slot3: GUESS(low)
 // BGSKeyword, TESForm: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// BGSKeywordForm::keywords, BGSKeywordForm::numKeywords: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 #pragma once
 
 #include <cstddef>

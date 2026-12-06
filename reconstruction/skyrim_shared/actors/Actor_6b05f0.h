@@ -5,6 +5,7 @@
 // Actor::SetupAnimEventSinks, BSTEventSource::AddEventSink, BSTSmartPointer: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // BShkbAnimationGraph::transformSource, BShkbAnimationGraph::animSource, ActorFront6b05f0, ActorMid6b05f0, TransformDeltaEvent6b05f0, AnimGraphEvent6b05f0, gAnimEventSink6b05f0: GUESS(low)
 // ActorFront6b05f0, ActorMid6b05f0, TransformDeltaEvent6b05f0, AnimGraphEvent6b05f0, gAnimEventSink6b05f0: GUESS(low)
+// BSTSmartPointer::ptr: GUESS(low); names not taken from a source
 #pragma once
 
 #include <cstdint>

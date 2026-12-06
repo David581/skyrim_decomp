@@ -5,6 +5,7 @@
 // unk18: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // gamedata: CRASHLOGGER_PDB(59818@2026.10.24)
 // changeFlags, unk1F, unk00, unk08, unk20, unk28, unk130, Unk_00, a_bytes, a_length, a_count, a_flags, a_buffer, IngredientGameData: GUESS(low); placeholders for members the compared code does not touch
+// IngredientGameData::value, TESForm::Unk_01 to Unk_0D: GUESS(low); names not taken from a source
 #pragma once
 
 #include <cstddef>

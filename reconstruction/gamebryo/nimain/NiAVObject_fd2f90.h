@@ -5,6 +5,7 @@
 // NiAVObject::GetBSXFlags: CRASHLOGGER_PDB(59818@2026.10.24)
 // NiObjectNET::GetExtraData, NiExtraData::GetRTTI: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // NiExtraData::Slot01, g_bsxFlagsName3327878, NiRTTI_BSXFlags3327868, a_node: GUESS(low)
+// BSFixedStringFd2f90, BSFixedStringFd2f90::entry: GUESS(low); names not taken from a source
 #pragma once
 
 #include <cstddef>

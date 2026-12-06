@@ -4,9 +4,9 @@
 // Recipe: reconstruction/recipes/msvc-19.16.27054-o2.json
 // 0x1e1160 TESContainer::`scalar deleting destructor'
 // CI hash: 0x1e1160 ??_GTESContainer@@UEAAPEAXI@Z
-// Adapted bodies: TESContainer::~TESContainer resembles the sibling bodies cited below (CC0-1.0); the drafter did not open them.
-// Sibling source: momusdigital/fnv_decomp@2b07cb3e src/fallout_shared/tescontainer.cpp:105
-// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_00520000_o2.cpp:23535
+// Adapted bodies: none
+// Sibling source: momusdigital/fnv_decomp@2b07cb3e src/fallout_shared/tescontainer.cpp:105 (TESContainer::~TESContainer resembles it; found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
+// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_00520000_o2.cpp:23535 (TESContainer::~TESContainer resembles it; found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 #include "TESContainer_1e1160.h"
 
 TESContainer::TESContainer()

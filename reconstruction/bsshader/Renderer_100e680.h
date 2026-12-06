@@ -3,6 +3,7 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // ID3D11View, ID3D11Resource, GetResource, Release: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); opaque interface prefixes inferred from the observed slots
 // Renderer, Function100e680, Function1011f80, RenderTargetData, view, unk00, unk08, a_target, a_payload, a_flag: GUESS(low) STANDIN; opaque interface prefixes inferred from the observed slots
+// ID3D11Resource::UnknownSlot0 to UnknownSlot1, ID3D11View::UnknownSlot2 to UnknownSlot6: GUESS(low); names not taken from a source
 #pragma once
 
 #include <cstdint>

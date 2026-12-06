@@ -4,6 +4,7 @@
 // BSXAudio2GameSound: EXE_RTTI
 // BSXAudio2GameSound::SetVoiceVolumeImpl, BSXAudio2GameSound::sourceVoice, IXAudio2SourceVoice: CRASHLOGGER_PDB(59818@2026.10.24)
 // ComputeVolume, SetVoiceVolume, unk00, gap008, Unk_00 through Unk_0B: GUESS(low)
+// IXAudio2SourceVoice::Unk_01 to Unk_0A: GUESS(low); names not taken from a source
 #pragma once
 
 #include <cstddef>

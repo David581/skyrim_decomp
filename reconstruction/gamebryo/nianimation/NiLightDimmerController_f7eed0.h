@@ -1,8 +1,9 @@
 // Source exposure: mixed (community declarations; the pinned image listing).
 // Code origin: original; the listing and community declarations only; see Adapted bodies
-// Adapted bodies: NiRefObject::DecRefCount follows CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/N/NiRefObject.cpp:28 (DecRefCount), MIT; the drafting transcript shows that file was not opened for this unit, and the body has the same shape (decrement, then DeleteThis at zero). NiPointer::~NiPointer resembles the sibling bodies cited below (CC0-1.0), which were not opened either; both were written from the pinned image listing.
-// Sibling source: momusdigital/fnv_decomp@2b07cb3e src/bsmenu/debugtext_ob1_variant.cpp:1535
-// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/bssystem/archive.cpp:2513
+// Adapted bodies: none
+// NiRefObject::DecRefCount resembles CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/N/NiRefObject.cpp:28 (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
+// Sibling source: momusdigital/fnv_decomp@2b07cb3e src/bsmenu/debugtext_ob1_variant.cpp:1535 (NiPointer::~NiPointer resembles it; found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
+// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/bssystem/archive.cpp:2513 (NiPointer::~NiPointer resembles it; found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // NiLightDimmerController: EXE_RTTI
 // NiLightDimmerController::~NiLightDimmerController: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
@@ -50,7 +51,7 @@ class NiLightDimmerData : public NiRefObject
 {
 };
 
-// Stand-in for the controller base the image reaches through a tail jump.
+// Stand-in for the controller base whose routine this destructor finishes with.
 class NiTimeControllerBase
 {
 public:

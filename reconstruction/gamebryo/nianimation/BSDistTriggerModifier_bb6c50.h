@@ -3,6 +3,7 @@
 // SPDX-License-Identifier: CC0-1.0
 // BSDistTriggerModifier: EXE_RTTI
 // BSDistTriggerModifier::Functionbb6c50, Functionbb6e50, TriggerBlockbb6c50, hkMemoryRouter, hkMemoryAllocator::AllocBlock, gHkMemoryRouterTlsSlotbb6c50, memSizeAndFlags, allocator58: GUESS(low)
+// TriggerBlockbb6c50::vtable: GUESS(low); names not taken from a source
 #pragma once
 
 #include <cstdint>

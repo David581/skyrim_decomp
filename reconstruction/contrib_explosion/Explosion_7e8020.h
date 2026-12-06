@@ -5,6 +5,7 @@
 // Actor, AIProcess, NiPoint3, currentProcess: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // AIProcess::KnockExplosion: CRASHLOGGER_PDB(59818@2026.10.24)
 // Function7e8020, centre, unk00, unk60, a_power, a_victim, kKnockThreshold: GUESS(low)
+// NiPoint3::x, NiPoint3::y, NiPoint3::z: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 #pragma once
 #include <cstdint>
 

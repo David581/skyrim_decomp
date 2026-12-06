@@ -5,6 +5,7 @@
 // NiPSysRotationModifier::NiPSysRotationModifier: CRASHLOGGER_PDB(59818@2026.10.24)
 // NiRefObject, ~NiRefObject, DeleteThis, _refCount: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // NiPoint3Stand, kAxisDefaultfb8f90, unk0C, unk10, speed, speedVariation, angle, angleVariation, axis, flagA, flagB: GUESS(low); the global holds the axis the constructor copies
+// NiPoint3Stand::x, NiPoint3Stand::y, NiPoint3Stand::z: GUESS(low); names not taken from a source
 #pragma once
 
 #include <cstdint>

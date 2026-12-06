@@ -4,6 +4,7 @@
 // BSMemStorage, BSStorage, BSIntrusiveRefCounted: EXE_RTTI
 // BSMemStorage::~BSMemStorage, BSStorage::buffer: GUESS(low)
 // ReleaseBufferStartec16c0, WriteBufferec16c0, WriteBufferOwnerec16c0, BSMemStorage::size, BSMemStorage::data: GUESS(low)
+// WriteBufferec16c0::startPtr, WriteBufferOwnerec16c0::ptr, BSStorage::refCount: GUESS(low); names not taken from a source
 #pragma once
 
 #include <cstddef>

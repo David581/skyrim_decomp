@@ -5,6 +5,8 @@
 // NiSingleInterpController::ctor, BSFixedString::Copy: CRASHLOGGER_PDB(59818@2026.10.24)
 // BSFixedString, NiSingleInterpController, NiPSysModifierCtlr: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // unk08, modifierName, modifier, a_name, a_target: GUESS(low)
+// NiPSysModifier: GUESS(low); names not taken from a source
+// BSFixedString::data: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 #pragma once
 #include <cstdint>
 

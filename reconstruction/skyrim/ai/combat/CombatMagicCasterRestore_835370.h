@@ -3,6 +3,7 @@
 // SPDX-License-Identifier: CC0-1.0
 // CombatMagicCasterRestore: EXE_RTTI
 // Function835370, Function8f1700, Function84a5b0, Target835370, Source835370, Inner835370, Sink835370, Pair835370, gFloat324430c, gKey3254a10, unk00, unk10, unk18, unk48, unkC4, first, second, a_source, a_key, a_pair, a_handle, a_inner: GUESS(low)
+// Middle835370, Key835370: GUESS(low); names not taken from a source
 #pragma once
 
 #include <cstdint>

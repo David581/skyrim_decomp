@@ -2,6 +2,7 @@
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: CC0-1.0
 // MovementAgent, MovementAgentRegistry, Function1220170, Function1220250, GetInstance, RegistryPart, unk00, a_flag, a_target, a_extra: GUESS(low)
+// MovementAgentRegistry::part: GUESS(low); names not taken from a source
 #pragma once
 
 #include <cstddef>

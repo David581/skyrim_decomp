@@ -5,6 +5,7 @@
 // arrestTarget: CRASHLOGGER_PDB(59818@2026.10.24)
 // Function6ea9e0, handle11C, unk00, kNullHandle, a_actor: GUESS(low)
 // BSPointerHandle, Actor, CreateRefHandle: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// BSPointerHandle::native_handle, Actor::flags: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 #pragma once
 
 #include <cstddef>

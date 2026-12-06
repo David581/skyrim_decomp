@@ -4,6 +4,7 @@
 // BGSStoryTeller: EXE_RTTI
 // BGSStoryTeller::FindQuestsForAllEventsInQueue, BGSStoryTeller::queuedStartQuests, BGSStoryTeller::runningQuests: CRASHLOGGER_PDB(59818@2026.10.24)
 // QuestPointerArray, QuestPointerArray::size, StoryEventSource, StoryEventSource::Function534690, StoryEventConsumer, StoryEventConsumer::Function5336e0, g_storyEventSource, g_isDispatching, GetStoryEventConsumer, Function3d2ec0, BGSStoryTeller::Function53a370, unk*: GUESS(low)
+// QuestPointerArray::data, QuestPointerArray::capacity: GUESS(low); names not taken from a source
 #pragma once
 
 #include <cstdint>

@@ -4,6 +4,7 @@
 // NiPSysBombModifier, NiPSysModifier: EXE_RTTI
 // NiPSysBombModifier::NiPSysBombModifier, NiPSysModifier::NiPSysModifier: CRASHLOGGER_PDB(59818@2026.10.24)
 // Vec3fa78d0, BombAxisfa78d0, NodeRef00fa78d0, kBombAxisDefaultfa78d0, NiPSysModifier::unk08, NiPSysBombModifier::bombNode, NiPSysBombModifier::bombAxis, NiPSysBombModifier::decay, NiPSysBombModifier::deltaV, NiPSysBombModifier::decayType, NiPSysBombModifier::symmetryType: GUESS(low)
+// Vec3fa78d0::x, Vec3fa78d0::y, Vec3fa78d0::z, BombAxisfa78d0::value, NodeRef00fa78d0::ptr: GUESS(low); names not taken from a source
 #pragma once
 
 #include <cstdint>

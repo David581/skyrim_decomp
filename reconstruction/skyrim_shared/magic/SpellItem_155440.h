@@ -4,6 +4,7 @@
 // SpellItem, MagicItem, Effect, EffectSetting, ActorValue, MagicSystem, SpellType, Delivery, GetAssociatedSkill, GetCostliestEffectItem, baseEffect, associatedSkill, spellType: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // GetAssociatedSkill, GetCostliestEffectItem: CRASHLOGGER_PDB(59818@2026.10.24)
 // unk08, unk00, unk78, padding: GUESS(low); unknown bytes kept at their offsets
+// ActorValue::kNone, SpellType::kPower, Delivery::kTotal, kLesserPower, kVoicePower: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 #pragma once
 
 #include <cstddef>

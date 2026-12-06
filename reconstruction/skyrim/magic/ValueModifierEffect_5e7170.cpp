@@ -4,8 +4,8 @@
 // Cookbook: 0x5e7170 16, 48
 // Recipe: reconstruction/recipes/o2-fpfast.json
 // 0x5e7170 ValueModifierEffect::Function5e7170
-// Adapted bodies: TestBit (in the header) resembles a sibling helper cited below (CC0-1.0); that file was not read, the helper follows cookbook rule 16
-// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_004e0000_o2.cpp:49422
+// Adapted bodies: none; TestBit is the cookbook flag-test helper (docs/matching-cookbook.md rule 16)
+// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_004e0000_o2.cpp:49422 (TestBit resembles it; found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 #include "ValueModifierEffect_5e7170.h"
 
 bool ValueModifierEffect::Function5e7170()

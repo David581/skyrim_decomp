@@ -3,7 +3,7 @@
 // Code origin: original reconstruction from the pinned image listing; layout from community declarations
 // PlayerCamera, TESCameraState, currentState, cameraStates: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // ExitVATS: CRASHLOGGER_PDB(59818@2026.10.24)
-// Function8fc8a0, Function558f90, Fader3230740, Fader3230740::Function1516f90, gFader3230740, kTimeFirst20cf9f8, kTimeOther20cf9e0, gap00, gap30: GUESS(low)
+// Function8fc8a0, Function558f90, Fader3230740, Fader3230740::Function1516f90, gFader3230740, kTimeFirst20cf9f8, kTimeOther20cf9e0, unk00, unk30: GUESS(low)
 #pragma once
 
 #include <cstddef>
@@ -29,10 +29,10 @@ public:
     TESCameraState* Function8fc8a0();
     void Function558f90(TESCameraState* state);
 
-    std::uint8_t gap00[0x28];
+    std::uint8_t unk00[0x28];
     // 0x28
     TESCameraState* currentState;
-    std::uint8_t gap30[0x88];
+    std::uint8_t unk30[0x88];
     // 0xb8
     TESCameraState* cameraStates[13];
 };

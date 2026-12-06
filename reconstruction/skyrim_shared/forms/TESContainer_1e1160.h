@@ -4,6 +4,7 @@
 // TESContainer, BaseFormComponent: EXE_RTTI
 // TESContainer::InitializeDataComponent, TESContainer::ClearDataComponent, BaseFormComponent::InitializeDataComponent, BaseFormComponent::ClearDataComponent, BaseFormComponent::CopyComponent: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // TESContainer::Function1e0360, TESContainer::ownedEntries: GUESS(low)
+// TESContainer::entryCount: GUESS(low); names not taken from a source
 #pragma once
 
 #include <cstdint>

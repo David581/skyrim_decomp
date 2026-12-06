@@ -11,7 +11,7 @@ std::int32_t Actor::Functiona00a20(IVirtualMachine* a_vm, std::uint32_t a_stackI
     if (a_other) {
         result = a_self->GetFactionFightReaction(a_other);
     } else {
-        a_vm->TraceStack(kNullOtherActora00a20, a_stackID, 2);
+        a_vm->Slot02(kNullOtherActora00a20, a_stackID, 2);
     }
     return result;
 }

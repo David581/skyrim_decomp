@@ -2,8 +2,8 @@
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // NiMeshParticleSystem, NiParticleSystem, NiUpdateData, time, flags: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); stand-ins with only the members the body uses
-// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_00760000_o2.cpp:91255
-// Functionf9e7b0, Functionf99b20, GetBit, unk00, unk198: GUESS(low); GetBit resembles the sibling body cited above
+// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_00760000_o2.cpp:91255 (GetBit resembles it; found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
+// Functionf9e7b0, Functionf99b20, GetBit, unk00, unk198: GUESS(low)
 #pragma once
 
 #include <cstddef>

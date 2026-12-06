@@ -5,6 +5,7 @@
 // TESObjectACTI::SaveGame, BGSSaveFormBuffer::unk18: CRASHLOGGER_PDB(59818@2026.10.24)
 // TESFullName::GetFullName, TESObjectACTI::fullName, TESForm::SaveGame: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); GetFullName is slot 5 of the TESFullName vtable here
 // BGSSaveFormBuffer::changeFlags, BGSSaveFormBuffer::unk1A, BGSSaveFormBuffer::WriteName, TESObjectACTI::unk08, kSaveFlagWriteName: GUESS(low)
+// TESFullName::Unk_01 to Unk_04: GUESS(low); names not taken from a source
 #pragma once
 
 #include <cstdint>

@@ -3,6 +3,7 @@
 // SPDX-License-Identifier: CC0-1.0
 // BGSArtObjectCloneTask: EXE_RTTI
 // Function25d480, Function1951d0, SmallPointerArray, capacity, size, heap, local, CloneOwner, CloneManager, g_cloneOwner, manager, state, unk00, unk10, unk58, unk64, GetData, a_index: GUESS(low)
+// BGSArtObjectCloneTask::targets: GUESS(low); names not taken from a source
 #pragma once
 
 #include <cstdint>

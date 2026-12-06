@@ -5,6 +5,7 @@
 // Actor::GetBiped2, BipedAnim, BSTSmartPointer: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // Actor::baseForm, Actor::Function2eeaa0, FormBase2eeaa0, FormBase2eeaa0::Slot44, FormBase2eeaa0::formType, NpcBase2eeaa0, NpcBase2eeaa0::Function3c4dc0: GUESS(low)
 // Slot01 to Slot7E (placeholder virtual slots keeping the vtable order): GUESS(low)
+// BSTSmartPointer::ptr: GUESS(low); names not taken from a source
 #pragma once
 
 #include <cstdint>

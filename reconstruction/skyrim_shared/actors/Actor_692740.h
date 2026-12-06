@@ -4,6 +4,7 @@
 // Actor, ActorValueOwner, MagicTarget, TESObjectREFR, TESObjectREFR::GetScale: EXE_RTTI
 // TESObjectREFR::GetScale: CRASHLOGGER_PDB(59818@2026.10.24)
 // Actor::Function692740, GetActorBaseValueScaled, ScaleActorValue, TESObjectREFR::unk08, MagicTarget::unk08: GUESS(low)
+// GetActorBaseValue, TESObjectREFR::Unk_00: GUESS(low); names not taken from a source
 #pragma once
 
 #include <cstdint>

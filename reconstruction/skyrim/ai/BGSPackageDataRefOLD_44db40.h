@@ -3,6 +3,7 @@
 // SPDX-License-Identifier: CC0-1.0
 // BGSPackageDataRefOLD: EXE_RTTI
 // BGSPackageDataRefOLD::Function44db40, BGSPackageDataRefOLD::handle, Placed44db40, Placed44db40::Slot2C, Target44db40, Target44db40::flags, HandleValue44db40, Function1e5860, gNullHandle219e55c, Slot01 to Slot2B: GUESS(low)
+// HandleValue44db40::value: GUESS(low); names not taken from a source
 #pragma once
 
 #include <cstdint>

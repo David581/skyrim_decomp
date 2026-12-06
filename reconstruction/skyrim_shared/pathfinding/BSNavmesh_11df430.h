@@ -3,6 +3,7 @@
 // SPDX-License-Identifier: CC0-1.0
 // BSNavmesh: EXE_RTTI
 // BSNavmesh::Function11df430, BSNavmesh::unk00, BSNavmesh::section40, NavmeshSection11df430, NavmeshSection11df430::Function4c0480, ThreadTag11df430, threadTag11df430_tls768: GUESS(low)
+// ThreadTag11df430::previous: GUESS(low); names not taken from a source
 #pragma once
 
 #include <cstdint>

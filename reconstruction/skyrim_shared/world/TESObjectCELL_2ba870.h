@@ -3,6 +3,7 @@
 // SPDX-License-Identifier: CC0-1.0
 // TESObjectCELL: EXE_RTTI
 // Function2ba870, Functionec1e40, Functionec1d30, WorldObjectHolder, g_holderSlot, Unk_00 through Unk_32: GUESS(low)
+// WorldObjectHolder::Unk_01 to Unk_31: GUESS(low); names not taken from a source
 #pragma once
 
 #include <cstdint>

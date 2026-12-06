@@ -11,7 +11,7 @@ namespace
 }
 
 // For a playable perk, evaluates the sex condition items for the player in order, stopping at the first that fails.
-// The listing returns nothing, so the PDB name is kept but the signature is void.
+// It returns nothing (observed), so the PDB name is kept but the signature is void.
 void BGSPerk::GetIsPlayable()
 {
     bool result = playableFlag;

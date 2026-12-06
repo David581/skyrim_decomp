@@ -12,10 +12,7 @@ void StringBuffer::Functioncfd6c0(const char* a_text)
     if (!a_text) {
         a_text = g_emptyText1b58020;
     }
-    std::size_t length = static_cast<std::size_t>(-1);
-    do {
-        ++length;
-    } while (a_text[length]);
+    const std::size_t length = std::strlen(a_text);
     Resize(length);
     std::memcpy(data, a_text, length);
 }

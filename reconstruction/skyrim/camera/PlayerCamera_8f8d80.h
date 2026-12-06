@@ -3,7 +3,7 @@
 // Code origin: original reconstruction from the pinned image listing; layout from community declarations
 // PlayerCamera, TESCameraState, currentState, cameraTarget, cameraStates: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // TryForceFirstPerson: CRASHLOGGER_PDB(59818@2026.10.24)
-// Function8fb750, Function558f90, CameraGate31a5698, CameraGate31a5698::Function7ae030, gCameraGate31a5698, gTargetHandle3230774, gap00, gap2C: GUESS(low)
+// Function8fb750, Function558f90, CameraGate31a5698, CameraGate31a5698::Function7ae030, gCameraGate31a5698, gTargetHandle3230774, unk00, unk30, unk40: GUESS(low)
 #pragma once
 
 #include <cstddef>
@@ -28,13 +28,13 @@ public:
     void Function8fb750();
     void Function558f90(TESCameraState* state);
 
-    std::uint8_t gap00[0x28];
+    std::uint8_t unk00[0x28];
     // 0x28
     TESCameraState* currentState;
-    std::uint8_t gap30[0xC];
+    std::uint8_t unk30[0xC];
     // 0x3c
     std::uint32_t cameraTarget;
-    std::uint8_t gap40[0x78];
+    std::uint8_t unk40[0x78];
     // 0xb8
     TESCameraState* cameraStates[13];
 };

@@ -5,8 +5,7 @@
 // NiMeshParticleSystem::UpdateWorldBound: CRASHLOGGER_PDB(59818@2026.10.24)
 // NiBound, NiBound::radius, NiBound::center, NiPoint3, NiPoint3::x, NiPoint3::y, NiPoint3::z: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // NiMeshParticleSystem::unk158, NiParticleSystem::unk00, NiParticleSystem::heldBound, NiParticleSystem::unkF4, NiBound::AssignCenterRadius, BoundSource, BoundSource::unk00, BoundSource::node, BoundCarrier, BoundCarrier::unk00, BoundCarrier::worldBound: GUESS(low)
-// NiPoint3::operator= resembles the sibling body cited below (CC0-1.0), which was not opened; it was written from the pinned image listing.
-// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_008e0000_o2.cpp:22380
+// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_008e0000_o2.cpp:22380 (NiPoint3::operator= resembles it; found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 #pragma once
 
 #include <cstddef>

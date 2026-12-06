@@ -7,6 +7,8 @@
 // GetTorchNode: CRASHLOGGER_PDB(59818@2026.10.24)
 // The PDB name and the fixed string this function reads (shield) do not agree; the name is kept as the PDB gives it and is not evidence of what the node is.
 // NodeHolder, NodeHolderPtr, holder, node: GUESS(low)
+// NodeHolder::refCount: GUESS(low); names not taken from a source
+// BSFixedString::data: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 #pragma once
 
 #include <cstddef>

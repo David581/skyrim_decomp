@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: CC0-1.0
 // Actor, IVirtualMachine: EXE_RTTI
 // Actor::IsDetectedBy: CRASHLOGGER_PDB(59818@2026.10.24)
-// Actor::Functiona00ef0, Actor::CalcDetection6a2520, Actor::processPtr, kNullObjectMsga00ef0: GUESS(low)
+// Actor::Functiona00ef0, Actor::CalcDetection6a2520, Actor::processPtr, kNullObjectMsga00ef0, AIProcess, IVirtualMachine::Slot00 to Slot02: GUESS(low); Slot02 is the script-error report
 #pragma once
 
 #include <cstdint>
@@ -14,7 +14,7 @@ class IVirtualMachine
 public:
     virtual void Slot00();
     virtual void Slot01();
-    virtual void TraceStack(const char* text, std::uint32_t stackId, std::uint32_t severity);  // 02
+    virtual void Slot02(const char* text, std::uint32_t stackId, std::uint32_t severity);  // 02
 };
 
 extern const char kNullObjectMsga00ef0[];

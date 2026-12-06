@@ -3,6 +3,7 @@
 // Adapted bodies: none
 // ActorMagicCaster, SimpleAnimationGraphManagerHolder: EXE_RTTI
 // Function5c1fa0, Function2fe580, MagicCaster5c1fa0, AnimationEventSink5c1fa0, EventSource5c1fa0, GraphManager5c1fa0, GraphPointer5c1fa0, eventSource, a_graph: GUESS(low); provisional names and shapes
+// GraphPointer5c1fa0::ptr: GUESS(low); names not taken from a source
 #pragma once
 #include <cstdint>
 

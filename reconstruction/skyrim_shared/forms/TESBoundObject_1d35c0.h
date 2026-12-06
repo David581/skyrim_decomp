@@ -6,6 +6,7 @@
 // BGSDestructibleObjectForm, DestructibleObjectData, DestructibleObjectStage, data, numStages, stages, replacementModel: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // GetDestructibleForm: CRASHLOGGER_PDB(59818@2026.10.24)
 // Function1d35c0, unk00, unk08, unk28: GUESS(low)
+// DestructibleObjectData::health: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 #pragma once
 
 #include <cstddef>

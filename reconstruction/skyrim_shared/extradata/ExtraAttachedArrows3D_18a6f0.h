@@ -5,6 +5,7 @@
 // ExtraAttachedArrows3D::data, ExtraAttachedArrows3D::DataItem: CRASHLOGGER_PDB(59818@2026.10.24)
 // BSExtraData: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // Function18a6f0, Function18adb0, ArrowArray18a6f0, a_context, unk08, unk0C, unk14, unk1C, unk24, items, capacity, size: GUESS(low)
+// ArrowContext18a6f0: GUESS(low); names not taken from a source
 #pragma once
 #include <cstdint>
 

@@ -2,6 +2,7 @@
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // BGSProcedureSleep: EXE_RTTI
 // Function4865c0, Unk45c380, Function45c380, SleepArgs, SleepOwner, SleepState, SleepBaseA, SleepBaseB, SleepTarget, SleepContext, unk00, unk08, unk10, unk20, args, target, context, owner, flag: GUESS(low)
+// SleepArgs::state: GUESS(low); names not taken from a source
 #pragma once
 
 #include <cstddef>

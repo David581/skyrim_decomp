@@ -3,6 +3,7 @@
 // Adapted bodies: none
 // TESObjectREFR: GUESS(low) STANDIN; owner inferred from nearby named functions and body shape
 // Function6ab8e0, Function1c8530, Virtual48, Unk_NN, TargetHolder6ab8e0, target, enabled, a_target: GUESS(low); provisional names and shapes
+// TESObjectREFR::Unk_00 to Unk_47: GUESS(low); names not taken from a source
 #pragma once
 #include <cstdint>
 

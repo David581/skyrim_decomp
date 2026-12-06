@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // ExtraGroupConstraint: EXE_RTTI
 // BSExtraData, BSExtraData::next, BSExtraData::GetType, BSExtraData::IsNotEqual, BSFixedString, BSFixedString::_data: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// BSFixedString::~BSFixedString: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT) OBSERVED; NG inlines it, the image calls a routine, so it is declared out of line
+// BSFixedString::~BSFixedString: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT) OBSERVED; declared out of line because this function calls it as a separate routine (observed)
 // ExtraGroupConstraint::unk10, ExtraGroupConstraint::first, ExtraGroupConstraint::second, ExtraGroupConstraint::unk28: GUESS(low)
 #pragma once
 

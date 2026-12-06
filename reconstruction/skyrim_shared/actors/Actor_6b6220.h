@@ -4,6 +4,7 @@
 // IAnimationGraphManagerHolder, BSFixedString, AIProcess, currentProcess: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // GetGraphVariableImplInt: CRASHLOGGER_PDB(59818@2026.10.24)
 // Actor, GraphSource6b6220, Function7219f0, Function0bec170, unk00, a_variable, a_dest: GUESS(low) STANDIN; receiver view with the graph holder subobject as this
+// BSFixedString::data: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 #pragma once
 
 #include <cstdint>

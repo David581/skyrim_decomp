@@ -4,6 +4,7 @@
 // BGSAIWorldLocationInteriorCell: EXE_RTTI
 // BGSSaveGameBuffer, BGSSaveGameBuffer::SaveForm, BGSSaveGameBuffer::SaveDataEndian: CRASHLOGGER_PDB(59818@2026.10.24)
 // BGSAIWorldLocationInteriorCell::SaveGame, cell, point, AIWorldPoint, TESObjectCELL: GUESS(low)
+// AIWorldPoint::x, AIWorldPoint::y, AIWorldPoint::z: GUESS(low); names not taken from a source
 #pragma once
 
 #include <cstdint>

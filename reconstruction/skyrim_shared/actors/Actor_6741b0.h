@@ -3,6 +3,7 @@
 // SPDX-License-Identifier: CC0-1.0
 // Actor: EXE_RTTI
 // Actor::Function6741b0, Actor::Function6740b0, Actor::worldPos, Vec3f6741b0, Vec3f6741b0::Length: GUESS(low)
+// Vec3f6741b0::x, Vec3f6741b0::y, Vec3f6741b0::z: GUESS(low); names not taken from a source
 #pragma once
 
 #include <cstdint>

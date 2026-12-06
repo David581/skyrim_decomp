@@ -3,6 +3,7 @@
 // Adapted bodies: none
 // BSOffsetAnimationGenerator: EXE_RTTI
 // Functionbb49d0, Constructbb5360, hkMemoryRouter, hkMemoryHeap, BlockAlloc, g_hkMemoryRouterTlsSlot, memSizeAndFlags, a_flag, blockSource, TlsGetValue: GUESS(low); provisional names and shapes
+// BSOffsetAnimationGenerator::vtable, hkMemoryHeap::Unk_00: GUESS(low); names not taken from a source
 #pragma once
 #include <cstdint>
 

@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: CC0-1.0
 // Actor, IVirtualMachine: EXE_RTTI
 // Actor::AddShout: CRASHLOGGER_PDB(59818@2026.10.24)
-// Actor::Function9ff970, TESShout, kNullShoutMessage9ff970: GUESS(low)
+// Actor::Function9ff970, TESShout, kNullShoutMessage9ff970, IVirtualMachine::Slot00 to Slot02: GUESS(low); Slot02 is the script-error report
 #pragma once
 
 #include <cstdint>
@@ -13,7 +13,7 @@ class IVirtualMachine
 public:
     virtual void Slot00();
     virtual void Slot01();
-    virtual void TraceStack(const char* a_message, std::uint32_t a_stackID, std::uint32_t a_severity);  // 02
+    virtual void Slot02(const char* a_message, std::uint32_t a_stackID, std::uint32_t a_severity);  // 02
 };
 
 class TESShout;

@@ -5,7 +5,9 @@
 // BSFaceGenModel::modelMeshData, BSFaceGenModel::unk18: CRASHLOGGER_PDB(59818@2026.10.24)
 // NiRefObject::~NiRefObject, NiRefObject::DeleteThis: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // ms_totalObjects, ReleaseFaceMesh434fc0, FaceMeshHandle434fc0, FaceMeshData434fc0, data, unk0C, unk1C, a_rhs, count: GUESS(low)
-// Adapted bodies: none known. The release helper has the shape of NiRefObject::DecRefCount in CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/N/NiRefObject.cpp:28 (decrement, then release at zero; MIT), which was not opened; it was written from the pinned image listing.
+// Adapted bodies: none
+// The release helper resembles CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/N/NiRefObject.cpp:28 (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
+// NiRefObject::refCount: GUESS(low); names not taken from a source
 #pragma once
 #include <cstddef>
 #include <cstdint>

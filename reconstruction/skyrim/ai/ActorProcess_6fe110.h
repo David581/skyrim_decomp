@@ -4,6 +4,7 @@
 // HighProcessData, fadeState, fadeAlpha, fadeTrigger: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); HighProcessData is a stand-in with only these members
 // ActorProcess, high: CRASHLOGGER_PDB(59818@2026.10.24); layout reduced to the members this function uses
 // Function6fe110, Function6a5050, Target: GUESS(low)
+// TESObjectREFR: GUESS(low); names not taken from a source
 #pragma once
 
 #include <cstdint>

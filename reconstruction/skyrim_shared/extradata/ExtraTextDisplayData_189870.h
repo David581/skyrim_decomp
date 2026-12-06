@@ -5,6 +5,7 @@
 // ExtraTextDisplayData::displayName, ExtraTextDisplayData::displayNameText, ExtraTextDisplayData::ownerQuest, ExtraTextDisplayData::ownerInstance, ExtraTextDisplayData::temperFactor, ExtraTextDisplayData::customNameLength, BSFixedString, BGSMessage, TESQuest: CRASHLOGGER_PDB(59818@2026.10.24)
 // kCustomName: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // ExtraTextDisplayData::Function189870, ExtraTextDisplayData::unk32, ExtraTextDisplayData::unk34, BSFixedString::Function1eb1430, BSExtraData::nextExtra: GUESS(low)
+// BSFixedString::data: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 #pragma once
 
 #include <cstddef>

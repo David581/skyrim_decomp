@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: CC0-1.0
 // MoviePlayer: EXE_RTTI
 // MoviePlayer, currentMovie, openBinkSemaphore, BSSemaphore, Movie: CRASHLOGGER_PDB(59818@2026.10.24)
-// Function11b3e80, gap08, gap20, gap50, semaphore, handle: GUESS(low)
+// Function11b3e80, unk08, unk20, unk50, semaphore, handle: GUESS(low)
 #pragma once
 
 #include <cstddef>
@@ -28,11 +28,11 @@ public:
     // Advances the shutdown of the current movie.
     void Function11b3e80();
 
-    std::uint8_t gap08[0x10];
+    std::uint8_t unk08[0x10];
     Movie*       currentMovie;  // 18
-    std::uint8_t gap20[0x28];
+    std::uint8_t unk20[0x28];
     BSSemaphore  openBinkSemaphore;  // 48
-    std::uint8_t gap50[0x8];
+    std::uint8_t unk50[0x8];
 };
 static_assert(offsetof(MoviePlayer, currentMovie) == 0x18, "currentMovie offset");
 static_assert(offsetof(MoviePlayer, openBinkSemaphore) == 0x48, "openBinkSemaphore offset");

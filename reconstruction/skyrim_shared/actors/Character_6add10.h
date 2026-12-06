@@ -5,6 +5,7 @@
 // Character: CRASHLOGGER_PDB(59818@2026.10.24); the PDB names this function GetHeading, but its body calls the GetHeading virtual, so it is another function
 // GetGraphVariableImplFloat: CRASHLOGGER_PDB(59818@2026.10.24)
 // GetAnimationNames, AnimationNames, Function6add10, Unk00 to UnkA3, headingName, unknownPrefix, unk00, graph, a_variable, a_dest: GUESS(low)
+// BSFixedString::data: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 #pragma once
 
 #include <cstdint>

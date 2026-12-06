@@ -5,6 +5,7 @@
 // DualValueModifierEffect::DualValueModifierEffect, ValueModifierEffect::ValueModifierEffect: CRASHLOGGER_PDB(59818@2026.10.24)
 // DualValueModifierEffect::secondaryAVWeight, EffectSetting, EffectSetting::secondaryAV: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // ActiveEffect::Function5bb090, ActiveEffect::unk08, ValueModifierEffect::unk08, EffectSetting::unk00, EffectSetting::unkBC, EffectSetting::unkE0: GUESS(low)
+// EffectSetting::secondAVWeight: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 #pragma once
 
 #include <cstdint>

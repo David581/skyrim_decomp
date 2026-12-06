@@ -4,6 +4,7 @@
 // TESFaction: CRASHLOGGER_PDB(59818@2026.10.24); base offsets 0x00 0x20 0x30 and size 0x100 from the PDB layout
 // TESForm, AddChange: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); slot 0A
 // TESFaction::Function3b4f90, TESReactionForm::Function1f03b0, TESFullNameBase, TESReactionForm, Reserved01 through Reserved09, unk08, unk30, unk50: GUESS(low)
+// TESForm::Reserved02 to Reserved08: GUESS(low); names not taken from a source
 #pragma once
 
 #include <cstddef>

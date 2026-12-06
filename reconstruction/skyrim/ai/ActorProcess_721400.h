@@ -6,6 +6,8 @@
 // ActorProcess, MiddleHighProcessData: CRASHLOGGER_PDB(59818@2026.10.24); layout reduced to the members this function uses
 // GetBowDrawNode: CRASHLOGGER_PDB(59818@2026.10.24)
 // NodeHolder, NodeHolderPtr, holder, node: GUESS(low)
+// NodeHolder::refCount: GUESS(low); names not taken from a source
+// BSFixedString::data: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 #pragma once
 
 #include <cstddef>

@@ -4,6 +4,7 @@
 // GFxASCharacter: EXE_RTTI
 // GASStringNode, GASStringNode::ReleaseNode: CRASHLOGGER_PDB(59818@2026.10.24)
 // GFxASCharacter::Functiond36e80, GFxASCharacterRef, GFxASCharacterRef::object, GASStringNode::refCount, GASStringHolder, GASStringHolder::Assign, GASStringHolder::node, GFxASCharacter::stringA, GFxASCharacter::stringB, unk*: GUESS(low)
+// GASStringNode::AddRef, GASStringNode::Release: GUESS(low); names not taken from a source
 #pragma once
 
 #include <cstdint>

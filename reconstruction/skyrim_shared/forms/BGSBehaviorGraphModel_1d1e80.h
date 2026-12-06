@@ -3,6 +3,7 @@
 // SPDX-License-Identifier: CC0-1.0
 // BGSBehaviorGraphModel: EXE_RTTI
 // BGSBehaviorGraphModel::Function1d1e80, BGSBehaviorGraphModel::unk00, BGSBehaviorGraphModel::modelName, NameString1d1e80, NameString1d1e80::Assign, ContextScope1d1e80, g_threadContext1d1e80_tls_0x768, a_contextTag, a_path: GUESS(low); the thread-local value at TLS offset 0x768 is saved, set and restored around the call
+// ContextScope1d1e80::saved, NameString1d1e80::entry: GUESS(low); names not taken from a source
 #pragma once
 
 #include <cstddef>

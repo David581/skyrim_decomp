@@ -3,6 +3,7 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // CombatPathingRequest: EXE_RTTI
 // CombatPathingRequest::Function8e4e80, CombatPath8e4e80, CombatPathRef8e4e80, ~CombatPath8e4e80, DecRef, refCount, flags, path, _ptr: GUESS(low)
+// CombatPathRef8e4e80::Reset: GUESS(low); names not taken from a source
 #pragma once
 
 #include <cstddef>

@@ -5,6 +5,7 @@
 // BSFixedString::Copy: CRASHLOGGER_PDB(59818@2026.10.24)
 // BSFixedString::data: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // NiSingleInterpController::NiSingleInterpController, BSFixedString::~BSFixedString, NiExtraDataPointer, NiExtraDataPointer::~NiExtraDataPointer, _ptr, extraDataName, extraData, unk08: GUESS(low)
+// NiExtraData: GUESS(low); names not taken from a source
 #pragma once
 
 #include <cstddef>

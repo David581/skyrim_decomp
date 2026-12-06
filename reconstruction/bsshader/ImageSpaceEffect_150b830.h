@@ -4,6 +4,7 @@
 // ImageSpaceEffect: EXE_RTTI
 // BSTArrayAllocatorFunctor, BSTArrayHeapAllocator: EXE_RTTI
 // Function150b830, Function0ce0c10, ArrayHolder150b830, Array150b830, owner, count, a_index, a_functor: GUESS(low); provisional names and shapes
+// ImageSpaceEffect::array: GUESS(low); names not taken from a source
 #pragma once
 #include <cstdint>
 

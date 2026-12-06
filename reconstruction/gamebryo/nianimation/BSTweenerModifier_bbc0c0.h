@@ -3,6 +3,7 @@
 // Adapted bodies: none
 // BSTweenerModifier: EXE_RTTI
 // Functionbbc0c0, Constructbbc410, hkMemoryRouter, hkMemoryHeap, BlockAlloc, g_hkMemoryRouterTlsSlot, memSizeAndFlags, a_flag, blockSource, TlsGetValue: GUESS(low); provisional names and shapes
+// BSTweenerModifier::vtable, hkMemoryHeap::Unk_00: GUESS(low); names not taken from a source
 #pragma once
 #include <cstdint>
 

@@ -3,6 +3,7 @@
 // SPDX-License-Identifier: CC0-1.0
 // Actor: EXE_RTTI
 // Actor::Function6a61f0, Actor::Function6a5540, Function790790, Target6a61f0, ThreadTagScope6a61f0, threadTag6a61f0_tls768: GUESS(low)
+// ThreadTagScope6a61f0::previous: GUESS(low); names not taken from a source
 #pragma once
 
 #include <cstdint>

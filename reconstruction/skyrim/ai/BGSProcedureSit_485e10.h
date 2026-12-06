@@ -3,6 +3,7 @@
 // SPDX-License-Identifier: CC0-1.0
 // BGSProcedureSit: EXE_RTTI
 // Function485e10, Function45b380, ParamHolder485e10, Target485e10, Request485e10, TargetBase485e10, Slot485e10, unk00, unk08, unk10, unk20, ptr, flag, a_params, a_mode, a_state: GUESS(low)
+// TargetBase2485e10, State485e10, BGSProcedureSit::params: GUESS(low); names not taken from a source
 #pragma once
 
 #include <cstdint>

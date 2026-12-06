@@ -5,7 +5,8 @@
 // BGSAttackDataMap: EXE_RTTI
 // Function44aab0, Function44b0a0, AttackDataTable44aab0, refCount, unk0C, a_name: GUESS(low)
 // 0x44aab0 BGSAttackDataMap::Function44aab0
-// Adapted bodies: NiRefObject::DecRefCount (decrement, then DeleteThis at zero) has the shape of CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/N/NiRefObject.cpp:28; that file was not opened.
+// Adapted bodies: none
+// NiRefObject::DecRefCount resembles CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/N/NiRefObject.cpp:28 (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 #include "BGSAttackDataMap_44aab0.h"
 
 bool BGSAttackDataMap::Function44aab0(const BSFixedString& a_name)

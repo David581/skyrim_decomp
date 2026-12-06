@@ -3,6 +3,7 @@
 // SPDX-License-Identifier: CC0-1.0
 // ActorState: EXE_RTTI
 // ActorState::Function11d66a0, ActorState::Slot01, ActorState::Slot02, ActorState::Slot03, ActorState::GetVector, Vector3f11d66a0, Function120d350, Target11d66a0: GUESS(low)
+// Vector3f11d66a0::x, Vector3f11d66a0::y, Vector3f11d66a0::z: GUESS(low); names not taken from a source
 #pragma once
 
 struct Vector3f11d66a0

@@ -4,6 +4,7 @@
 // TESObjectREFR, Character: EXE_RTTI
 // TESObjectREFR::GetBoundMax, TESObjectREFR::GetScale, formType: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); GetBoundMax is declared here with an out-parameter signature that differs from the community's by-value one
 // TESObjectREFR::Function866880, Character::Function6859f0, NiPoint3Stand866880, Slot00 and the other Slot placeholders: GUESS(low); the slot numbers only keep GetBoundMax in its vtable position
+// NiPoint3Stand866880::x, NiPoint3Stand866880::y, NiPoint3Stand866880::z: GUESS(low); names not taken from a source
 #pragma once
 
 #include <cstdint>

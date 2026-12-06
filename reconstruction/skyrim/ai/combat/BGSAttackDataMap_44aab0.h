@@ -4,6 +4,7 @@
 // BGSAttackDataMap::attackDataMap, BGSAttackDataMap, BGSAttackData, BSFixedString, NiRefObject, NiPointer, DeleteThis, DecRefCount: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT) STANDIN
 // BGSAttackDataMap: EXE_RTTI
 // Function44aab0, Function44b0a0, AttackDataTable44aab0, refCount, unk0C, a_name: GUESS(low)
+// NiPointer::ptr: GUESS(low); names not taken from a source
 #pragma once
 #include <cstddef>
 #include <cstdint>

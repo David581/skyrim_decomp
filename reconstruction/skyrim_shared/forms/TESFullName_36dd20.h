@@ -4,6 +4,7 @@
 // TESFullName: EXE_RTTI
 // TESFullName::fullName: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT) OBSERVED; here a one-pointer string wrapper
 // TESFullName::Function36dd20, TESFullName::unk00, NameString36dd20, NameString36dd20::Assign, ContextScope36dd20, g_threadContext36dd20_tls_0x768, a_contextTag, a_text: GUESS(low); the thread-local value at TLS offset 0x768 is saved, set and restored around the call
+// ContextScope36dd20::saved, NameString36dd20::entry: GUESS(low); names not taken from a source
 #pragma once
 
 #include <cstddef>

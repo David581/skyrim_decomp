@@ -5,6 +5,7 @@
 // IMenu::uiMovie, IMenu::fxDelegate, GPtr: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // GRefCountImplCore::~GRefCountImplCore, FxDelegate::Release: CRASHLOGGER_PDB(59818@2026.10.24)
 // GRefCountImplCore, GFxMovieView::Slot01 to Slot44, GFxMovieView::ReleaseMovie, IMenu::unk08, IMenu::unk18: GUESS(low)
+// GPtr::ptr: GUESS(low); names not taken from a source
 #pragma once
 
 #include <cstdint>

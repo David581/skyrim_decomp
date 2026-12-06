@@ -11,7 +11,7 @@ bool Actor::Function9ff970(IVirtualMachine* a_vm, std::uint32_t a_stackID, Actor
     if (a_shout) {
         result = a_self->AddShout(a_shout);
     } else {
-        a_vm->TraceStack(kNullShoutMessage9ff970, a_stackID, 2);
+        a_vm->Slot02(kNullShoutMessage9ff970, a_stackID, 2);
     }
     return result;
 }

@@ -5,6 +5,7 @@
 // BSInputDevice::ReleaseDeviceButtons: CRASHLOGGER_PDB(59818@2026.10.24)
 // deviceButtons, buttonNameIDMap: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // ButtonTable, NameTable, unk08, unk0C, unk10: GUESS(low); the table types are placeholders sized from the member offsets
+// ButtonTable::storage: GUESS(low); names not taken from a source
 #pragma once
 
 #include <cstdint>

@@ -5,6 +5,8 @@
 // GetBoneFromName: COMMUNITY(meh321/AddressLibraryDatabase@0379cb6, permission)
 // ActorProcess, MiddleHighProcessData: CRASHLOGGER_PDB(59818@2026.10.24); layout reduced to the members this function uses
 // NodeHolder, NodeHolderPtr, holder, node, Function7214c0: GUESS(low)
+// NodeHolder::refCount: GUESS(low); names not taken from a source
+// BSFixedString::data: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 #pragma once
 
 #include <cstddef>

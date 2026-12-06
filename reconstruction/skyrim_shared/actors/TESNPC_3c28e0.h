@@ -3,6 +3,7 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // TESNPC, TESNPC::race, TESNPC::npcClass: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); race lives in the TESRaceForm component at 0x150
 // TESNPC::Function3c28e0, TESNPC::Function3c66f0, TESNPC::MarkChanged, TESNPC::Slot01 to Slot3E, TESNPC::unk08, TESNPC::unk150, TESNPC::unk160: GUESS(low)
+// TESRace, TESClass: GUESS(low); names not taken from a source
 #pragma once
 
 #include <cstddef>

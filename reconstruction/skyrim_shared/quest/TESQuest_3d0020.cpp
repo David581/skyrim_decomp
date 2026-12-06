@@ -3,6 +3,7 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // 0x3d0020 TESQuest::Function3d0020
 // Adapted bodies: none
+// PickState: GUESS(low); names not taken from a source
 #include "TESQuest_3d0020.h"
 
 // Objective state handed to the routine: the displayed variants map to 5, everything else to 4.

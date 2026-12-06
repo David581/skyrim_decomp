@@ -3,6 +3,7 @@
 // SPDX-License-Identifier: CC0-1.0
 // BSTArrayAllocatorFunctor, BSScrapArrayAllocator: EXE_RTTI
 // Array76b010, ArrayBase76b010, unk14, Function76b010, Function0ce0ab0, owner, unk00, count, a_newCapacity, a_functor: GUESS(low)
+// Array76b010::data, Array76b010::capacity, Array76b010::base: GUESS(low); names not taken from a source
 #pragma once
 
 #include <cstdint>

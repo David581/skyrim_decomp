@@ -4,6 +4,7 @@
 // TESObjectREFR: GUESS(low) STANDIN; owner inferred from nearby named functions and body shape
 // TESObjectREFR::HasKeyword: CRASHLOGGER_PDB(59818@2026.10.24)
 // Function1d8a50, Function172c50, BGSKeywordForm, BGSKeyword, TESBoundObject, ExtraDataList, Unk_NN, objectReference, extraList, a_keyword: GUESS(low); provisional names and shapes
+// BGSKeywordForm::Unk_01 to Unk_03: GUESS(low); names not taken from a source
 #pragma once
 #include <cstdint>
 

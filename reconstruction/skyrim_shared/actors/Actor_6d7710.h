@@ -4,6 +4,7 @@
 // Actor, HasSpellVisitor: EXE_RTTI
 // Actor::VisitSpells: CRASHLOGGER_PDB(59818@2026.10.24)
 // Actor::Function6d7710, SpellVisitor, SpellItem, HasSpellVisitor::spell, HasSpellVisitor::found: GUESS(low)
+// SpellVisitor::Visit: GUESS(low); names not taken from a source
 #pragma once
 
 class SpellItem;

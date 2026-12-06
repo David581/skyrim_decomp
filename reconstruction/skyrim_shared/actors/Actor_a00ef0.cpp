@@ -12,7 +12,7 @@ bool Actor::Functiona00ef0(IVirtualMachine* vm, std::uint32_t stackId, Actor* se
             return observer->CalcDetection6a2520(self, 3) > 0;
         }
     } else {
-        vm->TraceStack(kNullObjectMsga00ef0, stackId, 2);
+        vm->Slot02(kNullObjectMsga00ef0, stackId, 2);
     }
     return false;
 }

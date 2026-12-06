@@ -2,8 +2,8 @@
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: CC0-1.0
 // 0x2dfa00 TESObjectREFR::Function2dfa00
-// Adapted bodies: none known. The origin check reports TestBit as similar to the sibling body cited below (CC0-1.0), which was not opened; the helper was written from cookbook rule 16 and the pinned image listing.
-// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_004e0000_o2.cpp:49422
+// Adapted bodies: none; TestBit is the cookbook flag-test helper (docs/matching-cookbook.md rule 16)
+// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_004e0000_o2.cpp:49422 (TestBit resembles it; found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 #include "TESObjectREFR_2dfa00.h"
 
 // TestBit: GUESS(low); a flag-word bit test by bit index, taking the word by value.

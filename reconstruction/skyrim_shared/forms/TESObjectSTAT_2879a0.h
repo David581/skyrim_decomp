@@ -1,6 +1,6 @@
 // Source exposure: binary-analysis (the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
-// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
+// SPDX-License-Identifier: CC0-1.0
 // TESObjectSTAT, TESBoundObject, TESModelTextureSwap: EXE_RTTI
 // TESModelTextureSwap::~TESModelTextureSwap, TESBoundObject::~TESBoundObject, unk08, unk60: GUESS(low); the two base destructors are out of line, their real bodies are not named
 #pragma once

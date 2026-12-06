@@ -6,7 +6,9 @@
 // ExtraDataList::GetExtraDataUnsafe: CRASHLOGGER_PDB(59818@2026.10.24)
 // ExtraDataList::GetByType, extraList: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // TESObjectCELL::Function2bb5d0, lock, lockedObject, unk00, unk04: GUESS(low)
-// Adapted bodies: BSReadLockGuard follows CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/B/BSAtomic.cpp (MIT) in shape, with a pointer member and a null test; that file was not opened for this unit.
+// Adapted bodies: none
+// BSReadLockGuard resembles CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/B/BSAtomic.cpp (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
+// ExtraDataEntry2bb5d0: GUESS(low); names not taken from a source
 #pragma once
 
 #include <cstdint>

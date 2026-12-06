@@ -3,6 +3,8 @@
 // Code origin: original reconstruction from the pinned image listing; layout from community declarations
 // TESQuest, BGSQuestObjective, BSSimpleList, QUEST_OBJECTIVE_STATE, objectives, state: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // Function3cffd0, Function39b500, unk00, unk20, SimpleListNode: GUESS(low)
+// SimpleListNode::item, SimpleListNode::next: GUESS(low); names not taken from a source
+// QUEST_OBJECTIVE_STATE::kDormant, kDisplayed, kCompleted, kCompletedDisplayed, kFailed, kFailedDisplayed: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 #pragma once
 
 #include <cstddef>

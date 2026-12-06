@@ -4,6 +4,7 @@
 // Actor, PlayerCharacter, IVirtualMachine: EXE_RTTI
 // Actor::IsPlayersLastRiddenHorse: CRASHLOGGER_PDB(59818@2026.10.24)
 // Actor::Functiona01080, Actor::ReadHandle, PlayerCharacter::GetRiddenHorseHandle, ActorHandlea01080, gPlayera01080: GUESS(low)
+// ActorHandlea01080::value, PlayerCharacter::Unk_000 to Unk_113: GUESS(low); names not taken from a source
 #pragma once
 
 #include <cstdint>
