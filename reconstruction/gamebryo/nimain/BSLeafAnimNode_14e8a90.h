@@ -32,4 +32,4 @@ public:
 
     std::uint8_t data00[0x170];
 };
-static_assert(sizeof(BSLeafAnimNode) == 0x170, "leaf animation node size");
+static_assert(sizeof(BSLeafAnimNode) == 0x170, "leaf animation node size (CrashLogger layout)");

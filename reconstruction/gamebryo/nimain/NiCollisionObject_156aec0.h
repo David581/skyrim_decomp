@@ -1,9 +1,9 @@
 // Source exposure: mixed (community headers; CrashLogger PDB names; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// Adapted bodies: NiRefObject::DecRefCount has the shape of CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/N/NiRefObject.cpp:28 (decrement, then DeleteThis at zero), MIT; that file was not opened. NiRefObject::IncRefCount resembles the sibling bodies cited below (CC0-1.0), which were not opened. NiPointer::operator= and NiAVObject::SetCollisionObject were written from the listing.
-// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/bsshader/distantlodshader_decls.h:21
-// Sibling source: momusdigital/fnv_decomp@2b07cb3e src/bsshader/boltshader.cpp:27
+// Adapted bodies: NiRefObject::DecRefCount has the shape of CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/N/NiRefObject.cpp:28 (decrement, then DeleteThis at zero), MIT; that file was not opened. NiPointer::operator= and NiAVObject::SetCollisionObject were written from the listing.
+// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/bsshader/distantlodshader_decls.h:21 resembles NiRefObject::IncRefCount (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
+// Sibling source: momusdigital/fnv_decomp@2b07cb3e src/bsshader/boltshader.cpp:27 resembles NiRefObject::IncRefCount (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 // NiRefObject, NiObject, NiCollisionObject, NiAVObject: EXE_RTTI
 // NiCollisionObject::NiCollisionObject: CRASHLOGGER_PDB(59818@2026.10.24)
 // DeleteThis, IncRefCount, DecRefCount, _refCount, NiPointer, _ptr, GetRTTI, sceneObject, collisionObject: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)

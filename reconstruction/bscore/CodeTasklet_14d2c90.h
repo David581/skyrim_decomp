@@ -1,9 +1,10 @@
-// Source exposure: mixed (CrashLogger PDB names; the pinned image listing).
+// Source exposure: mixed (CrashLogger PDB names and sizes; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: CC0-1.0
 // BSScript::Internal::CodeTasklet: EXE_RTTI
 // jumpBitCount, instructionDataStart: CRASHLOGGER_PDB(59818@2026.10.24)
 // CodeTasklet::ReadJumpTarget, InstructionCursor, InstructionCursor::word, InstructionCursor::bit, InstructionCursor::ReadBits, unk00, unk3D, unk40: GUESS(low)
+// CodeTasklet size: CRASHLOGGER_PDB(59818@2026.10.24); 0x50 bytes, as in the generated layout
 #pragma once
 
 #include <cstdint>
@@ -60,6 +61,6 @@ public:
     // 48
     std::uint64_t* instructionDataStart;
 };
-static_assert(sizeof(CodeTasklet) == 0x50, "tasklet size per the PDB layout");
+static_assert(sizeof(CodeTasklet) == 0x50, "tasklet size per the CrashLogger layout");
 }
 }

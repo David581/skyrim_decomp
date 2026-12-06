@@ -1,5 +1,5 @@
 // Source exposure: mixed (CrashLogger PDB names; the pinned image listing).
-// Code origin: original reconstruction from the pinned-image listing and CrashLogger PDB layout
+// Code origin: original reconstruction from the pinned-image listing and CrashLogger PDB names
 // 0x104d6b0 NiAVObject::Function104d6b0
 // Adapted bodies: none
 #include "NiAVObject_104d6b0.h"

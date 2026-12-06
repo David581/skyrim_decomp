@@ -1,14 +1,15 @@
-// Source exposure: mixed (CrashLogger PDB names; the pinned image listing).
+// Source exposure: mixed (CrashLogger PDB names and sizes; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // BSParentVelocityModifier, NiPSysModifier, NiPSysData: EXE_RTTI
 // NiPoint3, NiPoint3::x, NiPoint3::y, NiPoint3::z, NiParticleInfo, NiParticleInfo::velocity, NiPSysData::particleInfo: CRASHLOGGER_PDB(59818@2026.10.24)
 // BSParentVelocityModifier::ApplyParentVelocity, parentVelocity, positionScale, NiPoint3::operator-=, NiPoint3::operator*, unk*: GUESS(low)
-// Adapted bodies: NiPoint3::operator-= and NiPoint3::operator* resemble CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/N/NiPoint3.cpp:66 and src/RE/N/NiPoint3.cpp:43 (MIT), and the sibling bodies cited below (CC0-1.0); none of those files was opened for this unit.
-// Sibling source: momusdigital/fnv_decomp@2b07cb3e src/gamebryo2.2/corelibs/nicollision/nihalfspacebv.cpp:176
-// Sibling source: momusdigital/fnv_decomp@2b07cb3e src/bsshader/bsshaderlightingproperty.cpp:48
-// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_005c0000_o2.cpp:25372
-// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/bsshader/bsshaderlightingproperty.cpp:417
+// NiParticleInfo size: CRASHLOGGER_PDB(59818@2026.10.24); 0x20 bytes, as in the generated layout
+// Adapted bodies: NiPoint3::operator-= and NiPoint3::operator* resemble CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/N/NiPoint3.cpp:66 and src/RE/N/NiPoint3.cpp:43 (MIT); none of those files was opened for this unit.
+// Sibling source: momusdigital/fnv_decomp@2b07cb3e src/gamebryo2.2/corelibs/nicollision/nihalfspacebv.cpp:176 resembles NiPoint3::operator-= and NiPoint3::operator* (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
+// Sibling source: momusdigital/fnv_decomp@2b07cb3e src/bsshader/bsshaderlightingproperty.cpp:48 resembles NiPoint3::operator-= and NiPoint3::operator* (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
+// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_005c0000_o2.cpp:25372 resembles NiPoint3::operator-= and NiPoint3::operator* (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
+// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/bsshader/bsshaderlightingproperty.cpp:417 resembles NiPoint3::operator-= and NiPoint3::operator* (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 #pragma once
 
 #include <cstdint>
@@ -45,7 +46,7 @@ struct NiParticleInfo
     // 0C
     std::uint8_t unk0C[0x14];
 };
-static_assert(sizeof(NiParticleInfo) == 0x20, "particle record size per the PDB layout");
+static_assert(sizeof(NiParticleInfo) == 0x20, "particle record size per the CrashLogger layout");
 
 class NiPSysData
 {

@@ -1,9 +1,10 @@
-// Source exposure: mixed (CrashLogger PDB names; the pinned image listing).
+// Source exposure: mixed (CrashLogger PDB names and sizes; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: CC0-1.0
 // NiTriStripsData: EXE_RTTI
 // stripLengths, stripLists: CRASHLOGGER_PDB(59818@2026.10.24)
 // NiTriStripsData::FindTriangleCorners, triangle, first, second, third, unknown08: GUESS(low)
+// NiTriStripsData size: CRASHLOGGER_PDB(59818@2026.10.24); 0x88 bytes, as in the generated layout
 #pragma once
 
 #include <cstdint>
@@ -22,4 +23,4 @@ public:
     // 80
     std::uint16_t* stripLists;
 };
-static_assert(0x88 == sizeof(NiTriStripsData), "the PDB layout gives this size");
+static_assert(0x88 == sizeof(NiTriStripsData), "the CrashLogger layout gives this size");

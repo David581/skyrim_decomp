@@ -1,10 +1,10 @@
 // Source exposure: mixed (community headers; the pinned image listing).
-// Code origin: original reconstruction from the pinned image listing, with the reference-count bodies attributed to CommonLibSSE-NG as stated below; names as labelled below
+// Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // NiPSysData, NiParticlesData, NiObject, NiRefObject: EXE_RTTI
 // NiRefObject, DeleteThis, IncRefCount, DecRefCount, NiPointer, NiCloningProcess, CreateClone: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // CopyMembers, Slot02, Slot03, Slot04, Slot05, Slot06, Slot07, Slot08, Slot09, Slot0A, Slot0B, Slot0C, Slot0D, Slot0E, Slot0F, Slot10, Slot11, Slot12, Slot13, Slot14, Slot15, Slot16, held, useCount, unk0C, unk10, clonedA8, flagB0, padB1, source, target, cloning: GUESS(low)
-// Adapted bodies: NiRefObject::DecRefCount follows CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/N/NiRefObject.cpp:28 (DecRefCount), MIT; that file was not opened for this unit, but the body has the same shape (decrement, then DeleteThis when the count reaches zero). NiPointer's raw pointer assignment resembles the community smart pointer assignment of the same header set; it was not opened for this unit.
+// Adapted bodies: none. NiRefObject::DecRefCount resembles CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/N/NiRefObject.cpp:28 (DecRefCount), MIT; that file was not opened for this unit, but the body has the same shape (decrement, then DeleteThis when the count reaches zero). NiPointer's raw pointer assignment resembles the community smart pointer assignment of the same header set; it was not opened for this unit.
 #pragma once
 
 #include <cstdint>

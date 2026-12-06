@@ -1,8 +1,9 @@
-// Source exposure: mixed (CrashLogger PDB names and layouts; the pinned image listing; the executable's RTTI).
+// Source exposure: mixed (CrashLogger PDB names and sizes; the pinned image listing; the executable's RTTI).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: CC0-1.0
 // MovementControllerAI, IMovementControllerRegisterInterface, BSIntrusiveRefCounted: EXE_RTTI; the interface at 0 and the reference count base at 8
 // MovementControllerAI::dtor_deleting, MovementControllerAI::arbiters, MovementControllerAI::agents, _refCount: CRASHLOGGER_PDB(59818@2026.10.24)
+// MovementControllerAI size: CRASHLOGGER_PDB(59818@2026.10.24); 0x120 bytes, as in the generated layout
 // MovementArbiterArray, MovementAgentArray, MovementControllerState48, MovementControllerAI::Shutdown1215690, MovementControllerAI::state48, storage, pad0C: GUESS(low)
 // Adapted bodies: none
 #pragma once
@@ -70,4 +71,4 @@ public:
 };
 static_assert(offsetof(MovementControllerAI, arbiters) == 0x10, "the arbiters start at 0x10");
 static_assert(offsetof(MovementControllerAI, state48) == 0x48, "the trailing state starts at 0x48");
-static_assert(sizeof(MovementControllerAI) == 0x120, "the AI movement controller is 0x120 bytes");
+static_assert(sizeof(MovementControllerAI) == 0x120, "the AI movement controller is 0x120 bytes (CrashLogger layout)");

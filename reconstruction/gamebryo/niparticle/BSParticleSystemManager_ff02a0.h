@@ -6,8 +6,7 @@
 // NiRefObject::DeleteThis, NiRefObject::_refCount, NiNode::DetachChild1, NiNode::children, NiTArray::_data, NiTArray::_capacity, NiTArray::_freeIdx, NiTArray::_size, NiTArray::_growthSize, NiPointer, BSReadWriteLock, BSReadWriteLock::LockForRead, BSReadWriteLock::UnlockForRead, BSReadLockGuard, BSReadLockGuard::_lock: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // BSParticleSystemManager::DetachChildInSlot, NiNode::LockedChildAt, NiPointer::Drop, NiPointer::held, NiAVObject::unk010, NiRefObject::pad0C, Slot02 to Slot36, g_sceneGraphLock332e310: GUESS(low); padding slots stand for virtual functions this unit does not call
 // Adapted bodies: none known. The read lock guard follows, same shape, CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/B/BSAtomic.cpp:116 and :121 (MIT), and the NiPointer release follows, same shape, include/RE/N/NiSmartPointer.h:75 (MIT); those bodies were not opened.
-// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/gamebryo2.2/corelibs/niconsolerenderer/nid3dshaderconstantmap_decls.h:172
-// Resemblance: NiPointer::~NiPointer resemble the sibling bodies cited on the Sibling source lines (CC0-1.0); those files were not opened, and the helpers were written from the pinned image listing.
+// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/gamebryo2.2/corelibs/niconsolerenderer/nid3dshaderconstantmap_decls.h:172 resembles NiPointer::~NiPointer (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 #pragma once
 
 #include <intrin.h>
@@ -171,7 +170,7 @@ public:
     // 110
     NiTObjectArray<NiAVObject*> children;
 };
-static_assert(0x128 == sizeof(NiNode), "node footprint");
+static_assert(0x128 == sizeof(NiNode), "node footprint (CrashLogger layout)");
 
 class BSParticleSystemManager : public NiNode
 {

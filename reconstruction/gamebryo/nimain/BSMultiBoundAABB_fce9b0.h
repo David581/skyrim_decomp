@@ -32,4 +32,4 @@ public:
 
     std::uint8_t data00[0x40];
 };
-static_assert(sizeof(BSMultiBoundAABB) == 0x40, "bound box size");
+static_assert(sizeof(BSMultiBoundAABB) == 0x40, "bound box size (CrashLogger layout)");

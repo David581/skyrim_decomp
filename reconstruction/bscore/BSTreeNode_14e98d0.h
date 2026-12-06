@@ -32,4 +32,4 @@ public:
 
     std::uint8_t data00[0x1B8];
 };
-static_assert(sizeof(BSTreeNode) == 0x1B8, "tree node size");
+static_assert(sizeof(BSTreeNode) == 0x1B8, "tree node size (CrashLogger layout)");

@@ -1,7 +1,8 @@
-// Source exposure: mixed (community headers; CrashLogger PDB names; the pinned image listing).
+// Source exposure: mixed (community headers; CrashLogger PDB names and sizes; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // AnimationFileManagerSingleton, AnimationFileManagerSingleton::lockA: CRASHLOGGER_PDB(59818@2026.10.24)
+// AnimationFileManagerSingleton size: CRASHLOGGER_PDB(59818@2026.10.24); 0xA0 bytes, as in the generated layout
 // BSSpinLock, Lock, Unlock, _owningThread, _lockCount: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // AnimationFileManagerSingleton::Functionbe7920, AnimationFileManagerSingleton::Functionbe8c20, BSAutoLock, held, request, gap00, unk14: GUESS(low)
 // GetCurrentThreadId: OBSERVED; kernel32 import called by the target
@@ -70,4 +71,4 @@ public:
     std::uint8_t unk14[0x8C];
 };
 static_assert(offsetof(AnimationFileManagerSingleton, lockA) == 0xC, "the first lock sits after the singleton bases");
-static_assert(0xA0 == sizeof(AnimationFileManagerSingleton), "manager size from the layout");
+static_assert(0xA0 == sizeof(AnimationFileManagerSingleton), "manager size from the CrashLogger layout");

@@ -5,9 +5,9 @@
 // NiBlendInterpolator::dtor_deleting: CRASHLOGGER_PDB(59818@2026.10.24)
 // DeleteThis, DecRefCount, _refCount, NiPointer, _ptr: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // BlendSlot, interpArray, source, cachedInterpolator, unk0C, unk10, unk18, unk1C, unk30, slotWeight, slotNormalized, slotPriority, slotEase, slotTime, slotPad: GUESS(low)
-// Adapted bodies: NiRefObject::DecRefCount and the NiPointer destructor have the shape of CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/N/NiRefObject.cpp:28 and include/RE/N/NiSmartPointer.h (release when set), MIT; neither body was opened for this unit. The NiPointer destructor also resembles the sibling bodies cited below (CC0-1.0), which were not opened.
-// Sibling source: momusdigital/fnv_decomp@2b07cb3e src/bsmenu/debugtext_ob1_variant.cpp:1535
-// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/bssystem/archive.cpp:2513
+// Adapted bodies: NiRefObject::DecRefCount and the NiPointer destructor have the shape of CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/N/NiRefObject.cpp:28 and include/RE/N/NiSmartPointer.h (release when set), MIT; neither body was opened for this unit.
+// Sibling source: momusdigital/fnv_decomp@2b07cb3e src/bsmenu/debugtext_ob1_variant.cpp:1535 resembles the NiPointer destructor (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
+// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/bssystem/archive.cpp:2513 resembles the NiPointer destructor (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 #pragma once
 
 #include <cstdint>

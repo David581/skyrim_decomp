@@ -1,8 +1,9 @@
-// Source exposure: mixed (CrashLogger PDB names and layout; the pinned image listing).
+// Source exposure: mixed (CrashLogger PDB names and sizes; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: CC0-1.0
 // ImageSpaceEffectGetHit, ImageSpaceEffect: EXE_RTTI
 // ImageSpaceTexture, effectTextures, _data, _capacity, _freeIdx, _size, _growthSize: CRASHLOGGER_PDB(59818@2026.10.24)
+// ImageSpaceEffect size: CRASHLOGGER_PDB(59818@2026.10.24); 0x90 bytes, as in the generated layout
 // ImageSpaceEffectGetHit::Function1583110, TextureSlots, TextureSlots::Store, gap08, gap58, slot, texture: GUESS(low)
 #pragma once
 
@@ -59,7 +60,7 @@ public:
     TextureSlots effectTextures;
     std::uint8_t gap58[0x38];
 };
-static_assert(0x90 == sizeof(ImageSpaceEffect), "base effect size");
+static_assert(0x90 == sizeof(ImageSpaceEffect), "base effect size (CrashLogger layout)");
 
 class ImageSpaceEffectGetHit : public ImageSpaceEffect
 {

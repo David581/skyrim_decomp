@@ -1,4 +1,4 @@
-// Source exposure: mixed (the pinned image listing; CrashLogger PDB name and size).
+// Source exposure: mixed (the pinned image listing; CrashLogger PDB name).
 // Code origin: original reconstruction from the pinned image listing.
 // SPDX-License-Identifier: CC0-1.0
 // 0x835150 CombatMagicCasterRestore::NotifyStartCast

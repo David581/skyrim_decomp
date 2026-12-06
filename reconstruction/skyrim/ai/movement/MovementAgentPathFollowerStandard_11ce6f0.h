@@ -116,4 +116,4 @@ public:
     std::uint64_t unk118;
     PathDataHolder11ce6f0* pathData;
 };
-static_assert(sizeof(MovementAgent) == 0x18, "agent base size");
+static_assert(sizeof(MovementAgent) == 0x18, "agent base size (CrashLogger layout)");

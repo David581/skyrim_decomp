@@ -3,8 +3,7 @@
 // SPDX-License-Identifier: CC0-1.0
 // ObjectBindPolicy: CRASHLOGGER_PDB(59818@2026.10.24)
 // ObjectBindPolicy::BindWithTag, VirtualMachineStub, VirtualMachineStub::Slot08, TagScope, g_allocationTag1489c10, kBindTag, machine, unk*: GUESS(low)
-// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_00460000_o2.cpp:22802
-// Resemblance: TagScope::TagScope resemble the sibling bodies cited on the Sibling source lines (CC0-1.0); those files were not opened, and the helpers were written from the pinned image listing.
+// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_00460000_o2.cpp:22802 resembles TagScope::TagScope (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 #pragma once
 
 #include <cstdint>

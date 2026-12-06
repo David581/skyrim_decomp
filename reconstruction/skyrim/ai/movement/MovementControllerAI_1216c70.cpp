@@ -1,4 +1,4 @@
-// Source exposure: mixed (CrashLogger PDB names and layouts; the pinned image listing; the executable's RTTI).
+// Source exposure: mixed (CrashLogger PDB names and sizes; the pinned image listing; the executable's RTTI).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: CC0-1.0
 // 0x1216c70 MovementControllerAI::dtor_deleting

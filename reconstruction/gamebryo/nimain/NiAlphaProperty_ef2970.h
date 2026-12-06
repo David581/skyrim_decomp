@@ -21,7 +21,7 @@ public:
 
     std::uint8_t unk08[0x28];
 };
-static_assert(0x30 == sizeof(NiProperty), "the alpha fields start after the base property");
+static_assert(0x30 == sizeof(NiProperty), "the alpha fields start after the base property (CrashLogger layout)");
 
 class NiAlphaProperty : public NiProperty
 {

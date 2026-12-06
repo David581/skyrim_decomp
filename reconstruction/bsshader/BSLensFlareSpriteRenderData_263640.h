@@ -2,14 +2,15 @@
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // BSLensFlareSpriteRenderData, NiRefObject: EXE_RTTI; the class derives directly from NiRefObject
-// BSLensFlareSpriteRenderData::dtor_deleting: CRASHLOGGER_PDB(59818@2026.10.24); size 0x48 from the same source
+// BSLensFlareSpriteRenderData::dtor_deleting: CRASHLOGGER_PDB(59818@2026.10.24)
+// BSLensFlareSpriteRenderData size: CRASHLOGGER_PDB(59818@2026.10.24); 0x48 bytes, as in the generated layout
 // NiRefObject::DeleteThis, NiPointer, BSFixedString: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // g_refObjectCount331c620, refCount, unk0C, unk10, spriteName, spriteObject, Release: GUESS(low)
 // BSFixedString::~BSFixedString: GUESS(medium); the string release at 0xeb1100, bound by position as in reconstruction/bsinput/ButtonEvent_7b1690.h
-// Adapted bodies: none copied. NiPointer's destructor and NiRefObject::Release resemble, same shape (decrement, then DeleteThis at zero), CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/N/NiRefObject.cpp:28 (DecRefCount) (MIT), which was not opened; they were written from the pinned image listing. The origin check also finds NiRefObject::Release and NiPointer's destructor similar to the sibling bodies cited below (CC0-1.0), which were not opened.
-// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/gamebryo2.2/corelibs/nimain/nipersistentsrctexturerendererdata.cpp:894
-// Sibling source: momusdigital/fnv_decomp@2b07cb3e src/bsmenu/debugtext_ob1_variant.cpp:1535
-// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/bsshader/bsshaderpplightingproperty.cpp:2278
+// Adapted bodies: none copied. NiPointer's destructor and NiRefObject::Release resemble, same shape (decrement, then DeleteThis at zero), CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/N/NiRefObject.cpp:28 (DecRefCount) (MIT), which was not opened; they were written from the pinned image listing.
+// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/gamebryo2.2/corelibs/nimain/nipersistentsrctexturerendererdata.cpp:894 resembles NiRefObject::Release and NiPointer's destructor (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
+// Sibling source: momusdigital/fnv_decomp@2b07cb3e src/bsmenu/debugtext_ob1_variant.cpp:1535 resembles NiRefObject::Release and NiPointer's destructor (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
+// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/bsshader/bsshaderpplightingproperty.cpp:2278 resembles NiRefObject::Release and NiPointer's destructor (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 #pragma once
 
 #include <cstddef>
@@ -78,4 +79,4 @@ public:
     NiPointer<NiRefObject> spriteObject;
 };
 static_assert(offsetof(BSLensFlareSpriteRenderData, spriteName) == 0x38, "the string member sits at 0x38");
-static_assert(sizeof(BSLensFlareSpriteRenderData) == 0x48, "sprite render data is 0x48 bytes");
+static_assert(sizeof(BSLensFlareSpriteRenderData) == 0x48, "sprite render data is 0x48 bytes (CrashLogger layout)");

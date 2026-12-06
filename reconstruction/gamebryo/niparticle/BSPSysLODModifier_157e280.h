@@ -1,11 +1,10 @@
-// Source exposure: mixed (CrashLogger PDB names and layout; the pinned image listing).
+// Source exposure: mixed (CrashLogger PDB names; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: CC0-1.0
 // BSPSysLODModifier, NiPSysModifier, NiParticleSystem, BSShaderProperty, BSFadeNode: EXE_RTTI
 // target, shaderProperty, fadeNode, flags, unk180, unk184, unk188: CRASHLOGGER_PDB(59818@2026.10.24)
 // BSPSysLODModifier::Function157e280, TestBit, kFadeDisabledBit, SetEmitScale, incoming, viewDistance, startDistance, endDistance, endEmitScale, endSizeScale, gap00, gap08, gap64, gapF8, gap148, gap130, word, bit: GUESS(low)
-// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_004e0000_o2.cpp:49422
-// Resemblance: TestBit resemble the sibling bodies cited on the Sibling source lines (CC0-1.0); those files were not opened, and the helpers were written from the pinned image listing.
+// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_004e0000_o2.cpp:49422 resembles TestBit (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 #pragma once
 
 #include <cstddef>

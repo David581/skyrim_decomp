@@ -1,8 +1,10 @@
-// Source exposure: mixed (community headers; CrashLogger PDB names and layouts; the pinned image listing; the executable's RTTI).
+// Source exposure: mixed (community headers; CrashLogger PDB names and sizes; the pinned image listing; the executable's RTTI).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // BSValueNode, BSNiNode, NiNode, NiAVObject, NiObjectNET, NiObject, NiRefObject, BSMasterParticleSystem: EXE_RTTI
 // BSValueNode::flags, BSValueNode::value, BSValueNode::associatedObject: CRASHLOGGER_PDB(59818@2026.10.24)
+// BSNiNode size: CRASHLOGGER_PDB(59818@2026.10.24); 0x128 bytes, as in the generated layout
+// BSValueNode size: CRASHLOGGER_PDB(59818@2026.10.24); 0x138 bytes, as in the generated layout
 // NiRefObject::DeleteThis, NiPointer, NiCloningProcess: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // BSValueNode::CopyMembers, BSNiNode::CopyMembers, AddRef, Release, remaining, refCount, unk0C, unk10, unk129, pointee, source: GUESS(low); named after the base copy step it calls first
 // Adapted bodies: none copied. NiRefObject::Release and NiPointer's assignment resemble, same shape (increment the new, then decrement the old and DeleteThis at zero), CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/N/NiRefObject.cpp:28 (DecRefCount) (MIT), which was not opened; they were written from the pinned image listing.
@@ -71,7 +73,7 @@ public:
 
     std::uint8_t unk10[0x118];
 };
-static_assert(0x128 == sizeof(BSNiNode), "the base node ends at 0x128");
+static_assert(0x128 == sizeof(BSNiNode), "the base node ends at 0x128 (CrashLogger layout)");
 
 class BSValueNode : public BSNiNode
 {
@@ -87,4 +89,4 @@ public:
     NiPointer<BSMasterParticleSystem> associatedObject;
 };
 static_assert(offsetof(BSValueNode, associatedObject) == 0x130, "the associated object sits at 0x130");
-static_assert(0x138 == sizeof(BSValueNode), "a value node is 0x138 bytes");
+static_assert(0x138 == sizeof(BSValueNode), "a value node is 0x138 bytes (CrashLogger layout)");

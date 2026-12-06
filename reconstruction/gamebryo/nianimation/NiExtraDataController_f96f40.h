@@ -1,12 +1,11 @@
 // Source exposure: mixed (community headers; the pinned image listing; the executable's RTTI).
-// Code origin: original reconstruction from the pinned image listing, with the reference-release body attributed to CommonLibSSE-NG as stated below; names as labelled below
+// Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // NiExtraDataController, NiSingleInterpController, NiInterpController, NiTimeController, NiObject, NiRefObject, NiInterpolator, NiExtraData: EXE_RTTI
 // DeleteThis, DecRefCount, _refCount, NiPointer, _ptr, BSFixedString: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // interp, extraDataName, extraData, unk0C, unk10: GUESS(low)
-// Adapted bodies: NiRefObject::DecRefCount follows CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/N/NiRefObject.cpp:28 (DecRefCount), MIT; that file was not opened for this unit, but the body has the same shape (decrement, then DeleteThis at zero). The NiPointer destructor (release when set) resembles the community smart pointer; its body was not opened.
-// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_004c0000_o2.cpp:18771
-// Resemblance: NiPointer::~NiPointer resembles the sibling body cited on the Sibling source line (CC0-1.0); that file was not opened, and the helper was written from the pinned image listing.
+// Adapted bodies: none. NiRefObject::DecRefCount resembles CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/N/NiRefObject.cpp:28 (DecRefCount), MIT; that file was not opened for this unit, but the body has the same shape (decrement, then DeleteThis at zero). The NiPointer destructor (release when set) resembles the community smart pointer; its body was not opened.
+// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_004c0000_o2.cpp:18771 resembles NiPointer::~NiPointer (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 #pragma once
 
 #include <cstdint>

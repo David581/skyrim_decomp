@@ -108,4 +108,4 @@ public:
     std::uint64_t unk118;
     void* unk120;
 };
-static_assert(sizeof(MovementAgent) == 0x18, "agent base size");
+static_assert(sizeof(MovementAgent) == 0x18, "agent base size (CrashLogger layout)");

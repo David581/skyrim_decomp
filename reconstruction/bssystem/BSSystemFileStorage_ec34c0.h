@@ -79,4 +79,4 @@ public:
 };
 static_assert(offsetof(BSSystemFileStorage, attributes) == 0x20, "the file wrapper starts at 0x20");
 static_assert(offsetof(BSSystemFileStorage, goodForRead) == 0x32, "the good flag sits at 0x32");
-static_assert(sizeof(BSSystemFileStorage) == 0x38, "file storage is 0x38 bytes");
+static_assert(sizeof(BSSystemFileStorage) == 0x38, "file storage is 0x38 bytes (CrashLogger layout)");

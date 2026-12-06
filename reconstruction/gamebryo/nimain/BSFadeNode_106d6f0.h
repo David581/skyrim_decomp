@@ -1,4 +1,4 @@
-// Source exposure: mixed (the pinned image listing; community declarations and PDB names).
+// Source exposure: mixed (the pinned image listing; CrashLogger PDB names).
 // Code origin: original reconstruction from the pinned image listing; the scope guard is bscore/AutoMemContext.h
 // SPDX-License-Identifier: CC0-1.0
 // BSFadeNode, FindBlendCollisionInSubtree: CRASHLOGGER_PDB(59818@2026.10.24)

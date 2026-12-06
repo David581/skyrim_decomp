@@ -1,8 +1,9 @@
-// Source exposure: mixed (CrashLogger PDB names and layout; the pinned image listing).
+// Source exposure: mixed (CrashLogger PDB names and sizes; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: CC0-1.0
 // hkLifoAllocator, hkMemoryAllocator: EXE_RTTI
 // hkLifoAllocator::Init, impl, Cur, End, FirstNonLifoEnd, CachedEmptySlab, SlabAllocator, LargeAllocator, InternalAllocator, Implementation: CRASHLOGGER_PDB(59818@2026.10.24)
+// hkLifoAllocator size: CRASHLOGGER_PDB(59818@2026.10.24); 0x50 bytes, as in the generated layout
 // hkMemoryAllocator::VirtualSlot00, hkMemoryAllocator::AllocateBlock, Implementation::BlockList, BlockList::entries, BlockList::count, BlockList::capacityAndFlags, Implementation::freeSlabs, Implementation::nonLifoFrees, Implementation::usedSlabCount, slabSizeGap, slabSource, largeSource, internalSource, kNoFreeFlag: GUESS(low)
 #pragma once
 
@@ -64,4 +65,4 @@ public:
     // 48
     hkMemoryAllocator* InternalAllocator;
 };
-static_assert(0x50 == sizeof(hkLifoAllocator), "allocator object size");
+static_assert(0x50 == sizeof(hkLifoAllocator), "allocator object size (CrashLogger layout)");

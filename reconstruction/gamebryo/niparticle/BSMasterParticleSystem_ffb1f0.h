@@ -79,5 +79,5 @@ private:
 };
 static_assert(0x168 == sizeof(BSMasterParticleSystem), "particle system master object size");
 
-// Follow-up routine the loader tail-calls with the stream.
+// guess: a follow-up routine the loader calls last with the stream.
 void FinishNodeLoadee51a0(NiStream& stream);

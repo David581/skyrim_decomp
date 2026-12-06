@@ -5,8 +5,7 @@
 // FurnitureMarkerEntry: GUESS(low); the community headers call this entry BSFurnitureMarker
 // capacity: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // Point3, x, y, z, MarkerUse, use, position, angle, MarkerArray, MarkerArray::Append, MarkerArray::ReserveSlot, ArrayCount, ArrayCount::Grow, IArrayAllocatorFunctor, Slot01, Slot02, heap, storage, block, unk0c, animation, entrySides, count, unk04, unk08, unk10: GUESS(low)
-// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_00bc0000_o2.cpp:8531
-// Resemblance: Point3::operator= resemble the sibling bodies cited on the Sibling source lines (CC0-1.0); those files were not opened, and the helpers were written from the pinned image listing.
+// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_00bc0000_o2.cpp:8531 resembles Point3::operator= (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 #pragma once
 
 #include <cstdint>

@@ -1,8 +1,10 @@
-// Source exposure: mixed (CrashLogger PDB names and layout; the pinned image listing).
+// Source exposure: mixed (CrashLogger PDB names and sizes; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: CC0-1.0
 // BSXAudio2GameSound: EXE_RTTI
 // X3DAUDIO_DISTANCE_CURVE_POINT: CRASHLOGGER_PDB(59818@2026.10.24)
+// X3DAUDIO_DISTANCE_CURVE_POINT size: CRASHLOGGER_PDB(59818@2026.10.24); 0x8 bytes, as in the generated layout
+// BSXAudio2GameSound size: CRASHLOGGER_PDB(59818@2026.10.24); 0x220 bytes, as in the generated layout
 // BSXAudio2GameSound::Functioncda4c0, distance, dspSetting, falloffPoints, gap00, gap11C, nearPercent, firstPercent, secondPercent, thirdPercent, farPercent: GUESS(low)
 #pragma once
 
@@ -15,7 +17,7 @@ struct X3DAUDIO_DISTANCE_CURVE_POINT
     float distance;
     float dspSetting;
 };
-static_assert(0x8 == sizeof(X3DAUDIO_DISTANCE_CURVE_POINT), "a curve point is two floats");
+static_assert(0x8 == sizeof(X3DAUDIO_DISTANCE_CURVE_POINT), "a curve point is two floats (CrashLogger layout)");
 
 class BSXAudio2GameSound
 {
@@ -31,4 +33,4 @@ public:
     std::uint8_t gap11C[0x104];
 };
 static_assert(0xEC == offsetof(BSXAudio2GameSound, falloffPoints), "curve points follow the packed curve header");
-static_assert(0x220 == sizeof(BSXAudio2GameSound), "sound object size");
+static_assert(0x220 == sizeof(BSXAudio2GameSound), "sound object size (CrashLogger layout)");

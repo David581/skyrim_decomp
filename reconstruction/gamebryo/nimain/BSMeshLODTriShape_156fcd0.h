@@ -1,9 +1,11 @@
-// Source exposure: mixed (CrashLogger PDB names; the pinned image listing).
+// Source exposure: mixed (CrashLogger PDB names and sizes; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: CC0-1.0
 // BSMeshLODTriShape, BSTriShape: EXE_RTTI
 // BSMeshLODTriShape::GetStartIndexForCurrentLOD, lodTriangleCounts, lodMode: CRASHLOGGER_PDB(59818@2026.10.24)
 // kLODModeActive, unk*: GUESS(low)
+// BSTriShape size: CRASHLOGGER_PDB(59818@2026.10.24); 0x160 bytes, as in the generated layout
+// BSMeshLODTriShape size: CRASHLOGGER_PDB(59818@2026.10.24); 0x170 bytes, as in the generated layout
 #pragma once
 
 #include <cstdint>
@@ -20,7 +22,7 @@ public:
     // 109
     std::uint8_t unk109[0x57];
 };
-static_assert(sizeof(BSTriShape) == 0x160, "tri shape size per the PDB layout");
+static_assert(sizeof(BSTriShape) == 0x160, "tri shape size per the CrashLogger layout");
 
 class BSMeshLODTriShape : public BSTriShape
 {
@@ -36,4 +38,4 @@ public:
     // 16C
     std::uint32_t unk16C;
 };
-static_assert(sizeof(BSMeshLODTriShape) == 0x170, "LOD tri shape size per the PDB layout");
+static_assert(sizeof(BSMeshLODTriShape) == 0x170, "LOD tri shape size per the CrashLogger layout");

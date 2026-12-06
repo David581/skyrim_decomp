@@ -1,11 +1,11 @@
-// Source exposure: mixed (names and layout from the community PDB table; the pinned image listing).
-// Code origin: original; written from the listing and community PDB layout.
+// Source exposure: mixed (CrashLogger PDB names and sizes; the pinned image listing).
+// Code origin: original; written from the listing and the CrashLogger PDB layout.
 // SPDX-License-Identifier: CC0-1.0
 // DetectionState, NiRefObject: EXE_RTTI
 // DetectionState::level, hasLOS, unk15, unk16, unk18, unk1C, unk28, unk2C, unk38, unk3C: CRASHLOGGER_PDB(59818@2026.10.24)
 // DetectionState::Copy, unk08: GUESS(low)
-// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_008e0000_o2.cpp:22380
-// Resemblance: NiPoint3::operator= resemble the sibling bodies cited on the Sibling source lines (CC0-1.0); those files were not opened, and the helpers were written from the pinned image listing.
+// DetectionState size: CRASHLOGGER_PDB(59818@2026.10.24); 0x48 bytes, as in the generated layout
+// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_008e0000_o2.cpp:22380 resembles NiPoint3::operator= (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 #pragma once
 
 #include <cstdint>
@@ -61,4 +61,4 @@ public:
     // 3C
     NiPoint3 unk3C;
 };
-static_assert(0x48 == sizeof(DetectionState), "detection state size");
+static_assert(0x48 == sizeof(DetectionState), "detection state size per the CrashLogger layout");

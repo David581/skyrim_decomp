@@ -1,8 +1,9 @@
-// Source exposure: mixed (CrashLogger PDB names and layout; the pinned image listing).
+// Source exposure: mixed (CrashLogger PDB names and sizes; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: CC0-1.0
 // BSXAudio2GameSound: EXE_RTTI
 // BSGameSound::unk74, BSGameSound::unk78, BSGameSound::UpdateEmitterPosition, X3DAUDIO_DISTANCE_CURVE_POINT, X3DAUDIO_EMITTER::CurveDistanceScalar: CRASHLOGGER_PDB(59818@2026.10.24)
+// X3DAUDIO_DISTANCE_CURVE_POINT size: CRASHLOGGER_PDB(59818@2026.10.24); 0x8 bytes, as in the generated layout
 // BSXAudio2GameSound::Functioncda3e0, Clamp01, nearDistance, farDistance, distance, dspSetting, falloffPoints, curveDistanceScalar, VirtualSlot00 to VirtualSlot0C, gap08, gap7C, gap11C: GUESS(low)
 #pragma once
 
@@ -15,7 +16,7 @@ struct X3DAUDIO_DISTANCE_CURVE_POINT
     float distance;
     float dspSetting;
 };
-static_assert(0x8 == sizeof(X3DAUDIO_DISTANCE_CURVE_POINT), "a curve point is two floats");
+static_assert(0x8 == sizeof(X3DAUDIO_DISTANCE_CURVE_POINT), "a curve point is two floats (CrashLogger layout)");
 
 inline float Clamp01(float fraction)
 {

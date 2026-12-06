@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // BSSceneGraph, NiNode, NiAVObject, NiCamera: EXE_RTTI
 // NiUpdateData::time, NiUpdateData::flags, BSSceneGraph::camera, BSSceneGraph::unk130, BSSceneGraph::unk138, NiAVObject::parent, NiNode::AttachChild, NiNode::children: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); AttachChild is virtual slot 0x35
-// NiAVObject::Update: CRASHLOGGER_PDB(59818@2026.10.24); the PDB names the callee UpdateObjectUpwards with an address suffix
+// NiAVObject::Update: CRASHLOGGER_PDB(59818@2026.10.24); the CrashLogger PDB names the callee UpdateObjectUpwards with an address suffix
 // BSSceneGraph::Functionff4af0, ChildArrayff4af0, FirstChild, Slot01..Slot34, slots, used, unk00, unk08, unk10, unk18, unk20, unk28, unk38, unk40, unk110, entries, unk120, unk124, unk126, sceneCamera: GUESS(low)
 #pragma once
 

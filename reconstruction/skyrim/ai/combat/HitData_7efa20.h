@@ -1,10 +1,11 @@
-// Source exposure: mixed (CrashLogger PDB names; the pinned image listing).
+// Source exposure: mixed (CrashLogger PDB names and sizes; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: CC0-1.0
 // HitData, NiPoint3, NiPoint3::x, NiPoint3::y, NiPoint3::z, hitPosition, hitDirection, aggressor, target, sourceRef, attackData, weapon, criticalEffect, attackDataSpell, VATSCommand, totalDamage, physicalDamage, targetedLimbDamage, percentBlocked, resistedPhysicalDamage, resistedTypedDamage, stagger, sneakAttackBonus, bonusHealthDamageMult, pushBack, reflectedDamage, criticalDamageMult, flags, equipIndex, skill, damageLimb: CRASHLOGGER_PDB(59818@2026.10.24)
 // HitData::Reset, g_zeroPoint331c458, unk24: GUESS(low)
-// Adapted bodies: NiPoint3::operator= (a member-by-member copy) resembles the sibling body cited below (CC0-1.0), which was not opened.
-// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_008e0000_o2.cpp:22380
+// HitData size: CRASHLOGGER_PDB(59818@2026.10.24); 0x90 bytes, as in the generated layout
+// Adapted bodies: none
+// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_008e0000_o2.cpp:22380 resembles NiPoint3::operator= (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 #pragma once
 
 #include <cstdint>
@@ -103,4 +104,4 @@ public:
     // 8C
     std::int32_t damageLimb;
 };
-static_assert(sizeof(HitData) == 0x90, "hit data size per the PDB layout");
+static_assert(sizeof(HitData) == 0x90, "hit data size per the CrashLogger layout");

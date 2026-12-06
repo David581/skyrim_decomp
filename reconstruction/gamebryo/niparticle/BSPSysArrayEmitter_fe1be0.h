@@ -4,8 +4,7 @@
 // BSPSysArrayEmitter, NiPSysVolumeEmitter, NiTArray, NiTMallocInterface, NiPointer, NiAVObject: EXE_RTTI
 // NiFreeBlockfe1be0, data, freeIndex, growBy, unk08, emitterObjects: GUESS(low)
 // capacity, size: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/gamebryo2.2/corelibs/niconsolerenderer/nivbset.cpp:447
-// Resemblance: NiTArray::~NiTArray resemble the sibling bodies cited on the Sibling source lines (CC0-1.0); those files were not opened, and the helpers were written from the pinned image listing.
+// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/gamebryo2.2/corelibs/niconsolerenderer/nivbset.cpp:447 resembles NiTArray::~NiTArray (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 #pragma once
 
 #include <cstddef>
