@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // NiObject, NiObjectNET, NiAVObject, NiNode, AsFadeNode, parent: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // BSFadeNode, FindParentFadeNode: CRASHLOGGER_PDB(59818@2026.10.24)
-// FindParentFadeNode, FadeNodeRequest, Function1534900, payload, fadeNode, enable, start, Slot00..Slot04, unknown08: GUESS(low)
+// ClimbToFadeNode, FadeNodeRequest, Function1534900, payload, fadeNode, enable, start, Slot00..Slot04, unknown08: GUESS(low)
 #pragma once
 
 #include <cstddef>

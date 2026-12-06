@@ -12,6 +12,8 @@ static BSFadeNode* ClimbToFadeNode(NiAVObject* object)
     while (object && !object->AsFadeNode()) {
         object = object->parent;
     }
+    // NOTE: original does not check for a null object after the climb: when no ancestor is a
+    // fade node it still calls AsFadeNode through the null pointer.
     return object->AsFadeNode();
 }
 
