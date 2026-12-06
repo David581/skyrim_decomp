@@ -293,6 +293,27 @@ Limits that stay:
   source and is unaffected.
 - Internal copies live under `.local/inputs/symbols/` and are never added.
 
+### Rule changes proposed in #1571, part 4 (2026-12-03)
+
+Maintainer decision by awarebayes, 2026-12-03: all six items of part 4 of issue #1571 are accepted as proposed there.
+
+- 4.1 Other symbol files that are already publicly released for other Creation Engine builds may be used, one file
+  at a time, under exactly the 2026-11-22 limits above: local only, nothing committed, quoted or uploaded,
+  `SYMBOLS(<source-id>)` labels, no address transfer between builds, bundled executables never used. A file is
+  identified here (source, size, SHA-256 in the four-group form) before its first use. Leaked material, and symbol
+  files not publicly released, stay forbidden.
+- 4.2 Comparator contract v3 (jump tables and the remaining exception-handler cases) may be built as opt-in; every
+  v2 record stays valid.
+- 4.3 Symbol-map staleness for thread-local data may be narrowed to records that contain the relevant relocations.
+- 4.4 The source digest may ignore comments. The match floor is unchanged: byte match on two hosts plus one admitted
+  review.
+- 4.5 A separate `equivalent` status may be added for functions identical except for a strict, checked register
+  renaming. It never counts as `matched` and never enters the progress totals as matched bytes.
+- 4.6 Permissive open-source libraries (zlib, libpng) that can be matched against their public sources are no longer
+  parked as out of scope; their licences are recorded in `PROVENANCE.md` before any unit lands.
+
+Items 4.2 to 4.5 are machinery changes and land with tests like other tooling changes.
+
 ## Primary host and internal sampling directive (2026-11-17)
 
 awarebayes directs the internal primary host to be the native Windows PC, with Mac Wine as
