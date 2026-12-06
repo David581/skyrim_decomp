@@ -2,7 +2,9 @@
 // Code origin: original reconstruction from the pinned image listing; names and prototypes as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // 0x6ea800 ActorProcess::Function6ea800
-// Adapted bodies: none known. The header's NiPointer destructor and BSHandleRefObject::DecRefCount follows, same shape, CharmedBaryon/CommonLibSSE-NG@b93280e include/RE/N/NiSmartPointer.h:75 (NiPointer::~NiPointer), src/RE/B/BSHandleRefObject.cpp:12 (BSHandleRefObject::DecRefCount) (MIT); those bodies were not opened. The NiPointer destructor also resembles the sibling bodies cited in the header (CC0-1.0), which were not opened.
+// Adapted bodies: none
+// Resembles CharmedBaryon/CommonLibSSE-NG@b93280e include/RE/N/NiSmartPointer.h:75 (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
+// Resembles CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/B/BSHandleRefObject.cpp:12 (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 #include "ActorProcess_6ea800.h"
 
 void ActorProcess::Function6ea800(Actor* actor)

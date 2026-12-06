@@ -4,7 +4,7 @@
 // SPDX-License-Identifier: GPL-3.0-or-later (powerof3/CommonLibSSE declarations; full text: licenses/CommonLibSSE-GPL-3.0.txt)
 // BipedAnim, BIPOBJECT: CRASHLOGGER_PDB(59818@2026.10.24)
 // ~BipedAnim, RemoveAllParts, root, objects, bufferedObjects, actorRef: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// ~BIPOBJECT, BIPOBJECT::unk00, refCount, pad04, NiNode, kBipedSlotCount, actorRefBits, unk2774: GUESS(low)
+// ~BIPOBJECT, BIPOBJECT::unk00, refCount, NiNode, kBipedSlotCount, actorRefBits, unk2774: GUESS(low)
 // ~BipedAnim: COMMUNITY(powerof3/CommonLibSSE@654e55f, GPL-3.0)
 #pragma once
 
@@ -29,8 +29,7 @@ public:
 
     void RemoveAllParts();
 
-    volatile std::uint32_t refCount;
-    std::uint32_t          pad04;
+    std::uint32_t refCount;
     // 0008
     NiNode* root;
     // 0010

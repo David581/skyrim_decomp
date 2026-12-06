@@ -3,7 +3,9 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Recipe: reconstruction/recipes/o2-fpfast.json
 // 0x14e7120 BSFadeNode::ComputeFadeAlpha
-// Adapted bodies: none known. NiPoint3::Length and the point difference in the header follows, same shape, CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/N/NiPoint3.cpp:128 (NiPoint3::Length), src/RE/N/NiPoint3.cpp:32 (NiPoint3::operator-) (MIT); those bodies were not opened. Both also resemble the sibling bodies cited in the header (CC0-1.0), which were not opened.
+// Adapted bodies: none
+// Resembles CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/N/NiPoint3.cpp:128 (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
+// Resembles CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/N/NiPoint3.cpp:32 (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 #include "BSFadeNode_14e7120.h"
 
 // Returns the fade alpha for the node seen from a viewpoint and reports the distance to it.

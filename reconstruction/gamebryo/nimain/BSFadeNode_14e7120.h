@@ -6,10 +6,10 @@
 // unk128, unk12C, currentFade, unk144, unk148, unk153, worldBound, NiPoint3, NiBound, center, radius, x, y, z, Length: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // FadeViewpoint, position, distanceScale, GetFadeKind, kForcedVisibleFlag, kAlwaysShownKind, objectFlags, gap000, gap0F8, gap134, gap14C, gap154: GUESS(low)
 // g_fadeKindScales20d6640, g_fadeDistanceMultiplier20d6688, g_fadeEnabled20d663c, g_fadeDistanceOverride33d3c54, operator-, lhs, rhs, difference: GUESS(low)
-// Sibling source: momusdigital/fnv_decomp@2b07cb3e src/bsshader/shadowscenelight.cpp:477 (resemblance only; file not opened)
-// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_004e0000_o2.cpp:29576 (resemblance only; file not opened)
-// Sibling source: momusdigital/fnv_decomp@2b07cb3e src/gamebryo2.2/corelibs/nicollision/nicapsulebv.cpp:540 (resemblance only; file not opened)
-// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_005a0000_o2.cpp:8999 (resemblance only; file not opened)
+// Sibling source: momusdigital/fnv_decomp@2b07cb3e src/bsshader/shadowscenelight.cpp:477 (resemblance found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
+// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_004e0000_o2.cpp:29576 (resemblance found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
+// Sibling source: momusdigital/fnv_decomp@2b07cb3e src/gamebryo2.2/corelibs/nicollision/nicapsulebv.cpp:540 (resemblance found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
+// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_005a0000_o2.cpp:8999 (resemblance found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 #pragma once
 
 #include <cmath>

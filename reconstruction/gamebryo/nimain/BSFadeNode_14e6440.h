@@ -4,8 +4,8 @@
 // BSFadeNode: EXE_RTTI
 // NiRTTI, NiBound, NiPoint3, center, radius, x, y, z, worldBound, currentFade, unk13C, GetRTTI, DeleteThis: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // powf, logf: CRASHLOGGER_PDB(59818@2026.10.24)
-// BSFadeNode::UpdateFadeLevel, screenSize, scaleFlags109, fadeProgress, currentLevel, previousLevel, fadeKind, fadeState, levelChanged, gap008, gap0F4, gap10A, gap138, gap140, gap150: GUESS(low)
-// g_fadeUpdatesPaused20d663c, g_fadeFrame20d6690, g_frameSeconds20d68d4, g_fadeSeconds20d667c, g_lodRadiusUnit20d6680, g_lodRadiusBase20d6684, g_lodRadiusExponent20d6694: GUESS(low)
+// BSFadeNode::UpdateFadeLevel, screenSize, scaleFlags109, fadeProgress, currentLevel, previousLevel, fadeKind, fadeState, levelChanged, gap008, gap0F4, gap10A, gap134, gap140, gap150, gap154: GUESS(low)
+// g_fadeEnabled20d663c, g_fadeFrame20d6690, g_frameSeconds20d68d4, g_fadeSeconds20d667c, g_lodRadiusUnit20d6680, g_lodRadiusBase20d6684, g_lodRadiusExponent20d6694: GUESS(low)
 // g_minimumFadeLimit34869a8, g_nearFadeLimit33d3c2c, g_farFadeLimit33d3c5c, g_altNearFadeLimit33d3c38, g_altFadeLimit33d3c68, g_altFadeNodeRtti33d3cd8: GUESS(low)
 #pragma once
 
@@ -27,7 +27,7 @@ struct NiBound
     float    radius;
 };
 
-extern bool         g_fadeUpdatesPaused20d663c;
+extern bool         g_fadeEnabled20d663c;
 extern std::int32_t g_fadeFrame20d6690;
 extern float        g_frameSeconds20d68d4;
 extern float        g_fadeSeconds20d667c;

@@ -1,13 +1,14 @@
 // Source exposure: mixed (sibling decompilation; CrashLogger PDB names; the pinned image listing).
-// Code origin: original reconstruction from the pinned image listing; body shape after the sibling cited below
+// Code origin: adapted from the cited sibling body; checked against the pinned image listing
 // SPDX-License-Identifier: CC0-1.0
 // NiObject, NiAVObject, NiNode, NiPSysModifier: EXE_RTTI
 // GetRTTI, AsNode: CRASHLOGGER_PDB(59818@2026.10.24)
-// NiAVObject::GetLargestModifierSetting, IsKindOf, NiRTTI, ownName, parentRTTI, g_particleSystemRtti331f190, g_settingModifierRtti331f1a0, SettingModifier331f1a0, setting, ModifierLink, nextLink, prevLink, modifier, ParticleSystemPart, modifierHead, modifierTail, modifierCount, GetModifierAt: GUESS(low)
+// NiAVObject::GetLargestModifierSetting, NiObject::IsKindOf: SIBLING(momusdigital/f3_decomp@f5bac1b5, CC0-1.0); bodies adapted from the two sibling functions opened while drafting; the names are our guesses
+// NiRTTI, ownName, parentRTTI, g_particleSystemRtti331f190, g_settingModifierRtti331f1a0, SettingModifier331f1a0, setting, ModifierLink, nextLink, prevLink, modifier, ParticleSystemPart, modifierHead, modifierTail, modifierCount, GetModifierAt: GUESS(low)
 // Slot01, gap08, gap10, gap110, ChildAt, childList, childrenCapacity, childrenSize: GUESS(low)
 // Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_007c0000_o2.cpp:13707 (file opened while drafting)
 // Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_007c0000_o2.cpp:13696 (file opened while drafting)
-// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_00780000_o2.cpp:25926 (resemblance only; file not opened)
+// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_00780000_o2.cpp:25926 (resemblance found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 #pragma once
 
 #include <cstddef>

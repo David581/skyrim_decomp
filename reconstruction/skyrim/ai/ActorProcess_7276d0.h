@@ -6,9 +6,9 @@
 // NiRefObject, DeleteThis, IncRefCount, DecRefCount, NiPointer: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // ActorProcess::Function7276d0, QueuedEntry7276d0, kind, tag, first, second, next, flag, gap21, entryHead: GUESS(low)
 // g_memoryManager369a810, g_memoryManagerState369ac98, ProcessData7276d0, gap000, middleProcess, gap00, refCount, pointee: GUESS(low)
-// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/bsshader/imagespaceshadermenuunpack.cpp:15 (resemblance only; file not opened)
-// Sibling source: momusdigital/fnv_decomp@2b07cb3e include/NiRefObject_inline.h:32 (resemblance only; file not opened)
-// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/bssystem/archive.cpp:7827 (resemblance only; file not opened)
+// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/bsshader/imagespaceshadermenuunpack.cpp:15 (resemblance found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
+// Sibling source: momusdigital/fnv_decomp@2b07cb3e include/NiRefObject_inline.h:32 (resemblance found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
+// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/bssystem/archive.cpp:7827 (resemblance found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 #pragma once
 
 #include <cstddef>
@@ -46,6 +46,7 @@ public:
     }
 
     // 08
+    // volatile: updated with interlocked operations in IncRefCount and DecRefCount above
     volatile long refCount;
 };
 

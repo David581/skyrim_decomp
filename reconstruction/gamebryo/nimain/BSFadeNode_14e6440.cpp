@@ -16,7 +16,7 @@ void BSFadeNode::UpdateFadeLevel(float screenSize)
     levelChanged = false;
     std::uint8_t level = currentLevel;
 
-    if ((fadeState == 2 && currentFade == 1.0f) || !g_fadeUpdatesPaused20d663c) {
+    if ((fadeState == 2 && currentFade == 1.0f) || !g_fadeEnabled20d663c) {
         float multiplier = 1.0f;
         if (scaleFlags109 & 2) {
             multiplier = std::pow(g_lodRadiusBase20d6684,
@@ -51,7 +51,7 @@ void BSFadeNode::UpdateFadeLevel(float screenSize)
         }
     }
 
-    if (unk13C < g_fadeFrame20d6690 - 20 || !g_fadeUpdatesPaused20d663c) {
+    if (unk13C < g_fadeFrame20d6690 - 20 || !g_fadeEnabled20d663c) {
         currentLevel = level;
         fadeState = 2;
         return;

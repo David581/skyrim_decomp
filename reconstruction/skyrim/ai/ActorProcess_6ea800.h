@@ -7,8 +7,8 @@
 // GetWorldSpace: COMMUNITY(meh321/AddressLibraryDatabase@0379cb6, permission)
 // ActorProcess::Function6ea800, Actor::Function675520, Actor::Function6d3660, Actor::Function677370, TestBit: GUESS(low)
 // Slot00 to SlotA3, gap00, gap08, gap30, gap68, refCount, worldPosition, middleProcess, GetFacingAngle, ProcessData, TESObjectCELL, TESWorldSpace, NiPoint3: GUESS(low)
-// Sibling source: momusdigital/fnv_decomp@2b07cb3e src/bsmenu/debugtext_ob1_variant.cpp:1535 (resemblance only; file not opened)
-// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/bssystem/archive.cpp:2513 (resemblance only; file not opened)
+// Sibling source: momusdigital/fnv_decomp@2b07cb3e src/bsmenu/debugtext_ob1_variant.cpp:1535 (resemblance found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
+// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/bssystem/archive.cpp:2513 (resemblance found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 #pragma once
 
 #include <cstdint>
@@ -35,6 +35,7 @@ public:
     }
 
     // 08
+    // volatile: updated with interlocked operations in DecRefCount above
     volatile long refCount;
 };
 

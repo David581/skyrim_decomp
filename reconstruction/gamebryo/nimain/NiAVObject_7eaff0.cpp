@@ -1,9 +1,9 @@
 // Source exposure: mixed (sibling decompilation; CrashLogger PDB names; the pinned image listing).
-// Code origin: original reconstruction from the pinned image listing; body shape after the sibling cited in the header
+// Code origin: adapted from the cited sibling body; checked against the pinned image listing
 // SPDX-License-Identifier: CC0-1.0
 // Recipe: reconstruction/recipes/o2-fpfast.json
 // 0x7eaff0 NiAVObject::GetLargestModifierSetting
-// Adapted bodies: the function body follows the shape of the sibling function at the first line cited in the header, and NiObject::IsKindOf the sibling's type walk at the second (both CC0-1.0); IsKindOf also resembles the third cited sibling body, which was not opened; the list walk and the child accessor are our own
+// Adapted bodies: the function body follows the shape of the sibling function at the first line cited in the header, and NiObject::IsKindOf the sibling's type walk at the second (both momusdigital/f3_decomp@f5bac1b5, CC0-1.0, labelled in the header); the list walk and the child accessor are our own
 #include "NiAVObject_7eaff0.h"
 
 // Returns the first non-zero setting of an accepted modifier on this object, or the largest one found below it.
