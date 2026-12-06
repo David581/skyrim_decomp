@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x6204c0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "a small return type",
+        "a 32 bit return with a 32 bit form type local (kept)",
+        "six spellings of the last return",
+        "a byte complement, an if and else kind variable, an unsigned literal",
+        "the bit helper returning three different types",
+        "a clear bit helper",
+        "the compiler setting sweep (default best)"
+      ],
+      "still_differs": "two instructions are swapped in the last return block: the target complements the low byte and then zero extends, ours zero extends first",
+      "suspected_cause": "the source shape of the third bit test",
+      "best_similarity": 99.09,
+      "similarity_basis": "aligned matching bytes of the shared draft, from a fresh compare",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/6204c0.cpp"
+      }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x759540",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "the same shapes as 0x759270 (record by value kept)",
+        "the compiler setting sweep (default best)"
+      ],
+      "still_differs": "ours keeps the record in a vector register and shifts it where the target goes through the stack; the bucket registers are swapped as in 0x759270",
+      "suspected_cause": "the same as 0x759270",
+      "best_similarity": 51.7,
+      "similarity_basis": "aligned matching bytes of the shared draft, from a fresh compare",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/759540.cpp"
+      }
+    }
+  ]
+}

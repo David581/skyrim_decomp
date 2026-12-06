@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x685290",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "an early return at the top",
+        "return inside a count test",
+        "a result variable with one return",
+        "other orders of the two additions",
+        "a do while loop",
+        "named locals for the first and own values",
+        "the compiler setting sweep (default best)"
+      ],
+      "still_differs": "one instruction near the end: the target adds into the accumulator and then copies it to the return register, ours adds straight into the return register",
+      "suspected_cause": "the allocator picks the other operand of a commutative add; a fact about the accumulator type or lifetime is missing",
+      "best_similarity": 95.19,
+      "similarity_basis": "aligned matching bytes of the shared draft, from a fresh compare",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/685290.cpp"
+      }
+    }
+  ]
+}

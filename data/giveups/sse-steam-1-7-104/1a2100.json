@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x1a2100",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "two inline if blocks",
+        "an inline square helper with value arguments",
+        "unsigned half and side",
+        "the second corner computed first",
+        "a corner array",
+        "a corner struct with a containment member (kept)",
+        "an inverted early false structure",
+        "the queued check as a final return (kept)",
+        "both orders of the second coordinate sum",
+        "the side stored in the struct",
+        "the compare as greater than and as a difference",
+        "the compiler setting sweep"
+      ],
+      "still_differs": "size and every branch agree; only in the upper bound compare of the second coordinate the address add uses base and index in the swapped order, twice",
+      "suspected_cause": "operand order from the coordinate types or helper of the original",
+      "best_similarity": 96.73,
+      "similarity_basis": "aligned matching bytes of the shared draft, from a fresh compare",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/1a2100.cpp"
+      }
+    }
+  ]
+}
