@@ -6,8 +6,8 @@
 // Adapted bodies: TestBit, in the header (momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_004e0000_o2.cpp:49422, CC0-1.0).
 #include "PlayerCharacter_75c0a0.h"
 
-// Fallout 4 passes the value's ActorValueInfo by reference here (see the fo4-pdb label in the header); this build passes the
-// 32 bit actor value index instead: the code compares it with the health index and uses it to index the list.
+// The parameters are what this build's callers pass, an actor value and an amount; the Fallout 4 symbol file's parameter list
+// for this name is not followed.
 float PlayerCharacter::CheckClampDamageModifier(ActorValue stat, float amount)
 {
     const float noChange = 0.0f;
