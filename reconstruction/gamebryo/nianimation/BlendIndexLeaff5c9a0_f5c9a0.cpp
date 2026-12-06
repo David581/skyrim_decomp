@@ -1,6 +1,7 @@
 // Source exposure: mixed (pinned image and sibling study reference).
 // Code origin: original reconstruction informed by the anonymous sibling study reference.
 // 0xf5c9a0 BlendIndexLeaff5c9a0::GetHighestWeightedIndex
+// CI hash: 0xf5c9a0 ?GetHighestWeightedIndex@BlendIndexLeaff5c9a0@@QEBAEXZ
 #include "BlendIndexLeaff5c9a0_f5c9a0.h"
 
 std::uint8_t BlendIndexLeaff5c9a0::GetHighestWeightedIndex() const

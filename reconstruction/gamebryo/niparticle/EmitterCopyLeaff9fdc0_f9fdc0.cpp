@@ -1,6 +1,7 @@
 // Source exposure: mixed (pinned image and sibling study reference).
 // Code origin: original reconstruction informed by the anonymous sibling study reference.
 // 0xf9fdc0 EmitterCopyLeaff9fdc0::CopyMembers
+// CI hash: 0xf9fdc0 ?CopyMembers@EmitterCopyLeaff9fdc0@@QEAAXPEAU1@AEAUEmitterCloneProcessf9fdc0@@@Z
 #include "EmitterCopyLeaff9fdc0_f9fdc0.h"
 
 void EmitterCopyLeaff9fdc0::CopyMembers(EmitterCopyLeaff9fdc0* destination, EmitterCloneProcessf9fdc0& process)

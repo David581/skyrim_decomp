@@ -1,6 +1,7 @@
 // Source exposure: mixed (pinned image and sibling study reference).
 // Code origin: original reconstruction informed by the anonymous sibling study reference.
 // 0x156b5e0 CharStringCtorLeaf156b5e0::CharStringCtorLeaf156b5e0
+// CI hash: 0x156b5e0 ??0CharStringCtorLeaf156b5e0@@QEAA@D@Z
 #include "CharStringCtorLeaf156b5e0_156b5e0.h"
 
 CharStringCtorLeaf156b5e0::CharStringCtorLeaf156b5e0(char value)

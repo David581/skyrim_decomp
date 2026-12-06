@@ -1,4 +1,4 @@
-// Source exposure: mixed (community headers; compared functions from the pinned image).
+// Source exposure: mixed (compared functions from the pinned image; CrashLogger PDB names; sibling symbol-file names).
 // Code origin: original reconstruction from the pinned image listing; names and prototypes as labelled below
 // SPDX-License-Identifier: CC0-1.0
 // Script: GUESS(low); the class is the placeholder owner

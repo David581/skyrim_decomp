@@ -1,7 +1,8 @@
-// Source exposure: mixed (community declarations; local target observations).
+// Source exposure: mixed (community declarations; local target observations; CrashLogger PDB names).
 // Code origin: original; target behavior and labelled naming sources.
-// SPDX-License-Identifier: CC0-1.0
+// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // 0x1a9350 TES::SetNavMeshInfoMap
+// CI hash: 0x1a9350 ?SetNavMeshInfoMap@TES@@QEAAXPEAVNavMeshInfoMap@@@Z
 // Adapted bodies: none.
 // NavMeshMemoryScope, previous: GUESS(low); restore the caller's allocation context on every exit
 #include "TES_1a9350.h"

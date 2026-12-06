@@ -1,4 +1,4 @@
-// Source exposure: mixed (pinned image and sibling study reference).
+// Source exposure: mixed (pinned image and sibling study reference; CrashLogger PDB names).
 // Code origin: original reconstruction informed by the anonymous sibling study reference.
 // NiBSplineBasisData: SIBLING(fo4-private@1b765c70, author-permission)
 // NiBSplineBasisData size: CRASHLOGGER_PDB(59818@2026.10.24); name lead, identity unproven

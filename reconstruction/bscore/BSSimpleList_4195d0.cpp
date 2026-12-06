@@ -2,6 +2,7 @@
 // Code origin: adapted from the sibling list header, then checked against the image listing.
 // Recipe: reconstruction/recipes/msvc-19.16.27054-o2.json
 // 0x4195d0 BSSimpleList<Unk4195d0Item*>::~BSSimpleList
+// CI hash: 0x4195d0 ??1?$BSSimpleList@PEAUUnk4195d0Item@@@@QEAA@XZ
 // Adapted bodies: BSSimpleList::~BSSimpleList, RemoveAll (fo4-private@1b765c70 src/BSCore/BSSimpleList.h:66, :49), listed in the header.
 #include "BSSimpleList_4195d0.h"
 

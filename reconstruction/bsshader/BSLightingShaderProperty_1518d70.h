@@ -1,4 +1,4 @@
-// Source exposure: mixed
+// Source exposure: mixed (CommonLibSSE-NG declarations).
 // Code origin: original reconstruction from authorized local binary analysis; community class name only.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // BSLightingShaderProperty: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)

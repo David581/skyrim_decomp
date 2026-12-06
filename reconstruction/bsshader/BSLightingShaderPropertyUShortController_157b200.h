@@ -1,4 +1,4 @@
-// Source exposure: mixed (local binary analysis and community name declarations).
+// Source exposure: mixed (local binary analysis and community name declarations; sibling symbol-file names).
 // Code origin: declarations and layout reconstruction using the labelled sources.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // BSLightingShaderPropertyUShortController, NiFloatInterpController, NiStream: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)

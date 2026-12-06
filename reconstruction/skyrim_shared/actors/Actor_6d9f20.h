@@ -1,4 +1,4 @@
-// Source exposure: mixed (community headers; compared functions from the pinned image).
+// Source exposure: binary-analysis (the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names and prototypes as labelled below
 // SPDX-License-Identifier: CC0-1.0
 // Actor, Actor::Function6d9f20, Actor::unk188: GUESS(low); a view of the node list head at 0x188 only
@@ -31,6 +31,6 @@ class Actor
 public:
     void Function6d9f20();
 
-    std::uint8_t pad000[0x188];
+    std::uint8_t unk000[0x188];  // 000
     ListNode6d9f20* unk188;  // 0x188
 };
