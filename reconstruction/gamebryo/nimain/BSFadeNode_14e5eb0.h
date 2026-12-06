@@ -1,9 +1,9 @@
-// Source exposure: mixed (community declarations; the pinned image listing).
+// Source exposure: mixed (community declarations; CrashLogger PDB names and layouts; the pinned image listing).
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Code origin: original reconstruction from the pinned image listing, CrashLogger PDB layouts and community declarations
-// NiAVObject, NiNode, BSFadeNode, flags: CRASHLOGGER_PDB(59818@2026.10.24)
+// NiAVObject, NiNode, BSFadeNode, flags, ctor_impl: CRASHLOGGER_PDB(59818@2026.10.24)
 // unk128, unk12C, currentFade, unk134, unk138, unk13C, unk140, unk144, unk148, unk14C, unk150, unk154, unk155, unk156: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// InitRuntimeData, currentLevel, previousLevel, fadeKind, fadeState, levelChanged: GUESS(low)
+// InitRuntimeData, ResetFadeState, currentLevel, previousLevel, fadeKind, fadeState, levelChanged: GUESS(low)
 // gap000, gap0F8, gap10A, gap110, startFadedOut20d663c, kClearedOnInit, flags02Bit0, flags02Bit1, flags02Bit2, flags02Bit3, flags02Bit4, flags02High: GUESS(low) STANDIN
 #pragma once
 
@@ -52,6 +52,16 @@ class BSFadeNode : public NiNode
 {
 public:
     void InitRuntimeData() noexcept;
+
+    // Drops back to the idle fade state: no state, no pending level change and the
+    // object flag bits a fresh fade clears. Callers that start in another state
+    // set it afterwards.
+    void ResetFadeState() noexcept
+    {
+        fadeState = 0;
+        levelChanged = 0;
+        flags &= ~kClearedOnInit;
+    }
 
     // 128
     float         unk128;

@@ -1,9 +1,12 @@
 // Source exposure: mixed (community headers; CrashLogger PDB names; the pinned image listing).
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Code origin: original; the listing and community declarations only
-// Adapted bodies: none known. The header's NiRefObject::DecRefCount, IncRefCount, NiPointer::operator= and BSTSmartPointer::operator-> follows, same shape, CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/N/NiRefObject.cpp:28 (NiRefObject::DecRefCount), src/RE/N/NiRefObject.cpp:22 (NiRefObject::IncRefCount), include/RE/N/NiSmartPointer.h:78 (NiPointer::operator=), include/RE/B/BSTSmartPointer.h:203 (BSTSmartPointer::operator->) (MIT); those bodies were not opened. NiRefObject::IncRefCount also resembles the sibling bodies cited below (CC0-1.0), which were not opened.
+// Adapted bodies: none.
+// Resembles CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/N/NiRefObject.cpp:28, src/RE/N/NiRefObject.cpp:22, include/RE/N/NiSmartPointer.h:78 and include/RE/B/BSTSmartPointer.h:203 (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 // Sibling source: momusdigital/f3_decomp@f5bac1b5 src/bsshader/distantlodshader_decls.h:21
 // Sibling source: momusdigital/fnv_decomp@2b07cb3e src/bsshader/boltshader.cpp:27
+// Resembles momusdigital/f3_decomp@f5bac1b5 src/bsshader/distantlodshader_decls.h:21 (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
+// Resembles momusdigital/fnv_decomp@2b07cb3e src/bsshader/boltshader.cpp:27 (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 // ActorProcess, Actor, TESObjectREFR, TESActorBase, BGSAttackData, BGSAttackDataMap, NiRefObject: EXE_RTTI
 // BGSAttackDataMap::GetAttackData: CRASHLOGGER_PDB(59818@2026.10.24)
 // HighProcessData, BSFixedString, attackData, attackDataMap, BSTSmartPointer, NiPointer, _ptr, DeleteThis, IncRefCount, DecRefCount, _refCount: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
@@ -39,6 +42,7 @@ public:
         }
     }
 
+    // volatile: changed only by the interlocked increment and decrement in IncRefCount and DecRefCount above
     volatile std::uint32_t _refCount;
     std::uint32_t gap0C;
 };

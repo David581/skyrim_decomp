@@ -1,7 +1,8 @@
-// Source exposure: mixed (community declarations; the pinned image listing).
+// Source exposure: mixed (community declarations; CrashLogger PDB names and layouts; the pinned image listing).
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Code origin: original reconstruction from the pinned image listing, CrashLogger PDB layouts and community declarations
 // 0x14e5eb0 BSFadeNode::InitRuntimeData (CrashLogger PDB: BSFadeNode::ctor_impl)
+// ctor_impl (the PDB's name for this function): CRASHLOGGER_PDB(59818@2026.10.24)
 // Adapted bodies: none
 #include "BSFadeNode_14e5eb0.h"
 
@@ -18,9 +19,7 @@ void BSFadeNode::InitRuntimeData() noexcept
     } else {
         currentFade = 1.0f;
     }
-    fadeState = 0;
-    levelChanged = 0;
-    flags &= ~kClearedOnInit;
+    ResetFadeState();
     fadeState = 2;
     unk134 = 0;
     unk138 = 0;

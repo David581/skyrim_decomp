@@ -1,6 +1,6 @@
 // Source exposure: mixed (sibling decompilation; community declarations; the pinned image listing).
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// Code origin: original reconstruction from the pinned image listing; body shape compared with a sibling decompilation
+// Code origin: adapted from the cited sibling body; names, fields and constants from the pinned image listing
 // Sibling source: momusdigital/fnv_decomp@2b07cb3e src/fallout_shared/globalfunc_o2_variant.cpp:1261
 // 0x104cd50 RunCollisionCommandC
 // Adapted bodies: the flag helper, force-or-flag test, context set-up and guarded callback adapted from the cited sibling function (momusdigital/fnv_decomp@2b07cb3e src/fallout_shared/globalfunc_o2_variant.cpp:1261, the sibling contributors' own work, CC0-1.0); names, fields and constants from the pinned image listing

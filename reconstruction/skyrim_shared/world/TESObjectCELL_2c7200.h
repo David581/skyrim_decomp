@@ -5,9 +5,8 @@
 // GetLoadedObject2c7200, held, source, remaining, unk00, unk0c: GUESS(low)
 // Sibling source: momusdigital/fnv_decomp@2b07cb3e src/bsmenu/debugtext_ob1_variant.cpp:1535
 // Sibling source: momusdigital/f3_decomp@f5bac1b5 src/bssystem/archive.cpp:2513
-// NiPointer::~NiPointer: SIBLING(momusdigital/fnv_decomp@2b07cb3e, CC0-1.0)
-// NiPointer::~NiPointer: SIBLING(momusdigital/f3_decomp@f5bac1b5, CC0-1.0)
-// Resemblance: the origin check finds the destructor similar to the two cited sibling bodies, which were not opened.
+// Resembles momusdigital/fnv_decomp@2b07cb3e src/bsmenu/debugtext_ob1_variant.cpp:1535 (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
+// Resembles momusdigital/f3_decomp@f5bac1b5 src/bssystem/archive.cpp:2513 (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 #pragma once
 
 #include <cstddef>
@@ -32,7 +31,7 @@ public:
         }
     }
 
-    // changed only by the interlocked operations above
+    // volatile: changed only by the interlocked increment and decrement in IncRefCount and DecRefCount above
     volatile long _refCount;
     std::uint32_t unk0c;
 };
