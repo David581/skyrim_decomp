@@ -6,6 +6,9 @@
 // ActorProcess, ActorProcess::IsDoingFavor, ActorProcess::GetCurrentPackage, ActorPackage, ActorPackage::package, ActorPackage::modifiedInterruptFlag, TESAIForm::HasAnAggroRadius: CRASHLOGGER_PDB(59818@2026.10.24)
 // Character::Function6a41c0, TESAIForm::AggroRadiusOf, TESNPC::aiComponent, ActorProcess::GetRunningPackage, ActorProcess::unk00, ActorPackage::unk00, ::unknown10, ::unk2A, Actor::IsGuardDuty, Actor::unk100, Actor::unk208: GUESS(low)
 // TESObjectREFR::unk00, ::unk60, TESNPC::unk00, NiPoint3::SquaredDistance, FlagBitSet: GUESS(low)
+// TESPackage: EXE_RTTI
+// Actor::GetActorBase: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// ActorProcess::currentPackage: GUESS(low)
 #pragma once
 
 #include <cstddef>

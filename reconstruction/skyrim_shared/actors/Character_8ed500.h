@@ -5,7 +5,10 @@
 // NiPoint3, NiPoint3::x, ::y, ::z: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // CombatPath::CombatPath: CRASHLOGGER_PDB(59818@2026.10.24)
 // Character::CreateStraightPath, TESObjectREFR::Function2f3d30, CombatPath::Function8da190, CombatPath::Function8d95e0, CombatPath::unk08: GUESS(low)
-// CombatPathRequestStraightPath::unk00, ::unk08, CombatPathDestinationLocation::location, ::space, ::radius, PathHeap8ed500, PathHeap8ed500::Allocate, PathHeapEnsure_cde810, g_pathHeap369a810, g_pathHeapState369ac98: GUESS(low)
+// CombatPathRequestStraightPath::unk00, ::unk08, CombatPathDestinationLocation::location, ::space, ::radius: GUESS(low)
+// GetMemoryManager, alignment, alignedBlock: GUESS(low)
+// MemoryManager, MemoryManager::EnsureInit, MemoryManager::Allocate: CRASHLOGGER_PDB(59818@2026.10.24)
+// g_memoryManager369a810, g_memoryManagerState369ac98: GUESS(low)
 #pragma once
 
 #include <cstddef>
@@ -13,23 +16,23 @@
 
 class TESForm;
 
-class PathHeap8ed500
+class MemoryManager
 {
 public:
-    void* Allocate(std::size_t a_bytes, std::uint32_t a_alignment, bool a_aligned);
+    void  EnsureInit(std::uint32_t* state);
+    void* Allocate(std::uint32_t size, std::uint32_t alignment, bool alignedBlock);
 };
 
-extern PathHeap8ed500 g_pathHeap369a810;
-extern std::uint32_t  g_pathHeapState369ac98;
-void                  PathHeapEnsure_cde810(PathHeap8ed500* a_heap, std::uint32_t* a_state);
+extern MemoryManager g_memoryManager369a810;
+extern std::uint32_t g_memoryManagerState369ac98;
 
-// The game heap, set up on first use.
-inline PathHeap8ed500* GetPathHeap()
+// The memory manager, set up on first use.
+inline MemoryManager* GetMemoryManager()
 {
-    if (g_pathHeapState369ac98 != 2) {
-        PathHeapEnsure_cde810(&g_pathHeap369a810, &g_pathHeapState369ac98);
+    if (g_memoryManagerState369ac98 != 2) {
+        g_memoryManager369a810.EnsureInit(&g_memoryManagerState369ac98);
     }
-    return &g_pathHeap369a810;
+    return &g_memoryManager369a810;
 }
 
 struct NiPoint3
@@ -57,7 +60,7 @@ class Actor : public TESObjectREFR
 class CombatPath
 {
 public:
-    static void* operator new(std::size_t a_bytes) { return GetPathHeap()->Allocate(a_bytes, 0, false); }
+    static void* operator new(std::size_t a_bytes) { return GetMemoryManager()->Allocate(static_cast<std::uint32_t>(a_bytes), 0, false); }
 
     explicit CombatPath(Actor* a_actor);
     virtual ~CombatPath();

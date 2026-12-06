@@ -7,6 +7,7 @@
 // TESObjectCELL::VisitReferencesInRange2c2e60, ReferenceSet, ReferenceSet::Walk2ce880, RangeVisit, RangeVisitRef, RangeQuery, RangeFilter, RangeCallback: GUESS(low)
 // origin, radius, query, matchAll, callback, recurse, result, visit, owningThread, lockCount, referenceTable, threadID: GUESS(low)
 // unk00, unk08, unk98: GUESS(low)
+// NiPoint3::x, ::y, ::z: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 #pragma once
 
 #include <cstdint>

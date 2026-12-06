@@ -1,4 +1,4 @@
-// Source exposure: mixed (community headers; CrashLogger PDB names; the pinned image listing).
+// Source exposure: mixed (community headers; CrashLogger PDB names; the pinned image listing; an FO4 PDB name via the shared AutoMemContext header).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // Adapted bodies: none
 // NiPoint3::operator== resembles CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/N/NiPoint3.cpp:17 (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
@@ -9,6 +9,7 @@
 // BSExtraDataList::GetLocation: CRASHLOGGER_PDB(59818@2026.10.24); the CrashLogger name of the callee at 0x16a1f0, cited in this comment only
 // TESObjectREFR::GetSaveParentCell, ::data, ::parentCell, ::extraList, ::formID, OBJ_REFR, OBJ_REFR::angle, OBJ_REFR::location, TESObjectCELL::cellFlags, ::worldSpace, NiPoint3, x, y, z: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // niPointZero, g_player3230778, PlayerCharacter::cachedLocation, kPlayerRefID, kStartingPositionContext, TESObjectREFR::Cell, SlotNN, unkNN: GUESS(low)
+// AutoMemContext: SYMBOLS(fo4-pdb); declared in the shared header bscore/AutoMemContext.h, which carries its own labels
 #pragma once
 
 #include <cstddef>

@@ -1,41 +1,45 @@
-// Source exposure: mixed (community declarations; the pinned image listing; the FNV sibling decompilation).
+// Source exposure: mixed (community declarations; CrashLogger PDB names; the pinned image listing; the FNV sibling decompilation; an FO4 PDB name via the shared AutoMemContext header).
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Code origin: adapted from the cited sibling body (treated as adapted; see the body label) and the pinned image listing; names as labelled below
 // Script: EXE_RTTI
 // Script::variables, BSSimpleList, BSSimpleList::head: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // Script::CreateLocalList, Script::unk08, ScriptVariable, ScriptVariable::local, ::nameText, ::nameLength, ::nameRoom, ScriptLocalValue, ScriptLocalValue::id, ::value, ::isInteger: GUESS(low)
-// BSSimpleList::Entry, ::value, ::link, ::Append, LocalListHeap, LocalListHeap::Allocate, LocalListHeapEnsure_cde810, g_localListHeap369a810, g_localHeapState369ac98: GUESS(low)
+// BSSimpleList::Entry, ::value, ::link, ::Append: GUESS(low)
+// GetMemoryManager, HeapObject3437a0, alignment, alignedBlock: GUESS(low)
+// MemoryManager, MemoryManager::EnsureInit, MemoryManager::Allocate: CRASHLOGGER_PDB(59818@2026.10.24)
+// g_memoryManager369a810, g_memoryManagerState369ac98: GUESS(low)
 // Adapted bodies: Script::CreateLocalList
 // body: SIBLING(momusdigital/fnv_decomp@2b07cb3e, CC0-1.0); adapted body provenance only: the cited sibling file was opened while drafting, so the Script::CreateLocalList body is treated as adapted from it
 // Sibling source: momusdigital/fnv_decomp@2b07cb3e src/fallout_shared/tesscript.cpp:1281 and :1599 (file opened while drafting, before this unit was written)
+// AutoMemContext: SYMBOLS(fo4-pdb); declared in the shared header bscore/AutoMemContext.h, which carries its own labels
 #pragma once
 
 #include <cstddef>
 #include <cstdint>
 
-class LocalListHeap
+class MemoryManager
 {
 public:
-    void* Allocate(std::size_t a_bytes, std::uint32_t a_alignment, bool a_aligned);
+    void  EnsureInit(std::uint32_t* state);
+    void* Allocate(std::uint32_t size, std::uint32_t alignment, bool alignedBlock);
 };
 
-extern LocalListHeap g_localListHeap369a810;
-extern std::uint32_t g_localHeapState369ac98;
-void                 LocalListHeapEnsure_cde810(LocalListHeap* a_heap, std::uint32_t* a_state);
+extern MemoryManager g_memoryManager369a810;
+extern std::uint32_t g_memoryManagerState369ac98;
 
-// The game heap, set up on first use.
-inline LocalListHeap* GetLocalListHeap()
+// The memory manager, set up on first use.
+inline MemoryManager* GetMemoryManager()
 {
-    if (g_localHeapState369ac98 != 2) {
-        LocalListHeapEnsure_cde810(&g_localListHeap369a810, &g_localHeapState369ac98);
+    if (g_memoryManagerState369ac98 != 2) {
+        g_memoryManager369a810.EnsureInit(&g_memoryManagerState369ac98);
     }
-    return &g_localListHeap369a810;
+    return &g_memoryManager369a810;
 }
 
-// Objects of these types live on the game heap.
+// Objects of these types are allocated through the memory manager.
 struct HeapObject3437a0
 {
-    static void* operator new(std::size_t a_bytes) { return GetLocalListHeap()->Allocate(a_bytes, 0, false); }
+    static void* operator new(std::size_t a_bytes) { return GetMemoryManager()->Allocate(static_cast<std::uint32_t>(a_bytes), 0, false); }
 };
 
 // One running value of a script variable.

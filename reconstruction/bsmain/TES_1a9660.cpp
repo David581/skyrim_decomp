@@ -1,4 +1,4 @@
-// Source exposure: mixed (binary-analysis of the pinned image listing, CrashLogger PDB names).
+// Source exposure: mixed (binary-analysis of the pinned image listing, CrashLogger PDB names; an FO4 PDB name via the shared AutoMemContext header).
 // Code origin: original reconstruction from the pinned image listing; names as labelled in the header
 // SPDX-License-Identifier: CC0-1.0
 // Adapted bodies: none; the shared AutoMemContext header carries its own sibling credit.

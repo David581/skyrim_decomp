@@ -1,4 +1,4 @@
-// Source exposure: mixed (the pinned image listing; community declarations; CrashLogger PDB names).
+// Source exposure: mixed (the pinned image listing; community declarations; CrashLogger PDB names; an FO4 PDB name via the shared AutoMemContext header).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // ExtraDataList, ExtraAlphaCutoff, BSExtraData: EXE_RTTI
@@ -7,6 +7,7 @@
 // MemoryManager, MemoryManager::EnsureInit, MemoryManager::Allocate: CRASHLOGGER_PDB(59818@2026.10.24)
 // ExtraDataList::Function172580, ExtraAlphaCutoff::threshold, ::baseThreshold, list, writerOwner, readerCount, held, alignment, alignedBlock: GUESS(low)
 // g_memoryManager369a810, g_memoryManagerState369ac98: GUESS(low)
+// AutoMemContext: SYMBOLS(fo4-pdb); declared in the shared header bscore/AutoMemContext.h, which carries its own labels
 #pragma once
 
 #include <cstddef>
@@ -22,12 +23,12 @@ enum class ExtraDataType
 class MemoryManager
 {
 public:
-    void  EnsureInit(std::int32_t* state);
+    void  EnsureInit(std::uint32_t* state);
     void* Allocate(std::uint32_t size, std::uint32_t alignment, bool alignedBlock);
 };
 
 extern MemoryManager g_memoryManager369a810;
-extern std::int32_t  g_memoryManagerState369ac98;
+extern std::uint32_t g_memoryManagerState369ac98;
 
 class BSExtraData
 {

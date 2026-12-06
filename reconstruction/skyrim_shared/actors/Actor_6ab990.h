@@ -9,6 +9,8 @@
 // Sibling source: momusdigital/fnv_decomp@2b07cb3e src/bsmenu/debugtext_ob1_variant.cpp:1535; NiPointer::~NiPointer resembles it (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 // Sibling source: momusdigital/f3_decomp@f5bac1b5 src/bssystem/archive.cpp:2513; NiPointer::~NiPointer resembles it (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 // Resembles CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/B/BSHandleRefObject.cpp:12 (BSHandleRefObject::DecRefCount), include/RE/N/NiSmartPointer.h:75 (NiPointer::~NiPointer), src/RE/B/BGSDefaultObjectManager.cpp:26 (BGSDefaultObjectManager::GetObject) (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
+// NiPointer::get: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// BGSDefaultObjectManager::kTotal, BGSDefaultObjectManager::unk00, TESRace::unk20, Actor::unk30: GUESS(low)
 #pragma once
 
 #include <cstddef>
@@ -92,8 +94,7 @@ public:
     virtual ~NiRefObject();
     virtual void DeleteThis();
 
-    // volatile: updated with an interlocked decrement in this unit's DecRefCount
-    volatile long refWord;
+    long refWord;
     std::uint32_t unk0C;
 };
 

@@ -1,4 +1,4 @@
-// Source exposure: mixed (binary-analysis of the pinned image listing, CrashLogger PDB names).
+// Source exposure: mixed (binary-analysis of the pinned image listing, CrashLogger PDB names; an FO4 PDB name via the shared AutoMemContext header).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: CC0-1.0
 // Adapted bodies: none; the shared AutoMemContext header carries its own sibling credit.
@@ -6,6 +6,7 @@
 // JobList::~JobList: GUESS(low); declared as the destructor for the callee at 0xebae20
 // DestroyJobList: CRASHLOGGER_PDB(59818@2026.10.24); the CrashLogger RVA-to-name map's name for the callee at 0xebae20, cited in this comment only
 // TES::Function1a9660, g_jobList219e7d8, g_jobList219e7e0, ShutdownTarget21a05f0, g_shutdownTarget21a05f0, ShutdownTarget21a05f0::Function3b8400, Function3ce9c0, Function50aa60, Function504cc0, Function510860, Function423cc0, Function435be0, Function438db0, Function25bf30, Function105e2c0, Function3ff440, Function24c510, Function2b7960, kShutdownMemoryContext, unk00: GUESS(low)
+// AutoMemContext: SYMBOLS(fo4-pdb); declared in the shared header bscore/AutoMemContext.h, which carries its own labels
 #pragma once
 
 #include <cstdint>

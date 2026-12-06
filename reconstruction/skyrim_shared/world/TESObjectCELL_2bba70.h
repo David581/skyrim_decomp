@@ -7,6 +7,7 @@
 // FormatString: GUESS(low); the formatting helper at 0x118990, named as in the merged TESForm unit
 // g_interiorFormat1824600, g_persistentPrefix1824610, g_emptyText1b58020, g_exteriorFormat1824628, g_noWorldFormat1824660, kInteriorFlag, kPersistentFlag, GetPersistentBit, ExteriorGrid, GetCellX, GetCellY, grid, text, textSize: GUESS(low)
 // unk08, unk18, unk42, unk70, Slot01, Slot02, Slot03, Slot04: GUESS(low)
+// Slot05..Slot31, TESObjectCELL::unk20: GUESS(low)
 #pragma once
 
 #include <cstddef>

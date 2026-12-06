@@ -10,6 +10,7 @@
 // Adapted bodies: Script::DiffersFromCompileData
 // body: SIBLING(momusdigital/fnv_decomp@2b07cb3e, CC0-1.0); adapted body provenance only: the cited sibling file was opened while drafting, so the Script::DiffersFromCompileData body is treated as adapted from it
 // Sibling source: momusdigital/fnv_decomp@2b07cb3e src/fallout_shared/tesscript.cpp:1281 and :1599 (file opened while drafting, before this unit was written)
+// TESForm: EXE_RTTI
 #pragma once
 
 #include <cstddef>
