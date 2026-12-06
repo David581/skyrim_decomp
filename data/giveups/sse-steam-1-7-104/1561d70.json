@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x1561d70",
+  "records": [
+    {
+      "category": "eh-frame",
+      "tried": [
+        "a scatter table clear with a counted loop",
+        "a while loop that decrements first",
+        "the inline memory manager instance helper",
+        "the compiler setting sweep (default kept)"
+      ],
+      "still_differs": "the target has a C++ exception handler with zero states, the unwind help store and early register saves; ours has no exception frame, so every offset shifts; the tail store order and an entries reload also differ",
+      "suspected_cause": "the unexplained handler without states shape of cookbook rule 13; the real owner is a hash table, not the renderer",
+      "best_similarity": 35.03,
+      "similarity_basis": "aligned matching bytes of the shared draft, from a fresh compare",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/1561d70.cpp"
+      }
+    }
+  ]
+}

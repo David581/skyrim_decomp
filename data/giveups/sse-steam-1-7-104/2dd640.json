@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x2dd640",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "a range for with raw begin and end",
+        "a range for with an iterator struct and member not equal",
+        "an explicit loop with a precomputed last",
+        "one begin local plus last",
+        "a pre checked do while",
+        "a while loop deleting through a post increment",
+        "a const iterator last",
+        "end evaluated on every pass (no counting, adds reloads)",
+        "the o2-os, fpfast and 19.00 recipes (o2-os best, still the wrong size)"
+      ],
+      "still_differs": "the target walks the array with a plain pointer compare; ours computes a trip count and saves two more registers, 204 against 141 bytes",
+      "suspected_cause": "cookbook rule 20 (a pointer loop turned into a counted loop), still open; the real owner is a small owned pointer array",
+      "best_similarity": 24.82,
+      "similarity_basis": "aligned matching bytes of the shared draft, from a fresh compare",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/2dd640.cpp"
+      }
+    }
+  ]
+}

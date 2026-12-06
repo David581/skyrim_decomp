@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x721110",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "a for loop with a link pointer and a found flag",
+        "a while loop with explicit flag sets",
+        "a previous node form",
+        "a wrapping if instead of the early return",
+        "deleting a local copy for the task release (rule 39, fixed the release)",
+        "the compiler setting sweep (default best; o2-os changes the prologue but not to the target)"
+      ],
+      "still_differs": "the body is identical instruction for instruction; the target saves three registers with pushes and two late into home slots, ours saves two into home slots early and pushes one, 16 bytes longer",
+      "suspected_cause": "the compiler prologue save choice; no source lever found",
+      "best_similarity": 78.72,
+      "similarity_basis": "aligned matching bytes of the shared draft, from a fresh compare",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/721110.cpp"
+      }
+    }
+  ]
+}

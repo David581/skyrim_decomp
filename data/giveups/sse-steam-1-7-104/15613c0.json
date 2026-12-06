@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x15613c0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "the function noexcept",
+        "an inline noexcept helper (two states)",
+        "a noexcept pool lock guard constructor (exception table matches, kept)",
+        "three branch orders",
+        "our own memory context guard",
+        "a node member with delete this",
+        "a pool push helper",
+        "the compiler setting sweep (default best)"
+      ],
+      "still_differs": "same length and the same exception table; only the node pointer and the saved thread local value swap callee saved registers",
+      "suspected_cause": "register colouring (rule 12 family); the function is a pass node free list release",
+      "best_similarity": 67.31,
+      "similarity_basis": "aligned matching bytes of the shared draft, from a fresh compare",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/15613c0.cpp"
+      }
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x720cd0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "plain delete of the member",
+        "a named previous local, with and without an explicit null test",
+        "an early return",
+        "a shared result flag and a bool set in an if",
+        "a ternary on a player local",
+        "a static delete helper",
+        "an extra entry null test",
+        "a local for the middle high data",
+        "an inline player process test helper",
+        "a reference to the slot",
+        "the compiler setting sweep (default best)"
+      ],
+      "still_differs": "same length and the same instructions, but the new entry and the deleted old entry sit in swapped callee saved registers, so the prologue saves differ",
+      "suspected_cause": "register allocation priority; no source spelling moved it",
+      "best_similarity": 68.42,
+      "similarity_basis": "aligned matching bytes of the shared draft, from a fresh compare",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/720cd0.cpp"
+      }
+    }
+  ]
+}

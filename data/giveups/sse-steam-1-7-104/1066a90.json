@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x1066a90",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "a free helper (not inlined)",
+        "a lambda helper (inlined, kept)",
+        "a helper by name",
+        "the smart pointer release through a local copy (fixed a reload)",
+        "a reference count decrement helper",
+        "an array template layer (frame pointer, dropped)",
+        "lambda captures by reference and of this",
+        "the root through a local, a member or a reference",
+        "the lookup result as a named struct, with an extra field or a destructor",
+        "a lambda returning bool",
+        "the count hoisted"
+      ],
+      "still_differs": "only the stack slots of the two lookup return temporaries differ: the target keeps one more 8 byte slot reserved, so both sit 8 bytes higher; exception states and cleanup targets match",
+      "suspected_cause": "an extra local or temporary in the original helper that the optimiser removed",
+      "best_similarity": 96.48,
+      "similarity_basis": "aligned matching bytes of the shared draft, from a fresh compare",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/1066a90.cpp"
+      }
+    }
+  ]
+}

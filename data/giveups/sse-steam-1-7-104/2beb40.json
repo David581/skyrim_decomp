@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x2beb40",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "a free layer helper",
+        "a filter flag with nested ifs",
+        "the collidable computed first, then object and collidable",
+        "a layer member on the world object",
+        "an early return structure",
+        "one combined condition",
+        "a local for the loaded cell data",
+        "a ternary layer expression",
+        "the compiler setting sweep"
+      ],
+      "still_differs": "the target chains the hit body pointer through one register and keeps the layer in the accumulator; ours swaps the two, so one byte compare is a byte longer, 188 against 187",
+      "suspected_cause": "register colouring",
+      "best_similarity": 80.21,
+      "similarity_basis": "aligned matching bytes of the shared draft, from a fresh compare",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/2beb40.cpp"
+      }
+    }
+  ]
+}

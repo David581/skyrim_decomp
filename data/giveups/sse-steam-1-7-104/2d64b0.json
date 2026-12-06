@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x2d64b0",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "the default recipe",
+        "the o2-fpfast recipe (best, kept)",
+        "zero less than fade forms",
+        "a point assignment operator",
+        "a bit test on the inverted flags",
+        "radius tests against 0.0f, with not, against integer 0 and as not unequal",
+        "an early return when there is no fade",
+        "a nested if",
+        "a ternary tail"
+      ],
+      "still_differs": "the target tests the bound radius with an integer compare against zero where ours compares floats; it also keeps this and the result in other registers and duplicates its exits",
+      "suspected_cause": "the original reads the radius through an integer view or a member of another type",
+      "best_similarity": 53.53,
+      "similarity_basis": "aligned matching bytes of the shared draft, from a fresh compare",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/2d64b0.cpp"
+      }
+    }
+  ]
+}

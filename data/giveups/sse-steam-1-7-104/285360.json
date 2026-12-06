@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x285360",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "a helper returning the smart pointer by value",
+        "an out parameter helper with the handle by value",
+        "a move constructor and move assignment into a null local",
+        "a derived class whose constructor does the lookup (matches the exception layout, kept)",
+        "the same as a const local",
+        "a lifetime extended temporary",
+        "moving the derived temporary into a smart pointer",
+        "the compiler setting sweep"
+      ],
+      "still_differs": "the target keeps the linked reference in one callee saved register across both calls and releases it from there; ours reloads it from the stack slot whose address went to the lookup",
+      "suspected_cause": "the original compiler knew the lookup does not keep the slot address; the same wall as 0x6f6e40 and 0x419b30",
+      "best_similarity": 68.28,
+      "similarity_basis": "aligned matching bytes of the shared draft, from a fresh compare",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/285360.cpp"
+      }
+    }
+  ]
+}
