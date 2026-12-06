@@ -22357,6 +22357,7 @@ integrated source (`docs/verification.md`, "Stale acceptances and delta reviews"
 | `skyrim_shared/actors/PlayerCharacter_69f950` | `PlayerCharacter::Function75bd50` (GUESS) | `sse-steam-1-7-104` / `0x75bd50` / 21 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x75bd50.json` | matched | full | - |
 | `skyrim_shared/actors/PlayerCharacter_75bf70` | `PlayerCharacter::Function75bf70` (GUESS) | `sse-steam-1-7-104` / `0x75bf70` / 107 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x75bf70.json` | matched | full | - |
 | `skyrim_shared/actors/PlayerCharacter_75bff0` | `PlayerCharacter::Function75bff0` (GUESS) | `sse-steam-1-7-104` / `0x75bff0` / 160 | `o2-fpfast` | `reports/sse-steam-1-7-104/0x75bff0.json` | matched | full | - |
+| `skyrim_shared/actors/PlayerCharacter_75c0a0` | `PlayerCharacter::Function75c0a0` (GUESS) | `sse-steam-1-7-104` / `0x75c0a0` / 146 | `o2-fpfast` | `reports/sse-steam-1-7-104/0x75c0a0.json` | matched | full | - |
 | `skyrim_shared/actors/PlayerCharacter` | `PlayerCharacter::Slot8` (GUESS) | `sse-steam-1-7-104` / `0x75c2b0` / 3 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x75c2b0.json` | matched | full | open |
 | - | `PlayerCharacter::GetTintMask` (COMMUNITY) | `sse-steam-1-7-104` / `0x75ceb0` / 102 | - | - | mapped | - | - |
 | `skyrim_shared/actors/PlayerCharacter_69f950` | `PlayerCharacter::GetNumTints` (COMMUNITY) | `sse-steam-1-7-104` / `0x75d060` / 58 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x75d060.json` | matched | full | - |
