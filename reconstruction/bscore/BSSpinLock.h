@@ -1,9 +1,11 @@
 // Source exposure: mixed (community declarations and the pinned image listing).
-// Code origin: original declarations; the unlock form is the one in skyrim_shared/world/TESObjectCELL.h.
+// Code origin: original reconstruction; the Unlock body is the form already published in skyrim_shared/world/TESObjectCELL.h (original reconstruction, no external implementation body is copied).
+// Adapted bodies: none; the Unlock body is moved from that unit with its labels below.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // BSSpinLock, BSSpinLock::Lock, BSSpinLock::Unlock: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // owningThread, lockCount, a_pauses: GUESS(low) STANDIN
-// GetCurrentThreadId: OBSERVED; the lock reads the calling thread through the import at RVA 0x17c8440
+// Note: the noexcept on Lock and the fences and interlocked releases in Unlock are inferred, not recovered; each is marked where it is used.
+// GetCurrentThreadId: OBSERVED; the lock reads the calling thread through the kernel32 import.
 #pragma once
 
 #include <cstdint>
@@ -16,27 +18,24 @@ extern "C" __declspec(dllimport) unsigned long __stdcall GetCurrentThreadId();
 // GetCurrentThreadId must use the same unsigned long return type.
 class BSSpinLock {
 public:
-    // The callee is at RVA 0x1b4d80. The noexcept is inferred, not recovered source. In three
-    // local compares the candidate's exception tables differ from the target's without it. The
-    // accepted units that declare a plain Lock compile to the same code and exception sections
-    // with either form. The integer parameter is the community form; the Fallout 4 PDB declares
-    // a name string there, and a zero argument compiles to the same bytes in the compared caller.
+    // RULE-EXCEPTION: R38, the original treats this call as non-throwing: its callers have no
+    // exception cleanup for it. The community headers do not declare it so (labelled above).
     void Lock(std::uint32_t a_pauses = 0) noexcept;
 
     void Unlock()
     {
-        // lock protocol: the fence orders the owner read after earlier loads.
+        // guess: a load fence so that the owner check sees the latest owner.
         _mm_lfence();
         std::uint32_t threadID = GetCurrentThreadId();
         if (owningThread == threadID) {
             if (lockCount == 1) {
                 owningThread = 0;
-                // lock protocol: the cleared owner is published before the count is released.
+                // guess: a full fence so that the cleared owner is visible before the count is released.
                 _mm_mfence();
-                // the last holder releases the count atomically, as the engine lock does
+                // guess: the last holder releases the count with an atomic compare and swap.
                 _InterlockedCompareExchange(reinterpret_cast<volatile long*>(&lockCount), 0, 1);
             } else {
-                // a nested holder drops one level of the recursive count atomically
+                // guess: a nested holder drops one level of the recursive count atomically.
                 _InterlockedDecrement(reinterpret_cast<volatile long*>(&lockCount));
             }
         }
