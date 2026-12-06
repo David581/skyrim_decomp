@@ -13,6 +13,7 @@ float TESObjectREFR::Function866880(TESObjectREFR* a_ref)
             return character->Function6859f0();
         }
     }
+    // NOTE: original checks a_ref only to pick the character path; a null a_ref still reaches the bound and scale reads.
     NiPoint3Stand866880 bound;
     const NiPoint3Stand866880* upper = a_ref->GetBoundMax(bound);
     return a_ref->GetScale() * upper->y;

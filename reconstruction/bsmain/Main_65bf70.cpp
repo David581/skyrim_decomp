@@ -11,5 +11,5 @@ void Main::Function65bf70(float a_delta)
     g_system3211948->Update(a_delta);
     g_systemB->Update(a_delta);
     g_systemC->Update(a_delta);
-    return g_systemD->Update(a_delta);
+    g_systemD->Update(a_delta);
 }
