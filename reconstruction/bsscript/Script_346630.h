@@ -1,7 +1,8 @@
 // Source exposure: mixed (community declarations; permitted sibling game code; the pinned image listing).
-// Code origin: original reconstruction from the pinned image listing; the loop shape follows the sibling body cited below.
+// Code origin: adapted from the cited sibling body (loop); declarations from labelled community headers and the pinned image listing.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Sibling source: momusdigital/fnv_decomp@2b07cb3e src/fallout_shared/tesscript.cpp:390
+// Script::ReleaseVariables: SIBLING(momusdigital/fnv_decomp@2b07cb3e, CC0-1.0); body adapted, name not taken from it
 // Script, variables, ScriptVariable, BSSimpleList, BSSimpleList::next, BSString: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // Script::ReleaseVariables, Script::VariableList, BSSimpleList::HoldsNothing, BSSimpleList::DropHead, BSSimpleList::DropAll, value, purge, purgeData, unk00, unk08, nameText, buffer, length, capacity: GUESS(low)
 // 0x346630 Script::ReleaseVariables

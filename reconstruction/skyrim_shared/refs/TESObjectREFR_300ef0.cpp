@@ -2,7 +2,7 @@
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // 0x300ef0 TESObjectREFR::GetGoldCount300ef0
-// Adapted bodies: none known. The list's empty test follows, same shape, CharmedBaryon/CommonLibSSE-NG@b93280e include/RE/B/BSTList.h:232 (MIT); that body was not opened.
+// Resembles CharmedBaryon/CommonLibSSE-NG@b93280e include/RE/B/BSTList.h:232 (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 #include "TESObjectREFR_300ef0.h"
 
 std::int32_t TESObjectREFR::GetGoldCount300ef0()

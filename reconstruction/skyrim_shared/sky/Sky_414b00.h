@@ -1,8 +1,7 @@
 // Source exposure: mixed (community declarations; pinned-image observations).
 // Code origin: original reconstruction from the pinned-image listing and labelled declarations
-// Adapted bodies: NiColor::operator*= has the same shape as the per-channel colour scaling in momusdigital/fnv_decomp@2b07cb3e src/bsshader/bsshaderlightingproperty.cpp:42 (CC0-1.0) and momusdigital/f3_decomp@f5bac1b5 src/bsshader/bsshaderlightingproperty.cpp:439 (CC0-1.0); written from the listing, those bodies were not opened.
-// Sibling source: momusdigital/fnv_decomp@2b07cb3e src/bsshader/bsshaderlightingproperty.cpp:42 (colour scaled channel by channel).
-// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/bsshader/bsshaderlightingproperty.cpp:439 (colour scaled channel by channel).
+// Sibling source: momusdigital/fnv_decomp@2b07cb3e src/bsshader/bsshaderlightingproperty.cpp:42 resembles NiColor::operator*= (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
+// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/bsshader/bsshaderlightingproperty.cpp:439 resembles NiColor::operator*= (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Sky, SkyObject, Update, Atmosphere, Clouds, NiNode, NiColor, red, green, blue, moonsRoot, atmosphere, clouds, skyColor, mode, TES, TESObjectCELL, interiorCell, GetSingleton: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // Function414b00, Function412df0, Function413a30, Function411ec0, CurrentInteriorCell, InInterior, ClearColorState3331f40, SetClearColor, RestoreClearColor, PauseState21a05e8, paused, g_pauseState21a05e8, g_tes, g_clearColorState3331f40, g_interiorSkyInterval209e798, g_interiorSkyEnabled31e0dad, interiorSkyTimer, kModeFull, kSkyColor8, kHiddenBit, Slot00 through Slot02, gap00, gap08, unk00, unk18, unk78, unk90, gap174, unk1C0: GUESS(low)
@@ -32,7 +31,7 @@ static_assert(0xC == sizeof(NiColor), "a colour is three floats");
 class NiNode
 {
 public:
-    // Bit 0 of the object flags keeps a node from being drawn.
+    // Guess: bit 0 of the object flags marks the node hidden, so it is not drawn.
     static constexpr std::uint32_t kHiddenBit = 1;
 
     std::uint8_t gap00[0xF4];

@@ -1,8 +1,9 @@
 // Source exposure: mixed (community declarations; permitted sibling game code; the pinned image listing).
-// Code origin: original reconstruction from the pinned image listing; the body shape follows the sibling body cited below.
+// Code origin: adapted from the cited sibling bodies; declarations from labelled sources and the pinned image listing.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Sibling source: momusdigital/fnv_decomp@2b07cb3e src/fallout_shared/tesscript.cpp:698
 // Sibling source: momusdigital/fnv_decomp@2b07cb3e src/fallout_shared/tesscript.cpp:213
+// Script::MakeLocals, ScriptLocals::ScriptLocals: SIBLING(momusdigital/fnv_decomp@2b07cb3e, CC0-1.0); bodies adapted, names not taken from it
 // Script: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // ScriptLocals, ScriptLocals::masterScript, ScriptLocals::localList: CRASHLOGGER_PDB(59818@2026.10.24)
 // MemoryManager, AutoMemContext: see the shared headers they come from
