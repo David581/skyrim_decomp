@@ -3,7 +3,8 @@
 // Code origin: original reconstruction from the pinned image listing; layouts follow the labelled declarations
 // NiTransformController, NiSingleInterpController, NiTimeController, NiInterpolator: EXE_RTTI
 // NiRefObject, NiObject, NiPointer, NiTimeController::~NiTimeController, _refCount, DeleteThis: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// Adapted bodies: NiRefObject::DecRefCount and the NiPointer destructor have the shape of CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/N/NiRefObject.cpp:28 (MIT); that file was not opened.
+// Adapted bodies: none
+// NiRefObject::DecRefCount and the NiPointer destructor resemble CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/N/NiRefObject.cpp:28 (MIT) (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 // NiTransformController::dtor_deleting: CRASHLOGGER_PDB(59818@2026.10.24)
 // heldInterpolator, timeControllerBytes, held: GUESS(low)
 // Sibling source: momusdigital/fnv_decomp@2b07cb3e include/NiRefObject_inline.h:32 resembles NiPointer::~NiPointer, NiRefObject::DecRefCount (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
@@ -29,8 +30,8 @@ public:
         }
     }
 
-    volatile long _refCount;  // interlocked reference count
-    std::uint32_t padding0C;
+    long _refCount;  // interlocked reference count
+    std::uint32_t unk0C;
 };
 
 class NiObject : public NiRefObject

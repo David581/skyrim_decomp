@@ -5,7 +5,8 @@
 // NiPoint3, NiPoint3::x, NiPoint3::y, NiPoint3::z, NiParticleInfo, NiParticleInfo::velocity, NiPSysData::particleInfo: CRASHLOGGER_PDB(59818@2026.10.24)
 // BSParentVelocityModifier::ApplyParentVelocity, parentVelocity, positionScale, NiPoint3::operator-=, NiPoint3::operator*, unk*: GUESS(low)
 // NiParticleInfo size: CRASHLOGGER_PDB(59818@2026.10.24); 0x20 bytes, as in the generated layout
-// Adapted bodies: none. NiPoint3::operator-= and NiPoint3::operator* resemble CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/N/NiPoint3.cpp:66 and :43 (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it); the MIT line is kept for that citation only, no community declaration is used.
+// Adapted bodies: none; the MIT line is kept for the citation below only, no community declaration is used.
+// NiPoint3::operator-= and NiPoint3::operator* resemble CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/N/NiPoint3.cpp:66 and :43 (MIT) (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 // Sibling source: momusdigital/fnv_decomp@2b07cb3e src/gamebryo2.2/corelibs/nicollision/nihalfspacebv.cpp:176 resembles NiPoint3::operator-= and NiPoint3::operator* (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 // Sibling source: momusdigital/fnv_decomp@2b07cb3e src/bsshader/bsshaderlightingproperty.cpp:48 resembles NiPoint3::operator-= and NiPoint3::operator* (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 // Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_005c0000_o2.cpp:25372 resembles NiPoint3::operator-= and NiPoint3::operator* (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)

@@ -4,7 +4,8 @@
 // hkConstraintCinfo, hkSerializableCinfo, NiStream, NiBinaryStream, NiObject, hkpEntity: EXE_RTTI
 // NiStream::SaveLinkID, NiStream::oStr: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // hkConstraintCinfo::SaveBinary, hkConstraintCinfo::Unk01, Unk02, SaveConstraintData, entityA, entityB, savedValue, hkpEntity::owner, NiBinaryStream::position, NiBinaryStream::writer, WriteToStream, unk*: GUESS(low)
-// Adapted bodies: none known. WriteToStream follows, same shape, the size and count write in CharmedBaryon/CommonLibSSE-NG@b93280e include/RE/N/NiBinaryStream.h:86 to 89 (MIT); some inline body lines of that header were seen during a declaration search and were not used.
+// Adapted bodies: none
+// WriteToStream resembles the size and count write in CharmedBaryon/CommonLibSSE-NG@b93280e include/RE/N/NiBinaryStream.h:86 to 89 (MIT) (found by the author's similarity scan after drafting; some inline body lines of that header were seen during a declaration search and were not used; nothing was adapted from them)
 #pragma once
 
 #include <cstdint>

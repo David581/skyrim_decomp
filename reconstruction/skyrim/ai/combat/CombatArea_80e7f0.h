@@ -56,7 +56,7 @@ public:
     virtual void DeleteThis();
 
     // 08
-    volatile long refCount;
+    long refCount;
     std::uint32_t unk0C;
 };
 

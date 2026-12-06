@@ -5,7 +5,8 @@
 // NiFloatController::~NiFloatController: CRASHLOGGER_PDB(59818@2026.10.24)
 // NiRefObject, DeleteThis, DecRefCount, _refCount, NiPointer, _ptr: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // unk0C, unk10, unk48, floatData, replacement: GUESS(low)
-// Adapted bodies: NiRefObject::DecRefCount follows CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/N/NiRefObject.cpp:28 (DecRefCount), MIT, by shape (decrement, then DeleteThis at zero); that file was not opened. The NiPointer assignment and destructor follow the merged units gamebryo/nianimation/NiFloatController_f98230.h and gamebryo/niparticle/BSPSysScaleModifier_1003860.h and resemble the usual smart-pointer release in CommonLibSSE-NG include/RE/N/NiSmartPointer.h (not opened).
+// Adapted bodies: none; the NiPointer assignment and destructor follow the merged units gamebryo/nianimation/NiFloatController_f98230.h and gamebryo/niparticle/BSPSysScaleModifier_1003860.h.
+// NiRefObject::DecRefCount and the NiPointer release resemble CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/N/NiRefObject.cpp:28 and include/RE/N/NiSmartPointer.h (MIT) (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 // Sibling source: momusdigital/fnv_decomp@2b07cb3e src/bsmenu/debugtext_ob1_variant.cpp:1535 resembles NiPointer::~NiPointer (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 // Sibling source: momusdigital/f3_decomp@f5bac1b5 src/bssystem/archive.cpp:2513 resembles NiPointer::~NiPointer (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 #pragma once
@@ -22,13 +23,13 @@ public:
     void DecRefCount()
     {
         // the count is shared between threads, so it drops atomically
-        const std::uint32_t count = _InterlockedDecrement(reinterpret_cast<volatile long*>(&_refCount));
+        const std::uint32_t count = _InterlockedDecrement(reinterpret_cast<long*>(&_refCount));
         if (count == 0) {
             DeleteThis();
         }
     }
 
-    volatile std::uint32_t _refCount;
+    std::uint32_t _refCount;
     std::uint32_t          unk0C;
 };
 

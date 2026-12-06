@@ -5,7 +5,7 @@
 // NiNode::LoadBinary, NiStream, NiStream::iStr, NiBinaryStream: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // BSMasterParticleSystem::LoadBinary, BSMasterParticleSystem::maxEmitterObj: CRASHLOGGER_PDB(59818@2026.10.24)
 // maxParticlesPerFrame, destroyWhenNotInUse: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// absoluteCurrentPos, readFn, vslot_NN, unknown00, nodeBytes, unknown128, padding167, FinishNodeLoadee51a0: GUESS(low)
+// absoluteCurrentPos, readFn, vslot_NN, unknown00, nodeBytes, unknown128, unk167, FinishNodeLoadee51a0: GUESS(low)
 #pragma once
 
 #include <cstddef>
@@ -19,7 +19,7 @@ public:
     virtual ~NiBinaryStream();
 
     std::uint32_t absoluteCurrentPos;
-    std::uint32_t padding0C;
+    std::uint32_t unk0C;
     Reader* readFn;
 };
 
@@ -75,7 +75,7 @@ private:
     std::uint16_t maxEmitterObj;
     std::uint16_t maxParticlesPerFrame;
     bool destroyWhenNotInUse;
-    std::uint8_t padding167;
+    std::uint8_t unk167;
 };
 static_assert(0x168 == sizeof(BSMasterParticleSystem), "particle system master object size");
 

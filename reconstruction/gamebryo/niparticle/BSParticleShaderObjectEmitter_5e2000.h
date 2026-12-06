@@ -4,8 +4,9 @@
 // BSParticleShaderObjectEmitter, BSParticleShaderEmitter, NiRefObject: EXE_RTTI
 // NiRefObject, NiPointer, _refCount, DeleteThis: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // BSParticleShaderObjectEmitter::dtor_deleting: CRASHLOGGER_PDB(59818@2026.10.24)
-// held, emitterBytes, heldObject, ObjectHolder, padding0C, BSParticleShaderObjectEmitter::BSParticleShaderObjectEmitter: GUESS(low)
-// Adapted bodies: the inlined object release has the shape of CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/N/NiRefObject.cpp:28 (DecRefCount: decrement, then DeleteThis at zero); that file was not opened for this unit.
+// held, emitterBytes, heldObject, ObjectHolder, unk0C, BSParticleShaderObjectEmitter::BSParticleShaderObjectEmitter: GUESS(low)
+// Adapted bodies: none
+// The inlined object release resembles NiRefObject::DecRefCount in CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/N/NiRefObject.cpp:28 (MIT) (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 // Sibling source: momusdigital/fnv_decomp@2b07cb3e include/NiRefObject_inline.h:32 resembles NiPointer::~NiPointer, NiRefObject::DecRefCount (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 // Sibling source: momusdigital/f3_decomp@f5bac1b5 src/bssystem/archive.cpp:7827 resembles NiPointer::~NiPointer, NiRefObject::DecRefCount (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 // Sibling source: momusdigital/fnv_decomp@2b07cb3e src/bsmenu/debugtext_ob1_variant.cpp:1535 resembles NiPointer::~NiPointer, NiRefObject::DecRefCount (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
@@ -30,8 +31,8 @@ public:
         }
     }
 
-    volatile long _refCount;  // 08
-    std::uint32_t padding0C;
+    long _refCount;  // 08
+    std::uint32_t unk0C;
 };
 
 template <class T>
@@ -64,7 +65,7 @@ public:
     BSParticleShaderObjectEmitter();
 
     NiPointer<NiRefObject> heldObject;  // ED0
-    std::uint64_t          padding0ED8;
+    std::uint64_t          unk0ED8;
 };
 static_assert(offsetof(BSParticleShaderObjectEmitter, heldObject) == 0xED0, "heldObject offset");
 static_assert(sizeof(BSParticleShaderObjectEmitter) == 0xEE0, "BSParticleShaderObjectEmitter size");

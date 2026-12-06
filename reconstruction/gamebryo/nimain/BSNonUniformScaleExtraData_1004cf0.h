@@ -5,7 +5,7 @@
 // BSNonUniformScaleExtraData::IsEqual, NiExtraData::IsEqual: CRASHLOGGER_PDB(59818@2026.10.24)
 // NiRTTI, NiRTTI::name, NiRTTI::baseRTTI, NiRefObject::DeleteThis, NiObject::GetRTTI, NiPoint3, x, y, z: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // Scale: SYMBOLS(fo4-pdb)
-// NiExtraData::unk08, NiExtraData::unk10, BSNonUniformScaleExtraData::pad24, NiPoint3::operator==, BSNonUniformScaleExtraData::ExactCast, g_rttiBSNonUniformScaleExtraData332ff38: GUESS(low)
+// NiExtraData::unk08, NiExtraData::unk10, BSNonUniformScaleExtraData::unk24, NiPoint3::operator==, BSNonUniformScaleExtraData::ExactCast, g_rttiBSNonUniformScaleExtraData332ff38: GUESS(low)
 #pragma once
 
 #include <cstdint>
@@ -83,6 +83,6 @@ public:
     // 18
     NiPoint3 Scale;
     // 24
-    std::uint32_t pad24;
+    std::uint32_t unk24;
 };
 static_assert(0x28 == sizeof(BSNonUniformScaleExtraData), "extra data plus a scale triple");

@@ -2,7 +2,7 @@
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: CC0-1.0
 // BSImagespaceShaderISParallaxMaskBlurVCS: EXE_RTTI
-// BSImagespaceShaderISParallaxMaskBlurVCS::GetShaderMacros, ShaderMacro, Set, symbol, value, kGridSizeYMacroName, kGridSizeY900Value, kTapCountMacroName, kTapCount11Value, kBlurScaleMacroName, kBlurScale8Value, kBlurSigmaMacroName, kBlurSigma18Value, kOutputChannelCountMacroName, kSingleChannelValue: GUESS(low)
+// BSImagespaceShaderISParallaxMaskBlurVCS::GetShaderMacros, ShaderMacro, Set, symbol, value, kGridHeightName1b38e98, kGridHeightValue1b39268, kTapsName1b32de0, kTapsValue1b33310, kBlurScaleName1b38ce0, kBlurScaleValue18e2954, kSigmaName1b38cec, kSigmaValue1b3926c, kChannelCountName1b38d10, kOneValue19b3e74: GUESS(low)
 #pragma once
 
 #include <cstddef>
@@ -21,16 +21,16 @@ struct ShaderMacro
 };
 static_assert(0x10 == sizeof(ShaderMacro), "two text pointers per macro");
 
-extern const char kGridSizeYMacroName[];
-extern const char kGridSizeY900Value[];
-extern const char kTapCountMacroName[];
-extern const char kTapCount11Value[];
-extern const char kBlurScaleMacroName[];
-extern const char kBlurScale8Value[];
-extern const char kBlurSigmaMacroName[];
-extern const char kBlurSigma18Value[];
-extern const char kOutputChannelCountMacroName[];
-extern const char kSingleChannelValue[];
+extern const char kGridHeightName1b38e98[];
+extern const char kGridHeightValue1b39268[];
+extern const char kTapsName1b32de0[];
+extern const char kTapsValue1b33310[];
+extern const char kBlurScaleName1b38ce0[];
+extern const char kBlurScaleValue18e2954[];
+extern const char kSigmaName1b38cec[];
+extern const char kSigmaValue1b3926c[];
+extern const char kChannelCountName1b38d10[];
+extern const char kOneValue19b3e74[];
 
 class BSImagespaceShaderISParallaxMaskBlurVCS
 {

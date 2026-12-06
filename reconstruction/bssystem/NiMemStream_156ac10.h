@@ -19,7 +19,7 @@ public:
 
 protected:
     std::uint32_t _absoluteCurrentPos;
-    std::uint32_t _pad0C;
+    std::uint32_t unk0C;
     Reader* _readFn;
     Writer* _writeFn;
 };

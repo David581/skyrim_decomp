@@ -6,7 +6,8 @@
 // BSSpinLock, Lock, Unlock, _owningThread, _lockCount: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // AnimationFileManagerSingleton::Functionbe7920, AnimationFileManagerSingleton::Functionbe8c20, BSAutoLock, held, request, gap00, unk14: GUESS(low)
 // GetCurrentThreadId: OBSERVED; kernel32 import called by the target
-// Adapted bodies: none copied. BSSpinLock::Unlock resembles, same shape, CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/B/BSAtomic.cpp:54 (BSSpinLock::Unlock) (MIT), which was not opened; it was written from the pinned image listing. The nullable guard follows the batch unit reconstruction/bsscript/SkyrimVM_9daee0.h.
+// Adapted bodies: none; the nullable guard follows the batch unit reconstruction/bsscript/SkyrimVM_9daee0.h.
+// BSSpinLock::Unlock resembles CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/B/BSAtomic.cpp:54 (MIT) (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 #pragma once
 
 #include <cstddef>

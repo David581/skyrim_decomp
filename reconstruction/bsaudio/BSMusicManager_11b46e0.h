@@ -2,8 +2,8 @@
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // BSMusicManager, BSTEventSink, BSMusicEvent, BSTSingletonSDM, BSTSingletonSDMBase, BSTSDMTraits, BSTSingletonSDMOpStaticBuffer: EXE_RTTI
-// BSIMusicType, BSMusicManager::musicQueue, BSMusicManager::current, BSMusicManager::unk30, BSMusicManager::pad34, BSMusicManager::ProcessEvent, BSEventNotifyControl, BSTEventSource: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// MusicTypeArray, MusicTypeArray::Release, MusicTypeArray::Clear, ArrayStorage, ArrayCount, entries, room, count, padding, liveInstance: GUESS(low)
+// BSIMusicType, BSMusicManager::musicQueue, BSMusicManager::current, BSMusicManager::unk30, BSMusicManager::ProcessEvent, BSEventNotifyControl, BSTEventSource: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// MusicTypeArray, MusicTypeArray::Release, MusicTypeArray::Clear, ArrayStorage, ArrayCount, entries, room, count, unk0C, unk04, liveInstance, unk34: GUESS(low)
 #pragma once
 
 #include <cstddef>
@@ -62,7 +62,7 @@ struct ArrayStorage
 
     BSIMusicType** entries;
     std::uint32_t room;
-    std::uint32_t padding;
+    std::uint32_t unk0C;
 };
 
 struct ArrayCount
@@ -70,7 +70,7 @@ struct ArrayCount
     ~ArrayCount();  // callee at 0xce0ca0
 
     std::uint32_t count;
-    std::uint32_t padding;
+    std::uint32_t unk04;
 };
 
 struct MusicTypeArray : ArrayStorage, ArrayCount
@@ -100,7 +100,7 @@ public:
     // 30
     std::uint32_t unk30;
     // 34
-    std::uint32_t pad34;
+    std::uint32_t unk34;
 };
 static_assert(0x38 == sizeof(BSMusicManager), "manager footprint");
 static_assert(0x10 == offsetof(BSMusicManager, musicQueue), "queue offset");

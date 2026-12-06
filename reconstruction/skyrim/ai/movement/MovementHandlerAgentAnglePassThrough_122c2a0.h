@@ -67,7 +67,7 @@ float StepAngle120e1e0(float current, float limit, float timeStep);
 struct BSIntrusiveRefCounted
 {
     // 00
-    volatile std::uint32_t _refCount;
+    std::uint32_t _refCount;
 };
 
 class IPipelineStageInterface

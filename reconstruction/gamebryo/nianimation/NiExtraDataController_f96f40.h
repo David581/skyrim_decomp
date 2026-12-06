@@ -4,7 +4,8 @@
 // NiExtraDataController, NiSingleInterpController, NiInterpController, NiTimeController, NiObject, NiRefObject, NiInterpolator, NiExtraData: EXE_RTTI
 // DeleteThis, DecRefCount, _refCount, NiPointer, _ptr, BSFixedString: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // interp, extraDataName, extraData, unk0C, unk10: GUESS(low)
-// Adapted bodies: none. NiRefObject::DecRefCount resembles CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/N/NiRefObject.cpp:28 (DecRefCount), MIT; that file was not opened for this unit, but the body has the same shape (decrement, then DeleteThis at zero). The NiPointer destructor (release when set) resembles the community smart pointer; its body was not opened.
+// Adapted bodies: none
+// NiRefObject::DecRefCount and the NiPointer destructor resemble CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/N/NiRefObject.cpp:28 and include/RE/N/NiSmartPointer.h (MIT) (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 // Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_004c0000_o2.cpp:18771 resembles NiPointer::~NiPointer (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 #pragma once
 
@@ -20,14 +21,14 @@ public:
     void DecRefCount()
     {
         // other threads hold references too
-        const std::int32_t remaining = _InterlockedDecrement(reinterpret_cast<volatile long*>(&_refCount));
+        const std::int32_t remaining = _InterlockedDecrement(reinterpret_cast<long*>(&_refCount));
         if (remaining == 0) {
             DeleteThis();
         }
     }
 
     // 08
-    volatile std::uint32_t _refCount;
+    std::uint32_t _refCount;
     // 0C
     std::uint32_t unk0C;
 };

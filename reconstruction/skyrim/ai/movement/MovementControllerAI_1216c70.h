@@ -4,7 +4,7 @@
 // MovementControllerAI, IMovementControllerRegisterInterface, BSIntrusiveRefCounted: EXE_RTTI; the interface at 0 and the reference count base at 8
 // MovementControllerAI::dtor_deleting, MovementControllerAI::arbiters, MovementControllerAI::agents, _refCount: CRASHLOGGER_PDB(59818@2026.10.24)
 // MovementControllerAI size: CRASHLOGGER_PDB(59818@2026.10.24); 0x120 bytes, as in the generated layout
-// MovementArbiterArray, MovementAgentArray, MovementControllerState48, MovementControllerAI::Shutdown1215690, MovementControllerAI::state48, storage, pad0C: GUESS(low)
+// MovementArbiterArray, MovementAgentArray, MovementControllerState48, MovementControllerAI::Shutdown1215690, MovementControllerAI::state48, storage, unk0C: GUESS(low)
 // Adapted bodies: none
 #pragma once
 
@@ -61,7 +61,7 @@ public:
     // Releases what the controller still holds before its members go away.
     void Shutdown1215690();
 
-    std::uint32_t             pad0C;
+    std::uint32_t             unk0C;
     // 10
     MovementArbiterArray      arbiters;
     // 30

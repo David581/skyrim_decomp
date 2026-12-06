@@ -4,7 +4,8 @@
 // WeaponAnimationGraphManagerHolder, IAnimationGraphManagerHolder, BSAnimationGraphManager, BSIntrusiveRefCounted: EXE_RTTI
 // IAnimationGraphManagerHolder::NotifyAnimationGraph, IAnimationGraphManagerHolder::GetAnimationGraphManagerImpl, BSTSmartPointer, _ptr, BSFixedString: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // WeaponAnimationGraphManagerHolder::AdoptGraphStateFrom, BSAnimationGraphManager::ShareGraphStateWith, BSAnimationGraphManager::useCount, BSTSmartPointer::DropReference, WeaponAnimationGraphManagerHolder::unk08: GUESS(low)
-// Adapted bodies: none known. The BSTSmartPointer destructor and release follow, same shape, CharmedBaryon/CommonLibSSE-NG@b93280e include/RE/B/BSTSmartPointer.h:108 (MIT); that body was not opened.
+// Adapted bodies: none
+// The BSTSmartPointer destructor and release resemble CharmedBaryon/CommonLibSSE-NG@b93280e include/RE/B/BSTSmartPointer.h:108 (MIT) (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 #pragma once
 
 #include <intrin.h>
@@ -23,7 +24,7 @@ public:
     void ShareGraphStateWith(BSTSmartPointer<BSAnimationGraphManager>& target, bool includeDependents);
 
     // 08
-    volatile long useCount;
+    long useCount;
 };
 
 template <class T>

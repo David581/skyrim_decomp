@@ -3,10 +3,12 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // BSDistantTreeShaderProperty, BSShaderProperty: EXE_RTTI
 // NiRefObject, ~NiRefObject, DeleteThis, IncRefCount, DecRefCount, _refCount, NiPointer, _ptr, NiCloningProcess: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// BSDistantTreeShaderProperty::CopyFrom, BSShaderProperty::CopyFrom, NiRefObject::pad0C, BSShaderProperty::pad10, BSDistantTreeShaderProperty::pad90, BSDistantTreeShaderProperty::sharedData: GUESS(low); the destination is the receiver here, so this is not a CopyMembers override
-// Adapted bodies: none. NiRefObject::DecRefCount resembles CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/N/NiRefObject.cpp:28 (DecRefCount), MIT; that file was not opened for this unit, but the body has the same shape (decrement, then DeleteThis at zero). NiRefObject::IncRefCount uses the same interlocked-counter spelling as the merged unit for the particle scale modifier copy.
+// BSDistantTreeShaderProperty::CopyFrom, BSShaderProperty::CopyFrom, NiRefObject::unk0C, BSShaderProperty::unk10, BSDistantTreeShaderProperty::pad90, BSDistantTreeShaderProperty::sharedData: GUESS(low); the destination is the receiver here, so this is not a CopyMembers override
+// Adapted bodies: none; NiRefObject::IncRefCount uses the same interlocked-counter spelling as the merged unit for the particle scale modifier copy.
+// NiRefObject::DecRefCount resembles CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/N/NiRefObject.cpp:28 (MIT) (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 // Sibling source: momusdigital/f3_decomp@f5bac1b5 src/bsshader/distantlodshader_decls.h:21 resembles NiRefObject::IncRefCount (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 // Sibling source: momusdigital/fnv_decomp@2b07cb3e src/bsshader/boltshader.cpp:27 resembles NiRefObject::IncRefCount (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
+// Sibling source: momusdigital/fnv_decomp@2b07cb3e src/bsmenu/debugtext_ob1_variant.cpp:1530 resembles NiRefObject::DecRefCount (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 #pragma once
 
 #include <cstddef>
@@ -23,18 +25,18 @@ public:
 
     void IncRefCount()
     {
-        _InterlockedIncrement(reinterpret_cast<volatile long*>(&_refCount));  // the reference count is an interlocked counter
+        _InterlockedIncrement(reinterpret_cast<long*>(&_refCount));  // the reference count is an interlocked counter
     }
 
     void DecRefCount()
     {
-        if (_InterlockedDecrement(reinterpret_cast<volatile long*>(&_refCount)) == 0) {  // the reference count is an interlocked counter
+        if (_InterlockedDecrement(reinterpret_cast<long*>(&_refCount)) == 0) {  // the reference count is an interlocked counter
             DeleteThis();
         }
     }
 
-    volatile std::uint32_t _refCount;  // 08
-    std::uint32_t          pad0C;      // 0C
+    std::uint32_t _refCount;  // 08
+    std::uint32_t          unk0C;      // 0C
 };
 
 template <class T>
@@ -65,7 +67,7 @@ class BSShaderProperty : public NiRefObject
 public:
     void CopyFrom(const BSShaderProperty& a_source);
 
-    std::uint8_t pad10[0x80];  // 10
+    std::uint8_t unk10[0x80];  // 10
 };
 
 class BSDistantTreeShaderProperty : public BSShaderProperty

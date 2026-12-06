@@ -7,7 +7,8 @@
 // NiRefObject::DeleteThis, NiPointer, BSFixedString: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // g_refObjectCount331c620, refCount, unk0C, unk10, spriteName, spriteObject, Release: GUESS(low)
 // BSFixedString::~BSFixedString: GUESS(medium); the string release at 0xeb1100, bound by position as in reconstruction/bsinput/ButtonEvent_7b1690.h
-// Adapted bodies: none copied. NiPointer's destructor and NiRefObject::Release resemble, same shape (decrement, then DeleteThis at zero), CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/N/NiRefObject.cpp:28 (DecRefCount) (MIT), which was not opened; they were written from the pinned image listing.
+// Adapted bodies: none
+// NiPointer's destructor and NiRefObject::Release resemble CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/N/NiRefObject.cpp:28 (MIT) (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 // Sibling source: momusdigital/f3_decomp@f5bac1b5 src/gamebryo2.2/corelibs/nimain/nipersistentsrctexturerendererdata.cpp:894 resembles NiRefObject::Release and NiPointer's destructor (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 // Sibling source: momusdigital/fnv_decomp@2b07cb3e src/bsmenu/debugtext_ob1_variant.cpp:1535 resembles NiRefObject::Release and NiPointer's destructor (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 // Sibling source: momusdigital/f3_decomp@f5bac1b5 src/bsshader/bsshaderpplightingproperty.cpp:2278 resembles NiRefObject::Release and NiPointer's destructor (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
@@ -18,7 +19,7 @@
 #include <intrin.h>
 
 // Number of live reference-counted objects.
-extern volatile long g_refObjectCount331c620;
+extern long g_refObjectCount331c620;
 
 class NiRefObject
 {
@@ -39,7 +40,7 @@ public:
         }
     }
 
-    volatile long refCount;
+    long refCount;
     std::uint32_t unk0C;
 };
 static_assert(sizeof(NiRefObject) == 0x10, "a reference-counted base is sixteen bytes");

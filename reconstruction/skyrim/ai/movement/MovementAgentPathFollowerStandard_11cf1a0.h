@@ -5,7 +5,8 @@
 // MovementAgent size: CRASHLOGGER_PDB(59818@2026.10.24); 0x18 bytes, as in the generated layout
 // BSReadWriteLock, BSReadWriteLock::LockForRead, BSReadWriteLock::UnlockForRead, BSReadLockGuard: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // CheckPath11cf1a0, QueryPath11d23e0, guardedLock, uses, spare0C, unk10, readers, writer, unk48, pathLock, unk118, unk120: GUESS(low)
-// Adapted bodies: none copied. The read lock guard follows, same shape, CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/B/BSAtomic.cpp:114 and :120 (BSReadLockGuard constructor and destructor, MIT), which was not opened; it was written from the pinned image listing.
+// Adapted bodies: none
+// The read lock guard (BSReadLockGuard constructor and destructor) resembles CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/B/BSAtomic.cpp:114 and :120 (MIT) (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 #pragma once
 
 #include <cstdint>

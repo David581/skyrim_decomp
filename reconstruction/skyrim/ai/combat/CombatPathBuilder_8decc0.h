@@ -5,7 +5,8 @@
 // CombatPathBuilder::~CombatPathBuilder, IPathBuilder::~IPathBuilder: CRASHLOGGER_PDB(59818@2026.10.24)
 // BSTSmartPointer, BSIntrusiveRefCounted: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // sharedCount, pointee, released, PathListener8decc0, PathRequest8decc0, PathSearch8decc0, listener, request, search, unk0C, unk04, unk00: GUESS(low)
-// Adapted bodies: BSTSmartPointer's destructor resembles CharmedBaryon/CommonLibSSE-NG@b93280e include/RE/B/BSTSmartPointer.h (the intrusive release: decrement, then delete at zero), MIT; that body was not opened for this unit.
+// Adapted bodies: none
+// BSTSmartPointer's destructor resembles the intrusive release in CharmedBaryon/CommonLibSSE-NG@b93280e include/RE/B/BSTSmartPointer.h (MIT) (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 #pragma once
 
 #include <cstdint>
@@ -13,7 +14,7 @@
 
 struct BSIntrusiveRefCounted
 {
-    volatile long sharedCount;
+    long sharedCount;
 };
 
 template <class T>

@@ -62,8 +62,8 @@ public:
     void SaveBinary(NiStream& a_stream);
 
     std::uint16_t lookAtFlags;  // 48
-    std::uint16_t pad4A;
-    std::uint32_t pad4C;
+    std::uint16_t unk4A;
+    std::uint32_t unk4C;
     NiObject*     lookAt;       // 50
 };
 static_assert(offsetof(NiLookAtController, lookAtFlags) == 0x48, "flags offset");

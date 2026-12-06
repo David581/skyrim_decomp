@@ -4,7 +4,7 @@
 // NiPSysModifier: EXE_RTTI
 // NiRefObject, NiObject, BSFixedString, ORDER, NiPSysModifier::name, order, target, active, _refCount, _data: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // NiPSysModifier::NiPSysModifier: CRASHLOGGER_PDB(59818@2026.10.24)
-// ORDER holds only the values this unit names; padding0C, NiParticleSystem: GUESS(low)
+// ORDER holds only the values this unit names; unk0C, NiParticleSystem: GUESS(low)
 #pragma once
 
 #include <cstddef>
@@ -19,7 +19,7 @@ public:
     virtual void DeleteThis();  // 01
 
     std::uint32_t _refCount;  // 08
-    std::uint32_t padding0C;
+    std::uint32_t unk0C;
 };
 
 class NiObject : public NiRefObject
@@ -52,7 +52,7 @@ public:
 
     BSFixedString     name;    // 10
     ORDER             order;   // 18
-    std::uint32_t     padding1C;
+    std::uint32_t     unk1C;
     NiParticleSystem* target;  // 20
     bool              active;  // 28
 };

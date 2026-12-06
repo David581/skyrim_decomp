@@ -14,6 +14,6 @@ bool GameSettingCollection::LoadFromFile(TESFile* file, const char* name)
     if (settings.Lookup(name, setting) && setting) {
         loaded = ReadSetting(setting);
     }
-    FinishRead();
+    CloseHandle();
     return loaded;
 }

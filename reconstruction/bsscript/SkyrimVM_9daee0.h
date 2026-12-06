@@ -4,9 +4,10 @@
 // SkyrimVM: EXE_RTTI
 // SkyrimVM::frozenLock, SkyrimVM::isFrozen: CRASHLOGGER_PDB(59818@2026.10.24)
 // BSSpinLock, Lock, Unlock, _owningThread, _lockCount: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// SkyrimVM::SetFrozen, BSAutoLock, held, unk000, pad691: GUESS(low)
+// SkyrimVM::SetFrozen, BSAutoLock, held, unk000, unk691: GUESS(low)
 // GetCurrentThreadId: OBSERVED; kernel32 import called by the target
-// Adapted bodies: none copied. BSSpinLock::Unlock resembles, same shape, CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/B/BSAtomic.cpp:54 (BSSpinLock::Unlock) (MIT), which was not opened; it was written from the pinned image listing. The nullable guard follows the merged unit reconstruction/bscore/BSSmallBlockAllocator_cea540.h.
+// Adapted bodies: none; the nullable guard follows the merged unit reconstruction/bscore/BSSmallBlockAllocator_cea540.h.
+// BSSpinLock::Unlock resembles CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/B/BSAtomic.cpp:54 (MIT) (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 #pragma once
 
 #include <cstddef>
@@ -67,7 +68,7 @@ public:
     BSSpinLock   frozenLock;
     // 690
     bool         isFrozen;
-    std::uint8_t pad691[0x3];
+    std::uint8_t unk691[0x3];
 };
 static_assert(offsetof(SkyrimVM, frozenLock) == 0x688, "the frozen flag's lock sits at 0x688");
 static_assert(offsetof(SkyrimVM, isFrozen) == 0x690, "the frozen flag follows its lock");

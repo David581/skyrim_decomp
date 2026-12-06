@@ -4,8 +4,9 @@
 // BSBloodSplatterShaderProperty, BSShaderProperty, NiSourceTexture, NiRefObject: EXE_RTTI
 // NiRefObject, NiPointer, BSBloodSplatterShaderProperty::bloodTextures, textureClampMode, alphaSource, _refCount, DeleteThis: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // BSBloodSplatterShaderProperty::ctor: CRASHLOGGER_PDB(59818@2026.10.24)
-// held, shaderPropertyBytes, padding0C, kTextureCount, BSBloodSplatterShaderProperty::BSBloodSplatterShaderProperty: GUESS(low)
-// Adapted bodies: the texture pointer release has the shape of CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/N/NiRefObject.cpp:28 (DecRefCount: decrement, then DeleteThis at zero); that file was not opened for this unit.
+// held, shaderPropertyBytes, unk0C, kTextureCount, BSBloodSplatterShaderProperty::BSBloodSplatterShaderProperty: GUESS(low)
+// Adapted bodies: none
+// The texture pointer release resembles NiRefObject::DecRefCount in CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/N/NiRefObject.cpp:28 (MIT) (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 // Sibling source: momusdigital/fnv_decomp@2b07cb3e include/NiRefObject_inline.h:32 resembles NiPointer::~NiPointer, NiRefObject::DecRefCount (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 // Sibling source: momusdigital/f3_decomp@f5bac1b5 src/bssystem/archive.cpp:7827 resembles NiPointer::~NiPointer, NiRefObject::DecRefCount (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 // Sibling source: momusdigital/fnv_decomp@2b07cb3e src/bsmenu/debugtext_ob1_variant.cpp:1535 resembles NiPointer::~NiPointer, NiRefObject::DecRefCount (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
@@ -30,8 +31,8 @@ public:
         }
     }
 
-    volatile long _refCount;  // 08
-    std::uint32_t padding0C;
+    long _refCount;  // 08
+    std::uint32_t unk0C;
 };
 
 class NiSourceTexture : public NiRefObject
@@ -72,7 +73,7 @@ public:
 
     NiPointer<NiSourceTexture> bloodTextures[kTextureCount];  // 88
     std::int32_t               textureClampMode;              // A0
-    std::uint32_t              padding0A4;
+    std::uint32_t              unk0A4;
     float*                     alphaSource;                   // A8
 };
 static_assert(offsetof(BSBloodSplatterShaderProperty, textureClampMode) == 0xA0, "textureClampMode offset");

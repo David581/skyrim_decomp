@@ -4,8 +4,9 @@
 // BSParticleSystemManager, NiNode, NiAVObject, NiRefObject, NiTObjectArray: EXE_RTTI
 // NiNode size: CRASHLOGGER_PDB(59818@2026.10.24); 0x128 bytes, as in the generated layout
 // NiRefObject::DeleteThis, NiRefObject::_refCount, NiNode::DetachChild1, NiNode::children, NiTArray::_data, NiTArray::_capacity, NiTArray::_freeIdx, NiTArray::_size, NiTArray::_growthSize, NiPointer, BSReadWriteLock, BSReadWriteLock::LockForRead, BSReadWriteLock::UnlockForRead, BSReadLockGuard, BSReadLockGuard::_lock: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// BSParticleSystemManager::DetachChildInSlot, NiNode::LockedChildAt, NiPointer::Drop, NiPointer::held, NiAVObject::unk010, NiRefObject::pad0C, Slot02 to Slot36, g_sceneGraphLock332e310: GUESS(low); padding slots stand for virtual functions this unit does not call
-// Adapted bodies: none known. The read lock guard follows, same shape, CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/B/BSAtomic.cpp:116 and :121 (MIT), and the NiPointer release follows, same shape, include/RE/N/NiSmartPointer.h:75 (MIT); those bodies were not opened.
+// BSParticleSystemManager::DetachChildInSlot, NiNode::LockedChildAt, NiPointer::Drop, NiPointer::held, NiAVObject::unk010, NiRefObject::unk0C, Slot02 to Slot36, g_sceneGraphLock332e310: GUESS(low); padding slots stand for virtual functions this unit does not call
+// Adapted bodies: none
+// The read lock guard and the NiPointer release resemble CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/B/BSAtomic.cpp:116 and :121 and include/RE/N/NiSmartPointer.h:75 (MIT) (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 // Sibling source: momusdigital/f3_decomp@f5bac1b5 src/gamebryo2.2/corelibs/niconsolerenderer/nid3dshaderconstantmap_decls.h:172 resembles NiPointer::~NiPointer (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 #pragma once
 
@@ -38,9 +39,9 @@ public:
     virtual void DeleteThis();
 
     // 08
-    volatile long _refCount;
+    long _refCount;
     // 0C
-    std::uint32_t pad0C;
+    std::uint32_t unk0C;
 };
 
 template <class T>

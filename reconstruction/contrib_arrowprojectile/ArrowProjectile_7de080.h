@@ -5,7 +5,7 @@
 // ArrowProjectile::UpdateImpl_1407321A0: CRASHLOGGER_PDB(59818@2026.10.24); the table's spelling for the slot the community header calls UpdateImpl
 // Projectile::UpdateImpl, MissileProjectile::UpdateImpl, ArrowProjectile::UpdateImpl: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); observed: the compared function uses slot 0xab, the community header's slot for UpdateImpl
 // Projectile::Get3D2: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); guess: the community name for slot 0x70, which the update calls
-// Projectile::Slot01 to Projectile::Slot6F, Projectile::Slot71 to Projectile::SlotAA, Projectile::pad08, Projectile::pad1CC, Projectile::age1C8, Projectile::flags1D4, NiAVObject, NiAVObject::Slot01, NiAVObject::Slot02, NiAVObject::AsFadeNode03, BSFadeNode, BSFadeNode::Function2e6480, g_ageThreshold20a74a8, TestBit: GUESS(low)
+// Projectile::Slot01 to Projectile::Slot6F, Projectile::Slot71 to Projectile::SlotAA, Projectile::unk08, Projectile::unk1CC, Projectile::age1C8, Projectile::flags1D4, NiAVObject, NiAVObject::Slot01, NiAVObject::Slot02, NiAVObject::AsFadeNode03, BSFadeNode, BSFadeNode::Function2e6480, g_ageThreshold20a74a8, TestBit: GUESS(low)
 #pragma once
 
 #include <cstddef>
@@ -209,9 +209,9 @@ public:
     virtual void SlotAA();
     virtual void UpdateImpl(float a_delta);
 
-    std::uint8_t  pad08[0x1C0];
+    std::uint8_t  unk08[0x1C0];
     float         age1C8;
-    std::uint8_t  pad1CC[0x8];
+    std::uint8_t  unk1CC[0x8];
     std::uint32_t flags1D4;
 };
 static_assert(offsetof(Projectile, age1C8) == 0x1C8, "age field offset");

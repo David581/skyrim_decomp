@@ -2,9 +2,10 @@
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // BSStream, NiStream, NiTMapBase: EXE_RTTI
-// NiTMapItem, NiTMapItem::next, NiTMapItem::first, NiTMapItem::second, NiTMapBase::_capacity, NiTMapBase::_pad0C, NiTMapBase::_data: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// BSStream::FindRegisteredEntry, NiTMapBase::BucketOf, NiTMapBase::SameKey, NiTMapBase::Lookup, NiTMapBase::unk18, RegistryKey, RegistryValue, g_streamRegistry331c500: GUESS(low)
-// Adapted bodies: none known. NiTMapBase::Lookup follows, same shape, the bucket walk in CharmedBaryon/CommonLibSSE-NG@b93280e include/RE/N/NiTMapBase.h:353 (MIT); that body was not opened.
+// NiTMapItem, NiTMapItem::next, NiTMapItem::first, NiTMapItem::second, NiTMapBase::_capacity, NiTMapBase::_data: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// BSStream::FindRegisteredEntry, NiTMapBase::BucketOf, NiTMapBase::SameKey, NiTMapBase::Lookup, NiTMapBase::unk18, RegistryKey, RegistryValue, g_streamRegistry331c500, unk0C: GUESS(low)
+// Adapted bodies: none
+// NiTMapBase::Lookup resembles the bucket walk in CharmedBaryon/CommonLibSSE-NG@b93280e include/RE/N/NiTMapBase.h:353 (MIT) (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 #pragma once
 
 #include <cstdint>
@@ -46,7 +47,7 @@ public:
     // 08
     std::uint32_t _capacity;
     // 0C
-    std::uint32_t _pad0C;
+    std::uint32_t unk0C;
     // 10
     Item** _data;
     // 18

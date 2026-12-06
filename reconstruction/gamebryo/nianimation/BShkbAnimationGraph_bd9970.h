@@ -25,8 +25,8 @@ extern std::uint32_t g_memoryManagerState369ac98;
 struct BSIntrusiveRefCounted
 {
     // 00
-    volatile std::uint32_t refCount;
-    std::uint32_t          pad04;
+    std::uint32_t refCount;
+    std::uint32_t          unk04;
 };
 
 class BSTransformDeltaEvent;

@@ -1,8 +1,8 @@
 // Source exposure: mixed (community headers; CrashLogger PDB size; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// BSSystemFileStorage, BSSystemFileStorage::Seek, attributes, goodForRead, unk30, unk31, pad33, pad34: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// BSSystemFileec0670, SetPointer, BSSystemFileec0670::Seek, newPosition, method, errorBits, unk04, fileHandle, StorageSeekOrigin, FileSeekMethod, gap00, gap08, gap10, gap18, distance, origin: GUESS(low)
+// BSSystemFileStorage, BSSystemFileStorage::Seek, attributes, goodForRead, unk30, unk31: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// BSSystemFileec0670, SetPointer, BSSystemFileec0670::Seek, newPosition, method, errorBits, unk04, fileHandle, StorageSeekOrigin, FileSeekMethod, gap00, gap08, gap10, gap18, distance, origin, unk33, unk34: GUESS(low)
 // Adapted bodies: none
 // BSSystemFileStorage size: CRASHLOGGER_PDB(59818@2026.10.24); 0x38 bytes, as in the generated layout
 #pragma once
@@ -74,8 +74,8 @@ public:
     bool               unk31;
     // 32
     bool               goodForRead;
-    std::uint8_t       pad33;
-    std::uint32_t      pad34;
+    std::uint8_t       unk33;
+    std::uint32_t      unk34;
 };
 static_assert(offsetof(BSSystemFileStorage, attributes) == 0x20, "the file wrapper starts at 0x20");
 static_assert(offsetof(BSSystemFileStorage, goodForRead) == 0x32, "the good flag sits at 0x32");

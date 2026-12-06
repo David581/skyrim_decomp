@@ -5,7 +5,8 @@
 // NiBlendInterpolator::dtor_deleting: CRASHLOGGER_PDB(59818@2026.10.24)
 // DeleteThis, DecRefCount, _refCount, NiPointer, _ptr: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // BlendSlot, interpArray, source, cachedInterpolator, unk0C, unk10, unk18, unk1C, unk30, slotWeight, slotNormalized, slotPriority, slotEase, slotTime, slotPad: GUESS(low)
-// Adapted bodies: NiRefObject::DecRefCount and the NiPointer destructor have the shape of CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/N/NiRefObject.cpp:28 and include/RE/N/NiSmartPointer.h (release when set), MIT; neither body was opened for this unit.
+// Adapted bodies: none
+// NiRefObject::DecRefCount and the NiPointer destructor resemble CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/N/NiRefObject.cpp:28 and include/RE/N/NiSmartPointer.h (MIT) (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 // Sibling source: momusdigital/fnv_decomp@2b07cb3e src/bsmenu/debugtext_ob1_variant.cpp:1535 resembles the NiPointer destructor (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 // Sibling source: momusdigital/f3_decomp@f5bac1b5 src/bssystem/archive.cpp:2513 resembles the NiPointer destructor (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 #pragma once
@@ -21,14 +22,14 @@ public:
 
     void DecRefCount()
     {
-        const std::uint32_t remaining = _InterlockedDecrement(reinterpret_cast<volatile long*>(&_refCount));  // the reference count is an interlocked counter
+        const std::uint32_t remaining = _InterlockedDecrement(reinterpret_cast<long*>(&_refCount));  // the reference count is an interlocked counter
         if (remaining == 0) {
             DeleteThis();
         }
     }
 
     // 08
-    volatile std::uint32_t _refCount;
+    std::uint32_t _refCount;
     std::uint32_t          unk0C;
 };
 

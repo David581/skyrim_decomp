@@ -4,8 +4,9 @@
 // BSEffectShaderPropertyColorController, NiPoint3InterpController, NiSingleInterpController, NiInterpController, NiTimeController, NiInterpolator: EXE_RTTI
 // NiRefObject, NiObject, NiPointer, NiTimeController::~NiTimeController, _refCount, DeleteThis: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // BSEffectShaderPropertyColorController::dtor_deleting: CRASHLOGGER_PDB(59818@2026.10.24)
-// heldInterpolator, held, timeControllerBytes, controlledVariable, padding54: GUESS(low)
-// Adapted bodies: NiRefObject::DecRefCount and the NiPointer destructor have the shape of CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/N/NiRefObject.cpp:28 (MIT); that file was not opened.
+// heldInterpolator, held, timeControllerBytes, controlledVariable, unk54: GUESS(low)
+// Adapted bodies: none
+// NiRefObject::DecRefCount and the NiPointer destructor resemble CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/N/NiRefObject.cpp:28 (MIT) (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 // Sibling source: momusdigital/fnv_decomp@2b07cb3e include/NiRefObject_inline.h:32 resembles NiPointer::~NiPointer, NiRefObject::DecRefCount (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 // Sibling source: momusdigital/f3_decomp@f5bac1b5 src/bssystem/archive.cpp:7827 resembles NiPointer::~NiPointer, NiRefObject::DecRefCount (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 // Sibling source: momusdigital/fnv_decomp@2b07cb3e src/bsmenu/debugtext_ob1_variant.cpp:1535 resembles NiPointer::~NiPointer, NiRefObject::DecRefCount (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
@@ -29,8 +30,8 @@ public:
         }
     }
 
-    volatile long _refCount;  // interlocked reference count
-    std::uint32_t padding0C;
+    long _refCount;  // interlocked reference count
+    std::uint32_t unk0C;
 };
 
 class NiObject : public NiRefObject
@@ -88,6 +89,6 @@ public:
 
 private:
     std::uint32_t controlledVariable;
-    std::uint32_t padding54;
+    std::uint32_t unk54;
 };
 static_assert(sizeof(BSEffectShaderPropertyColorController) == 0x58, "shader controller size");

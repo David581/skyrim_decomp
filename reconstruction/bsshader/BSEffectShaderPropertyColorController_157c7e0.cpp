@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // 0x157c7e0 BSEffectShaderPropertyColorController::dtor_deleting
 // CI hash: 0x157c7e0 ??_GBSEffectShaderPropertyColorController@@UEAAPEAXI@Z
-// Adapted bodies: the inlined interpolator release has the shape of the NiRefObject::DecRefCount body cited in the header
+// Adapted bodies: none in this file; the header names one community resemblance
 #include "BSEffectShaderPropertyColorController_157c7e0.h"
 
 // The constructor makes the compiler emit the vftable and the deleting destructor.

@@ -2,8 +2,8 @@
 // Code origin: original reconstruction from the pinned image listing, except SettingMap::Lookup, adapted from the cited community header body; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // GameSettingCollection, Setting, TESFile: EXE_RTTI
-// ReadSetting, subKey, handle, settings: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// GameSettingCollection::LoadFromFile, SettingMap, hash_function, key_eq, _capacity, _data, next, first, second, Slot01, Slot02, Slot03, Slot05, FinishRead, unk0c, unk130: GUESS(low)
+// InsertSetting, RemoveSetting, WriteSetting, ReadSetting, OpenHandle, CloseHandle, subKey, handle, settings: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// GameSettingCollection::LoadFromFile, SettingMap, hash_function, key_eq, _capacity, _data, next, first, second, unk0c, unk130: GUESS(low)
 // SettingMap::Lookup: GUESS(low); the name is invented, the body is the community one named on the Adapted bodies line
 // Adapted bodies: SettingMap::Lookup is adapted from CharmedBaryon/CommonLibSSE-NG@b93280e include/RE/N/NiTMapBase.h:353 to 363 (MIT); those body lines were seen during a declaration search.
 #pragma once
@@ -54,12 +54,12 @@ class GameSettingCollection
 {
 public:
     virtual ~GameSettingCollection();
-    virtual void Slot01(Setting* a_setting);
-    virtual void Slot02(Setting* a_setting);
-    virtual bool Slot03(Setting* a_setting);
+    virtual void InsertSetting(Setting* a_setting);
+    virtual void RemoveSetting(Setting* a_setting);
+    virtual bool WriteSetting(Setting* a_setting);
     virtual bool ReadSetting(Setting* a_setting);
-    virtual bool Slot05(bool a_create);
-    virtual bool FinishRead();
+    virtual bool OpenHandle(bool a_create);
+    virtual bool CloseHandle();
 
     // Reads the named game setting from a plugin file.
     bool LoadFromFile(TESFile* file, const char* name);

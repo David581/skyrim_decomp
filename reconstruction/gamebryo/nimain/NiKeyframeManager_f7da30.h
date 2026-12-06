@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: CC0-1.0
 // NiKeyframeManager, NiTimeController, NiObject, NiRefObject, NiTMapBase, NiTPointerAllocator, NiTPointerMap, NiTStringTemplateMap, NiTStringPointerMap, NiPointer, NiSequence: EXE_RTTI
 // NiTimeController::NiTimeController, NiKeyframeManager::NiKeyframeManager: CRASHLOGGER_PDB(59818@2026.10.24)
-// NiAlloc, NiTMapBase::slotCount, NiTMapBase::slots, NiTMapBase::pad0C, NiTMapBase::itemCount, NiTMapBase::pad1C, NiTStringTemplateMap::copyKeys, NiTStringTemplateMap::pad21, NiTimeController::gap08, NiKeyframeManager::sequences, NiPointer::held, buckets, copy: GUESS(low)
+// NiAlloc, NiTMapBase::slotCount, NiTMapBase::slots, NiTMapBase::unk0C, NiTMapBase::itemCount, NiTMapBase::unk1C, NiTStringTemplateMap::copyKeys, NiTStringTemplateMap::unk21, NiTimeController::gap08, NiKeyframeManager::sequences, NiPointer::held, buckets, copy: GUESS(low)
 #pragma once
 
 #include <cstddef>
@@ -42,12 +42,12 @@ public:
 
     // 08
     std::uint32_t slotCount;
-    std::uint32_t pad0C;
+    std::uint32_t unk0C;
     // 10
     void** slots;
     // 18
     std::uint32_t itemCount;
-    std::uint32_t pad1C;
+    std::uint32_t unk1C;
 };
 
 template <class Key, class Value>
@@ -72,7 +72,7 @@ public:
 
     // 20
     bool         copyKeys;
-    std::uint8_t pad21[0x7];
+    std::uint8_t unk21[0x7];
 };
 
 template <class Value>

@@ -3,7 +3,7 @@
 // Code origin: original reconstruction from the listing; the reference-release body resembles CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/N/NiRefObject.cpp:28 (DecRefCount), MIT
 // NiSingleInterpController, NiInterpController, NiInterpolator: EXE_RTTI
 // NiRefObject, ~NiRefObject, DeleteThis, DecRefCount, _refCount, NiPointer, _ptr: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// NiInterpController::~NiInterpController, pad0C, unk10, heldInterp: GUESS(low)
+// NiInterpController::~NiInterpController, unk0C, unk10, heldInterp: GUESS(low)
 // Sibling source: momusdigital/fnv_decomp@2b07cb3e src/bsmenu/debugtext_ob1_variant.cpp:1535 resembles NiPointer::~NiPointer (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 // Sibling source: momusdigital/f3_decomp@f5bac1b5 src/bssystem/archive.cpp:2513 resembles NiPointer::~NiPointer (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 #pragma once
@@ -20,16 +20,16 @@ public:
     void DecRefCount()
     {
         // the reference count is an interlocked counter
-        const std::uint32_t count = _InterlockedDecrement(reinterpret_cast<volatile long*>(&_refCount));
+        const std::uint32_t count = _InterlockedDecrement(reinterpret_cast<long*>(&_refCount));
         if (count == 0) {
             DeleteThis();
         }
     }
 
     // 08
-    volatile std::uint32_t _refCount;
+    std::uint32_t _refCount;
     // 0C
-    std::uint32_t pad0C;
+    std::uint32_t unk0C;
 };
 
 template <class T>

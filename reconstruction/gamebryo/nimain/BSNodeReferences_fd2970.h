@@ -16,7 +16,7 @@ class NiAVObject;
 
 void ReleaseBlockeaca30(void* block);
 
-extern volatile long g_liveObjectCount331c620;
+extern long g_liveObjectCount331c620;
 
 class NiRefObject
 {

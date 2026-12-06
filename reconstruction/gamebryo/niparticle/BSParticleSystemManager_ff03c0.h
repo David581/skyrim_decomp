@@ -4,7 +4,8 @@
 // BSParticleSystemManager, NiNode, NiAVObject: EXE_RTTI
 // BSReadWriteLock, LockForRead, UnlockForRead, BSReadLockGuard, NiTArray, _data, _capacity, _freeIdx, _size, _growthSize, NiPointer, _ptr, children: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // BSParticleSystemManager::FindChildIndex, g_childrenLock332e310, guarded, unk04, unk08: GUESS(low)
-// Adapted bodies: BSReadLockGuard::BSReadLockGuard and BSReadLockGuard::~BSReadLockGuard resemble CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/B/BSAtomic.cpp:116 and BSAtomic.cpp:121 (MIT); that file was not opened for this unit, the bodies (lock on construction, unlock when held on destruction) were written from the listing.
+// Adapted bodies: none
+// BSReadLockGuard::BSReadLockGuard and BSReadLockGuard::~BSReadLockGuard resemble CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/B/BSAtomic.cpp:116 and :121 (MIT) (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 #pragma once
 
 #include <cstdint>

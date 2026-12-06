@@ -39,7 +39,7 @@ namespace BSResource
         // 0C
         std::uint32_t gap0C;
         // 10
-        volatile long flags;
+        long flags;
         // 14
         std::uint32_t unk14;
     };

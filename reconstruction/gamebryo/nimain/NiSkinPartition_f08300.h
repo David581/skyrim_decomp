@@ -11,7 +11,7 @@
 #include <intrin.h>
 
 // Number of live reference-counted objects.
-extern volatile long g_refObjectCount331c620;
+extern long g_refObjectCount331c620;
 
 class NiRefObject
 {

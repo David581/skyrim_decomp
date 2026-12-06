@@ -45,7 +45,7 @@ public:
     virtual void SaveLinkID(const NiObject* a_object);  // 0C
 
     // 08
-    std::uint8_t pad08[0x298];
+    std::uint8_t unknown08[0x298];
     // 2A0
     NiBinaryStream* oStr;
 };

@@ -3,8 +3,9 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // NiControllerSequence, NiObject: EXE_RTTI
 // NiRefObject, ~NiRefObject, DeleteThis, IncRefCount, DecRefCount, _refCount, NiPointer, _ptr, NiCloningProcess: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// NiControllerSequence::CopyMembers, NiObject::CopyMembers, NiRefObject::pad0C, NiObject::pad10, NiControllerSequence::pad10, NiControllerSequence::sharedData: GUESS(low); named CopyMembers after the base call it makes
-// Adapted bodies: none. NiRefObject::DecRefCount resembles CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/N/NiRefObject.cpp:28 (DecRefCount), MIT; that file was not opened for this unit, but the body has the same shape (decrement, then DeleteThis at zero). NiRefObject::IncRefCount uses the same interlocked-counter spelling as the merged unit for the 0x1003860 function.
+// NiControllerSequence::CopyMembers, NiObject::CopyMembers, NiRefObject::unk0C, NiObject::unk10, NiControllerSequence::unk10, NiControllerSequence::sharedData: GUESS(low); named CopyMembers after the base call it makes
+// Adapted bodies: none; NiRefObject::IncRefCount uses the same interlocked-counter spelling as the merged unit for the 0x1003860 function.
+// NiRefObject::DecRefCount resembles CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/N/NiRefObject.cpp:28 (MIT) (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 // Sibling source: momusdigital/f3_decomp@f5bac1b5 src/bsshader/distantlodshader_decls.h:21 resembles NiRefObject::IncRefCount (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 // Sibling source: momusdigital/fnv_decomp@2b07cb3e src/bsshader/boltshader.cpp:27 resembles NiRefObject::IncRefCount (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 #pragma once
@@ -23,19 +24,19 @@ public:
 
     void IncRefCount()
     {
-        _InterlockedIncrement(reinterpret_cast<volatile long*>(&_refCount));  // the reference count is an interlocked counter
+        _InterlockedIncrement(reinterpret_cast<long*>(&_refCount));  // the reference count is an interlocked counter
     }
 
     void DecRefCount()
     {
-        const std::uint32_t count = _InterlockedDecrement(reinterpret_cast<volatile long*>(&_refCount));  // the reference count is an interlocked counter
+        const std::uint32_t count = _InterlockedDecrement(reinterpret_cast<long*>(&_refCount));  // the reference count is an interlocked counter
         if (count == 0) {
             DeleteThis();
         }
     }
 
-    volatile std::uint32_t _refCount;  // 08
-    std::uint32_t          pad0C;      // 0C
+    std::uint32_t _refCount;  // 08
+    std::uint32_t          unk0C;      // 0C
 };
 
 template <class T>
@@ -72,7 +73,7 @@ class NiControllerSequence : public NiObject
 public:
     void CopyMembers(NiControllerSequence* a_dest, NiCloningProcess& a_cloning);  // compared: 0x21fea0
 
-    std::uint8_t           pad10[0xA8];  // 10
+    std::uint8_t           unk10[0xA8];  // 10
     NiPointer<NiRefObject> sharedData;   // B8
 };
 static_assert(offsetof(NiControllerSequence, sharedData) == 0xB8, "shared pointer offset");

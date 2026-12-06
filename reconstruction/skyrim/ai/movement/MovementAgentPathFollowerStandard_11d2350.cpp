@@ -2,7 +2,8 @@
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // 0x11d2350 MovementAgentPathFollowerStandard::Function11d2350
-// Adapted bodies: none copied. The reference drop resembles, same shape, the intrusive release of CharmedBaryon/CommonLibSSE-NG@b93280e include/RE/B/BSTSmartPointer.h (decrement, then delete at zero), MIT, which was not opened; it was written from the pinned image listing.
+// Adapted bodies: none
+// The reference drop resembles the intrusive release in CharmedBaryon/CommonLibSSE-NG@b93280e include/RE/B/BSTSmartPointer.h (MIT) (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 #include "MovementAgentPathFollowerStandard_11d2350.h"
 
 void MovementAgentPathFollowerStandard::Function11d2350()

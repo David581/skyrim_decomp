@@ -1,7 +1,8 @@
 // Source exposure: mixed (community headers; CrashLogger PDB names; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// Adapted bodies: NiRefObject::DecRefCount has the shape of CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/N/NiRefObject.cpp:28 (decrement, then DeleteThis at zero), MIT; that file was not opened. NiPointer::operator= and NiAVObject::SetCollisionObject were written from the listing.
+// Adapted bodies: none; NiPointer::operator= and NiAVObject::SetCollisionObject were written from the listing.
+// NiRefObject::DecRefCount resembles CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/N/NiRefObject.cpp:28 (MIT) (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 // Sibling source: momusdigital/f3_decomp@f5bac1b5 src/bsshader/distantlodshader_decls.h:21 resembles NiRefObject::IncRefCount (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 // Sibling source: momusdigital/fnv_decomp@2b07cb3e src/bsshader/boltshader.cpp:27 resembles NiRefObject::IncRefCount (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 // NiRefObject, NiObject, NiCollisionObject, NiAVObject: EXE_RTTI
@@ -21,19 +22,19 @@ public:
 
     void IncRefCount()
     {
-        _InterlockedIncrement(reinterpret_cast<volatile long*>(&_refCount));  // shared across threads
+        _InterlockedIncrement(reinterpret_cast<long*>(&_refCount));  // shared across threads
     }
 
     void DecRefCount()
     {
-        const std::uint32_t count = _InterlockedDecrement(reinterpret_cast<volatile long*>(&_refCount));  // shared across threads
+        const std::uint32_t count = _InterlockedDecrement(reinterpret_cast<long*>(&_refCount));  // shared across threads
         if (count == 0) {
             DeleteThis();
         }
     }
 
     // 08
-    volatile std::uint32_t _refCount;
+    std::uint32_t _refCount;
     // 0C
     std::uint32_t unk0C;
 };

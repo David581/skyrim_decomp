@@ -7,7 +7,8 @@
 // BSValueNode size: CRASHLOGGER_PDB(59818@2026.10.24); 0x138 bytes, as in the generated layout
 // NiRefObject::DeleteThis, NiPointer, NiCloningProcess: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // BSValueNode::CopyMembers, BSNiNode::CopyMembers, AddRef, Release, remaining, refCount, unk0C, unk10, unk129, pointee, source: GUESS(low); named after the base copy step it calls first
-// Adapted bodies: none copied. NiRefObject::Release and NiPointer's assignment resemble, same shape (increment the new, then decrement the old and DeleteThis at zero), CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/N/NiRefObject.cpp:28 (DecRefCount) (MIT), which was not opened; they were written from the pinned image listing.
+// Adapted bodies: none
+// NiRefObject::Release and NiPointer's assignment resemble CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/N/NiRefObject.cpp:28 (MIT) (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 #pragma once
 
 #include <cstddef>
@@ -35,7 +36,7 @@ public:
         }
     }
 
-    volatile long refCount;
+    long refCount;
     std::uint32_t unk0C;
 };
 

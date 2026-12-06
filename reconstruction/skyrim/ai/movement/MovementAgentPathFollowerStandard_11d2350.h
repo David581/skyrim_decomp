@@ -4,7 +4,8 @@
 // MovementAgentPathFollowerStandard: EXE_RTTI
 // BSIntrusiveRefCounted, BSTSmartPointer: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // MovementAgentPathFollowerStandard::Function11d2350, MovementAgentPathFollowerStandard::controller, MovementAgentPathFollowerStandard::pathRequest, MovementInterfaceKey, g_movementInterfaceKey3350a30, MovementOwner, MovementOwner::QueryInterface, PathInterface3350a30, PathInterface3350a30::Slot04, PathRequest, PathRequestHead, PathRequestTail, references, head, tail, key, release, Unk01, Unk02, Slot01, Slot02, Slot03, gap08, gap110, gap138, unk04, unkE8: GUESS(low)
-// Adapted bodies: none copied. The reference drop resembles, same shape, the intrusive release of CharmedBaryon/CommonLibSSE-NG@b93280e include/RE/B/BSTSmartPointer.h (decrement, then delete at zero), MIT, which was not opened; it was written from the pinned image listing.
+// Adapted bodies: none
+// The reference drop resembles the intrusive release in CharmedBaryon/CommonLibSSE-NG@b93280e include/RE/B/BSTSmartPointer.h (MIT) (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 #pragma once
 
 #include <cstddef>
@@ -53,7 +54,7 @@ struct PathRequestTail
 struct PathRequest
 {
     // 00
-    volatile long   references;
+    long   references;
     // 04
     PathRequestHead head;
     // E8

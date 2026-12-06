@@ -2,8 +2,8 @@
 // Code origin: original reconstruction from the pinned image listing; names and layout as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // MemoryHeap, AbstractHeap: EXE_RTTI
-// MemoryHeap::deletingHeap, MemoryHeap::pad2A9: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// ReleaseAllPagesCec1c0, padAbstract: GUESS(low)
+// MemoryHeap::deletingHeap: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// ReleaseAllPagesCec1c0, padAbstract, unk2A9: GUESS(low)
 #pragma once
 
 #include <cstdint>
@@ -25,6 +25,6 @@ public:
     void ReleaseAllPagesCec1c0();
 
     bool          deletingHeap;
-    std::uint8_t  pad2A9[7];
+    std::uint8_t  unk2A9[7];
 };
 static_assert(sizeof(MemoryHeap) == 0x2B0, "memory heap size");

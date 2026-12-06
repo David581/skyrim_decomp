@@ -4,7 +4,8 @@
 // MapCamera, TESCamera, TESCameraState: EXE_RTTI
 // BSTSmartPointer, BSIntrusiveRefCounted, MapCameraStates, World, Exit, Transition: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // sharedCount, pointee, released, unk0C, gap08, gap38, worldStates, exitState, transitionState: GUESS(low)
-// Adapted bodies: BSTSmartPointer's destructor resembles CharmedBaryon/CommonLibSSE-NG@b93280e include/RE/B/BSTSmartPointer.h (the intrusive release: decrement, then delete at zero), MIT; that body was not opened for this unit.
+// Adapted bodies: none
+// BSTSmartPointer's destructor resembles the intrusive release in CharmedBaryon/CommonLibSSE-NG@b93280e include/RE/B/BSTSmartPointer.h (MIT) (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 #pragma once
 
 #include <cstdint>
@@ -34,7 +35,7 @@ public:
     virtual ~TESCameraState();
 
     // 08
-    volatile long sharedCount;
+    long sharedCount;
     std::uint32_t unk0C;
 };
 

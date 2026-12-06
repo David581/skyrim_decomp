@@ -2,8 +2,8 @@
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: CC0-1.0
 // BSFixedString, BSFixedString::~BSFixedString: GUESS(low); the string release at 0xeb1100
-// BoneLODEntryfffdb0, BoneLODEntryfffdb0::distance, BoneLODEntryfffdb0::pad04, BoneLODEntryfffdb0::boneName: GUESS(low)
-// BoneLODListfffdb0, BoneLODListfffdb0::~BoneLODListfffdb0, ListBufferfffdb0, ListBufferfffdb0::Free, ListBufferfffdb0::entries, ListBufferfffdb0::room, ListBufferfffdb0::pad0C, ListLengthfffdb0, ListLengthfffdb0::length, ListLengthfffdb0::pad14: GUESS(low)
+// BoneLODEntryfffdb0, BoneLODEntryfffdb0::distance, BoneLODEntryfffdb0::unk04, BoneLODEntryfffdb0::boneName: GUESS(low)
+// BoneLODListfffdb0, BoneLODListfffdb0::~BoneLODListfffdb0, ListBufferfffdb0, ListBufferfffdb0::Free, ListBufferfffdb0::entries, ListBufferfffdb0::room, ListBufferfffdb0::unk0C, ListLengthfffdb0, ListLengthfffdb0::length, ListLengthfffdb0::unk04: GUESS(low)
 #pragma once
 
 #include <cstddef>
@@ -20,7 +20,7 @@ public:
 struct BoneLODEntryfffdb0
 {
     std::uint32_t distance;
-    std::uint32_t pad04;
+    std::uint32_t unk04;
     BSFixedString boneName;
 };
 static_assert(sizeof(BoneLODEntryfffdb0) == 0x10, "each bone entry is 16 bytes");
@@ -33,7 +33,7 @@ struct ListBufferfffdb0
 
     BoneLODEntryfffdb0* entries;
     std::uint32_t       room;
-    std::uint32_t       pad0C;
+    std::uint32_t       unk0C;
 };
 
 struct ListLengthfffdb0
@@ -41,7 +41,7 @@ struct ListLengthfffdb0
     ~ListLengthfffdb0();
 
     std::uint32_t length;
-    std::uint32_t pad14;
+    std::uint32_t unk04;
 };
 
 struct BoneLODListfffdb0 : ListBufferfffdb0, ListLengthfffdb0

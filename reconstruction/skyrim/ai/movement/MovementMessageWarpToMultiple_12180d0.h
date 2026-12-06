@@ -4,7 +4,7 @@
 // MovementMessageWarpToMultiple, MovementMessageWarpToLocation, MovementMessage, BSPathingLocation, BSTArray, BSTArrayBase, BSTArrayBase::IAllocatorFunctor, BSTArrayAllocatorFunctor, BSTArrayHeapAllocator: EXE_RTTI
 // IAllocatorFunctor::Allocate, IAllocatorFunctor::Reallocate, IAllocatorFunctor::Deallocate, ~IAllocatorFunctor: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // refCount: CRASHLOGGER_PDB(59818@2026.10.24)
-// MovementMessageWarpToMultiple::AddWarpTarget, warpTargets, BSTArray::AddConstructed, BSTArrayBase::AddSlot, BSTArrayBase::count, BSTArrayBase::pad04, BSTArrayHeapAllocator::block, BSTArrayHeapAllocator::room, BSTArrayHeapAllocator::pad0C, BSTArrayAllocatorFunctor::owner, NiPoint3, padRefCount, unk10, location, angle: GUESS(low)
+// MovementMessageWarpToMultiple::AddWarpTarget, warpTargets, BSTArray::AddConstructed, BSTArrayBase::AddSlot, BSTArrayBase::count, BSTArrayBase::unk04, BSTArrayHeapAllocator::block, BSTArrayHeapAllocator::room, BSTArrayHeapAllocator::unk0C, BSTArrayAllocatorFunctor::owner, NiPoint3, padRefCount, unk10, location, angle: GUESS(low)
 #pragma once
 
 #include <cstddef>
@@ -45,7 +45,7 @@ class BSTArrayHeapAllocator
 public:
     void*         block;
     std::uint32_t room;
-    std::uint32_t pad0C;
+    std::uint32_t unk0C;
 };
 
 class BSTArrayBase
@@ -65,7 +65,7 @@ public:
     std::uint32_t AddSlot(IAllocatorFunctor& grower, std::uint32_t capacity, std::uint32_t elementBytes);
 
     std::uint32_t count;
-    std::uint32_t pad04;
+    std::uint32_t unk04;
 };
 
 template <class Allocator>

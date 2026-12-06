@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: CC0-1.0
 // BGSProcedureDialogueExecState, IProcedureTreeExecState, BGSSaveGameBuffer, BGSSaveFormBuffer: EXE_RTTI
 // BGSSaveGameBuffer::SaveDataEndian: CRASHLOGGER_PDB(59818@2026.10.24)
-// BGSProcedureDialogueExecState::SaveGame, BGSSaveFormBuffer::WriteFormID, DialogueTargetSet461f90, DialogueTargetSet461f90::Save, DialogueTargetSet461f90::unk00, DialogueTargetSet461f90::unk08, stage08, speakerID, topicID, targets, finished, pad29, buffer, data, bytes, count, flags, id, remap, formID: GUESS(low)
+// BGSProcedureDialogueExecState::SaveGame, BGSSaveFormBuffer::WriteFormID, DialogueTargetSet461f90, DialogueTargetSet461f90::Save, DialogueTargetSet461f90::unk00, DialogueTargetSet461f90::unk08, stage08, speakerID, topicID, targets, finished, unk29, buffer, data, bytes, count, flags, id, remap, formID: GUESS(low)
 #pragma once
 
 #include <cstdint>
@@ -46,11 +46,11 @@ public:
     std::uint32_t speakerID;
     // 10
     std::uint32_t topicID;
-    std::uint32_t pad14;
+    std::uint32_t unk14;
     // 18
     DialogueTargetSet461f90 targets;
     // 28
     bool finished;
-    std::uint8_t pad29[0x7];
+    std::uint8_t unk29[0x7];
 };
 static_assert(sizeof(BGSProcedureDialogueExecState) == 0x30, "the saved fields end at 0x29");

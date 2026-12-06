@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // CombatPath: EXE_RTTI
 // BSTSmartPointer, BSTSmartPointer::_ptr: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// CombatPath::CopyRequestLocation, CombatPath::GetRequest, Unk_01, Unk_02, Unk_03, Unk_04, CombatPathRequest, CombatPathRequest::refCount, CombatPathRequest::pad0C, CombatPathRequest::unk10, CombatPathRequest::location, PathLocation, PathLocation::Assign, PathLocation::storage, IncRef, DecRef: GUESS(low)
+// CombatPath::CopyRequestLocation, CombatPath::GetRequest, Unk_01, Unk_02, Unk_03, Unk_04, CombatPathRequest, CombatPathRequest::refCount, CombatPathRequest::unk0C, CombatPathRequest::unk10, CombatPathRequest::location, PathLocation, PathLocation::Assign, PathLocation::storage, IncRef, DecRef: GUESS(low)
 #pragma once
 
 #include <cstdint>
@@ -43,7 +43,7 @@ public:
     // 08
     long refCount;
     // 0C
-    std::uint32_t pad0C;
+    std::uint32_t unk0C;
     // 10
     std::uint8_t unk10[0x48];
     // 58

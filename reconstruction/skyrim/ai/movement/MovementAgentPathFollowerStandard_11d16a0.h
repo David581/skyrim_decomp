@@ -2,7 +2,7 @@
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: CC0-1.0
 // MovementAgentPathFollowerStandard, MovementAgent, BSIntrusiveRefCounted, IMovementPlannerAgent, IMovementPathManagerAgent, IMovementQueryPathFollowing, IPipelineStageInterface, IMovementInterface: EXE_RTTI
-// MovementAgentPathFollowerStandard::Function11d16a0, MovementAgentPathFollowerStandard::Function11d1bb0, MovementAgentPathFollowerStandard::controller, IMovementQueryPathFollowing::Query08, MovementInterfaceKey, g_movementInterfaceKey3350908, MovementOwner, MovementOwner::QueryInterface, PathInterface3350908, PathInterface3350908::Slot01, PathTarget, PathTarget::Flag12442c0, references, owner, key, Unk01, Unk02, Slot01 to Slot07, pad0C, gap30, gap110: GUESS(low)
+// MovementAgentPathFollowerStandard::Function11d16a0, MovementAgentPathFollowerStandard::Function11d1bb0, MovementAgentPathFollowerStandard::controller, IMovementQueryPathFollowing::Query08, MovementInterfaceKey, g_movementInterfaceKey3350908, MovementOwner, MovementOwner::QueryInterface, PathInterface3350908, PathInterface3350908::Slot01, PathTarget, PathTarget::Flag12442c0, references, owner, key, Unk01, Unk02, Slot01 to Slot07, unk0C, gap30, gap110: GUESS(low)
 #pragma once
 
 #include <cstddef>
@@ -38,7 +38,7 @@ public:
 struct BSIntrusiveRefCounted
 {
     // 00
-    volatile std::uint32_t references;
+    std::uint32_t references;
 };
 
 class MovementAgent : public BSIntrusiveRefCounted
@@ -46,7 +46,7 @@ class MovementAgent : public BSIntrusiveRefCounted
 public:
     virtual ~MovementAgent();
 
-    std::uint32_t pad0C;
+    std::uint32_t unk0C;
     // 10
     void* owner;
 };
