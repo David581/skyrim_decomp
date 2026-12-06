@@ -4,7 +4,7 @@
 // FixedStrings, GetSingleton, weapon, BSFixedString, NiAVObject, AIProcess::middleHigh, unk148: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); stand-ins with only the members this function uses
 // GetBoneFromName: COMMUNITY(meh321/AddressLibraryDatabase@0379cb6, permission)
 // ActorProcess, MiddleHighProcessData: CRASHLOGGER_PDB(59818@2026.10.24); layout reduced to the members this function uses
-// GetBowDrawNode: CRASHLOGGER_PDB(59818@2026.10.24)
+// GetBowDrawNode: CRASHLOGGER_PDB(59818@2026.10.24); CrashLogger gives the same name to 0x721400, a routine of the same size, so which address is the method is not settled
 // NodeHolder, NodeHolderPtr, holder, node: GUESS(low)
 // NodeHolder::refCount: GUESS(low); names not taken from a source
 // BSFixedString::data: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
