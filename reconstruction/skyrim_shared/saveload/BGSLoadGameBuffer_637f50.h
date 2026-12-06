@@ -1,4 +1,4 @@
-// Source exposure: mixed (binary-analysis of the pinned image listing, CrashLogger PDB names, merged units of this project).
+// Source exposure: mixed (binary-analysis of the pinned image listing, CrashLogger PDB names, sibling decompilation names, merged units of this project).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below.
 // Adapted bodies: none
 // SPDX-License-Identifier: CC0-1.0

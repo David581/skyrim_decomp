@@ -1,5 +1,6 @@
 // Source exposure: binary-analysis (the pinned image listing; CrashLogger PDB names).
 // Code origin: original reconstruction from the pinned image listing.
+// SPDX-License-Identifier: CC0-1.0
 // BSFadeNode, GetFilteredRigidBodyAtIndex, NiAVObject, NiNode, VisitCollisionObjectTree, bhkWorldObject, bhkRigidBody: CRASHLOGGER_PDB(59818@2026.10.24)
 // FilteredRigidBodyVisitorData, FilteredVisitCallback, PickFilteredRigidBodyAtIndex, unknown00, recurse, unknown09, flags, currentIndex, unknown14, result, targetIndex, unknown24, skipMask, unknown2C: GUESS(low) STANDIN
 // skipFirst, skipSecond, skipThird, wantedIndex: GUESS(low)

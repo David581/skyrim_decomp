@@ -1,5 +1,5 @@
-// Source exposure: mixed (community declarations; the pinned image listing).
-// Code origin: original reconstruction from the pinned image listing; the kind-of walk follows the merged unit NiAVObject.cpp; body shape from the FNV sibling.
+// Source exposure: mixed (community declarations; sibling decompilation; the pinned image listing).
+// Code origin: adapted from the cited sibling body; the kind-of walk follows the merged unit NiAVObject.cpp.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // 0xff19f0 BSFadeNode::GetBoundExtraData
 // CI hash: 0xff19f0 ?GetBoundExtraData@BSFadeNode@@SAPEAVBSBound@@PEAVNiAVObject@@@Z

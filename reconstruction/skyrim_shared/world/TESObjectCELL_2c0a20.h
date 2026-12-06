@@ -1,6 +1,7 @@
 // Source exposure: mixed (binary-analysis of the pinned image listing, community declarations, CrashLogger PDB names).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below.
-// Adapted bodies: BSSpinLock::Unlock follows, same shape, CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/B/BSAtomic.cpp:54 (MIT); that body was not opened.
+// Adapted bodies: none
+// Community source: BSSpinLock::Unlock resembles CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/B/BSAtomic.cpp:54 (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it).
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // TESObjectCELL, TESForm: EXE_RTTI
 // spinLock: CRASHLOGGER_PDB(59818@2026.10.24)

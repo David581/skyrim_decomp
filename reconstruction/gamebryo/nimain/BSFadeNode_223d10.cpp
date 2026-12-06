@@ -1,5 +1,6 @@
 // Source exposure: binary-analysis (the pinned image listing; CrashLogger PDB names).
 // Code origin: original reconstruction from the pinned image listing; pattern of the merged unit BSFadeNode_223e90.
+// SPDX-License-Identifier: CC0-1.0
 // 0x223d10 BSFadeNode::FindFilteredRigidBodyIndex
 // CI hash: 0x223d10 ?FindFilteredRigidBodyIndex@BSFadeNode@@QEAAHPEAVbhkRigidBody@@_N11@Z
 // Adapted bodies: none

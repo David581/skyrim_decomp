@@ -9,7 +9,7 @@
 // Reports whether the object's collision tree holds any body the counting
 // visitor accepts. Unless told to ignore it, an object whose BSX flags are
 // missing or lack the havok bit reports false at once. The PDB name says
-// count; the listing returns only whether the count is nonzero.
+// count; as observed, the function returns only whether the count is nonzero.
 bool NiAVObject::CountActiveRigidBodiesRecursive(NiAVObject* root, bool includeSubtrees, bool ignoreHavokFlag)
 {
     if (!root) {

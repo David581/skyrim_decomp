@@ -1,10 +1,11 @@
 // Source exposure: mixed (community declarations; CrashLogger PDB names; compared functions from the pinned image).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
-// Adapted bodies: none known. The origin check reports DecRefCount and the NiPointer destructor as similar to the sibling bodies cited below (CC0-1.0); they were written from the pinned image listing.
-// Sibling source: momusdigital/fnv_decomp@2b07cb3e include/NiRefObject_inline.h:32
-// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/bssystem/archive.cpp:7827
-// Sibling source: momusdigital/fnv_decomp@2b07cb3e src/bsmenu/debugtext_ob1_variant.cpp:1535
-// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/bssystem/archive.cpp:2513
+// Adapted bodies: none
+// Sibling source: momusdigital/fnv_decomp@2b07cb3e include/NiRefObject_inline.h:32 (DecRefCount or the NiPointer destructor resembles it, found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
+// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/bssystem/archive.cpp:7827 (DecRefCount or the NiPointer destructor resembles it, found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
+// Sibling source: momusdigital/fnv_decomp@2b07cb3e src/bsmenu/debugtext_ob1_variant.cpp:1535 (DecRefCount or the NiPointer destructor resembles it, found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
+// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/bssystem/archive.cpp:2513 (DecRefCount or the NiPointer destructor resembles it, found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
+// Community source: IncRefCount and DecRefCount resemble CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/N/NiRefObject.cpp:22 and :28 (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it).
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // TESObjectREFR, NiAVObject, NiRefObject: EXE_RTTI
 // NiPointer, DeleteThis, IncRefCount, DecRefCount, NiUpdateData, time, TESObjectREFR::Get3D2: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
@@ -34,6 +35,7 @@ public:
     }
 
     // 08
+    // volatile: updated with interlocked operations in IncRefCount and DecRefCount above
     volatile long useCount;
     std::uint32_t gap0C;
 };

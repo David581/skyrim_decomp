@@ -1,4 +1,4 @@
-// Source exposure: mixed (binary-analysis of the pinned image listing, CrashLogger PDB names, 2013 map symbols, sibling sources).
+// Source exposure: mixed (binary-analysis of the pinned image listing, CrashLogger PDB names, merged units of this project).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below.
 // SPDX-License-Identifier: CC0-1.0
 // 0x2bb0c0 TESObjectCELL::SetFormEditorID

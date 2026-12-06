@@ -1,6 +1,7 @@
 // Source exposure: mixed (community declarations; CrashLogger PDB names; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names and offsets as labelled below.
-// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_004c0000_o2.cpp:18895 (resemblance only; not opened)
+// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_004c0000_o2.cpp:18895 (GetAppCulled resembles it, found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
+// Community source: GetAppCulled resembles CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/N/NiAVObject.cpp:49 (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it).
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // NiObject, NiObjectNET, NiAVObject, NiCollisionObject, NiTransform, IsEqual, GetAppCulled, collisionObject, local, flags: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // NiAVObject::IsEqual: CRASHLOGGER_PDB(59818@2026.10.24)
@@ -57,7 +58,7 @@ class NiCollisionObject : public NiObject
 {
 };
 
-// A local transform; the comparison is out of line in the image.
+// A local transform; its comparison operator is defined outside this unit.
 struct NiTransform
 {
     bool operator!=(const NiTransform& compared) const;

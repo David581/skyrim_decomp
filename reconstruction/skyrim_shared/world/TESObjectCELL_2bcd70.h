@@ -4,7 +4,7 @@
 // SPDX-License-Identifier: CC0-1.0
 // TESObjectCELL, TESForm: EXE_RTTI
 // NavMeshArray, navMeshes: CRASHLOGGER_PDB(59818@2026.10.24)
-// TESObjectCELL::ReplaceNavMeshArray, NavMeshArray::DetachMeshes, NavMeshList, ~NavMeshList, entries, capacity, count, pad0C, pad14, meshList, newArray, unk08, unk10, unk18, unk20: GUESS(low)
+// TESObjectCELL::ReplaceNavMeshArray, NavMeshArray::DetachMeshes, NavMeshList, ~NavMeshList, entries, capacity, count, unk0C, unk14, meshList, newArray, unk08, unk10, unk18, unk20: GUESS(low)
 #pragma once
 
 #include <cstddef>
@@ -20,9 +20,9 @@ public:
 
     NavMesh** entries;
     std::uint32_t capacity;
-    std::uint32_t pad0C;
+    std::uint32_t unk0C;
     std::uint32_t count;
-    std::uint32_t pad14;
+    std::uint32_t unk14;
 };
 
 class NavMeshArray

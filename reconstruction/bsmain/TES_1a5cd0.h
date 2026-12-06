@@ -3,7 +3,7 @@
 // Adapted bodies: none
 // SPDX-License-Identifier: CC0-1.0
 // TES, TESForm, TESObjectREFR, Actor, GarbageCollector: EXE_RTTI
-// Actor::UpdateProcessLevel, GarbageCollector::Add: CRASHLOGGER_PDB(59818@2026.10.24); parameters read from the listing
+// Actor::UpdateProcessLevel, GarbageCollector::Add: CRASHLOGGER_PDB(59818@2026.10.24); the parameter lists were observed in the compared functions, not taken from the PDB
 // TES::RefreshActorProcessLevel, TESForm::AsActorCharacter, kActorCharacterType, g_garbageCollector219e5d0, ref, collect, forceUpdate, keepLevel, queue, gap08, gap18, gap1B: GUESS(low); the collector global is named as in the batch 15 unit reconstruction/skyrim_shared/refs/TESObjectREFR_68b620.h
 #pragma once
 

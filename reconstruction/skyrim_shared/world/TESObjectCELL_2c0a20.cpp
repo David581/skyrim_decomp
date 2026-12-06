@@ -3,7 +3,8 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // 0x2c0a20 TESObjectCELL::Function2c0a20
 // CI hash: 0x2c0a20 ?Function2c0a20@TESObjectCELL@@QEAAXXZ
-// Adapted bodies: BSSpinLock::Unlock follows, same shape, CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/B/BSAtomic.cpp:54 (MIT); that body was not opened.
+// Adapted bodies: none
+// Community source: BSSpinLock::Unlock resembles CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/B/BSAtomic.cpp:54 (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it).
 #include "TESObjectCELL_2c0a20.h"
 
 // Releases one hold of the lock; the last hold clears the owner first.

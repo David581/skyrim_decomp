@@ -44,7 +44,7 @@ public:
 };
 static_assert(0x70 == offsetof(TESObjectREFR, extraList), "extra list offset");
 
-// A test on a base object (furniture code in the image).
+// A test on a base object, probably part of the furniture code (a guess).
 bool Function26e700(TESBoundObject* base);
 
 // A lower bound applied to the stored value; game data that starts at 30.

@@ -1,5 +1,6 @@
 // Source exposure: binary-analysis (the pinned image listing; CrashLogger PDB names).
 // Code origin: original reconstruction from the pinned image listing; pattern of the merged unit BSFadeNode_223e90.
+// SPDX-License-Identifier: CC0-1.0
 // 0x223d90 BSFadeNode::GetFilteredRigidBodyAtIndex
 // CI hash: 0x223d90 ?GetFilteredRigidBodyAtIndex@BSFadeNode@@QEAAPEAVbhkRigidBody@@I_N00@Z
 // Adapted bodies: none
@@ -7,8 +8,8 @@
 
 // Walks the node's collision object tree and returns the rigid body at the
 // given index among the objects the three skip switches leave in, or nullptr.
-// The PDB records void(BSFadeNode*); the listing takes an index and three
-// switches and returns the found pointer.
+// Observed signature: an index and three switches in, the found pointer out;
+// the PDB prototype void(BSFadeNode*) does not agree with it.
 bhkRigidBody* BSFadeNode::GetFilteredRigidBodyAtIndex(std::uint32_t wantedIndex, bool skipFirst, bool skipSecond, bool skipThird)
 {
     FilteredRigidBodyVisitorData data;

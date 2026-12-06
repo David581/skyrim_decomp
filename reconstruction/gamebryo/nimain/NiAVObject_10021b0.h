@@ -1,9 +1,10 @@
-// Source exposure: mixed (community declarations; the pinned image listing).
-// Code origin: original reconstruction from the pinned image listing; names as labelled below.
+// Source exposure: mixed (community declarations; sibling decompilation; the pinned image listing).
+// Code origin: adapted from the cited sibling body (the body shape of FindTaggedExtraData); names as labelled below.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // NiObject, NiObjectNET, NiAVObject, NiExtraData, NiRTTI, BSFixedString, GetRTTI, GetExtraData, name, baseRTTI: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // TaggedExtraData10021b0, FindTaggedExtraData, NiRTTI_TaggedExtraData332fed0, ReachesType, g_taggedExtraDataName332fee0, holder, candidate, type, found, extra, Slot00, Slot01: GUESS(low)
 // Sibling source: momusdigital/fnv_decomp@2b07cb3e src/gamebryo2.2/corelibs/nimain/niintegersextradata_ob1_variant.cpp:138
+// FindTaggedExtraData: SIBLING(momusdigital/fnv_decomp@2b07cb3e, CC0-1.0); body adapted, name not taken from it
 #pragma once
 
 class BSFixedString;

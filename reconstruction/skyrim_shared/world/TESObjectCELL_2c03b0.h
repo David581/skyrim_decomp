@@ -1,10 +1,11 @@
-// Source exposure: mixed (binary-analysis of the pinned image listing, community declarations, CrashLogger PDB names).
+// Source exposure: mixed (binary-analysis of the pinned image listing, community declarations).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below.
-// Adapted bodies: none known. The header's TESForm::GetFormID accessor follows, same shape, CharmedBaryon/CommonLibSSE-NG@b93280e include/RE/T/TESForm.h:288 (MIT); that body was not opened.
+// Adapted bodies: none
+// Community source: TESForm::GetFormID resembles CharmedBaryon/CommonLibSSE-NG@b93280e include/RE/T/TESForm.h:288 (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it).
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // TESObjectCELL, TESForm: EXE_RTTI
 // TESForm::GetFormEditorID, TESForm::GetFormID, TESForm::formID: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// TESObjectCELL::CheckAutoWater, AutoWaterObject, AutoWaterObject::Function526760, AutoWaterList, entries, capacity, count, pad0C, pad14, operator[], size, ReportProblem21fe70, g_autoWaterLeakFormat, Slot01 to Slot31, unk08, unk10, unk18, unk20, gapD0, index, format: GUESS(low)
+// TESObjectCELL::CheckAutoWater, AutoWaterObject, AutoWaterObject::Function526760, AutoWaterList, entries, capacity, count, unk0C, unk14, operator[], size, ReportProblem21fe70, g_autoWaterLeakFormat, Slot01 to Slot31, unk08, unk10, unk18, unk20, gapD0, index, format: GUESS(low)
 #pragma once
 
 #include <cstddef>
@@ -30,9 +31,9 @@ struct AutoWaterList
 
     AutoWaterObject** entries;
     std::uint32_t capacity;
-    std::uint32_t pad0C;
+    std::uint32_t unk0C;
     std::uint32_t count;
-    std::uint32_t pad14;
+    std::uint32_t unk14;
 };
 static_assert(0x18 == sizeof(AutoWaterList), "the list takes 0x18 bytes");
 

@@ -6,7 +6,7 @@
 // TESObjectREFR::Get3D2, IAnimationGraphManagerHolder::NotifyAnimationGraph, IAllocatorFunctor, Allocate, Reallocate, Deallocate, BSScrapArray, BSTArrayBase, BSTArrayBase::size: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // BSTArrayBase::AppendIndex: GUESS(low); the name the merged callee unit's users give it
 // data, slotCount, push_back: GUESS(low); NG uses these words on its BSTArray and scrap allocator, the push_back body is our own
-// Slot02, Slot03, Slot01, unread08, unread28, heap, pad14, pad04, functor::array, BSScrapArray::sizeField: GUESS(low)
+// Slot02, Slot03, Slot01, unread08, unread28, heap, unk14, unk04, functor::array, BSScrapArray::sizeField: GUESS(low)
 #pragma once
 
 #include <cstdint>
@@ -35,7 +35,7 @@ struct BSTArrayBase
 
     // 00
     std::uint32_t size;
-    std::uint32_t pad04;
+    std::uint32_t unk04;
 };
 
 // The image's RTTI names this functor as the template over BSScrapArrayAllocator.
@@ -79,7 +79,7 @@ public:
     T* data;
     // 10
     std::uint32_t slotCount;
-    std::uint32_t pad14;
+    std::uint32_t unk14;
     // 18
     BSTArrayBase sizeField;
 };
@@ -125,7 +125,7 @@ class TESObjectREFR :
     public IAnimationGraphManagerHolder
 {
 public:
-    // Virtual in the image; this body calls the reference's own version directly.
+    // Also a virtual of the class (observed); this function uses the reference's own version.
     NiAVObject* Get3D2() const;
 
     bool PopulateGraphNodesToTarget(BSScrapArray<NiAVObject*>& nodes) override;
