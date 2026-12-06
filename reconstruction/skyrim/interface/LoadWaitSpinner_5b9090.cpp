@@ -1,5 +1,6 @@
-// Source exposure: binary-analysis (the pinned image listing).
+// Source exposure: mixed (CrashLogger PDB names; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing.
+// SPDX-License-Identifier: CC0-1.0
 // 0x5b9090 LoadWaitSpinner::Function5b9090
 // Adapted bodies: none
 #include "LoadWaitSpinner_5b9090.h"

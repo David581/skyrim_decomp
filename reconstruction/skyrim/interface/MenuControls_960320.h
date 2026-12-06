@@ -1,4 +1,4 @@
-// Source exposure: mixed (community headers; CrashLogger PDB names; the pinned image listing).
+// Source exposure: mixed (CommonLibSSE-NG declarations; CrashLogger PDB names; the executable's RTTI; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // MenuControls: EXE_RTTI
@@ -22,7 +22,7 @@ public:
     std::uint8_t gap0C[0x4];
 };
 
-// Posts pointer messages to the menus (out of line in the image).
+// Posts pointer messages to the menus (defined outside this unit).
 class MouseMessageSource3210e30
 {
 public:

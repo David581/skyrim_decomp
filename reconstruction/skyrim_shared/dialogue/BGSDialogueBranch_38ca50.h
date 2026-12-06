@@ -1,4 +1,4 @@
-// Source exposure: mixed (community declarations; CrashLogger PDB names; the pinned image listing).
+// Source exposure: mixed (CommonLibSSE-NG declarations; CrashLogger PDB names; the executable's RTTI; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // BGSDialogueBranch, TESTopic, TESQuest: EXE_RTTI
@@ -60,11 +60,11 @@ public:
     void InitializeData() override;
 
     std::uint32_t flags;          // 20
-    std::uint32_t pad24;          // 24
+    std::uint32_t unk24;          // 24
     std::uint64_t unk28;          // 28
     TESTopic*     startingTopic;  // 30
     std::uint32_t type;           // 38
-    std::uint32_t pad3C;          // 3C
+    std::uint32_t unk3C;          // 3C
 };
 static_assert(offsetof(BGSDialogueBranch, startingTopic) == 0x30, "startingTopic offset");
 static_assert(sizeof(BGSDialogueBranch) == 0x40, "BGSDialogueBranch size");

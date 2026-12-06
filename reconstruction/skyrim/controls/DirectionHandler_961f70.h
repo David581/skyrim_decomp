@@ -1,4 +1,4 @@
-// Source exposure: mixed (CrashLogger PDB names; the pinned image listing).
+// Source exposure: mixed (CrashLogger PDB names; the executable's RTTI; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: CC0-1.0
 // DirectionHandler, MenuEventHandler: EXE_RTTI
@@ -10,7 +10,7 @@
 
 #include "../../bscore/AutoMemContext.h"
 
-// Builds the message the menus receive for one key event (out of line in the image).
+// Builds the message the menus receive for one key event (defined outside this unit).
 class KeyMessageSource961f70
 {
 public:

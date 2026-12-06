@@ -2,7 +2,7 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Code origin: original; the listing and community declarations only
 // 0x27fed0 TESObjectBOOK::SetSkill27fed0
-// Adapted bodies: none copied. The flag byte helper (raise, lower, test) follows, same shape, CharmedBaryon/CommonLibSSE-NG@b93280e include/SKSE/Impl/PCH.h:272 (stl::enumeration set and reset) (MIT), which was not opened; it was written from the pinned image listing.
+// Adapted bodies: none
 #include "TESObjectBOOK_27fed0.h"
 
 void TESObjectBOOK::SetSkill27fed0(std::int32_t a_skill)

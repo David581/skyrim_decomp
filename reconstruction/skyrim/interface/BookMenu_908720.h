@@ -1,10 +1,10 @@
-// Source exposure: mixed (community headers; CrashLogger PDB names; the pinned image listing).
+// Source exposure: mixed (CommonLibSSE-NG declarations; CrashLogger PDB names; the executable's RTTI; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // BookMenu, GFxMovieView: EXE_RTTI
 // book: CRASHLOGGER_PDB(59818@2026.10.24)
-// GViewport, bufferWidth, bufferHeight, left, top, width, height, scissorLeft, scissorTop, scissorWidth, scissorHeight, scale, aspectRatio, flags, pad34, SetViewport: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// BookMenu::UpdateBookViewport, bookArea, BookArea, minX, maxX, minY, maxY, g_screenWidth333617c, g_screenHeight3336180, UnkNN, unk*: GUESS(low)
+// GViewport, bufferWidth, bufferHeight, left, top, width, height, scissorLeft, scissorTop, scissorWidth, scissorHeight, scale, aspectRatio, flags, SetViewport: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// BookMenu::UpdateBookViewport, bookArea, BookArea, minX, maxX, minY, maxY, g_screenWidth333617c, g_screenHeight3336180, UnkNN, unk*, unk34: GUESS(low)
 #pragma once
 
 #include <cstdint>
@@ -55,7 +55,7 @@ struct GViewport
     // 30
     std::uint32_t flags;
     // 34
-    std::uint32_t pad34;
+    std::uint32_t unk34;
 };
 static_assert(sizeof(GViewport) == 0x38, "viewport description size");
 

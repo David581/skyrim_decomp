@@ -10,20 +10,20 @@
 // Reference-counted string payload; only the count is used here.
 struct StringNode
 {
-    std::uint8_t  pad00[0x10];
+    std::uint8_t  unk00[0x10];
     std::uint32_t refCount;
 };
 
 // Header that precedes the characters of a wide string payload.
 struct WideStringHeader
 {
-    std::uint8_t pad00[0x18];
+    std::uint8_t unk00[0x18];
 };
 
 // Reference-counted object record; the count word keeps its top flags.
 struct ObjectNode
 {
-    std::uint8_t  pad00[0x10];
+    std::uint8_t  unk00[0x10];
     std::uint32_t refCount;
 };
 

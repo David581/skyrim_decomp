@@ -1,9 +1,10 @@
-// Source exposure: mixed (the pinned image listing).
+// Source exposure: mixed (CrashLogger PDB names; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // NavMeshObstacleManager: CRASHLOGGER_PDB(59818@2026.10.24)
 // NavMeshObstacleManager::Function4d4510, NavMeshObstacleManager::countValue, NavMeshObstacleManager::lock, SpinLockWord, SpinLockWord::Acquire1b4d80, SpinLockWord::Release, Guard, owner, count: GUESS(low)
-// Adapted bodies: none copied. The spin lock release follows, same shape, CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/B/BSAtomic.cpp:54 (BSSpinLock::Unlock) (MIT), which was not opened; it was written from the pinned image listing.
+// Adapted bodies: none
+// Resembles CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/B/BSAtomic.cpp:54, for the spin lock release (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 #pragma once
 
 #include <cstddef>

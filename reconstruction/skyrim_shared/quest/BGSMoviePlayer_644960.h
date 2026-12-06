@@ -2,7 +2,7 @@
 // Code origin: original reconstruction from the pinned image listing; names and layout as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // BGSMoviePlayer, MoviePlayer, Unk_01 to Unk_0D: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); slot 0D returns bool here (observed)
-// IsThreadRunning, ReleaseThread, Function11b2870, active40, pad08, pad41, pad0B8: GUESS(low)
+// IsThreadRunning, ReleaseThread, Function11b2870, active40, unk41: GUESS(low)
 #pragma once
 
 #include <cstdint>
@@ -25,9 +25,9 @@ public:
     virtual void Unk_0C() = 0;
     virtual bool Unk_0D(bool force) = 0;
 
-    std::uint8_t pad08[0x38];
+    std::uint8_t unk08[0x38];
     bool         active40;
-    std::uint8_t pad41[0x77];
+    std::uint8_t unk41[0x77];
     bool         unkB8;
 };
 

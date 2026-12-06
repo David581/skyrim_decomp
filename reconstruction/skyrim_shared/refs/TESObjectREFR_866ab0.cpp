@@ -1,5 +1,5 @@
 // Recipe: reconstruction/recipes/o2-fpfast.json
-// Source exposure: mixed (community headers; the pinned image listing).
+// Source exposure: mixed (CrashLogger PDB names; the executable's RTTI; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names and prototypes as labelled below
 // SPDX-License-Identifier: CC0-1.0
 // 0x866ab0 TESObjectREFR::Function866ab0

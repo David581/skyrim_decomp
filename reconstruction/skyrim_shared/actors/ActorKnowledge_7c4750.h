@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // ActorKnowledge, BSTArrayAllocatorFunctor: EXE_RTTI
 // BSTArray, BSTArrayBase, BSTArrayBase::IAllocatorFunctor, BSTArrayBase::_size, BSTArrayHeapAllocator, BSTArrayHeapAllocator::_data, BSTArrayHeapAllocator::_capacity, BSTSmartPointer, BSTSmartPointer::_ptr: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// ActorKnowledge::Track, BSTArrayHeapAllocator::Allocate, BSTArrayHeapAllocator::Reallocate, BSTArrayHeapAllocator::Deallocate, ActorKnowledge::refCount, ActorKnowledge::pad0C, BSTArrayBase::AppendSlot, BSTArrayBase::IAllocatorFunctor::Grow, BSTArrayBase::IAllocatorFunctor::Resize, BSTArrayBase::IAllocatorFunctor::Release, BSTArrayAllocatorFunctor::allocator, BSTArray::IndexOf, BSTArray::Data, BSTArray::Append, g_trackedKnowledge3250810: GUESS(low)
+// ActorKnowledge::Track, BSTArrayHeapAllocator::Allocate, BSTArrayHeapAllocator::Reallocate, BSTArrayHeapAllocator::Deallocate, ActorKnowledge::refCount, ActorKnowledge::unk0C, BSTArrayBase::AppendSlot, BSTArrayBase::IAllocatorFunctor::Grow, BSTArrayBase::IAllocatorFunctor::Resize, BSTArrayBase::IAllocatorFunctor::Release, BSTArrayAllocatorFunctor::allocator, BSTArray::IndexOf, BSTArray::Data, BSTArray::Append, g_trackedKnowledge3250810: GUESS(low)
 #pragma once
 
 #include <cstdint>
@@ -125,9 +125,10 @@ public:
     static void Track(ActorKnowledge* knowledge);
 
     // 08
+    // volatile: updated with interlocked operations in this unit
     volatile long refCount;
     // 0C
-    std::uint32_t pad0C;
+    std::uint32_t unk0C;
 };
 
 extern BSTArray<BSTSmartPointer<ActorKnowledge>> g_trackedKnowledge3250810;

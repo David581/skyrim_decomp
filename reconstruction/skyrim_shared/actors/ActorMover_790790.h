@@ -1,7 +1,8 @@
-// Source exposure: mixed (community headers; the pinned image listing).
+// Source exposure: mixed (CommonLibSSE-NG declarations; the executable's RTTI; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// Adapted bodies: MovementControllerNPC::Release has the shape of CharmedBaryon/CommonLibSSE-NG@b93280e include/RE/B/BSTSmartPointer.h (intrusive release: decrement, then delete at zero), MIT; that body was not opened for this unit.
+// Adapted bodies: none
+// Resembles CharmedBaryon/CommonLibSSE-NG@b93280e include/RE/B/BSTSmartPointer.h, for MovementControllerNPC::Release (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 // ActorMover, Actor, MovementControllerNPC: EXE_RTTI
 // BSTSmartPointer, ActorMover::actor: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // ActorMover::Function790790, Actor::CurrentMovementController, MovementControllerNPC::QueryInterface, MovementControllerNPC::AddReference, MovementControllerNPC::Release, MovementControllerNPC::references, MovementNotifyTarget3350980, MovementNotifyTarget3350980::Notify03, MovementInterfaceKey, g_movementInterfaceKey3350980, controller, UnkNN, unk*: GUESS(low)
@@ -44,6 +45,7 @@ public:
     }
 
     // 08
+    // volatile: updated with interlocked operations in this unit
     volatile long references;
 };
 

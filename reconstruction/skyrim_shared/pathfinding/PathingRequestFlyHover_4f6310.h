@@ -1,5 +1,6 @@
-// Source exposure: binary-analysis (the pinned image listing).
+// Source exposure: mixed (CrashLogger PDB names; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names and prototypes as labelled below
+// SPDX-License-Identifier: CC0-1.0
 // PathingRequestFlyHover, PathingRequestFlyHover::Func2: CRASHLOGGER_PDB(59818@2026.10.24)
 // PathingRequest, PathingRequest::CopyBase4f5350, HoverTail4f6310, HoverTail4f6310::CopyTo, hoverA, hoverB, hoverC, tail138, unk00: GUESS(low)
 #pragma once
@@ -30,7 +31,7 @@ public:
     std::uint32_t   hoverA;
     std::uint32_t   hoverB;
     std::uint32_t   hoverC;
-    std::uint32_t   pad134;
+    std::uint32_t   unk134;
     HoverTail4f6310 tail138;
 };
 static_assert(offsetof(PathingRequestFlyHover, hoverA) == 0x128, "PathingRequestFlyHover::hoverA offset");

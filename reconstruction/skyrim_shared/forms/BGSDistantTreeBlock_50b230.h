@@ -4,8 +4,8 @@
 // BGSDistantTreeBlock, node, doneLoading, BGSTerrainNode, manager, baseCellX, baseCellY, BGSTerrainManager, AutoMemContext: CRASHLOGGER_PDB(59818@2026.10.24)
 // BGSDistantTreeBlock::MarkLoaded, BGSTerrainManager::RefreshTreesAt, g_memoryContext_tls_0x768, previous, cellX, cellY, contextId, memoryScope: GUESS(low)
 // blockHead, blockTail, nodeLinks, nodeTail: GUESS(low)
-// Adapted bodies: AutoMemContext's constructor and destructor resemble the allocation-context save and restore in the sibling source cited below (CC0-1.0), which was not opened; they follow the merged unit gamebryo/nimain/BSFrustumFOVController_f8d4e0.cpp.
-// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_005e0000_o2.cpp:27019
+// Adapted bodies: AutoMemContext's constructor and destructor follow the merged unit gamebryo/nimain/BSFrustumFOVController_f8d4e0.cpp
+// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_005e0000_o2.cpp:27019, resembled by AutoMemContext's constructor and destructor (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 #pragma once
 
 #include <cstddef>

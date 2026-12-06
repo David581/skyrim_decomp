@@ -1,4 +1,4 @@
-// Source exposure: mixed (CrashLogger PDB names and layouts; community headers; FO4 symbol names; the pinned image listing).
+// Source exposure: mixed (CommonLibSSE-NG declarations; CrashLogger PDB names; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled in the header
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // 0x11b6810 BSPathingLocation::BSPathingLocation

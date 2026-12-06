@@ -1,9 +1,9 @@
-// Source exposure: mixed (the pinned image listing; CommonLibSSE-NG declarations).
+// Source exposure: mixed (CommonLibSSE-NG declarations; the executable's RTTI; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Actor, TESForm, BSHandleRefObject, BSTEventSink, IAnimationGraphManagerHolder: EXE_RTTI; base classes and offsets as shown by the image RTTI
 // IAnimationGraphManagerHolder::GetGraphVariableImpl3, BSFixedString, Actor::GetVoiceRecoveryTime: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// Actor::IsVoiceFree6cbbf0, Actor::flags204, AnimationNames1544f0, AnimationNames1544f0::pad00, AnimationNames1544f0::graphVariable, GetAnimationNames1544f0, TestBit, TESForm::pad08, BSHandleRefObject::pad08, BSTEventSink::pad00, IAnimationGraphManagerHolder::Slot01 to IAnimationGraphManagerHolder::Slot11, Actor::pad40: GUESS(low)
+// Actor::IsVoiceFree6cbbf0, Actor::flags204, AnimationNames1544f0, AnimationNames1544f0::unk00, AnimationNames1544f0::graphVariable, GetAnimationNames1544f0, TestBit, TESForm::unk08, BSHandleRefObject::unk08, BSTEventSink::unk00, IAnimationGraphManagerHolder::Slot01 to IAnimationGraphManagerHolder::Slot11: GUESS(low)
 #pragma once
 
 #include <cstddef>
@@ -43,7 +43,7 @@ class TESForm
 public:
     virtual ~TESForm();
 
-    std::uint8_t pad08[0x18];
+    std::uint8_t unk08[0x18];
 };
 
 class BSHandleRefObject
@@ -51,7 +51,7 @@ class BSHandleRefObject
 public:
     virtual ~BSHandleRefObject();
 
-    std::uint8_t pad08[0x8];
+    std::uint8_t unk08[0x8];
 };
 
 class BSTEventSink
@@ -62,7 +62,7 @@ public:
 
 struct AnimationNames1544f0
 {
-    std::uint8_t  pad00[0x328];
+    std::uint8_t  unk00[0x328];
     BSFixedString graphVariable;
 };
 static_assert(offsetof(AnimationNames1544f0, graphVariable) == 0x328, "graph variable name offset");
@@ -80,7 +80,7 @@ public:
     bool  IsVoiceFree6cbbf0();
     float GetVoiceRecoveryTime();
 
-    std::uint8_t  pad40[0x1C4];
+    std::uint8_t  unk40[0x1C4];
     std::uint32_t flags204;
 };
 static_assert(offsetof(Actor, flags204) == 0x204, "flag word offset");

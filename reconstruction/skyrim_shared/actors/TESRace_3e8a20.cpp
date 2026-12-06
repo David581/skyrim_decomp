@@ -1,4 +1,4 @@
-// Source exposure: mixed (the pinned image listing; CrashLogger PDB size).
+// Source exposure: mixed (the executable's RTTI; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing.
 // SPDX-License-Identifier: CC0-1.0
 // 0x3e8a20 TESRace::IsSpecialRace3e8a20

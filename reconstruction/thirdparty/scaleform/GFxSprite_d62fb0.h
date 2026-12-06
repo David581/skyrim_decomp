@@ -2,8 +2,8 @@
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // GFxSprite, GFxASCharacter, GFxCharacter, GASObjectInterface, GASEnvironment, GRefCountNTSImpl, GRefCountNTSImpl::Release: CRASHLOGGER_PDB(59818@2026.10.24); GFxASCharacter derives from GFxCharacter, then GASObjectInterface at 0x98
-// GRefCountNTSImpl::AddRef, _refCount, _pad0C: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// GFxSprite::CallInSprite, CallInObjectd26f10, SpriteHold, held, target, method, result, argCount, argBase, objectInterface, environment, sprite, called, hold, gap08, unk10, unkA8, unk110: GUESS(low)
+// GRefCountNTSImpl::AddRef, _refCount: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// GFxSprite::CallInSprite, CallInObjectd26f10, SpriteHold, held, target, method, result, argCount, argBase, objectInterface, environment, sprite, called, hold, gap08, unk10, unkA8, unk110, unk0C: GUESS(low)
 // Adapted bodies: none
 #pragma once
 
@@ -18,8 +18,9 @@ public:
     void AddRef() { ++_refCount; }
     void Release();
 
+    // volatile: CommonLibSSE-NG (CharmedBaryon/CommonLibSSE-NG@b93280e, MIT) declares GRefCountImplCore::_refCount volatile; the merged thirdparty/scaleform/GRefCountNTSImpl.h keeps it
     volatile std::uint32_t _refCount;
-    std::uint32_t          _pad0C;
+    std::uint32_t          unk0C;
 };
 
 class GFxCharacter : public GRefCountNTSImpl

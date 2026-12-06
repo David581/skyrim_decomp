@@ -1,8 +1,8 @@
-// Source exposure: mixed (the pinned image listing; CrashLogger PDB size).
+// Source exposure: mixed (the executable's RTTI; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing.
 // SPDX-License-Identifier: CC0-1.0
 // BGSSceneActionTimer: EXE_RTTI
-// BGSSceneActionTimer::Function3ad2c0, BGSSceneActionTimer::LookupScene1e5860, BGSSceneAction3ad2c0, BGSSceneAction3ad2c0::head00, BGSSceneAction3ad2c0::idBits, BGSSceneAction3ad2c0::gap1C, BGSSceneAction3ad2c0::completed, BGSSceneAction3ad2c0::pad2A, SceneRecord3ad2c0, SceneRecord3ad2c0::head00, SceneRecord3ad2c0::actions, SceneRecord3ad2c0::pad88, SceneRecord3ad2c0::actionCount, SceneRecord3ad2c0::FindAction: GUESS(low)
+// BGSSceneActionTimer::Function3ad2c0, BGSSceneActionTimer::LookupScene1e5860, BGSSceneAction3ad2c0, BGSSceneAction3ad2c0::head00, BGSSceneAction3ad2c0::idBits, BGSSceneAction3ad2c0::gap1C, BGSSceneAction3ad2c0::completed, SceneRecord3ad2c0, SceneRecord3ad2c0::head00, SceneRecord3ad2c0::actions, SceneRecord3ad2c0::unk88, SceneRecord3ad2c0::actionCount, SceneRecord3ad2c0::FindAction: GUESS(low)
 #pragma once
 
 #include <cstddef>
@@ -31,7 +31,7 @@ struct SceneRecord3ad2c0
 
     std::uint8_t           head00[0x80];
     BGSSceneAction3ad2c0** actions;
-    std::uint32_t          pad88[2];
+    std::uint32_t          unk88[2];
     std::uint32_t          actionCount;
 };
 

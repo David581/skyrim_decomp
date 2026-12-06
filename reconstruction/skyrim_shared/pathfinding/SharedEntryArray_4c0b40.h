@@ -22,6 +22,7 @@ public:
     }
 
     // 08
+    // volatile: updated with interlocked operations in this unit
     volatile long references;
 };
 

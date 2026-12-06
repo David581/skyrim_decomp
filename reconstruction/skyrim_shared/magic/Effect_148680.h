@@ -1,10 +1,10 @@
-// Source exposure: mixed (CrashLogger PDB names and layout; CommonLibSSE-NG declarations; the pinned image listing).
+// Source exposure: mixed (CommonLibSSE-NG declarations; CrashLogger PDB names; the executable's RTTI; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Effect, EffectSetting, TESCondition: EXE_RTTI
 // NotEqual, Unequal, EffectItem, EffectSettingData, effectItem, magnitude, area, duration, baseEffect, conditions, data, flags: CRASHLOGGER_PDB(59818@2026.10.24)
-// kNoDuration, kNoMagnitude, kNoArea, head, pad0C, pad1C: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// TestBit, other, value, bit, GetMagnitude, GetArea, GetDuration, effect, gap00, unk18: GUESS(low)
+// kNoDuration, kNoMagnitude, kNoArea, head: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// TestBit, other, value, bit, GetMagnitude, GetArea, GetDuration, effect, gap00, unk18, unk0C, unk1C: GUESS(low)
 #pragma once
 
 #include <cstddef>
@@ -60,12 +60,12 @@ public:
 
     // 00
     EffectItem effectItem;
-    std::uint32_t pad0C;
+    std::uint32_t unk0C;
     // 10
     EffectSetting* baseEffect;
     // 18
     float unk18;
-    std::uint32_t pad1C;
+    std::uint32_t unk1C;
     // 20
     TESCondition conditions;
 };

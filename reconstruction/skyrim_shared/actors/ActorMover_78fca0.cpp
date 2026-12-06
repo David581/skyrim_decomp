@@ -1,8 +1,8 @@
-// Source exposure: mixed (community headers; the pinned image listing).
+// Source exposure: mixed (CommonLibSSE-NG declarations; the executable's RTTI; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
-// SPDX-License-Identifier: CC0-1.0
+// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // 0x78fca0 ActorMover::Function78fca0
-// Adapted bodies: none in this file; the header states which of its bodies resemble community code.
+// Adapted bodies: none
 #include "ActorMover_78fca0.h"
 
 bool ActorMover::Function78fca0(void* request)

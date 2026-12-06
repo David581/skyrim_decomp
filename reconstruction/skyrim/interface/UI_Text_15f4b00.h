@@ -1,9 +1,9 @@
-// Source exposure: mixed (CrashLogger PDB names; the pinned image listing).
+// Source exposure: mixed (CrashLogger PDB names; the executable's RTTI; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: CC0-1.0
 // UI_Text, UI_element: EXE_RTTI
 // GRefCountNTSImpl, GRefCountNTSImpl::Release: CRASHLOGGER_PDB(59818@2026.10.24)
-// UI_Text::SetLabel, ShapeRef15f4b00, ShapeRef15f4b00::Adopt, ShapeRef15f4b00::shape, TextShape15f4b00, TextStyle15f4b00, TextStyle15f4b00::TextStyle15f4b00, TextStyle15f4b00::~TextStyle15f4b00, ElementRect15f4b00, UI_element::UI_element, useCount, unk0C, unk08, unk00, left, right, top, bottom, rect, gap1C, label, altLabel, style, holderD0, textShape, useAltLabel, padE1, fresh, text: GUESS(low)
+// UI_Text::SetLabel, ShapeRef15f4b00, ShapeRef15f4b00::Adopt, ShapeRef15f4b00::shape, TextShape15f4b00, TextStyle15f4b00, TextStyle15f4b00::TextStyle15f4b00, TextStyle15f4b00::~TextStyle15f4b00, ElementRect15f4b00, UI_element::UI_element, useCount, unk0C, unk08, unk00, left, right, top, bottom, rect, gap1C, label, altLabel, style, holderD0, textShape, useAltLabel, unkE1, fresh, text: GUESS(low)
 #pragma once
 
 #include <cstddef>
@@ -85,7 +85,7 @@ public:
     explicit UI_Text(const char* text);
     ~UI_Text() override;
 
-    // Lays out the element for a label (out of line in the image).
+    // Lays out the element for a label (defined outside this unit).
     void SetLabel(const char* text);
 
     // 58
@@ -100,6 +100,6 @@ public:
     ShapeRef15f4b00 textShape;
     // E0
     bool useAltLabel;
-    std::uint8_t padE1[0x7];
+    std::uint8_t unkE1[0x7];
 };
 static_assert(offsetof(UI_Text, textShape) == 0xD8, "the shape follows the holder");

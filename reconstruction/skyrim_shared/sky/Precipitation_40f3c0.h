@@ -1,10 +1,12 @@
-// Source exposure: mixed (community headers; the pinned image listing).
+// Source exposure: mixed (CommonLibSSE-NG declarations; the executable's RTTI; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Precipitation, NiRefObject: EXE_RTTI
 // NiPointer, _ptr, DeleteThis, IncRefCount, DecRefCount, _refCount: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // Precipitation::DetachGeometry, GeometryHost, ForgetGeometry, g_geometryHost3230760, currentGeometry, lastGeometry, unk08, unk0C, slot00 to slot37: GUESS(low)
-// Adapted bodies: NiRefObject::DecRefCount has the shape of CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/N/NiRefObject.cpp:28 (decrement, then DeleteThis at zero), MIT; that file was not opened for this unit. NiPointer::operator= has the shape of the NiPointer assignment in CharmedBaryon/CommonLibSSE-NG@b93280e include/RE/N/NiSmartPointer.h (add the new reference, swap, release the old one), MIT; not opened either.
+// Adapted bodies: none
+// Resembles CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/N/NiRefObject.cpp:28, for NiRefObject::DecRefCount (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
+// Resembles CharmedBaryon/CommonLibSSE-NG@b93280e include/RE/N/NiSmartPointer.h, for NiPointer::operator= (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 #pragma once
 
 #include <cstdint>
@@ -30,6 +32,7 @@ public:
     }
 
     // 08
+    // volatile: updated with interlocked operations in this unit
     volatile long _refCount;
     std::uint32_t unk0C;
 };

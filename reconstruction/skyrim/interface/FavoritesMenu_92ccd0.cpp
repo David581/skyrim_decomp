@@ -1,10 +1,10 @@
-// Source exposure: mixed (community headers; the pinned image listing).
+// Source exposure: mixed (community declarations; the executable's RTTI; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing and community declarations; names as labelled in the header
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Recipe: reconstruction/recipes/o2-fpfast.json
 // 0x92ccd0 FavoritesMenu::OnSetEquipHand
 // Cookbook: 0x92ccd0 48
-// Adapted bodies: none in this file; the header states which of its bodies resemble community code.
+// Adapted bodies: none
 #include "FavoritesMenu_92ccd0.h"
 
 void FavoritesMenu::OnSetEquipHand(const FxDelegateArgs& callArgs)

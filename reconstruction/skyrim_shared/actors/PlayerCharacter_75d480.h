@@ -1,4 +1,4 @@
-// Source exposure: mixed (community headers; compared functions from the pinned image).
+// Source exposure: mixed (CrashLogger PDB names; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names and prototypes as labelled below
 // SPDX-License-Identifier: CC0-1.0
 // PlayerCharacter: CRASHLOGGER_PDB(59818@2026.10.24)
@@ -321,11 +321,11 @@ public:
 
     void ReleaseTracked75d480();
 
-    std::uint8_t         pad08[0xF0];
+    std::uint8_t         unk08[0xF0];
     LoadedBlock75d480*   loadedBlock;
-    std::uint8_t         pad100[0x628];
+    std::uint8_t         unk100[0x628];
     TrackedObject75d480* tracked;
     std::uint32_t        trackedState;
-    std::uint8_t         pad734[0x4B8];
+    std::uint8_t         unk734[0x4B8];
     std::uint8_t         stateFlags;
 };

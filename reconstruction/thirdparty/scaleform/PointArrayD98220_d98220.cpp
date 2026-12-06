@@ -1,5 +1,5 @@
 // Source exposure: mixed (community headers; the pinned image listing).
-// Code origin: original reconstruction from the pinned image listing and community declarations; names as labelled in the header
+// Code origin: adapted from the cited CommonLibSSE-NG body (ResizeNoConstruct and PushBack); the rest is original reconstruction from the pinned image listing; names as labelled in the header
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // 0xd98220 PointArrayD98220::PushBack
 // Adapted bodies: as stated in the header (adapted from CommonLibSSE-NG, MIT).

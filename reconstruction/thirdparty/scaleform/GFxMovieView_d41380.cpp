@@ -1,5 +1,6 @@
 // Source exposure: mixed (the pinned image listing; CrashLogger PDB name for the base cleanup).
 // Code origin: original reconstruction from the pinned image listing
+// SPDX-License-Identifier: CC0-1.0
 // 0xd41380 GFxMovieView::Destroyd41380
 // Adapted bodies: none
 #include "GFxMovieView_d41380.h"

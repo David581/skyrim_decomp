@@ -2,9 +2,9 @@
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // TESDataHandler, BGSAddonNode: EXE_RTTI
-// TESDataHandler::addonNodes, BGSAddonNode::index, BGSAddonNode::pad6C, BGSAddonNode::sound: CRASHLOGGER_PDB(59818@2026.10.24)
+// TESDataHandler::addonNodes, BGSAddonNode::index, BGSAddonNode::sound: CRASHLOGGER_PDB(59818@2026.10.24)
 // NiTArray, NiTPrimitiveArray, NiTArray::_data, NiTArray::_capacity, NiTArray::_freeIdx, NiTArray::_size, NiTArray::_growthSize: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// TESDataHandler::ClearAddonSlot, TESDataHandler::unk008, NiTArray::TakeAt, BGSAddonNode::unk00, kAddonContext: GUESS(low)
+// TESDataHandler::ClearAddonSlot, TESDataHandler::unk008, NiTArray::TakeAt, BGSAddonNode::unk00, kAddonContext, BGSAddonNode::unk6C: GUESS(low)
 #pragma once
 
 #include <cstdint>
@@ -58,7 +58,7 @@ public:
     // 68
     std::uint32_t index;
     // 6C
-    std::uint32_t pad6C;
+    std::uint32_t unk6C;
     // 70
     void* sound;
 };

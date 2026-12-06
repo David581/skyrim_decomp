@@ -1,8 +1,8 @@
-// Source exposure: mixed (community headers; CrashLogger PDB names; the pinned image listing).
+// Source exposure: mixed (CommonLibSSE-NG declarations; CrashLogger PDB names; the executable's RTTI; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing and community declarations; names as labelled in the header
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // 0x991250 UISaveLoadManager::OnDeleteSave
-// Adapted bodies: none in this file; the header states which of its bodies resemble community code.
+// Adapted bodies: none
 #include "UISaveLoadManager_991250.h"
 
 void UISaveLoadManager::OnDeleteSave(void*, const FxDelegateArgs& callArgs)

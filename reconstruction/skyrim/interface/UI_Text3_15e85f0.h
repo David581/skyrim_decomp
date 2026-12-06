@@ -1,8 +1,8 @@
-// Source exposure: mixed (the pinned image listing).
+// Source exposure: mixed (the executable's RTTI; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: CC0-1.0
 // UI_Text3, UI_Text, UI_element: EXE_RTTI
-// UI_Text3::MeasureTextHeight, TextLayout15e85f0, TextLayout15e85f0::Measure1182970, g_textLayout369ade0, TextSize15e85f0, TextStyle15e85f0, width, height, unk08, left, top, right, bottom, gap1C, label, altLabel, style, gapB8, useAltLabel, padE1, boxWidth, size, unk00, sizeOut, chars, wrapWidth: GUESS(low)
+// UI_Text3::MeasureTextHeight, TextLayout15e85f0, TextLayout15e85f0::Measure1182970, g_textLayout369ade0, TextSize15e85f0, TextStyle15e85f0, width, height, unk08, left, top, right, bottom, gap1C, label, altLabel, style, gapB8, useAltLabel, unkE1, boxWidth, size, unk00, sizeOut, chars, wrapWidth: GUESS(low)
 #pragma once
 
 #include <cstddef>
@@ -55,7 +55,7 @@ public:
     std::uint8_t gapB8[0x28];
     // E0
     bool useAltLabel;
-    std::uint8_t padE1[0x7];
+    std::uint8_t unkE1[0x7];
 };
 static_assert(offsetof(UI_Text, useAltLabel) == 0xE0, "label choice flag");
 

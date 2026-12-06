@@ -1,10 +1,9 @@
-// Source exposure: mixed (community declarations; the pinned image listing).
+// Source exposure: mixed (the executable's RTTI; the pinned image listing).
 // SPDX-License-Identifier: CC0-1.0
-// Code origin: original reconstruction from the listing and CrashLogger layout names
+// Code origin: original reconstruction from the pinned image listing; names as labelled in the header
 // PlayerCharacter, Actor, TESNPC: EXE_RTTI
 // PlayerCharacter::Function758610, Actor::Function674f90, TESNPC::Function3a4e30, RelationshipValue3a4ef0, TestBit, prefix00, unk38, unk3C, baseForm, flagWord: GUESS(low)
-// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_004e0000_o2.cpp:49422
-// Resemblance: TestBit resemble the sibling bodies cited on the Sibling source lines (CC0-1.0); those files were not opened, and the helpers were written from the pinned image listing.
+// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_004e0000_o2.cpp:49422, resembled by TestBit (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 #pragma once
 
 #include <cstdint>

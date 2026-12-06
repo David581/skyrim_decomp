@@ -1,10 +1,9 @@
-// Source exposure: mixed (the pinned image listing).
+// Source exposure: mixed (the executable's RTTI; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: CC0-1.0
 // BGSDialogueBranch, TESTopic: EXE_RTTI
 // BGSDialogueBranch::SetEntryTopic, TESTopic::DetachBranch, TESTopic::AttachBranch, TestBit, kSkipBit, flagWord, entryTopic, branchKind, unk*: GUESS(low)
-// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_004e0000_o2.cpp:49422
-// Resemblance: TestBit resemble the sibling bodies cited on the Sibling source lines (CC0-1.0); those files were not opened, and the helpers were written from the pinned image listing.
+// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_004e0000_o2.cpp:49422, resembled by TestBit (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 #pragma once
 
 #include <cstdint>

@@ -5,10 +5,11 @@
 // NiPointer, _ptr, NiAVObject, DeleteThis, IncRefCount, DecRefCount, waterType, waterHeight, unk1C, flags, displacementGeometry: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // ms_totalObjects, refCount, unk0C: GUESS(low); as in reconstruction/skyrim_shared/world/TESWaterDisplacement_528900.h
 // DisplacementRoot, DetachDisplacement, g_waterSystem21a05e8, displacementRoot, unk00 to unk88, slot00 to slot37: GUESS(low)
-// Adapted bodies: NiRefObject::DecRefCount has the shape of CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/N/NiRefObject.cpp:28 (decrement, then DeleteThis at zero), MIT; NiPointer's assignment and destructor follow reconstruction/skyrim_shared/world/TESWaterDisplacement_528900.h. Neither community file was opened for this unit. The origin check reports NiRefObject::IncRefCount and NiPointer::~NiPointer as similar to the sibling files cited below (CC0-1.0); ours are short forms written from the pinned image listing.
-// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/bsshader/imagespaceshadermenuunpack.cpp:15
-// Sibling source: momusdigital/fnv_decomp@2b07cb3e src/bsmenu/debugtext_ob1_variant.cpp:1535
-// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/bssystem/archive.cpp:2513
+// Adapted bodies: NiPointer's assignment and destructor follow reconstruction/skyrim_shared/world/TESWaterDisplacement_528900.h
+// Resembles CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/N/NiRefObject.cpp:28, for NiRefObject::DecRefCount (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
+// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/bsshader/imagespaceshadermenuunpack.cpp:15, resembled by NiRefObject::IncRefCount and NiPointer::~NiPointer (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
+// Sibling source: momusdigital/fnv_decomp@2b07cb3e src/bsmenu/debugtext_ob1_variant.cpp:1535, resembled by NiRefObject::IncRefCount and NiPointer::~NiPointer (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
+// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/bssystem/archive.cpp:2513, resembled by NiRefObject::IncRefCount and NiPointer::~NiPointer (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 #pragma once
 
 #include <cstdint>
@@ -40,7 +41,8 @@ public:
 
     // volatile: updated with interlocked intrinsics
     static volatile long ms_totalObjects;
-    // 08; volatile: updated with interlocked intrinsics
+    // 08
+    // volatile: updated with interlocked intrinsics
     volatile long refCount;
     std::uint32_t unk0C;
 };

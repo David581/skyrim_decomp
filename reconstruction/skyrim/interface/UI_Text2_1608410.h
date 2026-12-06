@@ -1,4 +1,4 @@
-// Source exposure: mixed (community headers; the pinned image listing).
+// Source exposure: mixed (CommonLibSSE-NG declarations; the executable's RTTI; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // UI_Text2, UI_element2, UI_element: EXE_RTTI
@@ -41,7 +41,7 @@ public:
     // Takes a new text colour; the rendered text is dropped so it is drawn again in that colour.
     void SetColor1608410(const NiColorA& newColor);  // compared: 0x1608410
 
-    // Lets go of the rendered text (also out of line in the image).
+    // Lets go of the rendered text (defined outside this unit).
     void DropRenderedText()
     {
         if (renderedText) {

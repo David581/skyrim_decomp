@@ -5,10 +5,11 @@
 // BGSParticleObjectCloneTask::dtor_deleting, BSTask::~BSTask: CRASHLOGGER_PDB(59818@2026.10.24); size 0x40 from the same source
 // NiRefObject::DeleteThis, NiPointer: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // CloneRequest19adc0, request, clonedObject, unk38, unk08, refCount, unk0C, storage, held, Release: GUESS(low)
-// Adapted bodies: none copied. NiRefObject::Release and NiPointer's destructor resemble, same shape (decrement, then DeleteThis at zero), CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/N/NiRefObject.cpp:28 (DecRefCount) (MIT), which was not opened; written from the pinned image listing. The origin check also finds NiRefObject::Release and NiPointer's destructor similar to the sibling bodies cited below (CC0-1.0), which were not opened.
-// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/gamebryo2.2/corelibs/nimain/nipersistentsrctexturerendererdata.cpp:894
-// Sibling source: momusdigital/fnv_decomp@2b07cb3e src/bsmenu/debugtext_ob1_variant.cpp:1535
-// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/bssystem/archive.cpp:2513
+// Adapted bodies: none
+// Resembles CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/N/NiRefObject.cpp:28, for NiRefObject::Release and NiPointer's destructor (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
+// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/gamebryo2.2/corelibs/nimain/nipersistentsrctexturerendererdata.cpp:894, resembled by NiRefObject::Release and NiPointer's destructor (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
+// Sibling source: momusdigital/fnv_decomp@2b07cb3e src/bsmenu/debugtext_ob1_variant.cpp:1535, resembled by NiRefObject::Release and NiPointer's destructor (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
+// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/bssystem/archive.cpp:2513, resembled by NiRefObject::Release and NiPointer's destructor (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 #pragma once
 
 #include <cstddef>
@@ -29,6 +30,7 @@ public:
         }
     }
 
+    // volatile: updated with interlocked operations in this unit
     volatile long refCount;
     std::uint32_t unk0C;
 };

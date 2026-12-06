@@ -1,9 +1,9 @@
-// Source exposure: mixed (CrashLogger PDB names; the pinned image listing).
+// Source exposure: mixed (CrashLogger PDB names; the executable's RTTI; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: CC0-1.0
 // UI_Text3, UI_Text, UI_element: EXE_RTTI
 // GRefCountNTSImpl, GRefCountNTSImpl::Release: CRASHLOGGER_PDB(59818@2026.10.24)
-// UI_Text3::RebuildTextShape, ShapePtr15e8b20, Adopt, fresh, shape, TextLayout15e8b20, TextLayout15e8b20::Build11815b0, g_textLayout369ade0, TextShape15e8b20, TextShape15e8b20::AttachTo, Slot01, Slot02, Slot03, Slot04, Slot05, Slot06, Slot07, Slot08, Slot09, Slot0A, Slot0B, Slot0C, Slot0D, Slot0E, Slot0F, Slot10, Slot11, Slot12, Slot13, Slot14, Slot15, Slot16, Slot17, Slot18, Slot19, TextStyle15e8b20, TextPlacement15e8b20, owner, useCount, unk0C, unk08, left, top, right, bottom, gap1C, label, altLabel, style, gapB8, holderD0, textShape, useAltLabel, padE1, placement, unk00, chars, created: GUESS(low)
+// UI_Text3::RebuildTextShape, ShapePtr15e8b20, Adopt, fresh, shape, TextLayout15e8b20, TextLayout15e8b20::Build11815b0, g_textLayout369ade0, TextShape15e8b20, TextShape15e8b20::AttachTo, Slot01, Slot02, Slot03, Slot04, Slot05, Slot06, Slot07, Slot08, Slot09, Slot0A, Slot0B, Slot0C, Slot0D, Slot0E, Slot0F, Slot10, Slot11, Slot12, Slot13, Slot14, Slot15, Slot16, Slot17, Slot18, Slot19, TextStyle15e8b20, TextPlacement15e8b20, owner, useCount, unk0C, unk08, left, top, right, bottom, gap1C, label, altLabel, style, gapB8, holderD0, textShape, useAltLabel, unkE1, placement, unk00, chars, created: GUESS(low)
 #pragma once
 
 #include <cstddef>
@@ -122,7 +122,7 @@ public:
     ShapePtr15e8b20<TextShape15e8b20> textShape;
     // E0
     bool useAltLabel;
-    std::uint8_t padE1[0x7];
+    std::uint8_t unkE1[0x7];
     // E8
     TextPlacement15e8b20 placement;
 };

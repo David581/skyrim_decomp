@@ -1,16 +1,16 @@
-// Source exposure: mixed (community headers; the pinned image listing).
+// Source exposure: mixed (CommonLibSSE-NG declarations; the executable's RTTI; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // NonActorMagicCaster, ExtraMagicCaster, BSExtraData, MagicCaster, TESObjectREFR: EXE_RTTI
 // NonActorMagicCaster::~NonActorMagicCaster, NonActorMagicCaster::unk58, NonActorMagicCaster::blameActor: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// CasterRegistry5d9820, CasterRegistry5d9820::Forget, g_casterRegistry3211910, BSExtraData::gap08, MagicCaster::gap08, NonActorMagicCaster::pad64, source: GUESS(low)
+// CasterRegistry5d9820, CasterRegistry5d9820::Forget, g_casterRegistry3211910, BSExtraData::gap08, MagicCaster::gap08, source: GUESS(low)
 #pragma once
 
 #include <cstdint>
 
 class TESObjectREFR;
 
-// Tracks the references that cast without an actor (out of line in the image).
+// Tracks the references that cast without an actor (defined outside this unit).
 class CasterRegistry5d9820
 {
 public:
@@ -49,6 +49,6 @@ public:
     TESObjectREFR* unk58;
     // 60
     std::uint32_t blameActor;
-    std::uint32_t pad64;
+    std::uint32_t unk64;
 };
 static_assert(sizeof(NonActorMagicCaster) == 0x68, "the deleting destructor frees 0x68 bytes");

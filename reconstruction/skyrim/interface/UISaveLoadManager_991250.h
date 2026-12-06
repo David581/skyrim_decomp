@@ -1,12 +1,13 @@
-// Source exposure: mixed (community headers; CrashLogger PDB names; the pinned image listing).
+// Source exposure: mixed (CommonLibSSE-NG declarations; CrashLogger PDB names; the executable's RTTI; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing and community declarations; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // UISaveLoadManager, BGSSaveLoadManager: EXE_RTTI
-// BGSSaveLoadFileEntry, unk61, BSTArray, _data, _capacity, pad0C, _size: CRASHLOGGER_PDB(59818@2026.10.24)
+// BGSSaveLoadFileEntry, unk61, BSTArray, _data, _capacity, _size: CRASHLOGGER_PDB(59818@2026.10.24)
 // FxDelegateArgs, _responseID, _handler, _movieView, _args, _numArgs, GFxValue, _objectInterface, _type, _value, GetNumber: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// UISaveLoadManager::OnDeleteSave, BGSSaveLoadManager::GetSaveFileEntries, BGSSaveLoadFileEntry::DeleteFiles, g_uiSaveLoadManager31e0140, g_saveLoadManager3223e60, callbackOwner, callArgs: GUESS(low)
+// UISaveLoadManager::OnDeleteSave, BGSSaveLoadManager::GetSaveFileEntries, BGSSaveLoadFileEntry::DeleteFiles, g_uiSaveLoadManager31e0140, g_saveLoadManager3223e60, callbackOwner, callArgs, unk0C: GUESS(low)
 // managerHead, listedEntryCount, unk54, word58, byte60, unk62, typeBody, entryBody, saveManagerBody: GUESS(low)
-// Adapted bodies: GFxValue::GetNumber resembles the one-line value accessor of CharmedBaryon/CommonLibSSE-NG@b93280e include/RE/G/GFxValue.h (MIT; not opened).
+// Adapted bodies: none
+// Resembles CharmedBaryon/CommonLibSSE-NG@b93280e include/RE/G/GFxValue.h, for GFxValue::GetNumber (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 #pragma once
 
 #include <cstddef>
@@ -54,7 +55,7 @@ struct BSTArray
 {
     T* _data;
     std::uint32_t _capacity;
-    std::uint32_t pad0C;
+    std::uint32_t unk0C;
     // 10
     std::uint32_t _size;
 };

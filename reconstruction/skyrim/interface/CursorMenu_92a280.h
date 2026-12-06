@@ -4,7 +4,7 @@
 // CursorMenu, IMenu, GRefCountImplCore, MenuEventHandler, BSIntrusiveRefCounted: EXE_RTTI
 // CursorMenu::dtor: CRASHLOGGER_PDB(59818@2026.10.24)
 // Free, _refCount: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// GMemoryHeap, Slot01 to Slot0B, g_globalHeap3275ae0, refCount, unk10, pad3C: GUESS(low)
+// GMemoryHeap, Slot01 to Slot0B, g_globalHeap3275ae0, refCount, unk10: GUESS(low)
 // The base chain between GRefCountImplCore and IMenu is folded into the stand-in classes below.
 // Adapted bodies: none
 #pragma once
@@ -62,6 +62,7 @@ static_assert(0x30 == sizeof(IMenu), "the menu base takes 0x30 bytes");
 struct BSIntrusiveRefCounted
 {
     // 00
+    // volatile: CommonLibSSE-NG (CharmedBaryon/CommonLibSSE-NG@b93280e, MIT) declares BSIntrusiveRefCounted::_refCount volatile; the merged bscore/BSIntrusiveRefCountedLayout.h keeps it
     volatile std::uint32_t _refCount;
 };
 
@@ -71,7 +72,7 @@ public:
     virtual ~MenuEventHandler() {}
 
     // 0C
-    std::uint32_t pad0C;
+    std::uint32_t unk0C;
 };
 
 class CursorMenu : public IMenu, public MenuEventHandler

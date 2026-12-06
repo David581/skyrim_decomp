@@ -1,10 +1,10 @@
-// Source exposure: mixed (CrashLogger PDB names and layout; CommonLibSSE-NG declarations; the pinned image listing).
+// Source exposure: mixed (CommonLibSSE-NG declarations; CrashLogger PDB names; the executable's RTTI; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// REFR_LOCK, GetLockDifficultyRank, baseLevel, pad01, pad02, pad04, key, flags, TESKey: CRASHLOGGER_PDB(59818@2026.10.24)
+// REFR_LOCK, GetLockDifficultyRank, baseLevel, key, flags, TESKey: CRASHLOGGER_PDB(59818@2026.10.24)
 // TESObjectREFR, PlayerCharacter: EXE_RTTI
 // TESObjectREFR::GetCalcLevel, PlayerCharacter::GetLevel, GetLevel, kLeveled: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// owner, adjust, level, ownerLevel, kMaxLevel, rest: GUESS(low)
+// owner, adjust, level, ownerLevel, kMaxLevel, rest, unk01, unk02, unk04: GUESS(low)
 // g_lockLevelRequiresKey2077400, g_lockLevelMult20772e0, g_lockRankVeryEasy2077388, g_lockRankEasy20773a0, g_lockRankAverage20773b8, g_lockRankHard20773d0, g_lockRankVeryHard20773e8, g_player3230778: GUESS(low)
 #pragma once
 
@@ -58,9 +58,9 @@ struct REFR_LOCK
 
     // 00
     std::uint8_t baseLevel;
-    std::uint8_t pad01;
-    std::uint16_t pad02;
-    std::uint32_t pad04;
+    std::uint8_t unk01;
+    std::uint16_t unk02;
+    std::uint32_t unk04;
     // 08
     TESKey* key;
     // 10

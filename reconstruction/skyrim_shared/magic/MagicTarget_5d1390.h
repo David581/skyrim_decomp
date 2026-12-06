@@ -2,8 +2,9 @@
 // Code origin: original reconstruction from the pinned image listing; names and layout as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // MagicTarget, ActiveEffect, GetActiveEffectList, flags: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// Function5d1390, EffectNode5d1390, Function5bb3b0, pad00, pad7C, unk01 to unk06, kDispelledBit: GUESS(low)
-// Adapted bodies: none copied. The empty list test in the walk follows, same shape, CharmedBaryon/CommonLibSSE-NG@b93280e include/RE/B/BSTList.h:232 (BSSimpleList::empty) (MIT), which was not opened; it was written from the pinned image listing.
+// Function5d1390, EffectNode5d1390, Function5bb3b0, unk00, unk01 to unk06, kDispelledBit: GUESS(low)
+// Adapted bodies: none
+// Resembles CharmedBaryon/CommonLibSSE-NG@b93280e include/RE/B/BSTList.h:232, for the empty list test in the walk (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 #pragma once
 
 #include <cstdint>
@@ -13,7 +14,7 @@ class ActiveEffect
 public:
     void Function5bb3b0(bool state);
 
-    std::uint8_t  pad00[0x7C];
+    std::uint8_t  unk00[0x7C];
     std::uint32_t flags;
 };
 

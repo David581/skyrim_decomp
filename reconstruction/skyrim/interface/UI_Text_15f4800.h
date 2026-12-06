@@ -1,9 +1,9 @@
-// Source exposure: mixed (CrashLogger PDB names; the pinned image listing).
+// Source exposure: mixed (CrashLogger PDB names; the executable's RTTI; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: CC0-1.0
 // UI_Text, UI_element: EXE_RTTI
 // GRefCountNTSImpl, GRefCountNTSImpl::Release: CRASHLOGGER_PDB(59818@2026.10.24)
-// UI_Text::SetRect, ShapeRef15f4800, ShapeRef15f4800::Adopt, ShapeRef15f4800::shape, TextShape15f4800, TextStyle15f4800, ElementRect15f4800, ElementRect15f4800::Set, leftEdge, rightEdge, topEdge, bottomEdge, useCount, unk0C, unk08, unk00, left, right, top, bottom, rect, gap1C, label, altLabel, style, holderD0, textShape, useAltLabel, padE1, fresh, bounds: GUESS(low)
+// UI_Text::SetRect, ShapeRef15f4800, ShapeRef15f4800::Adopt, ShapeRef15f4800::shape, TextShape15f4800, TextStyle15f4800, ElementRect15f4800, ElementRect15f4800::Set, leftEdge, rightEdge, topEdge, bottomEdge, useCount, unk0C, unk08, unk00, left, right, top, bottom, rect, gap1C, label, altLabel, style, holderD0, textShape, useAltLabel, unkE1, fresh, bounds: GUESS(low)
 #pragma once
 
 #include <cstddef>
@@ -95,6 +95,6 @@ public:
     ShapeRef15f4800 textShape;
     // E0
     bool useAltLabel;
-    std::uint8_t padE1[0x7];
+    std::uint8_t unkE1[0x7];
 };
 static_assert(offsetof(UI_Text, textShape) == 0xD8, "the shape follows the holder");

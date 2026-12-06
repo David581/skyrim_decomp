@@ -1,4 +1,4 @@
-// Source exposure: mixed (community declarations and the pinned image listing).
+// Source exposure: mixed (CommonLibSSE-NG declarations; CrashLogger PDB names; the pinned image listing).
 // Code origin: original implementation from the pinned game build, with the cited declarations.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // GFxValue, GFxValue::ObjectInterface, GFxValue::ObjectInterface::_movieRoot: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
@@ -29,7 +29,7 @@ public:
     virtual void unk07();
     virtual void Refresh(std::uint32_t refreshMask);
 
-    std::uint8_t pad08[0x30];
+    std::uint8_t unk08[0x30];
     Cxform       cxform;
 };
 

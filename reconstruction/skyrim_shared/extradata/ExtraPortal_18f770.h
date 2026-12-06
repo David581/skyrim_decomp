@@ -1,16 +1,16 @@
-// Source exposure: mixed (pinned image listing and community declarations).
+// Source exposure: mixed (CommonLibSSE-NG declarations; CrashLogger PDB names; the executable's RTTI; the pinned image listing).
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Code origin: original reconstruction from the pinned image listing; layouts follow the labelled declarations
 // ExtraPortal, BSExtraData, BSPortal: EXE_RTTI
 // BSExtraData::~BSExtraData, BSExtraData::GetType, BSExtraData::IsNotEqual, BSExtraData::next, NiPointer, DeleteThis, _refCount: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // ExtraPortal::dtor_deleting, ExtraPortal::spPortal: CRASHLOGGER_PDB(59818@2026.10.24)
-// held, padding0C, ExtraPortal::ExtraPortal: GUESS(low)
-// Adapted bodies: NiRefObject::DecRefCount and the NiPointer destructor have the shape of CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/N/NiRefObject.cpp:28 (MIT); that file was not opened.
-// Sibling source: momusdigital/fnv_decomp@2b07cb3e include/NiRefObject_inline.h:32
-// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/bssystem/archive.cpp:7827
-// Sibling source: momusdigital/fnv_decomp@2b07cb3e src/bsmenu/debugtext_ob1_variant.cpp:1535
-// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/bssystem/archive.cpp:2513
-// Resemblance: NiPointer::~NiPointer, NiRefObject::DecRefCount resemble the sibling bodies cited on the Sibling source lines (CC0-1.0); those files were not opened, and the helpers were written from the pinned image listing.
+// held, unk0C, ExtraPortal::ExtraPortal: GUESS(low)
+// Adapted bodies: none
+// Resembles CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/N/NiRefObject.cpp:28, for NiRefObject::DecRefCount and the NiPointer destructor (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
+// Sibling source: momusdigital/fnv_decomp@2b07cb3e include/NiRefObject_inline.h:32, resembled by NiPointer::~NiPointer and NiRefObject::DecRefCount (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
+// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/bssystem/archive.cpp:7827, resembled by NiPointer::~NiPointer and NiRefObject::DecRefCount (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
+// Sibling source: momusdigital/fnv_decomp@2b07cb3e src/bsmenu/debugtext_ob1_variant.cpp:1535, resembled by NiPointer::~NiPointer and NiRefObject::DecRefCount (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
+// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/bssystem/archive.cpp:2513, resembled by NiPointer::~NiPointer and NiRefObject::DecRefCount (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 #pragma once
 
 #include <cstdint>
@@ -30,8 +30,9 @@ public:
         }
     }
 
+    // volatile: updated with interlocked operations in this unit
     volatile long _refCount;  // interlocked reference count
-    std::uint32_t padding0C;
+    std::uint32_t unk0C;
 };
 
 class BSPortal : public NiRefObject

@@ -1,8 +1,8 @@
-// Source exposure: mixed (the pinned image listing; CrashLogger PDB names).
+// Source exposure: mixed (CrashLogger PDB names; the executable's RTTI; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing.
 // SPDX-License-Identifier: CC0-1.0
 // TESFile, TESFile::ReadData: EXE_RTTI CRASHLOGGER_PDB(59818@2026.10.24)
-// RecordHeader28d9b0, ReadHeader28d9b0, head00, chunkSize2A0, gap2A4, bigEndian, first, pad02, second, rest: GUESS(low)
+// RecordHeader28d9b0, ReadHeader28d9b0, head00, chunkSize2A0, gap2A4, bigEndian, first, unk02, second, rest: GUESS(low)
 #pragma once
 
 #include <cstddef>
@@ -12,7 +12,7 @@
 struct RecordHeader28d9b0
 {
     std::uint16_t first;
-    std::uint16_t pad02;
+    std::uint16_t unk02;
     std::uint32_t second;
     std::uint8_t  rest[0x10];
 };

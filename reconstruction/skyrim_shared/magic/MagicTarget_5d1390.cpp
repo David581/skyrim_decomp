@@ -2,7 +2,7 @@
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // 0x5d1390 MagicTarget::Function5d1390
-// Adapted bodies: none copied. The empty list test in the walk follows, same shape, CharmedBaryon/CommonLibSSE-NG@b93280e include/RE/B/BSTList.h:232 (BSSimpleList::empty) (MIT), which was not opened; it was written from the pinned image listing.
+// Adapted bodies: none
 #include "MagicTarget_5d1390.h"
 
 void MagicTarget::Function5d1390(bool markDispelled)

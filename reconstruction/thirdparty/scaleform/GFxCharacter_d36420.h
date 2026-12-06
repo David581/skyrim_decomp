@@ -1,7 +1,8 @@
-// Source exposure: binary-analysis (the pinned image listing).
+// Source exposure: mixed (CrashLogger PDB names; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
+// SPDX-License-Identifier: CC0-1.0
 // GFxCharacter: CRASHLOGGER_PDB(59818@2026.10.24)
-// GFxCharacter::Function_d36420, GFxCharacter::stateFlags, GFxCharacter::GetOwner15, GFxCharacter::Post20, GFxCharacter::IsFlagged4, flags, CharacterOwner, CharacterOwner::Function_d4ffc0, CharacterEvent, TestBit, flagWord, bit, kind, code, value, byteC, byteD, pad0E, Slot01 to Slot14, Slot16 to Slot1F, owned, posted, gap08, kFlag10, kFlag100, kKindAdded, kValueAdded: GUESS(low)
+// GFxCharacter::Function_d36420, GFxCharacter::stateFlags, GFxCharacter::GetOwner15, GFxCharacter::Post20, GFxCharacter::IsFlagged4, flags, CharacterOwner, CharacterOwner::Function_d4ffc0, CharacterEvent, TestBit, flagWord, bit, kind, code, value, byteC, byteD, unk0E, Slot01 to Slot14, Slot16 to Slot1F, owned, posted, gap08, kFlag10, kFlag100, kKindAdded, kValueAdded: GUESS(low)
 #pragma once
 
 #include <cstddef>
@@ -29,7 +30,7 @@ struct CharacterEvent
     std::uint32_t value;
     std::uint8_t  byteC;
     std::uint8_t  byteD;
-    std::uint16_t pad0E;
+    std::uint16_t unk0E;
 };
 
 class GFxCharacter

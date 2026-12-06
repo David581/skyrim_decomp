@@ -3,7 +3,8 @@
 // Code origin: original; the listing and community declarations only
 // TESObjectBOOK, OBJ_BOOK, data, flags, teaches, kAdvancesActorValue, ActorValue: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // SetSkill27fed0, SetFlagBit280ea0, BookFlagByte, Raise, Lower, IsRaised, bits, formPrefix, unk01, unk08: GUESS(low)
-// Adapted bodies: none copied. The flag byte helper (raise, lower, test) follows, same shape, CharmedBaryon/CommonLibSSE-NG@b93280e include/SKSE/Impl/PCH.h:272 (stl::enumeration set and reset) (MIT), which was not opened; it was written from the pinned image listing.
+// Adapted bodies: none
+// Resembles CharmedBaryon/CommonLibSSE-NG@b93280e include/SKSE/Impl/PCH.h:272, for the flag byte helper (raise, lower, test) (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 #pragma once
 
 #include <cstddef>

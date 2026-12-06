@@ -1,5 +1,6 @@
-// Source exposure: binary-analysis (the pinned image listing).
+// Source exposure: mixed (CrashLogger PDB names; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing.
+// SPDX-License-Identifier: CC0-1.0
 // GFxASCharacter: CRASHLOGGER_PDB(59818@2026.10.24)
 // GFxASCharacter::Functiond38320, Functiond38130, Functiond31c90, SharedBlock, HolderBlock, FreeSharedd0a7e0, holderD0, and the other names: GUESS(low)
 #pragma once

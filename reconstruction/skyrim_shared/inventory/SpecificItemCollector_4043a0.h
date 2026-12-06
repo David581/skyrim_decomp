@@ -1,10 +1,10 @@
-// Source exposure: mixed (pinned image listing, executable RTTI and community declarations).
+// Source exposure: mixed (CommonLibSSE-NG declarations; CrashLogger PDB names; the executable's RTTI; the pinned image listing).
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Code origin: original reconstruction from the pinned image listing; layouts follow the labelled declarations
 // SpecificItemCollector, hkpClosestRayHitCollector, hkpRayHitCollector: EXE_RTTI
 // hkpRayHitCollector::AddRayHit, hkpRayHitCollector::~hkpRayHitCollector, earlyOutHitFraction: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // SpecificItemCollector::dtor: CRASHLOGGER_PDB(59818@2026.10.24)
-// hkpCdBody, hkpShapeRayCastCollectorOutput, HkMemoryRouter, HkBlockHeap, BlockFree, g_hkRouterTlsIndex325a844, TlsGetValue, heap, unknown00, unknown10, unknown70, padding0C, vslot_NN: GUESS(low)
+// hkpCdBody, hkpShapeRayCastCollectorOutput, HkMemoryRouter, HkBlockHeap, BlockFree, g_hkRouterTlsIndex325a844, TlsGetValue, heap, unknown00, unknown10, unknown70, unk0C, vslot_NN: GUESS(low)
 #pragma once
 
 #include <cstddef>
@@ -36,7 +36,7 @@ public:
     virtual ~hkpRayHitCollector() {}
 
     float earlyOutHitFraction;
-    std::uint32_t padding0C;
+    std::uint32_t unk0C;
 };
 static_assert(sizeof(hkpRayHitCollector) == 0x10, "ray hit collector size");
 

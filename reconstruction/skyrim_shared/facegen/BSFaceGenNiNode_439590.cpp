@@ -1,5 +1,5 @@
-// Source exposure: mixed (the pinned image listing).
-// Code origin: original reconstruction from the pinned image listing; the reference release resembles the community NiPointer destructor
+// Source exposure: mixed (the executable's RTTI; the pinned image listing).
+// Code origin: original reconstruction from the pinned image listing; names as labelled in the header
 // SPDX-License-Identifier: CC0-1.0
 // 0x439590 BSFaceGenNiNode::~BSFaceGenNiNode
 // CI hash: 0x439590 ??1BSFaceGenNiNode@@UEAA@XZ

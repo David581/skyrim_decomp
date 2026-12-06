@@ -1,4 +1,4 @@
-// Source exposure: mixed (CommonLibSSE-NG declarations; the pinned image listing).
+// Source exposure: mixed (CommonLibSSE-NG declarations; CrashLogger PDB names; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // GMemoryHeap, Alloc, Realloc, Free, movieRoot: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
@@ -24,7 +24,7 @@ public:
     virtual void Slot07();
     virtual void Slot08();
     virtual void Slot09();
-    // Slot 0x0A. The image passes an allocation record, or null, as the second argument.
+    // Slot 0x0A. The second argument is an allocation record, or null (observed).
     virtual void* Alloc(std::size_t bytes, const GAllocInfo* info);
     virtual void* Realloc(void* block, std::size_t bytes);
     virtual void Free(void* block);

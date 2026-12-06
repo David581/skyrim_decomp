@@ -10,6 +10,7 @@
 struct TaggedStringData
 {
     std::uint64_t unknown00;
+    // volatile: updated with interlocked operations in this unit
     volatile long refCount;
 };
 

@@ -1,9 +1,9 @@
-// Source exposure: mixed (CrashLogger PDB names; the pinned image listing).
+// Source exposure: mixed (CrashLogger PDB names; the executable's RTTI; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: CC0-1.0
 // PlayerControls, PlayerInputHandler, BSTArray, BSTArrayBase, BSTArrayHeapAllocator: EXE_RTTI
 // PlayerControls::RegisterHandler, PlayerControls::UnregisterHandler: CRASHLOGGER_PDB(59818@2026.10.24)
-// PlayerControls::ApplyPendingHandlerChanges, PlayerControls::pendingHandlerChanges, PlayerControls::unk000, PendingHandlerChange, handler, highPriority, addHandler, pad0A, BSTArray::First, BSTArray::Past, BSTArray::Empty, BSTArrayHeapAllocator::ReleaseBlock, BSTArrayHeapAllocator::block, BSTArrayHeapAllocator::room, BSTArrayHeapAllocator::pad0C, BSTArrayBase::count, BSTArrayBase::pad04: GUESS(low)
+// PlayerControls::ApplyPendingHandlerChanges, PlayerControls::pendingHandlerChanges, PlayerControls::unk000, PendingHandlerChange, handler, highPriority, addHandler, unk0A, BSTArray::First, BSTArray::Past, BSTArray::Empty, BSTArrayHeapAllocator::ReleaseBlock, BSTArrayHeapAllocator::block, BSTArrayHeapAllocator::room, BSTArrayHeapAllocator::unk0C, BSTArrayBase::count, BSTArrayBase::unk04: GUESS(low)
 #pragma once
 
 #include <cstddef>
@@ -19,14 +19,14 @@ public:
 
     void*         block;
     std::uint32_t room;
-    std::uint32_t pad0C;
+    std::uint32_t unk0C;
 };
 
 class BSTArrayBase
 {
 public:
     std::uint32_t count;
-    std::uint32_t pad04;
+    std::uint32_t unk04;
 };
 
 template <class T, class Allocator = BSTArrayHeapAllocator>
@@ -54,7 +54,7 @@ struct PendingHandlerChange
     PlayerInputHandler* handler;
     bool                highPriority;
     bool                addHandler;
-    std::uint8_t        pad0A[0x6];
+    std::uint8_t        unk0A[0x6];
 };
 static_assert(sizeof(PendingHandlerChange) == 0x10, "queued changes are 16 bytes apart");
 

@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // 0x5289d0 TESWaterDisplacement::~TESWaterDisplacement
 // Cookbook: 0x5289d0 29
-// Adapted bodies: none in this file; the header states which of its bodies resemble community code.
+// Adapted bodies: none
 #include "TESWaterDisplacement_5289d0.h"
 
 TESWaterDisplacement::~TESWaterDisplacement()

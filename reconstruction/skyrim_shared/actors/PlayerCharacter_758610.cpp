@@ -1,6 +1,6 @@
-// Source exposure: mixed (community declarations; the pinned image listing).
+// Source exposure: mixed (the executable's RTTI; the pinned image listing).
 // SPDX-License-Identifier: CC0-1.0
-// Code origin: original reconstruction from the listing and CrashLogger layout names
+// Code origin: original reconstruction from the pinned image listing; names as labelled in the header
 // 0x758610 PlayerCharacter::Function758610
 // Cookbook: 0x758610 16
 // Adapted bodies: none

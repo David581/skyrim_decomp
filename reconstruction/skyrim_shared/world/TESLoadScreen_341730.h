@@ -1,4 +1,4 @@
-// Source exposure: mixed (the pinned image listing).
+// Source exposure: mixed (the executable's RTTI; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: CC0-1.0
 // TESLoadScreen, TESLoadScreen::TESLoadScreen: EXE_RTTI; that this constructor belongs to the class follows the task name and is a guess

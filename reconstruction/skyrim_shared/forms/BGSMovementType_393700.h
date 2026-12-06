@@ -1,8 +1,8 @@
-// Source exposure: mixed (community headers; CrashLogger PDB names; the pinned image listing).
+// Source exposure: mixed (CommonLibSSE-NG declarations; the executable's RTTI; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// Adapted bodies: TestBit, the cookbook's bit-index helper (rule 16), resembles momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_004e0000_o2.cpp:49422 (CC0-1.0); that file was not opened
-// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_004e0000_o2.cpp:49422 (bit-test helper)
+// Adapted bodies: none
+// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_004e0000_o2.cpp:49422, resembled by TestBit (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 // BGSMovementType, TESForm: EXE_RTTI
 // BGSMovementType::InitItemImpl, BGSMovementType::movementTypeData, TESForm::formFlags, TESForm::formID: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // TestBit, SetFormFlag, MovementTypeRegistry209a290, MovementTypeRegistry209a290::Insert393980, g_movementTypes209a290, added, unk08, unk18, unk1A, unk1B, spare1C, unk20, unk28: GUESS(low)

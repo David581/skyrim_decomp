@@ -1,8 +1,8 @@
-// Source exposure: mixed (community headers; the pinned image listing).
+// Source exposure: mixed (CommonLibSSE-NG declarations; CrashLogger PDB names; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // 0x75e0d0 PlayerCharacter::Function75e0d0
-// Adapted bodies: none in this file; the header states which of its bodies resemble NG.
+// Adapted bodies: none
 #include "PlayerCharacter_75e0d0.h"
 
 void PlayerCharacter::Function75e0d0(bool skip)

@@ -16,6 +16,7 @@ public:
     void Release();
 
     // 08
+    // volatile: CommonLibSSE-NG (CharmedBaryon/CommonLibSSE-NG@b93280e, MIT) declares GRefCountImplCore::_refCount volatile; the merged thirdparty/scaleform/GRefCountNTSImpl.h keeps it
     volatile std::int32_t refCount;
 };
 

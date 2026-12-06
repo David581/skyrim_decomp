@@ -1,11 +1,10 @@
-// Source exposure: mixed (community headers; CrashLogger PDB names; the pinned image listing).
+// Source exposure: mixed (CommonLibSSE-NG declarations; the executable's RTTI; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // RaceSexCamera, TESCamera, NiAVObject, NiNode: EXE_RTTI
 // TESCamera::cameraRoot, NiAVObject::local, NiTransform, NiTransform::rotate, NiTransform::translate, NiTransform::scale, NiMatrix3, NiPoint3, NiUpdateData, NiUpdateData::time, x, y, z: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // RaceSexCamera::Function9678c0, NiAVObject::Functionee0930, PlacementSource20bb890, PlacementSource20bb890::Function9737c0, PlacementSource20bb890::frozen, g_placementSource20bb890, NiPoint3::Function2fbdf0, CameraPlacement, CameraPlacement::position, CameraPlacement::angles, placement, xValue, yValue, zValue, NiUpdateData::flagBits, NiMatrix3::cell, gap00, gap08, gap28, gap7C, gap45, position, matrix, updateState, out, place, source: GUESS(low)
-// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_008e0000_o2.cpp:22380
-// Resemblance: NiPoint3::operator= resemble the sibling bodies cited on the Sibling source lines (CC0-1.0); those files were not opened, and the helpers were written from the pinned image listing.
+// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_008e0000_o2.cpp:22380, resembled by NiPoint3::operator= (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 #pragma once
 
 #include <cstddef>
@@ -21,7 +20,7 @@ struct NiPoint3
     NiPoint3() = default;
     NiPoint3(float xValue, float yValue, float zValue) : x(xValue), y(yValue), z(zValue) {}
 
-    // Fills the point from a rotation (out of line in the image).
+    // Fills the point from a rotation (defined outside this unit).
     void Function2fbdf0(const NiMatrix3& matrix);
 
     NiPoint3& operator=(const NiPoint3& source)

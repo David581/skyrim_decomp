@@ -2,7 +2,7 @@
 // Code origin: original reconstruction from the pinned image listing.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Actor, Actor::currentProcess, AIProcess, AIProcess::cachedValues, CachedValues: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); offsets taken from the listing
-// Actor::Function6c45b0, Actor::Function6c4c10, Actor::Function6c48b0, Actor::pad00, CachedValues::pad00, CachedValues::flagWord, AIProcess::pad00, AIProcess::IsCachedFlag21Set: GUESS(low)
+// Actor::Function6c45b0, Actor::Function6c4c10, Actor::Function6c48b0, Actor::unk00, CachedValues::unk00, CachedValues::flagWord, AIProcess::IsCachedFlag21Set: GUESS(low)
 #pragma once
 
 #include <cstddef>
@@ -11,7 +11,7 @@
 class CachedValues
 {
 public:
-    std::uint8_t  pad00[0x2C];
+    std::uint8_t  unk00[0x2C];
     std::uint32_t flagWord;
 };
 
@@ -24,7 +24,7 @@ public:
         return cached ? ((cached->flagWord >> 21) & 1u) : 0;
     }
 
-    std::uint8_t  pad00[0x50];
+    std::uint8_t  unk00[0x50];
     CachedValues* cachedValues;
 };
 
@@ -35,7 +35,7 @@ public:
     bool Function6c4c10(std::int32_t a_slot, float a_amount);
     void Function6c48b0(std::int32_t a_slot, float a_amount);
 
-    std::uint8_t pad00[0xF8];
+    std::uint8_t unk00[0xF8];
     AIProcess*   currentProcess;
 };
 static_assert(offsetof(Actor, currentProcess) == 0xF8, "process pointer offset");

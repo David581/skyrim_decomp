@@ -1,4 +1,4 @@
-// Source exposure: mixed (community headers; CrashLogger PDB names; the pinned image listing).
+// Source exposure: mixed (CommonLibSSE-NG declarations; CrashLogger PDB names; the executable's RTTI; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // MenuTopicManager, TESTopicInfo, DialogueResponse: EXE_RTTI
@@ -27,7 +27,7 @@ struct ObjectRefHandle
 class TESTopicInfo
 {
 public:
-    // Starts this info's line for a speaker (out of line in the image).
+    // Starts this info's line for a speaker (defined outside this unit).
     void Say(std::uint32_t responseCount, ObjectRefHandle* target, bool force);
 };
 
@@ -46,7 +46,7 @@ public:
 
     void AdvanceCurrentResponse(bool skipRest);
 
-    // Brings the dialogue menu up to date with a dialogue, or with none (out of line in the image).
+    // Brings the dialogue menu up to date with a dialogue, or with none (defined outside this unit).
     static void RefreshDialogueMenu2e0620(Dialogue* shown);
 
     std::uint8_t gap00[0x18];

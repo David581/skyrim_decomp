@@ -1,7 +1,8 @@
 // Source exposure: mixed (community declarations; CrashLogger PDB names; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing and community declarations only; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// Adapted bodies: GLock::Lock, GLock::Unlock and the GLock::Locker constructor and destructor resemble CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/G/GAtomic.cpp:29, :34, :8 and :14 (MIT); written from the listing, that file was not opened.
+// Adapted bodies: none
+// Resembles CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/G/GAtomic.cpp:8, :14, :29 and :34, for GLock::Lock, GLock::Unlock and the GLock::Locker constructor and destructor (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 // GFxMovieDataDef, GFxMovieDataDef::GetMovieTagArray, GFxMovieDataDef::LoadTaskData, GFxMovieDataDef::loadTaskData, LoadTaskData::loadStatus, LoadTaskData::frameLock, LoadTaskData::movieFrames, LoadTaskData::importFrames, GFxTimelineDef::ExecuteTagList, GArrayLH, GLock, GLock::Lock, GLock::Unlock, GLock::Locker, GLock::Locker::lock, GLock::cs: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // GetInitActionListSize (a neighbouring function, read as a naming hint): CRASHLOGGER_PDB(59818@2026.10.24)
 // CriticalSection, debugInfo, lockCount, recursionCount, owningThread, lockSemaphore, spinCount, ExecuteTagList::tags, ExecuteTagList::count, GArrayLH::entries, GArrayLH::size, GArrayLH::capacity, lockToHold, frame, out, found, data, other, ExecuteTagList::operator=, unk*: GUESS(low)
@@ -96,7 +97,7 @@ public:
 
         // 000
         std::uint8_t unk000[0xD4];
-        // 0D4; signed here because the loading test compares it as signed
+        // 0D4; guessed to be a signed count
         std::int32_t loadStatus;
         // 0D8
         std::uint8_t unk0D8[0xA0];

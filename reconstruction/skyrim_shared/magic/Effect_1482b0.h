@@ -3,8 +3,8 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // EffectSetting: EXE_RTTI
 // Effect, Effect::SetCost, Effect::effectItem, Effect::baseEffect, Effect::cost, Effect::conditions, EffectItem, EffectItem::magnitude, EffectItem::area, EffectItem::duration, TESCondition, EffectSettingData, EffectSettingData::flags, EffectSettingData::baseCost, EffectSettingData::castingType, EffectSettingData::delivery, CastingType, Delivery: CRASHLOGGER_PDB(59818@2026.10.24)
-// Effect::Effect, TESCondition::TESCondition, TESCondition::head, EffectSetting::data, CastingType::kScroll, CastingType::kConcentration, Delivery::kAimed, Effect::pad0C, Effect::pad1C: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// TESCondition::~TESCondition, chosenEffect, magnitudeValue, durationValue, areaValue, Effect::GetCastingType, Effect::GetDelivery, EffectSetting::formGap00, EffectSettingData::dataGap08, ComputeSpellCost421d10, HasFlagBit, kIgnoresDuration, kIgnoresMagnitude, kIgnoresArea, kDeliveryUnset, flagWord, bitIndex, flagBits, pointsCost, areaUsed, durationUsed, magnitudeUsed, aimed, concentration: GUESS(low)
+// Effect::Effect, TESCondition::TESCondition, TESCondition::head, EffectSetting::data, CastingType::kScroll, CastingType::kConcentration, Delivery::kAimed: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// TESCondition::~TESCondition, chosenEffect, magnitudeValue, durationValue, areaValue, Effect::GetCastingType, Effect::GetDelivery, EffectSetting::formGap00, EffectSettingData::dataGap08, ComputeSpellCost421d10, HasFlagBit, kIgnoresDuration, kIgnoresMagnitude, kIgnoresArea, kDeliveryUnset, flagWord, bitIndex, flagBits, pointsCost, areaUsed, durationUsed, magnitudeUsed, aimed, concentration, Effect::unk0C, Effect::unk1C: GUESS(low)
 #pragma once
 
 #include <cstddef>
@@ -89,12 +89,12 @@ public:
     Delivery GetDelivery() const { return baseEffect ? baseEffect->data.delivery : kDeliveryUnset; }
 
     EffectItem effectItem;
-    std::uint32_t pad0C;
+    std::uint32_t unk0C;
     // 10
     EffectSetting* baseEffect = nullptr;
     // 18
     float cost = 0.0f;
-    std::uint32_t pad1C;
+    std::uint32_t unk1C;
     // 20
     TESCondition conditions;
 };

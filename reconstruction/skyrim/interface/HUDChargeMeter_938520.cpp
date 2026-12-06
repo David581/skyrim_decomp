@@ -1,8 +1,8 @@
 // Source exposure: mixed (community headers; CrashLogger PDB names; the pinned image listing; the executable's RTTI).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
-// SPDX-License-Identifier: CC0-1.0
+// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // 0x938520 HUDChargeMeter::ProcessMessage
-// Adapted bodies: none in this file; the header states what its inline bodies may resemble.
+// Adapted bodies: none
 #include "HUDChargeMeter_938520.h"
 
 #include <cfloat>

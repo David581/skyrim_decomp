@@ -1,9 +1,9 @@
-// Source exposure: mixed (CrashLogger PDB names; the pinned image listing).
+// Source exposure: mixed (CrashLogger PDB names; the executable's RTTI; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: CC0-1.0
 // UI_Text, UI_element: EXE_RTTI
 // GRefCountNTSImpl, GRefCountNTSImpl::Release: CRASHLOGGER_PDB(59818@2026.10.24)
-// UI_Text::RebuildTextShape, ShapeRef15f4760, ShapeRef15f4760::Adopt, ShapeRef15f4760::shape, TextShape15f4760, TextShape15f4760::AttachTo, Slot01, Slot02, Slot03, Slot04, Slot05, Slot06, Slot07, Slot08, Slot09, Slot0A, Slot0B, Slot0C, Slot0D, Slot0E, Slot0F, Slot10, Slot11, Slot12, Slot13, Slot14, Slot15, Slot16, Slot17, Slot18, Slot19, TextLayout15f4760, TextLayout15f4760::Build, g_textLayout369ade0, TextStyle15f4760, ElementRect15f4760, owner, useCount, unk0C, unk08, unk00, left, right, top, bottom, rect, gap1C, label, altLabel, style, holderD0, textShape, useAltLabel, padE1, fresh, chars, bounds, format, created: GUESS(low)
+// UI_Text::RebuildTextShape, ShapeRef15f4760, ShapeRef15f4760::Adopt, ShapeRef15f4760::shape, TextShape15f4760, TextShape15f4760::AttachTo, Slot01, Slot02, Slot03, Slot04, Slot05, Slot06, Slot07, Slot08, Slot09, Slot0A, Slot0B, Slot0C, Slot0D, Slot0E, Slot0F, Slot10, Slot11, Slot12, Slot13, Slot14, Slot15, Slot16, Slot17, Slot18, Slot19, TextLayout15f4760, TextLayout15f4760::Build, g_textLayout369ade0, TextStyle15f4760, ElementRect15f4760, owner, useCount, unk0C, unk08, unk00, left, right, top, bottom, rect, gap1C, label, altLabel, style, holderD0, textShape, useAltLabel, unkE1, fresh, chars, bounds, format, created: GUESS(low)
 #pragma once
 
 #include <cstddef>
@@ -122,6 +122,6 @@ public:
     ShapeRef15f4760 textShape;
     // E0
     bool useAltLabel;
-    std::uint8_t padE1[0x7];
+    std::uint8_t unkE1[0x7];
 };
 static_assert(offsetof(UI_Text, textShape) == 0xD8, "the shape follows the holder");

@@ -1,12 +1,11 @@
-// Source exposure: mixed (community headers; CrashLogger PDB names; the pinned image listing).
+// Source exposure: mixed (CommonLibSSE-NG declarations; CrashLogger PDB names; the executable's RTTI; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // NavMesh, Pathing, TESForm, TESObjectCELL, TESWorldSpace: EXE_RTTI
 // cellFlags: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // NavMesh::GetParentSpace: CRASHLOGGER_PDB(59818@2026.10.24)
 // Pathing::FindCell4db6b0, g_pathing1df208, NavMeshSpace4b9090::ParentCell, NavMeshSpace4b9090::ParentWorldSpace, NavMeshSpace4b9090::HasParentWorldSpace, NavMeshSpace4b9090::Space, TESObjectCELL::LiesIndoors, worldSpace128, parentSpace, gap00, gap08, gap41, NavMeshSpace4b9090, unk00, cell, space: GUESS(low)
-// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_004c0000_o2.cpp:14898
-// Resemblance: TESObjectCELL::LiesIndoors, a one line flag test, resembles the sibling body cited on the Sibling source line (CC0-1.0); that file was not opened, and the helper was written from the pinned image listing.
+// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_004c0000_o2.cpp:14898, resembled by TESObjectCELL::LiesIndoors (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 #pragma once
 
 #include <cstdint>

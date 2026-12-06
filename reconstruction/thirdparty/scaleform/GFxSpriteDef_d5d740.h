@@ -1,4 +1,4 @@
-// Source exposure: mixed (community headers; CrashLogger PDB names and layouts; the pinned image listing).
+// Source exposure: mixed (CommonLibSSE-NG declarations; CrashLogger PDB names; the executable's RTTI; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // GFxSpriteDef, GFxSprite, GFxASCharacter, GFxMovieRoot, GMemoryHeap: EXE_RTTI
@@ -83,7 +83,7 @@ public:
     }
     static void operator delete(void*, GMemoryHeap*) noexcept {}
 
-    // Out of line in the image.
+    // Defined outside this unit.
     GFxSprite(GFxSpriteDef* definition, GFxMovieDefImpl* binding, GFxMovieRoot* root, GFxASCharacter* parent,
         GFxResourceID characterId, bool loadedAlone = false);
 

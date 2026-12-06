@@ -1,9 +1,9 @@
-// Source exposure: mixed (the pinned image listing; CommonLibSSE-NG declarations).
+// Source exposure: mixed (CommonLibSSE-NG declarations; CrashLogger PDB names; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Actor::SetUpTalkingActivatorActor, AIProcess::SetTarget: CRASHLOGGER_PDB(59818@2026.10.24)
 // Actor, TESObjectREFR, TESForm::AddChange, TESObjectREFR::GetHandle, ObjectRefHandle, AIProcess, Actor::currentProcess: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// ObjectRefHandle::native, TESObjectREFR::pad08, TESObjectREFR::pad2C, TESObjectREFR::refCount, Actor::pad30, TESObjectREFR::Slot01 to TESObjectREFR::Slot09, CreateRefHandle17e640, g_emptyHandle219e55c: GUESS(low)
+// ObjectRefHandle::native, TESObjectREFR::unk08, TESObjectREFR::unk2C, TESObjectREFR::refCount, Actor::unk30, TESObjectREFR::Slot01 to TESObjectREFR::Slot09, CreateRefHandle17e640, g_emptyHandle219e55c: GUESS(low)
 #pragma once
 
 #include <cstddef>
@@ -53,9 +53,9 @@ public:
         return handle;
     }
 
-    std::uint8_t  pad08[0x20];
+    std::uint8_t  unk08[0x20];
     std::uint32_t refCount;
-    std::uint8_t  pad2C[0x4];
+    std::uint8_t  unk2C[0x4];
 };
 static_assert(offsetof(TESObjectREFR, refCount) == 0x28, "ref count word offset");
 
@@ -64,6 +64,6 @@ class Actor : public TESObjectREFR
 public:
     TESObjectREFR* SetUpTalkingActivatorActor(TESObjectREFR* a_speaker);
 
-    std::uint8_t pad30[0xC8];
+    std::uint8_t unk30[0xC8];
     AIProcess*   currentProcess;
 };

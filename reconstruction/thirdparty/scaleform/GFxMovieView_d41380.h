@@ -1,5 +1,6 @@
 // Source exposure: mixed (the pinned image listing; CrashLogger PDB name for the base cleanup).
 // Code origin: original reconstruction from the pinned image listing
+// SPDX-License-Identifier: CC0-1.0
 // GFxMovieView, Destroyd41380, GFxMovieViewHeap, Free, SlotNN, g_heapSlot3275ae0, g_vftable1a2a6e0, GRefCountCleanup, DeallocateSized, core, vftable, unk00, unk08: GUESS(low) STANDIN; real owner unknown, the stored table has no RTTI
 // GRefCountImplCore: CRASHLOGGER_PDB(59818@2026.10.24)
 #pragma once
@@ -35,7 +36,7 @@ public:
 
     unsigned long long unk00;
     int                unk08;
-    int                pad0c;
+    int                unk0C;
     void* const*       vftable;
 };
 static_assert(sizeof(GFxMovieView) == 0x18, "stand-in size is the sized-delete argument");

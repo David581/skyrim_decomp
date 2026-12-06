@@ -1,11 +1,12 @@
-// Source exposure: mixed (community headers; CrashLogger PDB names; the pinned image listing).
+// Source exposure: mixed (CommonLibSSE-NG declarations; CrashLogger PDB names; the executable's RTTI; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // MenuControls, MenuEventHandler: EXE_RTTI
 // MenuControls::FlushQueuedRegistrations, MenuControls::RegisterHandler, MenuControls::UnregisterHandler: CRASHLOGGER_PDB(59818@2026.10.24)
 // MenuControls::QueuedReg, QueuedReg::handler, QueuedReg::add, MenuControls::regBuffer, BSTArray, BSTArray::capacity, BSTArray::begin, BSTArray::end: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// BSTArray::entries, BSTArray::count, BSTArray::ReleaseStorage, BSTArray::Reset, pending, gap08, tail09, pad0C, pad14: GUESS(low)
-// Adapted bodies: none copied. The begin and end accessors resemble, same shape, the BSTArray accessors of CharmedBaryon/CommonLibSSE-NG@b93280e include/RE/B/BSTArray.h (MIT), which were not opened; they were written from the pinned image listing.
+// BSTArray::entries, BSTArray::count, BSTArray::ReleaseStorage, BSTArray::Reset, pending, gap08, tail09, unk0C, unk14: GUESS(low)
+// Adapted bodies: none
+// Resembles CharmedBaryon/CommonLibSSE-NG@b93280e include/RE/B/BSTArray.h, for the BSTArray begin and end accessors (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 #pragma once
 
 #include <cstddef>
@@ -19,7 +20,7 @@ struct BSTArray
     T* begin() { return count == 0 ? nullptr : entries; }
     T* end() { return count == 0 ? nullptr : entries + count; }
 
-    // Frees the element storage (out of line in the image).
+    // Frees the element storage (defined outside this unit).
     void ReleaseStorage();
 
     // Drops the storage, if any, and empties the array (an array without storage is already empty).
@@ -35,10 +36,10 @@ struct BSTArray
     T*            entries;
     // 08
     std::uint32_t capacity;
-    std::uint32_t pad0C;
+    std::uint32_t unk0C;
     // 10
     std::uint32_t count;
-    std::uint32_t pad14;
+    std::uint32_t unk14;
 };
 
 class MenuControls

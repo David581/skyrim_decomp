@@ -1,16 +1,17 @@
-// Source exposure: mixed (CrashLogger PDB names and layout; community release shape, not opened; the pinned image listing).
+// Source exposure: mixed (CrashLogger PDB names; the executable's RTTI; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // BSPathBuilder, IPathBuilder, BSPathingRequest: EXE_RTTI
 // BSPathBuilder::~BSPathBuilder, BSPathBuilder::request, BSPathBuilder::solution, BSPathingSolution, BSTSmartPointer: CRASHLOGGER_PDB(59818@2026.10.24)
-// BSTSmartPointer::held, BSPathingSolution::~BSPathingSolution, BSPathingSolution::refCount, BSPathingSolution::gap04, BSPathingSolution::DropRef, BSPathingRequest::refCount, BSPathingRequest::pad0C, BSPathingRequest::DropRef, BSPathBuilder::gap18, last: GUESS(low)
-// Adapted bodies: none known. The BSTSmartPointer destructor and release follow, same shape, CharmedBaryon/CommonLibSSE-NG@b93280e include/RE/B/BSTSmartPointer.h:108 (MIT); that body was not opened.
+// BSTSmartPointer::held, BSPathingSolution::~BSPathingSolution, BSPathingSolution::refCount, BSPathingSolution::gap04, BSPathingSolution::DropRef, BSPathingRequest::refCount, BSPathingRequest::unk0C, BSPathingRequest::DropRef, BSPathBuilder::gap18, last: GUESS(low)
+// Adapted bodies: none
+// Resembles CharmedBaryon/CommonLibSSE-NG@b93280e include/RE/B/BSTSmartPointer.h:108, for the BSTSmartPointer destructor and release (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 #pragma once
 
 #include <cstdint>
 #include <intrin.h>
 
-// A finished path. Its destructor is out of line in the image.
+// A finished path. Its destructor is defined outside this unit.
 class BSPathingSolution
 {
 public:
@@ -42,7 +43,7 @@ public:
 
     // 08
     long refCount;
-    std::uint32_t pad0C;
+    std::uint32_t unk0C;
 };
 
 template <class T>

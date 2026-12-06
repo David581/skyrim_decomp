@@ -2,7 +2,7 @@
 // Code origin: original reconstruction from the pinned image listing.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // TESWorldSpace: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// TESWorldSpace::Function312140, TESWorldSpace::pad00, TESWorldSpace::buffer350, g_heapGuard369ac98, g_heapInstance369a810, HeapEnsure_cde810, HeapFree_cde6a0: GUESS(low); the heap singleton, its init guard and its release call as seen at the listing's addresses
+// TESWorldSpace::Function312140, TESWorldSpace::buffer350, g_heapGuard369ac98, g_heapInstance369a810, HeapEnsure_cde810, HeapFree_cde6a0: GUESS(low); the heap singleton, its init guard and its release call as seen at the listing's addresses
 #pragma once
 
 #include <cstddef>
@@ -28,7 +28,7 @@ public:
     // Returns the owned buffer to the game heap and clears the pointer.
     void Function312140();
 
-    std::uint8_t pad00[0x350];
+    std::uint8_t unk00[0x350];
     void*        buffer350;
 };
 static_assert(offsetof(TESWorldSpace, buffer350) == 0x350, "buffer pointer offset");

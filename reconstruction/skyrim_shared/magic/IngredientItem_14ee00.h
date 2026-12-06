@@ -1,10 +1,10 @@
-// Source exposure: mixed (the pinned image listing; image RTTI; CommonLibSSE-NG declarations).
+// Source exposure: mixed (CommonLibSSE-NG declarations; CrashLogger PDB names; the executable's RTTI; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // IngredientItem, MagicItem, TESForm, TESModelTextureSwap, TESIcon, TESWeightForm, BGSEquipType, BGSDestructibleObjectForm, BGSPickupPutdownSounds, TESValueForm: EXE_RTTI; class names and base offsets from the image RTTI
 // IngredientItem::InitializeAfterAllFormsAreReadFromFile: CRASHLOGGER_PDB(59818@2026.10.24); the table's name for the community InitItemImpl slot, which the unit keeps
 // IngredientItem::InitItemImpl, MagicItem::InitItemImpl, TESForm::InitItemImpl, TESForm::formFlags: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); slot 0x13 from the listing
-// TESForm::Slot01 to TESForm::Slot12, TESForm::pad08, TESForm::pad14, MagicItem::pad20, TESModelTextureSwap::InitFromOwner1ed110, BGSEquipType::InitFromOwner1d7240, BGSDestructibleObjectForm::InitFromOwner1d2dc0, BGSPickupPutdownSounds::InitFromOwner1db770, pad08, TestBit: GUESS(low); component bodies are sized stand-ins
+// TESForm::Slot01 to TESForm::Slot12, TESForm::unk08, TESForm::unk14, MagicItem::unk20, TESModelTextureSwap::InitFromOwner1ed110, BGSEquipType::InitFromOwner1d7240, BGSDestructibleObjectForm::InitFromOwner1d2dc0, BGSPickupPutdownSounds::InitFromOwner1db770, unk08, TestBit: GUESS(low); component bodies are sized stand-ins
 #pragma once
 
 #include <cstddef>
@@ -39,9 +39,9 @@ public:
     virtual void Slot12();
     virtual void InitItemImpl();
 
-    std::uint8_t  pad08[0x8];
+    std::uint8_t  unk08[0x8];
     std::uint32_t formFlags;
-    std::uint8_t  pad14[0xC];
+    std::uint8_t  unk14[0xC];
 };
 static_assert(offsetof(TESForm, formFlags) == 0x10, "form flag word offset");
 
@@ -50,7 +50,7 @@ class MagicItem : public TESForm
 public:
     void InitItemImpl() override;
 
-    std::uint8_t pad20[0x70];
+    std::uint8_t unk20[0x70];
 };
 static_assert(sizeof(MagicItem) == 0x90, "magic item size");
 
@@ -60,7 +60,7 @@ public:
     virtual ~TESModelTextureSwap();
     void InitFromOwner1ed110(TESForm* a_owner);
 
-    std::uint8_t pad08[0x30];
+    std::uint8_t unk08[0x30];
 };
 
 class TESIcon
@@ -68,7 +68,7 @@ class TESIcon
 public:
     virtual ~TESIcon();
 
-    std::uint8_t pad08[0x8];
+    std::uint8_t unk08[0x8];
 };
 
 class TESWeightForm
@@ -76,7 +76,7 @@ class TESWeightForm
 public:
     virtual ~TESWeightForm();
 
-    std::uint8_t pad08[0x8];
+    std::uint8_t unk08[0x8];
 };
 
 class BGSEquipType
@@ -85,7 +85,7 @@ public:
     virtual ~BGSEquipType();
     void InitFromOwner1d7240(TESForm* a_owner);
 
-    std::uint8_t pad08[0x8];
+    std::uint8_t unk08[0x8];
 };
 
 class BGSDestructibleObjectForm
@@ -94,7 +94,7 @@ public:
     virtual ~BGSDestructibleObjectForm();
     void InitFromOwner1d2dc0(TESForm* a_owner);
 
-    std::uint8_t pad08[0x8];
+    std::uint8_t unk08[0x8];
 };
 
 class BGSPickupPutdownSounds
@@ -103,7 +103,7 @@ public:
     virtual ~BGSPickupPutdownSounds();
     void InitFromOwner1db770(TESForm* a_owner);
 
-    std::uint8_t pad08[0x10];
+    std::uint8_t unk08[0x10];
 };
 
 class TESValueForm
@@ -111,7 +111,7 @@ class TESValueForm
 public:
     virtual ~TESValueForm();
 
-    std::uint8_t pad08[0x8];
+    std::uint8_t unk08[0x8];
 };
 
 class IngredientItem : public MagicItem,

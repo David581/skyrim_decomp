@@ -1,6 +1,7 @@
 // Source exposure: binary-analysis (the pinned image listing).
 // Code origin: original, from the pinned image listing.
-// Owner: the listing shows only a growable array as `this`; the file's class name is not evidence of the owner.
+// SPDX-License-Identifier: CC0-1.0
+// Owner, guessed: the function uses `this` only as a growable array, so the file's class name is not evidence of the owner.
 // GFxEditTextCharacter, SpanArray, SpanArray::Resize, SpanArray::Reserve, SpanArray::ConstructSpans, Span, first, second, extra, items, count, capacity, owner, wanted, before, at, remaining, index: GUESS(low)
 #pragma once
 
@@ -8,8 +9,8 @@
 #include <cstdint>
 #include <new>
 
-// The edit text character the inventory names this file after; the nesting is a guess and the
-// array is all the listing shows.
+// The edit text character the inventory names this file after; the nesting is a guess, and the
+// function uses only the array.
 class GFxEditTextCharacter
 {
 public:

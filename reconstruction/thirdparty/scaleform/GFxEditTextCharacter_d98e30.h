@@ -1,6 +1,7 @@
 // Source exposure: mixed (CrashLogger PDB names; the pinned image listing).
 // Code origin: original, from the pinned image listing.
-// Owner: the listing shows only a cursor over a growable array as `this`; the file's class name is not evidence of the owner.
+// SPDX-License-Identifier: CC0-1.0
+// Owner, guessed: the function uses `this` only as a cursor over a growable array, so the file's class name is not evidence of the owner.
 // GRefCountNTSImpl, GRefCountNTSImpl::Release: CRASHLOGGER_PDB(59818@2026.10.24)
 // GFxEditTextCharacter, RunCursor, RunCursor::RemoveCurrent, RunArray, RunArray::RemoveAt, RunArray::Resize, Run, Run::~Run, RunStyle, held, items, count, capacity, array, index, at, wanted, unk*: GUESS(low)
 #pragma once
@@ -23,8 +24,8 @@ class RunStyle : public GRefCountNTSImpl
 {
 };
 
-// The edit text character the inventory names this file after; the nesting is a guess and the
-// cursor is all the listing shows.
+// The edit text character the inventory names this file after; the nesting is a guess, and the
+// function uses only the cursor.
 class GFxEditTextCharacter
 {
 public:

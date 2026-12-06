@@ -1,9 +1,9 @@
-// Source exposure: mixed (the pinned image listing; CommonLibSSE-NG declarations).
+// Source exposure: mixed (CommonLibSSE-NG declarations; CrashLogger PDB names; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // TESObjectREFR::SetAngleFromRotationMatrix, TESObjectREFR::SetRotationX: CRASHLOGGER_PDB(59818@2026.10.24)
 // TESObjectREFR, NiAVObject, NiPoint3: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// ExtractAngles7fbf30, TESObjectREFR::ApplyRotationZ, g_angleMin192afdc, g_angleMax192afd0, NiPoint3::pad0C: GUESS(low)
+// ExtractAngles7fbf30, TESObjectREFR::ApplyRotationZ, g_angleMin192afdc, g_angleMax192afd0, NiPoint3::unk0C: GUESS(low)
 #pragma once
 
 #include <cstdint>
@@ -15,7 +15,7 @@ struct NiPoint3
     float x;
     float y;
     float z;
-    float pad0C;
+    float unk0C;
 };
 
 extern const float g_angleMin192afdc;

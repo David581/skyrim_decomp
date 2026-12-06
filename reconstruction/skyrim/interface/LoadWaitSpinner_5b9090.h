@@ -1,5 +1,6 @@
-// Source exposure: binary-analysis (the pinned image listing).
+// Source exposure: mixed (CrashLogger PDB names; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing.
+// SPDX-License-Identifier: CC0-1.0
 // UIMessageQueue, AddMessage: CRASHLOGGER_PDB(59818@2026.10.24)
 // LoadWaitSpinner, Function5b9090, activeCount, InterfaceStrings, spinnerMenuSlot, g_uiMessageQueue5b9090, g_interfaceStrings5b9090, GetEventKind5b9090, UIMessageType, kShow, kHide: GUESS(low)
 #pragma once

@@ -1,10 +1,10 @@
-// Source exposure: mixed (community declarations; CrashLogger PDB names; the pinned image listing).
+// Source exposure: mixed (CommonLibSSE-NG declarations; CrashLogger PDB names; the executable's RTTI; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // ThirdPersonState, TESCameraState, PlayerInputHandler, BSIntrusiveRefCounted: EXE_RTTI
 // ThirdPersonState, TESCameraState, PlayerInputHandler, BSIntrusiveRefCounted, NiPoint3, NiQuaternion, NiMatrix3, GetRotation, UpdateRotation, translation, rotation, camera, id, inputEventHandlingEnabled, entry, thirdPersonCameraObj, thirdPersonFOVControl: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // ThirdPersonState::ResetFreeRotation_14084F830: CRASHLOGGER_PDB(59818@2026.10.24)
-// Slot01 to Slot03, Slot05 to Slot0D, QuaternionToMatrix2fbdf0, ApplyMatrix8fd3c0, refCount, g_defaultTranslation331c458, unk, pad: GUESS(low)
+// Slot01 to Slot03, Slot05 to Slot0D, QuaternionToMatrix2fbdf0, ApplyMatrix8fd3c0, refCount, g_defaultTranslation331c458, unk: GUESS(low)
 #pragma once
 
 #include <cstddef>
@@ -35,8 +35,9 @@ class BSIntrusiveRefCounted
 public:
     virtual ~BSIntrusiveRefCounted();  // 00
 
+    // volatile: CommonLibSSE-NG (CharmedBaryon/CommonLibSSE-NG@b93280e, MIT) declares BSIntrusiveRefCounted::_refCount volatile; the merged bscore/BSIntrusiveRefCountedLayout.h keeps it
     volatile std::uint32_t refCount;  // 08
-    std::uint32_t          pad0C;
+    std::uint32_t          unk0C;
 };
 
 class TESCameraState : public BSIntrusiveRefCounted
@@ -53,7 +54,7 @@ public:
 
     void*         camera;  // 10
     std::uint32_t id;      // 18
-    std::uint32_t pad1C;
+    std::uint32_t unk1C;
 };
 
 class PlayerInputHandler
@@ -62,7 +63,7 @@ public:
     virtual ~PlayerInputHandler();
 
     bool          inputEventHandlingEnabled;  // 08
-    std::uint8_t  pad09[0x7];
+    std::uint8_t  unk09[0x7];
 };
 
 void QuaternionToMatrix2fbdf0(const NiQuaternion& a_quat, NiMatrix3& a_matrix);

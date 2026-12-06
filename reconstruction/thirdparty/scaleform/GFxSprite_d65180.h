@@ -1,5 +1,6 @@
 // Source exposure: binary-analysis (the pinned image listing).
 // Code origin: original, from the pinned image listing.
+// SPDX-License-Identifier: CC0-1.0
 // GFxSprite, GFxSpriteContext, GFxSpriteSource, GFxSpriteTarget, Functiond65180, GetTarget, OnMatch, Notify, NotifyTarget, Slot00 to Slot4D, context, flags, unk00: GUESS(low)
 #pragma once
 

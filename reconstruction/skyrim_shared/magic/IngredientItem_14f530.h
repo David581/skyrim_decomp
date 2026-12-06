@@ -1,9 +1,9 @@
-// Source exposure: mixed (the pinned image listing; CommonLibSSE-NG declarations).
+// Source exposure: mixed (CommonLibSSE-NG declarations; CrashLogger PDB names; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // IngredientItem::InitFromChunk, TESFile::ReadData: CRASHLOGGER_PDB(59818@2026.10.24)
 // IngredientItem, TESFile, TESFile::isBigEndian, IngredientItem::GetData2, IngredientItem::GetDataSize, IngredientItem::InitChunk: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); slot positions from the listing
-// IngredientItem::Slot01 to IngredientItem::Slot6C, TESFile::pad00, TESFile::pad2EA: GUESS(low)
+// IngredientItem::Slot01 to IngredientItem::Slot6C, TESFile::unk00: GUESS(low)
 #pragma once
 
 #include <cstddef>
@@ -14,7 +14,7 @@ class TESFile
 public:
     bool ReadData(void* a_buffer, std::uint32_t a_size);
 
-    std::uint8_t pad00[0x2E9];
+    std::uint8_t unk00[0x2E9];
     bool         isBigEndian;
 };
 static_assert(offsetof(TESFile, isBigEndian) == 0x2E9, "endian flag offset");
@@ -132,7 +132,7 @@ public:
     virtual void Slot6B();
     virtual void Slot6C();
     virtual void* GetData2();
-    // Held in a full register by the caller, so a 64-bit result here; the community header declares 32 bits.
+    // Guessed to be 64 bits wide; the community header declares 32 bits.
     virtual std::uint64_t GetDataSize() const;
     virtual void InitFromChunk(TESFile* a_file);
     virtual void InitChunk();
