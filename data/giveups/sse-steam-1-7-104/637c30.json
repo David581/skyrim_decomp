@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x637c30",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "a 16 bit length read through an inline copy then advance helper, a fixed text array and a scoped memory context (natural form)",
+        "a text helper that also writes the terminator",
+        "the array declared after the length",
+        "a cursor pointer helper",
+        "a char pointer alias for the array",
+        "the advance through a reference local",
+        "an out of line copy function in the same unit",
+        "the helper length typed size_t (prologue matches) and 16 bit",
+        "the compiler setting sweep (one other set scored higher, default kept)"
+      ],
+      "still_differs": "after the variable length copy the target reloads the read position from memory and adds the length; ours keeps the position loaded before the call in a register, which costs an extra saved register",
+      "suspected_cause": "the original compiler did not treat the copy destination as separate from the read position; no source shape reproduced that",
+      "best_similarity": 67.26,
+      "similarity_basis": "aligned matching bytes of the shared draft, from a fresh compare",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/637c30.cpp"
+      }
+    }
+  ]
+}

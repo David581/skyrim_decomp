@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x29b690",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "the out parameter as an 8 byte array and as a bool reference (bool fixed the stack layout, kept)",
+        "swapped local order",
+        "count down and while decrement loops (rule 29)",
+        "a lock reference local",
+        "an explicit lock scope",
+        "a guard class holding a reference",
+        "the value typed double",
+        "the compiler setting sweep (default best)"
+      ],
+      "still_differs": "only the lock pointer register and the zero register are swapped",
+      "suspected_cause": "register colouring",
+      "best_similarity": 84.62,
+      "similarity_basis": "aligned matching bytes of the shared draft, from a fresh compare",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/29b690.cpp"
+      }
+    }
+  ]
+}

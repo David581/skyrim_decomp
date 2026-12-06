@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x2c01d0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "a plain smart pointer local with the lookup and the call",
+        "an inline get returning the smart pointer (not inlined)",
+        "an explicit move into a second local (a second destructor)",
+        "a temporary chain (inlined, adds a destruction flag)",
+        "the compiler setting sweep (default best)"
+      ],
+      "still_differs": "after the second call the target does not reload the smart pointer from its stack slot but keeps the value from the lookup in a register for the release; ours reloads, so it uses another register set and is 8 bytes shorter; the exception state layout matches",
+      "suspected_cause": "the original compiler knew the callee in the same unit does not write that slot, which a single function unit cannot express",
+      "best_similarity": 69.46,
+      "similarity_basis": "aligned matching bytes of the shared draft, from a fresh compare",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/2c01d0.cpp"
+      }
+    }
+  ]
+}

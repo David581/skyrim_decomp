@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x447bb0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "an inline find returning the factory",
+        "a bool find with an out reference",
+        "a find returning the entry",
+        "the result declared after the read",
+        "a byte flag",
+        "a table local",
+        "a ternary assignment (closest, kept)",
+        "an early null return",
+        "a return inside the branch",
+        "if and else assignment",
+        "a static hash helper",
+        "the compiler setting sweep (default best)"
+      ],
+      "still_differs": "the result pointer and the table pointer swap callee saved registers, and the target uses one of them as the zero for the flag compare, one byte longer",
+      "suspected_cause": "register colouring",
+      "best_similarity": 69.86,
+      "similarity_basis": "aligned matching bytes of the shared draft, from a fresh compare",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/447bb0.cpp"
+      }
+    }
+  ]
+}

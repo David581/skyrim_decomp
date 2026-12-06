@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x167b80",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "a range for with an early empty return",
+        "a local count with a pointer loop",
+        "an index loop",
+        "end computed before begin",
+        "explicit first and last pointers",
+        "a masked flag word instead of a bitfield",
+        "nested tests with a links reference (equal size, kept)",
+        "a named handle local",
+        "an out parameter handle at the top and in the loop",
+        "the loop element by value",
+        "direct member access",
+        "the compiler setting sweep (default best)"
+      ],
+      "still_differs": "only the stack slot choice: the target puts the handle temporary in the second home slot and saves the second callee saved register one slot higher; ours swaps them, which also changes the unwind save offsets",
+      "suspected_cause": "local creation order around the handle returned by value; the second home slot wall of the cookbook note for 0x3463b0",
+      "best_similarity": 89.8,
+      "similarity_basis": "aligned matching bytes of the shared draft, from a fresh compare",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/167b80.cpp"
+      }
+    }
+  ]
+}
