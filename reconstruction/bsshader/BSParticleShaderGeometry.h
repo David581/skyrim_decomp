@@ -1,5 +1,5 @@
 // Source exposure: mixed (pinned image and cited community names).
-// 0xefd6e0 compared function
+// 0xefd6e0 BSParticleShaderGeometry::Functionefd6e0
 // Code origin: original deleting destructor emitted from the measured allocation size.
 // BSParticleShaderGeometry: GUESS(low)
 // Class spelling follows the qualified Address Library names.
@@ -9,13 +9,13 @@
 #include "../bscore/BSSpinLock.h"
 #include <cstdint>
 
-// value160, spinLock: GUESS(low); names invented, offsets read from the listing.
+// value160, spinLock: GUESS(low)
 class BSParticleShaderGeometry
 {
 public:
     BSParticleShaderGeometry();
     virtual ~BSParticleShaderGeometry();
-    void* Functionefd6e0();  // compared: 0xefd6e0
+    void* Functionefd6e0();
 
 private:
     std::uint8_t unk08[0x158];      // 08

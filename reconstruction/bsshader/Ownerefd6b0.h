@@ -3,7 +3,8 @@
 // Class spelling follows the qualified Address Library names.
 // Functionefd6b0, Ownerefd6b0: GUESS(low) STANDIN
 #pragma once
-#include "BSParticleShaderGeometry.h"
+#include "../bscore/BSSpinLock.h"
+#include <cstdint>
 
 class Ownerefd6b0
 {

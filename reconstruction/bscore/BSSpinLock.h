@@ -1,11 +1,9 @@
-// Source exposure: mixed (community declarations and the pinned image listing).
-// Code origin: original reconstruction; the Unlock body is the form already published in skyrim_shared/world/TESObjectCELL.h (original reconstruction, no external implementation body is copied).
-// Adapted bodies: none; the Unlock body is moved from that unit with its labels below.
+// Source exposure: mixed (community headers and the pinned image listing).
+// Code origin: adapted; the Unlock body is adapted from the cited community source and the declarations are original.
+// Adapted bodies: BSSpinLock::Unlock from CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/B/BSAtomic.cpp (MIT), with the interlocked operations spelled as the MSVC intrinsics and the member names changed.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // BSSpinLock, BSSpinLock::Lock, BSSpinLock::Unlock: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // owningThread, lockCount, a_pauses: GUESS(low) STANDIN
-// Note: the noexcept on Lock and the fences and interlocked releases in Unlock are inferred, not recovered; each is marked where it is used.
-// GetCurrentThreadId: OBSERVED; the lock reads the calling thread through the kernel32 import.
 #pragma once
 
 #include <cstdint>
@@ -18,25 +16,20 @@ extern "C" __declspec(dllimport) unsigned long __stdcall GetCurrentThreadId();
 // GetCurrentThreadId must use the same unsigned long return type.
 class BSSpinLock {
 public:
-    // RULE-EXCEPTION: R38, the original treats this call as non-throwing: its callers have no
-    // exception cleanup for it. The community headers do not declare it so (labelled above).
-    void Lock(std::uint32_t a_pauses = 0) noexcept;
+    void Lock(std::uint32_t a_pauses = 0);
 
+    // Unlock: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); adapted body, same structure as the community Unlock
     void Unlock()
     {
-        // guess: a load fence so that the owner check sees the latest owner.
-        _mm_lfence();
+        _mm_lfence();  // load fence before the owner check, as in the community Unlock
         std::uint32_t threadID = GetCurrentThreadId();
         if (owningThread == threadID) {
             if (lockCount == 1) {
                 owningThread = 0;
-                // guess: a full fence so that the cleared owner is visible before the count is released.
-                _mm_mfence();
-                // guess: the last holder releases the count with an atomic compare and swap.
-                _InterlockedCompareExchange(reinterpret_cast<volatile long*>(&lockCount), 0, 1);
+                _mm_mfence();  // full fence after clearing the owner, as in the community Unlock
+                _InterlockedCompareExchange(reinterpret_cast<volatile long*>(&lockCount), 0, 1);  // interlocked intrinsics take pointers to volatile long
             } else {
-                // guess: a nested holder drops one level of the recursive count atomically.
-                _InterlockedDecrement(reinterpret_cast<volatile long*>(&lockCount));
+                _InterlockedDecrement(reinterpret_cast<volatile long*>(&lockCount));  // decrement of the recursive count, as in the community Unlock
             }
         }
     }
