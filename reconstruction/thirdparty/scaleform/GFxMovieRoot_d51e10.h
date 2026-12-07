@@ -2,7 +2,7 @@
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // GFxMovieRoot: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// GFxMovieRoot::StoreSnapshot, Snapshot2C, ScaleformHeap, ScaleformHeap::Alloc, AllocTag, movieHeap, snapshot, words, bytes, info, unk00, unk40, slot00 to slot09, tag: GUESS(low)
+// GFxMovieRoot::StoreSnapshot, Snapshot2C, ScaleformHeap, ScaleformHeap::Alloc, AllocTag, movieHeap, snapshot, bytes, info, unk00, unk40, slot00 to slot09, unk00 to unk28, tag: GUESS(low)
 #pragma once
 
 #include <cstddef>
@@ -25,10 +25,31 @@ public:
     virtual void* Alloc(std::size_t bytes, const AllocTag* info);
 };
 
-// A 0x2C-byte block of state the movie keeps one copy of; its fields are not touched here.
+// A 0x2C-byte block of state the movie keeps one copy of; its fields are not touched here, so each word stays unnamed.
 struct Snapshot2C
 {
-    std::uint32_t words[11];
+    // 00
+    std::uint32_t unk00;
+    // 04
+    std::uint32_t unk04;
+    // 08
+    std::uint32_t unk08;
+    // 0C
+    std::uint32_t unk0C;
+    // 10
+    std::uint32_t unk10;
+    // 14
+    std::uint32_t unk14;
+    // 18
+    std::uint32_t unk18;
+    // 1C
+    std::uint32_t unk1C;
+    // 20
+    std::uint32_t unk20;
+    // 24
+    std::uint32_t unk24;
+    // 28
+    std::uint32_t unk28;
 };
 
 class GFxMovieRoot
@@ -45,3 +66,4 @@ public:
     Snapshot2C*    snapshot;
 };
 static_assert(0x2B78 == offsetof(GFxMovieRoot, snapshot), "the snapshot pointer sits at 0x2B78");
+static_assert(0x2C == sizeof(Snapshot2C), "the snapshot block is 0x2C bytes");

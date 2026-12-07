@@ -5,9 +5,9 @@
 // HUDNotifications::RegisterHUDComponent, HUDObject::view, HUDObject::root, HUDNotifications::objectives, FxDelegateArgs, GFxValue, GFxValue::ObjectInterface, GFxValue::IsDisplayObject, ValueType, kDisplayObject, kTypeMask: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // GFxValue::ObjectInterface::GetMember, GFxValue::ObjectInterface::SetArraySize: CRASHLOGGER_PDB(59818@2026.10.24)
 // GFxValue::ReadMember, GFxValue::ResizeArray, GFxValue::owner, GFxValue::kind, GFxValue::spare0C, GFxValue::object, FxDelegateArgs::reply, FxDelegateArgs::target, FxDelegateArgs::movieView, FxDelegateArgs::values, FxDelegateArgs::valueCount, FxDelegateArgs::spare34, HUDNotifications::updateRoot, HUDNotifications::unk28, g_objectivesMember1976d20: GUESS(low)
-// Adapted bodies: none
-// Resembles CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/F/FxDelegateArgs.cpp:28, for FxDelegateArgs::operator[] (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
-// Resembles CharmedBaryon/CommonLibSSE-NG@b93280e include/RE/G/GFxValue.h, for GFxValue::ReadMember, ResizeArray and IsDisplayObject (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
+// Adapted bodies: none known. The origin check reports the header's FxDelegateArgs::operator[] as similar to CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/F/FxDelegateArgs.cpp:28 (MIT); that file was not opened while drafting, nothing was adapted from it, and the body was written from the pinned image listing.
+// Resembles CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/F/FxDelegateArgs.cpp:28, for FxDelegateArgs::operator[] (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it; MIT)
+// Resembles CharmedBaryon/CommonLibSSE-NG@b93280e include/RE/G/GFxValue.h, for GFxValue::ReadMember, ResizeArray and IsDisplayObject (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it; MIT)
 #pragma once
 
 #include <cstdint>
