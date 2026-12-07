@@ -6,7 +6,8 @@
 // papyrus::Actor::SendAssaultAlarm: CRASHLOGGER_PDB(59818@2026.10.24)
 // Actor, PlayerCharacter, AIProcess, VM: EXE_RTTI
 // Actor::flags, Actor::currentProcess: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// TestBit, Actor::Function682e70, AIProcess::Function6f4520, g_player3230778, Actor::flagsE8: GUESS(low)
+// TestBit: SIBLING(momusdigital/f3_decomp@f5bac1b5, CC0-1.0)
+// Actor::Function682e70, AIProcess::Function6f4520, g_player3230778, Actor::flagsE8: GUESS(low)
 #pragma once
 
 #include <cstddef>
@@ -34,7 +35,7 @@ public:
 static_assert(offsetof(Actor, flagsE8) == 0xE8, "flag word offset");
 static_assert(offsetof(Actor, currentProcess) == 0xF8, "process offset");
 
-// TestBit: GUESS(low); a flag-word bit test by bit index, taking the word by value.
+// A flag-word bit test by bit index, taking the word by value.
 inline bool TestBit(std::uint32_t a_flags, std::uint32_t a_bit)
 {
     return ((a_flags >> a_bit) & 1) != 0;

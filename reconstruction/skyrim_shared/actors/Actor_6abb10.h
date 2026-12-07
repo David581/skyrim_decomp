@@ -6,6 +6,8 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Actor::IsOnFlyingMount, Actor::GetMountedBy, Actor::race: CRASHLOGGER_PDB(59818@2026.10.24)
 // NiPointer, NiRefObject, BSHandleRefObject, DecRefCount, DeleteThis: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// NiPointer::~NiPointer: SIBLING(momusdigital/f3_decomp@f5bac1b5, CC0-1.0)
+// NiPointer::~NiPointer: SIBLING(momusdigital/fnv_decomp@2b07cb3e, CC0-1.0)
 // TESForm, TESRace, TESObjectREFR, Actor: EXE_RTTI
 // TESRace::flags108, refWord, unk0C, unk08, unk20, unk30: GUESS(low)
 #pragma once
