@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x838570",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "a local timer with field assignments and a direct blackboard call",
+        "a brace initialised const timer",
+        "an inline controller helper for the blackboard call",
+        "a temporary timer argument",
+        "the o2 os recipe",
+        "the o2 fast float recipe",
+        "a non const timer reference parameter on the callee",
+        "a smart pointer wrapper for the item",
+        "the delay value hoisted into a local",
+        "the controller passed by reference",
+        "a local copy of the item pointer"
+      ],
+      "still_differs": "the candidate copies the controller parameter into one extra scratch register that is never used, one 3 byte move; the instruction order is otherwise identical, 76 bytes against 73",
+      "suspected_cause": "register allocation: the parameter is both the third call argument and the base of the blackboard load; no source shape found that avoids the copy",
+      "best_similarity": 96.05,
+      "similarity_basis": "target bytes matched in order over the candidate length (73 of 76)",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/838570.cpp"
+      }
+    }
+  ]
+}
