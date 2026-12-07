@@ -13,7 +13,22 @@
 void NiPSysGravityModifier::LinkObject(NiStream& a_stream)
 {
     NiPSysModifier::LinkObject(a_stream);
-    field30 = a_stream.ReadLinkID();
+    gravityObj = a_stream.ReadLinkID();
+}
+
+// 0xf9c450 NiPSysGravityModifier::SaveBinary_140D05E50
+// CI hash: 0xf9c450 ?SaveBinary@NiPSysGravityModifier@@UEAAXAEAVNiStream@@@Z
+void NiPSysGravityModifier::SaveBinary(NiStream& a_stream)
+{
+    NiPSysModifier::SaveBinary(a_stream);
+    a_stream.SaveLinkID(reinterpret_cast<NiObject*>(gravityObj));
+    gravityAxis.Functionedc070(reinterpret_cast<Contextedc070*>(&a_stream));
+    a_stream.oStr->write(&decay, 1);
+    a_stream.oStr->write(&strength, 1);
+    a_stream.oStr->write(&forceType, 1);
+    a_stream.oStr->write(&turbulence, 1);
+    a_stream.oStr->write(&scale, 1);
+    a_stream.oStr->write(&worldAligned, 1);
 }
 
 // Not compared: its definition places the class vftable in this unit. The destructor is declared,

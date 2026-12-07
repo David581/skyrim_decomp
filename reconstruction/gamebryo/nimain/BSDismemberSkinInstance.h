@@ -5,7 +5,15 @@
 // NiSkinInstance, NiSkinInstance::RegisterStreamables, NiStream: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); the base step is called out of line
 #pragma once
 
+#include <cstdint>
+
 class NiStream;
+
+struct NiBinaryStreamStub {
+    void* vtable;
+    std::uint32_t m_uiAbsoluteCurrentPos;
+    std::uint32_t (*m_pfnRead)(NiBinaryStreamStub*, void*, std::uint32_t, const std::uint32_t*, std::uint32_t);
+};
 
 // Stand-in: the base skin instance; only the registration step and its slot are declared.
 class NiSkinInstance {
@@ -18,4 +26,8 @@ class BSDismemberSkinInstance : public NiSkinInstance {
 public:
     // The virtual slot order is not compared here; only the body below is.
     bool RegisterStreamables(NiStream& a_stream) override;  // compared: 0xef6180
+    void Functionef6ca0(void* a_buffer, std::uint32_t a_count, const std::uint32_t* a_componentSizes, std::uint32_t a_numComponents);
+
+    std::uint8_t pad08[0x290];
+    NiBinaryStreamStub* m_pkIstr;
 };

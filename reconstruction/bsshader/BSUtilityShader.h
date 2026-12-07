@@ -15,6 +15,24 @@
 #include "../gamebryo/nimain/NiRefObject.h"
 
 class BSShaderMaterial;
+// RenderTargetTable3335600, DepthStencilEntry3333FE0, Function1015790, Function1579240,
+// Function15689c0Arg, unk1C, unknown90, unknown94: GUESS(low); placeholder types and fields for measured offsets
+struct RenderTargetTable3335600
+{
+    std::int32_t Function1015790();
+};
+struct DepthStencilEntry3333FE0
+{
+    void* ptr;
+    std::uint8_t unk08[0x90];
+};
+static_assert(sizeof(DepthStencilEntry3333FE0) == 0x98, "DepthStencilEntry3333FE0 size");
+
+struct Function15689c0Arg
+{
+    std::uint8_t unk00[0x1C];
+    std::uint8_t unk1C;
+};
 
 // ShaderPartnerManager: GUESS(low); the image calls the function at 0x1562800 with the global pointer as this
 class ShaderPartnerManager
@@ -37,10 +55,14 @@ class BSUtilityShader : public BSShader
 {
 public:
     virtual void RestoreMaterial(const BSShaderMaterial* a_material);  // compared: 0x15673e0
+    void Function1566500(std::uint32_t a_technique);
     bool Function15666e0(void* a_arg);
+    void Function15689c0(const Function15689c0Arg* a_arg) const;
+    void Function1579240();
 
     // TODO members: replace part of the padding with the members the bodies read,
     // keeping every offset and the size check true.
-    std::uint8_t unknown90[0x8];  // 90
+    std::uint32_t unknown90;  // 90
+    std::uint32_t unknown94;  // 94
 };
 static_assert(sizeof(BSUtilityShader) == 0x98, "BSUtilityShader size");

@@ -79,3 +79,44 @@ std::uint32_t TESObjectWEAP::Function28baf0() const
     }
     return 0xFFFFFFFFu;
 }
+
+// Code origin: original reconstruction from the pinned image listing
+#include <intrin.h>
+
+// 0x28e6a0 TESObjectWEAP::Function28e6a0
+void TESObjectWEAP::Function28e6a0()
+{
+    // endian swap of stored field
+    static auto SwapU32 = [](std::uint32_t a_value) {
+        return _byteswap_ulong(a_value); // endian swap of stored field
+    };
+    *reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x04) = SwapU32(*reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x04));
+    *reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x08) = SwapU32(*reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x08));
+    *reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x10) = SwapU32(*reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x10));
+    *reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x14) = SwapU32(*reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x14));
+    *reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x18) = SwapU32(*reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x18));
+    *reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x1C) = SwapU32(*reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x1C));
+    *reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x34) = SwapU32(*reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x34));
+    *reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x38) = SwapU32(*reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x38));
+    *reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x3C) = SwapU32(*reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x3C));
+    *reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x40) = SwapU32(*reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x40));
+    *reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x44) = SwapU32(*reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x44));
+    *reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x48) = SwapU32(*reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x48));
+    *reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x4C) = SwapU32(*reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x4C));
+    *reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x50) = SwapU32(*reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x50));
+    *reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x54) = SwapU32(*reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x54));
+    *reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x58) = SwapU32(*reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x58));
+    *reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x5C) = SwapU32(*reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x5C));
+    *reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x60) = SwapU32(*reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x60));
+    *reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x64) = SwapU32(*reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x64));
+    *reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x68) = SwapU32(*reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x68));
+    *reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x6C) = SwapU32(*reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x6C));
+    *reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x70) = SwapU32(*reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x70));
+    *reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x74) = SwapU32(*reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x74));
+    *reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x78) = SwapU32(*reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x78));
+    *reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x7C) = SwapU32(*reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x7C));
+    *reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x80) = SwapU32(*reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x80));
+    *reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x84) = SwapU32(*reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x84));
+    *reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x88) = SwapU32(*reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x88));
+    *reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x8C) = SwapU32(*reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x8C));
+}

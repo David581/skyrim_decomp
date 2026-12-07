@@ -5,6 +5,8 @@
 // Adapted bodies: none
 // 0x75e4a0 Transition
 // 0x6e1ab0 P2073::ActorState::Function6e1ab0
+// 0x11d6760 P2073::ActorState::Function11d6760
+// 0x11d6c80 P2073::ActorState::Function11d6c80
 #include "ActorState.h"
 namespace P2073 {
 bool ActorState::Transition(std::uint32_t state) {
@@ -29,5 +31,39 @@ void ActorState::Function6e1ab0() {
     stateWord2.allowFlying = 1;
     stateWord2.staggered = 0;
     stateWord2.unk14 = 0;
+}
+
+float ActorState::Function11d6760() {
+    Unknown08Arg arg;
+    volatile std::uint64_t* p = arg.qwords;
+    std::uint64_t count = 5;
+    std::uint64_t zero = 0;
+    do {
+        *p++ = zero;
+        --count;
+    } while (count != 0);
+    arg.dword = 0;
+    if (Unknown08(&arg)) {
+        return *reinterpret_cast<float*>(&arg.qwords[2]);
+    }
+    return 0.0f;
+}
+
+extern "C" float Function120f780(float, ActorState::Unknown08Arg*);
+
+float ActorState::Function11d6c80(float a_val) {
+    ActorState::Unknown08Arg arg;
+    volatile std::uint64_t* p = arg.qwords;
+    std::uint64_t count = 5;
+    std::uint64_t zero = 0;
+    do {
+        *p++ = zero;
+        --count;
+    } while (count != 0);
+    arg.dword = 0;
+    if (Unknown08(&arg)) {
+        return Function120f780(a_val, &arg);
+    }
+    return 0.0f;
 }
 }

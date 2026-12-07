@@ -30,8 +30,10 @@
 // ENTRY_POINT::kModSpellCastingSoundEvent ENTRY_POINT::kModSpellRange_TargetLoc: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); values 55 and 88
 // AIFormulas AIFormulas::GetSoundLevelValue: STANDIN COMMUNITY(powerof3/CommonLibSSE@654e55f, GPL-3.0)
 // ApplySoundEvent: GUESS(low); callee at RVA 0x69fe50 has no community name; bound by hint.
+// BSHandleRefObject, BSPointerHandle, NiPointer, BSHardcodedHandleEntry, g_handleTable: GUESS(low)
 #pragma once
 
+#include <intrin.h>
 #include <cstdint>
 
 class TESObjectCELL;
@@ -85,10 +87,76 @@ struct OBJ_REFR {
     NiPoint3     location;  // 0x14
 };
 
-class TESObjectREFR {
+class TESFormBase {
 public:
-    std::uint8_t unk00[0x40];
-    OBJ_REFR     data;  // 0x40
+    virtual ~TESFormBase();
+    std::uint8_t unk08[0x18];
+};
+
+class BSHandleRefObject {
+public:
+    virtual ~BSHandleRefObject();
+    virtual void DeleteThis();  // 08
+
+    void IncRefCount()
+    {
+        // atomic handle reference count increment
+        _InterlockedIncrement(reinterpret_cast<volatile long*>(&refCount));
+    }
+
+    void DecRefCount()
+    {
+        // atomic handle reference count decrement
+        if ((_InterlockedDecrement(reinterpret_cast<volatile long*>(&refCount)) & 0x3FF) == 0) {
+            DeleteThis();
+        }
+    }
+
+    volatile std::uint32_t refCount;  // 08
+    std::uint32_t          pad0C;     // 0C
+};
+
+class TESObjectREFR : public TESFormBase, public BSHandleRefObject {
+public:
+    std::uint8_t unk30[0x10];  // 0x30
+    OBJ_REFR     data;         // 0x40
+};
+
+template <class T>
+class NiPointer {
+public:
+    NiPointer& operator=(T* a_rhs)
+    {
+        if (_ptr != a_rhs) {
+            T* old = _ptr;
+            if (a_rhs) {
+                a_rhs->IncRefCount();
+            }
+            _ptr = a_rhs;
+            if (old) {
+                old->DecRefCount();
+            }
+        }
+        return *this;
+    }
+
+    T* _ptr;
+};
+
+struct BSHandleTableEntry {
+    std::uint32_t      flags;    // 00
+    std::uint32_t      pad04;    // 04
+    BSHandleRefObject* pointer;  // 08
+};
+
+extern BSHandleTableEntry g_handleTable[];
+
+template <class T>
+class BSPointerHandle {
+public:
+    bool get(NiPointer<T>& a_refOut);
+
+    std::uint32_t native_handle;
 };
 
 class Actor;

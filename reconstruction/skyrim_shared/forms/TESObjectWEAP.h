@@ -34,6 +34,7 @@ public:
     virtual ~TESObjectWEAP();  // compared: 0x28e500 (scalar deleting destructor)
     void* Function28c020();  // compared: 0x28c020
     std::uint32_t Function28c260();  // compared: 0x28c260
+    void Function28e6a0();  // compared: 0x28e6a0
     // Function241120, Function28baf0: GUESS(low); both read the 19C/19D/19E bytes
     bool Function241120() const;  // compared: 0x241120
     std::uint32_t Function28baf0() const;  // compared: 0x28baf0

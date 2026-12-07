@@ -10,6 +10,10 @@
 namespace P2073 {
 class ActorState {
 public:
+    struct Unknown08Arg {
+        std::uint64_t qwords[5];
+        std::uint32_t dword;
+    };
     virtual void Unknown00();
     virtual void Unknown01();
     virtual void Unknown02();
@@ -18,7 +22,7 @@ public:
     virtual void Unknown05();
     virtual void Unknown06();
     virtual void Unknown07();
-    virtual void Unknown08();
+    virtual bool Unknown08(Unknown08Arg*);
     virtual void Unknown09();
     virtual void Unknown10();
     virtual void Unknown11();
@@ -32,6 +36,8 @@ public:
     virtual void Unknown19();
     virtual bool Transition(std::uint32_t state);
     void Function6e1ab0();
+    float Function11d6760();
+    float Function11d6c80(float);
     std::uint32_t stateWord;
     struct StateWord2 {
         std::uint32_t talkingToPlayer : 1;

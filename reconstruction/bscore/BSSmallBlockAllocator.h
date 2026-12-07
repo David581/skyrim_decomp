@@ -129,6 +129,7 @@ public:
 
     // address 0xcea730: the allocation routine TryAllocateImpl tail-jumps to (name and fourth argument are guesses)
     void* AllocateInternal(std::size_t a_size, std::uint32_t a_alignment, bool a_flag);
+    bool Functioncea430(MemoryStats* a_stats, std::uint32_t a_poolIndex);  // compared: 0xcea430
 
     Pool pools[64];  // 0008
     BSCriticalSection lock;  // 1208

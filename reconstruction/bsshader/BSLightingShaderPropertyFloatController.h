@@ -12,6 +12,7 @@ extern const char* const kLightingFloatCtlrIDs[];
 class BSLightingShaderPropertyFloatController
 {
 public:
+    static void Function157ad60();
     const char* GetCtlrID();
 
     // controlledVariable: GUESS(low); offset 0x50 observed from the listing
