@@ -2,9 +2,9 @@
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // PlayerCharacter, TESObjectREFR: EXE_RTTI
-// PlayerCharacter::sub_1405E5DD0, ExtraDataList, ExtraDataList::GetInventoryChanges: CRASHLOGGER_PDB(59818@2026.10.24)
+// ExtraDataList, ExtraDataList::GetInventoryChanges: CRASHLOGGER_PDB(59818@2026.10.24)
 // InventoryChanges, extraList: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// InventoryChanges::Function239cd0, a_forwarded, a_quantity, unk000: GUESS(low)
+// PlayerCharacter::Function68a930, InventoryChanges::Function239cd0, a_forwarded, a_quantity, unk000: GUESS(low)
 #pragma once
 
 #include <cstddef>
@@ -38,5 +38,5 @@ class PlayerCharacter : public TESObjectREFR
 {
 public:
     // a_forwarded, a_quantity: OBSERVED; handed on, with the player, to its inventory changes (the CrashLogger prototype has neither)
-    void sub_1405E5DD0(void* a_forwarded, std::uint32_t a_quantity);
+    void Function68a930(void* a_forwarded, std::uint32_t a_quantity);
 };

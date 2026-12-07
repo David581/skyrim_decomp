@@ -10,7 +10,7 @@ void Actor::WornArmorChanged_14060CFD0(TESForm* a_changedItem)
     if (a_changedItem) {
         const BSTSmartPointer<BipedAnim>& biped = GetBiped2();
         if (biped) {
-            GetActorBase()->sub_140364680(this, biped, a_changedItem);
+            GetActorBase()->Function3c43b0(this, biped, a_changedItem);
         }
     }
 }

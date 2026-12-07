@@ -2,9 +2,9 @@
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Actor, TESObjectREFR, TESForm, TESBoundObject, TESNPC, BipedAnim: EXE_RTTI
-// Actor::WornArmorChanged_14060CFD0, TESNPC::sub_140364680: CRASHLOGGER_PDB(59818@2026.10.24)
+// Actor::WornArmorChanged_14060CFD0: CRASHLOGGER_PDB(59818@2026.10.24); the name carries a stale address suffix that is not this build's address
 // GetBiped2, BSTSmartPointer, _ptr, OBJ_REFR, objectReference, data, GetActorBase: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// VirtualSlot01 to VirtualSlot7E, a_changedItem, unk008: GUESS(low)
+// TESNPC::Function3c43b0, VirtualSlot01 to VirtualSlot7E, a_changedItem, unk008: GUESS(low)
 #pragma once
 
 #include <cstddef>
@@ -31,7 +31,7 @@ class TESNPC : public TESBoundObject
 {
 public:
     // Updates the actor's worn models after an armour change.
-    void sub_140364680(Actor* a_actor, const BSTSmartPointer<BipedAnim>& a_biped, TESForm* a_changedItem);
+    void Function3c43b0(Actor* a_actor, const BSTSmartPointer<BipedAnim>& a_biped, TESForm* a_changedItem);
 };
 
 struct OBJ_REFR
