@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x727c70",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "a scoped allocator functor with a plain index store",
+        "placement new",
+        "a user assignment operator and copy constructor on the handle",
+        "a slot pointer, returning the slot, a 64 bit index",
+        "an unscoped functor and a temporary functor",
+        "real inheritance from the allocator and size bases",
+        "a memory copy store",
+        "at and set helpers",
+        "the item by value",
+        "a local middle high pointer with an early return in the caller",
+        "the compiler setting sweep (default best)"
+      ],
+      "still_differs": "the target ends the functor lifetime right after the reserve call yet forms the element address in its own register before the store; ours gets one or the other, and the prologue builds the array address with another register",
+      "suspected_cause": "the BSTArray single slot store wall of cookbook note 111af0",
+      "best_similarity": 84.55,
+      "similarity_basis": "aligned matching bytes of the shared draft, from a fresh compare",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/727c70.cpp"
+      }
+    }
+  ]
+}

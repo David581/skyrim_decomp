@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x700e00",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "a plain fly state local",
+        "an actor state reference local declared before and after the flag read",
+        "an inline flying test on the actor state, direct and through the reference",
+        "the vector declared before the test",
+        "an early return",
+        "a switch",
+        "the compiler setting sweep (default best)"
+      ],
+      "still_differs": "the target forms the actor state subobject address between the flag load and the mask test but reads the flags relative to the actor; ours forms it after the branches, or with a reference also reads the flags through it",
+      "suspected_cause": "register allocation and scheduling; no source fact found",
+      "best_similarity": 86.67,
+      "similarity_basis": "aligned matching bytes of the shared draft, from a fresh compare",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/700e00.cpp"
+      }
+    }
+  ]
+}

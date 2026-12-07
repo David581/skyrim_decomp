@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x7015e0",
+  "records": [
+    {
+      "category": "eh-frame",
+      "tried": [
+        "an early return",
+        "an if block return",
+        "a result local",
+        "a returned smart pointer from an inline lookup",
+        "taking the handle reference before the pointer is constructed (fixes the store order, kept)",
+        "a handle copy",
+        "a destructor with a local copy",
+        "noexcept on the destructor and on the delete helper",
+        "the compiler setting sweep (default best)"
+      ],
+      "still_differs": "one filler instruction after the lookup call: in the target the exception state ends right after that call and the pointer read falls in the destructor region; in ours the read stays in the live state",
+      "suspected_cause": "the shape of the original smart pointer or lookup helper places the state boundary",
+      "best_similarity": 97.22,
+      "similarity_basis": "aligned matching bytes of the shared draft, from a fresh compare",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/7015e0.cpp"
+      }
+    }
+  ]
+}

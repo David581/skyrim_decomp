@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x722da0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "a combined or test",
+        "separate ifs",
+        "a return expression",
+        "a non const bool",
+        "a raw root pointer",
+        "a ternary",
+        "a result flag",
+        "an early return",
+        "an inline helper taking the arguments in reverse order",
+        "the compiler setting sweep (default best)"
+      ],
+      "still_differs": "the target moves the first call result into a callee saved register before loading the vtable for the virtual call; ours loads the vtable first into a high register, one byte longer",
+      "suspected_cause": "register colouring; perhaps the original helper signature",
+      "best_similarity": 84.91,
+      "similarity_basis": "aligned matching bytes of the shared draft, from a fresh compare",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/722da0.cpp"
+      }
+    }
+  ]
+}
