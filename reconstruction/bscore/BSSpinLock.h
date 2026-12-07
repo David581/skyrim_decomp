@@ -23,6 +23,7 @@ public:
     {
         _mm_lfence();  // load fence before the owner check, as in the community Unlock
         std::uint32_t threadID = GetCurrentThreadId();
+        // volatile: CommonLibSSE-NG@b93280e include/RE/B/BSAtomic.h declares both members volatile; the casts below give the intrinsics the volatile pointers they take.
         if (owningThread == threadID) {
             if (lockCount == 1) {
                 owningThread = 0;
