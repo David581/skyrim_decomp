@@ -2,9 +2,9 @@
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // QueuedPromoteLargeReferencesTask, TESObjectCELL: EXE_RTTI
-// QueuedPromoteLargeReferencesTask::sub_14023CD30, TESObjectCELL::GetDataX, TESObjectCELL::GetDataY: CRASHLOGGER_PDB(59818@2026.10.24)
+// TESObjectCELL::GetDataX, TESObjectCELL::GetDataY: CRASHLOGGER_PDB(59818@2026.10.24)
 // GetFormEditorID, formID: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// FormatText, kLargeRefsTaskFormat181c0c8, cell, unk00, unk08, slot01 to slot31: GUESS(low)
+// QueuedPromoteLargeReferencesTask::Function2940a0, FormatText, kLargeRefsTaskFormat181c0c8, cell, unk00, unk08, slot01 to slot31: GUESS(low)
 #pragma once
 
 #include <cstddef>
@@ -45,7 +45,7 @@ class QueuedPromoteLargeReferencesTask
 {
 public:
     // Writes a one-line description of the task (cell grid position, editor ID, form ID).
-    bool sub_14023CD30(char* buffer, std::uint32_t bufferSize);
+    bool Function2940a0(char* buffer, std::uint32_t bufferSize);
 
     std::uint8_t   unk00[0x48];
     // 48

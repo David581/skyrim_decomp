@@ -2,7 +2,7 @@
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: CC0-1.0
 // NiPSysData: EXE_RTTI
-// NiPSysData::Functionff14ca0, NiPSysData::unk00, NiPSysData::buffer28, g_poolReady369ac98, g_blockPool369a810, EnsurePoolReadycde810, FreeToPoolcde6a0, ReleaseBlockToPool: GUESS(low); the pool state flag and pool object are globals, the two callees initialise the pool once and release a block to it
+// NiPSysData::Functionf14ca0, NiPSysData::unk00, NiPSysData::buffer28, g_poolReady369ac98, g_blockPool369a810, EnsurePoolReadycde810, FreeToPoolcde6a0, ReleaseBlockToPool: GUESS(low); the pool state flag and pool object are globals, the two callees initialise the pool once and release a block to it
 #pragma once
 
 #include <cstdint>
@@ -26,7 +26,7 @@ class NiPSysData
 {
 public:
     // Swaps in a new block and returns the old one to the pool.
-    void Functionff14ca0(void* newBuffer);  // compared: 0xf14ca0
+    void Functionf14ca0(void* newBuffer);  // compared: 0xf14ca0
 
     std::uint8_t unk00[0x28];
     void*        buffer28;

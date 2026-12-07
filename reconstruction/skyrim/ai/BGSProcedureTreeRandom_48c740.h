@@ -1,8 +1,7 @@
-// Source exposure: mixed (CrashLogger PDB names, community declarations, the pinned image listing).
+// Source exposure: mixed (community declarations, the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // BGSProcedureTreeRandom, BGSProcedureTreeBranch: EXE_RTTI
-// BGSProcedureTreeRandom::sub_14042A7D0: CRASHLOGGER_PDB(59818@2026.10.24); the CrashLogger PDB name is an address-derived placeholder, the method is named by role here
 // BGSProcedureTreeRandom::Clone, BGSProcedureTreeRandom::Finish48c7b0, BGSProcedureTreeBranch::slot01 to slot05, BGSProcedureTreeBranch::GetTypeKey, BGSProcedureTreeBranch::unk08, ConditionStorage, ConditionStorage::Reserve48d360, ConditionStorage::unk00, ConditionList, ConditionList::data, ConditionList::storage, ConditionList::size, ConditionList::unk14, ProcedureTreeCreator, ProcedureTreeCreator::slot00, ProcedureTreeCreator::Create, ProcedureTreeCreatorTable, ProcedureTreeCreatorTable::Find45d070, GetCreatorTable45adc0: GUESS(low)
 // BGSProcedureTreeBranch::conditions: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 #pragma once

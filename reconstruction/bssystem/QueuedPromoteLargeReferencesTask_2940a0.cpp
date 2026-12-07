@@ -1,11 +1,11 @@
 // Source exposure: mixed (community headers; CrashLogger PDB names; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: CC0-1.0
-// 0x2940a0 QueuedPromoteLargeReferencesTask::sub_14023CD30
+// 0x2940a0 QueuedPromoteLargeReferencesTask::Function2940a0
 // Adapted bodies: none
 #include "QueuedPromoteLargeReferencesTask_2940a0.h"
 
-bool QueuedPromoteLargeReferencesTask::sub_14023CD30(char* buffer, std::uint32_t bufferSize)
+bool QueuedPromoteLargeReferencesTask::Function2940a0(char* buffer, std::uint32_t bufferSize)
 {
     TESObjectCELL* const target = cell;
     const std::uint32_t id = target->formID;

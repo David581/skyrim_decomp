@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // BSResourceNiBinaryStream, stream, buffer, streamPos, BSResource::Stream::flags: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // BSResource::Stream: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); minimal view
-// BSResourceNiBinaryStream::Functionff018a0, StreamBuffer, StreamBuffer::WriteAtf02100, BSResource::Stream::WriteBytes, BSResource::Stream::kWriteMode, BSResourceNiBinaryStream::unk00: GUESS(low)
+// BSResourceNiBinaryStream::Functionf018a0, StreamBuffer, StreamBuffer::WriteAtf02100, BSResource::Stream::WriteBytes, BSResource::Stream::kWriteMode, BSResourceNiBinaryStream::unk00: GUESS(low)
 // BSResource::Stream::slot01 to slot06, BSResource::Stream::unk08: GUESS(low)
 #pragma once
 
@@ -42,7 +42,7 @@ class BSResourceNiBinaryStream
 {
 public:
     // Writes through the in-memory block when there is one, otherwise through the stream when its mode allows it.
-    void Functionff018a0(const void* data, std::uint32_t size);  // compared: 0xf018a0
+    void Functionf018a0(const void* data, std::uint32_t size);  // compared: 0xf018a0
 
     std::uint8_t         unk00[0x20];
     BSResource::Stream*  stream;
