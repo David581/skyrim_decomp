@@ -4,7 +4,7 @@
 // ImageSpaceEffectGetHit, ImageSpaceEffect: EXE_RTTI
 // ImageSpaceTexture, effectTextures, _data, _capacity, _freeIdx, _size, _growthSize: CRASHLOGGER_PDB(59818@2026.10.24)
 // ImageSpaceEffect size: CRASHLOGGER_PDB(59818@2026.10.24); 0x90 bytes, as in the generated layout
-// ImageSpaceEffectGetHit::Function1583110, TextureSlots, TextureSlots::Store, gap08, gap58, slot, texture: GUESS(low)
+// ImageSpaceEffectGetHit::Function1583110, TextureSlots, TextureSlots::Store, unk08, unk58, slot, texture: GUESS(low)
 #pragma once
 
 #include <cstddef>
@@ -55,10 +55,10 @@ class ImageSpaceEffect
 public:
     virtual ~ImageSpaceEffect();
 
-    std::uint8_t gap08[0x38];
+    std::uint8_t unk08[0x38];
     // 40
     TextureSlots effectTextures;
-    std::uint8_t gap58[0x38];
+    std::uint8_t unk58[0x38];
 };
 static_assert(0x90 == sizeof(ImageSpaceEffect), "base effect size (CrashLogger layout)");
 

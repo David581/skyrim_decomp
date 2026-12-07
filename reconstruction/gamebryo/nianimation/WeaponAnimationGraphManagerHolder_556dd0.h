@@ -1,7 +1,7 @@
 // Source exposure: mixed (community headers; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// WeaponAnimationGraphManagerHolder, IAnimationGraphManagerHolder, BSAnimationGraphManager, BSIntrusiveRefCounted: EXE_RTTI
+// WeaponAnimationGraphManagerHolder, IAnimationGraphManagerHolder, BSAnimationGraphManager: EXE_RTTI
 // IAnimationGraphManagerHolder::NotifyAnimationGraph, IAnimationGraphManagerHolder::GetAnimationGraphManagerImpl, BSTSmartPointer, _ptr, BSFixedString: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // WeaponAnimationGraphManagerHolder::TakeGraphStateFrom, BSAnimationGraphManager::PassGraphStateTo, BSAnimationGraphManager::useCount, BSTSmartPointer::DropReference, WeaponAnimationGraphManagerHolder::unk08: GUESS(low)
 // Adapted bodies: none

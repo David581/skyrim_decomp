@@ -4,7 +4,7 @@
 // AnimationFileManagerSingleton, AnimationFileManagerSingleton::lockA: CRASHLOGGER_PDB(59818@2026.10.24)
 // AnimationFileManagerSingleton size: CRASHLOGGER_PDB(59818@2026.10.24); 0xA0 bytes, as in the generated layout
 // BSSpinLock, Lock, Unlock, _owningThread, _lockCount: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// AnimationFileManagerSingleton::Functionbe7920, AnimationFileManagerSingleton::Functionbe8c20, BSAutoLock, held, request, gap00, unk14: GUESS(low)
+// AnimationFileManagerSingleton::Functionbe7920, AnimationFileManagerSingleton::Functionbe8c20, BSAutoLock, held, request, unknown00, unk14: GUESS(low)
 // GetCurrentThreadId: OBSERVED; kernel32 import called by the target
 // Adapted bodies: none; the nullable guard follows the batch unit reconstruction/bsscript/SkyrimVM_9daee0.h.
 // BSSpinLock::Unlock resembles CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/B/BSAtomic.cpp:54 (MIT) (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
@@ -65,7 +65,7 @@ public:
 
     void Functionbe8c20(void* request);
 
-    std::uint8_t gap00[0xC];
+    std::uint8_t unknown00[0xC];
     // 0C
     BSSpinLock   lockA;
     // 14

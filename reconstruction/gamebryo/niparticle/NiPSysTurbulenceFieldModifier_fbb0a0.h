@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: CC0-1.0
 // NiPSysTurbulenceFieldModifier, NiPSysFieldModifier: EXE_RTTI
 // NiPSysFieldModifier::CopyMembers: CRASHLOGGER_PDB(59818@2026.10.24)
-// NiPSysTurbulenceFieldModifier::Functionfbb0a0, NiPSysTurbulenceFieldModifier::unk08, frequency, inverseFrequency, unk58: GUESS(low)
+// NiPSysTurbulenceFieldModifier::Functionfbb0a0, frequency, inverseFrequency, unk58: GUESS(low)
 #pragma once
 
 #include <cstddef>

@@ -1,9 +1,9 @@
 // Source exposure: mixed (CrashLogger PDB names; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: CC0-1.0
-// NiKeyframeManager, NiTimeController, NiObject, NiRefObject, NiTMapBase, NiTPointerAllocator, NiTPointerMap, NiTStringTemplateMap, NiTStringPointerMap, NiPointer, NiSequence: EXE_RTTI
+// NiKeyframeManager, NiTimeController, NiTMapBase, NiTPointerAllocator, NiTPointerMap, NiTStringTemplateMap, NiTStringPointerMap, NiPointer, NiSequence: EXE_RTTI
 // NiTimeController::NiTimeController, NiKeyframeManager::NiKeyframeManager: CRASHLOGGER_PDB(59818@2026.10.24)
-// NiAlloc, NiTMapBase::slotCount, NiTMapBase::slots, NiTMapBase::unk0C, NiTMapBase::itemCount, NiTMapBase::unk1C, NiTStringTemplateMap::copyKeys, NiTStringTemplateMap::unk21, NiTimeController::gap08, NiKeyframeManager::sequences, NiPointer::held, buckets, copy: GUESS(low)
+// NiAlloc, NiTMapBase::slotCount, NiTMapBase::slots, NiTMapBase::unk0C, NiTMapBase::itemCount, NiTMapBase::unk1C, NiTStringTemplateMap::copyKeys, NiTStringTemplateMap::unk21, NiTimeController::unk08, NiKeyframeManager::sequences, NiPointer::held, buckets, copy: GUESS(low)
 #pragma once
 
 #include <cstddef>
@@ -92,7 +92,7 @@ public:
     virtual ~NiTimeController();
 
     // 08
-    std::uint8_t gap08[0x40];
+    std::uint8_t unk08[0x40];
 };
 
 class NiKeyframeManager : public NiTimeController

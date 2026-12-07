@@ -4,7 +4,7 @@
 // NiSpotLight, NiPointLight, NiObject: EXE_RTTI
 // NiObject, NiPointLight, NiSpotLight, IsEqual: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // NiSpotLight::IsEqual, NiPointLight::IsEqual: CRASHLOGGER_PDB(59818@2026.10.24)
-// outerConeAngle, innerConeAngle, coneExponent, baseData, pad, unk150: GUESS(low)
+// outerConeAngle, innerConeAngle, coneExponent, baseData, unk150: GUESS(low)
 #pragma once
 
 #include <cstddef>

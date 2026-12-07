@@ -2,7 +2,7 @@
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // BSSystemFileStorage, Seek, attributes, goodForRead, unk30, unk31: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// BSSystemFileec0670, SetPointer, BSSystemFileec0670::Seek, newPosition, method, errorBits, unk04, fileHandle, StorageSeekOrigin, FileSeekMethod, gap00, gap08, gap10, gap18, distance, origin, unk33, unk34: GUESS(low)
+// BSSystemFileec0670, SetPointer, BSSystemFileec0670::Seek, newPosition, method, errorBits, unk04, fileHandle, StorageSeekOrigin, FileSeekMethod, unknown00, unknown08, unknown10, unknown18, distance, origin, unk33, unk34: GUESS(low)
 // Adapted bodies: none
 // BSSystemFileStorage size: CRASHLOGGER_PDB(59818@2026.10.24); 0x38 bytes, as in the generated layout
 #pragma once
@@ -64,10 +64,10 @@ public:
     // Seeks by a 32-bit distance; returns 0 when the storage is still good, 1 otherwise.
     std::uint32_t Seek(std::int32_t distance, StorageSeekOrigin origin);  // compared: 0xec34c0
 
-    std::uint64_t      gap00;
-    std::uint64_t      gap08;
-    std::uint64_t      gap10;
-    std::uint64_t      gap18;
+    std::uint64_t      unknown00;
+    std::uint64_t      unknown08;
+    std::uint64_t      unknown10;
+    std::uint64_t      unknown18;
     // 20
     BSSystemFileec0670 attributes;
     bool               unk30;

@@ -2,8 +2,7 @@
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: CC0-1.0
 // NiOBBRoot: EXE_RTTI
-// NiOBBRoot::Func2: CRASHLOGGER_PDB(59818@2026.10.24); the method name below replaces this placeholder
-// NiOBBRoot::TestCollision, NiOBBNode, Unk00..Unk02, TestNodes, node, stamp, peer, deltaTime, ownerData, otherData, ownerMotion, otherMotion, mode, flags, results, otherStamp, unk00, gap08, unk18: GUESS(low)
+// NiOBBRoot::TestCollision, NiOBBNode, Unk00..Unk02, TestNodes, node, stamp, peer, ownerData, otherData, ownerMotion, otherMotion, mode, flags, results, otherStamp, unknown08, unk18: GUESS(low)
 // Adapted bodies: none
 #pragma once
 
@@ -28,7 +27,7 @@ public:
     virtual int TestCollision(NiOBBRoot* peer, void* ownerData, void* otherData, void* ownerMotion, void* otherMotion, std::uint32_t mode, std::uint32_t flags, void* results);
 
     // 08
-    std::uint64_t gap08;
+    std::uint64_t unknown08;
     // 10
     NiOBBNode* node;
     // 18

@@ -2,7 +2,7 @@
 // Code origin: original, from the pinned image listing.
 // SPDX-License-Identifier: CC0-1.0
 // NiPSysData: EXE_RTTI
-// NiPSysData::Functionfa3e20, unk00, unk12, unk14, unk7C, unk7E, unk9C, unk0A4, activeCount, firstIndex, vertexCapacity, nextFreeStart, g_invalidIndex1a62788: GUESS(low)
+// NiPSysData::Functionfa3e20, unk00, unk14, unk7E, activeCount, firstIndex, vertexCapacity, nextFreeStart, g_invalidIndex1a62788: GUESS(low)
 #pragma once
 
 #include <cstdint>

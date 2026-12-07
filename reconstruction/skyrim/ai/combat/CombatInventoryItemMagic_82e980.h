@@ -1,8 +1,8 @@
 // Source exposure: mixed (image RTTI, CrashLogger PDB names, the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing.
 // SPDX-License-Identifier: CC0-1.0
-// CombatInventoryItemMagic, CombatInventoryItem, CombatObject, NiRefObject: EXE_RTTI; class names and base order from the image RTTI
-// CombatInventoryItemMagic::CalculateScore: CRASHLOGGER_PDB(59818@2026.10.24); the slot of this override was not determined, it is declared after the slots the listing uses
+// CombatInventoryItemMagic: EXE_RTTI; the bases the image RTTI records are not declared here
+// CombatInventoryItemMagic::CalculateScore: CRASHLOGGER_PDB(59818@2026.10.24); the name only; its slot is not determined, and placing it after the slots this function calls is a guess
 // CombatInventoryItemMagic::GetFloat06, CombatInventoryItemMagic::GetKind09, CombatInventoryItemMagic::GetEffect16, CombatInventoryItemMagic::Slot01 to CombatInventoryItemMagic::Slot15, ScoreSink82e980, ScoreSink82e980::Accept82eaf0, Effect82e980: GUESS(low)
 #pragma once
 

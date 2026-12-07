@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // BSGeometry, NiStream: EXE_RTTI
 // BSGeometry::PostLinkObject: CRASHLOGGER_PDB(59818@2026.10.24)
-// GeometryProperty, GeometryProperty::controllers, GeometryProperty::slot00 to slot27, GeometryProperty::AttachTo, BSGeometry::unk00, BSGeometry::blendProperty, BSGeometry::shadeProperty, BSGeometry::BasePostLinkObject, kHasPropertyController: GUESS(low)
+// GeometryProperty, GeometryProperty::controllers, GeometryProperty::slot00 to slot27, GeometryProperty::AttachTo, BSGeometry::blendProperty, BSGeometry::shadeProperty, BSGeometry::BasePostLinkObject, kHasPropertyController: GUESS(low)
 // BSGeometry::flags: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 #pragma once
 

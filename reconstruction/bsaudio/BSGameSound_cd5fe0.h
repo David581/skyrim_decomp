@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: CC0-1.0
 // BSGameSound: EXE_RTTI
 // BSGameSound::requests, BSGameSound::soundMessageList, SoundMessageList: CRASHLOGGER_PDB(59818@2026.10.24)
-// RequestBuffercd5fe0, RequestBuffercd5fe0::Free, RequestBuffercd5fe0::Data, RequestBuffercd5fe0::room, RequestBuffercd5fe0::inPlace, RequestBuffercd5fe0::unk04, RequestBuffercd5fe0::heap, RequestBuffercd5fe0::inline8, RequestLengthcd5fe0, RequestLengthcd5fe0::length, RequestLengthcd5fe0::unk04, RequestListcd5fe0, BSGameSound::gap20, BSGameSound::gap38: GUESS(low)
+// RequestBuffercd5fe0, RequestBuffercd5fe0::Free, RequestBuffercd5fe0::Data, RequestBuffercd5fe0::room, RequestBuffercd5fe0::inPlace, RequestBuffercd5fe0::unk04, RequestBuffercd5fe0::heap, RequestBuffercd5fe0::inline8, RequestLengthcd5fe0, RequestLengthcd5fe0::length, RequestLengthcd5fe0::unk04, RequestListcd5fe0, BSGameSound::unknown20, BSGameSound::unknown38: GUESS(low)
 #pragma once
 
 #include <cstdint>
@@ -61,10 +61,10 @@ public:
     // 08
     RequestListcd5fe0 requests;
     // 20
-    std::uint8_t gap20[0x10];
+    std::uint8_t unknown20[0x10];
     // 30
     SoundMessageList soundMessageList;
     // 38
-    std::uint8_t gap38[0x90];
+    std::uint8_t unknown38[0x90];
 };
 static_assert(sizeof(BSGameSound) == 0xC8, "the deleting destructor frees 0xC8 bytes");

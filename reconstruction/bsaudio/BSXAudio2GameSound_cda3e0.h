@@ -2,9 +2,9 @@
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: CC0-1.0
 // BSXAudio2GameSound: EXE_RTTI
-// BSGameSound::unk74, BSGameSound::unk78, BSGameSound::UpdateEmitterPosition, X3DAUDIO_DISTANCE_CURVE_POINT, X3DAUDIO_EMITTER::CurveDistanceScalar: CRASHLOGGER_PDB(59818@2026.10.24)
+// BSGameSound::unk74, BSGameSound::unk78, BSGameSound::UpdateEmitterPosition, X3DAUDIO_DISTANCE_CURVE_POINT: CRASHLOGGER_PDB(59818@2026.10.24)
 // X3DAUDIO_DISTANCE_CURVE_POINT size: CRASHLOGGER_PDB(59818@2026.10.24); 0x8 bytes, as in the generated layout
-// BSXAudio2GameSound::Functioncda3e0, Clamp01, nearDistance, farDistance, distance, dspSetting, falloffPoints, curveDistanceScalar, VirtualSlot00 to VirtualSlot0C, gap08, gap7C, gap11C: GUESS(low)
+// BSXAudio2GameSound::Functioncda3e0, Clamp01, nearDistance, farDistance, distance, dspSetting, falloffPoints, curveDistanceScalar, VirtualSlot00 to VirtualSlot0C, unknown08, unknown7C, unk11C: GUESS(low)
 #pragma once
 
 #include <cstddef>
@@ -50,15 +50,15 @@ public:
     // Rebuilds the falloff curve for a new near and far distance.
     void Functioncda3e0(float nearDistance, float farDistance);
 
-    std::uint8_t gap08[0x6C];
+    std::uint8_t unknown08[0x6C];
     // 74
     float unk74;
     // 78
     float unk78;
-    std::uint8_t gap7C[0x70];
+    std::uint8_t unknown7C[0x70];
     // EC: the volume curve's six points (X3DAudio structures are packed)
     X3DAUDIO_DISTANCE_CURVE_POINT falloffPoints[0x6];
-    std::uint8_t gap11C[0xC4];
+    std::uint8_t unk11C[0xC4];
     // 1E0: the emitter's curve distance scaler
     float curveDistanceScalar;
 };

@@ -2,7 +2,7 @@
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: CC0-1.0
 // NiFormArray, NiFormArray::GetFormAt: CRASHLOGGER_PDB(59818@2026.10.24)
-// NiFormArray::Function3b9be0, TESForm, TESForm::Function3ba2c0, FormRequest, FormRequest::subject, FormRequest::fallback, FormRequest::context, FormRequest::extra, IndexedEntry, IndexedEntry::arrayIndex, Lookup154440, subject, fallback, context, extra, request, entryId, arrayIndex, gap00, gap08: GUESS(low)
+// NiFormArray::Function3b9be0, TESForm, TESForm::Function3ba2c0, FormRequest, FormRequest::subject, FormRequest::fallback, FormRequest::context, FormRequest::extra, IndexedEntry, IndexedEntry::arrayIndex, Lookup154440, subject, fallback, context, extra, request, entryId, arrayIndex, unk00, unk08: GUESS(low)
 #pragma once
 
 #include <cstdint>
@@ -27,7 +27,7 @@ public:
 // An entry that names a slot in a form array.
 struct IndexedEntry
 {
-    std::uint8_t gap00[0x28];
+    std::uint8_t unk00[0x28];
     // 28
     std::uint32_t arrayIndex;
 };
@@ -42,5 +42,5 @@ public:
     // Hands a request to the form the fixed entry selects from this array.
     void Function3b9be0(void* subject, void* fallback, void* context, void* extra);  // compared: 0x3b9be0
 
-    std::uint8_t gap08[0x20];
+    std::uint8_t unk08[0x20];
 };

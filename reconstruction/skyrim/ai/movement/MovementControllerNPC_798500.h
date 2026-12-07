@@ -2,7 +2,7 @@
 // Code origin: original reconstruction from the pinned image listing; names and layout as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // MovementControllerNPC, MovementControllerAI, IMovementControllerRegisterInterface, unk1C0, unk1C5: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// Function798500, Function1214580, ClassType, Notified, Notify, FunctionSlot03, g_transition3242388, g_transition3242390, kClassType3350a38, unk008, pad1C6: GUESS(low)
+// Function798500, Function1214580, ClassType, Notified, Notify, FunctionSlot03, g_transition3242388, g_transition3242390, kClassType3350a38, unk008: GUESS(low)
 #pragma once
 
 #include <cstdint>

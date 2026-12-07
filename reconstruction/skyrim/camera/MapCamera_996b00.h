@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // MapCamera, PlayerCharacter, NiAVObject: EXE_RTTI
 // flags, kHidden, SetAppCulled: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// MapCamera::HidePlayerModel, Fetch3D, g_player3230778, playerWasHidden, unk00, unkF8, slot01 to slot6E: GUESS(low)
+// MapCamera::HidePlayerModel, Fetch3D, g_player3230778, playerWasHidden, unk00, slot01 to slot6E: GUESS(low)
 #pragma once
 
 #include <cstdint>

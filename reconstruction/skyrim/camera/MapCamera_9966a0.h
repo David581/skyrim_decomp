@@ -2,8 +2,8 @@
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // MapCamera, TESCamera, TESCameraState: EXE_RTTI
-// BSTSmartPointer, BSIntrusiveRefCounted, MapCameraStates, World, Exit, Transition: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// sharedCount, pointee, released, unk0C, gap08, gap38, worldStates, exitState, transitionState: GUESS(low)
+// BSTSmartPointer, MapCameraStates, World, Exit, Transition: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// sharedCount, pointee, released, unk0C, unk08, unknown38, worldStates, exitState, transitionState: GUESS(low)
 // Adapted bodies: none
 // BSTSmartPointer's destructor resembles the intrusive release in CharmedBaryon/CommonLibSSE-NG@b93280e include/RE/B/BSTSmartPointer.h (MIT) (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 #pragma once
@@ -60,7 +60,7 @@ public:
     virtual ~TESCamera();
 
     // 08
-    std::uint8_t gap08[0x30];
+    std::uint8_t unk08[0x30];
 };
 
 class MapCamera : public TESCamera
@@ -69,7 +69,7 @@ public:
     ~MapCamera() override;
 
     // 38
-    std::uint8_t gap38[0x30];
+    std::uint8_t unknown38[0x30];
     // 68
     BSTSmartPointer<MapCameraStates::World> worldStates[0x2];
     // 78

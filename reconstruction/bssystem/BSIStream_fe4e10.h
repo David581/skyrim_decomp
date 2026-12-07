@@ -4,7 +4,7 @@
 // BSIStream, BSTIOStream::TIStream, BSIOStreamTraits: EXE_RTTI
 // BSIStream::dtor_deleting, stream: CRASHLOGGER_PDB(59818@2026.10.24)
 // BSResource, Stream, StreamBase, DoOpen, DoClose, totalSize, flags, BSTSmartPointer, _ptr: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// StreamBase::Close, kAccessBits, gap0C, unk14, unk10, unk18: GUESS(low)
+// StreamBase::Close, kAccessBits, unknown0C, unk14, unk10, unk18: GUESS(low)
 // Adapted bodies: none
 #pragma once
 
@@ -37,7 +37,7 @@ namespace BSResource
         // 08
         std::uint32_t totalSize;
         // 0C
-        std::uint32_t gap0C;
+        std::uint32_t unknown0C;
         // 10
         long flags;
         // 14

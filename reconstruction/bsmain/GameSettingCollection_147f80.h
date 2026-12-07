@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: CC0-1.0
 // GameSettingCollection, SettingCollectionMap, SettingCollection, BSTCaseInsensitiveStringMap, NiTStringMap, Setting: EXE_RTTI
 // SettingCollectionMap::settings: CRASHLOGGER_PDB(59818@2026.10.24)
-// NiTStringMap::RemoveAll, NiTStringMap::gap08, SettingCollection::gap08: GUESS(low)
+// NiTStringMap::RemoveAll, NiTStringMap::unk08, SettingCollection::unk08: GUESS(low)
 #pragma once
 
 #include <cstddef>
@@ -21,7 +21,7 @@ public:
     void RemoveAll();
 
     // 08
-    std::uint8_t gap08[0x20];
+    std::uint8_t unk08[0x20];
 };
 
 template <class T>
@@ -38,7 +38,7 @@ public:
     virtual ~SettingCollection() {}
 
     // 08
-    std::uint8_t gap08[0x110];
+    std::uint8_t unk08[0x110];
 };
 
 template <class T>

@@ -1,9 +1,9 @@
 // Source exposure: mixed (community header slot positions; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// MovementAgentPathFollowerStandard, IMovementState, IMovementInterface: EXE_RTTI
+// MovementAgentPathFollowerStandard, IMovementState: EXE_RTTI
 // NiPoint3, x, y, z: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// MovementAgentPathFollowerStandard::Function11ccf00, movementState, StateSlot00 to StateSlot07, MovementParameterSource, SourceSlot00 to SourceSlot04, gap08, gap18, gapF4, desiredRotation, parameter160, source, current, offset, value: GUESS(low)
+// MovementAgentPathFollowerStandard::Function11ccf00, movementState, StateSlot00 to StateSlot07, MovementParameterSource, SourceSlot00 to SourceSlot04, unk08, unk18, unkF4, desiredRotation, parameter160, source, current, offset, value: GUESS(low)
 #pragma once
 
 #include <cstddef>
@@ -47,13 +47,13 @@ public:
     // Takes the state's heading plus its offset as the wanted rotation, then reads one value from source.
     void Function11ccf00(MovementParameterSource* source);
 
-    std::uint8_t gap08[0x10];
+    std::uint8_t unk08[0x10];
     // 10
     IMovementState* movementState;
-    std::uint8_t gap18[0xD0];
+    std::uint8_t unk18[0xD0];
     // E8
     NiPoint3 desiredRotation;
-    std::uint8_t gapF4[0x6C];
+    std::uint8_t unkF4[0x6C];
     // 160
     std::uint32_t parameter160;
 };

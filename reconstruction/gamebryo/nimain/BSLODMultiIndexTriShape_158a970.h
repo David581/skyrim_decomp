@@ -4,7 +4,7 @@
 // BSLODMultiIndexTriShape: EXE_RTTI
 // BSLODMultiIndexTriShape::GetTriangleCountForLOD: CRASHLOGGER_PDB(59818@2026.10.24)
 // uiNumPrimitivesA: SYMBOLS(fo4-pdb)
-// gap00, gap1F0, lodLevel, segment, kSingleLevelFlag: GUESS(low)
+// unk00, unk1F0, lodLevel, segment, kSingleLevelFlag: GUESS(low)
 #pragma once
 
 #include <cstddef>
@@ -18,9 +18,9 @@ public:
 
     std::uint32_t GetTriangleCountForLOD(std::uint32_t lodLevel, std::uint32_t segment);
 
-    std::uint8_t gap00[0x1D8];
+    std::uint8_t unk00[0x1D8];
     // 1D8: triangle counts per level, two segments each
     std::uint32_t uiNumPrimitivesA[0x3][0x2];
-    std::uint8_t gap1F0[0x8];
+    std::uint8_t unk1F0[0x8];
 };
 static_assert(0x1D8 == offsetof(BSLODMultiIndexTriShape, uiNumPrimitivesA), "per-level triangle counts");

@@ -2,7 +2,7 @@
 // Code origin: original reconstruction from the pinned image listing.
 // SPDX-License-Identifier: CC0-1.0
 // Main: EXE_RTTI
-// Main::Function6595c0, Main::head00, Main::suppressed, Main::gap17, ScalerOwner6595c0, ScalerOwner6595c0::Unk_00 to ScalerOwner6595c0::Unk_3F, ScalerOwner6595c0::Apply, TimerOwner6595c0, TimerOwner6595c0::Function645d60, CounterOwner6595c0, CounterOwner6595c0::Function642750, g_skipFlag32303b3, g_scalerOwner3230740, g_scalerValue3275608, g_timerOwner21a05d0, g_counterOwner31dfd70, g_counterValue3275610: GUESS(low)
+// Main::Function6595c0, Main::head00, Main::suppressed, ScalerOwner6595c0, ScalerOwner6595c0::Unk_00 to ScalerOwner6595c0::Unk_3F, ScalerOwner6595c0::Apply, TimerOwner6595c0, TimerOwner6595c0::Function645d60, CounterOwner6595c0, CounterOwner6595c0::Function642750, g_skipFlag32303b3, g_scalerOwner3230740, g_scalerValue3275608, g_timerOwner21a05d0, g_counterOwner31dfd70, g_counterValue3275610: GUESS(low)
 #pragma once
 
 #include <cstddef>

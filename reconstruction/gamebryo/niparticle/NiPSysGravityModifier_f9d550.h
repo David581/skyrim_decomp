@@ -4,7 +4,7 @@
 // NiPSysGravityModifier, NiPSysModifier: EXE_RTTI
 // NiPSysGravityModifier::NiPSysGravityModifier: CRASHLOGGER_PDB(59818@2026.10.24)
 // NiRefObject, NiObject, NiPSysModifier, NiPoint3, gravityAxis, decay, strength, forceType, turbulence, worldAligned, _refCount: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// NiPSysGravityModifier::gravityObject, NiPSysGravityModifier::turbulenceScale, g_unitAxis20ced48, modifierBytes, unk0C, padding5C, unk: GUESS(low)
+// NiPSysGravityModifier::gravityObject, NiPSysGravityModifier::turbulenceScale, g_unitAxis20ced48, modifierBytes, unk0C: GUESS(low)
 #pragma once
 
 #include <cstddef>

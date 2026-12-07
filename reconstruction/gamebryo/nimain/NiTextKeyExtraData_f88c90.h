@@ -4,7 +4,7 @@
 // NiTextKeyExtraData, NiExtraData, NiObject, NiRefObject: EXE_RTTI
 // NiTextKeyExtraData::SaveBinary, NiExtraData::SaveBinary: CRASHLOGGER_PDB(59818@2026.10.24)
 // streamPos, name: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// NiTextKey, NiTextKey::SaveBinary, NiStream, NiBinaryStream, WriteWord, unk0C, readFn, writeFn, gap00, inputStream, outputStream, gap08, keyCount, keys, time, text, elementSizes: GUESS(low)
+// NiTextKey, NiTextKey::SaveBinary, NiStream, NiBinaryStream, WriteWord, unk0C, readFn, writeFn, unk00, inputStream, outputStream, keyCount, keys, time, text, elementSizes: GUESS(low)
 #pragma once
 
 #include <cstddef>
@@ -29,7 +29,7 @@ public:
 class NiStream
 {
 public:
-    std::uint8_t gap00[0x298];
+    std::uint8_t unk00[0x298];
     // 298
     NiBinaryStream* inputStream;
     // 2A0

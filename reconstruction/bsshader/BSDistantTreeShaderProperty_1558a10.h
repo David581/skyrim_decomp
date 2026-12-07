@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // BSDistantTreeShaderProperty, BSShaderProperty: EXE_RTTI
 // NiRefObject, ~NiRefObject, DeleteThis, IncRefCount, DecRefCount, _refCount, NiPointer, _ptr, NiCloningProcess: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// BSDistantTreeShaderProperty::CopyFrom, BSShaderProperty::CopyFrom, NiRefObject::unk0C, BSShaderProperty::unk10, BSDistantTreeShaderProperty::pad90, BSDistantTreeShaderProperty::sharedData: GUESS(low); the destination is the receiver here, so this is not a CopyMembers override
+// BSDistantTreeShaderProperty::CopyFrom, BSShaderProperty::CopyFrom, NiRefObject::unk0C, BSShaderProperty::unk10, BSDistantTreeShaderProperty::sharedData: GUESS(low); the destination is the receiver here, so this is not a CopyMembers override
 // Adapted bodies: none; NiRefObject::IncRefCount uses the same interlocked-counter spelling as the merged unit for the particle scale modifier copy.
 // NiRefObject::DecRefCount resembles CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/N/NiRefObject.cpp:28 (MIT) (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 // Sibling source: momusdigital/f3_decomp@f5bac1b5 src/bsshader/distantlodshader_decls.h:21 resembles NiRefObject::IncRefCount (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)

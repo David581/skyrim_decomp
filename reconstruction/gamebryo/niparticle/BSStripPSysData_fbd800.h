@@ -1,7 +1,7 @@
 // Source exposure: mixed (CrashLogger PDB names and sizes; the pinned image listing; the executable's RTTI).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: CC0-1.0
-// BSStripPSysData, NiPSysData, NiParticlesData, NiObject, NiRefObject: EXE_RTTI
+// BSStripPSysData, NiPSysData, NiObject: EXE_RTTI
 // BSStripPSysData::IsEqual, NiPSysData::IsEqual, unkB0, unkB4, maxPointCount, doZPrepass: CRASHLOGGER_PDB(59818@2026.10.24)
 // BSStripPSysData size: CRASHLOGGER_PDB(59818@2026.10.24); 0xC0 bytes, as in the generated layout
 // unk08, unk10, unkB8, unkBF, other: GUESS(low)

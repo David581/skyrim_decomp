@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // BShkbAnimationGraph, hkbCharacter, hkbGeneratorOutput: EXE_RTTI
 // BShkbAnimationGraph::characterInstance, BShkbAnimationGraph::boneNodes, BShkbAnimationGraph::generatorOutputs: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// BShkbAnimationGraph::Functionbcb0f0, BShkbAnimationGraph::Functionbcae00, BShkbAnimationGraph::Functionbcbf70, BShkbAnimationGraph::Functionbcc7e0, BShkbAnimationGraph::boneCount, hkbCharacter::Functionad7d00, BoneTarget, BoneTarget::Functionbdfa20, OutputHeader, OutputHeader::weight, hkbGeneratorOutput::header, BoneNodeList, request, output, bones, count, gap00, gap08, unk00, unk3C, unk178, tail242: GUESS(low)
+// BShkbAnimationGraph::Functionbcb0f0, BShkbAnimationGraph::Functionbcae00, BShkbAnimationGraph::Functionbcbf70, BShkbAnimationGraph::Functionbcc7e0, BShkbAnimationGraph::boneCount, hkbCharacter::Functionad7d00, BoneTarget, BoneTarget::Functionbdfa20, OutputHeader, OutputHeader::weight, hkbGeneratorOutput::header, BoneNodeList, request, output, bones, count, unknown00, unknown08, unk00, unk3C, unk178, tail242: GUESS(low)
 #pragma once
 
 #include <cstddef>
@@ -53,7 +53,7 @@ public:
     void Functionbcbf70(hkbGeneratorOutput* output);
     void Functionbcc7e0(std::uint16_t count);
 
-    std::uint8_t        gap00[0xC0];
+    std::uint8_t        unknown00[0xC0];
     // 0C0
     hkbCharacter        characterInstance;
     // 160
@@ -63,7 +63,7 @@ public:
     // 220
     hkbGeneratorOutput* generatorOutputs[0x2];
     // 230
-    std::uint8_t        gap08[0x10];
+    std::uint8_t        unknown08[0x10];
     // 240
     std::uint16_t       boneCount;
     std::uint8_t        tail242[0xE];

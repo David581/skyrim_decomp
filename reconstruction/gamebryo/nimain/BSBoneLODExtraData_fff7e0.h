@@ -4,7 +4,7 @@
 // BSBoneLODExtraData: EXE_RTTI
 // NiExtraData, NiExtraData::name, NiExtraData::SetName, BSFixedString: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // BSBoneLODExtraData::BSBoneLODExtraData: CRASHLOGGER_PDB(59818@2026.10.24)
-// BoneLODPartA, BoneLODPartB, BoneLODLists, lists, g_boneLODName432fe80, unk00, unk08, unk10: GUESS(low)
+// BoneLODPartA, BoneLODPartB, BoneLODLists, lists, g_boneLODName432fe80, unk00, unk08: GUESS(low)
 #pragma once
 
 #include <cstddef>

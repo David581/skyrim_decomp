@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: CC0-1.0
 // AnimationStreamLoadGame, IAnimationStreamRead, BSAnimationGraphManager: EXE_RTTI
 // BSAnimationGraphManager::BSAnimationGraphManager, BSAnimationGraphManager::~BSAnimationGraphManager: CRASHLOGGER_PDB(59818@2026.10.24)
-// AnimationStreamLoadGame::LoadGraphManager, IAnimationStreamRead::ReadFlag, IAnimationStreamRead::Slot00, Slot01, Slot02, Slot03, Slot04, Slot05, Slot06, BSAnimationGraphManager::Restore, BSAnimationGraphManager::gap00, BSTSmartPointer, BSTSmartPointer::held, manager, present, scratch: GUESS(low)
+// AnimationStreamLoadGame::LoadGraphManager, IAnimationStreamRead::ReadFlag, IAnimationStreamRead::Slot00, Slot01, Slot02, Slot03, Slot04, Slot05, Slot06, BSAnimationGraphManager::Restore, BSAnimationGraphManager::unk00, BSTSmartPointer, BSTSmartPointer::held, manager, present, scratch: GUESS(low)
 #pragma once
 
 #include <cstdint>
@@ -31,7 +31,7 @@ public:
     // Reads the manager's saved state from the stream (out of line in the image).
     void Restore(IAnimationStreamRead* stream);
 
-    std::uint8_t gap00[0xB8];
+    std::uint8_t unk00[0xB8];
 };
 
 template <class T>

@@ -1,7 +1,7 @@
 // Source exposure: mixed (the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: CC0-1.0
-// UIntMap3df830, UIntMap3df830::Find, HashKeyce2570, capacity, freeCount, unk10, unk14, sentinel, unk20, entries, UIntMapEntry3df830, key, value, next: GUESS(low)
+// UIntMap3df830, UIntMap3df830::Find, HashKeyce2570, capacity, freeCount, unk14, sentinel, unk20, entries, UIntMapEntry3df830, key, value, next: GUESS(low)
 #pragma once
 
 #include <cstdint>

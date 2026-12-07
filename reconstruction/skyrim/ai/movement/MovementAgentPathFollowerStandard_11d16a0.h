@@ -2,7 +2,7 @@
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: CC0-1.0
 // MovementAgentPathFollowerStandard, MovementAgent, BSIntrusiveRefCounted, IMovementPlannerAgent, IMovementPathManagerAgent, IMovementQueryPathFollowing, IPipelineStageInterface, IMovementInterface: EXE_RTTI
-// MovementAgentPathFollowerStandard::Function11d16a0, MovementAgentPathFollowerStandard::Function11d1bb0, MovementAgentPathFollowerStandard::controller, IMovementQueryPathFollowing::Query08, MovementInterfaceKey, g_movementInterfaceKey3350908, MovementOwner, MovementOwner::QueryInterface, PathInterface3350908, PathInterface3350908::Slot01, PathTarget, PathTarget::Flag12442c0, references, owner, key, Unk01, Unk02, Slot01 to Slot07, unk0C, gap30, gap110: GUESS(low)
+// MovementAgentPathFollowerStandard::Function11d16a0, MovementAgentPathFollowerStandard::Function11d1bb0, MovementAgentPathFollowerStandard::controller, IMovementQueryPathFollowing::Query08, MovementInterfaceKey, g_movementInterfaceKey3350908, MovementOwner, MovementOwner::QueryInterface, PathInterface3350908, PathInterface3350908::Slot01, PathTarget, PathTarget::Flag12442c0, references, owner, key, Unk01, Unk02, Slot01 to Slot07, unk0C, unk30, unk110: GUESS(low)
 #pragma once
 
 #include <cstddef>
@@ -94,9 +94,9 @@ public:
 
     float Function11d1bb0();
 
-    std::uint8_t   gap30[0xD8];
+    std::uint8_t   unk30[0xD8];
     // 108
     MovementOwner* controller;
-    std::uint8_t   gap110[0x8];
+    std::uint8_t   unk110[0x8];
 };
 static_assert(offsetof(MovementAgentPathFollowerStandard, controller) == 0x108, "the owner pointer sits at 0x108");

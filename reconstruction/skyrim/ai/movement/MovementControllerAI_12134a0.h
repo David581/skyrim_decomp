@@ -1,7 +1,7 @@
 // Source exposure: mixed (community headers; the pinned image listing; the executable's RTTI).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// MovementControllerAI, IMovementControllerRegisterInterface, BSIntrusiveRefCounted, BSTArrayBase, IAllocatorFunctor, BSTArrayAllocatorFunctor, BSTSmallArrayHeapAllocator: EXE_RTTI
+// MovementControllerAI, IMovementControllerRegisterInterface, BSTArrayBase, IAllocatorFunctor, BSTArrayAllocatorFunctor, BSTSmallArrayHeapAllocator: EXE_RTTI
 // Unk_01, Unk_02, Unk_03, BSFixedString, _refCount: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // AddUninitialized, MovementRegistrant, RegistryEntry, RegistryArray, AddSlot, Slots, Grow, Regrow, slotCount, inLocal, heapSlots, localSlots, used, name, target, text, registry, registryLock, unk0C, unk10, tail110: GUESS(low)
 // Adapted bodies: BSWriteLockGuard comes from the shared reconstruction/bscore/BSReadWriteLock.h, whose header cites its CommonLibSSE-NG source.

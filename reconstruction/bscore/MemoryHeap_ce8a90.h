@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // MemoryHeap, AbstractHeap: EXE_RTTI
 // MemoryHeap::deletingHeap: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// ReleaseAllPagesCec1c0, padAbstract, unk2A9: GUESS(low)
+// ReleaseAllPagesCec1c0, unk08, unk2A9: GUESS(low)
 #pragma once
 
 #include <cstdint>
@@ -13,7 +13,7 @@ class AbstractHeap
 public:
     virtual ~AbstractHeap();
 
-    std::uint8_t padAbstract[0x2A0];
+    std::uint8_t unk08[0x2A0];
 };
 static_assert(sizeof(AbstractHeap) == 0x2A8, "abstract heap size");
 

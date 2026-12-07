@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // BGSSaveGameBuffer, BGSSaveGameBuffer::SaveDataEndian: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // CombatTrackTargetAimController, CombatAimController: EXE_RTTI
-// CombatTrackTargetAimController::SaveGame, CombatAimController::SaveGame, unk00, trackWord48, trackFlag4C, unk4D: GUESS(low)
+// CombatTrackTargetAimController::SaveGame, CombatAimController::SaveGame, unk00, trackWord48, trackFlag4C: GUESS(low)
 #pragma once
 
 #include <cstddef>

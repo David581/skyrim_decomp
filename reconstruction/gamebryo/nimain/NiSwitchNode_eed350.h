@@ -3,7 +3,7 @@
 // Code origin: original reconstruction from the listing and community declarations only
 // NiSwitchNode, NiNode, NiCloningProcess: EXE_RTTI
 // NiNode::children, NiTObjectArray: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// NiSwitchNode::CopyMembers, NiNode::CopyMembers, SetArrayCount, unk00, unk08, slotCapacity, usedSlots, unk14, unk18, flags128, unk12A, index12C, unk130: GUESS(low)
+// NiSwitchNode::CopyMembers, NiNode::CopyMembers, SetArrayCount, unk00, unk08, slotCapacity, usedSlots, unk14, flags128, unk12A, index12C, unk130: GUESS(low)
 #pragma once
 
 #include <cstdint>

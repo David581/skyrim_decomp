@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: CC0-1.0
 // BSPSysLODModifier, NiPSysModifier, NiParticleSystem, BSShaderProperty, BSFadeNode: EXE_RTTI
 // target, shaderProperty, fadeNode, flags, unk180, unk184, unk188: CRASHLOGGER_PDB(59818@2026.10.24)
-// BSPSysLODModifier::Function157e280, TestBit, kFadeDisabledBit, SetEmitScale, incoming, viewDistance, startDistance, endDistance, endEmitScale, endSizeScale, gap00, gap08, gap64, gapF8, gap148, gap130, word, bit: GUESS(low)
+// BSPSysLODModifier::Function157e280, TestBit, kFadeDisabledBit, SetEmitScale, incoming, viewDistance, startDistance, endDistance, endEmitScale, endSizeScale, unk00, unkF8, unknown148, unk130, word, bit: GUESS(low)
 // Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_004e0000_o2.cpp:49422 resembles TestBit (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 #pragma once
 
@@ -20,20 +20,20 @@ class BSFadeNode
 public:
     static constexpr std::uint32_t kFadeDisabledBit = 15;
 
-    std::uint8_t gap00[0xF4];
+    std::uint8_t unk00[0xF4];
     // F4
     std::uint32_t flags;
-    std::uint8_t gapF8[0x4C];
+    std::uint8_t unkF8[0x4C];
     // 144: distance to the viewer used for fading
     float viewDistance;
-    std::uint8_t gap148[0x10];
+    std::uint8_t unknown148[0x10];
 };
 static_assert(0x144 == offsetof(BSFadeNode, viewDistance), "view distance field");
 
 class BSShaderProperty
 {
 public:
-    std::uint8_t gap00[0x60];
+    std::uint8_t unk00[0x60];
     // 60
     BSFadeNode* fadeNode;
 };
@@ -48,10 +48,10 @@ public:
         unk180 = incoming;
     }
 
-    std::uint8_t gap00[0x128];
+    std::uint8_t unk00[0x128];
     // 128
     BSShaderProperty* shaderProperty;
-    std::uint8_t gap130[0x50];
+    std::uint8_t unk130[0x50];
     // 180: emission scale, its previous value, and the particle size scale
     float unk180;
     float unk184;
@@ -62,10 +62,10 @@ static_assert(0x180 == offsetof(NiParticleSystem, unk180), "scale fields");
 class NiPSysModifier
 {
 public:
-    std::uint8_t gap00[0x20];
+    std::uint8_t unk00[0x20];
     // 20
     NiParticleSystem* target;
-    std::uint8_t gap28[0x8];
+    std::uint8_t unk28[0x8];
 };
 
 class BSPSysLODModifier : public NiPSysModifier

@@ -4,7 +4,7 @@
 // MovementHandlerAgentAnglePassThrough, MovementHandlerAgent, MovementAgent, BSIntrusiveRefCounted, IMovementHandlerAgent, IPipelineStageInterface: EXE_RTTI
 // MovementAgent::movementState: CRASHLOGGER_PDB(59818@2026.10.24)
 // IMovementState, IMovementInterface, Unk_01..Unk_04, NiPoint3, x, y, z, _refCount: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// MovementHandlerAgentAnglePassThrough::ProcessStage, IMovementHandlerAgent::ProcessStage, MovementStageData, MovementStageInput, MovementStageOutput, input, output, maxAngleChange, timeStep, angle, StepAngle120e1e0, current, limit, unk0C, unk00, unk5C, unk1C: GUESS(low)
+// MovementHandlerAgentAnglePassThrough::ProcessStage, IMovementHandlerAgent::ProcessStage, MovementStageData, MovementStageInput, MovementStageOutput, input, output, maxAngleChange, timeStep, angle, StepAngle120e1e0, current, limit, unk0C, unk00, unk5C: GUESS(low)
 // Adapted bodies: none
 #pragma once
 

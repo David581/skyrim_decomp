@@ -4,7 +4,7 @@
 // MovementMessageWarpToMultiple, MovementMessageWarpToLocation, MovementMessage, BSPathingLocation, BSTArray, BSTArrayBase, BSTArrayBase::IAllocatorFunctor, BSTArrayAllocatorFunctor, BSTArrayHeapAllocator: EXE_RTTI
 // IAllocatorFunctor::Allocate, IAllocatorFunctor::Reallocate, IAllocatorFunctor::Deallocate, ~IAllocatorFunctor: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // refCount: CRASHLOGGER_PDB(59818@2026.10.24)
-// MovementMessageWarpToMultiple::AddWarpTarget, warpTargets, BSTArray::AddConstructed, BSTArrayBase::AddSlot, BSTArrayBase::count, BSTArrayBase::unk04, BSTArrayHeapAllocator::block, BSTArrayHeapAllocator::room, BSTArrayHeapAllocator::unk0C, BSTArrayAllocatorFunctor::owner, NiPoint3, padRefCount, unk10, location, angle: GUESS(low)
+// MovementMessageWarpToMultiple::AddWarpTarget, warpTargets, BSTArray::AddConstructed, BSTArrayBase::AddSlot, BSTArrayBase::count, BSTArrayBase::unk04, BSTArrayHeapAllocator::block, BSTArrayHeapAllocator::room, BSTArrayHeapAllocator::unk0C, BSTArrayAllocatorFunctor::owner, NiPoint3, MovementMessage::unk0C, unk10, location, angle: GUESS(low)
 #pragma once
 
 #include <cstddef>
@@ -27,7 +27,7 @@ public:
 
     // 08
     std::int32_t  refCount;
-    std::uint32_t padRefCount;
+    std::uint32_t unk0C;
 };
 
 class MovementMessageWarpToLocation : public MovementMessage

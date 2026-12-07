@@ -1,7 +1,7 @@
 // Source exposure: mixed (community headers; CrashLogger PDB names and sizes; the pinned image listing; the executable's RTTI).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// BSValueNode, BSNiNode, NiNode, NiAVObject, NiObjectNET, NiObject, NiRefObject, BSMasterParticleSystem: EXE_RTTI
+// BSValueNode, BSNiNode, NiRefObject, BSMasterParticleSystem: EXE_RTTI
 // BSValueNode::flags, BSValueNode::value, BSValueNode::associatedObject: CRASHLOGGER_PDB(59818@2026.10.24)
 // BSNiNode size: CRASHLOGGER_PDB(59818@2026.10.24); 0x128 bytes, as in the generated layout
 // BSValueNode size: CRASHLOGGER_PDB(59818@2026.10.24); 0x138 bytes, as in the generated layout

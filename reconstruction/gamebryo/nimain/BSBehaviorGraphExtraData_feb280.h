@@ -5,7 +5,7 @@
 // BSFixedString, NiExtraData::SetName, NiExtraData::name: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // MemoryManager::Allocate: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // MemoryManager, g_memoryManager, g_memoryManagerGuard, InitMemoryManager: GUESS(low); the engine heap and its once-init guard
-// BSBehaviorGraphExtraData::Create, unk18, unk20, gap08, g_behaviorGraphName331d820: GUESS(low)
+// BSBehaviorGraphExtraData::Create, unk18, unk20, unk08, g_behaviorGraphName331d820: GUESS(low)
 #pragma once
 
 #include <cstddef>
@@ -32,7 +32,7 @@ public:
     virtual ~NiRefObject();
 
     // 08
-    std::uint8_t gap08[0x8];
+    std::uint8_t unk08[0x8];
 };
 
 class NiObject : public NiRefObject

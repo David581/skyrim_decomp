@@ -3,7 +3,7 @@
 // Code origin: original reconstruction from the listing; the reference-release body resembles CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/N/NiRefObject.cpp:28 (DecRefCount), MIT
 // NiPoint3Interpolator, NiKeyBasedInterpolator, NiPosData: EXE_RTTI
 // NiRefObject, ~NiRefObject, DeleteThis, DecRefCount, _refCount, NiPointer, _ptr: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// NiKeyBasedInterpolator::~NiKeyBasedInterpolator, unk0C, unk10, unk18, unk30, interpData, unk28: GUESS(low)
+// NiKeyBasedInterpolator::~NiKeyBasedInterpolator, unk0C, unk10, unk18, unk30, interpData: GUESS(low)
 // Sibling source: momusdigital/fnv_decomp@2b07cb3e src/bsmenu/debugtext_ob1_variant.cpp:1535 resembles NiPointer::~NiPointer (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 // Sibling source: momusdigital/f3_decomp@f5bac1b5 src/bssystem/archive.cpp:2513 resembles NiPointer::~NiPointer (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 #pragma once

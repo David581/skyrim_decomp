@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: CC0-1.0
 // NiSwitchNode, NiNode, NiTArray<unsigned int,NiTMallocInterface<unsigned int> >: EXE_RTTI
 // NiSwitchNode::dtor_deleting: CRASHLOGGER_PDB(59818@2026.10.24)
-// NiTMallocInterface, FreeBlock, pBase, maxSize, count, growBy, unk00, unk128, indexList, SwitchNodeIndices: GUESS(low); stand-in templates, only the release path is modelled
+// NiTMallocInterface, FreeBlock, pBase, maxSize, count, growBy, unk128, indexList: GUESS(low); stand-in templates, only the release path is modelled
 #pragma once
 
 #include <cstddef>

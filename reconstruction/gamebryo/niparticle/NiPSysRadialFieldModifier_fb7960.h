@@ -2,7 +2,7 @@
 // SPDX-License-Identifier: CC0-1.0
 // Code origin: original reconstruction from the listing only
 // NiPSysRadialFieldModifier, NiPSysFieldModifier: EXE_RTTI
-// unk08, magnitudeA, flagB, magnitudeC, radialFactor: GUESS(low)
+// unk08, radialFactor: GUESS(low)
 #pragma once
 
 #include <cstdint>

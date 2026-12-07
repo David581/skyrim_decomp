@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // MovementAgentPathFollowerStandard, PathFollowerStateTurnToAngle, PathFollowerState: EXE_RTTI
 // NiPoint3, x, y, z: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// MovementAgentPathFollowerStandard::Function11cfff0, MovementAgentPathFollowerStandard::Function11d1ff0, MovementAgentPathFollowerStandard::turnToAngle, MovementAgentPathFollowerStandard::currentState, MovementAgentPathFollowerStandard::stateId, PathFollowerStateTurnToAngle::Init, TurnToAngleParams, TurnToAngleParams::kind, TurnToAngleParams::targetPoint, TurnToAngleParams::angle, TurnToAngleParams::tolerance, g_unsetPoint20ced88, params, gap08, gap68, gap11C, gap150, unk08: GUESS(low)
+// MovementAgentPathFollowerStandard::Function11cfff0, MovementAgentPathFollowerStandard::Function11d1ff0, MovementAgentPathFollowerStandard::turnToAngle, MovementAgentPathFollowerStandard::currentState, MovementAgentPathFollowerStandard::stateId, PathFollowerStateTurnToAngle::Init, TurnToAngleParams, TurnToAngleParams::kind, TurnToAngleParams::targetPoint, TurnToAngleParams::angle, TurnToAngleParams::tolerance, g_unsetPoint20ced88, params, unknown08, unk68, unk11C, unk150, unk08: GUESS(low)
 #pragma once
 
 #include <cfloat>
@@ -58,16 +58,16 @@ public:
 
     void Function11d1ff0(const TurnToAngleParams& params);
 
-    std::uint8_t                 gap08[0x58];
+    std::uint8_t                 unknown08[0x58];
     // 060
     PathFollowerStateTurnToAngle turnToAngle;
-    std::uint8_t                 gap68[0x90];
+    std::uint8_t                 unk68[0x90];
     // 118
     std::uint32_t                stateId;
-    std::uint8_t                 gap11C[0x2C];
+    std::uint8_t                 unk11C[0x2C];
     // 148
     PathFollowerState*           currentState;
-    std::uint8_t                 gap150[0x8];
+    std::uint8_t                 unk150[0x8];
 };
 static_assert(offsetof(MovementAgentPathFollowerStandard, turnToAngle) == 0x60, "the turn state sits at 0x60");
 static_assert(offsetof(MovementAgentPathFollowerStandard, stateId) == 0x118, "the state number sits at 0x118");

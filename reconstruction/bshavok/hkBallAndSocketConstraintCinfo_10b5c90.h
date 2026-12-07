@@ -4,7 +4,7 @@
 // hkBallAndSocketConstraintCinfo, hkConstraintCinfo, hkSerializableCinfo, hkpConstraintData, hkReferencedObject, NiStream, NiBinaryStream: EXE_RTTI
 // hkpBallAndSocketConstraintData: CRASHLOGGER_PDB(59818@2026.10.24)
 // NiStream::iStr, NiStream::oStr, hkVector4, userData: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// hkConstraintCinfo::SaveBinary, createdData, WriteToStream, NiBinaryStream::position, NiBinaryStream::reader, NiBinaryStream::writer, ByteCopier, Other, LocalTranslationsAtom, translations, atomType, NiBinaryStream::ReadValues, NiBinaryStream::WriteValues, items, count, elementSize, pivotInA, pivotInB, lane, unk*: GUESS(low)
+// hkConstraintCinfo::SaveBinary, createdData, WriteToStream, NiBinaryStream::position, NiBinaryStream::reader, NiBinaryStream::writer, ByteCopier, Other, LocalTranslationsAtom, translations, atomType, NiBinaryStream::WriteValues, items, count, elementSize, pivotInA, pivotInB, lane, unk*: GUESS(low)
 #pragma once
 
 #include <cstdint>

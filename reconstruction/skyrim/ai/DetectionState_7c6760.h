@@ -1,7 +1,7 @@
 // Source exposure: mixed (CrashLogger PDB names and sizes; the pinned image listing).
 // Code origin: original; written from the listing and the CrashLogger PDB layout.
 // SPDX-License-Identifier: CC0-1.0
-// DetectionState, NiRefObject: EXE_RTTI
+// DetectionState: EXE_RTTI
 // DetectionState::level, hasLOS, unk15, unk16, unk18, unk1C, unk28, unk2C, unk38, unk3C: CRASHLOGGER_PDB(59818@2026.10.24)
 // DetectionState::Copy, unk08: GUESS(low)
 // DetectionState size: CRASHLOGGER_PDB(59818@2026.10.24); 0x48 bytes, as in the generated layout

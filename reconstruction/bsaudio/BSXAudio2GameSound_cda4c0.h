@@ -5,7 +5,7 @@
 // X3DAUDIO_DISTANCE_CURVE_POINT: CRASHLOGGER_PDB(59818@2026.10.24)
 // X3DAUDIO_DISTANCE_CURVE_POINT size: CRASHLOGGER_PDB(59818@2026.10.24); 0x8 bytes, as in the generated layout
 // BSXAudio2GameSound size: CRASHLOGGER_PDB(59818@2026.10.24); 0x220 bytes, as in the generated layout
-// BSXAudio2GameSound::Functioncda4c0, distance, dspSetting, falloffPoints, gap00, gap11C, nearPercent, firstPercent, secondPercent, thirdPercent, farPercent: GUESS(low)
+// BSXAudio2GameSound::Functioncda4c0, distance, dspSetting, falloffPoints, unk00, unk11C, nearPercent, firstPercent, secondPercent, thirdPercent, farPercent: GUESS(low)
 #pragma once
 
 #include <cstddef>
@@ -27,10 +27,10 @@ public:
     void Functioncda4c0(std::uint16_t nearPercent, std::uint16_t firstPercent, std::uint16_t secondPercent,
                         std::uint16_t thirdPercent, std::uint16_t farPercent);
 
-    std::uint8_t gap00[0xEC];
+    std::uint8_t unk00[0xEC];
     // EC: the volume curve's six points (X3DAudio structures are packed)
     X3DAUDIO_DISTANCE_CURVE_POINT falloffPoints[0x6];
-    std::uint8_t gap11C[0x104];
+    std::uint8_t unk11C[0x104];
 };
 static_assert(0xEC == offsetof(BSXAudio2GameSound, falloffPoints), "curve points follow the packed curve header");
 static_assert(0x220 == sizeof(BSXAudio2GameSound), "sound object size (CrashLogger layout)");

@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: CC0-1.0
 // ArrowProjectile, Projectile: EXE_RTTI
 // ArrowProjectile::WriteToSaveGame_140732240: CRASHLOGGER_PDB(59818@2026.10.24); the name carries a stale address suffix
-// SaveBufferStand, ProjectileLinkStand, SaveProjectileBase7f4d70, WriteLink639b00, IsStale1e6010, baseBytes, unk1E8, unk1F0, linkedRef, shooterLink: GUESS(low)
+// SaveBufferStand, ProjectileLinkStand, SaveProjectileBase7f4d70, WriteLink639b00, IsStale1e6010, baseBytes, linkedRef, shooterLink: GUESS(low)
 #pragma once
 
 #include <cstddef>
