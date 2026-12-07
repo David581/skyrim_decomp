@@ -1,7 +1,7 @@
 // Source exposure: mixed (the pinned image listing; CrashLogger PDB names).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: CC0-1.0
-// TESObjectREFR::Func150_140299370: CRASHLOGGER_PDB(59818@2026.10.24)
+// TESObjectREFR::Func150_140299370: CRASHLOGGER_PDB(59818@2026.10.24); the name carries a stale address suffix that is not this build's address
 // TESObjectREFR, RefrAttachHelper, unk70, LookupAttachHelper163c20, ApplyAttach239e60, FindFinishTarget300360, FinishAttach300500, g_refrAttachArg3230778: GUESS(low)
 #pragma once
 

@@ -1,7 +1,7 @@
-// Source exposure: binary-analysis (the pinned image listing).
+// Source exposure: mixed (the pinned image listing; the function size from the CrashLogger PDB).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: CC0-1.0
-// TESNPC::Function3a4e80: GUESS(low); the CrashLogger PDB name for this address belongs to another class, so only the size is taken from it
+// TESNPC::Function3a4e80: GUESS(low); the CrashLogger PDB name for this address belongs to another class, so only the size is taken from it (see the Source exposure line)
 // TESNPC, NpcLookupEntryStand, NpcKeyStand, Function3a4e80, GetKey3a5290, g_lookupTable14209a600, value, unk00, unk38, key: GUESS(low)
 #pragma once
 
