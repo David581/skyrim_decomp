@@ -2,7 +2,7 @@
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: CC0-1.0
 // GFxSprite, GFxCharacter: CRASHLOGGER_PDB(59818@2026.10.24)
-// GFxSprite::SetModeRecursive, GFxCharacter::SetModeRecursive, CharacterArray, CharacterFlags, lowBits, mode, highBits, items, size, capacity, newMode, index, count, flags, Slot01 to Slot2D, gap08, unkEC, unk140: GUESS(low)
+// GFxSprite::SetModeRecursive, GFxCharacter::SetModeRecursive, CharacterArray, CharacterFlags, lowBits, mode, highBits, items, size, capacity, newMode, index, count, flags, Slot01 to Slot2D, gap08, unkEC, unk140, children: GUESS(low)
 // Adapted bodies: none
 #pragma once
 

@@ -2,7 +2,7 @@
 // SPDX-License-Identifier: CC0-1.0
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // PlayerControls: EXE_RTTI
-// PlayerControls::AppendCurvePoint, CurvePoint, unknown00, firstCurveCount, firstCurvePoints, secondCurveCount, secondCurvePoints: GUESS(low)
+// PlayerControls::AppendCurvePoint, CurvePoint, unknown00, firstCurveCount, firstCurvePoints, secondCurveCount, secondCurvePoints, x, y: GUESS(low)
 #pragma once
 
 #include <cstddef>

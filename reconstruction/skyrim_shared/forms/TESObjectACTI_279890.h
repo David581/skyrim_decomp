@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // TESObjectACTI::Load, TESFile: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // TESFile::GetTESChunkID, TESFile::SeekNextSubrecord: CRASHLOGGER_PDB(59818@2026.10.24)
-// TESObjectACTI::InitBase279890, TESObjectACTI::ResetState279890, TESObjectACTI::LoadChunk279890: GUESS(low)
+// TESObjectACTI::InitBase279890, TESObjectACTI::ResetState279890, TESObjectACTI::LoadChunk279890, TESObjectACTI: GUESS(low)
 #pragma once
 
 #include <cstdint>

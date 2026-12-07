@@ -2,7 +2,7 @@
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // GFxASCharacter::EnsureMatrix3D: CRASHLOGGER_PDB(59818@2026.10.24); the PDB places it on DisplayObjectBase; the owner class here is a guess
-// GFxASCharacter, GFxASCharacter::Function_d31e50, GFxASCharacter::slot00 to slot14, GFxASCharacter::GetMovie, GFxASCharacter::matrix3D, MovieView, MovieView::unk00, MovieView::heap, MemoryHeap, MemoryHeap::slot00 to slot09, MemoryHeap::Alloc, Matrix3D, Matrix3D::Matrix3D: GUESS(low)
+// GFxASCharacter, GFxASCharacter::slot00 to slot14, GFxASCharacter::GetMovie, GFxASCharacter::matrix3D, MovieView, MovieView::unk00, MovieView::heap, MemoryHeap, MemoryHeap::slot00 to slot09, MemoryHeap::Alloc, Matrix3D, Matrix3D::Matrix3D, value: GUESS(low)
 // GFxASCharacter::unk08: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 #pragma once
 

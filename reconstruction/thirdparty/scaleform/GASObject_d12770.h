@@ -2,7 +2,7 @@
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: CC0-1.0
 // GASObject: EXE_RTTI
-// GASObject::GetMemberSlot, GASObject::FindMemberIndex, GASObject::FindEntry, GASNameNode, GASMemberSlot, GASMemberEntry, GASMemberTable, AssignValue and the members: GUESS(low)
+// GASObject::GetMemberSlot, GASObject::FindMemberIndex, GASObject::FindEntry, GASNameNode, GASMemberSlot, GASMemberEntry, GASMemberTable, AssignValue and the members, entries, propertyFlags, slot, table, unk00, unk02: GUESS(low)
 #pragma once
 
 #include <cstddef>

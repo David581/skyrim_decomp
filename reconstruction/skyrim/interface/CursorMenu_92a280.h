@@ -4,7 +4,7 @@
 // CursorMenu, IMenu, GRefCountImplCore, MenuEventHandler, BSIntrusiveRefCounted: EXE_RTTI
 // CursorMenu::dtor: CRASHLOGGER_PDB(59818@2026.10.24)
 // Free, _refCount: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// GMemoryHeap, Slot01 to Slot0B, g_globalHeap3275ae0, refCount, unk10: GUESS(low)
+// GMemoryHeap, Slot01 to Slot0B, g_globalHeap3275ae0, refCount, unk10, unk0C: GUESS(low)
 // The base chain between GRefCountImplCore and IMenu is folded into the stand-in classes below.
 // Adapted bodies: none
 #pragma once

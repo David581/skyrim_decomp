@@ -2,7 +2,7 @@
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: CC0-1.0
 // ExtraDataList: STANDIN GUESS(low); owner inferred from neighbouring units
-// GetStartingPosition170570, StartingPositionData170570, Point3f170570, FindRecord, Create, kStartingPositionType: GUESS(low)
+// GetStartingPosition170570, StartingPositionData170570, Point3f170570, FindRecord, Create, position, rotation, unk00, x, y, z: GUESS(low)
 #pragma once
 
 #include <cstdint>

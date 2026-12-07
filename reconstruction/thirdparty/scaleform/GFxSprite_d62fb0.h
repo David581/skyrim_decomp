@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // GFxSprite, GFxASCharacter, GFxCharacter, GASObjectInterface, GASEnvironment, GRefCountNTSImpl, GRefCountNTSImpl::Release: CRASHLOGGER_PDB(59818@2026.10.24); GFxASCharacter derives from GFxCharacter, then GASObjectInterface at 0x98
 // GRefCountNTSImpl::AddRef, _refCount: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// GFxSprite::CallInSprite, CallInObjectd26f10, SpriteHold, held, target, method, result, argCount, argBase, objectInterface, environment, sprite, called, hold, gap08, unk10, unkA8, unk110, unk0C: GUESS(low)
+// GFxSprite::CallInSprite, CallInObjectd26f10, SpriteHold, held, target, method, result, argCount, argBase, objectInterface, environment, sprite, called, hold, gap08, unk10, unkA8, unk110, unk0C, unk00: GUESS(low)
 // Adapted bodies: none
 #pragma once
 

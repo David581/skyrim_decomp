@@ -2,7 +2,7 @@
 // Code origin: original reconstruction from the pinned image listing.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // TESModel, TESModelTextureSwap: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// ClearAlternateTextures, ClearModelData, data08: GUESS(low)
+// ClearAlternateTextures, ClearModelData, data08, data30: GUESS(low)
 #pragma once
 
 #include <cstddef>

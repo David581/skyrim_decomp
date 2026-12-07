@@ -4,7 +4,7 @@
 // BGSArtObject, TESBoundObject, TESObject, TESForm, BaseFormComponent, TESModelTextureSwap, TESModel: EXE_RTTI
 // BGSArtObject::dtor_deleting: CRASHLOGGER_PDB(59818@2026.10.24)
 // ClearData: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// unk08, unk20, unk38, unk68: GUESS(low)
+// unk08, unk20, unk68: GUESS(low)
 // Adapted bodies: none
 #pragma once
 

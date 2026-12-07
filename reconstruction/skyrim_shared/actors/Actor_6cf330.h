@@ -2,7 +2,7 @@
 // Code origin: original reconstruction from the pinned image listing.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Actor, Actor::currentProcess, AIProcess: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); currentProcess offset taken from the listing
-// Actor::Function6cf330, Actor::Function693200, Actor::unk00, Actor::flags204, AIProcess::GetTimer727e50, TestBit: GUESS(low)
+// Actor::Function6cf330, Actor::Function693200, Actor::unk00, Actor::flags204, AIProcess::GetTimer727e50, TestBit, unk100: GUESS(low)
 #pragma once
 
 #include <cstddef>

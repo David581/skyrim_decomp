@@ -2,6 +2,7 @@
 // SPDX-License-Identifier: CC0-1.0
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // StringPairHolderd8fa00, StringPairHolderd8fa00::Cleanupd8fa00, TaggedStringData, TaggedStringData::refCount, HeapSlot3275ae0, HeapSlot3275ae0::Free, g_heapSlot3275ae0, marker, firstString, secondString, unknown08, vslot_NN: GUESS(low) STANDIN; the real owner is not known
+// unknown00: GUESS(low)
 #pragma once
 
 #include <cstdint>

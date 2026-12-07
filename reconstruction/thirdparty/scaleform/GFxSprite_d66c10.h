@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // GMemoryHeap, Alloc, Realloc, Free, movieRoot: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // GFxASCharacter: CRASHLOGGER_PDB(59818@2026.10.24)
-// GFxSprite, SetScale9Grid, PropagateScale9GridExists, GRectF, left, top, right, bottom, GAllocInfo, statId, MovieRootd66c10, heap, flags25E0, kScale9GridChanged, scale9Grid, kScale9GridFlag, flags96, grid, hadGrid, hasGrid, block, bytes, info, Slot01, Slot02, Slot03, Slot04, Slot05, Slot06, Slot07, Slot08, Slot09, vslot_NN, gap008, gap098, gap0F0, gap000, gap040, g_globalHeap3275ae0: GUESS(low); the scale-nine grid reading follows the flag the d649a0 unit propagates, and the movie root stand-in carries a role and address name
+// GFxSprite, SetScale9Grid, PropagateScale9GridExists, GRectF, left, top, right, bottom, GAllocInfo, MovieRootd66c10, heap, flags25E0, kScale9GridChanged, scale9Grid, kScale9GridFlag, flags96, grid, hadGrid, hasGrid, block, bytes, info, Slot01, Slot02, Slot03, Slot04, Slot05, Slot06, Slot07, Slot08, Slot09, vslot_NN, gap008, gap098, gap0F0, gap000, gap040, g_globalHeap3275ae0: GUESS(low); the scale-nine grid reading follows the flag the d649a0 unit propagates, and the movie root stand-in carries a role and address name
 #pragma once
 
 #include <cstddef>

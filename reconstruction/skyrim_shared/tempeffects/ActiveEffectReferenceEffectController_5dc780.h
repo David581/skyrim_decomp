@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: CC0-1.0
 // ActiveEffectReferenceEffectController: EXE_RTTI
 // ActiveEffectReferenceEffectController::GetUseSourcePosition: CRASHLOGGER_PDB(59818@2026.10.24)
-// ActiveEffectOwnerStand, RefrFormStand, EffectShaderStand, ControllerHostStand, Slot03, Slot85, Matches5bc830, owner, host, unk00, unk38, formType: GUESS(low)
+// ActiveEffectOwnerStand, RefrFormStand, ControllerHostStand, Slot03, Slot85, Matches5bc830, owner, host, unk00, unk38, formType, Slot01, Slot02, Slot04, Slot05, Slot06, Slot07, Slot08, Slot09, Slot10, Slot11, Slot12, Slot13, Slot14, Slot15, Slot16, Slot17, Slot18, Slot19, Slot20, Slot21, Slot22, Slot23, Slot24, Slot25, Slot26, Slot27, Slot28, Slot29, Slot30, Slot31, Slot32, Slot33, Slot34, Slot35, Slot36, Slot37, Slot38, Slot39, Slot40, Slot41, Slot42, Slot43, Slot44, Slot45, Slot46, Slot47, Slot48, Slot49, Slot50, Slot51, Slot52, Slot53, Slot54, Slot55, Slot56, Slot57, Slot58, Slot59, Slot60, Slot61, Slot62, Slot63, Slot64, Slot65, Slot66, Slot67, Slot68, Slot69, Slot70, Slot71, Slot72, Slot73, Slot74, Slot75, Slot76, Slot77, Slot78, Slot79, Slot80, Slot81, Slot82, Slot83, Slot84, unk08: GUESS(low)
 #pragma once
 
 #include <cstddef>

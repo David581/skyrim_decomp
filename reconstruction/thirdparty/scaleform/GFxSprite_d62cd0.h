@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: CC0-1.0
 // GFxSprite, GFxASCharacter, GFxCharacter: CRASHLOGGER_PDB(59818@2026.10.24); GFxSprite derives from GFxASCharacter
 // HasMatrix3D: CRASHLOGGER_PDB(59818@2026.10.24); the base callee's name
-// GFxSprite::HasMatrix3DInTree, GFxCharacter::Slot00, GFxCharacter::Slot01, GFxCharacter::IsMatrix3DSet, CharacterArray, items, size, capacity, recursive, index, count, child, gap08, unk110, unk140: GUESS(low)
+// GFxSprite::HasMatrix3DInTree, GFxCharacter::Slot00, GFxCharacter::Slot01, GFxCharacter::IsMatrix3DSet, CharacterArray, items, size, capacity, recursive, index, count, child, gap08, unk110, unk140, children: GUESS(low)
 // Adapted bodies: none
 #pragma once
 

@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // NonActorMagicCaster, ExtraMagicCaster, BSExtraData, MagicCaster, TESObjectREFR: EXE_RTTI
 // NonActorMagicCaster::~NonActorMagicCaster, NonActorMagicCaster::unk58, NonActorMagicCaster::blameActor: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// CasterRegistry5d9820, CasterRegistry5d9820::Forget, g_casterRegistry3211910, BSExtraData::gap08, MagicCaster::gap08, source: GUESS(low)
+// CasterRegistry5d9820, CasterRegistry5d9820::Forget, g_casterRegistry3211910, BSExtraData::gap08, MagicCaster::gap08, source, unk64: GUESS(low)
 #pragma once
 
 #include <cstdint>

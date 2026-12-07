@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // GASGlobalContext, GASGlobalContext::GASGlobalContext, GRefCountBaseNTS, GASStringBuiltinManager, GASStringBuiltinManager::GASStringBuiltinManager: CRASHLOGGER_PDB(59818@2026.10.24)
 // GRefCountImplCore, GRefCountImplCore::~GRefCountImplCore, GRefCountNTSImpl, GRefCountBaseStatImpl, GASGlobalContext::unk518, GASGlobalContext::heap, GASGlobalContext::globalObject, GFxMovieRoot, GMemoryHeap, GASGlobalObject: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// GRefCountImplCore::refCount, GRefCountImplCore::tail0C, GASGlobalContext::PopulateGlobals, GASGlobalContext::pending500, GASGlobalContext::pending508, GASGlobalContext::pending510, GASGlobalContext::middle528, GASGlobalContext::flag558, GASGlobalContext::pending560, GASStringBuiltinManager::builtinStorage, kGlobalContextStat, owningRoot, stringHeap: GUESS(low)
+// GRefCountImplCore::refCount, GRefCountImplCore::tail0C, GASGlobalContext::PopulateGlobals, GASGlobalContext::pending500, GASGlobalContext::pending508, GASGlobalContext::pending510, GASGlobalContext::middle528, GASGlobalContext::flag558, GASGlobalContext::pending560, GASStringBuiltinManager::builtinStorage, kGlobalContextStat, owningRoot, stringHeap, Base, C: GUESS(low)
 #pragma once
 
 #include <cstddef>

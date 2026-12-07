@@ -1,4 +1,4 @@
-// Source exposure: mixed (community declarations; the executable's RTTI; the pinned image listing).
+// Source exposure: mixed (community declarations: CommonLibSSE-NG and the Address Library database; the executable's RTTI; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing and community declarations; names as labelled in the header
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Recipe: reconstruction/recipes/o2-fpfast.json

@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: CC0-1.0
 // papyrus::Actor::ClearLookAt: CRASHLOGGER_PDB(59818@2026.10.24)
 // Actor, VM: EXE_RTTI
-// ActorHandleHolder9ffec0, ActorHandleHolder9ffec0::Function163e30, ActorProcess9ffec0, ActorProcess9ffec0::Function6fe7c0, ActorProcess9ffec0::Function6ff4e0, Actor::Function6a6c90, Actor::head00, Actor::handleHolder, Actor::gap74, Actor::process, g_handle14219e55c, RefHandle9ffec0: GUESS(low)
+// ActorHandleHolder9ffec0, ActorHandleHolder9ffec0::Function163e30, ActorProcess9ffec0, ActorProcess9ffec0::Function6fe7c0, ActorProcess9ffec0::Function6ff4e0, Actor::Function6a6c90, Actor::head00, Actor::handleHolder, Actor::process, g_handle14219e55c, RefHandle9ffec0, data, gap78, value: GUESS(low)
 #pragma once
 
 #include <cstddef>

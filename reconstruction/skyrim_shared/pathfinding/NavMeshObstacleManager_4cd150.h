@@ -2,7 +2,7 @@
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: CC0-1.0
 // NavMeshObstacleManager: EXE_RTTI
-// NavMeshObstacleManager::ReleaseQueues, QueuedTask, PointerArray, PointerArray::Clear, PointerArray::Deallocate, items, slotCount, used, pendingTasks, finishedTasks, unk00, unk0c, unk14, unk1f0: GUESS(low)
+// NavMeshObstacleManager::ReleaseQueues, QueuedTask, PointerArray, PointerArray::Clear, PointerArray::Deallocate, items, slotCount, used, pendingTasks, finishedTasks, unk00, unk0c, unk14: GUESS(low)
 #pragma once
 
 #include <cstdint>

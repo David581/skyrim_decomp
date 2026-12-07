@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // TESWorldSpace: EXE_RTTI
 // SetFormEditorID: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); a virtual slot of TESForm, declared here as a plain member
-// EditorIdString30b730, Assign, formEditorID: GUESS(low)
+// EditorIdString30b730, Assign, formEditorID, storage, unk00: GUESS(low)
 #pragma once
 
 #include "../../bscore/AutoMemContext.h"

@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // GRefCountImpl, GRefCountImpl::Release, GFxMovieRoot, GFxState: CRASHLOGGER_PDB(59818@2026.10.24)
 // GFxStateBag, GFxStateBag::GetStateAddRef, GFxStateBag::GetStateBagImpl, GFxStateBag::SetState: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// GFxEditTextCharacter, GFxEditTextCharacter::DropTextFocusState, GFxEditTextCharacter::OwningRoot, GFxEditTextCharacter::RefreshAfterStateChange, FocusState, FocusState::IsHeldBy, FocusState::Cancel, HeldState, kFocusStateType, kRootTextDirty, states, rootFlags, held, character, stateType, state, unk*, Slot*: GUESS(low)
+// GFxEditTextCharacter, GFxEditTextCharacter::DropTextFocusState, GFxEditTextCharacter::OwningRoot, GFxEditTextCharacter::RefreshAfterStateChange, FocusState, FocusState::IsHeldBy, FocusState::Cancel, HeldState, kFocusStateType, kRootTextDirty, states, rootFlags, held, character, stateType, state, unk*, Slot*, refCount: GUESS(low)
 #pragma once
 
 #include <cstdint>

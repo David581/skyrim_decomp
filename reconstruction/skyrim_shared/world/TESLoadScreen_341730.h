@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: CC0-1.0
 // TESLoadScreen: EXE_RTTI
 // TESLoadScreen::TESLoadScreen: GUESS(low); the owner of this constructor is unknown, so placing it on TESLoadScreen is a guess
-// TESLoadScreen::unk00, TESLoadScreen::scale, TESLoadScreen::unk0C, TESLoadScreen::unk0E, TESLoadScreen::tint, TESLoadScreen::offsetX, TESLoadScreen::offsetY, TESLoadScreen::offsetZ, TESLoadScreen::list28: GUESS(low)
+// TESLoadScreen::unk00, TESLoadScreen::scale, TESLoadScreen::unk0C, TESLoadScreen::unk0E, TESLoadScreen::tint, TESLoadScreen::offsetX, TESLoadScreen::offsetY, TESLoadScreen::offsetZ, TESLoadScreen::list28, unk16, unk24: GUESS(low)
 // LoadScreenList28, LoadScreenList28::LoadScreenList28, g_defaultOffsetX331c458, g_defaultOffsetY331c45c, g_defaultOffsetZ331c460: GUESS(low)
 #pragma once
 

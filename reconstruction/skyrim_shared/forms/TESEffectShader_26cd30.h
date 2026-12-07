@@ -2,7 +2,7 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Code origin: original; the listing and community declarations only
 // TESEffectShader, EffectShaderData, data, fillTextureEffectAlphaFadeInTime, fillTextureEffectFullAlphaTime, fillTextureEffectAlphaFadeOutTime, fillTextureEffectPersistentAlphaRatio, fillTextureEffectFullAlphaRatio: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// FillEnvelopeAlpha26cd30, EnvelopeAlpha26ce10, formHeader, unkHead, unk24, unk4C, unk58, unk5C, tail: GUESS(low)
+// FillEnvelopeAlpha26cd30, EnvelopeAlpha26ce10, formHeader, unkHead, unk24, unk58: GUESS(low)
 #pragma once
 
 #include <cstddef>

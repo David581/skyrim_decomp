@@ -4,7 +4,7 @@
 // BipedAnim, NiAVObject, NiNode, ShadowSceneNode: EXE_RTTI
 // NiAVObject::MarkCollisionObjectsSyncOnUpdateRecursive, ShadowSceneNode::DetachAlwaysRenderChild: CRASHLOGGER_PDB(59818@2026.10.24)
 // NiAVObject::parent, NiNode::DetachChild2: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// BipedAnim::Function217f70, BipedAnim::ownerHandle, NiAVObject::Function21e870, ItemReleaser219e570, ItemReleaser219e570::Function785040, g_itemReleaser219e570, g_shadowSceneNode20d68b0, Slot00 to Slot36, part, leaving, handle, recursive, flag3, flag4, gap08, gap34: GUESS(low)
+// BipedAnim::Function217f70, BipedAnim::ownerHandle, NiAVObject::Function21e870, ItemReleaser219e570, ItemReleaser219e570::Function785040, g_itemReleaser219e570, g_shadowSceneNode20d68b0, Slot00 to Slot36, part, leaving, handle, recursive, flag3, flag4, gap08: GUESS(low)
 #pragma once
 
 #include <cstddef>

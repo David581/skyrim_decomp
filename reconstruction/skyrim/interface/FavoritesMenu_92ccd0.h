@@ -1,10 +1,10 @@
-// Source exposure: mixed (community declarations; the executable's RTTI; the pinned image listing).
+// Source exposure: mixed (community declarations: CommonLibSSE-NG and the Address Library database; the executable's RTTI; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing and community declarations; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // FavoritesMenu, FxDelegateHandler, BGSEquipSlot: EXE_RTTI
 // FxDelegateArgs, _responseID, _handler, _movieView, _args, _numArgs, GFxValue, _objectInterface, _type, _value, kNumber, kTypeMask, IsNumber, GetNumber: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // BGSDefaultObjectManager::GetLeftHandEquip, BGSDefaultObjectManager::GetRightHandEquip: COMMUNITY(meh321/AddressLibraryDatabase@0379cb6, permission)
-// FavoritesMenu::OnSetEquipHand, FavoritesMenu::ApplyEquipHand, handPick, callArgs, kRightHandPick, kLeftHandPick, unk38, unk00, menuBody: GUESS(low)
+// FavoritesMenu::OnSetEquipHand, FavoritesMenu::ApplyEquipHand, handPick, callArgs, kRightHandPick, kLeftHandPick, BGSDefaultObjectManager: GUESS(low)
 // Adapted bodies: none
 // Resembles CharmedBaryon/CommonLibSSE-NG@b93280e include/RE/G/GFxValue.h:330 and :337, for GFxValue::IsNumber and GetNumber (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 #pragma once

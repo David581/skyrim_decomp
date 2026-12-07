@@ -2,7 +2,7 @@
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: CC0-1.0
 // UI_topBar, UI_bar, UI_element: EXE_RTTI
-// UI_topBar::HitTest, UI_bar::HitTest, UI_element::HitTest, UIPoint, UIHitResult, hitElement, childIndex, hitKind, unk08, unk1C, left, top, right, bottom, children, kind, kSkipKind, slot01 to slot03, x, y: GUESS(low)
+// UI_topBar::HitTest, UI_bar::HitTest, UI_element::HitTest, UIPoint, UIHitResult, hitElement, childIndex, hitKind, unk08, unk1C, left, top, right, bottom, children, kind, kSkipKind, slot01 to slot03, x, y, unk10: GUESS(low)
 #pragma once
 
 #include <cstdint>

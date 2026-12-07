@@ -2,7 +2,7 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Code origin: original; the listing and community declarations only
 // BGSProjectile, TESObjectWEAP, RangedData, data, rangedData, numProjectiles, unk04: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// ProjectileTypeBits2665c0, ShotWeight2665c0, flags, types, formPrefix, weaponPrefix, g_shotCount207b160, g_shotMult207b170: GUESS(low)
+// ProjectileTypeBits2665c0, ShotWeight2665c0, flags, types, formPrefix, weaponPrefix, g_shotCount207b160, g_shotMult207b170, ShotTotal, unk00, unk08, unk19, unusedBits: GUESS(low)
 #pragma once
 
 #include <cstddef>

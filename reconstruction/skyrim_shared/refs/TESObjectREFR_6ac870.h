@@ -1,7 +1,7 @@
 // Source exposure: binary-analysis (the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: CC0-1.0
-// TESObjectREFR, RefrPoint3, RefrCellStand, RefrOwnerStand, Function6ac870, rotationX, position, ownerCell, GetOwner2f3e00, Place677370, Settle67fc60: GUESS(low)
+// TESObjectREFR, RefrPoint3, RefrCellStand, RefrOwnerStand, Function6ac870, rotationX, position, ownerCell, GetOwner2f3e00, Place677370, Settle67fc60, unk00, x, y, z: GUESS(low)
 #pragma once
 
 #include <cstddef>

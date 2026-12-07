@@ -2,8 +2,8 @@
 // Code origin: original reconstruction from the pinned image listing; names and layout as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // ExtraSavedAnimation: EXE_RTTI
-// BSExtraData, animationBuffer: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// ReleaseBuffer185000, AnimationBlock185000, bytes, HeapAllocator185000, g_heapBlock369a810, g_heapGuard369ac98, InitHeap185000, Free, buffer: GUESS(low)
+// BSExtraData, animationBuffer, next: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// ReleaseBuffer185000, AnimationBlock185000, bytes, HeapAllocator185000, g_heapBlock369a810, g_heapGuard369ac98, InitHeap185000, Free: GUESS(low)
 #pragma once
 
 #include <cstdint>

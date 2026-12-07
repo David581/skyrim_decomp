@@ -2,7 +2,7 @@
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: CC0-1.0
 // Pathing: EXE_RTTI
-// Pathing::Function4db760, Pathing::Pathing, g_heapGate369ac98, g_heapState369a810, EnsureHeap_cde810, AllocateFromHeap_cde250, PathingCreator, unk00, pathingBytes: GUESS(low)
+// Pathing::Function4db760, Pathing::Pathing, g_heapGate369ac98, g_heapState369a810, EnsureHeap_cde810, AllocateFromHeap_cde250, pathingBytes: GUESS(low)
 // The function runs on a creator object that it never reads (this stays unused), so the owner shown is a guess.
 #pragma once
 

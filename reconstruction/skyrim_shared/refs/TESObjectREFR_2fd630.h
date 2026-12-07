@@ -1,7 +1,7 @@
 // Source exposure: binary-analysis (the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: CC0-1.0
-// TESObjectREFR, RefrPrimaryBase, RefrEventSink, RefrEvent, RefrEventSource, Function2fd630, unk00, unk08, unk10, unk18, unk20, unk28, unk30: GUESS(low)
+// TESObjectREFR, RefrPrimaryBase, RefrEventSink, RefrEvent, RefrEventSource, Function2fd630, unk08, unk10, unk18, unk20, unk28, unk30, handle: GUESS(low)
 // QueueNotify54a420, PostRefr54a2a0, ResolveTarget2f60c0, DispatchTarget5504b0, g_refrNotifier31df418, g_refrDispatcher31df410, RefrNotifier, RefrDispatcher, RefrTarget: GUESS(low)
 #pragma once
 

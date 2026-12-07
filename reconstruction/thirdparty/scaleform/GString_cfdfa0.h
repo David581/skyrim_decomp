@@ -1,7 +1,7 @@
 // Source exposure: binary-analysis (the pinned image listing).
 // Code origin: original, from the pinned image listing.
 // SPDX-License-Identifier: CC0-1.0
-// GString::Functioncfdfa0, GString::Resizecff340, MeasureText1d05ac0, CopyBytes1d05150, chars, byteCount: GUESS(low)
+// GString::Functioncfdfa0, GString::Resizecff340, MeasureText1d05ac0, CopyBytes1d05150, chars, byteCount, GString: GUESS(low)
 #pragma once
 
 #include <cstddef>

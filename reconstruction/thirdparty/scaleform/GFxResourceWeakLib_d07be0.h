@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // GFxResourceWeakLib, GFxResource, GFxResourceKey, ResourceNode, NodeType, kResource, kResolver, type, resource, strongLib, resourceLock, resources: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // ResourceTable, CriticalSection, ResourceLock, Scope, FindResource, AddRefNotZero: GUESS(low); the lock follows the merged unit thirdparty/scaleform/GFxResourceWeakLib_d07ef0.h
-// GetResource, refCount, GFxResourceLib, debugInfo, lockCount, recursionCount, owningThread, lockSemaphore, spinCount, target_, libHead, keyBody, tableBody, resourceVtable, nodePad: GUESS(low)
+// GetResource, refCount, GFxResourceLib, debugInfo, lockCount, recursionCount, owningThread, lockSemaphore, spinCount, target_, libHead, keyBody, tableBody, resourceVtable, nodePad, cs: GUESS(low)
 // Adapted bodies: none
 // Resembles CharmedBaryon/CommonLibSSE-NG@b93280e include/RE/G/GFxResource.h:71 (the AddRef_NotZero declaration), for GFxResource::AddRefNotZero (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 #pragma once

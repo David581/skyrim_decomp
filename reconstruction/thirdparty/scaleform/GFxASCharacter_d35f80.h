@@ -2,7 +2,7 @@
 // Code origin: original reconstruction from the pinned image listing.
 // SPDX-License-Identifier: CC0-1.0
 // GFxASCharacter: CRASHLOGGER_PDB(59818@2026.10.24)
-// GFxASCharacter::Functiond35f80, ComputeMaskd33990, parent30, maskEE, SlotFlagTable, bitIndexBySlot, and the other names: GUESS(low)
+// GFxASCharacter::Functiond35f80, ComputeMaskd33990, parent30, maskEE, SlotFlagTable, bitIndexBySlot, unk00, unk38: GUESS(low)
 #pragma once
 
 #include <cstddef>

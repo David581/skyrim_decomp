@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Actor, Actor::UpdateArmorAbility, TESForm::formType: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // Actor::GetMagicCaster: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); slot taken from the listing
-// MagicCaster::ApplyEnchantmentTo6d5e30, Actor::Slot01 to Actor::Slot5B, TESForm::unk00, TESForm::LookupEnchantment: GUESS(low)
+// MagicCaster::ApplyEnchantmentTo6d5e30, Actor::Slot01 to Actor::Slot5B, TESForm::unk00, TESForm::LookupEnchantment, MagicCaster, TESForm: GUESS(low)
 #pragma once
 
 #include <cstddef>

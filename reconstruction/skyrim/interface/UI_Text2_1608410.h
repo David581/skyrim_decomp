@@ -1,7 +1,7 @@
 // Source exposure: mixed (CommonLibSSE-NG declarations; the executable's RTTI; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// UI_Text2, UI_element2, UI_element: EXE_RTTI
+// UI_Text2: EXE_RTTI
 // NiColorA, red, green, blue, alpha: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // UI_Text2::SetColor1608410, UI_Text2::DropRenderedText, UI_Text2::color, UI_Text2::renderedText, NiColorA::Set, newColor, other, redValue, greenValue, blueValue, alphaValue, gap08, gap1C: GUESS(low)
 #pragma once

@@ -5,7 +5,7 @@
 // BGSSaveLoadFileEntry, unk61, BSTArray, _data, _capacity, _size: CRASHLOGGER_PDB(59818@2026.10.24)
 // FxDelegateArgs, _responseID, _handler, _movieView, _args, _numArgs, GFxValue, _objectInterface, _type, _value, GetNumber: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // UISaveLoadManager::OnDeleteSave, BGSSaveLoadManager::GetSaveFileEntries, BGSSaveLoadFileEntry::DeleteFiles, g_uiSaveLoadManager31e0140, g_saveLoadManager3223e60, callbackOwner, callArgs, unk0C: GUESS(low)
-// managerHead, listedEntryCount, unk54, word58, byte60, unk62, typeBody, entryBody, saveManagerBody: GUESS(low)
+// managerHead, listedEntryCount, unk54, word58, byte60, unk62, entryBody, saveManagerBody: GUESS(low)
 // Adapted bodies: none
 // Resembles CharmedBaryon/CommonLibSSE-NG@b93280e include/RE/G/GFxValue.h, for GFxValue::GetNumber (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 #pragma once

@@ -2,7 +2,7 @@
 // Code origin: original reconstruction from the pinned image listing; names and layout as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // MagicTarget, ActiveEffect, GetActiveEffectList, flags: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// Function5d1390, EffectNode5d1390, Function5bb3b0, unk00, unk01 to unk06, kDispelledBit: GUESS(low)
+// Function5d1390, EffectNode5d1390, Function5bb3b0, unk00, unk01 to unk06, item, next: GUESS(low)
 // Adapted bodies: none
 // Resembles CharmedBaryon/CommonLibSSE-NG@b93280e include/RE/B/BSTList.h:232, for the empty list test in the walk (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 #pragma once

@@ -2,7 +2,8 @@
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: CC0-1.0
 // GFxMovieRoot, GFxMovieRoot::memoryContext, MemoryContextImpl: CRASHLOGGER_PDB(59818@2026.10.24)
-// MovieRootBinding50600, MovieRootBinding50600::Bind, MovieSource50600, MovieRootPart18, MemoryContextImpl::Refreshdfe870, MemoryContextImpl::Refreshdfe5b0, MovieRootPart18::Updated256f0, MovieSource50600::GetDescriptor, MovieSource50600::SetFlags, Slot01 to Slot13, movieRoot, descriptor, sourceData, source, unk00, unk10, unk18, unk20, unk30, unk60, force, flags: GUESS(low); the owner of the compared function is not known
+// MovieRootBinding50600, MovieRootBinding50600::Bind, MovieSource50600, MovieRootPart18, MemoryContextImpl::Refreshdfe870, MemoryContextImpl::Refreshdfe5b0, MovieRootPart18::Updated256f0, MovieSource50600::GetDescriptor, MovieSource50600::SetFlags, Slot01 to Slot13, movieRoot, descriptor, sourceData, source, unk00, unk10, unk18, unk20, force: GUESS(low); the owner of the compared function is not known
+// unk08: GUESS(low)
 // Adapted bodies: none
 #pragma once
 

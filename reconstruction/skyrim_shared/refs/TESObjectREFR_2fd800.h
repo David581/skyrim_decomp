@@ -2,7 +2,7 @@
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: CC0-1.0
 // TESObjectREFR::ShouldSaveAnimationOnSaving_1402A3CE0: CRASHLOGGER_PDB(59818@2026.10.24); the name carries a stale address suffix
-// TESObjectREFR, RefrCellStand, ShouldSaveAnimationOnSaving, Query2fe440, ownerCell, cellState, unk00, unk44: GUESS(low)
+// TESObjectREFR, RefrCellStand, Query2fe440, ownerCell, cellState, unk00: GUESS(low)
 #pragma once
 
 #include <cstddef>

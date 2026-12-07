@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // PlayerCharacter, PlayerCharacter::GetTintMask, TintMask: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); minimal views
 // PlayerCharacter::tintMasks, TintMask::type: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); the offsets are read from the listing
-// TintMaskList, TintMaskList::data, TintMaskList::capacity, TintMaskList::size, TintMask::unk00: GUESS(low)
+// TintMaskList, TintMaskList::data, TintMaskList::capacity, TintMaskList::size, TintMask::unk00, unk0C, unk14: GUESS(low)
 // PlayerCharacter::unk00: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 #pragma once
 

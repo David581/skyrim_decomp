@@ -4,7 +4,7 @@
 // HUDChargeMeter, HUDObject, IUIMessageData, HUDData: EXE_RTTI
 // HUDObject::view, HUDObject::root, GFxValue, GFxValue::ObjectInterface, GFxValue::IsDisplayObject, ValueType, kDisplayObject, kTypeMask, UIMessage, UIMessage::type, UIMessage::data: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // HUDChargeMeter::ProcessMessage, HUDObject::ProcessMessage, GFxValue::ObjectInterface::Invoke: CRASHLOGGER_PDB(59818@2026.10.24)
-// GFxValue::CallMethod, GFxValue::owner, GFxValue::kind, GFxValue::spare0C, GFxValue::object, UIMessage::unk00, UIMessage::spare0C, HUDData::kind, HUDData::kChargeMeterFadeOut, IUIMessageData::messageHeader08, HUDChargeMeter::leftCharge, HUDChargeMeter::rightCharge, g_fadeOutChargeMetersMethod1976bf0, g_lastLeftCharge20bac28, g_lastRightCharge20bac2c, g_leftMeterShown32566a0, g_rightMeterShown32566a1, kUpdate: GUESS(low)
+// GFxValue::CallMethod, GFxValue::owner, GFxValue::kind, GFxValue::spare0C, GFxValue::object, UIMessage::unk00, UIMessage::spare0C, HUDData::kind, HUDData::kChargeMeterFadeOut, IUIMessageData::messageHeader08, HUDChargeMeter::leftCharge, HUDChargeMeter::rightCharge, g_fadeOutChargeMetersMethod1976bf0, g_lastLeftCharge20bac28, g_lastRightCharge20bac2c, g_leftMeterShown32566a0, g_rightMeterShown32566a1, kUpdate, Kind, Type: GUESS(low)
 // Adapted bodies: none
 // Resembles CharmedBaryon/CommonLibSSE-NG@b93280e include/RE/G/GFxValue.h, for GFxValue::IsDisplayObject and CallMethod (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 #pragma once

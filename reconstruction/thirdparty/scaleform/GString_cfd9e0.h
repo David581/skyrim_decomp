@@ -3,7 +3,7 @@
 // Code origin: original; the listing and community declarations only
 // GString, GString::DataDesc, capacity, refCount, data, AddRef: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // GString::NullData: GUESS(low); the shared empty string descriptor.
-// AllocDataCfd9e0, HeapBlockSource, Alloc, Slot00, Slot01, Slot02, Slot03, Slot04, Slot05, Slot06, Slot07, Slot08, Slot09: GUESS(low)
+// AllocDataCfd9e0, HeapBlockSource, Alloc, Slot01, Slot02, Slot03, Slot04, Slot05, Slot06, Slot07, Slot08, Slot09: GUESS(low)
 // Adapted bodies: none
 // Resembles CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/G/GString.cpp:18, for DataDesc::AddRef (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 #pragma once

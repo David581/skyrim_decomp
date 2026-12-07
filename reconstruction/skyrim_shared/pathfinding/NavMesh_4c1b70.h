@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: CC0-1.0
 // NavMesh, TESForm, TESObjectCELL: EXE_RTTI
 // NavMesh::GetFormDetailedString, TESForm::GetFormDetailedString: CRASHLOGGER_PDB(59818@2026.10.24)
-// NavMesh::ParentCell, FormatBuffer118990, g_navMeshDetailFormat18d98b0, Slot01, Slot02, Slot03, Slot04, Slot05, Slot06, Slot07, Slot08, Slot09, Slot0A, Slot0B, Slot0C, Slot0D, Slot0E, Slot0F, Slot10, Slot11, Slot12, Slot13, Slot14, Slot15, gap08, formIdentifier, gap18, gap20, unk60, cellText, outText, outSize, cell: GUESS(low)
+// NavMesh::ParentCell, FormatBuffer118990, g_navMeshDetailFormat18d98b0, Slot01, Slot02, Slot03, Slot04, Slot05, Slot06, Slot07, Slot08, Slot09, Slot0A, Slot0B, Slot0C, Slot0D, Slot0E, Slot0F, Slot10, Slot11, Slot12, Slot13, Slot14, Slot15, gap08, formIdentifier, gap18, gap20, unk60, cellText, outText, outSize, cell, gap10: GUESS(low)
 #pragma once
 
 #include <cstddef>

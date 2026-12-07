@@ -2,7 +2,7 @@
 // Code origin: original reconstruction from the pinned image listing; names and prototypes as labelled below
 // SPDX-License-Identifier: CC0-1.0
 // PlayerCharacter: CRASHLOGGER_PDB(59818@2026.10.24)
-// PlayerCharacter::ReleaseTracked75d480, Slot00 to Slot12D, TrackedObject75d480, LoadedBlock75d480, other member and callee names: GUESS(low)
+// PlayerCharacter::ReleaseTracked75d480, Slot00 to Slot12D, TrackedObject75d480, LoadedBlock75d480, ApplyTracked75d480, ReleaseTrackedObject3b4b40, ResetLoadedBlock6ea4f0, loadedBlock, stateFlags, tracked, trackedState, unk08, unk100, unk734: GUESS(low)
 #pragma once
 
 #include <cstdint>

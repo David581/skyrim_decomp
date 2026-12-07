@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: CC0-1.0
 // BGSIdleMarker: EXE_RTTI
 // BGSIdleMarker::InitializeAfterAllFormsAreReadFromFile_140333150: CRASHLOGGER_PDB(59818@2026.10.24); the name carries a stale address suffix
-// IdleMarkerFormStand, IdleMarkerComponent30, IdleMarkerComponent38, IdleMarkerComponent58, Slot01, Slot02, Slot03, Slot04, Slot05, Count_eb1380, Register1d7900, Finish1e60b0, flagWord, unk08, component30, component38, component58, unk40, g_trackingEnabled20b6148, g_componentText1855bf8, IsFlagSet: GUESS(low)
+// IdleMarkerComponent30, IdleMarkerComponent38, IdleMarkerComponent58, Slot01, Slot02, Slot03, Slot04, Slot05, Count_eb1380, Register1d7900, Finish1e60b0, flagWord, unk08, component30, component38, component58, unk40, g_trackingEnabled20b6148, g_componentText1855bf8, IsFlagSet, unk00, unk14: GUESS(low)
 #pragma once
 
 #include <cstddef>

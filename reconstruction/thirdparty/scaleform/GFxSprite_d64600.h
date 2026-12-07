@@ -2,7 +2,7 @@
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: CC0-1.0
 // GFxASCharacter: CRASHLOGGER_PDB(59818@2026.10.24)
-// GFxSprite, SetChildMaskEE, ToSprite, IsSprite, TestBit, vslot_NN, gap008, gap098, gap0F0, flags96, maskEE, children, childCount, kSpriteFlagBit, mask, index, child, sprite, value, bit, count: GUESS(low); maskEE follows the existing GFxASCharacter_d35f80 unit
+// GFxSprite, SetChildMaskEE, ToSprite, IsSprite, TestBit, vslot_NN, gap008, gap098, gap0F0, flags96, maskEE, children, childCount, kSpriteFlagBit, mask, index, sprite, value, bit, count: GUESS(low); maskEE follows the existing GFxASCharacter_d35f80 unit
 #pragma once
 
 #include <cstddef>

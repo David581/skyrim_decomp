@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // ExtraDataList, _lock: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // ExtraDataList::RemoveExtraDataByType: CRASHLOGGER_PDB(59818@2026.10.24); that table names the owner BSExtraDataList, the unit keeps ExtraDataList as the other units here do
-// FindRecord, RemoveRecord, Function172ad0, ExtraRecord172ad0, unk00: GUESS(low)
+// FindRecord, Function172ad0, ExtraRecord172ad0, unk00: GUESS(low)
 #pragma once
 
 #include "../../bscore/BSReadWriteLock.h"

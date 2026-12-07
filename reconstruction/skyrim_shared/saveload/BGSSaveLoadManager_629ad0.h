@@ -4,7 +4,7 @@
 // BGSSaveLoadManager, PlayerCharacter: EXE_RTTI
 // sprintf_s: CRASHLOGGER_PDB(59818@2026.10.24)
 // GetTickCount: OBSERVED; the image imports it by this name
-// BGSSaveLoadManager::FormatPlayTime, g_player3230778, kPlayTimeFormat190b318, lastPlayTimeTick, totalPlayTime, gap00, buffer, now, total, days, player, UpdatePlayTime, hours, minutes, kMsPerDay, kMsPerHour, kMsPerMinute: GUESS(low)
+// BGSSaveLoadManager::FormatPlayTime, g_player3230778, kPlayTimeFormat190b318, lastPlayTimeTick, totalPlayTime, gap00, buffer, total, days, player, UpdatePlayTime, hours, minutes, kMsPerDay, kMsPerHour, kMsPerMinute: GUESS(low)
 #pragma once
 
 #include <cstddef>

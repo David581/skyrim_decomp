@@ -1,7 +1,7 @@
 // Source exposure: mixed (CommonLibSSE-NG declarations; the executable's RTTI; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// BGSApparatus, BGSKeywordForm, BGSDefaultObjectManager, BSTSingletonImplicit, TESForm, BGSKeyword: EXE_RTTI
+// BGSApparatus, BGSDefaultObjectManager, BSTSingletonImplicit, TESForm, BGSKeyword: EXE_RTTI
 // BGSDefaultObjectManager::objects, BGSDefaultObjectManager::objectInit, GetSingleton, BGSApparatus::GetDefaultKeyword: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // BGSDefaultObjectManager::ObjectIfReady, kApparatusKeywordSlot, kDefaultObjectSlots, slot, singleton, unk*: GUESS(low)
 #pragma once

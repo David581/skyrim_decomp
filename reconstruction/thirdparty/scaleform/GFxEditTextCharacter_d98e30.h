@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: CC0-1.0
 // Owner, guessed: the function uses `this` only as a cursor over a growable array, so the file's class name is not evidence of the owner.
 // GRefCountNTSImpl, GRefCountNTSImpl::Release: CRASHLOGGER_PDB(59818@2026.10.24)
-// GFxEditTextCharacter, RunCursor, RunCursor::RemoveCurrent, RunArray, RunArray::RemoveAt, RunArray::Resize, Run, Run::~Run, RunStyle, held, items, count, capacity, array, index, at, wanted, unk*: GUESS(low)
+// GFxEditTextCharacter, RunCursor, RunCursor::RemoveCurrent, RunArray, RunArray::RemoveAt, RunArray::Resize, Run, Run::~Run, RunStyle, held, items, count, capacity, array, index, at, wanted, unk*, refCount: GUESS(low)
 #pragma once
 
 #include <cstddef>

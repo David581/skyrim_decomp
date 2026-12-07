@@ -2,7 +2,7 @@
 // Code origin: original reconstruction from the pinned image listing; names and layout as labelled below
 // SPDX-License-Identifier: CC0-1.0
 // PathingRequestFly, PathingRequest: EXE_RTTI
-// CopyInto, QueryType, unk08, field100, field108, field110, field114, field118, field11C, field120, unk121: GUESS(low)
+// CopyInto, QueryType, unk08, field100, field108, field110, field114, field118, field11C, field120, unk121, unk104, unk115: GUESS(low)
 #pragma once
 
 #include <cstdint>

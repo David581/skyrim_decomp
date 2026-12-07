@@ -2,7 +2,7 @@
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: CC0-1.0
 // EffectSetting: EXE_RTTI
-// EffectSetting::Function14b320, CreateEffectSetting, HeapGate369ac98, HeapState369a810, EnsureHeap_cde810, AllocateFromHeap_cde250, unk00, unk68, unk78, effectBytes: GUESS(low)
+// EffectSetting::Function14b320, EnsureHeap_cde810, AllocateFromHeap_cde250, unk00, unk68, unk78, effectBytes, g_heapState369a810, unk6C: GUESS(low)
 #pragma once
 
 #include <cstddef>

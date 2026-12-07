@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // GFxSprite, GFxSprite::movieRoot, GFxMovieRoot, GFxCharacter, GRefCountNTSImpl, GRefCountNTSImpl::Release: CRASHLOGGER_PDB(59818@2026.10.24)
 // GRefCountNTSImpl::AddRef, _refCount: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// GFxSprite::DispatchEvent, GFxSprite::Preparesd321a0, SpriteDisplayList, SpriteDisplayList::Dispatchd3b1f0, GFxEventId, GFxEventId::kEventEight, GFxCharacter::IsEventTarget, GFxCharacter::HandleEvent, Slot01 to Slot1F, SpriteHold, held, target, eventId, kind, pendingCount, hold, unk04, unk10, gap120, unk000, unkA6C, unk0C: GUESS(low)
+// GFxSprite::DispatchEvent, GFxSprite::Preparesd321a0, SpriteDisplayList, SpriteDisplayList::Dispatchd3b1f0, GFxEventId, GFxEventId::kEventEight, GFxCharacter::IsEventTarget, GFxCharacter::HandleEvent, Slot01 to Slot1F, SpriteHold, held, target, eventId, kind, pendingCount, hold, unk04, unk10, gap120, unk000, unkA6C, unk0C, Kind, displayList: GUESS(low)
 // Adapted bodies: none
 #pragma once
 

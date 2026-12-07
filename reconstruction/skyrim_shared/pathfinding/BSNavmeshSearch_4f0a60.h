@@ -2,7 +2,7 @@
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: CC0-1.0
 // BSNavmeshSearch: EXE_RTTI
-// BSNavmeshSearch::ResetNodes, SearchNode, SearchNode::Detach, link, holder, nodes, nodeCount, openCount, closedCount, scratch, tail118, tail120, tail128, unk00, unk08, unk58, unk70: GUESS(low)
+// BSNavmeshSearch::ResetNodes, SearchNode, SearchNode::Detach, link, holder, nodes, nodeCount, openCount, closedCount, scratch, tail118, tail120, tail128, unk00, unk58, unk70: GUESS(low)
 #pragma once
 
 #include <cstdint>

@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: CC0-1.0
 // UI3DSceneManager, NiCamera: EXE_RTTI
 // camera, cachedCameraPos, cachedCameraRot, viewFrustum: CRASHLOGGER_PDB(59818@2026.10.24)
-// UI3DSceneManager::CacheCameraState, Point3, Rotation, SetIdentity, entry, x, y, z, Frustum, planes, ortho, unk1d, localRotate, localTranslate, cameraFrustum, g_origin331c458, unk00, unk84, unk16c, unk28: GUESS(low)
+// UI3DSceneManager::CacheCameraState, Point3, Rotation, SetIdentity, entry, x, y, z, Frustum, planes, ortho, localRotate, localTranslate, cameraFrustum, g_origin331c458, unk00, unk28, unk19, unk78: GUESS(low)
 // Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_00bc0000_o2.cpp:8531, resembled by Point3::operator= (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 #pragma once
 

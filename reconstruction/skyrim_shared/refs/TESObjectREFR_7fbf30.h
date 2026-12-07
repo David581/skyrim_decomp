@@ -2,7 +2,7 @@
 // Code origin: original reconstruction from the pinned image listing.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // TESObjectREFR::SetAngleFromRotationMatrix, TESObjectREFR::SetRotationX: CRASHLOGGER_PDB(59818@2026.10.24)
-// TESObjectREFR, NiAVObject, NiPoint3: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// TESObjectREFR, NiAVObject, NiPoint3, x, y, z: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // ExtractAngles7fbf30, TESObjectREFR::ApplyRotationZ, g_angleMin192afdc, g_angleMax192afd0, NiPoint3::unk0C: GUESS(low)
 #pragma once
 

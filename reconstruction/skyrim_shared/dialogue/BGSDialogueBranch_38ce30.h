@@ -2,7 +2,7 @@
 // Code origin: original reconstruction from the pinned image listing; names and prototypes as labelled below
 // SPDX-License-Identifier: CC0-1.0
 // BGSDialogueBranch, BGSDialogueBranch::GetContainsDialogueOfSubtype: CRASHLOGGER_PDB(59818@2026.10.24)
-// BranchQuest38ce30, BranchQuest38ce30::GetTopicList38ce30, TopicList38ce30, TopicEntry38ce30, quest28, subtype32, data, capacity, size, unk00: GUESS(low)
+// BranchQuest38ce30, BranchQuest38ce30::GetTopicList38ce30, TopicList38ce30, TopicEntry38ce30, quest28, subtype32, data, capacity, size, unk00, unk0C: GUESS(low)
 #pragma once
 
 #include <cstddef>

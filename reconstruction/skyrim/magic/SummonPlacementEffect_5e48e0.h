@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: CC0-1.0
 // SummonPlacementEffect: EXE_RTTI
 // SummonPlacementEffect::Init: CRASHLOGGER_PDB(59818@2026.10.24); the prototype there names another class, only the name is taken
-// SummonSourceStand, SummonTargetStand, SummonListStand, Slot01, Slot02, Slot03, Slot04, Slot05, Slot06, Slot07, Slot08, Insert25d220, Finish5e3ee0, unk00, unk20, unk30, unk40, unk68, unk90, value, source, flag, placedItem, entries: GUESS(low)
+// SummonSourceStand, SummonTargetStand, SummonListStand, Slot01, Slot02, Slot03, Slot04, Slot05, Slot06, Slot07, Slot08, Insert25d220, Finish5e3ee0, unk00, value, source, flag, placedItem, entries, unk24, unk38, unk41, unk70: GUESS(low)
 #pragma once
 
 #include <cstddef>

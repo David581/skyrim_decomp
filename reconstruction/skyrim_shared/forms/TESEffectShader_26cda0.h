@@ -2,7 +2,7 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Code origin: original; the listing and community declarations only
 // TESEffectShader, EffectShaderData, data, edgeEffectAlphaFadeInTime, edgeEffectFullAlphaTime, edgeEffectAlphaFadeOutTime, edgeEffectPersistentAlphaRatio, edgeEffectFullAlphaRatio: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// EdgeEnvelopeAlpha26cda0, EnvelopeAlpha26ce10, formHeader, unkHead, unk24, unk4C, unk58, unk5C, tail: GUESS(low)
+// EdgeEnvelopeAlpha26cda0, EnvelopeAlpha26ce10, formHeader, unkHead, unk4C, unk5C: GUESS(low)
 #pragma once
 
 #include <cstddef>

@@ -1,7 +1,7 @@
 // Source exposure: mixed (CrashLogger PDB names; the pinned image listing; the executable's RTTI).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: CC0-1.0
-// BSFaceGenAnimationData, BSFaceGenKeyframeMultiple, BSFaceGenKeyframe, NiExtraData: EXE_RTTI
+// BSFaceGenAnimationData, BSFaceGenKeyframeMultiple, BSFaceGenKeyframe: EXE_RTTI
 // BSFaceGenAnimationData::modifierKeyFrame, BSFaceGenAnimationData::phenomeKeyFrame, BSFaceGenAnimationData::expressionKeyFrame2, BSFaceGenKeyframe::type, BSFaceGenKeyframe::timer, BSFaceGenKeyframeMultiple::values, BSFaceGenKeyframeMultiple::count, BSFaceGenKeyframeMultiple::isUpdated: CRASHLOGGER_PDB(59818@2026.10.24)
 // BSFaceGenAnimationData::SetKeyframeHold, BSFaceGenAnimationData::RestartKeyframe, BSFaceGenAnimationData::keyframeHold, BSFaceGenKeyframe::SetTimer, BSFaceGenKeyframe::Restart, extraGap00, keyframeGap18, animGapA0, animGap21C, gap1D, Slot01, Slot02, Slot03, markUpdated, hold: GUESS(low)
 #pragma once

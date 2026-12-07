@@ -2,7 +2,7 @@
 // Code origin: original reconstruction from the pinned image listing; names and layout as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // BGSMoviePlayer, MoviePlayer, Unk_01 to Unk_0D: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); slot 0D returns bool here (observed)
-// IsThreadRunning, ReleaseThread, Function11b2870, active40, unk41: GUESS(low)
+// IsThreadRunning, ReleaseThread, Function11b2870, active40, unk41, unk08, unkB8: GUESS(low)
 #pragma once
 
 #include <cstdint>

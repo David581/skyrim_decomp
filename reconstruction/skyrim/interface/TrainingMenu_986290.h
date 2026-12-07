@@ -1,7 +1,7 @@
 // Source exposure: mixed (CommonLibSSE-NG declarations; CrashLogger PDB names; the executable's RTTI; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// TrainingMenu, IMenu, FxDelegateHandler, GRefCountImplCore: EXE_RTTI
+// TrainingMenu, IMenu, GRefCountImplCore: EXE_RTTI
 // TrainingMenu::dtor: CRASHLOGGER_PDB(59818@2026.10.24)
 // Free: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); name only
 // GMemoryHeap, Slot01 to Slot0B, gGlobalHeap, TrainingMenuBytes, refCount: GUESS(low)

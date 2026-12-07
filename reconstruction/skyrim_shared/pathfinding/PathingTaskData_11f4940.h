@@ -1,7 +1,7 @@
 // Source exposure: mixed (CrashLogger PDB names; the executable's RTTI; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: CC0-1.0
-// PathingTaskData, BSWin32TaskletData, BSTasklet, BSWin32TaskletManager, BSTaskletManager: EXE_RTTI
+// PathingTaskData, BSTasklet, BSWin32TaskletManager, BSTaskletManager: EXE_RTTI
 // PathingTaskData::ProcessPhysicsPath, BSTasklet::~BSTasklet, BSWin32TaskletManager::GetSingleton, BSTaskletManager::AttachTask: CRASHLOGGER_PDB(59818@2026.10.24)
 // PathingTaskData::PreparePhysicsPath, PathingTaskGroup, GetPathingTaskGroup, taskOwner, owner, tasklet, taskGroup, highPriority, physicsQueued, physicsDone, taskDataHead, taskDataTail, groupBody: GUESS(low)
 #pragma once

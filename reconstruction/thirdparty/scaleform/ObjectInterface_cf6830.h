@@ -1,8 +1,8 @@
 // Source exposure: mixed (community declarations and the pinned image listing).
 // Code origin: original implementation from the pinned game build, with the cited declarations.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// GFxValue, GFxValue::ObjectInterface, GFxValue::ObjectInterface::ObjectAddRef, ValueType, _type: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// StringNode, WideStringHeader, ObjectNode, refCount, AddRefWideString, FindObjectNode: GUESS(low)
+// GFxValue, GFxValue::ObjectInterface, GFxValue::ObjectInterface::ObjectAddRef, ValueType, _type, kArray, kDisplayObject, kObject, kString, kStringW, kTypeMask: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// StringNode, WideStringHeader, ObjectNode, refCount, AddRefWideString, FindObjectNode, movieRoot, objectInterface, unk00: GUESS(low)
 #pragma once
 
 #include <cstdint>

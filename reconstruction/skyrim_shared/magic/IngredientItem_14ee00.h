@@ -1,8 +1,7 @@
-// Source exposure: mixed (CommonLibSSE-NG declarations; CrashLogger PDB names; the executable's RTTI; the pinned image listing).
+// Source exposure: mixed (CommonLibSSE-NG declarations; the executable's RTTI; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // IngredientItem, MagicItem, TESForm, TESModelTextureSwap, TESIcon, TESWeightForm, BGSEquipType, BGSDestructibleObjectForm, BGSPickupPutdownSounds, TESValueForm: EXE_RTTI; class names and base offsets from the image RTTI
-// IngredientItem::InitializeAfterAllFormsAreReadFromFile: CRASHLOGGER_PDB(59818@2026.10.24); the table's name for the community InitItemImpl slot, which the unit keeps
 // IngredientItem::InitItemImpl, MagicItem::InitItemImpl, TESForm::InitItemImpl, TESForm::formFlags: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); slot 0x13 from the listing
 // TESForm::Slot01 to TESForm::Slot12, TESForm::unk08, TESForm::unk14, MagicItem::unk20, TESModelTextureSwap::InitFromOwner1ed110, BGSEquipType::InitFromOwner1d7240, BGSDestructibleObjectForm::InitFromOwner1d2dc0, BGSPickupPutdownSounds::InitFromOwner1db770, unk08, TestBit: GUESS(low); component bodies are sized stand-ins
 #pragma once

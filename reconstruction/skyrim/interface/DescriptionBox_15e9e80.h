@@ -2,7 +2,7 @@
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: CC0-1.0
 // DescriptionBox, UI_element: EXE_RTTI
-// DescriptionBox::ReleaseParts, TextLayout, layoutData, part58, part60, part68, part70, part78, part80, part90, unk08, unk88, unk98: GUESS(low)
+// DescriptionBox::ReleaseParts, TextLayout, layoutData, part58, part60, part68, part70, part78, part80, part90, unk08, unk88, unk98, layout: GUESS(low)
 #pragma once
 
 #include <cstdint>

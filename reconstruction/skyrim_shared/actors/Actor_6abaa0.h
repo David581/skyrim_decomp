@@ -2,7 +2,7 @@
 // Code origin: original reconstruction from the pinned image listing.
 // SPDX-License-Identifier: CC0-1.0
 // Actor: EXE_RTTI
-// Actor::CheckProcessFlag6abaa0, Actor::Fill_01 to Actor::Probe48, Actor::head00, Actor::process, ProcessState6abaa0, ProcessData6abaa0, ProcessTarget6abaa0, GetProcessState1c8530, TestBit: GUESS(low)
+// Actor::CheckProcessFlag6abaa0, Actor::Fill_01 to Actor::Probe48, Actor::head00, Actor::process, ProcessState6abaa0, ProcessData6abaa0, ProcessTarget6abaa0, GetProcessState1c8530, TestBit, Probe48, flags, gap500, hasTarget, head08, target: GUESS(low)
 #pragma once
 
 #include <cstddef>

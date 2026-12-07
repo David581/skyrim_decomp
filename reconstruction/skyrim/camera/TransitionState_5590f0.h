@@ -5,7 +5,7 @@
 // TransitionState: EXE_RTTI
 // zoomDestination: CRASHLOGGER_PDB(59818@2026.10.24)
 // TESCameraState::GetRotation, TESCameraState::GetTranslation, Begin, End, Update, BSTSmartPointer, _refCount, _ptr, NiQuaternion, NiPoint3, x, y, z, w: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// TransitionState::SetTargetState, targetState, targetRotation, blendTime, stateBody, gap20, gap40, gap58, gap60, gap78, nextState, blendSeconds: GUESS(low)
+// TransitionState::SetTargetState, targetState, targetRotation, blendTime, stateBody, gap20, gap40, gap58, gap60, gap78, nextState, blendSeconds, refs: GUESS(low)
 // Adapted bodies: none
 // Resembles CharmedBaryon/CommonLibSSE-NG@b93280e include/RE/B/BSTSmartPointer.h:113, for the smart pointer assignment (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 #pragma once

@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: CC0-1.0
 // TESFile: EXE_RTTI
 // TESFile::ReadData: CRASHLOGGER_PDB(59818@2026.10.24)
-// ReadWords1d8e30, head00, bigEndian, gap00: GUESS(low)
+// ReadWords1d8e30, head00, bigEndian: GUESS(low)
 #pragma once
 
 #include <cstddef>

@@ -2,9 +2,9 @@
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // BGSDialogueBranch, TESTopic, TESQuest: EXE_RTTI
-// BaseFormComponent, TESForm, InitializeData, startingTopic, type, TESTopic::ownerBranch, TESTopic::ownerQuest, flags: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// BaseFormComponent, TESForm, InitializeData, startingTopic, type, TESTopic::ownerBranch, TESTopic::ownerQuest, flags, ClearData, ClearDataComponent, CopyComponent, InitializeDataComponent: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // BGSDialogueBranch::~BGSDialogueBranch: CRASHLOGGER_PDB(59818@2026.10.24)
-// TESQuest::DropBranch3dad50, TESTopic::SetBranch3efd70, unk00, unk08, unk10, unk18, unk20, unk28, unk30 prefix members, branchType: GUESS(low)
+// TESQuest::DropBranch3dad50, TESTopic::SetBranch3efd70, unk00, unk08, unk10, unk18, unk28, unk24, unk3C: GUESS(low)
 #pragma once
 
 #include <cstddef>

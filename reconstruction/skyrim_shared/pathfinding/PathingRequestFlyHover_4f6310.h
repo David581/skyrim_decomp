@@ -2,7 +2,7 @@
 // Code origin: original reconstruction from the pinned image listing; names and prototypes as labelled below
 // SPDX-License-Identifier: CC0-1.0
 // PathingRequestFlyHover, PathingRequestFlyHover::Func2: CRASHLOGGER_PDB(59818@2026.10.24)
-// PathingRequest, PathingRequest::CopyBase4f5350, HoverTail4f6310, HoverTail4f6310::CopyTo, hoverA, hoverB, hoverC, tail138, unk00: GUESS(low)
+// PathingRequest, PathingRequest::CopyBase4f5350, HoverTail4f6310, HoverTail4f6310::CopyTo, hoverA, hoverB, hoverC, tail138, unk00, unk134: GUESS(low)
 #pragma once
 
 #include <cstddef>

@@ -2,7 +2,7 @@
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: CC0-1.0
 // BSFaceGenNiNode, NiNode, NiRefObject: EXE_RTTI
-// NiPointer, NiPointer::pointee, BSFaceGenNiNode::DetachModelData, g_faceGenValue219e55c, cachedValue, ownerRef, unk*: GUESS(low)
+// NiPointer, NiPointer::pointee, BSFaceGenNiNode::DetachModelData, g_faceGenValue219e55c, cachedValue, ownerRef, unk*, DeleteThis, refCount: GUESS(low)
 // Sibling source: momusdigital/fnv_decomp@2b07cb3e src/gamebryo2.2/corelibs/nimain/nismartpointer.h:128, resembled by NiPointer::~NiPointer (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 // Sibling source: momusdigital/f3_decomp@f5bac1b5 src/gamebryo2.2/corelibs/nimain/nismartpointer.h:145, resembled by NiPointer::~NiPointer (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 #pragma once

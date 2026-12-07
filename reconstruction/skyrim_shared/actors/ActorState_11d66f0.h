@@ -1,7 +1,7 @@
 // Source exposure: mixed (the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: CC0-1.0
-// ActorState, ActorState::Function11d66f0, ActorState::ReadPosition, ActorState::ReadRotation, ActorState::slot01, ActorState::slot02, ActorState::slot05, ActorState::slot06, ActorState::slot07: GUESS(low)
+// ActorState, ActorState::Function11d66f0, ActorState::ReadPosition, ActorState::ReadRotation, ActorState::slot01, ActorState::slot02, basis, position, scale, x, y, z: GUESS(low)
 // MovementPoint, MovementTransform, SetMatrixFromAngles120e350: GUESS(low)
 #pragma once
 

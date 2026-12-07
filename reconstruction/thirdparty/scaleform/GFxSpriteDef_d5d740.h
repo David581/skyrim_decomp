@@ -4,7 +4,7 @@
 // GFxSpriteDef, GFxSprite, GFxASCharacter, GFxMovieRoot, GMemoryHeap: EXE_RTTI
 // GFxSpriteDef::CreateCharacter, GFxResourceID: CRASHLOGGER_PDB(59818@2026.10.24)
 // GMemoryHeap::Alloc, GFxMovieRoot::heap: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// GFxASCharacter::OwnerRoot, GFxMovieRoot::gap00, GFxMovieDefImpl, GFxSprite::GFxSprite, GFxResourceID::value, Slot00, Slot01, Slot02, Slot03, Slot04, Slot05, Slot06, Slot07, Slot08, Slot09, Slot0A, Slot0B, Slot0C, Slot0D, Slot0E, Slot0F, Slot10, Slot11, Slot12, Slot13, Slot14, bytes, alignment, ownerHeap, definition, binding, root, parent, characterId, loadedAlone: GUESS(low)
+// GFxASCharacter::OwnerRoot, GFxMovieRoot::gap00, GFxMovieDefImpl, GFxSprite::GFxSprite, GFxResourceID::value, Slot00, Slot01, Slot02, Slot03, Slot04, Slot05, Slot06, Slot07, Slot08, Slot09, Slot0A, Slot0B, Slot0C, Slot0D, Slot0E, Slot0F, Slot10, Slot11, Slot12, Slot13, Slot14, bytes, alignment, ownerHeap, definition, binding, root, parent, characterId, loadedAlone, storage: GUESS(low)
 #pragma once
 
 #include <cstddef>

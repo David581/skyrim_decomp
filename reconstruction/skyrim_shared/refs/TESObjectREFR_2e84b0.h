@@ -4,7 +4,8 @@
 // TESObjectREFR, TESObjectREFR::GetInventoryChanges, TESBoundObject, TESBoundAnimObject, TESContainer, TESObjectCONT, TESActorBaseData, TESNPC, TESDataHandler, InventoryChanges, InventoryEntryData: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); minimal views
 // TESObjectREFR::GetInventoryItemAt: CRASHLOGGER_PDB(59818@2026.10.24)
 // TESDataHandler::merchantInventory: CRASHLOGGER_PDB(59818@2026.10.24)
-// TESObjectREFR::baseObject, TESDataHandler::singleton, InventoryChanges::GetEntryAt238940: GUESS(low)
+// FormType, FormType::Container, FormType::NPC, TESBoundObject::formType, TESObjectREFR::GetContainer: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); formType is declared on the TESForm base there; GetContainer is a static helper on the base object here
+// TESObjectREFR::baseObject, TESDataHandler::singleton, InventoryChanges::GetEntryAt238940, selector, useMerchant, object, unk*: GUESS(low)
 #pragma once
 
 #include <cstdint>

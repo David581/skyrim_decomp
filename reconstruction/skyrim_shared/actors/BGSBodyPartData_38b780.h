@@ -3,7 +3,7 @@
 // Code origin: original reconstruction from the listing and community declarations only
 // BGSBodyPartData, BGSBodyPart: EXE_RTTI
 // BGSBodyPartData::parts: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// BGSBodyPartData::SetPart, BGSBodyPart::~BGSBodyPart, unk00, unk78, partType, unk7E, unk80, kPartCount: GUESS(low)
+// BGSBodyPartData::SetPart, BGSBodyPart::~BGSBodyPart, unk00, partType, unk7E: GUESS(low)
 #pragma once
 
 #include <cstdint>

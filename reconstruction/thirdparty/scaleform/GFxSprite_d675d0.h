@@ -3,6 +3,7 @@
 // SPDX-License-Identifier: CC0-1.0
 // GFxSprite, GFxASCharacter, GFxCharacter, GASObjectInterface, GFxSprite::GASObjectInterface_Func8, GFxASCharacter::GASObjectInterface_Func8: CRASHLOGGER_PDB(59818@2026.10.24); GFxASCharacter derives from GFxCharacter, then GASObjectInterface at 0x98
 // SpriteDisplayList, SpriteDisplayList::VisitMembersd3bdc0, GASStringContext, MemberVisitor, kVisitChildren, Slot01 to Slot07, context, visitor, visitFlags, instance, gap08, unkA8, unk110: GUESS(low); the slot 8 method walks members, so the parameters are named for a visit
+// displayList: GUESS(low)
 // Adapted bodies: none
 #pragma once
 

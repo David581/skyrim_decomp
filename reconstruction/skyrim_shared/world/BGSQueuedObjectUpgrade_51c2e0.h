@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: CC0-1.0
 // BGSQueuedObjectUpgrade, BGSQueuedTerrainUpdate: EXE_RTTI
 // BGSQueuedObjectUpgrade::dtor_deleting: CRASHLOGGER_PDB(59818@2026.10.24)
-// QueuedSlot51c2e0, slots, unk08, unk38, ReleaseSlot506dd0, value: GUESS(low)
+// QueuedSlot51c2e0, slots, unk08, unk38, value: GUESS(low)
 #pragma once
 
 #include <cstddef>

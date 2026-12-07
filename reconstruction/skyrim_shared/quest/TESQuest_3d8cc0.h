@@ -2,7 +2,7 @@
 // Code origin: original reconstruction from the pinned image listing; names and layout as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // TESQuest, BGSQuestInstanceText, instanceData, currentInstanceID, id: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// Function3d8cc0, InstanceList3d8cc0, FillText, BSString, data, capacity, size, unk00: GUESS(low)
+// Function3d8cc0, InstanceList3d8cc0, FillText, BSString, data, capacity, size, unk00, unk04, unk0C, unk14: GUESS(low)
 #pragma once
 
 #include <cstdint>

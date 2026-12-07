@@ -1,7 +1,7 @@
 // Source exposure: mixed (the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: CC0-1.0
-// UI_element, UI_child15e7470, RemoveChild15e7470, Detach15e7470, unk00, unk38: GUESS(low)
+// UI_element, UI_child15e7470, RemoveChild15e7470, Detach15e7470, unk00, Slot01, Slot02, Slot03, Slot04, Slot05, Slot06, Slot07, Slot08, children: GUESS(low)
 #pragma once
 
 #include <cstddef>

@@ -2,7 +2,7 @@
 // Code origin: original reconstruction from the pinned image listing.
 // SPDX-License-Identifier: CC0-1.0
 // TESRace: EXE_RTTI
-// TESRace::IsSpecialRace3e8a20, RaceRegistry3e8a20, RaceRegistry3e8a20::head00, RaceRegistry3e8a20::hasFirst, RaceRegistry3e8a20::hasSecond, RaceRegistry3e8a20::first, RaceRegistry3e8a20::second, RaceRegistry3e8a20::gap, GetRaceRegistry1c8530: GUESS(low)
+// TESRace::IsSpecialRace3e8a20, RaceRegistry3e8a20, RaceRegistry3e8a20::head00, RaceRegistry3e8a20::hasFirst, RaceRegistry3e8a20::hasSecond, RaceRegistry3e8a20::first, RaceRegistry3e8a20::second, RaceRegistry3e8a20::gapAF8, GetRaceRegistry1c8530: GUESS(low)
 #pragma once
 
 #include <cstddef>

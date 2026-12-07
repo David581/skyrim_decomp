@@ -2,7 +2,7 @@
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // GFxMovieRoot: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// GFxMovieRoot::StoreSnapshot, Snapshot2C, ScaleformHeap, ScaleformHeap::Alloc, AllocTag, movieHeap, snapshot, words, bytes, info, unk00, unk40, slot00 to slot09: GUESS(low)
+// GFxMovieRoot::StoreSnapshot, Snapshot2C, ScaleformHeap, ScaleformHeap::Alloc, AllocTag, movieHeap, snapshot, words, bytes, info, unk00, unk40, slot00 to slot09, tag: GUESS(low)
 #pragma once
 
 #include <cstddef>

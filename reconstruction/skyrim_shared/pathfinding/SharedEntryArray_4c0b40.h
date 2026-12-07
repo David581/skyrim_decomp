@@ -2,7 +2,7 @@
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: CC0-1.0
 // BSTArray::RemoveElements (the callee at 0xce0980): CRASHLOGGER_PDB(59818@2026.10.24)
-// SharedObject, SharedObject::references, SharedObject::Release, SharedEntry, SharedEntry::object, SharedEntry::extra, held, SharedEntryArray, SharedEntryArray::RemoveRange, SharedEntryArray::entries, SharedEntryArray::capacity, SharedEntryArray::count, NavMesh::SharedEntryArray (placement), unk*: GUESS(low)
+// SharedObject, SharedObject::references, SharedObject::Release, SharedEntry, SharedEntry::object, SharedEntry::extra, held, SharedEntryArray, SharedEntryArray::RemoveRange, SharedEntryArray::entries, SharedEntryArray::capacity, SharedEntryArray::count, NavMesh::SharedEntryArray (placement), unk*, BSTArray, size: GUESS(low)
 #pragma once
 
 #include <cstddef>

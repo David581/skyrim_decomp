@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // LockpickingMenu, InputEvent: EXE_RTTI
 // BSFixedString, BSFixedString::_data, InputEvent::QUserEvent, InputEvent::HasIDCode, InputEvent::device, InputEvent::eventType: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// LockpickingMenu::AcceptsInput, LockpickingMenu::unk000, LockpickingMenu::ready, LockpickingMenu::active, LockpickingMenu::busy, LockpickingMenu::unkEE, LockpickingMenu::closing, LockpickingMenu::unkF1, LockpickingMenu::shown, InputEvent::unknown10, InputEvent::unk28, g_lockpickEventA3258008, g_lockpickEventB3258010, g_lockpickEventC3258028, g_lockpickEventD3258030, g_lockpickSetting20bb0b8, kGamepadEvent: GUESS(low); which class owns this address is not known
+// LockpickingMenu::AcceptsInput, LockpickingMenu::unk000, LockpickingMenu::ready, LockpickingMenu::busy, LockpickingMenu::unkEE, LockpickingMenu::closing, LockpickingMenu::unkF1, LockpickingMenu::shown, InputEvent::unknown10, InputEvent::unk28, g_lockpickEventA3258008, g_lockpickEventB3258010, g_lockpickEventC3258028, g_lockpickEventD3258030, g_lockpickSetting20bb0b8, kGamepadEvent: GUESS(low); which class owns this address is not known
 #pragma once
 
 #include <cstdint>

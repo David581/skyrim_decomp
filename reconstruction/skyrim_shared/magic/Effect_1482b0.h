@@ -4,7 +4,7 @@
 // EffectSetting: EXE_RTTI
 // Effect, Effect::SetCost, Effect::effectItem, Effect::baseEffect, Effect::cost, Effect::conditions, EffectItem, EffectItem::magnitude, EffectItem::area, EffectItem::duration, TESCondition, EffectSettingData, EffectSettingData::flags, EffectSettingData::baseCost, EffectSettingData::castingType, EffectSettingData::delivery, CastingType, Delivery: CRASHLOGGER_PDB(59818@2026.10.24)
 // Effect::Effect, TESCondition::TESCondition, TESCondition::head, EffectSetting::data, CastingType::kScroll, CastingType::kConcentration, Delivery::kAimed: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// TESCondition::~TESCondition, chosenEffect, magnitudeValue, durationValue, areaValue, Effect::GetCastingType, Effect::GetDelivery, EffectSetting::formGap00, EffectSettingData::dataGap08, ComputeSpellCost421d10, HasFlagBit, kIgnoresDuration, kIgnoresMagnitude, kIgnoresArea, kDeliveryUnset, flagWord, bitIndex, flagBits, pointsCost, areaUsed, durationUsed, magnitudeUsed, aimed, concentration, Effect::unk0C, Effect::unk1C: GUESS(low)
+// TESCondition::~TESCondition, chosenEffect, magnitudeValue, durationValue, areaValue, Effect::GetCastingType, Effect::GetDelivery, EffectSetting::formGap00, EffectSettingData::dataGap08, ComputeSpellCost421d10, HasFlagBit, kIgnoresDuration, kIgnoresMagnitude, kIgnoresArea, kDeliveryUnset, flagWord, bitIndex, pointsCost, areaUsed, durationUsed, magnitudeUsed, aimed, concentration, Effect::unk0C, Effect::unk1C: GUESS(low)
 #pragma once
 
 #include <cstddef>

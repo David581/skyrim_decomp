@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // TESObjectANIO, TESForm, TESModelTextureSwap, BaseFormComponent, BSFixedString: EXE_RTTI
 // TESForm::ClearData: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// formData, modelData, firstText, secondText, unk*: GUESS(low)
+// formData, modelData, firstText, secondText, unk*, data: GUESS(low)
 #pragma once
 
 #include <cstdint>

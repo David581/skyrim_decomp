@@ -2,7 +2,7 @@
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: CC0-1.0
 // BGSDistantTreeBlock, BSTArrayHeapAllocator, BSTArrayHeapAllocator::BSTArrayHeapAllocator, BSTScatterTable, treeGroups, instanceMap, nextGroup, node, doneLoading, attached, allVisible, BGSTerrainNode: CRASHLOGGER_PDB(59818@2026.10.24)
-// TreeGroupArray, ArrayCount, ArrayCount::ArrayCount, count, unk04, block, blockSize, unk0c, capacity, freeCount, goodCount, sentinel, slots, unk00, unk08, unk20, unk84, g_sentinel20b3358, g_sentinel20b3354, g_treeLevel31f4de0: GUESS(low)
+// TreeGroupArray, ArrayCount, ArrayCount::ArrayCount, count, unk04, block, blockSize, unk0c, capacity, freeCount, goodCount, sentinel, slots, unk00, unk08, unk20, unk84, g_sentinel20b3358, g_sentinel20b3354, g_treeLevel31f4de0, unk83: GUESS(low)
 #pragma once
 
 #include <cstdint>

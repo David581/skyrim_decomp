@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // BGSSaveGameBuffer: EXE_RTTI
 // BGSSaveGameBuffer::SaveDataEndian: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// ExtraGuardedRefData::SaveGame, BGSSaveGameBuffer::SaveRefID, refID, guardFlags, guardMode, unk* members: GUESS(low)
+// ExtraGuardedRefData::SaveGame, BGSSaveGameBuffer::SaveRefID, refID, guardFlags, guardMode, unk* members, ExtraGuardedRefData: GUESS(low)
 #pragma once
 
 #include <cstdint>

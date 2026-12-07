@@ -2,7 +2,7 @@
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: CC0-1.0
 // BGSSaveLoadManager, BSWin32SaveDataSystemUtility: EXE_RTTI
-// BGSSaveLoadManager::AnySaveExists623870, BSWin32SaveDataSystemUtility::Function159ab20, GetSaveDataSystemUtility, GetSaveFolder, FindSaveFile, Slot00, Slot02, Slot03, Slot04, Slot05, Slot06, Slot07, Slot08, Slot09, Slot0A, Slot0B, g_anyNamePattern17f5d58, g_saveFileExtension1b51d18, folder, pattern, flags, first, second, utility: GUESS(low)
+// BGSSaveLoadManager::AnySaveExists623870, BSWin32SaveDataSystemUtility::Function159ab20, GetSaveDataSystemUtility, GetSaveFolder, FindSaveFile, Slot00, Slot02, Slot03, Slot04, Slot05, Slot06, Slot07, Slot08, Slot09, Slot0A, Slot0B, g_anyNamePattern17f5d58, g_saveFileExtension1b51d18, folder, pattern, flags, first, second: GUESS(low)
 #pragma once
 
 #include <cstdint>

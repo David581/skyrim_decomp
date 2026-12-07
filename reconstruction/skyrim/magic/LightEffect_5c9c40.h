@@ -2,7 +2,7 @@
 // Code origin: original reconstruction from the pinned image listing; layouts follow the labelled declarations
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // LightEffect, ActiveEffect, NiPointLight: EXE_RTTI
-// NiRefObject, NiPointer, LightEffect::light, ActiveEffect::~ActiveEffect, _refCount, DeleteThis: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// NiRefObject, NiPointer, LightEffect::light, ActiveEffect::~ActiveEffect, _refCount, DeleteThis, DecRefCount: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // LightEffect::dtor_deleting: CRASHLOGGER_PDB(59818@2026.10.24)
 // held, activeEffectBytes, unk0C: GUESS(low)
 // Adapted bodies: none

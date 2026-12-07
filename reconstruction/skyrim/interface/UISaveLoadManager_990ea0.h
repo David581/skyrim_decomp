@@ -5,7 +5,7 @@
 // UIMessageQueue::AddMessage: CRASHLOGGER_PDB(59818@2026.10.24)
 // UIMessageQueue, UI_MESSAGE_TYPE, kUpdate, BSFixedString, str, fixedStr, data, Data, u, b, f, p: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // UISaveLoadManager::PostSaveRequest, UISaveLoadManager::AcceptRequest, ownerMenu, CreateMessageData, g_uiSaveLoadManager31e0140, g_uiMessageQueue21a05c0, g_messageDataName3258b70, g_requestText3258b28: GUESS(low)
-// request, targetMenu, payload, typeName, field08, managerHead, managerTail, stringData, messageBody: GUESS(low)
+// request, targetMenu, payload, typeName, field08, managerHead, stringData: GUESS(low)
 #pragma once
 
 #include <cstddef>

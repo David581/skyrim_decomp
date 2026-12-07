@@ -4,7 +4,7 @@
 // MenuTopicManager, TESTopicInfo, DialogueResponse: EXE_RTTI
 // MenuTopicManager::AdvanceCurrentResponse, MenuTopicManager::selectedResponseNode, MenuTopicManager::lastSelectedDialogue, MenuTopicManager::speaker, MenuTopicManager::currentTopicInfo, MenuTopicManager::canSkip: CRASHLOGGER_PDB(59818@2026.10.24)
 // MenuTopicManager::Dialogue, Dialogue::currentResponse, Dialogue::unk50, ObjectRefHandle, TESTopic: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// ListNode5efdf0, ListNode5efdf0::item, ListNode5efdf0::next, TESTopicInfo::Say, MenuTopicManager::RefreshDialogueMenu2e0620, shown, ObjectRefHandle::bits, Dialogue::gap00, Dialogue::gap48, MenuTopicManager::gap00, MenuTopicManager::gap20, MenuTopicManager::gap40, MenuTopicManager::gap6C, MenuTopicManager::gap78, MenuTopicManager::gapBB, skipRest, dialogue, selected, speakerHandle, step, responseCount, target, force: GUESS(low)
+// ListNode5efdf0, ListNode5efdf0::item, ListNode5efdf0::next, TESTopicInfo::Say, MenuTopicManager::RefreshDialogueMenu2e0620, shown, ObjectRefHandle::bits, Dialogue::gap00, Dialogue::gap48, MenuTopicManager::gap00, MenuTopicManager::gap20, MenuTopicManager::gap40, MenuTopicManager::gap6C, MenuTopicManager::gap78, MenuTopicManager::gapBB, skipRest, dialogue, selected, speakerHandle, responseCount, target, force: GUESS(low)
 #pragma once
 
 #include <cstdint>

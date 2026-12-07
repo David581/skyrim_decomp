@@ -2,10 +2,10 @@
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // BGSAcousticSpaceListener, BGSAcousticSpaceListener::EntityRemovedCallback, TESHavokUtilities::FindCollidableRef, BGSAcousticSpace::Deactivate: CRASHLOGGER_PDB(59818@2026.10.24)
-// TESObjectREFR::Is3rdPersonVisible: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); virtual slot 0x71
+// TESObjectREFR::Is3rdPersonVisible, EntityAddedCallback: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); virtual slot 0x71
 // bhkEntityListener, hkpEntityListener, hkpEntity: EXE_RTTI; hkpEntity is a stand-in that keeps only the member offsets this unit reads
 // hkpCollidable, hkpEntity::collidable: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// g_player3230778, g_cameraOwner31a5478, CameraOwner31a5478, CameraState31a5478, CollisionBody31a5478, unk00, unk08, unk10, unk18, unk20, unk28, CollisionBody31a5478::collidable, state, body, Slot00..Slot70, TESHavokUtilities, PlayerCharacter, TESObjectREFR, BGSAcousticSpace: GUESS(low)
+// g_player3230778, g_cameraOwner31a5478, CameraOwner31a5478, CameraState31a5478, CollisionBody31a5478, unk00, unk08, unk10, unk18, CollisionBody31a5478::collidable, state, body, Slot00..Slot70, TESHavokUtilities, PlayerCharacter, TESObjectREFR, BGSAcousticSpace: GUESS(low)
 #pragma once
 
 #include <cstdint>

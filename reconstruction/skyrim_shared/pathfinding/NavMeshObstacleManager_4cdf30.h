@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // NavMeshObstacleManager, BSNavmesh: EXE_RTTI
 // triangles: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// NavMeshObstacleManager::LinkObstacleToEdge, BSNavmesh::AddObstacle11df430, BSNavmeshTriangle, BSNavmeshTriangle::LinkEdge, ObstacleKey, ObstacleSource, NavmeshEdge, edgeLinks, edgeFlags, ownerID, ownerIndex, owner, index, triangle, side, unk00, unk08, unk0E, unk14, unk0A, kNoIndex, navmesh, edge, source, key, link: GUESS(low)
+// NavMeshObstacleManager::LinkObstacleToEdge, BSNavmesh::AddObstacle11df430, BSNavmeshTriangle, BSNavmeshTriangle::LinkEdge, ObstacleKey, ObstacleSource, NavmeshEdge, edgeLinks, edgeFlags, ownerID, ownerIndex, owner, index, triangle, side, unk00, unk0A, kNoIndex, navmesh, edge, source, key, link: GUESS(low)
 // Adapted bodies: none
 #pragma once
 

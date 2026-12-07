@@ -2,7 +2,7 @@
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // EffectSetting: EXE_RTTI
-// Effect, Effect::SetCost, Effect::effectItem, Effect::baseEffect, Effect::cost, Effect::conditions, EffectItem, EffectItem::magnitude, EffectItem::area, EffectItem::duration, EffectSettingData, EffectSettingData::flags, EffectSettingData::baseCost, EffectSettingData::castingType, EffectSettingData::delivery, CastingType, Delivery: CRASHLOGGER_PDB(59818@2026.10.24)
+// Effect, Effect::SetCost, Effect::effectItem, Effect::baseEffect, Effect::cost, EffectItem, EffectItem::magnitude, EffectItem::area, EffectItem::duration, EffectSettingData, EffectSettingData::flags, EffectSettingData::baseCost, EffectSettingData::castingType, EffectSettingData::delivery, CastingType, Delivery: CRASHLOGGER_PDB(59818@2026.10.24)
 // EffectSetting::data, CastingType::kScroll, CastingType::kConcentration, Delivery::kAimed: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // Effect::GetCastingType, Effect::GetDelivery, EffectSetting::formGap00, EffectSettingData::dataGap08, ComputeSpellCost421d10, HasFlagBit, kIgnoresDuration, kIgnoresMagnitude, kIgnoresArea, kDeliveryUnset, conditionHead, flagWord, bitIndex, flagBits, pointsCost, areaUsed, durationUsed, magnitudeUsed, aimed, concentration, Effect::unk0C, Effect::unk1C: GUESS(low)
 #pragma once

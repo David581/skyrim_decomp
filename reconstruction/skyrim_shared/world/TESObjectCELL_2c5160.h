@@ -2,7 +2,7 @@
 // Code origin: original reconstruction from the pinned image listing; names and layout as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // TESObjectCELL, TESObjectREFR, formFlags, spinLock, references: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// Function2c5160, Function1b4d80, Function2cbef0, ReferenceTable2c5160, ReferenceVisitor2c5160, VisitorInvoker2c5160, ForEachReference, ForEachImpl: GUESS(low)
+// Function2c5160, Function1b4d80, Function2cbef0, ReferenceTable2c5160, ReferenceVisitor2c5160, VisitorInvoker2c5160, ForEachReference, ForEachImpl, Visitor, table, target, visitor: GUESS(low)
 // CellLock2c5160, baseForm, unk00, unk14, unkC0, TESForm: GUESS(low)
 // g_form21a3690: GUESS(low)
 #pragma once

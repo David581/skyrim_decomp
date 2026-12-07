@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: CC0-1.0
 // TogglePOVHandler, PlayerCharacter, Actor: EXE_RTTI
 // TogglePOVHandler::ProcessButton, pressRegistered, ButtonEvent, value, heldDownSecs, PlayerControlsData, fovSlideMode: CRASHLOGGER_PDB(59818@2026.10.24)
-// Actor::Function6af0d0, ButtonEvent::Active, ButtonEvent::JustPressed, g_player3230778, g_holdDelay20b8658, unk00, unk08, unk10, unk18, unk20, unk24, unk28, unk2c: GUESS(low)
+// Actor::Function6af0d0, ButtonEvent::Active, ButtonEvent::JustPressed, g_player3230778, g_holdDelay20b8658, unk00, unk08, unk10, unk18, unk20, unk28: GUESS(low)
 #pragma once
 
 #include <cstdint>
