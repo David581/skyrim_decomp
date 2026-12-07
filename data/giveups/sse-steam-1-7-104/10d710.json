@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x10d710",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Capacity writeback and reordered copy length calculation",
+        "Deferred return and alternate template and parameter types",
+        "One bounded local source permutation search"
+      ],
+      "still_differs": "Both functions are 463 bytes. The previous buffer uses a different register and the allocation block schedules its capacity clamp differently.",
+      "suspected_cause": "Register allocation around the old buffer and capacity limit may depend on how the return value is kept live.",
+      "best_similarity": 87.26,
+      "similarity_basis": "aligned matching bytes",
+      "model": "OpenAI-Codex",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/10d710.cpp"
+      }
+    }
+  ]
+}

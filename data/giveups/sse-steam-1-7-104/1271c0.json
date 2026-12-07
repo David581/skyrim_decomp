@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x1271c0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Direct formatting with explicit storage clamps",
+        "Shared assignment helper and separate buffer snapshots",
+        "Alternate copy counts and separate growth and reuse branches"
+      ],
+      "still_differs": "The candidate compiled to 503 bytes against a 508 byte target. Register allocation and the string update sequence still differ.",
+      "suspected_cause": "The compiler schedules buffer growth and copy bookkeeping differently.",
+      "best_similarity": 70.67,
+      "similarity_basis": "aligned matching bytes",
+      "model": "OpenAI-Codex",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/1271c0.cpp"
+      }
+    }
+  ]
+}
