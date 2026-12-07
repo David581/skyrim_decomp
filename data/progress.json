@@ -435746,12 +435746,13 @@
       "build_id": "sse-steam-1-7-104",
       "rva": 9418144,
       "size": 215,
-      "status": "mapped",
+      "status": "matched",
       "name": "PlayerCamera::UpdateThirdPerson",
       "name_origin": "COMMUNITY",
       "name_source": "Community name, not verified: powerof3/CommonLibSSE commit 654e55f7979c1733033d5dbef176e43827bac944 (GPL-3.0), src/RE/P/PlayerCamera.cpp (the function that holds the id's relocation), joined through Address Library 1.7.104.0 id 50841. RVA 0x8fb5a0; size from the image's single .pdata entry.",
       "owner": "awarebayes",
-      "evidence": "findings/movement-unit-supply-selection.md"
+      "evidence": "reports/sse-steam-1-7-104/0x8fb5a0.json",
+      "report": "reports/sse-steam-1-7-104/0x8fb5a0.json"
     },
     {
       "id": "sse-steam-1-7-104-0x8fc4f0",
@@ -435784,12 +435785,13 @@
       "build_id": "sse-steam-1-7-104",
       "rva": 9423920,
       "size": 112,
-      "status": "mapped",
+      "status": "matched",
       "name": "PlayerCameraTransitionState::GetRotation",
       "name_origin": "COMMUNITY",
       "name_source": "Community name, not verified: CharmedBaryon/CommonLibSSE-NG commit b93280e832f263dbef44e44cbe2936622a02f91a (MIT), virtual slot comment of the class header, joined through the image RTTI vftable slot 4. RVA 0x8fcc30; size from the image's single .pdata entry.",
       "owner": "awarebayes",
-      "evidence": "findings/movement-unit-supply-selection.md"
+      "evidence": "reports/sse-steam-1-7-104/0x8fcc30.json",
+      "report": "reports/sse-steam-1-7-104/0x8fcc30.json"
     },
     {
       "id": "sse-steam-1-7-104-0x8fccb0",
@@ -435940,12 +435942,13 @@
       "build_id": "sse-steam-1-7-104",
       "rva": 9430816,
       "size": 254,
-      "status": "mapped",
+      "status": "matched",
       "name": "ThirdPersonState::UpdateRotation",
       "name_origin": "COMMUNITY",
       "name_source": "Community name, not verified: CharmedBaryon/CommonLibSSE-NG commit b93280e832f263dbef44e44cbe2936622a02f91a (MIT), virtual slot comment of the class header, joined through the image RTTI vftable slot 14 of BleedoutCameraState. RVA 0x8fe720; size from the image's single .pdata entry.",
       "owner": "awarebayes",
-      "evidence": "findings/movement-unit-supply-selection.md"
+      "evidence": "reports/sse-steam-1-7-104/0x8fe720.json",
+      "report": "reports/sse-steam-1-7-104/0x8fe720.json"
     },
     {
       "id": "sse-steam-1-7-104-0x8fe830",
@@ -734345,7 +734348,7 @@
     "notes": "Inventory and exclusions have not been established. No completion percentage is meaningful yet."
   },
   "target_build_id": "sse-steam-1-7-104",
-  "updated_at": "2026-12-07T21:08:03Z",
+  "updated_at": "2026-12-07T21:13:32Z",
   "work_items": [
     {
       "id": "pin-target",
