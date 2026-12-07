@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xa00c60",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "main path first with a combined test",
+        "bool-returning trace method",
+        "inline wrapper for the trace call"
+      ],
+      "still_differs": "target uses r10 for the trace vtable, candidate rax, one byte longer",
+      "suspected_cause": "the trace call has a different shape or object type in the original",
+      "best_similarity": 89.0,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

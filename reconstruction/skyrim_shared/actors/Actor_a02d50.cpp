@@ -1,0 +1,21 @@
+// Source exposure: mixed (CrashLogger PDB names; the executable's RTTI; community declarations; the pinned image listing).
+// Code origin: original reconstruction from the pinned image listing.
+// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
+// 0xa02d50 papyrus::Actor::SetVehicle
+// CI hash: 0xa02d50 ?SetVehicle@Actor@papyrus@@SAXPEAVVM@@IPEAV1@PEAVTESObjectREFR@@@Z
+// Adapted bodies: none
+#include "Actor_a02d50.h"
+
+void papyrus::Actor::SetVehicle(VM*, std::uint32_t, ::Actor* a_self, TESObjectREFR* a_vehicle)
+{
+    if (a_vehicle && a_self != a_vehicle) {
+        ::Actor* vehicleActor = a_vehicle->formType == 0x3E ? static_cast<::Actor*>(a_vehicle) : nullptr;
+        if (vehicleActor) {
+            a_self->extraList.Function172010(a_vehicle->Function2f60c0());
+        } else {
+            a_self->Function6abc00(a_vehicle->Function2f60c0());
+        }
+    } else {
+        a_self->Function6abc00(g_invalidHandle);
+    }
+}

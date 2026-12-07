@@ -6,6 +6,7 @@
 // Prefix type names: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e832f263dbef44e44cbe2936622a02f91a, MIT)
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // 0x6ad3b0 Actor::Func280
+// CI hash: 0x6ad3b0 ?Initialize@InitializeValues@P206Sol@@QEAAXXZ
 #include "InitializeValues.h"
 namespace P206Sol {
 void InitializeValues::Initialize() { reference.data.objectReference->InitializeValues(false); Reset(false); Finish(); }

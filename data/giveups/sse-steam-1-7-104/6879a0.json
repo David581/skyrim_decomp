@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x6879a0",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "mask and compare on the raw state word",
+        "bitfield accessor for the life state",
+        "switch and separate early-return ifs"
+      ],
+      "still_differs": "target re-masks the state word before every compare; candidate masks once and is much shorter",
+      "suspected_cause": "an inline helper or accessor shape in the original defeats common-subexpression merging",
+      "best_similarity": 15.52,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

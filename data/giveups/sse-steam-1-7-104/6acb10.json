@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x6acb10",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "if/else versus ternary",
+        "precomputed set and cleared locals",
+        "static IsActive helper"
+      ],
+      "still_differs": "target keeps the active bool in the return register and selects with a conditional move",
+      "suspected_cause": "a different inline helper structure in the original",
+      "best_similarity": 36.07,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}
