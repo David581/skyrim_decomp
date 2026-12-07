@@ -24,7 +24,7 @@ public:
     std::uint32_t unk340;
 };
 
-extern BGSSaveLoadGame* gBGSSaveLoadGame;  // data at 0x3223e18
+extern BGSSaveLoadGame* gBGSSaveLoadGame;
 
 // TestBit: GUESS(low); flag-word bit test by bit index, word taken by value
 inline bool TestBit(std::uint32_t a_flags, std::uint32_t a_bit)
@@ -32,6 +32,7 @@ inline bool TestBit(std::uint32_t a_flags, std::uint32_t a_bit)
     return ((a_flags >> a_bit) & 1) != 0;
 }
 
+// Owner unverified: the function sits in no class table and has no direct caller.
 class CombatInventoryItem
 {
 public:

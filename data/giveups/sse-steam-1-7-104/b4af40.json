@@ -23,6 +23,23 @@
       "best_code": {
         "kind": "none"
       }
+    },
+    {
+      "category": "other",
+      "tried": [
+        "inline search loop with break, 93 of 75 bytes",
+        "file-local index helper returning -1, byte match"
+      ],
+      "still_differs": "nothing in code; the matching helper is flagged by check_origin as close to a sibling Havok-folder body, which the sibling exclusion forbids adapting",
+      "suspected_cause": "provenance question: an independently written linear search coincides with excluded sibling Havok material; needs a maintainer ruling before publication",
+      "best_similarity": 100.0,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }

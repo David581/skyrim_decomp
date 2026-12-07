@@ -20,6 +20,24 @@
       "best_code": {
         "kind": "none"
       }
+    },
+    {
+      "category": "register-schedule",
+      "tried": [
+        "comparison against an out-of-class static const 16-bit member",
+        "inlined equality helper called with zero",
+        "unsigned int, int and unsigned char return types instead of bool",
+        "zero from a value-initialised struct field, a static const array element, or an inline function",
+        "plain and 16-bit enums, in-class constant, switch, ternary, mask and bool-flag forms"
+      ],
+      "still_differs": "Every source form tried builds 7 or 9 bytes against the target's 11: the compiler folds the zero operand of the 16-bit comparison in each spelling, and no form kept it as a separate value",
+      "suspected_cause": "The zero keeps its own register only if constant propagation runs after register allocation, which suggests a whole-program or cross-unit inlined build that a single-file compile with the pinned recipe cannot reproduce",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }

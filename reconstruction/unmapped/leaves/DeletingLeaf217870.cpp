@@ -2,6 +2,7 @@
 // Code origin: names from the inventory and the pinned image listing; the destructor body is written from the listing
 // SPDX-License-Identifier: CC0-1.0
 // 0x217870 DeletingLeaf217870::~DeletingLeaf217870
+// CI hash: 0x217870 ??_GDeletingLeaf217870@@UEAAPEAXI@Z
 // Adapted bodies: none
 #include "DeletingLeaf217870.h"
 
@@ -11,8 +12,6 @@ DeletingLeaf217870::DeletingLeaf217870()
 {
 }
 
-// The complete destructor is inline so the emitted deleting destructor stores the vptr
-// before the conditional sized delete, as the listing shows.
 DeletingLeaf217870::~DeletingLeaf217870()
 {
 }

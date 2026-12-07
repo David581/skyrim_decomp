@@ -3,6 +3,7 @@
 // Code origin: original polymorphic table-reset wrapper template.
 // TableCleanupDeallocators, PolymorphicObject, methods and targets: GUESS(low) STANDIN
 // Adapted bodies: none
+// CombatArea, CombatAreaReference, CombatAreaHoldPosition: EXE_RTTI
 // 0x4e35f0 TableCleanupDeallocators::Delete4e35f0
 // CI hash: 0x4e35f0 ?Delete4e35f0@TableCleanupDeallocators@@SAPEAXPEAUPolymorphicObject@@I@Z
 // 0x80f8f0 TableCleanupDeallocators::Delete80f8f0
@@ -25,6 +26,7 @@ void* TableCleanupDeallocators::Delete4e35f0(PolymorphicObject* object, unsigned
     return object;
 }
 
+// Deleting destructor of CombatAreaReference (slot 0 of its table); resets to the CombatArea table.
 void* TableCleanupDeallocators::Delete80f8f0(PolymorphicObject* object, unsigned int flags)
 {
     object->table = &TableTarget1944790;
@@ -36,6 +38,7 @@ void* TableCleanupDeallocators::Delete80f8f0(PolymorphicObject* object, unsigned
     return object;
 }
 
+// Deleting destructor of CombatAreaHoldPosition (slot 0 of its table); resets to the CombatArea table.
 void* TableCleanupDeallocators::Delete80f970(PolymorphicObject* object, unsigned int flags)
 {
     object->table = &TableTarget1944790;

@@ -8,8 +8,6 @@
 #include <cstdint>
 #include <cstddef>
 
-void operator delete(void*, unsigned __int64) noexcept;
-
 class DeletingLeaf769490
 {
 public:
