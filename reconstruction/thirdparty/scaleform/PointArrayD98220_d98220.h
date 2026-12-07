@@ -2,7 +2,8 @@
 // Code origin: adapted from the cited CommonLibSSE-NG body (ResizeNoConstruct and PushBack); the rest is original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // GArrayDefaultPolicy, capacity, GetCapacity: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// PointArrayD98220, data, size, policy, Reserve, IndexedOffset, index, offset, atIndex, byOffset, newCapacity, newSize, value, heapOwner, oldSize, ResizeNoConstruct, PushBack: GUESS(low)
+// PointArrayD98220, data, size, policy, Reserve, IndexedOffset, index, offset, atIndex, byOffset, newCapacity, newSize, value, heapOwner, oldSize: GUESS(low)
+// ResizeNoConstruct, PushBack: GUESS(low); body adapted from the cited CommonLibSSE-NG array body; the name is ours
 // Adapted bodies: ResizeNoConstruct and PushBack are adapted from CharmedBaryon/CommonLibSSE-NG@b93280e include/RE/G/GArrayDataBase.h:82 to 94 and include/RE/G/GArrayData.h:47 to 51 (MIT); those body lines were seen during a declaration search.
 #pragma once
 

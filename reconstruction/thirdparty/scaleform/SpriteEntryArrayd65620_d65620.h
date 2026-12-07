@@ -2,7 +2,8 @@
 // Code origin: adapted from the cited CommonLibSSE-NG body (ResizeNoConstruct, through PointArrayD98220_d98220); the rest is original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // GArrayDefaultPolicy, GArrayDefaultPolicy::capacity, GArrayDefaultPolicy::GetCapacity: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// SpriteEntryArrayd65620, SpriteEntryArrayd65620::Resize, SpriteEntryArrayd65620::Reserve, SpriteEntryArrayd65620::entries, SpriteEntryArrayd65620::count, SpriteEntryArrayd65620::policy, SpriteEntryd65620, SpriteEntryd65620::object, SpriteEntryd65620::tag, SpriteEntryd65620::unk0C, heapOwner, newCapacity, newSize, oldSize, slot, remaining, SpriteEntryArrayd65620::ResizeNoConstruct: GUESS(low)
+// SpriteEntryArrayd65620, SpriteEntryArrayd65620::Resize, SpriteEntryArrayd65620::Reserve, SpriteEntryArrayd65620::entries, SpriteEntryArrayd65620::count, SpriteEntryArrayd65620::policy, SpriteEntryd65620, SpriteEntryd65620::object, SpriteEntryd65620::tag, SpriteEntryd65620::unk0C, heapOwner, newCapacity, newSize, oldSize, slot, remaining: GUESS(low)
+// SpriteEntryArrayd65620::ResizeNoConstruct: GUESS(low); body adapted from the cited CommonLibSSE-NG array body (through PointArrayD98220_d98220); the name is ours
 // Adapted bodies: ResizeNoConstruct follows the in-tree unit PointArrayD98220_d98220, which is adapted from CharmedBaryon/CommonLibSSE-NG@b93280e include/RE/G/GArrayDataBase.h:82 to 94 (MIT).
 #pragma once
 

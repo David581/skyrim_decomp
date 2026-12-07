@@ -1,7 +1,7 @@
 // Source exposure: mixed (the pinned image listing; CrashLogger PDB name for the base cleanup).
 // Code origin: original reconstruction from the pinned image listing
 // SPDX-License-Identifier: CC0-1.0
-// GFxMovieView, Destroyd41380, GFxMovieViewHeap, Free, SlotNN, g_heapSlot3275ae0, g_vftable1a2a6e0, GRefCountCleanup, DeallocateSized, core, vftable, unk00, unk08: GUESS(low) STANDIN; real owner unknown, the stored table has no RTTI
+// GFxMovieView, GFxMovieView::Ownerd41380, Interfaced41380, GFxMovieViewHeap, Free, SlotNN, g_heapSlot3275ae0, unk08, unk0C: GUESS(low) STANDIN; real owner and second base unknown, the table stored at 0x10 has no RTTI
 // GRefCountImplCore: CRASHLOGGER_PDB(59818@2026.10.24)
 #pragma once
 
@@ -22,21 +22,42 @@ struct GFxMovieViewHeap
     virtual void Free(void* block);
 };
 
-extern "C" GFxMovieViewHeap* g_heapSlot3275ae0;
-extern "C" void* const g_vftable1a2a6e0[];
-extern "C" void GRefCountCleanup(void* object);
-extern "C" void DeallocateSized(void* object, unsigned long long byteCount);
+extern GFxMovieViewHeap* g_heapSlot3275ae0;
 
-// Stand-in for the unnamed owner: a counted base object followed by one table pointer.
+// A counted base object; its destructor is out of line.
+class GRefCountImplCore
+{
+public:
+    GRefCountImplCore();
+    virtual ~GRefCountImplCore();
+
+    int unk08;
+    int unk0C;
+};
+
+// A second base at 0x10 that only carries a table pointer.
+class Interfaced41380
+{
+public:
+    virtual ~Interfaced41380() {}
+};
+
+// Holder named after the unit's file only; the real GFxMovieView is not modelled here, and the
+// compared destructor's owner is unknown.
 class GFxMovieView
 {
 public:
-    // The deleting destructor; the real class and its table slot are unknown.
-    static GFxMovieView* Destroyd41380(GFxMovieView* object, unsigned int flags);
+    // Stand-in for the unnamed owner: a counted base object followed by a second, table-only base.
+    // Allocated from the global heap, so a plain delete returns the block there.
+    class Ownerd41380 : public GRefCountImplCore, public Interfaced41380
+    {
+    public:
+        Ownerd41380();
 
-    unsigned long long unk00;
-    int                unk08;
-    int                unk0C;
-    void* const*       vftable;
+        static void operator delete(void* block)
+        {
+            g_heapSlot3275ae0->Free(block);
+        }
+    };
 };
-static_assert(sizeof(GFxMovieView) == 0x18, "stand-in size is the sized-delete argument");
+static_assert(sizeof(GFxMovieView::Ownerd41380) == 0x18, "stand-in size is the sized-delete argument");
