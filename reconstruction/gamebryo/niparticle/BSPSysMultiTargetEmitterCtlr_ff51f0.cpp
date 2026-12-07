@@ -8,6 +8,6 @@
 BSPSysMultiTargetEmitterCtlr::BSPSysMultiTargetEmitterCtlr(const char* a_emitterName, BSMasterParticleSystem* a_master, std::uint16_t a_emitterIndex) :
     NiPSysEmitterCtlr(a_emitterName),
     pMasterParticleSystem(a_master),
-    usEmitterIndex(a_emitterIndex)
+    emitterIndex(a_emitterIndex)
 {
 }

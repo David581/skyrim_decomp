@@ -9,6 +9,7 @@ bool Actor::Function6d4200()
 {
     const bool added = baseForm->spellList.Function1f18e0();
     if (added) {
+        // NOTE: original ignores the flag AddChange returns.
         baseForm->AddChange(0x10);
         if (linked160) {
             linked160->Function561c00(true);

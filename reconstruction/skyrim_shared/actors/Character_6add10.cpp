@@ -9,6 +9,7 @@ float Character::Function6add10()
 {
     float value = 0.0f;
     AnimationNames* names = GetAnimationNames();
+    // NOTE: original ignores whether the variable was found.
     graph.GetGraphVariableImplFloat(names->headingName, value);
     return GetHeading(false) - value;
 }

@@ -9,6 +9,7 @@
 
 bool TESRace::Function3e89d0()
 {
+    // NOTE: original calls the lookup twice and ignores the first result.
     Function1c8530();
     ActorState3e89d0* state = Function1c8530();
     if (state->enabled && state->keyword) {

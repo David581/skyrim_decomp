@@ -8,6 +8,7 @@
 void BSXAudio2GameSound::SetVoiceVolumeImpl()
 {
     if (sourceVoice) {
+        // NOTE: original ignores the status SetVoiceVolume returns.
         sourceVoice->SetVoiceVolume(ComputeVolume(), 0);
     }
 }

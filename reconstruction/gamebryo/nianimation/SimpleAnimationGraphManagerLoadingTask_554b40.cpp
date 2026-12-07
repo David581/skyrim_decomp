@@ -17,6 +17,7 @@ void SimpleAnimationGraphManagerLoadingTask::Function554b40()
     }
     if (state == 1) {
         // Same atomic claim as above, from the other starting state.
+        // NOTE: original ignores the previous state the exchange returns, so the state moves from 1 to 4 only if it was 1.
         _InterlockedCompareExchange(&state, 4, 1);
     }
 }

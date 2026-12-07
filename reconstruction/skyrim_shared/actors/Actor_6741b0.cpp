@@ -11,5 +11,6 @@ void Actor::Function6741b0(const Actor* other)
     delta.x = other->worldPos.x - worldPos.x;
     delta.y = other->worldPos.y - worldPos.y;
     delta.z = other->worldPos.z - worldPos.z;
+    // NOTE: original ignores the value Function6740b0 returns.
     Function6740b0(delta.Length());
 }

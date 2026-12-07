@@ -4,7 +4,7 @@
 // BSPSysMultiTargetEmitterCtlr, NiPSysEmitterCtlr, NiPSysModifierCtlr: EXE_RTTI
 // BSPSysMultiTargetEmitterCtlr::BSPSysMultiTargetEmitterCtlr: CRASHLOGGER_PDB(59818@2026.10.24)
 // pMasterParticleSystem, BSMasterParticleSystem: SYMBOLS(fo4-pdb)
-// NiPSysEmitterCtlr::NiPSysEmitterCtlr, BSPSysMultiTargetEmitterCtlr::usEmitterIndex, BSPSysMultiTargetEmitterCtlr::emitterStorage, NiPSysModifierCtlr::unk08, NiPSysEmitterCtlr::unk60, BSPSysMultiTargetEmitterCtlr::unk78, BSPSysMultiTargetEmitterCtlr::unk88: GUESS(low)
+// NiPSysEmitterCtlr::NiPSysEmitterCtlr, BSPSysMultiTargetEmitterCtlr::emitterIndex, BSPSysMultiTargetEmitterCtlr::emitterStorage, NiPSysModifierCtlr::unk08, NiPSysEmitterCtlr::unk60, BSPSysMultiTargetEmitterCtlr::unk78, BSPSysMultiTargetEmitterCtlr::unk88: GUESS(low)
 #pragma once
 
 #include <cstdint>
@@ -47,5 +47,5 @@ public:
     // 90
     BSMasterParticleSystem* pMasterParticleSystem;
     // 98
-    std::uint16_t usEmitterIndex;
+    std::uint16_t emitterIndex;
 };

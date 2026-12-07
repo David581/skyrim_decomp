@@ -10,6 +10,7 @@ std::int32_t BSMemStorage::ReadFile(std::uint32_t size, void* dest)
     if (position + size > capacity) {
         return 1;
     }
+    // NOTE: original ignores the status the copy returns.
     CopyBytesec17a0(dest, size, bytes + position, size);
     position += size;
     return 0;

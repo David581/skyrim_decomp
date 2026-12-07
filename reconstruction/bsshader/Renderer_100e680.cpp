@@ -10,5 +10,6 @@ void Renderer::Function100e680(RenderTargetData* a_target, void* a_payload, std:
     ID3D11Resource* resource;
     a_target->view->GetResource(&resource);
     Function1011f80(resource, a_payload, a_flag);
+    // NOTE: original ignores the count Release returns.
     resource->Release();
 }
