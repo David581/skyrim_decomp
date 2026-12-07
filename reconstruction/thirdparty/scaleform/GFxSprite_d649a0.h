@@ -1,0 +1,67 @@
+// Source exposure: mixed (CrashLogger PDB names; the pinned image listing).
+// Code origin: original reconstruction from the pinned image listing; names as labelled below
+// SPDX-License-Identifier: CC0-1.0
+// GFxASCharacter: CRASHLOGGER_PDB(59818@2026.10.24)
+// GFxSprite, GetScale9Grid, PropagateScale9GridExists, HasScale9GridFlag, SetScale9GridFlag, vslot_NN, gap008, gap098, gap0F0, flags96, children, childCount, kScale9GridFlag, exists, flags, hasGrid, index, count, child: GUESS(low); the scale-nine grid reading rests on the d66c10 unit, which sets this flag with the sprite's grid rectangle
+#pragma once
+
+#include <cstddef>
+#include <cstdint>
+
+class GFxASCharacter
+{
+public:
+    static constexpr std::uint16_t kScale9GridFlag = 0x1;
+
+    virtual void vslot_00();
+    virtual void vslot_01();
+    virtual void vslot_02();
+    virtual void vslot_03();
+    virtual void vslot_04();
+    virtual void vslot_05();
+    virtual void vslot_06();
+    virtual void vslot_07();
+    virtual void vslot_08();
+    virtual void vslot_09();
+    virtual void vslot_0A();
+    virtual void vslot_0B();
+    virtual void vslot_0C();
+    virtual void vslot_0D();
+    virtual void vslot_0E();
+    virtual void vslot_0F();
+    virtual void vslot_10();
+    virtual void vslot_11();
+    virtual void vslot_12();
+    // Slot 0x13: this character's scale-nine grid, or null.
+    virtual void* GetScale9Grid();
+    // Slot 0x14: recomputes the scale-nine grid flag of the children.
+    virtual void PropagateScale9GridExists();
+
+    bool HasScale9GridFlag() const { return (flags96 & kScale9GridFlag) != 0; }
+
+    void SetScale9GridFlag(bool exists)
+    {
+        const std::uint16_t flags = flags96;
+        flags96 = exists ? static_cast<std::uint16_t>(flags | kScale9GridFlag) : static_cast<std::uint16_t>(flags & ~kScale9GridFlag);
+    }
+
+    std::uint8_t gap008[0x8E];
+    // 96
+    std::uint16_t flags96;
+    std::uint8_t gap098[0x58];
+};
+static_assert(0x96 == offsetof(GFxASCharacter, flags96), "character flags");
+
+class GFxSprite : public GFxASCharacter
+{
+public:
+    // A child gets the flag when this sprite has it or has a grid of its own; the children then update theirs.
+    void PropagateScale9GridExists() override;
+
+    std::uint8_t gap0F0[0x38];
+    // 128
+    GFxASCharacter** children;
+    // 130
+    std::size_t childCount;
+};
+static_assert(0x128 == offsetof(GFxSprite, children), "display list");

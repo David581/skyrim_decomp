@@ -1,0 +1,39 @@
+// Source exposure: mixed (community declarations; the pinned image listing).
+// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
+// Code origin: original; the listing and community declarations only
+// TESEffectShader, EffectShaderData, data, edgeEffectAlphaFadeInTime, edgeEffectFullAlphaTime, edgeEffectAlphaFadeOutTime, edgeEffectPersistentAlphaRatio, edgeEffectFullAlphaRatio: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// EdgeEnvelopeAlpha26cda0, EnvelopeAlpha26ce10, formHeader, unkHead, unk4C, unk5C: GUESS(low)
+#pragma once
+
+#include <cstddef>
+#include <cstdint>
+
+struct EffectShaderData
+{
+    std::uint8_t unkHead[0x3C];  // placeholder for the leading words
+    float        edgeEffectAlphaFadeInTime;
+    float        edgeEffectFullAlphaTime;
+    float        edgeEffectAlphaFadeOutTime;
+    float        edgeEffectPersistentAlphaRatio;
+    std::uint8_t unk4C[0xC];
+    float        edgeEffectFullAlphaRatio;
+    std::uint8_t unk5C[0x144];
+};
+static_assert(sizeof(EffectShaderData) == 0x1A0, "effect shader data block size");
+
+class TESEffectShader
+{
+public:
+    virtual ~TESEffectShader();
+
+    // Runs the shared envelope routine with the edge timing values of this shader.
+    float EdgeEnvelopeAlpha26cda0(float a_p1, float a_p2, float a_p3, bool a_flag);  // compared: 0x26cda0
+
+    float EnvelopeAlpha26ce10(float a_p1, float a_p2, float a_p3, bool a_flag, float a_fadeInTime, float a_fadeOutTime, float a_fullTime, float a_fullRatio, float a_persistRatio, float a_scale);
+
+    // 08
+    std::uint8_t     formHeader[0x18];
+    // 20
+    EffectShaderData data;
+};
+static_assert(offsetof(TESEffectShader, data) == 0x20, "data offset");
