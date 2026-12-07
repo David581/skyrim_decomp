@@ -1,10 +1,10 @@
 // Source exposure: mixed (community declarations; pinned-image observations).
 // Code origin: original reconstruction from the pinned-image listing and labelled declarations
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// Sky, GetSingleton: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// Sky, GetSingleton, NiNode, TESWeather, Atmosphere, Clouds, ReferenceEffect, moonsRoot, overrideWeather, atmosphere, clouds, skyColor, mode, flags, currentReferenceEffect, lastReferenceEffect, red, green, blue, NiColor: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // GetSky: CRASHLOGGER_PDB(59818@2026.10.24)
 // GetSingleton keeps the community name of the same role; CrashLogger calls this function GetSky.
-// g_sky31e0d80, SkyColor1c7d00, moonsRoot, overrideWeather, atmosphere, clouds, skyColor, mode, interiorSkyTimer, flags, currentReferenceEffect, lastReferenceEffect, unkNN: GUESS(low)
+// g_sky31e0d80, interiorSkyTimer, unkNN: GUESS(low)
 // The named members are the ones other units of this class read; their offsets come from those units, not from this function, which only allocates and constructs the object.
 #pragma once
 
@@ -20,7 +20,7 @@ class Atmosphere;
 class Clouds;
 class ReferenceEffect;
 
-struct SkyColor1c7d00
+struct NiColor
 {
     float red;
     float green;
@@ -56,7 +56,7 @@ public:
     Clouds* clouds;
     std::uint8_t unk90[0x18];
     // A8
-    SkyColor1c7d00 skyColor[0x11];
+    NiColor skyColor[0x11];
     std::uint8_t unk174[0x1BC - 0x174];
     // 1BC
     std::uint32_t mode;
