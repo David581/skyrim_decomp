@@ -35,7 +35,8 @@
 
   function start() {
     var still = document.querySelector('.mainmenu .smoke');
-    if (!still || !window.IntersectionObserver || !window.MutationObserver) return;
+    if (!still || still.hasAttribute('data-haze') || !window.IntersectionObserver || !window.MutationObserver) return;
+    still.setAttribute('data-haze', '');
     var canvas = document.createElement('canvas');
     canvas.className = 'haze';
     canvas.setAttribute('aria-hidden', 'true');
@@ -76,7 +77,7 @@
       gl.drawArrays(gl.TRIANGLES, 0, 3);
     }
     function moving() {
-      return !lost && seen && !document.hidden && !calm.matches &&
+      return !lost && canvas.isConnected && seen && !document.hidden && !calm.matches &&
         document.documentElement.getAttribute('data-motion') !== 'off';
     }
     function tick(now) {
@@ -88,7 +89,19 @@
       last = now;
       draw();
     }
+    function gone() {
+      /* The page was changed in place and took the canvas with it. */
+      cancelAnimationFrame(frame);
+      frame = 0;
+      clearTimeout(covered);
+      look.disconnect();
+      watch.disconnect();
+      document.removeEventListener('visibilitychange', wake);
+      window.removeEventListener('resize', resize);
+      if (calm.removeEventListener) calm.removeEventListener('change', wake);
+    }
     function wake() {
+      if (!canvas.isConnected && !lost) { gone(); return; }
       if (moving()) {
         if (!frame) { last = 0; frame = requestAnimationFrame(tick); }
       } else if (frame) {
@@ -108,14 +121,19 @@
       still.hidden = false;
       canvas.remove();
     });
-    new IntersectionObserver(function (entries) { seen = entries[entries.length - 1].isIntersecting; wake(); }).observe(canvas);
-    new MutationObserver(wake).observe(document.documentElement, { attributes: true, attributeFilter: ['data-motion'] });
+    var look = new IntersectionObserver(function (entries) { seen = entries[entries.length - 1].isIntersecting; wake(); });
+    look.observe(canvas);
+    var watch = new MutationObserver(wake);
+    watch.observe(document.documentElement, { attributes: true, attributeFilter: ['data-motion'] });
+    var resize = function () { if (!lost && canvas.isConnected && !moving()) draw(); };
     document.addEventListener('visibilitychange', wake);
     if (calm.addEventListener) calm.addEventListener('change', wake);
-    window.addEventListener('resize', function () { if (!lost && !moving()) draw(); });
+    window.addEventListener('resize', resize);
     wake();
   }
 
+  /* The page can be changed in place (app.js), so the title screen may need its smoke again. */
+  window.startSmoke = start;
   if (document.readyState === 'complete') start();
   else window.addEventListener('load', start);
 })();
