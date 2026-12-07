@@ -1,0 +1,14 @@
+// Source exposure: mixed (image RTTI; Fallout 4 PDB names; the pinned image listing).
+// Code origin: original reconstruction from the pinned image listing; names as labelled below
+// SPDX-License-Identifier: CC0-1.0
+// 0x11d0320 MovementAgentPathFollowerStandard::EnterKeepLastDirection11d0320
+// Adapted bodies: none
+#include "MovementAgentPathFollowerStandard_11d0320.h"
+
+// Switches to the keep-last-direction state at zero speed; the state number is 8.
+void MovementAgentPathFollowerStandard::EnterKeepLastDirection11d0320(void* context)
+{
+    keepLastDirectionState.Function1246b70(context, lastMovementEuler, 0.0f, &stopData);
+    pCurrentState = &keepLastDirectionState;
+    eState = 8;
+}
