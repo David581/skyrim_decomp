@@ -1,7 +1,6 @@
-// Source exposure: mixed (CrashLogger PDB names; the pinned image listing).
+// Source exposure: binary-analysis (the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: CC0-1.0
-// TESObjectREFR::sub_1406065D0: CRASHLOGGER_PDB(59818@2026.10.24); name only, the stand-in takes a reference to copy placement from
 // TESObjectREFR, RefrPoint3, RefrCellStand, RefrOwnerStand, Function6ac870, rotationX, position, ownerCell, GetOwner2f3e00, Place677370, Settle67fc60: GUESS(low)
 #pragma once
 
@@ -21,7 +20,7 @@ struct RefrOwnerStand;
 class TESObjectREFR
 {
 public:
-    void sub_1406065D0(TESObjectREFR* source);
+    void Function6ac870(TESObjectREFR* source);
 
     RefrOwnerStand* GetOwner2f3e00();
     void Place677370(const RefrPoint3* where, float rotation, float extra, RefrCellStand* cell, RefrOwnerStand* owner, bool flag);
