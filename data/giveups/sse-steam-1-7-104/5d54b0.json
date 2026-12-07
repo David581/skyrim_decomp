@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x5d54b0",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "the body and collidable test in one conditional",
+        "a nested conditional on the body",
+        "a layer default followed by a guarded assignment",
+        "a base class upcast at a non zero offset with separate tests"
+      ],
+      "still_differs": "one conditional jump after the conditional move of the collidable null check is missing (2 bytes); our compiler folds the second null test",
+      "suspected_cause": "the original probably tests a pointer obtained through a call or a volatile path that the compiler cannot prove non null",
+      "best_similarity": 85.82,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/5d54b0.cpp"
+      }
+    }
+  ]
+}

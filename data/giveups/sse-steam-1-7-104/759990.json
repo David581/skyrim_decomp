@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x759990",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "a constructor default",
+        "a default member initialiser",
+        "separate field stores",
+        "find returning a pointer, a boolean out parameter or an entry pointer",
+        "one shared zero value object for both lookups",
+        "the compiler setting sweep (default best)"
+      ],
+      "still_differs": "the structure matches (two inlined hash lookups, a key copy, the hashed insert), but the target keeps zero in a callee saved register for the null slot tests and two 32 bit default stores, which shifts the colouring of the object, key and count",
+      "suspected_cause": "the default value comes from a value the compiler holds in a register in the original, not from constants",
+      "best_similarity": 48.85,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/759990.cpp"
+      }
+    }
+  ]
+}

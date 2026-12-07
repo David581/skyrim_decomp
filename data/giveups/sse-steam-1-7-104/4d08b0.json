@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x4d08b0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "nested ternaries",
+        "a zero layer then a shape ternary",
+        "a base class upcast inside the physics test",
+        "a combined physics and shape test with an upcast",
+        "an enum layer type",
+        "a member layer helper",
+        "the layer computed before the physics load",
+        "the compiler setting sweep (default best)"
+      ],
+      "still_differs": "the control flow and call set match; the target keeps the physics pointer and the layer in the opposite argument registers, so ours needs one extra 2 byte move and every later branch offset shifts",
+      "suspected_cause": "register colouring of the null checked upcast and the layer default",
+      "best_similarity": 79.73,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/4d08b0.cpp"
+      }
+    }
+  ]
+}

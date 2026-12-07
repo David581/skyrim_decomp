@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x75b3f0",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "while, do while and for loops",
+        "a boolean phi local",
+        "ternary and inverted branches",
+        "the spin backoff spelling of the merged read write lock unit",
+        "an endless for loop with a break on success",
+        "a milliseconds local passed to one sleep call"
+      ],
+      "still_differs": "loop rotation in the spin lock acquire: the target skips the sleep count test on the first pass and tests it at the bottom after the compare and exchange; ours tests at the top every time",
+      "suspected_cause": "jump threading from a loop shape not yet found; the merged lock with the same constant compiles differently in this context",
+      "best_similarity": 94.85,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/75b3f0.cpp"
+      }
+    }
+  ]
+}
