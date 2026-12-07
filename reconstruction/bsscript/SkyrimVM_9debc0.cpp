@@ -1,0 +1,33 @@
+// Source exposure: mixed (pinned image listing, CrashLogger PDB names and community declarations).
+// Code origin: original reconstruction; names as labelled in the header.
+// 0x9debc0 SkyrimVM::ProcessEvent
+// Adapted bodies: none
+#include "SkyrimVM_9debc0.h"
+
+std::uint32_t SkyrimVM::ProcessEvent(const TESSceneActionEvent* a_event, BSTEventSource<TESSceneActionEvent>*)
+{
+    BSFixedString className(EmptyFixedString());
+    BSFixedString methodName(EmptyFixedString());
+    auto& fragments = fragmentSystem;
+    const bool found = fragments.FindSceneAction(a_event->formID, a_event->action, className, methodName);
+    bool dispatched = false;
+    if (found) {
+        if (const auto* form = LookupFormByID(a_event->formID)) {
+            ScriptMemoryScope memory(kScriptMemoryContext);
+            CallbackPtr callback;
+            if (a_event->finishedCallback) {
+                callback = CallbackPtr(new SkyrimScript::EventCallbackAdapter(objectBindPolicy, a_event->finishedCallback));
+            }
+
+            const auto handle = GetHandleForForm(form);
+            auto* vm = impl;
+            SingleRefAliasFunctionArguments arguments(a_event->questID, a_event->aliasID, vm);
+            dispatched = vm->DispatchMethodCall2(handle, className, methodName, &arguments, callback);
+        }
+    }
+
+    if (!dispatched && a_event->finishedCallback) {
+        a_event->finishedCallback->OnComplete();
+    }
+    return 0;
+}
