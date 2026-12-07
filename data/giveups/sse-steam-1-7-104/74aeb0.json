@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x74aeb0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "the array as a member or as a base class",
+        "empty, size, clear and decrement as base methods",
+        "a deeper inline erase chain",
+        "a templated loop",
+        "an erase helper as a member of the size holding base, with that base at a non zero offset",
+        "a base reference inside the erase helper",
+        "the compiler setting sweep (default best; an older compiler scores higher at the wrong size)"
+      ],
+      "still_differs": "the target keeps the address of the array size in a callee saved register for every size access; ours folds every access into the object pointer plus an offset, so registers and the prologue differ",
+      "suspected_cause": "helper boundaries or types in the original array implementation, where the size holding part keeps its own pointer",
+      "best_similarity": 40.09,
+      "similarity_basis": "aligned matching bytes of the shared draft, from a fresh compare",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/74aeb0.cpp"
+      }
+    }
+  ]
+}

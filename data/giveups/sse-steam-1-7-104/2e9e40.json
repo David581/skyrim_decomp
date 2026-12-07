@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x2e9e40",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "early returns",
+        "nested ifs",
+        "a result assigned from the comparison",
+        "a conditional expression with the result",
+        "a result initialised from the distant flag",
+        "one combined or condition",
+        "a separate actor local",
+        "single exit forms with a for loop and break",
+        "or assignment and conditional assignment of the size test",
+        "the compiler setting sweep (default best)"
+      ],
+      "still_differs": "on the actor or marker path the target returns a false it keeps in a register, as its own exit, where ours returns a constant zero (2 bytes) or shares one exit block; the virtual call and cast temporary use another scratch register",
+      "suspected_cause": "one register allocation and return duplication decision",
+      "best_similarity": 81.94,
+      "similarity_basis": "aligned matching bytes of the shared draft, from a fresh compare",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/2e9e40.cpp"
+      }
+    }
+  ]
+}

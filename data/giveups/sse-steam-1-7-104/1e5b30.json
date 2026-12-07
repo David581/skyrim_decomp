@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x1e5b30",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "an and condition and nested ifs",
+        "a reference local to the member",
+        "a bool local for the master file result",
+        "a local plus a reload after reducing (one byte short, but it forwards the stored value and changes the size)",
+        "inline container methods",
+        "an early return layout",
+        "if and else instead of a conditional expression",
+        "a plain pointer member instead of the container",
+        "a pointer local copied before the master file call, also refreshed after the reducing store",
+        "the master test as the second operand (changes behaviour)",
+        "the compiler setting sweep (default best)"
+      ],
+      "still_differs": "the target reads the source file list pointer once, after the master file call and before testing its result, shared by both paths; ours reads it inside the master branch and again where the paths join",
+      "suspected_cause": "a hoisting decision of the compiler; perhaps an inline helper shape not found",
+      "best_similarity": 97.22,
+      "similarity_basis": "aligned matching bytes of the shared draft, from a fresh compare",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/1e5b30.cpp"
+      }
+    }
+  ]
+}

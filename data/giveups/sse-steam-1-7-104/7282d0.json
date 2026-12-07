@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x7282d0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "the data pointer loaded once before the single element test",
+        "a base class removal helper",
+        "a local base reference in the else branch",
+        "a cached size in the find",
+        "the array as a base class",
+        "the find result tested against minus one (worse)",
+        "the compiler setting sweep (default best)"
+      ],
+      "still_differs": "the target forms the size address only in the element mover branch and keeps minus one in a callee saved register; ours hoists the size address above the branch, which costs another callee saved register",
+      "suspected_cause": "the same array erase helper shape as 0x74aeb0",
+      "best_similarity": 44.49,
+      "similarity_basis": "aligned matching bytes of the shared draft, from a fresh compare",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/7282d0.cpp"
+      }
+    }
+  ]
+}

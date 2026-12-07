@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x2e56b0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "early return of the result, a nested block or a single outer result",
+        "return or break in the loop",
+        "the property tests as separate ifs or or helpers",
+        "a two property helper and an unrolled loop over a properties array",
+        "smart pointer bool and get forms",
+        "an accessor for the controllers",
+        "two bools and an if with initialiser",
+        "a recursive helper taking the found flag (stays a call)",
+        "an inline helper computing the flag first",
+        "the controllers field as a smart pointer",
+        "the compiler setting sweep"
+      ],
+      "still_differs": "the target computes the controllers flag before the geometry call and copies it into a second register, saves the node walk register later, and keeps its own short tail for the early geometry exit",
+      "suspected_cause": "a helper boundary inlined in the original, or a local layout around the first test",
+      "best_similarity": 56.3,
+      "similarity_basis": "aligned matching bytes of the shared draft, from a fresh compare",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/2e56b0.cpp"
+      }
+    }
+  ]
+}

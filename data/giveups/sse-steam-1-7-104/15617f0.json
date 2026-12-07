@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x15617f0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "dot product operand orders",
+        "dot helpers on the point and on the bound",
+        "a reference parameter",
+        "locals for direction and margin",
+        "if and else and shared result returns",
+        "the group counter declared as the volatile interlocked counter (kept)",
+        "the compiler setting sweep (o2-os gives the right size)"
+      ],
+      "still_differs": "only the order of the two loads of the x term of a dot product differs: the target loads the direction first, ours the bound centre",
+      "suspected_cause": "operand ordering inside the compiler; perhaps the operand types of the original dot helper",
+      "best_similarity": 93.14,
+      "similarity_basis": "aligned matching bytes of the shared draft, from a fresh compare",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/15617f0.cpp"
+      }
+    }
+  ]
+}
