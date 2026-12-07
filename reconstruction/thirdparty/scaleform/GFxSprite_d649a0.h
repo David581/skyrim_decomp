@@ -55,7 +55,8 @@ static_assert(0x96 == offsetof(GFxASCharacter, flags96), "character flags");
 class GFxSprite : public GFxASCharacter
 {
 public:
-    // A child gets the flag when this sprite has it or has a grid of its own; the children then update theirs.
+    // Does nothing when this sprite has a grid of its own but not the flag; otherwise every child takes the flag as
+    // set when this sprite has the flag or a grid, and then runs the same update on its own children.
     void PropagateScale9GridExists() override;
 
     std::uint8_t gap0F0[0x38];

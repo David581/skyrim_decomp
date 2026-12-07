@@ -3,7 +3,8 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // GFxCharacterDef, GFxCharacterDef::CreateCharacter, GFxResourceID, GMemoryHeap: CRASHLOGGER_PDB(59818@2026.10.24)
 // GMemoryHeap::AllocAutoHeap, GFxCharacter, GFxCharacterDef::resourceId: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// GAllocInfo, statId, Slot01, Slot02, Slot03, Slot04, Slot05, Slot06, Slot07, Slot08, Slot09, Slot0A, Slot0B, Slot0C, Slot0D, g_globalHeap3275ae0, GFxGenericCharacter, GFxASCharacter, GFxMovieDefImpl, kGenericCharacterStat, value, owner, bytes, info, ownerObject, characterDef, parent, binding, storage, unk00, unk1C: GUESS(low)
+// GRefCountBaseWeakSupport, GFxLogBase, GFxCharacter::resourceID, GFxCharacter::createdFrame, GFxCharacter::parentClip, GFxCharacter::unk70, GFxCharacter::unk78, GFxCharacter::unk80, GFxCharacter::unk88, GFxCharacter::unk8C, GFxCharacter::unk90, GFxCharacter::unk94, GFxCharacter::unk96: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// GRefCountBaseWeakSupport::refCount, GRefCountBaseWeakSupport::weakProxy, GFxCharacter::unk24, GFxCharacter::unk38, GFxCharacter::unk58, GFxSprite, unk98, GAllocInfo, statId, Slot01, Slot02, Slot03, Slot04, Slot05, Slot06, Slot07, Slot08, Slot09, Slot0A, Slot0B, Slot0C, Slot0D, g_globalHeap3275ae0, GFxGenericCharacter, GFxASCharacter, GFxMovieDefImpl, kGenericCharacterStat, value, owner, bytes, info, ownerObject, characterDef, parent, binding, unk00, unk1C: GUESS(low)
 // Adapted bodies: none
 #pragma once
 
@@ -51,10 +52,58 @@ public:
 class GFxASCharacter;
 class GFxMovieDefImpl;
 class GFxCharacterDef;
+class GFxSprite;
 
-class GFxCharacter
+class GRefCountBaseWeakSupport
 {
+public:
+    virtual ~GRefCountBaseWeakSupport();
+
+    // 08
+    std::int32_t refCount;
+    // 10
+    void* weakProxy;
 };
+
+class GFxLogBase
+{
+public:
+    virtual ~GFxLogBase();
+};
+
+class GFxCharacter : public GRefCountBaseWeakSupport, public GFxLogBase
+{
+public:
+    // 20
+    GFxResourceID resourceID;
+    // 24
+    std::uint32_t unk24;
+    // 28
+    std::int64_t createdFrame;
+    // 30
+    GFxSprite* parentClip;
+    // 38
+    std::uint8_t unk38[0x20];
+    // 58
+    std::uint8_t unk58[0x18];
+    // 70
+    std::uint64_t unk70;
+    // 78
+    std::uint64_t unk78;
+    // 80
+    std::uint64_t unk80;
+    // 88
+    std::uint32_t unk88;
+    // 8C
+    std::uint32_t unk8C;
+    // 90
+    std::uint32_t unk90;
+    // 94
+    std::uint16_t unk94;
+    // 96
+    std::uint16_t unk96;
+};
+static_assert(0x98 == sizeof(GFxCharacter), "the character base is 0x98 bytes");
 
 // The plain character a definition without its own kind creates.
 class GFxGenericCharacter : public GFxCharacter
@@ -71,8 +120,10 @@ public:
 
     static constexpr std::uint32_t kGenericCharacterStat = 0x142;
 
-    std::uint8_t storage[0xA0];
+    // 98
+    std::uint64_t unk98;
 };
+static_assert(0xA0 == sizeof(GFxGenericCharacter), "the generic character is 0xA0 bytes");
 
 class GFxCharacterDef
 {

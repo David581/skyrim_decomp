@@ -4,7 +4,7 @@
 // RaceSexCamera, TESCamera, NiAVObject, NiNode: EXE_RTTI
 // TESCamera::cameraRoot, NiAVObject::local, NiTransform, NiTransform::rotate, NiTransform::translate, NiTransform::scale, NiMatrix3, NiPoint3, NiUpdateData, NiUpdateData::time, x, y, z: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // RaceSexCamera::Function9678c0, NiAVObject::Functionee0930, PlacementSource20bb890, PlacementSource20bb890::Function9737c0, PlacementSource20bb890::frozen, g_placementSource20bb890, NiPoint3::Function2fbdf0, CameraPlacement, CameraPlacement::position, CameraPlacement::angles, placement, xValue, yValue, zValue, NiUpdateData::flagBits, NiMatrix3::cell, gap00, gap08, gap28, gap7C, gap45, position, matrix, updateState, out, source: GUESS(low)
-// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_008e0000_o2.cpp:22380, resembled by NiPoint3::operator= (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
+// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_008e0000_o2.cpp:22380, resembled by NiPoint3::operator= (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it; CC0-1.0)
 #pragma once
 
 #include <cstddef>
