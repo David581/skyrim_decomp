@@ -1,22 +1,56 @@
 // Source exposure: mixed (pinned image and cited public declarations).
 // Code origin: original implementations from the pinned listings and partial declarations.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// TESAmmo: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// LoadGame: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// TESAmmo, TESForm, BaseFormComponent, TESValueForm, BGSLoadFormBuffer: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// LoadGame, sourceFiles, formFlags, formID, inGameFormFlags, formType, value: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // Declaration source: include/RE/T/TESAmmo.h:92 at the cited revision.
-// TESValueForm: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// valueForm, LoadState, SaveState: GUESS(low)
+// TESForm, TESValueForm: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); only the slot and members this unit needs
+// TESValueForm::LoadGame: SIBLING(momusdigital/fnv_decomp@2b07cb3e, CC0-1.0); the name the project's TESValueForm unit also uses
+// valueForm: STANDIN GUESS(low); NG makes TESValueForm a base class at offset 0xA0, modelled here as a member there
+// unk1B, unk1C, unk0C, unk20: GUESS(low); storage this unit does not use
 #pragma once
 
 #include <cstdint>
-#include "TESForm.h"
+
+class BGSLoadFormBuffer;
+
+class BaseFormComponent
+{
+public:
+    virtual ~BaseFormComponent();
+};
+
+class TESForm : public BaseFormComponent
+{
+public:
+    virtual void LoadGame(BGSLoadFormBuffer* a_buf);
+
+    void*         sourceFiles;      // 08
+    std::uint32_t formFlags;        // 10
+    std::uint32_t formID;           // 14
+    std::uint16_t inGameFormFlags;  // 18
+    std::uint8_t  formType;         // 1A
+    std::uint8_t  unk1B;            // 1B
+    std::uint32_t unk1C;            // 1C
+};
+static_assert(sizeof(TESForm) == 0x20, "TESForm size differs from the community header");
+
+class TESValueForm : public BaseFormComponent
+{
+public:
+    void LoadGame(BGSLoadFormBuffer* a_buf);
+
+    std::int32_t  value;  // 08
+    std::uint32_t unk0C;  // 0C
+};
+static_assert(sizeof(TESValueForm) == 0x10, "TESValueForm size differs from the community header");
 
 class TESAmmo : public TESForm
 {
 public:
-    void LoadGame(BGSLoadFormBuffer* buffer) override;
+    void LoadGame(BGSLoadFormBuffer* a_buf) override;
 
 private:
-    std::uint8_t padding20[0x80];
-    alignas(8) std::uint8_t valueForm[0x10];
+    std::uint8_t unk20[0x80];  // 20
+    TESValueForm valueForm;    // A0
 };

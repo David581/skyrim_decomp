@@ -13,6 +13,7 @@ DeletingLeafecde10::DeletingLeafecde10()
 {
 }
 
+// Destroys the object; no member needs explicit teardown.
 DeletingLeafecde10::~DeletingLeafecde10()
 {
 }

@@ -12,6 +12,7 @@ DeletingLeaf91d1f0::DeletingLeaf91d1f0()
 {
 }
 
+// Destroys the object; no member needs explicit teardown.
 DeletingLeaf91d1f0::~DeletingLeaf91d1f0()
 {
 }

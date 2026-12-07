@@ -12,8 +12,7 @@ DeletingLeaf98d900::DeletingLeaf98d900()
 {
 }
 
-// The complete destructor is inline so the emitted deleting destructor stores the vptr
-// before the conditional sized delete, as the listing shows.
+// Destroys the object; no member needs explicit teardown.
 DeletingLeaf98d900::~DeletingLeaf98d900()
 {
 }

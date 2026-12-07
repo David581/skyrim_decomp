@@ -4,6 +4,7 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Adapted bodies: none
 // 0x152340 MagicItemFindFunctor::operator
+// CI hash: 0x152340 ??RMagicItemFindFunctor@@UEAA?AW4ForEachResult@BSContainer@@PEAUEffect@@@Z
 #include "MagicItemFindFunctor_152340.h"
 
 // Counts effects until one matches, then records the index of the match and stops.

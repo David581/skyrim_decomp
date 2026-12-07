@@ -12,6 +12,7 @@ DeletingLeaff04c80::DeletingLeaff04c80()
 {
 }
 
+// Destroys the object; no member needs explicit teardown.
 DeletingLeaff04c80::~DeletingLeaff04c80()
 {
 }

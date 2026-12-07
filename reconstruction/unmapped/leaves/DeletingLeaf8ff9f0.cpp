@@ -2,6 +2,7 @@
 // Code origin: names from the inventory and the pinned image listing; the destructor body is written from the listing
 // SPDX-License-Identifier: CC0-1.0
 // 0x8ff9f0 DeletingLeaf8ff9f0::~DeletingLeaf8ff9f0
+// CI hash: 0x8ff9f0 ??_GDeletingLeaf8ff9f0@@UEAAPEAXI@Z
 // Adapted bodies: none
 #include "DeletingLeaf8ff9f0.h"
 
@@ -11,8 +12,7 @@ DeletingLeaf8ff9f0::DeletingLeaf8ff9f0()
 {
 }
 
-// The complete destructor is inline so the emitted deleting destructor stores the vptr
-// before the conditional sized delete, as the listing shows.
+// Destroys the object; no member needs explicit teardown.
 DeletingLeaf8ff9f0::~DeletingLeaf8ff9f0()
 {
 }

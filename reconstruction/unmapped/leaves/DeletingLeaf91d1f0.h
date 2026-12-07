@@ -13,6 +13,7 @@ public:
     DeletingLeaf91d1f0();
     virtual ~DeletingLeaf91d1f0();  // compared: 0x91d1f0
 
-    std::uint8_t padding[0x10];  // 08
+    // unk08: GUESS(low); storage named by offset for the measured class size
+    std::uint8_t unk08[0x10];  // 08
 };
 static_assert(sizeof(DeletingLeaf91d1f0) == 0x18, "DeletingLeaf91d1f0 size");
