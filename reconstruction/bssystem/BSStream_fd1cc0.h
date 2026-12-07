@@ -6,6 +6,7 @@
 // BSStream::FindRegisteredEntry, NiTMapBase::BucketOf, NiTMapBase::SameKey, NiTMapBase::Lookup, NiTMapBase::unk18, RegistryKey, RegistryValue, g_streamRegistry331c500, unk0C: GUESS(low)
 // Adapted bodies: none
 // NiTMapBase::Lookup resembles the bucket walk in CharmedBaryon/CommonLibSSE-NG@b93280e include/RE/N/NiTMapBase.h:353 (MIT) (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
+// NiTMapBase::Item: GUESS(low)
 #pragma once
 
 #include <cstdint>

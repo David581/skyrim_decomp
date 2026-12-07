@@ -4,6 +4,7 @@
 // MovementPathManagerAgentAvoidBox, MovementPathManagerAgent, MovementAgent, BSIntrusiveRefCounted, IMovementPathManagerAgent, IPipelineStageInterface, BSPathingStreamRead: EXE_RTTI
 // MovementAgent::LoadGame, MovementAgent::movementState, MovementAvoidBoxQuery, MovementAvoidBoxQuery::Read: CRASHLOGGER_PDB(59818@2026.10.24)
 // LoadPathManagerState, ReadFloat, ReadState, ReadStateInto, field, ReadBool, ReadOwnerLink, ReadTargetLink, avoidState, avoidRadius, query, ownerLink, targetLink, avoidEnabled, stream, readState, readValue, readFlag, link, refCount, unk*, Slot*: GUESS(low)
+// AvoidBoxOwnerLink, AvoidBoxTargetLink: STANDIN GUESS(low)
 #pragma once
 
 #include <cstdint>

@@ -4,6 +4,7 @@
 // BSOrderedNode, NiNode, NiStream: EXE_RTTI
 // BSOrderedNode::SaveBinary: CRASHLOGGER_PDB(59818@2026.10.24)
 // AlphaBound, AlphaBound::SaveBinary, BinarySink, BinarySink::writeChunk, BinarySink::WriteValue, alphaBound, staticBound, unk*: GUESS(low)
+// WriteChunk: GUESS(low)
 #pragma once
 
 #include <cstdint>

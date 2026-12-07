@@ -4,6 +4,7 @@
 // NiControllerSequence, NiStream, NiBinaryStream, NiObject: EXE_RTTI
 // NiControllerSequence::InterpArrayItem, interpolator, interpCtlr, blendInterp, blendIdx, NiStream::SaveLinkID, NiStream::oStr, NiBinaryStream::_absoluteCurrentPos, NiBinaryStream::_writeFn: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // NiControllerSequence::InterpArrayItem::SaveBinary, field19, unk1A, streamSlot01, streamSlot02, streamSlot03, streamSlot04, streamSlot05, streamSlot06, streamSlot07, streamSlot08, streamSlot09, streamSlot0A, streamSlot0B, unk10: GUESS(low)
+// NiBinaryStream::WriteFn: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 #pragma once
 
 #include <cstdint>

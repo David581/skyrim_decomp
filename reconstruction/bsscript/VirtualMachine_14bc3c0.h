@@ -3,6 +3,7 @@
 // SPDX-License-Identifier: CC0-1.0
 // BSScript::Object, BSScript::Object::TryLockForRunning, BSScript::Object::UnlockForRunning: CRASHLOGGER_PDB(59818@2026.10.24)
 // VirtualMachine, VirtualMachine::Function14bc3c0: GUESS(low); the owner class is a stand-in, the image gives no class for this function
+// BSScript: CRASHLOGGER_PDB(59818@2026.10.24); the namespace of the script types in the generated layout
 #pragma once
 
 namespace BSScript

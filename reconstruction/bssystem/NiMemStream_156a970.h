@@ -4,6 +4,7 @@
 // NiBinaryStream, NiBinaryStream::~NiBinaryStream, _absoluteCurrentPos, _readFn, _writeFn: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // NiMemStream: EXE_RTTI
 // dataBlock, position, length, capacity, externalBuffer, released, ReadCallback, WriteCallback, NiAlloc156a970: GUESS(low)
+// Reader, Writer: GUESS(low)
 #pragma once
 
 #include <cstddef>

@@ -6,6 +6,7 @@
 // GameSettingCollection::LoadFromFile, SettingMap, hash_function, key_eq, _capacity, _data, next, first, second, unk0c: GUESS(low)
 // SettingMap::Lookup: GUESS(low); the name is invented, the body is the community one named on the Adapted bodies line
 // Adapted bodies: SettingMap::Lookup is adapted from CharmedBaryon/CommonLibSSE-NG@b93280e include/RE/N/NiTMapBase.h:353 to 363 (MIT); those body lines were seen during a declaration search.
+// SettingMap::Item: GUESS(low); an invented name for the entry the adapted community lookup walks, laid out like the community NiTMapItem
 #pragma once
 
 #include <cstdint>

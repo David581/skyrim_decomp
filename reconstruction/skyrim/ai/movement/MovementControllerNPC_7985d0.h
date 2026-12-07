@@ -5,6 +5,7 @@
 // Function7985d0, Function1214580, Function11d69f0, ClassType, StateListener, SetState, FunctionSlot05: GUESS(low)
 // FunctionSlot03: STANDIN GUESS(low); this unit's view of slot 3, which other units declare with other types
 // g_transition3242360, kClassType3350f88, unk008, unk120: GUESS(low)
+// TransitionKey: STANDIN GUESS(low)
 #pragma once
 
 #include <cstdint>

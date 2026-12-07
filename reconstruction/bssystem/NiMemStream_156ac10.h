@@ -5,6 +5,7 @@
 // NiMemStream, NiMemStream::~NiMemStream: EXE_RTTI
 // NiMemStream::dtor_deleting: CRASHLOGGER_PDB(59818@2026.10.24)
 // dataBlock, position, length, capacity, externalBuffer, released, NiFree156ac10: GUESS(low)
+// Reader, Writer: GUESS(low)
 #pragma once
 
 #include <cstdint>

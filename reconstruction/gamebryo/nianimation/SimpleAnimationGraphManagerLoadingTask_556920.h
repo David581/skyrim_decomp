@@ -4,6 +4,7 @@
 // SimpleAnimationGraphManagerLoadingTask, IAnimationGraphManagerLoadingTask, BSResource::IEntryDB::PostFlushNotify: EXE_RTTI
 // SimpleAnimationGraphManagerLoadingTask::~SimpleAnimationGraphManagerLoadingTask: CRASHLOGGER_PDB(59818@2026.10.24)
 // SimpleAnimationGraphManagerLoadingTask::Function554b40, PostFlushNotify::slot00, unk08, taskState, unk10, unk40: GUESS(low); IAnimationGraphManagerLoadingTask stands in for the whole primary base chain
+// BSResource, BSResource::IEntryDB: EXE_RTTI; the scope in the RTTI name of PostFlushNotify
 #pragma once
 
 #include <cstdint>

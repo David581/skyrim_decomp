@@ -3,6 +3,7 @@
 // SPDX-License-Identifier: CC0-1.0
 // NiAVObject, NiAVObject::GetBSXFlags, NiAVObject::VisitCollisionObjectTree: CRASHLOGGER_PDB(59818@2026.10.24)
 // NiAVObject::Function104d6b0, CollisionVisitorData, VisitCallback, BSXFlagsData, flagBits, unknown00: GUESS(low)
+// bhkWorldObject: CRASHLOGGER_PDB(59818@2026.10.24)
 #pragma once
 
 #include <cstddef>

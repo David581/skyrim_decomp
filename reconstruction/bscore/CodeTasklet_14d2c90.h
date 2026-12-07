@@ -5,6 +5,7 @@
 // jumpBitCount, instructionDataStart: CRASHLOGGER_PDB(59818@2026.10.24)
 // CodeTasklet::ReadJumpTarget, InstructionCursor, InstructionCursor::word, InstructionCursor::bit, InstructionCursor::ReadBits, unk00, unk3D, unk40: GUESS(low)
 // CodeTasklet size: CRASHLOGGER_PDB(59818@2026.10.24); 0x50 bytes, as in the generated layout
+// BSScript, BSScript::Internal: CRASHLOGGER_PDB(59818@2026.10.24); the namespaces of the CodeTasklet type in the generated layout
 #pragma once
 
 #include <cstdint>

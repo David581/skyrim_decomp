@@ -1,9 +1,10 @@
-// Source exposure: mixed (pinned image listing and community declarations).
+// Source exposure: mixed (pinned image listing, community declarations and CrashLogger PDB names).
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Code origin: original reconstruction from the pinned image listing; layouts follow the labelled declarations
 // TESPackage, TESPackageData, PackageLocation: EXE_RTTI
 // TESPackage::packData, TESPackage::data, PACKAGE_DATA::packType, PACKAGE_PROCEDURE_TYPE, kFollow, kEscort, kEat, kUseItemAt, kAmbush, kDialogue, kUseWeapon, kInGameDialogue: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // TESPackage::GetLocationRadius, PackageLocation::Function4a55e0, PackageDataLocationAt08, PackageDataLocationAt10, PackageDataLocationAt18, location, unknown08, unknown10, unknown00, unknown38: GUESS(low)
+// PACKAGE_DATA: CRASHLOGGER_PDB(59818@2026.10.24)
 #pragma once
 
 #include <cstdint>

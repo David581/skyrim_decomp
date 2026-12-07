@@ -8,6 +8,7 @@
 // Adapted bodies: none
 // The read lock guard and the NiPointer release resemble CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/B/BSAtomic.cpp:116 and :121 and include/RE/N/NiSmartPointer.h:75 (MIT) (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 // Sibling source: momusdigital/f3_decomp@f5bac1b5 src/gamebryo2.2/corelibs/niconsolerenderer/nid3dshaderconstantmap_decls.h:172 resembles NiPointer::~NiPointer (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
+// NiTArray: CRASHLOGGER_PDB(59818@2026.10.24)
 #pragma once
 
 #include <intrin.h>

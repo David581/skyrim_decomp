@@ -5,6 +5,7 @@
 // NiTextKeyExtraData::SaveBinary, NiExtraData::SaveBinary: CRASHLOGGER_PDB(59818@2026.10.24)
 // streamPos, name: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // NiTextKey, NiTextKey::SaveBinary, NiStream, NiBinaryStream, WriteWord, unk0C, readFn, writeFn, unk00, inputStream, outputStream, keyCount, keys, time, text, elementSizes: GUESS(low)
+// TransferFn: GUESS(low)
 #pragma once
 
 #include <cstddef>

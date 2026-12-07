@@ -5,6 +5,7 @@
 // BSResource::Stream: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); minimal view
 // BSResourceNiBinaryStream::Functionf018a0, StreamBuffer, StreamBuffer::WriteAtf02100, BSResource::Stream::WriteBytes, BSResource::Stream::kWriteMode, BSResourceNiBinaryStream::unk00: GUESS(low)
 // BSResource::Stream::slot01 to slot06, BSResource::Stream::unk08: GUESS(low)
+// BSResource: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 #pragma once
 
 #include <cstddef>

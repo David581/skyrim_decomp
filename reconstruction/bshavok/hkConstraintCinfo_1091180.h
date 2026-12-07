@@ -6,6 +6,7 @@
 // hkConstraintCinfo::SaveBinary, hkConstraintCinfo::Unk01, Unk02, SaveConstraintData, entityA, entityB, savedValue, hkpEntity::owner, NiBinaryStream::position, NiBinaryStream::writer, WriteToStream, unk*: GUESS(low)
 // Adapted bodies: none
 // WriteToStream resembles the size and count write in CharmedBaryon/CommonLibSSE-NG@b93280e include/RE/N/NiBinaryStream.h:86 to 89 (MIT) (found by the author's similarity scan after drafting; some inline body lines of that header were seen during a declaration search and were not used; nothing was adapted from them)
+// Writer: GUESS(low)
 #pragma once
 
 #include <cstdint>

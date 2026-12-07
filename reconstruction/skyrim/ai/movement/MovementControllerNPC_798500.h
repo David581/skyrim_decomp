@@ -4,6 +4,7 @@
 // MovementControllerNPC, MovementControllerAI, IMovementControllerRegisterInterface, unk1C0, unk1C5: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // Function798500, Function1214580, ClassType, Notified, Notify, g_transition3242388, g_transition3242390, kClassType3350a38, unk008: GUESS(low)
 // FunctionSlot03: STANDIN GUESS(low); this unit's view of slot 3, which other units declare with other types
+// TransitionKey: STANDIN GUESS(low)
 #pragma once
 
 #include <cstdint>

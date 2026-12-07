@@ -1,7 +1,7 @@
 // Source exposure: mixed (community headers; CrashLogger PDB names; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// BSIStream, BSTIOStream::TIStream, BSIOStreamTraits: EXE_RTTI
+// BSIStream, BSTIOStream, BSTIOStream::TIStream, BSIOStreamTraits: EXE_RTTI
 // BSIStream::dtor_deleting, stream: CRASHLOGGER_PDB(59818@2026.10.24)
 // BSResource, Stream, StreamBase, DoOpen, DoClose, totalSize, flags, BSTSmartPointer, _ptr: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // StreamBase::Close, kAccessBits, unknown0C, unk14, unk10, unk18: GUESS(low)
