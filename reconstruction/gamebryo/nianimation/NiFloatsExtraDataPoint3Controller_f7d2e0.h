@@ -70,7 +70,7 @@ inline NiPoint3Interpolator* AsPoint3Interpolator(NiInterpolator* interpolator)
 class NiFloatsExtraData
 {
 public:
-    float GetValue(std::int32_t index);
+    float GetValue(std::uint32_t index) const;
 };
 
 class NiFloatsExtraDataPoint3Controller

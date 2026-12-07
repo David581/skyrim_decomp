@@ -1,10 +1,11 @@
 // Source exposure: mixed (community headers; the pinned image listing; the executable's RTTI).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// NiFloatExtraDataController, NiBlendFloatInterpolator, NiBlendInterpolator, NiInterpolator, NiObject, NiRefObject: EXE_RTTI
+// NiFloatExtraDataController, NiBlendInterpolator, NiInterpolator, NiObject, NiRefObject: EXE_RTTI
 // NiInterpController::CreateBlendInterpolator, Allocate: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // MemoryManager, g_memoryManager369a810, g_memoryManagerGuard369ac98, InitMemoryManager, slotIndex, managedByOwner, accumulateMotion, minWeight, slotCount, unk08: GUESS(low)
 // Adapted bodies: none
+// NiBlendFloatInterpolator: STANDIN EXE_RTTI; its constructor's parameter order here is a stand-in, which order is right is open
 #pragma once
 
 #include <cstddef>
@@ -50,8 +51,7 @@ class NiBlendInterpolator : public NiInterpolator
 class NiBlendFloatInterpolator : public NiBlendInterpolator
 {
 public:
-    // Parameter order as this call sets it up (bool, float, byte). The merged unit for 0xf689d0
-    // declares (bool, byte, float); which order is right is open.
+    // Stand-in: the order this call passes (bool, float, byte); the unit for 0xf689d0 declares (bool, byte, float).
     NiBlendFloatInterpolator(bool managedByOwner, float minWeight, std::uint8_t slotCount);
 
     // 08

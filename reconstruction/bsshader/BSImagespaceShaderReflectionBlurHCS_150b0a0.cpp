@@ -7,11 +7,11 @@
 
 ShaderMacro* BSImagespaceShaderReflectionBlurHCS::GetShaderMacros(ShaderMacro* macroList)
 {
-    macroList[0].Set(kReflBlurGridWidthName, kReflBlurGridWidthValue);
-    macroList[1].Set(kReflBlurTapCountName, kReflBlurTapCountValue);
-    macroList[2].Set(kReflBlurScaleName, kReflBlurTwoValue);
-    macroList[3].Set(kReflBlurSigmaName, kReflBlurTwoValue);
-    macroList[4].Set(kReflBlurChannelCountName, kReflBlurChannelCountValue);
+    macroList[0].Set(kMacroName1b38cd0, kMacroValue1b38cc8);
+    macroList[1].Set(kMacroName1b32de0, kMacroValue1b331b8);
+    macroList[2].Set(kMacroName1b38ce0, kMacroValue1a2da50);
+    macroList[3].Set(kMacroName1b38cec, kMacroValue1a2da50);
+    macroList[4].Set(kMacroName1b38d10, kMacroValue18e2950);
     macroList[5].Set(nullptr, nullptr);
     return macroList;
 }

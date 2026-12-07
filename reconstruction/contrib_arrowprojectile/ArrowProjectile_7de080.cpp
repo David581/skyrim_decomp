@@ -12,7 +12,7 @@ void ArrowProjectile::UpdateImpl(float a_delta)
     if (TestBit(flags1D4, 18) && !(g_ageThreshold20a74a8 > age1C8)) {
         NiAVObject* node = Get3D2();
         if (node) {
-            node->AsFadeNode03()->Function2e6480(false);
+            node->AsFadeNode03()->Function2e6480(0);
         }
         flags1D4 &= ~(1u << 18);
     }

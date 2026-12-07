@@ -31,7 +31,7 @@ public:
     };
 
     // Reserves one slot at the end, growing through the functor; returns its index or 0xFFFFFFFF.
-    std::uint32_t AddUninitialized(IAllocatorFunctor& allocator, std::uint32_t slotTotal, std::uint32_t slotBytes);
+    std::uint32_t AddUninitialized(const IAllocatorFunctor& allocator, std::uint32_t slotTotal, std::uint32_t slotBytes);
 
     std::uint32_t used;
 };

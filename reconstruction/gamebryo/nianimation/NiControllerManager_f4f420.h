@@ -4,7 +4,7 @@
 // NiControllerManager, NiTimeController: EXE_RTTI
 // NiControllerManager, NiTimeController, NiStream, NiObject, NiControllerSequence, LinkObject: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // NiControllerManager::LinkObject: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// AddSequence, SequenceArray, SetSize, ReadLinkCount, ResolveLinkID, BSFixedString, g_emptyName331d820, sequences, timeControllerBytes, unk00: GUESS(low)
+// AddSequence, SequenceArray, SetSize, ReadLinkCount, ResolveLinkID, BSFixedString, g_fixedString331d820, sequences, timeControllerBytes, unk00: GUESS(low)
 // LinkObject is virtual slot 19 in the real hierarchy; this unit declares no vtable, so it is a plain member here.
 #pragma once
 
@@ -24,7 +24,7 @@ struct BSFixedString
     const char* data;
 };
 
-extern BSFixedString g_emptyName331d820;
+extern BSFixedString g_fixedString331d820;
 
 class NiStream
 {

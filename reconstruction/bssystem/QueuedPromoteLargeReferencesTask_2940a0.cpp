@@ -11,6 +11,6 @@ bool QueuedPromoteLargeReferencesTask::Function2940a0(char* buffer, std::uint32_
     const std::uint32_t id = target->formID;
     const char* const editorID = target->GetFormEditorID();
     const std::int32_t gridY = target->GetDataY();
-    FormatText(buffer, bufferSize, kLargeRefsTaskFormat181c0c8, target->GetDataX(), gridY, editorID, id);
+    FormatText(buffer, bufferSize, kText181c0c8, target->GetDataX(), gridY, editorID, id);
     return true;
 }

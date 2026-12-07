@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: CC0-1.0
 // BSImagespaceShaderReflectionBlurHCS: EXE_RTTI
 // BSImagespaceShaderReflectionBlurHCS::GetShaderMacros, ShaderMacro, Set, symbol, value: GUESS(low)
-// kReflBlurGridWidthName, kReflBlurGridWidthValue, kReflBlurTapCountName, kReflBlurTapCountValue, kReflBlurScaleName, kReflBlurTwoValue, kReflBlurSigmaName, kReflBlurChannelCountName, kReflBlurChannelCountValue: GUESS(low)
+// kMacroName1b38cd0, kMacroValue1b38cc8, kMacroName1b32de0, kMacroValue1b331b8, kMacroName1b38ce0, kMacroValue1a2da50, kMacroName1b38cec, kMacroName1b38d10, kMacroValue18e2950: GUESS(low)
 #pragma once
 
 #include <cstddef>
@@ -22,15 +22,15 @@ struct ShaderMacro
 };
 static_assert(0x10 == sizeof(ShaderMacro), "a macro is a name and a definition");
 
-extern const char kReflBlurGridWidthName[];
-extern const char kReflBlurGridWidthValue[];
-extern const char kReflBlurTapCountName[];
-extern const char kReflBlurTapCountValue[];
-extern const char kReflBlurScaleName[];
-extern const char kReflBlurTwoValue[];
-extern const char kReflBlurSigmaName[];
-extern const char kReflBlurChannelCountName[];
-extern const char kReflBlurChannelCountValue[];
+extern const char kMacroName1b38cd0[];
+extern const char kMacroValue1b38cc8[];
+extern const char kMacroName1b32de0[];
+extern const char kMacroValue1b331b8[];
+extern const char kMacroName1b38ce0[];
+extern const char kMacroValue1a2da50[];
+extern const char kMacroName1b38cec[];
+extern const char kMacroName1b38d10[];
+extern const char kMacroValue18e2950[];
 
 class BSImagespaceShaderReflectionBlurHCS
 {

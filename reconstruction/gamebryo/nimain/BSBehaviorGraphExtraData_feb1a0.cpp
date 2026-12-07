@@ -5,10 +5,10 @@
 // Adapted bodies: none
 #include "BSBehaviorGraphExtraData_feb1a0.h"
 
-// Stream factory: a fresh record named after its kind.
+// Stream factory: a fresh record given a shared fixed-string name.
 NiObject* BSBehaviorGraphExtraData::CreateObject()
 {
     BSBehaviorGraphExtraData* data = new BSBehaviorGraphExtraData;
-    data->SetName(g_behaviorGraphName331d820);
+    data->SetName(g_fixedString331d820);
     return data;
 }

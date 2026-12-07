@@ -10,7 +10,7 @@ bool BSStream::Save3(const char* filePath)
     std::unique_ptr<NiFile> file(OpenStreamFile(filePath, NiFile::OpenMode::kWriteOnly, 0x2800));
     bool saved = false;
     if (file) {
-        saved = NiStream::Save1(file.get());
+        saved = NiStream::SaveChecked(file.get());
     }
     return saved;
 }

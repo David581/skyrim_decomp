@@ -14,6 +14,6 @@ void NiControllerManager::LinkObject(NiStream& a_stream)
     sequences.SetSize(count);
     for (std::uint32_t i = 0; i < count; ++i) {
         NiControllerSequence* sequence = static_cast<NiControllerSequence*>(a_stream.ResolveLinkID());
-        AddSequence(sequence, g_emptyName331d820, false);
+        AddSequence(sequence, g_fixedString331d820, false);
     }
 }

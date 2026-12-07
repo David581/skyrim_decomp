@@ -1,9 +1,9 @@
-// Source exposure: binary-analysis (the pinned image listing).
+// Source exposure: mixed (image RTTI, CrashLogger PDB names, the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names and prototypes as labelled below
 // SPDX-License-Identifier: CC0-1.0
-// BGSProcedureTreeOneChildExecState, IProcedureTreeExecState: EXE_RTTI
-// ReleaseExecState45ab50, child, unk10: GUESS(low)
-// The vtable stored first by the target belongs to BGSProcedureTreeOneChildExecState, so the real owner is that class; this unit keeps the task's file name.
+// BGSProcedureTreeOneChildExecState, BGSProcedureTreeSequenceExecState, IProcedureTreeExecState: EXE_RTTI
+// BGSProcedureTreeSequenceExecState::dtor_deleting: CRASHLOGGER_PDB(59818@2026.10.24)
+// ReleaseExecState45ab50, child, nodeIndex: GUESS(low); the sequence state deriving from the one-child state is a guess
 #pragma once
 
 #include <cstddef>
@@ -20,7 +20,6 @@ void ReleaseExecState45ab50(IProcedureTreeExecState* state);
 class BGSProcedureTreeOneChildExecState : public IProcedureTreeExecState
 {
 public:
-    BGSProcedureTreeOneChildExecState();
     ~BGSProcedureTreeOneChildExecState() override
     {
         ReleaseExecState45ab50(child);
@@ -28,6 +27,15 @@ public:
     }
 
     IProcedureTreeExecState* child;
-    std::uint64_t            unk10;
 };
-static_assert(sizeof(BGSProcedureTreeOneChildExecState) == 0x18, "one-child exec state size");
+
+// Adds nothing to destroy, so its destructor is the one-child state's.
+class BGSProcedureTreeSequenceExecState : public BGSProcedureTreeOneChildExecState
+{
+public:
+    BGSProcedureTreeSequenceExecState();
+    ~BGSProcedureTreeSequenceExecState() override;
+
+    std::uint32_t nodeIndex;
+};
+static_assert(sizeof(BGSProcedureTreeSequenceExecState) == 0x18, "sequence exec state size");

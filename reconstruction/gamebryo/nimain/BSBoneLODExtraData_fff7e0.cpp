@@ -7,5 +7,5 @@
 
 BSBoneLODExtraData::BSBoneLODExtraData()
 {
-    SetName(g_boneLODName432fe80);
+    SetName(g_fixedString432fe80);
 }

@@ -5,7 +5,7 @@
 // BSFixedString, NiExtraData::SetName, NiExtraData::name: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // MemoryManager::Allocate: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // MemoryManager, g_memoryManager, g_memoryManagerGuard, InitMemoryManager: GUESS(low); the engine heap and its once-init guard
-// BSBehaviorGraphExtraData::Create, unk18, unk20, unk08, g_behaviorGraphName331d820: GUESS(low)
+// BSBehaviorGraphExtraData::Create, unk18, unk20, unk08, g_fixedString331d820: GUESS(low)
 #pragma once
 
 #include <cstddef>
@@ -51,8 +51,8 @@ public:
     BSFixedString name;
 };
 
-// The name every new behaviour graph record carries.
-extern BSFixedString g_behaviorGraphName331d820;
+// The fixed string every new record is given as its name.
+extern BSFixedString g_fixedString331d820;
 
 class BSBehaviorGraphExtraData : public NiExtraData
 {

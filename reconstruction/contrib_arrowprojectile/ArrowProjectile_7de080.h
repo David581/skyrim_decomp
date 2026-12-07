@@ -19,7 +19,7 @@ inline bool TestBit(std::uint32_t a_flags, std::uint32_t a_bit)
 class BSFadeNode
 {
 public:
-    void Function2e6480(bool a_flag);
+    void Function2e6480(std::uint8_t a_value);
 };
 
 class NiAVObject

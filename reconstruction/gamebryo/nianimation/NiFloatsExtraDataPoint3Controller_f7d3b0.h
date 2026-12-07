@@ -1,11 +1,12 @@
 // Source exposure: mixed (community headers, the executable's RTTI, CrashLogger PDB names, the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// NiFloatsExtraDataPoint3Controller, NiBlendPoint3Interpolator, NiBlendInterpolator, NiInterpolator, NiObject, NiRefObject: EXE_RTTI
+// NiFloatsExtraDataPoint3Controller, NiBlendInterpolator, NiInterpolator, NiObject, NiRefObject: EXE_RTTI
 // NiInterpController::CreateBlendInterpolator: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // MemoryManager::EnsureInit, MemoryManager::Allocate: CRASHLOGGER_PDB(59818@2026.10.24)
 // MemoryManager, g_memoryManager369a810, g_memoryManagerState369ac98, slot, managed, accumulate, weightLimit, capacity, unk08, unk10: GUESS(low)
 // Adapted bodies: none
+// NiBlendPoint3Interpolator: STANDIN EXE_RTTI; its constructor's parameter order here is a stand-in, which order is right is open
 #pragma once
 
 #include <cstddef>
@@ -52,8 +53,7 @@ class NiBlendInterpolator : public NiInterpolator
 class NiBlendPoint3Interpolator : public NiBlendInterpolator
 {
 public:
-    // Parameter order as this call sets it up (bool, float, byte). The merged unit for 0xf73d60
-    // declares (bool, byte, float); which order is right is open.
+    // Stand-in: the order this call passes (bool, float, byte); the unit for 0xf73d60 declares (bool, byte, float).
     NiBlendPoint3Interpolator(bool managed, float weightLimit, std::uint8_t capacity);
 
     std::uint8_t unk10[0x48];

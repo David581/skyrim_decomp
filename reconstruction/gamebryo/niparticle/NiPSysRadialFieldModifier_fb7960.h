@@ -2,7 +2,8 @@
 // SPDX-License-Identifier: CC0-1.0
 // Code origin: original reconstruction from the listing only
 // NiPSysRadialFieldModifier, NiPSysFieldModifier: EXE_RTTI
-// unk08, radialFactor: GUESS(low)
+// unk08: GUESS(low)
+// radialFactor: STANDIN GUESS(low); the offset 0x50 word, read here as a float
 #pragma once
 
 #include <cstdint>
@@ -36,8 +37,7 @@ public:
         float a_magnitudeC,
         float a_radialFactor);
 
-    // 50: the merged unit for 0xfb7820 names this word radialType and saves it as an int; its
-    // 4 byte write cannot tell int from float. Here the constructor clamps it to [0, 1] with float
-    // compares, so it is modelled as a float. Which reading is right is open.
+    // 50: stand-in; the unit for 0xfb7820 saves this word as an int, while this constructor clamps
+    // it to [0, 1] as a float. Which reading is right is open.
     float radialFactor;
 };

@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // NiAVObject, NiAVObject::CacheDecalPlacementVectorGroup: CRASHLOGGER_PDB(59818@2026.10.24)
 // BSFixedString: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// NiAVObject::FindExtraData1001190, NiAVObject::ApplyDecalGroup1001190, DecalGroupArgs1001190, gDecalGroupName1001190, NiExtraData, owner, extra: GUESS(low)
+// NiAVObject::FindExtraData1001190, NiAVObject::ApplyDecalGroup1001190, DecalGroupArgs1001190, kText18039e0, NiExtraData, owner, extra: GUESS(low)
 #pragma once
 
 class NiExtraData;
@@ -17,7 +17,7 @@ public:
     const char* data;
 };
 
-extern const char gDecalGroupName1001190[];
+extern const char kText18039e0[];
 
 struct DecalGroupArgs1001190;
 
@@ -31,7 +31,7 @@ public:
 
 struct DecalGroupArgs1001190
 {
-    explicit DecalGroupArgs1001190(NiAVObject* ownerObject) : owner(ownerObject), name(gDecalGroupName1001190)
+    explicit DecalGroupArgs1001190(NiAVObject* ownerObject) : owner(ownerObject), name(kText18039e0)
     {
         extra = owner->FindExtraData1001190(name);
     }

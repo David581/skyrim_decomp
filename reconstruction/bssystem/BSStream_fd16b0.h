@@ -2,9 +2,10 @@
 // Code origin: original reconstruction from the pinned image listing and community declarations; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // BSStream, NiStream, NiBinaryStream, NiFile: EXE_RTTI
-// NiStream::Save1, NiStream::Save3, NiFile::OpenMode, kWriteOnly: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// NiStream::Save3, NiFile::OpenMode, kWriteOnly: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // BSStream (slot 6 override of the save-to-path entry): CRASHLOGGER_PDB(59818@2026.10.24)
 // OpenStreamFile: GUESS(low)
+// NiStream::SaveChecked: STANDIN GUESS(low)
 #pragma once
 
 #include <cstdint>
@@ -33,9 +34,8 @@ class NiStream
 {
 public:
     virtual ~NiStream();
-    // Returns a success flag that the caller tests; the shared NiStream.h declares it
-    // returning void. Left there unchanged (merged unit).
-    virtual bool Save1(NiBinaryStream* stream);
+    // Stand-in view of the save entry the shared NiStream.h declares returning nothing; this caller tests a flag.
+    bool SaveChecked(NiBinaryStream* stream);
     virtual bool Save3(const char* filePath);
 };
 

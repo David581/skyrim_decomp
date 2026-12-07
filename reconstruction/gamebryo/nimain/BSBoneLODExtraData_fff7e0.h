@@ -4,7 +4,7 @@
 // BSBoneLODExtraData: EXE_RTTI
 // NiExtraData, NiExtraData::name, NiExtraData::SetName, BSFixedString: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // BSBoneLODExtraData::BSBoneLODExtraData: CRASHLOGGER_PDB(59818@2026.10.24)
-// BoneLODPartA, BoneLODPartB, BoneLODLists, lists, g_boneLODName432fe80, unk00, unk08: GUESS(low)
+// BoneLODPartA, BoneLODPartB, BoneLODLists, lists, g_fixedString432fe80, unk00, unk08: GUESS(low)
 #pragma once
 
 #include <cstddef>
@@ -68,4 +68,4 @@ public:
 static_assert(offsetof(BSBoneLODExtraData, lists) == 0x18, "lists offset");
 static_assert(sizeof(BSBoneLODExtraData) == 0x30, "BSBoneLODExtraData size");
 
-extern BSFixedString g_boneLODName432fe80;
+extern BSFixedString g_fixedString432fe80;

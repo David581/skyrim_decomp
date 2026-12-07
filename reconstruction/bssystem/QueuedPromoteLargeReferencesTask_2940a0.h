@@ -4,7 +4,7 @@
 // QueuedPromoteLargeReferencesTask, TESObjectCELL: EXE_RTTI
 // TESObjectCELL::GetDataX, TESObjectCELL::GetDataY: CRASHLOGGER_PDB(59818@2026.10.24)
 // GetFormEditorID, formID: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// QueuedPromoteLargeReferencesTask::Function2940a0, FormatText, kLargeRefsTaskFormat181c0c8, cell, unk00, unk08, slot01 to slot31: GUESS(low)
+// QueuedPromoteLargeReferencesTask::Function2940a0, FormatText, kText181c0c8, cell, unk00, unk08, slot01 to slot31: GUESS(low)
 #pragma once
 
 #include <cstddef>
@@ -39,7 +39,7 @@ public:
 };
 
 int FormatText(char* buffer, std::size_t bufferSize, const char* format, ...);
-extern const char kLargeRefsTaskFormat181c0c8[];
+extern const char kText181c0c8[];
 
 class QueuedPromoteLargeReferencesTask
 {

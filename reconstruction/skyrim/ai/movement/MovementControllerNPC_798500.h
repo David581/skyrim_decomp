@@ -2,7 +2,8 @@
 // Code origin: original reconstruction from the pinned image listing; names and layout as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // MovementControllerNPC, MovementControllerAI, IMovementControllerRegisterInterface, unk1C0, unk1C5: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// Function798500, Function1214580, ClassType, Notified, Notify, FunctionSlot03, g_transition3242388, g_transition3242390, kClassType3350a38, unk008: GUESS(low)
+// Function798500, Function1214580, ClassType, Notified, Notify, g_transition3242388, g_transition3242390, kClassType3350a38, unk008: GUESS(low)
+// FunctionSlot03: STANDIN GUESS(low); this unit's view of slot 3, which other units declare with other types
 #pragma once
 
 #include <cstdint>
@@ -44,7 +45,7 @@ public:
     // Applies the pending transition, clears the counter and notifies the listener.
     void Function798500();
 
-    bool Function1214580(const TransitionKey* key);
+    bool Function1214580(const void* transition);
 
     std::uint8_t unk120[0x1C0 - 0x120];
     std::uint32_t unk1C0;

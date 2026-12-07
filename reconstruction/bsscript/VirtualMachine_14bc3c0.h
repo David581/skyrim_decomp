@@ -2,7 +2,7 @@
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: CC0-1.0
 // BSScript::Object, BSScript::Object::TryLockForRunning, BSScript::Object::UnlockForRunning: CRASHLOGGER_PDB(59818@2026.10.24)
-// VirtualMachine, VirtualMachine::Function14bc3c0: GUESS(low); the owner class is the task's stand-in, the image gives no class for this function
+// VirtualMachine, VirtualMachine::Function14bc3c0: GUESS(low); the owner class is a stand-in, the image gives no class for this function
 #pragma once
 
 namespace BSScript

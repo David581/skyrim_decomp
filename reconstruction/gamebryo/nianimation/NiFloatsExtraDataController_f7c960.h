@@ -46,7 +46,7 @@ public:
 class NiFloatsExtraData : public NiExtraData
 {
 public:
-    float GetValue(std::int32_t valueIndex) const;
+    float GetValue(std::uint32_t valueIndex) const;
 
     std::uint8_t unk18[0x10];
 };

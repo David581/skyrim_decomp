@@ -5,10 +5,10 @@
 // Adapted bodies: none
 #include "BSBehaviorGraphExtraData_feb280.h"
 
-// Second factory with the same body as CreateObject: a fresh record named after its kind.
+// Second factory with the same body as CreateObject: a fresh record given a shared fixed-string name.
 NiObject* BSBehaviorGraphExtraData::Create()
 {
     BSBehaviorGraphExtraData* data = new BSBehaviorGraphExtraData;
-    data->SetName(g_behaviorGraphName331d820);
+    data->SetName(g_fixedString331d820);
     return data;
 }

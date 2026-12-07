@@ -2,7 +2,8 @@
 // Code origin: original reconstruction from the pinned image listing; names and layout as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // MovementControllerNPC, MovementControllerAI, IMovementControllerRegisterInterface, unk1C0: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// Function7985d0, Function1214580, Function11d69f0, ClassType, StateListener, SetState, FunctionSlot03, FunctionSlot05: GUESS(low)
+// Function7985d0, Function1214580, Function11d69f0, ClassType, StateListener, SetState, FunctionSlot05: GUESS(low)
+// FunctionSlot03: STANDIN GUESS(low); this unit's view of slot 3, which other units declare with other types
 // g_transition3242360, kClassType3350f88, unk008, unk120: GUESS(low)
 #pragma once
 
@@ -46,7 +47,7 @@ public:
     // Enters the pending state when the transition is accepted.
     void Function7985d0();
 
-    bool Function1214580(const TransitionKey* key);
+    bool Function1214580(const void* transition);
 
     std::uint8_t unk120[0x1C0 - 0x120];
     std::uint32_t unk1C0;
