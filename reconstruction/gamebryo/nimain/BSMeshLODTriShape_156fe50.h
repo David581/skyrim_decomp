@@ -24,7 +24,7 @@ public:
     // A level with this bit set asks for that level's own count rather than the running total.
     static constexpr std::uint32_t kSingleLevelFlag = 0x80;
 
-    // The CrashLogger prototype has a second unsigned parameter that this body never reads.
+    // The signature follows the compared function, not the CrashLogger prototype (a guess).
     std::uint32_t GetTriangleCountForLOD(std::uint32_t level, std::uint32_t) const;
 
     // 160

@@ -6,7 +6,7 @@
 // MemoryManager::EnsureInit, MemoryManager::Allocate: CRASHLOGGER_PDB(59818@2026.10.24)
 // MemoryManager, g_memoryManager369a810, g_memoryManagerState369ac98, slot, managed, accumulate, weightLimit, capacity, unk08, unk10: GUESS(low)
 // Adapted bodies: none
-// NiBlendPoint3Interpolator: STANDIN EXE_RTTI; its constructor's parameter order here is a stand-in, which order is right is open
+// NiBlendPoint3Interpolator: STANDIN EXE_RTTI; its constructor is declared (bool, float, byte), the order our byte match supports; the unit for 0xf73d60 declares (bool, byte, float)
 #pragma once
 
 #include <cstddef>
@@ -15,11 +15,12 @@
 class MemoryManager
 {
 public:
-    void  EnsureInit(std::int32_t* state);
+    void  EnsureInit(std::uint32_t* state);
     void* Allocate(std::size_t size, std::int32_t alignment, bool aligned);
 };
+// The engine memory manager and its once-init state; each unit declares only the members it uses.
 extern MemoryManager g_memoryManager369a810;
-extern std::int32_t  g_memoryManagerState369ac98;
+extern std::uint32_t  g_memoryManagerState369ac98;
 
 class NiRefObject
 {
@@ -53,7 +54,8 @@ class NiBlendInterpolator : public NiInterpolator
 class NiBlendPoint3Interpolator : public NiBlendInterpolator
 {
 public:
-    // Stand-in: the order this call passes (bool, float, byte); the unit for 0xf73d60 declares (bool, byte, float).
+    // Declared (bool, float, byte), the order our byte match supports. The unit for 0xf73d60
+    // declares (bool, byte, float); the two units differ.
     NiBlendPoint3Interpolator(bool managed, float weightLimit, std::uint8_t capacity);
 
     std::uint8_t unk10[0x48];

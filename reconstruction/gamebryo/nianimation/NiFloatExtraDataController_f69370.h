@@ -3,23 +3,24 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // NiFloatExtraDataController, NiBlendInterpolator, NiInterpolator, NiObject, NiRefObject: EXE_RTTI
 // NiInterpController::CreateBlendInterpolator, Allocate: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// MemoryManager, g_memoryManager369a810, g_memoryManagerGuard369ac98, InitMemoryManager, slotIndex, managedByOwner, accumulateMotion, minWeight, slotCount, unk08: GUESS(low)
+// MemoryManager, g_memoryManager369a810, g_memoryManagerState369ac98, InitMemoryManager, slotIndex, managedByOwner, accumulateMotion, minWeight, slotCount, unk08: GUESS(low)
 // Adapted bodies: none
-// NiBlendFloatInterpolator: STANDIN EXE_RTTI; its constructor's parameter order here is a stand-in, which order is right is open
+// NiBlendFloatInterpolator: STANDIN EXE_RTTI; its constructor is declared (bool, float, byte), the order our byte match supports; the unit for 0xf689d0 declares (bool, byte, float)
 #pragma once
 
 #include <cstddef>
 #include <cstdint>
 
-// MemoryManager: STANDIN GUESS(low); the allocator object the image reads, with its once-init guard
+// MemoryManager: STANDIN GUESS(low); declares only the members this unit uses
 class MemoryManager
 {
 public:
     void* Allocate(std::uint32_t size, std::int32_t alignment, bool alignmentRequired);
 };
+// The engine memory manager and its once-init state; each unit declares only the members it uses.
 extern MemoryManager g_memoryManager369a810;
-extern std::int32_t g_memoryManagerGuard369ac98;
-void InitMemoryManager(MemoryManager* manager, std::int32_t* guard);
+extern std::uint32_t g_memoryManagerState369ac98;
+void InitMemoryManager(MemoryManager* manager, std::uint32_t* guard);
 
 class NiRefObject
 {
@@ -27,8 +28,8 @@ public:
     // Engine objects come from the shared allocator, which is set up on first use.
     static void* operator new(std::size_t size)
     {
-        if (g_memoryManagerGuard369ac98 != 2) {
-            InitMemoryManager(&g_memoryManager369a810, &g_memoryManagerGuard369ac98);
+        if (g_memoryManagerState369ac98 != 2) {
+            InitMemoryManager(&g_memoryManager369a810, &g_memoryManagerState369ac98);
         }
         return g_memoryManager369a810.Allocate(static_cast<std::uint32_t>(size), 0, false);
     }
@@ -51,7 +52,8 @@ class NiBlendInterpolator : public NiInterpolator
 class NiBlendFloatInterpolator : public NiBlendInterpolator
 {
 public:
-    // Stand-in: the order this call passes (bool, float, byte); the unit for 0xf689d0 declares (bool, byte, float).
+    // Declared (bool, float, byte), the order our byte match supports. The unit for 0xf689d0
+    // declares (bool, byte, float); the two units differ.
     NiBlendFloatInterpolator(bool managedByOwner, float minWeight, std::uint8_t slotCount);
 
     // 08

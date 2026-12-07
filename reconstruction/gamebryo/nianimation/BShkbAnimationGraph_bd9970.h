@@ -20,6 +20,7 @@ public:
     void ReturnBlock(void* memory, bool alignedBlock);
 };
 
+// The engine memory manager and its once-init state; each unit declares only the members it uses.
 extern MemoryManager g_memoryManager369a810;
 extern std::uint32_t g_memoryManagerState369ac98;
 

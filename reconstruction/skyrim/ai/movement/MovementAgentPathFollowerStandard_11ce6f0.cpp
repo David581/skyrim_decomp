@@ -8,5 +8,5 @@
 bool MovementAgentPathFollowerStandard::ReadPathState11ce6f0(void* a_query)
 {
     BSReadLockGuard guard(pathLock);
-    return QueryPath11d2170(pathData->query, &g_pathQueryDefaults331c458, a_query);
+    return QueryPath11d2170(pathData->query, &g_zeroPoint331c458, a_query);
 }

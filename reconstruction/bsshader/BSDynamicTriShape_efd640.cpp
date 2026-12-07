@@ -11,7 +11,7 @@ BSDynamicTriShape::~BSDynamicTriShape()
         FreeDynamicData(dynamicData);
     }
     if (vertexBlock) {
-        g_rendererService331d7c0->ReleaseGeometry(vertexBlock);
+        g_geometryRenderer331d7c0->ReleaseGeometry(vertexBlock);
         vertexBlock = nullptr;
     }
 }

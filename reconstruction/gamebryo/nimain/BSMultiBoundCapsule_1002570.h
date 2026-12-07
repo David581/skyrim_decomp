@@ -5,7 +5,7 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // NiBinaryStream, NiStream, NiPoint3, NiRefObject, NiObject, BSMultiBoundShape, BSMultiBoundCapsule: STANDIN CRASHLOGGER_PDB(59818@2026.10.24)
 // NiPoint3::x, NiPoint3::y, NiPoint3::z, BSMultiBoundShape::SaveBinary, BSMultiBoundCapsule::SaveBinary: CRASHLOGGER_PDB(59818@2026.10.24)
-// NiBinaryStream::Write, NiBinaryStream::absoluteCurrentPos, NiBinaryStream::unk0C, NiBinaryStream::readFn, NiBinaryStream::writeFn, NiStream::unk00, NiPoint3::WriteTo, NiRefObject::unk00, BSMultiBoundShape::unk14, BSMultiBoundCapsule::pointA, BSMultiBoundCapsule::pointB, BSMultiBoundCapsule::radius: GUESS(low)
+// NiBinaryStream::Write, NiBinaryStream::absoluteCurrentPos, NiBinaryStream::unk0C, NiBinaryStream::readFn, NiBinaryStream::writeFn, NiStream::unk00, NiPoint3::WriteTo, NiRefObject::unk08, BSMultiBoundShape::unk14, BSMultiBoundCapsule::pointA, BSMultiBoundCapsule::pointB, BSMultiBoundCapsule::radius: GUESS(low)
 // NiBinaryStream::WriteFn, NiStream::oStr, BSMultiBoundShape::unk10: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 #pragma once
 
@@ -53,18 +53,22 @@ struct NiPoint3
 class NiRefObject
 {
 public:
-    std::uint8_t unk00[0x10];
+    virtual ~NiRefObject();
+
+    std::uint8_t unk08[0x8];
 };
 static_assert(sizeof(NiRefObject) == 0x10, "NiRefObject size");
 
 class NiObject : public NiRefObject
 {
+public:
+    virtual void SaveBinary(NiStream& a_stream);
 };
 
 class BSMultiBoundShape : public NiObject
 {
 public:
-    void SaveBinary(NiStream& a_stream);
+    void SaveBinary(NiStream& a_stream) override;
 
     std::uint32_t unk10;
     std::uint32_t unk14;
@@ -74,7 +78,7 @@ static_assert(sizeof(BSMultiBoundShape) == 0x18, "BSMultiBoundShape size");
 class BSMultiBoundCapsule : public BSMultiBoundShape
 {
 public:
-    void SaveBinary(NiStream& a_stream);  // compared: 0x1002570
+    void SaveBinary(NiStream& a_stream) override;  // compared: 0x1002570
 
     NiPoint3 pointA;
     NiPoint3 pointB;

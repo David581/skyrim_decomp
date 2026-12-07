@@ -3,14 +3,15 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // BSDynamicTriShape, BSTriShape: EXE_RTTI
 // dynamicData: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// RendererService, RendererService::ReleaseGeometry, g_rendererService331d7c0, FreeDynamicData, vertexBlock, unk*: GUESS(low)
+// GeometryRenderer331d7c0, GeometryRenderer331d7c0::ReleaseGeometry, g_geometryRenderer331d7c0, FreeDynamicData, vertexBlock, unk*: GUESS(low)
 // Slot00, Slot01, Slot02, Slot03, Slot04, Slot05, Slot06, Slot07, Slot08, Slot09, Slot0A: GUESS(low)
 #pragma once
 
 #include <cstddef>
 #include <cstdint>
 
-class RendererService
+// The renderer-side owner of geometry buffers; only the slot that releases a buffer is named.
+class GeometryRenderer331d7c0
 {
 public:
     virtual void Slot00();
@@ -27,7 +28,7 @@ public:
     virtual void ReleaseGeometry(void* block);
 };
 
-extern RendererService* g_rendererService331d7c0;
+extern GeometryRenderer331d7c0* g_geometryRenderer331d7c0;
 
 void FreeDynamicData(void* block);
 

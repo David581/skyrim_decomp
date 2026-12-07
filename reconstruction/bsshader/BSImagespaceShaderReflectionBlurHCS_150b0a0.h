@@ -8,19 +8,19 @@
 
 #include <cstddef>
 
-// One preprocessor definition for the shader compiler; the list closes with an all-null entry.
+// One preprocessor definition handed to the shader compiler; a list ends with an all-null entry.
 struct ShaderMacro
 {
-    void Set(const char* macroName, const char* definition)
+    void Set(const char* a_name, const char* a_definition)
     {
-        symbol = macroName;
-        value = definition;
+        symbol = a_name;
+        value = a_definition;
     }
 
-    const char* symbol;
-    const char* value;
+    const char* symbol;  // 00
+    const char* value;   // 08
 };
-static_assert(0x10 == sizeof(ShaderMacro), "a macro is a name and a definition");
+static_assert(0x10 == sizeof(ShaderMacro), "two text pointers per macro");
 
 extern const char kMacroName1b38cd0[];
 extern const char kMacroValue1b38cc8[];

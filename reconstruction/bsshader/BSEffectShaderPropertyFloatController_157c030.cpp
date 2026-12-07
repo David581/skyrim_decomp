@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: CC0-1.0
 // 0x157c030 BSEffectShaderPropertyFloatController::InitSDM
 // Adapted bodies: none
-// The CrashLogger prototype lists one parameter; the listing never reads one, so none is declared.
+// The signature follows the compared function, not the CrashLogger prototype (a guess).
 #include "BSEffectShaderPropertyFloatController_157c030.h"
 
 std::uint32_t BSEffectShaderPropertyFloatController::sVariableTable157c030[10];

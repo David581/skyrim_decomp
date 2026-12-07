@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // NiPSysData, NiParticlesData: EXE_RTTI
 // NiPSysData::~NiPSysData, NiParticlesData::~NiParticlesData, NiParticleInfo, particleInfo, rotationSpeeds: CRASHLOGGER_PDB(59818@2026.10.24)
-// MemoryManager, g_memoryManager369a810, g_memoryManagerGuard369ac98, InitMemoryManager, NiFree, unk08, unkA0: GUESS(low)
+// MemoryManager, g_memoryManager369a810, g_memoryManagerState369ac98, InitMemoryManager, NiFree, unk08, unkA0: GUESS(low)
 // Adapted bodies: none
 // Deallocate: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 #pragma once
@@ -11,15 +11,16 @@
 #include <cstddef>
 #include <cstdint>
 
-// MemoryManager: STANDIN GUESS(low); the allocator object the image reads, with its once-init guard
+// MemoryManager: STANDIN GUESS(low); declares only the members this unit uses
 class MemoryManager
 {
 public:
     void Deallocate(void* block, bool alignmentRequired);
 };
+// The engine memory manager and its once-init state; each unit declares only the members it uses.
 extern MemoryManager g_memoryManager369a810;
-extern std::int32_t g_memoryManagerGuard369ac98;
-void InitMemoryManager(MemoryManager* manager, std::int32_t* guard);
+extern std::uint32_t g_memoryManagerState369ac98;
+void InitMemoryManager(MemoryManager* manager, std::uint32_t* guard);
 
 // Frees a block from the engine's aligned heap.
 void NiFree(void* block);
@@ -29,8 +30,8 @@ struct NiParticleInfo
 {
     static void operator delete[](void* block)
     {
-        if (g_memoryManagerGuard369ac98 != 2) {
-            InitMemoryManager(&g_memoryManager369a810, &g_memoryManagerGuard369ac98);
+        if (g_memoryManagerState369ac98 != 2) {
+            InitMemoryManager(&g_memoryManager369a810, &g_memoryManagerState369ac98);
         }
         g_memoryManager369a810.Deallocate(block, false);
     }

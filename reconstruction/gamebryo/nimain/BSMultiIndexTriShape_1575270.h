@@ -2,19 +2,19 @@
 // Code origin: original reconstruction from the pinned image listing; names and layout as labelled below
 // SPDX-License-Identifier: CC0-1.0
 // BSMultiIndexTriShape: EXE_RTTI
-// Function1575270, BufferRegistry1575270, g_registry3331f40, Add, Remove, buffer, count, unk00, unk16C: GUESS(low)
+// Function1575270, ResourceRegistry3331f40, g_resourceRegistry3331f40, Add, Remove, buffer, count, unk00, unk16C: GUESS(low)
 #pragma once
 
 #include <cstdint>
 
-// A process-wide registry that tracks the buffers shapes currently own.
-class BufferRegistry1575270
+// A process-wide registry of resources; each unit declares only the methods it uses.
+class ResourceRegistry3331f40
 {
 public:
     void Add(void* entry);
     void Remove(void* entry);
 };
-extern BufferRegistry1575270 g_registry3331f40;
+extern ResourceRegistry3331f40 g_resourceRegistry3331f40;
 
 class BSMultiIndexTriShape
 {

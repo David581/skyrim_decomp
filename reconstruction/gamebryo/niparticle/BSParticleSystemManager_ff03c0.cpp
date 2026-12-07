@@ -7,7 +7,7 @@
 
 std::int32_t BSParticleSystemManager::FindChildIndex(NiAVObject* child)
 {
-    BSReadLockGuard guard(g_childrenLock332e310);
+    BSReadLockGuard guard(g_sceneGraphLock332e310);
     const std::uint32_t slots = children._freeIdx;
     for (std::uint32_t i = 0; i < slots; ++i) {
         if (children._data[i]._ptr == child) {

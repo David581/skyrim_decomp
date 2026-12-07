@@ -4,21 +4,22 @@
 // BSWaterShaderMaterial: EXE_RTTI
 // BSShaderMaterial: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // Create: CRASHLOGGER_PDB(59818@2026.10.24)
-// HeapAllocator155adb0, g_heap369a810, g_heapGuard369ac98, InitHeap155adb0, Allocate, unk08, unk38, operator new: GUESS(low)
+// MemoryManager::Allocate: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// MemoryManager, g_memoryManager369a810, g_memoryManagerState369ac98, InitHeap155adb0, unk08, unk38, operator new: GUESS(low)
 #pragma once
 
 #include <cstddef>
 #include <cstdint>
 
-// The engine heap object and its once-init guard.
-class HeapAllocator155adb0
+class MemoryManager
 {
 public:
     void* Allocate(std::uint32_t size, std::int32_t alignment, bool alignmentRequired);
 };
-extern HeapAllocator155adb0 g_heap369a810;
-extern std::int32_t         g_heapGuard369ac98;
-void InitHeap155adb0(HeapAllocator155adb0* heap, std::int32_t* guard);
+// The engine memory manager and its once-init state; each unit declares only the members it uses.
+extern MemoryManager g_memoryManager369a810;
+extern std::uint32_t  g_memoryManagerState369ac98;
+void InitHeap155adb0(MemoryManager* heap, std::uint32_t* guard);
 
 class BSShaderMaterial
 {
@@ -35,10 +36,10 @@ class BSWaterShaderMaterial : public BSShaderMaterial
 public:
     static void* operator new(std::size_t size)
     {
-        if (g_heapGuard369ac98 != 2) {
-            InitHeap155adb0(&g_heap369a810, &g_heapGuard369ac98);
+        if (g_memoryManagerState369ac98 != 2) {
+            InitHeap155adb0(&g_memoryManager369a810, &g_memoryManagerState369ac98);
         }
-        return g_heap369a810.Allocate(static_cast<std::uint32_t>(size), 0, false);
+        return g_memoryManager369a810.Allocate(static_cast<std::uint32_t>(size), 0, false);
     }
 
     BSWaterShaderMaterial();

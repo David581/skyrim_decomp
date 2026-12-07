@@ -4,7 +4,6 @@
 // NiLookAtController, NiTimeController: EXE_RTTI
 // NiLookAtController, NiTimeController, NiStream, NiObject, SaveBinary, SaveLinkID: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // NiLookAtController::SaveBinary: CRASHLOGGER_PDB(59818@2026.10.24)
-// SaveBinary is virtual slot 1B in the real hierarchy; this unit declares no vtable, so it is a plain member here.
 // BinarySink, writeBytes, bytesWritten, lookAt, unk00, unk08, unk10, lookAtFlags: GUESS(low)
 // Slot01, Slot02, Slot03, Slot04, Slot05, Slot06, Slot07, Slot08, Slot09, Slot0A, Slot0B, WriteLookAtFlags, output, unk0C, unk4A, unk4C: GUESS(low)
 #pragma once
@@ -12,8 +11,13 @@
 #include <cstddef>
 #include <cstdint>
 
+class NiStream;
+
 class NiObject
 {
+public:
+    virtual ~NiObject();
+    virtual void SaveBinary(NiStream& a_stream);
 };
 
 // Byte sink behind the stream; the write callback returns the number of bytes it wrote.
@@ -52,15 +56,15 @@ static_assert(offsetof(NiStream, output) == 0x2A0, "output offset");
 class NiTimeController : public NiObject
 {
 public:
-    void SaveBinary(NiStream& a_stream);
+    void SaveBinary(NiStream& a_stream) override;
 
-    std::uint8_t unk00[0x48];
+    std::uint8_t unk08[0x40];
 };
 
 class NiLookAtController : public NiTimeController
 {
 public:
-    void SaveBinary(NiStream& a_stream);
+    void SaveBinary(NiStream& a_stream) override;
 
     std::uint16_t lookAtFlags;  // 48
     std::uint16_t unk4A;

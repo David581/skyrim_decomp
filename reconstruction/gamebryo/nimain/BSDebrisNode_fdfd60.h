@@ -13,11 +13,12 @@
 class MemoryManager
 {
 public:
-    void  EnsureInit(std::int32_t* state);
+    void  EnsureInit(std::uint32_t* state);
     void* Allocate(std::size_t size, std::int32_t alignment, bool aligned);
 };
+// The engine memory manager and its once-init state; each unit declares only the members it uses.
 extern MemoryManager g_memoryManager369a810;
-extern std::int32_t  g_memoryManagerState369ac98;
+extern std::uint32_t  g_memoryManagerState369ac98;
 
 class NiRefObject
 {

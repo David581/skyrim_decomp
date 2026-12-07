@@ -7,7 +7,7 @@
 
 void CombatMagicCasterRestore::NotifyStartCast(CombatTarget835150* a_target)
 {
-    startValue = g_startValue324430c;
+    startValue = g_clock324430c;
     if (caster->GetCasterState() != 2) {
         accumulated += spellData->costValue;
         Function8354c0(a_target, 0.0f);

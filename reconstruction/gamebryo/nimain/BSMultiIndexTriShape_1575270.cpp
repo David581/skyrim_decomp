@@ -8,9 +8,9 @@
 void BSMultiIndexTriShape::Function1575270(std::uint32_t newCount, void* newBuffer)
 {
     if (buffer) {
-        g_registry3331f40.Remove(buffer);
+        g_resourceRegistry3331f40.Remove(buffer);
     }
-    g_registry3331f40.Add(newBuffer);
+    g_resourceRegistry3331f40.Add(newBuffer);
     count = newCount;
     buffer = newBuffer;
 }

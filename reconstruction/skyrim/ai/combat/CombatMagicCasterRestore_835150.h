@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: CC0-1.0
 // CombatMagicCasterRestore::NotifyStartCast: CRASHLOGGER_PDB(59818@2026.10.24)
 // CombatMagicCasterRestore: EXE_RTTI
-// CombatMagicCasterRestore::Function8354c0, CombatMagicCasterRestore::head08, CombatMagicCasterRestore::spellData, CombatMagicCasterRestore::caster, CombatMagicCasterRestore::startValue, CombatMagicCasterRestore::accumulated, CombatTarget835150, SpellData835150, SpellData835150::head00, SpellData835150::costValue, CasterObject835150, CasterObject835150::Unk_00 to CasterObject835150::Unk_54, CasterObject835150::GetCasterState, g_startValue324430c: GUESS(low)
+// CombatMagicCasterRestore::Function8354c0, CombatMagicCasterRestore::head08, CombatMagicCasterRestore::spellData, CombatMagicCasterRestore::caster, CombatMagicCasterRestore::startValue, CombatMagicCasterRestore::accumulated, CombatTarget835150, SpellData835150, SpellData835150::head00, SpellData835150::costValue, CasterObject835150, CasterObject835150::Unk_00 to CasterObject835150::Unk_54, CasterObject835150::GetCasterState, g_clock324430c: GUESS(low)
 #pragma once
 
 #include <cstddef>
@@ -108,7 +108,7 @@ public:
     virtual std::int32_t GetCasterState();
 };
 
-extern float g_startValue324430c;
+extern float g_clock324430c;
 
 class CombatMagicCasterRestore
 {

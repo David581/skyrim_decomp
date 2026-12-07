@@ -12,21 +12,23 @@
 
 class NiObject
 {
+public:
+    virtual ~NiObject();
+    virtual bool IsEqual(NiObject* a_other);
 };
 
-// IsEqual is virtual slot 1C in the real hierarchy; this unit declares no vtable, so it is a plain member here.
 class NiPointLight : public NiObject
 {
 public:
-    bool IsEqual(NiObject* a_other);
+    bool IsEqual(NiObject* a_other) override;
 
-    std::uint8_t baseData[0x150];
+    std::uint8_t baseData[0x148];  // 08
 };
 
 class NiSpotLight : public NiPointLight
 {
 public:
-    bool IsEqual(NiObject* a_other);
+    bool IsEqual(NiObject* a_other) override;
 
     std::uint8_t unk150[0xC];
     float        outerConeAngle;  // 15C

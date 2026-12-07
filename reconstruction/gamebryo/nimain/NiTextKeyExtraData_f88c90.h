@@ -69,12 +69,14 @@ public:
 
 class NiObject : public NiRefObject
 {
+public:
+    virtual void SaveBinary(NiStream& stream);
 };
 
 class NiExtraData : public NiObject
 {
 public:
-    void SaveBinary(NiStream& stream);
+    void SaveBinary(NiStream& stream) override;
 
     // 10
     const char* name;
@@ -83,7 +85,7 @@ public:
 class NiTextKeyExtraData : public NiExtraData
 {
 public:
-    void SaveBinary(NiStream& stream);
+    void SaveBinary(NiStream& stream) override;
 
     // 18
     std::uint32_t keyCount;

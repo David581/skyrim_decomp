@@ -3,8 +3,9 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // MovementAgentPathFollowerStandard, MovementAgent, BSIntrusiveRefCounted, IMovementPlannerAgent, IMovementPathManagerAgent, IMovementQueryPathFollowing, IMovementSetPathFollowing, IMovementPlayIdleResult, IMovementHandlerAgent: EXE_RTTI; bases at the offsets RTTI gives
 // MovementAgent size: CRASHLOGGER_PDB(59818@2026.10.24); 0x18 bytes, as in the generated layout
+// NiPoint3, x, y, z: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // BSReadWriteLock, BSReadWriteLock::LockForRead, BSReadWriteLock::UnlockForRead, BSReadLockGuard: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// ReadPathState11ce6f0, QueryPath11d2170, g_pathQueryDefaults331c458, PathDataHolder11ce6f0, guardedLock, uses, spare0C, unk10, readers, writer, unk48, pathLock, unk118, pathData, unk00, query: GUESS(low)
+// ReadPathState11ce6f0, QueryPath11d2170, g_zeroPoint331c458, PathDataHolder11ce6f0, guardedLock, uses, spare0C, unk10, readers, writer, unk48, pathLock, unk118, pathData, unk00, query: GUESS(low)
 // Adapted bodies: none
 // The read lock guard (BSReadLockGuard constructor and destructor) resembles CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/B/BSAtomic.cpp:114 and :120 (MIT) (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 #pragma once
@@ -95,7 +96,17 @@ struct PathDataHolder11ce6f0
     std::uint8_t query[0x8];
 };
 
-extern std::uint8_t g_pathQueryDefaults331c458;
+class NiPoint3
+{
+public:
+    float x;
+    float y;
+    float z;
+};
+static_assert(sizeof(NiPoint3) == 0xC, "three floats");
+
+// The origin point; only its address is passed here.
+extern const NiPoint3 g_zeroPoint331c458;
 
 class MovementAgentPathFollowerStandard :
     public MovementAgent,
@@ -107,7 +118,7 @@ class MovementAgentPathFollowerStandard :
     public IMovementHandlerAgent
 {
 public:
-    bool QueryPath11d2170(void* a_pathQuery, void* a_defaults, void* a_query);
+    bool QueryPath11d2170(void* a_pathQuery, const NiPoint3* a_origin, void* a_query);
 
     // Answers the query from the path data while holding the path lock for reading.
     bool ReadPathState11ce6f0(void* a_query) override;  // compared: 0x11ce6f0

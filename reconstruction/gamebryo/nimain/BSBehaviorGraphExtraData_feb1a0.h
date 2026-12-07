@@ -4,7 +4,7 @@
 // BSBehaviorGraphExtraData, NiExtraData, NiObject, NiRefObject: EXE_RTTI
 // BSFixedString, NiExtraData::SetName, NiExtraData::name: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // MemoryManager::Allocate: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// MemoryManager, g_memoryManager, g_memoryManagerGuard, InitMemoryManager: GUESS(low); the engine heap and its once-init guard
+// MemoryManager, g_memoryManager369a810, g_memoryManagerState369ac98, InitMemoryManager: GUESS(low); the engine heap and its once-init guard
 // BSBehaviorGraphExtraData::CreateObject, unk18, unk20, unk08, g_fixedString331d820: GUESS(low)
 // _data: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 #pragma once
@@ -17,9 +17,10 @@ class MemoryManager
 public:
     void* Allocate(std::uint32_t a_size, std::int32_t a_alignment, bool a_alignmentRequired);
 };
-extern MemoryManager g_memoryManager;
-extern std::int32_t  g_memoryManagerGuard;
-void InitMemoryManager(MemoryManager* a_manager, std::int32_t* a_guard);
+// The engine memory manager and its once-init state; each unit declares only the members it uses.
+extern MemoryManager g_memoryManager369a810;
+extern std::uint32_t  g_memoryManagerState369ac98;
+void InitMemoryManager(MemoryManager* a_manager, std::uint32_t* a_guard);
 
 class BSFixedString
 {
@@ -60,10 +61,10 @@ class BSBehaviorGraphExtraData : public NiExtraData
 public:
     static void* operator new(std::size_t size)
     {
-        if (g_memoryManagerGuard != 2) {
-            InitMemoryManager(&g_memoryManager, &g_memoryManagerGuard);
+        if (g_memoryManagerState369ac98 != 2) {
+            InitMemoryManager(&g_memoryManager369a810, &g_memoryManagerState369ac98);
         }
-        return g_memoryManager.Allocate(static_cast<std::uint32_t>(size), 0, false);
+        return g_memoryManager369a810.Allocate(static_cast<std::uint32_t>(size), 0, false);
     }
 
     BSBehaviorGraphExtraData() :

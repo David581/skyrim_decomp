@@ -6,7 +6,7 @@
 // Sibling source: momusdigital/f3_decomp@f5bac1b5 src/gamebryo2.2/corelibs/nianimation/niboolinterpolator.cpp:678 resembles NiBinaryStream::Read (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 // NiBinaryStream, NiStream, NiPoint3, NiRefObject, NiObject, BSMultiBoundShape, BSMultiBoundCapsule: STANDIN CRASHLOGGER_PDB(59818@2026.10.24)
 // NiPoint3::x, NiPoint3::y, NiPoint3::z, BSMultiBoundShape::LoadBinary, BSMultiBoundCapsule::LoadBinary: CRASHLOGGER_PDB(59818@2026.10.24)
-// NiBinaryStream::Read, NiBinaryStream::absoluteCurrentPos, NiBinaryStream::unk0C, NiBinaryStream::readFn, NiBinaryStream::writeFn, NiStream::unk00, NiPoint3::ReadFrom, NiRefObject::unk00, BSMultiBoundShape::unk14, BSMultiBoundCapsule::pointA, BSMultiBoundCapsule::pointB, BSMultiBoundCapsule::radius: GUESS(low)
+// NiBinaryStream::Read, NiBinaryStream::absoluteCurrentPos, NiBinaryStream::unk0C, NiBinaryStream::readFn, NiBinaryStream::writeFn, NiStream::unk00, NiPoint3::ReadFrom, NiRefObject::unk08, BSMultiBoundShape::unk14, BSMultiBoundCapsule::pointA, BSMultiBoundCapsule::pointB, BSMultiBoundCapsule::radius: GUESS(low)
 // NiBinaryStream::ReadFn, NiStream::iStr, BSMultiBoundShape::unk10: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 #pragma once
 
@@ -54,18 +54,22 @@ struct NiPoint3
 class NiRefObject
 {
 public:
-    std::uint8_t unk00[0x10];
+    virtual ~NiRefObject();
+
+    std::uint8_t unk08[0x8];
 };
 static_assert(sizeof(NiRefObject) == 0x10, "NiRefObject size");
 
 class NiObject : public NiRefObject
 {
+public:
+    virtual void LoadBinary(NiStream& a_stream);
 };
 
 class BSMultiBoundShape : public NiObject
 {
 public:
-    void LoadBinary(NiStream& a_stream);
+    void LoadBinary(NiStream& a_stream) override;
 
     std::uint32_t unk10;
     std::uint32_t unk14;
@@ -75,7 +79,7 @@ static_assert(sizeof(BSMultiBoundShape) == 0x18, "BSMultiBoundShape size");
 class BSMultiBoundCapsule : public BSMultiBoundShape
 {
 public:
-    void LoadBinary(NiStream& a_stream);  // compared: 0x10024d0
+    void LoadBinary(NiStream& a_stream) override;  // compared: 0x10024d0
 
     NiPoint3 pointA;
     NiPoint3 pointB;

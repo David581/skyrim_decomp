@@ -9,5 +9,5 @@ void BSShaderResourceManager::Function1582680(ResourceRequest1582680* request)
 {
     ResourceHandle1582680 handle(&request->source40, true, 0);
     const bool flag = request->flag5;
-    request->result48 = gResourceTable1582680.Lookup(&handle, flag, &request->key20);
+    request->result48 = g_resourceRegistry3331f40.Lookup(&handle, flag, &request->key20);
 }

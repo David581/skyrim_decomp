@@ -1,23 +1,25 @@
-// Source exposure: mixed (CrashLogger PDB names, the pinned image listing).
+// Source exposure: mixed (community declarations; CrashLogger PDB names, the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names and prototypes as labelled below
-// SPDX-License-Identifier: CC0-1.0
+// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // BSEffectShaderMaterial: CRASHLOGGER_PDB(59818@2026.10.24)
-// BSEffectShaderMaterial::Function1556200, EffectMaterialPool1556200, gEffectMaterialPool1556200, gEffectMaterialPoolState1556200, InitEffectMaterialPool1556200, Allocate, unk00: GUESS(low)
+// MemoryManager::Allocate: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// BSEffectShaderMaterial::Function1556200, MemoryManager, g_memoryManager369a810, g_memoryManagerState369ac98, InitMemoryManager1556200, unk00: GUESS(low)
 #pragma once
 
 #include <cstddef>
 #include <cstdint>
 
-class EffectMaterialPool1556200
+class MemoryManager
 {
 public:
     void* Allocate(std::size_t size, std::uint32_t alignment, std::uint32_t flags);
 };
 
-extern EffectMaterialPool1556200 gEffectMaterialPool1556200;
-extern std::uint32_t             gEffectMaterialPoolState1556200;
+// The engine memory manager and its once-init state; each unit declares only the members it uses.
+extern MemoryManager g_memoryManager369a810;
+extern std::uint32_t  g_memoryManagerState369ac98;
 
-void InitEffectMaterialPool1556200(EffectMaterialPool1556200* pool, std::uint32_t* state);
+void InitMemoryManager1556200(MemoryManager* pool, std::uint32_t* state);
 
 class BSEffectShaderMaterial
 {
@@ -26,10 +28,10 @@ public:
 
     static void* operator new(std::size_t size)
     {
-        if (gEffectMaterialPoolState1556200 != 2) {
-            InitEffectMaterialPool1556200(&gEffectMaterialPool1556200, &gEffectMaterialPoolState1556200);
+        if (g_memoryManagerState369ac98 != 2) {
+            InitMemoryManager1556200(&g_memoryManager369a810, &g_memoryManagerState369ac98);
         }
-        return gEffectMaterialPool1556200.Allocate(size, 0, 0);
+        return g_memoryManager369a810.Allocate(size, 0, 0);
     }
 
     BSEffectShaderMaterial* Function1556200();

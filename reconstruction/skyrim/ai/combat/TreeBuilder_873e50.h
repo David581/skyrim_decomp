@@ -95,8 +95,8 @@ public:
     {
     public:
         // Appends the root of the tree that holds the other builder's first node; returns this builder
-        // for chaining. The CrashLogger name for this address is GetNode with one parameter; the
-        // listing passes a second one and returns the builder, so the name here is a guess.
+        // for chaining. The signature follows the compared function, not the CrashLogger prototype
+        // (a guess); the name here is a guess too.
         TreeBuilder& AddRootOf(const TreeBuilder& other);  // compared: 0x873e50
 
         // 00

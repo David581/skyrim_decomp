@@ -3,7 +3,7 @@
 // Code origin: original reconstruction from the listing only
 // NiPSysRadialFieldModifier, NiPSysFieldModifier: EXE_RTTI
 // unk08: GUESS(low)
-// radialFactor: STANDIN GUESS(low); the offset 0x50 word, read here as a float
+// radialFactor: STANDIN GUESS(low); declared float because our byte match supports float; the unit for 0xfb7820 declares the member at this offset as an int
 #pragma once
 
 #include <cstdint>
@@ -37,7 +37,7 @@ public:
         float a_magnitudeC,
         float a_radialFactor);
 
-    // 50: stand-in; the unit for 0xfb7820 saves this word as an int, while this constructor clamps
-    // it to [0, 1] as a float. Which reading is right is open.
+    // 50: float, the type our byte match of this constructor supports. The unit for 0xfb7820
+    // declares the member at this offset as an int; the two units differ.
     float radialFactor;
 };

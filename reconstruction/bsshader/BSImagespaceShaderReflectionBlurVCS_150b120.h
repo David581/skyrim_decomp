@@ -16,8 +16,8 @@ struct ShaderMacro
         value = a_definition;
     }
 
-    const char* symbol;
-    const char* value;
+    const char* symbol;  // 00
+    const char* value;   // 08
 };
 static_assert(0x10 == sizeof(ShaderMacro), "two text pointers per macro");
 

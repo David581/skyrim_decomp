@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // BSParticleSystemManager, NiNode, NiAVObject: EXE_RTTI
 // BSReadWriteLock, LockForRead, UnlockForRead, BSReadLockGuard, NiTArray, _data, _capacity, _freeIdx, _size, _growthSize, NiPointer, _ptr, children: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// BSParticleSystemManager::FindChildIndex, g_childrenLock332e310, guarded, unk04, unk08: GUESS(low)
+// BSParticleSystemManager::FindChildIndex, g_sceneGraphLock332e310, guarded, unk04, unk08: GUESS(low)
 // Adapted bodies: none
 // BSReadLockGuard::BSReadLockGuard and BSReadLockGuard::~BSReadLockGuard resemble CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/B/BSAtomic.cpp:116 and :121 (MIT) (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 // unk00: GUESS(low)
@@ -84,8 +84,8 @@ public:
 };
 static_assert(0x128 == sizeof(NiNode), "the child array ends the node");
 
-// Guards every manager's child list.
-extern BSReadWriteLock g_childrenLock332e310;
+// The scene graph lock; it guards every manager's child list.
+extern BSReadWriteLock g_sceneGraphLock332e310;
 
 class BSParticleSystemManager : public NiNode
 {

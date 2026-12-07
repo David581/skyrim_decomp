@@ -8,18 +8,16 @@
 // One preprocessor definition handed to the shader compiler; a list ends with an all-null entry.
 struct ShaderMacro
 {
-    void Set(const char* name, const char* definition)
+    void Set(const char* a_name, const char* a_definition)
     {
-        symbol = name;
-        value = definition;
+        symbol = a_name;
+        value = a_definition;
     }
 
-    // 00
-    const char* symbol;
-    // 08
-    const char* value;
+    const char* symbol;  // 00
+    const char* value;   // 08
 };
-static_assert(0x10 == sizeof(ShaderMacro), "a macro holds a name and a value pointer");
+static_assert(0x10 == sizeof(ShaderMacro), "two text pointers per macro");
 
 // Macro names and values of this shader, named by role and image position.
 extern const char kMacroName1b38e98[];

@@ -5,23 +5,28 @@
 // NiControllerManager, NiTimeController, NiStream, NiObject, NiControllerSequence, LinkObject: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // NiControllerManager::LinkObject: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // AddSequence, SequenceArray, SetSize, ReadLinkCount, ResolveLinkID, BSFixedString, g_fixedString331d820, sequences, timeControllerBytes, unk00: GUESS(low)
-// LinkObject is virtual slot 19 in the real hierarchy; this unit declares no vtable, so it is a plain member here.
 // _data: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 #pragma once
 
 #include <cstddef>
 #include <cstdint>
 
+class NiStream;
+
 class NiObject
 {
+public:
+    virtual ~NiObject();
+    virtual void LinkObject(NiStream& a_stream);
 };
 
 class NiControllerSequence : public NiObject
 {
 };
 
-struct BSFixedString
+class BSFixedString
 {
+public:
     const char* _data;
 };
 
@@ -45,15 +50,15 @@ struct SequenceArray
 class NiTimeController : public NiObject
 {
 public:
-    void LinkObject(NiStream& a_stream);
+    void LinkObject(NiStream& a_stream) override;
 
-    std::uint8_t timeControllerBytes[0x48];
+    std::uint8_t timeControllerBytes[0x40];  // 08
 };
 
 class NiControllerManager : public NiTimeController
 {
 public:
-    void LinkObject(NiStream& a_stream);
+    void LinkObject(NiStream& a_stream) override;
     bool AddSequence(NiControllerSequence* a_sequence, const BSFixedString& a_name, bool a_storeAnimations);
 
     SequenceArray sequences;  // 48

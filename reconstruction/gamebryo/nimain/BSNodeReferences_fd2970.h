@@ -5,8 +5,8 @@
 // BSNodeReferences::dtor_deleting: CRASHLOGGER_PDB(59818@2026.10.24)
 // NiTPrimitiveArray: SYMBOLS(fo4-pdb)
 // DeleteThis, _refCount: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// ReleaseStorage, ReleaseBlockeaca30, ClearSlots, g_liveObjectCount331c620, refNodes, slots, allotted, used, filled, step, unk0C: GUESS(low)
-// Adapted bodies: none; the NiRefObject destructor's live-object decrement is written from the listing.
+// ReleaseStorage, ReleaseBlockeaca30, ClearSlots, g_refObjectCount331c620, refNodes, slots, allotted, used, filled, step, unk0C: GUESS(low)
+// Adapted bodies: none; the NiRefObject destructor's object-count decrement is written from the listing.
 #pragma once
 
 #include <cstdint>
@@ -16,7 +16,7 @@ class NiAVObject;
 
 void ReleaseBlockeaca30(void* block);
 
-extern long g_liveObjectCount331c620;
+extern long g_refObjectCount331c620;
 
 class NiRefObject
 {
@@ -24,7 +24,7 @@ public:
     virtual ~NiRefObject()
     {
         // the live-object count is shared between threads, so it is decremented atomically
-        _InterlockedDecrement(&g_liveObjectCount331c620);
+        _InterlockedDecrement(&g_refObjectCount331c620);
     }
     virtual void DeleteThis();
 

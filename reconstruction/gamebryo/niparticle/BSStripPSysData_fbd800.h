@@ -15,6 +15,7 @@ class NiObject
 {
 public:
     virtual ~NiObject();
+    virtual bool IsEqual(NiObject* other);
 
     std::uint64_t unk08;
 };
@@ -22,7 +23,7 @@ public:
 class NiPSysData : public NiObject
 {
 public:
-    bool IsEqual(NiObject* other);
+    bool IsEqual(NiObject* other) override;
 
     std::uint8_t unk10[0xA0];
 };
@@ -31,7 +32,7 @@ static_assert(0xB0 == sizeof(NiPSysData), "the particle system data base ends at
 class BSStripPSysData : public NiPSysData
 {
 public:
-    bool IsEqual(NiObject* other);  // compared: 0xfbd800
+    bool IsEqual(NiObject* other) override;  // compared: 0xfbd800
 
     // B0
     float         unkB0;

@@ -31,6 +31,7 @@ public:
     BSReadWriteLock& _lock;
 };
 
+// The scene graph lock; it guards every manager's child list.
 extern BSReadWriteLock g_sceneGraphLock332e310;
 
 class NiRefObject
