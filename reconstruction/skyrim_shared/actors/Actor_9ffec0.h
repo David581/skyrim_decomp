@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: CC0-1.0
 // papyrus::Actor::ClearLookAt: CRASHLOGGER_PDB(59818@2026.10.24)
 // Actor, VM: EXE_RTTI
-// ActorHandleHolder9ffec0, ActorHandleHolder9ffec0::Function163e30, ActorProcess9ffec0, ActorProcess9ffec0::Function6fe7c0, ActorProcess9ffec0::Function6ff4e0, Actor::Function6a6c90, Actor::head00, Actor::handleHolder, Actor::process, g_handle14219e55c, RefHandle9ffec0, data, gap78, value: GUESS(low)
+// ActorHandleHolder9ffec0, ActorHandleHolder9ffec0::Function163e30, ActorProcess9ffec0, ActorProcess9ffec0::Function6fe7c0, ActorProcess9ffec0::Function6ff4e0, Actor::Function6a6c90, Actor::head00, Actor::handleHolder, Actor::process, g_handle14219e55c, RefHandle9ffec0, data, gap78, value, papyrus: GUESS(low)
 #pragma once
 
 #include <cstddef>
@@ -14,6 +14,7 @@ struct RefHandle9ffec0
     std::uint32_t value;
 };
 
+// The same global appears in other units with their own stand-in types; this unit models only what it uses.
 extern std::uint32_t g_handle14219e55c;
 
 class ActorHandleHolder9ffec0

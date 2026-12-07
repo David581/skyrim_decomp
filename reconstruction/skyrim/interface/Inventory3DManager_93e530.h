@@ -46,6 +46,7 @@ public:
 };
 
 extern UserEvents*           g_userEvents32048d0;
+// The same global appears in other units with their own stand-in types; this unit models only what it uses.
 extern ControlObject3204b30* g_control3204b30;
 
 class MenuEventHandler

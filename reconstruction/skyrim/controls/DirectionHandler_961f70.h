@@ -32,7 +32,9 @@ public:
     KeyMessageList961f70 pendingKeys;
 };
 
+// The same global appears in other units with their own stand-in types; this unit models only what it uses.
 extern KeyMessageSource961f70* g_keyMessageSource3210e30;
+// The same global appears in other units with their own stand-in types; this unit models only what it uses.
 extern InterfaceState961f70*   g_interfaceState21a05c8;
 
 class MenuEventHandler

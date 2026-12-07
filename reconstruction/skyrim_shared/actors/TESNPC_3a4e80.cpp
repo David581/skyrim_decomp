@@ -1,11 +1,11 @@
 // Source exposure: mixed (the pinned image listing; the function size from the CrashLogger PDB).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: CC0-1.0
-// 0x3a4e80 TESNPC::Function3a4e80
+// 0x3a4e80 TESNPC::Owner3a4e80::Function3a4e80
 // Adapted bodies: none
 #include "TESNPC_3a4e80.h"
 
-std::uint32_t TESNPC::Function3a4e80()
+std::uint32_t TESNPC::Owner3a4e80::Function3a4e80()
 {
     std::uint32_t result = 0;
     NpcLookupEntryStand* fallback = g_lookupTable14209a600[4];

@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: CC0-1.0
 // papyrus::Actor::HasParentRelationship: CRASHLOGGER_PDB(59818@2026.10.24)
 // Actor, VM, BGSRelationship: EXE_RTTI
-// VM::Unk_01, VM::LogMessage, BGSRelationship::LookupRelation, BGSRelationship::head00, BGSRelationship::parent, Actor::head00, Actor::baseForm, NpcBase, g_msgParentRelationNone: GUESS(low)
+// VM::Unk_01, VM::LogMessage, BGSRelationship::LookupRelation, BGSRelationship::head00, BGSRelationship::parent, Actor::head00, Actor::baseForm, NpcBase, g_msgParentRelationNone, papyrus: GUESS(low)
 #pragma once
 
 #include <cstddef>

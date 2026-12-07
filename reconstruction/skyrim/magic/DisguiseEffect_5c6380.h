@@ -1,23 +1,16 @@
 // Source exposure: mixed (CrashLogger PDB names; the executable's RTTI; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: CC0-1.0
-// DisguiseEffect, Actor: EXE_RTTI
+// DisguiseEffect, Actor, PlayerCharacter: EXE_RTTI
 // DisguiseEffect::Start: CRASHLOGGER_PDB(59818@2026.10.24)
-// EffectTarget, EffectTarget::GetActor, DisguiseKey, DisguiseKey::Register, Actor::MatchesKey, Actor::OnDisguised, g_disguiseKey3230778, Slot01..SlotE4, effectTarget, unk*: GUESS(low)
+// EffectTarget, EffectTarget::GetActor, PlayerCharacter::Register, Actor::MatchesKey, Actor::OnDisguised, g_player3230778, Slot01..SlotE4, effectTarget, unk*: GUESS(low)
 #pragma once
 
 #include <cstddef>
 #include <cstdint>
 
 class Actor;
-
-class DisguiseKey
-{
-public:
-    void Register(Actor* actor);
-};
-
-extern DisguiseKey* g_disguiseKey3230778;
+class PlayerCharacter;
 
 class EffectTarget
 {
@@ -259,8 +252,17 @@ public:
     virtual void SlotE4();
     virtual void OnDisguised();
 
-    bool MatchesKey(const DisguiseKey* key);
+    bool MatchesKey(const PlayerCharacter* player);
 };
+
+// The player; the effect registers the disguised actor with it.
+class PlayerCharacter : public Actor
+{
+public:
+    void Register(Actor* actor);
+};
+
+extern PlayerCharacter* g_player3230778;
 
 class DisguiseEffect
 {

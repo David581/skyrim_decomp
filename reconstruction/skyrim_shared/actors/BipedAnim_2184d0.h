@@ -2,7 +2,7 @@
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // BipedAnim, TESModel: EXE_RTTI
-// BIPOBJECT, BIPOBJECT::item, BIPOBJECT::addon, BIPOBJECT::part, BipedAnim::root, BipedAnim::objects: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// BIPOBJECT, BIPOBJECT::item, BIPOBJECT::addon, BIPOBJECT::part, BipedAnim::root, BipedAnim::objects, NiNode, TESForm: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // BipedAnim::Function2184d0, BipedAnim::Function218000, BipedAnim::kSlotCount, g_partsLocked31df320, model, slot, flag3, flag4, gap00, tail18: GUESS(low)
 #pragma once
 

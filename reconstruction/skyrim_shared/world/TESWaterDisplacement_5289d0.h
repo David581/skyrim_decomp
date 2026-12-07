@@ -2,7 +2,7 @@
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // TESWaterDisplacement, NiRefObject, TESWaterSystem: EXE_RTTI
-// NiPointer, _ptr, NiAVObject, DeleteThis, IncRefCount, DecRefCount, waterType, waterHeight, unk1C, flags, displacementGeometry: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// NiPointer, _ptr, NiAVObject, DeleteThis, IncRefCount, DecRefCount, waterType, waterHeight, unk1C, flags, displacementGeometry, TESWaterForm: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // ms_totalObjects, refCount, unk0C: GUESS(low); as in reconstruction/skyrim_shared/world/TESWaterDisplacement_528900.h
 // DisplacementRoot, DetachDisplacement, g_waterSystem21a05e8, displacementRoot, unk00 to unk88, slot00 to slot37: GUESS(low)
 // Adapted bodies: NiPointer's assignment and destructor follow reconstruction/skyrim_shared/world/TESWaterDisplacement_528900.h

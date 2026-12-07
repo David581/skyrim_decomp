@@ -77,6 +77,7 @@ struct InterfaceStrings
 };
 
 extern MenuManager* g_menuManager219e5c0;
+// The same global appears in other units with their own stand-in types; this unit models only what it uses.
 extern InterfaceStrings* g_interfaceStrings21a05c8;
 
 // how many message boxes wait to be shown

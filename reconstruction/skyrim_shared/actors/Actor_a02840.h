@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: CC0-1.0
 // papyrus::Actor::SetPlayerControls: CRASHLOGGER_PDB(59818@2026.10.24)
 // Actor, VM: EXE_RTTI
-// ControlTarget6a51b0, ControlTarget6a51b0::Unk_00 to ControlTarget6a51b0::Unk_0D, Actor::Function6a51b0, Actor::Function688fb0, ControlSlot6a51b0, ControlSlot6a51b0::target: GUESS(low)
+// ControlTarget6a51b0, ControlTarget6a51b0::Unk_00 to ControlTarget6a51b0::Unk_0D, Actor::Function6a51b0, Actor::Function688fb0, ControlSlot6a51b0, ControlSlot6a51b0::target, papyrus: GUESS(low)
 #pragma once
 
 #include <cstdint>

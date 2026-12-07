@@ -102,6 +102,7 @@ public:
     // Lays the text out within a rectangle and style and returns the new shape.
     TextShape15f4760* Build(const char* chars, ElementRect15f4760* bounds, TextStyle15f4760* format);
 };
+// The same global appears in other units with their own stand-in types; this unit models only what it uses.
 extern TextLayout15f4760* g_textLayout369ade0;
 
 class UI_Text : public UI_element

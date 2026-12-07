@@ -7,7 +7,7 @@
 
 float ShoutMeter::ComputeFillPercent()
 {
-    const float recovery = g_playerActor3230778->GetVoiceRecoveryTime();
+    const float recovery = g_player3230778->GetVoiceRecoveryTime();
     // a recovery time that is not positive, or not a number, resets the meter
     if (!(recovery > 0.0f)) {
         longestRecovery = 0.0f;

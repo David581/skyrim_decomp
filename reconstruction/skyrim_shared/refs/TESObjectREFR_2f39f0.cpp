@@ -9,7 +9,7 @@ void TESObjectREFR::Func150_140299370()
 {
     RefrAttachHelper* helper = LookupAttachHelper163c20(&unk70);
     if (helper) {
-        ApplyAttach239e60(helper, this, g_refrAttachArg3230778, 0, false, true, false);
+        ApplyAttach239e60(helper, this, g_player3230778, 0, false, true, false);
     }
     if (FindFinishTarget300360(this)) {
         FinishAttach300500(this);

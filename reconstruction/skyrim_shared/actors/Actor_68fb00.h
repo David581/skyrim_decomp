@@ -24,6 +24,7 @@ public:
 
 class TESObjectREFR;
 
+// The same global appears in other units with their own stand-in types; this unit models only what it uses.
 extern ObjectRefHandle g_emptyHandle219e55c;
 void CreateRefHandle17e640(ObjectRefHandle& a_out, TESObjectREFR* a_ref);
 

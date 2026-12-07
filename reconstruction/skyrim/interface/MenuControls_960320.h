@@ -29,6 +29,7 @@ public:
     void Function1172c40(std::uint32_t kind, std::uint32_t device, float posX, float posY, float wheel, std::uint32_t extra);
 };
 
+// The same global appears in other units with their own stand-in types; this unit models only what it uses.
 extern MouseMessageSource3210e30* g_mouseMessageSource3210e30;
 extern MenuCursor*                g_menuCursor3210e38;
 

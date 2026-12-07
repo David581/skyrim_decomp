@@ -8,6 +8,7 @@
 #include <cstddef>
 #include <cstdint>
 
+// The same global appears in other units with their own stand-in types; this unit models only what it uses.
 extern const wchar_t kEmptyWideText1a273a8[];
 
 class GRefCountNTSImpl

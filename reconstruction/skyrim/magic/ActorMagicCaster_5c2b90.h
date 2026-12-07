@@ -1,9 +1,9 @@
 // Source exposure: binary-analysis (the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names and prototypes as labelled below
 // SPDX-License-Identifier: CC0-1.0
-// ActorMagicCaster, ActorMagicCaster::Function5c2b90: STANDIN GUESS(low); the real owner is unknown, the class is a placeholder guess
+// ActorMagicCaster, ActorMagicCaster::Owner5c2b90, Owner5c2b90::Function5c2b90: STANDIN GUESS(low); the real owner is unknown, so the compared method sits on a placeholder class
 // BlockPool5c2b90, gBlockPool5c2b90, gBlockPoolState5c2b90, InitBlockPool5c2b90, PooledBlock5c2b90, Free, block, unk00: GUESS(low)
-// Guessed: the receiver's first member owns a pooled block and is not a vtable pointer, so the real owner is probably not ActorMagicCaster.
+// Guessed: the receiver's first member owns a pooled block and is not a vtable pointer, so the owner is not modelled as ActorMagicCaster.
 #pragma once
 
 #include <cstddef>
@@ -33,10 +33,16 @@ struct PooledBlock5c2b90
     std::uint8_t unk00[0x8];
 };
 
+// Holder named after the unit's file only; the compared method's real owner is unknown.
 class ActorMagicCaster
 {
 public:
-    void Function5c2b90();
+    // Placeholder for the unknown owner of the compared method.
+    class Owner5c2b90
+    {
+    public:
+        void Function5c2b90();
 
-    PooledBlock5c2b90* block;
+        PooledBlock5c2b90* block;
+    };
 };

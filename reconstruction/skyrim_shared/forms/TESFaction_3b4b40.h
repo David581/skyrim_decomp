@@ -4,7 +4,7 @@
 // TESFaction, TESForm, PlayerCharacter, Actor: EXE_RTTI
 // Calendar, Calendar::GetGameDaysPassed: CRASHLOGGER_PDB(59818@2026.10.24)
 // AddChange, ChangeFlags, kFactionFlags, FACTION_DATA, Flag, kPlayerIsEnemy, flags, data, pcEnemyFlagTimeStamp: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// TESFaction::SetPlayerEnemy, kEnemyTimeStamp, kHoursPerDay, enemy, g_calendar21a05d0, g_playerCharacter3230778, Actor::RefreshFactions69cf00, Unk01..Unk09, unk08, unk20, unk5C: GUESS(low)
+// TESFaction::SetPlayerEnemy, kEnemyTimeStamp, kHoursPerDay, enemy, g_calendar21a05d0, g_player3230778, Actor::RefreshFactions69cf00, Unk01..Unk09, unk08, unk20, unk5C: GUESS(low)
 // Adapted bodies: none
 #pragma once
 
@@ -27,7 +27,7 @@ public:
 class PlayerCharacter : public Actor
 {
 };
-extern PlayerCharacter* g_playerCharacter3230778;
+extern PlayerCharacter* g_player3230778;
 
 class TESForm
 {

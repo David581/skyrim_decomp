@@ -1,7 +1,7 @@
 // Source exposure: mixed (CommonLibSSE-NG declarations; CrashLogger PDB names; the pinned image listing).
 // Code origin: original implementation from the pinned game build, with the cited declarations.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// GFxValue, GFxValue::ObjectInterface, GFxValue::ObjectInterface::_movieRoot: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// GFxValue, GFxValue::ObjectInterface, GFxValue::ObjectInterface::_movieRoot, GFxMovieRoot: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // SetCxform: CRASHLOGGER_PDB(59818@2026.10.24)
 // Cxform, DisplayNode, FindDisplayNode, cxform, mult, add, MarkChanged, Refresh, unk00, unk02, unk03, unk04, unk05, unk06, unk07, unk08: GUESS(low)
 #pragma once

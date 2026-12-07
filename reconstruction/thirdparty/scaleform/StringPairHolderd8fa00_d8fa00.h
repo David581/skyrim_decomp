@@ -1,8 +1,9 @@
-// Source exposure: mixed (pinned image listing).
-// SPDX-License-Identifier: CC0-1.0
+// Source exposure: mixed (CommonLibSSE-NG declarations; the pinned image listing).
+// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
-// StringPairHolderd8fa00, StringPairHolderd8fa00::Cleanupd8fa00, TaggedStringData, TaggedStringData::refCount, HeapSlot3275ae0, HeapSlot3275ae0::Free, g_heapSlot3275ae0, marker, firstString, secondString, unknown08, vslot_NN: GUESS(low) STANDIN; the real owner is not known
+// StringPairHolderd8fa00, StringPairHolderd8fa00::Cleanupd8fa00, TaggedStringData, TaggedStringData::refCount, g_globalHeap3275ae0, marker, firstString, secondString, unknown08, vslot_NN, ReleaseTaggedString: GUESS(low) STANDIN; the real owner is not known
 // unknown00: GUESS(low)
+// GMemoryHeap, GMemoryHeap::Free: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 #pragma once
 
 #include <cstdint>
@@ -15,8 +16,9 @@ struct TaggedStringData
     volatile long refCount;
 };
 
-struct HeapSlot3275ae0
+class GMemoryHeap
 {
+public:
     virtual void vslot_00();
     virtual void vslot_01();
     virtual void vslot_02();
@@ -32,7 +34,7 @@ struct HeapSlot3275ae0
     virtual void Free(void* block);
 };
 
-extern "C" HeapSlot3275ae0* g_heapSlot3275ae0;
+extern GMemoryHeap* g_globalHeap3275ae0;
 
 class StringPairHolderd8fa00
 {

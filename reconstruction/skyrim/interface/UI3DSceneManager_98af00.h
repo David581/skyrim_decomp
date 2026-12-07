@@ -63,6 +63,7 @@ public:
     Frustum cameraFrustum;
 };
 
+// The same global appears in other units with their own stand-in types; this unit models only what it uses.
 extern Point3 g_origin331c458;
 
 class UI3DSceneManager

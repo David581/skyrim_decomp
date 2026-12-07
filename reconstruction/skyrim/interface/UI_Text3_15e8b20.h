@@ -89,6 +89,7 @@ public:
     // Lays the text out with the element's placement and style and returns the new shape.
     TextShape15e8b20* Build11815b0(const char* chars, TextPlacement15e8b20* placement, TextStyle15e8b20* style);
 };
+// The same global appears in other units with their own stand-in types; this unit models only what it uses.
 extern TextLayout15e8b20* g_textLayout369ade0;
 
 class UI_element

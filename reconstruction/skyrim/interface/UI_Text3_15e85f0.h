@@ -26,6 +26,7 @@ public:
     // Lays the text out in a box of the given width and reports the size it needs.
     void Measure1182970(TextSize15e85f0* sizeOut, const char* chars, float wrapWidth, const TextStyle15e85f0* style);
 };
+// The same global appears in other units with their own stand-in types; this unit models only what it uses.
 extern TextLayout15e85f0* g_textLayout369ade0;
 
 class UI_element

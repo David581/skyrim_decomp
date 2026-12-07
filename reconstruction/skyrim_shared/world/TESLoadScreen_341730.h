@@ -1,18 +1,24 @@
-// Source exposure: mixed (the executable's RTTI; the pinned image listing).
+// Source exposure: mixed (CommonLibSSE-NG declarations; the executable's RTTI; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
-// SPDX-License-Identifier: CC0-1.0
+// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // TESLoadScreen: EXE_RTTI
-// TESLoadScreen::TESLoadScreen: GUESS(low); the owner of this constructor is unknown, so placing it on TESLoadScreen is a guess
-// TESLoadScreen::unk00, TESLoadScreen::scale, TESLoadScreen::unk0C, TESLoadScreen::unk0E, TESLoadScreen::tint, TESLoadScreen::offsetX, TESLoadScreen::offsetY, TESLoadScreen::offsetZ, TESLoadScreen::list28, unk16, unk24: GUESS(low)
-// LoadScreenList28, LoadScreenList28::LoadScreenList28, g_defaultOffsetX331c458, g_defaultOffsetY331c45c, g_defaultOffsetZ331c460: GUESS(low)
+// TESLoadScreen::Owner341730, Owner341730::Owner341730: GUESS(low); the owner of this constructor is unknown, so it sits on a placeholder class
+// Owner341730::unk00, Owner341730::scale, Owner341730::unk0C, Owner341730::unk0E, Owner341730::tint, Owner341730::offsetX, Owner341730::offsetY, Owner341730::offsetZ, Owner341730::list28, unk16, unk24: GUESS(low)
+// LoadScreenList28, LoadScreenList28::LoadScreenList28, g_defaultTranslation331c458: GUESS(low)
+// NiPoint3, NiPoint3::x, NiPoint3::y, NiPoint3::z: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 #pragma once
 
 #include <cstddef>
 #include <cstdint>
 
-extern float g_defaultOffsetX331c458;
-extern float g_defaultOffsetY331c45c;
-extern float g_defaultOffsetZ331c460;
+struct NiPoint3
+{
+    float x;
+    float y;
+    float z;
+};
+
+extern NiPoint3 g_defaultTranslation331c458;
 
 class LoadScreenList28
 {
@@ -22,25 +28,31 @@ public:
     std::uint8_t unk00[0x8];
 };
 
-#pragma pack(push, 1)
+// Holder named after the unit's file only; the compared constructor's real owner is unknown.
 class TESLoadScreen
 {
 public:
-    TESLoadScreen();
+    // Placeholder for the unknown owner of the compared constructor.
+#pragma pack(push, 1)
+    class Owner341730
+    {
+    public:
+        Owner341730();
 
-    void*            unk00;
-    float            scale;
-    std::uint16_t    unk0C;
-    std::uint32_t    unk0E;
-    std::uint32_t    tint;
-    std::uint16_t    unk16;
-    float            offsetX;
-    float            offsetY;
-    float            offsetZ;
-    std::uint32_t    unk24;
-    LoadScreenList28 list28;
-};
+        void*            unk00;
+        float            scale;
+        std::uint16_t    unk0C;
+        std::uint32_t    unk0E;
+        std::uint32_t    tint;
+        std::uint16_t    unk16;
+        float            offsetX;
+        float            offsetY;
+        float            offsetZ;
+        std::uint32_t    unk24;
+        LoadScreenList28 list28;
+    };
 #pragma pack(pop)
-static_assert(offsetof(TESLoadScreen, tint) == 0x12, "tint offset");
-static_assert(offsetof(TESLoadScreen, offsetX) == 0x18, "offset field position");
-static_assert(offsetof(TESLoadScreen, list28) == 0x28, "member position");
+};
+static_assert(offsetof(TESLoadScreen::Owner341730, tint) == 0x12, "tint offset");
+static_assert(offsetof(TESLoadScreen::Owner341730, offsetX) == 0x18, "offset field position");
+static_assert(offsetof(TESLoadScreen::Owner341730, list28) == 0x28, "member position");

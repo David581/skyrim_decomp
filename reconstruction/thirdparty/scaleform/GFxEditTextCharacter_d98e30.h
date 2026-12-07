@@ -24,7 +24,7 @@ class RunStyle : public GRefCountNTSImpl
 {
 };
 
-// The edit text character the inventory names this file after; the nesting is a guess, and the
+// Holder named after the unit's file only; nesting the compared type under it is a guess, and the
 // function uses only the cursor.
 class GFxEditTextCharacter
 {

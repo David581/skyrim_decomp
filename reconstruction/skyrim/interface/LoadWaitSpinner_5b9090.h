@@ -2,7 +2,7 @@
 // Code origin: original reconstruction from the pinned image listing.
 // SPDX-License-Identifier: CC0-1.0
 // UIMessageQueue, AddMessage: CRASHLOGGER_PDB(59818@2026.10.24)
-// LoadWaitSpinner, Function5b9090, activeCount, InterfaceStrings, spinnerMenuSlot, g_uiMessageQueue5b9090, g_interfaceStrings5b9090, GetEventKind5b9090, UIMessageType, kShow, kHide, unk00, unk000, unk2C: GUESS(low)
+// LoadWaitSpinner, Function5b9090, activeCount, InterfaceStrings, spinnerMenuSlot, g_uiMessageQueue5b9090, g_interfaceStrings5b9090, GetEventKind5b9090, UIMessageType, kShow, kHide, unk00, unk000, unk2C, GamerProfileEventLike: GUESS(low)
 #pragma once
 
 #include <cstddef>

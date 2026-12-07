@@ -2,7 +2,7 @@
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: CC0-1.0
 // TESForm: EXE_RTTI
-// Function421a40, SettingBlock421a40, value, unk00, g_rangeFrom20770b0, g_rangeEnd2077128, g_scale20aab68: GUESS(low)
+// Function421a40, SettingBlock421a40, value, unk00, g_rangeFrom20770b0, g_rangeEnd2077128, g_scale20aab68, Remap: GUESS(low)
 #pragma once
 
 #include <cstdint>

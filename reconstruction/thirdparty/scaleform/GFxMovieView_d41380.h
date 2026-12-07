@@ -1,12 +1,14 @@
-// Source exposure: mixed (the pinned image listing; CrashLogger PDB name for the base cleanup).
+// Source exposure: mixed (CommonLibSSE-NG declarations; the pinned image listing; CrashLogger PDB name for the base cleanup).
 // Code origin: original reconstruction from the pinned image listing
-// SPDX-License-Identifier: CC0-1.0
-// GFxMovieView, GFxMovieView::Ownerd41380, Interfaced41380, GFxMovieViewHeap, Free, SlotNN, g_heapSlot3275ae0, unk08, unk0C: GUESS(low) STANDIN; real owner and second base unknown, the table stored at 0x10 has no RTTI
+// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
+// GFxMovieView, GFxMovieView::Ownerd41380, Interfaced41380, SlotNN, g_globalHeap3275ae0, unk08, unk0C: GUESS(low) STANDIN; real owner and second base unknown, the table stored at 0x10 has no RTTI
 // GRefCountImplCore: CRASHLOGGER_PDB(59818@2026.10.24)
+// GMemoryHeap, GMemoryHeap::Free: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 #pragma once
 
-struct GFxMovieViewHeap
+class GMemoryHeap
 {
+public:
     virtual void Slot00();
     virtual void Slot01();
     virtual void Slot02();
@@ -22,7 +24,7 @@ struct GFxMovieViewHeap
     virtual void Free(void* block);
 };
 
-extern GFxMovieViewHeap* g_heapSlot3275ae0;
+extern GMemoryHeap* g_globalHeap3275ae0;
 
 // A counted base object; its destructor is out of line.
 class GRefCountImplCore
@@ -56,7 +58,7 @@ public:
 
         static void operator delete(void* block)
         {
-            g_heapSlot3275ae0->Free(block);
+            g_globalHeap3275ae0->Free(block);
         }
     };
 };

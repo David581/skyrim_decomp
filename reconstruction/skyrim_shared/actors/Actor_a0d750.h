@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // papyrus::Actor::IsSneaking: CRASHLOGGER_PDB(59818@2026.10.24)
 // Actor, VM: EXE_RTTI
-// Actor::IsOnMount: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// Actor::IsOnMount, papyrus: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // ActorStateBits6e1530, ActorStateBits6e1530::Function6e1530, Actor::head00, Actor::stateBits, ActorStateBits6e1530::data: GUESS(low)
 #pragma once
 

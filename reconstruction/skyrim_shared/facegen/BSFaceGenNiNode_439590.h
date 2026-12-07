@@ -46,6 +46,7 @@ struct NiPointer
     T* pointee;
 };
 
+// The same global appears in other units with their own stand-in types; this unit models only what it uses.
 extern std::uint32_t g_faceGenValue219e55c;
 
 class BSFaceGenNiNode : public NiNode

@@ -72,6 +72,7 @@ public:
 };
 
 // An empty text, shared read-only data.
+// The same global appears in other units with their own stand-in types; this unit models only what it uses.
 extern const char g_emptyText1a273a8[];
 
 class GFxEditTextCharacter

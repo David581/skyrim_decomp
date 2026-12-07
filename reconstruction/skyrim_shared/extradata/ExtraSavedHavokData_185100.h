@@ -14,9 +14,10 @@ class HeapStand185100
 public:
     void Free(void* block, bool alignedBlock);
 };
+// The same global appears in other units with their own stand-in types; this unit models only what it uses.
 extern HeapStand185100 g_heapBlock369a810;
-extern std::int32_t g_heapGuard369ac98;
-void InitHeap185100(HeapStand185100* heap, std::int32_t* guard);
+extern std::uint32_t g_heapGuard369ac98;
+void InitHeap185100(HeapStand185100* heap, std::uint32_t* guard);
 
 // Saved Havok data block; it lives on the engine heap.
 struct SavedHavokBlock185100

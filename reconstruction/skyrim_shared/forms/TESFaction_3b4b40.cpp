@@ -17,5 +17,5 @@ void TESFaction::SetPlayerEnemy(bool enemy)
         pcEnemyFlagTimeStamp = g_calendar21a05d0->GetGameDaysPassed() * kHoursPerDay;
         AddChange(ChangeFlags::kEnemyTimeStamp);
     }
-    g_playerCharacter3230778->RefreshFactions69cf00(true);
+    g_player3230778->RefreshFactions69cf00(true);
 }

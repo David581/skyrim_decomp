@@ -10,8 +10,8 @@ void DisguiseEffect::Start()
     if (effectTarget) {
         Actor* actor = effectTarget->GetActor();
         if (actor) {
-            g_disguiseKey3230778->Register(actor);
-            if (actor->MatchesKey(g_disguiseKey3230778)) {
+            g_player3230778->Register(actor);
+            if (actor->MatchesKey(g_player3230778)) {
                 actor->OnDisguised();
             }
         }

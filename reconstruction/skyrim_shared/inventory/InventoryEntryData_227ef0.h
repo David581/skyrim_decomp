@@ -2,7 +2,7 @@
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // InventoryEntryData, object, extraLists, countDelta, TESBoundObject, ExtraDataList, BSSimpleList, item, next, Allocate: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// g_memoryManager369a810, g_memoryManagerGuard369ac98, InitMemoryManager, boundObject, count, unk14: GUESS(low)
+// g_memoryManager369a810, g_heapGuard369ac98, InitMemoryManager, boundObject, count, unk14: GUESS(low)
 // Adapted bodies: none
 #pragma once
 
@@ -15,9 +15,10 @@ class MemoryManager
 public:
     void* Allocate(std::uint32_t size, std::int32_t alignment, bool alignmentRequired);
 };
+// The same global appears in other units with their own stand-in types; this unit models only what it uses.
 extern MemoryManager g_memoryManager369a810;
-extern std::int32_t g_memoryManagerGuard369ac98;
-void InitMemoryManager(MemoryManager* manager, std::int32_t* guard);
+extern std::uint32_t g_heapGuard369ac98;
+void InitMemoryManager(MemoryManager* manager, std::uint32_t* guard);
 
 class TESBoundObject;
 class ExtraDataList;
@@ -29,8 +30,8 @@ class BSSimpleList
 public:
     static void* operator new(std::size_t size)
     {
-        if (g_memoryManagerGuard369ac98 != 2) {
-            InitMemoryManager(&g_memoryManager369a810, &g_memoryManagerGuard369ac98);
+        if (g_heapGuard369ac98 != 2) {
+            InitMemoryManager(&g_memoryManager369a810, &g_heapGuard369ac98);
         }
         return g_memoryManager369a810.Allocate(static_cast<std::uint32_t>(size), 0, false);
     }

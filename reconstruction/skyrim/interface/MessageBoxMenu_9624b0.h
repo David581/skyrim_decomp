@@ -71,6 +71,7 @@ public:
 };
 
 extern BSScaleformManager* g_scaleformManager369b060;
+// The same global appears in other units with their own stand-in types; this unit models only what it uses.
 extern InputDevices3204b30* g_inputDevices3204b30;
 
 // the movie file name of the message box

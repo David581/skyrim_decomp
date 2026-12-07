@@ -14,9 +14,10 @@ class HeapAllocator185000
 public:
     void Free(void* block, bool alignedBlock);
 };
+// The same global appears in other units with their own stand-in types; this unit models only what it uses.
 extern HeapAllocator185000 g_heapBlock369a810;
-extern std::int32_t        g_heapGuard369ac98;
-void InitHeap185000(HeapAllocator185000* heap, std::int32_t* guard);
+extern std::uint32_t        g_heapGuard369ac98;
+void InitHeap185000(HeapAllocator185000* heap, std::uint32_t* guard);
 
 // Saved animation bytes; the block lives on the engine heap.
 struct AnimationBlock185000

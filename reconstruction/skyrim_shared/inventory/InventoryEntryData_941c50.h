@@ -1,7 +1,7 @@
 // Source exposure: mixed (community headers; CrashLogger PDB names; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// InventoryEntryData, PlayerCharacter, object, extraLists, countDelta: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// InventoryEntryData, PlayerCharacter, object, extraLists, countDelta, TESBoundObject: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // InventoryEntryData::GetDamageAndValue, InventoryEntryData::GetValue, PlayerCharacter::GetDamage: CRASHLOGGER_PDB(59818@2026.10.24)
 // g_player3230778, RoundToNearest, amount, whole, entry, damageOut, valueOut, spare14: GUESS(low)
 #pragma once
