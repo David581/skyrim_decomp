@@ -1,5 +1,6 @@
 // Source exposure: mixed (CrashLogger PDB names; the pinned image listing).
 // Code origin: original reconstruction from the pinned-image listing and CrashLogger PDB names
+// SPDX-License-Identifier: CC0-1.0
 // NiAVObject, NiAVObject::GetBSXFlags, NiAVObject::VisitCollisionObjectTree: CRASHLOGGER_PDB(59818@2026.10.24)
 // NiAVObject::Function104d6b0, CollisionVisitorData, VisitCallback, BSXFlagsData, flagBits, unknown00: GUESS(low)
 #pragma once

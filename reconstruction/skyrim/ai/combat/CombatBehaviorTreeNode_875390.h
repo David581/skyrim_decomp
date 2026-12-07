@@ -1,5 +1,6 @@
 // Source exposure: mixed (CrashLogger PDB names, the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names and prototypes as labelled below
+// SPDX-License-Identifier: CC0-1.0
 // CombatBehaviorTreeNode: CRASHLOGGER_PDB(59818@2026.10.24)
 // CombatBehaviorTreeNode::Function875390, NodeSlot875390, NodePool875390, gNodePool875390, gNodePoolState875390, InitNodePool875390, Allocate, parent10, slot18, mode20, unk00: GUESS(low)
 #pragma once

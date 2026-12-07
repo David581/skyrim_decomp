@@ -1,5 +1,6 @@
-// Source exposure: binary-analysis (the pinned image listing).
+// Source exposure: mixed (CrashLogger PDB names, the pinned image listing).
 // Code origin: original, from the pinned image listing.
+// SPDX-License-Identifier: CC0-1.0
 // 0x1582090 BSShaderResourceManager::Function1582090
 // Adapted bodies: none
 #include "BSShaderResourceManager_1582090.h"

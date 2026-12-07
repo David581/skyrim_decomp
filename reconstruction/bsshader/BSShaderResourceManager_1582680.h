@@ -1,5 +1,6 @@
 // Source exposure: mixed (CrashLogger PDB names, the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names and prototypes as labelled below
+// SPDX-License-Identifier: CC0-1.0
 // BSShaderResourceManager: CRASHLOGGER_PDB(59818@2026.10.24)
 // BSShaderResourceManager::Function1582680, ResourceRequest1582680, ResourceHandle1582680, ResourceTable1582680, gResourceTable1582680, Lookup, unk00, key20, source40, result48, flag5: GUESS(low)
 #pragma once

@@ -1,5 +1,6 @@
 // Source exposure: mixed (CrashLogger PDB names, the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names and prototypes as labelled below
+// SPDX-License-Identifier: CC0-1.0
 // 0x1582680 BSShaderResourceManager::Function1582680
 // Adapted bodies: none
 #include "BSShaderResourceManager_1582680.h"
