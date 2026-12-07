@@ -450,14 +450,12 @@ public:
 	// community declaration: virtual void SetVertexLighting(bool a_set);
 	virtual void SetVertexLighting();  // 68
 	// TESGrass::GetUniformScaling: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); slot 105, target 0x2709c0
-	// community declaration: virtual bool GetUniformScaling() const;
-	virtual void GetUniformScaling();  // 69
+	virtual bool GetUniformScaling() const;  // 69
 	// TESGrass::SetUniformScaling: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); slot 106, target 0x270a40
 	// community declaration: virtual void SetUniformScaling(bool a_set);
 	virtual void SetUniformScaling();  // 6A
 	// TESGrass::GetFitToSlope: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); slot 107, target 0x270920
-	// community declaration: virtual bool GetFitToSlope() const;
-	virtual void GetFitToSlope();  // 6B
+	virtual bool GetFitToSlope() const;  // 6B
 	// TESGrass::SetFitToSlope: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); slot 108, target 0x270a00
 	// community declaration: virtual void SetFitToSlope(bool a_set);
 	virtual void SetFitToSlope();  // 6C
@@ -465,6 +463,14 @@ public:
 	// GRASS_DATA: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); members used here only, offsets within DATA as in NG
 	struct GRASS_DATA
 	{
+		// Flag, kVertexLighting, kUniformScale, kFitSlope: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+		enum Flag
+		{
+			kVertexLighting = 1 << 0,
+			kUniformScale = 1 << 1,
+			kFitSlope = 1 << 2
+		};
+
 		std::int8_t   density;                 // 00
 		std::uint8_t  minSlopeDegrees;         // 01
 		std::uint8_t  maxSlopeDegrees;         // 02
@@ -477,7 +483,10 @@ public:
 		// heightRange, colorRange: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); offsets within DATA as in NG
 		float heightRange;  // 10
 		float colorRange;  // 14
-		std::uint8_t unk18[0x20 - 0x18];  // 18
+		// wavePeriod, flags: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); offsets within DATA as in NG
+		float wavePeriod;  // 18
+		std::int8_t flags;  // 1C
+		std::uint8_t pad1D[0x3];  // 1D
 	};
 	static_assert((sizeof(GRASS_DATA) == 0x20), "layout");
 

@@ -12,6 +12,8 @@
 // SPDX-License-Identifier: CC0-1.0
 // 0x270940 TESGrass::GetMaxSlope
 // 0x270970 TESGrass::GetMinSlope
+// 0x270920 TESGrass::GetFitToSlope
+// 0x2709c0 TESGrass::GetUniformScaling
 // Adapted bodies: none
 #include "TESGrass.h"
 
@@ -82,4 +84,14 @@ float TESGrass::GetMinSlope() const
 float TESGrass::GetMaxSlope() const
 {
     return data.maxSlopeDegrees * kDegreesToRadians;
+}
+
+bool TESGrass::GetUniformScaling() const
+{
+    return (data.flags & GRASS_DATA::kUniformScale) ? true : false;
+}
+
+bool TESGrass::GetFitToSlope() const
+{
+    return (data.flags & GRASS_DATA::kFitSlope) ? true : false;
 }

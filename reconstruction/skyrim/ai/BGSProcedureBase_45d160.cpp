@@ -1,18 +1,11 @@
-// Source exposure: mixed (community headers; the pinned image listing).
+// Source exposure: mixed (community headers; the pinned image listing; sibling symbol names).
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// Code origin: original; the listing and community declarations only
+// Code origin: original; the listing, community declarations and sibling symbol-file names only
 // Adapted bodies: none
-// 0x45d160 BGSProcedureBase::Function45d160
+// 0x45d160 BGSProcedureBase::GetSuccessCompletesPackage
 #include "BGSProcedureBase_45d160.h"
 
-// At: GUESS(low)
-template <class T>
-static T& At(const void* a_base, std::uint32_t a_offset)
+bool BGSProcedureBase::GetSuccessCompletesPackage() const
 {
-    return *reinterpret_cast<T*>(const_cast<char*>(static_cast<const char*>(a_base)) + a_offset);
-}
-
-bool BGSProcedureBase::Function45d160() const
-{
-    return (At<std::uint8_t>(this, 0x28) & 1) != 0;
+    return (flags & 1) != 0;
 }
