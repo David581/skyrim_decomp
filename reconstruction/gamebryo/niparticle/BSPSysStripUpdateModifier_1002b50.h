@@ -4,6 +4,7 @@
 // BSPSysStripUpdateModifier, NiPSysModifier: EXE_RTTI
 // BSFixedString: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // unk08, field30: GUESS(low)
+// _data: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 #pragma once
 
 #include <cstdint>

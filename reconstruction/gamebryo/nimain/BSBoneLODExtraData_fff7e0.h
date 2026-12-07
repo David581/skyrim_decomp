@@ -5,6 +5,8 @@
 // NiExtraData, NiExtraData::name, NiExtraData::SetName, BSFixedString: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // BSBoneLODExtraData::BSBoneLODExtraData: CRASHLOGGER_PDB(59818@2026.10.24)
 // BoneLODPartA, BoneLODPartB, BoneLODLists, lists, g_fixedString432fe80, unk00, unk08: GUESS(low)
+// first, second: GUESS(low)
+// _data: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 #pragma once
 
 #include <cstddef>

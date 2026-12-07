@@ -4,6 +4,7 @@
 // NiPSysTurbulenceFieldModifier, NiPSysFieldModifier: EXE_RTTI
 // NiPSysFieldModifier::CopyMembers: CRASHLOGGER_PDB(59818@2026.10.24)
 // NiPSysTurbulenceFieldModifier::Functionfbb0a0, frequency, inverseFrequency, unk58: GUESS(low)
+// unk00: GUESS(low)
 #pragma once
 
 #include <cstddef>

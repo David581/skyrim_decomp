@@ -7,6 +7,7 @@
 // Adapted bodies: none
 // WriteToStream resembles the size and count write in CharmedBaryon/CommonLibSSE-NG@b93280e include/RE/N/NiBinaryStream.h:86 to 89 (MIT) (found by the author's similarity scan after drafting; some inline body lines of that header were seen during a declaration search and were not used; nothing was adapted from them)
 // Writer: GUESS(low)
+// Unk03, Unk04, Unk05, Unk06, Unk07, Unk08, Unk09, Unk0A, Unk0B: GUESS(low)
 #pragma once
 
 #include <cstdint>

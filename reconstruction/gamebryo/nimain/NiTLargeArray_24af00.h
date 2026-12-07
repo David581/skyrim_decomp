@@ -22,7 +22,7 @@ public:
     static void Release(T* block) { ReleaseBlockeaca30(block); }
 };
 
-// A growable array of 32-bit counts; empty slots hold a default value and are not counted as occupied.
+// A growable array of form pointers with 32-bit bookkeeping (allotted, used, occupied and step fields); empty slots hold a default value and are not counted as occupied.
 template <class T, class Alloc>
 class NiTLargeArray
 {

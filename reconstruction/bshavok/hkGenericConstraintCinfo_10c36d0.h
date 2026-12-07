@@ -4,6 +4,7 @@
 // hkGenericConstraintCinfo, hkConstraintCinfo, hkSerializableCinfo, hkpGenericConstraintData, hkpConstraintData, hkReferencedObject: EXE_RTTI
 // hkMemoryAllocator, BlockAlloc, BlockFree, memSizeAndFlags, referenceCount: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // hkMemoryRouter, g_hkMemoryRouterTlsSlot, TlsGetValue, heap58, routerSlot, CreateConstraintData, createdData, byteCount, block: GUESS(low)
+// unk00, unk10: GUESS(low)
 #pragma once
 
 #include <cstddef>

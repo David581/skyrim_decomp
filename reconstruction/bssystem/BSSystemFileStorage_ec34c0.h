@@ -5,6 +5,7 @@
 // BSSystemFileec0670, SetPointer, BSSystemFileec0670::Seek, newPosition, method, errorBits, unk04, fileHandle, StorageSeekOrigin, FileSeekMethod, unknown00, unknown08, unknown10, unknown18, distance, origin, unk33, unk34: GUESS(low)
 // Adapted bodies: none
 // BSSystemFileStorage size: CRASHLOGGER_PDB(59818@2026.10.24); 0x38 bytes, as in the generated layout
+// kBegin, kCurrent, kEnd, kFromCurrent, kFromEnd, kFromStart: GUESS(low)
 #pragma once
 
 #include <cstddef>

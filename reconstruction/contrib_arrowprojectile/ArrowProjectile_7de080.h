@@ -1,8 +1,7 @@
-// Source exposure: mixed (image RTTI, CommonLibSSE-NG declarations, CrashLogger PDB names, community declarations, the pinned image listing).
+// Source exposure: mixed (image RTTI, CommonLibSSE-NG declarations, the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // ArrowProjectile, MissileProjectile, Projectile: EXE_RTTI; class names and base order from the image RTTI
-// ArrowProjectile::UpdateImpl_1407321A0: CRASHLOGGER_PDB(59818@2026.10.24); the table's spelling for the slot the community header calls UpdateImpl
 // Projectile::UpdateImpl, MissileProjectile::UpdateImpl, ArrowProjectile::UpdateImpl: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); observed: the compared function uses slot 0xab, the community header's slot for UpdateImpl
 // Projectile::Get3D2: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); guess: the community name for slot 0x70, which the update calls
 // Projectile::Slot01 to Projectile::Slot6F, Projectile::Slot71 to Projectile::SlotAA, Projectile::unk08, Projectile::unk1CC, Projectile::age1C8, Projectile::flags1D4, NiAVObject, NiAVObject::Slot01, NiAVObject::Slot02, NiAVObject::AsFadeNode03, BSFadeNode, BSFadeNode::Function2e6480, g_ageThreshold20a74a8, TestBit: GUESS(low)

@@ -5,6 +5,8 @@
 // NiRefObject, NiObject, BSFixedString, ORDER, NiPSysModifier::name, order, target, active, _refCount, _data: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // NiPSysModifier::NiPSysModifier: CRASHLOGGER_PDB(59818@2026.10.24)
 // ORDER holds only the values this unit names; unk0C, NiParticleSystem: GUESS(low)
+// unk0C, unk1C: GUESS(low)
+// DeleteThis, kGeneral: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 #pragma once
 
 #include <cstddef>

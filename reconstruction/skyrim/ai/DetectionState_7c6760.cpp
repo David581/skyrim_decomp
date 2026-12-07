@@ -1,6 +1,6 @@
-// Source exposure: mixed (CrashLogger PDB names and sizes; the pinned image listing).
+// Source exposure: mixed (CommonLibSSE-NG declarations, CrashLogger PDB names and sizes; the pinned image listing).
 // Code origin: original; written from the listing and the CrashLogger PDB layout.
-// SPDX-License-Identifier: CC0-1.0
+// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // 0x7c6760 DetectionState::Copy
 // Adapted bodies: none
 #include "DetectionState_7c6760.h"

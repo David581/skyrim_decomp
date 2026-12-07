@@ -7,6 +7,7 @@
 // maxParticlesPerFrame, destroyWhenNotInUse: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // absoluteCurrentPos, readFn, vslot_NN, unknown00, nodeBytes, unknown128, unk167, FinishNodeLoadee51a0: GUESS(low)
 // Reader: GUESS(low)
+// ReadShort, unk0C: GUESS(low)
 #pragma once
 
 #include <cstddef>

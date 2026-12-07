@@ -4,6 +4,7 @@
 // NiFloatsExtraDataController, NiFloatsExtraData, NiExtraData, NiFloatInterpolator, NiInterpolator, NiRefObject: EXE_RTTI
 // NiFloatsExtraDataController::CreatePoseInterpolator, NiFloatsExtraData::GetValue: CRASHLOGGER_PDB(59818@2026.10.24)
 // NiMemoryManager369a810, Allocate, g_niMemoryManager369a810, g_niMemoryManagerState369ac98, InitNiMemoryManager, poseValue, slotIndex, valueIndex, controlledData, floatsIndex, unk0C, unk10, unk18, unk50, unk64: GUESS(low)
+// refCount: GUESS(low)
 #pragma once
 
 #include <cstddef>

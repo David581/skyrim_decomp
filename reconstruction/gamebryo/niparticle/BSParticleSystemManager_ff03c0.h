@@ -6,6 +6,7 @@
 // BSParticleSystemManager::FindChildIndex, g_childrenLock332e310, guarded, unk04, unk08: GUESS(low)
 // Adapted bodies: none
 // BSReadLockGuard::BSReadLockGuard and BSReadLockGuard::~BSReadLockGuard resemble CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/B/BSAtomic.cpp:116 and :121 (MIT) (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
+// unk00: GUESS(low)
 #pragma once
 
 #include <cstdint>

@@ -6,6 +6,7 @@
 // BSStream (slot 6 override of the save-to-path entry): CRASHLOGGER_PDB(59818@2026.10.24)
 // OpenStreamFile: GUESS(low)
 // NiStream::SaveChecked: STANDIN GUESS(low)
+// kReadOnly: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 #pragma once
 
 #include <cstdint>

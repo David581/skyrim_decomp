@@ -4,6 +4,7 @@
 // MovementControllerNPC, MovementControllerAI, IMovementMessageInterface, IMovementMotionDrivenControl: EXE_RTTI
 // MovementControllerNPC::unk1C5, IMovementMotionDrivenControl::Unk_04, IMovementMotionDrivenControl::Unk_06: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // MovementControllerNPC::SetFlag1C5, MovementNotifyTarget, MovementNotifyTarget::Slot03, MovementControllerAI::Slot03, g_motionKey3350980, MotionKey, vslot_NN, unknown008, unknown130, unknown1C6, unknown1C8: GUESS(low)
+// unk1C0, unk1C4: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 #pragma once
 
 #include <cstdint>

@@ -1,10 +1,11 @@
-// Source exposure: mixed (CrashLogger PDB names; the pinned image listing; the executable's RTTI).
+// Source exposure: mixed (CommonLibSSE-NG declarations, CrashLogger PDB names; the pinned image listing; the executable's RTTI).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
-// SPDX-License-Identifier: CC0-1.0
+// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // NiPSysData, NiParticlesData: EXE_RTTI
 // NiPSysData::~NiPSysData, NiParticlesData::~NiParticlesData, NiParticleInfo, particleInfo, rotationSpeeds: CRASHLOGGER_PDB(59818@2026.10.24)
 // MemoryManager, g_memoryManager369a810, g_memoryManagerGuard369ac98, InitMemoryManager, NiFree, unk08, unkA0: GUESS(low)
 // Adapted bodies: none
+// Deallocate: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 #pragma once
 
 #include <cstddef>

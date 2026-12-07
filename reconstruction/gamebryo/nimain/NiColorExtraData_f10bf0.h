@@ -7,6 +7,7 @@
 // NiColorExtraData::NiColorExtraData: CRASHLOGGER_PDB(59818@2026.10.24)
 // NiColorA, NiColorA::red, NiColorA::green, NiColorA::blue, NiColorA::alpha: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // NiColorExtraData::color: GUESS(low)
+// _data: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 #pragma once
 
 #include <cstddef>

@@ -6,6 +6,7 @@
 // BSSpinLock, Lock, Unlock, _owningThread, _lockCount, VMHandle: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // SkyrimVM::ClearInventoryFilters, inventoryFilterLock, inventoryFilters, InventoryFilterTable, RemoveEntry, BSAutoLock, held, pauseCount, scriptHandle, unk0000: GUESS(low)
 // GetCurrentThreadId: OBSERVED; kernel32 import called by the target
+// unk00: GUESS(low)
 #pragma once
 
 #include <cstddef>

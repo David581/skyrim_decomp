@@ -3,6 +3,7 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // MovementControllerNPC, MovementControllerAI, IMovementMessageInterface, IMovementMotionDrivenControl, Unk_01, Unk_02, Unk_03: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // Function798500, pendingFlag1C9, IMovementControllerRegisterInterface, ThreadScope, g_threadScopeValue, saved: GUESS(low)
+// unk008, unk130: GUESS(low)
 #pragma once
 
 #include <cstdint>

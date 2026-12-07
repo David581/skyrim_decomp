@@ -5,6 +5,7 @@
 // BShkbAnimationGraph::~BShkbAnimationGraph: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // MemoryManager, MemoryManager::EnsureInit: CRASHLOGGER_PDB(59818@2026.10.24)
 // MemoryManager::ReturnBlock, g_memoryManager369a810, g_memoryManagerState369ac98, memory, alignedBlock, state, refCount, sinkStorage, unk0C0: GUESS(low)
+// unk04: GUESS(low)
 #pragma once
 
 #include <cstddef>

@@ -5,6 +5,7 @@
 // NiFreeBlockfe1be0, data, freeIndex, growBy, unk08, emitterObjects: GUESS(low)
 // capacity, size: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // Sibling source: momusdigital/f3_decomp@f5bac1b5 src/gamebryo2.2/corelibs/niconsolerenderer/nivbset.cpp:447 resembles NiTArray::~NiTArray (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
+// ptr: GUESS(low)
 #pragma once
 
 #include <cstddef>

@@ -4,6 +4,7 @@
 // NiPSysData, NiParticlesData: EXE_RTTI
 // ResolveAddedParticles, numVertices, addedParticleCount, addedParticlesBase: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // RetireSlot, slot01 to slot26, unk08, unk7E, unk90: GUESS(low)
+// unk80: GUESS(low)
 #pragma once
 
 #include <cstdint>

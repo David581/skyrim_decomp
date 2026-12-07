@@ -4,6 +4,7 @@
 // AudioLoadForPlaybackTask: EXE_RTTI
 // AudioLoadForPlaybackTask::Func2: CRASHLOGGER_PDB(59818@2026.10.24)
 // AllocContextScope, g_allocContext_tls_0x768, AudioSystem3273930, g_audioSystem3273930, PlaybackTarget, PlaybackTarget::Slot06, unknown00, flags, playback, vslot_NN: GUESS(low)
+// saved: GUESS(low)
 #pragma once
 
 #include <cstddef>

@@ -5,6 +5,7 @@
 // IAllocatorFunctor::Allocate, IAllocatorFunctor::Reallocate, IAllocatorFunctor::Deallocate, ~IAllocatorFunctor: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // refCount: CRASHLOGGER_PDB(59818@2026.10.24)
 // MovementMessageWarpToMultiple::AddWarpTarget, warpTargets, BSTArray::AddConstructed, BSTArrayBase::AddSlot, BSTArrayBase::count, BSTArrayBase::unk04, BSTArrayHeapAllocator::block, BSTArrayHeapAllocator::room, BSTArrayHeapAllocator::unk0C, BSTArrayAllocatorFunctor::owner, NiPoint3, MovementMessage::unk0C, unk10, location, angle: GUESS(low)
+// x, y, z: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 #pragma once
 
 #include <cstddef>

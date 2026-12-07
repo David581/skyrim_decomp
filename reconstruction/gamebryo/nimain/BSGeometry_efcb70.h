@@ -5,6 +5,7 @@
 // BSGeometry::PostLinkObject: CRASHLOGGER_PDB(59818@2026.10.24)
 // GeometryProperty, GeometryProperty::controllers, GeometryProperty::slot00 to slot27, GeometryProperty::AttachTo, BSGeometry::blendProperty, BSGeometry::shadeProperty, BSGeometry::BasePostLinkObject, kHasPropertyController: GUESS(low)
 // BSGeometry::flags: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// unk08, unkF8: GUESS(low)
 #pragma once
 
 #include <cstdint>

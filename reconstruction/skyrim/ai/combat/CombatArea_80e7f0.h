@@ -5,6 +5,8 @@
 // BGSLoadGameBuffer::LoadDataEndian, AITimer, AITimer::LoadGame: CRASHLOGGER_PDB(59818@2026.10.24)
 // BGSLoadGameBuffer, FormID, aiTimer, timer, CombatObject::LoadGame, TESForm::LookupByID: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // CombatArea::LoadGame, ReadSavedFormID, ReadForm, LoadValue, destination, byteCount, swapSize, saveBuffer, wantedID, savedID, loaded, areaForm, unk*: GUESS(low)
+// refCount: GUESS(low)
+// DeleteThis, GetObjectType, SaveGame: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 #pragma once
 
 #include <cstdint>

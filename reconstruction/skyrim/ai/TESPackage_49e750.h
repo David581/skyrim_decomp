@@ -5,6 +5,8 @@
 // TESPackage::packData, TESPackage::data, PACKAGE_DATA::packType, PACKAGE_PROCEDURE_TYPE, kFollow, kEscort, kEat, kUseItemAt, kAmbush, kDialogue, kUseWeapon, kInGameDialogue: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // TESPackage::GetLocationRadius, PackageLocation::Function4a55e0, PackageDataLocationAt08, PackageDataLocationAt10, PackageDataLocationAt18, location, unknown08, unknown10, unknown00, unknown38: GUESS(low)
 // PACKAGE_DATA: CRASHLOGGER_PDB(59818@2026.10.24)
+// unknown05, unknown2C: GUESS(low)
+// packFlags: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 #pragma once
 
 #include <cstdint>

@@ -5,6 +5,8 @@
 // NiColorExtraDataController::CreatePoseInterpolator, NiColorA: CRASHLOGGER_PDB(59818@2026.10.24)
 // colorValue: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // NiMemoryManager369a810, Allocate, g_niMemoryManager369a810, g_niMemoryManagerState369ac98, InitNiMemoryManager, GetColor, color, poseColor, slotIndex, controlledData, unk0C, unk10, unk28, unk50: GUESS(low)
+// refCount: GUESS(low)
+// alpha, blue, green, red: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 #pragma once
 
 #include <cstddef>

@@ -4,6 +4,7 @@
 // NiAVObject, NiAVObject::CacheDecalPlacementVectorGroup: CRASHLOGGER_PDB(59818@2026.10.24)
 // BSFixedString: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // NiAVObject::FindExtraData1001190, NiAVObject::ApplyDecalGroup1001190, DecalGroupArgs1001190, kText18039e0, NiExtraData, owner, extra: GUESS(low)
+// _data, name: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 #pragma once
 
 class NiExtraData;
@@ -14,7 +15,7 @@ public:
     BSFixedString(const char* text);
     ~BSFixedString();
 
-    const char* data;
+    const char* _data;
 };
 
 extern const char kText18039e0[];

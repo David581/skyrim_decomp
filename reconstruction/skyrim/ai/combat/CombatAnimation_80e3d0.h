@@ -3,6 +3,7 @@
 // SPDX-License-Identifier: CC0-1.0
 // CombatAnimation, CombatAnimation::GetEventTime, LoadClipData, LoadedStatus, kNone, kSuccess, kFail, clipData: CRASHLOGGER_PDB(59818@2026.10.24)
 // source, event, ReadClipData, FindClipEventTime, unk00, unk10, unk18, unk20, unk30, unk38, unk40, unk48, unk50, unk58, unk68, unk70, unk78: GUESS(low)
+// loadedStatus: CRASHLOGGER_PDB(59818@2026.10.24)
 #pragma once
 
 #include <cstddef>

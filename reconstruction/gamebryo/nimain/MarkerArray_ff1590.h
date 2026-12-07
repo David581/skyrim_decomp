@@ -6,6 +6,7 @@
 // capacity: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // Point3, x, y, z, MarkerUse, use, position, angle, MarkerArray, MarkerArray::Append, MarkerArray::ReserveSlot, ArrayCount, ArrayCount::Grow, IArrayAllocatorFunctor, Slot01, Slot02, heap, storage, block, unk0c, animation, entrySides, count, unk04: GUESS(low)
 // Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_00bc0000_o2.cpp:8531 resembles Point3::operator= (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
+// size: GUESS(low)
 #pragma once
 
 #include <cstdint>

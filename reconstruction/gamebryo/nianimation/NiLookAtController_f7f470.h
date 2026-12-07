@@ -5,7 +5,8 @@
 // NiLookAtController, NiTimeController, NiStream, NiObject, SaveBinary, SaveLinkID: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // NiLookAtController::SaveBinary: CRASHLOGGER_PDB(59818@2026.10.24)
 // SaveBinary is virtual slot 1B in the real hierarchy; this unit declares no vtable, so it is a plain member here.
-// BinarySink, writeBytes, bytesWritten, lookAt, flags, unk00, unk08, unk10, unk28 prefix members, lookAtFlags: GUESS(low)
+// BinarySink, writeBytes, bytesWritten, lookAt, unk00, unk08, unk10, lookAtFlags: GUESS(low)
+// Slot01, Slot02, Slot03, Slot04, Slot05, Slot06, Slot07, Slot08, Slot09, Slot0A, Slot0B, WriteLookAtFlags, output, unk0C, unk4A, unk4C: GUESS(low)
 #pragma once
 
 #include <cstddef>

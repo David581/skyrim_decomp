@@ -6,6 +6,7 @@
 // hkMemoryRouter, g_hkMemoryRouterTlsSlot, TlsGetValue, RouterHeap, heap58, CreateConstraintData, createdData, pathDataStorage, requestedBytes, memory: GUESS(low)
 // Sibling source: momusdigital/fnv_decomp@2b07cb3e src/havok/physics/dynamics/constraint/motor/velocity/hkpvelocityconstraintmotor.cpp:29 resembles hkReferencedObject::operator new (operatornew in the origin check) (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 // Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_00960000_od.cpp:7464 resembles hkReferencedObject::operator new (operatornew in the origin check) (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
+// unk00, unk0c: GUESS(low)
 #pragma once
 
 #include <cstddef>

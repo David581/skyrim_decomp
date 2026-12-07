@@ -4,6 +4,7 @@
 // BSGameSound: EXE_RTTI
 // BSGameSound::requests, BSGameSound::soundMessageList, SoundMessageList: CRASHLOGGER_PDB(59818@2026.10.24)
 // RequestBuffercd5fe0, RequestBuffercd5fe0::Free, RequestBuffercd5fe0::Data, RequestBuffercd5fe0::room, RequestBuffercd5fe0::inPlace, RequestBuffercd5fe0::unk04, RequestBuffercd5fe0::heap, RequestBuffercd5fe0::inline8, RequestLengthcd5fe0, RequestLengthcd5fe0::length, RequestLengthcd5fe0::unk04, RequestListcd5fe0, BSGameSound::unknown20, BSGameSound::unknown38: GUESS(low)
+// unk00: GUESS(low)
 #pragma once
 
 #include <cstdint>

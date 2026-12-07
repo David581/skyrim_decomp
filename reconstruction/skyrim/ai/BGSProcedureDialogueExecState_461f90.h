@@ -4,6 +4,7 @@
 // BGSProcedureDialogueExecState, IProcedureTreeExecState, BGSSaveGameBuffer, BGSSaveFormBuffer: EXE_RTTI
 // BGSSaveGameBuffer::SaveDataEndian: CRASHLOGGER_PDB(59818@2026.10.24)
 // BGSProcedureDialogueExecState::SaveGame, BGSSaveFormBuffer::WriteFormID, DialogueTargetSet461f90, DialogueTargetSet461f90::Save, DialogueTargetSet461f90::unk00, DialogueTargetSet461f90::unk08, stage08, speakerID, topicID, targets, finished, unk29, buffer, data, bytes, count, flags, id, remap, formID: GUESS(low)
+// unk14: GUESS(low)
 #pragma once
 
 #include <cstdint>

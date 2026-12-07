@@ -4,6 +4,7 @@
 // NiColorExtraDataController, NiBlendColorInterpolator, NiBlendInterpolator, NiInterpolator, NiRefObject: EXE_RTTI
 // NiColorExtraDataController::CreateBlendInterpolator: CRASHLOGGER_PDB(59818@2026.10.24)
 // NiMemoryManager369a810, Allocate, g_niMemoryManager369a810, g_niMemoryManagerState369ac98, InitNiMemoryManager, slotIndex, ownerManaged, sumsAnimations, minimumWeight, entryCount, unk0C, unk10, unk48: GUESS(low)
+// refCount: GUESS(low)
 #pragma once
 
 #include <cstddef>

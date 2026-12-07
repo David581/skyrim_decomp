@@ -1,8 +1,10 @@
-// Source exposure: mixed (the pinned image listing).
+// Source exposure: mixed (CommonLibSSE-NG declarations, the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
-// SPDX-License-Identifier: CC0-1.0
+// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // IOManager, BSTArrayAllocatorFunctor, BSTArrayHeapAllocator: EXE_RTTI
 // IOManager::QueueTask, IOManager::tasks, IOTask, IAllocatorFunctor, TaskArray, TaskArray::Reserve, TaskArrayBase, AddSlot, Slot01, Slot02, unk*: GUESS(low)
+// PushBack, allocator, base, size, storage: GUESS(low)
+// _capacity, _data: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 #pragma once
 
 #include <cstdint>
@@ -12,8 +14,8 @@ class IOTask;
 class BSTArrayHeapAllocator
 {
 public:
-    void*         data;
-    std::uint32_t capacity;
+    void*         _data;
+    std::uint32_t _capacity;
     std::uint32_t unk0C;
 };
 
@@ -51,14 +53,14 @@ struct TaskArray
     std::uint32_t Reserve()
     {
         BSTArrayAllocatorFunctor<BSTArrayHeapAllocator> grow(&storage);
-        return base.AddSlot(grow, storage.capacity, sizeof(IOTask*));
+        return base.AddSlot(grow, storage._capacity, sizeof(IOTask*));
     }
 
     void PushBack(IOTask* task)
     {
         const std::uint32_t index = Reserve();
         if (index != 0xffffffffu) {
-            static_cast<IOTask**>(storage.data)[index] = task;
+            static_cast<IOTask**>(storage._data)[index] = task;
         }
     }
 

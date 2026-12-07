@@ -5,6 +5,7 @@
 // NiPSysGravityFieldModifier::SetDirection: CRASHLOGGER_PDB(59818@2026.10.24)
 // baseBytes, firstArg, secondArg, thirdArg, strengthArg, flagArg, rangeArg, direction, unitDirection: GUESS(low)
 // NiPoint3: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// x, y, z: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 #pragma once
 
 #include <cstdint>

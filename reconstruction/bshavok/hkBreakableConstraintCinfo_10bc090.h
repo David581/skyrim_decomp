@@ -4,6 +4,7 @@
 // hkBreakableConstraintCinfo, hkConstraintCinfo, hkSerializableCinfo, ahkpBreakableConstraintData, hkpBreakableConstraintData, hkpConstraintData, hkReferencedObject: EXE_RTTI
 // hkMemoryAllocator, BlockAlloc, memSizeAndFlags, referenceCount, userData: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // hkMemoryRouter, g_hkMemoryRouterTlsSlot, TlsGetValue, RouterHeapAlloc, heap58, CreateConstraintData, createdData, BridgeAtom, atomType, unk20, unk28, unk38, unk3a, ownerInstance, breakThreshold, removeOnBreak, restoreVelocity: GUESS(low)
+// atoms, unk00, unk0c: GUESS(low)
 #pragma once
 
 #include <cstddef>

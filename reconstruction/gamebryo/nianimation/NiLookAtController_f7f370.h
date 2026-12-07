@@ -5,6 +5,7 @@
 // NiLookAtController::LoadBinary: CRASHLOGGER_PDB(59818@2026.10.24)
 // NiStream::LoadLinkID, BinarySource, BinarySource::position, ::readChunk, ReadValue, lookFlags, unk*: GUESS(low)
 // ReadChunk: GUESS(low)
+// input, vtable: GUESS(low)
 #pragma once
 
 #include <cstdint>

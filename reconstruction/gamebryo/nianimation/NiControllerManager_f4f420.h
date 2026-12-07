@@ -6,6 +6,7 @@
 // NiControllerManager::LinkObject: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // AddSequence, SequenceArray, SetSize, ReadLinkCount, ResolveLinkID, BSFixedString, g_fixedString331d820, sequences, timeControllerBytes, unk00: GUESS(low)
 // LinkObject is virtual slot 19 in the real hierarchy; this unit declares no vtable, so it is a plain member here.
+// _data: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 #pragma once
 
 #include <cstddef>
@@ -21,7 +22,7 @@ class NiControllerSequence : public NiObject
 
 struct BSFixedString
 {
-    const char* data;
+    const char* _data;
 };
 
 extern BSFixedString g_fixedString331d820;

@@ -2,7 +2,7 @@
 // Code origin: original reconstruction from the pinned image listing; names and prototypes as labelled below
 // SPDX-License-Identifier: CC0-1.0
 // ActorProcess: CRASHLOGGER_PDB(59818@2026.10.24)
-// ActorProcess::Function6e9970, SubjectInfo6e9970, ContextInfo6e9970, MemberBlock6e9970, ContextBlock6e9970, FindEntry6e9970, StoreEntry6e9970, ResetBlock6e9970, ApplyMode6e9970, members and parameter names: GUESS(low)
+// ActorProcess::Function6e9970, SubjectInfo6e9970, ContextInfo6e9970, MemberBlock6e9970, ContextBlock6e9970, FindEntry6e9970, StoreEntry6e9970, ResetBlock6e9970, ApplyMode6e9970, unk00, block18, block70: GUESS(low)
 // EntryInfo6e9970: STANDIN GUESS(low)
 #pragma once
 

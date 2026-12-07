@@ -5,6 +5,7 @@
 // BSScaleformImageLoader::textures, GFxState::stateType: CRASHLOGGER_PDB(59818@2026.10.24)
 // GMemoryHeap::Free: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // GMemoryHeap, gGlobalHeap, refCount, TextureTable, TextureTable::unk00, TextureTable::entries, TextureEntries, TextureEntries::unk00: GUESS(low)
+// Slot01, Slot02, Slot03, Slot04, Slot05, Slot06, Slot07, Slot08, Slot09, Slot0A, Slot0B: GUESS(low)
 #pragma once
 
 #include <cstddef>

@@ -6,6 +6,7 @@
 // FunctionSlot03: STANDIN GUESS(low); this unit's view of slot 3, which other units declare with other types
 // g_transition3242360, kClassType3350f88, unk008, unk120: GUESS(low)
 // TransitionKey: STANDIN GUESS(low)
+// unk00, unk01, unk02, unk04: GUESS(low)
 #pragma once
 
 #include <cstdint>

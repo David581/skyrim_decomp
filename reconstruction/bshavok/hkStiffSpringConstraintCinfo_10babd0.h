@@ -5,6 +5,7 @@
 // hkMemoryAllocator, BlockAlloc, BlockFree, memSizeAndFlags, referenceCount: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // hkpStiffSpringConstraintData::hkpStiffSpringConstraintData: CRASHLOGGER_PDB(59818@2026.10.24)
 // hkMemoryRouter, g_hkMemoryRouterTlsSlot, TlsGetValue, heap58, routerSlot, unk10, CreateConstraintData, createdData, byteCount, block: GUESS(low)
+// unk00: GUESS(low)
 #pragma once
 
 #include <cstddef>

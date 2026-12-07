@@ -5,6 +5,7 @@
 // target, shaderProperty, fadeNode, flags, unk180, unk184, unk188: CRASHLOGGER_PDB(59818@2026.10.24)
 // BSPSysLODModifier::Function157e280, TestBit, kFadeDisabledBit, SetEmitScale, incoming, viewDistance, startDistance, endDistance, endEmitScale, endSizeScale, unk00, unkF8, unknown148, unk130, word, bit: GUESS(low)
 // Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_004e0000_o2.cpp:49422 resembles TestBit (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
+// unk28: GUESS(low)
 #pragma once
 
 #include <cstddef>

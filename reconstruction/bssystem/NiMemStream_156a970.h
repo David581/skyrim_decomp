@@ -5,6 +5,7 @@
 // NiMemStream: EXE_RTTI
 // dataBlock, position, length, capacity, externalBuffer, released, ReadCallback, WriteCallback, NiAlloc156a970: GUESS(low)
 // Reader, Writer: GUESS(low)
+// unk0C: GUESS(low)
 #pragma once
 
 #include <cstddef>

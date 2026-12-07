@@ -1,9 +1,10 @@
-// Source exposure: mixed (the pinned image listing).
+// Source exposure: mixed (CommonLibSSE-NG declarations, the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
-// SPDX-License-Identifier: CC0-1.0
+// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // BSFixedString, BSFixedString::~BSFixedString: GUESS(low); the string release at 0xeb1100
 // BoneLODEntryfffdb0, BoneLODEntryfffdb0::distance, BoneLODEntryfffdb0::unk04, BoneLODEntryfffdb0::boneName: GUESS(low)
 // BoneLODListfffdb0, BoneLODListfffdb0::~BoneLODListfffdb0, ListBufferfffdb0, ListBufferfffdb0::Free, ListBufferfffdb0::entries, ListBufferfffdb0::room, ListBufferfffdb0::unk0C, ListLengthfffdb0, ListLengthfffdb0::length, ListLengthfffdb0::unk04: GUESS(low)
+// _data: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 #pragma once
 
 #include <cstddef>

@@ -5,6 +5,7 @@
 // NiSwitchNode::dtor_deleting: CRASHLOGGER_PDB(59818@2026.10.24)
 // NiTMallocInterface, FreeBlock, pBase, maxSize, count, growBy, unk128, indexList: GUESS(low); stand-in templates, only the release path is modelled
 // NiTArray: CRASHLOGGER_PDB(59818@2026.10.24)
+// unk08, unk1A: GUESS(low)
 #pragma once
 
 #include <cstddef>

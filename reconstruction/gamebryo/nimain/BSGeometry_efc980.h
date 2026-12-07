@@ -4,6 +4,7 @@
 // BSGeometry: EXE_RTTI
 // BSGeometry::OnVisible, NiCullingProcess: CRASHLOGGER_PDB(59818@2026.10.24)
 // NiCullingProcess::slot00 to slot17, NiCullingProcess::AppendVisible, BSGeometry::unk08, BSGeometry::shadeProperty, ScopedAllocContext, g_allocContext_tls_0x768, kCullContext: GUESS(low)
+// blendProperty, previous: GUESS(low)
 #pragma once
 
 #include <cstdint>

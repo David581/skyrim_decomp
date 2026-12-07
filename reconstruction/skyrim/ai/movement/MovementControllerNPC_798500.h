@@ -5,6 +5,8 @@
 // Function798500, Function1214580, ClassType, Notified, Notify, g_transition3242388, g_transition3242390, kClassType3350a38, unk008: GUESS(low)
 // FunctionSlot03: STANDIN GUESS(low); this unit's view of slot 3, which other units declare with other types
 // TransitionKey: STANDIN GUESS(low)
+// unk00, unk01, unk02, unk120: GUESS(low)
+// unk1C4: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 #pragma once
 
 #include <cstdint>

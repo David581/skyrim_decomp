@@ -1,4 +1,4 @@
-// Source exposure: mixed (image RTTI, CommonLibSSE-NG declarations, CrashLogger PDB names, community declarations, the pinned image listing).
+// Source exposure: mixed (image RTTI, CommonLibSSE-NG declarations, the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // 0x7de080 ArrowProjectile::UpdateImpl

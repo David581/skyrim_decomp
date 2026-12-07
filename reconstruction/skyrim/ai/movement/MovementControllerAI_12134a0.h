@@ -5,6 +5,7 @@
 // Unk_01, Unk_02, Unk_03, BSFixedString, _refCount: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // AddUninitialized, MovementRegistrant, RegistryEntry, RegistryArray, AddSlot, Slots, Grow, Regrow, slotCount, inLocal, heapSlots, localSlots, used, name, target, text, registry, registryLock, unk0C, unk10, tail110: GUESS(low)
 // Adapted bodies: BSWriteLockGuard comes from the shared reconstruction/bscore/BSReadWriteLock.h, whose header cites its CommonLibSSE-NG source.
+// Entries, allocator: GUESS(low)
 #pragma once
 
 #include <cstdint>

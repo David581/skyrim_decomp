@@ -5,6 +5,7 @@
 // BSSkyShaderProperty::SaveBinary: CRASHLOGGER_PDB(59818@2026.10.24)
 // NiStream::WriteObjectLink, BinarySink, BinarySink::writeChunk, BinarySink::WriteValue, linkedObject, skyType, unk*: GUESS(low)
 // WriteChunk: GUESS(low)
+// output, position, readChunk, vtable: GUESS(low)
 #pragma once
 
 #include <cstdint>

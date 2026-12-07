@@ -5,6 +5,7 @@
 // ahkpMalleableConstraintData, hkpBridgeConstraintAtom, hkpBridgeConstraintAtom::init: CRASHLOGGER_PDB(59818@2026.10.24)
 // NiStream::iStr, hkReferencedObject::RemoveReference, userData: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // hkConstraintCinfo::LoadBinary, createdData, LoadConstraintDataLink, SetWrappedData, wrappedData, bridge, strength, owner, NiBinaryStream::position, NiBinaryStream::reader, NiBinaryStream::writer, ByteCopier, Other, ReadValues, items, count, elementSize, atomType, unk*: GUESS(low)
+// oStr: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 #pragma once
 
 #include <cstdint>

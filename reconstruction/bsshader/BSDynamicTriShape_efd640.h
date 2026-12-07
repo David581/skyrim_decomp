@@ -4,6 +4,7 @@
 // BSDynamicTriShape, BSTriShape: EXE_RTTI
 // dynamicData: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // RendererService, RendererService::ReleaseGeometry, g_rendererService331d7c0, FreeDynamicData, vertexBlock, unk*: GUESS(low)
+// Slot00, Slot01, Slot02, Slot03, Slot04, Slot05, Slot06, Slot07, Slot08, Slot09, Slot0A: GUESS(low)
 #pragma once
 
 #include <cstddef>
