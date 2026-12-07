@@ -13,6 +13,7 @@ from unittest.mock import patch
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'tools'))
 import contrib
 import contrib_feedback as feedback
+import self_review
 
 HEAD = 'a' * 40
 OLD = 'b' * 40
@@ -386,7 +387,10 @@ class GhTests(unittest.TestCase):
         code, data = self.invoke(('self-review', '1', '--json'))
         self.assertEqual(code, contrib.OK)
         self.assertIn(f'PR 1 in example/project at head {HEAD}', data['brief'])
-        self.assertIn(f'<!-- self-review v1 head={HEAD} -->', data['brief'])
+        self.assertIn(f'Model: <exact model ID> · {self_review.CONTEXT} · Head: {HEAD}', data['brief'])
+        for check in self_review.CHECKS:
+            self.assertIn(f'- {check}: <result>', data['brief'])
+        self.assertIn('The posting tool adds the v2 header', data['brief'])
         self.assertIn('Do not edit code', data['brief'])
 
     def test_self_review_post_validates_and_scans_without_disclosing_rejected_content(self):
@@ -400,23 +404,40 @@ class GhTests(unittest.TestCase):
             return self.run_gh(argv, **kw)
 
         self.ctx.runner = posting
-        for body, error in (
-                ('ready', 'invalid self-review format'),
-                (f'<!-- self-review v1 head={OLD} -->\nready\nFindings\n- None.', 'differs'),
-                (f'<!-- self-review v1 head={HEAD} -->\nnot-ready\nFindings\n- Rename FUN_12345678.', 'leakgrep')):
-            with self.subTest(error=error):
+        model = 'provider/example-model-2026'
+        checks = '\n'.join(f'- {label}: none found' for label in self_review.CHECKS)
+        safe = (f'Model: {model} · {self_review.CONTEXT} · Head: {HEAD}\n\n'
+                f'Verdict: ready\n\nChecked\n\n{checks}\n\nFindings\n\n- None.\n')
+        cli = ('self-review', '1', '--post', str(path), '--json')
+        for body, flags, error in (
+                ('ready', (), 'invalid self-review format'),
+                (safe.replace(HEAD, OLD), (), 'head differs'),
+                (safe.replace('- None.', '- Advisory: Rename FUN_12345678.'), (), 'leakgrep'),
+                (safe.replace('- String literals: none found', '- String literals: 1 FUN_12345678.'), (), 'leakgrep'),
+                (safe.replace(model, ''), ('--model', model), 'invalid self-review format'),
+                (safe.replace(model, 'unknown'), (), 'invalid self-review format'),
+                (safe, ('--model', 'provider/other-model'), 'self-reported model ID'),
+                *((safe, ('--model', bad), 'non-placeholder model ID') for bad in ('', 'unknown', 'n/a', 'model', '-'))):
+            with self.subTest(flags=flags, error=error):
                 path.write_text(body)
-                code, data = self.invoke(('self-review', '1', '--post', str(path), '--json'))
+                code, data = self.invoke((*cli, *flags))
                 self.assertNotEqual(code, contrib.OK)
                 self.assertIn(error, data['error'])
                 self.assertNotIn('FUN_12345678', json.dumps(data))
         self.assertEqual(posts, [])
-        safe = f'<!-- self-review v1 head={HEAD} -->\nready\nFindings\n- None.\n'
         path.write_text(safe)
-        code, data = self.invoke(('self-review', '1', '--post', str(path), '--json'))
-        self.assertEqual(code, contrib.OK)
-        self.assertEqual(posts, [safe])
-        self.assertEqual(data['verdict'], 'ready')
+        for flags in ((), ('--model', model)):
+            with self.subTest(flags=flags):
+                code, data = self.invoke((*cli, *flags))
+                self.assertEqual(code, contrib.OK)
+                body = posts[-1]
+                self.assertTrue(body.startswith(f'<!-- self-review v2 head={HEAD} model={model} -->\n\n'))
+                self.assertIn(self_review.DISCLOSURE, body)
+                self.assertIn(f'Model: {model} · {self_review.CONTEXT} · Head: {HEAD[:8]}', body)
+                self.assertEqual(self_review.parse(body), (HEAD, 'ready', model))
+                self.assertEqual(data['verdict'], 'ready')
+                self.assertEqual(data['model'], model)
+        self.assertEqual(len(posts), 2)
 
     def test_go_and_submit_print_advisory_without_changing_their_result(self):
         for command in ('go', 'submit'):

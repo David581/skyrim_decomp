@@ -80,9 +80,10 @@ independent of Mudcrab; never apply another checkout's build/cache instructions 
 ## Self-review before any review
 
 Every PR touching `reconstruction/` needs a self-review. The author starts a brand-new subagent
-with clean context and none of the drafting conversation using [the brief](docs/self-review.md),
-then posts its result as a separate PR comment with `<!-- self-review v1 head=<sha> -->` and verdict
-`ready`. `python3 tools/contrib.py self-review N` prints the brief and `--post FILE` posts the result.
+with clean context and none of the drafting conversation using [the brief](docs/self-review.md).
+`python3 tools/contrib.py self-review N` prints the brief. `--post FILE --model ID` posts the separate
+v2 comment with a visible author disclosure, the subagent’s own model ID and per-check results.
+The model ID can come from the result file alone.
 
 The PR bot, Reviewer subagents, maintainers, operators, their agents and manual reviewers all
 wait for a `ready` self-review for the current head. An older result counts only if every later

@@ -48,8 +48,10 @@ The bot keeps one sticky comment per PR head and edits it in place.
 
 Follow [Self-review before any review](../AGENTS.md#self-review-before-any-review) and use [the fresh-context brief](self-review.md).
 
-- **self-review** waits for the author's separate `ready` comment before review. Run
-  `python3 tools/contrib.py self-review N` for the brief. The bot checks again on the next tick.
+- **self-review** waits for the author's separate `Verdict: ready` comment before review. Run
+  `python3 tools/contrib.py self-review N` for the v2 brief and posting instructions. The bot checks
+  again on the next tick and shows the reported model in the sticky. Existing v1 comments count by
+  default, with a reminder to use v2 next time. Set `SR_ALLOW_SELF_REVIEW_V1=0` to require v2.
   `SR_REQUIRE_SELF_REVIEW=0` disables the bot check. The contributor and reviewer rule still applies.
 - **header**: a changed unit header breaks the compact-header budget; the comment names file, lines
   over and which lines count. Held before any compile. Small: fix it on the branch yourself.
