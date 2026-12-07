@@ -79951,12 +79951,13 @@
       "build_id": "sse-steam-1-7-104",
       "rva": 2193520,
       "size": 43,
-      "status": "mapped",
+      "status": "matched",
       "name": "DeletingLeaf217870::~DeletingLeaf217870",
       "name_origin": "GUESS",
       "name_source": "GUESS(low): scalar deleting destructor ABI stand-in; original owner and layout unknown.",
       "owner": "awarebayes",
-      "evidence": "findings/ghidra-import.md"
+      "evidence": "reports/sse-steam-1-7-104/0x217870.json",
+      "report": "reports/sse-steam-1-7-104/0x217870.json"
     },
     {
       "id": "sse-steam-1-7-104-0x2178c0",
@@ -117322,12 +117323,13 @@
       "build_id": "sse-steam-1-7-104",
       "rva": 6095328,
       "size": 43,
-      "status": "mapped",
+      "status": "matched",
       "name": "DeletingLeaf5d01e0::~DeletingLeaf5d01e0",
       "name_origin": "GUESS",
       "name_source": "GUESS(low): scalar deleting destructor ABI stand-in; original owner and layout unknown.",
       "owner": "awarebayes",
-      "evidence": "findings/ghidra-import.md"
+      "evidence": "reports/sse-steam-1-7-104/0x5d01e0.json",
+      "report": "reports/sse-steam-1-7-104/0x5d01e0.json"
     },
     {
       "id": "sse-steam-1-7-104-0x5d0210",
@@ -124968,12 +124970,13 @@
       "build_id": "sse-steam-1-7-104",
       "rva": 7187456,
       "size": 43,
-      "status": "mapped",
+      "status": "matched",
       "name": "DeletingLeaf6dac00::~DeletingLeaf6dac00",
       "name_origin": "GUESS",
       "name_source": "GUESS(low): scalar deleting destructor ABI stand-in; original owner and layout unknown.",
       "owner": "awarebayes",
-      "evidence": "findings/ghidra-import.md"
+      "evidence": "reports/sse-steam-1-7-104/0x6dac00.json",
+      "report": "reports/sse-steam-1-7-104/0x6dac00.json"
     },
     {
       "id": "sse-steam-1-7-104-0x6dac30",
@@ -125482,12 +125485,13 @@
       "build_id": "sse-steam-1-7-104",
       "rva": 7559760,
       "size": 43,
-      "status": "mapped",
+      "status": "matched",
       "name": "DeletingLeaf735a50::~DeletingLeaf735a50",
       "name_origin": "GUESS",
       "name_source": "GUESS(low): scalar deleting destructor ABI stand-in; original owner and layout unknown.",
       "owner": "awarebayes",
-      "evidence": "findings/ghidra-import.md"
+      "evidence": "reports/sse-steam-1-7-104/0x735a50.json",
+      "report": "reports/sse-steam-1-7-104/0x735a50.json"
     },
     {
       "id": "sse-steam-1-7-104-0x735b60",
@@ -126119,12 +126123,13 @@
       "build_id": "sse-steam-1-7-104",
       "rva": 7771280,
       "size": 43,
-      "status": "mapped",
+      "status": "matched",
       "name": "DeletingLeaf769490::~DeletingLeaf769490",
       "name_origin": "GUESS",
       "name_source": "GUESS(low): scalar deleting destructor ABI stand-in; original owner and layout unknown.",
       "owner": "awarebayes",
-      "evidence": "findings/ghidra-import.md"
+      "evidence": "reports/sse-steam-1-7-104/0x769490.json",
+      "report": "reports/sse-steam-1-7-104/0x769490.json"
     },
     {
       "id": "sse-steam-1-7-104-0x769e80",
@@ -129870,12 +129875,13 @@
       "build_id": "sse-steam-1-7-104",
       "rva": 8110256,
       "size": 43,
-      "status": "mapped",
+      "status": "matched",
       "name": "DeletingLeaf7bc0b0::~DeletingLeaf7bc0b0",
       "name_origin": "GUESS",
       "name_source": "GUESS(low): scalar deleting destructor ABI stand-in; original owner and layout unknown.",
       "owner": "awarebayes",
-      "evidence": "findings/ghidra-import.md"
+      "evidence": "reports/sse-steam-1-7-104/0x7bc0b0.json",
+      "report": "reports/sse-steam-1-7-104/0x7bc0b0.json"
     },
     {
       "id": "sse-steam-1-7-104-0x7bc0e0",
@@ -417072,7 +417078,7 @@
       "name_origin": "GUESS",
       "name_source": "SIBLING(fo4-private@1b765c70, author-permission): historical name hint; original Skyrim signature unverified.",
       "owner": "awarebayes",
-      "evidence": "findings/ghidra-import.md",
+      "evidence": "reports/sse-steam-1-7-104/0x8632b0.json",
       "report": "reports/sse-steam-1-7-104/0x8632b0.json",
       "drafter_model": "gpt-6.1-sol"
     },
@@ -726082,6 +726088,71 @@
       "owner": "claim-time",
       "evidence": "reports/sse-steam-1-7-104/0x1061220.json",
       "report": "reports/sse-steam-1-7-104/0x1061220.json"
+    },
+    {
+      "id": "sse-steam-1-7-104-0x834190",
+      "build_id": "sse-steam-1-7-104",
+      "rva": 8602000,
+      "size": 25,
+      "status": "matched",
+      "name": "CombatMagicCasterWard::Function834190",
+      "name_origin": "GUESS",
+      "name_source": "GUESS(low): placeholder name from the RVA; the class is the vtable owner in the project function table. RVA 0x834190; size from the published function bounds.",
+      "owner": "claim-time",
+      "evidence": "reports/sse-steam-1-7-104/0x834190.json",
+      "report": "reports/sse-steam-1-7-104/0x834190.json"
+    },
+    {
+      "id": "sse-steam-1-7-104-0x862b50",
+      "build_id": "sse-steam-1-7-104",
+      "rva": 8792912,
+      "size": 9,
+      "status": "matched",
+      "name": "CombatTargetSelectorFixed::Function862b50",
+      "name_origin": "GUESS",
+      "name_source": "GUESS(low): placeholder name from the RVA; the class is the vtable owner in the project function table. RVA 0x862b50; size from the published function bounds.",
+      "owner": "claim-time",
+      "evidence": "reports/sse-steam-1-7-104/0x862b50.json",
+      "report": "reports/sse-steam-1-7-104/0x862b50.json"
+    },
+    {
+      "id": "sse-steam-1-7-104-0xaaa4b0",
+      "build_id": "sse-steam-1-7-104",
+      "rva": 11183280,
+      "size": 38,
+      "status": "matched",
+      "name": "hkSimpleLocalFrame::Functionaaa4b0",
+      "name_origin": "GUESS",
+      "name_source": "GUESS(low): placeholder name from the RVA; the class is the vtable owner in the project function table. RVA 0xaaa4b0; size from the published function bounds.",
+      "owner": "claim-time",
+      "evidence": "reports/sse-steam-1-7-104/0xaaa4b0.json",
+      "report": "reports/sse-steam-1-7-104/0xaaa4b0.json"
+    },
+    {
+      "id": "sse-steam-1-7-104-0xaaa720",
+      "build_id": "sse-steam-1-7-104",
+      "rva": 11183904,
+      "size": 9,
+      "status": "matched",
+      "name": "hkMemoryAllocator::Functionaaa720",
+      "name_origin": "GUESS",
+      "name_source": "GUESS(low): placeholder name from the RVA; the class is the vtable owner in the project function table. RVA 0xaaa720; size from the published function bounds.",
+      "owner": "claim-time",
+      "evidence": "reports/sse-steam-1-7-104/0xaaa720.json",
+      "report": "reports/sse-steam-1-7-104/0xaaa720.json"
+    },
+    {
+      "id": "sse-steam-1-7-104-0xab5400",
+      "build_id": "sse-steam-1-7-104",
+      "rva": 11228160,
+      "size": 8,
+      "status": "matched",
+      "name": "hkSimpleLocalFrame::Functionab5400",
+      "name_origin": "GUESS",
+      "name_source": "GUESS(low): placeholder name from the RVA; the class is the vtable owner in the project function table. RVA 0xab5400; size from the published function bounds.",
+      "owner": "claim-time",
+      "evidence": "reports/sse-steam-1-7-104/0xab5400.json",
+      "report": "reports/sse-steam-1-7-104/0xab5400.json"
     }
   ],
   "milestones": [
@@ -726124,7 +726195,7 @@
     "notes": "Inventory and exclusions have not been established. No completion percentage is meaningful yet."
   },
   "target_build_id": "sse-steam-1-7-104",
-  "updated_at": "2026-12-07T17:42:16Z",
+  "updated_at": "2026-12-07T18:21:02Z",
   "work_items": [
     {
       "id": "pin-target",
