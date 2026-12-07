@@ -19,7 +19,7 @@ struct NiPoint3
 
 struct NiMatrix3
 {
-    float entry[3][4];
+    float entry[3][3];
 };
 
 struct NiQuaternion

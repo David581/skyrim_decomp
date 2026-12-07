@@ -4,7 +4,6 @@
 // 0x38b780 BGSBodyPartData::SetPart
 // Adapted bodies: none
 #include <cstddef>
-#include <cstddef>
 #include "BGSBodyPartData_38b780.h"
 
 void BGSBodyPartData::SetPart(BGSBodyPart* a_part)

@@ -13,11 +13,12 @@ bool GFxASCharacter::Functiond35f80(const SlotFlagTable* flagTable, std::uint32_
         GFxASCharacter* parent = parent30;
         mask = parent->maskEE;
         if (mask == 0) {
-            mask = 0;
+            std::uint16_t computed = 0;
             if (parent->parent30) {
-                mask = ComputeMaskd33990(parent->parent30);
-                parent->maskEE = mask;
+                computed = ComputeMaskd33990(parent->parent30);
+                parent->maskEE = computed;
             }
+            mask = computed;
         }
     }
     return (mask & (1u << bitIndex)) != 0;
