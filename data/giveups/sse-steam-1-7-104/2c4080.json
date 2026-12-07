@@ -30,7 +30,7 @@
         "inline respawn-hours helper",
         "hours read before the zero check"
       ],
-      "still_differs": "same size class (51 B against 58 B); register assignment of the two flags and the layout of the false return path differ",
+      "still_differs": "51 B against 58 B; register assignment of the two flags and the layout of the false return path differ",
       "suspected_cause": "a source shape for the result flag not yet found, possibly an inlined helper that owns it",
       "best_similarity": 22.41,
       "similarity_basis": "aligned matching bytes of the last compare",
