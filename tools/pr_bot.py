@@ -2276,9 +2276,6 @@ class Bot:
 
     def hold_for_self_review(self, pr, status, release=False):
         number, head = pr['number'], pr['headRefOid']
-        # A PR waiting on its author must not hold one of the operator's capped claims.
-        if release and self.pr_claims is not None and not self.dry_run:
-            self.pr_claims.release(number, missing_ok=True)
         state = State(self.work / ('dry' if self.dry_run else 'state'), number, head)
         summary = dict(pr=number, head=head, blocked='self-review', self_review=status, merge=False, verdicts={})
         state.set('summary', summary)
@@ -2288,6 +2285,9 @@ class Bot:
             if notice := state.get('self_review_notice'):
                 text += f'\n\n{notice}'
             self.say(number, sticky_body(head, text))
+        # A PR waiting on its author must not hold one of the operator's capped claims.
+        if release and self.pr_claims is not None and not self.dry_run:
+            self.pr_claims.release(number, missing_ok=True)
         return summary
 
     def check_head(self, number, head, stage):
@@ -6127,11 +6127,11 @@ def recheck_self_review(slots, gh, pr):
         if pr is None:
             return
         verdict, _ = slot.self_review_status(pr)
-        if verdict != 'ready':
-            result = slot.hold_for_self_review(pr, verdict, release=True)
+        state = State(slot.work / ('dry' if slot.dry_run else 'state'), pr['number'], pr['headRefOid'])
+        if verdict != 'ready' and (state.get('summary') or {}).get('self_review') == verdict:
             gh.succeeded()
-            print(stamp(), json.dumps(outcome(result, pr)), flush=True)
             return
+        # A changed verdict goes through the claimed path: the sticky edit needs the claim, and a hold returns it.
         acquired = slot.pr_claims.take(pr['number']) if slot.pr_claims is not None else None
     except pr_claims.ClaimError as exc:
         print(f'{stamp()} poll: {exc}', flush=True)
