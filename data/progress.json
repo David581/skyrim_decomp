@@ -435798,12 +435798,13 @@
       "build_id": "sse-steam-1-7-104",
       "rva": 9424048,
       "size": 149,
-      "status": "mapped",
+      "status": "matched",
       "name": "PlayerCameraTransitionState::GetTranslation",
       "name_origin": "COMMUNITY",
       "name_source": "Community name, not verified: CharmedBaryon/CommonLibSSE-NG commit b93280e832f263dbef44e44cbe2936622a02f91a (MIT), virtual slot comment of the class header, joined through the image RTTI vftable slot 5. RVA 0x8fccb0; size from the image's single .pdata entry.",
       "owner": "awarebayes",
-      "evidence": "findings/movement-unit-supply-selection.md"
+      "evidence": "reports/sse-steam-1-7-104/0x8fccb0.json",
+      "report": "reports/sse-steam-1-7-104/0x8fccb0.json"
     },
     {
       "id": "sse-steam-1-7-104-0x8fcd50",
@@ -435846,12 +435847,13 @@
       "build_id": "sse-steam-1-7-104",
       "rva": 9426320,
       "size": 727,
-      "status": "mapped",
+      "status": "matched",
       "name": "ThirdPersonState::Update",
       "name_origin": "COMMUNITY",
       "name_source": "Community name, not verified: CharmedBaryon/CommonLibSSE-NG commit b93280e832f263dbef44e44cbe2936622a02f91a (MIT), virtual slot comment of the class header, joined through the image RTTI vftable slot 3 of HorseCameraState. RVA 0x8fd590; size from the image's single .pdata entry.",
       "owner": "awarebayes",
-      "evidence": "findings/movement-unit-supply-selection.md"
+      "evidence": "reports/sse-steam-1-7-104/0x8fd590.json",
+      "report": "reports/sse-steam-1-7-104/0x8fd590.json"
     },
     {
       "id": "sse-steam-1-7-104-0x8fd970",
@@ -734348,7 +734350,7 @@
     "notes": "Inventory and exclusions have not been established. No completion percentage is meaningful yet."
   },
   "target_build_id": "sse-steam-1-7-104",
-  "updated_at": "2026-12-07T21:13:32Z",
+  "updated_at": "2026-12-07T21:21:10Z",
   "work_items": [
     {
       "id": "pin-target",
