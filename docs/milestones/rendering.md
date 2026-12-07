@@ -145,17 +145,17 @@ The PR bot refreshes this block and the tracking and task issue bodies during ho
 
 <!-- inventory:start -->
 
-Build `sse-steam-1-7-104`. The published queue lists 18868 of 18868 ready functions. Matched functions come from `data/progress.json`, and functions under 33 open claim issues are counted as claimed.
+Build `sse-steam-1-7-104`. The published queue lists 18868 of 18868 ready functions. Matched functions come from `data/progress.json`, and functions under 32 open claim issues are counted as claimed.
 
 | Workstream | Known | Matched | Matched % | Claimed | Ready | Waiting | Unlisted | Open bytes |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
 | A: Foundation | 424 | 207 | 48.8% | 30 | 37 | 150 | 0 | 55226 |
 | B: Shaders and materials | 457 | 244 | 53.4% | 11 | 37 | 165 | 0 | 88051 |
 | C: Batching, passes, camera, culling | 353 | 293 | 83.0% | 11 | 12 | 37 | 0 | 29179 |
-| D: Image space, sky, water system | 774 | 707 | 91.3% | 0 | 9 | 58 | 0 | 55839 |
+| D: Image space, sky, water system | 776 | 709 | 91.4% | 0 | 9 | 58 | 0 | 55839 |
 | E: Shadows | 133 | 107 | 80.5% | 0 | 0 | 26 | 0 | 42578 |
-| **Total A-E** | 2141 | 1558 | 72.8% | 52 | 95 | 436 | 0 | 270873 |
-| Adjacent, not assigned | 1045 | 589 | 56.4% | 27 | 74 | 355 | 0 | 157993 |
+| **Total A-E** | 2143 | 1560 | 72.8% | 52 | 95 | 436 | 0 | 270873 |
+| Adjacent, not assigned | 1045 | 590 | 56.5% | 27 | 74 | 354 | 0 | 157894 |
 
 Known counts functions named in the CrashLogger tables or `data/progress.json`. Ready counts available functions in the published queue. Waiting covers give-ups, functions of unknown size and functions absent from the portion of the queue with complete coverage. Unlisted marks unknown readiness when the queue has incomplete coverage or is unavailable. Open bytes sum the sizes of the Ready, Waiting and Unlisted functions.
 
@@ -323,8 +323,8 @@ Scope: image space, sky, weather, fog, water.
 
 | Group | Known | Matched | Claimed | Ready | Waiting | Unlisted | Main blocker | Unit area |
 |---|---:|---:|---:|---:|---:|---:|---|---|
-| D2 Image space: manager, effects and image-space shaders | 657 | 621 | 0 | 7 | 29 | 0 | absent from the ready queue (29) | bsshader |
-| D3 Sky, sun, clouds, weather and fog | 77 | 55 | 0 | 0 | 22 | 0 | absent from the ready queue (22) | skyrim_shared |
+| D2 Image space: manager, effects and image-space shaders | 658 | 622 | 0 | 7 | 29 | 0 | absent from the ready queue (29) | bsshader |
+| D3 Sky, sun, clouds, weather and fog | 78 | 56 | 0 | 0 | 22 | 0 | absent from the ready queue (21) | skyrim_shared |
 | D4 Water system, displacement and reflections | 40 | 31 | 0 | 2 | 7 | 0 | absent from the ready queue (7) | skyrim_shared |
 
 <details><summary>Classes of workstream D with unmatched functions</summary>
@@ -352,7 +352,7 @@ Scope: image space, sky, weather, fog, water.
 | ImageSpaceManager | D2 | 3 | 2 | 0 | 1 | 0 | 0 | 0 |
 | ImageSpaceEffectParam | D2 | 2 | 1 | 0 | 0 | 1 | 0 | 0 |
 | ImageSpaceEffectRadialBlur | D2 | 2 | 1 | 0 | 0 | 1 | 0 | 0 |
-| Sky | D3 | 34 | 23 | 0 | 0 | 11 | 0 | 145 |
+| Sky | D3 | 35 | 24 | 0 | 0 | 11 | 0 | 145 |
 | Sun | D3 | 7 | 6 | 0 | 0 | 1 | 0 | 0 |
 | TESWeather | D3 | 6 | 4 | 0 | 0 | 2 | 0 | 0 |
 | Precipitation | D3 | 5 | 1 | 0 | 0 | 4 | 0 | 0 |
@@ -399,7 +399,7 @@ Scope: listed for context, owned by the general rounds.
 
 | Group | Known | Matched | Claimed | Ready | Waiting | Unlisted | Main blocker | Unit area |
 |---|---:|---:|---:|---:|---:|---:|---|---|
-| X1 Particle systems and emitters | 595 | 354 | 15 | 43 | 183 | 0 | absent from the ready queue (176) | gamebryo |
+| X1 Particle systems and emitters | 595 | 355 | 15 | 43 | 182 | 0 | absent from the ready queue (175) | gamebryo |
 | X2 Scaleform UI renderer | 49 | 6 | 0 | 12 | 31 | 0 | absent from the ready queue (31) | bsscaleform |
 | X3 Game cameras and camera states | 155 | 82 | 6 | 12 | 55 | 0 | absent from the ready queue (53) | skyrim |
 | X4 Render-related forms, decals, effects, grass and LOD | 246 | 147 | 6 | 7 | 86 | 0 | absent from the ready queue (86) | skyrim_shared |
@@ -485,7 +485,7 @@ Scope: listed for context, owned by the general rounds.
 | NiPSysInitialRotSpeedVarCtlr | X1 | 4 | 3 | 0 | 0 | 1 | 0 | 14 |
 | BSParticleShaderCollisionEmitter | X1 | 3 | 2 | 0 | 0 | 1 | 0 | 4 |
 | BSParticleShaderRayEmitter | X1 | 3 | 2 | 0 | 0 | 1 | 0 | 4 |
-| NiPSysColliderManager | X1 | 3 | 0 | 0 | 1 | 2 | 0 | 0 |
+| NiPSysColliderManager | X1 | 3 | 1 | 0 | 1 | 1 | 0 | 0 |
 | NiPSysPositionModifier | X1 | 3 | 2 | 0 | 0 | 1 | 0 | 0 |
 | BSParticleShaderEmitter | X1 | 2 | 1 | 0 | 0 | 1 | 0 | 0 |
 | BSParticleShaderObjectEmitter | X1 | 2 | 1 | 1 | 0 | 0 | 0 | 2 |
