@@ -145,16 +145,16 @@ The PR bot refreshes this block and the tracking and task issue bodies during ho
 
 <!-- inventory:start -->
 
-Build `sse-steam-1-7-104`. The published queue lists 18868 of 18868 ready functions. Matched functions come from `data/progress.json`, and functions under 33 open claim issues are counted as claimed.
+Build `sse-steam-1-7-104`. The published queue lists 18868 of 18868 ready functions. Matched functions come from `data/progress.json`, and functions under 28 open claim issues are counted as claimed.
 
 | Workstream | Known | Matched | Matched % | Claimed | Ready | Waiting | Unlisted | Open bytes |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
 | A: Foundation | 424 | 207 | 48.8% | 30 | 37 | 150 | 0 | 55226 |
 | B: Shaders and materials | 457 | 244 | 53.4% | 11 | 37 | 165 | 0 | 88051 |
-| C: Batching, passes, camera, culling | 353 | 293 | 83.0% | 11 | 12 | 37 | 0 | 29179 |
+| C: Batching, passes, camera, culling | 353 | 293 | 83.0% | 1 | 12 | 47 | 0 | 36430 |
 | D: Image space, sky, water system | 776 | 709 | 91.4% | 0 | 9 | 58 | 0 | 55839 |
 | E: Shadows | 133 | 107 | 80.5% | 0 | 0 | 26 | 0 | 42578 |
-| **Total A-E** | 2143 | 1560 | 72.8% | 52 | 95 | 436 | 0 | 270873 |
+| **Total A-E** | 2143 | 1560 | 72.8% | 42 | 95 | 446 | 0 | 278124 |
 | Adjacent, not assigned | 1045 | 590 | 56.5% | 27 | 74 | 354 | 0 | 157894 |
 
 Known counts functions named in the CrashLogger tables or `data/progress.json`. Ready counts available functions in the published queue. Waiting covers give-ups, functions of unknown size and functions absent from the portion of the queue with complete coverage. Unlisted marks unknown readiness when the queue has incomplete coverage or is unavailable. Open bytes sum the sizes of the Ready, Waiting and Unlisted functions.
@@ -286,31 +286,31 @@ Scope: render passes, batch renderer, accumulators, camera, frustum, culling, po
 
 | Group | Known | Matched | Claimed | Ready | Waiting | Unlisted | Main blocker | Unit area |
 |---|---:|---:|---:|---:|---:|---:|---|---|
-| C1 Render passes, batch renderer, accumulators | 132 | 108 | 6 | 1 | 17 | 0 | absent from the ready queue (17) | bsshader |
-| C2 Camera, frustum, culling, occlusion and portals | 221 | 185 | 5 | 11 | 20 | 0 | absent from the ready queue (20) | gamebryo |
+| C1 Render passes, batch renderer, accumulators | 132 | 108 | 0 | 1 | 23 | 0 | absent from the ready queue (23) | bsshader |
+| C2 Camera, frustum, culling, occlusion and portals | 221 | 185 | 1 | 11 | 24 | 0 | absent from the ready queue (24) | gamebryo |
 
 <details><summary>Classes of workstream C with unmatched functions</summary>
 
 | Class | Group | Known | Matched | Claimed | Ready | Waiting | Unlisted | Sibling names not placed |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| BSShaderAccumulator | C1 | 48 | 40 | 4 | 0 | 4 | 0 | 145 |
-| BSBatchRenderer | C1 | 36 | 25 | 1 | 1 | 9 | 0 | 0 |
+| BSShaderAccumulator | C1 | 48 | 40 | 0 | 0 | 8 | 0 | 145 |
+| BSBatchRenderer | C1 | 36 | 25 | 0 | 1 | 10 | 0 | 0 |
 | NiAlphaAccumulator | C1 | 10 | 9 | 0 | 0 | 1 | 0 | 12 |
 | BSShaderProperty::RenderPassArray | C1 | 7 | 6 | 0 | 0 | 1 | 0 | 0 |
 | AccumulateSceneGraphNode | C1 | 1 | 0 | 0 | 0 | 1 | 0 | 0 |
 | CullJob_SetupDeferredAppend | C1 | 1 | 0 | 0 | 0 | 1 | 0 | 0 |
-| DrainRenderPassDeferredFreeQueue | C1 | 1 | 0 | 1 | 0 | 0 | 0 | 0 |
+| DrainRenderPassDeferredFreeQueue | C1 | 1 | 0 | 0 | 0 | 1 | 0 | 0 |
 | NiCamera | C2 | 31 | 27 | 0 | 0 | 4 | 0 | 36 |
 | BSCompoundFrustum | C2 | 29 | 22 | 0 | 4 | 3 | 0 | 0 |
-| BSCullingProcess | C2 | 27 | 22 | 1 | 1 | 3 | 0 | 0 |
+| BSCullingProcess | C2 | 27 | 22 | 0 | 1 | 4 | 0 | 0 |
 | BSPortalGraph | C2 | 21 | 18 | 0 | 2 | 1 | 0 | 0 |
 | BSOcclusionPlane | C2 | 18 | 16 | 0 | 1 | 1 | 0 | 30 |
 | BSOcclusionBox | C2 | 16 | 13 | 0 | 0 | 3 | 0 | 19 |
 | BSParabolicCullingProcess | C2 | 14 | 12 | 1 | 1 | 0 | 0 | 0 |
-| BSPortalGraphEntry | C2 | 12 | 9 | 1 | 2 | 0 | 0 | 19 |
-| BSCubeMapCamera | C2 | 7 | 5 | 1 | 0 | 1 | 0 | 11 |
+| BSPortalGraphEntry | C2 | 12 | 9 | 0 | 2 | 1 | 0 | 19 |
+| BSCubeMapCamera | C2 | 7 | 5 | 0 | 0 | 2 | 0 | 11 |
 | BSGeometryListCullingProcess | C2 | 6 | 5 | 0 | 0 | 1 | 0 | 0 |
-| BSPortal | C2 | 4 | 3 | 1 | 0 | 0 | 0 | 0 |
+| BSPortal | C2 | 4 | 3 | 0 | 0 | 1 | 0 | 0 |
 | NiFrustumPlanes | C2 | 2 | 1 | 0 | 0 | 1 | 0 | 0 |
 | PruneFrustumPlanes | C2 | 1 | 0 | 0 | 0 | 1 | 0 | 0 |
 | SetupCullingJobManager | C2 | 1 | 0 | 0 | 0 | 1 | 0 | 0 |
