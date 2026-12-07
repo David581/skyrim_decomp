@@ -1,7 +1,8 @@
-// Source exposure: mixed (pinned-image analysis; community and permitted sibling declarations).
+// Source exposure: mixed (pinned-image analysis; community declarations).
 // Code origin: original; handwritten from pinned-image observations.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// TESShout, Variation, TESWordOfPower, SpellItem, variations, word, spell, recoveryTime: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// TESShout: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); only the variations member
+// Variation, TESWordOfPower, SpellItem, variations, word, spell, recoveryTime: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // TESShout::Function387e20: GUESS(low); placeholder pending name evidence.
 // opaquePrefix: GUESS(low) STANDIN; unaccessed TESForm and component bases.
 #pragma once

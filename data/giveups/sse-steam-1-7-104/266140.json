@@ -21,6 +21,26 @@
       "best_code": {
         "kind": "none"
       }
+    },
+    {
+      "category": "register-schedule",
+      "tried": [
+        "inline type-test helpers on the data struct",
+        "16- and 7-bit bitfields for flags and type",
+        "switch with an if-return inside",
+        "enumeration wrapper with get() and any()",
+        "single-expression return"
+      ],
+      "still_differs": "41 B against 44 B; register assignment of the masked type value differs",
+      "suspected_cause": "register allocation choice; no source shape found that changes it",
+      "best_similarity": 36.36,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }

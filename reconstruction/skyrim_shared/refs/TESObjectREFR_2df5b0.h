@@ -4,10 +4,10 @@
 // TESObjectREFR: EXE_RTTI
 // TESForm, TESBoundObject, FormType, OBJ_REFR, NiPoint3, ExtraDataList: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // InventoryChanges, BGSDecalGroup, BipedAnim, NiAVObject, BSFaceGenNiNode, BSTSmartPointer: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// TESObjectCELL, TESWorldSpace, formFlags, formID, inGameFormFlags, formType: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// TESObjectCELL, TESWorldSpace, sourceFiles, formFlags, formID, inGameFormFlags, formType: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // objectReference, angle, location, data, parentCell, extraList: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // GetGoldValue, Get3D, Get3D2, GetBiped, GetBiped2, GetFaceNode, GetFaceNodeSkinned, GetMustUpdate: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// WorldLookup, worldLookup, padding, storage, FunctionSlot declarations: STANDIN GUESS(low)
+// WorldLookup, worldLookup, unk020, unk068, storage, FunctionSlot declarations, partial TESForm and TESObjectREFR views: STANDIN GUESS(low)
 // Function1f37b0, Function15eb00, Function172b80, Function170b50, Function1a2200: GUESS(low)
 // Function166af0, Function16c9c0, Function16c9f0, Function16cb90, Function16a8a0, Function1675c0: GUESS(low)
 // Function2df5b0, Function2e3a80, Function2e3bf0, Function2e4950, Function2e4a20, Function2e4b10: GUESS(low)
@@ -138,12 +138,11 @@ public:
     std::int32_t GetGoldValue() const;
     float Function1f37b0() const;
 
-    std::uint8_t padding008[0x8];
+    void* sourceFiles;
     std::uint32_t formFlags;
     std::uint32_t formID;
     std::uint16_t inGameFormFlags;
     FormType formType;
-    std::uint8_t padding01B[0x5];
 };
 static_assert(sizeof(TESForm) == 0x20, "form prefix size");
 
@@ -250,9 +249,9 @@ public:
     TESObjectREFR* Function302060() const;
 
 private:
-    std::uint8_t padding020[0x20];
+    std::uint8_t unk020[0x20];
     OBJ_REFR data;
     TESObjectCELL* parentCell;
-    std::uint8_t padding068[0x8];
+    std::uint8_t unk068[0x8];
     ExtraDataList extraList;
 };

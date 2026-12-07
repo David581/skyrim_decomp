@@ -4,9 +4,9 @@
 // Code origin: original; the listing and community declarations only
 // 0x2a5c10 TESClimate::InitializeData
 // Adapted bodies: none
-// Drafted by v-macrev, assisted by claude-haiku-5-5.
 #include "TESClimate.h"
 
+// Clears the sun and moon timing, then sets the default moon phase length.
 void TESClimate::InitializeData()
 {
     timing = Timing();

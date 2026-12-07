@@ -1,19 +1,66 @@
-// Source exposure: mixed
-// Origin: independently decoded target, anonymous sibling and public declarations.
-// Code origin: existing community layout and sibling declarations; mask-return declaration inferred from the listing.
-// BGSCollisionLayer::ClearData: SIBLING(fo4-private@1b765c70, author-permission); adapted to target observations.
-// Sibling source: fo4-private@1b765c70 src/Shared/TESForms/Gameplay/BGSCollisionLayer.cpp:143
-// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_00be0000_o2.cpp:15535 (Array::Clear similarity reference only; the pre-existing local helper is retained, not adapted from this sibling).
-// BGSCollisionLayer: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e832f263dbef44e44cbe2936622a02f91a, MIT); declarations adapted from include/RE/B/BGSCollisionLayer.h, include/RE/T/TESForm.h, include/RE/T/TESDescription.h and include/RE/B/BSTArray.h.
-// names: GUESS(low); names and original signatures are tentative.
+// Source exposure: mixed (community declarations, Address Library name, the pinned image listing and its RTTI).
+// Code origin: community layout as labelled; mask-return declaration inferred from the listing.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-#pragma once
-#include <cstdint>
-#include <cstddef>
+// BGSCollisionLayer: EXE_RTTI
+// BaseFormComponent, TESForm, TESDescription, BGSCollisionLayer, BSTArray, BSTArrayHeapAllocator, BSTArrayBase: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// sourceFiles, formFlags, formID, inGameFormFlags, formType, fileOffset: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// collisionIdx, debugColor, flags, name, collidesWith, data, capacity, size: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // BGSCollisionLayer::GetCollidesWithMask: COMMUNITY(meh321/AddressLibraryDatabase@0379cb6, permission)
-class Component { public: virtual ~Component(); };
-class TESForm : public Component { public: void* files; unsigned formFlags, id; unsigned short inGameFlags; unsigned char type, pad; unsigned pad2; };
-class TESDescription : public Component { public: unsigned fileOffset, localizedText; };
-template<class T> struct Array { T* data; unsigned capacity, allocatorPad, size, sizePad; void Deallocate(); void Clear() { if (data) { Deallocate(); size = 0; } } };
-class BGSCollisionLayer : public TESForm, public TESDescription { public: unsigned collisionIdx, debugColor, flags, pad; const char* name; Array<BGSCollisionLayer*> collidesWith; void ClearData(); std::uint64_t GetCollidesWithMask() const;
+#pragma once
+
+#include <cstddef>
+#include <cstdint>
+
+class BaseFormComponent
+{
+public:
+    virtual ~BaseFormComponent();
 };
+
+class TESForm : public BaseFormComponent
+{
+public:
+    void* sourceFiles;  // 08
+    std::uint32_t formFlags;  // 10
+    std::uint32_t formID;  // 14
+    std::uint16_t inGameFormFlags;  // 18
+    std::uint8_t formType;  // 1A
+};
+static_assert(sizeof(TESForm) == 0x20, "TESForm size");
+
+class TESDescription : public BaseFormComponent
+{
+public:
+    std::uint32_t fileOffset;  // 08
+};
+static_assert(sizeof(TESDescription) == 0x10, "TESDescription size");
+
+template <class T>
+struct BSTArrayHeapAllocator
+{
+    T* data;  // 00
+    std::uint32_t capacity;  // 08
+};
+
+struct BSTArrayBase
+{
+    std::uint32_t size;  // 00
+};
+
+template <class T>
+struct BSTArray : public BSTArrayHeapAllocator<T>, public BSTArrayBase
+{
+};
+
+class BGSCollisionLayer : public TESForm, public TESDescription
+{
+public:
+    std::uint64_t GetCollidesWithMask() const;
+
+    std::uint32_t collisionIdx;  // 30
+    std::uint32_t debugColor;  // 34
+    std::uint32_t flags;  // 38
+    const char* name;  // 40
+    BSTArray<BGSCollisionLayer*> collidesWith;  // 48
+};
+static_assert(offsetof(BGSCollisionLayer, collidesWith) == 0x48, "collidesWith offset");
