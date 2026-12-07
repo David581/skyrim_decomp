@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x3444c0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "a for loop with an emptiness test",
+        "an early return",
+        "a delegating copy constructor with an assignment",
+        "tail recursion",
+        "a plain copy constructor",
+        "a default constructor the copy constructor delegates to (kept)",
+        "the empty string through an inline accessor"
+      ],
+      "still_differs": "call set and branch and return counts agree; ours keeps the address of the shared empty string in a callee saved register across the loop, which saves two more registers, while the target recomputes it in the loop",
+      "suspected_cause": "a loop invariant hoisting decision driven by a source detail not found; a permutation search is the next lever",
+      "best_similarity": 80.58,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/3444c0.cpp"
+      }
+    }
+  ]
+}

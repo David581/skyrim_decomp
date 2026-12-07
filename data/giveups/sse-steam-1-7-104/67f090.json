@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x67f090",
+  "records": [
+    {
+      "category": "eh-frame",
+      "tried": [
+        "chained accessor calls",
+        "a block scoped smart pointer",
+        "an inline resolve helper",
+        "a pointer returning list accessor tested for null (kept; it reproduces the target null test)",
+        "the compiler setting sweep (size optimisation one byte better)"
+      ],
+      "still_differs": "after the handle reference is released the target reloads the found pointer from its smart pointer and tests it again, where ours keeps it in a register; the registers saved in the prologue differ",
+      "suspected_cause": "the original reads the found pointer back from the smart pointer object after the release; the owner is probably Actor",
+      "best_similarity": 56.54,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/67f090.cpp"
+      }
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x6a7100",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "less than and greater than forms",
+        "a vector difference helper",
+        "the distance taken from the other side",
+        "two conditional expressions",
+        "the index and minimum updated separately",
+        "two operand orders of a minimum expression",
+        "the o2 fpfast recipe (kept, best)"
+      ],
+      "still_differs": "the four times unrolled nearest point loop has the same instruction mix, but the target keeps one more vector register live (one more save, a larger frame) and orders the minimum operands the other way, so assignment and scheduling diverge throughout; ours is 34 bytes shorter",
+      "suspected_cause": "register pressure from a source detail not found; the owner may be the reference class rather than Character",
+      "best_similarity": 32.95,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/6a7100.cpp"
+      }
+    }
+  ]
+}
