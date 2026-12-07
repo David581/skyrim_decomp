@@ -2,11 +2,10 @@
 // SPDX-License-Identifier: CC0-1.0
 // Code origin: original stand-in from the pinned image listing; no external body reused.
 // DeletingLeafb48380: GUESS(low) STANDIN
+// unk8, unk10, unk18: GUESS(low) STANDIN
 #pragma once
 
 #include <cstdint>
-
-void operator delete(void*, unsigned __int64) noexcept;
 
 class DeletingLeafb48380
 {

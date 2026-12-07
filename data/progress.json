@@ -70425,12 +70425,13 @@
       "build_id": "sse-steam-1-7-104",
       "rva": 1385280,
       "size": 49,
-      "status": "mapped",
+      "status": "matched",
       "name": "MagicItemFindFunctor::operator",
       "name_origin": "COMMUNITY",
       "name_source": "Community name, not verified: powerof3/CommonLibSSE commit 654e55f7979c1733033d5dbef176e43827bac944 (GPL-3.0), virtual slot comment of the class header, joined through the image RTTI vftable slot 1. RVA 0x152340; size from the comparator v2 extent.",
       "owner": "awarebayes",
-      "evidence": "findings/queue-small-upstream-selection.md"
+      "evidence": "reports/sse-steam-1-7-104/0x152340.json",
+      "report": "reports/sse-steam-1-7-104/0x152340.json"
     },
     {
       "id": "sse-steam-1-7-104-0x152570",
@@ -152347,12 +152348,13 @@
       "build_id": "sse-steam-1-7-104",
       "rva": 8706784,
       "size": 43,
-      "status": "mapped",
+      "status": "matched",
       "name": "DeletingLeaf84dae0::~DeletingLeaf84dae0",
       "name_origin": "GUESS",
       "name_source": "GUESS(low): scalar deleting destructor ABI stand-in; original owner and layout unknown.",
       "owner": "awarebayes",
-      "evidence": "findings/ghidra-import.md"
+      "evidence": "reports/sse-steam-1-7-104/0x84dae0.json",
+      "report": "reports/sse-steam-1-7-104/0x84dae0.json"
     },
     {
       "id": "sse-steam-1-7-104-0x84db10",
@@ -159302,24 +159304,26 @@
       "build_id": "sse-steam-1-7-104",
       "rva": 9435632,
       "size": 43,
-      "status": "mapped",
+      "status": "matched",
       "name": "DeletingLeaf8ff9f0::~DeletingLeaf8ff9f0",
       "name_origin": "GUESS",
       "name_source": "GUESS(low): scalar deleting destructor ABI stand-in; original owner and layout unknown.",
       "owner": "awarebayes",
-      "evidence": "findings/ghidra-import.md"
+      "evidence": "reports/sse-steam-1-7-104/0x8ff9f0.json",
+      "report": "reports/sse-steam-1-7-104/0x8ff9f0.json"
     },
     {
       "id": "sse-steam-1-7-104-0x9002c0",
       "build_id": "sse-steam-1-7-104",
       "rva": 9437888,
       "size": 43,
-      "status": "mapped",
+      "status": "matched",
       "name": "DeletingLeaf9002c0::~DeletingLeaf9002c0",
       "name_origin": "GUESS",
       "name_source": "GUESS(low): scalar deleting destructor ABI stand-in; original owner and layout unknown.",
       "owner": "awarebayes",
-      "evidence": "findings/ghidra-import.md"
+      "evidence": "reports/sse-steam-1-7-104/0x9002c0.json",
+      "report": "reports/sse-steam-1-7-104/0x9002c0.json"
     },
     {
       "id": "sse-steam-1-7-104-0x904670",
@@ -159646,24 +159650,26 @@
       "build_id": "sse-steam-1-7-104",
       "rva": 9556464,
       "size": 43,
-      "status": "mapped",
+      "status": "matched",
       "name": "DeletingLeaf91d1f0::~DeletingLeaf91d1f0",
       "name_origin": "GUESS",
       "name_source": "GUESS(low): scalar deleting destructor ABI stand-in; original owner and layout unknown.",
       "owner": "awarebayes",
-      "evidence": "findings/ghidra-import.md"
+      "evidence": "reports/sse-steam-1-7-104/0x91d1f0.json",
+      "report": "reports/sse-steam-1-7-104/0x91d1f0.json"
     },
     {
       "id": "sse-steam-1-7-104-0x91d890",
       "build_id": "sse-steam-1-7-104",
       "rva": 9558160,
       "size": 43,
-      "status": "mapped",
+      "status": "matched",
       "name": "DeletingLeaf91d890::~DeletingLeaf91d890",
       "name_origin": "GUESS",
       "name_source": "GUESS(low): scalar deleting destructor ABI stand-in; original owner and layout unknown.",
       "owner": "awarebayes",
-      "evidence": "findings/ghidra-import.md"
+      "evidence": "reports/sse-steam-1-7-104/0x91d890.json",
+      "report": "reports/sse-steam-1-7-104/0x91d890.json"
     },
     {
       "id": "sse-steam-1-7-104-0x91ea00",
@@ -160770,12 +160776,13 @@
       "build_id": "sse-steam-1-7-104",
       "rva": 9907744,
       "size": 43,
-      "status": "mapped",
+      "status": "matched",
       "name": "DeletingLeaf972e20::~DeletingLeaf972e20",
       "name_origin": "GUESS",
       "name_source": "GUESS(low): scalar deleting destructor ABI stand-in; original owner and layout unknown.",
       "owner": "awarebayes",
-      "evidence": "findings/ghidra-import.md"
+      "evidence": "reports/sse-steam-1-7-104/0x972e20.json",
+      "report": "reports/sse-steam-1-7-104/0x972e20.json"
     },
     {
       "id": "sse-steam-1-7-104-0x972e50",
@@ -161594,24 +161601,26 @@
       "build_id": "sse-steam-1-7-104",
       "rva": 10016976,
       "size": 43,
-      "status": "mapped",
+      "status": "matched",
       "name": "DeletingLeaf98d8d0::~DeletingLeaf98d8d0",
       "name_origin": "GUESS",
       "name_source": "GUESS(low): scalar deleting destructor ABI stand-in; original owner and layout unknown.",
       "owner": "awarebayes",
-      "evidence": "findings/ghidra-import.md"
+      "evidence": "reports/sse-steam-1-7-104/0x98d8d0.json",
+      "report": "reports/sse-steam-1-7-104/0x98d8d0.json"
     },
     {
       "id": "sse-steam-1-7-104-0x98d900",
       "build_id": "sse-steam-1-7-104",
       "rva": 10017024,
       "size": 43,
-      "status": "mapped",
+      "status": "matched",
       "name": "DeletingLeaf98d900::~DeletingLeaf98d900",
       "name_origin": "GUESS",
       "name_source": "GUESS(low): scalar deleting destructor ABI stand-in; original owner and layout unknown.",
       "owner": "awarebayes",
-      "evidence": "findings/ghidra-import.md"
+      "evidence": "reports/sse-steam-1-7-104/0x98d900.json",
+      "report": "reports/sse-steam-1-7-104/0x98d900.json"
     },
     {
       "id": "sse-steam-1-7-104-0x98d930",
@@ -161812,12 +161821,13 @@
       "build_id": "sse-steam-1-7-104",
       "rva": 10051232,
       "size": 43,
-      "status": "mapped",
+      "status": "matched",
       "name": "DeletingLeaf995ea0::~DeletingLeaf995ea0",
       "name_origin": "GUESS",
       "name_source": "GUESS(low): scalar deleting destructor ABI stand-in; original owner and layout unknown.",
       "owner": "awarebayes",
-      "evidence": "findings/ghidra-import.md"
+      "evidence": "reports/sse-steam-1-7-104/0x995ea0.json",
+      "report": "reports/sse-steam-1-7-104/0x995ea0.json"
     },
     {
       "id": "sse-steam-1-7-104-0x995ed0",
@@ -161866,12 +161876,13 @@
       "build_id": "sse-steam-1-7-104",
       "rva": 10056160,
       "size": 43,
-      "status": "mapped",
+      "status": "matched",
       "name": "DeletingLeaf9971e0::~DeletingLeaf9971e0",
       "name_origin": "GUESS",
       "name_source": "GUESS(low): scalar deleting destructor ABI stand-in; original owner and layout unknown.",
       "owner": "awarebayes",
-      "evidence": "findings/ghidra-import.md"
+      "evidence": "reports/sse-steam-1-7-104/0x9971e0.json",
+      "report": "reports/sse-steam-1-7-104/0x9971e0.json"
     },
     {
       "id": "sse-steam-1-7-104-0x997210",
@@ -169547,24 +169558,26 @@
       "build_id": "sse-steam-1-7-104",
       "rva": 11830144,
       "size": 43,
-      "status": "mapped",
+      "status": "matched",
       "name": "DeletingLeafb48380::~DeletingLeafb48380",
       "name_origin": "GUESS",
       "name_source": "GUESS(low): scalar deleting destructor ABI stand-in; original owner and layout unknown.",
       "owner": "awarebayes",
-      "evidence": "findings/ghidra-import.md"
+      "evidence": "reports/sse-steam-1-7-104/0xb48380.json",
+      "report": "reports/sse-steam-1-7-104/0xb48380.json"
     },
     {
       "id": "sse-steam-1-7-104-0xb483b0",
       "build_id": "sse-steam-1-7-104",
       "rva": 11830192,
       "size": 43,
-      "status": "mapped",
+      "status": "matched",
       "name": "DeletingLeafb483b0::~DeletingLeafb483b0",
       "name_origin": "GUESS",
       "name_source": "GUESS(low): scalar deleting destructor ABI stand-in; original owner and layout unknown.",
       "owner": "awarebayes",
-      "evidence": "findings/ghidra-import.md"
+      "evidence": "reports/sse-steam-1-7-104/0xb483b0.json",
+      "report": "reports/sse-steam-1-7-104/0xb483b0.json"
     },
     {
       "id": "sse-steam-1-7-104-0xb49900",
@@ -176343,12 +176356,13 @@
       "build_id": "sse-steam-1-7-104",
       "rva": 13461936,
       "size": 43,
-      "status": "mapped",
+      "status": "matched",
       "name": "DeletingLeafcd69b0::~DeletingLeafcd69b0",
       "name_origin": "GUESS",
       "name_source": "GUESS(low): scalar deleting destructor ABI stand-in; original owner and layout unknown.",
       "owner": "awarebayes",
-      "evidence": "findings/ghidra-import.md"
+      "evidence": "reports/sse-steam-1-7-104/0xcd69b0.json",
+      "report": "reports/sse-steam-1-7-104/0xcd69b0.json"
     },
     {
       "id": "sse-steam-1-7-104-0xcd69e0",
@@ -180755,12 +180769,13 @@
       "build_id": "sse-steam-1-7-104",
       "rva": 15523344,
       "size": 43,
-      "status": "mapped",
+      "status": "matched",
       "name": "DeletingLeafecde10::~DeletingLeafecde10",
       "name_origin": "GUESS",
       "name_source": "GUESS(low): scalar deleting destructor ABI stand-in; original owner and layout unknown.",
       "owner": "awarebayes",
-      "evidence": "findings/ghidra-import.md"
+      "evidence": "reports/sse-steam-1-7-104/0xecde10.json",
+      "report": "reports/sse-steam-1-7-104/0xecde10.json"
     },
     {
       "id": "sse-steam-1-7-104-0xed07a0",
@@ -183788,12 +183803,13 @@
       "build_id": "sse-steam-1-7-104",
       "rva": 15748224,
       "size": 43,
-      "status": "mapped",
+      "status": "matched",
       "name": "DeletingLeaff04c80::~DeletingLeaff04c80",
       "name_origin": "GUESS",
       "name_source": "GUESS(low): scalar deleting destructor ABI stand-in; original owner and layout unknown.",
       "owner": "awarebayes",
-      "evidence": "findings/ghidra-import.md"
+      "evidence": "reports/sse-steam-1-7-104/0xf04c80.json",
+      "report": "reports/sse-steam-1-7-104/0xf04c80.json"
     },
     {
       "id": "sse-steam-1-7-104-0xf04cb0",
@@ -726153,6 +726169,110 @@
       "owner": "claim-time",
       "evidence": "reports/sse-steam-1-7-104/0xab5400.json",
       "report": "reports/sse-steam-1-7-104/0xab5400.json"
+    },
+    {
+      "id": "sse-steam-1-7-104-0x191710",
+      "build_id": "sse-steam-1-7-104",
+      "rva": 1644304,
+      "size": 39,
+      "status": "matched",
+      "name": "MultiBoundMarkerData::Function191710",
+      "name_origin": "GUESS",
+      "name_source": "GUESS(low): placeholder name from the RVA; the class is the vtable owner in the project function table. RVA 0x191710; size from the published function bounds.",
+      "owner": "claim-time",
+      "evidence": "reports/sse-steam-1-7-104/0x191710.json",
+      "report": "reports/sse-steam-1-7-104/0x191710.json"
+    },
+    {
+      "id": "sse-steam-1-7-104-0xb4af40",
+      "build_id": "sse-steam-1-7-104",
+      "rva": 11841344,
+      "size": 75,
+      "status": "matched",
+      "name": "ExtendedListeners::Functionb4af40",
+      "name_origin": "GUESS",
+      "name_source": "GUESS(low): placeholder name from the RVA; the class is the vtable owner in the project function table. RVA 0xb4af40; size from the published function bounds.",
+      "owner": "claim-time",
+      "evidence": "reports/sse-steam-1-7-104/0xb4af40.json",
+      "report": "reports/sse-steam-1-7-104/0xb4af40.json"
+    },
+    {
+      "id": "sse-steam-1-7-104-0xee09b0",
+      "build_id": "sse-steam-1-7-104",
+      "rva": 15600048,
+      "size": 67,
+      "status": "matched",
+      "name": "NiAVObject::Functionee09b0",
+      "name_origin": "GUESS",
+      "name_source": "GUESS(low): placeholder name from the RVA; the class is the vtable owner in the project function table. RVA 0xee09b0; size from the published function bounds.",
+      "owner": "claim-time",
+      "evidence": "reports/sse-steam-1-7-104/0xee09b0.json",
+      "report": "reports/sse-steam-1-7-104/0xee09b0.json"
+    },
+    {
+      "id": "sse-steam-1-7-104-0xee0e50",
+      "build_id": "sse-steam-1-7-104",
+      "rva": 15601232,
+      "size": 55,
+      "status": "matched",
+      "name": "NiAVObject::Functionee0e50",
+      "name_origin": "GUESS",
+      "name_source": "GUESS(low): placeholder name from the RVA; the class is the vtable owner in the project function table. RVA 0xee0e50; size from the published function bounds.",
+      "owner": "claim-time",
+      "evidence": "reports/sse-steam-1-7-104/0xee0e50.json",
+      "report": "reports/sse-steam-1-7-104/0xee0e50.json"
+    },
+    {
+      "id": "sse-steam-1-7-104-0xf689d0",
+      "build_id": "sse-steam-1-7-104",
+      "rva": 16157136,
+      "size": 46,
+      "status": "matched",
+      "name": "NiBlendFloatInterpolator::Functionf689d0",
+      "name_origin": "GUESS",
+      "name_source": "GUESS(low): placeholder name from the RVA; the class is the vtable owner in the project function table. RVA 0xf689d0; size from the published function bounds.",
+      "owner": "claim-time",
+      "evidence": "reports/sse-steam-1-7-104/0xf689d0.json",
+      "report": "reports/sse-steam-1-7-104/0xf689d0.json"
+    },
+    {
+      "id": "sse-steam-1-7-104-0xf68be0",
+      "build_id": "sse-steam-1-7-104",
+      "rva": 16157664,
+      "size": 46,
+      "status": "matched",
+      "name": "NiBlendFloatInterpolator::Functionf68be0",
+      "name_origin": "GUESS",
+      "name_source": "GUESS(low): placeholder name from the RVA; the class is the vtable owner in the project function table. RVA 0xf68be0; size from the published function bounds.",
+      "owner": "claim-time",
+      "evidence": "reports/sse-steam-1-7-104/0xf68be0.json",
+      "report": "reports/sse-steam-1-7-104/0xf68be0.json"
+    },
+    {
+      "id": "sse-steam-1-7-104-0xf72bc0",
+      "build_id": "sse-steam-1-7-104",
+      "rva": 16198592,
+      "size": 43,
+      "status": "matched",
+      "name": "NiBlendBoolInterpolator::Functionf72bc0",
+      "name_origin": "GUESS",
+      "name_source": "GUESS(low): placeholder name from the RVA; the class is the vtable owner in the project function table. RVA 0xf72bc0; size from the published function bounds.",
+      "owner": "claim-time",
+      "evidence": "reports/sse-steam-1-7-104/0xf72bc0.json",
+      "report": "reports/sse-steam-1-7-104/0xf72bc0.json"
+    },
+    {
+      "id": "sse-steam-1-7-104-0xf72df0",
+      "build_id": "sse-steam-1-7-104",
+      "rva": 16199152,
+      "size": 43,
+      "status": "matched",
+      "name": "NiBlendBoolInterpolator::Functionf72df0",
+      "name_origin": "GUESS",
+      "name_source": "GUESS(low): placeholder name from the RVA; the class is the vtable owner in the project function table. RVA 0xf72df0; size from the published function bounds.",
+      "owner": "claim-time",
+      "evidence": "reports/sse-steam-1-7-104/0xf72df0.json",
+      "report": "reports/sse-steam-1-7-104/0xf72df0.json"
     }
   ],
   "milestones": [
@@ -726195,7 +726315,7 @@
     "notes": "Inventory and exclusions have not been established. No completion percentage is meaningful yet."
   },
   "target_build_id": "sse-steam-1-7-104",
-  "updated_at": "2026-12-07T18:21:02Z",
+  "updated_at": "2026-12-07T18:28:23Z",
   "work_items": [
     {
       "id": "pin-target",

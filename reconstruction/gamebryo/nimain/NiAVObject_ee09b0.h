@@ -1,7 +1,10 @@
 // Source exposure: mixed (binary-analysis of the pinned image, community-headers).
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// Code origin: original; the listing and community declarations only
-// Adapted code: no body in this file is copied from a community source; the only inline bodies are the NiPointer assignment (the usual smart-pointer shape, as in NiObjectNET.h), the NiCloningProcess constructor and destructor (members and order read from the listing) and TestBit. Bodies adapted from community sources are listed above (none);
+// Code origin: original from the listing and community declarations, except the two small bodies named on the Adapted bodies line
+// Adapted bodies: TestBit, NiPoint3::operator=; they coincide with the sibling bodies cited below and are declared as adapted
+// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_004e0000_o2.cpp:49422 (TestBit, CC0-1.0)
+// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_008e0000_o2.cpp:22380 (NiPoint3::operator=, CC0-1.0)
+// TestBit, NiPoint3::operator=: SIBLING(momusdigital/f3_decomp@f5bac1b5, CC0-1.0); the bodies match that source, the TestBit name is the project's own
 // bhkCollisionObject: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); opaque
 // COL_LAYER: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); 32-bit enum
 // SetCollisionLayer, SetCollisionLayerAndGroup, GetCollisionObject, UpdateRigidConstraints: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)

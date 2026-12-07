@@ -5,11 +5,9 @@
 // Adapted bodies: none
 #include "TESAmmo_269300.h"
 
-// LoadValueState: GUESS(low)
-void LoadValueState(void* value, BGSLoadFormBuffer* buffer);
-
-void TESAmmo::LoadGame(BGSLoadFormBuffer* buffer)
+// Loads the form's own change data, then the value component's.
+void TESAmmo::LoadGame(BGSLoadFormBuffer* a_buf)
 {
-    TESForm::LoadGame(buffer);
-    return LoadValueState(valueForm, buffer);
+    TESForm::LoadGame(a_buf);
+    valueForm.LoadGame(a_buf);
 }

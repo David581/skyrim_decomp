@@ -12,7 +12,7 @@ class DeletingLeaf84dae0
 public:
     DeletingLeaf84dae0();
     virtual ~DeletingLeaf84dae0();  // compared: 0x84dae0 (scalar deleting destructor)
-    // pad: GUESS(low); the class size is taken from the deleting destructor's delete size
-    std::uint8_t pad[0x20];
+    // unk08: GUESS(low); the class size is taken from the deleting destructor's delete size
+    std::uint8_t unk08[0x20];
 };
 static_assert(sizeof(DeletingLeaf84dae0) == 0x28, "DeletingLeaf84dae0 size");

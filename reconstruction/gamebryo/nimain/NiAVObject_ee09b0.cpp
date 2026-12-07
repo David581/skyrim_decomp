@@ -12,7 +12,7 @@
 // UpdateTransformAndBounds, UpdateControllers: SYMBOLS(fo4-pdb) CRASHLOGGER_PDB(59818@2026.10.24)
 // Start, Stop, Update, next: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // PerformOpFunc: GUESS(low); the visitor the image forwards the object to, slot 1 is its call operator
-// PostAttachParent: GUESS(low); file-local standin for the parent's vtable padding up to byte offset 0x1E8
+// PostAttachParent: GUESS(low); file-local view carrying the NiAVObject update virtuals 2B to 30
 // 0xee0e50 NiAVObject::UpdateTransformAndBounds
 // 0xee09b0 NiAVObject::UpdateControllers
 #include "NiAVObject_ee09b0.h"
@@ -36,40 +36,27 @@ public:
     NiTimeController* next;    // 40
 };
 
-// PostAttachParent: GUESS(low); a file-local standin for the parent object. It carries the padding
-// virtuals up to the slot at byte offset 0x1E8 that PostAttachUpdate calls. These must not live on
-// the shared NiNode stand-in, or every class deriving from it would have its vtable shifted.
+// PostAttachParent: GUESS(low); a file-local view of NiAVObject that carries its update virtuals
+// 2B to 30. They must not live on the shared NiAVObject stand-in, whose slot list stops earlier,
+// or every class deriving from it would have its vtable shifted.
+// NiAVObject::SetSelectiveUpdateFlags, NiAVObject::UpdateDownwardPass, NiAVObject::UpdateSelectedDownwardPass, NiAVObject::UpdateRigidDownwardPass, NiAVObject::UpdateWorldBound, NiAVObject::UpdateWorldData: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); the four uncalled slots omit their parameters
 class PostAttachParent : public NiAVObject
 {
 public:
-    virtual void Unk_158();  // 158
-    virtual void Unk_160();  // 160
-    virtual void Unk_168();  // 168
-    virtual void Unk_170();  // 170
-    virtual void Unk_178();  // 178
-    virtual void Unk_180(NiUpdateData* a_data);  // 180
-    virtual void Unk_188();  // 188
-    virtual void Unk_190();  // 190
-    virtual void Unk_198();  // 198
-    virtual void Unk_1A0();  // 1A0
-    virtual void Unk_1A8();  // 1A8
-    virtual void Unk_1B0();  // 1B0
-    virtual void Unk_1B8();  // 1B8
-    virtual void Unk_1C0();  // 1C0
-    virtual void Unk_1C8();  // 1C8
-    virtual void Unk_1D0();  // 1D0
-    virtual void Unk_1D8();  // 1D8
-    virtual void Unk_1E0();  // 1E0
-    virtual void Unk_1E8();  // 1E8
+    virtual void SetSelectiveUpdateFlags();     // 2B
+    virtual void UpdateDownwardPass();          // 2C
+    virtual void UpdateSelectedDownwardPass();  // 2D
+    virtual void UpdateRigidDownwardPass();     // 2E
+    virtual void UpdateWorldBound();            // 2F
+    virtual void UpdateWorldData(NiUpdateData* a_data);  // 30
 };
 
 void NiAVObject::UpdateTransformAndBounds(NiUpdateData& a_data)
 {
     if (TestBit(flags, 2)) {
-        // slots 0x30 and 0x2F are stand-ins here; the image calls them in this order
         PostAttachParent* self = static_cast<PostAttachParent*>(this);
-        self->Unk_180(&a_data);
-        self->Unk_178();
+        self->UpdateWorldData(&a_data);
+        self->UpdateWorldBound();
     }
 }
 

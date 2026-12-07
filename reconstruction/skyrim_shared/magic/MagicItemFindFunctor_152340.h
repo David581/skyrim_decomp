@@ -28,8 +28,8 @@ public:
     virtual bool MatchCondition(Effect* a_effect) = 0;                       // 02
 
     std::uint32_t index;       // 08
-    std::uint32_t pad0C;       // 0C
+    std::uint32_t unk0C;       // 0C
     std::int32_t  indexCount;  // 10
-    std::uint32_t pad14;       // 14
+    std::uint32_t unk14;       // 14
 };
 static_assert(sizeof(MagicItemFindFunctor) == 0x18, "MagicItemFindFunctor layout differs from the community header");
