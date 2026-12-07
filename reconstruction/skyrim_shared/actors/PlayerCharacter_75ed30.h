@@ -4,7 +4,7 @@
 // Adapted bodies: NiPoint3::operator=, the same memberwise shape as the cited sibling body
 // Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_008e0000_o2.cpp:22380
 // PlayerCharacter: EXE_RTTI; the function sits in its vtable for the subobject at 0xC0, where NG places ActorState from runtime 1.6.629 on
-// PlayerCharacter::Unk_04: EXE_RTTI; slot 04 of that vtable
+// PlayerCharacter::Unk_04: OBSERVED; the compared function sits in slot 04 of that vtable
 // IMovementState, Unk_01, Unk_02, Unk_03, Unk_04, NiPoint3, x, y, z: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); partial vtable
 // TESObjectREFR, OBJ_REFR::angle: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); angle is data (0x40) plus 0x08, after objectReference
 // TESObjectREFR::unk08, TESObjectREFR::unk54: GUESS(low)

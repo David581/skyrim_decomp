@@ -5,7 +5,7 @@
 // AIProcess, HighProcessData: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // middleLow, middleHigh, high: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // BSTSmartPointer, get, _ptr: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// LipTask, state: SIBLING(momusdigital/fnv_decomp@2b07cb3e, CC0-1.0)
+// LipTask, state: SIBLING(momusdigital/fnv_decomp@2b07cb3e, CC0-1.0); the state offset follows fnv_decomp include/BSTask.h
 // LipTask: STANDIN GUESS(low)
 // lipTask, lipAnim, unk00, unk000, unk10, kStateMask: GUESS(low)
 #pragma once
@@ -18,7 +18,8 @@ struct LipTask
     static constexpr std::uint32_t kStateMask = 0x70000000;
 
     std::uint8_t unk00[0xC];
-    // volatile: the loading state is advanced by the background loader while the actor polls it
+    // volatile: the task state word of the shared task base; fnv_decomp include/BSTask.h keeps the task state at this offset,
+    // after a volatile reference count, and its states (queued, running, finished) are changed by the task threads
     volatile std::uint32_t state;  // 0C
     std::uint8_t unk10[0x18];
     void* lipAnim;  // 28
