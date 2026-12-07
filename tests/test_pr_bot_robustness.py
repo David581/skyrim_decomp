@@ -199,7 +199,8 @@ class PrecheckTests(WorkDir):
 
     def test_text_the_publication_filter_refuses_is_counted_not_shown(self):
         found = self.run_precheck(self.evidence(), findings=[('reconstruction/a/B.cpp', 'reconstruction/a/B.cpp: ' + 'é' * 5)])
-        self.assertEqual(found, {0x10: ['1 more finding(s) not shown; run `python3 tools/prereview.py` locally']})
+        self.assertEqual(found, {0x10: ['1 more finding(s) withheld because they quote text a public comment may '
+                                        'not carry; run `python3 tools/prereview.py` locally']})
 
 
 class PrereviewUnitTests(unittest.TestCase):

@@ -321,6 +321,7 @@ class FakeBot(pr_bot.Bot):
         self.history = None
         self.extra = {}
         self.stale = []
+        self.unchanged = set()  # accepted functions whose definition the PR leaves as it was
         self.removed = []
         self.comments = []  # the PR's issue comments as {id, login, body}
         self.sizes = {}
@@ -388,6 +389,9 @@ class FakeBot(pr_bot.Bot):
     def stale_accepted(self, units, files):
         return self.stale
 
+    def unchanged_accepted(self, base, files, units):
+        return set(self.unchanged)
+
     def removed_accepted(self, units, files, named):
         return list(self.removed)
 
@@ -406,7 +410,7 @@ class FakeBot(pr_bot.Bot):
     def classify_debt(self, host2, *a):
         return host2
 
-    def precheck(self, tag, files, units, functions, host1, host2, state):
+    def precheck(self, tag, files, units, functions, host1, host2, state, unchanged=frozenset()):
         self.calls.append(['precheck', sorted(functions)])
         return {r: list(v) for r, v in self.pre.items()}
 

@@ -515,7 +515,7 @@ class ReplayBot(pr_bot.Bot):
     def removed_accepted(self, units, files, named):
         return []
 
-    def precheck(self, tag, files, units, functions, host1, host2, state):
+    def precheck(self, tag, files, units, functions, host1, host2, state, unchanged=frozenset()):
         return {}
 
     def settle_ci_debt(self, host1):

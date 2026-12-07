@@ -189,7 +189,10 @@ def is_generated(name):
     return name in GENERATED or (name.startswith(TARGET_HASH_DIR) and name.endswith(('.json', '.thb'))
                                  and '/' not in name[len(TARGET_HASH_DIR):])
 NAME_SOURCE_SHOWN = 240
-PRECHECK_SHOWN = 12
+# GitHub refuses a comment body over 65536 characters. Findings are listed in full up to a budget that leaves
+# room for the rest of the sticky comment; only then are the remaining ones counted instead of listed.
+GITHUB_COMMENT_LIMIT = 65536
+PRECHECK_BUDGET = 40000
 MAPPING_PREAMBLE = """You are the single Reviewer for a mapping-only pull request: it only adds `mapped` entries
 (RVA, size, name, name origin, name source, evidence file) to the function inventory. Nothing is
 compiled and nothing becomes `matched`; the deterministic rules (schema, added-only, labels, evidence
@@ -1264,9 +1267,15 @@ def precheck_finding_lines(decision):
     if not found:
         return []
     lines = ['Findings from the mechanical checks (no review was spent on these):']
-    lines += [f'- {l}' for l in found[:PRECHECK_SHOWN]]
-    if len(found) > PRECHECK_SHOWN:
-        lines.append(f'- and {len(found) - PRECHECK_SHOWN} more; run `python3 tools/prereview.py` locally')
+    used = sum(len(l) for l in lines)
+    for i, finding in enumerate(found):
+        line = f'- {finding}'
+        if used + len(line) + 1 > PRECHECK_BUDGET:
+            lines.append(f'- and {len(found) - i} more that do not fit in a GitHub comment; '
+                         'run `python3 tools/prereview.py` locally')
+            break
+        lines.append(line)
+        used += len(line) + 1
     return lines
 
 
@@ -1321,7 +1330,12 @@ def sticky_body(sha, text, batch=False):
     lines = [STICKY, f'Bot status for head {sha[:8]} (this comment is updated in place on each push).', '', text]
     if batch:
         lines += ['', BATCH_LINE]
-    return '\n'.join(lines)
+    body = '\n'.join(lines)
+    if len(body) > GITHUB_COMMENT_LIMIT:
+        # The sticky marker stays at the top; only the tail is dropped, never a half-line of it.
+        notice = '\n\n(comment cut at the GitHub size limit; the checks ran in full)'
+        body = body[:GITHUB_COMMENT_LIMIT - len(notice)].rsplit('\n', 1)[0] + notice
+    return body
 
 
 STRING_LITERAL = re.compile(r'"(?:[^"\\\n]|\\.)+"')
@@ -1418,12 +1432,21 @@ def lint_rejection(problems, shown=10, base_rules=None):
     return '\n'.join(lines)
 
 
+def not_rereviewed_lines(decision):
+    """One line naming accepted functions that were compared again but not re-reviewed; [] when there are none."""
+    kept = decision.get('not_rereviewed') or []
+    if not kept:
+        return []
+    return [f'Accepted functions this PR leaves unchanged were byte-compared again but not re-reviewed: '
+            + ', '.join(f'0x{r:x}' for r in sorted(kept)) + '.']
+
+
 def comment_body(sha, decision, leak_codes=()):
     """The outcome text, with the accepted functions the PR removes added to any outcome that is not a hold."""
     text = outcome_body(sha, decision, leak_codes)
     extra = removed_lines(decision) if decision.get('blocked') in (None, 'stale', 'companion') else []
     if decision.get('blocked') in (None, 'stale', 'companion'):
-        extra = extra + pdb_advisory_lines(decision) + lesson_lines(decision)
+        extra = extra + pdb_advisory_lines(decision) + lesson_lines(decision) + not_rereviewed_lines(decision)
     if decision.get('blocked') in (None, 'stale', 'companion', 'record'):
         table = verdicts.table_lines(decision)
         if table:
@@ -3044,6 +3067,44 @@ class Bot:
                 out[r] = row
         return out
 
+    def unchanged_accepted(self, base, files, units):
+        """RVAs of accepted functions whose own definition is the same at base and in the PR's tree.
+
+        A PR that touches a unit file makes every accepted function of that unit stale, so each is compared
+        again on both hosts. What does not need repeating is the source judgment: a function whose
+        comment-free definition is identical, and which an admitted review already accepted, is not
+        re-reviewed and is not refused for a finding about some other function of the file. A definition that
+        cannot be located on either side, or an unknown name, leaves the function out (it is judged as before).
+        """
+        from source_digest import include_closure
+        tree = self.tree
+        changed = {f['filename'] for f in files}
+        target = json.loads((tree / 'builds/target.json').read_text())['build_id']
+        inventory = json.loads((tree / 'data/progress.json').read_text())
+        names = {fn['rva']: fn.get('name') for fn in inventory['functions']
+                 if fn['build_id'] == target and fn['status'] == 'matched' and fn.get('report') and fn.get('name')}
+        out = set()
+        for unit, rvas in sorted(units.items()):
+            wanted = [r for r in rvas if r in names]
+            if not wanted:
+                continue
+            closure = sorted(include_closure(tree, unit))
+            now = [(n, (tree / n).read_bytes()) for n in closure if (tree / n).is_file()]
+            then = []
+            for n in closure:
+                if n not in changed:
+                    if (tree / n).is_file():
+                        then.append((n, (tree / n).read_bytes()))
+                    continue
+                old = self.run(['git', 'show', f'{base}:{n}'], check=False)
+                if old.returncode == 0:
+                    then.append((n, old.stdout))
+            for rva in wanted:
+                before, after = function_text(then, names[rva]), function_text(now, names[rva])
+                if before is not None and before == after:
+                    out.add(rva)
+        return out
+
     def stale_accepted(self, units, files):
         """RVAs of every accepted function of a changed unit whose record the change outdates, named or not."""
         return sorted({r for rs in self.companions(units, files, []).values() for r in rs})
@@ -4104,13 +4165,23 @@ class Bot:
         # Only what both hosts passed can be accepted, so only that is worth a review call; a
         # regression blocks the whole PR whatever the review says.
         passed = [r for r in everything if host1.get(r) == 'pass' and host2.get(r) == 'pass']
+        # Accepted functions this PR leaves textually unchanged were compared again above; their source was
+        # judged when they were accepted, so neither a unit-wide finding nor a new review applies to them.
+        try:
+            unchanged = set(state.once('unchanged' + sfx, lambda: sorted(self.unchanged_accepted(base, files,
+                                                                                               check_units))))
+        except (OSError, ValueError, KeyError, TypeError, subprocess.SubprocessError):
+            unchanged = set()
+        unchanged = {int(r) for r in unchanged} & set(everything)
         # Mechanical findings refuse a function before the review is paid for; a regression is blocked anyway.
         refused = {}
         if passed and 'regressed' not in list(host1.values()) + list(host2.values()):
             refused = {int(r): lines for r, lines in state.once('precheck' + sfx, lambda: {
                 str(r): lines for r, lines in self.precheck(tag, files, check_units, everything, host1, host2,
-                                                            state).items()}).items()}
+                                                            state, unchanged=unchanged).items()}).items()}
             passed = [r for r in passed if r not in refused]
+        reused = sorted(r for r in passed if r in unchanged)
+        passed = [r for r in passed if r not in unchanged]
         leak, verdict, notes, evidence_kinds, grounds = 'no', {}, {}, [], {}
         if passed and 'regressed' not in list(host1.values()) + list(host2.values()):
             evidence = self.review_evidence(tag, passed, host1, host2, state)
@@ -4145,10 +4216,12 @@ class Bot:
         if leak == 'yes' and not claimed:
             leak = 'no'
         verdict = {r: verdict.get(r, 'reject') for r in everything}
+        verdict.update({r: 'approve' for r in reused})
         removed = state.once('removed', lambda: self.removed_accepted(units, files, everything))
         decision = decide(everything, host1, host2, verdict, leak=leak, companions=extra, stale=stale,
                           leak_evidence=evidence_kinds, refused=set(refused))
         decision['carried'] = sorted(int(r) for r in carried)
+        decision['not_rereviewed'] = [r for r in reused if decision['verdicts'].get(r) == 'matched']
         state.set('decision', decision)
         decision['pre'] = refused  # in memory only, like the notes: rebuilt from the cached precheck on a rerun
         decision['origin_problems'] = origin_problems
@@ -4183,7 +4256,7 @@ class Bot:
             state.set('records', str(records))
         return self.finish(pr, state, decision, started)
 
-    def precheck(self, tag, files, units, functions, host1, host2, state):
+    def precheck(self, tag, files, units, functions, host1, host2, state, unchanged=frozenset()):
         """{rva: [line]} for functions that passed both hosts but that a program can refuse before a review.
 
         The same three kinds of finding a Reviewer rejects for, computed instead of judged: the source and
@@ -4191,6 +4264,10 @@ class Bot:
         unit header does not declare (the origin check, with the pinned clones this machine has), and a
         comparator report or CI row that does not bind the unit as it is on disk. A fact that only this
         machine's own pins can break is a bot fault, so it stops the PR instead of blaming the author.
+
+        `unchanged` are accepted functions whose definition the PR leaves as it was. The source and origin
+        findings are about the text the PR wrote, so they are not held against those functions; the binding
+        check stays, because it says whether the compare evidence is of the unit as pushed.
         """
         import check
         import prereview
@@ -4219,7 +4296,8 @@ class Bot:
                 facts, _report = self.binding_facts(cpp, digest, evidence.get(rva, {}))
                 mine, theirs = prereview.binding_split(facts)
                 bot_side += [f'0x{rva:x}: {fact}' for fact in theirs]
-                lines = list(unit_lines) + [f'0x{rva:x}: {prereview.BINDING_ADVICE[fact]}' for fact in mine]
+                lines = ([] if rva in unchanged else list(unit_lines)) + [
+                    f'0x{rva:x}: {prereview.BINDING_ADVICE[fact]}' for fact in mine]
                 if lines:
                     out[rva] = lines
         if bot_side:
@@ -4235,8 +4313,8 @@ class Bot:
                     # The comment can only count it; the bot's own log keeps the words for the operator.
                     print(f'{stamp()} {tag}: precheck finding for 0x{rva:x} withheld from the comment: {line[:600]}',
                           file=sys.stderr, flush=True)
-            safe[rva] = shown + ([f'{hidden} more finding(s) not shown; run `python3 tools/prereview.py` locally']
-                                 if hidden else [])
+            safe[rva] = shown + ([f'{hidden} more finding(s) withheld because they quote text a public comment may '
+                                  'not carry; run `python3 tools/prereview.py` locally'] if hidden else [])
         return safe
 
     def base_origin_flags(self, units, base, tag):

@@ -30,7 +30,8 @@ KINDS = {
     'unfit': (
         'Both hosts byte-matched the function on its own, but not as part of its unit file or the others in the PR: '
         'a mechanical check on the unit (lint, undeclared adapted body, or a binding that does not equal the unit as '
-        'pushed) refused it before any review.',
+        'pushed) refused it before any review. An accepted function whose definition the PR leaves unchanged is '
+        'not refused for the unit\'s other functions.',
         'none',
         'Keep the function in a unit of its own or fix the finding the comment names; merge main if the branch '
         'is behind. Left alone, it goes back to the pool unclaimed.'),
