@@ -1,4 +1,4 @@
-// Source exposure: mixed (pinned image listing and labelled declarations).
+// Source exposure: mixed (pinned image listing and labelled declarations; 2013 map names).
 // Code origin: original reconstruction from the pinned image listing.
 // 0x9da9f0 SkyrimVM::UnregisterForAllEvents
 // Adapted bodies: none

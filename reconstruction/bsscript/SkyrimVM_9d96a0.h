@@ -1,6 +1,6 @@
-// Source exposure: mixed (pinned image listing and labelled declarations).
+// Source exposure: mixed (pinned image listing and labelled declarations; 2013 map names).
 // Code origin: original reconstruction and declaration view.
-// Adapted bodies: AutoMemContext::AutoMemContext is similar to the sibling body cited below (CC0-1.0).
+// Adapted bodies: none known. The origin check reports AutoMemContext::AutoMemContext as similar to the sibling body cited below (CC0-1.0); the unit was drafted from the pinned image listing, and no reuse of that body is known.
 // Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_005e0000_o2.cpp:27019
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // SkyrimVM: EXE_RTTI

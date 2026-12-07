@@ -1,7 +1,7 @@
 // Source exposure: mixed (pinned image listing, CrashLogger names and community declarations).
 // Code origin: original reconstruction from the pinned image listing.
 // 0x9dbac0 SkyrimVM::ProcessEvent
-// Adapted bodies: none
+// Adapted bodies: none; the SendAndRelayEvent copy follows the compared definition at 0x9e34f0, not the community form.
 #include "SkyrimVM_9dbac0.h"
 
 BSEventNotifyControl SkyrimVM::ProcessEvent(const TESContainerChangedEvent* event, BSTEventSource<TESContainerChangedEvent>*)

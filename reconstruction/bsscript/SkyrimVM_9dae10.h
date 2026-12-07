@@ -4,7 +4,7 @@
 // SkyrimVM: EXE_RTTI
 // SkyrimVM::QueuePostRenderCall: CRASHLOGGER_PDB(59818@2026.10.24)
 // SkyrimVM::postRenderQueueLock, SkyrimVM::postRenderQueueToWriteTo, SkyrimScript::DelayFunctor: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// DelayFunctorPtr, DelayFunctorQueue, TryPush, allocationContext_tls_0x768, ScriptMemoryScope, unk000, padQueue: GUESS(low)
+// DelayFunctorPtr, DelayFunctorQueue, TryPush, allocationContext_tls_0x768, ScriptMemoryScope, unk000, unkQueue: GUESS(low)
 #pragma once
 
 #include <cstdint>
@@ -75,6 +75,6 @@ public:
 private:
     std::uint8_t unk000[0x88F0];
     BSSpinLock postRenderQueueLock;            // 88F0
-    std::uint8_t padQueue[8];
+    std::uint8_t unkQueue[8];
     DelayFunctorQueue* postRenderQueueToWriteTo;  // 8900
 };

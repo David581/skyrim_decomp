@@ -4,7 +4,7 @@
 // SkyrimVM: EXE_RTTI
 // SkyrimVM::QueueRenderSafeCall: GUESS(low)
 // SkyrimVM::renderSafeQueueLock, SkyrimVM::renderSafeQueueToWriteTo, SkyrimScript::DelayFunctor: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// DelayFunctorPtr, DelayFunctorQueue, TryPush, allocationContext_tls_0x768, ScriptMemoryScope, unk000, padQueue: GUESS(low)
+// DelayFunctorPtr, DelayFunctorQueue, TryPush, allocationContext_tls_0x768, ScriptMemoryScope, unk000, unkQueue: GUESS(low)
 #pragma once
 
 #include <cstdint>
@@ -75,6 +75,6 @@ public:
 private:
     std::uint8_t unk000[0x88D8];
     BSSpinLock renderSafeQueueLock;            // 88D8
-    std::uint8_t padQueue[8];
+    std::uint8_t unkQueue[8];
     DelayFunctorQueue* renderSafeQueueToWriteTo;  // 88E8
 };

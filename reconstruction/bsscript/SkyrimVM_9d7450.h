@@ -1,7 +1,7 @@
-// Source exposure: mixed (pinned image listing and labelled declarations).
+// Source exposure: mixed (pinned image listing and labelled declarations; 2013 map names).
 // Code origin: original reconstruction using the pinned image and labelled declarations.
-// Adapted bodies: AutoMemContext::AutoMemContext is similar to the sibling body cited below (CC0-1.0);
-//   Variable::~Variable (one call to the clean-up member) is similar to powerof3/CommonLibSSE@654e55f src/RE/V/Variable.cpp (GPL-3.0, its licence).
+// Adapted bodies: none known. The origin check reports AutoMemContext::AutoMemContext as similar to the sibling body cited below (CC0-1.0)
+//   and Variable::~Variable (one call to its clean-up member) as similar to powerof3/CommonLibSSE@654e55f src/RE/V/Variable.cpp (GPL-3.0); the unit was drafted from the pinned image listing, and no reuse of either body is known.
 // Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_005e0000_o2.cpp:27019
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // SkyrimVM, IVirtualMachine, BSSpinLock and its members, Variable, ReturnFromLatent, VM timer and event queue names: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)

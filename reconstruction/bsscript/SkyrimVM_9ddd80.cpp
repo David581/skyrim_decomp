@@ -1,4 +1,4 @@
-// Source exposure: mixed (pinned image listing, CrashLogger PDB names and community declarations).
+// Source exposure: mixed (pinned image listing, CrashLogger PDB names and community declarations; 2013 map names).
 // Code origin: original reconstruction; names as labelled in the header.
 // 0x9ddd80 SkyrimVM::ProcessEvent
 // Adapted bodies: none

@@ -1,4 +1,4 @@
-// Source exposure: mixed (pinned image listing and labelled names).
+// Source exposure: mixed (pinned image listing and labelled names; 2013 map names).
 // Code origin: original reconstruction.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // BSStorage, Read, BSScript, IVirtualMachine, IVMSaveLoadInterface: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)

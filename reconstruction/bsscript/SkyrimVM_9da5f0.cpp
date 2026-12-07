@@ -1,4 +1,4 @@
-// Source exposure: mixed (pinned image listing and labelled declarations).
+// Source exposure: mixed (pinned image listing and labelled declarations; 2013 map names).
 // Code origin: original reconstruction from the pinned image listing.
 // 0x9da5f0 SkyrimVM::AddInventoryEventFilter
 // Adapted bodies: none

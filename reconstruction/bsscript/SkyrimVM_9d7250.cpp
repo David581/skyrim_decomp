@@ -1,4 +1,4 @@
-// Source exposure: mixed (pinned image listing and labelled names).
+// Source exposure: mixed (pinned image listing and labelled names; 2013 map names).
 // Code origin: original reconstruction.
 // 0x9d7250 SkyrimVMStackCallbacks::LoadStackCallback
 // Adapted bodies: none

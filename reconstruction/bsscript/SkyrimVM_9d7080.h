@@ -1,4 +1,4 @@
-// Source exposure: mixed (pinned image listing and labelled names).
+// Source exposure: mixed (pinned image listing and labelled names; 2013 map names).
 // Code origin: original reconstruction.
 // Adapted bodies: BSTSmartPointer::operator* is similar to CommonLibSSE-NG@b93280e include/RE/B/BSTSmartPointer.h (MIT).
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
