@@ -1,6 +1,6 @@
-// Source exposure: mixed (community declarations; the pinned image listing).
+// Source exposure: mixed (community declarations, Address Library name; the pinned image listing).
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// Code origin: original typed reconstruction; declarations retained from the existing local class header.
+// Code origin: original body from the pinned image listing; declarations from the unit header.
 // Adapted bodies: none
 // 0x31aa50 BGSCollisionLayer::GetCollidesWithMask
 #include "BGSCollisionLayer_31aa50.h"

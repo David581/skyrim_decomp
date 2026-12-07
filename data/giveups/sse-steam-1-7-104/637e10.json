@@ -18,6 +18,27 @@
         "kind": "draft",
         "ref": "drafts/sse-steam-1-7-104/637e10.cpp"
       }
+    },
+    {
+      "category": "control-flow",
+      "tried": [
+        "switch with typed pointer reads",
+        "value locals read before the position update",
+        "char cursor with memcpy into 1/2/4-byte locals",
+        "one 32-bit read narrowed per case",
+        "zeroed 32-bit word filled by memcpy",
+        "tag tested on a 32-bit read"
+      ],
+      "still_differs": "switch shape and case order match; the one-byte case and the cursor arithmetic differ (68/83 aligned)",
+      "suspected_cause": "the tag and the one-byte value probably come from separate expressions or helpers; shape unknown",
+      "best_similarity": 24.1,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }

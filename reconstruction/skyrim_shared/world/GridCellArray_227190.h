@@ -1,10 +1,10 @@
-// Source exposure: mixed (community declarations, sibling shape and the pinned image listing).
+// Source exposure: mixed (community declarations, sibling shape, the pinned image listing and its RTTI).
 // Code origin: adapted from the cited sibling body; layout checked against the pinned image listing
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Sibling source: fo4-private@1b765c70 src/Shared/Misc/GridCell.cpp:70
-// GridArray, GridCellArray, DetachAll, KillAll, SetCenter, Shift, Detach, ClearItem, MoveItem, SwapItem, unk08, unk0C, length, pad14, cells, unk20, land3DAttached, TESObjectCELL: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// GridArray, GridCellArray: EXE_RTTI
+// GridArray, GridCellArray, DetachAll, KillAll, SetCenter, Shift, Detach, ClearItem, MoveItem, SwapItem, unk08, unk0C, length, cells, unk20, land3DAttached, TESObjectCELL: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // GridCellArray::Set: SIBLING(fo4-private@1b765c70, author-permission)
-// pad2D: GUESS(low)
 #pragma once
 
 #include <cstdint>
@@ -27,7 +27,6 @@ public:
     std::uint32_t unk08;  // 08
     std::uint32_t unk0C;  // 0C
     std::uint32_t length;  // 10
-    std::uint32_t pad14;  // 14
 };
 static_assert(sizeof(GridArray) == 0x18, "GridArray size");
 
@@ -47,6 +46,5 @@ public:
     TESObjectCELL** cells;  // 18
     float unk20[3];  // 20
     bool land3DAttached;  // 2C
-    std::uint8_t pad2D[3];  // 2D
 };
 static_assert(sizeof(GridCellArray) == 0x30, "GridCellArray size");

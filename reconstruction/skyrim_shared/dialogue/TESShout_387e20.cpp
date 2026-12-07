@@ -1,4 +1,4 @@
-// Source exposure: mixed (pinned-image analysis; community and permitted sibling declarations).
+// Source exposure: mixed (pinned-image analysis; community declarations).
 // Code origin: original; handwritten from pinned-image observations.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // 0x387e20 TESShout::Function387e20
