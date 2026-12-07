@@ -157,7 +157,7 @@ class FakeGitHub:
         if a[:2] == ['pr', 'list']:
             if '--head' in a:
                 return self.ok([])
-            if '--limit' in a:
+            if '--limit' in a and a[a.index('--limit') + 1] == '200':
                 return self.ok([])
             return self.ok([self.view(n) for n, p in sorted(self.prs.items()) if p['state'] == 'OPEN'])
         if a[:2] == ['pr', 'view']:

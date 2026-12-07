@@ -1218,6 +1218,9 @@ def claim_state(items, me, now=None):
         if me and me in (it.get('assignees') or [it.get('author')]):
             mine.append(it)
             continue
+        if it.get('pull_request'):
+            fresh.append(it)
+            continue
         try:
             updated = datetime.fromisoformat(str(it.get('updated_at')).replace('Z', '+00:00'))
         except ValueError:

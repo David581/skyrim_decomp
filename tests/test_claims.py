@@ -109,6 +109,13 @@ class ClaimsTests(unittest.TestCase):
         self.assertFalse(claims.live(issue, now))
         self.assertIn('This claim lapses after 24 hours without activity (a comment, an update or a linked pull request); anyone may then take it over.', issue['body'])
 
+    def test_open_pull_request_never_lapses(self):
+        issue = claims.parse_issue(raw(old=True))
+        issue['pull_request'] = True
+        self.assertTrue(claims.live(issue))
+        self.assertEqual(claims.live_entries(issue), issue['entries'])
+        self.assertFalse(claims.lapsed(issue))
+
     def test_publish_and_sync_keep_alive_only_active_and_only_once(self):
         for command in ('publish', 'sync'):
             with self.subTest(command=command):

@@ -658,6 +658,8 @@ def error_signature(exc):
 
 # `gh` subcommands that only read; every other `gh pr`, `gh issue`, `gh run`, `gh workflow` or `gh label` verb
 # is a write, so a verb added later is refused in a dry run until it is listed here.
+# gh pr list returns 30 rows unless told otherwise, which silently starved the oldest PRs.
+OPEN_PR_LIMIT = '2000'
 GH_READ_VERBS = {'view', 'list', 'diff', 'checks', 'status', 'download', 'watch'}
 GH_STATEFUL = {'pr', 'issue', 'run', 'workflow', 'label', 'release', 'repo', 'secret', 'variable'}
 
@@ -6331,8 +6333,8 @@ def _poll(bot, interval, restart_after, workers, gh, sleep, rounds, refill_every
                     if await_housekeeping:
                         maint.result()
             try:
-                prs = bot.gh_json('pr', 'list', '-R', REPOSITORY, '--state', 'open', '--json',
-                                  'number,headRefOid,author,baseRefName,isDraft,mergeable,labels,assignees')
+                prs = bot.gh_json('pr', 'list', '-R', REPOSITORY, '--state', 'open', '--limit', OPEN_PR_LIMIT,
+                                  '--json', 'number,headRefOid,author,baseRefName,isDraft,mergeable,labels,assignees')
                 gh.succeeded()
             except (Stop, subprocess.SubprocessError, ValueError) as exc:
                 delay = gh.failed()
@@ -6441,8 +6443,8 @@ def dry_run_open_prs(bot, seed=None, sample_limit=None):
     for path in Path(seed).glob('pr*-*.json') if seed else ():
         shutil.copy2(path, directory / path.name)
     if sample_limit is None:
-        prs = bot.gh_json('pr', 'list', '-R', REPOSITORY, '--state', 'open', '--json',
-                          'number,headRefOid,author,baseRefName,isDraft,mergeable,labels')
+        prs = bot.gh_json('pr', 'list', '-R', REPOSITORY, '--state', 'open', '--limit', OPEN_PR_LIMIT,
+                          '--json', 'number,headRefOid,author,baseRefName,isDraft,mergeable,labels')
         mark_owner_reconstruction(bot, prs, {})
         prs = pollable(prs, bot.maintainers)
     else:

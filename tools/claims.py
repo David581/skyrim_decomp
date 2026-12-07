@@ -47,6 +47,9 @@ def stamp(value):
 
 
 def live(item, now=None):
+    # An open pull request is the work itself; it holds its functions until it is merged or closed.
+    if item.get('pull_request'):
+        return True
     return (now or datetime.now(timezone.utc)) - stamp(item.get('updated_at')) < CLAIM_LAPSE
 
 
@@ -137,6 +140,8 @@ def claimed(index, address, me=None):
 
 def live_entries(item, now=None):
     """Scoped machine renewals never refresh untouched members of a mixed batch."""
+    if item.get('pull_request'):
+        return item['entries']
     now = now or datetime.now(timezone.utc)
     base = item.get('claim_base_updated_at') or item.get('updated_at')
     if now - stamp(base) < CLAIM_LAPSE:
@@ -351,7 +356,7 @@ def body(build, entries, public, me, total=None, done=0, managed=False):
     claimant = f'@{me}' if me else '(issue author)'
     text = (f'Claimant: {claimant}\nBuild: {build}\nScope: {scope(entries, public, build)}\n'
             f'Functions: {total}\nAccepted on origin/main: {done} / {total}\n\n'
-            'This claim lapses after 24 hours without activity (a comment, an update or a linked pull request); anyone may then take it over.\n'
+            'This claim lapses after 24 hours without activity (a comment, an update or a linked pull request); anyone may then take it over. Functions in an open pull request stay claimed until it is merged or closed.\n'
             'Only public metadata belongs in this issue.\n\n'
             + (MANAGED + '\n' if managed else '') + f'```text\n{MARKER} {build}\n' + '\n'.join(lines) + '\n```\n')
     if len(text) >= BODY_LIMIT:

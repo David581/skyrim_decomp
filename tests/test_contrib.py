@@ -414,6 +414,11 @@ class ClaimTests(Base):
         self.assertEqual(code, 0)
         self.assertEqual(gh.comments, [7])
 
+    def test_old_open_pull_request_is_not_lapsed(self):
+        pr = dict(item('someone', 72, 7), pull_request=True)
+        mine, fresh, stale = contrib.claim_state([pr], 'me')
+        self.assertEqual((mine, fresh, stale), ([], [pr], []))
+
     def test_own_claim_is_reused(self):
         gh = FakeGitHub({MAPPED: [item('me', 30)]})
         code, out = self.run_claim(gh)
