@@ -26,7 +26,5 @@ public:
     ContainerObject** containerObjects;     // 08
     std::uint32_t     numContainerObjects;  // 10
     bool              allowStolenItems;     // 14
-    std::uint8_t      pad15;                // 15
-    std::uint16_t     pad16;                // 16
 };
 static_assert(sizeof(TESContainer) == 0x18, "TESContainer size");

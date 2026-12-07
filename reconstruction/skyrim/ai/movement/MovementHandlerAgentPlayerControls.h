@@ -17,6 +17,7 @@ public:
 static_assert(sizeof(MovementHandlerAgent) == 0x20, "MovementHandlerAgent size");
 class IMovementSetPlayerControls {
 public:
+    // Slot order is a guess; RTTI shows a vtable, not which slot each declared virtual takes.
     virtual ~IMovementSetPlayerControls();  // 00
 private:
     virtual void SetDampenTime(float a_time) = 0;

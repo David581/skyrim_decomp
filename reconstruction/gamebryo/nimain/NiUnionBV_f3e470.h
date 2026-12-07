@@ -3,7 +3,6 @@
 // Code origin: original; the listing, community declarations and sibling symbol-file names only
 // NiUnionBV: EXE_RTTI
 // NiUnionBV::WhichObjectIntersect, m_kBoundingVolume, m_uiWhichObjectIntersect: SYMBOLS(fo4-pdb)
-// pad24: GUESS(low)
 #pragma once
 
 #include <cstdint>
@@ -17,6 +16,5 @@ public:
 
     std::uint8_t  m_kBoundingVolume[0x18];  // 08
     std::uint32_t m_uiWhichObjectIntersect;  // 20
-    std::uint32_t pad24;                     // 24
 };
 static_assert(sizeof(NiUnionBV) == 0x28, "NiUnionBV size");

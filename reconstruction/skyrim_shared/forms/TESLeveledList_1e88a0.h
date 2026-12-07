@@ -3,7 +3,7 @@
 // Code origin: original; the listing, community declarations and sibling symbol-file names only
 // TESLeveledList: EXE_RTTI
 // TESLeveledList::SetChanceNone, TESLeveledList::GetCalcAllBelow: SYMBOLS(tesv-2013-map)
-// entries, chanceNone, llFlags, numEntries, unk13, pad14, unk18, chanceGlobal, LEVELED_OBJECT, TESGlobal: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// entries, chanceNone, llFlags, numEntries, unk13, unk18, chanceGlobal, LEVELED_OBJECT, TESGlobal: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 #pragma once
 
 #include <cstdint>
@@ -24,7 +24,6 @@ public:
     std::uint8_t    llFlags;       // 11
     std::uint8_t    numEntries;    // 12
     std::uint8_t    unk13;         // 13
-    std::uint32_t   pad14;         // 14
     void*           unk18;         // 18
     TESGlobal*      chanceGlobal;  // 20
 };

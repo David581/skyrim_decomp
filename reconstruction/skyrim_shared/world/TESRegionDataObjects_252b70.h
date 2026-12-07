@@ -1,6 +1,6 @@
-// Source exposure: mixed (community headers; the pinned image listing).
+// Source exposure: mixed (community headers; the pinned image listing; sibling symbol names; CrashLogger PDB names).
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// Code origin: original; the listing and community declarations only
+// Code origin: original; the listing, community declarations, sibling symbol-file names and CrashLogger PDB names only
 // TESRegionDataObjects: EXE_RTTI
 // GetGeneratedObjects, GetObjectList: SYMBOLS(fo4-pdb)
 // dataHeader: CRASHLOGGER_PDB(59818@2026.10.24)
@@ -14,6 +14,7 @@ class TESRegionObjectList;
 class TESRegionDataObjects
 {
 public:
+    // Slot order is a guess; RTTI shows a vtable, not which slot each declared virtual takes.
     virtual ~TESRegionDataObjects();
 
     virtual bool GetGeneratedObjects();
@@ -22,6 +23,5 @@ public:
     std::uint64_t dataHeader;          // 08
     TESRegionObjectList* objectList;   // 10
     bool generatedObjects;             // 18
-    std::uint8_t pad19[0x7];           // 19
 };
 static_assert(sizeof(TESRegionDataObjects) == 0x20, "TESRegionDataObjects size");

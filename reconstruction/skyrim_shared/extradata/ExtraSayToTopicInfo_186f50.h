@@ -27,8 +27,6 @@ struct BSSoundHandle
 {
     std::uint32_t soundID;        // 00
     bool          assumeSuccess;  // 04
-    std::uint8_t  pad05;          // 05
-    std::uint16_t pad06;          // 06
     std::uint32_t state;          // 08
 };
 static_assert(sizeof(BSSoundHandle) == 0xC, "BSSoundHandle size");
@@ -41,12 +39,9 @@ public:
 
     TESTopic*          topic;                // 10
     bool               voicePaused;          // 18
-    std::uint8_t       pad19;                // 19
-    std::uint16_t      pad1A;                // 1A
     float              subtitleSpeechDelay;  // 1C
     BGSDialogueBranch* exclusiveBranch;      // 20
     BSSoundHandle      sound;                // 28
-    std::uint32_t      pad34;                // 34
     DialogueItem*      item;                 // 38
 };
 static_assert(sizeof(ExtraSayToTopicInfo) == 0x40, "ExtraSayToTopicInfo size");

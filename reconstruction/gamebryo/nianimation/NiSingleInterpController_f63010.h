@@ -14,6 +14,7 @@ class NiInterpolator;
 class NiSingleInterpController
 {
 public:
+    // Slot order is a guess; RTTI shows a vtable, not which slot each declared virtual takes.
     virtual NiInterpolator* GetInterpolator(std::uint16_t a_index) const;
 
     std::uint8_t    unknown08[0x40];  // 08

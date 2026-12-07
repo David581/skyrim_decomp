@@ -12,6 +12,7 @@
 class MovementHandlerAgentSprintActionTrigger
 {
 public:
+    // Slot order is a guess; RTTI shows a vtable, not which slot each declared virtual takes.
     virtual bool GetWantSprinting() const;
     virtual void SetSprinting(bool a_sprinting);
 

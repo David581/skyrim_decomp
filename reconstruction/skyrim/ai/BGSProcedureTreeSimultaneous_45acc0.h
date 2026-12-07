@@ -3,10 +3,11 @@
 // Code origin: original; the listing, community declarations and sibling symbol-file names only
 // BGSProcedureTreeSimultaneous: EXE_RTTI
 // BGSProcedureTreeSimultaneous::GetFlagOverrides, BGSPackageFlagOverrides: SYMBOLS(tesv-2013-map)
-// pFlagOverrides, bRequireAllChildrenToComplete: SYMBOLS(fo4-pdb)
-// unknown08, pad39: GUESS(low)
+// pFlagOverrides: SYMBOLS(fo4-pdb)
+// unknown08: GUESS(low)
 #pragma once
 
+#include <cstddef>
 #include <cstdint>
 
 class BGSPackageFlagOverrides;
@@ -14,11 +15,10 @@ class BGSPackageFlagOverrides;
 class BGSProcedureTreeSimultaneous
 {
 public:
+    // Slot order is a guess; RTTI shows a vtable, not which slot each declared virtual takes.
     virtual const BGSPackageFlagOverrides* GetFlagOverrides() const;
 
-    std::uint8_t             unknown08[0x28];                // 08
-    BGSPackageFlagOverrides* pFlagOverrides;                 // 30
-    bool                     bRequireAllChildrenToComplete;  // 38
-    std::uint8_t             pad39[0x7];                     // 39
+    std::uint8_t             unknown08[0x28];  // 08
+    BGSPackageFlagOverrides* pFlagOverrides;   // 30
 };
-static_assert(sizeof(BGSProcedureTreeSimultaneous) == 0x40, "BGSProcedureTreeSimultaneous size");
+static_assert(offsetof(BGSProcedureTreeSimultaneous, pFlagOverrides) == 0x30, "BGSProcedureTreeSimultaneous::pFlagOverrides offset");

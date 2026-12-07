@@ -27,9 +27,8 @@ public:
 
     T*            data;      // 00
     std::uint32_t capacity;  // 08
-    std::uint32_t pad0C;     // 0C
+    std::uint32_t unk0C;     // 0C
     std::uint32_t size;      // 10
-    std::uint32_t pad14;     // 14
 };
 
 class ExtraGuardedRefData : public BSExtraData

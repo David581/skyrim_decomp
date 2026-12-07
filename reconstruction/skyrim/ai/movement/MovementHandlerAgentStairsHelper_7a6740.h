@@ -14,6 +14,7 @@ class IMovementControllerRegisterInterface;
 class MovementHandlerAgentStairsHelper
 {
 public:
+    // Slot order is a guess; RTTI shows a vtable, not which slot each declared virtual takes.
     virtual ~MovementHandlerAgentStairsHelper();  // 00
     virtual void RegisterWithController(IMovementControllerRegisterInterface& a_controller);
 

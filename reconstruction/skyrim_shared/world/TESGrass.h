@@ -474,11 +474,9 @@ public:
 		std::int8_t   density;                 // 00
 		std::uint8_t  minSlopeDegrees;         // 01
 		std::uint8_t  maxSlopeDegrees;         // 02
-		std::uint8_t  pad03;                   // 03
 		std::uint16_t distanceFromWaterLevel;  // 04
-		std::uint16_t pad06;                   // 06
 		GRASS_WATER_STATE underwater;          // 08
-		// unk0C: GUESS(low); NG names positionRange, heightRange, colorRange, wavePeriod, flags are not needed here
+		// unk0C: GUESS(low); NG's positionRange is not needed here
 		std::uint8_t  unk0C[0x4];  // 0C
 		// heightRange, colorRange: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); offsets within DATA as in NG
 		float heightRange;  // 10
@@ -486,7 +484,6 @@ public:
 		// wavePeriod, flags: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); offsets within DATA as in NG
 		float wavePeriod;  // 18
 		std::int8_t flags;  // 1C
-		std::uint8_t pad1D[0x3];  // 1D
 	};
 	static_assert((sizeof(GRASS_DATA) == 0x20), "layout");
 
