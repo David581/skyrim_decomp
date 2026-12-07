@@ -1,4 +1,4 @@
-// Source exposure: mixed (CrashLogger and FO4 layout names; compared functions from the pinned image).
+// Source exposure: mixed (CrashLogger PDB names; compared functions from the pinned image).
 // Code origin: original reconstruction from the pinned image listing; names and prototypes as labelled below
 // SPDX-License-Identifier: CC0-1.0
 // MovementControllerNPC: CRASHLOGGER_PDB(59818@2026.10.24)
@@ -33,3 +33,6 @@ public:
 };
 static_assert(offsetof(MovementControllerNPC, subObject) == 0x128, "subObject offset");
 static_assert(offsetof(MovementControllerNPC, flag1C4) == 0x1C4, "flag1C4 offset");
+
+// gTlsValue: GUESS(low); a per-thread value the engine sets while some movement calls run
+extern __declspec(thread) std::uint32_t gTlsValue;

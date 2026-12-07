@@ -1,4 +1,4 @@
-// Source exposure: mixed (community declarations; local target observations).
+// Source exposure: mixed (community declarations; local target observations; CrashLogger PDB names).
 // Code origin: original; target behavior and labelled naming sources.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // TES, TES::unk2B0: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT) OBSERVED; target uses a map pointer at this offset

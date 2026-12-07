@@ -1,5 +1,5 @@
 // Code origin: original minimal declarations using the cited community class name and local accesses.
-// Source exposure: mixed (pinned image and community class name).
+// Source exposure: mixed (pinned image and community class name; CrashLogger PDB names).
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // BSEffectShaderProperty: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // WithMemoryContext, ForwardEffectOperation, effectMemoryContext, previous: GUESS(low); operation identity is unresolved.

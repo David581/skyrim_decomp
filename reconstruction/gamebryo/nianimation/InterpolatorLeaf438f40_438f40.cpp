@@ -1,6 +1,7 @@
 // Source exposure: mixed (pinned image and sibling study reference).
 // Code origin: original reconstruction informed by the anonymous sibling study reference.
 // 0x438f40 InterpolatorLeaf438f40::~InterpolatorLeaf438f40
+// CI hash: 0x438f40 ??_GInterpolatorLeaf438f40@@UEAAPEAXI@Z
 #include "InterpolatorLeaf438f40_438f40.h"
 #include <intrin.h>
 

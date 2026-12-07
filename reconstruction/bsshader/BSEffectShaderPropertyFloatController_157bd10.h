@@ -1,4 +1,4 @@
-// Source exposure: mixed
+// Source exposure: mixed (CommonLibSSE-NG declarations; CrashLogger PDB names; sibling symbol-file names).
 // Code origin: declarations and layout reconstruction using the labelled sources.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // BSEffectShaderPropertyFloatController, NiTimeController, NiStream: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)

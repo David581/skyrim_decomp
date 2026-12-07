@@ -1,4 +1,4 @@
-// Source exposure: mixed (community headers; the pinned image listing).
+// Source exposure: mixed (the pinned image listing; sibling decompilation code).
 // Sibling source: fo4-private@1b765c70 src/Game/Misc/SeenData.cpp:249
 // Sibling source: momusdigital/fnv_decomp@2b07cb3e src/fallout/misc/seendata.cpp:495
 // IntSeenData, IntSeenData::~IntSeenData, SeenData: SIBLING(fo4-private@1b765c70, author-permission)
