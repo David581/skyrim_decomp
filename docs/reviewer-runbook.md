@@ -119,7 +119,8 @@ blocks; list what you find as `naming_findings` and still approve.
    Admitted Reviewers are authorized to read the FNV source and local index for this comparison (see `docs/authorizations.md`, Notes).
    Open the FNV function the pack or `.local/analysis/fnv_index.jsonl` lists for each reviewed
    function and compare; reuse without a `Sibling source:` line, or a false origin or licence
-   statement, is a blocking provenance ground.
+   statement, is a blocking provenance ground. The siblings' own reconstructions in their Havok and Gamebryo folders (for example FNV `src/gamebryo2.2/`, F3 `bshavok/` and `gamebryo/`) are the decomp contributors' work and are transplanted like any other sibling code under the same `SIBLING(...)` label; only original Havok/Gamebryo SDK source and material the sibling itself tags as taken from it stay excluded (`docs/authorizations.md`, Notes); never reject a declared,
+   correctly labelled body for coming from such a folder.
 3. **Report binding.** The report's source revision (the digest you computed with
    `tools/source_digest.py`), recipe, compiler hash and target image hash agree with the files you
    hashed and with `builds/target.json`; the second-host reproduction is present;
