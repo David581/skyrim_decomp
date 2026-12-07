@@ -35,8 +35,7 @@ extern PlayerCharacter* gPlayerCharacter;
 
 namespace
 {
-    // forceinline: the wait queues inline the spin lock's acquisition in the pinned image.
-    __forceinline void LockSpinLock(BSSpinLock& lock, std::uint32_t pauseAttempts)
+    inline void LockSpinLock(BSSpinLock& lock, std::uint32_t pauseAttempts)
     {
         const auto thread = GetCurrentThreadId();
         // Observe the owning thread before testing for recursion.
