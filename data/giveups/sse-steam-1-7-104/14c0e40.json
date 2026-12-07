@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x14c0e40",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "bool and uint8_t flag types, uint32_t return (rule 66), duplicated return in the failure branch (rule 58), and pointer vs reference visitor parameter; best..."
+      ],
+      "still_differs": "After the visitor call, the candidate hoists the return-value load before the branch and skips the final load on the success path, and uses a different scratch register for the virtual call table pointer, whereas the target tests the flag directly in memory and branches to the shared return load.",
+      "suspected_cause": "The compiler merges the branch test with the return load via partial redundancy elimination instead of keeping the memory compare and shared return load.",
+      "model": "gemini-4-neon-low",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

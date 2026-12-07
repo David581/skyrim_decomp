@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x11be760",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Tried if-else assignment pre-initializing both indices before a single if exact size), hoisting the flag test into a bool local (rule 58, aggregate initial..."
+      ],
+      "still_differs": "Exact 92-byte size and identical instruction set, but the store of the second index into the local context struct is scheduled immediately before the node flag test instead of between the flag test and the conditional branch.",
+      "suspected_cause": "The compiler schedules the local struct index store before the flag test rather than between the test and branch, likely requiring a different inline helper or constructor shape for the local context struct (rule 58).",
+      "model": "gemini-4-neon-low",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}
