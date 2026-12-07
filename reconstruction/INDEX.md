@@ -28751,11 +28751,12 @@ integrated source (`docs/verification.md`, "Stale acceptances and delta reviews"
 | `skyrim/camera/FreeCameraState` | `FreeCameraState::GetTranslation` (GUESS) | `sse-steam-1-7-104` / `0x8f60a0` / 18 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x8f60a0.json` | matched | full | open |
 | `skyrim/camera/FreeCameraState_8f6100` | `FreeCameraState::Function8f6100` (GUESS) | `sse-steam-1-7-104` / `0x8f6100` / 91 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x8f6100.json` | matched | full | - |
 | `unmapped/leaves/TableStoreLeaf8f6610` | `TableStoreLeaf8f6610::~TableStoreLeaf8f6610` (GUESS) | `sse-steam-1-7-104` / `0x8f6610` / 11 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x8f6610.json` | matched | family | open |
-| - | `FurnitureCameraState::Begin` (COMMUNITY) | `sse-steam-1-7-104` / `0x8f6630` / 171 | - | - | mapped | - | - |
-| - | `FurnitureCameraState::Update` (COMMUNITY) | `sse-steam-1-7-104` / `0x8f66f0` / 273 | - | - | mapped | - | - |
+| `skyrim/camera/FurnitureCameraState_8f6630` | `FurnitureCameraState::Begin` (COMMUNITY) | `sse-steam-1-7-104` / `0x8f6630` / 171 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x8f6630.json` | matched | full | - |
+| `skyrim/camera/FurnitureCameraState_8f66f0` | `FurnitureCameraState::Update` (COMMUNITY) | `sse-steam-1-7-104` / `0x8f66f0` / 273 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x8f66f0.json` | matched | full | - |
 | - | `FurnitureCameraState::End` (COMMUNITY) | `sse-steam-1-7-104` / `0x8f6810` / 118 | - | - | mapped | - | - |
-| - | `FurnitureCameraState::GetRotation` (COMMUNITY) | `sse-steam-1-7-104` / `0x8f6890` / 192 | - | - | mapped | - | - |
+| `skyrim/camera/FurnitureCameraState_8f6890` | `FurnitureCameraState::GetRotation` (COMMUNITY) | `sse-steam-1-7-104` / `0x8f6890` / 192 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x8f6890.json` | matched | full | - |
 | `skyrim/camera/FurnitureCameraState` | `FurnitureCameraState::GetTranslation` (COMMUNITY) | `sse-steam-1-7-104` / `0x8f6960` / 69 | `msvc-19.16.27054-o2-root-includes` | `reports/sse-steam-1-7-104/0x8f6960.json` | matched | full | - |
+| `skyrim/camera/FurnitureCameraState_8f69b0` | `FurnitureCameraState::Function8f69b0` (GUESS) | `sse-steam-1-7-104` / `0x8f69b0` / 174 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x8f69b0.json` | matched | full | - |
 | - | `HorseCameraState::Begin` (COMMUNITY) | `sse-steam-1-7-104` / `0x8f6c50` / 137 | - | - | mapped | - | - |
 | `skyrim/camera/HorseCameraState` | `HorseCameraState::End` (GUESS) | `sse-steam-1-7-104` / `0x8f6ce0` / 27 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x8f6ce0.json` | matched | full | open |
 | `unmapped/leaves/Leaf8f6d10` | `Leaf8f6d10::Invoke` (GUESS) | `sse-steam-1-7-104` / `0x8f6d10` / 3 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x8f6d10.json` | matched | family | open |

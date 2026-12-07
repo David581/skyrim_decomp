@@ -435449,24 +435449,26 @@
       "build_id": "sse-steam-1-7-104",
       "rva": 9397808,
       "size": 171,
-      "status": "mapped",
+      "status": "matched",
       "name": "FurnitureCameraState::Begin",
       "name_origin": "COMMUNITY",
       "name_source": "Community name, not verified: powerof3/CommonLibSSE commit 654e55f7979c1733033d5dbef176e43827bac944 (GPL-3.0), virtual slot comment of the class header, joined through the image RTTI vftable slot 1. RVA 0x8f6630; size from the image's single .pdata entry.",
       "owner": "awarebayes",
-      "evidence": "findings/movement-unit-supply-selection.md"
+      "evidence": "reports/sse-steam-1-7-104/0x8f6630.json",
+      "report": "reports/sse-steam-1-7-104/0x8f6630.json"
     },
     {
       "id": "sse-steam-1-7-104-0x8f66f0",
       "build_id": "sse-steam-1-7-104",
       "rva": 9398000,
       "size": 273,
-      "status": "mapped",
+      "status": "matched",
       "name": "FurnitureCameraState::Update",
       "name_origin": "COMMUNITY",
       "name_source": "Community name, not verified: powerof3/CommonLibSSE commit 654e55f7979c1733033d5dbef176e43827bac944 (GPL-3.0), virtual slot comment of the class header, joined through the image RTTI vftable slot 3. RVA 0x8f66f0; size from the image's single .pdata entry.",
       "owner": "awarebayes",
-      "evidence": "findings/movement-unit-supply-selection.md"
+      "evidence": "reports/sse-steam-1-7-104/0x8f66f0.json",
+      "report": "reports/sse-steam-1-7-104/0x8f66f0.json"
     },
     {
       "id": "sse-steam-1-7-104-0x8f6810",
@@ -435485,12 +435487,13 @@
       "build_id": "sse-steam-1-7-104",
       "rva": 9398416,
       "size": 192,
-      "status": "mapped",
+      "status": "matched",
       "name": "FurnitureCameraState::GetRotation",
       "name_origin": "COMMUNITY",
       "name_source": "Community name, not verified: powerof3/CommonLibSSE commit 654e55f7979c1733033d5dbef176e43827bac944 (GPL-3.0), virtual slot comment of the class header, joined through the image RTTI vftable slot 4. RVA 0x8f6890; size from the image's single .pdata entry.",
       "owner": "awarebayes",
-      "evidence": "findings/movement-unit-supply-selection.md"
+      "evidence": "reports/sse-steam-1-7-104/0x8f6890.json",
+      "report": "reports/sse-steam-1-7-104/0x8f6890.json"
     },
     {
       "id": "sse-steam-1-7-104-0x8f6960",
@@ -734287,6 +734290,19 @@
       "owner": "claim-time",
       "evidence": "reports/sse-steam-1-7-104/0x1570020.json",
       "report": "reports/sse-steam-1-7-104/0x1570020.json"
+    },
+    {
+      "id": "sse-steam-1-7-104-0x8f69b0",
+      "build_id": "sse-steam-1-7-104",
+      "rva": 9398704,
+      "size": 174,
+      "status": "matched",
+      "name": "FurnitureCameraState::Function8f69b0",
+      "name_origin": "GUESS",
+      "name_source": "GUESS(low): placeholder name from the RVA; the class is the vtable owner in the project function table. RVA 0x8f69b0; size from the published function bounds.",
+      "owner": "claim-time",
+      "evidence": "reports/sse-steam-1-7-104/0x8f69b0.json",
+      "report": "reports/sse-steam-1-7-104/0x8f69b0.json"
     }
   ],
   "milestones": [
@@ -734329,7 +734345,7 @@
     "notes": "Inventory and exclusions have not been established. No completion percentage is meaningful yet."
   },
   "target_build_id": "sse-steam-1-7-104",
-  "updated_at": "2026-12-07T20:59:21Z",
+  "updated_at": "2026-12-07T21:08:03Z",
   "work_items": [
     {
       "id": "pin-target",
