@@ -20,7 +20,7 @@ struct BSTSmartPointer
     T* ptr;
 };
 
-// The base-object side of a reference: a form type byte and a slot that only the tail call uses.
+// The base-object side of a reference: a form type byte and a slot that only the final call uses.
 class FormBase2eeaa0
 {
 public:

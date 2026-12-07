@@ -15,7 +15,7 @@ public:
 
     // Copies the landing parameters to a_dest, then the shared fly parameters.
     void CopyTo(PathingRequestFlyLand* a_dest);  // compared: 0x4f6e30
-    // Shared fly-request copy the image tail-calls; the real owner is the fly base class, stood in here.
+    // Shared fly-request copy that this copy finishes with; the real owner is the fly base class, stood in here.
     void CopyBaseTo(PathingRequestFlyLand* a_dest);
 
     std::uint8_t  unk08[0x124];  // 08

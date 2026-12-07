@@ -1,8 +1,7 @@
-// Source exposure: mixed (CrashLogger PDB names; the pinned image listing).
+// Source exposure: mixed (image RTTI; the pinned image listing).
 // Code origin: original; pinned-image observations, inferred ownership
 // Adapted bodies: none
 // SimpleAnimationGraphManagerLoadingTask: EXE_RTTI
-// SimpleAnimationGraphManagerLoadingTask::sub_1404F1920: CRASHLOGGER_PDB(59818@2026.10.24)
 // Function554b40, Function0fc2e10, g_Scheduler554b40, Scheduler554b40, state, a_task, a_flag: GUESS(low); provisional names and shapes
 #pragma once
 #include <cstdint>

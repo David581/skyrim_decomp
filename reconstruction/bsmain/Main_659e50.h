@@ -1,8 +1,8 @@
 // Source exposure: mixed (the pinned image listing; CrashLogger PDB names).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: CC0-1.0
-// Main, sub_1405B3F80, freezeTime, ProcessLists::Update, PlayerCharacter, UpdateAutoAimTarget: CRASHLOGGER_PDB(59818@2026.10.24)
-// gSkipUpdateFlag, processLists, playerCharacter, Function75d540, unk00, unk10: GUESS(low)
+// Main, freezeTime, ProcessLists::Update, PlayerCharacter, UpdateAutoAimTarget: CRASHLOGGER_PDB(59818@2026.10.24)
+// Main::Function659e50, gSkipUpdateFlag, processLists, playerCharacter, Function75d540, unk00, unk10: GUESS(low)
 #pragma once
 
 #include <cstddef>
@@ -28,7 +28,7 @@ extern PlayerCharacter* playerCharacter;
 class Main
 {
 public:
-    void sub_1405B3F80();
+    void Function659e50();
 
     std::uint8_t unk00[0x16];
     bool         freezeTime;  // 16
