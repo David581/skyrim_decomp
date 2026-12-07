@@ -6,10 +6,11 @@
 // Adapted bodies: none
 #include "UI_DialogMessage_133b80.h"
 
-// The message dialog currently shown, private to this file and cleared when it is destroyed.
-static UI_DialogMessage* openDialog369acd8 = nullptr;
+// A global slot that is cleared whenever a message dialog is destroyed. Nothing in this
+// function stores to it, and its role is unconfirmed (GUESS: it tracks the shown dialog).
+static UI_DialogMessage* dialogSlot369acd8 = nullptr;
 
 UI_DialogMessage::~UI_DialogMessage()
 {
-    openDialog369acd8 = nullptr;
+    dialogSlot369acd8 = nullptr;
 }

@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: CC0-1.0
 // UI_DialogMessage, UI_Dialog, UI_element2, UI_element: EXE_RTTI
 // UI_Dialog::~UI_Dialog: CRASHLOGGER_PDB(59818@2026.10.24)
-// dialogUnk08, UI_DialogMessage::openDialog369acd8: GUESS(low)
+// dialogUnk08, UI_DialogMessage::dialogSlot369acd8: GUESS(low)
 #pragma once
 
 #include <cstdint>
