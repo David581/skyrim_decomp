@@ -4,7 +4,7 @@
 // NiObject, NiObjectNET, NiAVObject, NiExtraData, NiRTTI, BSBound, BSFixedString, GetRTTI, GetExtraData, name, baseRTTI, NiRTTI_BSBound: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // BSFadeNode, NiNode: EXE_RTTI
 // GetBoundExtraData, ReachesType, g_boundExtraDataName332e3b0, holder, candidate, type, bound, extra, Slot00, Slot01: GUESS(low)
-// Sibling source: momusdigital/fnv_decomp@2b07cb3e src/gamebryo2.2/corelibs/nimain/niintegersextradata_ob1_variant.cpp:138
+// Sibling source: momusdigital/fnv_decomp@2b07cb3e src/gamebryo2.2/corelibs/nimain/niintegersextradata_ob1_variant.cpp:138 (the cited line is the first line of the sibling function)
 // GetBoundExtraData: SIBLING(momusdigital/fnv_decomp@2b07cb3e, CC0-1.0); body adapted, name not taken from it
 // The cited file is the sibling's own reconstruction in its Gamebryo folder, not SDK source; docs/authorizations.md, Notes, allows transplanting those with this label.
 #pragma once

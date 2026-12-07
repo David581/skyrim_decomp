@@ -55,5 +55,8 @@ void Function1534900(NiAVObject* start, FadeNodeRequest* request);
 class BSFadeNode : public NiNode
 {
 public:
+    // The CrashLogger prototype gives no parameters; the compared function takes a start object,
+    // a payload pointer and a switch and reads no member through a this, so the signature
+    // follows the compared function (observed).
     static void FindParentFadeNode(NiAVObject* start, void* payload, bool enable);
 };
