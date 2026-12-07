@@ -1,7 +1,7 @@
 // Source exposure: mixed (community headers; compared functions from the pinned image).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_004e0000_o2.cpp:49422 (TestBit resembles it, found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it; TestBit follows the project cookbook pattern)
+// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_004e0000_o2.cpp:49422 (TestBit resembles it, found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it; TestBit follows the docs/matching-cookbook.md rule 16 helper)
 // Script, TESForm, TESQuest, TESFile: EXE_RTTI
 // TESForm::formFlags, TESForm::formID, TESForm::kInitialized, TESForm::GetFile, TESForm::AddCompileIndex, Script::parentQuest, FormID: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // Script::Function344af0, Script::parentQuestID, TestBit, kInitializedBit, ownerQuest, unread08, unread18, unread20, unread60: GUESS(low)

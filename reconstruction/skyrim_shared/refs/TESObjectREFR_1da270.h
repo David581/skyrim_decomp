@@ -1,6 +1,5 @@
 // Source exposure: mixed (community declarations; CrashLogger PDB names; compared functions from the pinned image).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
-// Adapted bodies: none
 // Sibling source: momusdigital/fnv_decomp@2b07cb3e include/NiRefObject_inline.h:32 (DecRefCount or the NiPointer destructor resembles it, found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 // Sibling source: momusdigital/f3_decomp@f5bac1b5 src/bssystem/archive.cpp:7827 (DecRefCount or the NiPointer destructor resembles it, found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 // Sibling source: momusdigital/fnv_decomp@2b07cb3e src/bsmenu/debugtext_ob1_variant.cpp:1535 (DecRefCount or the NiPointer destructor resembles it, found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)

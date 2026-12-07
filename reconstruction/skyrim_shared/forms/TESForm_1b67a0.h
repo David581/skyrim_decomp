@@ -1,7 +1,7 @@
 // Source exposure: mixed (community headers; sibling decompilation; compared functions from the pinned image).
 // Code origin: adapted from the cited sibling body (body shape only); names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// Sibling source: momusdigital/fnv_decomp@2b07cb3e src/fallout_shared/tesdatahandler.cpp:1536 (body shape only; its names come from an Xbox 360 symbol file and are not used)
+// Sibling source: momusdigital/fnv_decomp@2b07cb3e src/fallout_shared/tesdatahandler.cpp:1536 (the cited line is the first line of the sibling function; body shape only; its names come from an Xbox 360 symbol file and are not used)
 // TESForm::Function1b67a0: SIBLING(momusdigital/fnv_decomp@2b07cb3e, CC0-1.0); body adapted, name not taken from it
 // TESForm, TESFile: EXE_RTTI
 // TESForm::Load, TESForm::SetAltered, TESForm::formFlags, kMaster: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
