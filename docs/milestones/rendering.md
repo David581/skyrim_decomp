@@ -145,7 +145,7 @@ The PR bot refreshes this block and the tracking and task issue bodies during ho
 
 <!-- inventory:start -->
 
-Build `sse-steam-1-7-104`. The published queue lists 18868 of 18868 ready functions. Matched functions come from `data/progress.json`, and functions under 37 open claim issues are counted as claimed.
+Build `sse-steam-1-7-104`. The published queue lists 18868 of 18868 ready functions. Matched functions come from `data/progress.json`, and functions under 35 open claim issues are counted as claimed.
 
 | Workstream | Known | Matched | Matched % | Claimed | Ready | Waiting | Unlisted | Open bytes |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
@@ -155,7 +155,7 @@ Build `sse-steam-1-7-104`. The published queue lists 18868 of 18868 ready functi
 | D: Image space, sky, water system | 774 | 707 | 91.3% | 0 | 9 | 58 | 0 | 55839 |
 | E: Shadows | 133 | 107 | 80.5% | 0 | 0 | 26 | 0 | 42578 |
 | **Total A-E** | 2141 | 1558 | 72.8% | 52 | 95 | 436 | 0 | 270873 |
-| Adjacent, not assigned | 1045 | 589 | 56.4% | 28 | 75 | 353 | 0 | 157817 |
+| Adjacent, not assigned | 1045 | 589 | 56.4% | 27 | 74 | 355 | 0 | 157993 |
 
 Known counts functions named in the CrashLogger tables or `data/progress.json`. Ready counts available functions in the published queue. Waiting covers give-ups, functions of unknown size and functions absent from the portion of the queue with complete coverage. Unlisted marks unknown readiness when the queue has incomplete coverage or is unavailable. Open bytes sum the sizes of the Ready, Waiting and Unlisted functions.
 
@@ -399,9 +399,9 @@ Scope: listed for context, owned by the general rounds.
 
 | Group | Known | Matched | Claimed | Ready | Waiting | Unlisted | Main blocker | Unit area |
 |---|---:|---:|---:|---:|---:|---:|---|---|
-| X1 Particle systems and emitters | 595 | 354 | 16 | 43 | 182 | 0 | absent from the ready queue (175) | gamebryo |
-| X2 Scaleform UI renderer | 49 | 6 | 1 | 12 | 30 | 0 | absent from the ready queue (30) | bsscaleform |
-| X3 Game cameras and camera states | 155 | 82 | 5 | 13 | 55 | 0 | absent from the ready queue (53) | skyrim |
+| X1 Particle systems and emitters | 595 | 354 | 15 | 43 | 183 | 0 | absent from the ready queue (176) | gamebryo |
+| X2 Scaleform UI renderer | 49 | 6 | 0 | 12 | 31 | 0 | absent from the ready queue (31) | bsscaleform |
+| X3 Game cameras and camera states | 155 | 82 | 6 | 12 | 55 | 0 | absent from the ready queue (53) | skyrim |
 | X4 Render-related forms, decals, effects, grass and LOD | 246 | 147 | 6 | 7 | 86 | 0 | absent from the ready queue (86) | skyrim_shared |
 
 <details><summary>Classes of adjacent with unmatched functions</summary>
@@ -414,7 +414,7 @@ Scope: listed for context, owned by the general rounds.
 | BSParticleSystemManager | X1 | 17 | 9 | 1 | 0 | 7 | 0 | 0 |
 | NiPSysBombModifier | X1 | 17 | 13 | 1 | 0 | 3 | 0 | 0 |
 | BSPSysHavokUpdateModifier | X1 | 13 | 8 | 0 | 1 | 4 | 0 | 0 |
-| NiPSysData | X1 | 13 | 7 | 2 | 0 | 4 | 0 | 22 |
+| NiPSysData | X1 | 13 | 7 | 1 | 0 | 5 | 0 | 22 |
 | NiPSysGravityModifier | X1 | 13 | 8 | 1 | 1 | 3 | 0 | 0 |
 | NiPSysMeshEmitter | X1 | 13 | 3 | 0 | 2 | 8 | 0 | 33 |
 | NiParticles | X1 | 13 | 7 | 0 | 0 | 6 | 0 | 24 |
@@ -490,7 +490,7 @@ Scope: listed for context, owned by the general rounds.
 | BSParticleShaderEmitter | X1 | 2 | 1 | 0 | 0 | 1 | 0 | 0 |
 | BSParticleShaderObjectEmitter | X1 | 2 | 1 | 1 | 0 | 0 | 0 | 2 |
 | NiParticleSDM | X1 | 1 | 0 | 0 | 0 | 1 | 0 | 0 |
-| Scaleform::Render::Text::DocView | X2 | 15 | 1 | 1 | 0 | 13 | 0 | 0 |
+| Scaleform::Render::Text::DocView | X2 | 15 | 1 | 0 | 0 | 14 | 0 | 0 |
 | Scaleform::Render::Text | X2 | 6 | 0 | 0 | 1 | 5 | 0 | 0 |
 | Scaleform::Render::Text::ParagraphFormat | X2 | 4 | 0 | 0 | 2 | 2 | 0 | 0 |
 | Scaleform::Render::Text::Highlighter | X2 | 3 | 0 | 0 | 2 | 1 | 0 | 0 |
@@ -515,7 +515,7 @@ Scope: listed for context, owned by the general rounds.
 | FreeCameraState | X3 | 10 | 5 | 1 | 1 | 3 | 0 | 0 |
 | VATSCameraState | X3 | 9 | 5 | 0 | 1 | 3 | 0 | 0 |
 | FurnitureCameraState | X3 | 8 | 2 | 0 | 1 | 5 | 0 | 0 |
-| TESCamera | X3 | 8 | 6 | 0 | 2 | 0 | 0 | 9 |
+| TESCamera | X3 | 8 | 6 | 1 | 1 | 0 | 0 | 9 |
 | TweenMenuCameraState | X3 | 8 | 4 | 0 | 2 | 2 | 0 | 0 |
 | PlayerCameraTransitionState | X3 | 6 | 1 | 0 | 2 | 3 | 0 | 0 |
 | BleedoutCameraState | X3 | 5 | 2 | 0 | 0 | 3 | 0 | 0 |
