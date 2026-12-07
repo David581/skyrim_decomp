@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x4051e0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "a small motion kind accessor compared against two values",
+        "a by value loop result",
+        "other return types, a ternary, a switch",
+        "separate accessors for the two motion kinds (kept)",
+        "break, do while and found flag loop forms",
+        "an inline helper for the child loop",
+        "two separate return false statements with a wider loop result",
+        "the collision test as its own early return",
+        "an if with initialiser for the node",
+        "the compiler setting sweep (default best)"
+      ],
+      "still_differs": "the target saves only one register at entry and saves the node register later, after the collision test, with two separate return false tails; every spelling saves both at entry and merges the exits",
+      "suspected_cause": "a shrink wrapped prologue that no spelling reached; perhaps the context of the original translation unit",
+      "best_similarity": 57.29,
+      "similarity_basis": "aligned matching bytes of the shared draft, from a fresh compare",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/4051e0.cpp"
+      }
+    }
+  ]
+}

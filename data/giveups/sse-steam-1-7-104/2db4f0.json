@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x2db4f0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "explicit begin and end cursors",
+        "conditional begin and end",
+        "a range for loop with if and else begin and end (kept)",
+        "found flags in both orders, break and do while forms",
+        "a lambda capturing the count by reference",
+        "a visitor struct holding the count, a pointer or a reference",
+        "a template visit helper with a bool return",
+        "a named decremented count (cookbook rule 29)"
+      ],
+      "still_differs": "the target keeps a returned count, always zero, in the first home slot across the lock, and re tests the table pointer and capacity to build the end cursor; ours keeps the count in a register and builds the end once",
+      "suspected_cause": "a per reference visitor taking the count by address whose body compiles away",
+      "best_similarity": 53.3,
+      "similarity_basis": "aligned matching bytes of the shared draft, from a fresh compare",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/2db4f0.cpp"
+      }
+    }
+  ]
+}

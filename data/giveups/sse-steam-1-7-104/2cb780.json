@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x2cb780",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "for, while and pre decrement loop forms (pre decrement kept)",
+        "a remaining count local with if and else in both orders",
+        "an index loop over the array",
+        "a local pointer and count copy (kept)",
+        "the compiler setting sweep and the size optimised recipe"
+      ],
+      "still_differs": "the target has one epilogue and jumps from the no storage path to a shared tail storing two counts from a register; ours duplicates the tail and merges the zero stores into one wider store",
+      "suspected_cause": "tail duplication decided by the compiler; perhaps a different statement order at the end",
+      "best_similarity": 89.52,
+      "similarity_basis": "aligned matching bytes of the shared draft, from a fresh compare",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/2cb780.cpp"
+      }
+    }
+  ]
+}

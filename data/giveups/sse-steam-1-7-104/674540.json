@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x674540",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "an early return true",
+        "one result variable with an else if chain",
+        "an inverted outer condition",
+        "a complement for the no combat in water test",
+        "race flags as bit fields",
+        "a by reference bit helper",
+        "no named local for the race flags",
+        "the compiler setting sweep (default best)"
+      ],
+      "still_differs": "the prologue skips the first home slot, the final active test becomes a conditional move where the target branches, and one bit test is spelled differently",
+      "suspected_cause": "register schedule; the prologue shape again",
+      "best_similarity": 83.4,
+      "similarity_basis": "aligned matching bytes of the shared draft, from a fresh compare",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/674540.cpp"
+      }
+    }
+  ]
+}

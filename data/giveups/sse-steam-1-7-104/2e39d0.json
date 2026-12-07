@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x2e39d0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "direct returns in both switches (kept)",
+        "one result variable with breaks",
+        "mixed returns and assignments in all combinations",
+        "an if chain outside and a switch inside",
+        "the inner switch in a static helper",
+        "the masked word read directly",
+        "a small return enum",
+        "other case orders and an int switch variable",
+        "the compiler setting sweep (default best)"
+      ],
+      "still_differs": "the target loads the default type into the return register before the null test and ends with one return; ours keeps the default in another register or loads it at a shared tail",
+      "suspected_cause": "the choice of return register by the allocator",
+      "best_similarity": 32.7,
+      "similarity_basis": "aligned matching bytes of the shared draft, from a fresh compare",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/2e39d0.cpp"
+      }
+    }
+  ]
+}

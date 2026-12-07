@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x3463b0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "raw pointer and null first begin and end",
+        "equal and not equal tests of the visitor result",
+        "a cursor struct with a member not equal operator (kept)",
+        "not equal by value and by reference",
+        "a user copy constructor and an empty destructor on the cursor",
+        "an unused pointer parameter",
+        "a functor class with a template visit",
+        "a free helper taking a function pointer",
+        "a 16 byte cursor carrying the array",
+        "the compiler setting sweep (default best)"
+      ],
+      "still_differs": "every instruction matches; only the home slot used to save the one callee saved register differs (second instead of first), which changes the unwind information",
+      "suspected_cause": "a local or inlined object in the original whose address was taken; the same wall as the existing cookbook note for this function",
+      "best_similarity": 92.7,
+      "similarity_basis": "aligned matching bytes of the shared draft, from a fresh compare",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/3463b0.cpp"
+      }
+    }
+  ]
+}

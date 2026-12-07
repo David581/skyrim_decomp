@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x2c9b00",
+  "records": [
+    {
+      "category": "inline-set",
+      "tried": [
+        "a dead read of a thread local by value, address or reference",
+        "a thread local inside a struct or array",
+        "a function local static (adds a guard)",
+        "a guard struct holding the thread local with an empty destructor",
+        "the compiler setting sweep"
+      ],
+      "still_differs": "the target loads the thread local block base at entry and never uses it; everything else is the expected keyed lookup",
+      "suspected_cause": "an inlined thread local construct whose use the compiler removes late",
+      "best_similarity": 19.38,
+      "similarity_basis": "aligned matching bytes of the shared draft, from a fresh compare",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/2c9b00.cpp"
+      }
+    }
+  ]
+}
