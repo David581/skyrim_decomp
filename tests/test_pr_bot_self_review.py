@@ -99,6 +99,20 @@ class SelfReviewGateTests(unittest.TestCase):
         self.assertEqual(len(bot.comments), 1)
         self.assertIn(f'Author self-review model: `{MODEL}`.', bot.comments[0]['body'])
 
+    def test_a_hold_gives_the_pr_claim_back(self):
+        bot = ReviewBot(self.work, [])
+        released = []
+
+        class Claims:
+            def release(self, number, missing_ok=False):
+                released.append((number, missing_ok))
+                return True
+        bot.pr_claims = Claims()
+        self.assertEqual(bot.attempt(PR)['blocked'], 'self-review')
+        self.assertEqual(released, [(PR['number'], True)])
+        state = pr_bot.State(bot.work / 'state', PR['number'], HEAD)
+        self.assertTrue(pr_bot.awaiting_self_review(state))
+
     def test_clean_merge_creates_a_sticky_with_the_model(self):
         bot = ReviewBot(self.work, [review()])
         self.assertTrue(bot.process(PR)['merge'])

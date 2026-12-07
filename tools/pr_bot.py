@@ -2274,8 +2274,11 @@ class Bot:
             if verdict != 'ready':
                 raise SelfReviewHold(verdict)
 
-    def hold_for_self_review(self, pr, status):
+    def hold_for_self_review(self, pr, status, release=False):
         number, head = pr['number'], pr['headRefOid']
+        # A PR waiting on its author must not hold one of the operator's capped claims.
+        if release and self.pr_claims is not None and not self.dry_run:
+            self.pr_claims.release(number, missing_ok=True)
         state = State(self.work / ('dry' if self.dry_run else 'state'), number, head)
         summary = dict(pr=number, head=head, blocked='self-review', self_review=status, merge=False, verdicts={})
         state.set('summary', summary)
@@ -3839,7 +3842,7 @@ class Bot:
                 state.set('rejected', dict(reason=str(exc), code=self.code_sha))
             raise
         except SelfReviewHold as exc:
-            return self.hold_for_self_review(pr, str(exc))
+            return self.hold_for_self_review(pr, str(exc), release=True)
 
     def bot_error_blocked(self, pr):
         """True when this head hit the same bot error BREAKER_THRESHOLD times on this revision of the code.
@@ -6112,6 +6115,41 @@ def current(slot, pr):
     return fresh if pollable([fresh], slot.maintainers) else None
 
 
+def awaiting_self_review(state):
+    return ((state.get('summary') or {}).get('blocked') == 'self-review')
+
+
+def recheck_self_review(slots, gh, pr):
+    """A head last held for its self-review is re-checked unclaimed; only a ready one goes on to a claim."""
+    slot = slots.get()
+    try:
+        pr = current(slot, pr)
+        if pr is None:
+            return
+        verdict, _ = slot.self_review_status(pr)
+        if verdict != 'ready':
+            result = slot.hold_for_self_review(pr, verdict, release=True)
+            gh.succeeded()
+            print(stamp(), json.dumps(outcome(result, pr)), flush=True)
+            return
+        acquired = slot.pr_claims.take(pr['number']) if slot.pr_claims is not None else None
+    except pr_claims.ClaimError as exc:
+        print(f'{stamp()} poll: {exc}', flush=True)
+        return
+    except GhFailure as exc:
+        delay = gh.failed()
+        print(f'{stamp()} pr {pr["number"]}: gh failed ({exc}); GitHub calls back off for {delay:.0f}s',
+              file=sys.stderr, flush=True)
+        return
+    except Exception as exc:  # a worker thread's exception would otherwise vanish with its future
+        print(f'{stamp()} pr {pr["number"]}: self-review recheck {type(exc).__name__}: {exc}', file=sys.stderr,
+              flush=True)
+        return
+    finally:
+        slots.put(slot)
+    work_one(slots, gh, pr, acquired=acquired)
+
+
 def work_one(slots, gh, pr, only_conflicting=False, acquired=None):
     """One PR on a free slot; the printed line is the outcome, a failure goes to its own ledger.
 
@@ -6375,6 +6413,9 @@ def _poll(bot, interval, restart_after, workers, gh, sleep, rounds, refill_every
                     bot.demand[0] += 1
                     continue
                 if executor in fast_lanes.values():
+                    continue
+                if awaiting_self_review(state):
+                    inflight[number] = executor.submit(recheck_self_review, lane, gh, pr)
                     continue
                 try:
                     acquired = bot.pr_claims.take(number) if bot.pr_claims is not None else None
