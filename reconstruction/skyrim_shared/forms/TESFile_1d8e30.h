@@ -1,7 +1,8 @@
 // Source exposure: mixed (CrashLogger PDB names; the executable's RTTI; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing.
 // SPDX-License-Identifier: CC0-1.0
-// TESFile, TESFile::ReadData: EXE_RTTI CRASHLOGGER_PDB(59818@2026.10.24)
+// TESFile: EXE_RTTI
+// TESFile::ReadData: CRASHLOGGER_PDB(59818@2026.10.24)
 // ReadWords1d8e30, head00, bigEndian, gap00: GUESS(low)
 #pragma once
 

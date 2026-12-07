@@ -2,7 +2,7 @@
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // InventoryEntryData, object, extraLists, countDelta, TESBoundObject, ExtraDataList, BSSimpleList, item, next, Allocate: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// MemoryManager, g_memoryManager369a810, g_memoryManagerGuard369ac98, InitMemoryManager, boundObject, count, unk14: GUESS(low)
+// g_memoryManager369a810, g_memoryManagerGuard369ac98, InitMemoryManager, boundObject, count, unk14: GUESS(low)
 // Adapted bodies: none
 #pragma once
 

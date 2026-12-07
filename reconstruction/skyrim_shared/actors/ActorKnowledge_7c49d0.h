@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // ActorKnowledge, NiRefObject, DetectionState, DetectionListener: EXE_RTTI
 // ActorKnowledge::dtor_deleting, detectionState, listeners, BSTArray: CRASHLOGGER_PDB(59818@2026.10.24)
-// NiRefObject, DeleteThis, DecRefCount, _refCount, NiPointer, _ptr: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// NiRefObject::DeleteThis, NiRefObject::DecRefCount, _refCount, NiPointer, _ptr: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // g_refObjectCount331c620, unk0C, field10, field18, field40, arrayBody: GUESS(low)
 // Adapted bodies: none
 // Resembles CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/N/NiRefObject.cpp:28, for NiRefObject::DecRefCount (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)

@@ -2,8 +2,8 @@
 // Code origin: original reconstruction from the pinned image listing; names and layout as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Inventory3DManager: EXE_RTTI
-// MenuEventHandler, CanProcess, InputEvent, QUserEvent, BSFixedString, UserEvents, eventType, _data: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// CanProcess: CRASHLOGGER_PDB(59818@2026.10.24)
+// MenuEventHandler, MenuEventHandler::CanProcess, InputEvent, QUserEvent, BSFixedString, UserEvents, eventType, _data: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// Inventory3DManager::CanProcess: CRASHLOGGER_PDB(59818@2026.10.24)
 // ControlObject3204b30, IsBlocked, g_userEvents32048d0, g_control3204b30, flag160, unk08, userEvent2D8: GUESS(low)
 // Adapted bodies: none
 // Resembles CharmedBaryon/CommonLibSSE-NG@b93280e include/RE/B/BSFixedString.h:137, for the string equality operator (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)

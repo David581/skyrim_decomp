@@ -2,7 +2,7 @@
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // ThirdPersonState, TESCameraState, PlayerInputHandler, BSIntrusiveRefCounted: EXE_RTTI
-// ThirdPersonState, TESCameraState, PlayerInputHandler, BSIntrusiveRefCounted, NiPoint3, NiQuaternion, NiMatrix3, GetRotation, UpdateRotation, translation, rotation, camera, id, inputEventHandlingEnabled, entry, thirdPersonCameraObj, thirdPersonFOVControl: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// NiPoint3, NiQuaternion, NiMatrix3, GetRotation, UpdateRotation, translation, rotation, camera, id, inputEventHandlingEnabled, entry, thirdPersonCameraObj, thirdPersonFOVControl: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // ThirdPersonState::ResetFreeRotation_14084F830: CRASHLOGGER_PDB(59818@2026.10.24)
 // Slot01 to Slot03, Slot05 to Slot0D, QuaternionToMatrix2fbdf0, ApplyMatrix8fd3c0, refCount, g_defaultTranslation331c458, unk: GUESS(low)
 #pragma once

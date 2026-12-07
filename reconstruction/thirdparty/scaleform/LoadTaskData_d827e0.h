@@ -63,7 +63,7 @@ public:
         void SetImportTagArray(const ExecuteTagList& tagList);
 
         std::uint64_t   unk000[27];
-        std::uint32_t   frameLoading;  // the PDB records a signed int, but the index is zero-extended
+        std::uint32_t   frameLoading;  // the PDB records a signed int; observed: used as an unsigned 32-bit index
         std::uint32_t   unkDC;
         std::uint64_t   unkE0[19];
         GLock           frameLock;

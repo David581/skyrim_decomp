@@ -1,8 +1,7 @@
-// Source exposure: mixed (CommonLibSSE-NG declarations; the executable's RTTI; the pinned image listing).
+// Source exposure: mixed (the executable's RTTI; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
-// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
+// SPDX-License-Identifier: CC0-1.0
 // EffectSetting: EXE_RTTI
-// EffectSetting: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // EffectSetting::Function14b320, CreateEffectSetting, HeapGate369ac98, HeapState369a810, EnsureHeap_cde810, AllocateFromHeap_cde250, unk00, unk68, unk78, effectBytes: GUESS(low)
 #pragma once
 

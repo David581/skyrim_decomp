@@ -1,8 +1,9 @@
 // Source exposure: mixed (the executable's RTTI; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: CC0-1.0
-// TESLoadScreen, TESLoadScreen::TESLoadScreen: EXE_RTTI; that this constructor belongs to the class follows the task name and is a guess
-// TESLoadScreen::unk00, TESLoadScreen::scale, TESLoadScreen::unk0C, TESLoadScreen::unk0E, TESLoadScreen::tint, TESLoadScreen::offsetX, TESLoadScreen::offsetY, TESLoadScreen::offsetZ, TESLoadScreen::list28: GUESS(low); the real owner of this constructor is unknown, the stand-in follows the task name
+// TESLoadScreen: EXE_RTTI
+// TESLoadScreen::TESLoadScreen: GUESS(low); the owner of this constructor is unknown, so placing it on TESLoadScreen is a guess
+// TESLoadScreen::unk00, TESLoadScreen::scale, TESLoadScreen::unk0C, TESLoadScreen::unk0E, TESLoadScreen::tint, TESLoadScreen::offsetX, TESLoadScreen::offsetY, TESLoadScreen::offsetZ, TESLoadScreen::list28: GUESS(low)
 // LoadScreenList28, LoadScreenList28::LoadScreenList28, g_defaultOffsetX331c458, g_defaultOffsetY331c45c, g_defaultOffsetZ331c460: GUESS(low)
 #pragma once
 

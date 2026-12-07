@@ -53,7 +53,7 @@ struct BSTArray
     std::uint32_t count;
 };
 
-// The owner of this array is not known; the queue filed it under NavMesh.
+// The owner of this array is unknown; placing it under NavMesh is a guess.
 class SharedEntryArray
 {
 public:

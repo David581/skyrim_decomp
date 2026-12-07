@@ -1,7 +1,7 @@
 // Source exposure: mixed (community headers; CrashLogger PDB names and layouts; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// MenuTopicManager, MenuTopicManager::rumorTopicAdded, MenuTopicManager::StartGreeting: CRASHLOGGER_PDB(59818@2026.10.24); the call passes three arguments, more than the PDB prototype lists
+// MenuTopicManager, MenuTopicManager::rumorTopicAdded, MenuTopicManager::StartGreeting: CRASHLOGGER_PDB(59818@2026.10.24); observed: called with three arguments, more than the PDB prototype lists
 // BGSDialogueBranch, BGSDialogueBranch::startingTopic, TESTopic, TESTopic::data, DIALOGUE_DATA, DIALOGUE_DATA::topicFlags, DIALOGUE_DATA::subtype, kRumors: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // BranchTopicVisitor5f14e0, BranchTopicVisitor5f14e0::Visit, VisitResult, kStop, kContinue, g_menuTopicManager31df408, greetingTarget, branch, topic, manager, target, fromVisitor, unk00, unk20, unk30, unk34, unk38, gapB5, topicType: GUESS(low)
 // Adapted bodies: none

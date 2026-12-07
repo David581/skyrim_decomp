@@ -1,7 +1,7 @@
 // Source exposure: binary-analysis (the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names and prototypes as labelled below
 // SPDX-License-Identifier: CC0-1.0
-// ActorMagicCaster, ActorMagicCaster::Function5c2b90: STANDIN GUESS(low); placeholder owner kept from the task's file name, real owner unknown
+// ActorMagicCaster, ActorMagicCaster::Function5c2b90: STANDIN GUESS(low); the real owner is unknown, the class is a placeholder guess
 // BlockPool5c2b90, gBlockPool5c2b90, gBlockPoolState5c2b90, InitBlockPool5c2b90, PooledBlock5c2b90, Free, block, unk00: GUESS(low)
 // Guessed: the receiver's first member owns a pooled block and is not a vtable pointer, so the real owner is probably not ActorMagicCaster.
 #pragma once
