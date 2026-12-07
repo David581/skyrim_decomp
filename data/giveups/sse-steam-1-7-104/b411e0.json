@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xb411e0",
+  "records": [
+    {
+      "category": "other",
+      "tried": [
+        "vector maximum and minimum with a named extent",
+        "the extent folded into one expression",
+        "the same with the intrinsics header",
+        "the o2 os recipe",
+        "a cached origin local and a scalar reach local"
+      ],
+      "still_differs": "the frame is 16 bytes larger, ours loads the code origin unaligned where the target uses aligned loads, and the division is scheduled before the maximum",
+      "suspected_cause": "compiler version: the third party physics code wants a recipe whose compiler is not installed locally",
+      "best_similarity": 48.78,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/b411e0.cpp"
+      }
+    }
+  ]
+}

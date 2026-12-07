@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x208f60",
+  "records": [
+    {
+      "category": "other",
+      "tried": [
+        "the start as minimum of distance and limit times the scale",
+        "the end first with the array size read once",
+        "the o2 fpfast recipe",
+        "minimum and end as separate statements",
+        "the minimum as an if statement",
+        "a children array member",
+        "the o2 os recipe"
+      ],
+      "still_differs": "the task range covers only the first unwind chunk of the function, so a whole function candidate always differs in size; inside the range the target reads the scale global twice from memory where ours keeps it in a register",
+      "suspected_cause": "the local target range stops at the first chained unwind entry; also an unknown source fact about the scale global",
+      "best_similarity": 51.22,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/208f60.cpp"
+      }
+    }
+  ]
+}
