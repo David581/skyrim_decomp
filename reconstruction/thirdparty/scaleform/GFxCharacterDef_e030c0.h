@@ -4,7 +4,8 @@
 // GFxCharacterDef, GFxCharacterDef::CreateCharacter, GFxResourceID, GMemoryHeap: CRASHLOGGER_PDB(59818@2026.10.24)
 // GMemoryHeap::AllocAutoHeap, GFxCharacter, GFxCharacterDef::resourceId: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // GRefCountBaseWeakSupport, GFxLogBase, GFxCharacter::resourceID, GFxCharacter::createdFrame, GFxCharacter::parentClip, GFxCharacter::unk70, GFxCharacter::unk78, GFxCharacter::unk80, GFxCharacter::unk88, GFxCharacter::unk8C, GFxCharacter::unk90, GFxCharacter::unk94, GFxCharacter::unk96: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// GRefCountBaseWeakSupport::refCount, GRefCountBaseWeakSupport::weakProxy, GFxCharacter::unk24, GFxCharacter::unk38, GFxCharacter::unk58, GFxSprite, unk98, GAllocInfo, statId, Slot01, Slot02, Slot03, Slot04, Slot05, Slot06, Slot07, Slot08, Slot09, Slot0A, Slot0B, Slot0C, Slot0D, g_globalHeap3275ae0, GFxGenericCharacter, GFxASCharacter, GFxMovieDefImpl, kGenericCharacterStat, value, owner, bytes, info, ownerObject, characterDef, parent, binding, unk00, unk1C: GUESS(low)
+// GRefCountBaseWeakSupport::refCount, GRefCountBaseWeakSupport::weakProxy, GFxCharacter::unk24, GFxCharacter::unk38, GFxCharacter::unk58, unk98, GAllocInfo, statId, Slot01, Slot02, Slot03, Slot04, Slot05, Slot06, Slot07, Slot08, Slot09, Slot0A, Slot0B, Slot0C, Slot0D, g_globalHeap3275ae0, GFxGenericCharacter, GFxASCharacter, GFxMovieDefImpl, kGenericCharacterStat, value, owner, bytes, info, ownerObject, characterDef, parent, binding, unk00, unk1C: GUESS(low)
+// GFxSprite: EXE_RTTI
 // Adapted bodies: none
 #pragma once
 

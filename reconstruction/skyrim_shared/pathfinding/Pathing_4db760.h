@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: CC0-1.0
 // Pathing: EXE_RTTI
 // Creator4db760, Creator4db760::Function4db760, Pathing::Pathing, g_heapGuard369ac98, g_heapState369a810, EnsureHeap_cde810, AllocateFromHeap_cde250, PathingBlock4db760, unk00, unk08, unk10, unk18, unk48: GUESS(low)
-// The layout follows the sibling destructor unit at 0x4e0dc0, which works on an object of the same size next to this constructor: a table pointer, two words and two blocks of 0x30 bytes.
+// The layout follows the neighbouring destructor unit at 0x4e0dc0, which works on an object of the same size next to this constructor: a table pointer, two words and two blocks of 0x30 bytes.
 // The compared function runs on a creator object that it never reads, so it sits on a placeholder class.
 #pragma once
 
