@@ -6,7 +6,7 @@
 // GetRTTI, AsNode, AsBhkBlendCollisionObject, GetCollisionObject, name, baseRTTI, _ptr, body, children, _data, _capacity, _freeIdx, kContinue, kStop: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // NiAVObject::GetCollisionObject: SYMBOLS(tesv-2013-map)
 // NiAVObject::VisitRigidBodies1061220, RigidBodyVisitor1061220, ApplyToBody1061c50, IsKindOf, rigidBodyRtti3337678, sceneData, firstArgument, secondArgument, arrayVtable, Slot01, Slot04..Slot12, gap08, gap10, gap14, gap18: GUESS(low)
-// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_007c0000_o2.cpp:13697 (resembles this unit; found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
+// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_007c0000_o2.cpp:13697 (resembles this unit; found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it; CC0-1.0)
 #pragma once
 
 #include <cstddef>

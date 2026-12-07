@@ -1,7 +1,8 @@
 // Source exposure: mixed (community declarations; pinned-image observations).
 // Code origin: original reconstruction from the pinned-image listing and labelled declarations
-// Sibling source: momusdigital/fnv_decomp@2b07cb3e src/bsshader/bsshaderlightingproperty.cpp:42 (resemblance only, nothing adapted: NiColor::operator*= resembles this body; found by the author's similarity scan after drafting; the body was not opened while drafting)
-// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/bsshader/bsshaderlightingproperty.cpp:439 (resemblance only, nothing adapted: NiColor::operator*= resembles this body; found by the author's similarity scan after drafting; the body was not opened while drafting)
+// Adapted bodies: none known. The origin check reports NiColor::operator*= (a member by member scale) as similar to the sibling bodies cited below (CC0-1.0); it was written from the pinned image listing and those files were not opened.
+// Sibling source: momusdigital/fnv_decomp@2b07cb3e src/bsshader/bsshaderlightingproperty.cpp:42 (NiColor::operator*= resembles this body; found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it; CC0-1.0)
+// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/bsshader/bsshaderlightingproperty.cpp:439 (NiColor::operator*= resembles this body; found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it; CC0-1.0)
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // 0x414b00 Sky::Function414b00
 #include "Sky_414b00.h"

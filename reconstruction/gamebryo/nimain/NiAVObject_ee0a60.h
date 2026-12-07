@@ -5,6 +5,7 @@
 // Sibling source: momusdigital/fnv_decomp@2b07cb3e src/gamebryo2.2/corelibs/nimain/niavobject.cpp:1240 (walk of the controller list for a transform controller).
 // Sibling source: momusdigital/fnv_decomp@2b07cb3e src/gamebryo2.2/corelibs/nimain/niavobject.cpp:1250 (set or clear one flag mask).
 // NiAVObject::SetSelectiveUpdateFlags, NiAVObject::HasTransformDriver, NiAVObject::ApplyFlag: SIBLING(momusdigital/fnv_decomp@2b07cb3e, CC0-1.0); bodies adapted, names not taken from it
+// CrashLogger name and prototype are not followed: they name a slot of an unrelated template creator class, while the receiver and the callers show a NiAVObject member.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // NiAVObject, SetSelectiveUpdateFlags, controllers, flags, NiTimeController, next, kSelectiveUpdate, kSelectiveUpdateTransforms, kSelectiveUpdateRigid: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // Slot00 through Slot2A, unk08, unk20, DrivesTransform, HasTransformDriver, FlagWordBit, ApplyFlag, kTransformsOverrideBit: GUESS(low)

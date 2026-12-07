@@ -1,8 +1,11 @@
 // Source exposure: mixed (community declarations; pinned-image observations).
 // Code origin: original reconstruction from the pinned-image listing and labelled declarations
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// Sky, GetSingleton: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// g_sky31e0d80, body: GUESS(low)
+// Sky, GetSingleton, NiNode, TESWeather, Atmosphere, Clouds, ReferenceEffect, moonsRoot, overrideWeather, atmosphere, clouds, skyColor, mode, flags, currentReferenceEffect, lastReferenceEffect, red, green, blue, NiColor: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// GetSky: CRASHLOGGER_PDB(59818@2026.10.24)
+// GetSingleton keeps the community name of the same role; CrashLogger calls this function GetSky.
+// g_sky31e0d80, interiorSkyTimer, unkNN: GUESS(low)
+// The named members are the ones other units of this class read; their offsets come from those units, not from this function, which only allocates and constructs the object.
 #pragma once
 
 #include <cstddef>
@@ -10,6 +13,19 @@
 
 #include "../../bscore/AutoMemContext.h"
 #include "../../bscore/MemoryManager.h"
+
+class NiNode;
+class TESWeather;
+class Atmosphere;
+class Clouds;
+class ReferenceEffect;
+
+struct NiColor
+{
+    float red;
+    float green;
+    float blue;
+};
 
 class Sky
 {
@@ -25,7 +41,37 @@ public:
     // The one sky, created on first use.
     static Sky* GetSingleton();
 
-    std::uint8_t body[0x2C0];
+    // 08
+    std::uint8_t unk08[0x8];
+    // 10
+    NiNode* moonsRoot;
+    std::uint8_t unk18[0x48];
+    // 60
+    TESWeather* overrideWeather;
+    std::uint8_t unk68[0x8];
+    // 70
+    Atmosphere* atmosphere;
+    std::uint8_t unk78[0x10];
+    // 88
+    Clouds* clouds;
+    std::uint8_t unk90[0x18];
+    // A8
+    NiColor skyColor[0x11];
+    std::uint8_t unk174[0x1BC - 0x174];
+    // 1BC
+    std::uint32_t mode;
+    std::uint8_t unk1C0[0x14];
+    // 1D4
+    float interiorSkyTimer;
+    std::uint8_t unk1D8[0x4];
+    // 1DC
+    std::uint32_t flags;
+    std::uint8_t unk1E0[0x268 - 0x1E0];
+    // 268
+    ReferenceEffect* currentReferenceEffect;
+    // 270
+    ReferenceEffect* lastReferenceEffect;
+    std::uint8_t unk278[0x50];
 };
 static_assert(0x2C8 == sizeof(Sky), "the sky object is 0x2C8 bytes");
 
