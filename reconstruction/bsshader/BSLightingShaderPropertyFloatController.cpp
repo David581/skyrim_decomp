@@ -1,12 +1,12 @@
 // Source exposure: binary-analysis (the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing
-// Function157ad60: GUESS(low); the listing publishes 24 offset words, four of them 0xFFFFFFFF markers
+// Function157ad60: GUESS(low); fills the field-offset table the controller's variables index
 // 0x157ad60 BSLightingShaderPropertyFloatController::Function157ad60
 // 0x157b070 BSLightingShaderPropertyFloatController::GetCtlrID
 #include "BSLightingShaderPropertyFloatController.h"
 
-// The table belongs to this unit; no other already-published unit reads it.
-static std::uint32_t g_lightingFloatOffsets[24];
+// The field-offset table Function157ad60 publishes, one entry per controllable shading field.
+std::uint32_t g_lightingFloatOffsets[24];
 
 // Publishes the field offsets the float controller can drive, then scales them to byte offsets.
 // BUG: the original also shifts the four 0xFFFFFFFF marker words, turning them into 0x3FFFFFFF.

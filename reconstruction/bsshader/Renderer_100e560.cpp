@@ -14,5 +14,5 @@ void Renderer::Function100e560(ID3D11Resource** a_src, ID3D11Resource** a_dst,
     box.right = a_width + a_left;
     box.bottom = a_height + a_top;
     box.back = 1;
-    rendererContext->CopySubresourceRegion(*a_dst, 0, a_left, a_top, 0, *a_src, 0, &box);
+    rendererContext->Slot46CopySubresourceRegion(*a_dst, 0, a_left, a_top, 0, *a_src, 0, &box);
 }

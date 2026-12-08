@@ -73,6 +73,7 @@ void MagicCaster::PlayReleaseSound(MagicItem* a_item)
 }
 
 // Resolves a handle to its reference, clearing the handle when the entry no longer matches it.
+// NOTE: this clears with a plain zero while the manager's GetHandle stores kNullHandle, as observed.
 template <>
 bool BSPointerHandle<TESObjectREFR>::get(NiPointer<TESObjectREFR>& a_refOut)
 {

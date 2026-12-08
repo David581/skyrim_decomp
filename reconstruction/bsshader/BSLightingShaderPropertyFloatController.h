@@ -8,6 +8,8 @@
 
 // kLightingFloatCtlrIDs: GUESS(low); table of controller-ID strings indexed by the controlled variable
 extern const char* const kLightingFloatCtlrIDs[];
+// g_lightingFloatOffsets: GUESS(low); the 24 field offsets the controller drives, published by Function157ad60
+extern std::uint32_t g_lightingFloatOffsets[24];
 
 class BSLightingShaderPropertyFloatController
 {

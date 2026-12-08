@@ -3,7 +3,8 @@
 // Reuse: the ID3D11DeviceContext prefix, ID3D11Resource, D3D11_BOX, rendererContext and Renderer spellings follow the
 // Renderer_RVA family (Renderer_100e4f0.h records original project-source reuse, CC0-1.0); only slot 46 is added here.
 // ID3D11DeviceContext, ID3D11Resource, D3D11_BOX: GUESS(low) STANDIN; opaque ABI declarations
-// CopySubresourceRegion is the Direct3D 11 context method the listing calls.
+// Slot46CopySubresourceRegion (virtual slot 46): GUESS(low) STANDIN; the slot is counted from the observed call,
+// and the Direct3D 11 spelling is adopted from the Renderer family, not recovered from the image.
 // SPDX-License-Identifier: CC0-1.0
 // Renderer, Function100e560, rendererContext: GUESS(low) STANDIN; observed context CopySubresourceRegion call
 #pragma once
@@ -69,10 +70,10 @@ struct ID3D11DeviceContext
     virtual void UnknownSlot43() = 0;
     virtual void UnknownSlot44() = 0;
     virtual void UnknownSlot45() = 0;
-    virtual void CopySubresourceRegion(ID3D11Resource* a_dstResource, unsigned a_dstSubresource,
-                                       unsigned a_dstX, unsigned a_dstY, unsigned a_dstZ,
-                                       ID3D11Resource* a_srcResource, unsigned a_srcSubresource,
-                                       const D3D11_BOX* a_srcBox) = 0;
+    virtual void Slot46CopySubresourceRegion(ID3D11Resource* a_dstResource, unsigned a_dstSubresource,
+                                             unsigned a_dstX, unsigned a_dstY, unsigned a_dstZ,
+                                             ID3D11Resource* a_srcResource, unsigned a_srcSubresource,
+                                             const D3D11_BOX* a_srcBox) = 0;
 };
 
 extern ID3D11DeviceContext* rendererContext;

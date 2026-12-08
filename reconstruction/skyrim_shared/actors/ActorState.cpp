@@ -7,7 +7,10 @@
 // 0x6e1ab0 P2073::ActorState::Function6e1ab0
 // 0x11d6760 P2073::ActorState::Function11d6760
 // 0x11d6c80 P2073::ActorState::Function11d6c80
+// Unk120f780::Function120f780, FloatScale120f780: GUESS(low); the accepted declarations in
+// unmapped/leaves/Unk120f780_120f780.h, called with the out block the state query fills
 #include "ActorState.h"
+#include "../../unmapped/leaves/Unk120f780_120f780.h"
 namespace P2073 {
 // Zeroes the ten-float out block the query starts from.
 ActorState::Unknown08Arg::Unknown08Arg()
@@ -56,12 +59,12 @@ float ActorState::Function11d6760() {
     return 0.0f;
 }
 
-// Fills the query block and forwards the value to the free combine routine, or returns zero.
+// Fills the query block and forwards the value to the accepted combine routine, or returns zero.
 float ActorState::Function11d6c80(float a_val) {
     ActorState::Unknown08Arg arg;
     arg.unk28 = 0;
     if (Unknown08(&arg)) {
-        return Function120f780(a_val, &arg);
+        return Unk120f780::Function120f780(a_val, reinterpret_cast<const FloatScale120f780*>(&arg));
     }
     return 0.0f;
 }

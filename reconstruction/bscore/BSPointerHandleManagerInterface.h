@@ -8,7 +8,7 @@
 //   CreateRefHandle   COMMUNITY (NG include/RE/Offsets.h, a free function id); parameter types GUESS
 //   kNullHandle       GUESS: a 32-bit global in .data, no community name; the value stored when the
 //                     object is non-null and its flag bits are clear. Its meaning is not established.
-//   Actor::currentProcess Actor::data   COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); at 0xf8 and 0x40
+//   Actor::currentProcess TESObjectREFR::data   COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); at 0xf8 and 0x40
 //   TESForm, BSHandleRefObject, TESObjectREFR, NiPointer, NiPoint3, OBJ_REFR, GetSmartPointer   COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 #pragma once
 

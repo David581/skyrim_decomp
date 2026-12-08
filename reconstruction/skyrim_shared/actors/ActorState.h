@@ -11,6 +11,8 @@ namespace P2073 {
 class ActorState {
 public:
     // The out block the Unknown08 query fills: ten floats and a trailing word.
+    // Unknown08Arg, Unknown08: STANDIN GUESS(low); the block layout is measured, and the existing
+    // virtual now takes it as a pointer, which is a signature change rather than a recovered binding.
     struct Unknown08Arg {
         Unknown08Arg();
         float values[10];      // 00
@@ -59,8 +61,6 @@ public:
     };
     StateWord2 stateWord2;
 };
-// Function120f780: GUESS(low); free function the state query calls with the float and the out block
-extern "C" float Function120f780(float a_value, ActorState::Unknown08Arg* a_arg);
 // reference, magicTarget, actorValueOwner, actorState, FromActorState: STANDIN GUESS(medium); represented containing receiver prefix.
 class PlayerReceiver {
 public:
