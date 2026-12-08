@@ -2,6 +2,7 @@
 // Code origin: handwritten reconstruction with permitted sibling control-flow guidance.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // 0x2c4cc0 TESObjectCELL::SetAltered
+// CI hash: 0x2c4cc0 ?SetAltered@TESObjectCELL@@UEAAX_N@Z
 // Recipe: reconstruction/recipes/msvc-19.16.27054-o2-reconstruction.json
 // Sibling source: momusdigital/fnv_decomp@2b07cb3e src/fallout_shared/tesobjectcell.cpp:1628
 // Adapted bodies: TESObjectCELL::SetAltered, momusdigital/fnv_decomp@2b07cb3e src/fallout_shared/tesobjectcell.cpp:1628, CC0-1.0; base call and parent propagation guidance.

@@ -3,6 +3,7 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Adapted bodies: none
 // 0xf009d0 RefLeaff009d0::~RefLeaff009d0
+// CI hash: 0xf009d0 ??_GRefLeaff009d0@@UEAAPEAXI@Z
 #include "RefLeaff009d0_f009d0.h"
 #include <intrin.h>
 

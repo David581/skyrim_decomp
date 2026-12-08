@@ -3,6 +3,7 @@
 // SPDX-License-Identifier: CC0-1.0
 // 0x82cdb0 CombatInventoryItem::Function82cdb0
 // Adapted bodies: none
+// CI hash: 0x82cdb0 ?Function82cdb0@CombatInventoryItem@@SA_NPEAVTESForm@@@Z
 #include "CombatInventoryItem_82cdb0.h"
 
 bool CombatInventoryItem::Function82cdb0(TESForm* a_form)

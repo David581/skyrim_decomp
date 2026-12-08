@@ -23,7 +23,7 @@ public:
 class TESForm : public BaseFormComponent
 {
 public:
-    virtual void LoadGame(BGSLoadFormBuffer* a_buf);
+    virtual void LoadGame(BGSLoadFormBuffer* a_buf);  // callee 0x1e5770
 
     void*         sourceFiles;      // 08
     std::uint32_t formFlags;        // 10
@@ -38,7 +38,7 @@ static_assert(sizeof(TESForm) == 0x20, "TESForm size differs from the community 
 class TESValueForm : public BaseFormComponent
 {
 public:
-    void LoadGame(BGSLoadFormBuffer* a_buf);
+    void LoadGame(BGSLoadFormBuffer* a_buf);  // callee 0x1f36a0
 
     std::int32_t  value;  // 08
     std::uint32_t unk0C;  // 0C

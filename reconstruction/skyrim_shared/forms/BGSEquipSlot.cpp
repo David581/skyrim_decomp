@@ -4,6 +4,7 @@
 // 0x38f480 BGSEquipSlot::InitializeData
 // 0x38fa70 BGSEquipSlot::IsHandEquipSlot
 // 0x38f490 BGSEquipSlot::ClearData
+// CI hash: 0x38f490 ?ClearData@BGSEquipSlot@@UEAAXXZ
 #include "BGSEquipSlot.h"
 
 void BGSEquipSlot::InitializeData()

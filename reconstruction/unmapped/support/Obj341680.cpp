@@ -2,6 +2,7 @@
 // Code origin: original; reconstructed from the pinned image listing only.
 // SPDX-License-Identifier: CC0-1.0
 // 0x341680 Obj341680::GetSecondaryBase
+// CI hash: 0x341680 ?GetSecondaryBase@Obj341680@@QEAAPEAUSecondaryBase341680@@XZ
 // Adapted bodies: none
 #include "Obj341680.h"
 

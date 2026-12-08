@@ -3,6 +3,7 @@
 // SPDX-License-Identifier: CC0-1.0
 // 0x721a30 ActorProcess::UnlockOwnedData
 // Adapted bodies: none
+// CI hash: 0x721a30 ?UnlockOwnedData@ActorProcess@@QEAAXXZ
 #include "ActorProcess_721a30.h"
 
 void ActorProcess::UnlockOwnedData()

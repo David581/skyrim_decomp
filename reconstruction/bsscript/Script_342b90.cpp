@@ -3,8 +3,9 @@
 // SPDX-License-Identifier: CC0-1.0
 // 0x342b90 Script::InitializeData
 // Adapted bodies: Script::InitializeData, from Script::InitializeComponent in the cited sibling.
+// CI hash: 0x342b90 ?InitializeData@Script@@QEAAXXZ
 // Sibling source: momusdigital/fnv_decomp@2b07cb3e src/fallout_shared/tesscript.cpp:372
-// InitializeComponent: SIBLING(momusdigital/fnv_decomp@2b07cb3e, CC0-1.0)
+// InitializeData: SIBLING(momusdigital/fnv_decomp@2b07cb3e, CC0-1.0)
 #include "Script_342b90.h"
 #include <cstring>
 

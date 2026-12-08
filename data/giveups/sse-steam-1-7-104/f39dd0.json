@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xf39dd0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "struct copy, sum order, pre-initialised length"
+      ],
+      "still_differs": "variable live ranges and stack frame size",
+      "suspected_cause": "plane probably normalised through a helper",
+      "best_similarity": 11.11,
+      "similarity_basis": "matching bytes over target size",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

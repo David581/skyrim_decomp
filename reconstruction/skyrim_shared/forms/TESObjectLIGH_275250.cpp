@@ -3,6 +3,7 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // 0x275250 TESObjectLIGH::LoadGame
 // Adapted bodies: none
+// CI hash: 0x275250 ?LoadGame@TESObjectLIGH@@UEAAXPEAVBGSLoadFormBuffer@@@Z
 #include "TESObjectLIGH_275250.h"
 
 // Loads the form's own change data, then the value component's.

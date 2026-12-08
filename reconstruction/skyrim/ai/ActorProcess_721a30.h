@@ -1,8 +1,8 @@
 // Source exposure: mixed (community headers; compared functions from the pinned image).
 // Code origin: original reconstruction from the pinned image listing; names and prototypes as labelled below
 // SPDX-License-Identifier: CC0-1.0
-// ActorProcess, ActorProcess::UnlockOwnedData, OwnedData, Lock, Lock::Unlock: GUESS(low) STANDIN
-// owner, count, data, GetCurrentThreadId: GUESS(low) OBSERVED
+// ActorProcess, ActorProcess, UnlockOwnedData, OwnedData, Lock, Unlock: GUESS(low); stand-in layout
+// owner, count, data, GetCurrentThreadId: GUESS(low); observed from the listing
 #pragma once
 
 #include <cstdint>
@@ -26,7 +26,7 @@ struct Lock
                 // Publish owner clearance before releasing the recursion count.
                 _mm_mfence();
                 // Release the final recursive hold atomically.
-                _InterlockedCompareExchange(reinterpret_cast<volatile long*>(&count), 0, 1);
+                _InterlockedCompareExchange(reinterpret_cast<volatile long*>(&count), 0, 1);  // volatile: the count is shared between threads
             } else {
                 // A nested hold releases one recursion level atomically.
                 _InterlockedDecrement(reinterpret_cast<volatile long*>(&count));
@@ -37,7 +37,7 @@ struct Lock
 
 struct OwnedData
 {
-    std::uint8_t pad00[0x1E8];
+    std::uint8_t unk00[0x1E8];
     Lock lock;  // 1E8
 };
 

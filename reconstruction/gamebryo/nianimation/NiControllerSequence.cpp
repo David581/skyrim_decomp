@@ -4,6 +4,7 @@
 // Recipe: reconstruction/recipes/msvc-19.16.27054-o2-root-includes.json
 // 0xf5b4e0 NiControllerSequence::~NiControllerSequence
 // Adapted bodies: none
+// CI hash: 0xf57cb0 ?Functionf57cb0@NiControllerSequence@@QEAAXXZ
 // 0xf5a030 NiControllerSequence::Functionf5a030
 // 0xf57cb0 NiControllerSequence::Functionf57cb0
 // Cookbook: 0xf57cb0 29
@@ -40,7 +41,7 @@ void NiControllerSequence::Functionf57cb0()
         NiObject* ctlr = interpArray[i].interpCtlr;
         if (ctlr) {
             interpArray[i].interpCtlr = nullptr;
-            // Atomic reference count decrement on intrusive NiRefObject.
+            // volatile: the reference count is shared between threads and decremented atomically.
             long count = _InterlockedDecrement(reinterpret_cast<volatile long*>(ctlr->unknown08));
             if (count == 0) {
                 ctlr->DeleteThis();

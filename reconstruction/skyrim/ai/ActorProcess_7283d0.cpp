@@ -2,6 +2,7 @@
 // Code origin: original reconstruction from the pinned image listing; names and prototypes as labelled below
 // SPDX-License-Identifier: CC0-1.0
 // 0x7283d0 ActorProcess::HasPerkEntries
+// CI hash: 0x7283d0 ?HasPerkEntries@ActorProcess@@QEBA_NE@Z
 // Adapted bodies: none
 #include "ActorProcess_7283d0.h"
 

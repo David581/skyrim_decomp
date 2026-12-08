@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x724370",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "operand order, negated compares, const global"
+      ],
+      "still_differs": "constant load order and an extra unordered-compare branch",
+      "suspected_cause": "unknown float compare spelling",
+      "best_similarity": 83.17,
+      "similarity_basis": "matching bytes over target size",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

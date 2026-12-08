@@ -5,6 +5,7 @@
 // BSAudioManager::QInitialized: CRASHLOGGER_PDB(59818@2026.10.24)
 // 0xcca620 BSAudioManager::QPlatformInstance
 // 0xcca630 BSAudioManager::QInitialized
+// CI hash: 0xcca630 ?QInitialized@BSAudioManager@@SA_NXZ
 // 0xccb0a0 BSAudioManager::Functionccb0a0
 // Code origin: Functionccb0a0 original, from the listing and community declarations only
 #include "BSAudioManager.h"

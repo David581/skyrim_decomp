@@ -1,7 +1,6 @@
 // Source exposure: mixed (pinned image and sibling study reference).
 // Code origin: original reconstruction informed by the anonymous sibling study reference.
-// NiRefObject: SIBLING(fo4-private@1b765c70, author-permission); name lead, identity unproven
-// Stand-in names: GUESS(low); object size is observed on the target
+// RefLeaf71d190, LeafBase71d190, objectState, gCount71d190: GUESS(low) STANDIN; stand-in names, the object size is observed on the target
 #pragma once
 #include <cstdint>
 

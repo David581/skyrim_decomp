@@ -7,6 +7,7 @@
 // 0xfe8110 BSOcclusionBox::Slot38
 // Code origin: original; the listing and community declarations only
 // 0xfe81e0 BSOcclusionBox::~BSOcclusionBox
+// CI hash: 0xfe81e0 ??1BSOcclusionBox@@UEAA@XZ
 #include "BSOcclusionBox.h"
 
 #include <intrin.h>
