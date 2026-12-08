@@ -78,9 +78,20 @@ Numbers are stable identifiers; new rules take the next free number.
 | R35 | free / checked | One statement per line, braces on every block, no state change hidden in an expression. |
 | R36 | free | Label the original's quirks (`// BUG:`, `// NOTE: original ...`); never fix them silently. |
 | R37 | checked | `#if` only for builds the original had. No parked alternatives. |
-| R38 | match | No codegen steering: no `#pragma optimize`, `intrinsic` or `function`, no `_ReadWriteBarrier`, no `__declspec(noinline)` without a `// noinline: <evidence>` comment. |
+| R38 | match | No codegen steering: no `#pragma optimize`, `intrinsic` or `function`, no `_ReadWriteBarrier`, no `__declspec(noinline)` without a `// noinline: <evidence>` comment. A `noexcept` helper backed by a terminate state is not steering (below). |
 | R39 | match | No decompiler leftovers: no `undefined`, `undefined1/2/4/8`, `CONCAT`, `SUB`, `ZEXT`, `SEXT`, `CARRY`, `SBORROW`. The name shapes `param_N`, `iVar`, `local_N`, `in_`, `extraout_`, `unaff_` are advisory. |
 | R40 | match | Clean comments: no model, tool or pipeline name, checkpoint id, host path or e-mail address in a comment. Label lines stay legitimate. |
+
+A `noexcept` boundary is evidence, not steering, when the target's own exception data shows it: a
+terminate state (an unwind state whose action is `__std_terminate`, which the comparator reports as an
+`eh-data-mismatch` on `FuncInfo.max_state` when the candidate lacks it). MSVC emits that state only
+when source had a `noexcept` boundary around a call that may throw, so a unit may wrap that call in a
+small inline `noexcept` helper. The helper carries a `// noexcept: <evidence>` comment on the same or
+the previous line (for example `// noexcept: the target's exception data has a terminate state
+covering this call`), and its name is labelled `GUESS(low)`: the state proves a boundary existed, not
+where it was or what it was called. Nothing else extends from this: an attribute that changes only
+code bytes, such as `noinline` with no own body at its own RVA, is still steering
+([matching-cookbook rule 27](matching-cookbook.md#rule-27)).
 
 Human idioms of the code's era are not fakes: `*dst++ = *src++`, `while (--n)`, one `goto fail`
 cleanup label, a long `switch`, `x = y = 0` for related state, a bug the original shipped (R36).

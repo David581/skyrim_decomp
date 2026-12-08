@@ -314,6 +314,16 @@ Maintainer decision by awarebayes, 2026-12-03: all six items of part 4 of issue 
 
 Items 4.2 to 4.5 are machinery changes and land with tests like other tooling changes.
 
+### Terminate state as evidence for `noexcept` (#2018, 2026-12-08)
+
+Maintainer decision by awarebayes, 2026-12-08: a terminate state in the target's C++ exception data (an unwind
+state whose action is `__std_terminate`; the comparator reports its absence as `eh-data-mismatch` on
+`FuncInfo.max_state`) is evidence that the original source had a `noexcept` boundary around the covered call. A unit
+may wrap that call in a small inline `noexcept` helper when the helper carries a `// noexcept: <evidence>` comment
+saying why, for example `// noexcept: the target's exception data has a terminate state covering this call`, and its
+name is labelled `GUESS(low)`. The rule text is `docs/code-rules.md`, R38. Codegen-only `noinline` (#1886) is not
+covered and stays steering. The match floor is unchanged.
+
 ## Primary host and internal sampling directive (2026-11-17)
 
 awarebayes directs the internal primary host to be the native Windows PC, with Mac Wine as

@@ -97,6 +97,10 @@ blocks; list what you find as `naming_findings` and still approve.
    - no byte steering: no nonsensical control flow, dead code, helper, attribute or intrinsic
      whose only plausible reason is forcing bytes; a justification comment that is not a reason a
      programmer had counts here;
+   - exception: an inline `noexcept` helper around a call is not byte steering when its
+     `// noexcept:` comment cites a terminate state in the target's exception data and its name is
+     labelled `GUESS(low)` (`docs/code-rules.md`, R38; `docs/authorizations.md`, Notes). Codegen-only
+     `noinline` stays steering;
    - named unknown members (for example `std::uint64_t unk10;`) at their offsets are acceptable for
      regions the reviewed function does not access. Reject only when a field the function reads or
      writes is hidden in opaque storage, a byte array or filler, or when one big array stands in for

@@ -15,6 +15,7 @@ from unittest import mock
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'tools'))
 import pr_bot  # noqa: E402
+import self_review  # noqa: E402
 
 LEGACY_LOGIN = next(iter(pr_bot.repo_slug.LEGACY_MAINTAINERS))
 MAINTAINERS = frozenset({LEGACY_LOGIN, 'second-maintainer'})
@@ -2290,6 +2291,16 @@ class MappingLaneTests(unittest.TestCase):
         text = pr_bot.MAPPING_PREAMBLE
         self.assertIn('read-only shell commands', text)
         self.assertNotIn('run nothing', text)
+
+    def test_reviewers_accept_an_evidenced_noexcept_helper_but_not_codegen_noinline(self):
+        # A terminate state in the target's exception data is evidence of a noexcept boundary; a reviewer or
+        # self-review that still treats the helper as byte steering would refuse every unit of those families.
+        self.assertIn('`// noexcept:` comment citing a terminate state', pr_bot.PREAMBLE)
+        self.assertIn('codegen-only noinline', pr_bot.PREAMBLE)
+        brief = self_review.brief('o/r', 1, HEAD)
+        self.assertIn('// noexcept:', brief)
+        self.assertIn('GUESS(low)', brief)
+        self.assertIn('noinline or forced inlining', brief)
 
     def test_review_answers_are_parsed_strictly(self):
         self.assertEqual(pr_bot.parse_mapping_review(MappingBot.APPROVE), ('no', 'approve', ['ok']))

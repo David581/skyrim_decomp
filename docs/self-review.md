@@ -22,7 +22,9 @@ If you cannot identify your model, say so instead of inventing an ID.
 For each check below, replace the placeholder with a count or "none found". Add public file paths
 and function RVAs where relevant. Check for placeholder or copied target literals, attributes
 justified solely by a byte match (e.g. noinline or forced inlining), missing or conflicting
-SIBLING/SYMBOLS/CRASHLOGGER_PDB labels and original-vs-adapted headers. Check any target-instruction
+SIBLING/SYMBOLS/CRASHLOGGER_PDB labels and original-vs-adapted headers. An inline noexcept helper with a
+`// noexcept:` comment citing a terminate state in the target's exception data and a GUESS(low)
+helper name is evidence-backed, not byte-only (docs/code-rules.md, R38); do not count it. Check any target-instruction
 descriptions, game-derived names in drafts and unsupported claims against the allowed sources.
 
 Use ready if there are no blockers, or not-ready if the author needs to fix something. List blocking
