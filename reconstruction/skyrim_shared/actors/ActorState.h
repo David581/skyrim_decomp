@@ -10,6 +10,15 @@
 namespace P2073 {
 class ActorState {
 public:
+    // The out block the Unknown08 query fills: ten floats and a trailing word.
+    // Unknown08Arg, Unknown08: STANDIN GUESS(low); the block layout is measured, and the existing
+    // virtual now takes it as a pointer, which is a signature change rather than a recovered binding.
+    struct Unknown08Arg {
+        Unknown08Arg();
+        float values[10];      // 00
+        std::uint32_t unk28;   // 28
+    };
+    static_assert(sizeof(Unknown08Arg) == 0x2C, "Unknown08Arg size");
     virtual void Unknown00();
     virtual void Unknown01();
     virtual void Unknown02();
@@ -18,7 +27,7 @@ public:
     virtual void Unknown05();
     virtual void Unknown06();
     virtual void Unknown07();
-    virtual void Unknown08();
+    virtual bool Unknown08(Unknown08Arg*);
     virtual void Unknown09();
     virtual void Unknown10();
     virtual void Unknown11();
@@ -32,6 +41,8 @@ public:
     virtual void Unknown19();
     virtual bool Transition(std::uint32_t state);
     void Function6e1ab0();
+    float Function11d6760();
+    float Function11d6c80(float);
     std::uint32_t stateWord;
     struct StateWord2 {
         std::uint32_t talkingToPlayer : 1;

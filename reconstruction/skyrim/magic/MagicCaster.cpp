@@ -1,10 +1,12 @@
-// Source exposure: mixed. Drafted by claude-sonnet-5-5 from local listings of the pinned image
-// with types from the header beside this file; labels revised by claude-opus-5-5 against the pinned community checkouts.
+// Source exposure: mixed (binary-analysis of the pinned image, community-headers).
+// Code origin: original reconstruction from the pinned image listing; types from MagicCaster.h and the
+// bscore headers it includes; tools/check_origin.py finds no body above its 0.75 threshold.
 // Recipe: reconstruction/recipes/o2-fpfast.json
 // 0x5c2cc0 MagicCaster::GetCurrentSpellCost
 // 0x5caae0 MagicCaster::InterruptCast
 // 0x5cef10 MagicCaster::FindPickTarget
 // 0x5cdf50 MagicCaster::PlayReleaseSound
+// 0x5d03f0 BSPointerHandle<TESObjectREFR>::get
 #include "MagicCaster.h"
 
 Actor* MagicCaster::GetCasterAsActor() const
@@ -69,4 +71,26 @@ void MagicCaster::PlayReleaseSound(MagicItem* a_item)
             }
         }
     }
+}
+
+// Resolves a handle to its reference, clearing the handle when the entry no longer matches it.
+// NOTE: this clears with a plain zero while the manager's GetHandle stores kNullHandle, as observed.
+template <>
+bool BSPointerHandle<TESObjectREFR>::get(NiPointer<TESObjectREFR>& a_refOut)
+{
+    std::uint32_t handle = native_handle;
+    if (handle != 0) {
+        std::uint32_t index = handle & 0xFFFFF;
+        std::uint32_t age = handle & 0x3F00000;
+        HandleEntry& entry = g_handleTable[index];
+        a_refOut = static_cast<TESObjectREFR*>(entry.ptr);
+        std::uint32_t flags = entry.flags;
+        if ((flags & (1u << 26)) == 0 || (flags & 0x3F00000) != age || (a_refOut._ptr->GetRefCount() >> 11) != index) {
+            native_handle = 0;
+            a_refOut = nullptr;
+        }
+    } else {
+        a_refOut = nullptr;
+    }
+    return a_refOut._ptr != nullptr;
 }

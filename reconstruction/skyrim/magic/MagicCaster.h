@@ -20,30 +20,23 @@
 // MagicItem unkNN virtuals: GUESS; filler slots so GetDelivery/GetRange land on slots 0x57 and 0x5a.
 // EffectSetting EffectSetting::EffectSettingData EffectSetting::data EffectSettingData::castingSoundLevel: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); data at 0x68, castingSoundLevel at 0xe0 of it
 // SOUND_LEVEL: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// TESObjectREFR TESObjectREFR::data OBJ_REFR OBJ_REFR::location: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); data at 0x40, location at 0x14 of it
-// Actor: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// Actor::currentProcess: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); at 0xf8 (NG's SE offset 0xf0 plus 8)
+// TESObjectREFR TESObjectREFR::data OBJ_REFR OBJ_REFR::location NiPoint3 Actor Actor::currentProcess NiPointer BSPointerHandle: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); data at 0x40, location at 0x14 of it, currentProcess at 0xf8
+// BSPointerHandle::get: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); named for the NG member, but the out-parameter body is NG's private get_smartptr, not the no-argument inline get(); defined in MagicCaster.cpp
+// HandleEntry g_handleTable: GUESS(low); the community spells the entry BSPointerHandleManager::Entry and reaches it through GetHandleEntries
 // AIProcess: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // AIProcess::SetActorsDetectionEvent: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// MagicTarget NiPoint3 TESObjectCELL bhkPickData: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// MagicTarget TESObjectCELL bhkPickData: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // BGSEntryPoint BGSEntryPoint::HandleEntryPoint BGSEntryPoint::ENTRY_POINTS BGSEntryPoint::ENTRY_POINTS::ENTRY_POINT: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // ENTRY_POINT::kModSpellCastingSoundEvent ENTRY_POINT::kModSpellRange_TargetLoc: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); values 55 and 88
 // AIFormulas AIFormulas::GetSoundLevelValue: STANDIN COMMUNITY(powerof3/CommonLibSSE@654e55f, GPL-3.0)
 // ApplySoundEvent: GUESS(low); callee at RVA 0x69fe50 has no community name; bound by hint.
 #pragma once
 
-#include <cstdint>
+#include "../../bscore/BSPointerHandleManagerInterface.h"
 
 class TESObjectCELL;
 class bhkPickData;
 class MagicTarget;
-
-class NiPoint3 {
-public:
-    float x;
-    float y;
-    float z;
-};
 
 template <class T>
 class BSTArray {
@@ -52,9 +45,9 @@ public:
 
     T*            data;      // 0x00
     std::uint32_t capacity;  // 0x08
-    std::uint32_t pad0C;     // 0x0c
+    std::uint32_t unk0C;     // 0x0c
     std::uint32_t size;      // 0x10
-    std::uint32_t pad14;     // 0x14
+    std::uint32_t unk14;     // 0x14
 };
 
 class BSSoundHandle {
@@ -80,28 +73,9 @@ namespace MagicSystem {
 enum class SOUND_LEVEL {
 };
 
-struct OBJ_REFR {
-    std::uint8_t unk00[0x14];
-    NiPoint3     location;  // 0x14
-};
-
-class TESObjectREFR {
-public:
-    std::uint8_t unk00[0x40];
-    OBJ_REFR     data;  // 0x40
-};
-
-class Actor;
-
 class AIProcess {
 public:
     void SetActorsDetectionEvent(Actor* a_actor, const NiPoint3& a_location, std::int32_t a_soundLevel, TESObjectREFR* a_ref);
-};
-
-class Actor : public TESObjectREFR {
-public:
-    std::uint8_t unk60[0xf8 - 0x60];
-    AIProcess*   currentProcess;  // 0xf8
 };
 
 class EffectSetting {

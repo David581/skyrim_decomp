@@ -6,13 +6,18 @@
 // TESObject, TESBoundObject: STANDIN EXE_RTTI
 // TESObjectWEAP::GetPlayable, TESObjectWEAP::GetObjectTypeName, TESObjectWEAP::GetDescriptionOwnerFile, TESObjectWEAP::~TESObjectWEAP: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // BGSImpactDataSet, impactDataSet: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); the pointer at 0x1F8
-// unk19D, unk19E, unknown20, unknown19F, unknown170, unknown200, unknown208, unknown210, Function28c020, Function28c260: GUESS(low)
+// unk19, unk19D, unk19E, unknown20, unknown19F, unknown170, unknown200, unknown208, unknown210, Function28c020, Function28c260: GUESS(low)
 #pragma once
 
 #include <cstdint>
 #include "TESForm.h"
 
 class BGSImpactDataSet;
+
+// g_defaultNumProjectiles: GUESS(low); the byte returned when the weapon has no ranged data
+extern std::uint8_t g_defaultNumProjectiles;
+// kObjectTypeNames: GUESS(low); the table of type name strings indexed by unk19D
+extern const char* kObjectTypeNames[];
 
 class TESObject : public TESForm
 {
@@ -43,7 +48,7 @@ public:
     {
         std::uint8_t unk00[0x18];     // 00
         std::int8_t  numProjectiles;  // 18
-        std::uint8_t pad19[3];        // 19
+        std::uint8_t unk19[3];        // 19
     };
 
     // GetNumProjectiles: GUESS(low)
@@ -63,3 +68,9 @@ public:
     std::uint8_t unknown210[0x10];  // 210
 };
 static_assert(sizeof(TESObjectWEAP) == 0x220, "TESObjectWEAP size");
+
+// ResolveOwnerFile: GUESS(low); the callee takes the form and a 32-bit index, and returns the file
+TESFile* ResolveOwnerFile(const TESForm* a_form, std::uint32_t a_index);
+
+// ImpactDataSetFunction31e710: GUESS(low); the callee at 0x31e710 takes the impact data set and returns a pointer
+void* ImpactDataSetFunction31e710(BGSImpactDataSet* a_set);
