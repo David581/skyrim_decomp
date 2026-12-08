@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xef4da0",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "a null initialised bone local then lookup",
+        "the bone found in one declaration then tested",
+        "a conditional expression falling back to the base class lookup",
+        "an early return to the base lookup when the bone is missing",
+        "the method declared virtual or override or plain",
+        "noexcept on the bone helpers",
+        "the o2 os, o2 fast float and o2 os without exceptions recipes"
+      ],
+      "still_differs": "the target ends in a tail jump with two epilogues; ours has one epilogue, much shorter",
+      "suspected_cause": "the source form of the fallback call, not found",
+      "best_similarity": 36.73,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/ef4da0.cpp"
+      }
+    }
+  ]
+}

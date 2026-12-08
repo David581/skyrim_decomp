@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xd62f20",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "a hold with direct environment index",
+        "an environment pointer local",
+        "the index local first",
+        "explicit add and release",
+        "a template hold",
+        "the o2 os recipe without exceptions",
+        "a spelled out index",
+        "the index before the hold",
+        "all arguments through the hold"
+      ],
+      "still_differs": "reading the fields straight off the sprite drops the null test before the release; reading them through a local keeps the test but loads through the local",
+      "suspected_cause": "a compiler inference the original build did not make, or a source shape not found",
+      "best_similarity": 80.99,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/d62f20.cpp"
+      }
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xf17710",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "the triangle count taken as 32 bit instead of 16 bit",
+        "the list length written as count times three",
+        "the list length written as three times the count",
+        "base constructor arguments in a different order inside the initialiser list"
+      ],
+      "still_differs": "the target prologue is one byte shorter; register choice in the base constructor call differs",
+      "suspected_cause": "register allocation, source shape not found",
+      "best_similarity": 67.65,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/f17710.cpp"
+      }
+    }
+  ]
+}
