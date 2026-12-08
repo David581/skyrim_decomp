@@ -1,5 +1,4 @@
-// Source exposure: mixed (community headers; the pinned image listing).
-// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
+// Source exposure: mixed (sibling symbol names; the pinned image listing).
 // Code origin: original; the listing and sibling symbol names only
 // MovementHandlerAgentStairsHelper: EXE_RTTI
 // MovementHandlerAgentStairsHelper::RegisterWithController, IMovementControllerRegisterInterface: SYMBOLS(tesv-2013-map)

@@ -2,7 +2,7 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Code origin: original; the listing, community declarations and sibling symbol names only
 // NiFile: EXE_RTTI
-// NiBinaryStream, NiBinaryStream::_absoluteCurrentPos, NiBinaryStream::_readFn, NiBinaryStream::_writeFn: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// NiBinaryStream, NiBinaryStream::_absoluteCurrentPos, NiBinaryStream::_readFn, NiBinaryStream::_writeFn: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); reduced to the members the code needs
 // NiFile::bufferAllocSize, NiFile::bufferReadSize, NiFile::pos, NiFile::buffer, NiFile::file, NiFile::mode, NiFile::isGood: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // NiFile::GetBuffer: SYMBOLS(tesv-2013-map)
 #pragma once

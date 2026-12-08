@@ -1,4 +1,4 @@
-// Source exposure: mixed (authorized target analysis and anonymous permitted sibling source).
+// Source exposure: mixed (authorized target analysis, sibling symbol names and anonymous permitted sibling source).
 // Origin: QClassAgentType adapted from the cited game-code body under anonymous author permission; the rest written for this reconstruction from the listing.
 // Licence: fo4-private reused with author permission conditional on anonymity.
 // Sibling source: fo4-private@1b765c70 src/Shared/Pathfinding/Movement/MovementHandlerAgentPlayerControls.cpp:129

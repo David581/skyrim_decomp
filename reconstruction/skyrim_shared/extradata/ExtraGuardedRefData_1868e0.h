@@ -1,8 +1,9 @@
-// Source exposure: mixed (community headers; the pinned image listing).
+// Source exposure: mixed (community headers; sibling symbol names; the pinned image listing).
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Code origin: original; the listing, community declarations and sibling symbol names only
 // ExtraGuardedRefData: EXE_RTTI
-// BSExtraData, BSExtraData::next, BSTArray, BSTArray::data, BSTArray::capacity, BSTArray::size, BSTArray::empty: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// BSExtraData, BSExtraData::next, BSTArray, BSTArray::data, BSTArray::capacity, BSTArray::size, BSTArray::empty: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); reduced to the members the code needs
+// BSTArray::unk0C: GUESS(low)
 // ExtraGuardedRefData::GuardInfo, ExtraGuardedRefData::GuardInfo::guard, ExtraGuardedRefData::GuardInfo::unk4, ExtraGuardedRefData::GuardInfo::unk8, ExtraGuardedRefData::guards: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // ExtraGuardedRefData::FindGuardByFormIDFunc: SYMBOLS(tesv-2013-map)
 // ExtraGuardedRefData::HasNoGuards: GUESS(low)

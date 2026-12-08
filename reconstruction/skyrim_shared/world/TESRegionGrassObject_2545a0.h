@@ -1,5 +1,4 @@
-// Source exposure: mixed (community headers; the pinned image listing; sibling symbol names; FNV sibling headers).
-// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
+// Source exposure: mixed (the pinned image listing; sibling symbol names; FNV sibling headers).
 // Code origin: original; the listing, sibling symbol-file names and member names from the CC0 FNV sibling only
 // TESRegionGrassObject: EXE_RTTI
 // SetParentTexture: SYMBOLS(tesv-2013-map)

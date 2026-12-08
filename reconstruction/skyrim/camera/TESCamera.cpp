@@ -1,4 +1,4 @@
-// Code origin: original reconstruction from the pinned image, community declarations and sibling symbol names.
+// Code origin: original reconstruction from the pinned image and community declarations.
 // Source exposure: mixed (names and declarations from community headers; the listing of the pinned
 // image).
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
@@ -7,16 +7,9 @@
 // 0x558f90 TESCamera::SetState
 // 0x558dd0 TESCamera::SetCameraRoot
 // 0x558e70 TESCamera::Update
-// 0x9969f0 MapCamera::Update
 #include "TESCamera.h"
 
 #include <intrin.h>
-
-void MapCamera::Update(float a_timeDelta)
-{
-    timeDelta = a_timeDelta;
-    TESCamera::Update();
-}
 
 void TESCamera::SetState(TESCameraState* a_state)
 {

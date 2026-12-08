@@ -1,13 +1,10 @@
-// Code origin: names, bases, virtual slots and member offsets from CharmedBaryon/CommonLibSSE-NG b93280e (MIT) and the 2013 map; the body is written from the listing of the pinned image
+// Code origin: names, bases, virtual slots and member offsets from CharmedBaryon/CommonLibSSE-NG b93280e (MIT); the body is written from the listing of the pinned image
 // Source exposure: mixed (community declarations and the contributor-owned pack;
 // bases, sizes and slots are community hypotheses).
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // TESCamera, TESCamera::~TESCamera, ::SetCameraRoot, ::Update, ::rotationInput, ::translationInput, ::zoomInput, ::cameraRoot, ::currentState, ::enabled: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // TESCamera::SetState: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // TESCamera::GetNode: COMMUNITY(meh321/AddressLibraryDatabase@0379cb6, permission); signature from the pinned image
-// MapCamera, MapCamera::unk38, MapCamera::unk3C, MapCamera::unk40, MapCamera::unk44, MapCamera::unk48, MapCamera::worldSpace, MapCamera::unk58, MapCamera::unk60, MapCamera::unk64, MapCamera::unk68, MapCamera::unk88: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// MapCamera::Update, TESWorldSpace, IMapCameraCallbacks: SYMBOLS(tesv-2013-map)
-// MapCamera::timeDelta: GUESS(low)
 // NiPointer, NiPointer::operator=, NiRefObject, NiRefObject::DeleteThis, NiRefObject::_refCount, NiNode, BSTPoint2, BSTPoint3, BSTSmartPointer, TESCameraState: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); reduced to the members the code needs, NiNode only as a reference-counted target
 #pragma once
 
@@ -131,9 +128,7 @@ class TESCamera
 public:
     virtual ~TESCamera();  // 00
     virtual void SetCameraRoot(NiPointer<NiNode> a_root);  // 01
-    // MapCamera::Update is a method of another class, whose code would sit in another unit.
-    // noinline: stands in for that unit boundary; Update (0x558e70, compared on its own) cannot be inlined across it.
-    __declspec(noinline) virtual void Update();  // 02
+    virtual void Update();  // 02
     bool GetNode(NiPointer<NiNode>& a_out);  // compared: 0x558e10
     void SetState(TESCameraState* a_state);  // compared: 0x558f90
 
@@ -146,28 +141,4 @@ public:
 };
 static_assert(sizeof(TESCamera) == 0x38, "TESCamera size");
 static_assert(offsetof(TESCamera, cameraRoot) == 0x20, "TESCamera::cameraRoot offset");
-
-class TESWorldSpace;
-struct IMapCameraCallbacks;
-
-class MapCamera : public TESCamera
-{
-public:
-    void Update(float a_timeDelta);  // compared: 0x9969f0
-
-    float                unk38;       // 38
-    float                unk3C;       // 3C
-    float                unk40;       // 40
-    float                unk44;       // 44
-    float                unk48;       // 48
-    float                timeDelta;   // 4C
-    TESWorldSpace*       worldSpace;  // 50
-    IMapCameraCallbacks* unk58;       // 58
-    std::uint32_t        unk60;       // 60
-    std::uint32_t        unk64;       // 64
-    std::uint8_t         unk68[0x20]; // 68 (state pointers)
-    std::uint8_t         unk88;       // 88
-};
-static_assert(sizeof(MapCamera) == 0x90, "MapCamera size");
-static_assert(offsetof(MapCamera, timeDelta) == 0x4C, "MapCamera::timeDelta offset");
 
