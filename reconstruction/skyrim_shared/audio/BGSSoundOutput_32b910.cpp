@@ -2,6 +2,7 @@
 // Code origin: original reconstruction from the pinned image listing; names and prototypes as labelled below
 // SPDX-License-Identifier: CC0-1.0
 // 0x32b910 BGSSoundOutput::ApplyDefaults
+// CI hash: 0x32b910 ?ApplyDefaults@BGSSoundOutput@@SAPEAUOutputSettings@@PEAU2@@Z
 // Adapted bodies: none
 #include "BGSSoundOutput_32b910.h"
 

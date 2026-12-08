@@ -109,6 +109,8 @@ public:
 	std::uint16_t Function1dee20(std::uint32_t a_index) const;
 	// TESAIForm::Function1dee90: GUESS(low); tail-calls a helper on the package list
 	void Function1dee90();
+	// TESAIForm::Function1dea40: GUESS(low); clamps a value into the table range and blends the two neighbouring table entries
+	static float Function1dea40(float a_value);  // compared: 0x1dea40
 
 	// aiData: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 	AIDATA_GAME aiData;  // 08
@@ -116,3 +118,14 @@ public:
 	PackageList aiPackages;  // 18
 };
 static_assert(sizeof(TESAIForm) == 0x28, "layout");
+
+// BlendTableEntry, unk00, value08, gBlendTable, gBlendTableMax: GUESS(low); a table of entries read by index in Function1dea40
+// unknownLocationConstant1b5be28: GUESS(low); the name already used in BGSAIWorldLocationInteriorCell_4497c0.h
+struct BlendTableEntry
+{
+	std::uint8_t unk00[8];  // 00
+	float value08;          // 08
+};
+extern BlendTableEntry* gBlendTable[];
+extern const float gBlendTableMax;
+extern const float unknownLocationConstant1b5be28;

@@ -14,6 +14,8 @@
 // 0x3e8300 TESRace::QCanUseMeleeWeapons
 // 0x3e82e0 TESRace::Function3e82e0
 // 0x3e8610 TESRace::Function3e8610
+// 0x3eb880 ElemArray::Push3eb880
+// CI hash: 0x3eb880 ?Push3eb880@ElemArray@@QEAAIAEBQEAUArrayElem@@@Z
 #include "TESRace.h"
 
 namespace {
@@ -79,4 +81,13 @@ BGSTextureSet* TESRace::Function3e8610(std::int32_t a_sex, std::uint32_t a_index
         }
     }
     return nullptr;
+}
+
+unsigned ElemArray::Push3eb880(ArrayElem* const& value)
+{
+    unsigned index = Reserve(ElemArrayFunctor(this), capacity, sizeof(ArrayElem*));
+    if (index != ~0u) {
+        CopyRange(data + index, &value, 1u);
+    }
+    return index;
 }

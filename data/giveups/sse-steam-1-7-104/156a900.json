@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x156a900",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "reordered assignments and init list"
+      ],
+      "still_differs": "store order of vtable against buffer",
+      "suspected_cause": "different original init structure",
+      "best_similarity": 74.76,
+      "similarity_basis": "matching bytes over target size",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x518a30",
+  "records": [
+    {
+      "category": "other",
+      "tried": [
+        "fabsf under both recipes, intrinsics version"
+      ],
+      "still_differs": "float absolute value done as a bitmask with a global mask",
+      "suspected_cause": "original used a mask-based absolute value not reproduced",
+      "best_similarity": 31.65,
+      "similarity_basis": "matching bytes over target size",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

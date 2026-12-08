@@ -11,7 +11,7 @@
 class TESForm
 {
 public:
-    bool IsTemporaryFormID();  // callee, matched elsewhere
+    bool IsTemporaryFormID();  // callee 0x1e6010
 
     char unk00[0x1A];
     std::uint8_t unk1A;

@@ -2,6 +2,7 @@
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: CC0-1.0
 // 0x3e3650 TESRace::Function3e3650
+// CI hash: 0x3e3650 ?Function3e3650@TESRace@@QEBAPEBDW4SEX@@@Z
 // Adapted bodies: none
 #include "TESRace_3e3650.h"
 

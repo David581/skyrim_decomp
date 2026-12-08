@@ -8,6 +8,8 @@
 // NiNodeBase: GUESS(low)
 // PerformOpFunc, operator(), PerformOp, children, _data, _size: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // Function4182a0, UpdateFirst, UpdateSecond, Function152a290, Function14e7f80, Functionfde7a0, UpdateFloat, QueryFlag, UpdateNode, Function6e9a50, GetPackageThatIsRunning, GetSpecialPackage, GetRunningOverride, Function639890, ConvertPosition, CountPosition: GUESS(low)
+// 0xee2420 NiNode::UpdateControllers
+// CI hash: 0xee2420 ?UpdateControllers@NiNode@@UEAAXAEAUNiUpdateData@@@Z
 // 0xee2310 NiNode::Functionee2310
 // 0xfde7a0 NiNode::Functionfde7a0
 // 0xfd8fa0 BSTempNodeManager::~BSTempNodeManager
@@ -69,6 +71,22 @@ void NiNode::Functionee2310(PerformOpFunc& a_func)
 			if (child) {
 				child->PerformOp(a_func);
 			}
+		}
+	}
+}
+
+void NiNode::UpdateControllers(NiUpdateData& a_data)
+{
+	if (a_data.flags & 1) {
+		for (NiTimeController* controller = controllers; controller; controller = controller->next) {
+			controller->Update(a_data);
+		}
+	}
+	const std::uint16_t count = children._size;
+	for (std::uint16_t i = 0; i < count; ++i) {
+		NiAVObject* child = children._data[i];
+		if (child) {
+			child->UpdateControllers(a_data);
 		}
 	}
 }

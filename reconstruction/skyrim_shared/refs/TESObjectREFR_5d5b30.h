@@ -21,12 +21,14 @@ public:
         virtual std::uint32_t Visit(InventoryEntryData* a_entryData) = 0;
     };
 
+    // callee 0x236300
     void VisitWornItems(IItemChangeVisitor& a_visitor);
 };
 
 class TESObjectREFR
 {
 public:
+    // callee 0x22b2c0
     InventoryChanges* GetInventoryChanges();
     void VisitWorn5d5b30();
 };

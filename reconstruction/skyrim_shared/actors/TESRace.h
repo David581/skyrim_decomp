@@ -16,6 +16,8 @@
 // TESRace::validEquipTypes, TESRace::faceRelatedData, TESRace::FaceRelatedData: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // TESRace::QCanUseMeleeWeapons: CRASHLOGGER_PDB(59818@2026.10.24)
 // TESRace::GetValidEquipTypes: GUESS(low)
+// ElemArrayFunctor, ElemArrayBase, ElemArrayStorage, ElemArray, ArrayElem, Reserve, CopyRange, Push3eb880, data, capacity, size: GUESS(low) STANDIN; array stand-ins whose element types are unknown
+// IAllocatorFunctor::Allocate, IAllocatorFunctor::Reallocate, IAllocatorFunctor::Deallocate: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); slot order and argument counts of BSTArrayBase::IAllocatorFunctor
 #pragma once
 
 #include <cstdint>
@@ -92,3 +94,37 @@ private:
     std::uint32_t GetValidEquipTypes(std::uint32_t a_mask) const { return validEquipTypes & a_mask; }
 };
 static_assert(sizeof(TESRace) == 0x4B8, "layout");
+
+struct ArrayElem;
+
+// Copies count elements by assignment.
+template <class T>
+inline void CopyRange(T* dst, const T* src, unsigned count) {
+    for (unsigned i = 0; i < count; ++i) {
+        dst[i] = src[i];
+    }
+}
+
+struct ElemArrayFunctor {
+    virtual bool Allocate(unsigned, unsigned);
+    virtual bool Reallocate(unsigned, unsigned, unsigned, unsigned, unsigned);
+    virtual void Deallocate();
+    virtual ~ElemArrayFunctor() {}
+    void* array;
+    explicit ElemArrayFunctor(void* object) : array(object) {}
+};
+
+struct ElemArrayBase {
+    unsigned size;
+    unsigned Reserve(ElemArrayFunctor&&, unsigned, unsigned);  // callee 0xce0a20
+};
+
+template <class T>
+struct ElemArrayStorage {
+    T* data;
+    unsigned capacity;
+};
+
+struct ElemArray : ElemArrayStorage<ArrayElem*>, ElemArrayBase {
+    unsigned Push3eb880(ArrayElem* const& value);
+};
