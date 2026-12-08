@@ -45,7 +45,7 @@ public:
         // Adds one reference atomically.
         void AddRef()
         {
-            // descriptors are shared between threads, so the count changes atomically
+            // volatile: the member is declared volatile in CommonLibSSE-NG's GString::DataDesc; the interlocked add takes a volatile long pointer
             _InterlockedExchangeAdd(reinterpret_cast<volatile long*>(&refCount), 1);
         }
 
