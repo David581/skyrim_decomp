@@ -748022,6 +748022,58 @@
       "owner": "claim-time",
       "evidence": "reports/sse-steam-1-7-104/0x133c510.json",
       "report": "reports/sse-steam-1-7-104/0x133c510.json"
+    },
+    {
+      "id": "sse-steam-1-7-104-0x3f1340",
+      "build_id": "sse-steam-1-7-104",
+      "rva": 4133696,
+      "size": 57,
+      "status": "matched",
+      "name": "TESTopicInfo::Function3f1340",
+      "name_origin": "GUESS",
+      "name_source": "GUESS(low): placeholder name from the RVA; the class is the vtable owner in the project function table. RVA 0x3f1340; size from the published function bounds.",
+      "owner": "claim-time",
+      "evidence": "reports/sse-steam-1-7-104/0x3f1340.json",
+      "report": "reports/sse-steam-1-7-104/0x3f1340.json"
+    },
+    {
+      "id": "sse-steam-1-7-104-0x4a12d0",
+      "build_id": "sse-steam-1-7-104",
+      "rva": 4854480,
+      "size": 66,
+      "status": "matched",
+      "name": "TESPatrolPackageData::Function4a12d0",
+      "name_origin": "GUESS",
+      "name_source": "GUESS(low): placeholder name from the RVA; the class is the vtable owner in the project function table. RVA 0x4a12d0; size from the published function bounds.",
+      "owner": "claim-time",
+      "evidence": "reports/sse-steam-1-7-104/0x4a12d0.json",
+      "report": "reports/sse-steam-1-7-104/0x4a12d0.json"
+    },
+    {
+      "id": "sse-steam-1-7-104-0x68a930",
+      "build_id": "sse-steam-1-7-104",
+      "rva": 6859056,
+      "size": 65,
+      "status": "matched",
+      "name": "PlayerCharacter::Function68a930",
+      "name_origin": "GUESS",
+      "name_source": "GUESS(low): placeholder name from the RVA; the class is the vtable owner in the project function table. RVA 0x68a930; size from the published function bounds.",
+      "owner": "claim-time",
+      "evidence": "reports/sse-steam-1-7-104/0x68a930.json",
+      "report": "reports/sse-steam-1-7-104/0x68a930.json"
+    },
+    {
+      "id": "sse-steam-1-7-104-0xfbc010",
+      "build_id": "sse-steam-1-7-104",
+      "rva": 16498704,
+      "size": 50,
+      "status": "matched",
+      "name": "NiPSysVortexFieldModifier::Functionfbc010",
+      "name_origin": "GUESS",
+      "name_source": "GUESS(low): placeholder name from the RVA; the class is the vtable owner in the project function table. RVA 0xfbc010; size from the published function bounds.",
+      "owner": "claim-time",
+      "evidence": "reports/sse-steam-1-7-104/0xfbc010.json",
+      "report": "reports/sse-steam-1-7-104/0xfbc010.json"
     }
   ],
   "milestones": [
@@ -748064,7 +748116,7 @@
     "notes": "Inventory and exclusions have not been established. No completion percentage is meaningful yet."
   },
   "target_build_id": "sse-steam-1-7-104",
-  "updated_at": "2026-12-08T10:36:54Z",
+  "updated_at": "2026-12-08T10:50:48Z",
   "work_items": [
     {
       "id": "pin-target",
