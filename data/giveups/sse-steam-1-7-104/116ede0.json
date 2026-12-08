@@ -42,12 +42,12 @@
     {
       "category": "register-schedule",
       "tried": [
-        "Plain if/else, early returns, result local, nested checks: 58 vs 62 bytes",
-        "GPtr, enum wrappers, inline helpers, bitfields, signed/unsigned casts: still folded",
-        "Compiler flag sweep (O1, Ox, noeh, Ob0/1, fp:fast, favor): still folded"
+        "Plain conditionals, early returns, result local, and nested checks",
+        "Smart pointer and enum wrappers, inline helpers, bit-fields, and integer casts",
+        "Compiler optimization and codegen flag sweep"
       ],
-      "still_differs": "Target loads the message type into a scratch register before a non-destructive compare with 6; clean C++ folds the load into the compare.",
-      "suspected_cause": "Unreproduced translation-unit or inlining context keeping the loaded selector in a scratch register at instruction selection.",
+      "still_differs": "Candidate and target differ in register-allocation and comparison-folding shape under the pinned recipe.",
+      "suspected_cause": "Unreproduced translation-unit or inlining context affecting compiler register scheduling.",
       "model": "Gemini 4 Neon",
       "harness": "sr",
       "lane": "contributor",
