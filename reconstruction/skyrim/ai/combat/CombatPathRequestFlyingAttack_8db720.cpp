@@ -1,4 +1,4 @@
-// Source exposure: mixed (pinned image listing; CrashLogger PDB names; Fallout 4 layout hint)
+// Source exposure: mixed (pinned image listing; CrashLogger PDB names; Fallout 4 layout hint; sibling symbol-file names).
 // Code origin: original, from the pinned image listing; names from the CrashLogger PDB.
 // 0x8db720 CombatPathRequestFlyingAttack::CombatPathRequestFlyingAttack
 // CI hash: 0x8db720 ??0CombatPathRequestFlyingAttack@@QEAA@AEBI@Z

@@ -5,7 +5,7 @@
 // Adapted bodies: none
 #include "DispelEffect_5c66b0.h"
 
-// Returns true when the object stored at offset 0 can be dynamically cast to DispelTargetEffect.
+// Returns whether the target effect is a DispelTargetEffect.
 bool DispelEffect::ShouldApply() const
 {
     return dynamic_cast<DispelTargetEffect*>(target) != nullptr;

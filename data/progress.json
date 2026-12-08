@@ -748347,6 +748347,97 @@
       "owner": "claim-time",
       "evidence": "reports/sse-steam-1-7-104/0xf63010.json",
       "report": "reports/sse-steam-1-7-104/0xf63010.json"
+    },
+    {
+      "id": "sse-steam-1-7-104-0x14d6a0",
+      "build_id": "sse-steam-1-7-104",
+      "rva": 1365664,
+      "size": 48,
+      "status": "matched",
+      "name": "Function14d6a0",
+      "name_origin": "GUESS",
+      "name_source": "GUESS(low): placeholder name from the RVA; no class claimed. RVA 0x14d6a0; size from the published function bounds.",
+      "owner": "claim-time",
+      "evidence": "reports/sse-steam-1-7-104/0x14d6a0.json",
+      "report": "reports/sse-steam-1-7-104/0x14d6a0.json"
+    },
+    {
+      "id": "sse-steam-1-7-104-0x1e6620",
+      "build_id": "sse-steam-1-7-104",
+      "rva": 1992224,
+      "size": 14,
+      "status": "matched",
+      "name": "Function1e6620",
+      "name_origin": "GUESS",
+      "name_source": "GUESS(low): placeholder name from the RVA; no class claimed. RVA 0x1e6620; size from the published function bounds.",
+      "owner": "claim-time",
+      "evidence": "reports/sse-steam-1-7-104/0x1e6620.json",
+      "report": "reports/sse-steam-1-7-104/0x1e6620.json"
+    },
+    {
+      "id": "sse-steam-1-7-104-0x250e60",
+      "build_id": "sse-steam-1-7-104",
+      "rva": 2428512,
+      "size": 16,
+      "status": "matched",
+      "name": "Function250e60",
+      "name_origin": "GUESS",
+      "name_source": "GUESS(low): placeholder name from the RVA; no class claimed. RVA 0x250e60; size from the published function bounds.",
+      "owner": "claim-time",
+      "evidence": "reports/sse-steam-1-7-104/0x250e60.json",
+      "report": "reports/sse-steam-1-7-104/0x250e60.json"
+    },
+    {
+      "id": "sse-steam-1-7-104-0x7cd7b0",
+      "build_id": "sse-steam-1-7-104",
+      "rva": 8181680,
+      "size": 21,
+      "status": "matched",
+      "name": "Function7cd7b0",
+      "name_origin": "GUESS",
+      "name_source": "GUESS(low): placeholder name from the RVA; no class claimed. RVA 0x7cd7b0; size from the published function bounds.",
+      "owner": "claim-time",
+      "evidence": "reports/sse-steam-1-7-104/0x7cd7b0.json",
+      "report": "reports/sse-steam-1-7-104/0x7cd7b0.json"
+    },
+    {
+      "id": "sse-steam-1-7-104-0x8daf60",
+      "build_id": "sse-steam-1-7-104",
+      "rva": 9285472,
+      "size": 16,
+      "status": "matched",
+      "name": "Function8daf60",
+      "name_origin": "GUESS",
+      "name_source": "GUESS(low): placeholder name from the RVA; no class claimed. RVA 0x8daf60; size from the published function bounds.",
+      "owner": "claim-time",
+      "evidence": "reports/sse-steam-1-7-104/0x8daf60.json",
+      "report": "reports/sse-steam-1-7-104/0x8daf60.json"
+    },
+    {
+      "id": "sse-steam-1-7-104-0x8db720",
+      "build_id": "sse-steam-1-7-104",
+      "rva": 9287456,
+      "size": 16,
+      "status": "matched",
+      "name": "Function8db720",
+      "name_origin": "GUESS",
+      "name_source": "GUESS(low): placeholder name from the RVA; no class claimed. RVA 0x8db720; size from the published function bounds.",
+      "owner": "claim-time",
+      "evidence": "reports/sse-steam-1-7-104/0x8db720.json",
+      "report": "reports/sse-steam-1-7-104/0x8db720.json"
+    },
+    {
+      "id": "sse-steam-1-7-104-0xabacf0",
+      "build_id": "sse-steam-1-7-104",
+      "rva": 11250928,
+      "size": 44,
+      "status": "matched",
+      "name": "Functionabacf0",
+      "name_origin": "GUESS",
+      "name_source": "GUESS(low): placeholder name from the RVA; no class claimed. RVA 0xabacf0; size from the published function bounds.",
+      "owner": "claim-time",
+      "evidence": "reports/sse-steam-1-7-104/0xabacf0.json",
+      "report": "reports/sse-steam-1-7-104/0xabacf0.json"
     }
   ],
   "milestones": [
@@ -748389,7 +748480,7 @@
     "notes": "Inventory and exclusions have not been established. No completion percentage is meaningful yet."
   },
   "target_build_id": "sse-steam-1-7-104",
-  "updated_at": "2026-12-08T11:24:39Z",
+  "updated_at": "2026-12-08T15:05:23Z",
   "work_items": [
     {
       "id": "pin-target",

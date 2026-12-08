@@ -5,8 +5,8 @@
 // Adapted bodies: none
 #include "TESForm_1e6620.h"
 
-// Returns true when the form ID lies in 1 to 0x7FF inclusive. Subtracting one first
-// makes ID 0 wrap to a large value, so it is not counted as default.
+// Returns whether the form is one of the default forms, IDs 1 to 0x7FF. Subtracting one first
+// makes ID 0 wrap to a large value, so ID 0 is not counted.
 bool TESForm::IsDefaultForm() const
 {
     return (formID - 1) <= 0x7FE;
