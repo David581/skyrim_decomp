@@ -33,7 +33,8 @@
 // IAllocatorFunctor::Allocate, IAllocatorFunctor::Reallocate, IAllocatorFunctor::Deallocate: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // BSTArrayAllocatorFunctor::allocator: GUESS(low)
 // unk00, unk08, unk0C, unk40: GUESS(low); members not used here
-// NiPoint3::NiPoint3: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); the user-written copy form copying each component is guessed#pragma once
+// NiPoint3::NiPoint3: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); the user-written copy form copying each component is guessed
+#pragma once
 
 #include <cstddef>
 #include <cstdint>
