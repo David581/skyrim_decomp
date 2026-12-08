@@ -3,11 +3,13 @@
 // SPDX-License-Identifier: GPL-3.0-or-later (powerof3/CommonLibSSE declarations; full text: licenses/CommonLibSSE-GPL-3.0.txt)
 // Code origin: original; the listing and community declarations only
 // DragonCameraState, DragonCameraState::Begin, DragonCameraState::~DragonCameraState, DragonCameraState::End, DragonCameraState::SaveGame, DragonCameraState::LoadGame, DragonCameraState::Revert, DragonCameraState::SetCameraHandle, DragonCameraState::Unk_0A, DragonCameraState::ProcessWeaponDrawnChange, DragonCameraState::GetFreeRotationMode, DragonCameraState::SetFreeRotationMode, DragonCameraState::UpdateRotation, DragonCameraState::HandleLookInput: COMMUNITY(powerof3/CommonLibSSE@654e55f, GPL-3.0)
-// BGSSaveFormBuffer, NiPoint2: STANDIN COMMUNITY(powerof3/CommonLibSSE@654e55f, GPL-3.0); forward declarations only
+// BGSSaveFormBuffer: STANDIN COMMUNITY(powerof3/CommonLibSSE@654e55f, GPL-3.0); forward declaration only
+// NiPoint2, NiPoint2::x, NiPoint2::y: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // ThirdPersonState, ThirdPersonState::~ThirdPersonState, ThirdPersonState::Begin, ThirdPersonState::CanProcess, ThirdPersonState::End, ThirdPersonState::Update, ThirdPersonState::GetRotation, ThirdPersonState::ProcessButton, ThirdPersonState::GetTranslation, ThirdPersonState::SaveGame, ThirdPersonState::LoadGame, ThirdPersonState::Revert, ThirdPersonState::SetCameraHandle, ThirdPersonState::Unk_0A, ThirdPersonState::ProcessWeaponDrawnChange, ThirdPersonState::GetFreeRotationMode, ThirdPersonState::SetFreeRotationMode, ThirdPersonState::UpdateRotation, ThirdPersonState::HandleLookInput, ThirdPersonState::thirdPersonCameraObj, ThirdPersonState::thirdPersonFOVControl, ThirdPersonState::translation, ThirdPersonState::rotation, ThirdPersonState::posOffsetExpected, ThirdPersonState::posOffsetActual, ThirdPersonState::targetZoomOffset, ThirdPersonState::currentZoomOffset, ThirdPersonState::targetYaw, ThirdPersonState::currentYaw, ThirdPersonState::savedZoomOffset, ThirdPersonState::pitchZoomOffset, ThirdPersonState::collisionPos, ThirdPersonState::collisionPosValid, ThirdPersonState::animatedBoneName, ThirdPersonState::animationRotation, ThirdPersonState::freeRotation, ThirdPersonState::freeRotationEnabled, ThirdPersonState::stateNotActive, ThirdPersonState::toggleAnimCam, ThirdPersonState::applyOffsets, PlayerInputHandler, PlayerInputHandler::~PlayerInputHandler, PlayerInputHandler::CanProcess, PlayerInputHandler::ProcessThumbstick, PlayerInputHandler::ProcessMouseMove, PlayerInputHandler::ProcessButton, PlayerInputHandler::inputEventHandlingEnabled, RefHandle, InputEvent, ButtonEvent, PlayerControlsData: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // ThirdPersonState, PlayerInputHandler: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); main's TESCameraState.h and ThirdPersonState.h do not declare these bases with the layout this unit needs
 // unknown05, unknown06, unknown09, unknown0A, unknown0C, unknown8C, unknownA0, unknownC0, unknownC8, unknownD0, unknownDE, unknownE4: GUESS(low)
-// DragonCameraState::cameraHandle, unknownEC, unknownF0, unknownF1, unknownF2, unknownF4, unknownF8, unknownFC, unknown100, unknown104, unknown108, unknown10C: GUESS(low); the members Begin, End and SetCameraHandle write or no compared code reads
+// DragonCameraState::cameraHandle, unknownEC, unknownF0, unknownF1, unknownF2, unknownF4, unknownF8, unknownFC, unknown104, unknown10C: GUESS(low); members Begin, End, SetCameraHandle and Unk_0A write; FC and 104 take a copy of the zero NiPoint2
+// g_dragonOffsetX, g_dragonOffsetY, g_dragonOffsetZ, g_zeroPoint2, g_invalidRefHandle: GUESS(low); globals Unk_0A reads
 // PlayerCharacter, PlayerCharacter::unkFlagsBED, g_playerCharacterSingleton: GUESS(low); the image reads the pointer at 0x3230778 and the byte at 0xBED, only that byte is declared
 // DragonCameraGate, DragonCameraGate::unk4B, g_dragonCameraGate: GUESS(low); the object at 0x31a5698 whose byte at 0x4B gates free rotation, the names are invented
 // every member named unknownNN or unkNN in PlayerCharacter and DragonCameraGate: GUESS(low); no compared code reads them
@@ -24,7 +26,13 @@ class NiAVObject;
 class NiNode;
 class BGSSaveFormBuffer;
 using RefHandle = std::uint32_t;
-class NiPoint2;
+class NiPoint2
+{
+public:
+    float x;  // 00
+    float y;  // 04
+};
+static_assert(sizeof(NiPoint2) == 0x8, "NiPoint2 size");
 class InputEvent;
 class ButtonEvent;
 class PlayerControlsData;
@@ -537,10 +545,25 @@ public:
     std::uint16_t unknownF2;  // F2
     float unknownF4;  // F4
     std::uint8_t unknownF8;  // F8
-    float unknownFC;  // FC
-    float unknown100;  // 100
-    float unknown104;  // 104
-    float unknown108;  // 108
+    NiPoint2 unknownFC;  // FC
+    NiPoint2 unknown104;  // 104
     RefHandle unknown10C;  // 10C
 };
 static_assert(sizeof(DragonCameraState) == 0x110, "DragonCameraState size");
+
+// AssignPoint: GUESS(low); a member-by-member point copy through references, the form a
+// user-provided NiPoint3 assignment takes. The shared TESCameraState.h NiPoint3 keeps the implicit
+// assignment, so the copy is spelled here.
+inline NiPoint3& AssignPoint(NiPoint3& a_dst, const NiPoint3& a_src)
+{
+    a_dst.x = a_src.x;
+    a_dst.y = a_src.y;
+    a_dst.z = a_src.z;
+    return a_dst;
+}
+
+extern float g_dragonOffsetX;
+extern float g_dragonOffsetY;
+extern float g_dragonOffsetZ;
+extern NiPoint2 g_zeroPoint2;
+extern RefHandle g_invalidRefHandle;

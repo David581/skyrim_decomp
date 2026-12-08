@@ -1,12 +1,14 @@
-// Source exposure: mixed (names and declarations from the sibling decompilation; the pinned image listing).
-// Code origin: adapted from the sibling decompilation; adapted bodies: NiBinaryExtraData::IsEqual.
+// Source exposure: mixed (the repository's shared NiExtraData header, sibling names, CrashLogger PDB names, executable RTTI; the pinned image listing).
+// Code origin: adapted from the sibling decompilations; adapted bodies: NiBinaryExtraData::IsEqual.
+// Adapted bodies: NiBinaryExtraData::IsEqual
+// Sibling source: momusdigital/fnv_decomp@2b07cb3e src/gamebryo2.2/corelibs/nimain/nibinaryextradata.cpp:188
 // Sibling source: momusdigital/f3_decomp@f5bac1b5 src/gamebryo2.2/corelibs/nimain/nibinaryextradata.cpp:394
 // 0xf0fb30 NiBinaryExtraData::IsEqual
-// Sibling source: momusdigital/fnv_decomp@2b07cb3e src/gamebryo2.2/corelibs/nimain/nibinaryextradata.cpp:188
 #include "NiBinaryExtraData_f0fb30.h"
 
-bool NiBinaryExtraData::IsEqual(const NiBinaryExtraData* pkOther) const
+bool NiBinaryExtraData::IsEqual(NiObject* pObject)
 {
+    const NiBinaryExtraData* pkOther = static_cast<NiBinaryExtraData*>(pObject);
     if (!pkOther)
         return false;
     if (m_uiSize != pkOther->m_uiSize)

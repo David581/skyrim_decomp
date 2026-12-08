@@ -1,13 +1,20 @@
-// Source exposure: mixed (names from the community PDB table where labelled; sizes from the pinned image listing).
-// Code origin: original; a class with a virtual destructor, sized from the target; the sibling decompilation only pointed at the shape.
+// Source exposure: mixed (executable RTTI; CrashLogger PDB names; sizes from the pinned image listing).
+// Code origin: original; an intersector subclass sized from the target, derived from the shared NiIntersector declaration.
 // SPDX-License-Identifier: CC0-1.0
-// NiCapsuleSphereIntersector, NiCapsuleSphereIntersector::~NiCapsuleSphereIntersector: CRASHLOGGER_PDB(59818@2026.10.24)
+// NiCapsuleSphereIntersector (derived from NiIntersector): EXE_RTTI
+// NiCapsuleSphereIntersector::~NiCapsuleSphereIntersector: CRASHLOGGER_PDB(59818@2026.10.24)
+// NiCapsuleSphereIntersector::NiCapsuleSphereIntersector, unknown40: GUESS(low)
 #pragma once
 
-class NiCapsuleSphereIntersector
+#include <cstdint>
+#include "NiIntersector.h"
+
+class NiCapsuleSphereIntersector : public NiIntersector
 {
-  public:
+public:
     NiCapsuleSphereIntersector();
-    virtual ~NiCapsuleSphereIntersector();
-    char padding_[80];
+    ~NiCapsuleSphereIntersector() override;  // 00
+
+    std::uint8_t unknown40[0x18];  // 40
 };
+static_assert(sizeof(NiCapsuleSphereIntersector) == 0x58, "NiCapsuleSphereIntersector size as freed by its deleting destructor");

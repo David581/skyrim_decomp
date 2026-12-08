@@ -38,7 +38,7 @@ public:
         kRightHandEquip = 20,
     };
 
-    // GetDefaultObject: GUESS(low); shared binding for the indexed lookup.
+    // GetDefaultObject: COMMUNITY(meh321/AddressLibraryDatabase@0379cb6, permission); the indexed lookup
     static TESForm* GetDefaultObject(std::uint32_t a_index);
 };
 
@@ -56,5 +56,4 @@ public:
 
     EquipSlotArray parentSlots;     // 20
     std::uint32_t  flags;           // 38
-    std::uint32_t  pad3C;           // 3C
 };
