@@ -1,10 +1,11 @@
 // Source exposure: community-headers (names, layout), binary-analysis (offsets and slots from the pinned image listing).
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Code origin: original reconstruction from the pinned image listing; names and prototypes as labelled below
-// MovementControllerNPC, Unk_01 to Unk_0B, Unk_03, unk1C5, IMovementMotionDrivenControl, Unk_04, Unk_06: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); NG names the slots Unk_xx and the byte member unk1C5, the sub-object at 0x128 is IMovementMotionDrivenControl; the unit declares only what the body needs
+// MovementControllerNPC, Unk_01 to Unk_0D, Unk_03, unk1C5, IMovementMotionDrivenControl, Unk_04, Unk_06: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); NG names the slots Unk_xx and the byte member unk1C5, the sub-object at 0x128 is IMovementMotionDrivenControl; the unit declares only what the bodies need
 // GetAIDriven: CRASHLOGGER_PDB(59818@2026.10.24); NG names the slot Unk_0D
 // ScopedValue, g_scopedValue, saved, Notified, ClassType, kClassType, MotionDriven: GUESS(low); a thread-local scope guard and stand-in records, the thread-local is bound by offset
-// header-gap MovementControllerNPC: stand-in view with only the slots and members the body uses
+// unknown008, unknown130: GUESS(low); unresolved bytes between the members the bodies use
+// header-gap MovementControllerNPC: stand-in view with only the slots and members the bodies use; kept identical to MovementControllerNPC_796940.h
 #pragma once
 
 #include <cstdint>
@@ -45,7 +46,7 @@ public:
         g_scopedValue = a_value;
     }
 
-    __forceinline ~ScopedValue()  // scope guard: the cleanup is inlined at every exit and in the unwind path
+    ~ScopedValue()
     {
         g_scopedValue = saved;
     }
@@ -68,10 +69,13 @@ public:
     virtual void Unk_09();                                  // 09
     virtual void Unk_0A();                                  // 0A
     virtual void Unk_0B();                                  // 0B
+    virtual void Unk_0C();                                  // 0C; compared: 0x796940
     virtual void Unk_0D();                                  // 0D; compared: 0x7969f0
 
-    std::uint8_t pad08[0x128 - 0x8];
+    std::uint8_t unknown008[0x128 - 0x8];
     MotionDriven motionDriven;                              // 128
-    std::uint8_t pad130[0x1C5 - 0x130];
-    std::uint8_t unk1C5;
+    std::uint8_t unknown130[0x1C5 - 0x130];
+    std::uint8_t unk1C5;                                    // 1C5
 };
+static_assert(offsetof(MovementControllerNPC, motionDriven) == 0x128, "MovementControllerNPC::motionDriven offset");
+static_assert(offsetof(MovementControllerNPC, unk1C5) == 0x1C5, "MovementControllerNPC::unk1C5 offset");

@@ -5,6 +5,7 @@
 // Adapted bodies: none
 #include "MovementControllerNPC_796940.h"
 
+// Clears the AI-driven byte and, when it changed, notifies the slot 3 object and the motion-driven control.
 void MovementControllerNPC::Unk_0C()
 {
     ScopedValue scope(0x50);
