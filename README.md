@@ -55,11 +55,11 @@ counts exclude those and unreported claims. One KiB is
 | Model family | Gross accepted bytes |
 | --- | ---: |
 | Claude | 39,731 |
-| GPT / Codex | 130,856 |
+| GPT / Codex | 130,899 |
 | Other models | 8,762 |
 | Contributors (human / unstated) | 4,289 |
 | Scripts and tools | 1,440,901 |
-| Not reported | 1,943,819 |
+| Not reported | 1,946,734 |
 <!-- /model-trend-totals -->
 
 Regenerate from tracked first-parent history in a full checkout with
