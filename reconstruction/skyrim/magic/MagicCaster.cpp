@@ -1,5 +1,6 @@
 // Source exposure: mixed (binary-analysis of the pinned image, community-headers).
-// Code origin: original reconstruction from the pinned image listing; types from the headers beside this file.
+// Code origin: original reconstruction from the pinned image listing; types from the headers beside this file;
+// tools/check_origin.py finds no body above its 0.75 threshold.
 // Recipe: reconstruction/recipes/o2-fpfast.json
 // 0x5c2cc0 MagicCaster::GetCurrentSpellCost
 // 0x5caae0 MagicCaster::InterruptCast

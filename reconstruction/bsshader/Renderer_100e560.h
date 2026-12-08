@@ -1,7 +1,8 @@
 // Source exposure: mixed (community declarations; pinned-image observations).
 // Code origin: original minimal opaque ABI declarations from the observed slot 46; original reconstruction from the pinned image listing.
-// Reuse: the ID3D11DeviceContext prefix, ID3D11Resource, D3D11_BOX, rendererContext and Renderer spellings follow the
-// Renderer_RVA family (Renderer_100e4f0.h records original project-source reuse, CC0-1.0); only slot 46 is added here.
+// Reuse: the ID3D11DeviceContext, ID3D11Resource, rendererContext and Renderer spellings follow the
+// Renderer_RVA family (Renderer_100e4f0.h records original project-source reuse, CC0-1.0). This unit
+// restates the prefix through slot 46, a second opaque copy (R1 open work); D3D11_BOX is new here.
 // ID3D11DeviceContext, ID3D11Resource, D3D11_BOX: GUESS(low) STANDIN; opaque ABI declarations
 // Slot46CopySubresourceRegion (virtual slot 46): GUESS(low) STANDIN; the slot is counted from the observed call,
 // and the Direct3D 11 spelling is adopted from the Renderer family, not recovered from the image.

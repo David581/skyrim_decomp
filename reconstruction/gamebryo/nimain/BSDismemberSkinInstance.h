@@ -31,5 +31,5 @@ public:
     void Functionef6ca0(void* a_buffer, std::uint32_t a_count, const std::uint32_t* a_componentSizes, std::uint32_t a_numComponents);
 
     std::uint8_t unk08[0x290];  // 08
-    NiBinaryStreamStub* m_pkIstr;  // 298
+    NiBinaryStreamStub* m_pkIstr;  // 0x298
 };

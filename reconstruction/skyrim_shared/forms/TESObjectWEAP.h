@@ -6,7 +6,7 @@
 // TESObject, TESBoundObject: STANDIN EXE_RTTI
 // TESObjectWEAP::GetPlayable, TESObjectWEAP::GetObjectTypeName, TESObjectWEAP::GetDescriptionOwnerFile, TESObjectWEAP::~TESObjectWEAP: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // BGSImpactDataSet, impactDataSet: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); the pointer at 0x1F8
-// unk19D, unk19E, unknown20, unknown19F, unknown170, unknown200, unknown208, unknown210, Function28c020, Function28c260: GUESS(low)
+// unk19, unk19D, unk19E, unknown20, unknown19F, unknown170, unknown200, unknown208, unknown210, Function28c020, Function28c260: GUESS(low)
 #pragma once
 
 #include <cstdint>

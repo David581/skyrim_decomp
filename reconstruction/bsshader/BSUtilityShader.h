@@ -17,7 +17,8 @@
 class BSShaderMaterial;
 // RenderTargetTable3335600, DepthStencilEntry3333FE0, Function1015790, Function1579240,
 // Function15689c0Arg, unk1C, unknown90, unknown94: GUESS(low); placeholder types and fields for measured offsets
-// Function1579240: GUESS(low); the trailing common update the two compared functions call, defined in its own unit
+// Function1579240: GUESS(low); the trailing update Function1566500 calls; the address is the separate
+// leaf unit unmapped/leaves/Leaf1579240, so this unit declares it and does not define it
 struct RenderTargetTable3335600
 {
     std::int32_t Function1015790();

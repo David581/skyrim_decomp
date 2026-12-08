@@ -8,7 +8,7 @@
 // gravityObj, decay, strength, forceType, turbulence, scale, worldAligned: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); at 0x30-0x58
 // gravityAxis: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); at 0x38
 // Unlockedc070, Functionedc070: GUESS(low); stand-in type and stream helper behind gravityAxis
-// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/gamebryo2.2/corelibs/nimain/nipoint3_stream.h:1; the stream helper body is adapted, the names are stand-ins
+// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/gamebryo2.2/corelibs/nimain/nipoint3_stream.h:1; the adapted helper body lives in gamebryo/nimain/Unlockedc070.h, the names here are stand-ins
 #pragma once
 
 #include <cstdint>
