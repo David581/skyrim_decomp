@@ -735,12 +735,41 @@ def lint_file(root, name, target_build, skeleton_ok=False, compact=False, spdx_f
                 if label and 'SIBLING(' in label.group('labels'):
                     declared += tuple(n.strip() for n in label.group('names').split(',')
                                       if re.fullmatch(r'[A-Za-z_]\w*', n.strip()))
-        if not any(re.search(rf'\b(?:class|struct)\s+{re.escape(c)}\b(?!\s*;)', spliced) for c in declared):
+        if (not any(re.search(rf'\b(?:class|struct)\s+{re.escape(c)}\b(?!\s*;)', spliced) for c in declared)
+                and not declared_by_include(root, name, targets, declared)):
             message = f'{name}: header must declare class {SPLIT_TAG.sub("", cls)}'
             if re.fullmatch(r'Unk[0-9a-fA-F]+', SPLIT_TAG.sub('', cls)):
                 message += '; an Unk<RVA> unit may instead declare its explicitly SIBLING-labelled class'
             problems.append(message)
     return problems
+
+
+def declared_by_include(root, name, targets, classes):
+    """True when a repository header the file includes directly defines one of `classes`.
+
+    A second unit of a class, or a unit of a class whose one definition lives in a shared header,
+    then names its class by including that header instead of repeating the definition (which R1
+    refuses). Comments are stripped first, so a class named only in a comment does not count.
+    """
+    for kind, target in targets:
+        if kind != '"':
+            continue
+        candidates = [posixpath.normpath(posixpath.join(posixpath.dirname(name), target))]
+        candidates += [posixpath.normpath(posixpath.join(base, target)) for base in INCLUDE_ROOTS]
+        for found in candidates:
+            if found == name or not found.startswith('reconstruction/') or not (root / found).is_file():
+                continue
+            try:
+                code = strip_comments((root / found).read_bytes(), found, keep_provenance=False)
+            except (OSError, ValueError):
+                break
+            if isinstance(code, bytes):
+                code = code.decode('utf-8', 'replace')
+            if any(re.search(rf'\b(?:class|struct)\s+{re.escape(c)}\b(?!\s*;)', code) for c in classes):
+                return True
+            # The compiler takes the first candidate that exists; a later one is never what it reads.
+            break
+    return False
 
 
 def lint_tree(root=ROOT, names=None, skeleton_ok=(), compact=()):
