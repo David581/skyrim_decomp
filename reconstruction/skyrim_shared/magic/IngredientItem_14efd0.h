@@ -1,4 +1,4 @@
-// Source exposure: mixed (community headers; sibling-build symbol names; the pinned image listing).
+// Source exposure: mixed (community headers; sibling-build symbol names; sibling names; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names and prototypes as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // IngredientItem, IngredientItem::AddChange, IngredientItem::knownEffectFlags, IngredientItem::playerUses, Setting, Setting::name: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
@@ -6,7 +6,8 @@
 // IngredientItem::AddIngredientUse, IngredientItem::LearnNextIngredientEffect, IngredientItem::GetIngredientEffectLearned, IngredientItem::iIngredientUseEffectThreshold: SYMBOLS(tesv-2013-map)
 // IngredientItem::unk00, IngredientItem::unk01, IngredientItem::unk02, IngredientItem::unk03, IngredientItem::unk04, IngredientItem::unk05, IngredientItem::unk06, IngredientItem::unk07, IngredientItem::unk08, IngredientItem::unk09, IngredientItem::unk08Data, Setting::intValue: GUESS(low)
 // IngredientItem::AddChange slot position: OBSERVED
-// count, index, learned, remaining: GUESS(low)
+// count, index: SIBLING(momusdigital/fnv_decomp@2b07cb3e, CC0-1.0); generic names the sibling also declares, not taken from it
+// learned, remaining: GUESS(low)
 #pragma once
 
 #include <cstddef>

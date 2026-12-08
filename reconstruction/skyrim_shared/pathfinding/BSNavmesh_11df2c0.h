@@ -1,4 +1,4 @@
-// Source exposure: mixed (the pinned image listing; community declarations; sibling-build symbol names; CrashLogger names).
+// Source exposure: mixed (the pinned image listing; community declarations; sibling-build symbol names; CrashLogger names; sibling names).
 // Code origin: original reconstruction from the pinned image listing; declarations as labelled below
 // Adapted bodies: none known. The origin check reports AutoMemContext::AutoMemContext as close to the sibling body cited below (CC0-1.0); it was drafted from the pinned image listing, and no reuse of that body is known.
 // Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_005e0000_o2.cpp:27019 (cited for the origin-check report only)
@@ -22,7 +22,10 @@
 // QBuffer, QAllocSize: SYMBOLS(tesv-2013-map)
 // BSTSmartPointer, BSTSmartPointerIntrusiveRefCount, Acquire: SYMBOLS(tesv-2013-map)
 // BSTArrayHeapAllocator::Allocate, BSTArrayHeapAllocator::Reallocate, BSTArrayHeapAllocator::Deallocate: SYMBOLS(tesv-2013-map)
-// vertex, triangle, portal, context, other, object, item, value, start, count, elementSize, capacity, frontCount, shift, backCount, allocSize, i, index, RefManager, Arg: GUESS(low)
+// vertex, triangle, portal, object, item, value, start, count, elementSize, frontCount, shift, backCount, allocSize, index, RefManager, Arg: GUESS(low)
+// capacity, i: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); generic names NG also declares
+// context: SIBLING(momusdigital/f3_decomp@f5bac1b5, CC0-1.0); generic name the sibling also declares, not taken from it
+// other: SIBLING(momusdigital/fnv_decomp@2b07cb3e, CC0-1.0); generic name the sibling also declares, not taken from it
 // AutoMemContext: CRASHLOGGER_PDB(59818@2026.10.24)
 // AutoMemContext::previous, g_memoryContext_tls_0x768, BSTArrayNoIndex: GUESS(low)
 // BSTArrayHeapAllocator::data, BSTArrayBase::size: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
