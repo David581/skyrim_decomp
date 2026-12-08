@@ -1,4 +1,4 @@
-// Source exposure: mixed (pinned image listing; CrashLogger PDB names; Fallout 4 layout hint)
+// Source exposure: mixed (pinned image listing; CrashLogger PDB names; Fallout 4 layout hint; sibling symbol-file names).
 // Code origin: original, from the pinned image listing; names from the CrashLogger PDB.
 // CombatPathRequestFlyingAttack, CombatPathRequestFlyingAttack::CombatPathRequestFlyingAttack: CRASHLOGGER_PDB(59818@2026.10.24)
 // hTarget: SYMBOLS(fo4-pdb)

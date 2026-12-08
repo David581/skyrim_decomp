@@ -6,7 +6,7 @@
 // CI hash: 0xbd91a0 ??1Function_bd91a0@@QEAA@XZ
 #include "Function_bd91a0.h"
 
-// guess: a near twin of matched code; its role here is not established.
+// guess: drops the held reference, if there is one, and clears the pointer.
 Function_bd91a0::~Function_bd91a0()
 {
     if (ptr) {

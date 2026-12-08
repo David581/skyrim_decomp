@@ -1,6 +1,7 @@
-// Source exposure: binary-analysis (the pinned image listing).
+// Source exposure: mixed (the pinned image listing; CrashLogger PDB names labelled below).
 // Code origin: original, from the pinned image listing.
-// MovementArbiter, Function1220970: GUESS(low)
+// MovementArbiter: CRASHLOGGER_PDB(59818@2026.10.24); a type name in the CrashLogger map
+// Function1220970: GUESS(low)
 #pragma once
 
 #include <cstdint>

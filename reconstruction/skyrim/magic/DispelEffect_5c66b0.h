@@ -21,7 +21,7 @@ public:
 class DispelEffect
 {
 public:
-    bool ShouldApply() const;  // 0x00 target, read first by ShouldApply
+    bool ShouldApply() const;
 
     EffectObject* target;  // 00
 };

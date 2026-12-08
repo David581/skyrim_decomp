@@ -5,8 +5,10 @@
 // CI hash: 0x17b620 ??1Unlock17b620@@QEAA@XZ
 #include "Unlock17b620.h"
 
+// Releases the held object, if there is one.
 Unlock17b620::~Unlock17b620()
 {
-    if (pointer)
+    if (pointer) {
         pointer->Release();
+    }
 }
