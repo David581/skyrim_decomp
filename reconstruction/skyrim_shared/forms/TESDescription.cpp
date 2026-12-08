@@ -3,8 +3,8 @@
 // Code origin: original; the listing and the class layout in the header beside this file. Names are from CharmedBaryon/CommonLibSSE-NG b93280e (MIT) unless labelled in the header.
 // Adapted bodies: none
 // 0x1e1240 TESDescription::InitializeDataComponent
-// 0x1e1380 TESDescription::GetDescription
 // 0x1e1260 TESDescription::CopyComponent
+// 0x1e1380 TESDescription::GetDescription
 #include "TESDescription.h"
 
 TESDescription::TESDescription()

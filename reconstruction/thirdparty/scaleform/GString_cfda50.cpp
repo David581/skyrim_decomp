@@ -1,6 +1,6 @@
-// Source exposure: mixed (community declarations; the pinned image listing).
+// Source exposure: mixed (community declarations; sibling-build symbol names; the pinned image listing).
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// Code origin: original; the listing and community declarations only
+// Code origin: original; the listing, community declarations and sibling-build symbol names only
 // 0xcfda50 GString::AllocDataCopy1
 // Adapted bodies: none
 #include "GString_cfda50.h"

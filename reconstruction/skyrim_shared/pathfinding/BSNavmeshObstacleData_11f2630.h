@@ -31,8 +31,7 @@ public:
     virtual void DeleteThis();
 
     // ms_objects: GUESS(low); the count of live reference-counted objects
-    // volatile: the count is updated with an interlocked increment in this unit
-    static volatile long ms_objects;
+    static long ms_objects;
 
     // volatile: CommonLibSSE-NG declares NiRefObject::_refCount volatile
     volatile long _refCount;  // 08

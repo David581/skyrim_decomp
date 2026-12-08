@@ -1,11 +1,11 @@
-// Source exposure: mixed (community declarations; the pinned image listing).
+// Source exposure: mixed (community declarations; sibling-build symbol names; the pinned image listing).
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// Code origin: original; the listing and community declarations only
+// Code origin: original; the listing, community declarations and sibling-build symbol names only
 // GString, GString::DataDesc, capacity, refCount, data, AddRef, UPInt: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // GMemoryHeap, CreateArena, DestroyArena, ArenaIsEmpty, CreateHeap, SetLimitHandler, SetLimit, Release, Alloc, HeapDesc, LimitHandler, GSysAllocPaged: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // GString, GMemoryHeap: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); unit-local partial copies
-// GString::NullData: GUESS(low); the shared empty string descriptor
-// AllocDataCopy2: GUESS(low)
+// GString::NullData: SYMBOLS(tesv-2013-map); the shared empty string descriptor
+// AllocDataCopy2: SYMBOLS(tesv-2013-map)
 #pragma once
 
 #include <intrin.h>

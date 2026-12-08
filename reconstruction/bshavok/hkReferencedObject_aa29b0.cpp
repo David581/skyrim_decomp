@@ -9,20 +9,21 @@
 #include <cstdint>
 
 // TlsGetValue, TlsSetValue, EnterCriticalSection, LeaveCriticalSection: OBSERVED; Win32 imports of the target
-// CRITICAL_SECTION: STANDIN OBSERVED; Win32 type, unit-local copy of its layout with plain member types
-// DebugInfo, LockCount, RecursionCount, OwningThread, LockSemaphore, SpinCount: OBSERVED; Win32 member names
-// LockState, g_lockState, g_lockTlsIndex: GUESS(low); local stand-ins for the lock state
+// CRITICAL_SECTION: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); unit-local copy of REX::W32::CRITICAL_SECTION with HANDLE written as void*
+// debugInfo, lockCount, recursionCount, owningThread, lockSemaphore, spinCount: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// g_lockState, g_lockTlsIndex: GUESS(low); local stand-ins for the lock state
 struct CRITICAL_SECTION
 {
-    void* DebugInfo;
-    long LockCount;
-    long RecursionCount;
-    void* OwningThread;
-    void* LockSemaphore;
-    std::uintptr_t SpinCount;
+    void* debugInfo;
+    std::int32_t lockCount;
+    std::int32_t recursionCount;
+    void* owningThread;
+    void* lockSemaphore;
+    std::uintptr_t spinCount;
 };
 static_assert(sizeof(CRITICAL_SECTION) == 0x28, "CRITICAL_SECTION size");
 
+// LockState: STANDIN GUESS(low); layout not recovered beyond the members used here
 // mode, count, section: GUESS(low)
 // unknown00, unknown18: GUESS(low)
 struct LockState

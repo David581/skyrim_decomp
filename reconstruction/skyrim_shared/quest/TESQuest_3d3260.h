@@ -38,16 +38,17 @@ public:
     static BSFixedString refAliasType;
 };
 
-// BSTArray, data, capacity, size: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// BSTArray: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); flattens the allocator and size bases into one struct
+// BSTArrayHeapAllocator::_data, BSTArrayHeapAllocator::_capacity, BSTArrayBase::_size: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); the base members, declared here directly in BSTArray
 // unk0C, unk14: GUESS(low)
 template <class T>
 struct BSTArray
 {
-    T* data;                 // 00
-    std::uint32_t capacity;  // 08
-    std::uint32_t unk0C;     // 0C
-    std::uint32_t size;      // 10
-    std::uint32_t unk14;     // 14
+    T* _data;                 // 00
+    std::uint32_t _capacity;  // 08
+    std::uint32_t unk0C;      // 0C
+    std::uint32_t _size;      // 10
+    std::uint32_t unk14;      // 14
 };
 
 // TESQuest, aliases: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); only the alias array is modelled

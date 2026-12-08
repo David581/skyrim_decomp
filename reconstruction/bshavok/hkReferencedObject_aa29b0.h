@@ -3,7 +3,7 @@
 // Code origin: original reconstruction; declarations from CommonLibSSE-NG and the local listing
 // hkReferencedObject, hkReferencedObject::~hkReferencedObject, memSizeAndFlags, referenceCount: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // hkReferencedObject: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); unit-local partial copy
-// hkBaseObject: STANDIN GUESS(low); local stand-in for the generated base, which declares no virtuals
+// hkBaseObject: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); unit-local partial copy of the base
 // removeReferences: SYMBOLS(tesv-2013-map)
 // removeReferenceLockUnchecked: SYMBOLS(tesv-2013-map)
 // unknown0C: GUESS(low)
