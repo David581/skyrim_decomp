@@ -5,7 +5,7 @@
 // Adapted bodies: none
 #include "Actor_3ccaa0.h"
 
-// True when move-mode bit 0x200 is set without 0x400 and the actor is not riding a mount.
+// True when move-mode bit 0x200 is set without 0x400, unless the actor is not a mount and holds interaction extra data.
 bool Actor::Function3ccaa0() const
 {
     if (!DoGetMoveModeBits(kMoveBit200) || DoGetMoveModeBits(kMoveBit400)) {
