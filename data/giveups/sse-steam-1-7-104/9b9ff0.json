@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x9b9ff0",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "Shared the name buffer and reused typed lookup and flag helpers",
+        "Tried alternate field extraction and explicit joins for formatting calls"
+      ],
+      "still_differs": "Packed field extraction and the joins between formatting paths still differ.",
+      "suspected_cause": "A shared buffer improves the match, but the target likely groups extraction and formatting paths differently.",
+      "best_similarity": 86.43,
+      "similarity_basis": "aligned matching bytes",
+      "model": "gpt-6.2-sol",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/9b9ff0.cpp"
+      }
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x9b9cc0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Compared alias-free lifetimes for the key used by map calls",
+        "Compared the placement of retained pointer cleanup",
+        "One permuter run ran four seeds with a budget of 300 per seed and found no behavior preserving improvement.",
+        "The only distance gain in the paired trials narrowed the persistence count and was rejected."
+      ],
+      "still_differs": "The key is reloaded where the target keeps it live, and the cleanup boundary is not confirmed.",
+      "suspected_cause": "The target may preserve the key across lock acquisition and map calls without an alias. The unwind difference remains open.",
+      "best_similarity": 91.03,
+      "similarity_basis": "aligned matching bytes",
+      "model": "gpt-6.2-sol",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/9b9cc0.cpp"
+      }
+    }
+  ]
+}

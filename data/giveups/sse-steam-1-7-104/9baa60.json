@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x9baa60",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Compared staged writes, ordinary copies and alternate scheduling of the buffered write",
+        "One permuter run found no behavior preserving improvement. The only distance gain narrowed the value being converted and was rejected."
+      ],
+      "still_differs": "The byte order conversion reuses the incoming value instead of reloading the staged word.",
+      "suspected_cause": "The optimizer may retain the value across staging. See the open question about reloads during byte order conversion in pull request 1956 of this repository.",
+      "best_similarity": 90.0,
+      "similarity_basis": "aligned matching bytes",
+      "model": "gpt-6.2-sol",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/9baa60.cpp"
+      }
+    }
+  ]
+}

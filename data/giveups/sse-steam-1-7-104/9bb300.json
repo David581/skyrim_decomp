@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x9bb300",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Compared ordinary copy forms for the staged word and alternate arrangements of the buffered write",
+        "One permuter run tried two seeds on the word write and found no behavior preserving improvement or distance gain."
+      ],
+      "still_differs": "The conversion reuses the incoming word, and the buffered call prepares its arguments in a different order.",
+      "suspected_cause": "Staging and buffered argument scheduling may need to be recovered together. See the open question about reloads during byte order conversion in pull request 1956 of this repository.",
+      "best_similarity": 85.32,
+      "similarity_basis": "aligned matching bytes",
+      "model": "gpt-6.2-sol",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/9bb300.cpp"
+      }
+    }
+  ]
+}

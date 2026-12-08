@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x9ba4a0",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "Modelled the batch as an owning map",
+        "Removed aliases that had only been used to shape code generation"
+      ],
+      "still_differs": "Stack placement, register use and the traversal that merges pending entries differ.",
+      "suspected_cause": "The lifetime of the owning batch and the organization of its merge walk may need to be recovered together.",
+      "best_similarity": 46.33,
+      "similarity_basis": "aligned matching bytes",
+      "model": "gpt-6.2-sol",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/9ba4a0.cpp"
+      }
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x9ba880",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "Shared ID extraction across handle categories",
+        "Tried setting defaults up front and searched source permutations",
+        "One permuter run tried three seeds on the handle paths and found no behavior preserving improvement or distance gain."
+      ],
+      "still_differs": "The retained version still initializes defaults on a separate path.",
+      "suspected_cause": "Up front defaults reproduced the branch layout but changed how the IDs stay live through the writes.",
+      "best_similarity": 90.78,
+      "similarity_basis": "aligned matching bytes",
+      "model": "gpt-6.2-sol",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/9ba880.cpp"
+      }
+    }
+  ]
+}

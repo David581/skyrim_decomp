@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x9b9b00",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Kept the alias-free key and compared alternatives for its lifetime across map calls",
+        "Tried alternate forms of the final count update",
+        "One permuter run ran four seeds with a budget of 300 per seed and found no behavior preserving improvement.",
+        "The only distance gain narrowed the persistence count and was rejected."
+      ],
+      "still_differs": "Key reuse across map calls and the final count update are scheduled differently.",
+      "suspected_cause": "The target may keep an addressable key live while updating the working count in place.",
+      "best_similarity": 92.61,
+      "similarity_basis": "aligned matching bytes",
+      "model": "gpt-6.2-sol",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/9b9b00.cpp"
+      }
+    }
+  ]
+}

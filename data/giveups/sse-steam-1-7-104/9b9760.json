@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x9b9760",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "Separated the handle categories and used checked field extraction",
+        "Compared alternate return path layouts"
+      ],
+      "still_differs": "Field extraction and the shared return path still differ.",
+      "suspected_cause": "The checked field values may need to stay live across category paths that converge on a single return.",
+      "best_similarity": 68.58,
+      "similarity_basis": "aligned matching bytes",
+      "model": "gpt-6.2-sol",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/9b9760.cpp"
+      }
+    }
+  ]
+}

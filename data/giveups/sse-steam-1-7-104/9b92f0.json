@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x9b92f0",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "Used checked handle accessors for the category fields",
+        "Made the inventory success branch explicit"
+      ],
+      "still_differs": "The alias dispatch and the exits for the form families still differ.",
+      "suspected_cause": "The target may organize type checks and early exits differently across the alias and form families.",
+      "best_similarity": 45.27,
+      "similarity_basis": "aligned matching bytes",
+      "model": "gpt-6.2-sol",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/9b92f0.cpp"
+      }
+    }
+  ]
+}

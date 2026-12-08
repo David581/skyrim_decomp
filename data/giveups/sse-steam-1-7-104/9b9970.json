@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x9b9970",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "Used checked accessors for the packed fields",
+        "Compared alternate category dispatch layouts"
+      ],
+      "still_differs": "The field extraction and register use across the category branches differ.",
+      "suspected_cause": "The ordering of the category tests and checked extraction may have to be recovered together.",
+      "best_similarity": 53.52,
+      "similarity_basis": "aligned matching bytes",
+      "model": "gpt-6.2-sol",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/9b9970.cpp"
+      }
+    }
+  ]
+}

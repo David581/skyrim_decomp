@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x9baae0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Compared direct destination reads with staged reads",
+        "Tried alternate ordinary copy forms for staging",
+        "One permuter run found no behavior preserving improvement. The only distance gains narrowed the value being converted and were rejected."
+      ],
+      "still_differs": "The staged read does not reload the output after storing it for byte order conversion.",
+      "suspected_cause": "Reading directly into the output recovered the reload but worsened the overall match. See the open question about reloads during byte order conversion in pull request 1956 of this repository.",
+      "best_similarity": 95.52,
+      "similarity_basis": "aligned matching bytes",
+      "model": "gpt-6.2-sol",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/9baae0.cpp"
+      }
+    }
+  ]
+}
