@@ -1,19 +1,24 @@
-// Source exposure: mixed (CrashLogger PDB names, the pinned image listing).
+// Source exposure: mixed (CommonLibSSE-NG declarations; CrashLogger PDB names; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names and prototypes as labelled below
-// SPDX-License-Identifier: CC0-1.0
+// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // 0x48a490 BGSProcedureTreeProcedure::Unk_01
 // Adapted bodies: none
 #include "BGSProcedureTreeProcedure_48a490.h"
 
-void BGSProcedureTreeProcedure::Unk_01(const BGSProcedureTreeProcedure* source)
+// Copies another procedure node: its conditions through the base, then a fresh clone of its
+// procedure.
+void BGSProcedureTreeProcedure::Unk_01(BGSProcedureTreeConditionalItem* a_source)
 {
-    header08.CopyFrom(&source->header08);
+    // NOTE: original copies the conditions through the base before it tests the source for null;
+    // the base copy has no null test of its own.
+    BGSProcedureTreeConditionalItem::Unk_01(a_source);
+    BGSProcedureTreeProcedure* source = static_cast<BGSProcedureTreeProcedure*>(a_source);
     if (source) {
-        BGSProcedureTreeProcedure* copy =
-            source->child10 ? CreateProcedure472700(source->child10->GetProcedureInfo()) : nullptr;
-        child10 = copy;
+        BGSProcedureBase* copy =
+            source->procedure ? CreateProcedure472700(source->procedure->GetProcedureInfo()) : nullptr;
+        procedure = copy;
         if (copy) {
-            copy->Unk_01(source->child10);
+            copy->CopyFrom(source->procedure);
         }
     }
 }

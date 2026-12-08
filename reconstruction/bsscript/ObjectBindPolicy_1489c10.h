@@ -3,7 +3,8 @@
 // SPDX-License-Identifier: CC0-1.0
 // ObjectBindPolicy: CRASHLOGGER_PDB(59818@2026.10.24)
 // ObjectBindPolicy::BindWithTag, VirtualMachineStub, VirtualMachineStub::Slot08, TagScope, g_allocationTag1489c10, kBindTag, machine, unk*: GUESS(low)
-// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_00460000_o2.cpp:22802 resembles TagScope::TagScope (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
+// Adapted bodies: none known. The origin check reports TagScope::TagScope as similar to momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_00460000_o2.cpp:22802 (CC0-1.0); those files were not opened while drafting, nothing was adapted from them, and the bodies were written from the pinned image listing.
+// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_00460000_o2.cpp:22802 resembles TagScope::TagScope (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it; CC0-1.0)
 // Slot01, Slot02, Slot03, Slot04, Slot05, Slot06, Slot07, saved: GUESS(low)
 #pragma once
 

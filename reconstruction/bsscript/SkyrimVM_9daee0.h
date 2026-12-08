@@ -6,8 +6,8 @@
 // BSSpinLock, Lock, Unlock, _owningThread, _lockCount: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // SkyrimVM::SetFrozen, BSAutoLock, held, unk000, unk691: GUESS(low)
 // GetCurrentThreadId: OBSERVED; kernel32 import called by the target
-// Adapted bodies: none; the nullable guard follows the merged unit reconstruction/bscore/BSSmallBlockAllocator_cea540.h.
-// BSSpinLock::Unlock resembles CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/B/BSAtomic.cpp:54 (MIT) (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
+// Adapted bodies: none known. The origin check reports BSSpinLock::Unlock as similar to CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/B/BSAtomic.cpp:55 (MIT); those files were not opened while drafting, nothing was adapted from them, and the bodies were written from the pinned image listing. The nullable guard follows the merged unit reconstruction/bscore/BSSmallBlockAllocator_cea540.h.
+// BSSpinLock::Unlock resembles CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/B/BSAtomic.cpp:55 (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it; MIT)
 #pragma once
 
 #include <cstddef>

@@ -17,7 +17,8 @@ struct PooledEntryeb13a0
 };
 static_assert(sizeof(PooledEntryeb13a0) == 0x18, "entry header is three words");
 
-// Hashes the text and looks for its bucket; returns the length, zero when nothing is to be inserted.
+// Hashes the text and looks for its bucket; returns a count the caller passes on to the insert
+// (guessed to be the text length).
 std::uint32_t FindPooledTexteb2950(std::uint32_t* hashOut, void** bucketOut, std::uint64_t* foundOut, const char* chars, std::uint64_t flags);
 // Creates or takes the entry for the hashed text.
 void InsertPooledTexteb2bb0(PooledEntryeb13a0** entryOut, void* bucket, std::uint32_t hash, std::uint32_t length);
