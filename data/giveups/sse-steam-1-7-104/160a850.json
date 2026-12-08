@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x160a850",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "negative bounds",
+        "positive containment",
+        "mixed bound tests",
+        "an endless for loop",
+        "a predecrement while loop",
+        "the o2 os recipe"
+      ],
+      "still_differs": "ours pads the loop head to 16 bytes and the target does not; two coordinates sit in swapped registers",
+      "suspected_cause": "the loop alignment heuristic, source shape not found",
+      "best_similarity": 77.56,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/160a850.cpp"
+      }
+    }
+  ]
+}

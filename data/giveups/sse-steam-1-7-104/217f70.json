@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x217f70",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "the held carrier local filled by a call and overwritten before any read (passes, but steered by the bytes; withdrawn)",
+        "the handle initialised from the owner handle at declaration, then filled by the callee (kept)",
+        "the callee filling a separate scoped local that is never read (128 of 133, a discarded output local, not kept)"
+      ],
+      "still_differs": "in the target the callee output and the owner handle share one stack slot and the owner handle is stored after the call; natural locals store before the call or use separate slots",
+      "suspected_cause": "one local reused by an inlined helper, filled by the callee and then reset; no plain spelling without a carrier found",
+      "best_similarity": 90.2,
+      "similarity_basis": "aligned matching bytes, 120 of 133",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/217f70.cpp"
+      }
+    }
+  ]
+}

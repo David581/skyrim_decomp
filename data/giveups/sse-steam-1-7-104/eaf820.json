@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xeaf820",
+  "records": [
+    {
+      "category": "inline-set",
+      "tried": [
+        "the held byte copy union read of the size word (passes, but steered by the bytes; withdrawn)",
+        "a plain 32 bit typed read of the size word (kept)",
+        "a memcpy of four bytes into a local size_t",
+        "a four iteration byte loop into an uninitialised local size_t (88 of 96, still byte copy flavoured, not kept)",
+        "std copy_n of four bytes into a local size_t"
+      ],
+      "still_differs": "the target copies four separate bytes into the low half of a stack word and reads all eight bytes; plain typed reads give one 32 bit load and a shorter function",
+      "suspected_cause": "the size is read through a helper or struct whose four byte copy stays bytewise and leaves the upper half unset, inlined from a header not visible here",
+      "best_similarity": 55.2,
+      "similarity_basis": "aligned matching bytes, 53 of 96 (size mismatch)",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/eaf820.cpp"
+      }
+    }
+  ]
+}
