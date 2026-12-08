@@ -1,6 +1,9 @@
 // Source exposure: mixed (community declarations; pinned-image observations).
 // Code origin: original minimal opaque ABI declarations from the observed slot 46; original reconstruction from the pinned image listing.
-// ID3D11DeviceContext, ID3D11Resource, D3D11_BOX, CopySubresourceRegion: GUESS(low) STANDIN; opaque ABI declarations
+// Reuse: the ID3D11DeviceContext prefix, ID3D11Resource, D3D11_BOX, rendererContext and Renderer spellings follow the
+// Renderer_RVA family (Renderer_100e4f0.h records original project-source reuse, CC0-1.0); only slot 46 is added here.
+// ID3D11DeviceContext, ID3D11Resource, D3D11_BOX: GUESS(low) STANDIN; opaque ABI declarations
+// CopySubresourceRegion is the Direct3D 11 context method the listing calls.
 // SPDX-License-Identifier: CC0-1.0
 // Renderer, Function100e560, rendererContext: GUESS(low) STANDIN; observed context CopySubresourceRegion call
 #pragma once
@@ -66,10 +69,10 @@ struct ID3D11DeviceContext
     virtual void UnknownSlot43() = 0;
     virtual void UnknownSlot44() = 0;
     virtual void UnknownSlot45() = 0;
-    virtual void CopySubresourceRegion(ID3D11Resource* dstResource, unsigned dstSubresource,
-                                       unsigned dstX, unsigned dstY, unsigned dstZ,
-                                       ID3D11Resource* srcResource, unsigned srcSubresource,
-                                       const D3D11_BOX* srcBox) = 0;
+    virtual void CopySubresourceRegion(ID3D11Resource* a_dstResource, unsigned a_dstSubresource,
+                                       unsigned a_dstX, unsigned a_dstY, unsigned a_dstZ,
+                                       ID3D11Resource* a_srcResource, unsigned a_srcSubresource,
+                                       const D3D11_BOX* a_srcBox) = 0;
 };
 
 extern ID3D11DeviceContext* rendererContext;
@@ -77,6 +80,6 @@ extern ID3D11DeviceContext* rendererContext;
 class Renderer
 {
 public:
-    void Function100e560(ID3D11Resource** src, ID3D11Resource** dst,
-                         unsigned left, unsigned top, unsigned width, unsigned height);
+    void Function100e560(ID3D11Resource** a_src, ID3D11Resource** a_dst,
+                         unsigned a_left, unsigned a_top, unsigned a_width, unsigned a_height);
 };

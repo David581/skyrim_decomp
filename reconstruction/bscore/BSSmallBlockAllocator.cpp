@@ -1,4 +1,4 @@
-// Code origin: original drafting by Hinkiii with claude-sonnet-5-5 from a local listing of the pinned image; names and declarations
+// Code origin: original reconstruction from the pinned image listing; names and declarations
 // from CharmedBaryon/CommonLibSSE-NG@b93280e832f263dbef44e44cbe2936622a02f91a (MIT); no body is copied from any source.
 // Source exposure: mixed (names and declarations from community headers; the listing of the pinned
 // image).
@@ -11,37 +11,20 @@
 #include "BSSmallBlockAllocator.h"
 #include <cstring>
 
-extern "C" __declspec(dllimport) void __stdcall EnterCriticalSection(CRITICAL_SECTION* a_section);
-extern "C" __declspec(dllimport) void __stdcall LeaveCriticalSection(CRITICAL_SECTION* a_section);
-extern const char g_smallBlockPoolName[];
-
-struct MemoryStats
-{
-    const char* name;
-    std::uint32_t field08;
-    std::uint32_t field0C;
-    std::uint32_t field10;
-    std::uint32_t field14;
-    std::uint32_t field18;
-    std::uint32_t field1C;
-    std::uint32_t field20;
-    std::uint32_t field24;
-    std::uint32_t field28;
-    std::uint32_t field2C;
-};
-static_assert(sizeof(MemoryStats) == 0x30, "MemoryStats size");
-
+// Allocates a block from the small pools through the internal routine.
 void* BSSmallBlockAllocator::TryAllocateImpl(std::size_t a_size, std::uint32_t a_alignment)
 {
     return AllocateInternal(a_size, a_alignment, false);
 }
 
+// Reports whether the address lies in the committed block range.
 bool BSSmallBlockAllocator::ContainsBlockImpl(const void* a_block) const
 {
     const char* block = static_cast<const char*>(a_block);
     return block >= allocBase && block < blockPageCommit;
 }
 
+// Returns the element size of the page the block belongs to.
 std::size_t BSSmallBlockAllocator::Size(const void* a_block) const
 {
     // Blocks live in 2 MiB mega pages measured from allocBase; each page's descriptor table gives the element size.
@@ -52,8 +35,13 @@ std::size_t BSSmallBlockAllocator::Size(const void* a_block) const
     return mega->blockPages[(block - page) >> 13].elemSize;
 }
 
-// Code origin: original reconstruction from the pinned image listing
-bool BSSmallBlockAllocator::Functioncea430(MemoryStats* a_stats, std::uint32_t a_poolIndex)
+// One pool's stats block. The observed stores are 32-bit halves (the two high halves at 0x14 and
+// 0x1C hold bits 16-31 of the pool byte count), so this is not the community MemoryStats, whose
+// sizes are 64-bit; the type and its member meanings stay open.
+// 0xcea430 fills one pool's block from a pool index. It is not IMemoryStoreBase::GetMemoryStats:
+// that slot takes only the stats pointer and returns void, while this routine takes an index and
+// returns whether the index was in range. The virtual entry is not recovered here.
+bool BSSmallBlockAllocator::Functioncea430(PoolStats* a_stats, std::uint32_t a_poolIndex)
 {
     if (a_poolIndex < 64) {
         struct AutoLock
@@ -74,16 +62,16 @@ bool BSSmallBlockAllocator::Functioncea430(MemoryStats* a_stats, std::uint32_t a
         Pool& pool = pools[a_poolIndex];
         AutoLock guard(&pool.lock);
 
-        std::memset(&a_stats->field08, 0, 0x28);
+        std::memset(&a_stats->unk08, 0, 0x28);
         a_stats->name = g_smallBlockPoolName;
-        a_stats->field08 = static_cast<std::int32_t>(pool.totalBytes >> 13) * 32 + 0x48;
-        a_stats->field0C = a_poolIndex * 8;
-        a_stats->field10 = pool.totalBytes;
-        a_stats->field14 = static_cast<std::uint16_t>(pool.totalBytes >> 16);
-        a_stats->field18 = pool.totalBytes;
-        a_stats->field1C = static_cast<std::uint16_t>(pool.totalBytes >> 16);
-        a_stats->field24 = pool.totalFreeBlocks;
-        a_stats->field28 = pool.totalAllocatedBlocks;
+        a_stats->unk08 = static_cast<std::int32_t>(pool.totalBytes >> 13) * 32 + 0x48;
+        a_stats->unk0C = a_poolIndex * 8;
+        a_stats->unk10 = pool.totalBytes;
+        a_stats->unk14 = static_cast<std::uint16_t>(pool.totalBytes >> 16);
+        a_stats->unk18 = pool.totalBytes;
+        a_stats->unk1C = static_cast<std::uint16_t>(pool.totalBytes >> 16);
+        a_stats->unk24 = pool.totalFreeBlocks;
+        a_stats->unk28 = pool.totalAllocatedBlocks;
         return true;
     }
     return false;

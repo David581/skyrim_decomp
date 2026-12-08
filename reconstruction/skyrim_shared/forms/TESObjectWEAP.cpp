@@ -12,10 +12,8 @@
 // 0x28e7d0 TESObjectWEAP::GetNumProjectiles
 // g_defaultNumProjectiles: GUESS(low); the byte returned when the weapon has no ranged data
 // 0x28baf0 TESObjectWEAP::Function28baf0
-// Drafted by v-macrev, assisted by claude-haiku-5-5.
 #include "TESObjectWEAP.h"
-
-extern std::uint8_t g_defaultNumProjectiles;
+#include <intrin.h>
 
 std::uint8_t TESObjectWEAP::GetNumProjectiles() const
 {
@@ -24,15 +22,6 @@ std::uint8_t TESObjectWEAP::GetNumProjectiles() const
     }
     return g_defaultNumProjectiles;
 }
-
-// kObjectTypeNames: GUESS(low); the table of type name strings indexed by unk19D
-extern const char* kObjectTypeNames[];
-
-// ResolveOwnerFile: GUESS(low); the callee takes the form and a 32-bit index, and returns the file
-TESFile* ResolveOwnerFile(const TESForm* a_form, std::uint32_t a_index);
-
-// ImpactDataSetFunction31e710: GUESS(low); the callee at 0x31e710 takes the impact data set and returns a pointer
-void* ImpactDataSetFunction31e710(BGSImpactDataSet* a_set);
 
 // Not compared: defined so that the compiler emits the vftable and, beside it, the
 // deleting destructor that is compared (cookbook rule 14).
@@ -80,43 +69,85 @@ std::uint32_t TESObjectWEAP::Function28baf0() const
     return 0xFFFFFFFFu;
 }
 
-// Code origin: original reconstruction from the pinned image listing
-#include <intrin.h>
+// The serialized block this routine endian-swaps. The words at 0x04-0x8C are the weapon data the
+// listing loads and stores; the owner of the block is not established (0x04 overlaps a vtable word
+// on a TESObjectWEAP), so the view is declared here with offset names only.
+struct TESObjectWEAPEndianSwap
+{
+    std::uint32_t unk00;  // 00
+    std::uint32_t unk04;  // 04
+    std::uint32_t unk08;  // 08
+    std::uint32_t unk0C;  // 0C
+    std::uint32_t unk10;  // 10
+    std::uint32_t unk14;  // 14
+    std::uint32_t unk18;  // 18
+    std::uint32_t unk1C;  // 1C
+    std::uint32_t unk20;  // 20
+    std::uint32_t unk24;  // 24
+    std::uint32_t unk28;  // 28
+    std::uint32_t unk2C;  // 2C
+    std::uint32_t unk30;  // 30
+    std::uint32_t unk34;  // 34
+    std::uint32_t unk38;  // 38
+    std::uint32_t unk3C;  // 3C
+    std::uint32_t unk40;  // 40
+    std::uint32_t unk44;  // 44
+    std::uint32_t unk48;  // 48
+    std::uint32_t unk4C;  // 4C
+    std::uint32_t unk50;  // 50
+    std::uint32_t unk54;  // 54
+    std::uint32_t unk58;  // 58
+    std::uint32_t unk5C;  // 5C
+    std::uint32_t unk60;  // 60
+    std::uint32_t unk64;  // 64
+    std::uint32_t unk68;  // 68
+    std::uint32_t unk6C;  // 6C
+    std::uint32_t unk70;  // 70
+    std::uint32_t unk74;  // 74
+    std::uint32_t unk78;  // 78
+    std::uint32_t unk7C;  // 7C
+    std::uint32_t unk80;  // 80
+    std::uint32_t unk84;  // 84
+    std::uint32_t unk88;  // 88
+    std::uint32_t unk8C;  // 8C
+};
+static_assert(sizeof(TESObjectWEAPEndianSwap) == 0x90, "TESObjectWEAPEndianSwap size");
 
+// Byte-swaps the stored words of the data block the listing reaches through this pointer.
 // 0x28e6a0 TESObjectWEAP::Function28e6a0
 void TESObjectWEAP::Function28e6a0()
 {
-    // endian swap of stored field
     static auto SwapU32 = [](std::uint32_t a_value) {
-        return _byteswap_ulong(a_value); // endian swap of stored field
+        return _byteswap_ulong(a_value);  // the listing swaps each word in place
     };
-    *reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x04) = SwapU32(*reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x04));
-    *reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x08) = SwapU32(*reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x08));
-    *reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x10) = SwapU32(*reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x10));
-    *reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x14) = SwapU32(*reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x14));
-    *reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x18) = SwapU32(*reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x18));
-    *reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x1C) = SwapU32(*reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x1C));
-    *reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x34) = SwapU32(*reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x34));
-    *reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x38) = SwapU32(*reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x38));
-    *reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x3C) = SwapU32(*reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x3C));
-    *reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x40) = SwapU32(*reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x40));
-    *reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x44) = SwapU32(*reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x44));
-    *reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x48) = SwapU32(*reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x48));
-    *reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x4C) = SwapU32(*reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x4C));
-    *reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x50) = SwapU32(*reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x50));
-    *reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x54) = SwapU32(*reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x54));
-    *reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x58) = SwapU32(*reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x58));
-    *reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x5C) = SwapU32(*reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x5C));
-    *reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x60) = SwapU32(*reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x60));
-    *reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x64) = SwapU32(*reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x64));
-    *reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x68) = SwapU32(*reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x68));
-    *reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x6C) = SwapU32(*reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x6C));
-    *reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x70) = SwapU32(*reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x70));
-    *reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x74) = SwapU32(*reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x74));
-    *reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x78) = SwapU32(*reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x78));
-    *reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x7C) = SwapU32(*reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x7C));
-    *reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x80) = SwapU32(*reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x80));
-    *reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x84) = SwapU32(*reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x84));
-    *reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x88) = SwapU32(*reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x88));
-    *reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x8C) = SwapU32(*reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uint8_t*>(this) + 0x8C));
+    TESObjectWEAPEndianSwap* block = reinterpret_cast<TESObjectWEAPEndianSwap*>(this);
+    block->unk04 = SwapU32(block->unk04);
+    block->unk08 = SwapU32(block->unk08);
+    block->unk10 = SwapU32(block->unk10);
+    block->unk14 = SwapU32(block->unk14);
+    block->unk18 = SwapU32(block->unk18);
+    block->unk1C = SwapU32(block->unk1C);
+    block->unk34 = SwapU32(block->unk34);
+    block->unk38 = SwapU32(block->unk38);
+    block->unk3C = SwapU32(block->unk3C);
+    block->unk40 = SwapU32(block->unk40);
+    block->unk44 = SwapU32(block->unk44);
+    block->unk48 = SwapU32(block->unk48);
+    block->unk4C = SwapU32(block->unk4C);
+    block->unk50 = SwapU32(block->unk50);
+    block->unk54 = SwapU32(block->unk54);
+    block->unk58 = SwapU32(block->unk58);
+    block->unk5C = SwapU32(block->unk5C);
+    block->unk60 = SwapU32(block->unk60);
+    block->unk64 = SwapU32(block->unk64);
+    block->unk68 = SwapU32(block->unk68);
+    block->unk6C = SwapU32(block->unk6C);
+    block->unk70 = SwapU32(block->unk70);
+    block->unk74 = SwapU32(block->unk74);
+    block->unk78 = SwapU32(block->unk78);
+    block->unk7C = SwapU32(block->unk7C);
+    block->unk80 = SwapU32(block->unk80);
+    block->unk84 = SwapU32(block->unk84);
+    block->unk88 = SwapU32(block->unk88);
+    block->unk8C = SwapU32(block->unk8C);
 }

@@ -16,7 +16,9 @@ void NiPSysGravityModifier::LinkObject(NiStream& a_stream)
     gravityObj = a_stream.ReadLinkID();
 }
 
-// 0xf9c450 NiPSysGravityModifier::SaveBinary_140D05E50
+// Saves the link, the gravity axis and the six tuning fields; each write passes the element count, so the
+// stream's helper multiplies by the element size (four bytes for a float, one for the bool).
+// 0xf9c450 NiPSysGravityModifier::SaveBinary
 // CI hash: 0xf9c450 ?SaveBinary@NiPSysGravityModifier@@UEAAXAEAVNiStream@@@Z
 void NiPSysGravityModifier::SaveBinary(NiStream& a_stream)
 {

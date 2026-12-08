@@ -4,9 +4,8 @@
 // NiPSysGravityModifier::NiPSysGravityModifier: GUESS(low); not compared, defined so the unit emits the vftable and the deleting destructor; NG declares no constructor
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // NiPSysGravityModifier: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT) EXE_RTTI
-// NiPSysGravityModifier::LinkObject: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// field30: GUESS(low)
-// unknown38: GUESS(low)
+// NiPSysGravityModifier::LinkObject NiPSysGravityModifier::SaveBinary: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// gravityObj, gravityAxis, decay, strength, forceType, turbulence, scale, worldAligned: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); at 0x30-0x58
 #pragma once
 
 #include <cstdint>
@@ -29,6 +28,6 @@ public:
     float turbulence;              // 50
     float scale;                   // 54
     bool worldAligned;             // 58
-    std::uint8_t pad59[7];         // 59
+    std::uint8_t unk59[7];         // 59
 };
 static_assert(sizeof(NiPSysGravityModifier) == 0x60, "NiPSysGravityModifier size");

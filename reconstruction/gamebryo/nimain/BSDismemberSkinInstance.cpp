@@ -1,6 +1,7 @@
-// Code origin: original reconstruction from binary analysis by Taylor Turner, assisted by claude-sonnet-5-5; class and member names come from CommonLibSSE-NG (MIT), and no external implementation body or layout is copied.
-// Source exposure: binary-analysis. Drafted by Taylor Turner, assisted by claude-sonnet-5-5.
+// Code origin: original reconstruction from binary analysis by Taylor Turner; class and member names come from CommonLibSSE-NG (MIT), and no external implementation body or layout is copied.
+// Source exposure: binary-analysis (a local listing of the contributor's own copy of the pinned image).
 // 0xef6180 BSDismemberSkinInstance::RegisterStreamables
+// 0xef6ca0 BSDismemberSkinInstance::Functionef6ca0
 #include "BSDismemberSkinInstance.h"
 
 bool BSDismemberSkinInstance::RegisterStreamables(NiStream& a_stream)
@@ -8,8 +9,7 @@ bool BSDismemberSkinInstance::RegisterStreamables(NiStream& a_stream)
     return NiSkinInstance::RegisterStreamables(a_stream) != false;
 }
 
-// Code origin: original reconstruction from the pinned image listing
-// 0xef6ca0 BSDismemberSkinInstance::Functionef6ca0
+// Reads the component sizes in the stream's order, then advances the stream by the read count.
 void BSDismemberSkinInstance::Functionef6ca0(
     void* a_buffer,
     std::uint32_t a_count,

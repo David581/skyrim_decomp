@@ -10,10 +10,13 @@
 namespace P2073 {
 class ActorState {
 public:
+    // The out block the Unknown08 query fills: ten floats and a trailing word.
     struct Unknown08Arg {
-        std::uint64_t qwords[5];
-        std::uint32_t dword;
+        Unknown08Arg();
+        float values[10];      // 00
+        std::uint32_t unk28;   // 28
     };
+    static_assert(sizeof(Unknown08Arg) == 0x2C, "Unknown08Arg size");
     virtual void Unknown00();
     virtual void Unknown01();
     virtual void Unknown02();
@@ -56,6 +59,8 @@ public:
     };
     StateWord2 stateWord2;
 };
+// Function120f780: GUESS(low); free function the state query calls with the float and the out block
+extern "C" float Function120f780(float a_value, ActorState::Unknown08Arg* a_arg);
 // reference, magicTarget, actorValueOwner, actorState, FromActorState: STANDIN GUESS(medium); represented containing receiver prefix.
 class PlayerReceiver {
 public:

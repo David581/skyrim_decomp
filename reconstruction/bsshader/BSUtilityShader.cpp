@@ -8,36 +8,21 @@
 // 0x15689c0 BSUtilityShader::Function15689c0
 #include "BSUtilityShader.h"
 
-extern std::uint32_t g_shaderDirtyFlags;
-extern std::uint32_t g_shaderDirtyFlags2;
-extern std::uint32_t g_shaderState20CFCA0;
-extern std::uint32_t g_shaderState20CFCA4;
-extern std::uint32_t g_shaderState20CFC88;
-extern std::uint32_t g_shaderState20CFC8C;
-extern std::uint32_t g_shaderState20CFC90;
-extern std::uint32_t g_shaderState20CFC94;
-extern std::uint32_t g_shaderState20D9140;
-extern std::uint32_t g_shaderState20CFCB0;
-extern std::uint8_t g_shaderState20CFCB4;
-extern void* g_shaderPtr20CFD50;
-extern void* g_shaderPtr20CFD58;
-extern void* g_shaderPtr20CFD60;
-extern void* g_shaderPtr20CFD70;
-extern RenderTargetTable3335600 g_renderTargetTable;
-extern DepthStencilEntry3333FE0 g_depthStencilEntries[];
-extern std::uint8_t g_shaderState3331F72;
-
 // RestoreMaterial: the target has no work to do.
 void BSUtilityShader::RestoreMaterial(const BSShaderMaterial* a_material)
 {
 }
 
+// Hands the shader's two state blocks to the partner manager's setup routine.
 bool BSUtilityShader::Function15666e0(void* a_arg)
 {
     g_shaderPartnerManager->Function1562800(a_arg, unknown28, unknown58);
     return true;
 }
 
+// Clears the cached render state a technique change invalidates, then runs the common update.
+// The masks are measured: 0x1E00000 selects the technique families that own render state, and
+// (a_technique - 0x2B) & 0x2000 is the second family test that also resets the render target.
 void BSUtilityShader::Function1566500(std::uint32_t a_technique)
 {
     if (a_technique & 0x1E00000u) {
@@ -103,6 +88,7 @@ void BSUtilityShader::Function1566500(std::uint32_t a_technique)
     Function1579240();
 }
 
+// Refreshes the render state the technique argument selects and returns it to the light list state.
 void BSUtilityShader::Function15689c0(const Function15689c0Arg* a_arg) const
 {
     std::uint32_t flags = unknown90;

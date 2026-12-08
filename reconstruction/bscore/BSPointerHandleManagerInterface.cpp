@@ -8,7 +8,7 @@ template <class T, class Manager>
 BSPointerHandle<T> BSPointerHandleManagerInterface<T, Manager>::GetHandle(T* a_ptr)
 {
     BSPointerHandle<T> handle;
-    if (a_ptr && (a_ptr->flags & 0x3ff) == 0) {
+    if (a_ptr && (a_ptr->GetRefCount() & 0x3ff) == 0) {
         handle.native_handle = kNullHandle;
     } else {
         CreateRefHandle(handle, a_ptr);

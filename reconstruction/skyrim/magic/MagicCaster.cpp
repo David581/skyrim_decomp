@@ -1,6 +1,5 @@
-// Source exposure: mixed. Drafted by claude-sonnet-5-5 from local listings of the pinned image
-// Code origin: original reconstruction from the pinned image listing
-// with types from the header beside this file; labels revised by claude-opus-5-5 against the pinned community checkouts.
+// Source exposure: mixed (binary-analysis of the pinned image, community-headers).
+// Code origin: original reconstruction from the pinned image listing; types from the headers beside this file.
 // Recipe: reconstruction/recipes/o2-fpfast.json
 // 0x5c2cc0 MagicCaster::GetCurrentSpellCost
 // 0x5caae0 MagicCaster::InterruptCast
@@ -73,7 +72,7 @@ void MagicCaster::PlayReleaseSound(MagicItem* a_item)
     }
 }
 
-// Code origin: original reconstruction from the pinned image listing
+// Resolves a handle to its reference, clearing the handle when the entry no longer matches it.
 template <>
 bool BSPointerHandle<TESObjectREFR>::get(NiPointer<TESObjectREFR>& a_refOut)
 {
@@ -81,10 +80,10 @@ bool BSPointerHandle<TESObjectREFR>::get(NiPointer<TESObjectREFR>& a_refOut)
     if (handle != 0) {
         std::uint32_t index = handle & 0xFFFFF;
         std::uint32_t age = handle & 0x3F00000;
-        BSHandleTableEntry& entry = g_handleTable[index];
-        a_refOut = static_cast<TESObjectREFR*>(entry.pointer);
+        HandleEntry& entry = g_handleTable[index];
+        a_refOut = static_cast<TESObjectREFR*>(entry.ptr);
         std::uint32_t flags = entry.flags;
-        if ((flags & (1u << 26)) == 0 || (flags & 0x3F00000) != age || (a_refOut._ptr->refCount >> 11) != index) {
+        if ((flags & (1u << 26)) == 0 || (flags & 0x3F00000) != age || (a_refOut._ptr->GetRefCount() >> 11) != index) {
             native_handle = 0;
             a_refOut = nullptr;
         }

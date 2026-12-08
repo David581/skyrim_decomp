@@ -9,6 +9,18 @@
 // 0x11d6c80 P2073::ActorState::Function11d6c80
 #include "ActorState.h"
 namespace P2073 {
+// Zeroes the ten-float out block the query starts from.
+ActorState::Unknown08Arg::Unknown08Arg()
+{
+    float* p = values;
+    std::uint64_t count = 5;
+    do {
+        *p++ = 0.0f;
+        *p++ = 0.0f;
+    } while (--count);
+}
+
+// Sets the state field from a four-bit state value and clears the receiver's value for the idle states.
 bool ActorState::Transition(std::uint32_t state) {
     stateWord = (stateWord & ~0x3c000u) | ((state & 15u) << 14);
     if (state == 0 || state == 3 || state == 7) {
@@ -17,6 +29,7 @@ bool ActorState::Transition(std::uint32_t state) {
     return true;
 }
 
+// Resets the state word and its flag bits to the unit's default.
 void ActorState::Function6e1ab0() {
     stateWord = 0u;
     stateWord2.talkingToPlayer = 0;
@@ -33,34 +46,20 @@ void ActorState::Function6e1ab0() {
     stateWord2.unk14 = 0;
 }
 
+// Fills the query block and returns its float result, or zero when the query declines.
 float ActorState::Function11d6760() {
     Unknown08Arg arg;
-    volatile std::uint64_t* p = arg.qwords;
-    std::uint64_t count = 5;
-    std::uint64_t zero = 0;
-    do {
-        *p++ = zero;
-        --count;
-    } while (count != 0);
-    arg.dword = 0;
+    arg.unk28 = 0;
     if (Unknown08(&arg)) {
-        return *reinterpret_cast<float*>(&arg.qwords[2]);
+        return arg.values[4];
     }
     return 0.0f;
 }
 
-extern "C" float Function120f780(float, ActorState::Unknown08Arg*);
-
+// Fills the query block and forwards the value to the free combine routine, or returns zero.
 float ActorState::Function11d6c80(float a_val) {
     ActorState::Unknown08Arg arg;
-    volatile std::uint64_t* p = arg.qwords;
-    std::uint64_t count = 5;
-    std::uint64_t zero = 0;
-    do {
-        *p++ = zero;
-        --count;
-    } while (count != 0);
-    arg.dword = 0;
+    arg.unk28 = 0;
     if (Unknown08(&arg)) {
         return Function120f780(a_val, &arg);
     }
