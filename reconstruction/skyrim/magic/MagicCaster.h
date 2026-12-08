@@ -21,6 +21,7 @@
 // EffectSetting EffectSetting::EffectSettingData EffectSetting::data EffectSettingData::castingSoundLevel: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); data at 0x68, castingSoundLevel at 0xe0 of it
 // SOUND_LEVEL: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // TESObjectREFR TESObjectREFR::data OBJ_REFR OBJ_REFR::location NiPoint3 Actor Actor::currentProcess NiPointer BSPointerHandle: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); data at 0x40, location at 0x14 of it, currentProcess at 0xf8
+// BSPointerHandle::get: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); named for the NG member, but the out-parameter body is NG's private get_smartptr, not the no-argument inline get(); defined in MagicCaster.cpp
 // HandleEntry g_handleTable: GUESS(low); the community spells the entry BSPointerHandleManager::Entry and reaches it through GetHandleEntries
 // AIProcess: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // AIProcess::SetActorsDetectionEvent: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)

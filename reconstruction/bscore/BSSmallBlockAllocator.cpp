@@ -40,8 +40,9 @@ std::size_t BSSmallBlockAllocator::Size(const void* a_block) const
 // void, while this routine takes an index, so the virtual entry is not recovered here.
 // One pool's stats block. The type and its member meanings stay open; this is not the community
 // MemoryStats, whose sizes are 64-bit.
-// guess: the 16-bit values written beside the 32-bit counts at 0x10/0x14 and 0x18/0x1C are those
-// counts' high halves, which would make the stored counter wider than 32 bits.
+// guess: the 16-bit values at 0x14 and 0x1C are the high halves of the 32-bit counts stored at
+// 0x10 and 0x18 (0x20 is only cleared by the memset), which would make the stored counter wider
+// than 32 bits.
 bool BSSmallBlockAllocator::Functioncea430(PoolStats* a_stats, std::uint32_t a_poolIndex)
 {
     if (a_poolIndex < 64) {

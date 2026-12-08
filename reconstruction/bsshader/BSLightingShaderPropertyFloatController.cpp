@@ -8,8 +8,9 @@
 // The field-offset table Function157ad60 publishes, one entry per controllable shading field.
 std::uint32_t g_lightingFloatOffsets[24];
 
-// Fills the field-offset table the controller's variables index, then shifts every entry right by two.
-// guess: the shift turns the published offsets into the smaller indices the field map expects.
+// Fills the field-offset table the controller's variables index, then shifts every entry right by
+// two, dividing each by four.
+// guess: the published values are byte offsets, so the shift leaves a 4-byte word index.
 // BUG: the original also shifts the four 0xFFFFFFFF marker words, turning them into 0x3FFFFFFF.
 void BSLightingShaderPropertyFloatController::Function157ad60()
 {
