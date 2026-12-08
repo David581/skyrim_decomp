@@ -2,8 +2,8 @@
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // TESObjectREFR, Character: EXE_RTTI
-// TESObjectREFR::GetBoundMax, TESObjectREFR::GetScale, formType: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); GetBoundMax is declared here with an out-parameter signature that differs from the community's by-value one
-// TESObjectREFR::Function866880, Character::Function6859f0, NiPoint3Stand866880, Slot00 and the other Slot placeholders: GUESS(low); the slot numbers only keep GetBoundMax in its vtable position
+// TESObjectREFR::GetBoundMax, TESObjectREFR::GetScale, formType: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); GetBoundMax returns its result through an out-parameter here, unlike the community's by-value declaration (see the comment at the declaration)
+// TESObjectREFR::Function866880, Character::Function6859f0, AsCharacter866880, NiPoint3Stand866880, Slot00 and the other Slot placeholders: GUESS(low); the slot numbers only keep GetBoundMax in its vtable position
 // NiPoint3Stand866880::x, NiPoint3Stand866880::y, NiPoint3Stand866880::z: GUESS(low); names not taken from a source
 #pragma once
 
@@ -135,10 +135,15 @@ public:
     virtual void Slot71();
     virtual void Slot72();
     virtual void Slot73();
-    // Writes the bound's upper corner into a_out and returns it, as the callers read the returned pointer.
+    // Fills a_out with the bound's upper corner and returns a_out. The community header declares a
+    // by-value return; this unit reads the corner through the returned pointer, as observed in the
+    // function, so it declares the pointer-returning form.
     virtual NiPoint3Stand866880* GetBoundMax(NiPoint3Stand866880& a_out) const;
 
-    // Scaled half height: a character answers from its cached length, anything else from its bound.
+    // Scaled half height: a character answers from its cached length, anything else from its
+    // bound. a_ref must not be null (only the character cast tolerates null).
+    // CrashLogger lists a void member; it is static here because it tests its argument for null,
+    // and it returns the computed float.
     static float Function866880(TESObjectREFR* a_ref);  // compared: 0x866880
 
     float GetScale() const;
@@ -153,3 +158,12 @@ class Character : public TESObjectREFR
 public:
     float Function6859f0();
 };
+
+// Form cast: the reference as a Character when its form type says so, else null (also for null).
+inline Character* AsCharacter866880(TESObjectREFR* a_ref)
+{
+    if (!a_ref) {
+        return nullptr;
+    }
+    return a_ref->formType == 0x3E ? static_cast<Character*>(a_ref) : nullptr;
+}
