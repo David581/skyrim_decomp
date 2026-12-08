@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x26ce10",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "fp:fast recipe; fabsf; reversed time test; in-place alpha; shared elapsed var"
+      ],
+      "still_differs": "calls and control flow agree; two float parameters and two timing values are kept in different registers, 3 bytes shorter",
+      "suspected_cause": "register-allocation preference for copied parameters",
+      "best_similarity": 39.32,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

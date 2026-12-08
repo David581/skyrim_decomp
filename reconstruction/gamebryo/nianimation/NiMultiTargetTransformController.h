@@ -13,7 +13,7 @@
 // AllocateEntries, LoadEntry, FinishTimeExtrema, HashPointer, NiTimeControllerLoadBinary, NiTimeControllerSaveBinary, NiTimeControllerIsEqual: GUESS(low); the callees the listings call
 // ?__global_delete: GUESS(low); the global sized operator delete the deleting destructor calls
 // g_missingInterpolatorIndex: GUESS(low); the default index the lookup returns on a miss, bound by the unit's bind-hints.json
-// TimeFlags, ExtremaBegin, ExtremaEnd, TestBit: GUESS(low); accessors for the base's unnamed padding and bit test
+// TimeFlags, ExtremaBegin, ExtremaEnd: GUESS(low); accessors for the base's unnamed padding
 #pragma once
 
 #include <cstdint>
@@ -165,12 +165,6 @@ bool NiTimeControllerIsEqual(NiObject* a_object);
 // g_missingInterpolatorIndex: GUESS(low)
 extern std::uint16_t g_missingInterpolatorIndex;
 
-// TestBit: GUESS(low); bit test on a flags word
-inline bool TestBit(std::uint32_t a_flags, std::uint32_t a_bit)
-{
-    return ((a_flags >> a_bit) & 1) != 0;
-}
-
 class NiInterpController : public NiTimeController
 {
 public:
@@ -178,10 +172,18 @@ public:
 static_assert(sizeof(NiInterpController) == 0x48, "NiInterpController size");
 
 // TimeFlags, ExtremaBegin, ExtremaEnd: GUESS(low); NiTimeController keeps these in its unnamed unk10 padding, so they are read in place
-inline std::uint8_t TimeFlags(NiInterpController* a_self)
+// The flag word TimeFlags reads is 16-bit, as CommonLibSSE-NG declares NiTimeController::flags at this offset
+inline std::uint16_t TimeFlags(NiInterpController* a_self)
 {
-    return *(reinterpret_cast<std::uint8_t*>(a_self) + 0x10);
+    return *reinterpret_cast<std::uint16_t*>(reinterpret_cast<std::uint8_t*>(a_self) + 0x10);
 }
+// IsTimeFlagSet: GUESS(low); tests one bit of the flag word, chosen by index
+inline bool IsTimeFlagSet(NiInterpController* a_self, std::uint32_t a_bit)
+{
+    return ((TimeFlags(a_self) >> a_bit) & 1) != 0;
+}
+// kManagerControlledBit: GUESS(low); the index of the flag bit CommonLibSSE-NG names NiTimeController::Flag::kManagerControlled (1 << 5)
+constexpr std::uint32_t kManagerControlledBit = 5;
 inline float& ExtremaBegin(NiInterpController* a_self)
 {
     return *reinterpret_cast<float*>(reinterpret_cast<std::uint8_t*>(a_self) + 0x1C);

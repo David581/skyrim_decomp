@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xd36ca0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "direct heap call; NG allocator class; info by value; stat id by value; min-capacity write; 19.00 compiler"
+      ],
+      "still_differs": "same size; only the stack slot of the allocation-info local differs",
+      "suspected_cause": "how the original scoped the allocation-info object in the allocator helpers",
+      "best_similarity": 91.1,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

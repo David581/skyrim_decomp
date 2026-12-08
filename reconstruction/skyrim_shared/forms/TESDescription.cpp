@@ -1,6 +1,9 @@
-// Source exposure: mixed. Drafted by claude-sonnet-5-5 from the local instruction listings of the
-// pinned image, with the class layout from the header beside this file. Names are from CharmedBaryon/CommonLibSSE-NG b93280e (MIT) unless labelled in the header.
+// Source exposure: mixed (the pinned image listing; community declarations).
+// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
+// Code origin: original; the listing and the class layout in the header beside this file. Names are from CharmedBaryon/CommonLibSSE-NG b93280e (MIT) unless labelled in the header.
+// Adapted bodies: none
 // 0x1e1240 TESDescription::InitializeDataComponent
+// 0x1e1260 TESDescription::CopyComponent
 // 0x1e1380 TESDescription::GetDescription
 #include "TESDescription.h"
 
@@ -52,6 +55,18 @@ void TESDescriptionAllocBuffer(void**, std::uint32_t, std::uint32_t);
 const char* TESDescriptionReadText(std::uint32_t*, TESFile*, void**, std::uint32_t);
 static __declspec(thread) std::uint32_t tlsSlot;
 class TESDescriptionTlsScope { public: TESDescriptionTlsScope(): saved(tlsSlot) { tlsSlot = 0x65; } ~TESDescriptionTlsScope() { tlsSlot = saved; } private: std::uint32_t saved; };
+
+// Inside the TLS scope, copies the description data of a_rhs when it is a TESDescription.
+void TESDescription::CopyComponent(BaseFormComponent* a_rhs)
+{
+    TESDescriptionTlsScope tlsScope;
+    TESDescription* rhs = dynamic_cast<TESDescription*>(a_rhs);
+    if (rhs) {
+        unk0C = rhs->unk0C;
+        fileOffset = rhs->fileOffset;
+    }
+}
+
 class TESDescriptionBuffer { public: TESDescriptionBuffer() { TESDescriptionAllocBuffer(&data, 0x400, 8); } ~TESDescriptionBuffer(); void* data; };
 void TESDescription::GetDescription(BSString& a_out, TESForm* a_parent, std::uint32_t a_fieldType)
 {
