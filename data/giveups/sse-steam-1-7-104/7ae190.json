@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x7ae190",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "a fill helper",
+        "a range based for",
+        "an index loop",
+        "a point constructor",
+        "a named value",
+        "a countdown loop",
+        "the o2 os recipe"
+      ],
+      "still_differs": "the loop addresses its elements from a shifted base in ours and from the plain base in the target",
+      "suspected_cause": "the loop form that keeps the plain base, not found",
+      "best_similarity": 81.36,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/7ae190.cpp"
+      }
+    }
+  ]
+}

@@ -18,6 +18,25 @@
       "best_code": {
         "kind": "none"
       }
+    },
+    {
+      "category": "other",
+      "tried": [
+        "the decay product split into a local then subtracted",
+        "the single expression subtraction",
+        "the fast float recipe"
+      ],
+      "still_differs": "one byte longer; the operands of a floating subtraction are in a different order",
+      "suspected_cause": "fast floating point code generation, source shape not found",
+      "best_similarity": 87.13,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/724370.cpp"
+      }
     }
   ]
 }

@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x4cad50",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "an index loop",
+        "swapped condition order",
+        "a break at the top",
+        "the count hoisted",
+        "the item by reference",
+        "explicit lock and unlock calls"
+      ],
+      "still_differs": "the array data pointer goes to another argument register",
+      "suspected_cause": "register choice, source shape not found",
+      "best_similarity": 91.41,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/4cad50.cpp"
+      }
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x4c0500",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "the drafted form",
+        "a memberwise assignment operator",
+        "a data pointer local"
+      ],
+      "still_differs": "two callee saved registers are swapped and other register choices differ",
+      "suspected_cause": "the known append store order wall described in docs/cookbook-notes/111af0-bst-array-append-pointer.md",
+      "best_similarity": 51.3,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/4c0500.cpp"
+      }
+    }
+  ]
+}
