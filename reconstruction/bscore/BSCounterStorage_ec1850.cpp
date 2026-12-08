@@ -1,24 +1,17 @@
-// Source exposure: mixed (community headers; the pinned image listing).
+// Source exposure: mixed (community headers; the pinned image listing; sibling symbol names).
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// Code origin: original; the listing and community declarations only
+// Code origin: original; the listing, community declarations and sibling symbol-file names only
 // Adapted bodies: none
-// 0xec1850 BSCounterStorage::Functionec1850
-// 0xec1860 BSCounterStorage::Functionec1860
+// 0xec1850 BSCounterStorage::GetSize
+// 0xec1860 BSCounterStorage::GetPosition
 #include "BSCounterStorage_ec1850.h"
 
-// At: GUESS(low)
-template <class T>
-static T& At(const void* a_base, std::uint32_t a_offset)
+std::size_t BSCounterStorage::GetSize() const
 {
-    return *reinterpret_cast<T*>(const_cast<char*>(static_cast<const char*>(a_base)) + a_offset);
+    return size;
 }
 
-std::uint32_t BSCounterStorage::Functionec1850() const
+std::size_t BSCounterStorage::GetPosition() const
 {
-    return At<std::uint32_t>(this, 0x20);
-}
-
-std::uint32_t BSCounterStorage::Functionec1860() const
-{
-    return At<std::uint32_t>(this, 0x24);
+    return position;
 }

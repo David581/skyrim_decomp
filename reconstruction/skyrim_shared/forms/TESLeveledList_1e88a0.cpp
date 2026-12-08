@@ -1,24 +1,17 @@
-// Source exposure: mixed (community headers; the pinned image listing).
+// Source exposure: mixed (community headers; the pinned image listing; sibling symbol names).
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// Code origin: original; the listing and community declarations only
+// Code origin: original; the listing, community declarations and sibling symbol-file names only
 // Adapted bodies: none
-// 0x1e88a0 TESLeveledList::Function1e88a0
-// 0x1e88b0 TESLeveledList::Function1e88b0
+// 0x1e88a0 TESLeveledList::SetChanceNone
+// 0x1e88b0 TESLeveledList::GetCalcAllBelow
 #include "TESLeveledList_1e88a0.h"
 
-// At: GUESS(low)
-template <class T>
-static T& At(const void* a_base, std::uint32_t a_offset)
+void TESLeveledList::SetChanceNone(std::uint8_t a_chanceNone)
 {
-    return *reinterpret_cast<T*>(const_cast<char*>(static_cast<const char*>(a_base)) + a_offset);
+    chanceNone = a_chanceNone;
 }
 
-void TESLeveledList::Function1e88a0(std::uint8_t a_value)
+bool TESLeveledList::GetCalcAllBelow()
 {
-    At<std::uint8_t>(this, 0x10) = a_value;
-}
-
-bool TESLeveledList::Function1e88b0() const
-{
-    return (At<std::uint8_t>(this, 0x11) & 1) != 0;
+    return (llFlags & 1) != 0;
 }

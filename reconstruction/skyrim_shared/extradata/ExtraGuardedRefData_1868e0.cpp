@@ -1,24 +1,17 @@
-// Source exposure: mixed (community headers; the pinned image listing).
+// Source exposure: mixed (community headers; sibling symbol names; the pinned image listing).
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// Code origin: original; the listing and community declarations only
+// Code origin: original; the listing, community declarations and sibling symbol names only
 // Adapted bodies: none
-// 0x1868e0 ExtraGuardedRefData::Function1868e0
-// 0x186a90 ExtraGuardedRefData::Function186a90
+// 0x1868e0 ExtraGuardedRefData::HasNoGuards
+// 0x186a90 ExtraGuardedRefData::FindGuardByFormIDFunc
 #include "ExtraGuardedRefData_1868e0.h"
 
-// At: GUESS(low)
-template <class T>
-static T& At(const void* a_base, std::uint32_t a_offset)
+bool ExtraGuardedRefData::HasNoGuards() const
 {
-    return *reinterpret_cast<T*>(const_cast<char*>(static_cast<const char*>(a_base)) + a_offset);
+    return guards.empty();
 }
 
-bool ExtraGuardedRefData::Function1868e0() const
+bool ExtraGuardedRefData::FindGuardByFormIDFunc(const GuardInfo& a_info, const std::uint32_t& a_formID)
 {
-    return At<std::int32_t>(this, 0x20) == 0;
-}
-
-bool ExtraGuardedRefData::Function186a90(const std::int32_t* a_other) const
-{
-    return At<std::int32_t>(this, 0) == *a_other;
+    return a_info.guard == a_formID;
 }

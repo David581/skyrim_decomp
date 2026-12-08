@@ -2,14 +2,30 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Code origin: original; the listing and community declarations only
 // TESContainer: EXE_RTTI
-// Function1e09f0, Function1e0a00: GUESS(low)
+// BaseFormComponent: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); reduced to the members the code needs
+// ContainerObject, TESContainer::containerObjects, TESContainer::numContainerObjects, TESContainer::allowStolenItems: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// TESContainer::SetAllowStolenItems, TESContainer::GetAllowStolenItems: GUESS(low)
 #pragma once
 
 #include <cstdint>
 
-class TESContainer
+struct ContainerObject;
+
+class BaseFormComponent
 {
 public:
-    void Function1e09f0(std::uint8_t a_value);
-    std::uint8_t Function1e0a00() const;
+    virtual ~BaseFormComponent();  // 00
 };
+static_assert(sizeof(BaseFormComponent) == 0x8, "BaseFormComponent size");
+
+class TESContainer : public BaseFormComponent
+{
+public:
+    void SetAllowStolenItems(bool a_allow);
+    bool GetAllowStolenItems() const;
+
+    ContainerObject** containerObjects;     // 08
+    std::uint32_t     numContainerObjects;  // 10
+    bool              allowStolenItems;     // 14
+};
+static_assert(sizeof(TESContainer) == 0x18, "TESContainer size");

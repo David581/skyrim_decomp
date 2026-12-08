@@ -18,6 +18,21 @@
       "best_code": {
         "kind": "none"
       }
+    },
+    {
+      "category": "other",
+      "tried": [
+        "no-frame spellings (dead locals, copies, lambdas, float temps); try/catch; dead aligned SIMD local (R17, rejected)"
+      ],
+      "still_differs": "stack-frame shape: target keeps a frame, candidate has none",
+      "suspected_cause": "a kept local, maybe an inlined helper with an aligned temporary",
+      "best_similarity": 27.3,
+      "model": "claude-opus-5-5",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }

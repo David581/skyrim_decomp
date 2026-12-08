@@ -1,24 +1,17 @@
-// Source exposure: mixed (community headers; the pinned image listing).
+// Source exposure: mixed (community headers; sibling symbol names; the pinned image listing).
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// Code origin: original; the listing and community declarations only
+// Code origin: original; the listing, community declarations and sibling symbol names only
 // Adapted bodies: none
-// 0x186f50 ExtraSayToTopicInfo::Function186f50
-// 0x186f90 ExtraSayToTopicInfo::Function186f90
+// 0x186f50 ExtraSayToTopicInfo::SetTopic
+// 0x186f90 ExtraSayToTopicInfo::GetItem
 #include "ExtraSayToTopicInfo_186f50.h"
 
-// At: GUESS(low)
-template <class T>
-static T& At(const void* a_base, std::uint32_t a_offset)
+void ExtraSayToTopicInfo::SetTopic(TESTopic* a_topic)
 {
-    return *reinterpret_cast<T*>(const_cast<char*>(static_cast<const char*>(a_base)) + a_offset);
+    topic = a_topic;
 }
 
-void ExtraSayToTopicInfo::Function186f50(void* a_value)
+DialogueItem* ExtraSayToTopicInfo::GetItem() const
 {
-    At<void*>(this, 0x10) = a_value;
-}
-
-void* ExtraSayToTopicInfo::Function186f90() const
-{
-    return At<void*>(this, 0x38);
+    return item;
 }

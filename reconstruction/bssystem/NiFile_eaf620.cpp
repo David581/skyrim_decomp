@@ -1,18 +1,11 @@
-// Source exposure: mixed (community headers; the pinned image listing).
+// Source exposure: mixed (community headers; the pinned image listing; sibling symbol names).
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// Code origin: original; the listing and community declarations only
+// Code origin: original; the listing, community declarations and sibling symbol names only
 // Adapted bodies: none
-// 0xeaf620 NiFile::Functioneaf620
+// 0xeaf620 NiFile::GetBuffer
 #include "NiFile_eaf620.h"
 
-// At: GUESS(low)
-template <class T>
-static T& At(const void* a_base, std::uint32_t a_offset)
+char* NiFile::GetBuffer()
 {
-    return *reinterpret_cast<T*>(const_cast<char*>(static_cast<const char*>(a_base)) + a_offset);
-}
-
-void* NiFile::Functioneaf620() const
-{
-    return At<void*>(this, 0x30);
+    return buffer;
 }

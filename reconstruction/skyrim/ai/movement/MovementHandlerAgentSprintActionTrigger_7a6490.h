@@ -1,8 +1,10 @@
-// Source exposure: mixed (community headers; the pinned image listing).
+// Source exposure: mixed (community headers; the pinned image listing; sibling symbol names).
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// Code origin: original; the listing and community declarations only
+// Code origin: original; the listing, community declarations and sibling symbol-file names only
 // MovementHandlerAgentSprintActionTrigger: EXE_RTTI
-// Function7a6490, Function7a6100: GUESS(low)
+// MovementHandlerAgentSprintActionTrigger::GetWantSprinting, MovementHandlerAgentSprintActionTrigger::SetSprinting: SYMBOLS(tesv-2013-map)
+// bWantSprinting: SYMBOLS(fo4-pdb)
+// unknown08: GUESS(low)
 #pragma once
 
 #include <cstdint>
@@ -10,6 +12,10 @@
 class MovementHandlerAgentSprintActionTrigger
 {
 public:
-    std::uint8_t Function7a6490() const;
-    void Function7a6100(std::uint8_t a_value);
+    // Slot order is a guess; RTTI shows a vtable, not which slot each declared virtual takes.
+    virtual bool GetWantSprinting() const;
+    virtual void SetSprinting(bool a_sprinting);
+
+    std::uint8_t unknown08[0x14];  // 08
+    bool         bWantSprinting;   // 1C
 };
