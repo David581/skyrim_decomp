@@ -1,10 +1,10 @@
-// Source exposure: mixed (community declarations; sibling names; the pinned image listing).
+// Source exposure: mixed (community declarations; sibling-build symbol names; the cited CC0-1.0 sibling body; the pinned image listing).
 // Code origin: stand-in declarations from the labelled sources and the pinned image layout.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // NiControllerSequence: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // cycleType, frequency, beginKeyTime, endKeyTime, lastTime, weightedLastTime, lastScaledTime: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// NiControllerSequence::ComputeScaledTime: GUESS(low); the PDB note on the cited sibling body gives this name
-// momusdigital/fnv_decomp@2b07cb3e is cited for the adapted body only; no declared sibling name is used.
+// NiControllerSequence::ComputeScaledTime: SYMBOLS(tesv-2013-map)
+// momusdigital/fnv_decomp@2b07cb3e (CC0-1.0) is cited for the adapted body only; no name in this unit is taken from it.
 // unknown00: GUESS(low)
 #pragma once
 

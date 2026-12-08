@@ -14,6 +14,7 @@
 class hkBaseObject
 {
 public:
+    // Destroys the object; the body is empty.
     virtual ~hkBaseObject() {}
 };
 static_assert(sizeof(hkBaseObject) == 0x8, "hkBaseObject size");

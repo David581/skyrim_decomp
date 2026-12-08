@@ -76,11 +76,10 @@ std::uint16_t NiMultiTargetTransformController::GetInterpolatorIndex(const char*
     return g_missingInterpolatorIndex;
 }
 
-// Unless flag bit 5 is set, widens the extrema over every entry's active time range; when no
-// entry narrowed them, the base controller's reset runs.
+// Unless the manager-controlled bit is set, widens the extrema over every entry's time range; if none did, the base reset runs.
 void NiMultiTargetTransformController::ResetTimeExtrema()
 {
-    if (IsTimeFlagSet(this, 5)) {
+    if (IsTimeFlagSet(this, kManagerControlledBit)) {
         return;
     }
 

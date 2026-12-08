@@ -182,6 +182,8 @@ inline bool IsTimeFlagSet(NiInterpController* a_self, std::uint32_t a_bit)
 {
     return ((TimeFlags(a_self) >> a_bit) & 1) != 0;
 }
+// kManagerControlledBit: GUESS(low); the index of the flag bit CommonLibSSE-NG names NiTimeController::Flag::kManagerControlled (1 << 5)
+constexpr std::uint32_t kManagerControlledBit = 5;
 inline float& ExtremaBegin(NiInterpController* a_self)
 {
     return *reinterpret_cast<float*>(reinterpret_cast<std::uint8_t*>(a_self) + 0x1C);

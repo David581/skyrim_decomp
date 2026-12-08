@@ -1,5 +1,5 @@
-// Source exposure: mixed (community declarations; sibling names; the pinned image listing).
-// Code origin: reconstruction from the pinned image listing, adapted from the cited sibling body.
+// Source exposure: mixed (community declarations; sibling-build symbol names; the cited CC0-1.0 sibling body; the pinned image listing).
+// Code origin: reconstruction from the pinned image listing, adapted from the cited CC0-1.0 sibling body.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Recipe: reconstruction/recipes/o2-fpfast.json
 // 0xf58a80 NiControllerSequence::ComputeScaledTime
@@ -10,9 +10,7 @@
 #include <cfloat>
 #include <cmath>
 
-// Advances the weighted time by frequency times the elapsed time (from zero when no time was stored yet),
-// wraps it into the key range when cycleType is 0, clamps it to the key range and, when asked, stores the
-// new times; returns the clamped time.
+// Advances the weighted time by frequency, wraps it when cycleType is 0, clamps it to the key range, optionally stores it, and returns it.
 float NiControllerSequence::ComputeScaledTime(float a_time, bool a_storeLastTime)
 {
     float weightedTime = weightedLastTime;

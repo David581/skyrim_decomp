@@ -9,20 +9,22 @@
 #include <cstdint>
 
 // TlsGetValue, TlsSetValue, EnterCriticalSection, LeaveCriticalSection: OBSERVED; Win32 imports of the target
-// CRITICAL_SECTION: OBSERVED; Win32 type, local stand-in declaration
+// CRITICAL_SECTION: STANDIN OBSERVED; Win32 type, unit-local copy of its layout with plain member types
+// DebugInfo, LockCount, RecursionCount, OwningThread, LockSemaphore, SpinCount: OBSERVED; Win32 member names
 // LockState, g_lockState, g_lockTlsIndex: GUESS(low); local stand-ins for the lock state
 struct CRITICAL_SECTION
 {
-    void* debugInfo;
-    long lockCount;
-    long recursionCount;
-    void* owningThread;
-    void* lockSemaphore;
-    std::uintptr_t spinCount;
+    void* DebugInfo;
+    long LockCount;
+    long RecursionCount;
+    void* OwningThread;
+    void* LockSemaphore;
+    std::uintptr_t SpinCount;
 };
 static_assert(sizeof(CRITICAL_SECTION) == 0x28, "CRITICAL_SECTION size");
 
 // mode, count, section: GUESS(low)
+// unknown00, unknown18: GUESS(low)
 struct LockState
 {
     std::uint8_t unknown00[0x10];

@@ -39,6 +39,7 @@ public:
 };
 
 // BSTArray, data, capacity, size: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// unk0C, unk14: GUESS(low)
 template <class T>
 struct BSTArray
 {
@@ -50,6 +51,7 @@ struct BSTArray
 };
 
 // TESQuest, aliases: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); only the alias array is modelled
+// unk00: GUESS(low)
 class TESQuest
 {
 public:

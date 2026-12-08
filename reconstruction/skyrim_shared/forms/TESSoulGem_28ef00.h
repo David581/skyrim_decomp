@@ -1,7 +1,8 @@
 // Source exposure: mixed (the pinned image listing; community declarations; sibling-build symbol names).
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Code origin: original; the listing, community declarations and symbol names only
-// TESSoulGem, SOUL_LEVEL: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// TESSoulGem: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// SOUL_LEVEL: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // TESSoulGem::GetSoulLevelName: SYMBOLS(tesv-2013-map)
 #pragma once
 
@@ -18,7 +19,7 @@ enum class SOUL_LEVEL : std::int32_t
     kGrand = 5
 };
 
-// TESSoulGem: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// TESSoulGem: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); unit-local partial copy holding only the static name pointers
 class TESSoulGem
 {
 public:

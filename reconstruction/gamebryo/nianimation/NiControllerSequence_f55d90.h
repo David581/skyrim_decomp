@@ -1,4 +1,4 @@
-// Source exposure: mixed (community declarations; sibling names; the pinned image listing).
+// Source exposure: mixed (community declarations; sibling names and the cited CC0-1.0 sibling body; the pinned image listing).
 // Code origin: stand-in declarations from the labelled sources and the pinned image layout.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // NiControllerSequence, NiControllerSequence::InterpArrayItem, NiControllerSequence::IDTag, NiTimeController: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)

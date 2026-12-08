@@ -20,8 +20,8 @@ public:
 	// BaseFormComponent::ClearDataComponent: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); slot 2, target 0x15a97c8
 	virtual void ClearDataComponent();  // 02
 	// BaseFormComponent::CopyComponent: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); slot 3, target 0x145470
-    // a_rhs: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); the parameter is read by the TESDescription override
-    virtual void CopyComponent(BaseFormComponent* a_rhs);  // 03
+	// a_rhs: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); the parameter is read by the TESDescription override
+	virtual void CopyComponent(BaseFormComponent* a_rhs);  // 03
 };
 static_assert(sizeof(BaseFormComponent) == 0x8, "layout");
 
@@ -43,7 +43,7 @@ public:
 	// TESDescription::ClearDataComponent: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); slot 2, target 0x1e1250, inherited name
 	void ClearDataComponent() override;  // 02
 	// TESDescription::CopyComponent: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); slot 3, target 0x1e1260, inherited name
-    void CopyComponent(BaseFormComponent* a_rhs) override;  // 03
+	void CopyComponent(BaseFormComponent* a_rhs) override;  // 03
     void GetDescription(BSString&, TESForm*, std::uint32_t);
 
 	// fileOffset: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)

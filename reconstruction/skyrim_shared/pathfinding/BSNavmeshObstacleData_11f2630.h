@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // BSNavmeshObstacleData: EXE_RTTI
 // NiRefObject, NiPointer, BSTArrayHeapAllocator, BSTArrayBase: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// NiRefObject::NiRefObject, NiRefObject::~NiRefObject, NiRefObject::DeleteThis, NiRefObject::_refCount, NiRefObject::_pad0C: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// NiRefObject::NiRefObject, NiRefObject::~NiRefObject, NiRefObject::DeleteThis, NiRefObject::_refCount: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // BSTArrayHeapAllocator::BSTArrayHeapAllocator, BSTArrayHeapAllocator::~BSTArrayHeapAllocator, BSTArrayBase::BSTArrayBase, _data, _capacity, _size: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // BSNavmeshObstacleData::BSNavmeshObstacleData: OBSERVED; the constructor installs this class's vtable
 // ObstacleArray: GUESS(low); an array member built from the allocator and size bases
@@ -20,6 +20,7 @@
 class NiRefObject
 {
 public:
+    // Sets the reference count to zero and atomically adds one to the live object count.
     NiRefObject() :
         _refCount(0)
     {
@@ -35,7 +36,8 @@ public:
 
     // volatile: CommonLibSSE-NG declares NiRefObject::_refCount volatile
     volatile long _refCount;  // 08
-    std::uint32_t _pad0C;     // 0C
+    // unk0C: GUESS(low); the community header names this word as padding
+    std::uint32_t unk0C;      // 0C
 };
 static_assert(sizeof(NiRefObject) == 0x10, "NiRefObject size");
 
@@ -43,6 +45,7 @@ template <class T>
 class NiPointer
 {
 public:
+    // Stores a_ptr and, when it is not null, atomically adds one to its reference count.
     NiPointer(T* a_ptr = nullptr) :
         _ptr(a_ptr)
     {
@@ -52,6 +55,7 @@ public:
         }
     }
 
+    // When the pointer is not null, atomically drops one reference and calls DeleteThis when the count reaches zero.
     ~NiPointer()
     {
         // Shared objects release references atomically across threads.
