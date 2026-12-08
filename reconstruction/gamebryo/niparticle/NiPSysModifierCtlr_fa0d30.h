@@ -2,7 +2,7 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Code origin: original reconstruction from the pinned image listing; names and layouts as labelled below
 // NiPSysModifierCtlr, InterpTargetIsCorrectType: CRASHLOGGER_PDB(59818@2026.10.24)
-// NiRTTI, name, baseRTTI, NiRefObject, NiObject, GetRTTI, NiObjectNET, NiParticleSystem, NiRTTI_NiParticleSystem, modifierList, NiTListItem, next, prev, element, NiTListBase, head, tail, NiPSysModifier: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); the modifier list is reduced to its list base
+// NiRTTI, name, baseRTTI, NiRefObject, DeleteThis, NiObject, GetRTTI, NiObjectNET, NiParticleSystem, NiRTTI_NiParticleSystem, modifierList, NiTListItem, next, prev, element, NiTListBase, head, tail, NiPSysModifier: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); the modifier list is reduced to its list base
 // BSFixedString, empty, data: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); the image calls empty out of line
 // NiTimeController, target: STANDIN CRASHLOGGER_PDB(59818@2026.10.24)
 // modifierName, refCount, unknown*: GUESS(low); the interned name the controller looks up and unresolved storage

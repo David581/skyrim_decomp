@@ -1,7 +1,8 @@
 // Source exposure: mixed (the pinned image listing; CrashLogger PDB names; community headers).
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Code origin: original; the listing and the labelled names only
-// TES, TESWorldSpace: EXE_RTTI
+// TES: STANDIN EXE_RTTI; a unit-local partial view with gap arrays between the labelled members
+// TESWorldSpace: EXE_RTTI
 // allowUnusedPurge, worldSpace: CRASHLOGGER_PDB(59818@2026.10.24)
 // unk2A8: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); declared there as a pointer, counted here as a 32-bit value
 // Function1a9280, Function1aa2d0, Function1aa2e0, Function1a2610, gap000, gap13D, gap150: GUESS(low)

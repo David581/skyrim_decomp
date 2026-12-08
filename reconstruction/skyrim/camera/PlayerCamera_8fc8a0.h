@@ -5,7 +5,7 @@
 // PlayerCamera::PopParentCameraState, tempReturnStates, cameraStates: CRASHLOGGER_PDB(59818@2026.10.24)
 // BSTSmallArray, BSTSmartPointer, get, CameraState, kFirstPerson, currentState: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // empty, back, pop_back, data, size, capacity, local, heap: STANDIN GUESS(low); the community spreads these over the array's allocator and size bases, flattened into one stand-in here
-// ptr, refCount, localValues, Storage, unk*: GUESS(low); the reference count, the in-place buffer and unresolved storage
+// ptr, refCount, localValues, Storage, storage, unk*: GUESS(low); the reference count, the in-place buffer and unresolved storage
 #pragma once
 
 #include <cstddef>

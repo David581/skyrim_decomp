@@ -5,7 +5,7 @@
 // Adapted bodies: none
 #include "GFxASCharacter_d36b00.h"
 
-// If bit 19 is set: hands this character's unk0C0 link to the nearest unk0B8 ancestor with bit 19 (or to the root), clears the bit and the link, and marks the root with bit 0x400.
+// If bit 19 is set: unless the root also has bit 19, hands this character's unk0C0 link to the nearest unk0B8 ancestor with bit 19 (or to the root when there is none); then clears the bit and the link and marks the root with bit 0x400.
 void GFxASCharacter::Functiond36b00(GFxMovieRoot* a_movieRoot)
 {
     if (HasFlagBit(19)) {
