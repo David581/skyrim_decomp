@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x1051f10",
+  "records": [
+    {
+      "category": "other",
+      "tried": [
+        "a static helper with an inline find loop and a while loop type test",
+        "an array accessor then the direct free index",
+        "a nested single return",
+        "do while, for, goto and recursive forms of both loops (compile only)",
+        "the compiler setting sweep (default best)"
+      ],
+      "still_differs": "only alignment padding differs: ours aligns the controller loop head and the inner type test loop; the target aligns neither and pads another loop more",
+      "suspected_cause": "the compiler loop alignment decision, probably from the structure of the original find helper",
+      "best_similarity": 92.7,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/1051f10.cpp"
+      }
+    }
+  ]
+}
