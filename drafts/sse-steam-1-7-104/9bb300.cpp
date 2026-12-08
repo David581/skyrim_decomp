@@ -5,6 +5,7 @@
 // 0x9bb300 BSStorage::Write
 // BSStorage::Write attribution to this RVA: GUESS(low)
 // Owner unresolved: the historical BSStorage::Write candidate conflicts with the CrashLogger SaveStorageWrapper attribution.
+// SaveStorageWrapper: CRASHLOGGER_PDB(59818@2026.10.24); the owner name the CrashLogger output gives this RVA.
 // Adapted bodies: none.
 // local and parameter names: GUESS(low)
 // Recipe: reconstruction/recipes/msvc-19.16.27054-o2.json

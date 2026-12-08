@@ -8,6 +8,10 @@
 // BSTSmartPointer, BSTSmartPointerIntrusiveRefCount: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT) SYMBOLS(tesv-2013-map)
 // BSTSmartPointer::_ptr, SkyrimVM::impl: CRASHLOGGER_PDB(59818@2026.10.24) COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // SkyrimVM::unk000: GUESS(low) STANDIN; (preceding layout not reconstructed).
+// Forward declarations: the labels in the next three lines cover these names.
+// BSScrapArray, BSTEventSink, BSJobs::JobList, VMStackID, BSScript::ITypeLinkedCallback, BSScript::ObjectTypeInfo, BSScript::Object, BSScript::Array, BSScript::IFunction, BSScript::IForEachScriptObjectFunctor, BSScript::Variable, BSScript::IFunctionArguments, BSScript::IStackCallbackFunctor, BSScript::ObjectBindPolicy, BSScript::ISavePatcherInterface, BSScript::LogEvent, BSScript::StatsEvent, BSScript::TypeInfo, BSScript::TypeInfo::RawType, BSScript::ErrorLogger: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// BSScrapArray, BSTEventSink, BSScript::ObjectTypeInfo, BSScript::Object, BSScript::Array, BSScript::IFunction, BSScript::IForEachScriptObjectFunctor, BSScript::Variable, BSScript::IFunctionArguments, BSScript::IStackCallbackFunctor, BSScript::ObjectBindPolicy, BSScript::LogEvent, BSScript::StatsEvent, BSScript::TypeInfo, BSScript::TypeInfo::RawType, BSScript::ErrorLogger: SYMBOLS(tesv-2013-map)
+// BSScrapArray, BSTEventSink, BSJobs::JobList, BSScript::ObjectTypeInfo, BSScript::Object, BSScript::Array, BSScript::IFunction, BSScript::IStackCallbackFunctor, BSScript::LogEvent, BSScript::StatsEvent, BSScript::ErrorLogger: CRASHLOGGER_PDB(59818@2026.10.24)
 // g_21a36e0: OBSERVED GUESS(low); global spelling as in reconstruction/unmapped/support/Function_9fbf30.h.
 // local and parameter names: GUESS(low)
 #pragma once

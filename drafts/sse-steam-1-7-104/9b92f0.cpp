@@ -15,11 +15,13 @@ namespace SkyrimScript
     namespace
     {
         // IsAliasType, IsActiveEffectType: SYMBOLS(tesv-2013-map)
+        // Check whether the script type lies in the alias type range.
         inline bool IsAliasType(VMTypeID typeID)
         {
             return typeID - BGSBaseAlias::VMTYPEID <= BGSLocAlias::VMTYPEID - BGSBaseAlias::VMTYPEID;
         }
 
+        // Check whether the script type is the active effect type.
         inline bool IsActiveEffectType(VMTypeID typeID)
         {
             return typeID == ActiveEffect::VMTYPEID;

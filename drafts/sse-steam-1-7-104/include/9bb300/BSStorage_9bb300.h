@@ -6,6 +6,7 @@
 // GetSize, GetPosition, Seek, Read, Write: CRASHLOGGER_PDB(59818@2026.10.24) COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // BSStorage::Read, BSStorage::Write: SYMBOLS(tesv-2013-map); scalar templates.
 // BSStorage::Write attribution to this RVA: GUESS(low); CrashLogger names SaveStorageWrapper instead.
+// SaveStorageWrapper: CRASHLOGGER_PDB(59818@2026.10.24); the owner name the CrashLogger output gives this RVA.
 // ErrorCode names, WriteBuffer, size, startPtr, curPtr, buffer, bWriteToBuffer, swapBytes: CRASHLOGGER_PDB(59818@2026.10.24)
 // BSStorageDefs::ErrorCode, BSStorageDefs::SeekMode: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // QEndianSwap, EndianSwap: SYMBOLS(tesv-2013-map)

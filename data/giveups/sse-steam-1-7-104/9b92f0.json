@@ -8,7 +8,7 @@
       "tried": [
         "Used checked handle accessors for the category fields",
         "Made the inventory success branch explicit",
-        "Restored the call to the separate alias helper using the existing reconstruction declaration.",
+        "Kept the call to the separate alias helper through the existing reconstruction declaration; an intermediate version with a local body inlined it.",
         "Discarded the earlier higher scoring version with an invented form category helper, proxy and diagnostic symbol names."
       ],
       "still_differs": "The branch layout and dispatch for the resolved record still differ.",

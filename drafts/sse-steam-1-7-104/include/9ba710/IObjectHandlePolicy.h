@@ -2,7 +2,8 @@
 // Code origin: original reconstruction with the labelled declarations below.
 // Adapted bodies: none.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// BSScript, SkyrimScript, handle accessors and predicates: SYMBOLS(tesv-2013-map)
+// BSScript, SkyrimScript: SYMBOLS(tesv-2013-map)
+// GetFlags, HandleIsAliasOrForm, HandleIsInventoryID, HandleIsActiveEffectID, GetAliasID, GetFormID, GetUniqueInventoryID, GetContainerID, GetActiveEffectID, GetEffectTargetID: SYMBOLS(tesv-2013-map)
 // IObjectHandlePolicy class key (struct): SYMBOLS(tesv-2013-map)
 // IObjectHandlePolicy, VMHandle, VMTypeID, BSFixedString: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); the IObjectHandlePolicy class label covers the virtual prototypes.
 // IObjectHandlePolicy::IsHandleObjectAvailable: CRASHLOGGER_PDB(59818@2026.10.24) COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
@@ -72,31 +73,37 @@ namespace SkyrimScript
             return (GetFlags(handle) & (1u << kBit1)) != 0;
         }
 
+        // Extract the alias ID of an alias or form handle, or the all-bits value otherwise.
         inline std::uint16_t GetAliasID(VMHandle handle)
         {
             return HandleIsAliasOrForm(handle) ? static_cast<std::uint16_t>(handle >> kShift32) : kAllBits16;
         }
 
+        // Extract the form ID of an alias or form handle, or zero otherwise.
         inline std::uint32_t GetFormID(VMHandle handle)
         {
             return HandleIsAliasOrForm(handle) ? static_cast<std::uint32_t>(handle) : 0;
         }
 
+        // Extract the unique inventory ID of an inventory handle, or zero otherwise.
         inline std::uint16_t GetUniqueInventoryID(VMHandle handle)
         {
             return HandleIsInventoryID(handle) ? static_cast<std::uint16_t>(handle >> kShift32) : 0;
         }
 
+        // Extract the container form ID of an inventory handle, or zero otherwise.
         inline std::uint32_t GetContainerID(VMHandle handle)
         {
             return HandleIsInventoryID(handle) ? static_cast<std::uint32_t>(handle) : 0;
         }
 
+        // Extract the active effect ID field.
         inline std::uint16_t GetActiveEffectID(VMHandle handle)
         {
             return static_cast<std::uint16_t>(handle >> kShift32);
         }
 
+        // Extract the effect target ID field.
         inline std::uint32_t GetEffectTargetID(VMHandle handle)
         {
             return static_cast<std::uint32_t>(handle);

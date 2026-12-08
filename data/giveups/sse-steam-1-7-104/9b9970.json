@@ -9,7 +9,7 @@
         "Used checked accessors for the packed fields",
         "Compared alternate category dispatch layouts",
         "Discarded the earlier higher scoring version with invented handle extractors and an external proxy for the local inventory helper.",
-        "Restored the call to the separate inventory helper using the existing reconstruction declaration."
+        "Kept the call to the separate inventory helper through the existing reconstruction declaration; an intermediate version with a local body inlined it."
       ],
       "still_differs": "The resolved inventory and active effect paths still differ.",
       "suspected_cause": "The historical visitor scope is known but the placement of the traversal calls and their cleanup is not settled.",
