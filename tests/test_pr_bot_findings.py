@@ -236,6 +236,17 @@ class Landing(replay.Replay):
         self.w.poll(self.bot)
         self.assertEqual((self.merged(7), self.blocked()), (False, 'leak'))
 
+    def test_a_review_leak_names_the_file_line_and_source_kind_but_no_text(self):
+        self.verdict.update(leak='yes', leak_evidence=['copied-text'], notes=['SECRET-TEXT'],
+                            leak_where=[{'file': NAME, 'line': 3, 'source': 'game-text'},
+                                        {'file': 'elsewhere/SECRET-PATH.md', 'line': 1, 'source': 'listing'}])
+        self.pr()
+        self.w.poll(self.bot)
+        body = self.w.sticky(7)[0]
+        self.assertIn(f'- {NAME}:3 (source: game-text)', body)
+        self.assertIn('1 place(s) outside', body)
+        self.assertNotIn('SECRET', body)
+
     def test_an_unreadable_review_never_merges(self):
         self.w.reviewers.text = lambda prompt: 'no json here'
         self.pr()

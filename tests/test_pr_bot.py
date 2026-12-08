@@ -114,6 +114,49 @@ class DecisionTests(unittest.TestCase):
         self.assertEqual(pr_bot.parse_review(backed, [0x10])[0], 'yes')
         self.assertEqual(pr_bot.review_leak_evidence(backed), ['decompiler-artifact'])
 
+    def test_leak_places_keep_only_the_prs_own_files_and_known_kinds(self):
+        text = json.dumps({'leak': 'yes', 'leak_evidence': ['copied-text'], 'leak_where': [
+            {'file': './drafts/a.h', 'line': 4, 'source': 'private-source'},
+            {'file': 'drafts/a.h', 'line': 4, 'source': 'private-source'},
+            {'file': 'drafts/b.cpp', 'line': True, 'source': 'made-up'},
+            {'file': 'not/in/pr.txt', 'line': 9, 'source': 'listing'}, 'junk']})
+        self.assertEqual(pr_bot.review_leak_places(text, ['drafts/a.h', 'drafts/b.cpp']), [
+            {'file': 'drafts/a.h', 'line': 4, 'source': 'private-source'},
+            {'file': 'drafts/b.cpp', 'line': None, 'source': 'other'},
+            {'file': None, 'line': None, 'source': 'listing'}])
+        self.assertEqual(pr_bot.review_leak_places('nonsense', ['drafts/a.h']), [])
+
+    def test_a_notes_leak_without_a_place_gives_a_private_review_reference(self):
+        decision = dict(blocked='leak', merge=False, verdicts={}, notes=[],
+                        **pr_bot.review_leak_fields(json.dumps({'leak': 'yes', 'leak_evidence': ['copied-text']}),
+                                                    'yes', ['drafts/a.h'], 1655, HEAD))
+        body = pr_bot.notes_comment(decision)
+        self.assertIn('evidence kind: copied-text', body)
+        self.assertIn(f'review reference `pr1655-{HEAD[:12]}`', body)
+        unreadable = dict(decision, leak_source='unreadable-review')
+        self.assertNotIn('review reference', pr_bot.notes_comment(unreadable))
+
+    def test_a_function_leak_comment_names_the_place(self):
+        args = ([0x10], {0x10: 'pass'}, {0x10: 'pass'}, {0x10: 'approve'})
+        review = pr_bot.decide(*args, leak='yes', leak_evidence=['copied-text'])
+        review['leak_places'] = [{'file': 'reconstruction/x.cpp', 'line': 12, 'source': 'sibling-file'}]
+        self.assertIn('- reconstruction/x.cpp:12 (source: sibling-file)', pr_bot.comment_body(HEAD, review))
+
+    def test_chunked_reviews_keep_every_leak_place(self):
+        one = json.dumps({'leak': 'yes', 'leak_evidence': ['copied-text'],
+                          'leak_where': [{'file': 'a.cpp', 'line': 1, 'source': 'listing'}], 'functions': {}})
+        two = json.dumps({'leak': 'no', 'leak_where': [{'file': 'b.cpp', 'line': 2, 'source': 'other'}],
+                          'functions': {}})
+        merged = pr_bot.merge_review_texts([one, two])
+        self.assertEqual([p['file'] for p in pr_bot.review_leak_places(merged, ['a.cpp', 'b.cpp'])],
+                         ['a.cpp', 'b.cpp'])
+
+    def test_every_review_prompt_asks_where_and_admits_documented_name_labels(self):
+        for text in (pr_bot.PREAMBLE, pr_bot.NOTES_PREAMBLE, pr_bot.MAPPING_PREAMBLE, pr_bot.FINDINGS_PREAMBLE,
+                     pr_bot.DELETION_PREAMBLE):
+            self.assertIn('"leak_where"', text)
+            self.assertIn('labelled EXE_RTTI is a\npermitted name', text)
+
     def test_justified_cast_note_approves_and_comment_states_the_real_reason(self):
         args = ([0x10], {0x10: 'pass'}, {0x10: 'pass'}, {0x10: 'approve'})
         self.assertTrue(pr_bot.decide(*args, leak='no')['merge'])

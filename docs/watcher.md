@@ -69,7 +69,11 @@ Follow [Self-review before any review](../AGENTS.md#self-review-before-any-revie
 - **leak**: leakgrep hit or a review that names concrete evidence (copied text, decompiler artifact,
   secret, host path, steering, origin similarity). Blocks the whole PR. For similarity to a private
   sibling the contributor cannot see the source: ask them to rewrite the body, never to "remove the
-  copy". A leak claim with no named evidence is a style opinion and does not count.
+  copy". A leak claim with no named evidence is a style opinion and does not count. The comment lists
+  each place the review named in the PR's own files (file, line, kind of source: game text, listing,
+  decompiler output, community, sibling or private source) and never the text. When it names none, it
+  gives a review reference `pr<N>-<head12>`: the operator reads that stored answer locally and tells
+  the author the file and kind, without quoting it.
 - **tooling**: no file under `reconstruction/`; not a function PR (see below).
 - **conflict**: PR conflicts with main. The bot merges main into the branch only when contributors
   allow maintainer edits and only header comment blocks conflict; anything else is the contributor's.
