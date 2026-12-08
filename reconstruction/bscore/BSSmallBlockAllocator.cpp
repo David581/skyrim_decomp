@@ -35,13 +35,13 @@ std::size_t BSSmallBlockAllocator::Size(const void* a_block) const
     return mega->blockPages[(block - page) >> 13].elemSize;
 }
 
+// Fills one pool's stats block from a pool index; it returns whether the index was in range.
+// It is not IMemoryStoreBase::GetMemoryStats: that slot takes only the stats pointer and returns
+// void, while this routine takes an index, so the virtual entry is not recovered here.
 // One pool's stats block. The type and its member meanings stay open; this is not the community
 // MemoryStats, whose sizes are 64-bit.
 // guess: the 16-bit values written beside each 32-bit count at 0x14/0x18 and 0x1C/0x20 are that
 // count's high half, which would make the stored counter wider than 32 bits.
-// 0xcea430 fills one pool's block from a pool index. It is not IMemoryStoreBase::GetMemoryStats:
-// that slot takes only the stats pointer and returns void, while this routine takes an index and
-// returns whether the index was in range. The virtual entry is not recovered here.
 bool BSSmallBlockAllocator::Functioncea430(PoolStats* a_stats, std::uint32_t a_poolIndex)
 {
     if (a_poolIndex < 64) {
