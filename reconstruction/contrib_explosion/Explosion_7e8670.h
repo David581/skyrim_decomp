@@ -5,7 +5,8 @@
 // NiRefObject, NiPointer, BSLight, ShadowSceneNode, DeleteThis, DecRefCount: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // ShadowSceneNode::AddLight: CRASHLOGGER_PDB(59818@2026.10.24); the call here drops the attachedLight, the PDB name is kept as recorded
 // Function7e8670, attachedLight, unk00, g_shadowScene20d68b0, refCount, unk0C: GUESS(low)
-// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/bsshader/imagespaceshadermenuunpack.cpp:52 (NiPointer::operator= resembles it; found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
+// Adapted bodies: none known. The origin check reports NiPointer::operator= as similar to momusdigital/f3_decomp@f5bac1b5 src/bsshader/imagespaceshadermenuunpack.cpp:52 (CC0-1.0); those files were not opened while drafting, nothing was adapted from them, and the bodies were written from the pinned image listing.
+// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/bsshader/imagespaceshadermenuunpack.cpp:52 (NiPointer::operator= resembles it; found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it; CC0-1.0)
 // NiPointer::ptr: GUESS(low); names not taken from a source
 #pragma once
 #include <cstdint>

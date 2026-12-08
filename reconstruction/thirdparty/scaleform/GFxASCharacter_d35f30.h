@@ -5,6 +5,7 @@
 // GFxASCharacter::Functiond35f30, GFxASCharacterParent::ComputeMask, GFxASCharacter::parent, GFxASCharacter::cachedMask, GFxASCharacterParent, GFxMaskTable, GFxMaskTable::bitIndex, unk*: GUESS(low)
 #pragma once
 
+#include <cstddef>
 #include <cstdint>
 
 class GFxASCharacterParent
@@ -17,9 +18,11 @@ struct GFxMaskTable
 {
     // 00
     std::uint8_t unk00[0x2b4c];
-    // 2B4C
-    std::uint8_t bitIndex[1];
+    // 2B4C: one bit index per slot; 64 slots, the extent the merged GFxASCharacter_d35f80.h declares
+    std::uint8_t bitIndex[0x40];
 };
+
+static_assert(offsetof(GFxMaskTable, bitIndex) == 0x2B4C, "GFxMaskTable::bitIndex offset");
 
 class GFxASCharacter
 {
@@ -37,3 +40,6 @@ public:
     // EE
     std::uint16_t cachedMask;
 };
+
+static_assert(offsetof(GFxASCharacter, parent) == 0x30, "GFxASCharacter::parent offset");
+static_assert(offsetof(GFxASCharacter, cachedMask) == 0xEE, "GFxASCharacter::cachedMask offset");
