@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xe12630",
+  "records": [
+    {
+      "category": "eh-frame",
+      "tried": [
+        "the same source as the matched sibling destructor in this class family: code bytes match, the exception state count differs",
+        "the base destructor defaulted: shorter, the exception slot is lost",
+        "the member destructors marked noexcept(false): rejected by the compiler unless the base is too",
+        "the base and derived destructors noexcept(false): one extra spill of this, slightly longer",
+        "the base destructor defined out of line in the same file: the same state count difference"
+      ],
+      "still_differs": "every code byte matches; the target's unwind data has one exception state covering the base destructor call, ours has none",
+      "suspected_cause": "the original destructor has a throwing cleanup scope without a spill of this, from a member or base we have not modelled",
+      "best_distance": 0.0,
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/e12630.cpp"
+      }
+    }
+  ]
+}

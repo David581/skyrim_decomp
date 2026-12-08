@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x75ae60",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "a single if with a combined condition and an else",
+        "early returns",
+        "a helper with several returns",
+        "nested if and else"
+      ],
+      "still_differs": "the target keeps two separate copies of the store and return tail; ours merges the two identical tails",
+      "suspected_cause": "a source construct that keeps the two stores distinct to the optimiser, not found",
+      "best_distance": 5.5,
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/75ae60.cpp"
+      }
+    }
+  ]
+}

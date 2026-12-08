@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xccc2e0",
+  "records": [
+    {
+      "category": "signature-wrong",
+      "tried": [
+        "three parameters with a zeroed local passed by address to the callee: frame too small",
+        "the out value as a fourth by value parameter, overwritten and passed by address: the parameter is spilled at entry"
+      ],
+      "still_differs": "the target stores a zero into the caller's home slot of a fourth argument without spilling it, and keeps a larger frame with an exception state slot",
+      "suspected_cause": "a hidden non trivial by value fourth parameter, or a local with a destructor whose layout is not modelled",
+      "best_distance": 9.5,
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/ccc2e0.cpp"
+      }
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x3d1740",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "a range for over begin and end",
+        "a pointer loop with the end read once",
+        "begin returning null when empty",
+        "a size guard before the loop",
+        "the guard with a pointer loop"
+      ],
+      "still_differs": "the target walks the array with two registers and no trip count; ours becomes a counted loop with an extra index register",
+      "suspected_cause": "cookbook rule 20, a pointer loop the compiler turns into a counted loop",
+      "best_distance": 9.25,
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/3d1740.cpp"
+      }
+    }
+  ]
+}

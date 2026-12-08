@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x749510",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "the result stored once after the call",
+        "a spell and callee test with stores in both paths",
+        "a pointer typed effect parameter",
+        "nested ifs with returns",
+        "an inverted early return"
+      ],
+      "still_differs": "only the tail order differs: the target loads the reason separately on each path with two stores; ours hoists one load above the test and shares the store",
+      "suspected_cause": "store and load scheduling around a compare, cookbook rule 58",
+      "best_distance": 3.0,
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/749510.cpp"
+      }
+    }
+  ]
+}

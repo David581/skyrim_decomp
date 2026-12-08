@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x223e40",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "int result compared with minus one in a conditional expression: unwind data differs",
+        "unsigned result in the same form",
+        "an early return when the result is all ones"
+      ],
+      "still_differs": "the minus one constant is kept in a callee saved register, adding a push and pop; the target uses two separate immediates and a conditional move from memory",
+      "suspected_cause": "a different constructor or helper shape for the stack visitor struct that stops the constant being shared",
+      "best_distance": 10.5,
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/223e40.cpp"
+      }
+    }
+  ]
+}

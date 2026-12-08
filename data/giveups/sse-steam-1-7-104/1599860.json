@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x1599860",
+  "records": [
+    {
+      "category": "layout-unknown",
+      "tried": [
+        "a class with its own vtable and one member with a destructor: code matches, but the vtable it names is not the one the image stores",
+        "the event sink and event source bases that RTTI lists, sink declared first: both vtables are stored, longer",
+        "the same bases with the source declared first: the deleting destructor collapses"
+      ],
+      "still_differs": "the image stores only the vtable of its first base, an event sink template, before destroying the event source base; our matching form names its own class vtable instead",
+      "suspected_cause": "the derived vtable store is dropped in the original; the base layout or destructor declarations that allow it are not found",
+      "best_distance": 0.0,
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/1599860.cpp"
+      }
+    }
+  ]
+}

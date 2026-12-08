@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x3d14e0",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "a pointer loop with an end pointer",
+        "the same under a size guard",
+        "a range for over begin and end",
+        "an early return on size zero",
+        "a while loop",
+        "a helper per element"
+      ],
+      "still_differs": "the target keeps a plain pointer loop holding the end and a second begin equals end test; ours becomes a counted loop with a trip count register and extra saves",
+      "suspected_cause": "cookbook rule 20, a pointer loop the compiler turns into a counted loop",
+      "best_distance": 9.25,
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/3d14e0.cpp"
+      }
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x4afaf0",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "direct member chains",
+        "a local for the particle object",
+        "a nested parent local",
+        "a pointer wrapper member type"
+      ],
+      "still_differs": "the target keeps the object in one register with a copy, jumps to the second test when the parent is null, and sets a callee saved register after the load; ours tests early and threads the jumps",
+      "suspected_cause": "the two blocks are separate inlined helpers whose layout is not reproduced",
+      "best_distance": 4.0,
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/4afaf0.cpp"
+      }
+    }
+  ]
+}

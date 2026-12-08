@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x1e8370",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "an early return true",
+        "a guarded block with a final return true",
+        "a single exit bool",
+        "a logical or",
+        "a conditional expression",
+        "a negated conjunction",
+        "a local for the text",
+        "const pointers",
+        "an inline helper"
+      ],
+      "still_differs": "all bytes are present but the block order differs: the early return form gets the instruction order but places the return block inline",
+      "suspected_cause": "block layout heuristics or a different source structure",
+      "best_distance": 1.5,
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/1e8370.cpp"
+      }
+    }
+  ]
+}

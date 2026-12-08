@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x2e5ac0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "a switch helper",
+        "a helper taking the reference",
+        "a member helper",
+        "an if chain helper",
+        "a combined condition chain",
+        "assigning the changes pointer inside the condition"
+      ],
+      "still_differs": "the target copies this into a spare register at entry and uses another register for the offset constant; two extra moves",
+      "suspected_cause": "register allocation of an inlined container lookup that keeps its own copy of this",
+      "best_distance": 3.5,
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/2e5ac0.cpp"
+      }
+    }
+  ]
+}

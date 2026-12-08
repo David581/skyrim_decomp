@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x5cd270",
+  "records": [
+    {
+      "category": "inline-set",
+      "tried": [
+        "a merged null and mask condition",
+        "an early return form",
+        "nested if and else"
+      ],
+      "still_differs": "the target keeps two separate identical default handle stores and the handle local in another stack slot; ours merges the stores and moves the local",
+      "suspected_cause": "the null and zero count paths come from separate inlined helpers",
+      "best_distance": 6.5,
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/5cd270.cpp"
+      }
+    }
+  ]
+}

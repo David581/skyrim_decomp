@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x465660",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "a byte bit helper taking a byte",
+        "a 32 bit helper with a narrowed shift and a modulo test",
+        "the same with a mask",
+        "byte parameter variants",
+        "an unsigned modulo",
+        "locals for the context target"
+      ],
+      "still_differs": "the target reuses one register for the target pointer and the flag byte, tests the flag with a byte shift, and ends in a tail jump; ours uses another register and a direct memory test, or expands a signed modulo",
+      "suspected_cause": "a by value bit helper on a byte field that this compiler does not keep as a shift",
+      "best_distance": 4.0,
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/465660.cpp"
+      }
+    }
+  ]
+}

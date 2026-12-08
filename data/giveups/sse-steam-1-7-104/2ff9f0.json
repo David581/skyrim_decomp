@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x2ff9f0",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "a plain form type test, lookup and remove",
+        "the remove callee renamed and returning bool",
+        "the base and extra test in an inlined helper"
+      ],
+      "still_differs": "the target keeps a null test on the base pointer after the first call and does not tail call the last callee; ours drops that test because the earlier read proves the pointer and ends with a tail jump",
+      "suspected_cause": "the null test is on a separately loaded or helper owned pointer the optimizer cannot prove",
+      "best_distance": 12.25,
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/2ff9f0.cpp"
+      }
+    }
+  ]
+}
