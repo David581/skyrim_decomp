@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xf02ed0",
+  "records": [
+    {
+      "category": "other",
+      "tried": [
+        "std::sqrt, sqrtf, an SSE square root, centre copy forms, reordered sums"
+      ],
+      "still_differs": "135 B against 138 B; the square-root step and the order of the summed terms differ",
+      "suspected_cause": "the function looks built with fast floating-point semantics, and the unit's recipe cannot change because it holds matched functions",
+      "best_similarity": 50.0,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}
