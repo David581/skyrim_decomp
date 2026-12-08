@@ -1,4 +1,4 @@
-// Source exposure: mixed (shared NiLight unit header, executable RTTI; the pinned image listing).
+// Source exposure: mixed (shared NiLight unit header, executable RTTI, CrashLogger PDB names; the pinned image listing).
 // Code origin: original; the class adds no members, so its constructor is empty; the compiler generates the deleting destructor beside it.
 // Recipe: reconstruction/recipes/msvc-19.16.27054-o2-root-includes.json
 // Adapted bodies: none

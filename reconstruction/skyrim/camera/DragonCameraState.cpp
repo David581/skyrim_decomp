@@ -41,6 +41,7 @@ void DragonCameraState::SetCameraHandle(RefHandle& a_handle)
     cameraHandle = a_handle;
 }
 
+// Resets the camera offsets to the dragon defaults and resets the unnamed state members after them.
 void DragonCameraState::Unk_0A()
 {
     NiPoint3 offset;

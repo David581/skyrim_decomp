@@ -1,4 +1,4 @@
-// Source exposure: mixed (shared NiLight unit header, executable RTTI; sizes from the pinned image listing).
+// Source exposure: mixed (shared NiLight unit header, executable RTTI, CrashLogger PDB names; sizes from the pinned image listing).
 // Code origin: original; a light subclass with no members of its own, derived from the shared NiLight declaration.
 // SPDX-License-Identifier: CC0-1.0
 // NiAmbientLight (derived from NiLight): EXE_RTTI

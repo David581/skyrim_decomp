@@ -3,6 +3,7 @@
 // SPDX-License-Identifier: CC0-1.0
 // NiTLargeArray::RemoveAt: CRASHLOGGER_PDB(59818@2026.10.24)
 // NiFormArray, TESForm, NiTLargeArray, NiTMallocInterface, RemoveAt, m_pBase, m_uiMaxSize, m_uiSize, m_uiESize, m_uiGrowBy: SIBLING(momusdigital/fnv_decomp@2b07cb3e, CC0-1.0)
+// The f3_decomp sibling (CC0-1.0) is cited in the .cpp for the adapted body only; no name here comes from it.
 #pragma once
 
 class TESForm;

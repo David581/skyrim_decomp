@@ -1,4 +1,4 @@
-// Source exposure: mixed (executable RTTI; sizes from the pinned image listing).
+// Source exposure: mixed (executable RTTI; CrashLogger PDB names; sizes from the pinned image listing).
 // Code origin: original; an intersector subclass sized from the target, derived from the shared NiIntersector declaration.
 // SPDX-License-Identifier: CC0-1.0
 // NiCapsuleSphereIntersector (derived from NiIntersector): EXE_RTTI

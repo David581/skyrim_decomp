@@ -3,6 +3,7 @@
 // Adapted bodies: none
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // BGSTextureSet, TESBoundObject, BSTextureSet: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// TESBoundObject, BSTextureSet: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); unit-local partial views, BSTextureSet's own base is left out
 // BGSTextureSet derives from TESBoundObject then BSTextureSet: CRASHLOGGER_PDB(59818@2026.10.24)
 // Function32d700, unk08, unk10, unk18, unk20, unk28: GUESS(low)
 #pragma once
