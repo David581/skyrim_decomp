@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x2aa9b0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "a constructor initialiser list on the outer struct",
+        "the two fields in a sub struct with default member initialisers (fixed the frame size)",
+        "a sub struct constructor with an initialiser list",
+        "an empty user constructor on the outer struct, or one defined out of line in the same file",
+        "an inline clear helper, called from the constructor or from the function body",
+        "separate wrapper types for the pointer and the count",
+        "value initialised members, or assignment from an empty braced struct (worse)",
+        "the count as float, alone or with the o2-fpfast recipe, or as volatile"
+      ],
+      "still_differs": "the target clears a pointer and a 32 bit field of a stack scratch struct with two immediate zero stores; ours makes one zero register, stores from it and reuses it for the constant fourth call argument, so it is 8 bytes shorter",
+      "suspected_cause": "the field types or the construction of the scratch struct are wrong, so the original does not share the zero between the stores",
+      "best_distance": 6.0,
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/2aa9b0.cpp"
+      }
+    }
+  ]
+}
