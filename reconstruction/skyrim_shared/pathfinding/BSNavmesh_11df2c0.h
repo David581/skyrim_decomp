@@ -18,8 +18,11 @@
 // AddVertex, AddTriangle, AddDoorPortal parameter and return types: SYMBOLS(tesv-2013-map)
 // BSTArray, BSTArrayBase, BSTArrayBase::IAllocatorFunctor, BSTArrayBase::AddUninitialized: SYMBOLS(tesv-2013-map)
 // BSTArrayHeapAllocator, BSTArrayAllocatorFunctor, BSTArray::Add, BSTArray::AddUninitialized, BSTArray::ConstructItems: SYMBOLS(tesv-2013-map)
+// BSTArray, BSTArrayBase, BSTArrayHeapAllocator, BSTSmartPointer: STANDIN SYMBOLS(tesv-2013-map); partial copies declaring only the members used here
 // QBuffer, QAllocSize: SYMBOLS(tesv-2013-map)
 // BSTSmartPointer, BSTSmartPointerIntrusiveRefCount, Acquire: SYMBOLS(tesv-2013-map)
+// BSTArrayHeapAllocator::Allocate, BSTArrayHeapAllocator::Reallocate, BSTArrayHeapAllocator::Deallocate: SYMBOLS(tesv-2013-map)
+// vertex, triangle, portal, context, other, object, item, value, start, count, elementSize, capacity, frontCount, shift, backCount, allocSize, i, index, RefManager, Arg: GUESS(low)
 // AutoMemContext: CRASHLOGGER_PDB(59818@2026.10.24)
 // AutoMemContext::previous, g_memoryContext_tls_0x768, BSTArrayNoIndex: GUESS(low)
 // BSTArrayHeapAllocator::data, BSTArrayBase::size: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
@@ -27,8 +30,7 @@
 // IAllocatorFunctor::Allocate, IAllocatorFunctor::Reallocate, IAllocatorFunctor::Deallocate: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // BSTArrayAllocatorFunctor::allocator: GUESS(low)
 // unk00, unk08, unk0C, unk40: GUESS(low); members not used here
-// NiPoint3::NiPoint3: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); the user-written copy form copying each component is guessed
-#pragma once
+// NiPoint3::NiPoint3: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); the user-written copy form copying each component is guessed#pragma once
 
 #include <cstddef>
 #include <cstdint>

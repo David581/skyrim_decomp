@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xfd95c0",
+  "records": [
+    {
+      "category": "other",
+      "tried": [
+        "NG NiPointer copy ctor with TryAttach plus push_back by const ref; push_back by value"
+      ],
+      "still_differs": "one pointer store short: the new element pointer is written a second time in the original, 4 bytes shorter",
+      "suspected_cause": "the original smart-pointer copy or array element construction writes the slot twice in source",
+      "best_similarity": 26.6,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

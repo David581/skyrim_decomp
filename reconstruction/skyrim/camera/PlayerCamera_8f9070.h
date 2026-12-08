@@ -66,7 +66,7 @@ public:
         freeRotation.y += a_delta.y;
     }
 
-    std::uint8_t unk20[0xD4 - 0x20];
+    std::uint8_t unk20[0xD4 - 0x20];  // 20
     NiPoint2     freeRotation;  // D4
 };
 static_assert(offsetof(ThirdPersonState, freeRotation) == 0xD4, "ThirdPersonState::freeRotation offset");
@@ -86,9 +86,9 @@ class TESCamera
 public:
     virtual ~TESCamera();
 
-    std::uint8_t                    unk08[0x28 - 0x8];
-    BSTSmartPointer<TESCameraState> currentState;  // 28
-    std::uint8_t                    unk30[0x38 - 0x30];
+    std::uint8_t                    unk08[0x28 - 0x8];    // 08
+    BSTSmartPointer<TESCameraState> currentState;         // 28
+    std::uint8_t                    unk30[0x38 - 0x30];  // 30
 };
 
 class PlayerCamera : public TESCamera

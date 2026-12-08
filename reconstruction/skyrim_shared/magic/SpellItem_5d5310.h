@@ -6,6 +6,7 @@
 // GetSpellType, SetCastingType, GetCastingType, SetDelivery, GetDelivery, IsValidDelivery, GetFixedCastDuration, GetRange: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // IgnoresResistance, IgnoreLOS, IsFood, GetNoAbsorb, GetNoDualCastModifications, GetSkillUsageData, IsPoison, IsMedicine, AdjustCost, GetChargeTime: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // MagicSystem, SpellType, kSpell, kLesserPower, kPoison, kEnchantment, kStaffEnchantment: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// MagicSystem::Delivery, Actor: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // CastingType, kConstantEffect, kFireAndForget, CastingSource, kInstant: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // a_type, a_delivery, a_data, a_cost, a_actor: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // Slot positions of GetSpellType, GetCastingType and GetChargeTime: OBSERVED

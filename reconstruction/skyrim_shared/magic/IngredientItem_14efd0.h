@@ -6,6 +6,7 @@
 // IngredientItem::AddIngredientUse, IngredientItem::LearnNextIngredientEffect, IngredientItem::GetIngredientEffectLearned, IngredientItem::iIngredientUseEffectThreshold: SYMBOLS(tesv-2013-map)
 // IngredientItem::unk00, IngredientItem::unk01, IngredientItem::unk02, IngredientItem::unk03, IngredientItem::unk04, IngredientItem::unk05, IngredientItem::unk06, IngredientItem::unk07, IngredientItem::unk08, IngredientItem::unk09, IngredientItem::unk08Data, Setting::intValue: GUESS(low)
 // IngredientItem::AddChange slot position: OBSERVED
+// count, index, learned, remaining: GUESS(low)
 #pragma once
 
 #include <cstddef>

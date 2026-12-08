@@ -9,7 +9,7 @@
 // Slot position of CalculateWalkSpeed: OBSERVED
 // a_actor, unk00: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // kWalkSpeed, IsWalkSpeedCached, IsWalkSpeedStale, a_speed, speed: GUESS(low)
-// unk000, unk08, unk1C: GUESS(low)
+// unk000 through unk0ED, unk08, unk1C: GUESS(low); unk000 through unk0ED are the unnamed virtual slot placeholders
 #pragma once
 
 #include <cstddef>
@@ -25,7 +25,7 @@ struct CachedValues
     };
 
     // Returns whether the walk speed flag bit is set.
-    bool IsWalkSpeedCached() const { return (flags >> 12) & 1; }
+    bool IsWalkSpeedCached() const { return (flags & kWalkSpeed) != 0; }
 
     // Returns whether the walk speed flag bit is clear.
     bool IsWalkSpeedStale() const { return !IsWalkSpeedCached(); }

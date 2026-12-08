@@ -4,6 +4,8 @@
 // ExtraUsedMarkers, ExtraUsedMarkers::usedMarkers, ExtraUsedMarkers::next, MarkerUsedData, MarkerUsedData::markerID: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // MarkerUsedData::actorinMarker, MarkerUsedData::expiration: CRASHLOGGER_PDB(59818@2026.10.24)
 // BSTArrayBase, BSTArrayBase::RemoveElements: CRASHLOGGER_PDB(59818@2026.10.24); the PDB names the callee BSTArray::RemoveElements
+// BSTArrayBase: STANDIN CRASHLOGGER_PDB(59818@2026.10.24); partial copy declaring only the members used here
+// a_markerID, a_data, a_first, a_from, a_moved, a_stride, result, total, i, entry, handle, after, moved, index, slot: GUESS(low)
 // BSPointerHandle, BSHandleRefObject: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // ExtraUsedMarkers::GetMarkerUser: SYMBOLS(tesv-2013-map)
 // BSPointerHandle::nativeHandle, BSPointerHandle::IsValid, BSHandleRefObject::unk00, BSHandleRefObject::handleRefCount, HandleEntry, HandleEntry::flags, HandleEntry::unk04, HandleEntry::ptr, g_handleTable: GUESS(low)

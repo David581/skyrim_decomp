@@ -4,10 +4,13 @@
 // ExtraAliasInstanceArray, ExtraAliasInstanceArray::next, ExtraAliasInstanceArray::aliases, ExtraAliasInstanceArray::lock: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // BGSRefAliasInstanceData, BGSRefAliasInstanceData::quest, BGSRefAliasInstanceData::alias, BGSRefAliasInstanceData::instancedPackages: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // BSReadWriteLock, BSReadWriteLock::LockForRead, BSReadWriteLock::UnlockForRead, BSReadLockGuard: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// BSReadWriteLock::_writerThread, BSReadWriteLock::_lock: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// a_lock: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// a_functor, a_alias, guard, it, end, instance: GUESS(low)
 // BSContainer::ForEachResult, BSContainer::ForEachResult::kStop, BSContainer::ForEachResult::kContinue: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // TESQuest, BGSBaseAlias: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // ExtraAliasInstanceArray::ForEachAlias: SYMBOLS(tesv-2013-map)
-// AliasFunctor, AliasFunctor::Visit, BSReadWriteLock::writerThread, BSReadLockGuard::lock, ExtraAliasInstanceArray::vtable, ExtraAliasInstanceArray::capacity, ExtraAliasInstanceArray::count, ExtraAliasInstanceArray::unk1C, ExtraAliasInstanceArray::unk24: GUESS(low)
+// AliasFunctor, AliasFunctor::Visit, BSReadLockGuard::lock, ExtraAliasInstanceArray::vtable, ExtraAliasInstanceArray::capacity, ExtraAliasInstanceArray::count, ExtraAliasInstanceArray::unk1C, ExtraAliasInstanceArray::unk24: GUESS(low)
 // AliasFunctor::Visit slot position: OBSERVED
 #pragma once
 
@@ -32,8 +35,8 @@ public:
     void LockForRead();
     void UnlockForRead();
 
-    std::uint32_t writerThread;  // 00
-    std::uint32_t _lock;         // 04
+    std::uint32_t _writerThread;  // 00
+    std::uint32_t _lock;          // 04
 };
 
 class BSReadLockGuard
@@ -42,7 +45,12 @@ public:
     // Stores the lock and calls BSReadWriteLock::LockForRead on it.
     explicit BSReadLockGuard(BSReadWriteLock& a_lock) : lock(&a_lock) { lock->LockForRead(); }
     // Calls BSReadWriteLock::UnlockForRead when a lock is held.
-    ~BSReadLockGuard() { if (lock) lock->UnlockForRead(); }
+    ~BSReadLockGuard()
+    {
+        if (lock) {
+            lock->UnlockForRead();
+        }
+    }
 
 private:
     BSReadWriteLock* lock;  // 00

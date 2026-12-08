@@ -5,6 +5,7 @@
 // PlayerCameraTransitionState, TESCameraState, BSIntrusiveRefCounted, BSTSmartPointer: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // _refCount, IncRef, DecRef, camera, id, transitionFrom, transitionTo, a_rhs: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // transitionFrom, transitionTo as BSTSmartPointer: SYMBOLS(tesv-2013-map); the sibling-build prototype of SetTargets takes these smart pointers
+// TESCamera: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); forward declaration only
 // operator=, operator bool: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // unk20, unk38: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); the community declares these offsets with other widths
 // ptr, object, old, a_from, a_to, a_duration, a_type: GUESS(low)

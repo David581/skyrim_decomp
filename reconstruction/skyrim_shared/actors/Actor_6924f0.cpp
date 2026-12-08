@@ -6,7 +6,7 @@
 #include "Actor_6924f0.h"
 
 // Without cached values, calculates the actor's walk speed; returns the cached walk speed when its flag is set, otherwise calculates and caches it.
-inline float AIProcess::GetCachedWalkSpeed(const Actor* a_actor) const
+float AIProcess::GetCachedWalkSpeed(const Actor* a_actor) const
 {
     if (!cachedValues) {
         return a_actor->CalculateWalkSpeed();
