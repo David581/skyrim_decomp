@@ -1,0 +1,56 @@
+// Source exposure: mixed (pinned image listing; CrashLogger PDB layout; community headers)
+// Code origin: original reconstruction from the pinned image listing; names as labelled below
+// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
+// TESFaction: CRASHLOGGER_PDB(59818@2026.10.24); base offsets 0x00 0x20 0x30 and size 0x100 from the PDB layout
+// TESForm, AddChange: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); slot 0A
+// TESFaction::Function3b4f90, TESReactionForm::Function1f03b0, TESFullNameBase, TESReactionForm, TESForm::Slot01 to Slot09, unk08, unk30, unk50: GUESS(low)
+#pragma once
+
+#include <cstddef>
+#include <cstdint>
+
+class TESForm
+{
+public:
+    virtual ~TESForm();
+    virtual void Slot01();
+    virtual void Slot02();
+    virtual void Slot03();
+    virtual void Slot04();
+    virtual void Slot05();
+    virtual void Slot06();
+    virtual void Slot07();
+    virtual void Slot08();
+    virtual void Slot09();
+    virtual bool AddChange(std::uint32_t a_changeFlags);  // 0A
+
+    std::uint64_t unk08[3];  // 08
+};
+
+class TESFullNameBase
+{
+public:
+    virtual ~TESFullNameBase();
+
+    std::uint64_t unk08;  // 08
+};
+
+class TESReactionForm
+{
+public:
+    virtual ~TESReactionForm();
+
+    void Function1f03b0();
+
+    std::uint64_t unk08[3];  // 08
+};
+
+class TESFaction : public TESForm, public TESFullNameBase, public TESReactionForm
+{
+public:
+    bool Function3b4f90();
+
+    std::uint8_t unk50[0xB0];  // 50
+};
+static_assert(offsetof(TESFaction, unk50) == 0x50, "TESFaction tail offset");
+static_assert(sizeof(TESFaction) == 0x100, "TESFaction size");
