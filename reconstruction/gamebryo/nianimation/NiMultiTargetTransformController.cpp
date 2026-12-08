@@ -14,6 +14,7 @@
 // 0xf5df30 NiMultiTargetTransformController::ResetTimeExtrema
 // 0xf5e350 NiMultiTargetTransformController::ProcessClone
 #include "NiMultiTargetTransformController.h"
+#include <cfloat>
 #include <cstring>
 
 
@@ -73,4 +74,31 @@ std::uint16_t NiMultiTargetTransformController::GetInterpolatorIndex(const char*
         }
     }
     return g_missingInterpolatorIndex;
+}
+
+// Unless flag bit 5 is set, widens the extrema over every entry's active time range; when no
+// entry narrowed them, the base controller's reset runs.
+void NiMultiTargetTransformController::ResetTimeExtrema()
+{
+    if (IsTimeFlagSet(this, 5)) {
+        return;
+    }
+
+    ExtremaBegin(this) = FLT_MAX;
+    ExtremaEnd(this) = -FLT_MAX;
+    for (std::uint16_t i = 0; i < m_count; ++i) {
+        float end = -FLT_MAX;
+        float begin = FLT_MAX;
+        m_entries[i].GetActiveTimeRange(begin, end);
+        if (begin < ExtremaBegin(this)) {
+            ExtremaBegin(this) = begin;
+        }
+        if (end > ExtremaEnd(this)) {
+            ExtremaEnd(this) = end;
+        }
+    }
+
+    if (ExtremaBegin(this) == FLT_MAX && ExtremaEnd(this) == -FLT_MAX) {
+        FinishTimeExtrema(this);
+    }
 }
