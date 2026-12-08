@@ -3,8 +3,9 @@
 // Adapted bodies: BSTSmartPointerIntrusiveRefCount::Acquire and BSTSmartPointerIntrusiveRefCount::Release, used through SkyrimVM.h, are adapted from CharmedBaryon/CommonLibSSE-NG@b93280e include/RE/B/BSTSmartPointer.h (MIT); the bodies in this file are original.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // SkyrimScript, ConvertHandleToString, HandleIsType, ReleaseHandle, BSTHashMap: SYMBOLS(tesv-2013-map)
-// HandlePolicy: SYMBOLS(tesv-2013-map) COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// g_missingCountFormat, lock, persisted, pending: GUESS(low)
+// HandlePolicy: EXE_RTTI SYMBOLS(tesv-2013-map) COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// g_198aee8: OBSERVED GUESS(low); placeholder for the format string reference at the observed RVA.
+// HandlePolicy::unk08, HandlePolicy::unk10, HandlePolicy::unk40: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT) STANDIN; offset placeholder spelling only, not the community types.
 // BSSpinLock, VMTypeID, BSFixedString, IObjectHandlePolicy: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // BSScript::IVirtualMachine, SkyrimVM: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT) EXE_RTTI; partial declarations in SkyrimVM.h.
 // local and parameter names: GUESS(low)
@@ -14,10 +15,12 @@
 #include <cstring>
 #include "IObjectHandlePolicy.h"
 #include "BSSpinLock.h"
-#include "BSTScatterTableBase_9bad10.h"
+#include "BSTHashMap.h"
 #include "SkyrimVM.h"
-#include "FormatHandleMessage.h"
-#include "TESForm.h"
+#include "Function118990.h"
+#include "BSFixedString.h"
+
+extern const char g_198aee8[];
 
 namespace SkyrimScript
 {
@@ -29,10 +32,9 @@ namespace SkyrimScript
         void ConvertHandleToString(VMHandle handle, BSFixedString& result) const override;
 
     private:
-        BSSpinLock lock;                               // 08
-        BSTHashMap<VMHandle, std::uint32_t> persisted;      // 10
-        BSTHashMap<VMHandle, bool> pending;            // 40
+        BSSpinLock unk08;                               // 08
+        BSTHashMap<VMHandle, std::uint32_t> unk10;      // 10
+        BSTHashMap<VMHandle, bool> unk40;            // 40
     };
     static_assert(sizeof(HandlePolicy) == 0x70, "HandlePolicy size");
-    extern const char g_missingCountFormat[];
 }

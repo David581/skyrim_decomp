@@ -4,14 +4,16 @@
   "rva": "0x9ba710",
   "records": [
     {
-      "category": "register-schedule",
+      "category": "control-flow",
       "tried": [
         "Kept ordinary pointer traversal and the allocation scope",
-        "A local pointer wrapper used as the table cursor gave a full local match but was discarded as code generation shaping"
+        "Declared both callback parameters as const references following the historical table signatures.",
+        "A local pointer wrapper used as the table cursor gave a full local match but was discarded as code generation shaping",
+        "Discarded the earlier higher scoring versions with invented clear callbacks, a replacement lock guard or a local pointer wrapper used as a table cursor."
       ],
-      "still_differs": "The table cursor and saved allocation context are assigned to different registers.",
-      "suspected_cause": "The original traversal or allocation scope may account for the difference without a fabricated cursor abstraction.",
-      "best_similarity": 67.54,
+      "still_differs": "The historical clear interface and callback signatures do not recover the target cleanup sequence. The draft comparison paired some of its calls with targets that are not confirmed, so the value may overstate the match.",
+      "suspected_cause": "The exact clear traversal and the callback owner in the target remain open. Earlier code used an unsupported callback model.",
+      "best_similarity": 24.93,
       "similarity_basis": "aligned matching bytes",
       "model": "gpt-6.2-sol",
       "harness": "sr",

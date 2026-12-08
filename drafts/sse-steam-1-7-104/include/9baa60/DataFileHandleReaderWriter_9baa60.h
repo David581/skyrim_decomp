@@ -3,10 +3,11 @@
 // Adapted bodies: none.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // SkyrimScript, DataFileHandleReaderWriter, BaseHandleReaderWriter, WriteFormID, ReadFormID: SYMBOLS(tesv-2013-map)
+// Reader and writer class names: EXE_RTTI
 // BSStorage: SYMBOLS(tesv-2013-map) COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT) EXE_RTTI
 // local and parameter names: GUESS(low)
 // TESFile: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// file: GUESS(low)
+// unk08: GUESS(low) STANDIN
 #pragma once
 
 #include "BaseHandleReaderWriter_9ba880.h"
@@ -22,6 +23,6 @@ namespace SkyrimScript
         bool ReadFormID(const BSStorage& storage, std::uint32_t& formID) const override;
 
     private:
-        TESFile* file;  // 08
+        TESFile* unk08;  // 08
     };
 }

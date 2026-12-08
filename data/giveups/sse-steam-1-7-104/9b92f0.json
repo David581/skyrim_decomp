@@ -7,11 +7,13 @@
       "category": "control-flow",
       "tried": [
         "Used checked handle accessors for the category fields",
-        "Made the inventory success branch explicit"
+        "Made the inventory success branch explicit",
+        "Restored the call to the separate alias helper using the existing reconstruction declaration.",
+        "Discarded the earlier higher scoring version with an invented form category helper, proxy and diagnostic symbol names."
       ],
-      "still_differs": "The alias dispatch and the exits for the form families still differ.",
-      "suspected_cause": "The target may organize type checks and early exits differently across the alias and form families.",
-      "best_similarity": 45.27,
+      "still_differs": "The branch layout and dispatch for the resolved record still differ.",
+      "suspected_cause": "The original split between the historical form type predicate and the record subtype test is still open.",
+      "best_similarity": 39.27,
       "similarity_basis": "aligned matching bytes",
       "model": "gpt-6.2-sol",
       "harness": "sr",

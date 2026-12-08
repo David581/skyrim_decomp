@@ -7,11 +7,12 @@
       "category": "control-flow",
       "tried": [
         "Separated the handle categories and used checked field extraction",
-        "Compared alternate return path layouts"
+        "Compared alternate return path layouts",
+        "Discarded the earlier higher scoring version with a standalone packing wrapper and an externally scoped visitor."
       ],
-      "still_differs": "Field extraction and the shared return path still differ.",
-      "suspected_cause": "The checked field values may need to stay live across category paths that converge on a single return.",
-      "best_similarity": 68.58,
+      "still_differs": "Calls and branching in the reference and inventory paths still differ.",
+      "suspected_cause": "The original inventory traversal and the placement of the form handle packing need further evidence.",
+      "best_similarity": 42.14,
       "similarity_basis": "aligned matching bytes",
       "model": "gpt-6.2-sol",
       "harness": "sr",

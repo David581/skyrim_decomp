@@ -7,11 +7,13 @@
       "category": "control-flow",
       "tried": [
         "Shared the name buffer and reused typed lookup and flag helpers",
-        "Tried alternate field extraction and explicit joins for formatting calls"
+        "Tried alternate field extraction and explicit joins for formatting calls",
+        "Discarded the earlier higher scoring version with an invented name copy helper and invented diagnostic symbol names.",
+        "Used structured branches for the same diagnostic lookups and fallback formatting."
       ],
-      "still_differs": "Packed field extraction and the joins between formatting paths still differ.",
-      "suspected_cause": "A shared buffer improves the match, but the target likely groups extraction and formatting paths differently.",
-      "best_similarity": 86.43,
+      "still_differs": "The name copying, packed field extraction and formatting paths still differ.",
+      "suspected_cause": "The bitmap test and the placement of the formatting and allocation context operations remain open.",
+      "best_similarity": 46.11,
       "similarity_basis": "aligned matching bytes",
       "model": "gpt-6.2-sol",
       "harness": "sr",

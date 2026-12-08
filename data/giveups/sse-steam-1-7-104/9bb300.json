@@ -7,11 +7,13 @@
       "category": "register-schedule",
       "tried": [
         "Compared ordinary copy forms for the staged word and alternate arrangements of the buffered write",
-        "One permuter run tried two seeds on the word write and found no behavior preserving improvement or distance gain."
+        "One permuter run tried two seeds on the word write and found no behavior preserving improvement or distance gain.",
+        "Discarded the earlier higher scoring version with invented buffer helpers, special staging and invented field names.",
+        "Replaced the duplicate specialization with an explicit instantiation of the primary write template."
       ],
-      "still_differs": "The conversion reuses the incoming word, and the buffered call prepares its arguments in a different order.",
-      "suspected_cause": "Staging and buffered argument scheduling may need to be recovered together. See the open question about reloads during byte order conversion in pull request 1956 of this repository.",
-      "best_similarity": 85.32,
+      "still_differs": "The buffered write and byte order conversion still differ. The owning class is unresolved.",
+      "suspected_cause": "The historical storage write name and the CrashLogger attribution to another storage wrapper disagree. The candidate owner is not confirmed. See the open question about reloads during byte order conversion in pull request 1956 of this repository.",
+      "best_similarity": 63.3,
       "similarity_basis": "aligned matching bytes",
       "model": "gpt-6.2-sol",
       "harness": "sr",

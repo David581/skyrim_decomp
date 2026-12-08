@@ -7,11 +7,12 @@
       "category": "control-flow",
       "tried": [
         "Modelled the batch as an owning map",
-        "Removed aliases that had only been used to shape code generation"
+        "Removed aliases that had only been used to shape code generation",
+        "Discarded the earlier higher scoring version with invented swap and sentinel names and manual table field transfer."
       ],
-      "still_differs": "Stack placement, register use and the traversal that merges pending entries differ.",
-      "suspected_cause": "The lifetime of the owning batch and the organization of its merge walk may need to be recovered together.",
-      "best_similarity": 46.33,
+      "still_differs": "The batch transfer, promotion traversal and merge paths still differ. The draft comparison paired some of its calls with targets that are not confirmed, so the value may overstate the match.",
+      "suspected_cause": "The historical map interface is known, but its inlined container operations and promotion predicate have not been recovered for the target.",
+      "best_similarity": 14.52,
       "similarity_basis": "aligned matching bytes",
       "model": "gpt-6.2-sol",
       "harness": "sr",

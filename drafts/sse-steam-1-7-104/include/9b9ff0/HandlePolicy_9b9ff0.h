@@ -3,17 +3,34 @@
 // Adapted bodies: none known; the included headers disclose their own origin-check similarities.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // SkyrimScript, ConvertHandleToString, EmptyHandle, GetObjectForHandle, HandleIsType: SYMBOLS(tesv-2013-map)
-// HandlePolicy: SYMBOLS(tesv-2013-map) COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// HandlePolicy: EXE_RTTI SYMBOLS(tesv-2013-map) COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // TESForm, BSFixedString, VMTypeID, VMHandle, IObjectHandlePolicy: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// Diagnostic format declarations: GUESS(low)
+// g_17e3be0, g_198af18, g_198af40, g_1803058, g_198af68: OBSERVED GUESS(low)
+// g_198af88, g_198afb0, g_198afe0, g_198aff8, g_198b018: OBSERVED GUESS(low)
+// g_198b040, g_198b060, g_198b090: OBSERVED GUESS(low)
+// These names are placeholders for diagnostic string references at observed RVAs.
 // local and parameter names: GUESS(low)
 #pragma once
 
 #include <cstring>
 #include "IObjectHandlePolicy.h"
-#include "BSSpinLock.h"
+#include "AutoMemContext.h"
 #include "TESForm.h"
-#include "FormatHandleMessage.h"
+#include "Function118990.h"
+
+extern const char g_17e3be0[];
+extern const char g_198af18[];
+extern const char g_198af40[];
+extern const char g_1803058[];
+extern const char g_198af68[];
+extern const char g_198af88[];
+extern const char g_198afb0[];
+extern const char g_198afe0[];
+extern const char g_198aff8[];
+extern const char g_198b018[];
+extern const char g_198b040[];
+extern const char g_198b060[];
+extern const char g_198b090[];
 
 namespace SkyrimScript
 {
@@ -25,17 +42,4 @@ namespace SkyrimScript
         void* GetObjectForHandle(VMTypeID type, VMHandle handle) const override;
         void ConvertHandleToString(VMHandle handle, BSFixedString& result) const override;
     };
-    extern const char g_emptyHandleName[];
-    extern const char g_topicQuestFormat[];
-    extern const char g_topicWithoutQuestFormat[];
-    extern const char g_formFormat[];
-    extern const char g_aliasQuestFormat[];
-    extern const char g_aliasWithoutQuestFormat[];
-    extern const char g_missingAliasFormat[];
-    extern const char g_missingFormFormat[];
-    extern const char g_inventoryFormat[];
-    extern const char g_inventoryWithoutContainerFormat[];
-    extern const char g_effectFormat[];
-    extern const char g_effectWithoutTargetFormat[];
-    extern const char g_unknownHandleFormat[];
 }

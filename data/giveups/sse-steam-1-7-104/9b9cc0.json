@@ -4,16 +4,18 @@
   "rva": "0x9b9cc0",
   "records": [
     {
-      "category": "register-schedule",
+      "category": "inline-set",
       "tried": [
         "Compared alias-free lifetimes for the key used by map calls",
         "Compared the placement of retained pointer cleanup",
         "One permuter run ran four seeds with a budget of 300 per seed and found no behavior preserving improvement.",
-        "The only distance gain in the paired trials narrowed the persistence count and was rejected."
+        "The only distance gain in the paired trials narrowed the persistence count and was rejected.",
+        "Discarded the earlier higher scoring version with a replacement table, lock guard and unsupported smart pointer reset signature.",
+        "Restored the virtual destructor to the first virtual machine slot so the warning call uses the intended slot."
       ],
-      "still_differs": "The key is reloaded where the target keeps it live, and the cleanup boundary is not confirmed.",
-      "suspected_cause": "The target may preserve the key across lock acquisition and map calls without an alias. The unwind difference remains open.",
-      "best_similarity": 91.03,
+      "still_differs": "Map lookups, cleanup and logging paths still differ. The draft comparison paired some of its calls with targets that are not confirmed, so the value may overstate the match.",
+      "suspected_cause": "The original container expansion and the lifetime of the logging interface remain unresolved.",
+      "best_similarity": 22.04,
       "similarity_basis": "aligned matching bytes",
       "model": "gpt-6.2-sol",
       "harness": "sr",

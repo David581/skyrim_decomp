@@ -3,16 +3,16 @@
 // Adapted bodies: none.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // SkyrimScript, HandleIsType, PersistHandle, BSTHashMap: SYMBOLS(tesv-2013-map)
-// HandlePolicy: SYMBOLS(tesv-2013-map) COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// HandlePolicy: EXE_RTTI SYMBOLS(tesv-2013-map) COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // BSSpinLock, VMTypeID, IObjectHandlePolicy: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// lock, persisted, pending: GUESS(low)
+// HandlePolicy::unk08, HandlePolicy::unk10, HandlePolicy::unk40: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT) STANDIN; offset placeholder spelling only, not the community types.
 // local and parameter names: GUESS(low)
 // VMHandle uses the alias documented in IObjectHandlePolicy.h.
 #pragma once
 
 #include "IObjectHandlePolicy.h"
 #include "BSSpinLock.h"
-#include "BSTScatterTableBase_9bad10.h"
+#include "BSTHashMap.h"
 
 namespace SkyrimScript
 {
@@ -23,9 +23,9 @@ namespace SkyrimScript
         void PersistHandle(VMHandle handle) override;
 
     private:
-        BSSpinLock lock;                               // 08
-        BSTHashMap<VMHandle, std::uint32_t> persisted;      // 10
-        BSTHashMap<VMHandle, bool> pending;            // 40
+        BSSpinLock unk08;                               // 08
+        BSTHashMap<VMHandle, std::uint32_t> unk10;      // 10
+        BSTHashMap<VMHandle, bool> unk40;            // 40
     };
     static_assert(sizeof(HandlePolicy) == 0x70, "HandlePolicy size");
 }

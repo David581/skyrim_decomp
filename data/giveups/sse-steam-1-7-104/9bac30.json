@@ -7,10 +7,11 @@
       "category": "eh-frame",
       "tried": [
         "Compared an explicit owning pointer lookup, a typed accessor and a scalar lookup",
-        "An invented pointer constructor from a handle gave a full local match but was discarded as code generation shaping"
+        "An invented pointer constructor from a handle gave a full local match but was discarded as code generation shaping",
+        "Used external linkage for the visitor so the draft comparison could bind it. The historical visitor had internal linkage."
       ],
-      "still_differs": "The empty lookup result branch and the cleanup boundary after lookup still differ.",
-      "suspected_cause": "The original ownership lifetime around lookup is not yet known. The discarded constructor is not evidence that the original used one.",
+      "still_differs": "The visitor body and exception cleanup still differ.",
+      "suspected_cause": "The original construction and cleanup around the reference lookup remain open.",
       "best_similarity": 89.25,
       "similarity_basis": "aligned matching bytes",
       "model": "gpt-6.2-sol",

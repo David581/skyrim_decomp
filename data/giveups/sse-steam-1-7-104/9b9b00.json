@@ -4,16 +4,17 @@
   "rva": "0x9b9b00",
   "records": [
     {
-      "category": "register-schedule",
+      "category": "inline-set",
       "tried": [
         "Kept the alias-free key and compared alternatives for its lifetime across map calls",
         "Tried alternate forms of the final count update",
         "One permuter run ran four seeds with a budget of 300 per seed and found no behavior preserving improvement.",
-        "The only distance gain narrowed the persistence count and was rejected."
+        "The only distance gain narrowed the persistence count and was rejected.",
+        "Discarded the earlier higher scoring version with a replacement table and lock guard."
       ],
-      "still_differs": "Key reuse across map calls and the final count update are scheduled differently.",
-      "suspected_cause": "The target may keep an addressable key live while updating the working count in place.",
-      "best_similarity": 92.61,
+      "still_differs": "The draft calls the historical map interface. The original lookup, insertion and lock layout still differ. The draft comparison paired some of its calls with targets that are not confirmed, so the value may overstate the match.",
+      "suspected_cause": "The target may inline container and lock operations whose exact implementation has not been recovered.",
+      "best_similarity": 24.48,
       "similarity_basis": "aligned matching bytes",
       "model": "gpt-6.2-sol",
       "harness": "sr",

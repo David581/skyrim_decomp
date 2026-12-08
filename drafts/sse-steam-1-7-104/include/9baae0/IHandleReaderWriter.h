@@ -3,6 +3,7 @@
 // Adapted bodies: none.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // BSScript, IHandleReaderWriter, GetHandleVersion, WriteHandle, ReadHandle: SYMBOLS(tesv-2013-map)
+// Reader and writer class names: EXE_RTTI
 // BSStorage: SYMBOLS(tesv-2013-map) COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT) EXE_RTTI
 // local and parameter names: GUESS(low)
 #pragma once
