@@ -1,5 +1,5 @@
-// Source exposure: mixed (target listing, public declarations, sibling hint).
-// Code origin: original body from the listing; declarations from community headers and an anonymous sibling.
+// Source exposure: mixed (target listing, public declarations).
+// Code origin: original body from the listing; declarations from community headers only.
 // TESConditionItem, CONDITION_ITEM_DATA, FUNCTION_DATA: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); declarations adapted from include/RE/T/TESCondition.h.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // 0x4a7a30 TESConditionItem::GetComparisonValue

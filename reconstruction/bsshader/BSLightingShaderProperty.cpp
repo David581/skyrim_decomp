@@ -16,7 +16,7 @@
 // 0x1519140 BSLightingShaderProperty::InitINISettings
 // CI hash: 0x1519140 ?InitINISettings@BSLightingShaderProperty@@QEAAXXZ
 // InitINISettings: CRASHLOGGER_PDB(59818@2026.10.24)
-// Drafted by v-macrev, assisted by claude-haiku-5-5.
+// Drafted by v-macrev.
 #include "BSLightingShaderProperty.h"
 // QShader: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 std::uint32_t BSLightingShaderProperty::QShader() const

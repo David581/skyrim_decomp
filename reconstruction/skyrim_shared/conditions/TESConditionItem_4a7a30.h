@@ -1,4 +1,4 @@
-// Source exposure: mixed (target listing, public declarations, sibling hint).
+// Source exposure: mixed (target listing, public declarations).
 // Code origin: original; community declarations only.
 // TESConditionItem, CONDITION_ITEM_DATA, FUNCTION_DATA: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); declarations adapted from include/RE/T/TESCondition.h.
 // TestBit: GUESS(low); flag bit test by bit index taking the word by value
