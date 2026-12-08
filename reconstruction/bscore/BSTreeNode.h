@@ -1,5 +1,5 @@
 // Source exposure: mixed (community names; the pinned image listing).
-// Code origin: original; the pinned image listing and the committed CrashLogger PDB names only
+// Code origin: original; the pinned image listing, the committed CrashLogger PDB names and labelled CommonLibSSE-NG declarations
 // Adapted bodies: none
 // BSTreeNode, BSTreeNode::OnVisible: CRASHLOGGER_PDB(59818@2026.10.24)
 // BSLeafAnimNode, NiCullingProcess, NodeAt180, unk000_0E0, unk0E8, unkEC, unk0F0_118, unk118, unk120_148, unk148, unk14C, unk150, unk151, unk152, unk153, unk154, unk158_178, unk178, unk180, unk000_120, unk120, unk121, unk000_128, unk128, unk12C: GUESS(low)

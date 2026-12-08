@@ -1,6 +1,6 @@
 // Source exposure: mixed (community names; the pinned image listing).
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// Code origin: original; the pinned image listing and the committed CrashLogger PDB names only; Function14e9650: written for this reconstruction from the listing; names from the header; Push14e9e00 is shaped after the matched array push at 0x111af0
+// Code origin: original; the pinned image listing, the committed CrashLogger PDB names and labelled CommonLibSSE-NG declarations; Function14e9650: written for this reconstruction from the listing; names from the header; Push14e9e00 is shaped after the matched array push at 0x111af0
 // 0x14e93d0 BSTreeNode::OnVisible
 // Adapted bodies: none
 // gVisibilityGate, gFadeDelta, gFadeThreshold: GUESS(low)

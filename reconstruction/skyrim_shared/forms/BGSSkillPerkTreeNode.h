@@ -1,5 +1,5 @@
 // Source exposure: binary-analysis (a local listing of the contributor's own copy of the pinned image).
-// Code origin: original reconstruction from binary analysis by Taylor Turner; class and member names come from CommonLibSSE-NG (MIT), and no external implementation body or layout is copied.
+// Code origin: original reconstruction from binary analysis by Taylor Turner; class and member names and the member layout come from CommonLibSSE-NG (MIT); no external implementation body is copied.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // BGSSkillPerkTreeNode, BGSSkillPerkTreeNode::~BGSSkillPerkTreeNode, index, children, parents, perk, perkGridX, perkGridY, associatedSkill, horizontalPosition, verticalPosition, unk0C, unk48, unk54, ActorValueInfo, BGSPerk: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // BSTArrayAllocator, BSTArraySize, BSTArray: GUESS(low); the two halves of an array header, named after their callees
