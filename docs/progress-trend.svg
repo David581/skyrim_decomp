@@ -9,7 +9,7 @@
 <path d="M55 100h330" stroke="#30363d"/>
 <polyline points="55.0,260.0 67.7,259.4 80.4,230.3 93.1,204.3 105.8,199.2 118.5,197.5 131.2,197.2 143.8,196.9 156.5,196.0 169.2,192.9 181.9,192.4 194.6,191.3 207.3,188.2 220.0,170.6 232.7,164.0 245.4,163.5 258.1,161.3 270.8,157.1 283.5,156.8 296.2,156.7 308.8,156.0 321.5,154.2 334.2,134.2 346.9,132.5 359.6,127.8 372.3,113.6 385.0,110.0" fill="none" stroke="#3fb950" stroke-width="3"/>
 <circle cx="385.0" cy="110.0" r="4" fill="#3fb950"/>
-<text x="385.0" y="100.0" text-anchor="end" fill="#3fb950" font-size="13">3,610,443</text>
+<text x="385.0" y="100.0" text-anchor="end" fill="#3fb950" font-size="13">3,610,681</text>
 <text x="55.0" y="284" fill="#9ba3ad" font-size="11" text-anchor="middle">2026-11-11</text>
 <text x="385.0" y="284" fill="#9ba3ad" font-size="11" text-anchor="middle">2026-12-08</text>
 <text x="465" y="65" fill="#e6edf3" font-size="14">Functions matched, cumulative</text>
@@ -20,7 +20,7 @@
 <path d="M465 100h330" stroke="#30363d"/>
 <polyline points="465.0,260.0 477.7,259.3 490.4,217.7 503.1,194.0 515.8,181.8 528.5,177.9 541.2,177.8 553.8,177.3 566.5,175.7 579.2,169.5 591.9,168.7 604.6,167.0 617.3,164.4 630.0,152.0 642.7,143.8 655.4,143.5 668.1,142.5 680.8,139.6 693.5,139.5 706.2,139.4 718.8,138.8 731.5,136.8 744.2,123.9 756.9,121.8 769.6,120.3 782.3,112.8 795.0,110.0" fill="none" stroke="#58a6ff" stroke-width="3"/>
 <circle cx="795.0" cy="110.0" r="4" fill="#58a6ff"/>
-<text x="795.0" y="100.0" text-anchor="end" fill="#58a6ff" font-size="13">54,449</text>
+<text x="795.0" y="100.0" text-anchor="end" fill="#58a6ff" font-size="13">54,453</text>
 <text x="465.0" y="284" fill="#9ba3ad" font-size="11" text-anchor="middle">2026-11-11</text>
 <text x="795.0" y="284" fill="#9ba3ad" font-size="11" text-anchor="middle">2026-12-08</text>
 </g></svg>
