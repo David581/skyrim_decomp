@@ -155,7 +155,7 @@ Build `sse-steam-1-7-104`. The published queue lists 18868 of 18868 ready functi
 | D: Image space, sky, water system | 797 | 731 | 91.7% | 1 | 8 | 57 | 0 | 55737 |
 | E: Shadows | 133 | 107 | 80.5% | 0 | 0 | 26 | 0 | 42578 |
 | **Total A-E** | 2191 | 1642 | 74.9% | 3 | 90 | 456 | 0 | 282433 |
-| Adjacent, not assigned | 1083 | 665 | 61.4% | 7 | 63 | 348 | 0 | 155350 |
+| Adjacent, not assigned | 1085 | 668 | 61.6% | 6 | 63 | 348 | 0 | 155350 |
 
 Known counts functions named in the CrashLogger tables or `data/progress.json`. Ready counts available functions in the published queue. Waiting covers give-ups, functions of unknown size and functions absent from the portion of the queue with complete coverage. Unlisted marks unknown readiness when the queue has incomplete coverage or is unavailable. Open bytes sum the sizes of the Ready, Waiting and Unlisted functions.
 
@@ -398,10 +398,10 @@ Scope: listed for context, owned by the general rounds.
 
 | Group | Known | Matched | Claimed | Ready | Waiting | Unlisted | Main blocker | Unit area |
 |---|---:|---:|---:|---:|---:|---:|---|---|
-| X1 Particle systems and emitters | 619 | 395 | 3 | 40 | 181 | 0 | absent from the ready queue (174) | gamebryo |
+| X1 Particle systems and emitters | 619 | 396 | 2 | 40 | 181 | 0 | absent from the ready queue (174) | gamebryo |
 | X2 Scaleform UI renderer | 49 | 6 | 0 | 12 | 31 | 0 | absent from the ready queue (31) | bsscaleform |
 | X3 Game cameras and camera states | 160 | 103 | 2 | 5 | 50 | 0 | absent from the ready queue (48) | skyrim |
-| X4 Render-related forms, decals, effects, grass and LOD | 255 | 161 | 2 | 6 | 86 | 0 | absent from the ready queue (86) | skyrim_shared |
+| X4 Render-related forms, decals, effects, grass and LOD | 257 | 163 | 2 | 6 | 86 | 0 | absent from the ready queue (86) | skyrim_shared |
 
 <details><summary>Classes of adjacent with unmatched functions</summary>
 
@@ -438,7 +438,7 @@ Scope: listed for context, owned by the general rounds.
 | NiPSysModifierBoolCtlr | X1 | 8 | 5 | 0 | 1 | 2 | 0 | 0 |
 | NiPSysModifierFloatCtlr | X1 | 8 | 5 | 0 | 1 | 2 | 0 | 0 |
 | NiPSysVolumeEmitter | X1 | 8 | 7 | 0 | 0 | 1 | 0 | 0 |
-| NiPSysVortexFieldModifier | X1 | 8 | 6 | 1 | 0 | 1 | 0 | 0 |
+| NiPSysVortexFieldModifier | X1 | 8 | 7 | 0 | 0 | 1 | 0 | 0 |
 | NiParticlesData | X1 | 8 | 4 | 0 | 1 | 3 | 0 | 0 |
 | NiPSysAirFieldModifier | X1 | 7 | 4 | 0 | 0 | 3 | 0 | 0 |
 | NiPSysBoxEmitter | X1 | 7 | 4 | 0 | 2 | 1 | 0 | 0 |
@@ -519,7 +519,7 @@ Scope: listed for context, owned by the general rounds.
 | PlayerCameraTransitionState | X3 | 6 | 3 | 0 | 1 | 2 | 0 | 0 |
 | BleedoutCameraState | X3 | 5 | 2 | 0 | 0 | 3 | 0 | 0 |
 | RaceSexCamera | X3 | 3 | 2 | 0 | 0 | 1 | 0 | 0 |
-| TESGrass | X4 | 30 | 29 | 0 | 0 | 1 | 0 | 22 |
+| TESGrass | X4 | 32 | 31 | 0 | 0 | 1 | 0 | 22 |
 | BGSLightingTemplate | X4 | 21 | 19 | 0 | 0 | 2 | 0 | 67 |
 | ReferenceEffect | X4 | 19 | 11 | 0 | 1 | 7 | 0 | 0 |
 | BSTerrainEffect | X4 | 17 | 8 | 0 | 0 | 9 | 0 | 0 |
