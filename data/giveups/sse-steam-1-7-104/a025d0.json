@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xa025d0",
+  "records": [
+    {
+      "category": "signature-wrong",
+      "tried": [
+        "several handle passing forms",
+        "free create function returning the handle by value"
+      ],
+      "still_differs": "target keeps one handle in the incoming-argument home area; candidate allocates a second slot",
+      "suspected_cause": "a copy-constructible handle passed by value from a ternary of a global invalid handle and a created handle; untested",
+      "best_similarity": 84.62,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x690b60",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "early return and nested if",
+        "helper taking the target pointer",
+        "bool result variable"
+      ],
+      "still_differs": "virtual-call result and state mask live in swapped registers; flow and instruction count match",
+      "suspected_cause": "variable lifetime in the original makes the allocator prefer the this register for the target pointer",
+      "best_similarity": 63.48,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

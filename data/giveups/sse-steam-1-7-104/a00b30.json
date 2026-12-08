@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xa00b30",
+  "records": [
+    {
+      "category": "eh-frame",
+      "tried": [
+        "helper holding the smart pointer",
+        "raw out pointer then adopting constructor",
+        "handle member returning the smart pointer by value"
+      ],
+      "still_differs": "target has a no-op marker after the lookup call and loads the release vtable through the accumulator",
+      "suspected_cause": "a different scope or construction point for the smart pointer",
+      "best_similarity": 92.17,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}
