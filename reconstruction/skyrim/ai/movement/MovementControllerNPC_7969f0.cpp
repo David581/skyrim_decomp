@@ -5,6 +5,7 @@
 // Adapted bodies: none
 #include "MovementControllerNPC_7969f0.h"
 
+// Sets the AI-driven byte (despite the getter-style CrashLogger name, the body stores the flag) and, when it changed, notifies the slot 3 object and the motion-driven control.
 void MovementControllerNPC::Unk_0D()
 {
     ScopedValue scope(0x50);

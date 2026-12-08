@@ -434989,24 +434989,26 @@
       "build_id": "sse-steam-1-7-104",
       "rva": 7956800,
       "size": 170,
-      "status": "mapped",
+      "status": "matched",
       "name": "MovementControllerNPC::Unk_0C",
       "name_origin": "COMMUNITY",
       "name_source": "Community name, not verified: CharmedBaryon/CommonLibSSE-NG commit b93280e832f263dbef44e44cbe2936622a02f91a (MIT), virtual slot comment of the class header, joined through the image RTTI vftable slot 12. RVA 0x796940; size from the image's single .pdata entry.",
       "owner": "awarebayes",
-      "evidence": "findings/movement-unit-supply-selection.md"
+      "evidence": "reports/sse-steam-1-7-104/0x796940.json",
+      "report": "reports/sse-steam-1-7-104/0x796940.json"
     },
     {
       "id": "sse-steam-1-7-104-0x7969f0",
       "build_id": "sse-steam-1-7-104",
       "rva": 7956976,
       "size": 170,
-      "status": "mapped",
+      "status": "matched",
       "name": "MovementControllerNPC::Unk_0D",
       "name_origin": "COMMUNITY",
       "name_source": "Community name, not verified: CharmedBaryon/CommonLibSSE-NG commit b93280e832f263dbef44e44cbe2936622a02f91a (MIT), virtual slot comment of the class header, joined through the image RTTI vftable slot 13. RVA 0x7969f0; size from the image's single .pdata entry.",
       "owner": "awarebayes",
-      "evidence": "findings/movement-unit-supply-selection.md"
+      "evidence": "reports/sse-steam-1-7-104/0x7969f0.json",
+      "report": "reports/sse-steam-1-7-104/0x7969f0.json"
     },
     {
       "id": "sse-steam-1-7-104-0x796aa0",
@@ -735002,6 +735004,97 @@
       "owner": "claim-time",
       "evidence": "reports/sse-steam-1-7-104/0xf982e0.json",
       "report": "reports/sse-steam-1-7-104/0xf982e0.json"
+    },
+    {
+      "id": "sse-steam-1-7-104-0x1a9280",
+      "build_id": "sse-steam-1-7-104",
+      "rva": 1741440,
+      "size": 7,
+      "status": "matched",
+      "name": "TES::Function1a9280",
+      "name_origin": "GUESS",
+      "name_source": "GUESS(low): placeholder name from the RVA; the class is the vtable owner in the project function table. RVA 0x1a9280; size from the published function bounds.",
+      "owner": "claim-time",
+      "evidence": "reports/sse-steam-1-7-104/0x1a9280.json",
+      "report": "reports/sse-steam-1-7-104/0x1a9280.json"
+    },
+    {
+      "id": "sse-steam-1-7-104-0x1aa2d0",
+      "build_id": "sse-steam-1-7-104",
+      "rva": 1745616,
+      "size": 7,
+      "status": "matched",
+      "name": "TES::Function1aa2d0",
+      "name_origin": "GUESS",
+      "name_source": "GUESS(low): placeholder name from the RVA; the class is the vtable owner in the project function table. RVA 0x1aa2d0; size from the published function bounds.",
+      "owner": "claim-time",
+      "evidence": "reports/sse-steam-1-7-104/0x1aa2d0.json",
+      "report": "reports/sse-steam-1-7-104/0x1aa2d0.json"
+    },
+    {
+      "id": "sse-steam-1-7-104-0x1aa2e0",
+      "build_id": "sse-steam-1-7-104",
+      "rva": 1745632,
+      "size": 7,
+      "status": "matched",
+      "name": "TES::Function1aa2e0",
+      "name_origin": "GUESS",
+      "name_source": "GUESS(low): placeholder name from the RVA; the class is the vtable owner in the project function table. RVA 0x1aa2e0; size from the published function bounds.",
+      "owner": "claim-time",
+      "evidence": "reports/sse-steam-1-7-104/0x1aa2e0.json",
+      "report": "reports/sse-steam-1-7-104/0x1aa2e0.json"
+    },
+    {
+      "id": "sse-steam-1-7-104-0x3ccaa0",
+      "build_id": "sse-steam-1-7-104",
+      "rva": 3984032,
+      "size": 160,
+      "status": "matched",
+      "name": "Actor::Function3ccaa0",
+      "name_origin": "GUESS",
+      "name_source": "GUESS(low): placeholder name from the RVA; the class is the vtable owner in the project function table. RVA 0x3ccaa0; size from the published function bounds.",
+      "owner": "claim-time",
+      "evidence": "reports/sse-steam-1-7-104/0x3ccaa0.json",
+      "report": "reports/sse-steam-1-7-104/0x3ccaa0.json"
+    },
+    {
+      "id": "sse-steam-1-7-104-0x8fc8a0",
+      "build_id": "sse-steam-1-7-104",
+      "rva": 9423008,
+      "size": 123,
+      "status": "matched",
+      "name": "PlayerCamera::Function8fc8a0",
+      "name_origin": "GUESS",
+      "name_source": "GUESS(low): placeholder name from the RVA; the class is the vtable owner in the project function table. RVA 0x8fc8a0; size from the published function bounds.",
+      "owner": "claim-time",
+      "evidence": "reports/sse-steam-1-7-104/0x8fc8a0.json",
+      "report": "reports/sse-steam-1-7-104/0x8fc8a0.json"
+    },
+    {
+      "id": "sse-steam-1-7-104-0xd36b00",
+      "build_id": "sse-steam-1-7-104",
+      "rva": 13855488,
+      "size": 134,
+      "status": "matched",
+      "name": "GFxASCharacter::Functiond36b00",
+      "name_origin": "GUESS",
+      "name_source": "GUESS(low): placeholder name from the RVA; the class is the vtable owner in the project function table. RVA 0xd36b00; size from the published function bounds.",
+      "owner": "claim-time",
+      "evidence": "reports/sse-steam-1-7-104/0xd36b00.json",
+      "report": "reports/sse-steam-1-7-104/0xd36b00.json"
+    },
+    {
+      "id": "sse-steam-1-7-104-0xfa0d30",
+      "build_id": "sse-steam-1-7-104",
+      "rva": 16387376,
+      "size": 179,
+      "status": "matched",
+      "name": "NiPSysModifierCtlr::Functionfa0d30",
+      "name_origin": "GUESS",
+      "name_source": "GUESS(low): placeholder name from the RVA; the class is the vtable owner in the project function table. RVA 0xfa0d30; size from the published function bounds.",
+      "owner": "claim-time",
+      "evidence": "reports/sse-steam-1-7-104/0xfa0d30.json",
+      "report": "reports/sse-steam-1-7-104/0xfa0d30.json"
     }
   ],
   "milestones": [
@@ -735044,7 +735137,7 @@
     "notes": "Inventory and exclusions have not been established. No completion percentage is meaningful yet."
   },
   "target_build_id": "sse-steam-1-7-104",
-  "updated_at": "2026-12-07T21:59:43Z",
+  "updated_at": "2026-12-08T06:44:41Z",
   "work_items": [
     {
       "id": "pin-target",

@@ -1,6 +1,6 @@
-// Source exposure: mixed (community headers; the pinned image listing).
+// Source exposure: mixed (the pinned image listing; CrashLogger PDB names; community headers).
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// Code origin: original; the listing and community declarations only
+// Code origin: original; the listing and the labelled names only
 // Adapted bodies: none
 // 0x1a9280 TES::Function1a9280
 // 0x1aa2d0 TES::Function1aa2d0
@@ -8,29 +8,26 @@
 // 0x1a2610 TES::Function1a2610
 #include "TES_1a9280.h"
 
-// At: GUESS(low)
-template <class T>
-static T& At(const void* a_base, std::uint32_t a_offset)
+// Sets the flag that allows unused cells to be purged.
+void TES::Function1a9280(bool a_allow)
 {
-    return *reinterpret_cast<T*>(const_cast<char*>(static_cast<const char*>(a_base)) + a_offset);
+    allowUnusedPurge = a_allow;
 }
 
-void TES::Function1a9280(std::uint8_t a_value)
-{
-    At<std::uint8_t>(this, 0x13c) = a_value;
-}
-
+// Raises the counter at 0x2A8.
 void TES::Function1aa2d0()
 {
-    ++At<std::uint32_t>(this, 0x2a8);
+    ++unk2A8;
 }
 
+// Lowers the counter at 0x2A8.
 void TES::Function1aa2e0()
 {
-    --At<std::uint32_t>(this, 0x2a8);
+    --unk2A8;
 }
 
-void* TES::Function1a2610() const
+// Returns the current world space.
+TESWorldSpace* TES::Function1a2610() const
 {
-    return At<void*>(this, 0x148);
+    return worldSpace;
 }
