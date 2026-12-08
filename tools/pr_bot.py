@@ -2911,7 +2911,7 @@ class Bot:
                    f'(earlier provenance, not introduced by this PR)') if total != len(hits) else ''
         if not hits:
             return [f'no same-named community/sibling body found (clone revisions: {pins}){skipped}']
-        return [f'  {check_origin.describe(h)}' for h in hits] + [f'(clone revisions: {pins}){skipped}']
+        return [f'  {check_origin.describe(h)}' for h in hits] + [f'(clone revisions: {pins}){skipped}', check_origin.SIMILAR_NOTE]
 
     def review(self, number, head, base, functions, grep, units=None, evidence=None, changed=None, companions=(),
                state=None, sfx=''):

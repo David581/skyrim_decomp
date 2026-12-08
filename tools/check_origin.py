@@ -19,8 +19,19 @@ similarity reaches the threshold:
 A body that is empty or a single `return` of a literal, a (qualified) name or `this` is reported
 as `trivial`: a one-statement accessor necessarily coincides with the community declaration and
 is not an adaptation, and so is a single `return` of comparisons and `&&`/`||`/`!` over names,
-members and literals (`return a == 3 || a == 7;`). Every other hit is `adapted`, and is shown with whether the unit's leading
-comment names the upstream file (for the FNV clone: a `Sibling source:` line with that path).
+members and literals (`return a == 3 || a == 7;`).
+
+Every other hit is `similar`: the token similarity reached the threshold, which by itself does not
+say whether the body was adapted or written independently. That judgement belongs to the unit's
+declared header line (`Adapted bodies:`), which a Reviewer checks. Each `similar` hit is shown with
+whether the unit's leading comment names the upstream file (for the FNV clone: a `Sibling source:`
+line with that path), and whether it declares that resemblance as not opened while drafting.
+A `similar` hit on a short inline helper (at most 72 tokens on both sides, no loop, `switch`,
+`goto`, `try`, `new`, `delete`, `throw` or string literal, at most two `if`: a refcount release, a
+spin lock unlock, a component-wise vector operator) is marked `short helper`, since such bodies have
+few natural spellings. It still needs the header statement: measured over the reconstruction
+tree, the class covered about 98% of all non-trivial hits, most of them transplanted sibling
+bodies, so treating it as trivial would have dropped the sibling-label and MIT-notice checks.
 
 What it cannot see: a body copied under another method name or into another class, a body split
 into helpers or merged from several, free functions whose community counterpart is a member, and
@@ -309,6 +320,18 @@ def trivial(tokens):
     return comparison_expression(inner)
 
 
+SHORT_HELPER_TOKENS = 72
+SHORT_HELPER_EXCLUDED = {'for', 'while', 'do', 'switch', 'case', 'goto', 'try', 'catch', 'new', 'delete', 'throw'}
+
+
+def short_helper(tokens):
+    """A small straight-line or lightly branched body: a refcount release, a spin lock unlock, a
+    component-wise vector operator. Such bodies have few natural spellings, so two of them coincide
+    whether or not one was read; loops, allocation, exceptions and strings stay out of this class."""
+    return (len(tokens) <= SHORT_HELPER_TOKENS and not SHORT_HELPER_EXCLUDED.intersection(tokens)
+            and tokens.count('if') <= 2 and not any(t.startswith('"') for t in tokens))
+
+
 def similarity(a, b):
     if not a and not b:
         return 1.0
@@ -442,9 +465,27 @@ def declared(header, repo, rel, method):
     return rel in flat or bool(re.search(rf'(?<![\w.]){re.escape(base)}\b', flat))
 
 
+NOT_OPENED = re.compile(r'\bnot (?:opened|consulted|read|copied|adapted)\b|\bnothing (?:was )?(?:adapted|copied)\b'
+                        r'|\bwritten independently\b', re.I)
+
+
+def declared_not_opened(header, rel, method):
+    """Whether a sentence of the leading comment that names the method or the upstream file also
+    says the upstream body was not opened, copied or adapted. Lexical, like `declared`: it records
+    the header's own claim, which a Reviewer judges, and proves nothing about the drafting."""
+    flat = re.sub(r'\s*\n//\s*', ' ', header)
+    base = rel.rsplit('/', 1)[-1]
+    short = method.lstrip('~')
+    for sentence in re.split(r'(?<=\.)\s+(?=[A-Z`(])', flat):
+        names = re.search(rf'(?<![\w~]){re.escape(short)}(?!\w)', sentence) or base in sentence
+        if names and NOT_OPENED.search(sentence):
+            return True
+    return False
+
+
 def check_unit(files, clones, threshold=DEFAULT_THRESHOLD, root=ROOT):
-    """[{function, line, file, repo, path, upstream_line, similarity, trivial, declared}], best
-    match per (unit function, repo) at or above the threshold."""
+    """[{function, line, file, repo, path, upstream_line, similarity, trivial, short_helper, declared,
+    not_opened}], best match per (unit function, repo) at or above the threshold."""
     root = Path(root)
     header = '\n'.join(leading_comment(Path(f).read_text()) for f in files)
     hits = []
@@ -462,10 +503,13 @@ def check_unit(files, clones, threshold=DEFAULT_THRESHOLD, root=ROOT):
                 if best is None or best[0] < threshold:
                     continue
                 is_trivial = trivial(ours) and trivial(best[3])
+                helper = not is_trivial and short_helper(ours) and short_helper(best[3])
+                named = None if is_trivial else declared(header, clone.repo, best[1], fn['name'])
                 hits.append({'function': label, 'file': rel, 'line': fn['line'], 'repo': clone.repo,
                              'revision': (clone.head or '')[:7], 'licence': clone.licence, 'path': best[1],
                              'upstream_line': best[2], 'similarity': round(best[0], 3), 'trivial': is_trivial,
-                             'declared': None if is_trivial else declared(header, clone.repo, best[1], fn['name']),
+                             'short_helper': helper, 'declared': named,
+                             'not_opened': bool(named) and declared_not_opened(header, best[1], fn['name']),
                              'fork_of': None})
     # The powerof3 fork carries NG's code; a fork hit no closer than NG's for the same body says
     # where else the text is, not a second origin.
@@ -478,14 +522,26 @@ def check_unit(files, clones, threshold=DEFAULT_THRESHOLD, root=ROOT):
     return hits
 
 
+# Printed next to `similar` hits wherever a reviewer reads them, so the tool's word is not taken
+# as a provenance finding that contradicts a header's declared resemblance.
+SIMILAR_NOTE = ('`similar` means the body reached the similarity threshold; it is not a finding that the body was '
+                'adapted. Whether it was adapted is what the unit header declares (its `Adapted bodies:` line); a '
+                'header that names the resemblance and says the upstream body was not opened is consistent with a '
+                '`similar` hit, and is judged like any other header claim.')
+
+
 def describe(hit, no_sibling_names=False):
     if no_sibling_names and hit['repo'] in SIBLINGS:
         return 'a sibling body similarity finding exists (details omitted)'
-    kind = 'trivial, same as community' if hit['trivial'] else 'adapted'
+    if hit['trivial']:
+        kind = 'trivial, same as community'
+    else:
+        kind = 'similar, short helper' if hit.get('short_helper') else 'similar'
     if hit.get('fork_of'):
         kind += f'; same body as {hit["fork_of"]}, which the fork carries'
     elif not hit['trivial']:
-        kind += ('; header names it and the upstream file' if hit['declared']
+        kind += (('; header names it and the upstream file and declares it not opened' if hit.get('not_opened')
+                  else '; header names it and the upstream file') if hit['declared']
                  else '; header does NOT name it with the upstream file')
     return (f'{hit["function"]} ~ {hit["repo"]}@{hit["revision"]} {hit["path"]}:{hit["upstream_line"]} '
             f'similarity {hit["similarity"]:.2f} ({kind})')
@@ -499,9 +555,12 @@ def function_lines(name, hits):
     def kind(h):
         if h['trivial']:
             return 'trivial'
+        what = 'similar, short helper' if h.get('short_helper') else 'similar'
         if h['fork_of']:
-            return f'adapted, same body as {h["fork_of"]}'
-        return 'adapted, ' + ('declared in the header' if h['declared'] else 'NOT declared in the header')
+            return f'{what}, same body as {h["fork_of"]}'
+        if not h['declared']:
+            return f'{what}, NOT declared in the header'
+        return f'{what}, ' + ('declared as not opened' if h.get('not_opened') else 'declared in the header')
     return 'community/sibling body similarity: ' + '; '.join(
         f'{h["repo"]} {h["path"]} {h["similarity"]:.2f} {kind(h)}' for h in own)
 
@@ -518,7 +577,7 @@ def main(argv=None):
         print(f'check_origin: no local clone of {repo}; its bodies were not compared', file=sys.stderr)
     pins = ', '.join(f'{c.repo}@{(c.head or "?")[:7]}' for c in clones)
     print(f'check_origin: threshold {args.threshold:.2f}; compared with {pins or "nothing"}')
-    total = adapted = 0
+    total = similar = 0
     for unit, files in sorted(unit_groups(args.paths or ['reconstruction']).items()):
         hits = check_unit(files, clones, args.threshold)
         if not hits:
@@ -526,9 +585,9 @@ def main(argv=None):
         print(f'{unit}:')
         for h in hits:
             total += 1
-            adapted += not h['trivial']
+            similar += not h['trivial']
             print(json.dumps(h) if args.json else f'  {describe(h)}')
-    print(f'check_origin: {total} hit(s), {adapted} non-trivial')
+    print(f'check_origin: {total} hit(s), {similar} non-trivial')
     return 0
 
 

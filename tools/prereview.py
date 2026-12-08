@@ -174,8 +174,8 @@ def origin_problems(hits, headers):
             continue
         out.append((hit['file'], f'{hit["function"]} is close to a body in {hit["repo"]} '
                     f'({hit["path"]}) but the unit header does not name it with that file; '
-                    'fix: declare the adapted body, its upstream file, revision and licence in the leading '
-                    'header (docs/drafter-card.md, "Declare adapted bodies")'))
+                    'fix: name it, file, revision and licence in the header, as adapted or as a resemblance '
+                    '(docs/drafter-card.md, "Declare adapted bodies")'))
     return sorted(set(out))
 
 

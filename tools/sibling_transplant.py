@@ -758,7 +758,7 @@ def undeclared_origin_lines(cpp):
     revs = {'momusdigital/fnv_decomp@91e1b6e': 'momusdigital/fnv_decomp@91e1b6e8', 'momusdigital/fnv_decomp@2b07cb3': 'momusdigital/fnv_decomp@2b07cb3e',
             'momusdigital/f3_decomp@f5bac1b': 'momusdigital/f3_decomp@f5bac1b5'}
     out, names = [], []
-    for m in re.finditer(r'^\s+(\S+) ~ (\S+@[0-9a-f]+) (\S+:\d+) similarity [\d.]+ \(adapted; header does NOT name', r.stdout, re.M):
+    for m in re.finditer(r'^\s+(\S+) ~ (\S+@[0-9a-f]+) (\S+:\d+) similarity [\d.]+ \(similar(?:, short helper)?; header does NOT name', r.stdout, re.M):
         rev = revs.get(m.group(2))
         if rev:
             line = f'// Sibling source: {rev} {m.group(3)}'

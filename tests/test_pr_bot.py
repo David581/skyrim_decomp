@@ -1997,7 +1997,9 @@ class ReviewContextTests(unittest.TestCase):
                'similarity': 0.9, 'trivial': False, 'declared': False, 'fork_of': None}
         self.origin_out = b'check_origin: threshold 0.75; compared with x/ng@abc\n' + json.dumps(hit).encode() + b'\n'
         self.bot.review(7, HEAD, BASE, [0x10], (False, []), units, self.evidence())
-        self.assertIn('B::f ~ x/ng@abc src/B.cpp:3 similarity 0.90 (adapted; header does NOT name it', self.prompts[1])
+        self.assertIn('B::f ~ x/ng@abc src/B.cpp:3 similarity 0.90 (similar; header does NOT name it', self.prompts[1])
+        self.assertNotIn('(adapted', self.prompts[1])
+        self.assertIn('it is not a finding that the body was adapted', self.prompts[1])
 
     def test_the_sheet_marks_which_files_the_pr_changed_and_which_are_unchanged_context(self):
         self.bot.review(7, HEAD, BASE, [0x10], (False, []), {'reconstruction/a/B.cpp': [0x10]}, self.evidence(),
