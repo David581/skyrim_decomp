@@ -2,7 +2,7 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Code origin: original; the listing, community declarations and sibling symbol-file names only
 // BSCounterStorage: EXE_RTTI
-// GetSize, GetPosition: SYMBOLS(fo4-pdb)
+// GetSize, GetPosition: SYMBOLS(fo4-pdb); names and the 64-bit unsigned return type both come from that database's prototypes
 // storageBase, size, position: GUESS(low)
 #pragma once
 

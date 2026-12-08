@@ -4,7 +4,7 @@
 // TESRegionDataObjects: EXE_RTTI
 // GetGeneratedObjects, GetObjectList: SYMBOLS(fo4-pdb)
 // dataHeader: CRASHLOGGER_PDB(59818@2026.10.24)
-// objectList, generatedObjects: GUESS(low)
+// pObjects, bGeneratedObjects: SYMBOLS(fo4-pdb)
 #pragma once
 
 #include <cstdint>
@@ -21,7 +21,7 @@ public:
     virtual TESRegionObjectList* GetObjectList();
 
     std::uint64_t dataHeader;          // 08
-    TESRegionObjectList* objectList;   // 10
-    bool generatedObjects;             // 18
+    TESRegionObjectList* pObjects;     // 10
+    bool bGeneratedObjects;            // 18
 };
 static_assert(sizeof(TESRegionDataObjects) == 0x20, "TESRegionDataObjects size");

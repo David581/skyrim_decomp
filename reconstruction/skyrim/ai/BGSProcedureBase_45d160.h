@@ -3,7 +3,7 @@
 // Code origin: original; the listing, community declarations and sibling symbol-file names only
 // BGSProcedureBase: EXE_RTTI
 // BGSProcedureBase::GetFlagOverrides, BGSProcedureBase::GetSuccessCompletesPackage, BGSPackageFlagOverrides: SYMBOLS(tesv-2013-map)
-// flags, flagOverrides, unknown08, unknown29: GUESS(low)
+// flags, pFlagOverrides, unknown08, unknown29: GUESS(low); pFlagOverrides is spelled like the Fallout 4 database member of BGSProcedureTreeSimultaneous, a separate class outside this hierarchy, and that database leaves the BGSProcedureBase layout opaque
 #pragma once
 
 #include <cstdint>
@@ -20,6 +20,6 @@ public:
     std::uint8_t             unknown08[0x20];  // 08
     std::uint8_t             flags;            // 28
     std::uint8_t             unknown29[0x7];   // 29
-    BGSPackageFlagOverrides* flagOverrides;    // 30
+    BGSPackageFlagOverrides* pFlagOverrides;   // 30
 };
 static_assert(sizeof(BGSProcedureBase) == 0x38, "BGSProcedureBase size");

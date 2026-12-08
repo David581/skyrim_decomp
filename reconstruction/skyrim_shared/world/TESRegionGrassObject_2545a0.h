@@ -1,4 +1,5 @@
 // Source exposure: mixed (the pinned image listing; sibling symbol names; FNV sibling headers).
+// SPDX-License-Identifier: CC0-1.0
 // Code origin: original; the listing, sibling symbol-file names and member names from the CC0 FNV sibling only
 // TESRegionGrassObject: EXE_RTTI
 // SetParentTexture: SYMBOLS(tesv-2013-map)

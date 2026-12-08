@@ -1,6 +1,7 @@
 // Source exposure: mixed (authorized target analysis, sibling symbol names and anonymous permitted sibling source).
-// Origin: QClassAgentType adapted from the cited game-code body under anonymous author permission; the rest written for this reconstruction from the listing.
-// Licence: fo4-private reused with author permission conditional on anonymity.
+// SPDX-License-Identifier: LicenseRef-Author-Permission
+// Code origin: QClassAgentType adapted from the cited game-code body under anonymous author permission (fo4-private, conditional on anonymity); the rest original from the listing and sibling symbol names
+// Adapted bodies: MovementHandlerAgentPlayerControls::QClassAgentType from fo4-private@1b765c70, author-permission
 // Sibling source: fo4-private@1b765c70 src/Shared/Pathfinding/Movement/MovementHandlerAgentPlayerControls.cpp:129
 // MovementHandlerAgentPlayerControls, QClassAgentType: SIBLING(fo4-private@1b765c70, author-permission)
 // 0x7a49a0 MovementHandlerAgentPlayerControls::SetDampenTime

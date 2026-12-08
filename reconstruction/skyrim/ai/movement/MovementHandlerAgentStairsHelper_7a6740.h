@@ -1,8 +1,10 @@
 // Source exposure: mixed (sibling symbol names; the pinned image listing).
+// SPDX-License-Identifier: CC0-1.0
 // Code origin: original; the listing and sibling symbol names only
 // MovementHandlerAgentStairsHelper: EXE_RTTI
 // MovementHandlerAgentStairsHelper::RegisterWithController, IMovementControllerRegisterInterface: SYMBOLS(tesv-2013-map)
-// MovementHandlerAgentStairsHelper::unk08, MovementHandlerAgentStairsHelper::controller: GUESS(low)
+// MovementHandlerAgentStairsHelper::pRegisterInterface: SYMBOLS(fo4-pdb)
+// MovementHandlerAgentStairsHelper::unk08: GUESS(low)
 #pragma once
 
 #include <cstddef>
@@ -18,6 +20,6 @@ public:
     virtual void RegisterWithController(IMovementControllerRegisterInterface& a_controller);
 
     std::uint8_t                          unk08[0x20];  // 08
-    IMovementControllerRegisterInterface* controller;   // 28
+    IMovementControllerRegisterInterface* pRegisterInterface;  // 28
 };
-static_assert(offsetof(MovementHandlerAgentStairsHelper, controller) == 0x28, "MovementHandlerAgentStairsHelper::controller offset");
+static_assert(offsetof(MovementHandlerAgentStairsHelper, pRegisterInterface) == 0x28, "MovementHandlerAgentStairsHelper::pRegisterInterface offset");

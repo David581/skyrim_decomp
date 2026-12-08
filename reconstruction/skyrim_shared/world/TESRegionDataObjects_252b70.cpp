@@ -8,10 +8,10 @@
 
 bool TESRegionDataObjects::GetGeneratedObjects()
 {
-    return generatedObjects;
+    return bGeneratedObjects;
 }
 
 TESRegionObjectList* TESRegionDataObjects::GetObjectList()
 {
-    return objectList;
+    return pObjects;
 }

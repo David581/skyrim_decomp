@@ -7,5 +7,5 @@
 
 const BGSPackageFlagOverrides* BGSProcedureBase::GetFlagOverrides() const
 {
-    return flagOverrides;
+    return pFlagOverrides;
 }

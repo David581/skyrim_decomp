@@ -3,7 +3,7 @@
 // Code origin: original; the listing, community declarations and sibling symbol-file names only
 // BGSProcedureTreeSimultaneous: EXE_RTTI
 // BGSProcedureTreeSimultaneous::GetFlagOverrides, BGSPackageFlagOverrides: SYMBOLS(tesv-2013-map)
-// pFlagOverrides: SYMBOLS(fo4-pdb)
+// pFlagOverrides: SYMBOLS(fo4-pdb); not the BGSProcedureBase member at the same offset, which belongs to a separate class
 // unknown08: GUESS(low)
 #pragma once
 
