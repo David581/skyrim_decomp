@@ -19,6 +19,26 @@
         "ref": "drafts/sse-steam-1-7-104/52cf60.cpp"
       },
       "similarity_basis": "aligned matching bytes"
+    },
+    {
+      "category": "inline-set",
+      "tried": [
+        "rule 41: two sequential ifs, one per flag bit, with the flag test first; gave 59 bytes, matching bytes",
+        "rule 2: short-circuit form of the two flag-bit tests; gave 59 bytes, matching bytes",
+        "rule 2: on the flag with the bit test in each arm; gave 57 bytes, matching bytes",
+        "rule 61: with an inline element accessor called in each arm; gave 57 bytes, matching bytes",
+        "Rule 16 by-value byte-sized bit helper with direct early returns gave 82 bytes; the compiler folded each test into one masked test.",
+        "Rule 34 result local assigned per branch, with a by-value byte helper, gave 114 bytes and 33 of 94 matching bytes, the best result.",
+        "Member helper on a 16-bit flags field with early returns gave 59 bytes. The result-local form gave 89 bytes."
+      ],
+      "still_differs": "The target loads the flag byte, shifts it right, then tests bit 0 with no mask. It tests the flag argument twice per iteration, reloads the array before each read, and returns the element from a reloaded array slot. Candidates either fold the tests or add a mask and extra moves.",
+      "suspected_cause": "The original probably reads the flags through an inline accessor that shifts and returns the low bit, called separately on each branch. I haven't found a spelling that keeps the shift without the mask and keeps the array reloads.",
+      "model": "claude-haiku-5-5+claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }

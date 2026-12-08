@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x5fde50",
+  "records": [
+    {
+      "category": "eh-frame",
+      "tried": [
+        "Rule 55: inline arguments, non-void return. Gave 42 bytes, one extra saved register and a 0x30 frame.",
+        "Rule 42: pointee loads into locals, pointer first. Gave 36 bytes; the fifth-argument store comes late, no trailing nop.",
+        "Void return with inline arguments and a trailing call; no cookbook rule fits. Gave 42 bytes, same extra saved register.",
+        "Rules 42 and 55 together: void return with locals, pointer first. Gave 42 bytes, same extra saved register.",
+        "Handler declared void instead of returning a pointer; the candidate was still 42 bytes with the same frame.",
+        "Read both values inline in the call with no locals; same 42-byte result.",
+        "Copied the handler pointer to a local before the call; same 42-byte result.",
+        "Earlier draft built with the VS 2015 compiler; same 42 bytes and the same extra saved register, so the compiler version is not the cause."
+      ],
+      "still_differs": "The target stores the exception-state marker in its frame, keeps the call (no tail jump) followed by a filler instruction, uses a 0x38 frame with no saved register, and passes its fourth incoming pointer straight on as the handler's third argument.",
+      "suspected_cause": "The minus-two store is probably the exception-state slot of rule 13, not a fifth argument; the source likely has a cleanup object in scope that a throwing handler call keeps alive, possibly a by-value argument the handler receives, and no spelling has kept that state without adding a visible cleanup.",
+      "model": "claude-haiku-5-5+claude-sonnet-5-5+claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

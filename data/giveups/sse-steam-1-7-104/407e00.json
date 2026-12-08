@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x407e00",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Loop with break, null check after it, key read after the list head: 37 of 42 bytes; found-path null re-test missing, key loaded late.",
+        "Key copied to a local first, found branch returns through a null-checked accessor: 38 of 42; the compiler folds the accessor's null test away.",
+        "Break form with the key copied first and the accessor after the loop: 38 of 42; same fold, key in a different register.",
+        "Early break out of the loop, then a null-checked value read. This gave 38 bytes, with the node in the wrong register and no repeated null test.",
+        "The loop condition tests for null and key inequality, with one null-checked read after it. This gave the same 38 bytes.",
+        "A static find helper taking the node by value, plus a null-checked accessor (rule 40). This gave 37 bytes; the compiler folded the second null test away.",
+        "Inline for loop with a break, then an explicit null test before the read. This gave the same 37 bytes."
+      ],
+      "still_differs": "The target walks the list in the incoming object register and loads the key into the return register. It tests the node again after the match and returns the value only if the node is non-null. Every draft uses another register for the node and the key, and the compiler drops the repeated test.",
+      "suspected_cause": "The target is probably an inlined list find followed by a separate null-checked accessor that the optimizer cannot merge. It may also be a member of a list-owner class whose head is passed in directly, so the register use differs.",
+      "model": "claude-haiku-5-5+claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}
