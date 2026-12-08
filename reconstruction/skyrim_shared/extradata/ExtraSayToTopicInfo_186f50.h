@@ -8,6 +8,7 @@
 // ExtraSayToTopicInfo::topic, ExtraSayToTopicInfo::voicePaused, ExtraSayToTopicInfo::subtitleSpeechDelay, ExtraSayToTopicInfo::exclusiveBranch, ExtraSayToTopicInfo::sound, ExtraSayToTopicInfo::item: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // ExtraSayToTopicInfo::SetTopic: SYMBOLS(tesv-2013-map)
 // ExtraSayToTopicInfo::GetItem: GUESS(low)
+// a_topic: GUESS(low)
 #pragma once
 
 #include <cstdint>

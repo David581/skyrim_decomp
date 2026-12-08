@@ -10,7 +10,8 @@
 // GArrayDefaultPolicy::capacity, GArrayDefaultPolicy::NeverShrinking, GArrayDefaultPolicy::GetMinCapacity, GArrayDefaultPolicy::GetGranularity, GArrayDefaultPolicy::GetCapacity, GArrayDefaultPolicy::SetCapacity, a_capacity, gran, newCapacity: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // GArrayDataBase::Reserve, GArrayDataBase::data, GArrayDataBase::size, GArrayDataBase::policy, GArrayDataBase::a_heapAddr, GArrayDataBase::a_newCapacity: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); the NG names, used here for the same method, members and parameters of Arrayd36de0
 // Arrayd36de0: STANDIN GUESS(low)
-// GMemoryHeap::Slot01 to GMemoryHeap::Slot0A, GMemoryHeap::Slot0D, AllocInfo, AllocInfo::statId, GMemory::pGlobalHeap, a_statId, Elementd36de0, Elementd36de0::unk00, kStatId: GUESS(low)
+// GMemoryHeap::Slot01 to GMemoryHeap::Slot0A, GMemoryHeap::Slot0D, AllocInfo::statId, GMemory::pGlobalHeap, a_statId, Elementd36de0::unk00, kStatId: GUESS(low)
+// AllocInfo, Elementd36de0: STANDIN GUESS(low); placeholder layouts holding only what Reserve touches
 // Virtual slot positions: OBSERVED
 #pragma once
 

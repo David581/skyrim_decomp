@@ -1,7 +1,7 @@
 // Source exposure: mixed (the pinned image listing and RTTI; sibling symbol-file names).
 // SPDX-License-Identifier: CC0-1.0
 // Code origin: original; the listing, RTTI and sibling symbol-file names only
-// MovementHandlerAgentSprintActionTrigger: EXE_RTTI
+// MovementHandlerAgentSprintActionTrigger: STANDIN EXE_RTTI; reduced to the members the code needs, its other virtual overrides left out
 // MovementHandlerAgentSprintActionTrigger::GetWantSprinting, MovementHandlerAgentSprintActionTrigger::SetSprinting: SYMBOLS(tesv-2013-map)
 // MovementAgent, IMovementHandlerAgent, MovementHandlerAgent, IMovementSetSprinting: STANDIN SYMBOLS(tesv-2013-map); base names and order from the map's class hierarchy, reduced to what the code needs
 // MovementAgent::~MovementAgent, IMovementHandlerAgent::~IMovementHandlerAgent: STANDIN GUESS(low); a virtual destructor stands in for each base's unknown virtuals
