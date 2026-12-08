@@ -3940,6 +3940,41 @@ def cmd_feedback(ctx, args):
         if count else None)
 
 
+SELF_REVIEW_BLOBS = 100  # objects per GraphQL query; keeps one query well under GitHub's node limit
+
+
+def self_review_expected(reader, number, pull, head):
+    """{unit: {rva: claimed on base}} for the PR's changed units, read from GitHub at head and merge base."""
+    import self_review
+
+    units = self_review.changed_units(reader.pages(f'repos/{reader.repo}/pulls/{number}/files'))
+    if not units:
+        return {}
+    base = reader.read(f'repos/{reader.repo}/compare/{pull["base"]["sha"]}...{head}')['merge_base_commit']['sha']
+    if not re.fullmatch(r'[0-9a-f]{40}', base):
+        raise ValueError('invalid merge base')
+    wanted = [(unit, ref, unit[:-4] + suffix) for unit in units for ref in (head, base)
+              for suffix in self_review.UNIT_SUFFIXES]
+    if any(not re.fullmatch(r'[A-Za-z0-9_./+-]+', path) for _, _, path in wanted):
+        raise ValueError('unit path cannot be queried')
+    owner, name = reader.repo.split('/')
+    texts = {unit: ([], []) for unit in units}
+    for start in range(0, len(wanted), SELF_REVIEW_BLOBS):
+        chunk = wanted[start:start + SELF_REVIEW_BLOBS]
+        fields = ' '.join(f'b{i}: object(expression: "{ref}:{path}") {{ ... on Blob {{ text isTruncated isBinary }} }}'
+                          for i, (_, ref, path) in enumerate(chunk))
+        repo = reader.graphql(f'query($owner: String!, $name: String!) {{ repository(owner: $owner, name: $name) '
+                              f'{{ {fields} }} }}', owner=owner, name=name)['repository']
+        for i, (unit, ref, _) in enumerate(chunk):
+            blob = repo.get(f'b{i}')
+            if blob is None:
+                continue  # the unit has no such file at that revision
+            if blob.get('isTruncated') or blob.get('isBinary') or blob.get('text') is None:
+                raise ValueError('unit text unavailable')
+            texts[unit][0 if ref == head else 1].append(blob['text'])
+    return self_review.expected_functions(texts)
+
+
 def cmd_self_review(ctx, args):
     from contrib_feedback import Reader, Unavailable
     import self_review
@@ -3951,13 +3986,15 @@ def cmd_self_review(ctx, args):
     try:
         reader = Reader(ctx.github())
         endpoint = f'repos/{reader.repo}/pulls/{args.pr}'
-        head = reader.read(endpoint)['head']['sha']
+        pull = reader.read(endpoint)
+        head = pull['head']['sha']
         if not re.fullmatch(r'[0-9a-f]{40}', head):
             raise ValueError('invalid head')
+        expected = self_review_expected(reader, args.pr, pull, head)
         if args.post is None:
-            brief = self_review.brief(reader.repo, args.pr, head)
+            brief = self_review.brief(reader.repo, args.pr, head, expected)
         else:
-            body, result = self_review.build_comment(args.post.read_text(encoding='utf-8'), args.model)
+            body, result = self_review.build_comment(args.post.read_text(encoding='utf-8'), args.model, expected)
             if result.head != head:
                 raise Stop(FAILED, 'self-review head differs from the current PR head; start a new self-review')
             hits = self_review.leak_hits(body, head, ctx.local / 'leakgrep-private.txt')
@@ -3976,7 +4013,7 @@ def cmd_self_review(ctx, args):
         raise Stop(USAGE, str(exc)) from None
     except (OSError, ValueError, KeyError, TypeError, subprocess.SubprocessError):
         raise Stop(FAILED, 'could not read the self-review file or confirm GitHub PR details') from None
-    data = dict(pr=args.pr, head=head)
+    data = dict(pr=args.pr, head=head, functions=sum(len(rvas) for rvas in expected.values()))
     if args.post is None:
         if not ctx.as_json:
             ctx.say(brief)

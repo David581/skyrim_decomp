@@ -53,6 +53,10 @@ Follow [Self-review before any review](../AGENTS.md#self-review-before-any-revie
   again on the next tick and shows the reported model in the sticky. Existing v1 comments count by
   default, with a reminder to use v2 next time. Set `SR_ALLOW_SELF_REVIEW_V1=0` to require v2.
   `SR_REQUIRE_SELF_REVIEW=0` disables the bot check. The contributor and reviewer rule still applies.
+- **self-review incomplete**: the `ready` result's Coverage section does not give a status to every
+  function the changed units claim (or it has no Coverage section). The sticky names the missing RVAs.
+  The author reruns the current brief, which lists them. `SR_REQUIRE_SELF_REVIEW_COVERAGE=0` turns
+  the coverage check off.
 - **header**: a changed unit header breaks the compact-header budget; the comment names file, lines
   over and which lines count. Held before any compile. Small: fix it on the branch yourself.
 - **stale**: an already accepted function's record binds the unit text, and this PR's edit outdates it.

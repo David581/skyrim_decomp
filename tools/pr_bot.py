@@ -2116,6 +2116,7 @@ class Bot:
         self.config = {**dict(model_timeout=3000, review_effort='high', review_chunk=REVIEW_CHUNK_FUNCTIONS,
                             require_self_review=os.environ.get('SR_REQUIRE_SELF_REVIEW', '1') != '0',
                             allow_self_review_v1=os.environ.get('SR_ALLOW_SELF_REVIEW_V1', '1') != '0',
+                            require_self_review_coverage=os.environ.get('SR_REQUIRE_SELF_REVIEW_COVERAGE', '1') != '0',
                             review_workers=REVIEW_CHUNK_WORKERS, compare_workers=COMPARE_WORKERS, compare_timeout=5400, hash_wait=1800, max_functions=MAX_FUNCTIONS),
                        **(config or {})}
         self.tree = self.work / 'tree'
@@ -2352,7 +2353,29 @@ class Bot:
     def gh_json(self, *args, **kwargs):
         return json.loads(self.run(['gh', *args], **kwargs).stdout)
 
+    def self_review_expected(self, pr):
+        """{unit: {rva: claimed on base}} the PR's changed units claim at head, as `self-review` lists them."""
+        number, head = pr['number'], pr['headRefOid']
+        units = self_review.changed_units(self.changed_files(number))
+        if not units:
+            return {}
+        texts = {}
+        with self.root_lock:
+            if self.run(['git', 'cat-file', '-e', head], check=False).returncode:
+                self.run(['git', 'fetch', '--quiet', 'origin', f'pull/{number}/head'])
+            base = self.run(['git', 'merge-base', 'origin/main', head]).stdout.decode().strip()
+            for unit in units:
+                texts[unit] = tuple([shown.stdout.decode('utf-8', 'replace') for suffix in self_review.UNIT_SUFFIXES
+                                     if (shown := self.run(['git', 'show', f'{ref}:{unit[:-4]}{suffix}'],
+                                                           check=False)).returncode == 0]
+                                    for ref in (head, base))
+        return self_review.expected_functions(texts)
+
     def self_review_status(self, pr):
+        verdict, review, _ = self.self_review_assess(pr)
+        return verdict, review
+
+    def self_review_assess(self, pr):
         number, head = pr['number'], pr['headRefOid']
         pages = self.gh_json('api', '--paginate', '--slurp',
                              f'repos/{REPOSITORY}/issues/{number}/comments?per_page=100', timeout=30)
@@ -2370,18 +2393,25 @@ class Bot:
                                     f'{older}..{head}', '--', 'reconstruction/', 'drafts/'], check=False)
                 return history.returncode == 0 and not history.stdout.strip()
 
-        return self_review.status([row for page in pages for row in page], head, authors, carries,
-                                  allow_v1=self.config['allow_self_review_v1'])
+        expected = ((lambda: self.self_review_expected(pr)) if self.config.get('require_self_review_coverage', True)
+                    else None)
+        return self_review.assess([row for page in pages for row in page], head, authors, carries,
+                                  allow_v1=self.config['allow_self_review_v1'], expected=expected)
 
     def check_self_review(self, pr, state):
         if self.config['require_self_review']:
-            verdict, review = self.self_review_status(pr)
+            verdict, review, gaps = self.self_review_assess(pr)
             notice = None
             if review and review.model:
                 notice = f'Author self-review model: `{review.model}`.'
             elif review:
                 notice = ('The intake gate used a v1 author self-review. Use v2 next time to disclose the model '
                           'and checks.')
+            if gaps:
+                # Only RVAs and fixed wording: nothing from the comment body is repeated.
+                notice = ' '.join(filter(None, (
+                    notice, 'Its Coverage section does not account for every function the changed units claim: '
+                    + '; '.join(gaps) + '. Rerun with the current brief, which lists them.')))
             if state.get('self_review_notice') != notice:
                 state.set('self_review_notice', notice)
             if verdict != 'ready':

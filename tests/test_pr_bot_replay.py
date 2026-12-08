@@ -457,7 +457,9 @@ class World:
 
     # ---- the bot ----
     def bot(self, dry_run=False, **config):
-        bot = ReplayBot(self, dry_run=dry_run, config={**dict(hash_wait=1, download_retry_wait=0), **config})
+        # The replayed self-reviews are v1 comments with no Coverage section; coverage has its own tests.
+        bot = ReplayBot(self, dry_run=dry_run, config={**dict(hash_wait=1, download_retry_wait=0,
+                                                              require_self_review_coverage=False), **config})
         bot.work.mkdir(parents=True, exist_ok=True)
         self.bots.append(bot)
         return bot

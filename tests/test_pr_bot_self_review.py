@@ -15,7 +15,7 @@ import self_review
 MODEL = 'provider/example-model-2026'
 
 
-def review(head=HEAD, verdict='ready', login='alice', user_type='User', legacy=False):
+def review(head=HEAD, verdict='ready', login='alice', user_type='User', legacy=False, coverage=None):
     finding = '- None.' if verdict == 'ready' else '- The provenance label needs correction.'
     if legacy:
         body = f'<!-- self-review v1 head={head} -->\n{verdict}\nFindings\n{finding}'
@@ -24,7 +24,8 @@ def review(head=HEAD, verdict='ready', login='alice', user_type='User', legacy=F
             finding = '- Blocking: The provenance label needs correction.'
         checks = '\n'.join(f'- {label}: none found' for label in self_review.CHECKS)
         result = (f'Model: {MODEL} · {self_review.CONTEXT} · Head: {head}\n'
-                  f'Verdict: {verdict}\nChecked\n{checks}\nFindings\n{finding}')
+                  f'Verdict: {verdict}\nChecked\n{checks}\nFindings\n{finding}'
+                  + (f'\nCoverage\n{coverage}' if coverage else ''))
         body, _ = self_review.build_comment(result)
     return dict(user=dict(login=login, type=user_type), body=body)
 
@@ -57,12 +58,21 @@ class SelfReviewFormatTests(unittest.TestCase):
         self.assertEqual(self_review.parse(body), (HEAD, 'ready', MODEL))
 
 
+UNIT = 'reconstruction/a/B.cpp'
+
+
 class ReviewBot(FakeBot):
-    def __init__(self, work, rows, files=None):
+    def __init__(self, work, rows, files=None, expected=None):
         super().__init__(work, files=files, config={'require_self_review': True})
         self.rows = rows
         self.maintainers = MAINTAINERS
         self.lookups = 0
+        self.expected = expected or {}
+        self.expected_reads = 0
+
+    def self_review_expected(self, pr):
+        self.expected_reads += 1
+        return self.expected
 
     def gh_json(self, *args, **kwargs):
         if args[:3] == ('api', '--paginate', '--slurp'):
@@ -74,6 +84,46 @@ class ReviewBot(FakeBot):
         if argv[:3] == ['git', 'merge-base', '--is-ancestor']:
             return subprocess.CompletedProcess(argv, 1, b'', b'')
         return super().run(argv, **kwargs)
+
+
+class CoverageFormatTests(unittest.TestCase):
+    EXPECTED = {UNIT: {0x10: True, 0x20: False}}
+
+    def test_coverage_is_optional_strict_and_keeps_v2_parsing(self):
+        covered = review(coverage=f'- {UNIT}: 0x10 unchanged, 0x20 ok')['body']
+        self.assertEqual(self_review.parse(covered), (HEAD, 'ready', MODEL))
+        self.assertEqual(self_review.body_coverage(covered), {0x10: (UNIT, 'unchanged'), 0x20: (UNIT, 'ok')})
+        self.assertEqual(self_review.coverage_problems(self_review.body_coverage(covered), self.EXPECTED), [])
+        self.assertIsNone(self_review.body_coverage(review()['body']))
+        self.assertEqual(self_review.coverage_problems(None, {}), [])
+        malformed = {
+            'repeated rva': f'- {UNIT}: 0x10 ok, 0x10 ok',
+            'unknown status': f'- {UNIT}: 0x10 read',
+            'not a unit': '- docs/x.md: 0x10 ok',
+            'blocking under ready': f'- {UNIT}: 0x10 ok, 0x20 blocking',
+            'empty': '- ',
+        }
+        for problem, lines in malformed.items():
+            with self.subTest(problem=problem):
+                result = review()['body'].split('\n', 1)[1]
+                with self.assertRaises(self_review.FormatError):
+                    self_review.build_comment(result.replace(self_review.DISCLOSURE, '').replace(
+                        f'Head: {HEAD[:8]}', f'Head: {HEAD}') + f'\nCoverage\n{lines}\n')
+        blocked = review('a' * 40, verdict='not-ready', coverage=f'- {UNIT}: 0x10 ok, 0x20 blocking')['body']
+        self.assertEqual(self_review.parse(blocked), (HEAD, 'not-ready', MODEL))
+
+    def test_expected_functions_mark_base_claims(self):
+        texts = {UNIT: (['// 0x10 B::A\n', '// 0x20 B::C\n'], ['// 0x10 B::A\n']),
+                 'reconstruction/a/Empty.cpp': (['int x;\n'], [])}
+        self.assertEqual(self_review.expected_functions(texts), self.EXPECTED)
+        files = [dict(filename='reconstruction/a/B.h', status='modified'), dict(filename=UNIT, status='modified'),
+                 dict(filename='reconstruction/a/Gone.cpp', status='removed'), dict(filename='docs/x.md')]
+        self.assertEqual(self_review.changed_units(files), [UNIT])
+
+    def test_gap_list_is_capped(self):
+        expected = {UNIT: {r: False for r in range(0x100, 0x100 + 30)}}
+        problems = self_review.coverage_problems({}, expected, limit=self_review.GAP_LIMIT)
+        self.assertEqual(problems, ['missing ' + ', '.join(f'0x{r:x}' for r in range(0x100, 0x114)) + ' and 10 more'])
 
 
 class SelfReviewGateTests(unittest.TestCase):
@@ -156,6 +206,46 @@ class SelfReviewGateTests(unittest.TestCase):
         ])
         self.assertEqual(bot.process(PR)['self_review'], 'missing')
 
+    def test_ready_without_full_coverage_is_incomplete_and_holds(self):
+        expected = {UNIT: {0x10: True, 0x20: False}}
+        bot = ReviewBot(self.work, [review()], expected=expected)
+        got = bot.process(PR)
+        self.assertEqual((got['blocked'], got['self_review']), ('self-review', 'incomplete'))
+        self.assertEqual(bot.seen('review'), [])
+        self.assertIn('self-review is incomplete', bot.comments[0]['body'])
+        self.assertIn('no Coverage section', bot.comments[0]['body'])
+        bot.rows.append(review(coverage=f'- {UNIT}: 0x10 unchanged'))
+        self.assertEqual(bot.process(PR)['self_review'], 'incomplete')
+        self.assertIn('missing 0x20', bot.comments[0]['body'])
+        bot.rows.append(review(coverage=f'- {UNIT}: 0x10 unchanged, 0x20 ok'))
+        self.assertTrue(bot.process(PR)['merge'])
+        self.assertTrue(bot.seen('review'))
+
+    def test_coverage_is_read_only_for_a_ready_review_and_can_be_switched_off(self):
+        bot = ReviewBot(self.work, [review(verdict='not-ready')], expected={UNIT: {0x10: False}})
+        self.assertEqual(bot.process(PR)['self_review'], 'not-ready')
+        self.assertEqual(bot.expected_reads, 0)
+        bot = ReviewBot(self.work / 'off', [review()], expected={UNIT: {0x10: False}})
+        bot.config['require_self_review_coverage'] = False
+        self.assertTrue(bot.process(PR)['merge'])
+        self.assertEqual(bot.expected_reads, 0)
+
+    def test_expected_functions_come_from_head_and_merge_base(self):
+        bot = pr_bot.Bot(root=self.work)
+        bot.changed_files = lambda number: [dict(filename=UNIT, status='modified')]
+        shown = {f'{HEAD}:{UNIT}': b'// 0x10 B::A\n// 0x20 B::C\n', f'{BASE}:{UNIT}': b'// 0x10 B::A\n'}
+
+        def run(argv, check=True, **kwargs):
+            argv = [str(a) for a in argv]
+            if argv[:2] == ['git', 'merge-base']:
+                return subprocess.CompletedProcess(argv, 0, BASE.encode() + b'\n', b'')
+            if argv[:2] == ['git', 'show']:
+                return subprocess.CompletedProcess(argv, 0 if argv[2] in shown else 128, shown.get(argv[2], b''), b'')
+            return subprocess.CompletedProcess(argv, 0, b'', b'')
+
+        bot.run = run
+        self.assertEqual(bot.self_review_expected(PR), {UNIT: {0x10: True, 0x20: False}})
+
     def test_tooling_and_config_override_skip_the_lookup(self):
         bot = ReviewBot(self.work, [], files=[{'filename': 'tools/x.py'}])
         self.assertEqual(bot.process(PR)['blocked'], 'tooling')
@@ -230,6 +320,7 @@ class SelfReviewGateTests(unittest.TestCase):
         merged = git('rev-parse', 'HEAD')
         bot = pr_bot.Bot(root=self.work)
         bot.gh_json = lambda *args, **kwargs: [[review(old)]]
+        bot.changed_files = lambda number: []
         self.assertEqual(bot.self_review_status(dict(PR, headRefOid=merged)), ('ready', (old, 'ready', MODEL)))
         edit = commit('drafts/example.cpp', 'int draft;')
         git('revert', '--no-edit', edit)
