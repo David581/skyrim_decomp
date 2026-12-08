@@ -5,6 +5,7 @@
 // Adapted bodies: none
 #include "BSEffectShaderMaterial_1556200.h"
 
+// Returns a new default-constructed object allocated from the game heap.
 BSEffectShaderMaterial* BSEffectShaderMaterial::Function1556200()
 {
     return new BSEffectShaderMaterial;
