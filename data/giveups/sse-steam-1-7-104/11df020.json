@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x11df020",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "inner corner loop with and without cached count; three explicit corner tests; vertex reference; signed indices"
+      ],
+      "still_differs": "setup, memory context and the remove call agree; the per-triangle corner-update loop differs, 13 bytes shorter",
+      "suspected_cause": "how the original loop over triangles or corners was written",
+      "best_similarity": 44.13,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

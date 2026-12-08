@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xaa28b0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "if/else with inline lock helpers; branch order; early return; bool-guarded single loop; indexed loop; down-counting loop"
+      ],
+      "still_differs": "count and stride live in different saved registers, changing prologue and loop size, 2 bytes longer",
+      "suspected_cause": "register-allocation residue",
+      "best_similarity": 40.65,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x237410",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "for loop with combined condition; for(;;) with early return; inner do-while with visited check; continue form"
+      ],
+      "still_differs": "the outer list loop is rotated with a duplicated head test, 11 bytes longer",
+      "suspected_cause": "the original iteration construct over the list, probably an iterator helper",
+      "best_similarity": 73.37,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}
