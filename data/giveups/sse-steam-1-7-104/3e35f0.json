@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x3e35f0",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "no null test, call through the chosen model: 70/88, 18 bytes short",
+        "explicit conditional null test on the chosen model: matches, rejected in review (#1623)",
+        "inlined helper taking an optional model with its own null test: matches, rejected in review (#1651)"
+      ],
+      "still_differs": "the target tests the chosen skeleton model's address for null on both paths; that address is computed from the object, so a source test cannot fire and review rejects it",
+      "suspected_cause": "an accessor or construct in the original source with a null test that this compiler keeps for a member address; its natural form is unknown",
+      "best_similarity": 79.55,
+      "similarity_basis": "aligned matching bytes, 70 of 88, of this source",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/3e35f0.cpp"
+      }
+    }
+  ]
+}
