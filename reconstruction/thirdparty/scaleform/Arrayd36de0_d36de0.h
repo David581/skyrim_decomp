@@ -1,14 +1,14 @@
-// Source exposure: mixed (community headers; the pinned image listing).
+// Source exposure: mixed (community headers and CommonLibSSE-NG src/RE/G/GMemory.cpp; the pinned image listing).
 // Code origin: Reserve and the heap and policy helpers are adapted from the cited CommonLibSSE-NG bodies; declarations from community headers
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Adapted bodies: Arrayd36de0::Reserve is adapted from CharmedBaryon/CommonLibSSE-NG@b93280e include/RE/G/GArrayDataBase.h:46 to 80 (GArrayDataBase::Reserve, MIT); GMemory::AllocAutoHeap, GMemory::Realloc and GMemory::Free follow src/RE/G/GMemory.cpp:47 to 74 there, and the GArrayDefaultPolicy accessors include/RE/G/GArrayDefaultPolicy.h:16 to 21 (MIT).
 // GMemoryHeap: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // GMemoryHeap: EXE_RTTI
-// GMemoryHeap::~GMemoryHeap, GMemoryHeap::Realloc, GMemoryHeap::Free, GMemoryHeap::AllocAutoHeap, a_oldPtr, a_newSize, a_ptr, a_this, a_size, a_count, a_newCount, UPInt, GMemory, GMemory::AllocAutoHeap, GMemory::Realloc, GMemory::Free: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// GMemoryHeap::~GMemoryHeap, GMemoryHeap::Realloc, GMemoryHeap::Free, GMemoryHeap::AllocAutoHeap, a_oldPtr, a_newSize, a_ptr, a_this, a_size, a_info, a_count, a_newCount, UPInt, GMemory, GMemory::AllocAutoHeap, GMemory::Realloc, GMemory::Free: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // GArrayDefaultPolicy, GArrayDefaultPolicy::capacity, GArrayDefaultPolicy::NeverShrinking, GArrayDefaultPolicy::GetMinCapacity, GArrayDefaultPolicy::GetGranularity, GArrayDefaultPolicy::GetCapacity, GArrayDefaultPolicy::SetCapacity, a_capacity, gran, newCapacity: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// Arrayd36de0::Reserve, Arrayd36de0::data, Arrayd36de0::size, Arrayd36de0::policy, a_heapAddr, a_newCapacity: GUESS(low); NG declares these names on GArrayDataBase, adapted here onto this holder
+// GArrayDataBase::Reserve, GArrayDataBase::data, GArrayDataBase::size, GArrayDataBase::policy, GArrayDataBase::a_heapAddr, GArrayDataBase::a_newCapacity: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); the NG names, used here for the same method, members and parameters of Arrayd36de0
 // Arrayd36de0: STANDIN GUESS(low)
-// GMemoryHeap::Slot01 to GMemoryHeap::Slot0A, GMemoryHeap::Slot0D, AllocInfo, AllocInfo::statId, GMemory::pGlobalHeap, a_statId, a_info, Elementd36de0, Elementd36de0::unk00, kStatId: GUESS(low)
+// GMemoryHeap::Slot01 to GMemoryHeap::Slot0A, GMemoryHeap::Slot0D, AllocInfo, AllocInfo::statId, GMemory::pGlobalHeap, a_statId, Elementd36de0, Elementd36de0::unk00, kStatId: GUESS(low)
 // Virtual slot positions: OBSERVED
 #pragma once
 
@@ -42,7 +42,7 @@ public:
     virtual void* Realloc(void* a_oldPtr, UPInt a_newSize);
     virtual void Free(void* a_ptr);
     virtual void Slot0D();
-    virtual void* AllocAutoHeap(const void* a_this, UPInt a_size, const AllocInfo* info);
+    virtual void* AllocAutoHeap(const void* a_this, UPInt a_size, const AllocInfo* a_info);
 };
 
 class GMemory

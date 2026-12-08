@@ -1,5 +1,5 @@
 // Source exposure: mixed (community headers; the pinned image listing).
-// Code origin: original reconstruction from the pinned image listing; members, virtual order and enums from community headers
+// Code origin: original reconstruction from the pinned image listing; members and enums from community headers; virtual slot numbers observed in the listing, order cross-checked with CommonLibSSE-NG
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Recipe: reconstruction/recipes/o2-fpfast.json
 // 0x5baf80 ActiveEffect::Function5baf80

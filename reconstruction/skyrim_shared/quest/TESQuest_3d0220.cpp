@@ -5,10 +5,15 @@
 // Adapted bodies: none
 #include "TESQuest_3d0220.h"
 
-// Sets this quest as the scene's parent and appends the scene to scenes, under allocation context 0x6F.
+namespace
+{
+constexpr std::uint32_t kSceneMemContext = 0x6F;
+}
+
+// Sets this quest as the scene's parent and appends the scene to scenes, under allocation context kSceneMemContext.
 void TESQuest::AddScene(BGSScene* a_scene)
 {
-    AutoMemContext context(0x6F);
+    AutoMemContext context(kSceneMemContext);
     a_scene->parentQuest = this;
     scenes.push_back(a_scene);
 }

@@ -9,6 +9,8 @@
 // BSTArrayBase::_size, BSTArrayHeapAllocator::_data, BSTArrayHeapAllocator::_capacity: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // TESQuest::AddScene, BSTArrayBase::AddUninitialized, BSTArrayAllocatorFunctor::Allocate, BSTArrayAllocatorFunctor::Reallocate, BSTArrayAllocatorFunctor::Deallocate: SYMBOLS(tesv-2013-map)
 // BSTArrayAllocatorFunctor::_allocator, a_allocator, a_functor, a_capacity, a_scene, index, TESQuest::unk00, BGSScene::unk00: GUESS(low)
+// T: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// Allocator, context, kSceneMemContext: GUESS(low)
 #pragma once
 
 #include <cstddef>
@@ -27,6 +29,7 @@ public:
                                 std::uint32_t a_shiftCount, std::uint32_t a_backCopyCount,
                                 std::uint32_t a_elemSize) const = 0;
         virtual void Deallocate() const = 0;
+        // Does nothing.
         virtual ~IAllocatorFunctor() {}
     };
 

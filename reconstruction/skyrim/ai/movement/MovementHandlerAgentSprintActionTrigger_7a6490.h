@@ -6,9 +6,11 @@
 // MovementAgent, IMovementHandlerAgent, MovementHandlerAgent, IMovementSetSprinting: STANDIN SYMBOLS(tesv-2013-map); base names and order from the map's class hierarchy, reduced to what the code needs
 // MovementAgent::~MovementAgent, IMovementHandlerAgent::~IMovementHandlerAgent: STANDIN GUESS(low); a virtual destructor stands in for each base's unknown virtuals
 // IMovementSetSprinting::GetWantSprinting, IMovementSetSprinting::SetSprinting: SYMBOLS(tesv-2013-map); the interface that introduces them is inferred from the getter's this offset, slot order unknown
-// Base offsets 0x18 and 0x20: OBSERVED; the getter and setter reach the flag 0x20 below the full-object offset that the save function uses
+// IMovementSetSprinting base offset 0x20, bWantSprinting offset 0x3C: OBSERVED
+// MovementAgent size 0x18, IMovementHandlerAgent base offset 0x18: GUESS(low); how the first 0x20 bytes divide between the two bases is not known
 // eState, bWantSprinting: SYMBOLS(fo4-pdb)
-// MovementAgent::unk08, MovementHandlerAgentSprintActionTrigger::unk28: GUESS(low)
+// eState position at 0x38: GUESS(low); the compared code does not read it
+// a_sprinting, MovementAgent::unk08, MovementHandlerAgentSprintActionTrigger::unk28: GUESS(low)
 #pragma once
 
 #include <cstddef>

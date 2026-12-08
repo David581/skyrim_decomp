@@ -1,5 +1,5 @@
-// Source exposure: mixed (community headers; 2013 map name; the pinned image listing).
-// Code origin: original reconstruction from the pinned image listing; the scaling follows the in-tree CC0 unit BSGamepadDevice_cfbcc0; virtual order from community headers
+// Source exposure: mixed (community headers; 2013 map name; the in-tree unit BSGamepadDevice_cfbcc0; the pinned image listing).
+// Code origin: original reconstruction from the pinned image listing; the scaling follows the in-tree CC0 unit BSGamepadDevice_cfbcc0; virtual slot numbers observed in the listing, order cross-checked with CommonLibSSE-NG
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Recipe: reconstruction/recipes/o2-fpfast.json
 // 0xcfbbf0 BSGamepadDevice::NormalizeThumbstickValue

@@ -4,7 +4,9 @@
 // TESLeveledList: STANDIN EXE_RTTI; reduced to the members the code needs, the BaseFormComponent base left out
 // TESLeveledList::~TESLeveledList: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // TESLeveledList::SetChanceNone, TESLeveledList::GetCalcAllBelow: SYMBOLS(tesv-2013-map)
-// TESLeveledList::Flag, TESLeveledList::kCalculateFromAllLevelsLTOrEqPCLevel: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// TESLeveledList::Flag: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); partial copy holding only the flag the code uses
+// TESLeveledList::kCalculateFromAllLevelsLTOrEqPCLevel: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// a_chanceNone: GUESS(low)
 // entries, chanceNone, llFlags, numEntries, unk13, unk18, chanceGlobal, LEVELED_OBJECT, TESGlobal: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 #pragma once
 

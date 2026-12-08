@@ -1,4 +1,4 @@
-// Source exposure: mixed (CrashLogger PDB names; community parameter names; the pinned image listing).
+// Source exposure: mixed (CrashLogger PDB names; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled in the header
 // SPDX-License-Identifier: CC0-1.0
 // Recipe: reconstruction/recipes/o2-fpfast.json
@@ -14,11 +14,11 @@ constexpr float kUnreachableAngle = 0.7853982f;
 }
 
 // Returns the arc tangent of the higher or lower launch slope for the given distance, height, speed and gravity, or a fixed angle when the discriminant is not positive.
-float CombatUtilities::ComputeProjectileArcAngle(float a_distance, float a_height, float a_speed, float a_gravity, bool a_highArc)
+float CombatUtilities::ComputeProjectileArcAngle(float a_distance, float a_height, float a_projectileSpeed, float a_gravityAcceleration, bool a_highArc)
 {
-    const float speedSquared = a_speed * a_speed;
-    const float scaledDistance = a_distance * a_gravity;
-    const float discriminant = speedSquared * speedSquared - (2.0f * a_height * speedSquared + scaledDistance * a_distance) * a_gravity;
+    const float speedSquared = a_projectileSpeed * a_projectileSpeed;
+    const float scaledDistance = a_distance * a_gravityAcceleration;
+    const float discriminant = speedSquared * speedSquared - (2.0f * a_height * speedSquared + scaledDistance * a_distance) * a_gravityAcceleration;
     if (discriminant > 0.0f) {
         const float root = std::sqrt(discriminant);
         const float inverse = 1.0f / scaledDistance;
