@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x2cd310",
+  "records": [
+    {
+      "category": "signature-wrong",
+      "tried": [
+        "Free function, float-plus-int record passed by pointer, 1.0f constant store, 32-bit argument: 24 of 51 bytes aligned; first mismatch is the constant refere...",
+        "Read the scale from a bound global float instead of a constant; that raised the aligned bytes from 24 to 32.",
+        "Assigned the two record fields separately instead of a braced initialiser; the local still sits in the second home slot.",
+        "Took the argument as a one-field struct by value instead of a plain integer; the local still sits in the second home slot.",
+        "Plain 32-bit parameter, record passed as a braced temporary to a const-reference callee parameter: record still in the second home slot, 32 of 51.",
+        "Same source built with the VS 2015 compiler recipe: identical code, record still in the second home slot.",
+        "Record passed by value as a class with a user-declared copy constructor, so the caller builds the temporary: still the second home slot."
+      ],
+      "still_differs": "Only the three stack offsets of the two-field record differ. The target uses the first parameter home slot and every spelling so far uses the second. The length, the float global load, the argument move, the manager global load and the call all match.",
+      "suspected_cause": "The first home slot looks free in the target. Either the record reuses the incoming parameter's own home slot (cookbook rule 49, if the parameter is really an 8-byte record whose first field is the value passed on), or the real signature has a different shape.",
+      "model": "claude-haiku-5-5+claude-sonnet-5-5+claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}
