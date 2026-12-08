@@ -19,6 +19,7 @@ extern "C" __declspec(dllimport) unsigned long __stdcall GetCurrentThreadId();
 class BSSpinLock
 {
 public:
+    // noexcept: the compared exception data opens no unwind state around the acquire, so the call cannot throw; a spin lock acquire only spins and yields (declared the same way in the merged SkyrimVM_9d7450 and SkyrimVM_9d8910 units).
     void Lock(std::uint32_t pauseCount = 0) noexcept;
 
     void Unlock()
@@ -71,5 +72,5 @@ public:
     // 14
     std::uint8_t unk14[0x8C];
 };
-static_assert(offsetof(AnimationFileManagerSingleton, lockA) == 0xC, "the first lock sits after the singleton bases");
+static_assert(offsetof(AnimationFileManagerSingleton, lockA) == 0xC, "first lock offset from the CrashLogger layout");
 static_assert(0xA0 == sizeof(AnimationFileManagerSingleton), "manager size from the CrashLogger layout");

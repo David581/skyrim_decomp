@@ -19,7 +19,8 @@ extern "C" __declspec(dllimport) unsigned long __stdcall GetCurrentThreadId();
 class BSSpinLock
 {
 public:
-    void Lock(std::uint32_t pauseCount = 0);
+    // noexcept: the compared exception data opens no unwind state around the acquire, so the call cannot throw; a spin lock acquire only spins and yields (declared the same way in the merged SkyrimVM_9d7450 and SkyrimVM_9d8910 units).
+    void Lock(std::uint32_t pauseCount = 0) noexcept;
 
     void Unlock()
     {
