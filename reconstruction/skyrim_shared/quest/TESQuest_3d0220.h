@@ -1,4 +1,4 @@
-// Source exposure: mixed (community headers; 2013 map names; the pinned image listing).
+// Source exposure: mixed (community headers; executable RTTI; 2013 map names; the in-tree bscore/AutoMemContext.h; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; members and array declarations from community headers
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // TESQuest, BGSScene, BSTArrayBase, BSTArrayBase::IAllocatorFunctor, BSTArrayHeapAllocator, BSTArray: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
