@@ -1,7 +1,8 @@
-// Source exposure: mixed (community declarations; sibling-build symbol names; permitted sibling game code; pinned-image observations).
-// Code origin: original compact layout; the AI data members follow the community declaration
+// Source exposure: mixed (community declarations; sibling-build symbol names; permitted sibling game code; CrashLogger symbol lookup; pinned-image observations).
+// Code origin: original body; TESAIForm, BaseFormComponent and AIDATA_GAME are unit-local partial copies of the community layout
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// TESAIForm, TESAIForm::aiData, AIDATA_GAME, ACTOR_AGGRO_RADIUS: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// TESAIForm: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// TESAIForm::aiData, AIDATA_GAME, ACTOR_AGGRO_RADIUS: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // TESAIForm::CopyAIData: SYMBOLS(tesv-2013-map) SIBLING(fo4-private@1b765c70, author-permission)
 // TESAIForm::CopyAIData::source: GUESS(low)
 #pragma once

@@ -1,5 +1,5 @@
-// Source exposure: mixed (names and declarations from community headers; base classes, sizes and
-// Code origin: original; the listing and community declarations only
+// Source exposure: mixed (names and declarations from community headers; executable RTTI class names; the virtual list of the in-tree reconstruction/gamebryo/nianimation/NiTimeController.h; pinned-image observations).
+// Code origin: original; the bodies are written from the listing; the declarations follow the community headers and the in-tree NiTimeController.h virtual list
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // NiMultiTargetTransformController: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT) EXE_RTTI
 // NiInterpController: STANDIN EXE_RTTI
@@ -56,8 +56,8 @@ public:
     virtual void unk1A();
     virtual void unk1B();
     virtual void unk1C();
-    // ProcessClone::a_cloning: GUESS(low); the spelling of the folder's NiTimeController.h
-    virtual void ProcessClone(NiCloningProcess& a_cloning);  // 1D
+    // NiObject::ProcessClone::a_process: GUESS(low)
+    virtual void ProcessClone(NiCloningProcess& a_process);  // 1D
 
     std::int32_t refCount;  // 0x08
 };
@@ -85,7 +85,8 @@ public:
         kForceUpdate = 1 << 7
     };
 
-    void ProcessClone(NiCloningProcess& a_cloning) override;  // 1D
+    // NiTimeController::ProcessClone::a_process: GUESS(low)
+    void ProcessClone(NiCloningProcess& a_process) override;  // 1D
     virtual bool IsStreamable();
     virtual bool IsTransformController();
     virtual bool IsVertexController();
