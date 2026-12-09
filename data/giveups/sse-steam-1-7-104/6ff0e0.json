@@ -22,6 +22,25 @@
         "kind": "draft",
         "ref": "drafts/sse-steam-1-7-104/6ff0e0.cpp"
       }
+    },
+    {
+      "category": "register-schedule",
+      "tried": [
+        "32-bit for loop",
+        "64-bit index plus separate 32-bit type",
+        "the 19.00 recipe",
+        "pre-decrement while loop"
+      ],
+      "still_differs": "the candidate turns the index into a pointer walk; the target keeps base-plus-index addressing with a 64-bit signed index beside the 32-bit result",
+      "suspected_cause": "an unknown construct stops the pointer-walk conversion, perhaps an accessor taking the type",
+      "best_similarity": 28.21,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }

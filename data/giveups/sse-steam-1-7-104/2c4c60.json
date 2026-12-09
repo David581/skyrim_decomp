@@ -21,6 +21,27 @@
         "kind": "draft",
         "ref": "drafts/sse-steam-1-7-104/2c4c60.cpp"
       }
+    },
+    {
+      "category": "control-flow",
+      "tried": [
+        "switch on the group type",
+        "an or-chain",
+        "early return for type 6 then an or of 8 and 9",
+        "a fully if-chained form",
+        "the non-group branch first",
+        "the 19.00 recipe"
+      ],
+      "still_differs": "the candidate merges the three group types into one range test or computes the second test as a set-byte instead of a branch; it also shares one register for record and group type",
+      "suspected_cause": "the group-type test is written through an unknown helper or variable shape, perhaps a signed group type in a header struct",
+      "best_similarity": 44.16,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }

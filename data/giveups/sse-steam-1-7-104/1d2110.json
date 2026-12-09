@@ -22,6 +22,24 @@
         "kind": "draft",
         "ref": "drafts/sse-steam-1-7-104/1d2110.cpp"
       }
+    },
+    {
+      "category": "layout-unknown",
+      "tried": [
+        "member assignment after dynamic_cast",
+        "whole-object assignment",
+        "offline tests: only all-float or all-double structs copy through a vector register; ints, byte arrays, mixed members, bitfields and memcpy do not"
+      ],
+      "still_differs": "the target copies the 8-byte biped data through a vector register",
+      "suspected_cause": "the member type in this build is floating-point or vector-typed, unlike the two 32-bit enums in community headers",
+      "best_similarity": 81.54,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }
