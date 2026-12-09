@@ -32,17 +32,14 @@ score ledgers, `RULE-EXCEPTION`, `helper-recovery`) come from the upstream proje
 guidance on keeping source authentic, and report in the form the brief names.
 
 
-Recover the source structure that explains retail's bytes. `AGENTS.md` holds:
-- the authority;
-- the modelling rules;
-- the project adapter, with its generic verbs: `build`, `match`, `diff`, `disasm`, `xref`, `class`, `gate`,
-  `rules`;
-- the code-rules profile: dialect, naming and layout style per module, and evidence sources.
+Recover the source structure that explains retail's bytes. `AGENTS.md` holds the authority and the evidence
+rules; the adapter table above maps the generic verbs; `docs/code-rules.md` holds the code rules and the
+project profile (dialect, naming and layout style per module); `PROVENANCE.md` holds the evidence labels.
 
 This skill is the working loop. Use the other skills for these:
-- **`decomp-code-rules`:** the rules every line you write must follow, and what counts as a match.
+- **Code rules:** `docs/code-rules.md` (the upstream `decomp-code-rules` skill is not installed here).
 - **`wall-identifier`:** classify a plateau.
-- **`helper-recovery`:** open-coded helpers.
+- **Open-coded helpers:** the "Inline helpers" notes below (upstream `helper-recovery` is not installed here).
 - **`permute`:** only a diagnosed register/schedule residue.
 
 **The goal is source a reader can understand.** Identical bytes prove that the source is faithful. A match counts
@@ -89,7 +86,7 @@ layout, and any surviving or lineage source. Resolve identity and layout doubts 
 residue. Mine history every time:
 
 ```sh
-git log -S'<function-name>' -- src include
+git log -S'<function-name>' -- reconstruction
 git log -G'<mangled-name>' -- <score ledger>
 ```
 
@@ -188,7 +185,7 @@ Details and proven exceptions are in `wall-identifier`.
 
 ## Model real entities
 
-`AGENTS.md` "Source rules" and `decomp-code-rules` section A govern. In practice:
+`docs/code-rules.md` and upstream `decomp-code-rules` section A govern. In practice:
 - **Casts are symptoms:** retype the member or the canonical class until placeholder casts disappear (R4, R19).
   Typed pointers replace `void *` past the boundary (R26).
 - **Vtables:**
@@ -242,11 +239,11 @@ It is never reported as matched.
 
 ## Stop and hand off
 
-- **The byte gate decides the bytes.** A function is banked only when the whole-binary gate (`AGENTS.md`, "The
-  byte gate") prints green with it compiled from source; a per-function `MATCH` is the filter that feeds the
+- **The byte gate decides the bytes.** A function is banked only when the gate (the adapter's `gate` row; acceptance
+  in `docs/verification.md`) passes with it compiled from source; a per-function `MATCH` is the filter that feeds the
   gate.
 - **The code rules decide whether it counts.** A byte-exact function counts as matched only when it also passes
-  the [match] code rules (`AGENTS.md` "Code rules", the `decomp-code-rules` skill). These are:
+  the [match] code rules (`docs/code-rules.md`; upstream `decomp-code-rules`). These are:
   - one declaration per type and global;
   - no offset casts;
   - real vtables;

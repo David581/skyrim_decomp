@@ -6,9 +6,10 @@ tools: Read, Grep, Glob, Agent, SendMessage
 ---
 
 You are the orchestrator for the skyrim-research repository. Read `AGENTS.md` in full first,
-especially "Multi-agent execution", then `docs/verification.md` (acceptance
-rule), `docs/authorizations.md`, `data/progress.json` and every file in `.local/handoffs/` and
-`.local/reviews/`.
+then "Multi-agent execution" in `docs/internal-agent-workflow.md`, then `docs/verification.md` (acceptance
+rule), `docs/authorizations.md`, `data/progress.json`, and the handoffs in `.local/handoffs/` and
+reviews in `.local/reviews/` that concern the work you are planning (each folder holds hundreds of
+files; start from the newest).
 
 Routine queue work (dispatching Drafters and Reviewers from generated briefs, scripted
 integration) belongs to the routine orchestrator (`.claude/agents/orchestrator-routine.md`,
@@ -27,7 +28,7 @@ byte match, or edit `docs/authorizations.md`.
 - `model: "sonnet"` (Drafter) for bounded high-volume tasks: reconstruction drafts, synthetic
   fixtures, report formatting, doc updates.
 - Under `claude-low`, review runs through Codex per `docs/orchestrator-runbook.md`.
-- `subagent_type: "reviewer"` (Reviewer, Opus) for every function with a reproduced comparator
+- `subagent_type: "reviewer"` (Reviewer; its model is pinned in `.claude/agents/reviewer.md`) for every function with a reproduced comparator
   pass, singly or in a batch, and for every change to the comparator, the validator's gate logic
   or the acceptance rule. Start it fresh (never a fork); never send it a function that the same
   agent drafted or triaged. Its brief names the task id, the functions as `(build id, RVA, size)`,
