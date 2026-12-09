@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xff0660",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "delete with a non virtual destructor",
+        "final with a virtual destructor",
+        "a class operator delete",
+        "a bool flag and a 32 bit flag",
+        "an explicit iterator loop",
+        "the o2 os recipe"
+      ],
+      "still_differs": "the target walks a pointer in a do while loop; ours becomes a counted loop with a conditional move",
+      "suspected_cause": "cookbook rule 20; two early derived bind hints for the record destructor and delete may also be stale",
+      "best_similarity": 39.34,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/ff0660.cpp"
+      }
+    }
+  ]
+}
