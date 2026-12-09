@@ -32,7 +32,7 @@ public:
     std::int32_t  GetDay() const;                             // compared: 0x645fc0
     std::uint32_t GetDaysPassed() const;                      // compared: 0x646000
     std::uint32_t GetDayOfTheWeek() const;                    // compared: 0x6460b0
-    static float  GetHourFromDaysPassed(float a_daysPassed);  // compared: 0x646550
+    static float  GetHourFromDaysPassed(float a_elapsedDays); // compared: 0x646550
     void          SetRawDaysPassed();                         // compared: 0x646bb0
 
     std::uint8_t  unk00[0x08];      // 00

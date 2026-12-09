@@ -24,7 +24,7 @@
 
 #include <cmath>
 
-// Clears all cached game-time global pointers and resets the Calendar singleton pointer.
+// Clears all cached game-time global pointers and resets the global Calendar instance pointer.
 Calendar::~Calendar()
 {
     gameYear = nullptr;
@@ -45,7 +45,8 @@ std::uint32_t Calendar::GetYear() const
     return 77;
 }
 
-// Returns the current game month (truncated to a signed byte), defaulting to 7 (Last Seed) when gameMonth is unset.
+// Returns the current game month (truncated to a signed byte), defaulting to 7 when gameMonth is unset.
+// CommonLibSSE-NG names this GetMonth; CrashLogger PDB adds an address suffix (GetMonth_1405a6470).
 std::int32_t Calendar::GetMonth() const
 {
     if (gameMonth) {
@@ -75,10 +76,13 @@ std::uint32_t Calendar::GetDayOfTheWeek() const
     return static_cast<std::uint32_t>(daysPassed) % 7;
 }
 
-// Converts the fractional day portion of elapsed days into hours (0..24).
-float Calendar::GetHourFromDaysPassed(float a_daysPassed)
+// Extracts the fractional part of the elapsed-day count and scales it into hours within a 24-hour day.
+float Calendar::GetHourFromDaysPassed(float a_elapsedDays)
 {
-    return std::fmodf(a_daysPassed, 1.0f) * 24.0f;
+    constexpr float kSingleDay = 1.0f;
+    constexpr float kHoursPerDay = 24.0f;
+    const float dayFraction = std::fmodf(a_elapsedDays, kSingleDay);
+    return dayFraction * kHoursPerDay;
 }
 
 // Truncates elapsed game days downward to a whole day count and stores it in rawDaysPassed.
