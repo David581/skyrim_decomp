@@ -1131,14 +1131,17 @@ class GitHub:
         self.ctx = ctx
         self.repo = ctx.env.get('SR_UPSTREAM') or UPSTREAM
         self._gh = None
+        self._gh_lock = threading.Lock()
 
     def gh(self):
-        if self._gh is None:
-            exe = self.ctx.which('gh')
-            ok = bool(exe) and self.ctx.run([exe, 'auth', 'status'], capture_output=True, text=True, timeout=20).returncode == 0
-            self._gh = exe if ok else False
-            if not ok:
-                self.ctx.say('GitHub: run gh auth login for automatic claims and higher API quota; browser/manual submission remains available.')
+        with self._gh_lock:
+            if self._gh is None:
+                exe = self.ctx.which('gh')
+                ok = bool(exe) and self.ctx.run([exe, 'auth', 'status'], capture_output=True, text=True,
+                                                timeout=20).returncode == 0
+                self._gh = exe if ok else False
+                if not ok:
+                    self.ctx.say('GitHub: run gh auth login for automatic claims and higher API quota; browser/manual submission remains available.')
         return self._gh or None
 
     def api(self, path):
@@ -1169,21 +1172,38 @@ class GitHub:
     # rather than silently treated as complete.
     MAX_PAGES = 100
 
+    # Timeline reads are independent calls of about a second each; this many run at once.
+    TIMELINE_WORKERS = 8
+    # A saved timeline result is reused while the issue's listed update time is unchanged and the result is
+    # younger than this. Comments and edits move the listed time; the one thing that does not is activity on a
+    # linked pull request, which only matters against the 24 h claim lapse.
+    TIMELINE_REUSE_SECONDS = 3600
+    TIMELINE_FIELDS = ('updated_at', 'claim_takeovers', 'claim_base_updated_at', 'claim_renewals')
+
     def open_items(self, refresh=False, *, build=None, entries=None):
         """Open issues and pull requests naming RVAs, optionally scoped to a pending claim."""
         wanted = batch_claims.ClaimIntervals(entries) if entries is not None else None
-        cache = self.ctx.private / 'claims-cache.json'
+        cache = self.ctx.shared / 'claims-cache.json'
+        saved = {}
+        if not self.ctx.env.get('SR_CONTRIB_OFFLINE'):
+            try:
+                saved = json.loads(cache.read_text())
+                if saved['repo'] != self.repo:
+                    saved = {}
+            except (OSError, ValueError, KeyError, TypeError):
+                saved = {}
         if wanted is None and not refresh and not self.ctx.env.get('SR_CONTRIB_OFFLINE'):
             if getattr(self, '_items', None) is not None:
                 return self._items
             try:
-                saved = json.loads(cache.read_text())
-                if saved['repo'] == self.repo and 0 <= time.time() - saved['fetched'] < batch_claims.TTL:
+                if 0 <= time.time() - saved['fetched'] < batch_claims.TTL:
                     self._items = batch_claims.ClaimIndex(saved['items'])
                     return self._items
-            except (OSError, ValueError, KeyError, TypeError):
+            except (KeyError, TypeError):
                 pass
-        items = []
+        reusable = saved.get('timelines') if wanted is None and isinstance(saved.get('timelines'), dict) else {}
+        now = time.time()
+        pending = []
         for page in range(1, self.MAX_PAGES + 1):
             batch = self.api(f'repos/{self.repo}/issues?state=open&per_page=100&page={page}')
             if page == self.MAX_PAGES and len(batch) == 100:
@@ -1195,17 +1215,44 @@ class GitHub:
                 if wanted is not None and (parsed['build_id'] not in (None, build)
                                            or not any(wanted.overlaps(a, b) for a, b in parsed['entries'])):
                     continue
-                it['updated_at'] = batch_claims.activity(self.api, self.repo, it)
-                items.append(batch_claims.parse_issue(it))
+                pending.append(it)
             if len(batch) < 100:
                 break
+        listed = {str(it['number']): it.get('updated_at') for it in pending}
+        todo = []
+        for it in pending:
+            old = reusable.get(str(it['number']))
+            if (isinstance(old, dict) and old.get('listed') == it.get('updated_at')
+                    and 0 <= now - old.get('at', 0) < self.TIMELINE_REUSE_SECONDS):
+                it.update(old['fields'])
+            else:
+                todo.append(it)
+        fresh = {}
+
+        def timeline(it):
+            had = set(it)
+            it['updated_at'] = batch_claims.activity(self.api, self.repo, it)
+            return {k: it[k] for k in self.TIMELINE_FIELDS if k == 'updated_at' or (k in it and k not in had)}
+
+        if len(todo) > 1:
+            from concurrent.futures import ThreadPoolExecutor
+            with ThreadPoolExecutor(max_workers=min(self.TIMELINE_WORKERS, len(todo))) as pool:
+                results = list(pool.map(timeline, todo))
+        else:
+            results = [timeline(it) for it in todo]
+        for it, fields in zip(todo, results):
+            fresh[str(it['number'])] = {'listed': listed[str(it['number'])], 'at': now, 'fields': fields}
+        items = [batch_claims.parse_issue(it) for it in pending]
         out = batch_claims.ClaimIndex(items)
         if wanted is not None:
             return out
         self._items = out
+        timelines = {n: v for n, v in {**reusable, **fresh}.items() if n in listed}
         try:
             cache.parent.mkdir(parents=True, exist_ok=True)
-            cache.write_text(json.dumps(dict(repo=self.repo, fetched=time.time(), items=items)))
+            tmp = cache.with_name(f'{cache.name}.{os.getpid()}.tmp')
+            tmp.write_text(json.dumps(dict(repo=self.repo, fetched=time.time(), items=items, timelines=timelines)))
+            os.replace(tmp, cache)
         except OSError:
             pass
         return out
@@ -1221,7 +1268,7 @@ class GitHub:
             raise Offline('offline mode (SR_CONTRIB_OFFLINE)')
         if getattr(self, '_pr_files', None) is not None:
             return self._pr_files
-        cache = self.ctx.private / 'open-pr-files.json'
+        cache = self.ctx.shared / 'open-pr-files.json'
         saved = unit_overlap.load_cache(cache, self.repo)
         if saved is not None:
             self._pr_files = saved
@@ -1241,16 +1288,24 @@ class GitHub:
             prs += rows
             if after is None:
                 break
-        for pr in prs:
-            if not pr['complete']:
-                pr['files'], page = [], 1
-                while page <= 30:
-                    rows = self.api(f'repos/{self.repo}/pulls/{pr["number"]}/files?per_page=100&page={page}')
-                    pr['files'] += [row['filename'] for row in rows]
-                    if len(rows) < 100:
-                        break
-                    page += 1
-                pr['complete'] = True
+        def complete(pr):
+            pr['files'], page = [], 1
+            while page <= 30:
+                rows = self.api(f'repos/{self.repo}/pulls/{pr["number"]}/files?per_page=100&page={page}')
+                pr['files'] += [row['filename'] for row in rows]
+                if len(rows) < 100:
+                    break
+                page += 1
+            pr['complete'] = True
+
+        partial = [pr for pr in prs if not pr['complete']]
+        if len(partial) > 1:
+            from concurrent.futures import ThreadPoolExecutor
+            with ThreadPoolExecutor(max_workers=min(self.TIMELINE_WORKERS, len(partial))) as pool:
+                list(pool.map(complete, partial))
+        else:
+            for pr in partial:
+                complete(pr)
         self._pr_files = prs
         unit_overlap.save_cache(cache, self.repo, prs)
         return prs
@@ -2215,6 +2270,7 @@ def claim_units(ctx, functions):
 
 
 def cmd_next(ctx, args):
+    prefetch = background(prefetch_overlap_inputs, ctx)  # the open-PR fetch overlaps the claims fetch below
     data = inventory(ctx.repo)
     claimed, online = set(), True
     try:
@@ -2256,6 +2312,7 @@ def cmd_next(ctx, args):
               'callee_ready': sum(c['callee_ready'] for c in ready)}
     rows = ready[:args.count]
     shared = {}
+    prefetch()
     for item in overlap_items(ctx, [c['unit'] for c in rows]):
         for unit in item['units']:
             shared.setdefault(unit, []).append(item)

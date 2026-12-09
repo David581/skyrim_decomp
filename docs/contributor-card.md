@@ -47,6 +47,12 @@ for a split unit, or `FreeFunction_<rva>.cpp` for a free function, in an area fr
 private log, `<private store>/contrib/timings/compare.jsonl`; `python3 tools/phase_timer.py <log> compare`
 shows median and p90 per phase.
 
+`./sr next`, `claim` and `start` share one GitHub listing of open claims and open PRs per clone, in
+`<private store>/contrib/claims-cache.json` (about 175 KB) and `open-pr-files.json` (about 90 KB). A listing is
+reused for 10 and 5 minutes; past that a run refetches the list (about 3 s) and reads the comment timeline only
+for claims that changed or whose saved timeline is over an hour old. A cold run takes about 8 s (it was about
+50 s), a warm one under 2 s. Delete the two files to force a full refetch.
+
 `./sr start` keeps existing hand-written source as written. Add the declarations, bodies, function
 header lines and provenance for your new work. When it can tie a known name to the RVA, `start`
 records the name and its origin in the task.
