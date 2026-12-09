@@ -1,4 +1,4 @@
-// Source exposure: mixed (community headers; executable RTTI; the pinned image listing).
+// Source exposure: mixed (sibling names; community headers; executable RTTI; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names and prototypes as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Adapted bodies: none
@@ -6,6 +6,7 @@
 // BSExtraData, ExtraUniqueID: EXE_RTTI
 // BSExtraData: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); GetType returns a plain integer instead of NG's ExtraDataType
 // rhs, result: GUESS(low)
+// BSExtraData: SIBLING(momusdigital/f3_decomp@f5bac1b5, CC0-1.0); not taken from it
 #pragma once
 
 #include <cstddef>

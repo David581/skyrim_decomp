@@ -1,4 +1,4 @@
-// Source exposure: mixed (community headers and CommonLibSSE-NG src/RE/N/NiPoint3.cpp; sibling-build symbol names; an adapted sibling body; the pinned image listing).
+// Source exposure: mixed (sibling names; community headers and CommonLibSSE-NG src/RE/N/NiPoint3.cpp; sibling-build symbol names; an adapted sibling body; the pinned image listing).
 // Code origin: original, from the pinned image listing; NiPoint3::operator= adapted from the cited sibling and NiPoint3::operator- from community source, declarations from community headers
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Adapted bodies: NiPoint3::operator= follows momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_008e0000_o2.cpp:22380 (CC0-1.0), as in reconstruction/skyrim/camera/LocalMapCamera_248230.h; NiPoint3::operator- is adapted from CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/N/NiPoint3.cpp:33 (MIT)
@@ -9,7 +9,7 @@
 // LocalMapCamera::SetDefaultStateTranslation: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); NG declares it with three floats; the point parameter here is observed in the compared function
 // LocalMapCamera, LocalMapCamera::DefaultState, NiPoint3: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); partial copies holding only what the two setters touch
 // LocalMapCamera::SetInitialPosition: SYMBOLS(fo4-pdb)
-// NiPoint3::operator=: SIBLING(momusdigital/f3_decomp@f5bac1b5, CC0-1.0)
+// NiPoint3::operator=: SIBLING(momusdigital/f3_decomp@f5bac1b5, CC0-1.0); the same sibling also declares the NiPoint3 struct and its components, which the label checker does not resolve
 // kLocalMapExtentZBias, LocalMapCamera::unk00, DefaultState::unk00, state: GUESS(low)
 #pragma once
 

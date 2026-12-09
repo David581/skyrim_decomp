@@ -1,4 +1,4 @@
-// Source exposure: mixed (community headers and CommonLibSSE-NG src/RE/N/NiPoint3.cpp; sibling-build symbol names; an adapted sibling body; the pinned image listing).
+// Source exposure: mixed (sibling names; community headers and CommonLibSSE-NG src/RE/N/NiPoint3.cpp; sibling-build symbol names; an adapted sibling body; the pinned image listing).
 // Code origin: original, from the pinned image listing; NiPoint3::operator= adapted from the cited sibling and NiPoint3::operator- from community source, declarations from community headers
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // 0x248100 LocalMapCamera::SetInitialPosition
