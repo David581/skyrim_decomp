@@ -28,7 +28,9 @@ class NiTransformController : public ObjectBasef69680
 {
 public:
     // The engine heap; the factories test the allocation before constructing.
-    static void* operator new(std::size_t a_size) noexcept
+    // throw(): the compared factories have one EH state per scope and none for the inlined allocator, which a noexcept
+    // one would add (docs/cookbook-notes/126db00-inlined-noexcept-terminate-state.md).
+    static void* operator new(std::size_t a_size) throw()
     {
         return MemoryManager::Instance().Allocate(a_size, 0, false);
     }
