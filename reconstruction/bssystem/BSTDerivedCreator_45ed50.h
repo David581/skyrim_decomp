@@ -1,0 +1,38 @@
+// Source exposure: mixed (the listing of the pinned image; the image's run-time type information; the creator template from the sibling declarations; community declarations and sibling symbol-file names through the included headers).
+// Code origin: original; the template is in BSTDerivedCreator.h, the classes in their own headers
+// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
+// IProcedure, BGSProcedureAcquire, BGSProcedureActivate, BGSProcedureDialogue, BGSProcedureDialogueActivate, BGSProcedureEat, BGSProcedureEscort, BGSProcedureFind, BGSProcedureFlee, BGSProcedureFlightGrab, BGSProcedureFollow, BGSProcedureForceGreet, BGSProcedureGuard, BGSProcedureHoldPosition, BGSProcedureHover, BGSProcedureKeepAnEyeOn, BGSProcedureLock, BGSProcedureUnlock, BGSProcedureOrbit, BGSProcedurePatrol, BGSProcedurePursue, BGSProcedureSandbox, BGSProcedureSay, BGSProcedureShout, BGSProcedureSit, BGSProcedureSleep, BGSProcedureTravel, BGSProcedureUseIdleMarker, BGSProcedureUseMagic, BGSProcedureUseWeapon, BGSProcedureWait, BGSProcedureWander: EXE_RTTI; the template arguments of the image's instances
+#pragma once
+
+#include "BSTDerivedCreator.h"
+#include "../skyrim/ai/BGSProcedureAcquire.h"
+#include "../skyrim/ai/BGSProcedureActivate.h"
+#include "../skyrim/ai/BGSProcedureDialogue.h"
+#include "../skyrim/ai/BGSProcedureDialogueActivate.h"
+#include "../skyrim/ai/BGSProcedureEat.h"
+#include "../skyrim/ai/BGSProcedureEscort.h"
+#include "../skyrim/ai/BGSProcedureFind.h"
+#include "../skyrim/ai/BGSProcedureFlee.h"
+#include "../skyrim/ai/BGSProcedureFlightGrab.h"
+#include "../skyrim/ai/BGSProcedureFollow.h"
+#include "../skyrim/ai/BGSProcedureForceGreet.h"
+#include "../skyrim/ai/BGSProcedureGuard.h"
+#include "../skyrim/ai/BGSProcedureHoldPosition.h"
+#include "../skyrim/ai/BGSProcedureHover.h"
+#include "../skyrim/ai/BGSProcedureKeepAnEyeOn.h"
+#include "../skyrim/ai/BGSProcedureLock.h"
+#include "../skyrim/ai/BGSProcedureUnlock.h"
+#include "../skyrim/ai/BGSProcedureOrbit.h"
+#include "../skyrim/ai/BGSProcedurePatrol.h"
+#include "../skyrim/ai/BGSProcedurePursue.h"
+#include "../skyrim/ai/BGSProcedureSandbox.h"
+#include "../skyrim/ai/BGSProcedureSay.h"
+#include "../skyrim/ai/BGSProcedureShout.h"
+#include "../skyrim/ai/BGSProcedureSit.h"
+#include "../skyrim/ai/BGSProcedureSleep.h"
+#include "../skyrim/ai/BGSProcedureTravel.h"
+#include "../skyrim/ai/BGSProcedureUseIdleMarker.h"
+#include "../skyrim/ai/BGSProcedureUseMagic.h"
+#include "../skyrim/ai/BGSProcedureUseWeapon.h"
+#include "../skyrim/ai/BGSProcedureWait.h"
+#include "../skyrim/ai/BGSProcedureWander.h"
