@@ -494,6 +494,10 @@ def decide(functions, host1, host2, review, leak_hits=(), leak='no', companions=
 
 
 CONFLICT_COMMENT = 'This PR conflicts with main; merge main into your branch and push.'
+CONFLICT_FILES_LINE = 'Conflicting files:'
+CONFLICT_SHOWN = 8
+# Bumped when `conflicting` learns to resolve or say more, so a head settled on a conflict is looked at again once.
+CONFLICT_LOGIC = 2
 
 MAIN_MERGE_MESSAGE = 'Merge main into {branch}'
 
@@ -511,9 +515,18 @@ AUTOFIX_WHAT = {'header': 'a unit header over the line budget was trimmed (free-
 AUTOFIX_MESSAGE = ('Fix mechanical unit problems\n\n{lines}\n\n'
                    'Co-authored-by: {login} <{uid}+{login}@users.noreply.github.com>\n')
 
-MAIN_MERGED_COMMENT = ('Main conflicted with your branch only in a unit header comment block, so the bot merged main '
-                       'into your branch (a merge commit, nothing rewritten) and pushed it. Checks are running again '
-                       'on the new head; nothing is needed from you.')
+MAIN_MERGED_COMMENT = ('Main conflicted with your branch only in unit header comment blocks or near-miss record '
+                       'files, so the bot merged main into your branch (a merge commit, nothing rewritten) and '
+                       'pushed it. Checks are running again on the new head; nothing is needed from you.')
+
+
+def conflict_text(files):
+    """The sticky text for a PR that conflicts with main, naming the files when they are known."""
+    if not files:
+        return CONFLICT_COMMENT
+    shown = ', '.join(f'`{name}`' for name in files[:CONFLICT_SHOWN])
+    more = f' and {len(files) - CONFLICT_SHOWN} more' if len(files) > CONFLICT_SHOWN else ''
+    return f'{CONFLICT_COMMENT}\n\n{CONFLICT_FILES_LINE} {shown}{more}.'
 
 
 def union_header_conflicts(text):
@@ -1355,6 +1368,13 @@ def sticky_body(sha, text, batch=False):
     return body
 
 
+def self_review_hold_text(number, status, notice=None):
+    """The sticky text for a head held on its author's self-review."""
+    text = (f'The author’s self-review is {status}. Post a separate ready v2 self-review for this head '
+            f'before review. Run `python3 tools/contrib.py self-review {number}` for the brief.')
+    return f'{text}\n\n{notice}' if notice else text
+
+
 STRING_LITERAL = re.compile(r'"(?:[^"\\\n]|\\.)+"')
 
 
@@ -2112,6 +2132,7 @@ class Bot:
         self.github_env = None
         self.maintainers = repo_slug.fallback_maintainers(REPOSITORY)
         self.pr_claims = None
+        self.notice_audited = set()  # (PR, head) whose live sticky was compared with its saved state this run
         self.active_claim = None  # per scratch slot, also visible to its compare and CI threads
         self.config = {**dict(model_timeout=3000, review_effort='high', review_chunk=REVIEW_CHUNK_FUNCTIONS,
                             require_self_review=os.environ.get('SR_REQUIRE_SELF_REVIEW', '1') != '0',
@@ -2371,15 +2392,23 @@ class Bot:
                                     for ref in (head, base))
         return self_review.expected_functions(texts)
 
+    def self_review_rows(self, pr):
+        pages = self.gh_json('api', '--paginate', '--slurp',
+                             f'repos/{REPOSITORY}/issues/{pr["number"]}/comments?per_page=100', timeout=30)
+        return [row for page in pages for row in page]
+
+    def self_review_authors(self, pr):
+        return self.maintainers | {pr_claims.login(pr.get('author'))}
+
     def self_review_status(self, pr):
         verdict, review, _ = self.self_review_assess(pr)
         return verdict, review
 
-    def self_review_assess(self, pr):
+    def self_review_assess(self, pr, rows=None):
         number, head = pr['number'], pr['headRefOid']
-        pages = self.gh_json('api', '--paginate', '--slurp',
-                             f'repos/{REPOSITORY}/issues/{number}/comments?per_page=100', timeout=30)
-        authors = self.maintainers | {pr_claims.login(pr.get('author'))}
+        if rows is None:
+            rows = self.self_review_rows(pr)
+        authors = self.self_review_authors(pr)
 
         def carries(older):
             with self.root_lock:
@@ -2395,23 +2424,39 @@ class Bot:
 
         expected = ((lambda: self.self_review_expected(pr)) if self.config.get('require_self_review_coverage', True)
                     else None)
-        return self_review.assess([row for page in pages for row in page], head, authors, carries,
+        return self_review.assess(rows, head, authors, carries,
                                   allow_v1=self.config['allow_self_review_v1'], expected=expected)
+
+    def self_review_view(self, pr):
+        """(verdict, review, notice) for the PR's head from one read of its comments.
+
+        The notice is the public text the sticky adds below the hold sentence: the reviewing model, a v1 hint, the
+        coverage gaps, and why a comment that named this head was not counted.
+        """
+        rows = self.self_review_rows(pr)
+        verdict, review, gaps = self.self_review_assess(pr, rows)
+        notice = None
+        if review and review.model:
+            notice = f'Author self-review model: `{review.model}`.'
+        elif review:
+            notice = ('The intake gate used a v1 author self-review. Use v2 next time to disclose the model '
+                      'and checks.')
+        if gaps:
+            # Only RVAs and fixed wording: nothing from the comment body is repeated.
+            notice = ' '.join(filter(None, (
+                notice, 'Its Coverage section does not account for every function the changed units claim: '
+                + '; '.join(gaps) + '. Rerun with the current brief, which lists them.')))
+        if verdict != 'ready':
+            skipped = self_review.ignored(rows, pr['headRefOid'], self.self_review_authors(pr),
+                                          allow_v1=self.config['allow_self_review_v1'])
+            if skipped:
+                notice = ' '.join(filter(None, (
+                    notice, 'A self-review comment for this head was not counted: ' + '; '.join(skipped) + '.')))
+        return verdict, review, notice
 
     def check_self_review(self, pr, state):
         if self.config['require_self_review']:
-            verdict, review, gaps = self.self_review_assess(pr)
-            notice = None
-            if review and review.model:
-                notice = f'Author self-review model: `{review.model}`.'
-            elif review:
-                notice = ('The intake gate used a v1 author self-review. Use v2 next time to disclose the model '
-                          'and checks.')
-            if gaps:
-                # Only RVAs and fixed wording: nothing from the comment body is repeated.
-                notice = ' '.join(filter(None, (
-                    notice, 'Its Coverage section does not account for every function the changed units claim: '
-                    + '; '.join(gaps) + '. Rerun with the current brief, which lists them.')))
+            verdict, review, notice = self.self_review_view(pr)
             if state.get('self_review_notice') != notice:
                 state.set('self_review_notice', notice)
             if verdict != 'ready':
@@ -2421,13 +2466,12 @@ class Bot:
         number, head = pr['number'], pr['headRefOid']
         state = State(self.work / ('dry' if self.dry_run else 'state'), number, head)
         summary = dict(pr=number, head=head, blocked='self-review', self_review=status, merge=False, verdicts={})
-        state.set('summary', summary)
         if not self.dry_run:
-            text = (f'The author’s self-review is {status}. Post a separate ready v2 self-review for this head '
-                    f'before review. Run `python3 tools/contrib.py self-review {number}` for the brief.')
-            if notice := state.get('self_review_notice'):
-                text += f'\n\n{notice}'
+            text = self_review_hold_text(number, status, state.get('self_review_notice'))
             self.say(number, sticky_body(head, text))
+            # Recorded only once the comment is out: a hold with no comment behind it would otherwise look told.
+            state.set('self_review_said', text)
+        state.set('summary', summary)
         # A PR waiting on its author must not hold one of the operator's capped claims.
         if release and self.pr_claims is not None and not self.dry_run:
             self.pr_claims.release(number, missing_ok=True)
@@ -5566,11 +5610,36 @@ class Bot:
         ask = family_lines(dict(family_note=family_note_present(files), generator=generator_changed(files)))
         return self.finish(pr, state, decision, started, comment='\n\n'.join([TOOLING_COMMENT, *ask]))
 
+    def notice_repair(self, pr, state):
+        """None when nothing was read, else whether the head was sent back through its hold.
+
+        The saved state says the author was told; the bot's own comment for the head must agree. It can be gone
+        (hidden by another operator's bot, deleted) or never have been written because the write failed after the
+        state was saved. The head then goes through its hold again, once per run. A conflict also goes again when
+        `conflicting` has since learned to resolve or say more.
+        """
+        number, head = pr['number'], pr['headRefOid']
+        blocked = (state.get('summary') or {}).get('blocked')
+        if self.dry_run or blocked not in ('conflict', 'self-review') or (number, head) in self.notice_audited:
+            return None
+        named = [c['body'] for c in self.bot_comments(number) if f'Bot status for head {head[:8]} ' in c['body']]
+        self.notice_audited.add((number, head))
+        if blocked == 'conflict':
+            repair = not named or state.get('conflict_logic') != CONFLICT_LOGIC
+            for key in ('done', 'commented', 'summary', 'conflict_logic') if repair else ():
+                state.drop(key)
+        else:
+            repair = not named
+            if repair:
+                state.drop('self_review_said')
+        return repair
+
     def conflicting(self, pr, state):
         """A PR that cannot merge is not worth a review and two host compares.
 
-        If the only conflicts are unit header comment blocks and the contributor allows maintainer edits, main is
-        merged into their branch for them; otherwise the author is told once per head, in the sticky comment.
+        If the only conflicts are unit header comment blocks or near-miss record files and the contributor allows
+        maintainer edits, main is merged into their branch for them; otherwise the author is told once per head,
+        in the sticky comment, with the conflicting files named.
         The state is per head, so a push that resolves the conflict gets a fresh look.
         """
         summary = dict(pr=pr['number'], head=pr['headRefOid'], blocked='conflict', merge=False, verdicts={})
@@ -5588,18 +5657,41 @@ class Bot:
             # An older comment would keep telling the author to merge; a PR with none gets no new one.
             self.say(pr['number'], sticky_body(pr['headRefOid'], MAIN_MERGED_COMMENT), create=False)
         else:
-            self.say(pr['number'], sticky_body(pr['headRefOid'], CONFLICT_COMMENT))
+            self.say(pr['number'], sticky_body(pr['headRefOid'], conflict_text(self.conflict_files(pr))))
         state.set('summary', summary)
         state.set('commented', True)
+        state.set('conflict_logic', CONFLICT_LOGIC)
         self.mark_done(state)
         return summary
+
+    def conflict_files(self, pr):
+        """Repository paths that conflict between main and the PR's head; [] when they cannot be listed."""
+        number, head = pr['number'], pr['headRefOid']
+        try:
+            with self.root_lock:
+                self.run(['git', 'fetch', '--quiet', 'origin', 'main', f'pull/{number}/head'], check=False)
+                if self.run(['git', 'cat-file', '-e', head], check=False).returncode:
+                    return []
+                merged = self.run(['git', 'merge-tree', '--write-tree', '--name-only', '--no-messages',
+                                   'origin/main', head], check=False)
+        except (Stop, subprocess.SubprocessError, OSError, ValueError):
+            return []
+        if merged.returncode != 1:  # 0 is clean, anything else is an error
+            return []
+        names = []
+        for line in merged.stdout.decode(errors='replace').splitlines()[1:]:
+            if not line:
+                break
+            if re.fullmatch(r'[A-Za-z0-9_./+-]+', line):  # a path outside the public naming is left out
+                names.append(line)
+        return names
 
     def merge_main_into_branch(self, pr, *, dedupe=False):
         """Merge origin/main into the contributor's branch and push the merge commit; the new head SHA, else None.
 
         Never rebases or force-pushes, so the author's commits stay as they are. Done in a scratch worktree
-        whose merge is aborted unless every conflicting file is under reconstruction/ and every conflict is a
-        header comment block that can be resolved mechanically. Duplicate cleanup is staged in the
+        whose merge is aborted unless every conflicting file is under reconstruction/ (or a near-miss record) and every conflict is a
+        header comment block (or record file) that can be resolved mechanically. Duplicate cleanup is staged in the
         same scratch merge so the contributor's branch receives the complete repair at once.
         """
         number, head = pr['number'], pr['headRefOid']
@@ -5640,13 +5732,28 @@ class Bot:
                     if entry:
                         meta, _, name = entry.partition('\t')
                         stages.setdefault(name, set()).add(meta.split()[2])
-                if not names or any(not n.startswith(SCOPE_PREFIX) or stages.get(n) != {'1', '2', '3'} for n in names):
+                def resolvable(name):
+                    if GIVEUP_FILE.fullmatch(name):  # added or changed on both sides
+                        return stages.get(name) in ({'1', '2', '3'}, {'2', '3'})
+                    return name.startswith(SCOPE_PREFIX) and stages.get(name) == {'1', '2', '3'}
+
+                if not names or not all(resolvable(n) for n in names):
                     self.run([*git, 'merge', '--abort'], cwd=scratch, check=False)
                     return None
                 for name in names:
                     path = scratch / name
                     try:
-                        resolved = None if path.is_symlink() else union_header_conflicts(path.read_bytes().decode('utf-8'))
+                        if path.is_symlink():
+                            resolved = None
+                        elif GIVEUP_FILE.fullmatch(name):
+                            # Stage 2 is the PR's side, stage 3 is main's.
+                            pr_side, main_side = (self.run([*git, 'show', f':{n}:{name}'], cwd=scratch, check=False)
+                                                  for n in (2, 3))
+                            resolved = (giveup.union_records(pr_side.stdout.decode('utf-8'),
+                                                             main_side.stdout.decode('utf-8'), name)
+                                        if pr_side.returncode == 0 and main_side.returncode == 0 else None)
+                        else:
+                            resolved = union_header_conflicts(path.read_bytes().decode('utf-8'))
                     except (OSError, UnicodeDecodeError):
                         resolved = None
                     if resolved is None:
@@ -6197,6 +6304,7 @@ def pollable(prs, maintainers):
 
 
 POOL_SIZE = 3
+NOTICE_AUDITS_PER_TICK = 6  # sticky comments read per poll to confirm a held head's author was told
 # Parallel verifier attempts inside one PR's compare; the pool already runs PRs side by side, so this stays small.
 COMPARE_WORKERS = 4
 # A third compile starts only while the machine is not already overloaded by the first two; the 1-minute load
@@ -6316,15 +6424,19 @@ def awaiting_self_review(state):
 
 
 def recheck_self_review(slots, gh, pr):
-    """A head last held for its self-review is re-checked unclaimed; only a ready one goes on to a claim."""
+    """A head held for its self-review is re-checked unclaimed.
+
+    A ready review, a changed verdict or notice, or a hold whose comment was never confirmed goes on to a claim.
+    """
     slot = slots.get()
     try:
         pr = current(slot, pr)
         if pr is None:
             return
-        verdict, _ = slot.self_review_status(pr)
+        verdict, _, notice = slot.self_review_view(pr)
         state = State(slot.work / ('dry' if slot.dry_run else 'state'), pr['number'], pr['headRefOid'])
-        if verdict != 'ready' and (state.get('summary') or {}).get('self_review') == verdict:
+        said = state.get('self_review_said')
+        if verdict != 'ready' and said == self_review_hold_text(pr['number'], verdict, notice):
             gh.succeeded()
             return
         # A changed verdict goes through the claimed path: the sticky edit needs the claim, and a hold returns it.
@@ -6586,10 +6698,19 @@ def _poll(bot, interval, restart_after, workers, gh, sleep, rounds, refill_every
             bot.demand[0] = 0
             leak_policy = bot.leak_policy
             at_claim_limit = False
+            audits = 0
             for pr in outside_first(pollable(prs, bot.maintainers), bot.maintainers):
                 if at_claim_limit and not any(pr_claims.login(who) == bot.login for who in pr.get('assignees') or []):
                     continue
                 state = State(directory, pr['number'], pr['headRefOid'])
+                if audits < NOTICE_AUDITS_PER_TICK:
+                    try:
+                        audits += bot.notice_repair(pr, state) is not None
+                    except GhFailure as exc:
+                        delay = gh.failed()
+                        print(f'{stamp()} pr {pr["number"]}: sticky audit: gh failed ({exc}); GitHub calls back '
+                              f'off for {delay:.0f}s', file=sys.stderr, flush=True)
+                        break
                 ledger = state.get('failure') or {}
                 # Rejections by this revision skip warming and queueing to avoid redundant GitHub calls.
                 if (pr['number'] in inflight or settled(state, pr, bot.code_sha, leak_policy)

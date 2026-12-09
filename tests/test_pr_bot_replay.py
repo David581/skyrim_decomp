@@ -666,17 +666,19 @@ class ConflictLaneTests(Replay):
 
 
 class ConflictRecheckTests(Replay):
-    def conflicted_head(self):
+    def conflicted_head(self, logic=pr_bot.CONFLICT_LOGIC, comment=True):
         """A head the bot answered with the conflict comment, as an earlier tick left it."""
         self.w.make_pr(9, {unit_path(0x3000): unit(0x3000)}, author='carol')
         head = self.w.github.prs[9]['head']
         self.w.github.prs[9]['mergeable'] = 'CONFLICTING'
         body = pr_bot.sticky_body(head, pr_bot.CONFLICT_COMMENT)
-        self.w.github.comments[9] = [dict(id=900, login=LEGACY_LOGIN, body=body)]
+        self.w.github.comments[9] = [dict(id=900, login=LEGACY_LOGIN, body=body)] if comment else []
         state = self.w.state(self.bot, 9)
         state.set('summary', dict(pr=9, head=head, blocked='conflict', merge=False, verdicts={}))
         state.set('commented', True)
         state.set('done', True)
+        if logic is not None:
+            state.set('conflict_logic', logic)
 
     def test_a_conflict_done_head_is_looked_at_again_once_github_says_mergeable(self):
         self.conflicted_head()
@@ -692,6 +694,25 @@ class ConflictRecheckTests(Replay):
 
     def test_a_still_conflicting_head_is_not_reprocessed(self):
         self.conflicted_head()
+        before = len(self.w.github.calls)
+        self.w.poll(self.bot, times=2)
+        self.assertEqual([c for c in self.w.github.calls[before:] if c[:2] == ['pr', 'view']], [])
+
+    def test_a_conflict_head_whose_comment_is_gone_is_told_again_once(self):
+        self.conflicted_head(comment=False)
+        self.assertEqual(self.w.sticky(9), [])
+        self.w.poll(self.bot, times=2)
+        self.assertEqual(len(self.w.sticky(9)), 1)
+        self.assertIn('conflicts with main', self.w.sticky(9)[0])
+
+    def test_a_conflict_head_settled_under_older_logic_is_looked_at_once(self):
+        self.conflicted_head(logic=None)
+        before = len(self.w.github.calls)
+        self.w.poll(self.bot, times=3)
+        views = [c for c in self.w.github.calls[before:] if c[:2] == ['pr', 'view']]
+        self.assertTrue(views)
+        state = self.w.state(self.bot, 9)
+        self.assertEqual(state.get('conflict_logic'), pr_bot.CONFLICT_LOGIC)
         before = len(self.w.github.calls)
         self.w.poll(self.bot, times=2)
         self.assertEqual([c for c in self.w.github.calls[before:] if c[:2] == ['pr', 'view']], [])

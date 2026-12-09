@@ -183,6 +183,39 @@ def dump(doc):
     return json.dumps(doc, indent=2) + '\n'
 
 
+def extends(rec, old):
+    """True when `rec` is an earlier state of the attempt `old` carries: same run labels, `tried` a leading part of it."""
+    same = all(rec.get(k) == old.get(k) for k in ('category', 'model', 'harness', 'lane'))
+    tried, longer = rec.get('tried'), old.get('tried')
+    return (same and isinstance(tried, list) and isinstance(longer, list) and len(tried) <= len(longer)
+            and longer[:len(tried)] == tried)
+
+
+def union_records(pr_text, main_text, name=None):
+    """The record file holding main's records, then each of the PR's that main does not already carry.
+
+    Merging main into a branch conflicts on a record file when both sides added a record for the same function.
+    Records are append-only attempts, so keeping both is safe; one that main already extends is dropped. None when
+    the identity differs, either side is not valid JSON or the union fails the format checks (including the cap).
+    """
+    try:
+        mine, theirs = json.loads(pr_text), json.loads(main_text)
+    except ValueError:
+        return None
+    if not isinstance(mine, dict) or not isinstance(theirs, dict):
+        return None
+    if any(mine.get(k) != theirs.get(k) for k in ('schema', 'build_id', 'rva')):
+        return None
+    if not isinstance(mine.get('records'), list) or not isinstance(theirs.get('records'), list):
+        return None
+    records = list(theirs['records'])
+    for rec in mine['records']:
+        if rec not in records and not any(extends(rec, old) for old in theirs['records']):
+            records.append(rec)
+    text = dump(dict(theirs, records=records))
+    return None if validate(name, text) else text
+
+
 def load(root, rva, build=None):
     """The records of one function ([] when none), oldest first."""
     try:
