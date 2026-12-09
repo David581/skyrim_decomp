@@ -98,7 +98,7 @@ class IndexTests(unittest.TestCase):
         import contrib
         from types import SimpleNamespace
         from unittest import mock
-        ctx = SimpleNamespace(repo=ROOT, private=self.dir, cli='./sr')
+        ctx = SimpleNamespace(repo=ROOT, private=self.dir, shared=self.dir, cli='./sr')
         blobs = {}
 
         def fake_fetch(game, dest, pins=None, opener=None):

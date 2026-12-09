@@ -65,10 +65,11 @@ class WorktreeToolchainTests(unittest.TestCase):
         ctx.env['SR_MSVC'] = str(self.tmp / 'elsewhere')
         self.assertEqual(contrib.toolchain_root(ctx), self.tmp / 'elsewhere')
 
-    def test_nothing_anywhere_keeps_the_own_default(self):
+    def test_nothing_anywhere_installs_into_the_shared_store(self):
         shutil.rmtree(self.main / '.local/toolchains')
         ctx = self.ctx()
-        self.assertEqual(contrib.toolchain_root(ctx), ctx.private / 'msvc')
+        self.assertEqual(contrib.toolchain_root(ctx), (self.main / '.local/contrib/msvc').resolve())
+        self.assertEqual(contrib.private_wine_bin(ctx).parts[:len(ctx.shared.parts)], ctx.shared.parts)
         self.assertFalse(contrib.mac_wine_ready(ctx))
 
 

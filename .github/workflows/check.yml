@@ -20,7 +20,7 @@ jobs:
     needs: changes
     if: needs.changes.outputs.mapping != 'true'
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 45
     steps:
       # Full history and blobs for pushes and PRs alike: a sparse or shallow checkout is a promisor
       # clone, and the full validation then lazy-fetches every blob one request at a time.

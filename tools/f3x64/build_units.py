@@ -9,6 +9,9 @@ import argparse, hashlib, json, os, random, re, subprocess, sys, time
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import wine_env  # noqa: E402
+
 INC = None
 LISTINGS = False
 FLAGS = ['/nologo', '/c', '/O2', '/MD', '/GS-', '/EHsc', '/GR', '/fp:precise', '/Gy', '/w']
@@ -70,8 +73,8 @@ def main():
         units = [u for u in units if u['source'] in again]
     else:
         units = units[a.skip:a.skip + a.n]
-    env = dict(os.environ, WINEPREFIX=a.wineprefix, WINEDEBUG='-all',
-               PATH=a.wine_bin + os.pathsep + os.environ['PATH'])
+    env = wine_env.noninteractive(dict(os.environ, WINEPREFIX=a.wineprefix, WINEDEBUG='-all',
+                                       PATH=a.wine_bin + os.pathsep + os.environ['PATH']))
     cl = Path(a.msvc).resolve() / 'bin' / 'x64' / 'cl'
     res = []
     with ThreadPoolExecutor(a.jobs) as ex:

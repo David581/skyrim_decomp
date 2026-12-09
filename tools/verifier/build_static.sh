@@ -2,6 +2,9 @@
 # Build original synthetic TU-local initializer/teardown fixtures; outputs stay private.
 # Usage: build_static.sh <msvc-install-dir> <new-output-dir-under-.local>
 set -euo pipefail
+# A fresh Wine prefix must never open the Mono/Gecko installer window.
+export WINEDEBUG=${WINEDEBUG:--all}
+export WINEDLLOVERRIDES="${WINEDLLOVERRIDES:+$WINEDLLOVERRIDES;}mscoree,mshtml="
 MSVC=$1
 OUT=$(python3 -c 'import pathlib,sys
 p = pathlib.Path(sys.argv[1]).resolve()

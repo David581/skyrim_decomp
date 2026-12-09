@@ -64,6 +64,7 @@ import repo_slug
 import attempt_progress
 import ready_queue
 import crashlogger_pdb
+import wine_env
 import cookbook_notes
 import giveup
 from local_paths import local_dir, local_path, main_checkout_local, main_worktree_local, no_sibling_names
@@ -135,6 +136,9 @@ class Stop(Exception):
 
 # ------------------------------------------------------------------ context and output
 
+_UNSET = object()
+
+
 class Ctx:
     """Everything a command reads from its surroundings, so tests can substitute any of it."""
 
@@ -152,6 +156,7 @@ class Ctx:
         self.interactive = bool(interactive) and not as_json
         self.as_json, self.assume_yes = as_json, assume_yes
         self._private = Path(private) if private else None
+        self._main_local = _UNSET
         self.runner = runner or subprocess.run
         self._github = github
         self.log = []
@@ -169,6 +174,32 @@ class Ctx:
     @property
     def private(self):
         return self._private if self._private is not None else self.local / 'contrib'
+
+    @property
+    def shared_local(self):
+        """The private root that every checkout of this clone reuses.
+
+        Toolchains, the Wine prefix and the decompiler are large and identical across a clone's
+        linked worktrees, so a worktree resolves them to the main checkout's `.local` (found through
+        the git common directory) instead of building its own copy. SR_SHARED_DIR names another
+        root; SR_LOCAL_DIR already names the one store to use, so it wins over the main checkout.
+        """
+        override = self.env.get('SR_SHARED_DIR')
+        if override:
+            path = Path(override).expanduser()
+            return path if path.is_absolute() else self.repo / path
+        if self._private is not None or self.env.get('SR_LOCAL_DIR'):
+            return self.local
+        if self._main_local is _UNSET:
+            self._main_local = main_checkout_local(self.repo)
+        return self._main_local or self.local
+
+    @property
+    def shared(self):
+        """`contrib/` under `shared_local`: Wine prefix, compiler work, x64 index, decompiler."""
+        if self.env.get('SR_SHARED_DIR') or self._private is None:
+            return self.shared_local / 'contrib'
+        return self._private
 
     @property
     def windows(self):
@@ -215,6 +246,11 @@ class Ctx:
         paths = [(str(self.repo), '<repo>'), (home, '~')]
         if self._private is not None:
             paths.append((str(self._private), '<local>'))
+        try:
+            if self.shared_local != self.local:
+                paths.append((str(self.shared_local), '<local>'))
+        except Stop:
+            pass
         try:
             cfg = load_config(self)
         except Stop:
@@ -643,37 +679,42 @@ def pinned_hashes(repo, recipe=None):
 
 
 def toolchain_dirs(ctx, kind):
-    """Places a toolchain may live, in order: this checkout's private store (`contrib/<kind>`, then
-    `toolchains/<kind>*`), then the same two under the main checkout's .local when this is a linked
-    worktree, whose own ignored .local lacks what was set up once in the main one."""
+    """Places a toolchain may live, in order: this checkout's private store (`contrib/<kind>`), the
+    shared store every checkout of the clone reuses (`ctx.shared`), then `contrib/<kind>` and
+    `toolchains/<kind>*` under this `.local` and the main checkout's, whose own ignored `.local`
+    a linked worktree lacks."""
     bases = []
     try:
         bases.append(ctx.local)
     except Stop:
         pass
-    main = main_checkout_local(ctx.repo)
-    if main is not None and main not in bases:
-        bases.append(main)
-    out = [ctx.private / kind]
+    for extra in (ctx.shared_local, main_checkout_local(ctx.repo)):
+        if extra is not None and extra not in bases:
+            bases.append(extra)
+    out = [ctx.private / kind, ctx.shared / kind]
     for base in bases:
         for cand in [base / 'contrib' / kind, *sorted((base / 'toolchains').glob(kind + '*'))]:
             if cand not in out:
                 out.append(cand)
-    return out
+    return list(dict.fromkeys(out))
+
+
+def explicit_msvc(ctx):
+    return ctx.env.get('SR_MSVC') or load_config(ctx).get('msvc')
 
 
 def toolchain_candidates(ctx):
-    cfg = load_config(ctx)
-    explicit = ctx.env.get('SR_MSVC') or cfg.get('msvc')
+    explicit = explicit_msvc(ctx)
     return [Path(explicit)] if explicit else toolchain_dirs(ctx, 'msvc')
 
 
 def toolchain_root(ctx):
+    """The first candidate holding a compiler; else where one would be installed (the shared store)."""
     candidates = toolchain_candidates(ctx)
     for cand in candidates:
         if toolchain_bins(cand):
             return cand
-    return candidates[0]
+    return candidates[0] if explicit_msvc(ctx) else ctx.shared / 'msvc'
 
 
 def toolchain_bins(root):
@@ -778,6 +819,8 @@ def compile_unit(ctx, root, compiled, recipe_rel, out_dir, tool):
         raise Stop(UNIT, f'recipe flags: {problem}')
     env = unit_build.clean_env(ctx.env)
     env.update(VSLANG='1033', WINEDEBUG='-all')  # English /showIncludes notes; quiet Wine
+    if not ctx.windows:
+        wine_env.noninteractive(env)
     obj = out_dir / 'candidate.obj'
     if obj.exists():
         obj.unlink()
@@ -788,6 +831,8 @@ def compile_unit(ctx, root, compiled, recipe_rel, out_dir, tool):
         raise Stop(MISSING, f'compiler toolchain is {status}', f'{ctx.cli} setup')
     elif tool['flavour'] == 'wine':
         msvc = Path(tool['root'])
+        wine_env.harden_wrapper(msvc)
+        ensure_wine_prefix(ctx, env)
         wrapper = unit_build.wrapper_settings(msvc, env)
         if not same_file(wrapper['BINDIR'], tool['bin']):
             raise Stop(MISSING, 'the compiler wrapper selects a different toolset from the recipe pin',
@@ -1562,12 +1607,21 @@ def private_wine_bin(ctx):
     for cand in toolchain_dirs(ctx, 'wine'):
         if (cand / tail / 'wine').is_file():
             return cand / tail
-    return ctx.private / 'wine' / tail
+    return ctx.shared / 'wine' / tail
+
+
+def wine_executable(ctx):
+    """The wine program this process will run, or None: the project's own on macOS, else PATH's."""
+    if ctx.platform == 'darwin':
+        b = Path(ctx.env.get('SR_WINE_BIN') or private_wine_bin(ctx))
+        return str(b / 'wine') if (b / 'wine').is_file() else None
+    return ctx.which('wine64') or ctx.which('wine')
 
 
 def apply_wine_env(ctx):
-    """Put this project's Wine first on PATH (macOS) and keep its prefix under .local/, so the
-    contributor's own ~/.wine is never touched."""
+    """Put this project's Wine first on PATH (macOS) and keep its prefix under the shared `.local/`
+    store, so the contributor's own ~/.wine is never touched and every worktree of one clone reuses
+    one prefix. WINEPREFIX in the environment wins; launches never open a Mono/Gecko installer."""
     if ctx.windows:
         return
     if ctx.platform == 'darwin':
@@ -1575,8 +1629,21 @@ def apply_wine_env(ctx):
         path = ctx.env.get('PATH', '')
         if (b / 'wine').is_file() and not path.startswith(str(b)):
             ctx.env['PATH'] = f'{b}{os.pathsep}{path}'
-    ctx.env.setdefault('WINEPREFIX', str(ctx.private / 'wineprefix'))
-    ctx.env.setdefault('WINEDEBUG', '-all')
+    ctx.env.setdefault('WINEPREFIX', str(ctx.shared / 'wineprefix'))
+    wine_env.noninteractive(ctx.env)
+
+
+def ensure_wine_prefix(ctx, env):
+    """Create the Wine prefix named by `env` once, before the first compile uses it (see tools/wine_env.py)."""
+    prefix = env.get('WINEPREFIX')
+    wine = wine_executable(ctx)
+    if not prefix or not wine or wine_env.prefix_ready(prefix):
+        return
+    ctx.say(f'creating the Wine prefix {prefix} (once, shared by every worktree of this clone; about 30 s)')
+    try:
+        wine_env.ensure_prefix(wine, prefix, env)
+    except (RuntimeError, TimeoutError) as exc:
+        raise Stop(MISSING, f'cannot create the Wine prefix: {exc}', f'{ctx.cli} doctor') from None
 
 
 def mac_wine_ready(ctx):
@@ -1589,7 +1656,7 @@ def install_mac_wine(ctx):
     SHA-256 and unpacked under .local/. Downloaded by this tool rather than by a browser or a cask,
     so it carries no quarantine flag and Gatekeeper never asks; nothing goes to /Applications."""
     import tarfile
-    dest = ctx.private / 'wine'
+    dest = ctx.shared / 'wine'
     dest.mkdir(parents=True, exist_ok=True)
     archive = dest / 'wine.tar.xz'
     if not archive.is_file() or sha256_file(archive) != MAC_WINE['sha256']:
@@ -1628,11 +1695,24 @@ def wanted_packages(ctx, tool):
     return want
 
 
+def source_clone_dir(ctx, rel):
+    """Where the clone at `rel` (a `.local/...` path) lives or should be made.
+
+    An existing clone, this worktree's or the main checkout's, is used as is. A first fetch lands in
+    the shared store, so it happens once per clone and every worktree finds it afterwards.
+    """
+    found = local_path(ctx.repo, rel, ctx.env)
+    parts = Path(rel).parts
+    if found.exists() or Path(rel).is_absolute() or parts[:1] != ('.local',) or ctx.env.get('SR_LOCAL_DIR'):
+        return found
+    return ctx.shared_local.joinpath(*parts[1:])
+
+
 def fetch_sources(ctx, sources=None):
     """Shallow clones of the pinned community naming sources, for the label and origin checks."""
     done = []
     for repo, (rel, rev, _lic) in (COMMUNITY_SOURCES if sources is None else sources).items():
-        dest = local_path(ctx.repo, rel, ctx.env)
+        dest = source_clone_dir(ctx, rel)
         if (dest / '.git').is_dir():
             head = git(ctx, 'rev-parse', 'HEAD', check=False, cwd=dest)
             if head == rev:
@@ -1654,7 +1734,7 @@ def fetch_x64_index(ctx):
     import x64_index
     try:
         pins = x64_index.load_pins(ctx.repo / 'data/x64-index.json')
-        dest = ctx.private / 'x64-index'
+        dest = ctx.shared / 'x64-index'
         got = []
         for game in sorted(pins['assets']):
             _path, fresh = x64_index.fetch(game, dest, pins)
@@ -1722,7 +1802,7 @@ def install_toolchain(ctx, accept):
     pinned commit, the pinned VS 2017 15.9 manifest, toolset and SDK from Microsoft's servers, then
     the binaries checked against pinned.sha256. Resumable: finished steps are skipped."""
     pins = recipe_constants(ctx.repo)
-    work = ctx.private / 'toolchain-work'
+    work = ctx.shared / 'toolchain-work'
     work.mkdir(parents=True, exist_ok=True)
     src = work / 'msvc-wine'
     at_pin = (src / '.git').is_dir() and git(ctx, 'rev-parse', 'HEAD', check=False, cwd=src) == pins['MSVC_WINE_COMMIT']
@@ -1780,6 +1860,7 @@ def install_toolchain(ctx, accept):
         proc = ctx.run(['bash', str(src / 'install.sh'), str(dest)], cwd=work)
         if proc.returncode != 0:
             raise Stop(FAILED, 'msvc-wine install.sh failed (see its output above)', f'{ctx.cli} doctor')
+    wine_env.harden_wrapper(dest)
     save_config(ctx, msvc=str(dest), microsoft_licence_accepted=True)
     return check_toolchain(ctx)
 
@@ -1829,17 +1910,17 @@ def install_second_toolchain(ctx, toolset, accept):
     if not ctx.windows and not ctx.which('msiextract'):
         raise Stop(MISSING, 'msiextract (msitools) is needed to unpack the compiler packages',
                    'install msitools (brew install msitools, or apt install msitools) and rerun')
-    dest = ctx.local / 'toolchains' / f'msvc-{toolset}'
+    dest = ctx.shared_local / 'toolchains' / f'msvc-{toolset}'
     if dest.exists():
         shutil.rmtree(dest)
     dest.parent.mkdir(parents=True, exist_ok=True)
     cmd = [sys.executable, '-I', str(ctx.repo / 'tools/verifier/vs2015_u2.py'), 'install', '--accept-license',
-           '--root', str(dest), '--sdk-from', pinned['root'], '--work', str(ctx.private / 'u2-work')]
+           '--root', str(dest), '--sdk-from', pinned['root'], '--work', str(ctx.shared / 'u2-work')]
     if not ctx.windows:
         cmd.append('--wrapper')
     ctx.say(f'reading the compiler packages from Microsoft into {dest} (about 16 MB read, about 1.5 GB on disk)')
     proc = ctx.run(cmd, capture_output=True, text=True)
-    shutil.rmtree(ctx.private / 'u2-work', ignore_errors=True)
+    shutil.rmtree(ctx.shared / 'u2-work', ignore_errors=True)
     if proc.returncode != 0:
         raise Stop(FAILED, 'the compiler install failed: ' + (proc.stderr or proc.stdout).strip()[-200:],
                    f'{ctx.cli} setup --toolchain {info["alias"]} --accept-vs2015-license   (resumes)')
@@ -1909,7 +1990,7 @@ def cmd_setup(ctx, args):
             step('wine', 'present', str(Path(ctx.env.get('SR_WINE_BIN') or private_wine_bin(ctx))))
         elif args.no_install:
             step('wine', 'skipped', f'would download {MAC_WINE["url"]}')
-        elif ctx.ask(f'Download Wine {MAC_WINE["version"]} (WineHQ build, about 185 MB) into {ctx.private / "wine"}?',
+        elif ctx.ask(f'Download Wine {MAC_WINE["version"]} (WineHQ build, about 185 MB) into {ctx.shared / "wine"}?',
                      '--yes'):
             install_mac_wine(ctx)
             step('wine', 'installed', str(private_wine_bin(ctx)))
@@ -2886,7 +2967,7 @@ def start(ctx, args, quiet=False):
         if found:
             suggestions[f'0x{fn["rva"]:x}'] = {'name': found.name, 'label': found.label, 'source': found.source}
     import x64_lookup
-    x64_record, x64_lines = x64_lookup.hints(ctx.private / 'x64-index', ctx.repo / 'data/x64-index.json',
+    x64_record, x64_lines = x64_lookup.hints(ctx.shared / 'x64-index', ctx.repo / 'data/x64-index.json',
                                              ctx.local / 'sources', find_objdump(ctx), exe, fns)
     x64_lookup.write_record(tdir, x64_record)
     if not quiet:

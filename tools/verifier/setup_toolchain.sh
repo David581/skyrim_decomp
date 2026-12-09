@@ -13,6 +13,9 @@
 # Needs: sudo for apt, about 4 GB free disk, network access to the Ubuntu archive, GitHub
 # (public msvc-wine clone only, no credentials) and download.visualstudio.microsoft.com.
 set -euo pipefail
+# A fresh Wine prefix must never open the Mono/Gecko installer window.
+export WINEDEBUG=${WINEDEBUG:--all}
+export WINEDLLOVERRIDES="${WINEDLLOVERRIDES:+$WINEDLLOVERRIDES;}mscoree,mshtml="
 
 HERE=$(cd "$(dirname "$0")" && pwd)
 DEST=${1:-$HOME/msvc}

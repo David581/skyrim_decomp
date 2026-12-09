@@ -5,6 +5,9 @@
 # eh_cases.cpp uses the first recipe's flags (as build_pilot.sh does); eh_gs.cpp adds /GS so
 # the security-cookie handler shapes appear, which that recipe (/GS-) never produces.
 set -euo pipefail
+# A fresh Wine prefix must never open the Mono/Gecko installer window.
+export WINEDEBUG=${WINEDEBUG:--all}
+export WINEDLLOVERRIDES="${WINEDLLOVERRIDES:+$WINEDLLOVERRIDES;}mscoree,mshtml="
 
 MSVC=$1
 OUT=$2

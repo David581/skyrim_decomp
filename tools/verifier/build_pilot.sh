@@ -5,6 +5,9 @@
 # Usage: build_pilot.sh <msvc-install-dir> <output-dir>
 # The output directory must not exist yet, so every build starts clean.
 set -euo pipefail
+# A fresh Wine prefix must never open the Mono/Gecko installer window.
+export WINEDEBUG=${WINEDEBUG:--all}
+export WINEDLLOVERRIDES="${WINEDLLOVERRIDES:+$WINEDLLOVERRIDES;}mscoree,mshtml="
 
 MSVC=$1
 OUT=$2

@@ -15,12 +15,22 @@ import subprocess
 import sys
 import tempfile
 
+from local_paths import main_checkout_local
+
 
 def directory(root):
-    """Lane clones point at a shared private store; ordinary checkouts stay self-contained."""
+    """Lane clones point at a shared private store; a linked worktree reuses the main checkout's.
+
+    Keys are content hashes, so a result stored by one worktree is valid in every other; a fresh
+    worktree otherwise re-scans every blob of the index (minutes) to rebuild what the main checkout
+    already holds. A standalone clone stays self-contained.
+    """
     setting = subprocess.run(['git', 'config', '--local', '--get', 'skyrim.revisionCacheDirectory'],
                              cwd=root, capture_output=True, text=True)
-    return Path(setting.stdout.strip()) if setting.returncode == 0 else Path(root) / '.local/revision-cache'
+    if setting.returncode == 0:
+        return Path(setting.stdout.strip())
+    shared = main_checkout_local(root)
+    return (shared or Path(root) / '.local') / 'revision-cache'
 
 
 def tools_digest(root):

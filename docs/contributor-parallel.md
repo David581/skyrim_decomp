@@ -48,6 +48,18 @@ to the main checkout's `.local`, found through `git rev-parse --git-common-dir`.
 `SR_WINE_BIN` still override. `start` on a unit that already exists leaves its header alone and
 keeps the task pointing at that unit; only functions the unit does not mention get a new header.
 
+Once-per-clone state is shared, never copied per worktree. In a linked worktree these resolve to the
+main checkout's `.local/contrib` (the "shared store"; `SR_SHARED_DIR` names another root, and
+`SR_LOCAL_DIR` already names the one store to use): the Wine prefix (`wineprefix`, 330 MB), the compiler
+and Wine installs and their download work, the sibling x64 index, the decompiler install and its analysis
+project, and the check-result cache (`.local/revision-cache`). Per worktree stay tasks, attempts, packs,
+claims and scratch. `WINEPREFIX` in the environment still wins. Every Wine launch the tools make sets
+`WINEDLLOVERRIDES=mscoree,mshtml=` and `WINEDEBUG=-all`, so a new prefix never opens the Mono/Gecko installer
+window. The prefix is created once under a file lock (`wineprefix.init.lock`) before the first compile:
+several first compiles started together on a not-yet-created prefix hang inside Wine (measured with two and
+with six), while compiles on a finished prefix run side by side without any lock. `./sr decomp` calls on the
+shared decompiler project take turns, because Ghidra locks an open project.
+
 For an agent assigned community headers only, allow searches in the assigned unit, its private
 pack, the profile's documents, and these explicit source roots (relative to `SR_LOCAL_DIR`, or to
 `.local` without an override):
