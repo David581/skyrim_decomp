@@ -1,8 +1,10 @@
-// Source exposure: mixed (sibling-build symbol names; sibling names; CrashLogger PDB names; the pinned image listing).
+// Source exposure: mixed (community headers; sibling-build symbol names; sibling names; CrashLogger PDB names; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
-// SPDX-License-Identifier: CC0-1.0
+// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // hkMemoryAllocator, hkMemoryAllocator::~hkMemoryAllocator, hkLifoAllocator, hkLifoAllocator::hkLifoAllocator: SYMBOLS(tesv-2013-map)
 // hkMemoryAllocator: SYMBOLS(tesv-2013-map) STANDIN; only the destructor of the vtable is declared
+// hkMemoryAllocator, hkMemoryAllocator::~hkMemoryAllocator: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// hkMemoryAllocator: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); only the destructor of the vtable is declared
 // hkLifoAllocator: SYMBOLS(tesv-2013-map) STANDIN; only the destructor of the vtable is declared
 // hkLifoAllocator::dtor, Implementation, impl, SlabSize, Cur, End, FirstNonLifoEnd, CachedEmptySlab, SlabAllocator, LargeAllocator, InternalAllocator: CRASHLOGGER_PDB(59818@2026.10.24)
 // unk14, operator delete: GUESS(low)

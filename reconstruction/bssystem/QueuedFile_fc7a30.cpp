@@ -1,4 +1,4 @@
-// Source exposure: mixed (community headers; CrashLogger PDB names; sibling-build symbol names; the pinned image listing).
+// Source exposure: mixed (community headers; sibling names; CrashLogger PDB names; sibling-build symbol names; the pinned image listing).
 // Code origin: original, from the pinned image listing; the child record layout follows the Fallout 4 PDB
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // 0xfc7a30 QueuedFile::GetAllChildrenFinished

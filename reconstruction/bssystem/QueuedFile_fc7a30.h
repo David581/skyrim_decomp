@@ -1,4 +1,4 @@
-// Source exposure: mixed (community headers; CrashLogger PDB names; sibling-build symbol names; the pinned image listing).
+// Source exposure: mixed (community headers; sibling names; CrashLogger PDB names; sibling-build symbol names; the pinned image listing).
 // Code origin: original, from the pinned image listing; the child record layout follows the Fallout 4 PDB
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // QueuedFile, QueuedFile::GetAllChildrenFinished, QueuedFile::children: CRASHLOGGER_PDB(59818@2026.10.24)
@@ -7,6 +7,8 @@
 // QueuedChildren: STANDIN SYMBOLS(fo4-pdb)
 // BSTSmallArray, BSTSmallArrayHeapAllocator, BSTArrayBase, BSTArrayBase::size, BSTArrayBase::_size: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // BSTSmallArray, BSTSmallArrayHeapAllocator, BSTArrayBase: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); non-template copies holding only the size behind the allocator
+// QueuedFile, QueuedChildren, QueuedFile::GetAllChildrenFinished: SIBLING(momusdigital/f3_decomp@f5bac1b5, CC0-1.0); not taken from it
+// QueuedFile: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); forward declaration only
 // QueuedFile::unk00, QueuedChildren::unk04, BSTSmallArrayHeapAllocator::unk00, record, childCount: GUESS(low)
 #pragma once
 
