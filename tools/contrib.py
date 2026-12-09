@@ -1157,6 +1157,51 @@ class GitHub:
             pass
         return out
 
+    def open_pr_files(self):
+        """Open PRs with the files they change, for the unit overlap warning.
+
+        One GraphQL call per 100 PRs; a PR with more files than one page is completed from the REST listing.
+        The result is kept for unit_overlap.TTL seconds on disk, so `next`, `claim` and `start` in a row share it.
+        """
+        import unit_overlap
+        if self.ctx.env.get('SR_CONTRIB_OFFLINE'):
+            raise Offline('offline mode (SR_CONTRIB_OFFLINE)')
+        if getattr(self, '_pr_files', None) is not None:
+            return self._pr_files
+        cache = self.ctx.private / 'open-pr-files.json'
+        saved = unit_overlap.load_cache(cache, self.repo)
+        if saved is not None:
+            self._pr_files = saved
+            return saved
+        gh = self.gh()
+        if not gh:
+            raise Offline('gh is not signed in')
+        owner, name = self.repo.split('/', 1)
+        prs, after = [], None
+        for _ in range(self.MAX_PAGES):
+            argv = [gh, 'api', 'graphql', '-f', f'query={unit_overlap.QUERY}', '-f', f'owner={owner}',
+                    '-f', f'name={name}'] + (['-f', f'after={after}'] if after else [])
+            proc = self.ctx.run(argv, capture_output=True, text=True)
+            if proc.returncode != 0:
+                raise Offline(proc.stderr.strip()[:200] or 'GitHub did not answer')
+            rows, after = unit_overlap.parse_listing(json.loads(proc.stdout))
+            prs += rows
+            if after is None:
+                break
+        for pr in prs:
+            if not pr['complete']:
+                pr['files'], page = [], 1
+                while page <= 30:
+                    rows = self.api(f'repos/{self.repo}/pulls/{pr["number"]}/files?per_page=100&page={page}')
+                    pr['files'] += [row['filename'] for row in rows]
+                    if len(rows) < 100:
+                        break
+                    page += 1
+                pr['complete'] = True
+        self._pr_files = prs
+        unit_overlap.save_cache(cache, self.repo, prs)
+        return prs
+
     def user(self):
         cfg = load_config(self.ctx)
         if self.ctx.env.get('SR_GITHUB_USER') or cfg.get('github_user'):
@@ -1991,6 +2036,50 @@ def run_self_test(ctx):
     return run_compare(ctx, task_id_for(PLAIN_NAME.fullmatch(fn['name']).group(1), practice=True), quiet=ctx.redact)
 
 
+def overlap_items(ctx, units):
+    """The open PRs by someone else that already change one of `units`; [] when none, or when GitHub cannot say.
+
+    Advice only, so a failed lookup is a short note, never an error.
+    """
+    import unit_overlap
+    units = sorted({u for u in units if u})
+    gh = ctx.github()
+    fetch = getattr(gh, 'open_pr_files', None)
+    if not units or fetch is None:
+        return []
+    try:
+        return unit_overlap.overlaps(fetch(), units, gh.user())
+    except (Offline, OSError, ValueError, KeyError, TypeError, subprocess.SubprocessError) as exc:
+        if 'offline mode' not in str(exc):
+            ctx.say(f'unit overlap check skipped: {str(exc)[:120]}')
+        return []
+
+
+def warn_unit_overlap(ctx, units):
+    """Say which open PRs already edit these units (see overlap_items); the items, for the JSON result."""
+    import unit_overlap
+    found = overlap_items(ctx, units)
+    for line in unit_overlap.warning_lines(found, ctx.cli):
+        ctx.say(line)
+    return found
+
+
+def claim_units(ctx, functions):
+    """The unit .cpp paths a claim's functions will be drafted in: the units that already claim them, else the
+    class's unit by name. Free functions without an existing unit have none."""
+    rvas = {f['rva'] for f in functions}
+    units = set().union(*unit_claims(ctx.repo, rvas).values()) if rvas else set()
+    index = None
+    for fn in functions:
+        owner, sep, _ = (fn.get('name') or '').rpartition('::')
+        if sep and PLAIN_NAME.fullmatch(f'{owner}::x'):
+            index = unit_index(ctx.repo) if index is None else index
+            cpp = unit_files(ctx.repo, owner, index=index)[2]
+            if cpp:
+                units.add(cpp)
+    return units
+
+
 def cmd_next(ctx, args):
     data = inventory(ctx.repo)
     claimed, online = set(), True
@@ -2032,6 +2121,13 @@ def cmd_next(ctx, args):
               'with_existing_layout': sum(c['has_layout'] for c in ready),
               'callee_ready': sum(c['callee_ready'] for c in ready)}
     rows = ready[:args.count]
+    shared = {}
+    for item in overlap_items(ctx, [c['unit'] for c in rows]):
+        for unit in item['units']:
+            shared.setdefault(unit, []).append(item)
+    for c in rows:
+        if c['unit'] in shared:
+            c['unit_overlap'] = [{'pr': i['pr'], 'url': i['url'], 'author': i['author']} for i in shared[c['unit']]]
     pdb = pdb_names(ctx)
     import pdb_facts
     ctx.say('claimable now: ' + ', '.join(f'{v} {k.replace("_", " ")}' for k, v in counts.items()))
@@ -2039,6 +2135,7 @@ def cmd_next(ctx, args):
         ctx.say(f'{c["rva"]:>10}  {c["size"]:>5} B  {c["name"]}  -> {c["unit"]}' + ('' if not c['unit_exists']
                                                                                    else '  (existing unit)')
                 + f'  — {c["reason"]}'
+                + ''.join(f'  [open PR #{i["pr"]} also edits this unit]' for i in c.get('unit_overlap', []))
                 + (f'  [pdb: {hint.name[:80]}]' if (hint := pdb and pdb.suggest(parse_rva(c['rva']))) else '')
                 + (f'  [{brief}]' if (brief := pdb_facts.brief(ctx.repo, parse_rva(c['rva']), c.get('name'))) else '')
                 + (f'  [{earlier}; `{ctx.cli} facts {c["rva"]}`]' if (earlier := giveup.brief(ctx.repo, c['rva'])) else ''))
@@ -2161,6 +2258,9 @@ def cmd_claim(ctx, args):
         save_local_claims(ctx, addresses, dict(record, model=model))
     data = inventory(ctx.repo)
     functions, entries = claim_selection(ctx, args, data)
+    shared = warn_unit_overlap(ctx, claim_units(ctx, functions))
+    extra = {'unit_overlap': [{'pr': i['pr'], 'url': i['url'], 'author': i['author'], 'units': i['units']}
+                              for i in shared]} if shared else {}
     build = functions[0]['build_id']
     addresses = [f['rva'] for f in functions]
     first = addresses[0]
@@ -2173,7 +2273,7 @@ def cmd_claim(ctx, args):
                        f'{ctx.cli} claim 0x{first:x} when online, or --offline-ok to start unclaimed')
         save_claim(addresses, {'status': 'unpublished', 'url': None})
         ctx.say('WARNING: claim recorded locally only; others cannot see it. Run claim again when online.')
-        return OK, {'rva': f'0x{first:x}', 'claim': 'unpublished'}, f'{ctx.cli} start 0x{first:x}'
+        return OK, {**{'rva': f'0x{first:x}', 'claim': 'unpublished'}, **extra}, f'{ctx.cli} start 0x{first:x}'
     if getattr(args, 'github_user', None):
         save_config(ctx, github_user=args.github_user)
     me = gh.user()
@@ -2216,7 +2316,7 @@ def cmd_claim(ctx, args):
     if mine and ranges_covered and all(any(it in mine for it in index.get(address, [])) for address in addresses):
         save_claim(addresses, {'status': 'published', 'url': mine[0]['url']})
         ctx.say(f'already yours: {mine[0]["url"]}')
-        return OK, {'rva': f'0x{first:x}', 'claim': mine[0]['url']}, f'{ctx.cli} start 0x{first:x}'
+        return OK, {**{'rva': f'0x{first:x}', 'claim': mine[0]['url']}, **extra}, f'{ctx.cli} start 0x{first:x}'
     public = batch_claims.git_json(ctx.repo)
     # Offered functions are not in the inventory yet, so the claimed addresses count as well.
     known = sorted({f['rva'] for f in data['functions'] if f['build_id'] == build} | set(addresses))
@@ -2252,14 +2352,14 @@ def cmd_claim(ctx, args):
         ctx.say('gh is not signed in; file these issues, then run claim again:')
         for link in links:
             ctx.say(link)
-        return OK, {'rva': f'0x{first:x}', 'claim': 'link-only', 'link': links[0], 'links': links}, 'file the issues and run claim again'
+        return OK, {**{'rva': f'0x{first:x}', 'claim': 'link-only', 'link': links[0], 'links': links}, **extra}, 'file the issues and run claim again'
     for it in stale:
         for offset in range(0, len(entries), 500):
             markers = '\n'.join(f'<!-- skyrim-claim-takeover-v1 0x{a:x}-0x{b:x} -->'
                                 for a, b in entries[offset:offset + 500])
             gh.comment(it['number'], f'Taking over overlapping functions after 24 hours without activity. '
                        f'New claim: #{issue_number(urls[0])}.\n' + markers)
-    return OK, {'rva': f'0x{first:x}', 'claim': urls[0], 'claims': urls}, f'{ctx.cli} start 0x{first:x}'
+    return OK, {**{'rva': f'0x{first:x}', 'claim': urls[0], 'claims': urls}, **extra}, f'{ctx.cli} start 0x{first:x}'
 
 
 def cmd_release(ctx, args):
@@ -2662,6 +2762,8 @@ def start(ctx, args, quiet=False):
         raise Stop(USAGE, f'--area must be one of the areas in tools/unit_paths.py (for example skyrim/ai), '
                    f'not {args.area!r}')
     cpp = start_unit(ctx, stem, rvas, args, claimed_unit)
+    if cpp and not args.practice and not quiet:
+        warn_unit_overlap(ctx, [cpp])
     if cpp:
         header = Path(cpp).with_suffix('.h').as_posix()
         area = Path(cpp).parent.relative_to('reconstruction').as_posix()

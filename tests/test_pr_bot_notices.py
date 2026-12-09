@@ -83,7 +83,7 @@ class Gh:
     def succeeded(self):
         pass
 
-    def failed(self):
+    def failed(self, exc=None):
         return 60
 
 

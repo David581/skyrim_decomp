@@ -102,6 +102,19 @@ The default replay selects ten recently updated PRs plus open heads with a
 saved bot error. Change `dry_run_sample` to adjust it. The replay refuses
 GitHub writes and paid work. A failed update keeps the previous approved revision.
 
+While it runs, an auto-deploying bot also looks at `origin/main` every minute (`--watch-main`). A new
+head is replayed in the background and then pinned; the poll loop sees the pin change within a tick,
+takes no new PR, lets the running PRs finish and exits, and the service restarts it on the new revision.
+A merged bot fix therefore reaches the live bot in about two minutes when it is idle (one poll interval,
+the 30-second restart delay and startup), not at the next hourly restart. A head whose replay failed is not
+replayed again until `origin/main` moves. The log says `auto-deploy: pinned ...`, `a new revision is pinned`
+and, after the restart, `running revision ...`; the time between the first and the last is the deploy latency.
+
+The bot also logs `gh calls in N min: ...` every ten minutes: GitHub calls by kind, per tick, and failures by
+cause. A failed call is classified from its own message (rate limit, secondary limit, 5xx, network, timeout, auth,
+client error) and the shared backoff follows the cause: seconds for a blip, minutes for an abuse limit, the reset
+time for an exhausted quota. A held self-review is looked at again only when its PR changes.
+
 The service logs to `.local/pr-bot/service.log`. The `status` command reports
 whether the service is loaded and running, the most recently recorded sticky
 edit and the last log line.

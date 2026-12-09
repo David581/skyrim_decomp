@@ -1331,7 +1331,7 @@ class StaleListingTests(unittest.TestCase):
         def succeeded(self):
             pass
 
-        def failed(self):
+        def failed(self, exc=None):
             return 0
 
     def pr(self, **kw):

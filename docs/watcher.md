@@ -155,6 +155,11 @@ changed on open PRs for well over an hour although new heads or PRs exist. Repor
 maintainer once; do not try to compare or accept by hand. Host-specific restart steps live in the
 maintainer's private notes.
 
+A bot fix that has merged reaches an auto-deploying service within minutes (it pins `origin/main` itself and
+drains onto it; see [the service setup](pr-bot-service.md#updates-logs-and-handover)); do not restart it by hand
+to speed that up, and do not expect it to restart mid-PR. A `gh failed (<cause>: ...)` line in the log names why
+GitHub calls backed off; the `gh calls in N min` line shows the call rate.
+
 ## Permitted sources and labels
 
 Full terms and limits are in [authorizations.md](authorizations.md); this is only a pointer.
