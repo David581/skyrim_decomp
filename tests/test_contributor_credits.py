@@ -49,6 +49,30 @@ class Credits(unittest.TestCase):
         data = self.fixture(dict(origin=dict(family='synthetic')))
         self.assertIn('Scripts and tools', board.standings(self.root, data)[0]['contributor'])
 
+    def test_records_are_read_shard_by_shard_without_changing_the_totals(self):
+        import record_store
+        build = self.root / 'reports/b1'
+        (build / 'packs').mkdir(parents=True)
+        shards, functions = {}, []
+        for i in range(9):
+            rva = (i % 3) * 0x10000 + 0x1000 + i * 0x10
+            name = f'0x{rva:x}.json'
+            shards.setdefault(record_store.shard_of(name), {})[name] = json.dumps(
+                dict(matchers=[dict(handle='alice' if i % 3 else 'bob', model='none')]))
+            functions.append(dict(id=f'f{i}', build_id='b1', rva=rva, size=10 + i, status='matched',
+                                  report=f'reports/b1/{name}'))
+        for (kind, shard), entries in shards.items():
+            (build / 'packs' / f'{kind}-{shard}.xz').write_bytes(record_store.encode(entries))
+        real, calls = record_store.lzma.decompress, []
+        with patch.object(record_store, 'CACHE_SHARDS', 1), \
+                patch.object(record_store.lzma, 'decompress', side_effect=lambda *a: calls.append(1) or real(*a)):
+            record_store._cache.clear()
+            rows = board.standings(self.root, dict(functions=functions))
+        self.assertEqual(len(calls), 3)
+        self.assertEqual([(r['contributor'], r['functions'], r['bytes']) for r in rows],
+                         [('@alice', 6, sum(10 + i for i in range(9) if i % 3)),
+                          ('@bob', 3, sum(10 + i for i in range(9) if not i % 3))])
+
     def test_no_emails_or_private_labels_and_tiers(self):
         data = self.fixture(dict(submitter='private@example.invalid', matchers=[
             dict(handle='/Users/private', model='gpt-6.1-sol')]))

@@ -23,6 +23,7 @@ import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import record_store  # noqa: E402
+from scoped_memo import memoized  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 OUTPUT = ROOT / 'docs/progress.svg'
@@ -76,6 +77,10 @@ def load(root):
 
 def unit_of(fn, root):
     """(area, class) of an accepted function's unit, read from its match record."""
+    return memoized(('unit_of', str(root), fn.get('report')), lambda: _unit_of(fn, root))
+
+
+def _unit_of(fn, root):
     try:
         record = json.loads(record_store.read_text(root / fn['report']))
         parts = record['source']['compiled'].split('/')
@@ -87,11 +92,24 @@ def unit_of(fn, root):
     return 'unknown', None
 
 
+def units_of(fns, root):
+    """`unit_of` for each function, in the order given.
+
+    The inventory is not in shard order and the shard cache holds a fraction of the shards, so
+    reading the records in inventory order decompresses most shards many times over. The result
+    does not depend on the order records are read in.
+    """
+    found = {}
+    for fn in sorted(fns, key=lambda fn: record_store.shard_key(root / str(fn.get('report') or ''))):
+        found.setdefault(fn.get('report'), unit_of(fn, root))
+    return [found[fn.get('report')] for fn in fns]
+
+
 def stats(progress, root):
     fns = progress['functions']
     counts = Counter(fn['status'] for fn in fns)
     matched = [fn for fn in fns if fn['status'] == 'matched']
-    units = [unit_of(fn, root) for fn in matched]
+    units = units_of(matched, root)
     named_classes = Counter(fn['name'].rsplit('::', 1)[0] for fn in matched if '::' in fn.get('name', ''))
     return dict(counts=counts, matched=len(matched), matched_bytes=sum(fn['size'] for fn in matched),
                 named=sum(1 for fn in matched if fn.get('named') is True),

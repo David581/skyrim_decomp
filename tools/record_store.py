@@ -104,6 +104,12 @@ def load_shard(path):
     return entries
 
 
+def shard_key(path):
+    """Sort key that puts the records of one shard next to each other; plain files sort first."""
+    found = split(path)
+    return ('', '') if found is None else (str(pack_path(*found)), found[1])
+
+
 def read_bytes(path):
     path = Path(path)
     try:

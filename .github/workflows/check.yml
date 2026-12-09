@@ -92,6 +92,30 @@ jobs:
         with:
           name: checked-site
           path: dist
+  # Every main push saves one scan cache (about 12 MB) and nothing ever expires them, so they crowd
+  # the repository's 10 GB cache budget and push out the weekly git-history cache. A restore only
+  # ever takes the newest entry, so a few recent ones are all that can be hit. This job holds the
+  # cache-delete permission alone and checks out nothing: no pull request code runs in it.
+  cache-cleanup:
+    needs: check
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      actions: write
+    steps:
+      - run: |
+          set -eu
+          prune() {
+            gh cache list --repo "$GITHUB_REPOSITORY" --key "$1" --ref "$GITHUB_REF" --sort created_at --order desc --limit 1000 \
+              --json id --jq ".[$2:][].id" | while read -r id; do
+              gh cache delete "$id" --repo "$GITHUB_REPOSITORY" || true
+            done
+          }
+          prune scan-cache- 3
+          prune git-history- 2
+        env:
+          GH_TOKEN: ${{ github.token }}
   progress-report:
     needs: check
     if: github.event_name == 'push' && github.ref == 'refs/heads/main'

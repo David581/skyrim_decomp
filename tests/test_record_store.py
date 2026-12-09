@@ -99,6 +99,13 @@ class RecordStoreTests(unittest.TestCase):
         self.assertTrue(rs.is_pack_name('reports/b1/packs/sym-ab.xz'))
         self.assertFalse(rs.is_pack_name('reports/b1/packs/other.xz'))
 
+    def test_shard_key_groups_records_of_one_shard_and_sorts_plain_files_first(self):
+        names = ['0x20000.json', '0x1000.json', 'symbol-map.json', '0x1001.review.json', '0x2000.json']
+        paths = [self.build / n for n in names]
+        ordered = [p.name for p in sorted(paths, key=rs.shard_key)]
+        self.assertEqual(ordered[0], 'symbol-map.json')
+        self.assertEqual(ordered[1:], ['0x1000.json', '0x2000.json', '0x20000.json', '0x1001.review.json'])
+
 
 if __name__ == '__main__':
     unittest.main()
