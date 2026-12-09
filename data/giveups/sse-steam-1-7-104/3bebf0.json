@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x3bebf0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "the size cached in a local (best, kept)",
+        "a direct cast instead of the data accessor",
+        "the index test moved into the loop body",
+        "the loop condition order swapped",
+        "a signed index",
+        "the value taken by value",
+        "the o2-os and o2-os-noeh recipes"
+      ],
+      "still_differs": "the target keeps scaled index addressing in the find loop with no loop alignment padding; ours strength reduces it to a pointer increment and pads the loop, 13 bytes longer",
+      "suspected_cause": "an index loop shape the optimiser keeps as written in the original; not found",
+      "best_similarity": 91.32,
+      "similarity_basis": "aligned matching bytes of the shared draft, from a fresh compare",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/3bebf0.cpp"
+      }
+    }
+  ]
+}

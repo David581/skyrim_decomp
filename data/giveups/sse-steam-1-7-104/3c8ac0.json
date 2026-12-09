@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x3c8ac0",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "a range for over raw begin and end",
+        "an iterator struct with a member not equal operator",
+        "begin and end conditional on the size",
+        "a while loop with a cached last",
+        "a less than end test",
+        "the end read again on every pass",
+        "a size check around a range for",
+        "count and data in locals with an index loop",
+        "an index loop reading the size again (best, kept)",
+        "the o2-os, o2-os-noeh and 19.00 recipes"
+      ],
+      "still_differs": "the target tests the size, then walks a plain pointer against an end pointer; ours computes a trip count, reloads the end or keeps an index",
+      "suspected_cause": "the counted pointer loop wall of cookbook rule 20 (as the 0x2dd640 and 0x397810 records); the iteration construct is unknown",
+      "best_similarity": 58.75,
+      "similarity_basis": "aligned matching bytes of the shared draft, from a fresh compare",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/3c8ac0.cpp"
+      }
+    }
+  ]
+}

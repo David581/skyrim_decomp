@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x7514f0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "a plain range for with return, and with break",
+        "the size in a local with a pointer loop",
+        "an index loop",
+        "a local reference to the array",
+        "an iterator struct with a member not equal operator",
+        "a reference to the tick field inside a range for (best, kept)",
+        "a found pointer local stored after the loop, element and field variants",
+        "a by value tick local",
+        "a while loop with the found test in its condition",
+        "a pointer loop with a precomputed end",
+        "the compiler setting sweep (default kept)"
+      ],
+      "still_differs": "the search loop keeps a pointer to the record field and derives the next record from it before the found branch; ours advances the field pointer first and derives the record afterwards, 3 bytes shorter",
+      "suspected_cause": "register and schedule choice in a rotated loop; probably a source or type fact about the record or its helper not yet found",
+      "best_similarity": 86.92,
+      "similarity_basis": "aligned matching bytes of the shared draft, from a fresh compare",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/7514f0.cpp"
+      }
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x30eef0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "a bool lookup with an out parameter",
+        "a lookup returning the value",
+        "a found local with break",
+        "a named bucket local (fixed the index move)",
+        "while and for loops",
+        "a ternary on the entry",
+        "a local copy of the map pointer",
+        "a key local",
+        "a result local",
+        "the compiler setting sweep"
+      ],
+      "still_differs": "inside the loop the target loads the vtable into another register than ours (one byte longer) and its epilogue restores the two saved registers in the other order",
+      "suspected_cause": "an unknown virtual signature or helper shape",
+      "best_similarity": 85.48,
+      "similarity_basis": "aligned matching bytes of the shared draft, from a fresh compare",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/30eef0.cpp"
+      }
+    }
+  ]
+}

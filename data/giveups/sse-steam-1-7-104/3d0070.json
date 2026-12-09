@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x3d0070",
+  "records": [
+    {
+      "category": "inline-set",
+      "tried": [
+        "the append helper returning void and taking the value by value",
+        "a split reserve",
+        "a temporary functor with const virtuals",
+        "a destructor override",
+        "defaulted destructors",
+        "expanded empty, size and clear helpers",
+        "a local reference argument",
+        "a local current value (inlines all three, loses a reload)"
+      ],
+      "still_differs": "the target inlines the append helper at all three sites; ours inlines one and merges the other two into one call; a forced inline gets 331 of 418 and is not used",
+      "suspected_cause": "the inliner budget of the original differs; a helper boundary or size fact not found",
+      "best_similarity": 49.28,
+      "similarity_basis": "aligned matching bytes of the shared draft, from a fresh compare",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/3d0070.cpp"
+      }
+    }
+  ]
+}
