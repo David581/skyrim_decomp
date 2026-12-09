@@ -8,7 +8,9 @@
 // IsEqualEntry, ProcessCloneEntry, WriteRef, GetActiveTimeRange: GUESS(low); the entry and stream slots the listings call; the shared NiInterpolator header uses the first two names at slots 0x32 and 0x33
 // Slot00..Slot1B, Slot1E..Slot31: GUESS(low); placeholders so the called slots land on their offsets
 // Slot00..Slot0B: GUESS(low); placeholders so WriteRef lands on slot 12
-// ControlledEntry, NiStreamBuffer, CloneNode, NiCloningProcess, NiStreamTransferFn, NiStream::inBuffer, NiStream::outBuffer: GUESS(low)
+// ControlledEntry, NiStreamBuffer, CloneNode, NiStreamTransferFn, NiStream::inBuffer, NiStream::outBuffer: GUESS(low)
+// NiCloningProcess: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// NiObjectNET: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // NiMultiTargetTransformController::m_entries, NiMultiTargetTransformController::m_entryPtrs, NiMultiTargetTransformController::m_count: GUESS(low)
 // AllocateEntries, LoadEntry, FinishTimeExtrema, HashPointer, NiTimeControllerLoadBinary, NiTimeControllerSaveBinary, NiTimeControllerIsEqual: GUESS(low); the callees the listings call
 // ?__global_delete: GUESS(low); the global sized operator delete the deleting destructor calls
@@ -125,7 +127,7 @@ struct CloneNode
 };
 static_assert(sizeof(CloneNode) == 0x18, "CloneNode size");
 
-// NiCloningProcess: GUESS(low); only the clone table the compared code reads
+// NiCloningProcess: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); unit-local partial copy holding only the clone table the compared code reads, with guessed member names
 class NiCloningProcess
 {
 public:
