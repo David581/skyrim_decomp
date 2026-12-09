@@ -7,6 +7,7 @@
 // AudioMemoryScope, previous: GUESS(low); restores the allocation context during unwinding.
 // Cookbook: 21
 // 0xcd7a60 BSXAudio2Audio::ReleaseGameSound
+// CI hash: 0xcd7a60 ?ReleaseGameSound@BSXAudio2Audio@@QEAAXPEAVBSGameSound@@@Z
 #include "BSXAudio2Audio_cd7a60.h"
 
 class AudioMemoryScope {

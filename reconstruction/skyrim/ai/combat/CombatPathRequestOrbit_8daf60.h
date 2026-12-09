@@ -1,6 +1,6 @@
 // Source exposure: mixed (pinned image listing; CrashLogger PDB names; Fallout 4 symbol layout).
 // Code origin: original, from the pinned image listing; names also from the CrashLogger PDB and the Fallout 4 symbol layout.
-// CombatPathRequestOrbit, CombatPathRequestOrbit: CRASHLOGGER_PDB(59818@2026.10.24)
+// CombatPathRequestOrbit, CombatPathRequestOrbit::CombatPathRequestOrbit: CRASHLOGGER_PDB(59818@2026.10.24)
 // fOrbitRadius: SYMBOLS(fo4-pdb)
 // unk00: GUESS(low)
 #pragma once

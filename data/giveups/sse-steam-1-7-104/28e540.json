@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x28e540",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "a pointer to the target slot before the store",
+        "placement new into the slot",
+        "a reference to the destination slot",
+        "the argument taken by value with the element size",
+        "a byte offset address for the slot",
+        "a memory copy of the pointer",
+        "a 64 bit copy of the pointer",
+        "the argument swapped through a local reference",
+        "the o2 os, o2 fast float and o2 os without exceptions recipes"
+      ],
+      "still_differs": "the target computes the address of the new slot into a register before copying the element; ours stores through indexed addressing, three bytes shorter",
+      "suspected_cause": "the known append store order wall described in docs/cookbook-notes/111af0-bst-array-append-pointer.md",
+      "best_similarity": 87.88,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/28e540.cpp"
+      }
+    }
+  ]
+}

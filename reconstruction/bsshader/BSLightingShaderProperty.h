@@ -49,4 +49,21 @@ public:
     void* GetBaseTexture() const;
 public:
     void SetMaterialAlpha(float a_alpha);
+    void InitINISettings();  // compared: 0x1519140
 };
+
+// gShaderIni0..6, kShaderIniDefault0..6: GUESS(low); the seven settings this function seeds and the constants it reads, no source or values known
+extern float gShaderIni0;
+extern float gShaderIni1;
+extern float gShaderIni2;
+extern float gShaderIni3;
+extern float gShaderIni4;
+extern float gShaderIni5;
+extern float gShaderIni6;
+extern const float kShaderIniDefault0;
+extern const float kShaderIniDefault1;
+extern const float kShaderIniDefault2;
+extern const float kShaderIniDefault3;
+extern const float kShaderIniDefault4;
+extern const float kShaderIniDefault5;
+extern const float kShaderIniDefault6;

@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x8f8ed0",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "a static helper testing the camera state kind",
+        "the test written inline with a local flag",
+        "a member method for the late test",
+        "the condition folded into the gate if",
+        "a nested if setting a result flag",
+        "renamed lead bytes in the camera layout",
+        "the o2 os, o2 fast float and o2 os without exceptions recipes"
+      ],
+      "still_differs": "the target materialises a bool and tests it; ours branches directly, seven bytes shorter",
+      "suspected_cause": "the helper or flag variable that keeps the bool, not found",
+      "best_similarity": 76.6,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/8f8ed0.cpp"
+      }
+    }
+  ]
+}

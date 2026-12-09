@@ -1,4 +1,4 @@
-// Code origin: original drafting by Hinkiii with claude-sonnet-5-5 from a local listing of the pinned image; class layout, member names and
+// Code origin: original reconstruction from the pinned image listing; class layout, member names and
 // declarations adapted from CharmedBaryon/CommonLibSSE-NG@b93280e832f263dbef44e44cbe2936622a02f91a (MIT).
 // Source exposure: mixed (community declarations and the contributor-owned pack;
 // bases, sizes and slots are community hypotheses).
@@ -6,14 +6,23 @@
 // BSSmallBlockAllocator, BSSmallBlockAllocator::TryAllocateImpl, BSSmallBlockAllocator::ContainsBlockImpl, BSSmallBlockAllocator::Size, BSSmallBlockAllocator::~BSSmallBlockAllocator, BSSmallBlockAllocator::GetMemoryStats, BSSmallBlockAllocator::AllocateAlignImpl, BSSmallBlockAllocator::DeallocateAlignImpl, IMemoryStoreBase::~IMemoryStoreBase, IMemoryStoreBase::Size, IMemoryStoreBase::GetMemoryStats, IMemoryStoreBase::ContainsBlockImpl, IMemoryStore::~IMemoryStore, IMemoryStore::AllocateAlignImpl, IMemoryStore::DeallocateAlignImpl, IMemoryStore::TryAllocateImpl: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e832f263dbef44e44cbe2936622a02f91a, MIT)
 // IMemoryStoreBase, IMemoryStore, MemoryStats: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e832f263dbef44e44cbe2936622a02f91a, MIT)
 // BSCriticalSection, CRITICAL_SECTION, BSSmallBlockAllocatorUtil::FreeBlock, BSSmallBlockAllocatorUtil::BlockPage, BSSmallBlockAllocatorUtil::Pool, BlockPageInternal, BSSmallBlockAllocator::Pool, BSSmallBlockAllocator::MegaBlockPage: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e832f263dbef44e44cbe2936622a02f91a, MIT)
-// BSSmallBlockAllocator::pools, BSSmallBlockAllocator::lock, BSSmallBlockAllocator::addressSpaceSize, BSSmallBlockAllocator::pad1234, BSSmallBlockAllocator::allocBase, BSSmallBlockAllocator::blockPageCommitMin, BSSmallBlockAllocator::blockPageCommit, BSSmallBlockAllocator::megaBlockPageList, BSSmallBlockAllocator::megaBlockCurrAlloc, BSSmallBlockAllocator::totalFreeBlockPages, BSSmallBlockAllocator::allowDecommits, BSSmallBlockAllocator::pad1265, BSSmallBlockAllocator::pad1266: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e832f263dbef44e44cbe2936622a02f91a, MIT)
+// BSSmallBlockAllocator::pools, BSSmallBlockAllocator::lock, BSSmallBlockAllocator::addressSpaceSize, BSSmallBlockAllocator::allocBase, BSSmallBlockAllocator::blockPageCommitMin, BSSmallBlockAllocator::blockPageCommit, BSSmallBlockAllocator::megaBlockPageList, BSSmallBlockAllocator::megaBlockCurrAlloc, BSSmallBlockAllocator::totalFreeBlockPages, BSSmallBlockAllocator::allowDecommits: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e832f263dbef44e44cbe2936622a02f91a, MIT)
+// BSSmallBlockAllocator::unk1234, BSSmallBlockAllocator::unk1265, BSSmallBlockAllocator::unk1266: GUESS(low); the community's pad words at 0x1234, 0x1265 and 0x1266
 // BSSmallBlockAllocator::AllocateInternal: GUESS(low) STANDIN
+// BSSmallBlockAllocator::Functioncea430, BSSmallBlockAllocator::PoolStats: GUESS(low); the compared body writes 32-bit halves, so the type is not shown to be MemoryStats
+// g_smallBlockPoolName: GUESS(low); the name pointer stored into a pool's stats block
+// EnterCriticalSection LeaveCriticalSection: the two Windows imports the listing calls
 #pragma once
 
 #include <cstddef>
 #include <cstdint>
 
 struct MemoryStats;
+struct CRITICAL_SECTION;
+
+extern "C" __declspec(dllimport) void __stdcall EnterCriticalSection(CRITICAL_SECTION* a_section);
+extern "C" __declspec(dllimport) void __stdcall LeaveCriticalSection(CRITICAL_SECTION* a_section);
+extern const char g_smallBlockPoolName[];
 
 struct CRITICAL_SECTION
 {
@@ -67,7 +76,7 @@ namespace BSSmallBlockAllocatorUtil
         FreeBlock* blocks;  // 10
         std::uint16_t totalElem;  // 18
         std::uint16_t freeElem;  // 1A
-        std::uint32_t pad1C;  // 1C
+        std::uint32_t unk1C;  // 1C
     };
     static_assert(sizeof(BlockPage) == 0x20, "BlockPage size");
 
@@ -99,6 +108,23 @@ static_assert(sizeof(BlockPageInternal) == 0x20, "BlockPageInternal size");
 class BSSmallBlockAllocator : public IMemoryStore
 {
 public:
+    // One pool's stats block: 0x30 bytes, written as 32-bit values. The two words at 0x14 and 0x1C
+    // carry bits 16-31 of the pool byte count; this is not the 64-bit community MemoryStats.
+    struct PoolStats
+    {
+        const char*   name;    // 00
+        std::uint32_t unk08;   // 08, (totalBytes >> 13) * 32 + 0x48
+        std::uint32_t unk0C;   // 0C, the pool index * 8
+        std::uint32_t unk10;   // 10, totalBytes
+        std::uint32_t unk14;   // 14, totalBytes >> 16
+        std::uint32_t unk18;   // 18, totalBytes
+        std::uint32_t unk1C;   // 1C, totalBytes >> 16
+        std::uint32_t unk20;   // 20, zeroed
+        std::uint32_t unk24;   // 24, totalFreeBlocks
+        std::uint32_t unk28;   // 28, totalAllocatedBlocks
+        std::uint32_t unk2C;   // 2C, zeroed
+    };
+    static_assert(sizeof(PoolStats) == 0x30, "PoolStats size");
     struct Pool : public BSSmallBlockAllocatorUtil::Pool
     {
     };
@@ -114,8 +140,8 @@ public:
         std::uint16_t numFreeBlockPages;  // 1FFFF8
         std::uint16_t nextBlockPageAlloc;  // 1FFFFA
         bool decommitted;  // 1FFFFC
-        std::uint8_t pad1FFFFD;  // 1FFFFD
-        std::uint16_t pad1FFFFE;  // 1FFFFE
+        std::uint8_t unk1FFFFD;  // 1FFFFD
+        std::uint16_t unk1FFFFE;  // 1FFFFE
     };
     static_assert(sizeof(MegaBlockPage) == 0x200000, "MegaBlockPage size");
 
@@ -129,11 +155,12 @@ public:
 
     // address 0xcea730: the allocation routine TryAllocateImpl tail-jumps to (name and fourth argument are guesses)
     void* AllocateInternal(std::size_t a_size, std::uint32_t a_alignment, bool a_flag);
+    bool Functioncea430(PoolStats* a_stats, std::uint32_t a_poolIndex);  // compared: 0xcea430
 
     Pool pools[64];  // 0008
     BSCriticalSection lock;  // 1208
     std::uint32_t addressSpaceSize;  // 1230
-    std::uint32_t pad1234;  // 1234
+    std::uint32_t unk1234;  // 1234
     char* allocBase;  // 1238
     char* blockPageCommitMin;  // 1240
     char* blockPageCommit;  // 1248
@@ -141,8 +168,8 @@ public:
     MegaBlockPage* megaBlockCurrAlloc;  // 1258
     std::uint32_t totalFreeBlockPages;  // 1260
     bool allowDecommits;  // 1264
-    std::uint8_t pad1265;  // 1265
-    std::uint16_t pad1266;  // 1266
+    std::uint8_t unk1265;  // 1265
+    std::uint16_t unk1266;  // 1266
 };
 static_assert(sizeof(BSSmallBlockAllocator) == 0x1268, "BSSmallBlockAllocator size");
 static_assert(offsetof(BSSmallBlockAllocator, allocBase) == 0x1238, "allocBase offset");

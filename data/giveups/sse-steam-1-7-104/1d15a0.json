@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x1d15a0",
+  "records": [
+    {
+      "category": "layout-unknown",
+      "tried": [
+        "a helper taking the third byte of the packed word",
+        "a general field extract helper with shift and mask",
+        "an inline shift and mask with a 32 bit level",
+        "the o2 os, o2 fast float and o2 os without exceptions recipes"
+      ],
+      "still_differs": "the target reads a wider signed field where ours reads a byte, six bytes shorter",
+      "suspected_cause": "the field type and possibly the owner class are not known",
+      "best_similarity": 86.46,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/1d15a0.cpp"
+      }
+    }
+  ]
+}

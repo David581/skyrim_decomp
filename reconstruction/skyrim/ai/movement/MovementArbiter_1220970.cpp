@@ -1,4 +1,4 @@
-// Source exposure: binary-analysis (the pinned image listing).
+// Source exposure: mixed (the pinned image listing; through MovementArbiter_1220970.h, CrashLogger PDB names).
 // Code origin: original, from the pinned image listing.
 // 0x1220970 MovementArbiter::Function1220970
 // CI hash: 0x1220970 ?Function1220970@MovementArbiter@@SAXEPEAX@Z

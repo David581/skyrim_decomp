@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x3eb8f0",
+  "records": [
+    {
+      "category": "inline-set",
+      "tried": [
+        "four spellings of the record copy loop"
+      ],
+      "still_differs": "the record copy is a five-step loop in the target and unrolled in ours",
+      "suspected_cause": "unknown original copy spelling",
+      "best_similarity": 56.13,
+      "similarity_basis": "matching bytes over target size",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

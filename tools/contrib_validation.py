@@ -219,7 +219,8 @@ def provenance_findings(ctx, unit, root=None):
         if not hit['trivial'] and not hit['fork_of'] and not hit['declared']:
             problems.append(f'{hit.get("file", unit[-1])}:{hit.get("line", 1)}: '
                             'a body close to a community body is not declared in the unit header; '
-                            'fix: declare the adapted body and its source in the leading header '
+                            'fix: name it and its source in the leading header, as an adapted body or, '
+                            'if the upstream body was not opened, as a resemblance '
                             '(docs/drafter-card.md, "Declare adapted bodies")')
     missing = [r for r in missing if r != 'fo4-private']
     if missing:

@@ -728,7 +728,8 @@ def stale_message(fn, root=None):
     remedy = ('re-confirm with tools/verifier/confirm, then re-review' if state == STALE_UNIT else
               're-review (a delta review from the approved digest is allowed)')
     return (f'Stale acceptance ({state}): {detail}; {remedy} and accept with tools/accept_function.py '
-            f'(docs/verification.md, "Stale acceptances and delta reviews") '
+            f'(docs/verification.md, "Stale acceptances and delta reviews"; on a contributor PR branch '
+            f'the PR bot does this at merge) '
             f'[entry {fn["id"]}, record {fn.get("report")}, unit {compiled or "unknown"}]')
 
 

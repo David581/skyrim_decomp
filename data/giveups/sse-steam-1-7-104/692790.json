@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x692790",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "a free function taking the actor",
+        "a member function on the actor",
+        "the owner interface through a local base pointer",
+        "the base class qualified call to the move mode query",
+        "the move mode query through a base pointer or reference",
+        "the mask as a named constant",
+        "the scale and amount computed in a different order",
+        "a static helper taking the state or a mask constant",
+        "the o2 os, o2 fast float and o2 os without exceptions recipes"
+      ],
+      "still_differs": "same size; the arguments of a call are set up in a different order",
+      "suspected_cause": "the owner and call shape of the move mode query, not found",
+      "best_similarity": 92.71,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/692790.cpp"
+      }
+    }
+  ]
+}

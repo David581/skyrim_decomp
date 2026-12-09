@@ -21,6 +21,23 @@
       "best_code": {
         "kind": "none"
       }
+    },
+    {
+      "category": "register-schedule",
+      "tried": [
+        "fast-float recipe with the dword member as a float",
+        "16-bit member versus two bool members",
+        "float store before and after the flag stores"
+      ],
+      "still_differs": "the zero for the dword member and the 16-bit store share registers the wrong way; build is 2 bytes off",
+      "suspected_cause": "the real types of the two cleared members; the dword is probably a float",
+      "best_similarity": 60.0,
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }

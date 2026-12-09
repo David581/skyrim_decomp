@@ -7,7 +7,7 @@
 // Adapted bodies: none
 #include "Function_1303e10.h"
 
-// Destroys the element range, frees the storage through a global hook and clears the three pointers (guess).
+// guess: destroys the element range, frees the storage through a global hook and clears the three pointers.
 Function_1303e10::~Function_1303e10()
 {
     if (data != nullptr) {

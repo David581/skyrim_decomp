@@ -508,6 +508,13 @@ during that window (no revoke), and `reconstruction/INDEX.md` shows `STALE`. Cle
    was current) equals the new one; then it replaces the Reviewer record with a schema 3 record
    binding both digests and both hashes.
 
+From a contributor PR the PR bot does all three: it takes every accepted function whose include
+closure the PR changes as a companion, compares it on both hosts against the PR's text, re-reviews
+it unless its own definition is unchanged, and writes the new records into the merge commit, or
+blocks the merge if any one does not match. A contributor may therefore extend a shared header
+(`docs/contributing-agent.md`, "Extending a shared header"); `tools/check.py` on the PR branch
+reports those functions stale until then, and that is not a gate on the branch.
+
 A delta review is not weaker evidence of a match (the reproduced comparator pass is the
 evidence and is re-run in step 1); it narrows what the Reviewer re-reads to what changed. Records
 written before comparator version 2 carry no code-section hash; a stale acceptance whose

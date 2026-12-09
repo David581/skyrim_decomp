@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x7c3f20",
+  "records": [
+    {
+      "category": "eh-frame",
+      "tried": [
+        "a pointer walk clear",
+        "an indexed clear",
+        "a hoisted count",
+        "a data pointer snapshot",
+        "a non static member",
+        "the o2 os recipe"
+      ],
+      "still_differs": "the target saves a register in the second home slot instead of the first",
+      "suspected_cause": "the unused first home slot effect, source shape not found",
+      "best_similarity": 92.91,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/7c3f20.cpp"
+      }
+    }
+  ]
+}

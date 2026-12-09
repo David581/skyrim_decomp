@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x2f5240",
+  "records": [
+    {
+      "category": "other",
+      "tried": [
+        "flag test helper on a 32 bit word",
+        "the helper taking a byte value",
+        "the test as a modulo two compare",
+        "a named bit member or a method on the state",
+        "the bit extracted as a number then compared",
+        "the shift and mask written inline in the condition",
+        "the shift and mask or a mask test inline",
+        "a shift by 24 before the test",
+        "the o2 os, o2 fast float and o2 os without exceptions recipes"
+      ],
+      "still_differs": "the target shifts the byte and tests the bit in separate steps; ours folds them into one test, four bytes shorter",
+      "suspected_cause": "the flag field type or the helper that keeps the shift, not found",
+      "best_similarity": 84.95,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/2f5240.cpp"
+      }
+    }
+  ]
+}

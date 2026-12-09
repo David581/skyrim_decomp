@@ -3,14 +3,16 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // TESRace, TESModel, GetModel, SetModel, model, BSFixedString, skeletonModels, SEX, kMale, kFemale, kTotal, BSFixedString::data: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // BSFixedString::HasValue: CRASHLOGGER_PDB(59818@2026.10.24)
-// TESRace::Function3e3650, TESModel::Slot01..Slot03, TESModel::pad10, pad000, ModelPathOf: GUESS(low)
+// TESRace::Function3e3650, TESModel::Slot01, Slot02, Slot03, unk10, unk00, ModelPathOf: GUESS(low)
 #pragma once
 
+#include <cstddef>
 #include <cstdint>
 
 class BSFixedString
 {
 public:
+    // callee 0xeb1380
     std::int32_t HasValue() const;  // CrashLogger suffix _140C28FE0 dropped
 
     const char* data;  // 00
@@ -27,7 +29,7 @@ public:
     virtual void        SetModel(const char* a_model);  // 05
 
     BSFixedString model;  // 08
-    std::uint8_t  pad10[0x18];
+    std::uint8_t  unk10[0x18];
 };
 
 // Path of an optional model, or null when there is no model.
@@ -48,6 +50,8 @@ class TESRace
 public:
     const char* Function3e3650(SEX a_sex) const;  // compared: 0x3e3650
 
-    std::uint8_t pad000[0x98];
+    std::uint8_t unk00[0x98];
     TESModel     skeletonModels[2];  // 098
 };
+static_assert(sizeof(TESModel) == 0x28, "TESModel size");
+static_assert(offsetof(TESRace, skeletonModels) == 0x98, "skeletonModels offset");

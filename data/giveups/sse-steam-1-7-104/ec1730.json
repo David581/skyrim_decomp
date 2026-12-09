@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xec1730",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "if with a named distance local",
+        "locals for both the end and the distance",
+        "flipped operand order",
+        "early break form with separate guards",
+        "exact map signature with enum class, const and virtual"
+      ],
+      "still_differs": "Only the end-relative block differs: the target keeps the storage size in one register and the negated offset in another, while my build assigns the size to the negated offset's register and uses the return register for the temporary, making the block three bytes shorter. The other two cases match exactly.",
+      "suspected_cause": "MSVC register allocation for the end-relative case; the exact map signature did not change the choice",
+      "best_similarity": 72.1,
+      "similarity_basis": "aligned bytes 75 of 104",
+      "model": "deepseek-v4.1-flash",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

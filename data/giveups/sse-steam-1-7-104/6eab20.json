@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x6eab20",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "four shapes of the held reference wrapper and argument order"
+      ],
+      "still_differs": "the target saves one more register and keeps the reference pointer on the stack, loads the flags before copying the handle, and recomputes a member address each time where ours caches it",
+      "suspected_cause": "argument evaluation order or the type of the held reference wrapper",
+      "best_similarity": 45.42,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/6eab20.cpp"
+      }
+    }
+  ]
+}

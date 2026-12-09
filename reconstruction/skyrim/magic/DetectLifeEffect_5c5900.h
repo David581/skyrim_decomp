@@ -1,7 +1,7 @@
 // Source exposure: community-headers
 // Code origin: original reconstruction from the pinned image listing; names and prototypes as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// DetectLifeEffect, CheckTarget: SYMBOLS(fo4-pdb) CRASHLOGGER_PDB(59818@2026.10.24)
+// DetectLifeEffect, CheckTarget: CRASHLOGGER_PDB(59818@2026.10.24)
 // MagicTarget: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // GetOwnerActor: COMMUNITY(meh321/AddressLibraryDatabase@0379cb6, permission)
 // CheckTargetArgs, target, caster: COMMUNITY(powerof3/CommonLibSSE@654e55f, GPL-3.0); names and two member offsets from that header, so this file is GPL-3.0
@@ -13,7 +13,7 @@ class Actor;
 class MagicTarget
 {
 public:
-    Actor* GetOwnerActor();  // bound: 0x5d26e0
+    Actor* GetOwnerActor();  // callee 0x5d26e0
 };
 
 namespace ActiveEffectFactory

@@ -15,6 +15,7 @@ from unittest import mock
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'tools'))
 import pr_bot  # noqa: E402
+import self_review  # noqa: E402
 
 LEGACY_LOGIN = next(iter(pr_bot.repo_slug.LEGACY_MAINTAINERS))
 MAINTAINERS = frozenset({LEGACY_LOGIN, 'second-maintainer'})
@@ -112,6 +113,49 @@ class DecisionTests(unittest.TestCase):
         backed = json.dumps({'leak': 'yes', 'leak_evidence': ['decompiler-artifact'], 'functions': rows})
         self.assertEqual(pr_bot.parse_review(backed, [0x10])[0], 'yes')
         self.assertEqual(pr_bot.review_leak_evidence(backed), ['decompiler-artifact'])
+
+    def test_leak_places_keep_only_the_prs_own_files_and_known_kinds(self):
+        text = json.dumps({'leak': 'yes', 'leak_evidence': ['copied-text'], 'leak_where': [
+            {'file': './drafts/a.h', 'line': 4, 'source': 'private-source'},
+            {'file': 'drafts/a.h', 'line': 4, 'source': 'private-source'},
+            {'file': 'drafts/b.cpp', 'line': True, 'source': 'made-up'},
+            {'file': 'not/in/pr.txt', 'line': 9, 'source': 'listing'}, 'junk']})
+        self.assertEqual(pr_bot.review_leak_places(text, ['drafts/a.h', 'drafts/b.cpp']), [
+            {'file': 'drafts/a.h', 'line': 4, 'source': 'private-source'},
+            {'file': 'drafts/b.cpp', 'line': None, 'source': 'other'},
+            {'file': None, 'line': None, 'source': 'listing'}])
+        self.assertEqual(pr_bot.review_leak_places('nonsense', ['drafts/a.h']), [])
+
+    def test_a_notes_leak_without_a_place_gives_a_private_review_reference(self):
+        decision = dict(blocked='leak', merge=False, verdicts={}, notes=[],
+                        **pr_bot.review_leak_fields(json.dumps({'leak': 'yes', 'leak_evidence': ['copied-text']}),
+                                                    'yes', ['drafts/a.h'], 1655, HEAD))
+        body = pr_bot.notes_comment(decision)
+        self.assertIn('evidence kind: copied-text', body)
+        self.assertIn(f'review reference `pr1655-{HEAD[:12]}`', body)
+        unreadable = dict(decision, leak_source='unreadable-review')
+        self.assertNotIn('review reference', pr_bot.notes_comment(unreadable))
+
+    def test_a_function_leak_comment_names_the_place(self):
+        args = ([0x10], {0x10: 'pass'}, {0x10: 'pass'}, {0x10: 'approve'})
+        review = pr_bot.decide(*args, leak='yes', leak_evidence=['copied-text'])
+        review['leak_places'] = [{'file': 'reconstruction/x.cpp', 'line': 12, 'source': 'sibling-file'}]
+        self.assertIn('- reconstruction/x.cpp:12 (source: sibling-file)', pr_bot.comment_body(HEAD, review))
+
+    def test_chunked_reviews_keep_every_leak_place(self):
+        one = json.dumps({'leak': 'yes', 'leak_evidence': ['copied-text'],
+                          'leak_where': [{'file': 'a.cpp', 'line': 1, 'source': 'listing'}], 'functions': {}})
+        two = json.dumps({'leak': 'no', 'leak_where': [{'file': 'b.cpp', 'line': 2, 'source': 'other'}],
+                          'functions': {}})
+        merged = pr_bot.merge_review_texts([one, two])
+        self.assertEqual([p['file'] for p in pr_bot.review_leak_places(merged, ['a.cpp', 'b.cpp'])],
+                         ['a.cpp', 'b.cpp'])
+
+    def test_every_review_prompt_asks_where_and_admits_documented_name_labels(self):
+        for text in (pr_bot.PREAMBLE, pr_bot.NOTES_PREAMBLE, pr_bot.MAPPING_PREAMBLE, pr_bot.FINDINGS_PREAMBLE,
+                     pr_bot.DELETION_PREAMBLE):
+            self.assertIn('"leak_where"', text)
+            self.assertIn('labelled EXE_RTTI is a\npermitted name', text)
 
     def test_justified_cast_note_approves_and_comment_states_the_real_reason(self):
         args = ([0x10], {0x10: 'pass'}, {0x10: 'pass'}, {0x10: 'approve'})
@@ -1996,7 +2040,9 @@ class ReviewContextTests(unittest.TestCase):
                'similarity': 0.9, 'trivial': False, 'declared': False, 'fork_of': None}
         self.origin_out = b'check_origin: threshold 0.75; compared with x/ng@abc\n' + json.dumps(hit).encode() + b'\n'
         self.bot.review(7, HEAD, BASE, [0x10], (False, []), units, self.evidence())
-        self.assertIn('B::f ~ x/ng@abc src/B.cpp:3 similarity 0.90 (adapted; header does NOT name it', self.prompts[1])
+        self.assertIn('B::f ~ x/ng@abc src/B.cpp:3 similarity 0.90 (similar; header does NOT name it', self.prompts[1])
+        self.assertNotIn('(adapted', self.prompts[1])
+        self.assertIn('it is not a finding that the body was adapted', self.prompts[1])
 
     def test_the_sheet_marks_which_files_the_pr_changed_and_which_are_unchanged_context(self):
         self.bot.review(7, HEAD, BASE, [0x10], (False, []), {'reconstruction/a/B.cpp': [0x10]}, self.evidence(),
@@ -2290,6 +2336,16 @@ class MappingLaneTests(unittest.TestCase):
         text = pr_bot.MAPPING_PREAMBLE
         self.assertIn('read-only shell commands', text)
         self.assertNotIn('run nothing', text)
+
+    def test_reviewers_accept_an_evidenced_noexcept_helper_but_not_codegen_noinline(self):
+        # A terminate state in the target's exception data is evidence of a noexcept boundary; a reviewer or
+        # self-review that still treats the helper as byte steering would refuse every unit of those families.
+        self.assertIn('`// noexcept:` comment citing a terminate state', pr_bot.PREAMBLE)
+        self.assertIn('codegen-only noinline', pr_bot.PREAMBLE)
+        brief = self_review.brief('o/r', 1, HEAD)
+        self.assertIn('// noexcept:', brief)
+        self.assertIn('GUESS(low)', brief)
+        self.assertIn('noinline or forced inlining', brief)
 
     def test_review_answers_are_parsed_strictly(self):
         self.assertEqual(pr_bot.parse_mapping_review(MappingBot.APPROVE), ('no', 'approve', ['ok']))

@@ -3,6 +3,7 @@
 // Source exposure: mixed
 // Code origin: adapted from the cited permitted sibling body, with target-specific reconstruction.
 // 0x51c600 BGSQueuedObjectUpgrade::CheckPreconditions
+// CI hash: 0x51c600 ?CheckPreconditions@BGSQueuedObjectUpgrade@@QEAA_NXZ
 // BGSQueuedObjectUpgrade, CheckPreconditions: SIBLING(fo4-private@1b765c70, author-permission)
 // Sibling source: fo4-private@1b765c70 src/Shared/DistantTerrain/BGSTerrainUpdateManager.cpp:314
 // Body adapted with target-specific child layout and cancellation checks.

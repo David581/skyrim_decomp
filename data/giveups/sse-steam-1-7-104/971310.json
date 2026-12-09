@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x971310",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "plain loops with a reference",
+        "reordered declarations",
+        "an index of helper",
+        "the o2 os recipe",
+        "a pointer with an early return",
+        "a result variable",
+        "the result declared first",
+        "the array indexed twice",
+        "a reference taken at the top",
+        "a find helper on the part source"
+      ],
+      "still_differs": "in the first loop the target sign extends the category before loading the size and walks with another register",
+      "suspected_cause": "register schedule, source shape not found",
+      "best_similarity": 66.92,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/971310.cpp"
+      }
+    }
+  ]
+}

@@ -39,6 +39,27 @@
       "best_code": {
         "kind": "none"
       }
+    },
+    {
+      "category": "control-flow",
+      "tried": [
+        "switch with a 1.0 initial value and a two-test clamp",
+        "nested clamp",
+        "negated lower-bound test",
+        "default arm setting 1.0",
+        "if/else chain with nested initial value",
+        "compound subtract in case 2"
+      ],
+      "still_differs": "the 1.0 initial value is placed before the first mode test instead of after it",
+      "suspected_cause": "mode selection is probably an inline helper or a different statement order around the default value",
+      "best_similarity": 91.38,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }

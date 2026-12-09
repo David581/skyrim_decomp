@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x284a90",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "several find-loop spellings and an index helper"
+      ],
+      "still_differs": "register roles in the inlined find loop",
+      "suspected_cause": "different local layout of the inlined array-find helper",
+      "best_similarity": 41.27,
+      "similarity_basis": "matching bytes over target size",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

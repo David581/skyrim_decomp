@@ -5,7 +5,7 @@
 // Adapted bodies: none
 #include "CombatPathRequestOrbit_8daf60.h"
 
-// Constructor: stores the radius at offset 08, then clears the word at offset 00 and returns the object.
+// Keeps the orbit radius and clears the first field.
 // The owner is this file's class: the listing shows no vtable store and no callee, so no other owner is evidenced.
 CombatPathRequestOrbit::CombatPathRequestOrbit(float a_radius)
 {

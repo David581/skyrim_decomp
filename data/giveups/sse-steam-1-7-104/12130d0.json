@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x12130d0",
+  "records": [
+    {
+      "category": "other",
+      "tried": [
+        "an implicit constructor",
+        "an inline empty constructor",
+        "an out of class constructor",
+        "the o2 os recipe"
+      ],
+      "still_differs": "the target stores the vtable pointer of the static at run time inside the init guard; ours is constant initialised",
+      "suspected_cause": "the constructor is out of the unit or not constexpr in the original",
+      "best_similarity": 85.0,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/12130d0.cpp"
+      }
+    }
+  ]
+}

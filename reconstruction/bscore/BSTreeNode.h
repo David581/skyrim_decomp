@@ -1,12 +1,12 @@
 // Source exposure: mixed (community names; the pinned image listing).
-// SPDX-License-Identifier: CC0-1.0
-// Code origin: original; the pinned image listing and the committed CrashLogger PDB names only
+// Code origin: original; the pinned image listing, the committed CrashLogger PDB names and labelled CommonLibSSE-NG declarations
 // Adapted bodies: none
 // BSTreeNode, BSTreeNode::OnVisible: CRASHLOGGER_PDB(59818@2026.10.24)
-// BSLeafAnimNode, NiCullingProcess, NodeAt180, unk000_0E0, unk0E8, unkEC, unk0F0_144, unk148, unk14C, unk150, unk151, unk152, unk153, unk154, unk158_178, unk178, unk180, unk000_120, unk120, unk121, unk000_128, unk128, unk12C: GUESS(low)
 // BSLeafAnimNode, NiCullingProcess, NodeAt180, unk000_0E0, unk0E8, unkEC, unk0F0_118, unk118, unk120_148, unk148, unk14C, unk150, unk151, unk152, unk153, unk154, unk158_178, unk178, unk180, unk000_120, unk120, unk121, unk000_128, unk128, unk12C: GUESS(low)
-// BSTreeHolder
 // BSTreeTarget: GUESS(low) STANDIN; layouts for the holder and the virtual call shape
+// ElemArrayFunctor, ElemArrayBase, ElemArrayStorage, ElemArray, Reserve, CopyRange, Push14e9e00, data, capacity, size: GUESS(low) STANDIN; array stand-ins whose element type is unknown
+// IAllocatorFunctor::Allocate, IAllocatorFunctor::Reallocate, IAllocatorFunctor::Deallocate: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); slot order and argument counts of BSTArrayBase::IAllocatorFunctor
+// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 #pragma once
 
 #include <cstdint>
@@ -72,4 +72,41 @@ public:
     int Function14e9650();
 
     NodeAt180* unk180;            // 0x180
+};
+
+struct ArrayElem;
+
+struct ElemArrayFunctor
+{
+    virtual bool Allocate(unsigned, unsigned);
+    virtual bool Reallocate(unsigned, unsigned, unsigned, unsigned, unsigned);
+    virtual void Deallocate();
+    virtual ~ElemArrayFunctor() {}
+    void* array;
+    explicit ElemArrayFunctor(void* object) : array(object) {}
+};
+
+struct ElemArrayBase
+{
+    unsigned size;
+    unsigned Reserve(ElemArrayFunctor&&, unsigned, unsigned);  // callee 0xce0a20
+};
+
+// Copies count elements by assignment.
+inline void CopyRange(ArrayElem** dst, ArrayElem* const* src, unsigned count)
+{
+    for (unsigned i = 0; i < count; ++i) {
+        dst[i] = src[i];
+    }
+}
+
+struct ElemArrayStorage
+{
+    ArrayElem** data;
+    unsigned capacity;
+};
+
+struct ElemArray : ElemArrayStorage, ElemArrayBase
+{
+    unsigned Push14e9e00(ArrayElem* const& value);
 };

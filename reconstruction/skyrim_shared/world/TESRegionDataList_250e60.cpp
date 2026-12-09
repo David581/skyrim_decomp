@@ -5,7 +5,7 @@
 // Adapted bodies: none
 #include "TESRegionDataList_250e60.h"
 
-// Constructor: stores the flag argument in unk10 and sets both list head pointers to null.
+// Keeps the flag and starts with an empty list.
 TESRegionDataList::TESRegionDataList(bool a_flag)
 {
     unk10 = a_flag;

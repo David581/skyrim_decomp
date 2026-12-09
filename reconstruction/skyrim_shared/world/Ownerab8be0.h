@@ -1,0 +1,13 @@
+// Source exposure: binary-analysis (the pinned image listing).
+// Code origin: original, from the pinned image listing. Stamped as a twin of matched 0x3416b0 (skyrim_shared/world/TESLoadScreen_3416b0): source copied, names replaced by placeholders.
+// Functionab8be0, Ownerab8be0: GUESS(low) STANDIN
+// TESLoadScreen_3416b0: the same target the matched twin at 0x3416b0 uses, named after that twin, not after its own address.
+// Class names and folder are inherited from the matched twin at 0x3416b0 only; they are not established for this address.
+#pragma once
+#include "TESLoadScreen_3416b0.h"
+
+class Ownerab8be0
+{
+public:
+    void Functionab8be0();  // 00
+};

@@ -6,11 +6,13 @@
 // 0x186f90 ExtraSayToTopicInfo::GetItem
 #include "ExtraSayToTopicInfo_186f50.h"
 
+// Stores a_topic in topic.
 void ExtraSayToTopicInfo::SetTopic(TESTopic* a_topic)
 {
     topic = a_topic;
 }
 
+// Returns item.
 DialogueItem* ExtraSayToTopicInfo::GetItem() const
 {
     return item;

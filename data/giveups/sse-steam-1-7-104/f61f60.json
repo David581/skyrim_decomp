@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xf61f60",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "a combined conditional",
+        "if and else with stores in each branch",
+        "the size computed first",
+        "another order of the zeroing",
+        "the size stored in each branch"
+      ],
+      "still_differs": "two saved registers holding the keys and the count are swapped",
+      "suspected_cause": "register allocation, source shape not found",
+      "best_similarity": 55.97,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/f61f60.cpp"
+      }
+    }
+  ]
+}

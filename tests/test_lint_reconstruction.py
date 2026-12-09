@@ -176,6 +176,23 @@ class LintTests(unittest.TestCase):
         path.write_text(header.replace('Widget, Widget::Get:', 'Widget::Get:'))
         self.assertTrue(any('explicitly SIBLING-labelled class' in p for p in lint.lint_file(self.root, name, BUILD)))
 
+    def test_a_split_unit_may_name_its_class_through_the_shared_header_it_includes(self):
+        (self.root / 'reconstruction/shared').mkdir()
+        shared = self.root / 'reconstruction/shared/Widget.h'
+        shared.write_text(HEADER)
+        name = 'reconstruction/misc/Widget_1234.h'
+        path = self.root / name
+        path.write_text('// Source exposure: binary-analysis\n// Widget::Get: GUESS(low)\n'
+                        '#pragma once\n#include "shared/Widget.h"\n')
+        self.assertFalse(any('header must declare' in p for p in lint.lint_file(self.root, name, BUILD)))
+        # A forward declaration or a mention in a comment is not the class's definition.
+        shared.write_text('#pragma once\n// class Widget {\nclass Widget;\n')
+        self.assertTrue(any('header must declare class Widget' in p for p in lint.lint_file(self.root, name, BUILD)))
+        # Only a header the unit includes counts, not one that merely exists.
+        shared.write_text(HEADER)
+        path.write_text('// Source exposure: binary-analysis\n// Widget::Get: GUESS(low)\n#pragma once\n')
+        self.assertTrue(any('header must declare class Widget' in p for p in lint.lint_file(self.root, name, BUILD)))
+
     def test_include_style(self):
         self.assert_problem('must be included as "misc/Widget.h"', source=SOURCE.replace('"Widget.h"', '<misc/Widget.h>'))
         self.assert_problem('block comment', source=SOURCE + '/*\n#include "Widget.h"\n*/\n')

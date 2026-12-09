@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x154cc50",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "or-assign, local copy, bitfield, by-value helper"
+      ],
+      "still_differs": "dirty-flag update done in memory instead of through a register; size short",
+      "suspected_cause": "unknown original flag-update spelling",
+      "best_similarity": 62.89,
+      "similarity_basis": "matching bytes over target size",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    },
+    {
+      "category": "register-schedule",
+      "tried": [
+        "a direct or equals or a small helper setting the bit",
+        "an intrinsic bit test and set on a long flag word",
+        "a bitfield member with the sampler bit",
+        "a helper returning the word with the bit added",
+        "a 64 bit mask for the bit set",
+        "volatile flag words",
+        "the o2 os recipe",
+        "masking the shift count or other bit parameter types",
+        "the o2 os, o2 fast float and o2 os without exceptions recipes"
+      ],
+      "still_differs": "same size; the target sets the flag bit with a 32 bit bit set, ours with a 64 bit or, two instructions differ",
+      "suspected_cause": "the source form of the flag word update, not found; volatile flag words give the separate load, set and store",
+      "best_similarity": 91.75,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/154cc50.cpp"
+      }
+    }
+  ]
+}

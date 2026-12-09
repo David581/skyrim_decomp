@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x75bc40",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "a range for loop with a return",
+        "an explicit pointer loop",
+        "a break then a test",
+        "a find returning a pointer",
+        "a bool helper",
+        "while and endless for loops",
+        "end computed from begin and size",
+        "an index loop",
+        "a search loop followed by a test against a fresh end",
+        "the compiler setting sweep (default best)"
+      ],
+      "still_differs": "the target search loop is not rotated (test at the top, jump back, found block right after the loop); ours is rotated",
+      "suspected_cause": "a loop spelling not found; comparing against a fresh end after a break fixed a register copy but kept the rotation",
+      "best_similarity": 77.1,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/75bc40.cpp"
+      }
+    }
+  ]
+}

@@ -12,10 +12,7 @@
 // 0x28e7d0 TESObjectWEAP::GetNumProjectiles
 // g_defaultNumProjectiles: GUESS(low); the byte returned when the weapon has no ranged data
 // 0x28baf0 TESObjectWEAP::Function28baf0
-// Drafted by v-macrev, assisted by claude-haiku-5-5.
 #include "TESObjectWEAP.h"
-
-extern std::uint8_t g_defaultNumProjectiles;
 
 std::uint8_t TESObjectWEAP::GetNumProjectiles() const
 {
@@ -24,15 +21,6 @@ std::uint8_t TESObjectWEAP::GetNumProjectiles() const
     }
     return g_defaultNumProjectiles;
 }
-
-// kObjectTypeNames: GUESS(low); the table of type name strings indexed by unk19D
-extern const char* kObjectTypeNames[];
-
-// ResolveOwnerFile: GUESS(low); the callee takes the form and a 32-bit index, and returns the file
-TESFile* ResolveOwnerFile(const TESForm* a_form, std::uint32_t a_index);
-
-// ImpactDataSetFunction31e710: GUESS(low); the callee at 0x31e710 takes the impact data set and returns a pointer
-void* ImpactDataSetFunction31e710(BGSImpactDataSet* a_set);
 
 // Not compared: defined so that the compiler emits the vftable and, beside it, the
 // deleting destructor that is compared (cookbook rule 14).

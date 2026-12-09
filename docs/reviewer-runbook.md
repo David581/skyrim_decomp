@@ -97,6 +97,10 @@ blocks; list what you find as `naming_findings` and still approve.
    - no byte steering: no nonsensical control flow, dead code, helper, attribute or intrinsic
      whose only plausible reason is forcing bytes; a justification comment that is not a reason a
      programmer had counts here;
+   - exception: an inline `noexcept` helper around a call is not byte steering when its
+     `// noexcept:` comment cites a terminate state in the target's exception data and its name is
+     labelled `GUESS(low)` (`docs/code-rules.md`, R38; `docs/authorizations.md`, Notes). Codegen-only
+     `noinline` stays steering;
    - named unknown members (for example `std::uint64_t unk10;`) at their offsets are acceptable for
      regions the reviewed function does not access. Reject only when a field the function reads or
      writes is hidden in opaque storage, a byte array or filler, or when one big array stands in for
@@ -112,10 +116,15 @@ blocks; list what you find as `naming_findings` and still approve.
    `momusdigital/fnv_decomp@2b07cb3e` or `momusdigital/f3_decomp@f5bac1b5` (allowed by maintainer decision), no leaked or proprietary
    material. The source header states provenance and source exposure, and what it says about
    origin and licence is true. Start from the packet's `body origin` list and its per-function
-   `community/sibling body similarity` line: every `adapted` body must be named in the unit
+   `community/sibling body similarity` line: every `similar` body must be named in the unit
    header with its upstream file, revision and licence (NG: MIT, with NG's notice kept in the file as the one-line `SPDX-License-Identifier: MIT (... Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)`, which is the whole notice the header policy asks for; do not reject because the full licence text was removed;
    powerof3: GPL-3.0; FNV: a `Sibling source:` line), and a header claim about what is not copied
-   must be true. `trivial` bodies need no statement; a body that is one `return` of comparisons and `&&`/`||`/`!` over parameters, members and literals counts as trivial.
+   must be true. `similar` is a token-similarity measure, not a finding of adaptation: a header that
+   names the resemblance and says the upstream body was not opened (the tool prints `declares it
+   not opened`) does not contradict a `similar` hit, and is judged like any other claim, against the
+   unit and the upstream body. A `short helper` hit (a spin lock unlock, refcount or small vector
+   operator) has few natural spellings, so a close match is weak evidence of copying on its own.
+   `trivial` bodies need no statement; a body that is one `return` of comparisons and `&&`/`||`/`!` over parameters, members and literals counts as trivial.
    Admitted Reviewers are authorized to read the FNV source and local index for this comparison (see `docs/authorizations.md`, Notes).
    Open the FNV function the pack or `.local/analysis/fnv_index.jsonl` lists for each reviewed
    function and compare; reuse without a `Sibling source:` line, or a false origin or licence

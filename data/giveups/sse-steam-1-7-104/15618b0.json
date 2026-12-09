@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x15618b0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "two compared shapes",
+        "the group counter declared as a volatile unsigned interlocked counter (kept)",
+        "a signed counter type",
+        "the depth computed through a geometry local (kept)"
+      ],
+      "still_differs": "the object and the flags parameter are in swapped registers and one register copy is missing",
+      "suspected_cause": "register colouring; the counter type matches the reloads the target performs",
+      "best_similarity": 89.81,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/15618b0.cpp"
+      }
+    }
+  ]
+}

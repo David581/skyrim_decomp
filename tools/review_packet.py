@@ -174,6 +174,8 @@ def origin_view(root, unit):
         out.append(f'  trivial, same as community or sibling ({len(same)}): {", ".join(same)}')
     if not hits:
         out.append('  none at or above the threshold')
+    elif any(not h['trivial'] for h in hits):
+        out.append(f'  {check_origin.SIMILAR_NOTE}')
     return hits, out
 
 

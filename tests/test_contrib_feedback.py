@@ -4,6 +4,7 @@ import copy
 import io
 import json
 from pathlib import Path
+import re
 import subprocess
 import sys
 import tempfile
@@ -17,6 +18,7 @@ import self_review
 
 HEAD = 'a' * 40
 OLD = 'b' * 40
+MAIN = 'c' * 40
 BEFORE = '2026-01-01T00:00:00Z'
 COMMIT = '2026-01-02T00:00:00Z'
 NEW = '2026-01-03T00:00:00Z'
@@ -174,6 +176,7 @@ class GhTests(unittest.TestCase):
                                                        pageInfo=dict(hasNextPage=False, endCursor=None))
         self.reviews, self.comments, self.checks = [review()], [comment()], []
         self.failure = None
+        self.pr_files, self.blobs = [], {}  # blobs: {(ref, path): text} the self-review coverage query reads
 
     def run_gh(self, argv, **kw):
         self.calls.append(argv)
@@ -190,7 +193,12 @@ class GhTests(unittest.TestCase):
             if path == 'user':
                 value = dict(login='contributor')
             elif path == 'graphql':
-                if feedback.COMMENT_QUERY in argv[4]:
+                if 'object(expression:' in argv[4]:
+                    found = re.findall(r'(b\d+): object\(expression: "([0-9a-f]+):([^"]+)"\)', argv[4])
+                    value = dict(data=dict(repository={
+                        alias: (dict(text=self.blobs[ref, name], isTruncated=False, isBinary=False)
+                                if (ref, name) in self.blobs else None) for alias, ref, name in found}))
+                elif feedback.COMMENT_QUERY in argv[4]:
                     value = dict(data=dict(node=dict(comments=self.extra_comments)))
                 else:
                     value = dict(data=dict(repository=dict(pullRequest=dict(
@@ -199,7 +207,11 @@ class GhTests(unittest.TestCase):
             elif '/pulls?state=open' in path:
                 value = self.prs if path.endswith('page=1') else []
             elif path == 'repos/example/project/pulls/1':
-                value = pr()
+                value = dict(pr(), base=dict(sha=MAIN))
+            elif '/pulls/1/files?' in path:
+                value = self.pr_files if path.endswith('page=1') else []
+            elif path == f'repos/example/project/compare/{MAIN}...{HEAD}':
+                value = dict(merge_base_commit=dict(sha=OLD))
             elif path.startswith('repos/example/project/collaborators?'):
                 value = [dict(login='example', permissions={'admin': True}),
                          dict(login='other-maintainer', permissions={'maintain': True}),
@@ -438,6 +450,69 @@ class GhTests(unittest.TestCase):
                 self.assertEqual(data['verdict'], 'ready')
                 self.assertEqual(data['model'], model)
         self.assertEqual(len(posts), 2)
+
+    def coverage_fixture(self):
+        """One unit that keeps 0x10 from the merge base and adds 0x20 (header) and 0x30 (source)."""
+        unit = 'reconstruction/synthetic/Unit'
+        self.pr_files = [dict(filename=unit + '.cpp', status='modified'), dict(filename='docs/x.md', status='added')]
+        self.blobs = {(OLD, unit + '.cpp'): '// 0x10 Unit::A\nint a;\n',
+                      (HEAD, unit + '.h'): '// 0x20 Unit::B\n',
+                      (HEAD, unit + '.cpp'): '// 0x10 Unit::A\n// 0x30 Unit::C\nint a;\n'}
+        return unit + '.cpp'
+
+    def test_self_review_brief_lists_every_function_by_unit(self):
+        unit = self.coverage_fixture()
+        code, data = self.invoke(('self-review', '1', '--json'))
+        self.assertEqual(code, contrib.OK)
+        self.assertEqual(data['functions'], 3)
+        self.assertIn(f'Coverage\n\n- {unit}: 0x10 <status or unchanged>, 0x20 <status>, 0x30 <status>',
+                      data['brief'])
+        self.assertIn('Do not sample.', data['brief'])
+        self.pr_files = []
+        code, data = self.invoke(('self-review', '1', '--json'))
+        self.assertIn('Coverage\n\n- None.', data['brief'])
+        self.assertEqual(data['functions'], 0)
+
+    def test_self_review_post_refuses_incomplete_coverage(self):
+        unit = self.coverage_fixture()
+        path = Path(self.tmp.name) / 'self-review.txt'
+        posts = []
+
+        def posting(argv, **kw):
+            if argv[1:3] == ['pr', 'comment']:
+                posts.append(kw['input'])
+                return subprocess.CompletedProcess(argv, 0, URL + '\n', '')
+            return self.run_gh(argv, **kw)
+
+        self.ctx.runner = posting
+        model = 'provider/example-model-2026'
+        checks = '\n'.join(f'- {label}: none found' for label in self_review.CHECKS)
+        base = (f'Model: {model} · {self_review.CONTEXT} · Head: {HEAD}\n\n'
+                f'Verdict: ready\n\nChecked\n\n{checks}\n\nFindings\n\n- None.\n')
+        cli = ('self-review', '1', '--post', str(path), '--json')
+        for coverage, error in (
+                ('', 'no Coverage section'),
+                (f'- {unit}: 0x10 unchanged, 0x20 ok', 'missing 0x30'),
+                (f'- {unit}: 0x10 ok, 0x20 ok, 0x30 ok, 0x40 ok', 'not in the PR 0x40'),
+                (f'- {unit}: 0x10 ok, 0x20 unchanged, 0x30 ok', 'marked unchanged but new in the PR 0x20'),
+                (f'- reconstruction/synthetic/Other.cpp: 0x10 ok, 0x20 ok, 0x30 ok', 'listed under another unit'),
+                (f'- {unit}: 0x10 ok, 0x20 skimmed, 0x30 ok', 'invalid self-review format'),
+                (f'- {unit}: 0x10 ok, 0x20 blocking, 0x30 ok', 'invalid self-review format')):
+            with self.subTest(coverage=coverage):
+                path.write_text(base + (f'\nCoverage\n\n{coverage}\n' if coverage else ''))
+                code, data = self.invoke(cli)
+                self.assertNotEqual(code, contrib.OK)
+                self.assertIn(error, data['error'])
+        self.assertEqual(posts, [])
+        complete = f'- {unit}: 0x10 unchanged, 0x20 advisory, 0x30 ok'
+        path.write_text(base.replace('- None.', '- Advisory: Explain the spelling (0x20).')
+                        + f'\nCoverage\n\n{complete}\n')
+        code, data = self.invoke(cli)
+        self.assertEqual(code, contrib.OK)
+        self.assertTrue(posts[-1].endswith(f'\n\nCoverage\n\n{complete}\n'))
+        self.assertEqual(self_review.parse(posts[-1]), (HEAD, 'ready', model))
+        self.assertEqual(self_review.body_coverage(posts[-1]),
+                         {0x10: (unit, 'unchanged'), 0x20: (unit, 'advisory'), 0x30: (unit, 'ok')})
 
     def test_go_and_submit_print_advisory_without_changing_their_result(self):
         for command in ('go', 'submit'):

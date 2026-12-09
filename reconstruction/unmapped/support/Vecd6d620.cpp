@@ -11,10 +11,10 @@ void Vecd6d620::SetSize(std::size_t a_size)
 {
     if (a_size < size) {
         if (a_size < (capacity >> 1)) {
-            Reallocate(this, a_size);
+            Allocatord6d620::Reallocate(this, a_size);
         }
     } else if (a_size >= capacity) {
-        Reallocate(this, a_size + (a_size >> 2));
+        Allocatord6d620::Reallocate(this, a_size + (a_size >> 2));
     }
     size = a_size;
 }

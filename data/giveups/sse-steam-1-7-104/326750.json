@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x326750",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "the drafted form only",
+        "an accessor for the second handle",
+        "the o2 os, o2 fast float and o2 os without exceptions recipes"
+      ],
+      "still_differs": "same size; the arguments of the final tail call are set up in a different order",
+      "suspected_cause": "argument evaluation order, source shape not found",
+      "best_similarity": 95.6,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/326750.cpp"
+      }
+    }
+  ]
+}

@@ -1,6 +1,6 @@
-// Source exposure: mixed (community headers; the pinned image listing).
+// Source exposure: mixed (the pinned image listing; through BSFixedString.h, community headers).
 // Code origin: twin of the matched 0x49fd40 (reconstruction/unmapped/support/BSTArray_49fd40.cpp): source copied with names replaced; a near twin, differing only in what it references and in member offsets.
-// SPDX-License-Identifier: CC0-1.0
+// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // 0x14c6dd0 BSTArray_14c6dd0::~BSTArray_14c6dd0
 // CI hash: 0x14c6dd0 ??1BSTArray_14c6dd0@@QEAA@XZ
 #include "BSTArray_14c6dd0.h"

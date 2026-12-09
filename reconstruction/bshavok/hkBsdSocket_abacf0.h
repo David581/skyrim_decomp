@@ -1,5 +1,5 @@
 // Source exposure: mixed (pinned image listing; CrashLogger PDB names; Fallout 4 symbol layout hint).
-// Code origin: original, from the pinned image listing; names also from the CrashLogger PDB.
+// Code origin: original, from the pinned image listing; names also from the CrashLogger PDB. No sibling source was read for this unit; the body is a two-line wrapper around WSAAsyncSelect, so other implementations of it read alike.
 // hkBsdSocket, hkBsdSocket::Func9_1409DED50: CRASHLOGGER_PDB(59818@2026.10.24)
 // WSAAsyncSelect: CRASHLOGGER_PDB(59818@2026.10.24)
 // WSAAsyncSelect parameter types: GUESS(low) STANDIN

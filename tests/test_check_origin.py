@@ -123,7 +123,7 @@ void Thing::Different() { Compute(); }
     def hits(self):
         return co.check_unit([self.unit], self.clones, root=self.root)
 
-    def test_adapted_trivial_fork_and_undeclared(self):
+    def test_similar_trivial_fork_and_undeclared(self):
         self.write('// Thing members.\n')
         hits = self.hits()
         by = {(h['repo'], h['function']): h for h in hits}
@@ -139,7 +139,8 @@ void Thing::Different() { Compute(); }
         self.assertNotIn(('Owner/NG', 'Thing::Other'), by)
         self.assertNotIn(('Owner/NG', 'Thing::Different'), by)
         self.assertIn('NOT', co.describe(same))
-        self.assertIn('adapted, NOT declared', co.function_lines('Thing::Same', hits))
+        self.assertIn('similar, short helper, NOT declared', co.function_lines('Thing::Same', hits))
+        self.assertNotIn('adapted', co.describe(same) + co.function_lines('Thing::Same', hits))
         self.assertIn('none at or above', co.function_lines('Thing::Missing', hits))
 
     def test_declared_needs_method_and_file(self):
@@ -149,6 +150,32 @@ void Thing::Different() { Compute(); }
         self.assertTrue(next(h for h in self.hits() if h['function'] == 'Thing::Same')['declared'])
         self.write('// Adapted code: Other from Owner/NG src/Thing.cpp (MIT).\n')
         self.assertFalse(next(h for h in self.hits() if h['function'] == 'Thing::Same')['declared'])
+
+    def test_a_declared_resemblance_that_was_not_opened_is_reported_as_such(self):
+        self.write('// Adapted bodies: none known. The origin check reports Thing::Same as similar to Owner/NG@abc1234 '
+                   'src/Thing.cpp:2 (MIT); that file was not opened while drafting and nothing was adapted from it.\n')
+        hits = self.hits()
+        same = next(h for h in hits if h['repo'] == 'Owner/NG' and h['function'] == 'Thing::Same')
+        self.assertTrue(same['declared'])
+        self.assertTrue(same['not_opened'])
+        self.assertFalse(same['trivial'])
+        self.assertIn('(similar, short helper; header names it and the upstream file and declares it not opened)', co.describe(same))
+        self.assertIn('similar, short helper, declared as not opened', co.function_lines('Thing::Same', hits))
+
+    def test_an_adapted_declaration_is_not_read_as_not_opened(self):
+        self.write('// Adapted bodies: Thing::Same from Owner/NG@abc1234 src/Thing.cpp:2 (MIT). '
+                   'Nothing else was opened.\n')
+        same = next(h for h in self.hits() if h['repo'] == 'Owner/NG' and h['function'] == 'Thing::Same')
+        self.assertTrue(same['declared'])
+        self.assertFalse(same['not_opened'])
+        self.assertIn('(similar, short helper; header names it and the upstream file)', co.describe(same))
+
+    def test_sibling_resemblance_line_counts_as_not_opened(self):
+        header = ('// Sibling source: momusdigital/fnv_decomp@2b07cb3e src/Thing.cpp:3 resembles Thing::Same '
+                  '(found after drafting; the body was not opened while drafting; nothing was adapted from it; CC0-1.0)')
+        self.assertTrue(co.declared(header, 'momusdigital/fnv_decomp', 'src/Thing.cpp', 'Same'))
+        self.assertTrue(co.declared_not_opened(header, 'src/Thing.cpp', 'Same'))
+        self.assertFalse(co.declared_not_opened(header, 'src/Other.cpp', 'Other'))
 
     def test_sibling_needs_its_line(self):
         self.assertFalse(co.declared('// Same: see src/Thing.cpp', 'momusdigital/fnv_decomp', 'src/Thing.cpp', 'Same'))
@@ -167,6 +194,41 @@ void Thing::Different() { Compute(); }
         self.assertTrue(any(h['function'] == 'Thing::Same' for h in co.check_unit([self.unit], self.clones,
                                                                                    threshold=0.99, root=self.root)))
         self.assertEqual([h for h in co.check_unit([self.unit], self.clones, threshold=1.01, root=self.root)], [])
+
+
+class ShortHelpers(unittest.TestCase):
+    def tokens(self, body, params=()):
+        return co.normalise(body, params)
+
+    def test_spin_lock_unlock_and_vector_operator_are_short_helpers(self):
+        unlock = ('unsigned self = CurrentThread(); Fence(); if (owner == self) { if (count == 1) { owner = 0; '
+                  'Fence(); Exchange(&count, 0, 1); } else { Decrement(&count); } }')
+        self.assertTrue(co.short_helper(self.tokens(unlock)))
+        self.assertTrue(co.short_helper(self.tokens('x -= a.x; y -= a.y; z -= a.z; return *this;', ['a'])))
+        self.assertFalse(co.trivial(self.tokens('x -= a.x; y -= a.y; z -= a.z; return *this;', ['a'])))
+
+    def test_loops_strings_allocation_and_long_bodies_are_not(self):
+        self.assertFalse(co.short_helper(self.tokens('for (int i = 0; i < n; ++i) { Add(i); }')))
+        self.assertFalse(co.short_helper(self.tokens('Log("hello");')))
+        self.assertFalse(co.short_helper(self.tokens('return new Thing();')))
+        self.assertFalse(co.short_helper(self.tokens('if (a) b(); if (c) d(); if (e) f();')))
+        self.assertFalse(co.short_helper(self.tokens(' '.join(f'v{n} = {n};' for n in range(20)))))
+
+    def test_a_short_helper_hit_still_needs_its_header_statement(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / 'up/src').mkdir(parents=True)
+            body = 'Vec& Vec::operator-=(const Vec& a_rhs)\n{\n    x -= a_rhs.x;\n    y -= a_rhs.y;\n    return *this;\n}\n'
+            (root / 'up/src/Vec.cpp').write_text(body)
+            unit = root / 'reconstruction/v/Vec.cpp'
+            unit.parent.mkdir(parents=True)
+            unit.write_text('// Vec.\n' + body.replace('a_rhs', 'other'))
+            clones = [co.Clone('Owner/NG', root / 'up', 'MIT', ('src',), None)]
+            hit, = co.check_unit([unit], clones, root=root)
+            self.assertTrue(hit['short_helper'])
+            self.assertFalse(hit['trivial'])
+            self.assertFalse(hit['declared'])
+            self.assertIn('(similar, short helper; header does NOT name it', co.describe(hit))
 
 
 if __name__ == '__main__':

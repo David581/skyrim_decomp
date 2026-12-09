@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x152cde0",
+  "records": [
+    {
+      "category": "other",
+      "tried": [
+        "the held signed compare against zero (passes, but steered by the bytes; withdrawn)",
+        "a plain not set test of flag bit 2 (kept)",
+        "the flag field as a 32 bit unsigned",
+        "the flag field as a signed byte",
+        "the two conditions in swapped order",
+        "an equals zero test with a null handle test",
+        "a local bool for the flag test"
+      ],
+      "still_differs": "one branch after the flag test: the target uses an unsigned above jump where every natural spelling gives a not equal jump",
+      "suspected_cause": "the original wrote the flag test as some comparison against zero that the compiler kept as unsigned above; no plain spelling found",
+      "best_similarity": 97.8,
+      "similarity_basis": "aligned matching bytes, 89 of 91",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/152cde0.cpp"
+      }
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x1246ba0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "a smart pointer local copied from a member",
+        "a plain counter",
+        "release deleting inside the member",
+        "a weighted temporary assigned whole",
+        "a local built from a raw member pointer",
+        "an atomic add increment",
+        "a by value getter passed to an inline setter"
+      ],
+      "still_differs": "ours keeps the reference count address in a register and saves another register; the target addresses the count directly",
+      "suspected_cause": "the inline helper or temporary that passes the shared pointer, not found",
+      "best_similarity": 57.35,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/1246ba0.cpp"
+      }
+    }
+  ]
+}

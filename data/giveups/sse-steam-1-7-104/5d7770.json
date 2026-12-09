@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x5d7770",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "a member equality operator on the fixed string, event tag on the left",
+        "the same with the operands swapped",
+        "a free equality operator (kept)",
+        "comparing the text pointers: worse",
+        "a local const reference to the stop string, operands swapped",
+        "the flag bit moved to a constant"
+      ],
+      "still_differs": "the string pointer loaded from the strings holder goes into another register than the target uses for the compare with the event tag; one register choice over two instructions",
+      "suspected_cause": "register allocation from an unknown inlined comparison helper or argument order; a candidate for a permuter run",
+      "best_distance": 1.0,
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/5d7770.cpp"
+      }
+    }
+  ]
+}

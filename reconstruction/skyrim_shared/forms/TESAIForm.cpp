@@ -3,6 +3,8 @@
 // SPDX-License-Identifier: CC0-1.0
 // 0x1dee90 TESAIForm::Function1dee90
 // 0x1dee20 TESAIForm::Function1dee20
+// 0x1dea40 TESAIForm::Function1dea40
+// CI hash: 0x1dea40 ?Function1dea40@TESAIForm@@SAMM@Z
 // Adapted bodies: none
 #include "TESAIForm.h"
 #include <cstring>
@@ -69,4 +71,25 @@ std::uint16_t TESAIForm::Function1dee20(std::uint32_t a_index) const
 void TESAIForm::Function1dee90()
 {
     aiPackages.Function4a2670();
+}
+
+float TESAIForm::Function1dea40(float a_value)
+{
+    float value = a_value > 0.0f ? a_value : 0.0f;
+    if (!(value < gBlendTableMax)) {
+        value = gBlendTableMax;
+    }
+    const float truncated = static_cast<float>(static_cast<int>(value));
+    float lower = truncated;
+    if (!(value - truncated >= 0.0f)) {
+        lower = truncated - unknownLocationConstant1b5be28;
+    }
+    const std::uint32_t lowerIndex = static_cast<std::uint32_t>(lower);
+    float upper = static_cast<float>(static_cast<int>(value));
+    if (!(upper - value >= 0.0f)) {
+        upper += unknownLocationConstant1b5be28;
+    }
+    const std::uint32_t upperIndex = static_cast<std::uint32_t>(upper);
+    const float base = gBlendTable[lowerIndex]->value08;
+    return (gBlendTable[upperIndex]->value08 - base) * (value - static_cast<float>(lowerIndex)) + base;
 }

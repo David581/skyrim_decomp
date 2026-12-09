@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x1213580",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "an index of helper",
+        "the loop written inline",
+        "the result declared after the loop",
+        "a count local",
+        "a select expression for the result",
+        "the swapped loop condition",
+        "a while loop",
+        "an entry reference",
+        "the o2 os recipe"
+      ],
+      "still_differs": "the structure is the same; the registers holding the index, the counter, the size and the not found constant differ",
+      "suspected_cause": "cookbook rule 44, the find loop register wall",
+      "best_similarity": 67.86,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/1213580.cpp"
+      }
+    }
+  ]
+}
