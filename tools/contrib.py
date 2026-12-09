@@ -2908,6 +2908,31 @@ def unit_recipe(root, compiled, fallback):
     return found.group(0)
 
 
+DIAGNOSTICS_KEEP_SECONDS = 24 * 3600
+
+
+def invocation_diagnostics(private_root, function_id):
+    """A diagnostics path no other comparison can touch.
+
+    The verifier writes a flat task beside its diagnostics and a subprocess then reads it back, so two
+    comparisons of the same function (a second terminal, a shared storage directory, the parallel test
+    classes that reuse one synthetic task) must never meet at one path: one would replace the other's
+    task between the write and the read. Each call gets its own freshly created directory under the
+    function's folder. Directories of earlier calls are pruned once a day old, long after any
+    comparison could still be running.
+    """
+    folder = Path(private_root) / 'contrib' / 'diagnostics' / function_id
+    folder.mkdir(parents=True, exist_ok=True)
+    cutoff = time.time() - DIAGNOSTICS_KEEP_SECONDS
+    for old in folder.iterdir():
+        try:
+            if old.is_dir() and old.stat().st_mtime < cutoff:
+                shutil.rmtree(old, ignore_errors=True)
+        except OSError:
+            pass
+    return Path(tempfile.mkdtemp(prefix='run-', dir=folder)) / 'diagnostics.json'
+
+
 def compare_function(ctx, root, tdir, task, fn, built, recipe_rel, exe, target, fdir):
     """Compare one function of a compiled unit with the comparator; the report is written to `fdir`."""
     import verify_function
@@ -2920,7 +2945,7 @@ def compare_function(ctx, root, tdir, task, fn, built, recipe_rel, exe, target, 
         'verify_task_schema': 1, 'task': vtask, 'recipe': str(root / recipe_rel),
         'symbols': str(tdir / 'symbols.json'), 'manifest': str(root / 'builds/target.json')}, indent=2))
     diag_root = ctx.local if ctx.env.get('SR_LOCAL_DIR') else verify_function.PRIVATE_ROOT
-    diag = diag_root / 'contrib' / 'diagnostics' / f'{task["task_id"]}-{rva:x}.json'
+    diag = invocation_diagnostics(diag_root, f'{task["task_id"]}-{rva:x}')
     if ctx.env.get('SR_LOCAL_DIR'):
         compare_with_local_dir(ctx, fdir / 'task-file.json', built, exe, fdir / 'report.json', diag)
     else:

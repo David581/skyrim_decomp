@@ -1,5 +1,8 @@
 """CI scans changed infrastructure blobs and keeps the full check for its inputs."""
+import contextlib
+import io
 from pathlib import Path
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -53,3 +56,89 @@ class CiCheckTests(unittest.TestCase):
         with patch.object(ci_check, 'full_check', return_value=0) as full:
             self.assertEqual(ci_check.main([]), 0)
             full.assert_called_once_with()
+
+    # The event's base can be older than the merge commit's first parent; nothing else may differ.
+
+    def merge_after_base_moved(self, name='tests/new_test.py', payload=b'# clean\n'):
+        self.git('switch', '-qc', 'topic')
+        (self.root / name).parent.mkdir(parents=True, exist_ok=True)
+        (self.root / name).write_bytes(payload)
+        self.git('add', '--', name)
+        self.git('commit', '-qm', 'topic')
+        self.head = self.git('rev-parse', 'HEAD')
+        self.git('switch', '-q', 'main')
+        (self.root / 'moved.txt').write_text('main moved after the event fired\n')
+        self.git('add', '--', 'moved.txt')
+        self.git('commit', '-qm', 'main advances')
+        self.moved = self.git('rev-parse', 'HEAD')
+        self.git('merge', '--no-ff', '-qm', 'merge', 'topic')
+
+    def test_stale_event_base_resolves_to_the_merge_first_parent(self):
+        self.merge_after_base_moved()
+        self.assertNotEqual(self.moved, self.base)
+        self.assertEqual(ci_check.resolve_pr_base(self.base, self.head), self.moved)
+        with patch.object(ci_check, 'full_check', side_effect=AssertionError('unnecessary full check')):
+            self.assertEqual(ci_check.main(['--pr-base', self.base, '--pr-head', self.head]), 0)
+
+    def test_scope_is_the_pr_diff_not_the_main_advance(self):
+        self.merge_after_base_moved()
+        base = ci_check.resolve_pr_base(self.base, self.head)
+        self.assertEqual(ci_check.scoped_pr_paths(base), ['tests/new_test.py'])
+
+    def test_a_bad_blob_still_fails_when_the_base_moved(self):
+        self.merge_after_base_moved(name='tests/literal[1].py', payload=b'\x00')
+        (self.root / 'tests/literal[1].py').write_text('# clean working copy\n')
+        with patch.object(ci_check, 'full_check', side_effect=AssertionError('unnecessary full check')):
+            self.assertEqual(ci_check.main(['--pr-base', self.base, '--pr-head', self.head]), 1)
+
+    def test_a_validator_change_keeps_the_full_check_when_the_base_moved(self):
+        self.merge_after_base_moved(name='tools/check.py', payload=b'# synthetic validator\n')
+        with patch.object(ci_check, 'full_check', return_value=0) as full:
+            self.assertEqual(ci_check.main(['--pr-base', self.base, '--pr-head', self.head]), 0)
+            full.assert_called_once_with()
+
+    def failure(self, *args):
+        stderr = io.StringIO()
+        with contextlib.redirect_stderr(stderr), patch.object(
+                ci_check, 'full_check', side_effect=AssertionError('a refused pair must not be checked')):
+            self.assertEqual(ci_check.main(list(args)), 1)
+        return stderr.getvalue()
+
+    def test_merge_of_another_head_is_refused_with_a_requeue_message(self):
+        self.merge_after_base_moved()
+        message = self.failure('--pr-base', self.base, '--pr-head', self.moved)
+        self.assertIn('requeue', message)
+
+    def test_unrelated_event_base_is_refused(self):
+        self.merge_after_base_moved()
+        self.git('switch', '-q', '--orphan', 'unrelated')
+        self.git('commit', '-qm', 'unrelated root', '--allow-empty')
+        unrelated = self.git('rev-parse', 'HEAD')
+        self.git('switch', '-q', 'main')
+        message = self.failure('--pr-base', unrelated, '--pr-head', self.head)
+        self.assertIn('not an ancestor', message)
+
+    def test_event_base_ahead_of_the_merge_is_refused(self):
+        self.merge_after_base_moved()
+        newer = self.git('commit-tree', 'HEAD^{tree}', '-p', 'HEAD', '-m', 'main moved on after the merge was built')
+        message = self.failure('--pr-base', newer, '--pr-head', self.head)
+        self.assertIn('not an ancestor', message)
+
+    def test_a_checkout_that_is_not_a_merge_is_refused(self):
+        self.merge_after_base_moved()
+        self.git('checkout', '-q', '--detach', self.moved)
+        message = self.failure('--pr-base', self.base, '--pr-head', self.head)
+        self.assertIn('requeue', message)
+
+    def test_unreachable_history_is_refused_not_ignored(self):
+        self.merge_after_base_moved()
+        shallow = self.root.parent / (self.root.name + '-shallow')
+        self.addCleanup(shutil.rmtree, shallow, ignore_errors=True)
+        subprocess.check_call(['git', 'clone', '-q', '--depth=2', self.root.as_uri(), str(shallow)])
+        self.assertEqual(subprocess.check_output(['git', 'rev-parse', '--is-shallow-repository'],
+                                                 cwd=shallow, text=True).strip(), 'true')
+        subprocess.check_call(['git', 'remote', 'set-url', 'origin', str(shallow / 'missing')], cwd=shallow)
+        with patch.object(ci_check, 'ROOT', shallow):
+            with self.assertRaises(ValueError) as caught:
+                ci_check.resolve_pr_base(self.base, self.head)
+        self.assertIn('requeue', str(caught.exception))

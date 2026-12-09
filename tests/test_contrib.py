@@ -15,6 +15,7 @@ import shutil
 import subprocess
 import sys
 import tempfile
+import time
 import unittest
 import unittest.mock
 
@@ -761,7 +762,8 @@ class CompareTests(Base):
         self.assertEqual(code, default_code)
         self.assertEqual(data['functions'], default_data['functions'])
         self.assertEqual(data['comparator'], default_data['comparator'])
-        self.assertTrue((shared / f'contrib/diagnostics/contrib-synthetic-{sp.LAYOUT[sp.FUNCTION]:x}.json').is_file())
+        kept = shared / f'contrib/diagnostics/contrib-synthetic-{sp.LAYOUT[sp.FUNCTION]:x}'
+        self.assertEqual(len(list(kept.glob('run-*/diagnostics.json'))), 1)
         self.assertTrue(Path(data['private_dir']).is_relative_to(shared))
         # A failure must also agree with the default path, not merely a successful fixture.
         code = bytearray(sp.CODE)
@@ -774,6 +776,75 @@ class CompareTests(Base):
         code, data, _ = contrib.run_compare(ctx, 'contrib-synthetic')
         self.assertEqual((code, data['functions']), (default_code, default_data['functions']))
         self.assertEqual(code, contrib.FAILED)
+
+    def second_variant(self):
+        """A copy of the fixture whose image and manifest carry a different function body."""
+        repo, private = self.tmp / 'repo-b', self.tmp / 'private-b'
+        shutil.copytree(self.repo, repo)
+        shutil.copytree(self.private, private)
+        code = bytearray(sp.CODE)
+        code[0x17] = 2  # Synthetic add operand differs, with the same instruction shape.
+        inputs = sp.inputs(image=sp.pe_image(code=bytes(code)))
+        image = self.tmp / 'image-b.pe'
+        image.write_bytes(inputs['image_bytes'])
+        (repo / 'builds/target.json').write_text(json.dumps(dict(inputs['manifest'], version='synthetic', store='none')))
+        return contrib.Ctx(repo=repo, private=private, interactive=False, as_json=True,
+                           env=dict(self.ctx_.env, SR_SKYRIM_EXE=str(image)))
+
+    def test_overlapping_comparisons_of_one_task_do_not_share_diagnostics(self):
+        """Two comparisons of the same synthetic task id and RVA, one against a different image and
+        manifest, are held between writing their flat task and launching the comparator. Each must still
+        read its own task: the first passes and the second is rejected for its code bytes."""
+        import threading
+        import verify_function
+        ctx_b = self.second_variant()
+        both_written = threading.Barrier(2, timeout=30)
+        real = subprocess.run
+        outcomes, errors = {}, []
+
+        class Shim:
+            def __getattr__(self, name):
+                return getattr(subprocess, name)
+
+            @staticmethod
+            def run(cmd, *args, **kwargs):
+                if '--task' in cmd:
+                    both_written.wait()
+                return real(cmd, *args, **kwargs)
+
+        def compare(name, ctx):
+            try:
+                code, data, _ = contrib.run_compare(ctx, 'contrib-synthetic', retry=False)
+                outcomes[name] = (code, data['functions'][0]['reason'])
+            except Exception as exc:  # noqa: BLE001 - reported by the assertion below
+                errors.append(f'{name}: {type(exc).__name__}: {exc}')
+
+        with unittest.mock.patch.object(verify_function, 'subprocess', Shim()):
+            threads = [threading.Thread(target=compare, args=item) for item in (('a', self.ctx_), ('b', ctx_b))]
+            for thread in threads:
+                thread.start()
+            for thread in threads:
+                thread.join()
+        self.assertEqual(errors, [])
+        self.assertEqual(outcomes['a'], (contrib.OK, 'all-checks-passed'))
+        self.assertEqual(outcomes['b'], (contrib.FAILED, 'code-byte-mismatch'))
+
+    def test_each_invocation_gets_its_own_diagnostics_folder(self):
+        first = contrib.invocation_diagnostics(self.tmp, 'task-1')
+        second = contrib.invocation_diagnostics(self.tmp, 'task-1')
+        self.assertNotEqual(first.parent, second.parent)
+        self.assertTrue(first.parent.is_dir() and second.parent.is_dir())
+        self.assertEqual(first.parent.parent, second.parent.parent)
+
+    def test_stale_invocation_folders_are_pruned_and_fresh_ones_kept(self):
+        first = contrib.invocation_diagnostics(self.tmp, 'task-1')
+        stale = first.parent
+        age = time.time() - contrib.DIAGNOSTICS_KEEP_SECONDS - 60
+        os.utime(stale, (age, age))
+        fresh = contrib.invocation_diagnostics(self.tmp, 'task-1')
+        again = contrib.invocation_diagnostics(self.tmp, 'task-1')
+        self.assertFalse(stale.exists())
+        self.assertTrue(fresh.parent.is_dir() and again.parent.is_dir())
 
     def test_shared_compare_keeps_diagnostics_containment(self):
         import verify_function

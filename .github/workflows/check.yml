@@ -51,12 +51,13 @@ jobs:
       # history trend computed in a second process meanwhile. See tools/ci_check.py.
       - run: |
           if [ -n "$PR_BASE" ]; then
-            python3 tools/ci_check.py --pr-base "$PR_BASE"
+            python3 tools/ci_check.py --pr-base "$PR_BASE" --pr-head "$PR_HEAD"
           else
             python3 tools/ci_check.py
           fi
         env:
           PR_BASE: ${{ github.event.pull_request.base.sha }}
+          PR_HEAD: ${{ github.event.pull_request.head.sha }}
           SR_REVISION_CACHE_PRUNE: ${{ github.event_name == 'push' && github.ref == 'refs/heads/main' && '1' || '0' }}
       - if: github.event_name == 'push' && github.ref == 'refs/heads/main'
         uses: actions/cache/save@0057852bfaa89a56745cba8c7296529d2fc39830 # v4
