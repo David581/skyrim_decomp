@@ -24938,6 +24938,16 @@ integrated source (`docs/verification.md`, "Stale acceptances and delta reviews"
 | `skyrim/controls/WeaponBeginSheatheRightHandler` | `Function7cca50` (GUESS) | `sse-steam-1-7-104` / `0x7cca50` / 102 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x7cca50.json` | matched | full | - |
 | `skyrim/controls/RightHandWeaponDrawHandler` | `Function7ccac0` (GUESS) | `sse-steam-1-7-104` / `0x7ccac0` / 341 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x7ccac0.json` | matched | full | - |
 | `unmapped/support/Obj7ccc20` | `Function7ccc20` (GUESS) | `sse-steam-1-7-104` / `0x7ccc20` / 19 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x7ccc20.json` | matched | full | - |
+| `skyrim/controls/CameraOverrideStartHandler` | `Function7ccc40` (GUESS) | `sse-steam-1-7-104` / `0x7ccc40` / 55 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x7ccc40.json` | matched | full | - |
+| `skyrim/controls/CameraOverrideStopHandler` | `Function7ccc80` (GUESS) | `sse-steam-1-7-104` / `0x7ccc80` / 55 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x7ccc80.json` | matched | full | - |
+| `skyrim/controls/HitFrameHandler` | `Function7cccc0` (GUESS) | `sse-steam-1-7-104` / `0x7cccc0` / 127 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x7cccc0.json` | matched | full | - |
+| `skyrim/controls/AnticipateAttackHandler` | `Function7ccd50` (GUESS) | `sse-steam-1-7-104` / `0x7ccd50` / 55 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x7ccd50.json` | matched | full | - |
+| `skyrim/controls/ChairEnterHandler` | `Function7ccdb0` (GUESS) | `sse-steam-1-7-104` / `0x7ccdb0` / 219 | `msvc-19.16.27054-o2-noeh` | `reports/sse-steam-1-7-104/0x7ccdb0.json` | matched | full | - |
+| `skyrim/controls/BedEnterHandler` | `Function7cd010` (GUESS) | `sse-steam-1-7-104` / `0x7cd010` / 219 | `msvc-19.16.27054-o2-noeh` | `reports/sse-steam-1-7-104/0x7cd010.json` | matched | full | - |
+| `skyrim/controls/PlayerBedEnterHandler` | `Function7cd100` (GUESS) | `sse-steam-1-7-104` / `0x7cd100` / 233 | `msvc-19.16.27054-o2-noeh` | `reports/sse-steam-1-7-104/0x7cd100.json` | matched | full | - |
+| `skyrim/controls/ChairFurnitureExitHandler` | `Function7cd1f0` (GUESS) | `sse-steam-1-7-104` / `0x7cd1f0` / 191 | `msvc-19.16.27054-o2-noeh` | `reports/sse-steam-1-7-104/0x7cd1f0.json` | matched | full | - |
+| `skyrim/controls/BedFurnitureExitHandler` | `Function7cd2c0` (GUESS) | `sse-steam-1-7-104` / `0x7cd2c0` / 191 | `msvc-19.16.27054-o2-noeh` | `reports/sse-steam-1-7-104/0x7cd2c0.json` | matched | full | - |
+| `skyrim/controls/PlayerFurnitureExitHandler` | `Function7cd390` (GUESS) | `sse-steam-1-7-104` / `0x7cd390` / 150 | `msvc-19.16.27054-o2-noeh` | `reports/sse-steam-1-7-104/0x7cd390.json` | matched | full | - |
 | `unmapped/support/Obj7cd580` | `Function7cd580` (GUESS) | `sse-steam-1-7-104` / `0x7cd580` / 19 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x7cd580.json` | matched | full | - |
 | `unmapped/support/Obj7cd5b0` | `Function7cd5b0` (GUESS) | `sse-steam-1-7-104` / `0x7cd5b0` / 19 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x7cd5b0.json` | matched | full | - |
 | `skyrim/controls/FlightLandEndHandler_7cd7b0` | `Function7cd7b0` (GUESS) | `sse-steam-1-7-104` / `0x7cd7b0` / 21 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x7cd7b0.json` | matched | full | - |

@@ -1,4 +1,4 @@
-// Source exposure: mixed (pinned-image observations and 2013 map names; uses CommonLibSSE-NG declarations through the headers).
+// Source exposure: mixed (pinned-image observations, 2013 map names, CommonLibSSE-NG@b93280e declarations, CrashLogger PDB names for comparison, and meh321/AddressLibraryDatabase@0379cb6 (permission) through the headers).
 // SPDX-License-Identifier: CC0-1.0
 // Code origin: original reconstruction from pinned-image observations.
 // 0x7cc4b0 WeaponRightSwingHandler::executeHandler
@@ -7,6 +7,7 @@
 // weapon, sound: GUESS(low)
 #include "WeaponRightSwingHandler.h"
 
+// CrashLogger PDB calls this override Handle. The 2013 map names it executeHandler.
 // Sets the swing state, plays the held weapon's configured sound if present, and notifies the actor.
 bool WeaponRightSwingHandler::executeHandler(Actor& a_actor, const BSFixedString&)
 {
