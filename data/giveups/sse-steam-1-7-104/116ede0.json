@@ -38,6 +38,27 @@
       "best_code": {
         "kind": "none"
       }
+    },
+    {
+      "category": "register-schedule",
+      "tried": [
+        "early returns per guard",
+        "single short-circuit condition",
+        "switch on the type member",
+        "const reference local",
+        "inline IsScaleformEvent helper",
+        "local copy fed to switch"
+      ],
+      "still_differs": "Only the first comparison differs: the target loads the 32-bit type into a scratch register before testing it against 6, while my build compares the message field directly in memory. The remaining 58 bytes are identical.",
+      "suspected_cause": "The original reads the type through a form the compiler refuses to fold into the compare, most likely an enum wrapper or a bitfield; the rest of the function is already exact",
+      "best_similarity": 93.5,
+      "similarity_basis": "matching bytes 58 of 62",
+      "model": "deepseek-v4.1-flash",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }
