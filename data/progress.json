@@ -749470,6 +749470,97 @@
       "owner": "claim-time",
       "evidence": "reports/sse-steam-1-7-104/0x1de8f0.json",
       "report": "reports/sse-steam-1-7-104/0x1de8f0.json"
+    },
+    {
+      "id": "sse-steam-1-7-104-0xf091a0",
+      "build_id": "sse-steam-1-7-104",
+      "rva": 15765920,
+      "size": 198,
+      "status": "matched",
+      "name": "NiVertWeightsExtraData::Functionf091a0",
+      "name_origin": "GUESS",
+      "name_source": "GUESS(low): placeholder name from the RVA; the class is the vtable owner in the project function table. RVA 0xf091a0; size from the published function bounds.",
+      "owner": "claim-time",
+      "evidence": "reports/sse-steam-1-7-104/0xf091a0.json",
+      "report": "reports/sse-steam-1-7-104/0xf091a0.json"
+    },
+    {
+      "id": "sse-steam-1-7-104-0xf68f90",
+      "build_id": "sse-steam-1-7-104",
+      "rva": 16158608,
+      "size": 198,
+      "status": "matched",
+      "name": "NiFloatExtraDataController::Functionf68f90",
+      "name_origin": "GUESS",
+      "name_source": "GUESS(low): placeholder name from the RVA; the class is the vtable owner in the project function table. RVA 0xf68f90; size from the published function bounds.",
+      "owner": "claim-time",
+      "evidence": "reports/sse-steam-1-7-104/0xf68f90.json",
+      "report": "reports/sse-steam-1-7-104/0xf68f90.json"
+    },
+    {
+      "id": "sse-steam-1-7-104-0xf7bf00",
+      "build_id": "sse-steam-1-7-104",
+      "rva": 16236288,
+      "size": 198,
+      "status": "matched",
+      "name": "NiColorExtraDataController::Functionf7bf00",
+      "name_origin": "GUESS",
+      "name_source": "GUESS(low): placeholder name from the RVA; the class is the vtable owner in the project function table. RVA 0xf7bf00; size from the published function bounds.",
+      "owner": "claim-time",
+      "evidence": "reports/sse-steam-1-7-104/0xf7bf00.json",
+      "report": "reports/sse-steam-1-7-104/0xf7bf00.json"
+    },
+    {
+      "id": "sse-steam-1-7-104-0xf8a130",
+      "build_id": "sse-steam-1-7-104",
+      "rva": 16294192,
+      "size": 198,
+      "status": "matched",
+      "name": "Functionf8a130",
+      "name_origin": "GUESS",
+      "name_source": "GUESS(low): placeholder name from the RVA; no class claimed. RVA 0xf8a130; size from the published function bounds.",
+      "owner": "claim-time",
+      "evidence": "reports/sse-steam-1-7-104/0xf8a130.json",
+      "report": "reports/sse-steam-1-7-104/0xf8a130.json"
+    },
+    {
+      "id": "sse-steam-1-7-104-0x1002890",
+      "build_id": "sse-steam-1-7-104",
+      "rva": 16787600,
+      "size": 198,
+      "status": "matched",
+      "name": "BSPSysStripUpdateModifier::Function1002890",
+      "name_origin": "GUESS",
+      "name_source": "GUESS(low): placeholder name from the RVA; the class is the vtable owner in the project function table. RVA 0x1002890; size from the published function bounds.",
+      "owner": "claim-time",
+      "evidence": "reports/sse-steam-1-7-104/0x1002890.json",
+      "report": "reports/sse-steam-1-7-104/0x1002890.json"
+    },
+    {
+      "id": "sse-steam-1-7-104-0x107fa10",
+      "build_id": "sse-steam-1-7-104",
+      "rva": 17299984,
+      "size": 198,
+      "status": "matched",
+      "name": "Function107fa10",
+      "name_origin": "GUESS",
+      "name_source": "GUESS(low): placeholder name from the RVA; no class claimed. RVA 0x107fa10; size from the published function bounds.",
+      "owner": "claim-time",
+      "evidence": "reports/sse-steam-1-7-104/0x107fa10.json",
+      "report": "reports/sse-steam-1-7-104/0x107fa10.json"
+    },
+    {
+      "id": "sse-steam-1-7-104-0x157c870",
+      "build_id": "sse-steam-1-7-104",
+      "rva": 22530160,
+      "size": 198,
+      "status": "matched",
+      "name": "Function157c870",
+      "name_origin": "GUESS",
+      "name_source": "GUESS(low): placeholder name from the RVA; no class claimed. RVA 0x157c870; size from the published function bounds.",
+      "owner": "claim-time",
+      "evidence": "reports/sse-steam-1-7-104/0x157c870.json",
+      "report": "reports/sse-steam-1-7-104/0x157c870.json"
     }
   ],
   "milestones": [
@@ -749512,7 +749603,7 @@
     "notes": "Inventory and exclusions have not been established. No completion percentage is meaningful yet."
   },
   "target_build_id": "sse-steam-1-7-104",
-  "updated_at": "2026-12-09T08:19:12Z",
+  "updated_at": "2026-12-09T08:22:25Z",
   "work_items": [
     {
       "id": "pin-target",
