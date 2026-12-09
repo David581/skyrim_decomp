@@ -23,6 +23,25 @@
       "best_code": {
         "kind": "none"
       }
+    },
+    {
+      "category": "control-flow",
+      "tried": [
+        "target and AsNode combined",
+        "early return of AsNode not null",
+        "pointer local returning not null",
+        "cast-style ternary",
+        "bool result local"
+      ],
+      "still_differs": "the null-target return value is produced from the pointer rather than a constant false",
+      "suspected_cause": "probably an IsKindOf-style inline helper returning the pointer converted to bool",
+      "best_similarity": 97.4,
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }
