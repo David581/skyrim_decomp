@@ -13,12 +13,102 @@
 // AllocateEntries, LoadEntry, FinishTimeExtrema, HashPointer, NiTimeControllerLoadBinary, NiTimeControllerSaveBinary, NiTimeControllerIsEqual: GUESS(low); the callees the listings call
 // ?__global_delete: GUESS(low); the global sized operator delete the deleting destructor calls
 // g_missingInterpolatorIndex: GUESS(low); the default index the lookup returns on a miss, bound by the unit's bind-hints.json
-// TimeFlags, ExtremaBegin, ExtremaEnd: GUESS(low); accessors for the base's unnamed padding
+// NiObject, NiTimeController: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); unit-local copies with the time controller's members named
 #pragma once
 
 #include <cstdint>
 #include <cstddef>
-#include "NiTimeController.h"
+
+class NiCloningProcess;
+class NiObjectNET;
+
+// NiObject: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); the virtual list of the folder's NiTimeController.h, unnamed slots kept only to place ProcessClone at slot 0x1D
+// NiObject::~NiObject, NiObject::ProcessClone: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// NiObject::unk01..NiObject::unk1C, NiObject::refCount: GUESS(low)
+class NiObject {
+public:
+    virtual ~NiObject();
+    virtual void unk01();
+    virtual void unk02();
+    virtual void unk03();
+    virtual void unk04();
+    virtual void unk05();
+    virtual void unk06();
+    virtual void unk07();
+    virtual void unk08();
+    virtual void unk09();
+    virtual void unk0A();
+    virtual void unk0B();
+    virtual void unk0C();
+    virtual void unk0D();
+    virtual void unk0E();
+    virtual void unk0F();
+    virtual void unk10();
+    virtual void unk11();
+    virtual void unk12();
+    virtual void unk13();
+    virtual void unk14();
+    virtual void unk15();
+    virtual void unk16();
+    virtual void unk17();
+    virtual void unk18();
+    virtual void unk19();
+    virtual void unk1A();
+    virtual void unk1B();
+    virtual void unk1C();
+    // ProcessClone::a_cloning: GUESS(low); the spelling of the folder's NiTimeController.h
+    virtual void ProcessClone(NiCloningProcess& a_cloning);  // 1D
+
+    std::int32_t refCount;  // 0x08
+};
+
+// NiTimeController: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); unit-local partial copy, next is a raw pointer where the community header uses NiPointer
+// NiTimeController::ProcessClone, ::IsStreamable, ::IsTransformController, ::IsVertexController: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// NiTimeController::Flag, kAnimType_AppTime, kAnimType_AppInit, kAnimType_Mask, kCycleType_Loop, kCycleType_Reverse, kCycleType_Clamp, kCycleType_Mask, kActive, kPlayBackwards, kManagerControlled, kComputeScaledTime, kForceUpdate: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// NiTimeController::flags, ::frequency, ::phase, ::loKeyTime, ::hiKeyTime, ::startTime, ::lastTime, ::weightedLastTime, ::scaledTime, ::target, ::next: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); the community padding members are left unnamed
+class NiTimeController : public NiObject {
+public:
+    enum class Flag : std::uint16_t {
+        kAnimType_AppTime = 0 << 0,
+        kAnimType_AppInit = 1 << 0,
+        kAnimType_Mask = 1,
+
+        kCycleType_Loop = 0 << 1,
+        kCycleType_Reverse = 1 << 1,
+        kCycleType_Clamp = 2 << 1,
+        kCycleType_Mask = 6,
+
+        kActive = 1 << 3,
+        kPlayBackwards = 1 << 4,
+        kManagerControlled = 1 << 5,
+        kComputeScaledTime = 1 << 6,
+        kForceUpdate = 1 << 7
+    };
+
+    void ProcessClone(NiCloningProcess& a_cloning) override;  // 1D
+    virtual bool IsStreamable();
+    virtual bool IsTransformController();
+    virtual bool IsVertexController();
+
+    std::uint16_t     flags;             // 10
+    std::uint16_t     : 16;              // 12
+    float             frequency;         // 14
+    float             phase;             // 18
+    float             loKeyTime;         // 1C
+    float             hiKeyTime;         // 20
+    float             startTime;         // 24
+    float             lastTime;          // 28
+    float             weightedLastTime;  // 2C
+    float             scaledTime;        // 30
+    std::uint32_t     : 32;              // 34
+    NiObjectNET*      target;            // 38
+    NiTimeController* next;              // 40
+};
+static_assert(offsetof(NiTimeController, flags) == 0x10, "NiTimeController flags offset");
+static_assert(offsetof(NiTimeController, loKeyTime) == 0x1C, "NiTimeController loKeyTime offset");
+static_assert(offsetof(NiTimeController, hiKeyTime) == 0x20, "NiTimeController hiKeyTime offset");
+static_assert(offsetof(NiTimeController, next) == 0x40, "NiTimeController next offset");
+static_assert(sizeof(NiTimeController) == 0x48, "NiTimeController size");
 
 class NiStream;
 class NiStreamBuffer;
@@ -171,26 +261,14 @@ public:
 };
 static_assert(sizeof(NiInterpController) == 0x48, "NiInterpController size");
 
-// TimeFlags, ExtremaBegin, ExtremaEnd: GUESS(low); NiTimeController keeps these in its unnamed unk10 padding, so they are read in place
-// The flag word TimeFlags reads is 16-bit, as CommonLibSSE-NG declares NiTimeController::flags at this offset
-inline std::uint16_t TimeFlags(NiInterpController* a_self)
-{
-    return *reinterpret_cast<std::uint16_t*>(reinterpret_cast<std::uint8_t*>(a_self) + 0x10);
-}
-// IsTimeFlagSet: GUESS(low); tests one bit of the flag word, chosen by index
-inline bool IsTimeFlagSet(NiInterpController* a_self, std::uint32_t a_bit)
-{
-    return ((TimeFlags(a_self) >> a_bit) & 1) != 0;
-}
-// kManagerControlledBit: GUESS(low); the index of the flag bit CommonLibSSE-NG names NiTimeController::Flag::kManagerControlled (1 << 5)
+// kManagerControlledBit: GUESS(low); the bit index of NiTimeController::Flag::kManagerControlled (1 << 5)
 constexpr std::uint32_t kManagerControlledBit = 5;
-inline float& ExtremaBegin(NiInterpController* a_self)
+
+// IsTimeFlagSet, IsTimeFlagSet::a_self, IsTimeFlagSet::a_bit: GUESS(low)
+// Returns whether the bit of the controller's flags chosen by index is set.
+inline bool IsTimeFlagSet(const NiTimeController* a_self, std::uint32_t a_bit)
 {
-    return *reinterpret_cast<float*>(reinterpret_cast<std::uint8_t*>(a_self) + 0x1C);
-}
-inline float& ExtremaEnd(NiInterpController* a_self)
-{
-    return *reinterpret_cast<float*>(reinterpret_cast<std::uint8_t*>(a_self) + 0x20);
+    return ((a_self->flags >> a_bit) & 1) != 0;
 }
 
 // FinishTimeExtrema: GUESS(low); the callee ResetTimeExtrema ends with when the extrema are unset
