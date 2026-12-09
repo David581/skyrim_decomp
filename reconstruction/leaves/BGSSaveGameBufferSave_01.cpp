@@ -1,140 +1,138 @@
-// Source exposure: binary-analysis
+// Source exposure: mixed (the pinned image listing; CrashLogger PDB names labelled below; through BGSSaveGameBufferSave_01.h, CrashLogger PDB names).
 // Code origin: original reconstruction from the pinned image listing
-// BGSSaveGameBufferSave_01: GUESS(low); standin BGSSaveGameBuffer::SaveDataEndian straight-line serializer shard
-// 0x738570 BGSSaveGameBufferSave_01_ns::SaveSeq_738570
-// CI hash: 0x738570 ?SaveSeq_738570@BGSSaveGameBufferSave_01_ns@@YAXPEAXPEAUBGSSaveGameBuffer@1@@Z
-// 0x8ee6e0 BGSSaveGameBufferSave_01_ns::SaveSeq_8ee6e0
-// CI hash: 0x8ee6e0 ?SaveSeq_8ee6e0@BGSSaveGameBufferSave_01_ns@@YAXPEAXPEAUBGSSaveGameBuffer@1@@Z
-// 0x8710c0 BGSSaveGameBufferSave_01_ns::SaveSeq_8710c0
-// CI hash: 0x8710c0 ?SaveSeq_8710c0@BGSSaveGameBufferSave_01_ns@@YAXPEAXPEAUBGSSaveGameBuffer@1@@Z
-// 0x148070 BGSSaveGameBufferSave_01_ns::SaveSeq_148070
-// CI hash: 0x148070 ?SaveSeq_148070@BGSSaveGameBufferSave_01_ns@@YAXPEAXPEAUBGSSaveGameBuffer@1@@Z
-// 0x78ed10 BGSSaveGameBufferSave_01_ns::SaveSeq_78ed10
-// CI hash: 0x78ed10 ?SaveSeq_78ed10@BGSSaveGameBufferSave_01_ns@@YAXPEAXPEAUBGSSaveGameBuffer@1@@Z
-// 0x3ae090 BGSSaveGameBufferSave_01_ns::SaveSeq_3ae090
-// CI hash: 0x3ae090 ?SaveSeq_3ae090@BGSSaveGameBufferSave_01_ns@@YAXPEAXPEAUBGSSaveGameBuffer@1@@Z
-// 0x7bba70 BGSSaveGameBufferSave_01_ns::SaveSeq_7bba70
-// CI hash: 0x7bba70 ?SaveSeq_7bba70@BGSSaveGameBufferSave_01_ns@@YAXPEAXPEAUBGSSaveGameBuffer@1@@Z
-// 0x89b620 BGSSaveGameBufferSave_01_ns::SaveSeq_89b620
-// CI hash: 0x89b620 ?SaveSeq_89b620@BGSSaveGameBufferSave_01_ns@@YAXPEAXPEAUBGSSaveGameBuffer@1@@Z
-// 0x3ad210 BGSSaveGameBufferSave_01_ns::SaveSeq_3ad210
-// CI hash: 0x3ad210 ?SaveSeq_3ad210@BGSSaveGameBufferSave_01_ns@@YAXPEAXPEAUBGSSaveGameBuffer@1@@Z
-// 0x8130b0 BGSSaveGameBufferSave_01_ns::SaveSeq_8130b0
-// CI hash: 0x8130b0 ?SaveSeq_8130b0@BGSSaveGameBufferSave_01_ns@@YAXPEAXPEAUBGSSaveGameBuffer@1@@Z
-// 0x858930 BGSSaveGameBufferSave_01_ns::SaveSeq_858930
-// CI hash: 0x858930 ?SaveSeq_858930@BGSSaveGameBufferSave_01_ns@@YAXPEAXPEAUBGSSaveGameBuffer@1@@Z
-// 0x8f55f0 BGSSaveGameBufferSave_01_ns::SaveSeq_8f55f0
-// CI hash: 0x8f55f0 ?SaveSeq_8f55f0@BGSSaveGameBufferSave_01_ns@@YAXPEAXPEAUBGSSaveGameBuffer@1@@Z
-// 0x8fe0c0 BGSSaveGameBufferSave_01_ns::SaveSeq_8fe0c0
-// CI hash: 0x8fe0c0 ?SaveSeq_8fe0c0@BGSSaveGameBufferSave_01_ns@@YAXPEAXPEAUBGSSaveGameBuffer@1@@Z
+// BGSSaveGameBufferSave_01: GUESS(low) STANDIN; standin BGSSaveGameBuffer::SaveDataEndian straight-line serializer shard
+// BGSSaveGameBuffer, BGSSaveGameBuffer::SaveDataEndian, GuardPackageData, BGSSceneActionTimer, FirstPersonState, ThirdPersonState: CRASHLOGGER_PDB(59818@2026.10.24) STANDIN; partial stand-in layouts
+// 0x738570 BGSSaveGameBufferSave_01_ns::SaveRec_738570::Save
+// CI hash: 0x738570 ?Save@SaveRec_738570@BGSSaveGameBufferSave_01_ns@@QEAAXPEAUBGSSaveGameBuffer@2@@Z
+// 0x8ee6e0 BGSSaveGameBufferSave_01_ns::SaveRec_8ee6e0::Save
+// CI hash: 0x8ee6e0 ?Save@SaveRec_8ee6e0@BGSSaveGameBufferSave_01_ns@@QEAAXPEAUBGSSaveGameBuffer@2@@Z
+// 0x8710c0 BGSSaveGameBufferSave_01_ns::SaveRec_8710c0::Save
+// CI hash: 0x8710c0 ?Save@SaveRec_8710c0@BGSSaveGameBufferSave_01_ns@@QEAAXPEAUBGSSaveGameBuffer@2@@Z
+// 0x148070 BGSSaveGameBufferSave_01_ns::SaveRec_148070::Save
+// CI hash: 0x148070 ?Save@SaveRec_148070@BGSSaveGameBufferSave_01_ns@@QEAAXPEAUBGSSaveGameBuffer@2@@Z
+// 0x78ed10 BGSSaveGameBufferSave_01_ns::SaveRec_78ed10::Save
+// CI hash: 0x78ed10 ?Save@SaveRec_78ed10@BGSSaveGameBufferSave_01_ns@@QEAAXPEAUBGSSaveGameBuffer@2@@Z
+// 0x3ae090 BGSSaveGameBufferSave_01_ns::SaveRec_3ae090::Save
+// CI hash: 0x3ae090 ?Save@SaveRec_3ae090@BGSSaveGameBufferSave_01_ns@@QEAAXPEAUBGSSaveGameBuffer@2@@Z
+// 0x7bba70 BGSSaveGameBufferSave_01_ns::GuardPackageData::SaveGame
+// CI hash: 0x7bba70 ?SaveGame@GuardPackageData@BGSSaveGameBufferSave_01_ns@@QEAAXPEAUBGSSaveGameBuffer@2@@Z
+// 0x89b620 BGSSaveGameBufferSave_01_ns::SaveRec_89b620::Save
+// CI hash: 0x89b620 ?Save@SaveRec_89b620@BGSSaveGameBufferSave_01_ns@@QEAAXPEAUBGSSaveGameBuffer@2@@Z
+// 0x3ad210 BGSSaveGameBufferSave_01_ns::BGSSceneActionTimer::SaveBuffer
+// CI hash: 0x3ad210 ?SaveBuffer@BGSSceneActionTimer@BGSSaveGameBufferSave_01_ns@@QEAAXPEAUBGSSaveGameBuffer@2@@Z
+// 0x8130b0 BGSSaveGameBufferSave_01_ns::SaveRec_8130b0::Save
+// CI hash: 0x8130b0 ?Save@SaveRec_8130b0@BGSSaveGameBufferSave_01_ns@@QEAAXPEAUBGSSaveGameBuffer@2@@Z
+// 0x858930 BGSSaveGameBufferSave_01_ns::SaveRec_858930::Save
+// CI hash: 0x858930 ?Save@SaveRec_858930@BGSSaveGameBufferSave_01_ns@@QEAAXPEAUBGSSaveGameBuffer@2@@Z
+// 0x8f55f0 BGSSaveGameBufferSave_01_ns::FirstPersonState::WriteToStream
+// CI hash: 0x8f55f0 ?WriteToStream@FirstPersonState@BGSSaveGameBufferSave_01_ns@@QEAAXPEAUBGSSaveGameBuffer@2@@Z
+// 0x8fe0c0 BGSSaveGameBufferSave_01_ns::ThirdPersonState::WriteToStream
+// CI hash: 0x8fe0c0 ?WriteToStream@ThirdPersonState@BGSSaveGameBufferSave_01_ns@@QEAAXPEAUBGSSaveGameBuffer@2@@Z
+// 0x8bb640 BGSSaveGameBufferSave_01_ns::SaveRec_8bb640::Save
+// CI hash: 0x8bb640 ?Save@SaveRec_8bb640@BGSSaveGameBufferSave_01_ns@@QEAAXPEAUBGSSaveGameBuffer@2@@Z
+// 0x2a1070 BGSSaveGameBufferSave_01_ns::SaveRec_2a1070::Save
+// CI hash: 0x2a1070 ?Save@SaveRec_2a1070@BGSSaveGameBufferSave_01_ns@@QEAAXPEAUBGSSaveGameBuffer@2@@Z
 // 0x8bb960 BGSSaveGameBufferSave_01_ns::SavePtrVal_8bb960
 // CI hash: 0x8bb960 ?SavePtrVal_8bb960@BGSSaveGameBufferSave_01_ns@@YAXPEAUOuterPtr@1@PEAUBGSSaveGameBuffer@1@@Z
 // 0x55fd20 BGSSaveGameBufferSave_01_ns::SaveOff_55fd20
 // CI hash: 0x55fd20 ?SaveOff_55fd20@BGSSaveGameBufferSave_01_ns@@YAXPEAXPEAUOffBuf120@1@PEAUBGSSaveGameBuffer@1@@Z
-// 0x8bb640 BGSSaveGameBufferSave_01_ns::SaveTail_8bb640
-// CI hash: 0x8bb640 ?SaveTail_8bb640@BGSSaveGameBufferSave_01_ns@@YAXPEAXPEAUBGSSaveGameBuffer@1@@Z
-// 0x2a1070 BGSSaveGameBufferSave_01_ns::SaveTail_2a1070
-// CI hash: 0x2a1070 ?SaveTail_2a1070@BGSSaveGameBufferSave_01_ns@@YAXPEAXPEAUBGSSaveGameBuffer@1@@Z
 
 #include "BGSSaveGameBufferSave_01.h"
 
 namespace BGSSaveGameBufferSave_01_ns {
 
-void SaveSeq_738570(void* obj, BGSSaveGameBuffer* buf) {
-    auto* raw = static_cast<std::uint8_t*>(obj);
-    buf->SaveU32(raw);
-    buf->SaveU8(raw + 0x4);
+void SaveRec_738570::Save(BGSSaveGameBuffer* buf) {
+    buf->SaveU32(&field_0);
+    buf->SaveU8(&field_4);
 }
 
-void SaveSeq_8ee6e0(void* obj, BGSSaveGameBuffer* buf) {
-    auto* raw = static_cast<std::uint8_t*>(obj);
-    buf->SaveVec3(raw);
-    buf->SaveU32(raw + 0xc);
+void SaveRec_8ee6e0::Save(BGSSaveGameBuffer* buf) {
+    buf->SaveVec3(&vec_0);
+    buf->SaveU32(&field_c);
 }
 
-void SaveSeq_8710c0(void* obj, BGSSaveGameBuffer* buf) {
-    auto* raw = static_cast<std::uint8_t*>(obj);
-    buf->SaveU32(raw);
-    buf->SaveU32(raw + 0x4);
-    Tail_736e90(raw + 8, buf);
+void SaveRec_8710c0::Save(BGSSaveGameBuffer* buf) {
+    buf->SaveU32(&field_0);
+    buf->SaveU32(&field_4);
+    Tail_736e90(&tail_8, buf);
 }
 
-void SaveSeq_148070(void* obj, BGSSaveGameBuffer* buf) {
-    auto* raw = static_cast<std::uint8_t*>(obj);
-    buf->SaveU32(raw);
-    buf->SaveU32(raw + 0x8);
-    buf->SaveU32(raw + 0x4);
+void SaveRec_148070::Save(BGSSaveGameBuffer* buf) {
+    buf->SaveU32(&field_0);
+    buf->SaveU32(&field_8);
+    buf->SaveU32(&field_4);
 }
 
-void SaveSeq_78ed10(void* obj, BGSSaveGameBuffer* buf) {
-    auto* raw = static_cast<std::uint8_t*>(obj);
-    buf->SaveU32(raw);
-    buf->SaveU32(raw + 0x4);
-    buf->SaveU32(raw + 0x8);
+void SaveRec_78ed10::Save(BGSSaveGameBuffer* buf) {
+    buf->SaveU32(&field_0);
+    buf->SaveU32(&field_4);
+    buf->SaveU32(&field_8);
 }
 
-void SaveSeq_3ae090(void* obj, BGSSaveGameBuffer* buf) {
-    auto* raw = static_cast<std::uint8_t*>(obj);
-    buf->SaveU8(raw + 0x12);
-    buf->SaveU8(raw + 0x11);
-    buf->SaveU8(raw + 0x10);
+void SaveRec_3ae090::Save(BGSSaveGameBuffer* buf) {
+    buf->SaveU8(&field_12);
+    buf->SaveU8(&field_11);
+    buf->SaveU8(&field_10);
 }
 
-void SaveSeq_7bba70(void* obj, BGSSaveGameBuffer* buf) {
-    auto* raw = static_cast<std::uint8_t*>(obj);
-    buf->SaveU32(raw + 0x8);
-    buf->SaveU32(raw + 0xc);
-    buf->SaveU8(raw + 0x10);
+void GuardPackageData::SaveGame(BGSSaveGameBuffer* buf) {
+    buf->SaveU32(&field_8);
+    buf->SaveU32(&field_c);
+    buf->SaveU8(&field_10);
 }
 
-void SaveSeq_89b620(void* obj, BGSSaveGameBuffer* buf) {
-    auto* raw = static_cast<std::uint8_t*>(obj);
-    buf->SaveVec3(raw);
-    buf->SaveVec3(raw + 0xc);
-    buf->SaveU32(raw + 0x18);
+void SaveRec_89b620::Save(BGSSaveGameBuffer* buf) {
+    buf->SaveVec3(&vec_0);
+    buf->SaveVec3(&vec_c);
+    buf->SaveU32(&field_18);
 }
 
-void SaveSeq_3ad210(void* obj, BGSSaveGameBuffer* buf) {
-    auto* raw = static_cast<std::uint8_t*>(obj);
-    buf->SaveU32(raw + 0x24);
-    buf->SaveU8(raw + 0x29);
-    buf->SaveU8(raw + 0x28);
-    Tail_3ab010(obj, buf);
+void BGSSceneActionTimer::SaveBuffer(BGSSaveGameBuffer* buf) {
+    buf->SaveU32(&field_24);
+    buf->SaveU8(&field_29);
+    buf->SaveU8(&field_28);
+    Tail_3ab010(this, buf);
 }
 
-void SaveSeq_8130b0(void* obj, BGSSaveGameBuffer* buf) {
-    auto* raw = static_cast<std::uint8_t*>(obj);
-    buf->SaveU8(raw);
-    buf->SaveU8(raw + 0x1);
-    buf->SaveU8(raw + 0x2);
-    buf->SaveU8(raw + 0x3);
+void SaveRec_8130b0::Save(BGSSaveGameBuffer* buf) {
+    buf->SaveU8(&field_0);
+    buf->SaveU8(&field_1);
+    buf->SaveU8(&field_2);
+    buf->SaveU8(&field_3);
 }
 
-void SaveSeq_858930(void* obj, BGSSaveGameBuffer* buf) {
-    auto* raw = static_cast<std::uint8_t*>(obj);
-    buf->SaveU32(raw);
-    buf->SaveU32(raw + 0x4);
-    buf->SaveU32(raw + 0x8);
-    buf->SaveU32(raw + 0xc);
+void SaveRec_858930::Save(BGSSaveGameBuffer* buf) {
+    buf->SaveU32(&field_0);
+    buf->SaveU32(&field_4);
+    buf->SaveU32(&field_8);
+    buf->SaveU32(&field_c);
 }
 
-void SaveSeq_8f55f0(void* obj, BGSSaveGameBuffer* buf) {
-    auto* raw = static_cast<std::uint8_t*>(obj);
-    buf->SaveU32(raw + 0x68);
-    buf->SaveU32(raw + 0x6c);
-    buf->SaveU32(raw + 0x70);
-    buf->SaveU8(raw + 0x89);
-    buf->SaveU8(raw + 0x8a);
+void FirstPersonState::WriteToStream(BGSSaveGameBuffer* buf) {
+    buf->SaveU32(&field_68);
+    buf->SaveU32(&field_6c);
+    buf->SaveU32(&field_70);
+    buf->SaveU8(&field_89);
+    buf->SaveU8(&field_8a);
 }
 
-void SaveSeq_8fe0c0(void* obj, BGSSaveGameBuffer* buf) {
-    auto* raw = static_cast<std::uint8_t*>(obj);
-    buf->SaveVec3(raw + 0x5c);
-    buf->SaveU32(raw + 0x74);
-    buf->SaveVec2(raw + 0xd4);
-    buf->SaveU8(raw + 0xdc);
-    buf->SaveU32(raw + 0x84);
-    Tail_639b90(buf, *reinterpret_cast<void* const*>(raw + 0xA8), 0u);
+void ThirdPersonState::WriteToStream(BGSSaveGameBuffer* buf) {
+    buf->SaveVec3(&vec_5c);
+    buf->SaveU32(&field_74);
+    buf->SaveVec2(&vec_d4);
+    buf->SaveU8(&field_dc);
+    buf->SaveU32(&field_84);
+    Tail_639b90(buf, ptr_a8, 0u);
+}
+
+void SaveRec_8bb640::Save(BGSSaveGameBuffer* buf) {
+    buf->SaveU32(&field_8);
+    Tail_854fa0(buf, ptr_0);
+}
+
+void SaveRec_2a1070::Save(BGSSaveGameBuffer* buf) {
+    buf->SaveVec3(&vec_0);
+    Tail_639b00(buf, ptr_10, 0u);
 }
 
 void SavePtrVal_8bb960(OuterPtr* obj, BGSSaveGameBuffer* buf) {
@@ -144,18 +142,6 @@ void SavePtrVal_8bb960(OuterPtr* obj, BGSSaveGameBuffer* buf) {
 
 void SaveOff_55fd20(void*, OffBuf120* src, BGSSaveGameBuffer* buf) {
     buf->SaveDataEndian(src->base + src->off120 + 4, 4u, 4u, 0u);
-}
-
-void SaveTail_8bb640(void* obj, BGSSaveGameBuffer* buf) {
-    auto* raw = static_cast<std::uint8_t*>(obj);
-    buf->SaveDataEndian(raw + 8, 4u, 4u, 0u);
-    Tail_854fa0(buf, *reinterpret_cast<void* const*>(raw));
-}
-
-void SaveTail_2a1070(void* obj, BGSSaveGameBuffer* buf) {
-    auto* raw = static_cast<std::uint8_t*>(obj);
-    buf->SaveDataEndian(raw, 12u, 4u, 0u);
-    Tail_639b00(buf, *reinterpret_cast<void* const*>(raw + 0x10), 0u);
 }
 
 } // namespace BGSSaveGameBufferSave_01_ns

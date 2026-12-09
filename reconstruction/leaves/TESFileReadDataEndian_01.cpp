@@ -1,62 +1,63 @@
-// Source exposure: binary-analysis
+// Source exposure: mixed (the pinned image listing; CrashLogger PDB names labelled below; through TESFileReadDataEndian_01.h, CrashLogger PDB names).
 // Code origin: original reconstruction from the pinned image listing
-// TESFileReadDataEndian_01: GUESS(low); standin TESFile::ReadData endian-swap reader shard
+// TESFileReadDataEndian_01: GUESS(low) STANDIN; standin TESFile::ReadData endian-swap reader shard
+// TESFile, TESFile::ReadData: CRASHLOGGER_PDB(59818@2026.10.24) STANDIN; partial stand-in layout
 // 0x17a260 TESFileReadDataEndian_01_ns::ReadU16_17a260
 // CI hash: 0x17a260 ?ReadU16_17a260@TESFileReadDataEndian_01_ns@@YA_NPEAUTESFile@1@PEAG@Z
 // 0x3eaa30 TESFileReadDataEndian_01_ns::ReadU16_3eaa30
 // CI hash: 0x3eaa30 ?ReadU16_3eaa30@TESFileReadDataEndian_01_ns@@YA_NPEAUTESFile@1@PEAG@Z
 // 0x25d530 TESFileReadDataEndian_01_ns::ReadStruct_25d530
-// CI hash: 0x25d530 ?ReadStruct_25d530@TESFileReadDataEndian_01_ns@@YA_NPEAUTESFile@1@PEAX@Z
+// CI hash: 0x25d530 ?ReadStruct_25d530@TESFileReadDataEndian_01_ns@@YA_NPEAUTESFile@1@PEAUChunkData_25d530@1@@Z
 // 0x26a730 TESFileReadDataEndian_01_ns::ReadStruct_26a730
-// CI hash: 0x26a730 ?ReadStruct_26a730@TESFileReadDataEndian_01_ns@@YA_NPEAUTESFile@1@PEAX@Z
+// CI hash: 0x26a730 ?ReadStruct_26a730@TESFileReadDataEndian_01_ns@@YA_NPEAUTESFile@1@PEAUChunkData_26a730@1@@Z
 // 0x452e40 TESFileReadDataEndian_01_ns::ReadStruct_452e40
-// CI hash: 0x452e40 ?ReadStruct_452e40@TESFileReadDataEndian_01_ns@@YA_NPEAUTESFile@1@PEAX@Z
+// CI hash: 0x452e40 ?ReadStruct_452e40@TESFileReadDataEndian_01_ns@@YA_NPEAUTESFile@1@PEAUChunkData_452e40@1@@Z
 // 0x45c9a0 TESFileReadDataEndian_01_ns::ReadStruct_45c9a0
-// CI hash: 0x45c9a0 ?ReadStruct_45c9a0@TESFileReadDataEndian_01_ns@@YA_NPEAUTESFile@1@PEAX@Z
+// CI hash: 0x45c9a0 ?ReadStruct_45c9a0@TESFileReadDataEndian_01_ns@@YA_NPEAUTESFile@1@PEAUChunkData_45c9a0@1@@Z
 // 0x3e2e30 TESFileReadDataEndian_01_ns::ReadStruct_3e2e30
-// CI hash: 0x3e2e30 ?ReadStruct_3e2e30@TESFileReadDataEndian_01_ns@@YA_NPEAUTESFile@1@PEAX@Z
+// CI hash: 0x3e2e30 ?ReadStruct_3e2e30@TESFileReadDataEndian_01_ns@@YA_NPEAUTESFile@1@PEAUChunkData_3e2e30@1@@Z
 // 0x3ae960 TESFileReadDataEndian_01_ns::ReadStruct_3ae960
-// CI hash: 0x3ae960 ?ReadStruct_3ae960@TESFileReadDataEndian_01_ns@@YA_NPEAUTESFile@1@PEAX@Z
+// CI hash: 0x3ae960 ?ReadStruct_3ae960@TESFileReadDataEndian_01_ns@@YA_NPEAUTESFile@1@PEAUChunkData_3ae960@1@@Z
 // 0x3e21a0 TESFileReadDataEndian_01_ns::ReadStruct_3e21a0
-// CI hash: 0x3e21a0 ?ReadStruct_3e21a0@TESFileReadDataEndian_01_ns@@YA_NPEAUTESFile@1@PEAX@Z
+// CI hash: 0x3e21a0 ?ReadStruct_3e21a0@TESFileReadDataEndian_01_ns@@YA_NPEAUTESFile@1@PEAUChunkData_3e21a0@1@@Z
 // 0x32c620 TESFileReadDataEndian_01_ns::ReadStruct_32c620
-// CI hash: 0x32c620 ?ReadStruct_32c620@TESFileReadDataEndian_01_ns@@YA_NPEAUTESFile@1@PEAX@Z
+// CI hash: 0x32c620 ?ReadStruct_32c620@TESFileReadDataEndian_01_ns@@YA_NPEAUTESFile@1@PEAUChunkData_32c620@1@@Z
 // 0x48cc80 TESFileReadDataEndian_01_ns::ReadStruct_48cc80
-// CI hash: 0x48cc80 ?ReadStruct_48cc80@TESFileReadDataEndian_01_ns@@YA_NPEAUTESFile@1@PEAX@Z
+// CI hash: 0x48cc80 ?ReadStruct_48cc80@TESFileReadDataEndian_01_ns@@YA_NPEAUTESFile@1@PEAUChunkData_48cc80@1@@Z
 // 0x3ca810 TESFileReadDataEndian_01_ns::ReadStruct_3ca810
-// CI hash: 0x3ca810 ?ReadStruct_3ca810@TESFileReadDataEndian_01_ns@@YA_NPEAUTESFile@1@PEAX@Z
+// CI hash: 0x3ca810 ?ReadStruct_3ca810@TESFileReadDataEndian_01_ns@@YA_NPEAUTESFile@1@PEAUChunkData_3ca810@1@@Z
 // 0x148d00 TESFileReadDataEndian_01_ns::ReadStruct_148d00
-// CI hash: 0x148d00 ?ReadStruct_148d00@TESFileReadDataEndian_01_ns@@YA_NPEAUTESFile@1@PEAX@Z
+// CI hash: 0x148d00 ?ReadStruct_148d00@TESFileReadDataEndian_01_ns@@YA_NPEAUTESFile@1@PEAUChunkData_148d00@1@@Z
 // 0x148d70 TESFileReadDataEndian_01_ns::ReadStruct_148d70
-// CI hash: 0x148d70 ?ReadStruct_148d70@TESFileReadDataEndian_01_ns@@YA_NPEAUTESFile@1@PEAX@Z
+// CI hash: 0x148d70 ?ReadStruct_148d70@TESFileReadDataEndian_01_ns@@YA_NPEAUTESFile@1@PEAUChunkData_148d70@1@@Z
 // 0x393910 TESFileReadDataEndian_01_ns::ReadStruct_393910
-// CI hash: 0x393910 ?ReadStruct_393910@TESFileReadDataEndian_01_ns@@YA_NPEAUTESFile@1@PEAX@Z
+// CI hash: 0x393910 ?ReadStruct_393910@TESFileReadDataEndian_01_ns@@YA_NPEAUTESFile@1@PEAUChunkData_393910@1@@Z
 // 0x328f70 TESFileReadDataEndian_01_ns::ReadStruct_328f70
-// CI hash: 0x328f70 ?ReadStruct_328f70@TESFileReadDataEndian_01_ns@@YA_NPEAUTESFile@1@PEAX@Z
+// CI hash: 0x328f70 ?ReadStruct_328f70@TESFileReadDataEndian_01_ns@@YA_NPEAUTESFile@1@PEAUChunkData_328f70@1@@Z
 // 0x3f3770 TESFileReadDataEndian_01_ns::ReadStruct_3f3770
-// CI hash: 0x3f3770 ?ReadStruct_3f3770@TESFileReadDataEndian_01_ns@@YA_NPEAUTESFile@1@PEAX@Z
+// CI hash: 0x3f3770 ?ReadStruct_3f3770@TESFileReadDataEndian_01_ns@@YA_NPEAUTESFile@1@PEAUChunkData_3f3770@1@@Z
 // 0x3dd3d0 TESFileReadDataEndian_01_ns::ReadStruct_3dd3d0
-// CI hash: 0x3dd3d0 ?ReadStruct_3dd3d0@TESFileReadDataEndian_01_ns@@YA_NPEAUTESFile@1@PEAX@Z
+// CI hash: 0x3dd3d0 ?ReadStruct_3dd3d0@TESFileReadDataEndian_01_ns@@YA_NPEAUTESFile@1@PEAUChunkData_3dd3d0@1@@Z
 // 0x17a390 TESFileReadDataEndian_01_ns::ReadStruct_17a390
-// CI hash: 0x17a390 ?ReadStruct_17a390@TESFileReadDataEndian_01_ns@@YA_NPEAUTESFile@1@PEAX@Z
+// CI hash: 0x17a390 ?ReadStruct_17a390@TESFileReadDataEndian_01_ns@@YA_NPEAUTESFile@1@PEAUChunkData_17a390@1@@Z
 // 0x26a4e0 TESFileReadDataEndian_01_ns::ReadStruct_26a4e0
-// CI hash: 0x26a4e0 ?ReadStruct_26a4e0@TESFileReadDataEndian_01_ns@@YA_NPEAUTESFile@1@PEAX@Z
+// CI hash: 0x26a4e0 ?ReadStruct_26a4e0@TESFileReadDataEndian_01_ns@@YA_NPEAUTESFile@1@PEAUChunkData_26a4e0@1@@Z
 // 0x45c850 TESFileReadDataEndian_01_ns::ReadStruct_45c850
-// CI hash: 0x45c850 ?ReadStruct_45c850@TESFileReadDataEndian_01_ns@@YA_NPEAUTESFile@1@PEAX@Z
+// CI hash: 0x45c850 ?ReadStruct_45c850@TESFileReadDataEndian_01_ns@@YA_NPEAUTESFile@1@PEAUChunkData_45c850@1@@Z
 // 0x45c8f0 TESFileReadDataEndian_01_ns::ReadStruct_45c8f0
-// CI hash: 0x45c8f0 ?ReadStruct_45c8f0@TESFileReadDataEndian_01_ns@@YA_NPEAUTESFile@1@PEAX@Z
+// CI hash: 0x45c8f0 ?ReadStruct_45c8f0@TESFileReadDataEndian_01_ns@@YA_NPEAUTESFile@1@PEAUChunkData_45c8f0@1@@Z
 // 0x3ca680 TESFileReadDataEndian_01_ns::ReadStruct_3ca680
-// CI hash: 0x3ca680 ?ReadStruct_3ca680@TESFileReadDataEndian_01_ns@@YA_NPEAUTESFile@1@PEAX@Z
+// CI hash: 0x3ca680 ?ReadStruct_3ca680@TESFileReadDataEndian_01_ns@@YA_NPEAUTESFile@1@PEAUChunkData_3ca680@1@@Z
 // 0x26a570 TESFileReadDataEndian_01_ns::ReadStruct_26a570
-// CI hash: 0x26a570 ?ReadStruct_26a570@TESFileReadDataEndian_01_ns@@YA_NPEAUTESFile@1@PEAX@Z
+// CI hash: 0x26a570 ?ReadStruct_26a570@TESFileReadDataEndian_01_ns@@YA_NPEAUTESFile@1@PEAUChunkData_26a570@1@@Z
 // 0x26a780 TESFileReadDataEndian_01_ns::ReadStruct_26a780
-// CI hash: 0x26a780 ?ReadStruct_26a780@TESFileReadDataEndian_01_ns@@YA_NPEAUTESFile@1@PEAX@Z
+// CI hash: 0x26a780 ?ReadStruct_26a780@TESFileReadDataEndian_01_ns@@YA_NPEAUTESFile@1@PEAUChunkData_26a780@1@@Z
 // 0x26a640 TESFileReadDataEndian_01_ns::ReadStruct_26a640
-// CI hash: 0x26a640 ?ReadStruct_26a640@TESFileReadDataEndian_01_ns@@YA_NPEAUTESFile@1@PEAX@Z
+// CI hash: 0x26a640 ?ReadStruct_26a640@TESFileReadDataEndian_01_ns@@YA_NPEAUTESFile@1@PEAUChunkData_26a640@1@@Z
 // 0x3b5c50 TESFileReadDataEndian_01_ns::ReadStruct_3b5c50
-// CI hash: 0x3b5c50 ?ReadStruct_3b5c50@TESFileReadDataEndian_01_ns@@YA_NPEAUTESFile@1@PEAX@Z
+// CI hash: 0x3b5c50 ?ReadStruct_3b5c50@TESFileReadDataEndian_01_ns@@YA_NPEAUTESFile@1@PEAUChunkData_3b5c50@1@@Z
 // 0x321a50 TESFileReadDataEndian_01_ns::ReadStruct_321a50
-// CI hash: 0x321a50 ?ReadStruct_321a50@TESFileReadDataEndian_01_ns@@YA_NPEAUTESFile@1@PEAX@Z
+// CI hash: 0x321a50 ?ReadStruct_321a50@TESFileReadDataEndian_01_ns@@YA_NPEAUTESFile@1@PEAUChunkData_321a50@1@@Z
 // 0x38e340 TESFileReadDataEndian_01_ns::ReadPair_38e340
 // CI hash: 0x38e340 ?ReadPair_38e340@TESFileReadDataEndian_01_ns@@YA_NPEAUFloatPair8@1@PEAUTESFile@1@@Z
 // 0x29bee0 TESFileReadDataEndian_01_ns::ReadTri2_29bee0
@@ -82,211 +83,185 @@ bool ReadU16_3eaa30(TESFile* file, std::uint16_t* out) {
     return ok;
 }
 
-bool ReadStruct_25d530(TESFile* file, void* out) {
-    auto* raw = static_cast<std::uint8_t*>(out);
-    if (file->swapEndian && file->currentChunkSize < 0x4u) { Swap32At(raw + 0x0); }
+bool ReadStruct_25d530(TESFile* file, ChunkData_25d530* out) {
+    if (file->swapEndian && file->currentChunkSize < 0x4u) { Swap32(out->field_0); }
     bool ok = file->ReadData(out, 0x4u);
-    if (file->swapEndian) { Swap32At(raw + 0x0); }
+    if (file->swapEndian) { Swap32(out->field_0); }
     return ok;
 }
 
-bool ReadStruct_26a730(TESFile* file, void* out) {
-    auto* raw = static_cast<std::uint8_t*>(out);
-    if (file->swapEndian && file->currentChunkSize < 0x4u) { Swap32At(raw + 0x0); }
+bool ReadStruct_26a730(TESFile* file, ChunkData_26a730* out) {
+    if (file->swapEndian && file->currentChunkSize < 0x4u) { Swap32(out->field_0); }
     bool ok = file->ReadData(out, 0x4u);
-    if (file->swapEndian) { Swap32At(raw + 0x0); }
+    if (file->swapEndian) { Swap32(out->field_0); }
     return ok;
 }
 
-bool ReadStruct_452e40(TESFile* file, void* out) {
-    auto* raw = static_cast<std::uint8_t*>(out);
-    if (file->swapEndian && file->currentChunkSize < 0x4u) { Swap32At(raw + 0x0); }
+bool ReadStruct_452e40(TESFile* file, ChunkData_452e40* out) {
+    if (file->swapEndian && file->currentChunkSize < 0x4u) { Swap32(out->field_0); }
     bool ok = file->ReadData(out, 0x4u);
-    if (file->swapEndian) { Swap32At(raw + 0x0); }
+    if (file->swapEndian) { Swap32(out->field_0); }
     return ok;
 }
 
-bool ReadStruct_45c9a0(TESFile* file, void* out) {
-    auto* raw = static_cast<std::uint8_t*>(out);
-    if (file->swapEndian && file->currentChunkSize < 0x4u) { Swap32At(raw + 0x0); }
+bool ReadStruct_45c9a0(TESFile* file, ChunkData_45c9a0* out) {
+    if (file->swapEndian && file->currentChunkSize < 0x4u) { Swap32(out->field_0); }
     bool ok = file->ReadData(out, 0x4u);
-    if (file->swapEndian) { Swap32At(raw + 0x0); }
+    if (file->swapEndian) { Swap32(out->field_0); }
     return ok;
 }
 
-bool ReadStruct_3e2e30(TESFile* file, void* out) {
-    auto* raw = static_cast<std::uint8_t*>(out);
-    if (file->swapEndian && file->currentChunkSize < 0x8u) { Swap32At(raw + 0x0); }
+bool ReadStruct_3e2e30(TESFile* file, ChunkData_3e2e30* out) {
+    if (file->swapEndian && file->currentChunkSize < 0x8u) { Swap32(out->field_0); }
     bool ok = file->ReadData(out, 0x8u);
-    if (file->swapEndian) { Swap32At(raw + 0x0); }
+    if (file->swapEndian) { Swap32(out->field_0); }
     return ok;
 }
 
-bool ReadStruct_3ae960(TESFile* file, void* out) {
-    auto* raw = static_cast<std::uint8_t*>(out);
-    if (file->swapEndian && file->currentChunkSize < 0x8u) { Swap32At(raw + 0x4); }
+bool ReadStruct_3ae960(TESFile* file, ChunkData_3ae960* out) {
+    if (file->swapEndian && file->currentChunkSize < 0x8u) { Swap32(out->field_4); }
     bool ok = file->ReadData(out, 0x8u);
-    if (file->swapEndian) { Swap32At(raw + 0x4); }
+    if (file->swapEndian) { Swap32(out->field_4); }
     return ok;
 }
 
-bool ReadStruct_3e21a0(TESFile* file, void* out) {
-    auto* raw = static_cast<std::uint8_t*>(out);
-    if (file->swapEndian && file->currentChunkSize < 0x4u) { Swap16At(raw + 0x0); }
+bool ReadStruct_3e21a0(TESFile* file, ChunkData_3e21a0* out) {
+    if (file->swapEndian && file->currentChunkSize < 0x4u) { Swap16(out->field_0); }
     bool ok = file->ReadData(out, 0x4u);
-    if (file->swapEndian) { Swap16At(raw + 0x0); }
+    if (file->swapEndian) { Swap16(out->field_0); }
     return ok;
 }
 
-bool ReadStruct_32c620(TESFile* file, void* out) {
-    auto* raw = static_cast<std::uint8_t*>(out);
-    if (file->swapEndian && file->currentChunkSize < 0x6u) { Swap16At(raw + 0x4); }
+bool ReadStruct_32c620(TESFile* file, ChunkData_32c620* out) {
+    if (file->swapEndian && file->currentChunkSize < 0x6u) { Swap16(out->field_4); }
     bool ok = file->ReadData(out, 0x6u);
-    if (file->swapEndian) { Swap16At(raw + 0x4); }
+    if (file->swapEndian) { Swap16(out->field_4); }
     return ok;
 }
 
-bool ReadStruct_48cc80(TESFile* file, void* out) {
-    auto* raw = static_cast<std::uint8_t*>(out);
-    if (file->swapEndian && file->currentChunkSize < 0x8u) { Swap32At(raw + 0x0); Swap32At(raw + 0x4); }
+bool ReadStruct_48cc80(TESFile* file, ChunkData_48cc80* out) {
+    if (file->swapEndian && file->currentChunkSize < 0x8u) { Swap32(out->field_0); Swap32(out->field_4); }
     bool ok = file->ReadData(out, 0x8u);
-    if (file->swapEndian) { Swap32At(raw + 0x0); Swap32At(raw + 0x4); }
+    if (file->swapEndian) { Swap32(out->field_0); Swap32(out->field_4); }
     return ok;
 }
 
-bool ReadStruct_3ca810(TESFile* file, void* out) {
-    auto* raw = static_cast<std::uint8_t*>(out);
-    if (file->swapEndian && file->currentChunkSize < 0x14u) { Swap32At(raw + 0x8); Swap32At(raw + 0x10); }
+bool ReadStruct_3ca810(TESFile* file, ChunkData_3ca810* out) {
+    if (file->swapEndian && file->currentChunkSize < 0x14u) { Swap32(out->field_8); Swap32(out->field_10); }
     bool ok = file->ReadData(out, 0x14u);
-    if (file->swapEndian) { Swap32At(raw + 0x8); Swap32At(raw + 0x10); }
+    if (file->swapEndian) { Swap32(out->field_8); Swap32(out->field_10); }
     return ok;
 }
 
-bool ReadStruct_148d00(TESFile* file, void* out) {
-    auto* raw = static_cast<std::uint8_t*>(out);
-    if (file->swapEndian && file->currentChunkSize < 0xcu) { Swap32At(raw + 0x0); Swap32At(raw + 0x4); Swap32At(raw + 0x8); }
+bool ReadStruct_148d00(TESFile* file, ChunkData_148d00* out) {
+    if (file->swapEndian && file->currentChunkSize < 0xcu) { Swap32(out->field_0); Swap32(out->field_4); Swap32(out->field_8); }
     bool ok = file->ReadData(out, 0xcu);
-    if (file->swapEndian) { Swap32At(raw + 0x0); Swap32At(raw + 0x4); Swap32At(raw + 0x8); }
+    if (file->swapEndian) { Swap32(out->field_0); Swap32(out->field_4); Swap32(out->field_8); }
     return ok;
 }
 
-bool ReadStruct_148d70(TESFile* file, void* out) {
-    auto* raw = static_cast<std::uint8_t*>(out);
-    if (file->swapEndian && file->currentChunkSize < 0xcu) { Swap32At(raw + 0x0); Swap32At(raw + 0x4); Swap32At(raw + 0x8); }
+bool ReadStruct_148d70(TESFile* file, ChunkData_148d70* out) {
+    if (file->swapEndian && file->currentChunkSize < 0xcu) { Swap32(out->field_0); Swap32(out->field_4); Swap32(out->field_8); }
     bool ok = file->ReadData(out, 0xcu);
-    if (file->swapEndian) { Swap32At(raw + 0x0); Swap32At(raw + 0x4); Swap32At(raw + 0x8); }
+    if (file->swapEndian) { Swap32(out->field_0); Swap32(out->field_4); Swap32(out->field_8); }
     return ok;
 }
 
-bool ReadStruct_393910(TESFile* file, void* out) {
-    auto* raw = static_cast<std::uint8_t*>(out);
-    if (file->swapEndian && file->currentChunkSize < 0xcu) { Swap32At(raw + 0x0); Swap32At(raw + 0x4); Swap32At(raw + 0x8); }
+bool ReadStruct_393910(TESFile* file, ChunkData_393910* out) {
+    if (file->swapEndian && file->currentChunkSize < 0xcu) { Swap32(out->field_0); Swap32(out->field_4); Swap32(out->field_8); }
     bool ok = file->ReadData(out, 0xcu);
-    if (file->swapEndian) { Swap32At(raw + 0x0); Swap32At(raw + 0x4); Swap32At(raw + 0x8); }
+    if (file->swapEndian) { Swap32(out->field_0); Swap32(out->field_4); Swap32(out->field_8); }
     return ok;
 }
 
-bool ReadStruct_328f70(TESFile* file, void* out) {
-    auto* raw = static_cast<std::uint8_t*>(out);
-    if (file->swapEndian && file->currentChunkSize < 0xeu) { Swap16At(raw + 0x0); Swap16At(raw + 0x2); }
+bool ReadStruct_328f70(TESFile* file, ChunkData_328f70* out) {
+    if (file->swapEndian && file->currentChunkSize < 0xeu) { Swap16(out->field_0); Swap16(out->field_2); }
     bool ok = file->ReadData(out, 0xeu);
-    if (file->swapEndian) { Swap16At(raw + 0x0); Swap16At(raw + 0x2); }
+    if (file->swapEndian) { Swap16(out->field_0); Swap16(out->field_2); }
     return ok;
 }
 
-bool ReadStruct_3f3770(TESFile* file, void* out) {
-    auto* raw = static_cast<std::uint8_t*>(out);
-    if (file->swapEndian && file->currentChunkSize < 0x4u) { Swap16At(raw + 0x2); Swap16At(raw + 0x0); }
+bool ReadStruct_3f3770(TESFile* file, ChunkData_3f3770* out) {
+    if (file->swapEndian && file->currentChunkSize < 0x4u) { Swap16(out->field_2); Swap16(out->field_0); }
     bool ok = file->ReadData(out, 0x4u);
-    if (file->swapEndian) { Swap16At(raw + 0x2); Swap16At(raw + 0x0); }
+    if (file->swapEndian) { Swap16(out->field_2); Swap16(out->field_0); }
     return ok;
 }
 
-bool ReadStruct_3dd3d0(TESFile* file, void* out) {
-    auto* raw = static_cast<std::uint8_t*>(out);
-    if (file->swapEndian && file->currentChunkSize < 0xcu) { Swap16At(raw + 0x0); Swap32At(raw + 0x4); Swap32At(raw + 0x8); }
+bool ReadStruct_3dd3d0(TESFile* file, ChunkData_3dd3d0* out) {
+    if (file->swapEndian && file->currentChunkSize < 0xcu) { Swap16(out->field_0); Swap32(out->field_4); Swap32(out->field_8); }
     bool ok = file->ReadData(out, 0xcu);
-    if (file->swapEndian) { Swap16At(raw + 0x0); Swap32At(raw + 0x4); Swap32At(raw + 0x8); }
+    if (file->swapEndian) { Swap16(out->field_0); Swap32(out->field_4); Swap32(out->field_8); }
     return ok;
 }
 
-bool ReadStruct_17a390(TESFile* file, void* out) {
-    auto* raw = static_cast<std::uint8_t*>(out);
-    if (file->swapEndian && file->currentChunkSize < 0x14u) { Swap32At(raw + 0x0); Swap32At(raw + 0x4); Swap32At(raw + 0x8); Swap32At(raw + 0xc); }
+bool ReadStruct_17a390(TESFile* file, ChunkData_17a390* out) {
+    if (file->swapEndian && file->currentChunkSize < 0x14u) { Swap32(out->field_0); Swap32(out->field_4); Swap32(out->field_8); Swap32(out->field_c); }
     bool ok = file->ReadData(out, 0x14u);
-    if (file->swapEndian) { Swap32At(raw + 0x0); Swap32At(raw + 0x4); Swap32At(raw + 0x8); Swap32At(raw + 0xc); }
+    if (file->swapEndian) { Swap32(out->field_0); Swap32(out->field_4); Swap32(out->field_8); Swap32(out->field_c); }
     return ok;
 }
 
-bool ReadStruct_26a4e0(TESFile* file, void* out) {
-    auto* raw = static_cast<std::uint8_t*>(out);
-    if (file->swapEndian && file->currentChunkSize < 0x10u) { Swap32At(raw + 0x0); Swap32At(raw + 0x4); Swap32At(raw + 0x8); Swap32At(raw + 0xc); }
+bool ReadStruct_26a4e0(TESFile* file, ChunkData_26a4e0* out) {
+    if (file->swapEndian && file->currentChunkSize < 0x10u) { Swap32(out->field_0); Swap32(out->field_4); Swap32(out->field_8); Swap32(out->field_c); }
     bool ok = file->ReadData(out, 0x10u);
-    if (file->swapEndian) { Swap32At(raw + 0x0); Swap32At(raw + 0x4); Swap32At(raw + 0x8); Swap32At(raw + 0xc); }
+    if (file->swapEndian) { Swap32(out->field_0); Swap32(out->field_4); Swap32(out->field_8); Swap32(out->field_c); }
     return ok;
 }
 
-bool ReadStruct_45c850(TESFile* file, void* out) {
-    auto* raw = static_cast<std::uint8_t*>(out);
-    if (file->swapEndian && file->currentChunkSize < 0x10u) { Swap32At(raw + 0x0); Swap32At(raw + 0x4); Swap16At(raw + 0x8); Swap16At(raw + 0xa); }
+bool ReadStruct_45c850(TESFile* file, ChunkData_45c850* out) {
+    if (file->swapEndian && file->currentChunkSize < 0x10u) { Swap32(out->field_0); Swap32(out->field_4); Swap16(out->field_8); Swap16(out->field_a); }
     bool ok = file->ReadData(out, 0x10u);
-    if (file->swapEndian) { Swap32At(raw + 0x0); Swap32At(raw + 0x4); Swap16At(raw + 0x8); Swap16At(raw + 0xa); }
+    if (file->swapEndian) { Swap32(out->field_0); Swap32(out->field_4); Swap16(out->field_8); Swap16(out->field_a); }
     return ok;
 }
 
-bool ReadStruct_45c8f0(TESFile* file, void* out) {
-    auto* raw = static_cast<std::uint8_t*>(out);
-    if (file->swapEndian && file->currentChunkSize < 0xcu) { Swap32At(raw + 0x0); Swap32At(raw + 0x4); Swap16At(raw + 0x8); Swap16At(raw + 0xa); }
+bool ReadStruct_45c8f0(TESFile* file, ChunkData_45c8f0* out) {
+    if (file->swapEndian && file->currentChunkSize < 0xcu) { Swap32(out->field_0); Swap32(out->field_4); Swap16(out->field_8); Swap16(out->field_a); }
     bool ok = file->ReadData(out, 0xcu);
-    if (file->swapEndian) { Swap32At(raw + 0x0); Swap32At(raw + 0x4); Swap16At(raw + 0x8); Swap16At(raw + 0xa); }
+    if (file->swapEndian) { Swap32(out->field_0); Swap32(out->field_4); Swap16(out->field_8); Swap16(out->field_a); }
     return ok;
 }
 
-bool ReadStruct_3ca680(TESFile* file, void* out) {
-    auto* raw = static_cast<std::uint8_t*>(out);
-    if (file->swapEndian && file->currentChunkSize < 0x34u) { Swap16At(raw + 0x24); Swap16At(raw + 0x26); Swap16At(raw + 0x28); Swap32At(raw + 0x2c); }
+bool ReadStruct_3ca680(TESFile* file, ChunkData_3ca680* out) {
+    if (file->swapEndian && file->currentChunkSize < 0x34u) { Swap16(out->field_24); Swap16(out->field_26); Swap16(out->field_28); Swap32(out->field_2c); }
     bool ok = file->ReadData(out, 0x34u);
-    if (file->swapEndian) { Swap16At(raw + 0x24); Swap16At(raw + 0x26); Swap16At(raw + 0x28); Swap32At(raw + 0x2c); }
+    if (file->swapEndian) { Swap16(out->field_24); Swap16(out->field_26); Swap16(out->field_28); Swap32(out->field_2c); }
     return ok;
 }
 
-bool ReadStruct_26a570(TESFile* file, void* out) {
-    auto* raw = static_cast<std::uint8_t*>(out);
-    if (file->swapEndian && file->currentChunkSize < 0x20u) { Swap32At(raw + 0x0); Swap32At(raw + 0x4); Swap32At(raw + 0x8); Swap32At(raw + 0xc); Swap32At(raw + 0x10); Swap32At(raw + 0x14); Swap32At(raw + 0x18); Swap32At(raw + 0x1c); }
+bool ReadStruct_26a570(TESFile* file, ChunkData_26a570* out) {
+    if (file->swapEndian && file->currentChunkSize < 0x20u) { Swap32(out->field_0); Swap32(out->field_4); Swap32(out->field_8); Swap32(out->field_c); Swap32(out->field_10); Swap32(out->field_14); Swap32(out->field_18); Swap32(out->field_1c); }
     bool ok = file->ReadData(out, 0x20u);
-    if (file->swapEndian) { Swap32At(raw + 0x0); Swap32At(raw + 0x4); Swap32At(raw + 0x8); Swap32At(raw + 0xc); Swap32At(raw + 0x10); Swap32At(raw + 0x14); Swap32At(raw + 0x18); Swap32At(raw + 0x1c); }
+    if (file->swapEndian) { Swap32(out->field_0); Swap32(out->field_4); Swap32(out->field_8); Swap32(out->field_c); Swap32(out->field_10); Swap32(out->field_14); Swap32(out->field_18); Swap32(out->field_1c); }
     return ok;
 }
 
-bool ReadStruct_26a780(TESFile* file, void* out) {
-    auto* raw = static_cast<std::uint8_t*>(out);
-    if (file->swapEndian && file->currentChunkSize < 0x20u) { Swap32At(raw + 0x0); Swap32At(raw + 0x4); Swap32At(raw + 0x8); Swap32At(raw + 0xc); Swap32At(raw + 0x10); Swap32At(raw + 0x14); Swap32At(raw + 0x18); Swap32At(raw + 0x1c); }
+bool ReadStruct_26a780(TESFile* file, ChunkData_26a780* out) {
+    if (file->swapEndian && file->currentChunkSize < 0x20u) { Swap32(out->field_0); Swap32(out->field_4); Swap32(out->field_8); Swap32(out->field_c); Swap32(out->field_10); Swap32(out->field_14); Swap32(out->field_18); Swap32(out->field_1c); }
     bool ok = file->ReadData(out, 0x20u);
-    if (file->swapEndian) { Swap32At(raw + 0x0); Swap32At(raw + 0x4); Swap32At(raw + 0x8); Swap32At(raw + 0xc); Swap32At(raw + 0x10); Swap32At(raw + 0x14); Swap32At(raw + 0x18); Swap32At(raw + 0x1c); }
+    if (file->swapEndian) { Swap32(out->field_0); Swap32(out->field_4); Swap32(out->field_8); Swap32(out->field_c); Swap32(out->field_10); Swap32(out->field_14); Swap32(out->field_18); Swap32(out->field_1c); }
     return ok;
 }
 
-bool ReadStruct_26a640(TESFile* file, void* out) {
-    auto* raw = static_cast<std::uint8_t*>(out);
-    if (file->swapEndian && file->currentChunkSize < 0x28u) { Swap32At(raw + 0x0); Swap32At(raw + 0x4); Swap32At(raw + 0x8); Swap32At(raw + 0xc); Swap32At(raw + 0x14); Swap32At(raw + 0x10); Swap32At(raw + 0x18); Swap32At(raw + 0x1c); Swap32At(raw + 0x20); Swap32At(raw + 0x24); }
+bool ReadStruct_26a640(TESFile* file, ChunkData_26a640* out) {
+    if (file->swapEndian && file->currentChunkSize < 0x28u) { Swap32(out->field_0); Swap32(out->field_4); Swap32(out->field_8); Swap32(out->field_c); Swap32(out->field_14); Swap32(out->field_10); Swap32(out->field_18); Swap32(out->field_1c); Swap32(out->field_20); Swap32(out->field_24); }
     bool ok = file->ReadData(out, 0x28u);
-    if (file->swapEndian) { Swap32At(raw + 0x0); Swap32At(raw + 0x4); Swap32At(raw + 0x8); Swap32At(raw + 0xc); Swap32At(raw + 0x14); Swap32At(raw + 0x10); Swap32At(raw + 0x18); Swap32At(raw + 0x1c); Swap32At(raw + 0x20); Swap32At(raw + 0x24); }
+    if (file->swapEndian) { Swap32(out->field_0); Swap32(out->field_4); Swap32(out->field_8); Swap32(out->field_c); Swap32(out->field_14); Swap32(out->field_10); Swap32(out->field_18); Swap32(out->field_1c); Swap32(out->field_20); Swap32(out->field_24); }
     return ok;
 }
 
-bool ReadStruct_3b5c50(TESFile* file, void* out) {
-    auto* raw = static_cast<std::uint8_t*>(out);
-    if (file->swapEndian && file->currentChunkSize < 0x14u) { Swap16At(raw + 0x2); Swap16At(raw + 0x4); Swap16At(raw + 0x6); Swap16At(raw + 0x8); Swap32At(raw + 0xc); Swap16At(raw + 0x10); Swap16At(raw + 0x12); }
+bool ReadStruct_3b5c50(TESFile* file, ChunkData_3b5c50* out) {
+    if (file->swapEndian && file->currentChunkSize < 0x14u) { Swap16(out->field_2); Swap16(out->field_4); Swap16(out->field_6); Swap16(out->field_8); Swap32(out->field_c); Swap16(out->field_10); Swap16(out->field_12); }
     bool ok = file->ReadData(out, 0x14u);
-    if (file->swapEndian) { Swap16At(raw + 0x2); Swap16At(raw + 0x4); Swap16At(raw + 0x6); Swap16At(raw + 0x8); Swap32At(raw + 0xc); Swap16At(raw + 0x10); Swap16At(raw + 0x12); }
+    if (file->swapEndian) { Swap16(out->field_2); Swap16(out->field_4); Swap16(out->field_6); Swap16(out->field_8); Swap32(out->field_c); Swap16(out->field_10); Swap16(out->field_12); }
     return ok;
 }
 
-bool ReadStruct_321a50(TESFile* file, void* out) {
-    auto* raw = static_cast<std::uint8_t*>(out);
-    if (file->swapEndian && file->currentChunkSize < 0x34u) { Swap32At(raw + 0x0); Swap32At(raw + 0x4); Swap32At(raw + 0x8); Swap32At(raw + 0xc); Swap32At(raw + 0x10); Swap32At(raw + 0x14); Swap32At(raw + 0x18); Swap32At(raw + 0x1c); Swap32At(raw + 0x20); Swap32At(raw + 0x24); Swap32At(raw + 0x28); Swap32At(raw + 0x2c); Swap32At(raw + 0x30); }
+bool ReadStruct_321a50(TESFile* file, ChunkData_321a50* out) {
+    if (file->swapEndian && file->currentChunkSize < 0x34u) { Swap32(out->field_0); Swap32(out->field_4); Swap32(out->field_8); Swap32(out->field_c); Swap32(out->field_10); Swap32(out->field_14); Swap32(out->field_18); Swap32(out->field_1c); Swap32(out->field_20); Swap32(out->field_24); Swap32(out->field_28); Swap32(out->field_2c); Swap32(out->field_30); }
     bool ok = file->ReadData(out, 0x34u);
-    if (file->swapEndian) { Swap32At(raw + 0x0); Swap32At(raw + 0x4); Swap32At(raw + 0x8); Swap32At(raw + 0xc); Swap32At(raw + 0x10); Swap32At(raw + 0x14); Swap32At(raw + 0x18); Swap32At(raw + 0x1c); Swap32At(raw + 0x20); Swap32At(raw + 0x24); Swap32At(raw + 0x28); Swap32At(raw + 0x2c); Swap32At(raw + 0x30); }
+    if (file->swapEndian) { Swap32(out->field_0); Swap32(out->field_4); Swap32(out->field_8); Swap32(out->field_c); Swap32(out->field_10); Swap32(out->field_14); Swap32(out->field_18); Swap32(out->field_1c); Swap32(out->field_20); Swap32(out->field_24); Swap32(out->field_28); Swap32(out->field_2c); Swap32(out->field_30); }
     return ok;
 }
 
