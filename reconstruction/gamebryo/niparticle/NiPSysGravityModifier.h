@@ -1,4 +1,4 @@
-// Source exposure: mixed (names and declarations from community headers; base classes, sizes and
+// Source exposure: mixed (names and declarations from community headers; base classes and sizes from the pinned image listing; sibling decompilation code and sibling symbol-file names through Unlockedc070.h).
 // Code origin: original; the listing and community declarations only
 // NiPSysGravityModifier::~NiPSysGravityModifier: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // NiPSysGravityModifier::NiPSysGravityModifier: GUESS(low); not compared, defined so the unit emits the vftable and the deleting destructor; NG declares no constructor
@@ -9,15 +9,34 @@
 // gravityAxis: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); at 0x38
 // Unlockedc070, Functionedc070: GUESS(low); stand-in type and stream helper behind gravityAxis
 // Sibling source: momusdigital/f3_decomp@f5bac1b5 src/gamebryo2.2/corelibs/nimain/nipoint3_stream.h:1; the adapted helper body lives in gamebryo/nimain/Unlockedc070.h, the names here are stand-ins
+// NiPSysGravityModifier::CreateObject, NiPSysGravityModifier::CreateStreamObject: GUESS(low); named after the matched pair 0x1004240 / 0x1004b20, whose names are guesses too
+// MemoryManager, Allocate: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// Instance: SYMBOLS(fo4-pdb)
+// NiPSysGravityModifier::Update: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); the override of the base pure virtual, declared so the class is concrete; declared only, its definition is not reconstructed yet
 #pragma once
 
+#include <cstddef>
 #include <cstdint>
+
+#include "../../bscore/MemoryManager.h"
 #include "NiPSysModifier.h"
 #include "../nimain/Unlockedc070.h"
 
 class NiPSysGravityModifier : public NiPSysModifier
 {
 public:
+    bool Update(float a_time, NiPSysData* a_particleData, NiPoint3* a_position, NiPoint3* a_radii, NiColorA* a_rotation) override;
+
+    // Gamebryo objects come from the engine heap rather than the C runtime's.
+    static void* operator new(std::size_t a_size)
+    {
+        return MemoryManager::Instance().Allocate(a_size, 0, false);
+    }
+
+    // Build an empty object for the stream loader.
+    static NiObject* CreateObject();
+    static NiObject* CreateStreamObject();
+
     NiPSysGravityModifier();
     ~NiPSysGravityModifier() override;  // compared: 0xf9d760 (scalar deleting destructor)
     virtual void LinkObject(NiStream& a_stream);  // compared: 0xf9c400
