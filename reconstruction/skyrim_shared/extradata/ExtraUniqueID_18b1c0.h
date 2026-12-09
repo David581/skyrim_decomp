@@ -2,7 +2,7 @@
 // Code origin: original reconstruction from the pinned image listing; names and prototypes as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Adapted bodies: none
-// BSExtraData, BSExtraData::GetType, BSExtraData::IsNotEqual, BSExtraData::next, ExtraUniqueID, ExtraUniqueID::IsNotEqual, ExtraUniqueID::GetType, ExtraUniqueID::baseID, ExtraUniqueID::uniqueID, ExtraUniqueID::pad16, a_rhs, FormID: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// BSExtraData, BSExtraData::GetType, BSExtraData::IsNotEqual, BSExtraData::next, ExtraUniqueID, ExtraUniqueID::IsNotEqual, ExtraUniqueID::GetType, ExtraUniqueID::baseID, ExtraUniqueID::uniqueID, a_rhs, FormID: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // BSExtraData, ExtraUniqueID: EXE_RTTI
 // BSExtraData: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); GetType returns a plain integer instead of NG's ExtraDataType
 // rhs, result: GUESS(low)
@@ -31,6 +31,6 @@ public:
 
     FormID        baseID;    // 10
     std::uint16_t uniqueID;  // 14
-    std::uint16_t pad16;     // 16
 };
 static_assert(offsetof(ExtraUniqueID, uniqueID) == 0x14, "ExtraUniqueID::uniqueID offset");
+static_assert(sizeof(ExtraUniqueID) == 0x18, "ExtraUniqueID size");
