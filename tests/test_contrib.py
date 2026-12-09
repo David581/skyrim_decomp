@@ -1570,6 +1570,8 @@ class FollowUpTests(Base):
 
 class JoinPageTests(unittest.TestCase):
     def test_numbers_come_from_the_inventory(self):
+        from site_checkout import require_site
+        require_site(ROOT)
         from build_site import render_join
         data = contrib.inventory(ROOT)
         page = render_join(data, 'synthetic-revision')

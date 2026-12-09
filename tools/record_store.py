@@ -31,7 +31,17 @@ SYMBOLS = re.compile(r'unit-symbols/([0-9a-f]{64})(\.history)?\.json')
 # 0x10000 RVA ranges for the per-function kinds. Symbol maps are named by digest, so the first
 # two hex digits spread them over 256 shards of a few hundred entries.
 CACHE_SHARDS = 64
+# A function's match and review records are read together, so a few shards at a time are enough
+# when entries are visited shard by shard. A unit symbol map is named by digest, so consecutive
+# entries land in unrelated shards: they get a cache that holds every one of the 256 (about 130 MB
+# of text) instead of unpacking one per entry.
+SYMBOL_CACHE_SHARDS = 256
 _cache = OrderedDict()
+_symbol_cache = OrderedDict()
+
+
+def _cache_of(pack):
+    return (_symbol_cache, SYMBOL_CACHE_SHARDS) if Path(pack).name.startswith('sym-') else (_cache, CACHE_SHARDS)
 
 
 def shard_of(name):
@@ -93,14 +103,15 @@ def load_shard(path):
     except FileNotFoundError:
         return {}
     stamp = (st.st_mtime_ns, st.st_size, st.st_ino)
-    hit = _cache.get(path)
+    cache, limit = _cache_of(path)
+    hit = cache.get(path)
     if hit is not None and hit[0] == stamp:
-        _cache.move_to_end(path)
+        cache.move_to_end(path)
         return hit[1]
     entries = json.loads(lzma.decompress(path.read_bytes()).decode())
-    _cache[path] = (stamp, entries)
-    while len(_cache) > CACHE_SHARDS:
-        _cache.popitem(last=False)
+    cache[path] = (stamp, entries)
+    while len(cache) > limit:
+        cache.popitem(last=False)
     return entries
 
 
@@ -192,7 +203,7 @@ def _write_pack(pack, entries):
         os.replace(tmp, pack)
     else:
         pack.unlink(missing_ok=True)
-    _cache.pop(pack, None)
+    _cache_of(pack)[0].pop(pack, None)
 
 
 def pack_build(build_dir, keep_loose=False):

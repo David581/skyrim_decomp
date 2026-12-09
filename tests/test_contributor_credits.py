@@ -7,7 +7,9 @@ import tempfile
 import unittest
 from unittest.mock import patch
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'tools'))
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / 'tools'))
+sys.path.insert(0, str(ROOT / 'tests'))
 import build_leaderboard as board
 import contributor_standing as standing
 import ci_target_hash_check as ci
@@ -181,6 +183,8 @@ class Credits(unittest.TestCase):
 
 class SiteCreditRendering(unittest.TestCase):
     def test_site_build_preserves_tracked_contributor_views(self):
+        from site_checkout import require_site
+        require_site(ROOT)
         import build_site as site
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)

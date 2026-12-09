@@ -3,6 +3,7 @@ from pathlib import Path
 import sys
 import tempfile
 import unittest
+from unittest import mock
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'tools'))
 import record_store as rs  # noqa: E402
@@ -28,6 +29,39 @@ class RecordStoreTests(unittest.TestCase):
             path.parent.mkdir(parents=True, exist_ok=True)
             path.write_text(text, newline='\n')
         (self.build / 'symbol-map.json').write_text('{}\n', newline='\n')
+
+    def test_symbol_shards_have_their_own_larger_cache(self):
+        names = [f'unit-symbols/{prefix}{"0" * 62}.json' for prefix in ('a0', 'a1', 'a2')]
+        names += ['0x1000.json', '0x20000.json', '0x30000.json']
+        for name in names:
+            path = self.build / name
+            path.parent.mkdir(parents=True, exist_ok=True)
+            path.write_text('{}\n', newline='\n')
+        rs.pack_build(self.build)
+        rs._cache.clear()
+        rs._symbol_cache.clear()
+        calls = []
+        real = rs.lzma.decompress
+        with mock.patch.object(rs, 'CACHE_SHARDS', 1), mock.patch.object(rs, 'SYMBOL_CACHE_SHARDS', 3), \
+                mock.patch.object(rs.lzma, 'decompress', lambda payload: calls.append(1) or real(payload)):
+            for _ in range(2):
+                for name in names:
+                    rs.read_bytes(self.build / name)
+        # The three symbol shards are unpacked once; the three match shards cycle through one slot.
+        self.assertEqual(len(rs._symbol_cache), 3)
+        self.assertEqual(len(rs._cache), 1)
+        self.assertEqual(len(calls), 6 + 3)
+        self.assertTrue(all(path.name.startswith('sym-') for path in rs._symbol_cache))
+
+    def test_rewriting_a_pack_drops_it_from_either_cache(self):
+        rs.pack_build(self.build)
+        for name in ('0x1000.json', f'unit-symbols/{DIGEST}.json'):
+            rs.read_bytes(self.build / name)
+        self.assertTrue(rs._cache and rs._symbol_cache)
+        rs.remove(self.build / '0x1000.json')
+        rs.remove(self.build / f'unit-symbols/{DIGEST}.json')
+        self.assertFalse(any(Path(k).parent == self.build / 'packs' for k in [*rs._cache, *rs._symbol_cache]
+                             if self.build in Path(k).parents))
 
     def test_names_map_to_shards_by_rva_range_and_digest_prefix(self):
         self.assertEqual(rs.shard_of('0x1000.json'), ('match', '000'))
