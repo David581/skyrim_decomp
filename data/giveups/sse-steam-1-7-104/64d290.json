@@ -18,6 +18,20 @@
         "kind": "draft",
         "ref": "drafts/sse-steam-1-7-104/64d290.cpp"
       }
+    },
+    {
+      "category": "control-flow",
+      "tried": [
+        "not started: the decompiler view shows the same null-process join as 0x64d060"
+      ],
+      "still_differs": "expected to be the same join as 0x64d060",
+      "suspected_cause": "the same as 0x64d060",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }

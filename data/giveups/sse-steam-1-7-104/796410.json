@@ -24,6 +24,20 @@
         "kind": "draft",
         "ref": "drafts/sse-steam-1-7-104/796410.cpp"
       }
+    },
+    {
+      "category": "register-schedule",
+      "tried": [
+        "not redrafted: the earlier give-up lists six tries, and the ternary form failed on the same shape at 0x44df70"
+      ],
+      "still_differs": "the null test of a virtual-call result followed by a virtual tail jump uses different registers",
+      "suspected_cause": "the same wall as 0x44df70",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }

@@ -19,6 +19,26 @@
         "ref": "drafts/sse-steam-1-7-104/14ef80.cpp"
       },
       "similarity_basis": "aligned matching bytes"
+    },
+    {
+      "category": "register-schedule",
+      "tried": [
+        "the inline body from the matched IngredientItem unit written out of line",
+        "an inline setter helper named from the 2013 map",
+        "a local copy of the flags word",
+        "a while loop with early return",
+        "a 16-bit cast in the OR"
+      ],
+      "still_differs": "control flow and size match; the flags value sits in a different scratch register and the table load is ordered after the store",
+      "suspected_cause": "how the learned bit is written back, either the local lifetime or the helper shape",
+      "best_similarity": 61.64,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }

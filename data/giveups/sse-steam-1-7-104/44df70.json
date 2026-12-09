@@ -18,6 +18,25 @@
         "kind": "draft",
         "ref": "drafts/sse-steam-1-7-104/44df70.cpp"
       }
+    },
+    {
+      "category": "register-schedule",
+      "tried": [
+        "nested ifs with an if-init local",
+        "ternary local plus ternary return",
+        "the 19.00 recipe",
+        "location and call combined with and"
+      ],
+      "still_differs": "after the first virtual call the target moves the result into the next call object register before the null test; the candidate tests first and copies afterwards",
+      "suspected_cause": "the second call is reached through a construct that fixes the object lifetime earlier, such as a helper or cast",
+      "best_similarity": 81.33,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }

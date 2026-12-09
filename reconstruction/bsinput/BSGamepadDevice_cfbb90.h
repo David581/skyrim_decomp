@@ -1,0 +1,37 @@
+// Source exposure: mixed (community headers; executable RTTI; the in-tree unit BSGamepadDevice_cfbbf0; the pinned image listing).
+// Code origin: original reconstruction from the pinned image listing; class declarations follow the in-tree unit BSGamepadDevice_cfbbf0, virtual order cross-checked with CommonLibSSE-NG
+// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
+// BSIInputDevice, BSGamepadDevice: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// BSIInputDevice, BSGamepadDevice: EXE_RTTI
+// BSIInputDevice::~BSIInputDevice, BSIInputDevice::Initialize, BSIInputDevice::Process, BSIInputDevice::Release: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// BSIInputDevice::GetKeyMapping, BSIInputDevice::GetMappingKey, BSIInputDevice::GetMappedKeycode, BSIInputDevice::IsEnabled, BSIInputDevice::Reset: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// BSGamepadDevice::SetRumble, BSGamepadDevice::SetLEDColor, BSGamepadDevice::ResetLEDColor, BSGamepadDevice::Unk_0C, BSGamepadDevice::ProcessRawInput: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// a_arg1, a_lValue, a_rValue, a_rawX, a_rawY, a_outX, a_outY: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// Virtual slot positions: OBSERVED; order cross-checked with CommonLibSSE-NG
+#pragma once
+
+#include <cstdint>
+
+class BSIInputDevice
+{
+public:
+    virtual ~BSIInputDevice();
+    virtual void Initialize() = 0;
+    virtual void Process(float a_arg1) = 0;
+    virtual void Release() = 0;
+    virtual void GetKeyMapping() = 0;
+    virtual void GetMappingKey() = 0;
+    virtual void GetMappedKeycode() = 0;
+    virtual bool IsEnabled() const = 0;
+    virtual void Reset() = 0;
+};
+
+class BSGamepadDevice : public BSIInputDevice
+{
+public:
+    virtual void SetRumble(float a_lValue, float a_rValue) = 0;
+    virtual void SetLEDColor();
+    virtual void ResetLEDColor();
+    virtual void Unk_0C();
+    virtual void ProcessRawInput(std::int32_t a_rawX, std::int32_t a_rawY, float& a_outX, float& a_outY);
+};

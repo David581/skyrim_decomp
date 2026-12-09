@@ -18,6 +18,27 @@
         "kind": "draft",
         "ref": "drafts/sse-steam-1-7-104/3e6620.cpp"
       }
+    },
+    {
+      "category": "register-schedule",
+      "tried": [
+        "if-assign",
+        "conditional assign keeping the old result in both orders",
+        "conditional assign with nullptr",
+        "for loop with break",
+        "while-not-found loop with inner count check",
+        "the 19.00 recipe"
+      ],
+      "still_differs": "the same index-widening difference as 0x3c86b0; 1 byte shorter",
+      "suspected_cause": "the same as 0x3c86b0",
+      "best_similarity": 1.39,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }

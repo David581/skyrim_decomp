@@ -1,4 +1,4 @@
-// Source exposure: mixed (pinned image and cited public declarations).
+// Source exposure: mixed (pinned image, cited public declarations and sibling names).
 // Code origin: original reconstruction from the pinned blend and spline code.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Recipe: reconstruction/recipes/o2-fpfast-root-includes.json
@@ -9,16 +9,14 @@
 // Adapted bodies: none
 #include "NiBlendPoint3Interpolator_f73d60.h"
 
-extern const NiPoint3 gDefaultValue;
-
+// Constructs the blend base with the given settings, copies gDefaultValue into value and clears valid.
 NiBlendPoint3Interpolator::NiBlendPoint3Interpolator(bool managerControlled, std::uint8_t capacity, float weightThreshold) :
     NiBlendInterpolator(managerControlled, capacity, weightThreshold), value{gDefaultValue.x, gDefaultValue.y, gDefaultValue.z}, valid(false)
 {
-
 }
 
+// Constructs the default blend base, copies gDefaultValue into value and clears valid.
 NiBlendPoint3Interpolator::NiBlendPoint3Interpolator() :
     value{gDefaultValue.x, gDefaultValue.y, gDefaultValue.z}, valid(false)
 {
-
 }
