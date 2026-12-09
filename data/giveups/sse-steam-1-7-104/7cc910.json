@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x7cc910",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "the start flag assigned directly from the comparison: same instruction sequence, two saved registers swapped (88 of 130 aligned bytes)",
+        "the start-cast helper of the left and right cast handlers (0x7cc870, 0x7cc8c0) in that direct form",
+        "that helper as nested tests, with early returns, with one return, and with its two locals in either order",
+        "four declaration orders of the caster and the flag in the handler body",
+        "bounded source permuter runs of about 470 candidates from both shapes; no new best"
+      ],
+      "still_differs": "this draft selects the start flag in an extra step; the direct form drops that step and then only the two saved registers holding the caster and the flag are swapped, which changes instruction lengths and shifts the rest",
+      "suspected_cause": "register assignment of the caster and the flag; none of the tested honest spellings reproduces it, and the permuter runs did not reach it",
+      "best_similarity": 94.62,
+      "similarity_basis": "aligned matching bytes",
+      "model": "claude-opus-5-5",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/7cc910.cpp"
+      }
+    }
+  ]
+}
