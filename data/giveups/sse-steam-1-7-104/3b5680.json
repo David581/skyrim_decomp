@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x3b5680",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "a range based for with break",
+        "an explicit iterator",
+        "access through the handler each time",
+        "flipped conditional and branch order",
+        "an extra unused parameter",
+        "the o2 os recipe",
+        "an empty accessor"
+      ],
+      "still_differs": "the size sits in another register and a saved register uses another home slot; the control flow is identical",
+      "suspected_cause": "a different iterator or array type or an unknown signature",
+      "best_similarity": 46.46,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/3b5680.cpp"
+      }
+    }
+  ]
+}

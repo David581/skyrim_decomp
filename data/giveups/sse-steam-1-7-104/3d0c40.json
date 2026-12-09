@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x3d0c40",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "a range based for over the stage array",
+        "a pointer pair loop guarded by a size test",
+        "an index loop over the stage count",
+        "begin and end accessors for the loop bounds",
+        "an early return on an empty array",
+        "a do loop entered after the size test",
+        "the o2 os, o2 fast float and o2 os without exceptions recipes"
+      ],
+      "still_differs": "the target walks the array with two pointers and no trip count; ours becomes a counted loop with an extra index register",
+      "suspected_cause": "cookbook rule 20, a pointer loop the compiler turns into a counted loop",
+      "best_similarity": 32.99,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/3d0c40.cpp"
+      }
+    }
+  ]
+}

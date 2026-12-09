@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x182fb0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "a local entry pointer before the handle compare",
+        "a result variable with break instead of early return",
+        "a while loop caching the next node first",
+        "empty test written in the other operand order",
+        "loop condition folded into the for header",
+        "a separate find helper over the node list",
+        "a find method on the list itself",
+        "the plain for loop with early returns",
+        "the o2 os, o2 fast float and o2 os without exceptions recipes"
+      ],
+      "still_differs": "the code is the same except which registers hold the entry and the handle",
+      "suspected_cause": "register allocation, source shape not found",
+      "best_similarity": 37.89,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/182fb0.cpp"
+      }
+    }
+  ]
+}
