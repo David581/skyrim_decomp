@@ -3,6 +3,7 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // TESQuest, BGSScene, BSTArrayBase, BSTArrayBase::IAllocatorFunctor, BSTArrayHeapAllocator, BSTArray: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // TESQuest, BGSScene, BSTArrayBase::IAllocatorFunctor, BSTArrayAllocatorFunctor: EXE_RTTI
+// BSTArrayAllocatorFunctor: STANDIN EXE_RTTI; unit-local helper with a guessed layout
 // TESQuest::scenes, BGSScene::parentQuest, BSTArray::push_back, BSTArray::data: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // IAllocatorFunctor::Allocate, IAllocatorFunctor::Reallocate, IAllocatorFunctor::Deallocate, IAllocatorFunctor::~IAllocatorFunctor: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // a_num, a_elemSize, a_minNewSizeInItems, a_frontCopyCount, a_shiftCount, a_backCopyCount, a_value: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
