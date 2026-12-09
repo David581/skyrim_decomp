@@ -6,6 +6,7 @@ import shutil
 import subprocess
 import sys
 import tempfile
+import types
 import unittest
 from unittest.mock import patch
 
@@ -51,6 +52,55 @@ class CiCheckTests(unittest.TestCase):
         with patch.object(ci_check, 'full_check', return_value=0) as full:
             self.assertEqual(ci_check.main(['--pr-base', self.base]), 0)
             full.assert_called_once_with()
+
+    def seed_tools(self, files):
+        for name, text in files.items():
+            (self.root / name).parent.mkdir(parents=True, exist_ok=True)
+            (self.root / name).write_text(text)
+            self.git('add', '--', name)
+        self.git('commit', '-qm', 'tools')
+        self.base = self.git('rev-parse', 'HEAD')
+
+    def test_tool_no_check_imports_takes_the_scoped_path(self):
+        self.seed_tools({'tools/check.py': 'import helper\n', 'tools/helper.py': '', 'tools/contrib.py': '# one\n'})
+        self.merge('tools/contrib.py', b'# two\n')
+        with patch.object(ci_check, 'full_check', side_effect=AssertionError('unnecessary full check')):
+            self.assertEqual(ci_check.main(['--pr-base', self.base]), 0)
+        self.assertEqual(ci_check.scoped_pr_paths(self.base), ['tools/contrib.py'])
+
+    def test_tool_a_check_imports_even_lazily_keeps_the_full_check(self):
+        self.seed_tools({'tools/check.py': 'def f():\n    import helper\n', 'tools/helper.py': '# one\n'})
+        self.merge('tools/helper.py', b'# two\n')
+        with patch.object(ci_check, 'full_check', return_value=0) as full:
+            self.assertEqual(ci_check.main(['--pr-base', self.base]), 0)
+            full.assert_called_once_with()
+
+    def test_a_new_import_edge_keeps_the_full_check(self):
+        self.seed_tools({'tools/check.py': '', 'tools/contrib.py': ''})
+        self.merge('tools/check.py', b'import contrib\n')
+        self.assertIsNone(ci_check.scoped_pr_paths(self.base))
+
+    def test_a_deleted_tool_and_non_python_tool_files_keep_the_full_check(self):
+        self.seed_tools({'tools/check.py': '', 'tools/contrib.py': '', 'tools/policy.json': '{}\n'})
+        self.git('switch', '-qc', 'topic')
+        self.git('rm', '-q', 'tools/contrib.py')
+        self.git('commit', '-qm', 'delete')
+        self.git('switch', '-q', 'main')
+        self.git('merge', '--no-ff', '-qm', 'merge', 'topic')
+        self.assertIsNone(ci_check.scoped_pr_paths(self.base))
+        self.git('reset', '-q', '--hard', self.base)
+        self.git('branch', '-q', '-D', 'topic')
+        self.merge('tools/policy.json', b'{"a": 1}\n')
+        self.assertIsNone(ci_check.scoped_pr_paths(self.base))
+
+    def test_a_full_check_fails_when_it_loads_a_file_outside_the_closure(self):
+        self.seed_tools({'tools/check.py': '', 'tools/contrib.py': ''})
+        stray = types.ModuleType('stray')
+        stray.__file__ = str(self.root / 'tools/contrib.py')
+        with patch.dict(sys.modules, {'stray': stray}):
+            with self.assertRaisesRegex(ValueError, 'contrib.py'):
+                ci_check.check_closure()
+        ci_check.check_closure()
 
     def test_main_has_no_path_filter(self):
         with patch.object(ci_check, 'full_check', return_value=0) as full:

@@ -20,13 +20,45 @@ jobs:
     needs: changes
     if: needs.changes.outputs.mapping != 'true'
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 20
     steps:
       # Full history and blobs for pushes and PRs alike: a sparse or shallow checkout is a promisor
       # clone, and the full validation then lazy-fetches every blob one request at a time.
+      # The history download is most of the checkout time, so objects and refs from an earlier main
+      # run seed the repository and the checkout below fetches only what is newer. Only objects and
+      # refs are cached (never .git/config, which holds the job token), and git verifies every
+      # object it reads, so a stale or partial entry costs time, never correctness.
+      - id: week
+        run: echo "id=$(date -u +%G-%V)" >> "$GITHUB_OUTPUT"
+      - id: gitcache
+        uses: actions/cache/restore@0057852bfaa89a56745cba8c7296529d2fc39830 # v4
+        with:
+          path: |
+            .git/objects
+            .git/refs
+          key: git-history-${{ steps.week.outputs.id }}
+          restore-keys: git-history-
+      - if: steps.gitcache.outputs.cache-matched-key != ''
+        run: |
+          git init -q .
+          git remote add origin "https://github.com/$GITHUB_REPOSITORY"
+          # checkout resets to HEAD before fetching, so HEAD must name a commit or it starts over.
+          if git rev-parse --verify -q refs/remotes/origin/main >/dev/null; then
+            git update-ref refs/heads/seed refs/remotes/origin/main
+            git symbolic-ref HEAD refs/heads/seed
+          else
+            rm -rf .git
+          fi
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
           fetch-depth: 0
+      - if: github.event_name == 'push' && github.ref == 'refs/heads/main' && steps.gitcache.outputs.cache-hit != 'true'
+        uses: actions/cache/save@0057852bfaa89a56745cba8c7296529d2fc39830 # v4
+        with:
+          path: |
+            .git/objects
+            .git/refs
+          key: git-history-${{ steps.week.outputs.id }}
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
         with:
           python-version: '3.13'

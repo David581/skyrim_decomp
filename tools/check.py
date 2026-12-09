@@ -12,6 +12,7 @@ from pathlib import Path, PurePosixPath
 import re
 import subprocess
 import sys
+import time
 
 from compare import COMPARATOR_VERSION, CONTRACT_VERSION, REPORT_SCHEMA, comparator_source_sha256, sanitized
 from source_digest import INCLUDE_ROOTS, recipe_flag_problem
@@ -1391,17 +1392,25 @@ def run(staged=False, then=None, full=False):
         if names:
             return check_staged_scoped(ROOT, names)
     # Check anonymity before metadata/lint diagnostics could quote offending content.
+    started = time.monotonic()
     with sparse.full(ROOT):
+        expanded = time.monotonic()
         content_revision = []
         count = check_git(staged=staged, content_revision=content_revision)
+        scanned = time.monotonic()
         if staged:
             names = subprocess.check_output(['git', 'diff', '--cached', '--name-only', '--no-renames',
                                              '--diff-filter=AM', '-z', '--', 'reconstruction/'], cwd=ROOT)
             check_staged_sources(ROOT, [n for n in names.decode('utf-8').split('\0') if n.endswith(('.cpp', '.h'))])
         with source_digest_cache():
             data = load(staged=staged, publication_revision=content_revision[0] if content_revision else None)
+            validated = time.monotonic()
             if then is not None:
                 then(data)
+    # Where a slow check spends its time, in the job log; never part of a result.
+    print(f'TIMING checkout expansion {expanded - started:.0f}s, publication scan {scanned - expanded:.0f}s, '
+          f'validation {validated - scanned:.0f}s, after-validation step {time.monotonic() - validated:.0f}s',
+          file=sys.stderr)
     return count, data
 
 

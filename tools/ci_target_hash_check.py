@@ -410,7 +410,7 @@ def requests(tree, changed, known, work=None):
     changed = set(changed)
     if not changed:
         return []
-    snapshot = revision_cache.snapshot(tree) if work is None and (tree / '.git').exists() else None
+    snapshot = revision_cache.snapshot(tree, roots=None) if work is None and (tree / '.git').exists() else None
     key = hashes.digest(json.dumps([snapshot, sorted(changed)]).encode()) if snapshot else None
     units = revision_cache.read(tree, 'affected-units', key) if key else None
     if units is None:
@@ -423,7 +423,7 @@ def requests(tree, changed, known, work=None):
         candidates = units | include_candidates(tree, changed, graph)
         with source_digest_cache():
             units = sorted(unit for unit in candidates if changed.intersection(cached_closure(tree, unit)))
-        if key and revision_cache.snapshot(tree) == snapshot:
+        if key and revision_cache.snapshot(tree, roots=None) == snapshot:
             revision_cache.save(tree, 'affected-units', key, units)
     result = []
     for unit in sorted(units):
