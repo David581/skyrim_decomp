@@ -1,19 +1,17 @@
-// Source exposure: mixed (pinned-image observations, CommonLibSSE-NG declarations, 2013 map names, project declarations, and the AddressLibraryDatabase name list).
+// Source exposure: mixed (pinned-image observations, 2013 map names, CommonLibSSE-NG@b93280e declarations, meh321/AddressLibraryDatabase@0379cb6 (permission), and project declarations).
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Code origin: original reconstruction with declarations from the labelled sources.
-// Adapted bodies: NiPointer::get and IHandlerFunctor::~IHandlerFunctor, treated as adapted: same shape as CharmedBaryon/CommonLibSSE-NG@b93280e include/RE/N/NiSmartPointer.h:150 and include/RE/I/IHandlerFunctor.h:16, MIT. BSUntypedPointerHandle::~BSUntypedPointerHandle, BSUntypedPointerHandle::value, and BSPointerHandle::native_handle, treated as adapted: same shape as CharmedBaryon/CommonLibSSE-NG@b93280e include/RE/B/BSPointerHandle.h:46, :68, and :162, MIT. ActorState::GetWeaponState, treated as adapted: same shape as CharmedBaryon/CommonLibSSE-NG@b93280e include/RE/A/ActorState.h:160, MIT. PlayerCharacter::GetSingleton and PlayerCamera::GetSingleton, treated as adapted: same shape as CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/P/PlayerCharacter.cpp:16 and src/RE/P/PlayerCamera.cpp:5, MIT.
+// Adapted bodies: NiPointer::get and IHandlerFunctor::~IHandlerFunctor, treated as adapted from CharmedBaryon/CommonLibSSE-NG@b93280e include/RE/N/NiSmartPointer.h:150 and include/RE/I/IHandlerFunctor.h:16, MIT. BSUntypedPointerHandle::value and BSPointerHandle::native_handle, treated as adapted from CharmedBaryon/CommonLibSSE-NG@b93280e include/RE/B/BSPointerHandle.h:68 and :162, MIT. PlayerCamera::GetSingleton, treated as adapted from CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/P/PlayerCamera.cpp:5, MIT. ActorState::GetSitSleepState, treated as adapted from CharmedBaryon/CommonLibSSE-NG@b93280e include/RE/A/ActorState.h:159, MIT. BSUntypedPointerHandle::BSUntypedPointerHandle, BSPointerHandle::operator bool, treated as adapted from CharmedBaryon/CommonLibSSE-NG@b93280e include/RE/B/BSPointerHandle.h:44 and :164, MIT. ActorState::GetAttackState and ActorState::GetWeaponState, treated as adapted from CharmedBaryon/CommonLibSSE-NG@b93280e include/RE/A/ActorState.h:155 and :160, MIT. BSPointerHandle::BSPointerHandle, treated as adapted from CharmedBaryon/CommonLibSSE-NG@b93280e include/RE/B/BSPointerHandle.h:120, MIT. The origin check reports operator== as similar to momusdigital/fnv_decomp@2b07cb3 src/gamebryo2.2/corelibs/nianimation/nicontrollermanager.cpp:1411 (CC0-1.0); that file was not opened and nothing was adapted from it.
 // WeaponRightSwingHandler, WeaponRightSwingHandler::~WeaponRightSwingHandler, WeaponRightSwingHandler::executeHandler, IHandlerFunctor::executeHandler: SYMBOLS(tesv-2013-map)
 // WeaponHandlerHelper, WeaponHandlerHelper::WeaponHand, WeaponHandlerHelper::GetHandWeapon, BGSAudio, BGSAudio::PlayOneShot, MagicEventHelper::ReleaseCastForActor, MagicEventHelper, MagicCaster::ReleaseCast: SYMBOLS(tesv-2013-map)
-// pPlayer: SYMBOLS(tesv-2013-map)
 // Actor, ActorState, IMovementState, MagicTarget, ActorValueOwner, TESObjectWEAP, MagicCaster: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// BSFixedString, BSIntrusiveRefCounted, BSIntrusiveRefCounted::_refCount, IHandlerFunctor, IHandlerFunctor::~IHandlerFunctor, AnimHandler: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// BSIntrusiveRefCounted, BSIntrusiveRefCounted::_refCount, IHandlerFunctor, IHandlerFunctor::~IHandlerFunctor, AnimHandler: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // OBJ_REFR, objectReference, angle, location, data, NiPoint3, x, y, z, TESObjectWEAP::attackFailSound, MagicCaster::currentSpell: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// Actor::currentProcess, ActorState::ActorState2, actorState1, meleeAttackState, actorState2, ATTACK_STATE_ENUM::kSwing: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// Actor::currentProcess, actorState1, meleeAttackState, actorState2, ATTACK_STATE_ENUM::kSwing: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // ActorState::ActorState1: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // ActorValueOwner::~ActorValueOwner, MagicSystem, kLeftHand, kRightHand: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // IHandlerFunctor::unk0C, TESForm::unk08, MagicCaster::unk008, TESObjectREFR::unk20, TESObjectREFR::unk60, Actor::unkD0: GUESS(low)
 // ActorState::ActorState1::unk00, TESObjectWEAP::unk000, PlayerCamera::unk000: GUESS(low)
-// ActorState::ActorState2::unk14: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // ActorCause, BGSAnimationSequencer, BGSDecalGroup, BGSDialogueBranch, BGSKeyword, BGSLoadFormBuffer, BGSLocation: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // BGSSaveFormBuffer, BGSScene, BSAnimNoteReceiver, BSAnimationUpdateData, BSFaceGenAnimationData, BSFaceGenNiNode, BaseFormComponent: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // BipedAnim, bhkCharacterController, hkpCollidable, hkVector4, CombatGroup, DialogueResponse, Explosion: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
@@ -67,35 +65,33 @@
 // Actor::UpdateCombat, Actor::StopCombat, Actor::CalcArmorRating, Actor::GetArmorBaseFactorSum, Actor::CalcUnarmedDamage, Actor::Unk_E9: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // Actor::Unk_EA, Actor::GetRunSpeed, Actor::GetJogSpeed, Actor::GetFastWalkSpeed, Actor::GetWalkSpeed, Actor::WeaponSwingCallBack: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // NiPointer::get, NiPointer::_ptr: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// PlayerCharacter, NiPointer: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// NiPointer: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // BaseFormComponent::InitializeDataComponent, BaseFormComponent::ClearDataComponent, BaseFormComponent::CopyComponent: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // ActorHandle: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // BSPointerHandle, BSUntypedPointerHandle: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// TESObjectREFR::GetHandle, ActorState::GetWeaponState: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// IMovementInterface, ActorState::Unk_14, State: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// ActorState::GetWeaponState: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// IMovementInterface: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // ActorMagicCaster: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // state, kUnk01, equipSound, unequipSound: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // PlayerCamera: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// PlayerCamera::GetSingleton, PlayerCharacter::GetSingleton, cameraTarget, PlayerCamera::UpdateThirdPerson: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// WEAPON_STATE, kSheathed, kWantToDraw, kDrawing, kDrawn: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// kWantToSheathe, kSheathing: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// PlayerCamera::GetSingleton, cameraTarget, PlayerCamera::UpdateThirdPerson: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// kDrawn: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // ATTACK_STATE_ENUM, MagicSystem::CastingSource: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // AIProcess: STANDIN SYMBOLS(tesv-2013-map)
-// talkingToPlayer, forceRun, forceSneak, headTracking, reanimating, weaponState: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// wantBlocking, flightBlocked, recoil, allowFlying, staggered, native_handle, value: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// _handle, Actor::IsOnMount: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// weaponState: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// BSPointerHandle::native_handle, BSUntypedPointerHandle::value: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// BSPointerHandle::BSPointerHandle, _handle, Actor::IsOnMount: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // BIPED_OBJECTS: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // IMovementState::Unk_01, IMovementState::Unk_02, IMovementState::Unk_03, IMovementState::Unk_04, IMovementState::DoGetMovementSpeed, IMovementState::DoGetRotationSpeed: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // IMovementState::Unk_07, IMovementState::Unk_08, IMovementState::DoGetMovementRotation, IMovementState::Unk_0A, IMovementState::Unk_0B, IMovementState::Unk_0C, IMovementState::Unk_0D, IMovementState::Unk_0E: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // IMovementState::Unk_0F, IMovementState::Unk_10, IMovementState::Unk_11, IMovementState::Unk_12, IMovementState::Unk_13: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // Actor::ReparentWeapon, Actor::GetCurrentWeapon, ActorState::SetWeaponMagicDrawn, PlayerCamera::IsCameraTarget: SYMBOLS(tesv-2013-map)
-// HUDMenu::PushHudMode, MagicEventHelper::StartCastForActor: SYMBOLS(tesv-2013-map)
-// HUDMenu: STANDIN SYMBOLS(tesv-2013-map)
+// MagicEventHelper::StartCastForActor: SYMBOLS(tesv-2013-map)
 // ActorMagicCaster::Cast: COMMUNITY(meh321/AddressLibraryDatabase@0379cb6, permission)
 // PlayerCamera::singleton: GUESS(low)
 // a_handler, a_parameter: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // a_actor, a_tag, a_castingSource: GUESS(low)
-// PlayerCharacter::singleton, hasSpell, caster: GUESS(low)
+// hasSpell, caster: GUESS(low)
 // MagicTarget::SpellDispelData: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // postUpdateDispelList, flags: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // unk11: GUESS(low)
@@ -126,8 +122,27 @@
 // a_type, a_unused, a_updateCharController, a_updateFile, a_use: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // a_velocity, a_velocityTime, a_violent, a_warp, a_waterHeight, a_weaponDrawn: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // a_equipIndex: GUESS(low)
-// a_descriptor, a_flags, a_hand, a_isLeftHand, a_releaseFlag, a_mode: GUESS(low)
+// a_descriptor, a_flags, a_hand, a_isLeftHand, a_releaseFlag: GUESS(low)
 // a_soundNode, a_weaponToReparent: GUESS(low)
+// ActorState::SetSitSleepState, Actor::GetProcessLevel, Actor::AnticipateMeleeAttack, Actor::MeleeAttack: SYMBOLS(tesv-2013-map)
+// PlayerCamera::SetCameraOverride, AIProcess::SetSitSleepState, AIProcess::GetFurnitureMarkerID: SYMBOLS(tesv-2013-map)
+// FixedStrings::QLeft, SitSleepIdleHandlerHelper, SitSleepIdleHandlerHelper::SetActorSitSleepState: SYMBOLS(tesv-2013-map)
+// SIT_SLEEP_STATE, PROCESS_TYPE, FixedStrings: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// a_handle, BSUntypedPointerHandle::BSUntypedPointerHandle, BSPointerHandle::operator bool: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// ActorState::GetAttackState, ActorState::GetSitSleepState, sitSleepState, ATTACK_STATE_ENUM::kHit: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// SIT_SLEEP_STATE::kNormal, SIT_SLEEP_STATE::kWantToSit, SIT_SLEEP_STATE::kIsSitting, SIT_SLEEP_STATE::kWantToStand, SIT_SLEEP_STATE::kWantToSleep, SIT_SLEEP_STATE::kIsSleeping, SIT_SLEEP_STATE::kWantToWake, PROCESS_TYPE::kMiddleHigh: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// Actor::GetHandle, AIProcess::GetOccupiedFurniture, FixedStrings::GetSingleton, left: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// a_lhs: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// ActorState::ActorState1::unk12, ActorState::ActorState2::unk00, ActorState::ActorState2::unk08, Actor::Function6d39c0, PlayerCamera::Function8f9710: GUESS(low)
+// FixedStrings::unk000, kNullHandle: GUESS(low)
+// handled, process, kNoMarker: GUESS(low)
+// Actor::AnticipateMeleeAttack::a_arg1, Actor::MeleeAttack::a_arg1, Actor::MeleeAttack::a_arg2: GUESS(low)
+// AIProcess::SetSitSleepState::a_arg1, AIProcess::SetSitSleepState::a_arg2, AIProcess::SetSitSleepState::a_arg3, AIProcess::SetSitSleepState::a_arg4: GUESS(low)
+// ActorState::SetSitSleepState::a_arg1, SitSleepIdleHandlerHelper::SetActorSitSleepState::a_arg2: GUESS(low)
+// SitSleepIdleHandlerHelper::SetActorSitSleepState::a_arg3, PlayerCamera::SetCameraOverride::a_arg1, PlayerCamera::Function8f9710::a_arg1: GUESS(low)
+// Type7ccac0, AIProcess::Function728500, a_arg: GUESS(low)
+// ActorState::ActorState2, WEAPON_STATE, MagicCaster::State: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// operator==: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 #pragma once
 
 #include <cstddef>
@@ -137,6 +152,7 @@
 
 class Actor;
 class AIProcess;
+struct Type7ccac0;
 class ActorCause;
 class BGSAnimationSequencer;
 struct BGSDecalGroup;
@@ -189,7 +205,7 @@ using FormID = std::uint32_t;
 
 namespace BIPED_OBJECTS
 {
-enum BIPED_OBJECT : std::uint32_t;
+    enum BIPED_OBJECT : std::uint32_t;
 }
 using BIPED_OBJECT = BIPED_OBJECTS::BIPED_OBJECT;
 
@@ -198,32 +214,40 @@ enum class ITEM_REMOVE_REASON;
 
 enum class WEAPON_STATE : std::uint32_t
 {
-    kSheathed = 0,
-    kWantToDraw = 1,
-    kDrawing = 2,
-    kDrawn = 3,
-    kWantToSheathe = 4,
-    kSheathing = 5
+    kDrawn = 3
 };
 
 namespace MagicSystem
 {
-enum class CastingSource
-{
-    kLeftHand = 0,
-    kRightHand = 1
-};
+    enum class CastingSource
+    {
+        kLeftHand = 0,
+        kRightHand = 1
+    };
 }
 
 template <class T>
 class BSTSmartPointer;
 
+// This stand-in copies the handle explicitly and does not reset it on destruction, unlike CommonLibSSE-NG.
 class BSUntypedPointerHandle
 {
 public:
-    ~BSUntypedPointerHandle() noexcept { _handle = 0; }
+    // Wraps an existing handle value.
+    explicit BSUntypedPointerHandle(std::uint32_t a_handle) noexcept : _handle(a_handle)
+    {
+    }
 
-    std::uint32_t value() const noexcept { return _handle; }
+    BSUntypedPointerHandle(const BSUntypedPointerHandle& a_rhs) noexcept : _handle(a_rhs._handle)
+    {
+    }
+
+    ~BSUntypedPointerHandle() noexcept = default;
+
+    std::uint32_t value() const noexcept
+    {
+        return _handle;
+    }
 
 private:
     std::uint32_t _handle;
@@ -233,7 +257,21 @@ template <class T>
 class BSPointerHandle
 {
 public:
-    std::uint32_t native_handle() const noexcept { return _handle.value(); }
+    // Wraps an existing untyped handle.
+    explicit BSPointerHandle(const BSUntypedPointerHandle& a_handle) noexcept : _handle(a_handle)
+    {
+    }
+
+    std::uint32_t native_handle() const noexcept
+    {
+        return _handle.value();
+    }
+
+    // Reports whether a handle is set.
+    explicit operator bool() const noexcept
+    {
+        return native_handle() != 0;
+    }
 
 private:
     BSUntypedPointerHandle _handle;
@@ -326,7 +364,7 @@ public:
     virtual bool QAvailableInGame() const;
 
 private:
-    std::uint8_t unk08[0x18];
+    std::uint8_t unk08[0x18]; // 08
 };
 
 class TESObjectREFR : public TESForm
@@ -436,10 +474,8 @@ public:
     virtual bool Unk_A0(NiAVObject* a_node, float& a_angleX, float& a_angleZ, NiPoint3& a_pos);
     virtual void UnequipItem(std::uint64_t a_arg1, TESBoundObject* a_object);
 
-    ObjectRefHandle GetHandle();
-
     std::uint8_t unk20[0x20];  // 20
-    OBJ_REFR data;             // 40
+    OBJ_REFR data;            // 40
 
 private:
     std::uint8_t unk60[0x40];  // 60
@@ -447,7 +483,25 @@ private:
 
 enum class ATTACK_STATE_ENUM : std::uint32_t
 {
-    kSwing = 2
+    kSwing = 2,
+    kHit = 3
+};
+
+// The int underlying type is a guess; CommonLibSSE-NG and two other tree units declare std::uint32_t.
+enum class SIT_SLEEP_STATE : int
+{
+    kNormal = 0,
+    kWantToSit = 1,
+    kIsSitting = 3,
+    kWantToStand = 4,
+    kWantToSleep = 5,
+    kIsSleeping = 7,
+    kWantToWake = 8
+};
+
+enum class PROCESS_TYPE
+{
+    kMiddleHigh = 1
 };
 
 class IMovementInterface
@@ -456,9 +510,8 @@ public:
     virtual ~IMovementInterface();
 };
 
-class IMovementState : public IMovementInterface
+struct IMovementState : public IMovementInterface
 {
-public:
     virtual void Unk_01(void) = 0;
     virtual void Unk_02(void) = 0;
     virtual void Unk_03(void) = 0;
@@ -483,31 +536,38 @@ public:
 class ActorState : public IMovementState
 {
 public:
-    virtual void Unk_14();
+    virtual bool SetSitSleepState(SIT_SLEEP_STATE a_arg1);
     virtual bool SetWeaponMagicDrawn(bool a_draw);
 
-    WEAPON_STATE GetWeaponState() const noexcept { return actorState2.weaponState; }
+    // Reads the current melee attack state.
+    ATTACK_STATE_ENUM GetAttackState() const noexcept
+    {
+        return actorState1.meleeAttackState;
+    }
+    // Reads the current furniture state.
+    SIT_SLEEP_STATE GetSitSleepState() const noexcept
+    {
+        return static_cast<SIT_SLEEP_STATE>(actorState1.sitSleepState);
+    }
+
+    WEAPON_STATE GetWeaponState() const noexcept
+    {
+        return actorState2.weaponState;
+    }
 
     struct ActorState1
     {
-        std::uint32_t unk00 : 28;
-        ATTACK_STATE_ENUM meleeAttackState : 4;
+        std::uint32_t unk00 : 14;                 // bits 0-13
+        std::uint32_t sitSleepState : 4;          // bits 14-17
+        std::uint32_t unk12 : 10;                 // bits 18-27
+        ATTACK_STATE_ENUM meleeAttackState : 4;   // bits 28-31
     };
 
     struct ActorState2
     {
-        std::uint32_t talkingToPlayer : 1;
-        std::uint32_t forceRun : 1;
-        std::uint32_t forceSneak : 1;
-        std::uint32_t headTracking : 1;
-        std::uint32_t reanimating : 1;
-        WEAPON_STATE weaponState : 3;
-        std::uint32_t wantBlocking : 1;
-        std::uint32_t flightBlocked : 1;
-        std::uint32_t recoil : 2;
-        std::uint32_t allowFlying : 1;
-        std::uint32_t staggered : 1;
-        std::uint32_t unk14 : 18;
+        std::uint32_t unk00 : 5;  // bits 0-4
+        WEAPON_STATE weaponState : 3;// bits 5-7
+        std::uint32_t unk08 : 24; // bits 8-31
     };
 
     ActorState1 actorState1; // 08
@@ -614,6 +674,12 @@ public:
     virtual float GetWalkSpeed();
     virtual void WeaponSwingCallBack();
 
+    ActorHandle GetHandle();
+    PROCESS_TYPE GetProcessLevel() const;
+    ObjectRefHandle Function6d39c0() const;
+    void AnticipateMeleeAttack(bool a_arg1);
+    void MeleeAttack(bool a_arg1, bool a_arg2);
+
     TESObjectWEAP* GetCurrentWeapon(bool a_isLeftHand) const;
     bool IsOnMount() const;
 
@@ -656,13 +722,13 @@ public:
 
 namespace WeaponHandlerHelper
 {
-enum class WeaponHand : std::uint32_t
-{
-    unk0 = 0,
-    unk1 = 1
-};
+    enum class WeaponHand : std::uint32_t
+    {
+        unk0 = 0,
+        unk1 = 1
+    };
 
-const TESObjectWEAP* GetHandWeapon(Actor& a_actor, const WeaponHand& a_hand);
+    const TESObjectWEAP* GetHandWeapon(Actor& a_actor, const WeaponHand& a_hand);
 }
 
 class PlayerCamera
@@ -670,6 +736,9 @@ class PlayerCamera
 public:
     static PlayerCamera* GetSingleton();
     bool IsCameraTarget(Actor* a_actor);
+    void SetCameraOverride(bool a_arg1);
+    void Function8f9710(bool a_arg1);
+
     void UpdateThirdPerson(bool a_weaponDrawn);
 
     std::uint8_t unk000[0x3C];
@@ -683,30 +752,13 @@ class NiPointer
 {
 public:
     // Returns the held pointer without changing ownership.
-    T* get() const
+    T* get() const noexcept
     {
         return _ptr;
     }
 
 private:
     T* _ptr;
-};
-
-class PlayerCharacter : public Actor
-{
-public:
-    static PlayerCharacter* GetSingleton();
-    // Storage read by GetSingleton.
-    static NiPointer<PlayerCharacter> singleton;
-};
-
-// Player reference used in actor identity comparisons.
-extern NiPointer<PlayerCharacter> pPlayer;
-
-class HUDMenu
-{
-public:
-    static void PushHudMode(const char* a_mode);
 };
 
 // Returns the current camera singleton.
@@ -719,12 +771,6 @@ inline PlayerCamera* PlayerCamera::GetSingleton()
 inline bool PlayerCamera::IsCameraTarget(Actor* a_actor)
 {
     return a_actor->GetHandle().native_handle() == cameraTarget.native_handle();
-}
-
-// Reads the player pointer from singleton.
-inline PlayerCharacter* PlayerCharacter::GetSingleton()
-{
-    return singleton.get();
 }
 
 struct BSIntrusiveRefCounted
@@ -740,6 +786,7 @@ public:
     virtual ~IHandlerFunctor() = default;
 
 protected:
+    // The base member follows the spelling of the derived overrides in the 2013 map.
     virtual bool executeHandler(Handler& a_handler, const Parameter& a_parameter) = 0;
 
 private:
@@ -747,6 +794,67 @@ private:
 };
 
 using AnimHandler = IHandlerFunctor<Actor, BSFixedString>;
+
+class FixedStrings
+{
+public:
+    static FixedStrings* GetSingleton();
+
+    // Returns the pooled tag used for a left-hand attack.
+    const BSFixedString& QLeft() const
+    {
+        return left;
+    }
+
+    std::uint8_t unk000[0x5D0];
+    BSFixedString left; // 5D0
+};
+
+// Compares two pooled tag identities.
+inline bool operator==(const BSFixedString& a_lhs, const BSFixedString& a_rhs) noexcept
+{
+    return a_lhs.value == a_rhs.value;
+}
+
+class AIProcess
+{
+public:
+    void Function728500(const Type7ccac0& a_arg);
+    ObjectRefHandle GetOccupiedFurniture() const;
+    std::uint32_t GetFurnitureMarkerID() const;
+    void SetSitSleepState(Actor* a_arg1, SIT_SLEEP_STATE a_arg2, ObjectRefHandle a_arg3, std::uint32_t a_arg4);
+};
+
+extern std::uint32_t kNullHandle;
+
+namespace SitSleepIdleHandlerHelper
+{
+    // Changes the sit or sleep state through the actor's current process when available.
+    // kNoMarker is the alternative to GetFurnitureMarkerID; handled is the handler result.
+    inline bool SetActorSitSleepState(Actor& a_actor, const SIT_SLEEP_STATE& a_arg2, bool a_arg3)
+    {
+        constexpr std::uint32_t kNoMarker = static_cast<std::uint32_t>(-1);
+        bool handled = true;
+        AIProcess* process = a_actor.currentProcess;
+        if (process && a_actor.GetProcessLevel() <= PROCESS_TYPE::kMiddleHigh)
+        {
+            if (a_arg3)
+            {
+                process->SetSitSleepState(&a_actor, a_arg2, a_actor.Function6d39c0(),
+                    process->GetOccupiedFurniture() ? process->GetFurnitureMarkerID() : kNoMarker);
+            }
+            else
+            {
+                process->SetSitSleepState(&a_actor, a_arg2, ObjectRefHandle{ BSUntypedPointerHandle(kNullHandle) }, kNoMarker);
+            }
+        }
+        else
+        {
+            handled = a_actor.SetSitSleepState(a_arg2);
+        }
+        return handled;
+    }
+}
 
 static_assert(sizeof(AnimHandler) == 0x10, "AnimHandler size");
 static_assert(offsetof(Actor, actorState1) == 0xC8, "Actor attack state offset");
