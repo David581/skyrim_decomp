@@ -24927,7 +24927,16 @@ integrated source (`docs/verification.md`, "Stale acceptances and delta reviews"
 | `unmapped/leaves/Leaf7c8490` | `Leaf7c8490::Invoke` (GUESS) | `sse-steam-1-7-104` / `0x7c8490` / 3 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x7c8490.json` | matched | family | open |
 | `unmapped/leaves/Leaf7c84a0` | `Leaf7c84a0::Invoke` (GUESS) | `sse-steam-1-7-104` / `0x7c84a0` / 3 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x7c84a0.json` | matched | family | open |
 | `unmapped/support/FreeFunction_7c84b0` | `Function7c84b0` (GUESS) | `sse-steam-1-7-104` / `0x7c84b0` / 634 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x7c84b0.json` | matched | full | - |
+| `skyrim/controls/WeaponRightSwingHandler` | `Function7cc4b0` (GUESS) | `sse-steam-1-7-104` / `0x7cc4b0` / 126 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x7cc4b0.json` | matched | full | - |
+| `skyrim/controls/WeaponLeftSwingHandler` | `Function7cc540` (GUESS) | `sse-steam-1-7-104` / `0x7cc540` / 126 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x7cc540.json` | matched | full | - |
 | `skyrim/controls/AttackStopHandler_7cc650` | `Function7cc650` (GUESS) | `sse-steam-1-7-104` / `0x7cc650` / 44 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x7cc650.json` | matched | full | - |
+| `skyrim/controls/LeftHandSpellFireHandler` | `Function7cc6b0` (GUESS) | `sse-steam-1-7-104` / `0x7cc6b0` / 61 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x7cc6b0.json` | matched | full | - |
+| `skyrim/controls/RightHandSpellFireHandler` | `Function7cc700` (GUESS) | `sse-steam-1-7-104` / `0x7cc700` / 64 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x7cc700.json` | matched | full | - |
+| `skyrim/controls/LeftHandSpellCastHandler` | `Function7cc870` (GUESS) | `sse-steam-1-7-104` / `0x7cc870` / 64 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x7cc870.json` | matched | full | - |
+| `skyrim/controls/RightHandSpellCastHandler` | `Function7cc8c0` (GUESS) | `sse-steam-1-7-104` / `0x7cc8c0` / 67 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x7cc8c0.json` | matched | full | - |
+| `skyrim/controls/WeaponBeginDrawRightHandler` | `Function7cc9a0` (GUESS) | `sse-steam-1-7-104` / `0x7cc9a0` / 162 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x7cc9a0.json` | matched | full | - |
+| `skyrim/controls/WeaponBeginSheatheRightHandler` | `Function7cca50` (GUESS) | `sse-steam-1-7-104` / `0x7cca50` / 102 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x7cca50.json` | matched | full | - |
+| `skyrim/controls/RightHandWeaponDrawHandler` | `Function7ccac0` (GUESS) | `sse-steam-1-7-104` / `0x7ccac0` / 341 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x7ccac0.json` | matched | full | - |
 | `unmapped/support/Obj7ccc20` | `Function7ccc20` (GUESS) | `sse-steam-1-7-104` / `0x7ccc20` / 19 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x7ccc20.json` | matched | full | - |
 | `unmapped/support/Obj7cd580` | `Function7cd580` (GUESS) | `sse-steam-1-7-104` / `0x7cd580` / 19 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x7cd580.json` | matched | full | - |
 | `unmapped/support/Obj7cd5b0` | `Function7cd5b0` (GUESS) | `sse-steam-1-7-104` / `0x7cd5b0` / 19 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x7cd5b0.json` | matched | full | - |
