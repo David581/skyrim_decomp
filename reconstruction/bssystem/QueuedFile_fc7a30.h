@@ -7,7 +7,7 @@
 // QueuedChildren: STANDIN SYMBOLS(fo4-pdb)
 // BSTSmallArray, BSTSmallArrayHeapAllocator, BSTArrayBase, BSTArrayBase::size, BSTArrayBase::_size: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // BSTSmallArray, BSTSmallArrayHeapAllocator, BSTArrayBase: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); non-template copies holding only the size behind the allocator
-// QueuedFile, QueuedChildren, QueuedFile::GetAllChildrenFinished: SIBLING(momusdigital/f3_decomp@f5bac1b5, CC0-1.0); not taken from it
+// QueuedFile: SIBLING(momusdigital/f3_decomp@f5bac1b5, CC0-1.0); not taken from it; the same sibling header src/bsmain/queuedfiles.h also declares QueuedChildren and GetAllChildrenFinished, which the label checker does not resolve
 // QueuedFile: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); forward declaration only
 // QueuedFile::unk00, QueuedChildren::unk04, BSTSmallArrayHeapAllocator::unk00, record, childCount: GUESS(low)
 #pragma once
