@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x7ccea0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Kept a scoped owner in the handler by calling the handle get member on the occupied furniture returned by AIProcess.",
+        "In the handle get member, filled a named local owning pointer through the manager lookup and returned the local directly.",
+        "Called the handle manager directly in the handler with a scoped owning pointer as the output.",
+        "Explicitly moving the returned owner into a temporary aligned more closely but was dropped because the move only shaped the code.",
+        "Tried the community resetting handle destructor, then routed the handle get member through a separate member that forwards to the manager lookup."
+      ],
+      "still_differs": "The lookup is in the handler, but the compiled function reloads the owned pointer and differs in register allocation, stack layout and call setup.",
+      "suspected_cause": "The compiler treats the owner passed to the lookup as address-exposed. It does not keep the resolved pointer in a register across the reference call.",
+      "best_similarity": 58.42696629213483,
+      "similarity_basis": "aligned matching bytes",
+      "model": "gpt-6.2-sol + claude-opus-5-5",
+      "harness": "sr compare",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/7ccea0.cpp"
+      }
+    }
+  ]
+}
