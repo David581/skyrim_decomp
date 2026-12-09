@@ -83,21 +83,21 @@ void NiMultiTargetTransformController::ResetTimeExtrema()
         return;
     }
 
-    ExtremaBegin(this) = FLT_MAX;
-    ExtremaEnd(this) = -FLT_MAX;
+    loKeyTime = FLT_MAX;
+    hiKeyTime = -FLT_MAX;
     for (std::uint16_t i = 0; i < m_count; ++i) {
         float end = -FLT_MAX;
         float begin = FLT_MAX;
         m_entries[i].GetActiveTimeRange(begin, end);
-        if (begin < ExtremaBegin(this)) {
-            ExtremaBegin(this) = begin;
+        if (begin < loKeyTime) {
+            loKeyTime = begin;
         }
-        if (end > ExtremaEnd(this)) {
-            ExtremaEnd(this) = end;
+        if (end > hiKeyTime) {
+            hiKeyTime = end;
         }
     }
 
-    if (ExtremaBegin(this) == FLT_MAX && ExtremaEnd(this) == -FLT_MAX) {
+    if (loKeyTime == FLT_MAX && hiKeyTime == -FLT_MAX) {
         FinishTimeExtrema(this);
     }
 }

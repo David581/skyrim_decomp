@@ -187243,12 +187243,13 @@
       "build_id": "sse-steam-1-7-104",
       "rva": 16113456,
       "size": 203,
-      "status": "mapped",
+      "status": "matched",
       "name": "NiMultiTargetTransformController::ResetTimeExtrema",
       "name_origin": "COMMUNITY",
       "name_source": "Community name, not verified: CharmedBaryon/CommonLibSSE-NG commit b93280e832f263dbef44e44cbe2936622a02f91a (MIT), virtual slot comment of the class header, joined through the image RTTI vftable slot 53. RVA 0xf5df30; size from the comparator v2 extent.",
       "owner": "awarebayes",
-      "evidence": "findings/queue-normal-selection.md"
+      "evidence": "reports/sse-steam-1-7-104/0xf5df30.json",
+      "report": "reports/sse-steam-1-7-104/0xf5df30.json"
     },
     {
       "id": "sse-steam-1-7-104-0xf5e250",
@@ -749456,6 +749457,19 @@
       "owner": "claim-time",
       "evidence": "reports/sse-steam-1-7-104/0x1001e10.json",
       "report": "reports/sse-steam-1-7-104/0x1001e10.json"
+    },
+    {
+      "id": "sse-steam-1-7-104-0x1de8f0",
+      "build_id": "sse-steam-1-7-104",
+      "rva": 1960176,
+      "size": 69,
+      "status": "matched",
+      "name": "TESAIForm::Function1de8f0",
+      "name_origin": "GUESS",
+      "name_source": "GUESS(low): placeholder name from the RVA; the class is the vtable owner in the project function table. RVA 0x1de8f0; size from the published function bounds.",
+      "owner": "claim-time",
+      "evidence": "reports/sse-steam-1-7-104/0x1de8f0.json",
+      "report": "reports/sse-steam-1-7-104/0x1de8f0.json"
     }
   ],
   "milestones": [
@@ -749498,7 +749512,7 @@
     "notes": "Inventory and exclusions have not been established. No completion percentage is meaningful yet."
   },
   "target_build_id": "sse-steam-1-7-104",
-  "updated_at": "2026-12-09T07:09:16Z",
+  "updated_at": "2026-12-09T08:19:12Z",
   "work_items": [
     {
       "id": "pin-target",
