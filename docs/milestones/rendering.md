@@ -145,17 +145,17 @@ The PR bot refreshes this block and the tracking and task issue bodies during ho
 
 <!-- inventory:start -->
 
-Build `sse-steam-1-7-104`. The published queue lists 18868 of 18868 ready functions. Matched functions come from `data/progress.json`, and functions under 33 open claim issues are counted as claimed.
+Build `sse-steam-1-7-104`. The published queue lists 18868 of 18868 ready functions. Matched functions come from `data/progress.json`, and functions under 12 open claim issues are counted as claimed.
 
 | Workstream | Known | Matched | Matched % | Claimed | Ready | Waiting | Unlisted | Open bytes |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
 | A: Foundation | 441 | 246 | 55.8% | 1 | 34 | 160 | 0 | 59743 |
 | B: Shaders and materials | 471 | 270 | 57.3% | 0 | 36 | 165 | 0 | 87938 |
-| C: Batching, passes, camera, culling | 356 | 296 | 83.1% | 1 | 10 | 49 | 0 | 36430 |
+| C: Batching, passes, camera, culling | 356 | 296 | 83.1% | 0 | 10 | 50 | 0 | 36502 |
 | D: Image space, sky, water system | 797 | 731 | 91.7% | 0 | 9 | 57 | 0 | 55787 |
 | E: Shadows | 133 | 107 | 80.5% | 0 | 0 | 26 | 0 | 42578 |
-| **Total A-E** | 2198 | 1650 | 75.1% | 2 | 89 | 457 | 0 | 282476 |
-| Adjacent, not assigned | 1087 | 671 | 61.7% | 6 | 63 | 347 | 0 | 155370 |
+| **Total A-E** | 2198 | 1650 | 75.1% | 1 | 89 | 458 | 0 | 282548 |
+| Adjacent, not assigned | 1088 | 673 | 61.9% | 4 | 63 | 348 | 0 | 155392 |
 
 Known counts functions named in the CrashLogger tables or `data/progress.json`. Ready counts available functions in the published queue. Waiting covers give-ups, functions of unknown size and functions absent from the portion of the queue with complete coverage. Unlisted marks unknown readiness when the queue has incomplete coverage or is unavailable. Open bytes sum the sizes of the Ready, Waiting and Unlisted functions.
 
@@ -286,7 +286,7 @@ Scope: render passes, batch renderer, accumulators, camera, frustum, culling, po
 | Group | Known | Matched | Claimed | Ready | Waiting | Unlisted | Main blocker | Unit area |
 |---|---:|---:|---:|---:|---:|---:|---|---|
 | C1 Render passes, batch renderer, accumulators | 133 | 109 | 0 | 0 | 24 | 0 | absent from the ready queue (19) | bsshader |
-| C2 Camera, frustum, culling, occlusion and portals | 223 | 187 | 1 | 10 | 25 | 0 | absent from the ready queue (24) | gamebryo |
+| C2 Camera, frustum, culling, occlusion and portals | 223 | 187 | 0 | 10 | 26 | 0 | absent from the ready queue (24) | gamebryo |
 
 <details><summary>Classes of workstream C with unmatched functions</summary>
 
@@ -305,7 +305,7 @@ Scope: render passes, batch renderer, accumulators, camera, frustum, culling, po
 | BSPortalGraph | C2 | 22 | 19 | 0 | 2 | 1 | 0 | 0 |
 | BSOcclusionPlane | C2 | 18 | 16 | 0 | 1 | 1 | 0 | 30 |
 | BSOcclusionBox | C2 | 17 | 14 | 0 | 0 | 3 | 0 | 19 |
-| BSParabolicCullingProcess | C2 | 14 | 12 | 1 | 1 | 0 | 0 | 0 |
+| BSParabolicCullingProcess | C2 | 14 | 12 | 0 | 1 | 1 | 0 | 0 |
 | BSPortalGraphEntry | C2 | 12 | 9 | 0 | 1 | 2 | 0 | 19 |
 | BSCubeMapCamera | C2 | 7 | 5 | 0 | 0 | 2 | 0 | 11 |
 | BSGeometryListCullingProcess | C2 | 6 | 5 | 0 | 0 | 1 | 0 | 0 |
@@ -398,10 +398,10 @@ Scope: listed for context, owned by the general rounds.
 
 | Group | Known | Matched | Claimed | Ready | Waiting | Unlisted | Main blocker | Unit area |
 |---|---:|---:|---:|---:|---:|---:|---|---|
-| X1 Particle systems and emitters | 619 | 397 | 2 | 40 | 180 | 0 | absent from the ready queue (173) | gamebryo |
+| X1 Particle systems and emitters | 619 | 397 | 4 | 39 | 179 | 0 | absent from the ready queue (173) | gamebryo |
 | X2 Scaleform UI renderer | 49 | 6 | 0 | 12 | 31 | 0 | absent from the ready queue (31) | bsscaleform |
-| X3 Game cameras and camera states | 162 | 105 | 2 | 5 | 50 | 0 | absent from the ready queue (48) | skyrim |
-| X4 Render-related forms, decals, effects, grass and LOD | 257 | 163 | 2 | 6 | 86 | 0 | absent from the ready queue (86) | skyrim_shared |
+| X3 Game cameras and camera states | 163 | 107 | 0 | 6 | 50 | 0 | absent from the ready queue (48) | skyrim |
+| X4 Render-related forms, decals, effects, grass and LOD | 257 | 163 | 0 | 6 | 88 | 0 | absent from the ready queue (86) | skyrim_shared |
 
 <details><summary>Classes of adjacent with unmatched functions</summary>
 
@@ -432,7 +432,7 @@ Scope: listed for context, owned by the general rounds.
 | BSPSysArrayEmitter | X1 | 8 | 6 | 0 | 0 | 2 | 0 | 23 |
 | BSPSysRecycleBoundModifier | X1 | 8 | 1 | 0 | 4 | 3 | 0 | 0 |
 | BSPSysSimpleColorModifier | X1 | 8 | 5 | 0 | 0 | 3 | 0 | 0 |
-| BSPSysStripUpdateModifier | X1 | 8 | 6 | 0 | 0 | 2 | 0 | 0 |
+| BSPSysStripUpdateModifier | X1 | 8 | 6 | 1 | 0 | 1 | 0 | 0 |
 | NiPSysCollider | X1 | 8 | 0 | 0 | 6 | 2 | 0 | 0 |
 | NiPSysGravityFieldModifier | X1 | 8 | 6 | 0 | 0 | 2 | 0 | 0 |
 | NiPSysModifierBoolCtlr | X1 | 8 | 5 | 0 | 1 | 2 | 0 | 0 |
@@ -449,7 +449,7 @@ Scope: listed for context, owned by the general rounds.
 | NiPSysPlanarCollider | X1 | 7 | 0 | 0 | 1 | 6 | 0 | 0 |
 | NiPSysRadialFieldModifier | X1 | 7 | 6 | 0 | 0 | 1 | 0 | 0 |
 | NiPSysRotationModifier | X1 | 7 | 6 | 0 | 0 | 1 | 0 | 0 |
-| NiPSysSphereEmitter | X1 | 7 | 4 | 0 | 1 | 2 | 0 | 0 |
+| NiPSysSphereEmitter | X1 | 7 | 4 | 1 | 0 | 2 | 0 | 0 |
 | BSPSysSubTexModifier | X1 | 6 | 5 | 0 | 0 | 1 | 0 | 0 |
 | NiPSysCylinderEmitter | X1 | 6 | 3 | 0 | 2 | 1 | 0 | 0 |
 | NiPSysEmitter | X1 | 6 | 4 | 0 | 0 | 2 | 0 | 0 |
@@ -509,9 +509,9 @@ Scope: listed for context, owned by the general rounds.
 | PlayerCamera | X3 | 55 | 39 | 0 | 1 | 15 | 0 | 144 |
 | DragonCameraState | X3 | 13 | 8 | 0 | 0 | 5 | 0 | 0 |
 | HorseCameraState | X3 | 13 | 6 | 0 | 0 | 7 | 0 | 6 |
-| LocalMapCamera | X3 | 11 | 5 | 1 | 0 | 5 | 0 | 0 |
+| LocalMapCamera | X3 | 12 | 7 | 0 | 0 | 5 | 0 | 0 |
 | FreeCameraState | X3 | 10 | 6 | 0 | 1 | 3 | 0 | 0 |
-| TESCamera | X3 | 9 | 7 | 1 | 1 | 0 | 0 | 9 |
+| TESCamera | X3 | 9 | 7 | 0 | 2 | 0 | 0 | 9 |
 | VATSCameraState | X3 | 9 | 6 | 0 | 0 | 3 | 0 | 0 |
 | FurnitureCameraState | X3 | 8 | 6 | 0 | 0 | 2 | 0 | 0 |
 | TweenMenuCameraState | X3 | 8 | 5 | 0 | 1 | 2 | 0 | 0 |
@@ -523,7 +523,7 @@ Scope: listed for context, owned by the general rounds.
 | BGSLightingTemplate | X4 | 21 | 19 | 0 | 0 | 2 | 0 | 67 |
 | ReferenceEffect | X4 | 19 | 11 | 0 | 1 | 7 | 0 | 0 |
 | BSTerrainEffect | X4 | 17 | 8 | 0 | 0 | 9 | 0 | 0 |
-| ShaderReferenceEffect | X4 | 16 | 7 | 1 | 0 | 8 | 0 | 0 |
+| ShaderReferenceEffect | X4 | 16 | 7 | 0 | 0 | 9 | 0 | 0 |
 | TESLandTexture | X4 | 15 | 10 | 0 | 0 | 5 | 0 | 0 |
 | TESEffectShader | X4 | 14 | 9 | 0 | 0 | 5 | 0 | 83 |
 | BSTempEffectGeometryDecal | X4 | 13 | 8 | 0 | 1 | 4 | 0 | 0 |
@@ -533,7 +533,7 @@ Scope: listed for context, owned by the general rounds.
 | TESTexture | X4 | 10 | 9 | 0 | 0 | 1 | 0 | 0 |
 | BGSMaterialObject | X4 | 9 | 5 | 0 | 0 | 4 | 0 | 0 |
 | BGSMaterialType | X4 | 8 | 1 | 0 | 0 | 7 | 0 | 0 |
-| BSTempEffectParticle | X4 | 8 | 2 | 1 | 0 | 5 | 0 | 0 |
+| BSTempEffectParticle | X4 | 8 | 2 | 0 | 0 | 6 | 0 | 0 |
 | BGSDecalNode | X4 | 7 | 5 | 0 | 0 | 2 | 0 | 20 |
 | BGSReferenceEffect | X4 | 7 | 4 | 0 | 0 | 3 | 0 | 0 |
 | BSDecalPlacementVectorExtraData | X4 | 5 | 0 | 0 | 3 | 2 | 0 | 0 |
