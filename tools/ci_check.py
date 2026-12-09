@@ -49,8 +49,10 @@ def resolve_pr_base(event_base, event_head=None):
     if first_parent != event_base:
         try:
             # A shallow checkout lacks the history between the two bases; only this path pays for it.
+            # Blobs must come along: a blobless result would make main() skip its own full unshallow and
+            # leave the scan reading every blob through one-at-a-time promisor fetches.
             if git_out('rev-parse', '--is-shallow-repository') == 'true':
-                subprocess.run(['git', 'fetch', '--no-tags', '--filter=blob:none', '--unshallow', 'origin'],
+                subprocess.run(['git', 'fetch', '--no-tags', '--no-filter', '--unshallow', 'origin'],
                                cwd=ROOT, check=True)
             ancestor = subprocess.run(['git', 'merge-base', '--is-ancestor', event_base, first_parent],
                                       cwd=ROOT, capture_output=True)
@@ -94,14 +96,26 @@ def main(argv=None):
                 count = check.check_git(ROOT, staged=True, only=paths) if paths else 0
                 print(f'PASS: {count} changed infrastructure files. No Skyrim byte comparison performed.')
                 return 0
-            if subprocess.check_output(['git', 'rev-parse', '--is-shallow-repository'], cwd=ROOT).strip() == b'true':
-                head = subprocess.check_output(['git', 'rev-parse', 'HEAD'], cwd=ROOT).decode().strip()
-                subprocess.run(['git', 'fetch', '--no-tags', '--no-filter', '--unshallow', 'origin', head],
-                               cwd=ROOT, check=True)
         except (ValueError, OSError, subprocess.CalledProcessError) as exc:
             print(f'FAIL: {exc}', file=sys.stderr)
             return 1
+    try:
+        incomplete_clone()
+    except (ValueError, OSError, subprocess.CalledProcessError) as exc:
+        print(f'FAIL: {exc}', file=sys.stderr)
+        return 1
     return full_check()
+
+
+def incomplete_clone():
+    """Refuse a shallow or promisor clone: the full check would fetch missing blobs one request at a time."""
+    if git_out('rev-parse', '--is-shallow-repository') == 'true':
+        raise ValueError('incomplete clone (shallow); requeue the check with a full-history checkout')
+    promisor = subprocess.run(['git', 'config', '--get-regexp', r'^remote\..*\.promisor$'],
+                              cwd=ROOT, capture_output=True, text=True)
+    if any(line.split()[-1] == 'true' for line in promisor.stdout.splitlines()):
+        raise ValueError('incomplete clone (partial clone with missing blobs); requeue the check with a '
+                         'full checkout')
 
 
 def full_check():

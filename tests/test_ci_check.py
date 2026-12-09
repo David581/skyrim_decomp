@@ -142,3 +142,55 @@ class CiCheckTests(unittest.TestCase):
             with self.assertRaises(ValueError) as caught:
                 ci_check.resolve_pr_base(self.base, self.head)
         self.assertIn('requeue', str(caught.exception))
+
+    def test_resolving_a_moved_base_does_not_make_a_partial_clone(self):
+        self.git('config', 'uploadpack.allowFilter', 'true')
+        self.merge_after_base_moved()
+        shallow = self.root.parent / (self.root.name + '-partial')
+        self.addCleanup(shutil.rmtree, shallow, ignore_errors=True)
+        subprocess.check_call(['git', 'clone', '-q', '--depth=2', self.root.as_uri(), str(shallow)])
+        with patch.object(ci_check, 'ROOT', shallow):
+            self.assertEqual(ci_check.resolve_pr_base(self.base, self.head), self.moved)
+        self.assertEqual(subprocess.check_output(['git', 'rev-parse', '--is-shallow-repository'],
+                                                 cwd=shallow, text=True).strip(), 'false')
+        for key in ('remote.origin.promisor', 'remote.origin.partialclonefilter', 'extensions.partialclone'):
+            probe = subprocess.run(['git', 'config', '--get', key], cwd=shallow, capture_output=True)
+            self.assertNotEqual(probe.returncode, 0, key)
+
+    def clone(self, suffix, *options):
+        self.git('config', 'uploadpack.allowFilter', 'true')
+        clone = self.root.parent / (self.root.name + suffix)
+        self.addCleanup(shutil.rmtree, clone, ignore_errors=True)
+        subprocess.check_call(['git', 'clone', '-q', *options, self.root.as_uri(), str(clone)])
+        return clone
+
+    def refused(self, clone, *args):
+        with patch.object(ci_check, 'ROOT', clone):
+            return self.failure(*args)
+
+    def test_a_promisor_clone_is_refused_instead_of_hanging(self):
+        self.merge_after_base_moved(name='tools/check.py', payload=b'# synthetic validator\n')
+        clone = self.clone('-promisor', '--filter=blob:none', '--depth', '2')
+        probe = subprocess.run(['git', 'config', '--get', 'remote.origin.promisor'], cwd=clone,
+                               capture_output=True, text=True)
+        self.assertEqual(probe.stdout.strip(), 'true')
+        message = self.refused(clone, '--pr-base', self.base, '--pr-head', self.head)
+        self.assertIn('incomplete clone', message)
+        self.assertIn('requeue', message)
+
+    def test_a_full_history_promisor_clone_is_refused_on_push(self):
+        self.merge_after_base_moved()
+        clone = self.clone('-blobless', '--filter=blob:none')
+        self.assertIn('incomplete clone', self.refused(clone))
+
+    def test_a_shallow_clone_is_refused_on_push(self):
+        self.merge_after_base_moved()
+        clone = self.clone('-shallow', '--depth', '2')
+        self.assertIn('incomplete clone', self.refused(clone))
+
+    def test_a_complete_clone_reaches_the_full_check(self):
+        self.merge_after_base_moved(name='tools/check.py', payload=b'# synthetic validator\n')
+        clone = self.clone('-complete')
+        with patch.object(ci_check, 'ROOT', clone), patch.object(ci_check, 'full_check', return_value=0) as full:
+            self.assertEqual(ci_check.main(['--pr-base', self.base, '--pr-head', self.head]), 0)
+            full.assert_called_once_with()
