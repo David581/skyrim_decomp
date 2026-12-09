@@ -1,14 +1,16 @@
 // Near miss: 41.05% | control-flow
-// Source exposure: mixed (community headers; compared functions from the pinned image).
-// Code origin: original reconstruction from the pinned image listing; names and prototypes as labelled below
+// Source exposure: mixed (community declarations; 2013 Skyrim map names; the pinned image listing).
+// Code origin: original reconstruction from the pinned image listing; declarations as labelled.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// 0x75b960 PlayerCharacter::ResolveHandle75b960
-// Adapted bodies: BSHandleRefObject::DecRefCount in the header has the shape of CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/N/NiRefObject.cpp:28 (DecRefCount), MIT; that file was not opened (decrement, then DeleteThis at zero)
+// 0x75b960 PlayerCharacter::GetAssumedIdentity
+// Recipe: reconstruction/recipes/msvc-19.16.27054-o2.json
+// Adapted bodies: none in this file. The header discloses its adapted bodies.
 #include "include/75b960/PlayerCharacter_75b960.h"
 
-TESObjectREFR* PlayerCharacter::ResolveHandle75b960()
+// Resolve the assumed identity without retaining a reference for the caller.
+Actor* PlayerCharacter::GetAssumedIdentity() const
 {
-    RefPointer<TESObjectREFR> ref;
-    LookupHandle2676c0(&handle, &ref);
-    return ref.ptr;
+    NiPointer<Actor> ref;
+    BSPointerHandleManagerInterface<Actor>::GetSmartPointer(assumedIdentity, ref);
+    return ref.get();
 }

@@ -20,6 +20,27 @@
         "kind": "draft",
         "ref": "drafts/sse-steam-1-7-104/75b960.cpp"
       }
+    },
+    {
+      "category": "control-flow",
+      "tried": [
+        "a release that does not clear the pointer",
+        "returning through the smart pointer, its conversion operator and a raw local",
+        "small compiled experiments with the lookup, the release and the return in different orders and scopes",
+        "a release guard (reproduces the late read but stores the reference)",
+        "a conditional return that yields the same value either way reached 65.26% but only shapes code, so it is not in this draft"
+      ],
+      "still_differs": "the target reads the pointer again from the smart pointer after releasing it; ours returns the value it held before the release",
+      "suspected_cause": "the smart pointer or lookup interface of the original, not the function body; a release guard reproduces the late read but adds a store the target does not have, and no other tested declaration reproduces it",
+      "best_similarity": 41.05,
+      "similarity_basis": "aligned matching bytes",
+      "model": "gpt-6.2-sol",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/75b960.cpp"
+      }
     }
   ]
 }

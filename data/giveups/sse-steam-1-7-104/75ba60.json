@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x75ba60",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "the lookup written in place and through the GetAssumedIdentity accessor",
+        "finishing both paths with the same call, with a kept and with a re-read pointer"
+      ],
+      "still_differs": "the target reads the receiver again after the release and finishes both paths with the same call on it; ours keeps the value from before the release and clears the smart pointer",
+      "suspected_cause": "inherits the open late-read question of GetAssumedIdentity at 0x75b960",
+      "best_similarity": 43.36,
+      "similarity_basis": "aligned matching bytes",
+      "model": "gpt-6.2-sol",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/75ba60.cpp"
+      }
+    }
+  ]
+}

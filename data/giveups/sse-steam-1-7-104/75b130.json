@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x75b130",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "a positive outer guard with an early fallback (raised the score to 327 of 355 bytes)",
+        "a literal true returned directly on the identity test",
+        "the NPC branch without an early return, as nested and as combined conditions",
+        "both of these together (lower score) and the NPC branch placed before the faction branch (lower score)",
+        "the hash lookup shape of the matched friendship units"
+      ],
+      "still_differs": "on the identity test the target returns true directly while ours returns the result flag it carries; at the NPC threshold the target falls through to the shared final return while ours returns false on its own; the faction branch and the lookup loop already agree",
+      "suspected_cause": "which returns share one exit path follows a source shape not found yet; writing the two returns the way the target behaves lowers the score elsewhere",
+      "best_similarity": 92.11,
+      "similarity_basis": "aligned matching bytes",
+      "model": "gpt-6.2-sol",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/75b130.cpp"
+      }
+    }
+  ]
+}

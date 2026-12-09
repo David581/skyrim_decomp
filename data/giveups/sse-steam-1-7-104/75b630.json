@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x75b630",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "the old rune looked up as a by-value smart pointer and through a constructor that resolves the handle",
+        "the for-each loop leaving on a zero result and as a top-tested for loop",
+        "a narrow scope for the replacement smart pointer",
+        "a separate copy of the new handle reached 320 of 481 bytes but only shapes code, so it is not in this draft",
+        "routing the new handle through an intermediate local and a copy reached 53.43% but only shapes code, so it is not in this draft"
+      ],
+      "still_differs": "the inlined rune loop leaves and orders its work differently, and the old rune is not released from a pointer kept from before the release",
+      "suspected_cause": "the original handle smart pointer type and the for-each helper are not identified yet; the CommonLibSSE-NG get_handle form (assignment from the pointer, with a handle returned by value) matched the same handle step in SetAssumedIdentity at 0x75b820 and was not tried here",
+      "best_similarity": 42.0,
+      "similarity_basis": "aligned matching bytes",
+      "model": "gpt-6.2-sol",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/75b630.cpp"
+      }
+    }
+  ]
+}

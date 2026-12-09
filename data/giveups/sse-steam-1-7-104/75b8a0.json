@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x75b8a0",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "the lookup written in place and through the same accessor as GetAssumedIdentity (the shared inline accessor tied the score)",
+        "early false return and a single exit"
+      ],
+      "still_differs": "the same late read of the pointer after the release as GetAssumedIdentity; the target also keeps two separate return paths where ours shares one",
+      "suspected_cause": "inherits the open late-read question of GetAssumedIdentity at 0x75b960",
+      "best_similarity": 54.86,
+      "similarity_basis": "aligned matching bytes",
+      "model": "gpt-6.2-sol",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/75b8a0.cpp"
+      }
+    }
+  ]
+}
