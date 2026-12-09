@@ -145,17 +145,17 @@ The PR bot refreshes this block and the tracking and task issue bodies during ho
 
 <!-- inventory:start -->
 
-Build `sse-steam-1-7-104`. The published queue lists 18868 of 18868 ready functions. Matched functions come from `data/progress.json`, and functions under 11 open claim issues are counted as claimed.
+Build `sse-steam-1-7-104`. The published queue lists 18868 of 18868 ready functions. Matched functions come from `data/progress.json`, and functions under 9 open claim issues are counted as claimed.
 
 | Workstream | Known | Matched | Matched % | Claimed | Ready | Waiting | Unlisted | Open bytes |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| A: Foundation | 441 | 246 | 55.8% | 1 | 34 | 160 | 0 | 59743 |
+| A: Foundation | 443 | 248 | 56.0% | 0 | 34 | 161 | 0 | 59840 |
 | B: Shaders and materials | 471 | 270 | 57.3% | 0 | 36 | 165 | 0 | 87938 |
 | C: Batching, passes, camera, culling | 356 | 296 | 83.1% | 0 | 10 | 50 | 0 | 36502 |
 | D: Image space, sky, water system | 797 | 731 | 91.7% | 0 | 9 | 57 | 0 | 55787 |
 | E: Shadows | 133 | 107 | 80.5% | 0 | 0 | 26 | 0 | 42578 |
-| **Total A-E** | 2198 | 1650 | 75.1% | 1 | 89 | 458 | 0 | 282548 |
-| Adjacent, not assigned | 1088 | 673 | 61.9% | 4 | 63 | 348 | 0 | 155392 |
+| **Total A-E** | 2200 | 1652 | 75.1% | 0 | 89 | 459 | 0 | 282645 |
+| Adjacent, not assigned | 1087 | 673 | 61.9% | 2 | 64 | 348 | 0 | 155481 |
 
 Known counts functions named in the CrashLogger tables or `data/progress.json`. Ready counts available functions in the published queue. Waiting covers give-ups, functions of unknown size and functions absent from the portion of the queue with complete coverage. Unlisted marks unknown readiness when the queue has incomplete coverage or is unavailable. Open bytes sum the sizes of the Ready, Waiting and Unlisted functions.
 
@@ -167,9 +167,9 @@ Scope: BSGraphics state, render targets, buffers, textures and resources, render
 |---|---:|---:|---:|---:|---:|---:|---|---|
 | A1 BSGraphics renderer and state | 69 | 24 | 0 | 11 | 34 | 0 | absent from the ready queue (33) | bsshader |
 | A2 Render targets, buffers and depth-stencil | 9 | 5 | 0 | 2 | 2 | 0 | absent from the ready queue (2) | bsshader |
-| A3 Shader manager, shader resources and textures | 69 | 51 | 1 | 3 | 14 | 0 | absent from the ready queue (14) | bsshader |
+| A3 Shader manager, shader resources and textures | 69 | 51 | 0 | 3 | 15 | 0 | absent from the ready queue (14) | bsshader |
 | A4 Lights | 79 | 38 | 0 | 11 | 30 | 0 | absent from the ready queue (30) | gamebryo |
-| A5 Render geometry (shapes, skin instances) | 215 | 128 | 0 | 7 | 80 | 0 | absent from the ready queue (79) | gamebryo |
+| A5 Render geometry (shapes, skin instances) | 217 | 130 | 0 | 7 | 80 | 0 | absent from the ready queue (79) | gamebryo |
 
 <details><summary>Classes of workstream A with unmatched functions</summary>
 
@@ -182,7 +182,7 @@ Scope: BSGraphics state, render targets, buffers, textures and resources, render
 | BSShaderRenderTargets | A2 | 1 | 0 | 0 | 0 | 1 | 0 | 0 |
 | PollOcclusionQuery | A2 | 1 | 0 | 0 | 1 | 0 | 0 | 0 |
 | SetPSTextureFilterMode | A2 | 1 | 0 | 0 | 1 | 0 | 0 | 0 |
-| NiSourceTexture | A3 | 11 | 6 | 1 | 1 | 3 | 0 | 32 |
+| NiSourceTexture | A3 | 11 | 6 | 0 | 1 | 4 | 0 | 32 |
 | NiTexture | A3 | 10 | 6 | 0 | 1 | 3 | 0 | 56 |
 | BSScaleformExternalTexture | A3 | 6 | 3 | 0 | 0 | 3 | 0 | 0 |
 | BSShaderManager | A3 | 5 | 2 | 0 | 1 | 2 | 0 | 0 |
@@ -200,10 +200,10 @@ Scope: BSGraphics state, render targets, buffers, textures and resources, render
 | CalculateActiveNonShadowCasterLights | A4 | 1 | 0 | 0 | 0 | 1 | 0 | 0 |
 | NiGeometry | A5 | 29 | 21 | 0 | 0 | 8 | 0 | 48 |
 | BSGeometry | A5 | 27 | 19 | 0 | 0 | 8 | 0 | 52 |
-| BSDynamicTriShape | A5 | 23 | 11 | 0 | 0 | 12 | 0 | 24 |
+| BSDynamicTriShape | A5 | 24 | 12 | 0 | 0 | 12 | 0 | 24 |
 | NiSkinPartition | A5 | 20 | 13 | 0 | 1 | 6 | 0 | 0 |
+| NiSkinInstance | A5 | 19 | 11 | 0 | 0 | 8 | 0 | 31 |
 | BSTriShape | A5 | 18 | 9 | 0 | 2 | 7 | 0 | 13 |
-| NiSkinInstance | A5 | 18 | 10 | 0 | 0 | 8 | 0 | 31 |
 | BSLODTriShape | A5 | 14 | 9 | 0 | 1 | 4 | 0 | 0 |
 | NiGeometryData | A5 | 13 | 7 | 0 | 1 | 5 | 0 | 84 |
 | BSSubIndexTriShape | A5 | 12 | 7 | 0 | 0 | 5 | 0 | 21 |
@@ -398,7 +398,7 @@ Scope: listed for context, owned by the general rounds.
 
 | Group | Known | Matched | Claimed | Ready | Waiting | Unlisted | Main blocker | Unit area |
 |---|---:|---:|---:|---:|---:|---:|---|---|
-| X1 Particle systems and emitters | 619 | 397 | 4 | 39 | 179 | 0 | absent from the ready queue (173) | gamebryo |
+| X1 Particle systems and emitters | 618 | 397 | 2 | 40 | 179 | 0 | absent from the ready queue (173) | gamebryo |
 | X2 Scaleform UI renderer | 49 | 6 | 0 | 12 | 31 | 0 | absent from the ready queue (31) | bsscaleform |
 | X3 Game cameras and camera states | 163 | 107 | 0 | 6 | 50 | 0 | absent from the ready queue (48) | skyrim |
 | X4 Render-related forms, decals, effects, grass and LOD | 257 | 163 | 0 | 6 | 88 | 0 | absent from the ready queue (86) | skyrim_shared |
@@ -408,7 +408,7 @@ Scope: listed for context, owned by the general rounds.
 | Class | Group | Known | Matched | Claimed | Ready | Waiting | Unlisted | Sibling names not placed |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
 | NiPSysEmitterCtlr | X1 | 23 | 15 | 0 | 2 | 6 | 0 | 30 |
-| NiParticleSystem | X1 | 21 | 9 | 1 | 3 | 8 | 0 | 0 |
+| NiParticleSystem | X1 | 21 | 9 | 0 | 4 | 8 | 0 | 0 |
 | BSMasterParticleSystem | X1 | 20 | 14 | 0 | 0 | 6 | 0 | 0 |
 | BSParticleSystemManager | X1 | 19 | 12 | 0 | 0 | 7 | 0 | 0 |
 | NiPSysData | X1 | 18 | 13 | 0 | 0 | 5 | 0 | 22 |
@@ -460,7 +460,6 @@ Scope: listed for context, owned by the general rounds.
 | NiPSysModifierActiveCtlr | X1 | 5 | 3 | 0 | 0 | 2 | 0 | 14 |
 | NiPSysResetOnLoopCtlr | X1 | 5 | 3 | 0 | 0 | 2 | 0 | 0 |
 | BGSShaderParticleGeometryData | X1 | 4 | 1 | 0 | 0 | 3 | 0 | 0 |
-| BSParticleShaderGeometry | X1 | 4 | 3 | 1 | 0 | 0 | 0 | 3 |
 | BSParticleShaderGeometryEmitter | X1 | 4 | 3 | 0 | 0 | 1 | 0 | 4 |
 | BSStripParticleSystem | X1 | 4 | 3 | 0 | 0 | 1 | 0 | 0 |
 | NiPSysAirFieldAirFrictionCtlr | X1 | 4 | 3 | 0 | 0 | 1 | 0 | 14 |
