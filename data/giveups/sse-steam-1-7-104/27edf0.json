@@ -6,12 +6,17 @@
     {
       "category": "control-flow",
       "tried": [
-        "Tried if-chain bytes), switch with default bytes, B), switch without default bytes, B), and nested if-not-equal bytes, B); did not yet try rule 34 (single..."
+        "switch with case 0 first: 33 of 31 bytes, value materialised into a register.",
+        "if chain testing 1 before 0 with an arithmetic return: 31 bytes, wrong test order.",
+        "if chain testing 0 first, then 1: 31 bytes, second test becomes a conditional move.",
+        "Single result variable initialised to the default: 33 bytes, both arms become conditional moves.",
+        "switch with case 1 listed first: identical to the switch form, same branch sense.",
+        "Nested if on not-zero: 33 bytes, the second test still becomes a conditional move."
       ],
-      "still_differs": "Candidate is 33 bytes vs 31 bytes; in the switch form the second branch falls through to the -1 return instead of the 11 return, and in the nested-if form the second branch lowers to a conditional move instead of a branch.",
-      "suspected_cause": "The compiler chooses a different fallthrough block on the second compare (11 vs -1), preventing the shorter 3-byte address-form constant computation for 11.",
-      "model": "gemini-4-neon-low",
-      "harness": "sr.cmd",
+      "still_differs": "The target branches to the empty case first and falls through to the second case value, using two conditional jumps and no conditional move. Every candidate either uses a conditional move for the second test or reverses the first branch sense.",
+      "suspected_cause": "The compiler prefers a compare-and-move over two branches when both bodies are this small. The original's shape comes from a source form this build no longer reproduces at this size.",
+      "model": "DeepSeek V4.1 Flash 1017",
+      "harness": "sr",
       "lane": "contributor",
       "best_code": {
         "kind": "none"
