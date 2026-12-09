@@ -134,6 +134,18 @@ class WorktreePool(unittest.TestCase):
                          'a leased branch has no upstream to push to by accident')
         self.assertEqual(self.pool.refresh(), [])
 
+    def test_refresh_warms_the_claim_index_from_an_idle_tree(self):
+        self.pool.fill(2)
+        busy = Path(self.pool.acquire('busy')['path'])
+        self.write('reconstruction/unit/U.cpp', '// 0x42 Unit::Go\n', repo=self.repo)
+        self.commit('claim')
+        git(self.repo, 'push', '--quiet', 'origin', 'main')
+        self.pool.refresh(max_age=0)
+        stored = self.repo / '.local/contrib/claim-index/claims-by-blob.json'
+        self.assertTrue(stored.is_file(), 'the shared store of the main checkout holds the index')
+        self.assertIn([66], json.loads(stored.read_text())['blobs'].values())
+        self.assertEqual(git(busy, 'status', '--porcelain'), '', 'a leased tree is not used for warming')
+
     def test_second_acquire_does_not_fetch_again_within_the_stale_window(self):
         self.pool.fill(2)
         self.assertTrue(self.pool.acquire('one', max_age=0)['fetched'])

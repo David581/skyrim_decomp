@@ -18,6 +18,7 @@ import argparse
 import hashlib
 import json
 import os
+import pickle
 import re
 import shutil
 import subprocess
@@ -188,13 +189,45 @@ _FO4_CACHE = {}
 _FO4_LOCK = threading.Lock()
 
 
+def _aligned_map(path, inventory):
+    """(variant entry lists, aligners) of the map for this inventory.
+
+    Parsing the map and indexing the inventory against it takes seconds in every new process, so the
+    result is saved beside the map file (private, like the map) under a key made of the file's size and
+    time, the inventory and the alignment code; any change to those rebuilds it.
+    """
+    stat = Path(path).stat()
+    stamp = hashlib.sha256(repr((stat.st_size, stat.st_mtime_ns, inventory)).encode()
+                           + Path(symbol_align.__file__).read_bytes()).hexdigest()[:20]
+    cache = Path(path).with_name(f'{Path(path).name}.aligned-{stamp}.pickle')
+    try:
+        with open(cache, 'rb') as handle:
+            loaded = pickle.load(handle)
+        if isinstance(loaded, tuple) and len(loaded) == 2:
+            return loaded
+    except Exception:  # noqa: BLE001 - a missing or damaged cache only costs a rebuild
+        pass
+    with open(path, encoding='latin-1') as handle:
+        sets = symbol_align.variants(handle)
+    built = (sets, [symbol_align.Aligner(e, inventory) for e in sets])
+    tmp = cache.with_name(f'{cache.name}.{os.getpid()}.tmp')
+    try:
+        with open(tmp, 'wb') as handle:
+            pickle.dump(built, handle, protocol=pickle.HIGHEST_PROTOCOL)
+        os.replace(tmp, cache)
+        for old in cache.parent.glob(f'{Path(path).name}.aligned-*.pickle'):
+            if old != cache:
+                old.unlink(missing_ok=True)
+    except OSError:
+        tmp.unlink(missing_ok=True)
+    return built
+
+
 def map_facts(path, rva, name, inventory):
     """Aligned or anchored name, prototype, object file and neighbouring member names from the 2013 map."""
     key = (str(path), len(inventory))
     if key not in _MAP_CACHE:
-        with open(path, encoding='latin-1') as handle:
-            sets = symbol_align.variants(handle)
-        _MAP_CACHE[key] = (sets, [symbol_align.Aligner(e, inventory) for e in sets])
+        _MAP_CACHE[key] = _aligned_map(path, inventory)
     sets, aligners = _MAP_CACHE[key]
     entries = sets[0]
     hit = symbol_align.propose_any(aligners, rva)

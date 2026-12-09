@@ -307,3 +307,30 @@ class WindowPolicyTests(Fixture):
 
 if __name__ == '__main__':
     unittest.main()
+
+
+class LoadTableOnlyTests(unittest.TestCase):
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.path = Path(self.tmp.name) / 'functions.jsonl'
+        rows = [{'callee_rva': 5, 'kind': 'ordinary', 'rva': rva, 'size': 4} for rva in (5, 50, 500, 5000)]
+        self.path.write_text('\n'.join(json.dumps(r, sort_keys=True) for r in rows) + '\n')
+
+    def tearDown(self):
+        self.tmp.cleanup()
+
+    def test_only_keeps_exactly_the_requested_rows(self):
+        self.assertEqual(sorted(claimable.load_table(self.path, {5, 500})), [5, 500])
+        self.assertEqual(claimable.load_table(self.path, {7}), {})
+
+    def test_only_equals_the_full_table_filtered(self):
+        full = claimable.load_table(self.path)
+        self.assertEqual(claimable.load_table(self.path, {50, 5000}), {k: full[k] for k in (50, 5000)})
+
+    def test_a_table_written_in_another_spelling_is_still_found(self):
+        self.path.write_text('\n'.join(json.dumps({'rva': r, 'kind': 'ordinary', 'size': 1}, separators=(',', ':'))
+                                       for r in (5, 6)) + '\n')
+        self.assertEqual(sorted(claimable.load_table(self.path, {6})), [6])
+
+    def test_missing_table_is_none(self):
+        self.assertIsNone(claimable.load_table(self.path.with_name('nope.jsonl'), {1}))

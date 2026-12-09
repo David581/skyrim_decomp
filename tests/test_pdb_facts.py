@@ -138,3 +138,45 @@ class LoadCache(unittest.TestCase):
             (root / 'data' / 'progress.json').write_text('{"functions": [{"rva": 32, "name": "C::D"}]}')
             self.assertIsNone(pf.inventory_entry(root, 16))
             self.assertEqual(pf.inventory_entry(root, 32)['name'], 'C::D')
+
+
+class AlignedMapCache(unittest.TestCase):
+    ENTRIES = [[('?Run@Thing@@QEAAXXZ', 'Thing.obj'), ('?Walk@Thing@@QEAAXXZ', 'Thing.obj')]]
+    INVENTORY = [(0x10, 'Thing::Run'), (0x20, 'Thing::Function20')]
+
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.map = Path(self.tmp.name) / 'tesv.map'
+        self.map.write_text('toy map')
+
+    def tearDown(self):
+        self.tmp.cleanup()
+
+    def build(self, inventory=None):
+        with mock.patch.object(pf.symbol_align, 'variants', return_value=self.ENTRIES) as parsed:
+            result = pf._aligned_map(self.map, inventory or self.INVENTORY)
+        return result, parsed.call_count
+
+    def test_second_process_reads_the_saved_result_instead_of_parsing(self):
+        first, parsed = self.build()
+        self.assertEqual(parsed, 1)
+        second, parsed = self.build()
+        self.assertEqual(parsed, 0)
+        self.assertEqual(second[0], first[0])
+        self.assertEqual(second[1][0].anchor_index, first[1][0].anchor_index)
+
+    def test_a_new_inventory_or_map_file_rebuilds_and_leaves_one_saved_file(self):
+        self.build()
+        _result, parsed = self.build(self.INVENTORY + [(0x30, 'Thing::Walk')])
+        self.assertEqual(parsed, 1)
+        self.map.write_text('a longer toy map')
+        _result, parsed = self.build(self.INVENTORY + [(0x30, 'Thing::Walk')])
+        self.assertEqual(parsed, 1)
+        self.assertEqual(len(list(Path(self.tmp.name).glob('tesv.map.aligned-*.pickle'))), 1)
+
+    def test_a_damaged_saved_file_is_rebuilt(self):
+        self.build()
+        (saved,) = Path(self.tmp.name).glob('tesv.map.aligned-*.pickle')
+        saved.write_bytes(b'junk')
+        _result, parsed = self.build()
+        self.assertEqual(parsed, 1)

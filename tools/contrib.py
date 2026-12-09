@@ -51,6 +51,7 @@ import struct
 import subprocess
 import sys
 import tempfile
+import threading
 import time
 import urllib.error
 import urllib.parse
@@ -385,11 +386,14 @@ def find_function(data, rva):
     return None
 
 
-def function_table_rows(ctx):
-    """The private function table by RVA when this machine has one (SR_FUNCTION_TABLE or the analysis export)."""
+def function_table_rows(ctx, only=None):
+    """The private function table by RVA when this machine has one (SR_FUNCTION_TABLE or the analysis export).
+
+    `only` limits it to those RVAs, which is much cheaper to read.
+    """
     import claimable
     path = ctx.env.get('SR_FUNCTION_TABLE') or str(Path(ctx.repo) / '.local/analysis/functions.jsonl')
-    return claimable.load_table(path)
+    return claimable.load_table(path, only)
 
 
 def resolve_function(ctx, data, rva):
@@ -405,7 +409,7 @@ def resolve_function(ctx, data, rva):
     if rva not in sizes:
         return None
     return claimable.resolve_many(ctx.repo, data['target_build_id'], [rva],
-                                  function_table_rows(ctx), sizes=sizes).get(rva)
+                                  function_table_rows(ctx, {rva}), sizes=sizes).get(rva)
 
 
 def community_label(name_source):
@@ -1115,6 +1119,10 @@ class Offline(Exception):
     pass
 
 
+# The signed-in login only decides which open PRs count as "someone else's" in an advisory warning.
+USER_CACHE_SECONDS = 6 * 3600
+
+
 class GitHub:
     """Open issues and pull requests of the upstream repository, through `gh` when it is signed in,
     else the public REST API (read only); creating a claim without `gh` gives a prefilled link."""
@@ -1251,10 +1259,22 @@ class GitHub:
         cfg = load_config(self.ctx)
         if self.ctx.env.get('SR_GITHUB_USER') or cfg.get('github_user'):
             return self.ctx.env.get('SR_GITHUB_USER') or cfg['github_user']
+        saved = self.ctx.shared / 'github-user.json'
+        try:
+            known = json.loads(saved.read_text())
+            if known['login'] and 0 <= time.time() - known['at'] < USER_CACHE_SECONDS:
+                return known['login']
+        except (OSError, ValueError, KeyError, TypeError):
+            pass
         gh = self.gh()
         if gh:
             proc = self.ctx.run([gh, 'api', 'user', '-q', '.login'], capture_output=True, text=True)
             if proc.returncode == 0 and proc.stdout.strip():
+                try:
+                    saved.parent.mkdir(parents=True, exist_ok=True)
+                    saved.write_text(json.dumps({'login': proc.stdout.strip(), 'at': time.time()}))
+                except OSError:
+                    pass
                 return proc.stdout.strip()
         return None
 
@@ -2136,6 +2156,39 @@ def overlap_items(ctx, units):
         return []
 
 
+def background(fn, *args):
+    """Start `fn(*args)` on a thread; the returned callable waits for it and returns its value (or raises)."""
+    box = {}
+
+    def work():
+        try:
+            box['value'] = fn(*args)
+        except BaseException as exc:  # noqa: BLE001 - re-raised in the waiting thread
+            box['error'] = exc
+
+    thread = threading.Thread(target=work, daemon=True)
+    thread.start()
+
+    def wait():
+        thread.join()
+        if 'error' in box:
+            raise box['error']
+        return box['value']
+    return wait
+
+
+def prefetch_overlap_inputs(ctx):
+    """Warm the open-PR file list and the signed-in login that overlap_items reads; failures surface there."""
+    gh = ctx.github()
+    fetch = getattr(gh, 'open_pr_files', None)
+    try:
+        if fetch is not None:
+            fetch()
+        gh.user()
+    except (Offline, OSError, ValueError, KeyError, TypeError, subprocess.SubprocessError):
+        pass
+
+
 def warn_unit_overlap(ctx, units):
     """Say which open PRs already edit these units (see overlap_items); the items, for the JSON result."""
     import unit_overlap
@@ -2274,7 +2327,7 @@ def claim_selection(ctx, args, data):
         sizes = claimable.published_sizes(ctx.repo)
         if offered := missing.intersection(sizes):
             by_rva.update(claimable.resolve_many(ctx.repo, data['target_build_id'], offered,
-                                                function_table_rows(ctx), sizes=sizes))
+                                                function_table_rows(ctx, set(offered)), sizes=sizes))
     ordered = sorted(addresses)
     functions = []
     for address in ordered:
@@ -2664,30 +2717,30 @@ def pdb_warnings(ctx, task, root):
 
 def unit_claims(root, rvas):
     """Find source units that claim any of the requested RVAs."""
+    import claim_index
     import pdb_types
     paths = None
     if rvas and (root / '.git').exists():
-        addresses = '|'.join(f'{rva:x}' for rva in sorted(rvas))
-        scan = subprocess.run(['git', 'grep', '-ilz', '--untracked', '-E',
-                               rf'0x0*({addresses})([^[:xdigit:]]|$)',
-                               '--', ':(glob)reconstruction/**/*.cpp', ':(glob)reconstruction/**/*.h',
-                               ':(exclude)reconstruction/generated/crashlogger_pdb/**'],
-                              cwd=root, capture_output=True)
-        if scan.returncode in (0, 1):
-            paths = [root / path for path in scan.stdout.decode('utf-8').split('\0') if path]
+        try:
+            paths = claim_index.search(root, rvas)
+        except (OSError, subprocess.SubprocessError):
+            paths = None
     if paths is None:
-        paths = (root / 'reconstruction').rglob('*')
+        paths = {p: None for p in (root / 'reconstruction').rglob('*')}
     found = {}
-    for path in paths:
+    for path, hit in paths.items():
+        path = Path(path)
         if path.suffix not in ('.cpp', '.h'):
             continue
+        path = root / path if not path.is_absolute() else path
         unit = path.with_suffix('.cpp').relative_to(root).as_posix()
         if pdb_types.is_generated(unit) or not UNIT_PATH.fullmatch(unit):
             continue
         if path.suffix == '.h' and not (root / unit).is_file():
             continue
-        source = path.read_text(encoding='utf-8-sig', errors='replace')
-        for rva in rva_headers.claimed_rvas([source]) & rvas:
+        if hit is None:
+            hit = rva_headers.claimed_rvas([path.read_text(encoding='utf-8-sig', errors='replace')]) & rvas
+        for rva in hit:
             found.setdefault(rva, set()).add(unit)
     return found
 
@@ -2708,10 +2761,29 @@ def practice_unit(root, rvas):
 def start_unit(ctx, stem, rvas, args, claimed_unit):
     import pdb_types
 
+    from lint_reconstruction import FREE_FUNCTION_PREFIX
+    import unit_paths
+
     requested = getattr(args, 'unit', None)
     if requested and (not UNIT_PATH.fullmatch(requested) or not requested.endswith('.cpp')
-                      or pdb_types.is_generated(requested) or not (ctx.repo / requested).is_file()):
-        raise Stop(USAGE, '--unit must be an existing reconstruction .cpp path')
+                      or pdb_types.is_generated(requested)):
+        raise Stop(USAGE, '--unit must be a reconstruction .cpp path (an existing unit, or a new one '
+                   'under an area from tools/unit_paths.py)')
+    if requested and not (ctx.repo / requested).is_file():
+        # A new unit: start writes it (header and source), so its folder must be one a unit may live in.
+        if args.practice:
+            raise Stop(USAGE, f'{requested} does not exist; practice works on accepted units only')
+        folder = Path(requested).parent.relative_to('reconstruction').as_posix()
+        if not unit_paths.area_accepted(folder):
+            raise Stop(USAGE, f'--unit {requested} would create a unit in {folder!r}, which is not an area in '
+                       'tools/unit_paths.py (for example skyrim/ai)')
+        # The lint rules read a unit's class from its file name: <Class>.cpp, <Class>_<hex>.cpp for a split
+        # unit, FreeFunction_<hex>.cpp for free functions.
+        named = Path(requested).stem
+        free = stem.startswith(FREE_FUNCTION_PREFIX)
+        if not re.fullmatch(rf'{FREE_FUNCTION_PREFIX}[0-9a-f]+' if free else rf'{re.escape(stem)}(?:_[0-9a-f]{{3,8}})?', named):
+            raise Stop(USAGE, f'a new unit for {stem} must be named {FREE_FUNCTION_PREFIX + "<rva>" if free else stem}.cpp'
+                       + ('' if free else f' (or {stem}_<hex>.cpp)') + f', not {named}.cpp')
     claims = unit_claims(ctx.repo, rvas) if not args.practice else {}
     claimants = set().union(*claims.values())
     if claims and not set.intersection(*claims.values()):
@@ -2794,6 +2866,8 @@ def start(ctx, args, quiet=False):
 
     data = inventory(ctx.repo)
     target = target_manifest(ctx.repo)
+    # The GitHub lookups for the overlap advice do not depend on the unit, so they start now.
+    prefetch = background(prefetch_overlap_inputs, ctx) if not args.practice and not quiet else (lambda: None)
     fns = []
     for text in args.rva:
         fn = resolve_function(ctx, data, parse_rva(text))
@@ -2843,8 +2917,11 @@ def start(ctx, args, quiet=False):
         raise Stop(USAGE, f'--area must be one of the areas in tools/unit_paths.py (for example skyrim/ai), '
                    f'not {args.area!r}')
     cpp = start_unit(ctx, stem, rvas, args, claimed_unit)
+    # The open-PR lookup is network latency with no dependency on the rest of start: overlap it with the
+    # local work and report it once that is done.
+    overlap_job = None
     if cpp and not args.practice and not quiet:
-        warn_unit_overlap(ctx, [cpp])
+        overlap_job = background(lambda: (prefetch(), overlap_items(ctx, [cpp]))[1])
     if cpp:
         header = Path(cpp).with_suffix('.h').as_posix()
         area = Path(cpp).parent.relative_to('reconstruction').as_posix()
@@ -2910,7 +2987,7 @@ def start(ctx, args, quiet=False):
         try:
             _h, h_text, _cpp, cpp_text, declaration_advice, recipe = contributor_files(
                 ctx.repo, inputs, cls, area, drafted, recipe, sources=ctx.local / 'sources',
-                code_origin=getattr(args, 'code_origin', None))
+                code_origin=getattr(args, 'code_origin', None), stem=Path(cpp).stem)
         except SkeletonError as exc:
             raise Stop(USAGE, str(exc)) from None
         if not (ctx.repo / header).exists():
@@ -2970,6 +3047,11 @@ def start(ctx, args, quiet=False):
     x64_record, x64_lines = x64_lookup.hints(ctx.shared / 'x64-index', ctx.repo / 'data/x64-index.json',
                                              ctx.local / 'sources', find_objdump(ctx), exe, fns)
     x64_lookup.write_record(tdir, x64_record)
+    fact_lines = pdb_fact_lines(ctx, fns)
+    if overlap_job:
+        import unit_overlap
+        for line in unit_overlap.warning_lines(overlap_job(), ctx.cli):
+            ctx.say(line)
     if not quiet:
         giveup_notice(ctx, [parse_rva(fn['rva']) for fn in fns])
         for line in x64_lines:
@@ -2988,7 +3070,7 @@ def start(ctx, args, quiet=False):
         if cls:
             for line in symbol_name_hints(ctx.repo, cls, fns):
                 ctx.say(line)
-        for line in pdb_fact_lines(ctx, fns):
+        for line in fact_lines:
             ctx.say(line)
         ctx.say(f'unit: {header} and {cpp}' + (' (skeleton created)' if created else ''))
         ctx.say(f'profile {prof["name"]}: read {"; ".join(prof["contrib_docs"])}; '
@@ -2998,7 +3080,7 @@ def start(ctx, args, quiet=False):
                 'practice': bool(args.practice), 'declarations': declaration_advice,
                 'sibling': str(tdir / 'sibling.md') if sibling else None, 'sibling_x64': str(tdir / 'sibling_x64.json'),
                  'pdb': pdb_hints(ctx.repo, fns),
-                'pdb_facts': pdb_fact_lines(ctx, fns),
+                'pdb_facts': fact_lines,
                 'profile': prof['name'], 'read': prof['contrib_docs'], 'max_tries': prof['contrib_max_tries'],
                 'cost': prof['cost'], **({'pdb_names': suggestions} if suggestions else {})}, \
         f'edit {cpp}, then {ctx.cli} compare'
@@ -3303,8 +3385,29 @@ def count_attempts(root, task, results, history, digest):
     return counted
 
 
+def compare_log(ctx):
+    """Where `compare` records its phase timings: one private log shared by every checkout of the clone."""
+    return ctx.shared / 'timings' / 'compare.jsonl'
+
+
 def run_compare(ctx, ident=None, root=None, retry=True, quiet=False, draft_rva=None):
-    """Compile the task's unit and compare each function; returns (code, data, next)."""
+    """Compile the task's unit and compare each function; returns (code, data, next).
+
+    Wall time per phase (setup, compile, bind, diff, alignment, retry, finish) goes to a private log,
+    `compare_log(ctx)`, and to the result's `timing`; see `python3 tools/phase_timer.py <log>`.
+    """
+    import phase_timer
+    timer = phase_timer.PhaseTimer('compare')
+    outcome = 'stopped'
+    try:
+        code, summary, nxt = _run_compare(ctx, ident, root, retry, quiet, draft_rva, timer)
+        outcome = 'pass' if code == OK else 'fail'
+        return code, summary, nxt
+    finally:
+        timer.record(compare_log(ctx), ctx.repo, outcome)
+
+
+def _run_compare(ctx, ident, root, retry, quiet, draft_rva, timer):
     import verify_function
     say = (lambda _line: None) if quiet else ctx.say
     root = Path(root or ctx.repo)
@@ -3322,6 +3425,8 @@ def run_compare(ctx, ident=None, root=None, retry=True, quiet=False, draft_rva=N
     else:
         target = target_manifest(root)
         tdir, task = prepare_draft_compare(ctx, root, target, draft_rva, ident)
+    timer.meta.update(task=task.get('task_id'), unit=task.get('compiled'), functions=len(task.get('functions', ())))
+    timer.lap('task')
     config = load_config(ctx)
     model = task.get('drafter_model') or config.get('model') or config.get('drafted_by')
     # Legacy comparison-only tasks may predate claims; new claims require attribution up front.
@@ -3344,9 +3449,12 @@ def run_compare(ctx, ident=None, root=None, retry=True, quiet=False, draft_rva=N
         alias = SECOND_TOOLCHAINS[recipe_toolset(root, recipe)]['alias']
         raise Stop(MISSING, f'the unit\'s recipe {recipe} names a compiler that is not installed here',
                    f'{ctx.cli} setup --toolchain {alias} --accept-vs2015-license   (a person accepts the licence first)')
+    timer.lap('setup')
     built = compile_unit(ctx, root, task['compiled'], recipe, out, tool)
+    timer.lap('compile')
     objdump = find_objdump(ctx)
     _, bind_lines = bind_attempt(root, tdir, out, exe, objdump)
+    timer.lap('bind')
     task = json.loads((tdir / 'task.json').read_text())
     task['recipe'] = recipe
     results, current = [], {}
@@ -3354,7 +3462,8 @@ def run_compare(ctx, ident=None, root=None, retry=True, quiet=False, draft_rva=N
         rva = parse_rva(fn['rva'])
         fdir = out / f'0x{rva:x}'
         fdir.mkdir(parents=True, exist_ok=True)
-        report = compare_function(ctx, root, tdir, task, fn, built, recipe, exe, target, fdir)
+        with timer.phase('diff'):
+            report = compare_function(ctx, root, tdir, task, fn, built, recipe, exe, target, fdir)
         m = re.search(r'at \+0x([0-9a-f]+)', report.get('detail') or '')
         cov = report.get('coverage') or {}
         results.append({'rva': f'0x{rva:x}', 'name': fn.get('community_name'), 'result': report.get('result'),
@@ -3366,19 +3475,22 @@ def run_compare(ctx, ident=None, root=None, retry=True, quiet=False, draft_rva=N
                                                              'code_bytes_by_reference', 'unwind')},
                         'code_section_sha256': (report.get('candidate') or {}).get('code_section_sha256')})
         alignment = None
-        if report.get('result') == 'pass':
-            alignment = dict(matching_bytes=fn['size'], target_bytes=fn['size'], matching_regions=1)
-        elif objdump:
-            import align
-            align.attempt_summary(fdir, objdump, exe, built['object'],
-                                  dict(fn, rva=rva), tdir / 'symbols.json')
-            alignment = attempt_progress.read_json(fdir / 'align.json')
-        current[f'0x{rva:x}'] = attempt_progress.measure(report, alignment)
-        if objdump:
-            import disasm
-            disasm.write_side_by_side(fdir / 'side-by-side.txt', objdump, exe, built['object'], fn['symbol'],
-                                      rva, fn['size'])
-    retry_notes = retry_under_alternatives(ctx, root, tdir, task, recipe, results, exe, target, tool, out) if retry else []
+        with timer.phase('align'):
+            if report.get('result') == 'pass':
+                alignment = dict(matching_bytes=fn['size'], target_bytes=fn['size'], matching_regions=1)
+            elif objdump:
+                import align
+                align.attempt_summary(fdir, objdump, exe, built['object'],
+                                      dict(fn, rva=rva), tdir / 'symbols.json')
+                alignment = attempt_progress.read_json(fdir / 'align.json')
+            current[f'0x{rva:x}'] = attempt_progress.measure(report, alignment)
+            if objdump:
+                import disasm
+                disasm.write_side_by_side(fdir / 'side-by-side.txt', objdump, exe, built['object'], fn['symbol'],
+                                          rva, fn['size'])
+    timer.lap('results')
+    with timer.phase('retry'):
+        retry_notes = retry_under_alternatives(ctx, root, tdir, task, recipe, results, exe, target, tool, out) if retry else []
     first = json.loads((out / f'0x{parse_rva(task["functions"][0]["rva"]):x}' / 'report.json').read_text())
     prof = contrib_profile(ctx, task.get('contrib', {}).get('profile'))
     history = [attempt_progress.read_json(path / 'summary.json') for path in sorted(runs.glob('[0-9][0-9][0-9]')) if path != out]
@@ -3394,7 +3506,10 @@ def run_compare(ctx, ident=None, root=None, retry=True, quiet=False, draft_rva=N
                'bind': [line.strip() for line in bind_lines], 'retry': retry_notes, 'practice': task.get('contrib', {}).get('practice', False),
                'private_dir': str(out)}
     passed = sum(r['result'] == 'pass' for r in results)
+    timer.lap('finish')
+    summary['timing'] = {'seconds': round(timer.total(), 2), 'phases': timer.summary()}
     say(f'run {number}: {passed}/{len(results)} pass ({summary["compiler"]} compiler)')
+    say(timer.line())
     for r in results:
         size = f'{r["candidate_size"]}/{r["target_size"]} B'
         say(f'  {r["rva"]} {r["name"]}: {r["result"].upper()} {r["reason"]} {r["first_mismatch"] or ""} '
@@ -4399,7 +4514,7 @@ def parser():
     s.add_argument('rva', nargs='+')
     s.add_argument('--drafted-by')
     s.add_argument('--area')
-    s.add_argument('--unit', metavar='PATH', help='choose an existing reconstruction .cpp when several units fit')
+    s.add_argument('--unit', metavar='PATH', help='the unit .cpp to use: choose one when several fit, or name a new one to create it')
     s.add_argument('--class', dest='class_name', metavar='CLASS',
                    help='use this owner for members or Function<rva> placeholders (label inferred names GUESS)')
     s.add_argument('--recipe')

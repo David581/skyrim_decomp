@@ -704,6 +704,30 @@ class CompareTests(Base):
         text = json.dumps({k: v for k, v in data.items() if k != 'private_dir'})
         self.assertNotIn(sp.CODE.hex()[:16], text)
 
+    def test_compare_records_phase_timings_in_a_private_log(self):
+        code, data, _ = contrib.run_compare(self.ctx_, 'contrib-synthetic')
+        self.assertEqual(code, contrib.OK, data)
+        self.assertGreater(data['timing']['seconds'], 0)
+        for phase in ('compile', 'bind', 'diff'):
+            self.assertIn(phase, data['timing']['phases'])
+        (line,) = (self.private / 'timings' / 'compare.jsonl').read_text().splitlines()
+        row = json.loads(line)
+        self.assertEqual((row['command'], row['outcome'], row['task'], row['functions']),
+                         ('compare', 'pass', 'contrib-synthetic', 1))
+        self.assertEqual(row['phases'], data['timing']['phases'])
+        self.assertTrue(any(line.startswith('timing: ') for line in self.ctx_.log))
+        # Phase names, seconds and counts only: nothing from the image or the compiled code.
+        self.assertNotIn(sp.CODE.hex()[:16], line)
+        self.assertEqual(set(row), {'at', 'checkout', 'command', 'outcome', 'seconds', 'phases', 'task', 'unit',
+                                    'functions'})
+
+    def test_a_refused_compare_is_logged_as_stopped(self):
+        self.image.write_bytes(b'MZ other build')
+        with self.assertRaises(contrib.Stop):
+            contrib.run_compare(self.ctx_, 'contrib-synthetic')
+        row = json.loads((self.private / 'timings' / 'compare.jsonl').read_text().splitlines()[-1])
+        self.assertEqual(row['outcome'], 'stopped')
+
     def test_compare_names_its_default_and_bind_uses_the_compiled_candidate(self):
         code, data, _ = contrib.run_compare(self.ctx_)
         self.assertEqual(code, contrib.OK, data)
@@ -981,6 +1005,95 @@ class TaskRoutingTests(Base):
             self.assertIn(choice, stopped.exception.message)
         args.unit = self.large
         self.assertEqual(contrib.start_unit(self.ctx_, 'Owner', {0x33}, args, None), self.large)
+
+    def start_new_unit(self, unit, name='Widget::Spin', extra=()):
+        fn = {'id': 'toy-fresh', 'build_id': 'toy', 'rva': 0x44, 'size': 1, 'name': name, 'status': 'mapped'}
+        report = self.repo / 'reports/toy/symbol-map.json'
+        report.parent.mkdir(parents=True, exist_ok=True)
+        report.write_text('{"symbols": {}}')
+        args = contrib.parser().parse_args(['start', '0x44', '--no-branch', '--drafted-by', 'tester',
+                                            '--unit', unit, *extra])
+        with unittest.mock.patch.object(contrib, 'inventory', return_value={'functions': [fn]}), \
+                unittest.mock.patch.object(contrib, 'target_manifest', return_value={'build_id': 'toy'}), \
+                unittest.mock.patch.object(contrib, 'require_exe', return_value={'path': self.tmp / 'image'}), \
+                unittest.mock.patch.object(contrib, 'write_pack', return_value=(self.tmp / 'pack', {})), \
+                unittest.mock.patch('x64_lookup.hints', return_value=({}, [])):
+            return contrib.start(self.ctx_, args, quiet=True)
+
+    def test_start_creates_the_unit_named_by_unit_when_it_does_not_exist(self):
+        unit = 'reconstruction/forms/Widget.cpp'
+        self.assertFalse((self.repo / unit).exists())
+        code, result, _ = self.start_new_unit(unit)
+        self.assertEqual(code, contrib.OK)
+        self.assertEqual(result['created'], ['reconstruction/forms/Widget.h', unit])
+        self.assertEqual(result['unit'], ['reconstruction/forms/Widget.h', unit])
+        source = (self.repo / unit).read_text()
+        self.assertIn('#include "Widget.h"', source)
+        self.assertIn('// 0x44 Widget::Spin', source)
+        self.assertIn('// SPDX-License-Identifier:', source)
+        for path in result['created']:
+            self.assertEqual(lint_reconstruction.lint_file(self.repo, path, 'toy', skeleton_ok=True), [])
+        task = json.loads((self.private / 'tasks' / result['task'] / 'task.json').read_text())
+        self.assertEqual(task['compiled'], unit)
+        self.assertEqual(task['contrib']['unit'], result['unit'])
+
+    def test_start_creates_a_split_unit_named_with_a_hex_suffix(self):
+        unit = 'reconstruction/forms/Widget_00ab.cpp'
+        code, result, _ = self.start_new_unit(unit)
+        self.assertEqual((code, result['created'][1]), (contrib.OK, unit))
+        self.assertIn('#include "Widget_00ab.h"', (self.repo / unit).read_text())
+
+    def test_start_unit_for_an_existing_file_is_kept_as_written(self):
+        before = (self.repo / self.small).read_text()
+        code, result, _ = self.start_new_unit(self.small, name='Owner::Small')
+        self.assertEqual((code, result['created']), (contrib.OK, []))
+        self.assertEqual((self.repo / self.small).read_text(), before)
+
+    def test_start_unit_refuses_new_units_outside_the_known_areas_and_bad_paths(self):
+        for unit, expect in (('reconstruction/nowhere_at_all/Widget.cpp', 'not an area'),
+                             ('reconstruction/forms/WidgetExtras.cpp', 'must be named Widget.cpp'),
+                             ('reconstruction/forms/lower.cpp', 'reconstruction .cpp path'),
+                             ('src/Widget.cpp', 'reconstruction .cpp path'),
+                             ('reconstruction/generated/crashlogger_pdb/Widget.cpp', 'reconstruction .cpp path')):
+            with self.assertRaises(contrib.Stop) as stopped:
+                self.start_new_unit(unit)
+            self.assertIn(expect, stopped.exception.message, unit)
+            self.assertFalse((self.repo / unit).exists(), unit)
+
+    def test_start_unit_cannot_create_a_practice_unit(self):
+        args = contrib.parser().parse_args(['start', '0x44', '--practice', '--unit', 'reconstruction/forms/OwnerNew.cpp'])
+        with self.assertRaises(contrib.Stop) as stopped:
+            contrib.start_unit(self.ctx_, 'Owner', {0x44}, args, None)
+        self.assertIn('practice works on accepted units only', stopped.exception.message)
+
+    def test_the_signed_in_login_is_looked_up_once_and_then_remembered(self):
+        calls = []
+
+        def run(argv, **_kw):
+            calls.append(argv[1:3])
+            return subprocess.CompletedProcess(argv, 0, stdout='octocat\n' if argv[1] == 'api' else '', stderr='')
+
+        with unittest.mock.patch.object(self.ctx_, 'run', side_effect=run), \
+                unittest.mock.patch.object(self.ctx_, 'which', return_value='/bin/gh'):
+            self.assertEqual(contrib.GitHub(self.ctx_).user(), 'octocat')
+            first = len(calls)
+            self.assertEqual(contrib.GitHub(self.ctx_).user(), 'octocat')
+        self.assertGreater(first, 0)
+        self.assertEqual(len(calls), first, 'the second lookup ran no gh command')
+        saved = self.private / 'github-user.json'
+        saved.write_text(json.dumps({'login': 'old', 'at': 0}))
+        with unittest.mock.patch.object(self.ctx_, 'run', side_effect=run), \
+                unittest.mock.patch.object(self.ctx_, 'which', return_value='/bin/gh'):
+            self.assertEqual(contrib.GitHub(self.ctx_).user(), 'octocat', 'an old answer is looked up again')
+
+    def test_background_returns_the_value_or_raises_in_the_waiting_thread(self):
+        self.assertEqual(contrib.background(lambda a, b: a + b, 2, 3)(), 5)
+
+        def boom():
+            raise ValueError('late')
+
+        with self.assertRaises(ValueError):
+            contrib.background(boom)()
 
     def test_compare_prefers_a_changed_unit_then_the_current_branch(self):
         for name, unit in (('contrib-owner-more', self.large), ('contrib-owner', self.small)):

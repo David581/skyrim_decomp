@@ -242,7 +242,24 @@ class Pool:
                 finally:
                     with self.update() as state:
                         state['trees'][name]['state'] = 'idle'
+        self.warm_caches()
         return moved
+
+    def warm_caches(self):
+        """Fill the claim index for the tree's current sources, so a lease's first `start` reads no source files.
+
+        The index is shared by every tree of the clone and keyed by blob, so one idle tree is enough.
+        Best effort: a failure here only leaves the first `start` to do the work.
+        """
+        for tree in self.load()['trees'].values():
+            path = Path(tree['path'])
+            if tree['state'] == 'idle' and path.is_dir():
+                try:
+                    subprocess.run([sys.executable, str(Path(__file__).resolve().parent / 'claim_index.py'), '--warm'],
+                                   cwd=path, capture_output=True, timeout=900)
+                except (OSError, subprocess.SubprocessError):
+                    pass
+                return
 
     def fill(self, size, log=None):
         self.refresh(log, STALE_SECONDS)

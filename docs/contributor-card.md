@@ -40,6 +40,13 @@ includes affect each failed or unavailable comparison. A configured Windows PC c
 the compiles. Local compilation uses up to four jobs. `./sr compare --dependents` adds the
 working-tree recheck to a normal task comparison.
 
+`./sr start --unit reconstruction/<area>/<Class>.cpp` names the unit to use; when the file does not exist
+yet, `start` creates the header and source pair there (the file is named for the class, `<Class>_<hex>.cpp`
+for a split unit, or `FreeFunction_<rva>.cpp` for a free function, in an area from `tools/unit_paths.py`).
+`./sr compare` prints a `timing:` line and appends the same phase times (compile, bind, diff and the rest) to a
+private log, `<private store>/contrib/timings/compare.jsonl`; `python3 tools/phase_timer.py <log> compare`
+shows median and p90 per phase.
+
 `./sr start` keeps existing hand-written source as written. Add the declarations, bodies, function
 header lines and provenance for your new work. When it can tie a known name to the RVA, `start`
 records the name and its origin in the task.
