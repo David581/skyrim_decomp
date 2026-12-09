@@ -1,4 +1,4 @@
-// Source exposure: mixed (community declarations; sibling-build symbol names; pinned-image observations).
+// Source exposure: mixed (community declarations; permitted sibling game code; sibling-build symbol names; pinned-image observations).
 // Code origin: original declarations with observed partial layouts
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // TESNPC, BGSAssociationType, BGSRelationship, relationships, assocType: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)

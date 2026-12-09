@@ -1,15 +1,15 @@
 // Source exposure: mixed (the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: CC0-1.0
-// NiSkinInstance: STANDIN EXE_RTTI; owner inferred, layout from the compared code only
-// NiSkinInstance::GetEntryIndex, NiSkinInstance::unk000, NiSkinInstance::entryCount, NiSkinInstance::unk12C, NiSkinInstance::entries: GUESS(low)
+// Unkf0a720: STANDIN GUESS(low); placeholder owner, the real class is unknown, layout from the compared code only; NiSkinInstance (0x88 bytes in community headers) cannot hold it
+// Unkf0a720::GetEntryIndex, Unkf0a720::unk000, Unkf0a720::entryCount, Unkf0a720::unk12C, Unkf0a720::entries: GUESS(low)
 // Entry, Entry::unk00, Entry::key, Entry::unk38, key, entry, index: GUESS(low)
 #pragma once
 
 #include <cstddef>
 #include <cstdint>
 
-class NiSkinInstance
+class Unkf0a720
 {
 public:
     struct Entry
@@ -27,5 +27,5 @@ public:
     std::uint32_t unk12C;       // 12C
     Entry* entries;             // 130
 };
-static_assert(offsetof(NiSkinInstance, entryCount) == 0x128, "entryCount offset");
-static_assert(offsetof(NiSkinInstance, entries) == 0x130, "entries offset");
+static_assert(offsetof(Unkf0a720, entryCount) == 0x128, "entryCount offset");
+static_assert(offsetof(Unkf0a720, entries) == 0x130, "entries offset");
