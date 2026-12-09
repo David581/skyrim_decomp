@@ -28,6 +28,7 @@ import argparse
 import contextlib
 import json
 import os
+import re
 import shutil
 import subprocess
 import sys
@@ -267,12 +268,13 @@ class Pool:
         if run(self.repo, 'rev-parse', '--verify', '--quiet', f'refs/heads/{name}', check=False).returncode == 0:
             raise PoolError(f'branch {name} already exists; pick another name or delete it first')
         fetched, fetch_error = self.fetch(base, max_age)
+        existing = self.local_branches()
         with self.update() as state:
             idle = sorted((t['since'], n) for n, t in state['trees'].items() if t['state'] == 'idle')
             lease = idle[0][1] if idle else None
             if lease:
                 state['trees'][lease].update({'state': 'leased', 'owner': owner or name, 'branch': name,
-                                              'since': time.time()})
+                                              'since': time.time(), 'branches_before': existing})
         fallback = lease is None
         if fallback:
             print('pool empty: creating a tree on demand (slow); run fill to prepare more', file=sys.stderr)
@@ -384,10 +386,14 @@ class Pool:
                     '--not', '--remotes')
             copied = self.archive(path, evidence)
             # -x also removes ignored output; symlinks (kit links) are removed as links, never followed.
-            current = out(path, 'branch', '--show-current')  # `./sr start` switches to its own contrib branch
             run(path, 'clean', '-fdxq')
             run(path, *QUIET_CHECKOUT, '--detach', DEFAULT_BASE)
-            deleted = [b for b in dict.fromkeys([branch, current]) if self.delete_branch(path, b, force)]
+            deleted, kept = [], []
+            for candidate, own in self.lease_branches(path, tree, branch):
+                if self.delete_branch(path, candidate, force and own, own):
+                    deleted.append(candidate)
+                else:
+                    kept.append(candidate)
             self.ensure_cone(path)
             worktree_kit.kit(path)
         except Exception as exc:
@@ -397,7 +403,7 @@ class Pool:
         with self.update() as state:
             state['trees'][name] = {'path': str(path), 'state': 'idle', 'since': time.time(),
                                     'released_from': tree.get('owner')}
-        result = {'path': str(path), 'tree': name, 'branches_deleted': deleted,
+        result = {'path': str(path), 'tree': name, 'branches_deleted': deleted, 'branches_kept': kept,
                   'archived_files': len(copied), 'seconds': round(time.monotonic() - started, 3)}
         if copied or bundle:
             result['evidence'] = str(evidence)
@@ -405,13 +411,43 @@ class Pool:
             result['bundle'] = str(bundle)
         return result
 
-    def delete_branch(self, path, branch, force):
-        """Delete a branch the lease used, only when a remote branch or origin/main holds its tip."""
+    def local_branches(self):
+        listing = run(self.repo, 'for-each-ref', '--format=%(refname:short)', 'refs/heads').stdout.decode()
+        return sorted(line for line in listing.split('\n') if line)
+
+    def lease_branches(self, path, tree, branch):
+        """(name, is the lease's own branch) for every branch release may consider deleting.
+
+        The lease's own branch is always one. Any other branch counts only when it did not exist when the lease
+        began and this tree's own HEAD log shows it was checked out here, which is what `./sr start` and a plain
+        `git switch -c` leave behind. A branch that was already there before the lease (someone else's, or the
+        user's) is never touched, even when the tree was switched onto it. A lease from before the snapshot was
+        recorded has no proof, so only its own branch qualifies.
+        """
+        found = [(branch, True)] if branch else []
+        before = tree.get('branches_before')
+        if before is None:
+            return found
+        log = run(path, 'reflog', 'show', 'HEAD', '--format=%gs', check=False).stdout.decode()
+        seen = set()
+        for line in log.split('\n'):
+            match = re.fullmatch(r'checkout: moving from (\S+) to (\S+)', line)
+            seen.update(match.groups() if match else ())
+        now = set(self.local_branches())
+        for name in sorted(seen & now - set(before) - {branch, 'main'}):
+            found.append((name, False))
+        return found
+
+    def delete_branch(self, path, branch, force, own=True):
+        """Delete a branch the lease used, only when a remote branch or origin/main holds its tip.
+
+        `force` skips that test and is for the lease's own branch alone (its unpushed commits were bundled).
+        """
         if not branch or branch == 'main' or run(path, 'rev-parse', '--verify', '--quiet', f'refs/heads/{branch}',
                              check=False).returncode:
             return False
         held = run(path, 'branch', '--remotes', '--contains', f'refs/heads/{branch}').stdout.strip()
-        if held or force:
+        if held or (force and own):
             run(path, 'branch', '-D', branch)
             return True
         return False

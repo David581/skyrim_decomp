@@ -19,7 +19,8 @@ the token cannot list collaborators and discovery falls back to the legacy maint
 Run one bot process per GitHub login. The bot self-assigns when it starts work on a PR.
 For manual work, self-assign in GitHub before writing to the PR.
 Only a maintainer assignment counts, and each bot skips PRs held by another maintainer.
-The default cap is 10 open claims per operator. Set `SR_PR_CLAIM_LIMIT` to change it.
+The default cap is 10 open claims per operator. Set `SR_PR_CLAIM_LIMIT` to change it. The bot returns the
+claim of a PR that only waits on its author, so the cap counts PRs that need work.
 The assignment lapses after 24 hours without activity from its holder. A sticky edit, a bot
 review run or a bot branch push renews it. GitHub reviews and visible push activity count too.
 GitHub can delay ordinary push events, so use `claim N` to renew immediately after a manual push.

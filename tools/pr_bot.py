@@ -6421,6 +6421,38 @@ def pollable(prs, maintainers):
             and pr['baseRefName'] == 'main' and not pr['isDraft']]
 
 
+def release_idle_claims(bot, prs, directory, inflight, leak_policy, gh):
+    """Give back the claim on every PR the bot has finished with and that now waits on its author.
+
+    A head that is settled (a conflict, a failed precheck, a leak or a review finding all end there) needs
+    nothing from the bot until the author pushes, so its claim only eats into the operator's cap and starves
+    intake of PRs that do need work. The author's push makes the head unsettled and the normal path claims it
+    again. Returns the released PR numbers; a gh failure stops the pass and backs the bot off.
+    """
+    released = []
+    if bot.dry_run or bot.pr_claims is None:
+        return released
+    for pr in prs:
+        number = pr['number']
+        if number in inflight or not any(pr_claims.login(who) == bot.login for who in pr.get('assignees') or []):
+            continue
+        state = State(directory, number, pr['headRefOid'])
+        if state.get('merged') or not (settled(state, pr, bot.code_sha, leak_policy) or bot.already_rejected(pr)):
+            continue
+        try:
+            if bot.pr_claims.release(number, missing_ok=True):
+                released.append(number)
+        except (Stop, subprocess.SubprocessError, OSError, ValueError, KeyError, pr_claims.ClaimError) as exc:
+            delay = gh.failed(exc)
+            print(f'{stamp()} poll: releasing the claim on PR #{number} failed ({exc}); GitHub calls back off '
+                  f'for {delay:.0f}s', file=sys.stderr, flush=True)
+            break
+    if released:
+        print(f'{stamp()} poll: released {len(released)} claim(s) on PRs waiting for their author: '
+              + ', '.join(f'#{n}' for n in released), flush=True)
+    return released
+
+
 POOL_SIZE = 3
 # A PR handed to a worker straight from this tick's listing is not read again; one that waited longer for a free
 # slot is, so a head that moved meanwhile is not verified and reviewed for nothing.
@@ -6751,11 +6783,17 @@ def poll(bot, interval, restart_after=None, workers=POOL_SIZE, gh=None, sleep=ti
 
 
 def watch_main(watcher):
+    """One look at origin/main; every outcome other than "nothing new" is logged, a repeated one once."""
     try:
-        return watcher.check()
+        result = watcher.check()
     except Exception as exc:  # the watcher is an extra; the poll must not die of it
         print(f'{stamp()} auto-deploy: {type(exc).__name__}: {exc}', file=sys.stderr, flush=True)
         return 'failed'
+    if result == 'unreachable' and getattr(watcher, 'last_result', None) != 'unreachable':
+        print(f'{stamp()} auto-deploy: could not read origin/main in the bot source checkout; a merged bot fix '
+              'will not be pinned until it can', file=sys.stderr, flush=True)
+    watcher.last_result = result
+    return result
 
 
 def _poll(bot, interval, restart_after, workers, gh, sleep, rounds, refill_every, await_housekeeping, restart_on,
@@ -6872,6 +6910,7 @@ def _poll(bot, interval, restart_after, workers, gh, sleep, rounds, refill_every
             bot.demand[0] = 0
             leak_policy = bot.leak_policy
             at_claim_limit = False
+            release_idle_claims(bot, pollable(prs, bot.maintainers), directory, inflight, leak_policy, gh)
             audits = 0
             for pr in outside_first(pollable(prs, bot.maintainers), bot.maintainers):
                 if at_claim_limit and not any(pr_claims.login(who) == bot.login for who in pr.get('assignees') or []):
@@ -7152,12 +7191,18 @@ def main(argv=None):
     if a.poll:
         signal.signal(signal.SIGTERM, stop_on_sigterm)
         watcher = None
-        if a.watch_main:
-            if not a.restart_on or not os.environ.get('SR_BOT_SRC'):
-                p.error('--watch-main needs --restart-on and SR_BOT_SRC')
+        if a.watch_main and (not a.restart_on or not os.environ.get('SR_BOT_SRC')):
+            p.error('--watch-main needs --restart-on and SR_BOT_SRC')
+        # The service wrapper that builds this command line lives in the operator's checkout and can be many
+        # revisions older than the bot it starts, so the flag cannot be what turns the watch on: a bot with a
+        # pin file and a source checkout watches origin/main on its own.
+        if a.restart_on and os.environ.get('SR_BOT_SRC') and not a.dry_run:
             watcher = pr_bot_deploy.MainWatcher(
                 bot.root, Path(os.environ['SR_BOT_SRC']), os.environ.get('SR_BOT_PYTHON') or sys.executable,
                 a.restart_on.resolve(), int(os.environ.get('SR_BOT_DRY_RUN_LIMIT', '10')), log=print)
+        else:
+            print(f'{stamp()} poll: NOT watching origin/main for a new revision (needs --restart-on and '
+                  'SR_BOT_SRC); merged bot fixes reach this bot only at its next restart', flush=True)
         return poll(bot, a.interval, a.restart_after, refill_every=REFILL_EVERY,
                     restart_on=a.restart_on, watcher=watcher, watch_every=a.watch_main or WATCH_MAIN_EVERY)
     if a.dry_run and a.command is None:

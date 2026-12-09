@@ -227,6 +227,48 @@ class WorktreePool(unittest.TestCase):
         self.assertEqual(result['branches_deleted'], ['lease-branch', 'contrib/started'])
         self.assertEqual(git(self.repo, 'branch', '--list', 'contrib/*'), '')
 
+    def test_a_branch_that_existed_before_the_lease_survives_release(self):
+        git(self.repo, 'branch', 'contrib/inventorychanges')
+        self.pool.fill(1)
+        tree = Path(self.pool.acquire('draft/b03')['path'])
+        git(tree, 'switch', '--quiet', 'contrib/inventorychanges')
+        result = self.pool.release(tree, evidence=self.root / 'ev4')
+        self.assertEqual(result['branches_deleted'], ['draft/b03'])
+        self.assertEqual(git(self.repo, 'branch', '--list', 'contrib/inventorychanges').strip(),
+                         'contrib/inventorychanges')
+
+    def test_a_branch_created_in_another_tree_is_not_the_leases(self):
+        self.pool.fill(2)
+        first = Path(self.pool.acquire('first')['path'])
+        second = Path(self.pool.acquire('second')['path'])
+        git(second, 'switch', '--quiet', '-c', 'contrib/theirs')
+        self.pool.release(first, evidence=self.root / 'ev5')
+        self.assertEqual(git(self.repo, 'branch', '--list', '--format=%(refname:short)', 'contrib/theirs'), 'contrib/theirs')
+
+    def test_a_branch_created_in_the_lease_with_unpushed_work_is_kept_even_when_forced(self):
+        self.pool.fill(1)
+        tree = Path(self.pool.acquire('lease-own')['path'])
+        git(tree, 'switch', '--quiet', '-c', 'contrib/wip')
+        self.write('reconstruction/unit/X.cpp', '// wip\n', tree)
+        self.commit('wip', tree)
+        git(tree, 'switch', '--quiet', 'lease-own')
+        result = self.pool.release(tree, evidence=self.root / 'ev6', force=True)
+        self.assertEqual(result['branches_deleted'], ['lease-own'])
+        self.assertEqual(result['branches_kept'], ['contrib/wip'])
+        self.assertEqual(git(self.repo, 'branch', '--list', 'contrib/wip').strip(), 'contrib/wip')
+
+    def test_a_lease_without_a_branch_snapshot_deletes_only_its_own_branch(self):
+        self.pool.fill(1)
+        tree = Path(self.pool.acquire('old-lease')['path'])
+        git(tree, 'switch', '--quiet', '-c', 'contrib/side')
+        with self.pool.update() as state:
+            for entry in state['trees'].values():
+                entry.pop('branches_before', None)
+        result = self.pool.release(tree, evidence=self.root / 'ev7')
+        self.assertEqual(result['branches_deleted'], ['old-lease'])
+        self.assertEqual(result['branches_kept'], [])
+        self.assertEqual(git(self.repo, 'branch', '--list', 'contrib/side').strip(), 'contrib/side')
+
     def test_only_pool_trees_are_touched(self):
         outside = self.repo.parent / 'unrelated'
         git(self.repo, 'worktree', 'add', '--quiet', '--detach', str(outside))
