@@ -1,0 +1,8 @@
+// Source exposure: mixed (pinned image listing; CommonLibSSE-NG declarations; 2013 map names; CrashLogger PDB names).
+// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
+// Code origin: original reconstruction; names and declarations as labelled.
+// PlayerCharacter::Function75b060: GUESS(low)
+// Adapted bodies: none in this file. PlayerCharacter_75aec0.h discloses the shared bodies.
+#pragma once
+
+#include "PlayerCharacter_75aec0.h"
