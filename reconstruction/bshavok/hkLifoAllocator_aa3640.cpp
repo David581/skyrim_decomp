@@ -7,10 +7,8 @@
 // Adapted bodies: none
 #include "hkLifoAllocator_aa3640.h"
 
-// Not compared: clears impl and stores the slab size; defined so the compiler emits the vtable
-// and, beside it, the scalar deleting destructor that is compared.
-hkLifoAllocator::hkLifoAllocator(std::int32_t slabSize) :
-    impl(nullptr),
-    SlabSize(slabSize)
+// Not compared: defined so the compiler emits the vtable and, beside it, the scalar deleting
+// destructor that is compared.
+hkLifoAllocator::hkLifoAllocator()
 {
 }

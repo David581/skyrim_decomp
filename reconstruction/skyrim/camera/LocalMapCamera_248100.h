@@ -10,7 +10,7 @@
 // LocalMapCamera, LocalMapCamera::DefaultState, NiPoint3: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); partial copies holding only what the two setters touch
 // LocalMapCamera::SetInitialPosition: SYMBOLS(fo4-pdb)
 // NiPoint3::operator=: SIBLING(momusdigital/f3_decomp@f5bac1b5, CC0-1.0)
-// kLocalMapExtentZBias, LocalMapCamera::unk00, DefaultState::unk00, state, offset: GUESS(low)
+// kLocalMapExtentZBias, LocalMapCamera::unk00, DefaultState::unk00, state: GUESS(low)
 #pragma once
 
 #include <cstddef>

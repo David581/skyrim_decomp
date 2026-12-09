@@ -5,7 +5,7 @@
 // hkMemoryAllocator: SYMBOLS(tesv-2013-map) STANDIN; only the destructor of the vtable is declared
 // hkLifoAllocator: SYMBOLS(tesv-2013-map) STANDIN; only the destructor of the vtable is declared
 // hkLifoAllocator::dtor, Implementation, impl, SlabSize, Cur, End, FirstNonLifoEnd, CachedEmptySlab, SlabAllocator, LargeAllocator, InternalAllocator: CRASHLOGGER_PDB(59818@2026.10.24)
-// unk14, slabSize, operator delete: GUESS(low)
+// unk14, operator delete: GUESS(low)
 // p: SIBLING(momusdigital/fnv_decomp@2b07cb3e, CC0-1.0); not taken from it
 #pragma once
 
@@ -27,7 +27,7 @@ class hkLifoAllocator : public hkMemoryAllocator
 {
 public:
     // Not compared: defined in the unit so the vtable and the scalar deleting destructor are emitted.
-    explicit hkLifoAllocator(std::int32_t slabSize);
+    hkLifoAllocator();
 
     // 08
     Implementation* impl;
