@@ -18,6 +18,24 @@
       "best_code": {
         "kind": "none"
       }
+    },
+    {
+      "category": "register-schedule",
+      "tried": [
+        "fields in declaration order",
+        "flags and type written as one combined word",
+        "relaunch interval assigned last",
+        "relaunch interval assigned before collisionRadius"
+      ],
+      "still_differs": "the store of the relaunch interval read from a global lands after the two trailing pointer stores instead of before them",
+      "suspected_cause": "order of the global read relative to neighbouring stores; possibly a different member type or an inline data-reset helper",
+      "best_similarity": 82.2,
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }
