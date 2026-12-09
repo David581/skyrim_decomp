@@ -3,10 +3,10 @@
 // Code origin: original reconstruction from the pinned image listing; declarations from CommonLibSSE-NG, additional method names from CrashLogger PDB
 // Adapted bodies: none; NiPointer::~NiPointer was written from the listing.
 // Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_004c0000_o2.cpp:18771 resembles NiPointer::~NiPointer (found by preflight similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
-// bhkNiCollisionObject, bhkNiCollisionObject::LoadBinary, bhkNiCollisionObject::LinkObject, bhkNiCollisionObject::RegisterStreamables, bhkNiCollisionObject::SaveBinary, bhkNiCollisionObject::IsEqual, bhkNiCollisionObject::flags, bhkNiCollisionObject::body: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// bhkNiCollisionObject, bhkNiCollisionObject::~bhkNiCollisionObject, bhkNiCollisionObject::LoadBinary, bhkNiCollisionObject::LinkObject, bhkNiCollisionObject::RegisterStreamables, bhkNiCollisionObject::SaveBinary, bhkNiCollisionObject::IsEqual, bhkNiCollisionObject::flags, bhkNiCollisionObject::body: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // NiRefObject, NiRefObject::DeleteThis, NiRefObject::_refCount, NiPointer, NiPointer::_ptr, NiObject, NiObject::AsBhkRigidBody, NiObject::LoadBinary, NiObject::LinkObject, NiObject::RegisterStreamables, NiObject::SaveBinary, NiObject::IsEqual, NiCollisionObject, NiCollisionObject::sceneObject, NiAVObject, NiAVObject::flags, NiBinaryStream, NiBinaryStream::_absoluteCurrentPos, NiBinaryStream::_readFn, NiBinaryStream::_writeFn, NiStream, NiStream::SaveLinkID, NiStream::iStr, NiStream::oStr: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // bhkRefObject, bhkRefObject::referencedObject, bhkSerializable, bhkSerializable::RemoveFromCurrentWorld, bhkWorldObject, bhkEntity, bhkRigidBody, hkpWorldObject, hkpWorldObject::collidable, hkpCollidable, hkpCollidable::broadPhaseHandle, hkpTypedBroadPhaseHandle, hkpTypedBroadPhaseHandle::collisionFilterInfo, hkpEntity, hkpEntity::material, hkpMaterial, hkpMaterial::friction, hkpMaterial::restitution, hkpRigidBody, hkpPropertyValue, hkpPropertyValue::data: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// bhkNiCollisionObject::IncrementActiveRigidBodyCount, bhkNiCollisionObject::ReplaceCollisionLayerIfMatching, bhkNiCollisionObject::SetRigidBodyRestitution, bhkNiCollisionObject::SetRigidBodyFriction, bhkNiCollisionObject::SetActiveRigidBodyFlag, bhkNiCollisionObject::SetBody, NiStream::AddLinkID, NiStream::GetObjectFromLinkID, hkpWorldObject::RemoveProperty: CRASHLOGGER_PDB(59818@2026.10.24)
+// bhkNiCollisionObject::IncrementActiveRigidBodyCount, bhkNiCollisionObject::ReplaceCollisionLayerIfMatching, bhkNiCollisionObject::SetRigidBodyRestitution, bhkNiCollisionObject::SetRigidBodyFriction, bhkNiCollisionObject::SetActiveRigidBodyFlag, bhkNiCollisionObject::SetBody, bhkNiCollisionObject::dtor, bhkNiCollisionObject::dtor_deleting, NiStream::AddLinkID, NiStream::GetObjectFromLinkID, hkpWorldObject::RemoveProperty: CRASHLOGGER_PDB(59818@2026.10.24)
 // BhkNiCollisionObject: STANDIN GUESS(low)
 // NiRefObject::Retain, NiRefObject::Release, NiBinaryStream::ReadUInt16, NiBinaryStream::WriteUInt16, ActiveState, ActiveState::active, hkpRigidBody::IsActive, hkpWorldObject::StoreProperty, bhkWorldObject::GetCollisionFilterInfo, bhkWorldObject::SetCollisionFilterInfo, bhkWorldObject::GetCollidableRW, bhkWorldObject::UpdateCollisionFilter, bhkWorldObject::unk20, CollisionFilterBits, CollisionFilterBits::WithLayer, ActiveRigidBodyCountContext, CollisionLayerReplaceContext, RigidBodyFloatContext, RigidBodyFlagContext, g_bhkNiCollisionObjectCount: GUESS(low)
 #pragma once
@@ -179,7 +179,7 @@ class NiAVObject : public NiObject
 {
 public:
     std::uint8_t           unk10[0xE4];  // 010
-    // volatile: flag word treated as shared state; each edit is one load and one store of the word
+    // volatile: matches the volatile NiAVObject::flags member declared in reconstruction/gamebryo/nimain/NiAVObject_fddba0.h
     volatile std::uint32_t flags;        // 0F4
 };
 static_assert(offsetof(NiAVObject, flags) == 0xF4, "NiAVObject flags offset");
@@ -371,6 +371,8 @@ struct RigidBodyFlagContext
 
 extern std::uint32_t g_bhkNiCollisionObjectCount;
 
+// Stand-in capitalized class identifier matching the BhkNiCollisionObject unit file name
+// (community and CrashLogger PDB class name: bhkNiCollisionObject).
 class BhkNiCollisionObject : public NiCollisionObject
 {
 public:

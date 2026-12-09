@@ -2,8 +2,8 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Code origin: original reconstruction from the pinned image listing; declarations from CommonLibSSE-NG, additional method names from CrashLogger PDB
 // BhkNiCollisionObject: STANDIN GUESS(low)
-// bhkNiCollisionObject, bhkNiCollisionObject::LoadBinary, bhkNiCollisionObject::LinkObject, bhkNiCollisionObject::RegisterStreamables, bhkNiCollisionObject::SaveBinary, bhkNiCollisionObject::IsEqual: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// bhkNiCollisionObject::IncrementActiveRigidBodyCount, bhkNiCollisionObject::ReplaceCollisionLayerIfMatching, bhkNiCollisionObject::SetRigidBodyRestitution, bhkNiCollisionObject::SetRigidBodyFriction, bhkNiCollisionObject::SetActiveRigidBodyFlag, bhkNiCollisionObject::SetBody, bhkNiCollisionObject::dtor_deleting: CRASHLOGGER_PDB(59818@2026.10.24)
+// bhkNiCollisionObject, bhkNiCollisionObject::~bhkNiCollisionObject, bhkNiCollisionObject::LoadBinary, bhkNiCollisionObject::LinkObject, bhkNiCollisionObject::RegisterStreamables, bhkNiCollisionObject::SaveBinary, bhkNiCollisionObject::IsEqual: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// bhkNiCollisionObject::IncrementActiveRigidBodyCount, bhkNiCollisionObject::ReplaceCollisionLayerIfMatching, bhkNiCollisionObject::SetRigidBodyRestitution, bhkNiCollisionObject::SetRigidBodyFriction, bhkNiCollisionObject::SetActiveRigidBodyFlag, bhkNiCollisionObject::SetBody, bhkNiCollisionObject::dtor, bhkNiCollisionObject::dtor_deleting: CRASHLOGGER_PDB(59818@2026.10.24)
 // 0x104dac0 BhkNiCollisionObject::IncrementActiveRigidBodyCount
 // CI hash: 0x104dac0 ?IncrementActiveRigidBodyCount@BhkNiCollisionObject@@QEAAXPEAUActiveRigidBodyCountContext@@@Z
 // 0x104db50 BhkNiCollisionObject::ReplaceCollisionLayerIfMatching
@@ -37,8 +37,9 @@
 // Adapted bodies: none
 #include "BhkNiCollisionObject.h"
 
-void operator delete(void* a_ptr, std::size_t a_size) noexcept;
+#include <new>
 
+// Increments the context's active rigid-body count when body is an active rigid body, and clears unk08.
 void BhkNiCollisionObject::IncrementActiveRigidBodyCount(ActiveRigidBodyCountContext* a_ctx)
 {
     if (!body) {
@@ -56,6 +57,7 @@ void BhkNiCollisionObject::IncrementActiveRigidBodyCount(ActiveRigidBodyCountCon
     a_ctx->unk08 = false;
 }
 
+// Updates the body's 7-bit collision layer when it differs from newLayer and matches matchLayer (or matchLayer is 0).
 void BhkNiCollisionObject::ReplaceCollisionLayerIfMatching(CollisionLayerReplaceContext* a_ctx)
 {
     bhkWorldObject* worldObj = body.get();
@@ -68,6 +70,7 @@ void BhkNiCollisionObject::ReplaceCollisionLayerIfMatching(CollisionLayerReplace
     }
 }
 
+// Stores the context float value into the attached rigid body's material restitution.
 void BhkNiCollisionObject::SetRigidBodyRestitution(RigidBodyFloatContext* a_ctx)
 {
     if (!body) {
@@ -78,6 +81,7 @@ void BhkNiCollisionObject::SetRigidBodyRestitution(RigidBodyFloatContext* a_ctx)
     }
 }
 
+// Stores the context float value into the attached rigid body's material friction.
 void BhkNiCollisionObject::SetRigidBodyFriction(RigidBodyFloatContext* a_ctx)
 {
     if (!body) {
@@ -88,6 +92,7 @@ void BhkNiCollisionObject::SetRigidBodyFriction(RigidBodyFloatContext* a_ctx)
     }
 }
 
+// Sets or clears bit 0x40 on the attached rigid body's unk20 flag word based on a_ctx->enable.
 void BhkNiCollisionObject::SetActiveRigidBodyFlag(RigidBodyFlagContext* a_ctx)
 {
     if (!body) {
@@ -102,6 +107,7 @@ void BhkNiCollisionObject::SetActiveRigidBodyFlag(RigidBodyFlagContext* a_ctx)
     }
 }
 
+// Loads base collision-object data and the 16-bit flags field from a_stream, registers a link ID, and sets bit 0x80.
 void BhkNiCollisionObject::LoadBinary(NiStream& a_stream)
 {
     NiCollisionObject::LoadBinary(a_stream);
@@ -110,6 +116,7 @@ void BhkNiCollisionObject::LoadBinary(NiStream& a_stream)
     flags |= 0x80;
 }
 
+// Links base collision-object data, updates sceneObject flags when present, and assigns the linked body.
 void BhkNiCollisionObject::LinkObject(NiStream& a_stream)
 {
     NiCollisionObject::LinkObject(a_stream);
@@ -119,6 +126,7 @@ void BhkNiCollisionObject::LinkObject(NiStream& a_stream)
     SetBody(static_cast<bhkWorldObject*>(a_stream.GetObjectFromLinkID()));
 }
 
+// Registers the attached body (if any) and forwards streamable registration to NiCollisionObject.
 bool BhkNiCollisionObject::RegisterStreamables(NiStream& a_stream)
 {
     if (body) {
@@ -127,6 +135,7 @@ bool BhkNiCollisionObject::RegisterStreamables(NiStream& a_stream)
     return NiCollisionObject::RegisterStreamables(a_stream);
 }
 
+// Saves base collision-object data, writes the 16-bit flags field, and saves the link ID for body.
 void BhkNiCollisionObject::SaveBinary(NiStream& a_stream)
 {
     NiCollisionObject::SaveBinary(a_stream);
@@ -134,6 +143,7 @@ void BhkNiCollisionObject::SaveBinary(NiStream& a_stream)
     a_stream.SaveLinkID(body.get());
 }
 
+// Compares base collision-object equality, body equality (or both null), and the 16-bit flags field.
 bool BhkNiCollisionObject::IsEqual(NiObject* a_object)
 {
     bool equal = NiCollisionObject::IsEqual(a_object);
@@ -145,6 +155,7 @@ bool BhkNiCollisionObject::IsEqual(NiObject* a_object)
     return equal;
 }
 
+// Replaces the attached body, removing property 2 from the previous body and storing this under property 2 on the new body.
 void BhkNiCollisionObject::SetBody(bhkWorldObject* a_body)
 {
     if (body.get() != a_body) {
@@ -159,6 +170,7 @@ void BhkNiCollisionObject::SetBody(bhkWorldObject* a_body)
     }
 }
 
+// Decrements the global instance counter, removes any attached body from its world, and clears body via SetBody(nullptr).
 BhkNiCollisionObject::~BhkNiCollisionObject()
 {
     --g_bhkNiCollisionObjectCount;
