@@ -10,7 +10,11 @@ A lead from any row is a hypothesis; only the comparator (`attempt` or `./sr com
 
 Do these in order before the first `attempt`. Each step is a few seconds of reading or one command.
 
-1. **Fresh worktree?** `python3 tools/worktree_kit.py <worktree>` once (safe to repeat). It links the
+1. **Fresh worktree?** Internal workers lease a ready one from the pool
+   (`python3 tools/worktree_pool.py acquire --name <branch>`, the path comes back as JSON; the dispatcher
+   normally does this and `python3 tools/worktree_pool.py release <path>` afterwards), and its kit is
+   already linked. In a tree you created yourself, run `python3 tools/worktree_kit.py <worktree>` once
+   (safe to repeat). It links the
    community and sibling sources, the sibling indexes and the analysis tables into the worktree's
    `.local/`, so raw `grep .local/sources/...` and the tools below find them.
 2. **Cookbook, by class and cause.** Skim the ranking table at the top of
