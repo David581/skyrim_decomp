@@ -1,12 +1,13 @@
 // Source exposure: binary-analysis (the pinned image listing).
-// Code origin: original reconstruction written from the pinned image listing. Stamped as a twin of matched 0xd2b810 (unmapped/support/Objd2b810): source copied, names replaced by placeholders.
+// Code origin: original reconstruction written from the pinned image listing. Stamped as a twin of matched 0xd2b810 (unmapped/support/Objd2b810): source copied, names replaced by placeholders. Rewritten as a member after review, like the neighbouring log methods.
 // SPDX-License-Identifier: CC0-1.0
-// Objd2b8f0, Functiond2b8f0: GUESS(low) STANDIN; original owner is unknown
+// Objd2b8f0, Functiond2b8f0: GUESS(low) STANDIN; original owner is unknown (probably a Scaleform logging class: see the unit)
 #pragma once
 #include <cstdarg>
 
 class Objd2b8f0
 {
 public:
-    static void Functiond2b8f0(void* a_context, const char* a_format, ...);
+    // Takes a message format and its arguments; this build writes nothing.
+    void Functiond2b8f0(const char* a_format, ...);
 };

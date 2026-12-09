@@ -2,7 +2,7 @@
 // Code origin: original reconstruction written from the pinned image listing.
 // SPDX-License-Identifier: CC0-1.0
 // 0x1478b0 Obj1478b0::Function1478b0
-// CI hash: 0x1478b0 ?Function1478b0@Obj1478b0@@QEAAXPEAUEntry1478b0@@PEAX0@Z
+// CI hash: 0x1478b0 ?Function1478b0@Obj1478b0@@QEAAXPEAUEntry1478b0@@PEAX1@Z
 // Adapted bodies: none.
 #include "Obj1478b0.h"
 
