@@ -1,12 +1,20 @@
-// Source exposure: binary-analysis
+// Source exposure: mixed (the pinned image listing; CrashLogger PDB names labelled below; through BGSSaveGameBufferSave_02.h, CrashLogger PDB names).
 // Code origin: original reconstruction from the pinned image listing
-// BGSSaveGameBufferSave_02: GUESS(low); standin BGSSaveGameBuffer::SaveDataEndian structured serializer shard
-// 0x220c80 BGSSaveGameBufferSave_02_ns::SaveAddF_220c80
-// CI hash: 0x220c80 ?SaveAddF_220c80@BGSSaveGameBufferSave_02_ns@@YAXPEAXPEAUBGSSaveGameBuffer@1@M@Z
-// 0x3ab010 BGSSaveGameBufferSave_02_ns::SaveBits_3ab010
-// CI hash: 0x3ab010 ?SaveBits_3ab010@BGSSaveGameBufferSave_02_ns@@YAXPEAXPEAUBGSSaveGameBuffer@1@@Z
-// 0x3ae840 BGSSaveGameBufferSave_02_ns::SaveTagged_3ae840
-// CI hash: 0x3ae840 ?SaveTagged_3ae840@BGSSaveGameBufferSave_02_ns@@YAXPEAXPEAUBGSSaveGameBuffer@1@@Z
+// BGSSaveGameBufferSave_02: GUESS(low) STANDIN; standin BGSSaveGameBuffer::SaveDataEndian structured serializer shard
+// BGSSaveGameBuffer, BGSSaveGameBuffer::SaveDataEndian, NiControllerSequence, BGSSceneAction, PlayerControls, MenuControls: CRASHLOGGER_PDB(59818@2026.10.24) STANDIN; partial stand-in layouts
+// NiControllerSequence::SaveState, PlayerControls::SaveState: GUESS(low); inferred stand-in method names (PDB has unnamed sub-functions)
+// 0x220c80 BGSSaveGameBufferSave_02_ns::NiControllerSequence::SaveState
+// CI hash: 0x220c80 ?SaveState@NiControllerSequence@BGSSaveGameBufferSave_02_ns@@QEAAXPEAUBGSSaveGameBuffer@2@M@Z
+// 0x3ab010 BGSSaveGameBufferSave_02_ns::BGSSceneAction::SaveBuffer
+// CI hash: 0x3ab010 ?SaveBuffer@BGSSceneAction@BGSSaveGameBufferSave_02_ns@@QEAAXPEAUBGSSaveGameBuffer@2@@Z
+// 0x3ae840 BGSSaveGameBufferSave_02_ns::TaggedSave_3ae840::Save
+// CI hash: 0x3ae840 ?Save@TaggedSave_3ae840@BGSSaveGameBufferSave_02_ns@@QEAAXPEAUBGSSaveGameBuffer@2@@Z
+// 0x7af8c0 BGSSaveGameBufferSave_02_ns::PlayerControls::SaveState
+// CI hash: 0x7af8c0 ?SaveState@PlayerControls@BGSSaveGameBufferSave_02_ns@@QEAAXPEAUBGSSaveGameBuffer@2@@Z
+// 0x809080 BGSSaveGameBufferSave_02_ns::FloatPairSave_809080::Save
+// CI hash: 0x809080 ?Save@FloatPairSave_809080@BGSSaveGameBufferSave_02_ns@@QEAAXPEAUBGSSaveGameBuffer@2@@Z
+// 0x95f8a0 BGSSaveGameBufferSave_02_ns::MenuControls::SaveGame
+// CI hash: 0x95f8a0 ?SaveGame@MenuControls@BGSSaveGameBufferSave_02_ns@@QEAAXPEAUBGSSaveGameBuffer@2@@Z
 // 0x6e2a40 BGSSaveGameBufferSave_02_ns::SaveArr3_6e2a40
 // CI hash: 0x6e2a40 ?SaveArr3_6e2a40@BGSSaveGameBufferSave_02_ns@@YAXPEAIPEAUBGSSaveGameBuffer@1@@Z
 // 0x736e90 BGSSaveGameBufferSave_02_ns::SaveTimePair_736e90
@@ -15,12 +23,6 @@
 // CI hash: 0x736f90 ?SaveTimeOne_736f90@BGSSaveGameBufferSave_02_ns@@YAXPEAMPEAUBGSSaveGameBuffer@1@@Z
 // 0x763fd0 BGSSaveGameBufferSave_02_ns::SaveGlobals_763fd0
 // CI hash: 0x763fd0 ?SaveGlobals_763fd0@BGSSaveGameBufferSave_02_ns@@YAXPEAUBGSSaveGameBuffer@1@@Z
-// 0x7af8c0 BGSSaveGameBufferSave_02_ns::SaveSubBytes_7af8c0
-// CI hash: 0x7af8c0 ?SaveSubBytes_7af8c0@BGSSaveGameBufferSave_02_ns@@YAXPEAXPEAUBGSSaveGameBuffer@1@@Z
-// 0x809080 BGSSaveGameBufferSave_02_ns::SaveFloats_809080
-// CI hash: 0x809080 ?SaveFloats_809080@BGSSaveGameBufferSave_02_ns@@YAXPEAXPEAUBGSSaveGameBuffer@1@@Z
-// 0x95f8a0 BGSSaveGameBufferSave_02_ns::SaveOptByte_95f8a0
-// CI hash: 0x95f8a0 ?SaveOptByte_95f8a0@BGSSaveGameBufferSave_02_ns@@YAXPEAXPEAUBGSSaveGameBuffer@1@@Z
 // 0x9873a0 BGSSaveGameBufferSave_02_ns::SaveGlobalArr_9873a0
 // CI hash: 0x9873a0 ?SaveGlobalArr_9873a0@BGSSaveGameBufferSave_02_ns@@YAXPEAUBGSSaveGameBuffer@1@@Z
 
@@ -28,33 +30,56 @@
 
 namespace BGSSaveGameBufferSave_02_ns {
 
-void SaveAddF_220c80(void* obj, BGSSaveGameBuffer* buf, float delta) {
-    auto* raw = static_cast<std::uint8_t*>(obj);
-    float v = delta + *reinterpret_cast<float*>(raw + 0x6C);
+void NiControllerSequence::SaveState(BGSSaveGameBuffer* buf, float delta) {
+    float v = delta + field_6c;
     buf->SaveU32(&v);
-    std::uint8_t b = *(raw + 0x68);
+    std::uint8_t b = field_68;
     buf->SaveU8(&b);
-    buf->SaveU32(raw + 0x50);
-    buf->SaveU32(raw + 0x54);
-    buf->SaveU32(raw + 0x78);
+    buf->SaveU32(&field_50);
+    buf->SaveU32(&field_54);
+    buf->SaveU32(&field_78);
 }
 
-void SaveBits_3ab010(void* obj, BGSSaveGameBuffer* buf) {
-    auto* raw = static_cast<std::uint8_t*>(obj);
-    std::uint8_t b = *(raw + 0x14) & 1u;
+void BGSSceneAction::SaveBuffer(BGSSaveGameBuffer* buf) {
+    std::uint8_t b = flags_14 & 1u;
     buf->SaveU8(&b);
-    b = (*(raw + 0x14) >> 1) & 1u;
+    b = (flags_14 >> 1) & 1u;
     buf->SaveU8(&b);
 }
 
-void SaveTagged_3ae840(void* obj, BGSSaveGameBuffer* buf) {
-    auto* raw = static_cast<std::uint8_t*>(obj);
-    buf->SaveU32(raw);
-    if (*reinterpret_cast<std::uint32_t*>(raw) == 0u) {
-        Tail_639b00(buf, *reinterpret_cast<void* const*>(raw + 8), 0u);
+void TaggedSave_3ae840::Save(BGSSaveGameBuffer* buf) {
+    buf->SaveU32(&kind_0);
+    if (kind_0 == 0u) {
+        Tail_639b00(buf, value_8, 0u);
     } else {
-        buf->SaveU32(raw + 8);
+        buf->SaveU32(&value_8);
     }
+}
+
+void PlayerControls::SaveState(BGSSaveGameBuffer* buf) {
+    std::uint8_t b = ptr_180->val10;
+    buf->SaveU8(&b);
+    b = ptr_1b8->val10;
+    buf->SaveU8(&b);
+    b = ptr_1c0->val10;
+    buf->SaveU8(&b);
+    buf->SaveBytes2(field_4c);
+    std::uint8_t b2 = ptr_1a0->val1B;
+    buf->SaveU8(&b2);
+}
+
+void FloatPairSave_809080::Save(BGSSaveGameBuffer* buf) {
+    float v = field_80;
+    buf->SaveU32(&v);
+    v = field_84;
+    buf->SaveU32(&v);
+}
+
+void MenuControls::SaveGame(BGSSaveGameBuffer* buf) {
+    std::uint8_t b = 1u;
+    if (ptr_68) b = ptr_68->val10;
+    buf->SaveU8(&b);
+    buf->SaveU8(&field_81);
 }
 
 void SaveArr3_6e2a40(std::uint32_t* arr, BGSSaveGameBuffer* buf) {
@@ -85,35 +110,6 @@ void SaveGlobals_763fd0(BGSSaveGameBuffer* buf) {
     b = g_u8_3244a82;
     buf->SaveU8(&b);
     buf->SaveU32(&g_u32_3244a88);
-}
-
-void SaveSubBytes_7af8c0(void* obj, BGSSaveGameBuffer* buf) {
-    auto* raw = static_cast<std::uint8_t*>(obj);
-    std::uint8_t b = (*reinterpret_cast<ByteAt10* const*>(raw + 0x180))->val10;
-    buf->SaveU8(&b);
-    b = (*reinterpret_cast<ByteAt10* const*>(raw + 0x1B8))->val10;
-    buf->SaveU8(&b);
-    b = (*reinterpret_cast<ByteAt10* const*>(raw + 0x1C0))->val10;
-    buf->SaveU8(&b);
-    buf->SaveBytes2(raw + 0x4C);
-    std::uint8_t b2 = (*reinterpret_cast<ByteAt1B* const*>(raw + 0x1A0))->val1B;
-    buf->SaveU8(&b2);
-}
-
-void SaveFloats_809080(void* obj, BGSSaveGameBuffer* buf) {
-    auto* raw = static_cast<std::uint8_t*>(obj);
-    float v = *reinterpret_cast<float*>(raw + 0x80);
-    buf->SaveU32(&v);
-    v = *reinterpret_cast<float*>(raw + 0x84);
-    buf->SaveU32(&v);
-}
-
-void SaveOptByte_95f8a0(void* obj, BGSSaveGameBuffer* buf) {
-    auto* raw = static_cast<std::uint8_t*>(obj);
-    std::uint8_t b = 1u;
-    if (auto* p = *reinterpret_cast<ByteAt10* const*>(raw + 0x68)) b = p->val10;
-    buf->SaveU8(&b);
-    buf->SaveU8(raw + 0x81);
 }
 
 void SaveGlobalArr_9873a0(BGSSaveGameBuffer* buf) {
