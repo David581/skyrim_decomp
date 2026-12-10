@@ -436747,12 +436747,13 @@
       "build_id": "sse-steam-1-7-104",
       "rva": 17210192,
       "size": 136,
-      "status": "mapped",
+      "status": "matched",
       "name": "hkpCharacterState::~hkpCharacterState",
       "name_origin": "COMMUNITY",
       "name_source": "Community name, not verified: CharmedBaryon/CommonLibSSE-NG commit b93280e832f263dbef44e44cbe2936622a02f91a (MIT), virtual slot comment of the class header, joined through the image RTTI vftable slot 0. RVA 0x1069b50; size from the image's single .pdata entry.",
       "owner": "awarebayes",
-      "evidence": "findings/movement-unit-supply-selection.md"
+      "evidence": "reports/sse-steam-1-7-104/0x1069b50.json",
+      "report": "reports/sse-steam-1-7-104/0x1069b50.json"
     },
     {
       "id": "sse-steam-1-7-104-0x10829c0",
@@ -766481,6 +766482,84 @@
       "owner": "claim-time",
       "evidence": "reports/sse-steam-1-7-104/0xfb27e0.json",
       "report": "reports/sse-steam-1-7-104/0xfb27e0.json"
+    },
+    {
+      "id": "sse-steam-1-7-104-0x2f9730",
+      "build_id": "sse-steam-1-7-104",
+      "rva": 3118896,
+      "size": 136,
+      "status": "matched",
+      "name": "Function2f9730",
+      "name_origin": "GUESS",
+      "name_source": "GUESS(low): placeholder name from the RVA; no class claimed. RVA 0x2f9730; size from the published function bounds.",
+      "owner": "claim-time",
+      "evidence": "reports/sse-steam-1-7-104/0x2f9730.json",
+      "report": "reports/sse-steam-1-7-104/0x2f9730.json"
+    },
+    {
+      "id": "sse-steam-1-7-104-0x2f97c0",
+      "build_id": "sse-steam-1-7-104",
+      "rva": 3119040,
+      "size": 136,
+      "status": "matched",
+      "name": "Function2f97c0",
+      "name_origin": "GUESS",
+      "name_source": "GUESS(low): placeholder name from the RVA; no class claimed. RVA 0x2f97c0; size from the published function bounds.",
+      "owner": "claim-time",
+      "evidence": "reports/sse-steam-1-7-104/0x2f97c0.json",
+      "report": "reports/sse-steam-1-7-104/0x2f97c0.json"
+    },
+    {
+      "id": "sse-steam-1-7-104-0x551a30",
+      "build_id": "sse-steam-1-7-104",
+      "rva": 5577264,
+      "size": 136,
+      "status": "matched",
+      "name": "Function551a30",
+      "name_origin": "GUESS",
+      "name_source": "GUESS(low): placeholder name from the RVA; no class claimed. RVA 0x551a30; size from the published function bounds.",
+      "owner": "claim-time",
+      "evidence": "reports/sse-steam-1-7-104/0x551a30.json",
+      "report": "reports/sse-steam-1-7-104/0x551a30.json"
+    },
+    {
+      "id": "sse-steam-1-7-104-0x7dfb80",
+      "build_id": "sse-steam-1-7-104",
+      "rva": 8256384,
+      "size": 136,
+      "status": "matched",
+      "name": "Function7dfb80",
+      "name_origin": "GUESS",
+      "name_source": "GUESS(low): placeholder name from the RVA; no class claimed. RVA 0x7dfb80; size from the published function bounds.",
+      "owner": "claim-time",
+      "evidence": "reports/sse-steam-1-7-104/0x7dfb80.json",
+      "report": "reports/sse-steam-1-7-104/0x7dfb80.json"
+    },
+    {
+      "id": "sse-steam-1-7-104-0x1095be0",
+      "build_id": "sse-steam-1-7-104",
+      "rva": 17390560,
+      "size": 136,
+      "status": "matched",
+      "name": "Function1095be0",
+      "name_origin": "GUESS",
+      "name_source": "GUESS(low): placeholder name from the RVA; no class claimed. RVA 0x1095be0; size from the published function bounds.",
+      "owner": "claim-time",
+      "evidence": "reports/sse-steam-1-7-104/0x1095be0.json",
+      "report": "reports/sse-steam-1-7-104/0x1095be0.json"
+    },
+    {
+      "id": "sse-steam-1-7-104-0x109c3f0",
+      "build_id": "sse-steam-1-7-104",
+      "rva": 17417200,
+      "size": 136,
+      "status": "matched",
+      "name": "Function109c3f0",
+      "name_origin": "GUESS",
+      "name_source": "GUESS(low): placeholder name from the RVA; no class claimed. RVA 0x109c3f0; size from the published function bounds.",
+      "owner": "claim-time",
+      "evidence": "reports/sse-steam-1-7-104/0x109c3f0.json",
+      "report": "reports/sse-steam-1-7-104/0x109c3f0.json"
     }
   ],
   "milestones": [
@@ -766523,7 +766602,7 @@
     "notes": "Inventory and exclusions have not been established. No completion percentage is meaningful yet."
   },
   "target_build_id": "sse-steam-1-7-104",
-  "updated_at": "2026-12-10T12:30:11Z",
+  "updated_at": "2026-12-10T12:46:04Z",
   "work_items": [
     {
       "id": "pin-target",
