@@ -145,17 +145,17 @@ The PR bot refreshes this block and the tracking and task issue bodies during ho
 
 <!-- inventory:start -->
 
-Build `sse-steam-1-7-104`. The published queue lists 18868 of 18868 ready functions. Matched functions come from `data/progress.json`, and functions under 12 open claim issues are counted as claimed.
+Build `sse-steam-1-7-104`. The published queue lists 18868 of 18868 ready functions. Matched functions come from `data/progress.json`, and functions under 13 open claim issues are counted as claimed.
 
 | Workstream | Known | Matched | Matched % | Claimed | Ready | Waiting | Unlisted | Open bytes |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| A: Foundation | 443 | 248 | 56.0% | 2 | 34 | 159 | 0 | 59556 |
+| A: Foundation | 443 | 248 | 56.0% | 3 | 34 | 158 | 0 | 59358 |
 | B: Shaders and materials | 481 | 280 | 58.2% | 0 | 36 | 165 | 0 | 87938 |
 | C: Batching, passes, camera, culling | 356 | 296 | 83.1% | 0 | 10 | 50 | 0 | 36502 |
 | D: Image space, sky, water system | 797 | 731 | 91.7% | 0 | 9 | 57 | 0 | 55787 |
 | E: Shadows | 133 | 107 | 80.5% | 0 | 0 | 26 | 0 | 42578 |
-| **Total A-E** | 2210 | 1662 | 75.2% | 2 | 89 | 457 | 0 | 282361 |
-| Adjacent, not assigned | 1134 | 720 | 63.5% | 2 | 64 | 348 | 0 | 155481 |
+| **Total A-E** | 2210 | 1662 | 75.2% | 3 | 89 | 456 | 0 | 282163 |
+| Adjacent, not assigned | 1134 | 722 | 63.7% | 20 | 65 | 327 | 0 | 151574 |
 
 Known counts functions named in the CrashLogger tables or `data/progress.json`. Ready counts available functions in the published queue. Waiting covers give-ups, functions of unknown size and functions absent from the portion of the queue with complete coverage. Unlisted marks unknown readiness when the queue has incomplete coverage or is unavailable. Open bytes sum the sizes of the Ready, Waiting and Unlisted functions.
 
@@ -168,7 +168,7 @@ Scope: BSGraphics state, render targets, buffers, textures and resources, render
 | A1 BSGraphics renderer and state | 69 | 24 | 0 | 11 | 34 | 0 | absent from the ready queue (33) | bsshader |
 | A2 Render targets, buffers and depth-stencil | 9 | 5 | 0 | 2 | 2 | 0 | absent from the ready queue (2) | bsshader |
 | A3 Shader manager, shader resources and textures | 69 | 51 | 0 | 3 | 15 | 0 | absent from the ready queue (14) | bsshader |
-| A4 Lights | 79 | 38 | 0 | 11 | 30 | 0 | absent from the ready queue (30) | gamebryo |
+| A4 Lights | 79 | 38 | 1 | 11 | 29 | 0 | absent from the ready queue (29) | gamebryo |
 | A5 Render geometry (shapes, skin instances) | 217 | 130 | 2 | 7 | 78 | 0 | absent from the ready queue (77) | gamebryo |
 
 <details><summary>Classes of workstream A with unmatched functions</summary>
@@ -193,7 +193,7 @@ Scope: BSGraphics state, render targets, buffers, textures and resources, render
 | NiPointLight | A4 | 15 | 8 | 0 | 1 | 6 | 0 | 17 |
 | NiLight | A4 | 9 | 5 | 0 | 0 | 4 | 0 | 19 |
 | NiLightColorController | A4 | 8 | 2 | 0 | 4 | 2 | 0 | 0 |
-| NiLightDimmerController | A4 | 8 | 5 | 0 | 1 | 2 | 0 | 12 |
+| NiLightDimmerController | A4 | 8 | 5 | 1 | 1 | 1 | 0 | 12 |
 | NiSpotLight | A4 | 8 | 6 | 0 | 0 | 2 | 0 | 0 |
 | NiDirectionalLight | A4 | 6 | 4 | 0 | 0 | 2 | 0 | 13 |
 | NiAmbientLight | A4 | 4 | 3 | 0 | 0 | 1 | 0 | 0 |
@@ -398,7 +398,7 @@ Scope: listed for context, owned by the general rounds.
 
 | Group | Known | Matched | Claimed | Ready | Waiting | Unlisted | Main blocker | Unit area |
 |---|---:|---:|---:|---:|---:|---:|---|---|
-| X1 Particle systems and emitters | 664 | 443 | 2 | 40 | 179 | 0 | absent from the ready queue (173) | gamebryo |
+| X1 Particle systems and emitters | 664 | 445 | 20 | 41 | 158 | 0 | absent from the ready queue (151) | gamebryo |
 | X2 Scaleform UI renderer | 49 | 6 | 0 | 12 | 31 | 0 | absent from the ready queue (31) | bsscaleform |
 | X3 Game cameras and camera states | 163 | 107 | 0 | 6 | 50 | 0 | absent from the ready queue (48) | skyrim |
 | X4 Render-related forms, decals, effects, grass and LOD | 258 | 164 | 0 | 6 | 88 | 0 | absent from the ready queue (86) | skyrim_shared |
@@ -416,7 +416,6 @@ Scope: listed for context, owned by the general rounds.
 | NiPSysGravityModifier | X1 | 15 | 11 | 0 | 1 | 3 | 0 | 0 |
 | BSPSysHavokUpdateModifier | X1 | 14 | 9 | 0 | 1 | 4 | 0 | 0 |
 | NiPSysMeshEmitter | X1 | 13 | 4 | 0 | 1 | 8 | 0 | 33 |
-| NiPSysModifier | X1 | 13 | 12 | 0 | 0 | 1 | 0 | 14 |
 | NiPSysModifierCtlr | X1 | 13 | 11 | 0 | 0 | 2 | 0 | 0 |
 | NiParticles | X1 | 13 | 7 | 0 | 0 | 6 | 0 | 24 |
 | NiPSysAgeDeathModifier | X1 | 12 | 9 | 0 | 0 | 3 | 0 | 0 |
@@ -435,7 +434,7 @@ Scope: listed for context, owned by the general rounds.
 | BSPSysArrayEmitter | X1 | 8 | 6 | 0 | 0 | 2 | 0 | 23 |
 | BSPSysRecycleBoundModifier | X1 | 8 | 1 | 0 | 4 | 3 | 0 | 0 |
 | BSPSysSimpleColorModifier | X1 | 8 | 5 | 0 | 0 | 3 | 0 | 0 |
-| BSPSysStripUpdateModifier | X1 | 8 | 6 | 1 | 0 | 1 | 0 | 0 |
+| BSPSysStripUpdateModifier | X1 | 8 | 6 | 0 | 0 | 2 | 0 | 0 |
 | NiPSysCollider | X1 | 8 | 0 | 0 | 6 | 2 | 0 | 0 |
 | NiPSysModifierBoolCtlr | X1 | 8 | 5 | 0 | 1 | 2 | 0 | 0 |
 | NiPSysModifierFloatCtlr | X1 | 8 | 5 | 0 | 1 | 2 | 0 | 0 |
@@ -449,33 +448,33 @@ Scope: listed for context, owned by the general rounds.
 | NiPSysGrowFadeModifier | X1 | 7 | 6 | 0 | 0 | 1 | 0 | 0 |
 | NiPSysPlanarCollider | X1 | 7 | 0 | 0 | 1 | 6 | 0 | 0 |
 | NiPSysRadialFieldModifier | X1 | 7 | 6 | 0 | 0 | 1 | 0 | 0 |
-| NiPSysSphereEmitter | X1 | 7 | 4 | 1 | 0 | 2 | 0 | 0 |
+| NiPSysSphereEmitter | X1 | 7 | 5 | 0 | 1 | 1 | 0 | 0 |
 | BSPSysSubTexModifier | X1 | 6 | 5 | 0 | 0 | 1 | 0 | 0 |
-| NiPSysAirFieldAirFrictionCtlr | X1 | 6 | 5 | 0 | 0 | 1 | 0 | 14 |
-| NiPSysAirFieldInheritVelocityCtlr | X1 | 6 | 5 | 0 | 0 | 1 | 0 | 14 |
-| NiPSysAirFieldSpreadCtlr | X1 | 6 | 5 | 0 | 0 | 1 | 0 | 14 |
+| NiPSysAirFieldAirFrictionCtlr | X1 | 6 | 5 | 1 | 0 | 0 | 0 | 14 |
+| NiPSysAirFieldInheritVelocityCtlr | X1 | 6 | 5 | 1 | 0 | 0 | 0 | 14 |
+| NiPSysAirFieldSpreadCtlr | X1 | 6 | 5 | 1 | 0 | 0 | 0 | 14 |
 | NiPSysCylinderEmitter | X1 | 6 | 3 | 0 | 2 | 1 | 0 | 0 |
 | NiPSysEmitter | X1 | 6 | 4 | 0 | 0 | 2 | 0 | 0 |
-| NiPSysEmitterDeclinationCtlr | X1 | 6 | 5 | 0 | 0 | 1 | 0 | 14 |
-| NiPSysEmitterDeclinationVarCtlr | X1 | 6 | 5 | 0 | 0 | 1 | 0 | 14 |
-| NiPSysEmitterInitialRadiusCtlr | X1 | 6 | 5 | 0 | 0 | 1 | 0 | 14 |
-| NiPSysEmitterLifeSpanCtlr | X1 | 6 | 5 | 0 | 0 | 1 | 0 | 14 |
-| NiPSysEmitterPlanarAngleCtlr | X1 | 6 | 5 | 0 | 0 | 1 | 0 | 14 |
-| NiPSysEmitterPlanarAngleVarCtlr | X1 | 6 | 5 | 0 | 0 | 1 | 0 | 14 |
-| NiPSysEmitterSpeedCtlr | X1 | 6 | 5 | 0 | 0 | 1 | 0 | 14 |
-| NiPSysFieldAttenuationCtlr | X1 | 6 | 5 | 0 | 0 | 1 | 0 | 14 |
-| NiPSysFieldMagnitudeCtlr | X1 | 6 | 5 | 0 | 0 | 1 | 0 | 14 |
-| NiPSysFieldMaxDistanceCtlr | X1 | 6 | 5 | 0 | 0 | 1 | 0 | 14 |
-| NiPSysGravityStrengthCtlr | X1 | 6 | 5 | 0 | 0 | 1 | 0 | 14 |
-| NiPSysInitialRotAngleCtlr | X1 | 6 | 5 | 0 | 0 | 1 | 0 | 14 |
-| NiPSysInitialRotAngleVarCtlr | X1 | 6 | 5 | 0 | 0 | 1 | 0 | 14 |
-| NiPSysInitialRotSpeedCtlr | X1 | 6 | 5 | 0 | 0 | 1 | 0 | 14 |
-| NiPSysInitialRotSpeedVarCtlr | X1 | 6 | 5 | 0 | 0 | 1 | 0 | 14 |
+| NiPSysEmitterDeclinationCtlr | X1 | 6 | 5 | 1 | 0 | 0 | 0 | 14 |
+| NiPSysEmitterDeclinationVarCtlr | X1 | 6 | 5 | 1 | 0 | 0 | 0 | 14 |
+| NiPSysEmitterInitialRadiusCtlr | X1 | 6 | 5 | 1 | 0 | 0 | 0 | 14 |
+| NiPSysEmitterLifeSpanCtlr | X1 | 6 | 5 | 1 | 0 | 0 | 0 | 14 |
+| NiPSysEmitterPlanarAngleCtlr | X1 | 6 | 5 | 1 | 0 | 0 | 0 | 14 |
+| NiPSysEmitterPlanarAngleVarCtlr | X1 | 6 | 5 | 1 | 0 | 0 | 0 | 14 |
+| NiPSysEmitterSpeedCtlr | X1 | 6 | 5 | 1 | 0 | 0 | 0 | 14 |
+| NiPSysFieldAttenuationCtlr | X1 | 6 | 5 | 1 | 0 | 0 | 0 | 14 |
+| NiPSysFieldMagnitudeCtlr | X1 | 6 | 5 | 1 | 0 | 0 | 0 | 14 |
+| NiPSysFieldMaxDistanceCtlr | X1 | 6 | 5 | 1 | 0 | 0 | 0 | 14 |
+| NiPSysGravityStrengthCtlr | X1 | 6 | 5 | 1 | 0 | 0 | 0 | 14 |
+| NiPSysInitialRotAngleCtlr | X1 | 6 | 5 | 1 | 0 | 0 | 0 | 14 |
+| NiPSysInitialRotAngleVarCtlr | X1 | 6 | 5 | 1 | 0 | 0 | 0 | 14 |
+| NiPSysInitialRotSpeedCtlr | X1 | 6 | 5 | 1 | 0 | 0 | 0 | 14 |
+| NiPSysInitialRotSpeedVarCtlr | X1 | 6 | 5 | 1 | 0 | 0 | 0 | 14 |
 | NiPSysSphericalCollider | X1 | 6 | 0 | 0 | 1 | 5 | 0 | 0 |
 | NiPSysTurbulenceFieldModifier | X1 | 6 | 5 | 0 | 0 | 1 | 0 | 0 |
 | NiPSysUpdateCtlr | X1 | 6 | 3 | 0 | 1 | 2 | 0 | 0 |
 | NiParticleMeshesData | X1 | 6 | 0 | 0 | 3 | 3 | 0 | 0 |
-| NiPSysModifierActiveCtlr | X1 | 5 | 3 | 0 | 0 | 2 | 0 | 14 |
+| NiPSysModifierActiveCtlr | X1 | 5 | 3 | 1 | 0 | 1 | 0 | 14 |
 | NiPSysResetOnLoopCtlr | X1 | 5 | 3 | 0 | 0 | 2 | 0 | 0 |
 | BGSShaderParticleGeometryData | X1 | 4 | 1 | 0 | 0 | 3 | 0 | 0 |
 | BSParticleShaderGeometryEmitter | X1 | 4 | 3 | 0 | 0 | 1 | 0 | 4 |
@@ -484,7 +483,7 @@ Scope: listed for context, owned by the general rounds.
 | BSParticleShaderCollisionEmitter | X1 | 3 | 2 | 0 | 0 | 1 | 0 | 4 |
 | BSParticleShaderRayEmitter | X1 | 3 | 2 | 0 | 0 | 1 | 0 | 4 |
 | NiPSysColliderManager | X1 | 3 | 1 | 0 | 1 | 1 | 0 | 0 |
-| NiPSysPositionModifier | X1 | 3 | 2 | 0 | 0 | 1 | 0 | 0 |
+| NiPSysPositionModifier | X1 | 3 | 2 | 1 | 0 | 0 | 0 | 0 |
 | BSParticleShaderEmitter | X1 | 2 | 1 | 0 | 0 | 1 | 0 | 0 |
 | NiParticleSDM | X1 | 1 | 0 | 0 | 0 | 1 | 0 | 0 |
 | Scaleform::Render::Text::DocView | X2 | 15 | 1 | 0 | 0 | 14 | 0 | 0 |
