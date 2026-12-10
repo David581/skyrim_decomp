@@ -11,9 +11,11 @@
 // 0x2830d0 TESObjectDOOR::Function2830d0
 // 0x283170 TESObjectDOOR::Function283170
 // 0x284a70 TESObjectDOOR::Function284a70
+// 0x284ce0 TESObjectDOOR::ClearData
 // TESObjectDOOR::IsSliding: GUESS(low)
 // TESObjectDOOR::Function2830d0, Function283170, Function284a70: GUESS(low)
 #include "TESObjectDOOR.h"
+#include "../../bscore/AutoMemContext.h"
 
 bool TESObjectDOOR::IsSliding() const
 {
@@ -41,4 +43,18 @@ bool TESObjectDOOR::Function2830d0() const
 bool TESObjectDOOR::Function284a70() const
 {
     return randomTeleports._size > 0;
+}
+
+// kClearContext: GUESS(low); value observed in the pinned listing
+constexpr std::uint32_t kClearContext = 0x65;
+
+// Release the random-teleport list under the memory context the original uses in ClearData.
+void TESObjectDOOR::ClearData()
+{
+    AutoMemContext context(kClearContext);
+    BSTArray<TESForm*>& list = randomTeleports;
+    if (list._data) {
+        list.Clear();
+        list._size = 0;
+    }
 }

@@ -73363,7 +73363,7 @@
       "name_origin": "COMMUNITY",
       "name_source": "Community name, unverified: meh321/AddressLibraryDatabase commit 0379cb6fdaa0d68e69ef9ad1a2d39caa6611ac91, meh321 association in the pinned local function inventory; a code pass does not verify the name.",
       "owner": "awarebayes",
-      "evidence": "findings/generator-leaves-selection.md",
+      "evidence": "reports/sse-steam-1-7-104/0x183bc0.json",
       "report": "reports/sse-steam-1-7-104/0x183bc0.json"
     },
     {
@@ -763217,6 +763217,32 @@
       "owner": "claim-time",
       "evidence": "reports/sse-steam-1-7-104/0xfb9e00.json",
       "report": "reports/sse-steam-1-7-104/0xfb9e00.json"
+    },
+    {
+      "id": "sse-steam-1-7-104-0x183940",
+      "build_id": "sse-steam-1-7-104",
+      "rva": 1587520,
+      "size": 108,
+      "status": "matched",
+      "name": "ExtraReflectorRefs::Function183940",
+      "name_origin": "GUESS",
+      "name_source": "GUESS(low): placeholder name from the RVA; the class is the vtable owner in the project function table. RVA 0x183940; size from the published function bounds.",
+      "owner": "claim-time",
+      "evidence": "reports/sse-steam-1-7-104/0x183940.json",
+      "report": "reports/sse-steam-1-7-104/0x183940.json"
+    },
+    {
+      "id": "sse-steam-1-7-104-0x284ce0",
+      "build_id": "sse-steam-1-7-104",
+      "rva": 2641120,
+      "size": 111,
+      "status": "matched",
+      "name": "TESObjectDOOR::Function284ce0",
+      "name_origin": "GUESS",
+      "name_source": "GUESS(low): placeholder name from the RVA; the class is the vtable owner in the project function table. RVA 0x284ce0; size from the published function bounds.",
+      "owner": "claim-time",
+      "evidence": "reports/sse-steam-1-7-104/0x284ce0.json",
+      "report": "reports/sse-steam-1-7-104/0x284ce0.json"
     }
   ],
   "milestones": [
@@ -763259,7 +763285,7 @@
     "notes": "Inventory and exclusions have not been established. No completion percentage is meaningful yet."
   },
   "target_build_id": "sse-steam-1-7-104",
-  "updated_at": "2026-12-10T06:57:43Z",
+  "updated_at": "2026-12-10T07:01:59Z",
   "work_items": [
     {
       "id": "pin-target",
