@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x867c20",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "six spellings of the float comparison to zero"
+      ],
+      "still_differs": "float compare-to-zero codegen and where the zero constant is loaded; size off by two bytes",
+      "suspected_cause": "a different comparison operand order or a constant in a global",
+      "best_similarity": 89.91,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-opus-5-5",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

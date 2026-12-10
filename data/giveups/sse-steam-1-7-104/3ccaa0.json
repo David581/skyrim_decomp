@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x3ccaa0",
+  "records": [
+    {
+      "category": "eh-frame",
+      "tried": [
+        "about nine layouts of the shared return-true exit"
+      ],
+      "still_differs": "code bytes all match; the exception table differs",
+      "suspected_cause": "block layout of the shared exit; next idea: if (!A || B) return false; if (!bit) { lock; if (found) return false; } return true;",
+      "best_similarity": 89.38,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-opus-5-5",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

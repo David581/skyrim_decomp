@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x6d43e0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "several clamp spellings"
+      ],
+      "still_differs": "float register assignment differs",
+      "suspected_cause": "clamp helper shape",
+      "best_similarity": 74.83,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-opus-5-5",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}
