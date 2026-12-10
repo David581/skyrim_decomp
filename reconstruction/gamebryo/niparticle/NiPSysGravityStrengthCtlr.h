@@ -7,6 +7,8 @@
 // ObjectBasefb1150, unk10, a_size: GUESS(low) STANDIN; the direct base, whose constructor is out of line, standing for the leading padding00[0x58] storage of the stub
 // MemoryManager, Allocate: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // Instance: SYMBOLS(fo4-pdb)
+// ObjectBasefb1150::CopyMembers, a_dest, a_cloning: GUESS(low); CopyMembers is out of line, as in the matched 0xf8d4e0
+// NiCloningProcess: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 #pragma once
 
 #include <cstddef>
@@ -21,6 +23,7 @@ class ObjectBasefb1150 : public NiObject
 {
 public:
     ObjectBasefb1150();
+    void CopyMembers(ObjectBasefb1150* a_dest, NiCloningProcess& a_cloning);
 
     std::uint8_t unk10[0x48];  // 10
 };
@@ -39,6 +42,8 @@ public:
     // Build an empty object for the stream loader.
     static NiObject* CreateObject();
     static NiObject* CreateStreamObject();
+    // Clones this object under its memory allocation context.
+    NiObject* CreateClone(NiCloningProcess& a_cloning) override;
 
     void GetTargetValue(float& value) const;
     void SetTargetValue(float value);
