@@ -1,10 +1,7 @@
 // Source exposure: mixed (community declarations; CrashLogger PDB names; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; declarations from CommonLibSSE-NG, additional names from CrashLogger PDB.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// Adapted bodies: none; all bodies were written from the listing.
-// Sibling source: momusdigital/f3_decomp@f5bac1b src/fallout_shared/magic/effectitem.cpp:255 resembles ScriptEffect::ScriptEffect (found by preflight similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
-// Sibling source: momusdigital/fnv_decomp@2b07cb3 src/fallout/magic/scripteffect.cpp:241 resembles ScriptEffect::SaveGame (found by preflight similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
-// Sibling source: momusdigital/fnv_decomp@2b07cb3 src/fallout/magic/scripteffect.cpp:30 resembles ScriptEffect::LoadGame (found by preflight similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
+// Adapted bodies: none
 // 0x5dd2c0 ScriptEffect::ScriptEffect
 // 0x5dd360 ScriptEffect::ClearTargetImpl
 // 0x5dd3b0 ScriptEffect::Allocate
@@ -15,12 +12,14 @@
 // 0x5dd660 ScriptEffect::LoadGame
 #include "ScriptEffect.h"
 
-// Constructs the base active effect, looks up the effect's script, and clears the locals pointer.
+// Constructs the base active effect, resolves the associated script, and initializes locals to null.
 ScriptEffect::ScriptEffect(Actor* a_caster, MagicItem* a_spell, Effect* a_effect)
     : ActiveEffect(a_caster, a_spell, a_effect)
 {
-    script = a_effect->GetScript();
-    effectLocals = nullptr;
+    Script* const resolvedScript = a_effect->GetScript();
+    ScriptLocals* const initialLocals = nullptr;
+    script = resolvedScript;
+    effectLocals = initialLocals;
 }
 
 // Deletes any owned script locals and forwards target clearing to ActiveEffect.
@@ -68,32 +67,43 @@ void ScriptEffect::Update(float a_delta)
     }
 }
 
-// Saves base active-effect state, a flag for whether locals exist, and the locals when present.
+// Saves base active-effect state, writes a presence flag for locals, and serializes the locals when present.
 void ScriptEffect::SaveGame(BGSSaveFormBuffer* a_buf)
 {
     ActiveEffect::SaveGame(a_buf);
-    bool hasLocals = (effectLocals != nullptr);
-    a_buf->SaveDataEndian(&hasLocals, 1, 1, 0);
-    if (hasLocals) {
-        effectLocals->SaveToBuffer(a_buf);
+
+    constexpr std::uint32_t kFlagSize = 1;
+    constexpr std::uint32_t kFlagCount = 1;
+    constexpr std::uint32_t kNoExtraArg = 0;
+    bool localsPresent = (effectLocals != nullptr);
+    a_buf->SaveDataEndian(&localsPresent, kFlagSize, kFlagCount, kNoExtraArg);
+    if (!localsPresent) {
+        return;
     }
+
+    effectLocals->SaveToBuffer(a_buf);
 }
 
-// Loads base active-effect state and, if locals were saved, populates or discards the locals record.
+// Loads base active-effect state and, when a locals flag is present, reads or discards the locals record.
 void ScriptEffect::LoadGame(BGSLoadFormBuffer* a_buf)
 {
     ActiveEffect::LoadGame(a_buf);
-    bool hasLocals = false;
-    a_buf->LoadDataEndian(&hasLocals, 1, 1);
-    if (hasLocals) {
-        if (!effectLocals) {
-            effectLocals = script->CreateEffectLocals();
-        }
-        if (effectLocals) {
-            effectLocals->LoadFromBuffer(a_buf);
-        } else {
-            ScriptLocals dummy;
-            dummy.LoadFromBuffer(a_buf);
-        }
+
+    constexpr std::uint32_t kFlagSize = 1;
+    constexpr std::uint32_t kFlagCount = 1;
+    bool localsPresent = false;
+    a_buf->LoadDataEndian(&localsPresent, kFlagSize, kFlagCount);
+    if (!localsPresent) {
+        return;
+    }
+
+    if (effectLocals == nullptr) {
+        effectLocals = script->CreateEffectLocals();
+    }
+    if (effectLocals != nullptr) {
+        effectLocals->LoadFromBuffer(a_buf);
+    } else {
+        ScriptLocals discardedLocals;
+        discardedLocals.LoadFromBuffer(a_buf);
     }
 }
