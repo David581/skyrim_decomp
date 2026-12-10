@@ -109786,12 +109786,13 @@
       "build_id": "sse-steam-1-7-104",
       "rva": 4936272,
       "size": 53,
-      "status": "mapped",
+      "status": "matched",
       "name": "BSTempEffectSPG::FinishLoadGame",
       "name_origin": "COMMUNITY",
       "name_source": "Community name, not verified: CharmedBaryon/CommonLibSSE-NG commit b93280e832f263dbef44e44cbe2936622a02f91a (MIT), virtual slot comment of the class header, joined through the image RTTI vftable slot 47. RVA 0x4b5250; size from the comparator v2 extent.",
       "owner": "awarebayes",
-      "evidence": "findings/fifth-batch-selection.md"
+      "evidence": "reports/sse-steam-1-7-104/0x4b5250.json",
+      "report": "reports/sse-steam-1-7-104/0x4b5250.json"
     },
     {
       "id": "sse-steam-1-7-104-0x4b57f0",
@@ -109818,7 +109819,7 @@
       "name_origin": "COMMUNITY",
       "name_source": "Community name, not verified: CharmedBaryon/CommonLibSSE-NG commit b93280e832f263dbef44e44cbe2936622a02f91a (MIT), virtual slot comment of the class header, joined through the image RTTI vftable slot 44. RVA 0x4b5800; size from the comparator v2 extent.",
       "owner": "awarebayes",
-      "evidence": "findings/fifth-batch-selection.md",
+      "evidence": "reports/sse-steam-1-7-104/0x4b5800.json",
       "report": "reports/sse-steam-1-7-104/0x4b5800.json"
     },
     {
@@ -198344,7 +198345,7 @@
       "name_origin": "COMMUNITY",
       "name_source": "Community name, not verified: CharmedBaryon/CommonLibSSE-NG commit b93280e832f263dbef44e44cbe2936622a02f91a (MIT), virtual slot comment of the class header, joined through the image RTTI vftable slot 0. RVA 0xfd8f50; size from the comparator v2 extent.",
       "owner": "awarebayes",
-      "evidence": "findings/p92-unit-supply-selection.md",
+      "evidence": "reports/sse-steam-1-7-104/0xfd8f50.json",
       "report": "reports/sse-steam-1-7-104/0xfd8f50.json"
     },
     {
@@ -198358,7 +198359,7 @@
       "name_origin": "COMMUNITY",
       "name_source": "Community name, not verified: CharmedBaryon/CommonLibSSE-NG commit b93280e832f263dbef44e44cbe2936622a02f91a (MIT), virtual slot comment of the class header, joined through the image RTTI vftable slot 2. RVA 0xfd8f90; size from the comparator v2 extent.",
       "owner": "awarebayes",
-      "evidence": "findings/p92-unit-supply-selection.md",
+      "evidence": "reports/sse-steam-1-7-104/0xfd8f90.json",
       "report": "reports/sse-steam-1-7-104/0xfd8f90.json"
     },
     {
@@ -441212,12 +441213,13 @@
       "build_id": "sse-steam-1-7-104",
       "rva": 16388960,
       "size": 51,
-      "status": "mapped",
+      "status": "matched",
       "name": "NiPSysModifier::Functionfa1360",
       "name_origin": "GUESS",
       "name_source": "GUESS(low): placeholder method name; class attribution only from a class-only placeholder of a community name list, unverified. No usable method name in the pinned sources. RVA 0xfa1360; size from the image's single .pdata entry.",
       "owner": "awarebayes",
-      "evidence": "findings/e7-mapping-selection.md"
+      "evidence": "reports/sse-steam-1-7-104/0xfa1360.json",
+      "report": "reports/sse-steam-1-7-104/0xfa1360.json"
     },
     {
       "id": "sse-steam-1-7-104-0xfa16d0",
@@ -763176,6 +763178,45 @@
       "owner": "claim-time",
       "evidence": "reports/sse-steam-1-7-104/0x8ec500.json",
       "report": "reports/sse-steam-1-7-104/0x8ec500.json"
+    },
+    {
+      "id": "sse-steam-1-7-104-0x239600",
+      "build_id": "sse-steam-1-7-104",
+      "rva": 2332160,
+      "size": 14,
+      "status": "matched",
+      "name": "InventoryChanges::Function239600",
+      "name_origin": "GUESS",
+      "name_source": "GUESS(low): placeholder name from the RVA; the class is the vtable owner in the project function table. RVA 0x239600; size from the published function bounds.",
+      "owner": "claim-time",
+      "evidence": "reports/sse-steam-1-7-104/0x239600.json",
+      "report": "reports/sse-steam-1-7-104/0x239600.json"
+    },
+    {
+      "id": "sse-steam-1-7-104-0xcf72b0",
+      "build_id": "sse-steam-1-7-104",
+      "rva": 13595312,
+      "size": 32,
+      "status": "matched",
+      "name": "ObjectInterface::Functioncf72b0",
+      "name_origin": "GUESS",
+      "name_source": "GUESS(low): placeholder name from the RVA; the class is the vtable owner in the project function table. RVA 0xcf72b0; size from the published function bounds.",
+      "owner": "claim-time",
+      "evidence": "reports/sse-steam-1-7-104/0xcf72b0.json",
+      "report": "reports/sse-steam-1-7-104/0xcf72b0.json"
+    },
+    {
+      "id": "sse-steam-1-7-104-0xfb9e00",
+      "build_id": "sse-steam-1-7-104",
+      "rva": 16489984,
+      "size": 40,
+      "status": "matched",
+      "name": "NiPSysSphereEmitter::Functionfb9e00",
+      "name_origin": "GUESS",
+      "name_source": "GUESS(low): placeholder name from the RVA; the class is the vtable owner in the project function table. RVA 0xfb9e00; size from the published function bounds.",
+      "owner": "claim-time",
+      "evidence": "reports/sse-steam-1-7-104/0xfb9e00.json",
+      "report": "reports/sse-steam-1-7-104/0xfb9e00.json"
     }
   ],
   "milestones": [
@@ -763218,7 +763259,7 @@
     "notes": "Inventory and exclusions have not been established. No completion percentage is meaningful yet."
   },
   "target_build_id": "sse-steam-1-7-104",
-  "updated_at": "2026-12-10T06:03:56Z",
+  "updated_at": "2026-12-10T06:57:43Z",
   "work_items": [
     {
       "id": "pin-target",

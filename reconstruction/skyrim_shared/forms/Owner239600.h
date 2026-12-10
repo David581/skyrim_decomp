@@ -5,6 +5,7 @@
 // Function1e0d00: STANDIN GUESS(low)
 // Function239600, Owner239600: GUESS(low) STANDIN
 // formFlags, formID, formType, Load, LoadEdit, GetFile, GetDescriptionOwnerFile, GetSavedFormType, GetKnown, GetRandomAnim, GetPlayable, GetDangerous, QHasCurrents, GetObstacle, GetOnLocalMap, GetMustUpdate: GUESS(low) STANDIN
+// unk08, unk18: GUESS(low)
 #pragma once
 #include "TESForm_1466a0.h"
 
@@ -51,10 +52,10 @@ public:
 private:
     TESFile* GetFile(std::int32_t index) const;
 
-    std::uint8_t padding008[8];
-    std::uint32_t formFlags;
-    std::uint32_t formID;
-    std::uint8_t padding018[2];
-    FormType formType;
+    std::uint8_t unk08[8];  // 08
+    std::uint32_t formFlags;  // 10
+    std::uint32_t formID;  // 14
+    std::uint8_t unk18[2];  // 18
+    FormType formType;  // 1A
 };
 
