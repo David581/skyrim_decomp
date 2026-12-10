@@ -9834,6 +9834,7 @@ integrated source (`docs/verification.md`, "Stale acceptances and delta reviews"
 | `skyrim_shared/magic/Effect_1488a0` | `Effect::Function1488a0` (GUESS) | `sse-steam-1-7-104` / `0x1488a0` / 24 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x1488a0.json` | matched | full | - |
 | `skyrim_shared/magic/Effect_1488c0` | `Effect::Function1488c0` (GUESS) | `sse-steam-1-7-104` / `0x1488c0` / 50 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x1488c0.json` | matched | full | - |
 | `skyrim_shared/magic/Effect_148920` | `Effect::Function148920` (GUESS) | `sse-steam-1-7-104` / `0x148920` / 48 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x148920.json` | matched | full | - |
+| `skyrim_shared/magic/Unlock148960` | `Effect::Function148960` (GUESS) | `sse-steam-1-7-104` / `0x148960` / 22 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x148960.json` | matched | full | - |
 | `skyrim_shared/magic/Effect_148980` | `Effect::Function148980` (GUESS) | `sse-steam-1-7-104` / `0x148980` / 48 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x148980.json` | matched | full | - |
 | `skyrim_shared/magic/Unlock1489c0` | `Effect::Function1489c0` (GUESS) | `sse-steam-1-7-104` / `0x1489c0` / 11 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x1489c0.json` | matched | full | - |
 | `skyrim_shared/magic/Effect_1488a0` | `Effect::Function1489e0` (GUESS) | `sse-steam-1-7-104` / `0x1489e0` / 27 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x1489e0.json` | matched | full | - |
