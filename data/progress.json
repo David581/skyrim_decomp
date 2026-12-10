@@ -85304,7 +85304,7 @@
       "name_origin": "COMMUNITY",
       "name_source": "Community name, not verified: CharmedBaryon/CommonLibSSE-NG commit b93280e832f263dbef44e44cbe2936622a02f91a (MIT), virtual slot comment of the class header, joined through the image RTTI vftable slot 4. RVA 0x28f5e0; size from the comparator v2 extent.",
       "owner": "awarebayes",
-      "evidence": "findings/fifth-batch-selection.md",
+      "evidence": "reports/sse-steam-1-7-104/0x28f5e0.json",
       "report": "reports/sse-steam-1-7-104/0x28f5e0.json"
     },
     {
@@ -85318,7 +85318,7 @@
       "name_origin": "COMMUNITY",
       "name_source": "Community name, not verified: CharmedBaryon/CommonLibSSE-NG commit b93280e832f263dbef44e44cbe2936622a02f91a (MIT), virtual slot comment of the class header, joined through the image RTTI vftable slot 19. RVA 0x28f850; size from the comparator v2 extent.",
       "owner": "awarebayes",
-      "evidence": "findings/fifth-batch-selection.md",
+      "evidence": "reports/sse-steam-1-7-104/0x28f850.json",
       "report": "reports/sse-steam-1-7-104/0x28f850.json"
     },
     {
@@ -85345,7 +85345,7 @@
       "name_origin": "COMMUNITY",
       "name_source": "Community name, not verified: CharmedBaryon/CommonLibSSE-NG commit b93280e832f263dbef44e44cbe2936622a02f91a (MIT), virtual slot comment of the class header, joined through the image RTTI vftable slot 14. RVA 0x28fbc0; size from the comparator v2 extent.",
       "owner": "awarebayes",
-      "evidence": "findings/fifth-batch-selection.md",
+      "evidence": "reports/sse-steam-1-7-104/0x28fbc0.json",
       "report": "reports/sse-steam-1-7-104/0x28fbc0.json"
     },
     {
@@ -85359,7 +85359,7 @@
       "name_origin": "COMMUNITY",
       "name_source": "Community name, not verified: CharmedBaryon/CommonLibSSE-NG commit b93280e832f263dbef44e44cbe2936622a02f91a (MIT), virtual slot comment of the class header, joined through the image RTTI vftable slot 15. RVA 0x28fc40; size from the comparator v2 extent.",
       "owner": "awarebayes",
-      "evidence": "findings/fifth-batch-selection.md",
+      "evidence": "reports/sse-steam-1-7-104/0x28fc40.json",
       "report": "reports/sse-steam-1-7-104/0x28fc40.json"
     },
     {
@@ -85373,7 +85373,7 @@
       "name_origin": "COMMUNITY",
       "name_source": "Community name, not verified: CharmedBaryon/CommonLibSSE-NG commit b93280e832f263dbef44e44cbe2936622a02f91a (MIT), virtual slot comment of the class header, joined through the image RTTI vftable slot 18. RVA 0x28fcb0; size from the comparator v2 extent.",
       "owner": "awarebayes",
-      "evidence": "findings/fifth-batch-selection.md",
+      "evidence": "reports/sse-steam-1-7-104/0x28fcb0.json",
       "report": "reports/sse-steam-1-7-104/0x28fcb0.json"
     },
     {
@@ -85387,7 +85387,7 @@
       "name_origin": "COMMUNITY",
       "name_source": "Community name, not verified: CharmedBaryon/CommonLibSSE-NG commit b93280e832f263dbef44e44cbe2936622a02f91a (MIT), virtual slot comment of the class header, joined through the image RTTI vftable slot 0. RVA 0x28fe70; size from the comparator v2 extent.",
       "owner": "awarebayes",
-      "evidence": "findings/fifth-batch-selection.md",
+      "evidence": "reports/sse-steam-1-7-104/0x28fe70.json",
       "report": "reports/sse-steam-1-7-104/0x28fe70.json"
     },
     {
@@ -763542,6 +763542,110 @@
       "owner": "claim-time",
       "evidence": "reports/sse-steam-1-7-104/0xa02280.json",
       "report": "reports/sse-steam-1-7-104/0xa02280.json"
+    },
+    {
+      "id": "sse-steam-1-7-104-0x1e60b0",
+      "build_id": "sse-steam-1-7-104",
+      "rva": 1990832,
+      "size": 25,
+      "status": "matched",
+      "name": "TESForm::Function1e60b0",
+      "name_origin": "GUESS",
+      "name_source": "GUESS(low): placeholder name from the RVA; the class is the vtable owner in the project function table. RVA 0x1e60b0; size from the published function bounds.",
+      "owner": "claim-time",
+      "evidence": "reports/sse-steam-1-7-104/0x1e60b0.json",
+      "report": "reports/sse-steam-1-7-104/0x1e60b0.json"
+    },
+    {
+      "id": "sse-steam-1-7-104-0xaa77d0",
+      "build_id": "sse-steam-1-7-104",
+      "rva": 11171792,
+      "size": 14,
+      "status": "matched",
+      "name": "Functionaa77d0",
+      "name_origin": "GUESS",
+      "name_source": "GUESS(low): placeholder name from the RVA; no class claimed. RVA 0xaa77d0; size from the published function bounds.",
+      "owner": "claim-time",
+      "evidence": "reports/sse-steam-1-7-104/0xaa77d0.json",
+      "report": "reports/sse-steam-1-7-104/0xaa77d0.json"
+    },
+    {
+      "id": "sse-steam-1-7-104-0xce11f0",
+      "build_id": "sse-steam-1-7-104",
+      "rva": 13505008,
+      "size": 55,
+      "status": "matched",
+      "name": "Functionce11f0",
+      "name_origin": "GUESS",
+      "name_source": "GUESS(low): placeholder name from the RVA; no class claimed. RVA 0xce11f0; size from the published function bounds.",
+      "owner": "claim-time",
+      "evidence": "reports/sse-steam-1-7-104/0xce11f0.json",
+      "report": "reports/sse-steam-1-7-104/0xce11f0.json"
+    },
+    {
+      "id": "sse-steam-1-7-104-0xd0be30",
+      "build_id": "sse-steam-1-7-104",
+      "rva": 13680176,
+      "size": 10,
+      "status": "matched",
+      "name": "Functiond0be30",
+      "name_origin": "GUESS",
+      "name_source": "GUESS(low): placeholder name from the RVA; no class claimed. RVA 0xd0be30; size from the published function bounds.",
+      "owner": "claim-time",
+      "evidence": "reports/sse-steam-1-7-104/0xd0be30.json",
+      "report": "reports/sse-steam-1-7-104/0xd0be30.json"
+    },
+    {
+      "id": "sse-steam-1-7-104-0x125ad10",
+      "build_id": "sse-steam-1-7-104",
+      "rva": 19246352,
+      "size": 32,
+      "status": "matched",
+      "name": "Function125ad10",
+      "name_origin": "GUESS",
+      "name_source": "GUESS(low): placeholder name from the RVA; no class claimed. RVA 0x125ad10; size from the published function bounds.",
+      "owner": "claim-time",
+      "evidence": "reports/sse-steam-1-7-104/0x125ad10.json",
+      "report": "reports/sse-steam-1-7-104/0x125ad10.json"
+    },
+    {
+      "id": "sse-steam-1-7-104-0x128c1a0",
+      "build_id": "sse-steam-1-7-104",
+      "rva": 19448224,
+      "size": 15,
+      "status": "matched",
+      "name": "Function128c1a0",
+      "name_origin": "GUESS",
+      "name_source": "GUESS(low): placeholder name from the RVA; no class claimed. RVA 0x128c1a0; size from the published function bounds.",
+      "owner": "claim-time",
+      "evidence": "reports/sse-steam-1-7-104/0x128c1a0.json",
+      "report": "reports/sse-steam-1-7-104/0x128c1a0.json"
+    },
+    {
+      "id": "sse-steam-1-7-104-0x128c360",
+      "build_id": "sse-steam-1-7-104",
+      "rva": 19448672,
+      "size": 21,
+      "status": "matched",
+      "name": "Function128c360",
+      "name_origin": "GUESS",
+      "name_source": "GUESS(low): placeholder name from the RVA; no class claimed. RVA 0x128c360; size from the published function bounds.",
+      "owner": "claim-time",
+      "evidence": "reports/sse-steam-1-7-104/0x128c360.json",
+      "report": "reports/sse-steam-1-7-104/0x128c360.json"
+    },
+    {
+      "id": "sse-steam-1-7-104-0x128c380",
+      "build_id": "sse-steam-1-7-104",
+      "rva": 19448704,
+      "size": 12,
+      "status": "matched",
+      "name": "Function128c380",
+      "name_origin": "GUESS",
+      "name_source": "GUESS(low): placeholder name from the RVA; no class claimed. RVA 0x128c380; size from the published function bounds.",
+      "owner": "claim-time",
+      "evidence": "reports/sse-steam-1-7-104/0x128c380.json",
+      "report": "reports/sse-steam-1-7-104/0x128c380.json"
     }
   ],
   "milestones": [
@@ -763584,7 +763688,7 @@
     "notes": "Inventory and exclusions have not been established. No completion percentage is meaningful yet."
   },
   "target_build_id": "sse-steam-1-7-104",
-  "updated_at": "2026-12-10T07:15:33Z",
+  "updated_at": "2026-12-10T08:13:53Z",
   "work_items": [
     {
       "id": "pin-target",
