@@ -1,7 +1,7 @@
 // Source exposure: mixed (community declarations; CrashLogger PDB names; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; declarations from CommonLibSSE-NG, additional names from CrashLogger PDB.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// Adapted bodies: none
+// Adapted bodies: none; all bodies were written from the listing.
 // 0x5dd2c0 ScriptEffect::ScriptEffect
 // 0x5dd360 ScriptEffect::ClearTargetImpl
 // 0x5dd3b0 ScriptEffect::Allocate
@@ -12,14 +12,12 @@
 // 0x5dd660 ScriptEffect::LoadGame
 #include "ScriptEffect.h"
 
-// Constructs the base active effect, resolves the associated script, and initializes locals to null.
+// Constructs the base active effect, looks up the effect's script, and initializes locals to null.
 ScriptEffect::ScriptEffect(Actor* a_caster, MagicItem* a_spell, Effect* a_effect)
     : ActiveEffect(a_caster, a_spell, a_effect)
+    , script(a_effect->GetScript())
+    , effectLocals(nullptr)
 {
-    Script* const resolvedScript = a_effect->GetScript();
-    ScriptLocals* const initialLocals = nullptr;
-    script = resolvedScript;
-    effectLocals = initialLocals;
 }
 
 // Deletes any owned script locals and forwards target clearing to ActiveEffect.
@@ -71,16 +69,11 @@ void ScriptEffect::Update(float a_delta)
 void ScriptEffect::SaveGame(BGSSaveFormBuffer* a_buf)
 {
     ActiveEffect::SaveGame(a_buf);
-
-    constexpr std::uint32_t kFlagSize = 1;
-    constexpr std::uint32_t kFlagCount = 1;
-    constexpr std::uint32_t kNoExtraArg = 0;
-    bool localsPresent = (effectLocals != nullptr);
-    a_buf->SaveDataEndian(&localsPresent, kFlagSize, kFlagCount, kNoExtraArg);
-    if (!localsPresent) {
+    std::uint8_t localsPresent = (effectLocals != nullptr) ? 1 : 0;
+    a_buf->SaveDataEndian(&localsPresent, sizeof(localsPresent), 1, 0);
+    if (localsPresent == 0) {
         return;
     }
-
     effectLocals->SaveToBuffer(a_buf);
 }
 
@@ -88,15 +81,11 @@ void ScriptEffect::SaveGame(BGSSaveFormBuffer* a_buf)
 void ScriptEffect::LoadGame(BGSLoadFormBuffer* a_buf)
 {
     ActiveEffect::LoadGame(a_buf);
-
-    constexpr std::uint32_t kFlagSize = 1;
-    constexpr std::uint32_t kFlagCount = 1;
-    bool localsPresent = false;
-    a_buf->LoadDataEndian(&localsPresent, kFlagSize, kFlagCount);
-    if (!localsPresent) {
+    std::uint8_t localsPresent = 0;
+    a_buf->LoadDataEndian(&localsPresent, sizeof(localsPresent), 1);
+    if (localsPresent == 0) {
         return;
     }
-
     if (effectLocals == nullptr) {
         effectLocals = script->CreateEffectLocals();
     }
