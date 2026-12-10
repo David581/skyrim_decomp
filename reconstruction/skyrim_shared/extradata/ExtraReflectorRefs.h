@@ -4,11 +4,30 @@
 // ExtraReflectorRefs: EXE_RTTI
 // GetType: COMMUNITY(meh321/AddressLibraryDatabase@0379cb6, permission)
 // member, padding: GUESS(low); storage names invented for the measured member offset
+// Clear, ExtraReflectorRefArray, data, capacity, size: GUESS(low); layout and clear callee read
+// from the pinned listing
 #pragma once
 #include <cstdint>
 // GetType: COMMUNITY(meh321/AddressLibraryDatabase@0379cb6, permission)
+
+struct ExtraReflectorRefArray
+{
+    void*         data;      // 00
+    std::uint32_t capacity;  // 08
+    std::uint32_t pad0C;     // 0C
+    std::uint32_t size;      // 10
+    std::uint32_t pad14;     // 14
+
+    // callee at 0xce0ed0: frees the buffer and zeroes data and capacity
+    void Clear();
+};
+
 class ExtraReflectorRefs
 {
 public:
     virtual std::uint32_t GetType() const;
+    void Clear();
+
+    std::uint8_t           unk08[8];  // 08
+    ExtraReflectorRefArray refs;      // 10
 };

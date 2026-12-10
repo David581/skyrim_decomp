@@ -4,10 +4,24 @@
 // ExtraReflectorRefs: EXE_RTTI
 // GetType: COMMUNITY(meh321/AddressLibraryDatabase@0379cb6, permission)
 // member, padding: GUESS(low); storage names invented for the measured member offset
+// Clear: GUESS(low); the release order and the context constant are read from the pinned listing
 // 0x183bc0 ExtraReflectorRefs::GetType
+// 0x183940 ExtraReflectorRefs::Clear
 #include "ExtraReflectorRefs.h"
+#include "../../bscore/AutoMemContext.h"
 // GetType: COMMUNITY(meh321/AddressLibraryDatabase@0379cb6, permission)
 std::uint32_t ExtraReflectorRefs::GetType() const
 {
     return 0x62;
+}
+
+// Release the reflector list under the memory-context guard the original uses for it.
+void ExtraReflectorRefs::Clear()
+{
+    AutoMemContext context(0x61);
+    ExtraReflectorRefArray& list = refs;
+    if (list.data) {
+        list.Clear();
+        list.size = 0;
+    }
 }

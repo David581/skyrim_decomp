@@ -232,6 +232,9 @@ template <class T>
 class BSTArray
 {
 public:
+    // callee at 0xce0ed0: frees the buffer and zeroes data and capacity
+    void Clear();
+
     T*            _data;      // 00
     std::uint32_t _capacity;  // 08
     std::uint32_t pad0C;      // 0C
