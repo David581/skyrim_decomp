@@ -9,8 +9,8 @@
 // Adapted bodies: none
 #include "BSParticleShaderGeometry.h"
 
-// Emit the virtual deleting destructor with the class constructor.
-// The constructor is not a compared function and no retail address is claimed for it.
+// Default constructor. Not compared, and no retail address is claimed for it. It is defined so that
+// the compiler emits the vftable and, beside it, the compared deleting destructor (cookbook rule 14).
 BSParticleShaderGeometry::BSParticleShaderGeometry() = default;
 
 // Body from the pinned image listing; names are stand-ins.

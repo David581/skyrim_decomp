@@ -1,6 +1,6 @@
 // Source exposure: mixed (pinned image and cited community names).
-// Code origin: original deleting destructor emitted from the measured allocation size. Stamped as a twin of matched 0xefd6e0 (bsshader/BSParticleShaderGeometry): source copied, names replaced by placeholders.
-// Class spelling follows the qualified Address Library names.
+// Code origin: original stand-in declarations; the class size is the measured allocation size. Stamped as a twin of matched 0xefd6e0 (bsshader/BSParticleShaderGeometry): source copied, names replaced by placeholders.
+// The class name is a placeholder; this unit claims no destructor.
 // Functionefd6b0, Ownerefd6b0: GUESS(low) STANDIN
 #pragma once
 #include "../bscore/BSSpinLock.h"

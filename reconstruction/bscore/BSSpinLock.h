@@ -1,9 +1,11 @@
 // Source exposure: mixed (community headers and the pinned image listing).
 // Code origin: adapted; the BSSpinLock declarations and the Unlock body are adapted from the cited community sources.
-// Adapted bodies: BSSpinLock::Unlock from CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/B/BSAtomic.cpp (MIT). Changes: the load fence comes before the thread id read (the community body reads the thread id first), the thread id and interlocked calls are spelled as the Win32 import and the MSVC intrinsics, and the local and member names differ.
+// Adapted bodies: BSSpinLock::Unlock from CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/B/BSAtomic.cpp (MIT). Changes: the body is defined inside the class definition, the two interlocked calls cast the address of the lock count to volatile long*, the load fence comes before the thread id read (the community body reads the thread id first), the thread id and interlocked calls are spelled as the Win32 import and the MSVC intrinsics, and the local and member names differ.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // BSSpinLock, BSSpinLock::Lock, BSSpinLock::Unlock: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// owningThread, lockCount, a_pauses: GUESS(low) STANDIN
+// BSSpinLock::_owningThread, BSSpinLock::_lockCount: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); spelled owningThread and lockCount here, without the leading underscore
+// a_pauseAttempts: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); shortened to a_pauses here
+// Declarations left out: the community BSSpinLock constructor and its kFastSpinThreshold constant.
 #pragma once
 
 #include <cstdint>
