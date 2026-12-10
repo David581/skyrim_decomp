@@ -9,7 +9,6 @@
 // 0x28fe70 BGSEncounterZone::~BGSEncounterZone
 // 0x28fc40 BGSEncounterZone::LoadGame
 // 0x28fbc0 BGSEncounterZone::SaveGame
-// 0x28f9e0 BGSEncounterZone::GetLevel
 // 0x28f850 BGSEncounterZone::InitItemImpl
 #include "BGSEncounterZone.h"
 
@@ -78,7 +77,7 @@ void BGSEncounterZone::SaveGame(BGSSaveFormBuffer* a_buf)
     }
 }
 
-// BGSEncounterZone::GetLevel (0x28f9e0): near-miss at near-miss/0x28f9e0.cpp
+// BGSEncounterZone::GetLevel is reconstructed in BGSEncounterZone_28f9e0.cpp.
 
 void BGSEncounterZone::InitItemImpl()
 {
