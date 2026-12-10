@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x11e7120",
+  "records": [
+    {
+      "category": "inline-set",
+      "tried": [
+        "std::floor",
+        "floorf with cmath",
+        "floorf with math.h",
+        "manual floor helper"
+      ],
+      "still_differs": "The floor correction the target inlines is absent; the candidate calls the runtime floor or builds a different correction, so the body is about 27 bytes short",
+      "suspected_cause": "The original build inlined the CRT floor intrinsic; the pinned recipe does not, so this function needs a flag-set decision, not another spelling",
+      "best_similarity": 85.6,
+      "similarity_basis": "matching bytes 161 of 188",
+      "model": "deepseek-v4.1-flash",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}
