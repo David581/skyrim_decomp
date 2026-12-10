@@ -17431,6 +17431,7 @@ integrated source (`docs/verification.md`, "Stale acceptances and delta reviews"
 | `std/Std_pqueue_char` | `Function427780` (GUESS) | `sse-steam-1-7-104` / `0x427780` / 88 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x427780.json` | matched | full | - |
 | `contrib_arrowprojectile/ArrowProjectile_427950` | `Function427950` (GUESS) | `sse-steam-1-7-104` / `0x427950` / 52 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x427950.json` | matched | full | - |
 | `std/StdVector427990` | `Function427990` (GUESS) | `sse-steam-1-7-104` / `0x427990` / 17 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x427990.json` | matched | full | - |
+| `unmapped/support/BaseData_4279d0` | `Function4279d0` (GUESS) | `sse-steam-1-7-104` / `0x4279d0` / 47 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x4279d0.json` | matched | full | - |
 | `unmapped/leaves/ThunkLeaf427a10` | `ThunkLeaf427a10::Forward` (GUESS) | `sse-steam-1-7-104` / `0x427a10` / 9 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x427a10.json` | matched | full | - |
 | `unmapped/leaves/Leaf428520` | `Leaf428520::Invoke` (GUESS) | `sse-steam-1-7-104` / `0x428520` / 3 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x428520.json` | matched | family | open |
 | `unmapped/leaves/ReturnLeaf4286d0` | `ReturnLeaf4286d0::Invoke` (GUESS) | `sse-steam-1-7-104` / `0x4286d0` / 3 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0x4286d0.json` | matched | family | open |
@@ -38935,6 +38936,7 @@ integrated source (`docs/verification.md`, "Stale acceptances and delta reviews"
 | `gamebryo/nianimation/NiFloatController_f98370` | `NiFloatController::Functionf98370` (GUESS) | `sse-steam-1-7-104` / `0xf98370` / 118 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0xf98370.json` | matched | full | - |
 | `gamebryo/nianimation/NiFloatController_f983f0` | `NiFloatController::Functionf983f0` (GUESS) | `sse-steam-1-7-104` / `0xf983f0` / 41 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0xf983f0.json` | matched | full | - |
 | `gamebryo/nianimation/NiFloatController_f98540` | `NiFloatController::Functionf98540` (GUESS) | `sse-steam-1-7-104` / `0xf98540` / 53 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0xf98540.json` | matched | full | - |
+| `gamebryo/nimain/NiTextKey_f98580` | `Functionf98580` (GUESS) | `sse-steam-1-7-104` / `0xf98580` / 55 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0xf98580.json` | matched | full | - |
 | `unmapped/leaves/ThunkLeaff985c0` | `ThunkLeaff985c0::Forward` (GUESS) | `sse-steam-1-7-104` / `0xf985c0` / 9 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0xf985c0.json` | matched | full | - |
 | `unmapped/leaves/ThunkLeaff985d0` | `ThunkLeaff985d0::Forward` (GUESS) | `sse-steam-1-7-104` / `0xf985d0` / 9 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0xf985d0.json` | matched | full | - |
 | `gamebryo/nimain/NiTextKey_f98740` | `Functionf98740` (GUESS) | `sse-steam-1-7-104` / `0xf98740` / 17 | `msvc-19.16.27054-o2` | `reports/sse-steam-1-7-104/0xf98740.json` | matched | full | - |

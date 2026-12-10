@@ -766208,6 +766208,32 @@
       "owner": "claim-time",
       "evidence": "reports/sse-steam-1-7-104/0xd39da0.json",
       "report": "reports/sse-steam-1-7-104/0xd39da0.json"
+    },
+    {
+      "id": "sse-steam-1-7-104-0x4279d0",
+      "build_id": "sse-steam-1-7-104",
+      "rva": 4356560,
+      "size": 47,
+      "status": "matched",
+      "name": "Function4279d0",
+      "name_origin": "GUESS",
+      "name_source": "GUESS(low): placeholder name from the RVA; no class claimed. RVA 0x4279d0; size from the published function bounds.",
+      "owner": "claim-time",
+      "evidence": "reports/sse-steam-1-7-104/0x4279d0.json",
+      "report": "reports/sse-steam-1-7-104/0x4279d0.json"
+    },
+    {
+      "id": "sse-steam-1-7-104-0xf98580",
+      "build_id": "sse-steam-1-7-104",
+      "rva": 16352640,
+      "size": 55,
+      "status": "matched",
+      "name": "Functionf98580",
+      "name_origin": "GUESS",
+      "name_source": "GUESS(low): placeholder name from the RVA; no class claimed. RVA 0xf98580; size from the published function bounds.",
+      "owner": "claim-time",
+      "evidence": "reports/sse-steam-1-7-104/0xf98580.json",
+      "report": "reports/sse-steam-1-7-104/0xf98580.json"
     }
   ],
   "milestones": [
@@ -766250,7 +766276,7 @@
     "notes": "Inventory and exclusions have not been established. No completion percentage is meaningful yet."
   },
   "target_build_id": "sse-steam-1-7-104",
-  "updated_at": "2026-12-10T09:59:55Z",
+  "updated_at": "2026-12-10T10:16:52Z",
   "work_items": [
     {
       "id": "pin-target",
