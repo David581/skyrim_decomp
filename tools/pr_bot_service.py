@@ -22,6 +22,7 @@ SCRIPT = Path(__file__).resolve()
 ROOT = SCRIPT.parents[1]
 REPOSITORY = repo_slug.DEFAULT_SLUG
 DELAY = 30
+WATCH_MAIN_EVERY = 60  # seconds between looks at origin/main by an auto-deploying bot
 SHA = re.compile(r'[0-9a-f]{40}')
 LOGIN = re.compile(r'[a-zA-Z0-9][a-zA-Z0-9-]*')
 
@@ -418,8 +419,13 @@ def start_command(config, env):
         raise ValueError('the approved revision pin is invalid')
     if pin is not None and pin != git('rev-parse', 'HEAD'):
         git('checkout', '--quiet', '--detach', pin)
-    return [sys.executable, str(config.source / 'tools/pr_bot.py'), '--poll', '--interval', '60',
+    argv = [sys.executable, str(config.source / 'tools/pr_bot.py'), '--poll', '--interval', '60',
             '--restart-after', '3600', '--restart-on', str(config.pin), '--root', str(config.root)]
+    if config.auto_deploy:
+        # The bot pins a new origin/main itself and drains onto it; the restart-time deploy above then finds the
+        # pin current instead of replaying before the first poll.
+        argv.extend(['--watch-main', str(WATCH_MAIN_EVERY)])
+    return argv
 
 
 def run_service(config, platform=sys.platform, sleep=time.sleep, run=subprocess.run, replace=os.execve):

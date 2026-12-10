@@ -265,3 +265,32 @@ def assess(comments, head, authors, carries, *, allow_v1=True, expected=None):
 def status(comments, head, authors, carries, *, allow_v1=True, expected=None):
     verdict, review, _ = assess(comments, head, authors, carries, allow_v1=allow_v1, expected=expected)
     return verdict, review
+
+
+def ignored(comments, head, authors, *, allow_v1=True):
+    """Fixed reasons why a comment that names `head` as a self-review was set aside; [] when none was.
+
+    `assess` skips a comment from a GitHub App, a bot or a non-author, and one that does not parse, and then
+    reports `missing`. An author who did post one needs to hear why it did not count; nothing from the comment's
+    text is repeated.
+    """
+    reasons = []
+    for row in comments:
+        body = (row.get('body') or '').strip()
+        first = body.splitlines()[0] if body else ''
+        marker = MARKER.fullmatch(first) or LEGACY_MARKER.fullmatch(first)
+        if not marker or marker[1] != head:
+            continue
+        user = row.get('user') or {}
+        if row.get('performed_via_github_app'):
+            reason = ('it was posted through a GitHub App, which the gate does not read; post it from your own '
+                      'account with `--post`')
+        elif user.get('type') != 'User' or (user.get('login') or '').casefold() not in authors:
+            reason = 'it was posted by an account that is neither the PR author nor a maintainer'
+        elif parse(body, allow_v1=allow_v1) is None:
+            reason = 'it does not match the format that `--post` writes'
+        else:
+            continue
+        if reason not in reasons:
+            reasons.append(reason)
+    return reasons

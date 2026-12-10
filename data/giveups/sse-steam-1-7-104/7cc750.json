@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x7cc750",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "an early return when the actor has no process or is not in the precast state",
+        "the release test written as a branch with one result flag and as separate returns",
+        "the recovery multiplier read into a local before the product, and the product's operands swapped",
+        "the recovery time chosen with a conditional expression and with an if statement",
+        "a bounded source permuter run of 481 candidates; eight distinct objects, no new best"
+      ],
+      "still_differs": "calls, control flow and stack frame agree; for the virtual actor value lookup the target picks a different scratch register for the table pointer, which changes instruction lengths and shifts the rest",
+      "suspected_cause": "scratch register choice for that virtual call; possibly the declared callee or the expression around it, not found yet",
+      "best_similarity": 86.25,
+      "similarity_basis": "aligned matching bytes",
+      "model": "claude-opus-5-5",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/7cc750.cpp"
+      }
+    }
+  ]
+}

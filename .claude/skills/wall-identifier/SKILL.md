@@ -39,7 +39,7 @@ body can reach. Each class below has a different lever, and two of the four are 
 
 ## Start here
 
-Using the project's tools (see the `AGENTS.md` adapter):
+Using the project's tools (see the adapter table above):
 - **Diff:** the normalised compiled and retail pair, with the first divergence, call, branch and return counts,
   and both sides' leading instructions;
 - **Semantics:** an operand, FP-opcode, constant and ordered-referent comparison;

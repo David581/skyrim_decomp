@@ -19,6 +19,27 @@
         "kind": "draft",
         "ref": "drafts/sse-steam-1-7-104/1002a50.cpp"
       }
+    },
+    {
+      "category": "register-schedule",
+      "tried": [
+        "two early returns with this-first compare",
+        "return of the equality with other-first operands",
+        "bool accumulator with and-assign",
+        "two early returns with other-first compare",
+        "the 19.00 fast-float recipe",
+        "bool set false in a nested if"
+      ],
+      "still_differs": "the true result is built as a 32-bit constant where every candidate uses an 8-bit one; same size otherwise",
+      "suspected_cause": "the true return comes from an int-typed or widened expression, such as a helper returning an int-like value",
+      "best_similarity": 66.15,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }

@@ -24,6 +24,33 @@ is not looked at again until it changes. The acceptance rule is the summary at t
 draft PR is the claim. Tooling PRs (`tools/**`, `tests/**`) take the normal route: branch CI green,
 then merge.
 
+**Worktrees come from the warm pool.** Creating a checkout writes about 70,000 files (about 9 s alone,
+about 30 s each with five at once), so a worker does not run `git worktree add` itself.
+`tools/worktree_pool.py` keeps idle sparse trees at origin/main (`fill --size N`, one creation at a
+time). Each tree links the main checkout's private inputs through `tools/worktree_kit.py`, including the
+one shared Wine prefix, so a first compare never initialises a prefix of its own (a private prefix is a
+multi-minute `wineboot` plus installer dialogs per tree).
+
+- **Lease.** The dispatcher runs `python3 tools/worktree_pool.py acquire --name <branch>` per worker and
+  hands the JSON `path` to it. It takes about 0.2 s when the tree is already at origin/main (a ref
+  update) and one `git fetch` when the last one is older than five minutes.
+- **Keep fresh.** `python3 tools/worktree_pool.py refresh` fetches and moves the idle trees to the new
+  origin/main one at a time; a periodic replenisher runs it, and `fill` tops the idle count up.
+- **Return.** When the worker is done and its work is pushed,
+  `python3 tools/worktree_pool.py release <path> [--evidence DIR]` refuses on tracked edits or commits no
+  remote has (`--force` keeps those as a bundle), copies untracked and ignored output
+  (`.local/contrib/tasks`, drafts, scratch) to the evidence folder, resets the tree to origin/main,
+  deletes the lease's local branches once a remote holds them, and returns it. `status` lists idle,
+  leased and age.
+- **Scope.** Only trees the pool created are touched, so no heuristic reaper is needed for them. An empty
+  pool creates a tree on demand and says so. The pool root is `<main checkout>/.local/worktrees/pool`
+  (`--root` or `SR_WORKTREE_POOL`); machine-specific cleanup jobs must keep it.
+- **Binding an agent.** The app's delegate tool cannot start an agent in an existing path (its `isolation`
+  is `shared` or `worktree` only; a new thread can bind one with `workspaceStrategy` `existing_worktree`).
+  So the brief gives the leased path: the worker runs every shell command as `cd <path> && ...` (the
+  shell resets to its own start folder between calls), uses absolute paths under `<path>` for edits and
+  never edits the dispatcher's checkout.
+
 **Lesson notes.** Drafters leave a note in `docs/cookbook-notes/` only for a spelling the cookbook does not record or a
 near-miss cause it does not cover (`docs/cookbook-notes/README.md`).
 

@@ -6,6 +6,7 @@ from pathlib import Path
 import subprocess
 import sys
 import tempfile
+import time
 
 
 def write_pin(pin, sha):
@@ -56,6 +57,57 @@ def deploy(revision, root, source, python, pin=None, sample_limit=10, allow_stal
         if label and hasattr(os, 'getuid'):
             subprocess.run(['launchctl', 'kickstart', '-k', f'gui/{os.getuid()}/{label}'], check=True)
         print(f'deployed {sha}', flush=True)
+
+
+class MainWatcher:
+    """Pins origin/main as the approved revision while the bot keeps polling.
+
+    The supervisor only deployed at (re)start, so a merged bot fix waited for the hourly restart. `check` is
+    cheap when nothing changed (one `git fetch`); a changed head runs the replay, writes the pin, and the poll
+    loop's own pin watch then drains and exits. A head whose replay failed is not replayed again until
+    origin/main moves, so a broken candidate costs one replay, not one per check.
+    """
+
+    def __init__(self, root, source, python, pin, sample_limit=10, deploy_fn=deploy, run=subprocess.run,
+                 clock=time.time, log=print):
+        self.root, self.source, self.python, self.pin = root, source, python, pin
+        self.sample_limit, self.deploy_fn, self.run, self.clock, self.log = sample_limit, deploy_fn, run, clock, log
+        self.refused = None
+
+    def _git(self, *args):
+        return self.run(['git', '-C', str(self.source), *map(str, args)], capture_output=True, text=True,
+                        timeout=120)
+
+    def pinned(self):
+        try:
+            return self.pin.read_text(encoding='utf-8').strip()
+        except OSError:
+            return None
+
+    def check(self):
+        """'current', 'pinned', 'failed' or 'unreachable' for this look at origin/main."""
+        if self._git('fetch', '-q', 'origin', 'main').returncode:
+            return 'unreachable'
+        done = self._git('rev-parse', '--verify', '-q', 'refs/remotes/origin/main^{commit}')
+        candidate = done.stdout.strip()
+        if done.returncode or not candidate:
+            return 'unreachable'
+        if candidate == self.pinned():
+            self.refused = None
+            return 'current'
+        if candidate == self.refused:
+            return 'failed'
+        began = self.clock()
+        try:
+            self.deploy_fn(candidate, self.root, self.source, self.python, self.pin, self.sample_limit)
+        except (OSError, ValueError, subprocess.SubprocessError) as exc:
+            self.refused = candidate
+            self.log(f'auto-deploy: {candidate[:10]} not pinned ({type(exc).__name__}: {exc}); '
+                     'waiting for a newer origin/main', file=sys.stderr, flush=True)
+            return 'failed'
+        self.log(f'auto-deploy: pinned {candidate[:10]} {self.clock() - began:.0f}s after the replay started',
+                 flush=True)
+        return 'pinned'
 
 
 def main(argv=None):

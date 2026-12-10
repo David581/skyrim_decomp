@@ -63,6 +63,7 @@ import local_load  # noqa: E402
 import repo_slug  # noqa: E402
 import starts  # noqa: E402
 import toolsets  # noqa: E402
+import wine_env  # noqa: E402
 
 SCHEMA = 1
 BACKENDS = ('boat', 'local', 'ssh', 'ci-hash')
@@ -405,7 +406,10 @@ class LocalTransport:
             env['PATH'] = self.host['wine_bin'] + os.pathsep + env.get('PATH', '')
         if self.host.get('wineprefix'):
             env['WINEPREFIX'] = self.host['wineprefix']
-        env.setdefault('WINEDEBUG', '-all')
+        if self.host.get('loader') == 'wine':
+            wine_env.noninteractive(env)
+        else:
+            env.setdefault('WINEDEBUG', '-all')
         # Prep markers live with the host's work, so a cached toolchain check is per host and boot.
         env['SR_PREP_MARKER_DIR'] = str(Path(self.host['work']) / '.prep')
         return env
@@ -413,6 +417,13 @@ class LocalTransport:
     def prepare(self):
         Path(self.host['work']).mkdir(parents=True, exist_ok=True, mode=0o700)
         (Path(self.host['work']) / '.prep').mkdir(exist_ok=True)
+        if self.host.get('loader') == 'wine' and self.host.get('wineprefix'):
+            # Parallel first launches on a prefix that does not exist yet deadlock inside Wine; one
+            # creator holds a lock while the others wait for the finished prefix.
+            env = self.env()
+            wine = shutil.which('wine64', path=env.get('PATH')) or shutil.which('wine', path=env.get('PATH'))
+            if wine:
+                wine_env.ensure_prefix(wine, self.host['wineprefix'], env)
 
     def put(self, paths, remote_dir):
         for path in paths:

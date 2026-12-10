@@ -10,8 +10,8 @@ the missing links, so the toolkit in docs/drafter-toolkit.md works from any work
 
 - whole directories (community and sibling sources, the sibling x64 indexes, the library-shape
   and sibling-build data, toolchains, symbol inputs) become symlinks to the main checkout's copy;
-- entries that a worktree may already hold a private version of (`analysis/`, `contrib/`,
-  `verifier/`) are merged: only what is missing is added, and nothing existing is replaced;
+- entries that a worktree may already hold a private version of (`analysis/`, `contrib/` including the
+  shared `wineprefix`, `verifier/`) are merged: only what is missing is added, and nothing existing is replaced;
 - `verifier/config.json` (image and objdump paths) and `verifier/runners.json` are copied, and
   the executable path is written to `contrib/config.json` when the worktree has none (an existing
   file is never edited; the output then says to export SR_SKYRIM_EXE).
@@ -45,7 +45,9 @@ WHOLE_DIRS = {
 MERGED = {
     'analysis': ('functions.jsonl', 'classes.jsonl', 'fnv_index.jsonl', 'fnv_index.meta.json', 'callsites.json',
                  'table-meta.json', 'parked-census.json', 'origin-index'),
-    'contrib': ('x64-index', 'decompiler'),  # x64-index: sibling shape index fetched by ./sr setup
+    # x64-index: sibling shape index fetched by ./sr setup. wineprefix: one prefix for every worktree, since
+    # a private one means a fresh wineboot init (minutes, ~640 MB, installer dialogs) in each.
+    'contrib': ('x64-index', 'decompiler', 'wineprefix'),
 }
 # (worktree entry, entry of the main private directory): `./sr start` reads the sibling source
 # lookup from contrib/analysis, which the internal tables keep one level up

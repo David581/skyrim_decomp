@@ -15,6 +15,7 @@ import shutil
 import subprocess
 import sys
 import tempfile
+import time
 import unittest
 import unittest.mock
 
@@ -703,6 +704,30 @@ class CompareTests(Base):
         text = json.dumps({k: v for k, v in data.items() if k != 'private_dir'})
         self.assertNotIn(sp.CODE.hex()[:16], text)
 
+    def test_compare_records_phase_timings_in_a_private_log(self):
+        code, data, _ = contrib.run_compare(self.ctx_, 'contrib-synthetic')
+        self.assertEqual(code, contrib.OK, data)
+        self.assertGreater(data['timing']['seconds'], 0)
+        for phase in ('compile', 'bind', 'diff'):
+            self.assertIn(phase, data['timing']['phases'])
+        (line,) = (self.private / 'timings' / 'compare.jsonl').read_text().splitlines()
+        row = json.loads(line)
+        self.assertEqual((row['command'], row['outcome'], row['task'], row['functions']),
+                         ('compare', 'pass', 'contrib-synthetic', 1))
+        self.assertEqual(row['phases'], data['timing']['phases'])
+        self.assertTrue(any(line.startswith('timing: ') for line in self.ctx_.log))
+        # Phase names, seconds and counts only: nothing from the image or the compiled code.
+        self.assertNotIn(sp.CODE.hex()[:16], line)
+        self.assertEqual(set(row), {'at', 'checkout', 'command', 'outcome', 'seconds', 'phases', 'task', 'unit',
+                                    'functions'})
+
+    def test_a_refused_compare_is_logged_as_stopped(self):
+        self.image.write_bytes(b'MZ other build')
+        with self.assertRaises(contrib.Stop):
+            contrib.run_compare(self.ctx_, 'contrib-synthetic')
+        row = json.loads((self.private / 'timings' / 'compare.jsonl').read_text().splitlines()[-1])
+        self.assertEqual(row['outcome'], 'stopped')
+
     def test_compare_names_its_default_and_bind_uses_the_compiled_candidate(self):
         code, data, _ = contrib.run_compare(self.ctx_)
         self.assertEqual(code, contrib.OK, data)
@@ -761,7 +786,8 @@ class CompareTests(Base):
         self.assertEqual(code, default_code)
         self.assertEqual(data['functions'], default_data['functions'])
         self.assertEqual(data['comparator'], default_data['comparator'])
-        self.assertTrue((shared / f'contrib/diagnostics/contrib-synthetic-{sp.LAYOUT[sp.FUNCTION]:x}.json').is_file())
+        kept = shared / f'contrib/diagnostics/contrib-synthetic-{sp.LAYOUT[sp.FUNCTION]:x}'
+        self.assertEqual(len(list(kept.glob('run-*/diagnostics.json'))), 1)
         self.assertTrue(Path(data['private_dir']).is_relative_to(shared))
         # A failure must also agree with the default path, not merely a successful fixture.
         code = bytearray(sp.CODE)
@@ -774,6 +800,75 @@ class CompareTests(Base):
         code, data, _ = contrib.run_compare(ctx, 'contrib-synthetic')
         self.assertEqual((code, data['functions']), (default_code, default_data['functions']))
         self.assertEqual(code, contrib.FAILED)
+
+    def second_variant(self):
+        """A copy of the fixture whose image and manifest carry a different function body."""
+        repo, private = self.tmp / 'repo-b', self.tmp / 'private-b'
+        shutil.copytree(self.repo, repo)
+        shutil.copytree(self.private, private)
+        code = bytearray(sp.CODE)
+        code[0x17] = 2  # Synthetic add operand differs, with the same instruction shape.
+        inputs = sp.inputs(image=sp.pe_image(code=bytes(code)))
+        image = self.tmp / 'image-b.pe'
+        image.write_bytes(inputs['image_bytes'])
+        (repo / 'builds/target.json').write_text(json.dumps(dict(inputs['manifest'], version='synthetic', store='none')))
+        return contrib.Ctx(repo=repo, private=private, interactive=False, as_json=True,
+                           env=dict(self.ctx_.env, SR_SKYRIM_EXE=str(image)))
+
+    def test_overlapping_comparisons_of_one_task_do_not_share_diagnostics(self):
+        """Two comparisons of the same synthetic task id and RVA, one against a different image and
+        manifest, are held between writing their flat task and launching the comparator. Each must still
+        read its own task: the first passes and the second is rejected for its code bytes."""
+        import threading
+        import verify_function
+        ctx_b = self.second_variant()
+        both_written = threading.Barrier(2, timeout=30)
+        real = subprocess.run
+        outcomes, errors = {}, []
+
+        class Shim:
+            def __getattr__(self, name):
+                return getattr(subprocess, name)
+
+            @staticmethod
+            def run(cmd, *args, **kwargs):
+                if '--task' in cmd:
+                    both_written.wait()
+                return real(cmd, *args, **kwargs)
+
+        def compare(name, ctx):
+            try:
+                code, data, _ = contrib.run_compare(ctx, 'contrib-synthetic', retry=False)
+                outcomes[name] = (code, data['functions'][0]['reason'])
+            except Exception as exc:  # noqa: BLE001 - reported by the assertion below
+                errors.append(f'{name}: {type(exc).__name__}: {exc}')
+
+        with unittest.mock.patch.object(verify_function, 'subprocess', Shim()):
+            threads = [threading.Thread(target=compare, args=item) for item in (('a', self.ctx_), ('b', ctx_b))]
+            for thread in threads:
+                thread.start()
+            for thread in threads:
+                thread.join()
+        self.assertEqual(errors, [])
+        self.assertEqual(outcomes['a'], (contrib.OK, 'all-checks-passed'))
+        self.assertEqual(outcomes['b'], (contrib.FAILED, 'code-byte-mismatch'))
+
+    def test_each_invocation_gets_its_own_diagnostics_folder(self):
+        first = contrib.invocation_diagnostics(self.tmp, 'task-1')
+        second = contrib.invocation_diagnostics(self.tmp, 'task-1')
+        self.assertNotEqual(first.parent, second.parent)
+        self.assertTrue(first.parent.is_dir() and second.parent.is_dir())
+        self.assertEqual(first.parent.parent, second.parent.parent)
+
+    def test_stale_invocation_folders_are_pruned_and_fresh_ones_kept(self):
+        first = contrib.invocation_diagnostics(self.tmp, 'task-1')
+        stale = first.parent
+        age = time.time() - contrib.DIAGNOSTICS_KEEP_SECONDS - 60
+        os.utime(stale, (age, age))
+        fresh = contrib.invocation_diagnostics(self.tmp, 'task-1')
+        again = contrib.invocation_diagnostics(self.tmp, 'task-1')
+        self.assertFalse(stale.exists())
+        self.assertTrue(fresh.parent.is_dir() and again.parent.is_dir())
 
     def test_shared_compare_keeps_diagnostics_containment(self):
         import verify_function
@@ -910,6 +1005,95 @@ class TaskRoutingTests(Base):
             self.assertIn(choice, stopped.exception.message)
         args.unit = self.large
         self.assertEqual(contrib.start_unit(self.ctx_, 'Owner', {0x33}, args, None), self.large)
+
+    def start_new_unit(self, unit, name='Widget::Spin', extra=()):
+        fn = {'id': 'toy-fresh', 'build_id': 'toy', 'rva': 0x44, 'size': 1, 'name': name, 'status': 'mapped'}
+        report = self.repo / 'reports/toy/symbol-map.json'
+        report.parent.mkdir(parents=True, exist_ok=True)
+        report.write_text('{"symbols": {}}')
+        args = contrib.parser().parse_args(['start', '0x44', '--no-branch', '--drafted-by', 'tester',
+                                            '--unit', unit, *extra])
+        with unittest.mock.patch.object(contrib, 'inventory', return_value={'functions': [fn]}), \
+                unittest.mock.patch.object(contrib, 'target_manifest', return_value={'build_id': 'toy'}), \
+                unittest.mock.patch.object(contrib, 'require_exe', return_value={'path': self.tmp / 'image'}), \
+                unittest.mock.patch.object(contrib, 'write_pack', return_value=(self.tmp / 'pack', {})), \
+                unittest.mock.patch('x64_lookup.hints', return_value=({}, [])):
+            return contrib.start(self.ctx_, args, quiet=True)
+
+    def test_start_creates_the_unit_named_by_unit_when_it_does_not_exist(self):
+        unit = 'reconstruction/forms/Widget.cpp'
+        self.assertFalse((self.repo / unit).exists())
+        code, result, _ = self.start_new_unit(unit)
+        self.assertEqual(code, contrib.OK)
+        self.assertEqual(result['created'], ['reconstruction/forms/Widget.h', unit])
+        self.assertEqual(result['unit'], ['reconstruction/forms/Widget.h', unit])
+        source = (self.repo / unit).read_text()
+        self.assertIn('#include "Widget.h"', source)
+        self.assertIn('// 0x44 Widget::Spin', source)
+        self.assertIn('// SPDX-License-Identifier:', source)
+        for path in result['created']:
+            self.assertEqual(lint_reconstruction.lint_file(self.repo, path, 'toy', skeleton_ok=True), [])
+        task = json.loads((self.private / 'tasks' / result['task'] / 'task.json').read_text())
+        self.assertEqual(task['compiled'], unit)
+        self.assertEqual(task['contrib']['unit'], result['unit'])
+
+    def test_start_creates_a_split_unit_named_with_a_hex_suffix(self):
+        unit = 'reconstruction/forms/Widget_00ab.cpp'
+        code, result, _ = self.start_new_unit(unit)
+        self.assertEqual((code, result['created'][1]), (contrib.OK, unit))
+        self.assertIn('#include "Widget_00ab.h"', (self.repo / unit).read_text())
+
+    def test_start_unit_for_an_existing_file_is_kept_as_written(self):
+        before = (self.repo / self.small).read_text()
+        code, result, _ = self.start_new_unit(self.small, name='Owner::Small')
+        self.assertEqual((code, result['created']), (contrib.OK, []))
+        self.assertEqual((self.repo / self.small).read_text(), before)
+
+    def test_start_unit_refuses_new_units_outside_the_known_areas_and_bad_paths(self):
+        for unit, expect in (('reconstruction/nowhere_at_all/Widget.cpp', 'not an area'),
+                             ('reconstruction/forms/WidgetExtras.cpp', 'must be named Widget.cpp'),
+                             ('reconstruction/forms/lower.cpp', 'reconstruction .cpp path'),
+                             ('src/Widget.cpp', 'reconstruction .cpp path'),
+                             ('reconstruction/generated/crashlogger_pdb/Widget.cpp', 'reconstruction .cpp path')):
+            with self.assertRaises(contrib.Stop) as stopped:
+                self.start_new_unit(unit)
+            self.assertIn(expect, stopped.exception.message, unit)
+            self.assertFalse((self.repo / unit).exists(), unit)
+
+    def test_start_unit_cannot_create_a_practice_unit(self):
+        args = contrib.parser().parse_args(['start', '0x44', '--practice', '--unit', 'reconstruction/forms/OwnerNew.cpp'])
+        with self.assertRaises(contrib.Stop) as stopped:
+            contrib.start_unit(self.ctx_, 'Owner', {0x44}, args, None)
+        self.assertIn('practice works on accepted units only', stopped.exception.message)
+
+    def test_the_signed_in_login_is_looked_up_once_and_then_remembered(self):
+        calls = []
+
+        def run(argv, **_kw):
+            calls.append(argv[1:3])
+            return subprocess.CompletedProcess(argv, 0, stdout='octocat\n' if argv[1] == 'api' else '', stderr='')
+
+        with unittest.mock.patch.object(self.ctx_, 'run', side_effect=run), \
+                unittest.mock.patch.object(self.ctx_, 'which', return_value='/bin/gh'):
+            self.assertEqual(contrib.GitHub(self.ctx_).user(), 'octocat')
+            first = len(calls)
+            self.assertEqual(contrib.GitHub(self.ctx_).user(), 'octocat')
+        self.assertGreater(first, 0)
+        self.assertEqual(len(calls), first, 'the second lookup ran no gh command')
+        saved = self.private / 'github-user.json'
+        saved.write_text(json.dumps({'login': 'old', 'at': 0}))
+        with unittest.mock.patch.object(self.ctx_, 'run', side_effect=run), \
+                unittest.mock.patch.object(self.ctx_, 'which', return_value='/bin/gh'):
+            self.assertEqual(contrib.GitHub(self.ctx_).user(), 'octocat', 'an old answer is looked up again')
+
+    def test_background_returns_the_value_or_raises_in_the_waiting_thread(self):
+        self.assertEqual(contrib.background(lambda a, b: a + b, 2, 3)(), 5)
+
+        def boom():
+            raise ValueError('late')
+
+        with self.assertRaises(ValueError):
+            contrib.background(boom)()
 
     def test_compare_prefers_a_changed_unit_then_the_current_branch(self):
         for name, unit in (('contrib-owner-more', self.large), ('contrib-owner', self.small)):
@@ -1386,6 +1570,8 @@ class FollowUpTests(Base):
 
 class JoinPageTests(unittest.TestCase):
     def test_numbers_come_from_the_inventory(self):
+        from site_checkout import require_site
+        require_site(ROOT)
         from build_site import render_join
         data = contrib.inventory(ROOT)
         page = render_join(data, 'synthetic-revision')

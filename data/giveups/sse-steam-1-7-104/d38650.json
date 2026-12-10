@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xd38650",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "accessor methods",
+        "an explicit interface local",
+        "a const local",
+        "a name reference local",
+        "a wrapper taking the environment",
+        "a built in array accessor",
+        "a reordered local (worse)",
+        "the compiler setting sweep (noeh best, kept)"
+      ],
+      "still_differs": "call set, call order and branches agree; the target keeps the environment pointer and recomputes the string context address for both arguments, ours computes it once, 8 bytes shorter",
+      "suspected_cause": "common subexpression choice of the original compiler; no source lever found",
+      "best_similarity": 79.43,
+      "similarity_basis": "aligned matching bytes of the shared draft, from a fresh compare",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/d38650.cpp"
+      }
+    }
+  ]
+}

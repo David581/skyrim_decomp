@@ -20,22 +20,45 @@ jobs:
     needs: changes
     if: needs.changes.outputs.mapping != 'true'
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 20
     steps:
-      - if: github.event_name == 'push'
-        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      # Full history and blobs for pushes and PRs alike: a sparse or shallow checkout is a promisor
+      # clone, and the full validation then lazy-fetches every blob one request at a time.
+      # The history download is most of the checkout time, so objects and refs from an earlier main
+      # run seed the repository and the checkout below fetches only what is newer. Only objects and
+      # refs are cached (never .git/config, which holds the job token), and git verifies every
+      # object it reads, so a stale or partial entry costs time, never correctness.
+      - id: week
+        run: echo "id=$(date -u +%G-%V)" >> "$GITHUB_OUTPUT"
+      - id: gitcache
+        uses: actions/cache/restore@0057852bfaa89a56745cba8c7296529d2fc39830 # v4
+        with:
+          path: |
+            .git/objects
+            .git/refs
+          key: git-history-${{ steps.week.outputs.id }}
+          restore-keys: git-history-
+      - if: steps.gitcache.outputs.cache-matched-key != ''
+        run: |
+          git init -q .
+          git remote add origin "https://github.com/$GITHUB_REPOSITORY"
+          # checkout resets to HEAD before fetching, so HEAD must name a commit or it starts over.
+          if git rev-parse --verify -q refs/remotes/origin/main >/dev/null; then
+            git update-ref refs/heads/seed refs/remotes/origin/main
+            git symbolic-ref HEAD refs/heads/seed
+          else
+            rm -rf .git
+          fi
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
           fetch-depth: 0
-      - if: github.event_name == 'pull_request'
-        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - if: github.event_name == 'push' && github.ref == 'refs/heads/main' && steps.gitcache.outputs.cache-hit != 'true'
+        uses: actions/cache/save@0057852bfaa89a56745cba8c7296529d2fc39830 # v4
         with:
-          # PR merge and first parent are enough to scan isolated infrastructure changes.
-          # ci_check expands the checkout and history for the full validation path.
-          fetch-depth: 2
-          sparse-checkout: |
-            .github/workflows
-            tests
-            tools
+          path: |
+            .git/objects
+            .git/refs
+          key: git-history-${{ steps.week.outputs.id }}
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
         with:
           python-version: '3.13'
@@ -51,12 +74,13 @@ jobs:
       # history trend computed in a second process meanwhile. See tools/ci_check.py.
       - run: |
           if [ -n "$PR_BASE" ]; then
-            python3 tools/ci_check.py --pr-base "$PR_BASE"
+            python3 tools/ci_check.py --pr-base "$PR_BASE" --pr-head "$PR_HEAD"
           else
             python3 tools/ci_check.py
           fi
         env:
           PR_BASE: ${{ github.event.pull_request.base.sha }}
+          PR_HEAD: ${{ github.event.pull_request.head.sha }}
           SR_REVISION_CACHE_PRUNE: ${{ github.event_name == 'push' && github.ref == 'refs/heads/main' && '1' || '0' }}
       - if: github.event_name == 'push' && github.ref == 'refs/heads/main'
         uses: actions/cache/save@0057852bfaa89a56745cba8c7296529d2fc39830 # v4
@@ -68,6 +92,30 @@ jobs:
         with:
           name: checked-site
           path: dist
+  # Every main push saves one scan cache (about 12 MB) and nothing ever expires them, so they crowd
+  # the repository's 10 GB cache budget and push out the weekly git-history cache. A restore only
+  # ever takes the newest entry, so a few recent ones are all that can be hit. This job holds the
+  # cache-delete permission alone and checks out nothing: no pull request code runs in it.
+  cache-cleanup:
+    needs: check
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      actions: write
+    steps:
+      - run: |
+          set -eu
+          prune() {
+            gh cache list --repo "$GITHUB_REPOSITORY" --key "$1" --ref "$GITHUB_REF" --sort created_at --order desc --limit 1000 \
+              --json id --jq ".[$2:][].id" | while read -r id; do
+              gh cache delete "$id" --repo "$GITHUB_REPOSITORY" || true
+            done
+          }
+          prune scan-cache- 3
+          prune git-history- 2
+        env:
+          GH_TOKEN: ${{ github.token }}
   progress-report:
     needs: check
     if: github.event_name == 'push' && github.ref == 'refs/heads/main'

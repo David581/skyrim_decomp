@@ -16,6 +16,22 @@
       "best_code": {
         "kind": "none"
       }
+    },
+    {
+      "category": "layout-unknown",
+      "tried": [
+        "static_cast to the derived class in several forms"
+      ],
+      "still_differs": "target adjusts this eagerly without a null check and tests the flag as an inverted bit",
+      "suspected_cause": "different base-class layout or a member function of the base",
+      "best_similarity": 12.5,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-opus-5-5",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }

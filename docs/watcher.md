@@ -19,7 +19,8 @@ the token cannot list collaborators and discovery falls back to the legacy maint
 Run one bot process per GitHub login. The bot self-assigns when it starts work on a PR.
 For manual work, self-assign in GitHub before writing to the PR.
 Only a maintainer assignment counts, and each bot skips PRs held by another maintainer.
-The default cap is 10 open claims per operator. Set `SR_PR_CLAIM_LIMIT` to change it.
+The default cap is 10 open claims per operator. Set `SR_PR_CLAIM_LIMIT` to change it. The bot returns the
+claim of a PR that only waits on its author, so the cap counts PRs that need work.
 The assignment lapses after 24 hours without activity from its holder. A sticky edit, a bot
 review run or a bot branch push renews it. GitHub reviews and visible push activity count too.
 GitHub can delay ordinary push events, so use `claim N` to renew immediately after a manual push.
@@ -154,6 +155,11 @@ local compare results or acceptance. You can tell it is down when no sticky comm
 changed on open PRs for well over an hour although new heads or PRs exist. Report that to the
 maintainer once; do not try to compare or accept by hand. Host-specific restart steps live in the
 maintainer's private notes.
+
+A bot fix that has merged reaches an auto-deploying service within minutes (it pins `origin/main` itself and
+drains onto it; see [the service setup](pr-bot-service.md#updates-logs-and-handover)); do not restart it by hand
+to speed that up, and do not expect it to restart mid-PR. A `gh failed (<cause>: ...)` line in the log names why
+GitHub calls backed off; the `gh calls in N min` line shows the call rate.
 
 ## Permitted sources and labels
 

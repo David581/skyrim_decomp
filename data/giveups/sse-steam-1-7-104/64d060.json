@@ -18,6 +18,26 @@
         "kind": "draft",
         "ref": "drafts/sse-steam-1-7-104/64d060.cpp"
       }
+    },
+    {
+      "category": "control-flow",
+      "tried": [
+        "ternary actor and process locals",
+        "an inline target-actor helper",
+        "the 19.00 recipe",
+        "nested-if process local",
+        "inline helper returning the process"
+      ],
+      "still_differs": "the target keeps a separate no-process join that sets null and tests again; the candidate folds it and is 4 bytes shorter",
+      "suspected_cause": "an unknown construct, maybe a handle-style process lookup, stops the join being folded",
+      "best_similarity": 88.41,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }

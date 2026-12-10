@@ -9,10 +9,13 @@ from unittest import mock
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'tools'))
 sys.path.insert(0, str(ROOT / 'tests'))
+import giveup  # noqa: E402
 import pr_bot  # noqa: E402
 import test_pr_bot as shared  # noqa: E402
+from test_giveup import BUILD, record  # noqa: E402
 
 UNIT = 'reconstruction/a/B.cpp'
+RECORD = f'data/giveups/{BUILD}/3298d0.json'
 HEADER = ['// Build: x\n', '// Labels: v2\n', '// RVA 0x10, 8 bytes: A::F\n']
 BODY = ['\n', '#include "B.h"\n', 'int f() { return 1; }\n']
 
@@ -250,6 +253,109 @@ class MergeMainTests(unittest.TestCase):
         out = bot.conflicting(pr, pr_bot.State(self.work / 'dry', pr['number'], head))
         self.assertEqual(out['blocked'], 'conflict')
         self.assertEqual(self.fork_head(), head)
+
+
+class Repository:
+    """MergeMainTests' repository fixture without its tests."""
+    setUp = MergeMainTests.setUp
+    pr_commit = MergeMainTests.pr_commit
+    main_commit = MergeMainTests.main_commit
+    bot = MergeMainTests.bot
+    fork_head = MergeMainTests.fork_head
+
+
+class RecordConflictTests(Repository, unittest.TestCase):
+    """Near-miss record files that both sides touched are merged by keeping every attempt."""
+
+    def doc(self, *records):
+        return giveup.dump(dict(schema=1, build_id=BUILD, rva='0x3298d0', records=list(records)))
+
+    def commit_record(self, branch, text, message):
+        git(self.root, 'checkout', '--quiet', branch)
+        write(self.root, RECORD, [text])
+        git(self.root, 'add', '-A')
+        git(self.root, 'commit', '--quiet', '-m', message)
+        if branch == 'main':
+            git(self.root, 'push', '--quiet', 'origin', 'main')
+        else:
+            git(self.root, 'push', '--quiet', str(self.fork), 'contrib')
+        return git(self.root, 'rev-parse', 'HEAD')
+
+    def merged_records(self, sha):
+        return __import__('json').loads(git(self.root, 'show', f'{sha}:{RECORD}'))['records']
+
+    def test_two_new_records_for_one_function_are_both_kept_main_first(self):
+        mine, theirs = record(model='mine'), record(model='main')
+        head = self.commit_record('contrib', self.doc(mine), 'pr record')
+        self.commit_record('main', self.doc(theirs), 'main record')
+        git(self.root, 'checkout', '--quiet', 'contrib')
+        sha = self.bot().merge_main_into_branch(dict(shared.PR, headRefOid=head))
+        self.assertEqual(sha, self.fork_head())
+        self.assertEqual(self.merged_records(sha), [theirs, mine])
+        self.assertEqual(len(git(self.root, 'rev-list', '--parents', '-n', '1', sha).split()), 3)
+
+    def test_an_edit_of_a_shared_record_keeps_the_shared_one_once(self):
+        shared_record = record(model='shared')
+        self.commit_record('main', self.doc(shared_record), 'base record')
+        git(self.root, 'checkout', '--quiet', '-B', 'contrib', 'main')
+        mine = record(model='mine')
+        head = self.commit_record('contrib', self.doc(shared_record, mine), 'pr appends')
+        theirs = record(model='main')
+        self.commit_record('main', self.doc(shared_record, theirs), 'main appends')
+        git(self.root, 'checkout', '--quiet', 'contrib')
+        sha = self.bot().merge_main_into_branch(dict(shared.PR, headRefOid=head))
+        self.assertEqual(self.merged_records(sha), [shared_record, theirs, mine])
+
+    def test_a_record_that_main_already_extends_is_not_added_again(self):
+        older = record(tried=['one'])
+        newer = dict(older, tried=['one', 'two'])
+        head = self.commit_record('contrib', self.doc(older), 'pr record')
+        self.commit_record('main', self.doc(newer), 'main record')
+        git(self.root, 'checkout', '--quiet', 'contrib')
+        sha = self.bot().merge_main_into_branch(dict(shared.PR, headRefOid=head))
+        self.assertEqual(self.merged_records(sha), [newer])
+
+    def test_a_union_over_the_cap_is_refused_and_the_branch_is_left_alone(self):
+        many = [record(model=f'm{i}') for i in range(giveup.MAX_RECORDS)]
+        head = self.commit_record('contrib', self.doc(record(model='mine')), 'pr record')
+        self.commit_record('main', self.doc(*many), 'main records')
+        git(self.root, 'checkout', '--quiet', 'contrib')
+        self.assertIsNone(self.bot().merge_main_into_branch(dict(shared.PR, headRefOid=head)))
+        self.assertEqual(self.fork_head(), head)
+
+    def test_a_record_conflict_beside_an_unsafe_source_conflict_aborts_the_whole_merge(self):
+        head = self.pr_commit(header=['// Evidence: pr\n'], body=BODY[:2] + ['int f() { return 2; }\n'],
+                              extra={RECORD: [self.doc(record(model='mine'))]})
+        git(self.root, 'checkout', '--quiet', 'main')
+        write(self.root, RECORD, [self.doc(record(model='main'))])
+        git(self.root, 'add', '-A')
+        git(self.root, 'commit', '--quiet', '-m', 'main record')
+        git(self.root, 'push', '--quiet', 'origin', 'main')
+        git(self.root, 'checkout', '--quiet', 'contrib')
+        self.main_commit(header=['// Sibling: main\n'], body=BODY[:2] + ['int f() { return 3; }\n'])
+        self.assertIsNone(self.bot().merge_main_into_branch(dict(shared.PR, headRefOid=head)))
+        self.assertEqual(self.fork_head(), head)
+
+
+class ConflictFilesTests(Repository, unittest.TestCase):
+    def test_the_sticky_names_the_conflicting_unit(self):
+        head = self.pr_commit(header=['// Evidence: pr\n'], body=BODY[:2] + ['int f() { return 2; }\n'])
+        self.main_commit(header=['// Sibling: main\n'], body=BODY[:2] + ['int f() { return 3; }\n'])
+        bot = self.bot()
+        pr = dict(shared.PR, headRefOid=head, mergeable='CONFLICTING')
+        self.assertEqual(bot.conflict_files(pr), [UNIT])
+        state = pr_bot.State(self.work / 'state', pr['number'], head)
+        bot.conflicting(pr, state)
+        self.assertEqual(len(bot.said), 1)
+        self.assertIn(f'{pr_bot.CONFLICT_FILES_LINE} `{UNIT}`.', bot.said[0][0])
+        self.assertEqual(state.get('conflict_logic'), pr_bot.CONFLICT_LOGIC)
+
+    def test_a_clean_merge_or_a_missing_head_lists_nothing(self):
+        head = self.pr_commit(header=['// Evidence: pr\n'])
+        self.main_commit(body=BODY + ['int g() { return 2; }\n'])
+        bot = self.bot()
+        self.assertEqual(bot.conflict_files(dict(shared.PR, headRefOid=head)), [])
+        self.assertEqual(bot.conflict_files(dict(shared.PR, headRefOid='e' * 40)), [])
 
 
 class AfterTheBotsMergeTests(unittest.TestCase):

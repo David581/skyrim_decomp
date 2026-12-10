@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x30da20",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "the floor as an if subtract and as a ternary (ternary fixed the subtract)",
+        "an early return",
+        "one combined condition and separate ifs",
+        "a result flag",
+        "reversed operands (right registers, wrong subtract)",
+        "a local copy of the centre, half computed first",
+        "a by value cell coordinate helper",
+        "a range helper over a short point, a short point cell local",
+        "a ternary absolute value",
+        "the o2-os and o2-fpfast recipes"
+      ],
+      "still_differs": "the target keeps the point pointer in the second argument register and copies this, with the cell x value elsewhere; ours copies the point pointer, one byte longer",
+      "suspected_cause": "an allocator choice from a source shape not found, possibly another absolute value form or helper boundary",
+      "best_similarity": 67.72,
+      "similarity_basis": "aligned matching bytes of the shared draft, from a fresh compare",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/30da20.cpp"
+      }
+    }
+  ]
+}

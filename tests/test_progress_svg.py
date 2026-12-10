@@ -173,5 +173,50 @@ class ProgressSvgTests(unittest.TestCase):
         self.assertLessEqual(shown, st['matched'])
 
 
+class UnitReadOrderTests(unittest.TestCase):
+    """Reading accepted records in inventory order must not decompress a shard more than once."""
+
+    def setUp(self):
+        import json
+        import lzma
+        import tempfile
+        self.lzma = lzma
+        self.tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(self.tmp.cleanup)
+        self.root = Path(self.tmp.name)
+        build = self.root / 'reports' / 'b1'
+        (build / 'packs').mkdir(parents=True)
+        self.fns, shards = [], {}
+        # Three shards visited round-robin: the worst case for a cache that holds one shard.
+        for i in range(12):
+            rva = (i % 3) * 0x10000 + 0x1000 + i * 0x10
+            name = f'0x{rva:x}.json'
+            area, cls = ('Alpha', f'Class{i % 4}') if i % 2 else ('Beta', f'Class{i % 4}_{rva:x}')
+            record = json.dumps({'source': {'compiled': f'reconstruction/{area}/{cls}.cpp'}})
+            shards.setdefault(record_store.shard_of(name), {})[name] = record
+            self.fns.append(dict(id=f'f{i}', status='matched', size=4, name=f'X{i}::f', report=f'reports/b1/{name}'))
+        for (kind, shard), entries in shards.items():
+            (build / 'packs' / f'{kind}-{shard}.xz').write_bytes(record_store.encode(entries))
+
+    def count_decompressions(self, call):
+        real = self.lzma.decompress
+        calls = []
+        with mock.patch.object(record_store, 'CACHE_SHARDS', 1), \
+                mock.patch.object(record_store.lzma, 'decompress', side_effect=lambda *a: calls.append(1) or real(*a)):
+            record_store._cache.clear()
+            result = call()
+        return result, len(calls)
+
+    def test_units_keep_inventory_order_and_read_each_shard_once(self):
+        units, reads = self.count_decompressions(lambda: gen.units_of(self.fns, self.root))
+        self.assertEqual(reads, 3)
+        self.assertEqual(units, [('Alpha' if i % 2 else 'Beta', f'Class{i % 4}') for i in range(12)])
+
+    def test_stats_match_the_per_function_reading(self):
+        stats, _ = self.count_decompressions(lambda: gen.stats(dict(functions=self.fns), self.root))
+        self.assertEqual(stats['areas'], {'Alpha': 6, 'Beta': 6})
+        self.assertEqual(stats['classes'], {f'Class{c}': 3 for c in range(4)})
+
+
 if __name__ == '__main__':
     unittest.main()

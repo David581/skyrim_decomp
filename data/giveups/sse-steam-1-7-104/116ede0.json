@@ -59,6 +59,22 @@
       "best_code": {
         "kind": "none"
       }
+    },
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Plain conditionals, early returns, result local, and nested checks",
+        "Smart pointer and enum wrappers, inline helpers, bit-fields, and integer casts",
+        "Compiler optimization and codegen flag sweep"
+      ],
+      "still_differs": "Candidate and target differ in register-allocation and comparison-folding shape under the pinned recipe.",
+      "suspected_cause": "Unreproduced translation-unit or inlining context affecting compiler register scheduling.",
+      "model": "Gemini 4 Neon",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }

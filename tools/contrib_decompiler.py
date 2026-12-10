@@ -61,7 +61,7 @@ def resource_problem(ctx):
         return 'available RAM could not be measured'
     if available < ANALYSIS_RAM:
         return f'{available / 1024**3:.1f} GiB available RAM; need 18 GiB (16 GiB heap plus 2 GiB margin)'
-    path = ctx.private
+    path = ctx.shared
     while not path.exists():
         path = path.parent
     free = shutil.disk_usage(path).free
@@ -97,7 +97,9 @@ def api():
 
 
 def directory(ctx):
-    return ctx.private / 'decompiler'
+    """The one decompiler install and analysis project per clone (about 3 GB plus the analysis),
+    shared by every worktree: a worktree's own `.local` must not start a second import."""
+    return ctx.shared / 'decompiler'
 
 
 def pins(ctx):
@@ -316,8 +318,8 @@ def process_alive(pid):
 
 
 @contextmanager
-def project_lock(project, blocking=False):
-    with (project / 'worker.lock').open('a+b') as lock:
+def project_lock(project, blocking=False, name='worker.lock'):
+    with (project / name).open('a+b') as lock:
         lock.seek(0)
         if sys.platform == 'win32':
             import msvcrt
@@ -450,7 +452,8 @@ def setup_locked(ctx, exe, project, no_install):
             if ctx.windows else {'start_new_session': True}
         worker = subprocess.Popen([sys.executable, str(ctx.repo / 'tools/contrib_decompiler.py'),
                                    '--worker', str(ctx.repo), str(ctx.private), str(project)],
-                                  env=ctx.env, stdin=subprocess.DEVNULL, stdout=log, stderr=log, **kwargs)
+                                  env=dict(ctx.env, SR_SHARED_DIR=str(ctx.shared_local)),
+                                  stdin=subprocess.DEVNULL, stdout=log, stderr=log, **kwargs)
     write_json(project / 'state.json', dict(state='starting', pid=worker.pid, started=time.time(), heap=HEAP))
     ctx.say(f'decompiler started (worker {worker.pid}); progress: {project / "state.json"}; '
             f'private analysis log: {project / "analysis.log"}')
@@ -602,14 +605,20 @@ def decompile(ctx, rva, dest, *, required=True):
     export = project / 'exports' / f'{rva:x}'
     export.mkdir(parents=True, exist_ok=True)
     selector = export / 'rvas.txt'
-    selector.write_text(f'0x{rva:x}\n', encoding='utf-8')
     source = export / f'{rva:x}' / 'decomp.c'
-    source.unlink(missing_ok=True)
-    with project_alias(ctx, project) as alias, (export / 'headless.log').open('wb') as log:
-        cmd, env = launch_command(ctx, alias, '-process', Path(exe).name, '-noanalysis', '-readOnly',
-                                  '-preScript', 'ContribConfigure.java', '-postScript', 'ExportPack.java', selector, export, 'contrib')
-        result = ctx.run(cmd, env=env, stdout=log, stderr=log, timeout=180)
-    text = source.read_text(encoding='utf-8') if source.is_file() else ''
+    # One headless process at a time per project: Ghidra locks an open project, and the project is
+    # shared by every worktree of the clone, so a second drafter waits here instead of failing.
+    with project_lock(project, blocking=True, name='decompile.lock') as acquired:
+        if not acquired:
+            raise c.Stop(c.FAILED, 'another decompile holds the shared project and did not finish in time',
+                         f'{ctx.cli} decomp 0x{rva:x}')
+        selector.write_text(f'0x{rva:x}\n', encoding='utf-8')
+        source.unlink(missing_ok=True)
+        with project_alias(ctx, project) as alias, (export / 'headless.log').open('wb') as log:
+            cmd, env = launch_command(ctx, alias, '-process', Path(exe).name, '-noanalysis', '-readOnly',
+                                      '-preScript', 'ContribConfigure.java', '-postScript', 'ExportPack.java', selector, export, 'contrib')
+            result = ctx.run(cmd, env=env, stdout=log, stderr=log, timeout=180)
+        text = source.read_text(encoding='utf-8') if source.is_file() else ''
     if result.returncode or not text.startswith('// ' + WARNING) \
             or not text.rstrip().endswith('// END PRIVATE DECOMPILER HINT'):
         raise c.Stop(c.FAILED, 'local decompilation failed; inspect private headless.log',

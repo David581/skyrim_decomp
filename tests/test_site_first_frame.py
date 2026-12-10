@@ -8,6 +8,9 @@ sys.path.insert(0, str(ROOT / 'tools'))
 
 import site_first_frame as first_frame
 
+sys.path.insert(0, str(ROOT / 'tests'))
+from site_checkout import require_site
+
 
 def shipped_sheets():
     return {name: first_frame.inline_art((ROOT / 'site' / name).read_text(encoding='utf-8'))
@@ -15,6 +18,9 @@ def shipped_sheets():
 
 
 class FirstFrameTests(unittest.TestCase):
+    def setUp(self):
+        require_site(ROOT)
+
     def test_every_page_and_stylesheet_ships_complete(self):
         import build_leaderboard
         import build_site

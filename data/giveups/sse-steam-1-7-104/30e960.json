@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x30e960",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "a ternary begin and end (spilled the iterator)",
+        "the end computed once by a range for",
+        "a constructor skip loop and a separate skip step",
+        "flag loops in several forms",
+        "begin through a null iterator default",
+        "a plain loop and a visitor lambda (lambda gave the right registers)",
+        "a ternary for the found cell",
+        "post decrement forms"
+      ],
+      "still_differs": "the target zeroes the iterator registers before the entries null test and skips the scan on null, tests the bound at the top and the flag at the bottom, and selects the old cell with a conditional move",
+      "suspected_cause": "the exact shape of the engine scatter table iterator and its for each helper, which no merged unit shows yet",
+      "best_similarity": 69.87,
+      "similarity_basis": "aligned matching bytes of the shared draft, from a fresh compare",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/30e960.cpp"
+      }
+    }
+  ]
+}

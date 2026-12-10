@@ -8,7 +8,10 @@ RVAs, sibling names, paths and scores only; no bytes and no disassembly are prin
 A hit is a lead for where to read, never evidence about the Skyrim binary.
 """
 import collections
+import hashlib
 import json
+import os
+import pickle
 import re
 import subprocess
 import sys
@@ -77,6 +80,14 @@ class Matcher:
                 for g in entry['sh']:
                     self.post[g].append(len(self.entries) - 1)
 
+    def __getstate__(self):
+        return {k: v for k, v in self.__dict__.items() if k != '_shingles'}
+
+    def __setstate__(self, state):
+        from shape import shingles
+        self.__dict__.update(state)
+        self._shingles = shingles
+
     def query(self, sig, topn=TOP):
         from shape import POSTING_CAP, jaccard
         n = len(sig['mn'])
@@ -119,27 +130,76 @@ class Matcher:
         return [x for x in out if x[0] >= FLOOR][:topn]
 
 
+CACHE_FORMAT = 1
+
+
+def _cache_path(index_dir, digests):
+    """Where the built matcher for exactly these verified index files is kept, beside the files."""
+    stamp = hashlib.sha256((Path(__file__).read_bytes() + (HERE / 'f3x64' / 'shape.py').read_bytes()
+                            + repr((CACHE_FORMAT, sorted(digests.items()))).encode())).hexdigest()[:20]
+    return Path(index_dir) / f'matcher-{stamp}.pickle'
+
+
+def _cached_matcher(path):
+    """The matcher saved by an earlier run, or None; any unreadable or foreign file is a miss."""
+    try:
+        with open(path, 'rb') as handle:
+            matcher = pickle.load(handle)
+        return matcher if isinstance(matcher, Matcher) else None
+    except Exception:  # noqa: BLE001 - a damaged cache must only cost a rebuild
+        return None
+
+
+def _save_matcher(path, matcher):
+    """Keep only the newest matcher file: the index is replaced as a whole when its pin changes."""
+    tmp = Path(f'{path}.{os.getpid()}.tmp')
+    try:
+        with open(tmp, 'wb') as handle:
+            pickle.dump(matcher, handle, protocol=pickle.HIGHEST_PROTOCOL)
+        os.replace(tmp, path)
+        for old in Path(path).parent.glob('matcher-*.pickle'):
+            if old != Path(path):
+                old.unlink(missing_ok=True)
+    except OSError:
+        tmp.unlink(missing_ok=True)  # an unwritable index directory only costs the next run a rebuild
+
+
 def load_matcher(index_dir, pins_path):
-    """(Matcher, pins) from the downloaded files, or (None, reason) when the index is unusable."""
+    """(Matcher, pins) from the downloaded files, or (None, reason) when the index is unusable.
+
+    Building the matcher takes seconds, so the built form is saved beside the verified index files and
+    reused while their SHA-256 values and this code are unchanged.
+    """
     try:
         pins = x64_index.load_pins(pins_path)
     except (OSError, ValueError, x64_index.IndexError_) as exc:
         return None, f'pin file unreadable ({exc})'
-    games = []
+    found, digests = [], {}
     for game in sorted(pins['assets']):
         path = Path(index_dir) / pins['assets'][game]['name']
         if not path.is_file():
             continue
         try:
-            x64_index.verify(path, game, pins)
-            games.append((game, short_source(pins['assets'][game]['source']), x64_index.unpack(path, game)))
+            digests[game] = x64_index.verify(path, game, pins)
         except (OSError, ValueError, x64_index.IndexError_) as exc:
             return None, f'{path.name} is unusable ({exc})'
-    if not games:
+        found.append((game, path))
+    if not found:
         return None, 'missing'
-    key = (str(index_dir), tuple(g[0] for g in games))
+    key = (str(index_dir), tuple(digests.items()))
     if key not in _loaded:
-        _loaded[key] = Matcher(games)
+        cache = _cache_path(index_dir, digests)
+        matcher = _cached_matcher(cache)
+        if matcher is None:
+            games = []
+            for game, path in found:
+                try:
+                    games.append((game, short_source(pins['assets'][game]['source']), x64_index.unpack(path, game)))
+                except (OSError, ValueError, x64_index.IndexError_) as exc:
+                    return None, f'{path.name} is unusable ({exc})'
+            matcher = Matcher(games)
+            _save_matcher(cache, matcher)
+        _loaded[key] = matcher
     return _loaded[key], pins
 
 

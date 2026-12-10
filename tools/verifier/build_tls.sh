@@ -5,6 +5,9 @@
 # tls_cases.cpp is compiled and linked into tls.dll with the first recipe's flags (as
 # build_eh.sh does); tls_variant.cpp is compiled only, as the perturbed candidate.
 set -euo pipefail
+# A fresh Wine prefix must never open the Mono/Gecko installer window.
+export WINEDEBUG=${WINEDEBUG:--all}
+export WINEDLLOVERRIDES="${WINEDLLOVERRIDES:+$WINEDLLOVERRIDES;}mscoree,mshtml="
 
 MSVC=$1
 OUT=$2

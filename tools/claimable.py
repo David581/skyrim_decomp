@@ -150,9 +150,19 @@ def resolve_many(root, build_id, rvas, table=None, *, sizes=None):
     return {rva: entry(build_id, rva, size, classes.get(rva)) for rva, size in selected.items()}
 
 
-def load_table(path):
-    """The private function table by RVA, or None when it is not on this machine."""
+def load_table(path, only=None):
+    """The private function table by RVA, or None when it is not on this machine.
+
+    `only` (a set of RVAs) keeps just those rows and parses just their lines: the table has hundreds of
+    thousands of rows and a caller asking about a few should not pay for all of them. A table that is not
+    written with the exporter's `"rva": <n>` spelling is parsed in full, so the answer never differs.
+    """
     path = Path(path)
     if not path.is_file():
         return None
-    return {row['rva']: row for row in map(json.loads, path.read_text().splitlines()) if row.get('rva') is not None}
+    lines = path.read_text().splitlines()
+    if only is not None and lines and '"rva": ' in lines[0]:
+        needles = tuple(f'"rva": {rva}' for rva in only)
+        lines = [line for line in lines if any(n in line for n in needles)]
+    rows = (row for row in map(json.loads, lines) if row.get('rva') is not None)
+    return {row['rva']: row for row in rows if only is None or row['rva'] in only}

@@ -18,6 +18,28 @@
         "kind": "draft",
         "ref": "drafts/sse-steam-1-7-104/3c86b0.cpp"
       }
+    },
+    {
+      "category": "register-schedule",
+      "tried": [
+        "if-assign inside a not-found and in-range loop",
+        "conditional assign keeping the old result in both orders",
+        "conditional assign with nullptr",
+        "swapped loop tests",
+        "operator[] with a 32-bit index",
+        "int index",
+        "the 19.00 recipe"
+      ],
+      "still_differs": "the target widens the 32-bit index on every pass and builds the index and null fallback from the result zero; the candidate keeps a 64-bit index and is 4 bytes shorter",
+      "suspected_cause": "the index type or lifetime differs, perhaps a 64-bit counter compared as 32-bit through an accessor",
+      "best_similarity": 58.82,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }

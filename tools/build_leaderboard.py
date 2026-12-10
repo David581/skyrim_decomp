@@ -53,13 +53,21 @@ def tier(count):
 def standings(root, data):
     totals = defaultdict(lambda: dict(functions=0, bytes=0))
     seen = set()
+    accepted = []
     for fn in data['functions']:
         identity = fn['build_id'], fn['rva']
         if fn['status'] != 'matched' or identity in seen:
             continue
         seen.add(identity)
-        record = json.loads(record_store.read_text(root / fn['report']))
-        for name in credit(fn, record, root):
+        accepted.append(fn)
+    # Records are read shard by shard: the inventory is not in shard order and the shard cache holds a
+    # fraction of the shards, so inventory order decompresses most shards many times over.
+    credited = {}
+    for index in sorted(range(len(accepted)), key=lambda i: record_store.shard_key(root / accepted[i]['report'])):
+        fn = accepted[index]
+        credited[index] = credit(fn, json.loads(record_store.read_text(root / fn['report'])), root)
+    for index, fn in enumerate(accepted):
+        for name in credited[index]:
             totals[name]['functions'] += 1
             totals[name]['bytes'] += fn['size']
     return [dict(contributor=name, **counts, tier=tier(counts['functions']))

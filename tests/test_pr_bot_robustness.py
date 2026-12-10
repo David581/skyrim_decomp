@@ -391,6 +391,87 @@ class GhFailureTests(WorkDir):
         self.assertEqual(gh.failed(), 60)
 
 
+class GhCauseTests(WorkDir):
+    """The cause a failed gh call names decides how long the whole bot waits."""
+
+    def test_messages_are_classified_by_cause(self):
+        cases = {
+            'HTTP 502: Bad Gateway (https://api.github.com/graphql)': 'server',
+            'HTTP 503: Service Unavailable': 'server',
+            'Post "https://api.github.com/graphql": dial tcp: lookup api.github.com: no such host': 'network',
+            'Get "https://api.github.com/x": net/http: TLS handshake timeout': 'network',
+            'read tcp 10.0.0.2:5555->140.82.112.5:443: connection reset by peer': 'network',
+            'GraphQL: API rate limit already exceeded for user ID 1.': 'rate-limit',
+            'HTTP 403: API rate limit exceeded for user ID 1. (https://api.github.com/x)': 'rate-limit',
+            'HTTP 403: You have exceeded a secondary rate limit. Please wait a few minutes': 'secondary',
+            'HTTP 401: Bad credentials': 'auth',
+            'HTTP 404: Not Found': 'client',
+            'GraphQL: Could not resolve to a PullRequest with the number of 9.': 'client',
+            'something unexpected': 'other',
+            '': 'other',
+        }
+        for text, kind in cases.items():
+            with self.subTest(text=text):
+                self.assertEqual(pr_bot.classify_gh_failure(text), kind)
+
+    def test_a_failed_gh_call_carries_its_cause_and_a_quota_its_reset(self):
+        bot = pr_bot.Bot(root=ROOT, work=self.work)
+        failed = subprocess.CompletedProcess(['gh'], 1, b'', b'HTTP 502: Bad Gateway\n')
+        with mock.patch.object(subprocess, 'run', return_value=failed):
+            with self.assertRaises(pr_bot.GhFailure) as raised:
+                bot.run(['gh', 'pr', 'list'])
+        self.assertEqual((raised.exception.kind, raised.exception.retry_after), ('server', None))
+        self.assertIn('server: HTTP 502', str(raised.exception))
+        limited = subprocess.CompletedProcess(['gh'], 1, b'', b'GraphQL: API rate limit already exceeded\n')
+        status = subprocess.CompletedProcess(['gh'], 0, json.dumps({'resources': {
+            'core': {'remaining': 40, 'reset': 1000}, 'graphql': {'remaining': 0, 'reset': 1900}}}).encode(), b'')
+        with mock.patch.object(subprocess, 'run', side_effect=[limited, status]), \
+                mock.patch.object(time, 'time', return_value=1000.0):
+            with self.assertRaises(pr_bot.GhFailure) as raised:
+                bot.run(['gh', 'pr', 'list'])
+        self.assertEqual((raised.exception.kind, raised.exception.retry_after), ('rate-limit', 905.0))
+
+    def test_a_timeout_is_its_own_cause(self):
+        bot = pr_bot.Bot(root=ROOT, work=self.work)
+        with mock.patch.object(subprocess, 'run', side_effect=subprocess.TimeoutExpired(['gh'], 1)):
+            with self.assertRaises(pr_bot.GhFailure) as raised:
+                bot.run(['gh', 'pr', 'list'], timeout=1)
+        self.assertEqual(raised.exception.kind, 'timeout')
+
+    def test_reset_time_comes_only_from_an_exhausted_resource(self):
+        self.assertIsNone(pr_bot.rate_limit_reset({'resources': {'core': {'remaining': 3, 'reset': 50}}}, 0))
+        self.assertEqual(pr_bot.rate_limit_reset({'resources': {'core': {'remaining': 0, 'reset': 50}}}, 20), 35)
+
+    def test_the_wait_follows_the_cause(self):
+        def waits(kind, count, retry=None):
+            now = [0.0]
+            gh = pr_bot.GhBackoff(clock=lambda: now[0])
+            return [gh.failed(pr_bot.GhFailure('x', kind, retry)) for _ in range(count)]
+        self.assertEqual(waits('server', 5), [15, 30, 60, 120, 120])
+        self.assertEqual(waits('network', 3), [15, 30, 60])
+        self.assertEqual(waits('timeout', 3), [30, 60, 120])
+        self.assertEqual(waits('secondary', 5), [120, 240, 480, 900, 900])
+        self.assertEqual(waits('rate-limit', 2, retry=1800), [1800, 1800])
+        self.assertEqual(waits('rate-limit', 2, retry=90000), [3600, 3600])
+        self.assertEqual(waits('other', 3), [60, 120, 240])
+        gh = pr_bot.GhBackoff(clock=lambda: 0.0)
+        self.assertEqual(gh.failed(ValueError('not a gh error')), 60)
+
+    def test_the_meter_counts_calls_by_kind_and_failures_by_cause_per_window(self):
+        now = [0.0]
+        meter = pr_bot.GhMeter(clock=lambda: now[0])
+        for argv in (['gh', 'pr', 'list', '-R', 'x'], ['gh', 'api', 'repos/o/r/issues/12/comments?per_page=100'],
+                     ['gh', 'api', 'repos/o/r/issues/13/comments?per_page=100']):
+            meter.call(argv)
+        meter.failed('server')
+        now[0] = 120.0
+        line = meter.report(ticks=2)
+        self.assertIn('3 (1.5 per tick, 1.5 per min', line)
+        self.assertIn('api repos/o/r/issues/N/comments 2', line)
+        self.assertIn('failures: server 1', line)
+        self.assertIn('0 (0.0 per tick', meter.report(ticks=1))
+
+
 class VerifierHostTests(WorkDir):
     def bot(self):
         bot = pr_bot.Bot(root=ROOT, work=self.work)
@@ -531,6 +612,101 @@ class PoolTests(WorkDir):
         self.assertEqual(pr_bot.poll(bot, 0, workers=1, sleep=sleep, restart_on=marker), 0)
         # One slot, one PR started before the pin changed; the other never started and the loop ended by itself.
         self.assertEqual(len(calls), 1)
+
+    def test_a_watcher_that_pins_a_new_revision_stops_the_loop_without_waiting_for_the_hourly_restart(self):
+        marker = Path(tempfile.mkdtemp()) / 'pin'
+        marker.write_text('old')
+        bot = self.pool_bot(lambda *a: [], lambda pr, tree: None)
+        bot.work.mkdir(parents=True, exist_ok=True)
+        checks, naps = [], []
+
+        class Watcher:
+            def check(self):
+                checks.append(1)
+                if len(checks) == 2:
+                    marker.write_text('new')  # origin/main moved: the replay passed and the pin was written
+                return 'pinned' if len(checks) == 2 else 'current'
+
+        def sleep(seconds):
+            naps.append(seconds)
+            time.sleep(0.05)  # the check runs beside the loop
+        self.assertEqual(pr_bot.poll(bot, 60, workers=1, sleep=sleep, restart_on=marker, watcher=Watcher(),
+                                     watch_every=0, restart_after=3600), 0)
+        self.assertEqual(len(checks), 2)
+        self.assertLessEqual(len(naps), 5)
+
+    def test_a_watcher_that_raises_does_not_stop_the_poll(self):
+        marker = Path(tempfile.mkdtemp()) / 'pin'
+        marker.write_text('old')
+        bot = self.pool_bot(lambda *a: [], lambda pr, tree: None)
+        bot.work.mkdir(parents=True, exist_ok=True)
+
+        class Watcher:
+            def check(self):
+                raise OSError('disk full')
+        pr_bot.poll(bot, 0, workers=1, sleep=lambda s: time.sleep(0.02), rounds=3, restart_on=marker,
+                    watcher=Watcher(), watch_every=0)
+
+    def test_a_new_pin_is_noticed_on_a_short_tick_while_prs_run(self):
+        marker = Path(tempfile.mkdtemp()) / 'pin'
+        marker.write_text('old')
+        release, started = threading.Event(), threading.Event()
+
+        def arrived(pr, tree):
+            started.set()
+            release.wait(5)
+        bot = self.pool_bot(lambda *a: self.prs(1), arrived)
+        bot.work.mkdir(parents=True, exist_ok=True)
+        naps = []
+
+        def sleep(seconds):
+            naps.append(seconds)
+            started.wait(5)
+            marker.write_text('new')
+            if len(naps) >= 3:
+                release.set()
+        pr_bot.poll(bot, 60, workers=1, sleep=sleep, restart_on=marker)
+        self.assertEqual(naps[0], 60)
+        self.assertEqual(set(naps[1:]), {pr_bot.DRAIN_TICK})
+
+    def held_state(self, number, head, updated, seen_at):
+        state = pr_bot.State(self.work / 'state', number, head)
+        state.set('summary', {'blocked': 'self-review'})
+        state.set('recheck_seen', dict(updated=updated, at=seen_at))
+
+    def test_a_held_head_is_not_rechecked_until_its_pr_changes(self):
+        rechecked = []
+        bot = self.pool_bot(lambda *a: [], lambda pr, tree: None)
+        listing = self.prs(1, 2)
+        listing[0]['updatedAt'], listing[1]['updatedAt'] = 'T1', 'T2'
+        bot.gh_json = lambda *a: listing
+        self.held_state(1, listing[0]['headRefOid'], 'T1', time.time())  # unchanged since the last look
+        self.held_state(2, listing[1]['headRefOid'], 'T0', time.time())  # the PR moved since
+        with mock.patch.object(pr_bot, 'recheck_self_review', lambda slots, gh, pr: rechecked.append(pr['number'])):
+            pr_bot.poll(bot, 0, workers=2, sleep=lambda s: None, rounds=1)
+        self.assertEqual(rechecked, [2])
+
+    def test_a_held_head_is_rechecked_after_the_maximum_age_even_when_unchanged(self):
+        state = pr_bot.State(self.work / 'state', 1, 'a' * 40)
+        state.set('recheck_seen', dict(updated='T1', at=1000.0))
+        pr = {'updatedAt': 'T1'}
+        self.assertFalse(pr_bot.recheck_due(state, pr, 1000.0 + pr_bot.RECHECK_MAX_AGE - 1))
+        self.assertTrue(pr_bot.recheck_due(state, pr, 1000.0 + pr_bot.RECHECK_MAX_AGE))
+        self.assertTrue(pr_bot.recheck_due(state, {}, 1001.0))  # no update time to compare: always look
+        self.assertTrue(pr_bot.recheck_due(pr_bot.State(self.work / 'state', 9, 'b' * 40), pr, 1001.0))
+
+    def test_a_pr_handed_over_from_a_fresh_listing_is_not_read_again(self):
+        reads = []
+        slot = mock.Mock(maintainers=set())
+        slot.gh_json = lambda *a: reads.append(a) or dict(next(iter(self.prs(1))), state='OPEN')
+        fresh = dict(self.prs(1)[0], listed_at=time.time())
+        self.assertEqual(pr_bot.current(slot, fresh), fresh)
+        self.assertEqual(reads, [])
+        stale = dict(fresh, listed_at=time.time() - pr_bot.LISTING_FRESH - 1)
+        self.assertEqual(pr_bot.current(slot, stale)['number'], 1)
+        self.assertEqual(len(reads), 1)
+        self.assertEqual(pr_bot.current(slot, self.prs(1)[0])['number'], 1)  # no listing time at all: read it
+        self.assertEqual(len(reads), 2)
 
     def test_an_unchanged_pin_does_not_restart_the_bot(self):
         marker = Path(tempfile.mkdtemp()) / 'pin'

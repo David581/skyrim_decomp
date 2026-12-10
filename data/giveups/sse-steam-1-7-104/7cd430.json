@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x7cd430",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Tried a distinct class derived from the scrap-array specialization with its own destructor. The 2013 map does not support that type, so it was dropped.",
+        "Used the community scrap-array alias and destroyed storage through the array and allocator.",
+        "Moved the early exit from the loop body into the loop condition.",
+        "Tried a conditional expression and inverted branches to select the resolved actor or null.",
+        "Tried a member initializer for the array size while retaining the existing zeroing path in the best version.",
+        "Cleared the array size before releasing its allocator storage."
+      ],
+      "still_differs": "After the lookup, the compiled handler reloads the resolved pointer and sets the default selection in the opposite order.",
+      "suspected_cause": "The compiler schedules the independent pointer reload and default selection differently with the supported scrap-array alias and scoped owner.",
+      "best_similarity": 98.43260188087774,
+      "similarity_basis": "aligned matching bytes",
+      "model": "gpt-6.2-sol + claude-opus-5-5",
+      "harness": "sr compare",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/7cd430.cpp"
+      }
+    }
+  ]
+}

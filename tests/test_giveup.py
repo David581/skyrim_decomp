@@ -252,5 +252,36 @@ class Scope(unittest.TestCase):
             self.assertEqual([codes for _n, codes in found], [expect] if expect else [])
 
 
+
+class UnionTests(unittest.TestCase):
+    NAME = f'data/giveups/{BUILD}/3298d0.json'
+
+    def doc(self, *records, rva='0x3298d0'):
+        return giveup.dump(dict(schema=1, build_id=BUILD, rva=rva, records=list(records)))
+
+    def test_main_first_then_the_prs_new_records(self):
+        mine, theirs = record(model='a'), record(model='b')
+        merged = giveup.union_records(self.doc(mine), self.doc(theirs), self.NAME)
+        self.assertEqual(json.loads(merged)['records'], [theirs, mine])
+        self.assertEqual(giveup.validate(self.NAME, merged), [])
+
+    def test_a_record_main_already_extends_is_dropped(self):
+        older = record(tried=['a'])
+        newer = dict(older, tried=['a', 'b'])
+        self.assertEqual(json.loads(giveup.union_records(self.doc(older), self.doc(newer)))['records'], [newer])
+        other_model = dict(older, model='x')
+        self.assertFalse(giveup.extends(other_model, newer))
+        self.assertFalse(giveup.extends(dict(older, tried=['b']), newer))
+
+    def test_unsafe_inputs_return_none(self):
+        base = self.doc(record())
+        self.assertIsNone(giveup.union_records('{', base))
+        self.assertIsNone(giveup.union_records('[]', base))
+        self.assertIsNone(giveup.union_records(self.doc(record(), rva='0x10'), base))
+        self.assertIsNone(giveup.union_records(base.replace('"records": [', '"records": 3, "x": ['), base))
+        full = self.doc(*[record(model=f'm{i}') for i in range(giveup.MAX_RECORDS)])
+        self.assertIsNone(giveup.union_records(self.doc(record(model='new')), full))
+        self.assertIsNone(giveup.union_records(base, base, 'data/giveups/elsewhere.json'))
+
 if __name__ == '__main__':
     unittest.main()

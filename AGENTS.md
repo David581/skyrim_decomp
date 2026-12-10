@@ -1,5 +1,10 @@
 # Agent entry point
 
+This repository reconstructs functions of The Elder Scrolls V: Skyrim Special Edition 1.7.104
+(the build pinned in `builds/target.json`) as readable C++ that compiles to the same bytes. A
+function is done when it is `matched` under the rule in "Flow for everyone" below; everything
+else here protects that claim or keeps private inputs private.
+
 **Told only "go"** (or "start", "contribute", "help out"), with no internal role brief? You are an
 external contributor: follow [docs/go.md](docs/go.md) now.
 
@@ -22,7 +27,9 @@ Intake operators: [watcher runbook](docs/watcher.md) and [service setup](docs/pr
 
 Read `LEGAL.md`, `PROVENANCE.md` and `docs/clean-room.md` before research or publication.
 [The full acceptance specification](docs/verification.md) remains authoritative; the contributor
-card explains the local-pass boundary. Follow `docs/anti-eu-bureaucracy.md`. This repository is
+card explains the local-pass boundary. Follow `docs/anti-eu-bureaucracy.md`: process exists only
+where it prevents a false match or a leak, so when instructions are silent, take the cheapest
+option that keeps that floor, note it in one line and continue. This repository is
 independent of Mudcrab; never apply another checkout's build/cache instructions here.
 
 ## Keep private inputs private
@@ -123,7 +130,7 @@ measure on the single PR instead.
 - Mark a function `matched` only under the implemented matching gate and acceptance rule in
   `docs/verification.md`: byte match on two hosts plus one Reviewer
   approval, integration. Bootstrap CI checks only publication hygiene, metadata and site
-  generation; it does NOT compare against the game. The separate CI-hash job (docs/verification.md, "CI hash check as the second host") does compare compiled functions against published target hashes and counts as the second verifier host.
+  generation; it does not compare against the game. The separate CI-hash job (docs/verification.md, "CI hash check as the second host") does compare compiled functions against published target hashes and counts as the second verifier host.
 - A byte match is not yet readable source. [docs/code-rules.md](docs/code-rules.md) holds the code rules and
   the project profile; `python3 tools/check_code_rules.py --list <files>` reports a unit's findings. It is
   advisory and changes no gate.

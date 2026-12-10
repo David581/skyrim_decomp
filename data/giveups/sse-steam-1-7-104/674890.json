@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x674890",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "nested ifs with a flag",
+        "the speed in a named local",
+        "a direct bool assignment (worse)",
+        "a reversed comparison",
+        "the state in a named local",
+        "the process in a local",
+        "the velocity copied by value",
+        "the compiler setting sweep (default kept)"
+      ],
+      "still_differs": "same size and instructions; the target saves its one callee saved register into the second home slot instead of the first and multiplies into another vector register",
+      "suspected_cause": "an unnamed local or parameter reserving the first home slot (the known second home slot wall), possibly another real signature or owner",
+      "best_similarity": 75.36,
+      "similarity_basis": "aligned matching bytes of the shared draft, from a fresh compare",
+      "model": "claude-opus-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/674890.cpp"
+      }
+    }
+  ]
+}

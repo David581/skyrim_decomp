@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x6bdfd0",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "matrix inverse with std::fabs and fabsf"
+      ],
+      "still_differs": "cofactor product order and absolute value; the target masks the sign bit on the float while fabs widens to double",
+      "suspected_cause": "an inline float abs helper",
+      "best_similarity": 66.19,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-opus-5-5",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

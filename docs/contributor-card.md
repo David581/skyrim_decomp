@@ -40,12 +40,28 @@ includes affect each failed or unavailable comparison. A configured Windows PC c
 the compiles. Local compilation uses up to four jobs. `./sr compare --dependents` adds the
 working-tree recheck to a normal task comparison.
 
+`./sr start --unit reconstruction/<area>/<Class>.cpp` names the unit to use; when the file does not exist
+yet, `start` creates the header and source pair there (the file is named for the class, `<Class>_<hex>.cpp`
+for a split unit, or `FreeFunction_<rva>.cpp` for a free function, in an area from `tools/unit_paths.py`).
+`./sr compare` prints a `timing:` line and appends the same phase times (compile, bind, diff and the rest) to a
+private log, `<private store>/contrib/timings/compare.jsonl`; `python3 tools/phase_timer.py <log> compare`
+shows median and p90 per phase.
+
+`./sr next`, `claim` and `start` share one GitHub listing of open claims and open PRs per clone, in
+`<private store>/contrib/claims-cache.json` (about 175 KB) and `open-pr-files.json` (about 90 KB). A listing is
+reused for 10 and 5 minutes; past that a run refetches the list (about 3 s) and reads the comment timeline only
+for claims that changed or whose saved timeline is over an hour old. A cold run takes about 8 s (it was about
+50 s), a warm one under 2 s. Delete the two files to force a full refetch.
+
 `./sr start` keeps existing hand-written source as written. Add the declarations, bodies, function
 header lines and provenance for your new work. When it can tie a known name to the RVA, `start`
 records the name and its origin in the task.
 
 `next --class REGEX` ranks matching classes across all sizes. Add `--max-size` to limit the results.
 `claim ... --skip-conflicts` claims the functions nobody holds and names the others with their claim issues.
+`next`, `claim` and `start` also warn, without blocking, when another open PR already changes the unit the work
+lands in, and name that PR. Two PRs on one unit usually conflict when the second merges, so pick another unit or agree
+the split with that author first. The open-PR file list is one GitHub call, kept for five minutes in your `.local`.
 `next` offers callee-ready functions first. The complete list is published in shards indexed by
 `data/ready-queue.json` and regenerated with `tools/ready_queue.py`. The 500 ready functions that
 unblock the most callers per byte (`unlock_rank`) come before the rest. The ordering is advisory.

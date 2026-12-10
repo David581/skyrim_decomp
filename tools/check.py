@@ -9,9 +9,11 @@ import json
 import multiprocessing
 import os
 from pathlib import Path, PurePosixPath
+import pickle
 import re
 import subprocess
 import sys
+import time
 
 from compare import COMPARATOR_VERSION, CONTRACT_VERSION, REPORT_SCHEMA, comparator_source_sha256, sanitized
 from source_digest import INCLUDE_ROOTS, recipe_flag_problem
@@ -768,21 +770,69 @@ def _check_function(fn, target, root):
 
 
 # Entries are independent of each other, so a large inventory is split across forked workers.
-# Results come back in inventory order, so the first failure reported is the one a serial run
-# would report. Small inventories (tests, fresh checkouts) stay in-process.
+# Validating an entry reads its match and review records, which live in xz shards (record_store);
+# a worker keeps only a few decompressed, so entries are dispatched shard by shard and a shard is
+# unpacked about once per worker instead of once per run of 64 neighbours in inventory order.
+# Outcomes are still handed back in inventory order and an exception is raised where that entry
+# comes up, so the first failure reported is the one a serial run would report. Small inventories
+# (tests, fresh checkouts) stay in-process.
 _PARALLEL_MIN = 512
 _CHUNK = 64
 _WORK = None
 
 
-def _work(fn):
-    target, root = _WORK
-    outcome = _check_function(fn, target, root)
+def _shard_key(fn):
+    """The record shard an entry's validation reads first; '' for an entry without a record."""
+    report = fn.get('report')
+    return record_store.shard_key(Path(report))[0] if isinstance(report, str) else ''
+
+
+def _shard_groups(entries):
+    """Index lists, one per record shard, biggest first so the last group to finish is a small one."""
+    groups = {}
+    for index, fn in enumerate(entries):
+        groups.setdefault(_shard_key(fn), []).append(index)
+    return sorted(groups.values(), key=len, reverse=True)
+
+
+def _run_group(indices):
+    """[(index, ('ok', outcome) | ('err', exception), staleness learned)] for entries of one shard."""
+    entries, target, root = _WORK
     memo = _STALE_MEMO.get()
-    if memo is None or fn['status'] != 'matched':
-        return outcome, None
-    key = (str(ROOT if root is None else root), fn.get('id'), fn.get('report'))
-    return outcome, (key, memo.get(key))
+    results = []
+    for index in indices:
+        fn = entries[index]
+        try:
+            result = ('ok', _check_function(fn, target, root))
+        except Exception as exc:  # noqa: BLE001 - re-raised in inventory order by the caller
+            try:
+                pickle.dumps(exc)
+            except Exception:  # noqa: BLE001 - an exception the pool could not carry back
+                exc = ValueError(str(exc) or type(exc).__name__)
+            result = ('err', exc)
+        learned = None
+        if memo is not None and fn['status'] == 'matched':
+            key = (str(ROOT if root is None else root), fn.get('id'), fn.get('report'))
+            learned = (key, memo.get(key))
+        results.append((index, result, learned))
+    return results
+
+
+def _in_inventory_order(count, batches, memo=None):
+    """Yield outcomes of entries 0..count-1 in order from batches of results that arrive in any order."""
+    pending, wanted = {}, 0
+    for batch in batches:
+        for index, result, learned in batch:
+            pending[index] = (result, learned)
+        while wanted in pending:
+            (state, value), learned = pending.pop(wanted)
+            wanted += 1
+            if memo is not None and learned is not None and learned[1] is not None:
+                memo[learned[0]] = learned[1]
+            if state == 'err':
+                raise value
+            yield value
+    assert wanted == count
 
 
 def _check_functions(entries, target, root, *, staged=False):
@@ -801,20 +851,38 @@ def _check_functions(entries, target, root, *, staged=False):
     global _WORK
     # A machine capped by local_max_heavy gets no more workers than the slots it was granted.
     with local_load.heavy('check', want=jobs, foreground=False) as granted:
-        if granted < 2:
-            for fn in entries:
-                yield _check_function(fn, target, root)
-            return
-        _WORK = (target, root)
+        _WORK = (entries, target, root)
         try:
+            groups = _shard_groups(entries)
+            if granted < 2:
+                # The staleness memo is filled in this process, so nothing needs handing back.
+                yield from _in_inventory_order(len(entries), map(_run_group, groups))
+                return
             with multiprocessing.get_context('fork').Pool(granted) as pool:
-                memo = _STALE_MEMO.get()
-                for outcome, learned in pool.imap(_work, entries, chunksize=_CHUNK):
-                    if memo is not None and learned is not None and learned[1] is not None:
-                        memo[learned[0]] = learned[1]
-                    yield outcome
+                yield from _in_inventory_order(len(entries), pool.imap_unordered(_run_group, groups),
+                                               _STALE_MEMO.get())
         finally:
             _WORK = None
+
+
+def _record_evidence_exists(functions, root):
+    """{evidence path: whether it exists} for entries whose evidence is a packed record.
+
+    Over a quarter of the inventory cites its own match record, and the shard cache holds a fraction
+    of the shards, so asking in inventory order unpacks each shard dozens of times in the one process
+    that runs before the workers start. The answers do not depend on the order they are asked in, and
+    the validation loop still asks per entry, in order, so what it reports is unchanged.
+    """
+    base = ROOT if root is None else root
+    cited = [fn['evidence'] for fn in functions if isinstance(fn.get('evidence'), str)
+             and fn['evidence'].startswith('reports/')]
+    found = {}
+    for evidence in sorted(set(cited), key=lambda name: record_store.shard_key(Path(name))):
+        try:
+            found[evidence] = record_store.is_file(base / Path(evidence))
+        except Exception:  # noqa: BLE001 - the loop asks again and reports it at this entry
+            pass
+    return found
 
 
 def validate(data, target, root=None, stale_ok=False, *, staged=False):
@@ -841,6 +909,7 @@ def validate(data, target, root=None, stale_ok=False, *, staged=False):
             'Measured scope needs a reviewed inventory/schema extension; bootstrap totals stay null')
     seen, ranges, stale, heavy = set(), [], [], []
     require(isinstance(data['functions'], list), 'functions must be a list')
+    evidence_exists = _record_evidence_exists([fn for fn in data['functions'] if isinstance(fn, dict)], root)
     for fn in data['functions']:
         require(target['status'] == 'pinned', 'Pin target before recording functions')
         require(fn['build_id'] == target['build_id'], 'Function belongs to another build')
@@ -856,7 +925,8 @@ def validate(data, target, root=None, stale_ok=False, *, staged=False):
         path = Path(fn['evidence'])
         require(not path.is_absolute() and '..' not in path.parts and path.parts[0] in {'findings', 'reports'},
                 'Evidence must reference public findings or reports')
-        require(record_store.is_file((ROOT if root is None else root) / path), 'Evidence does not exist')
+        require(evidence_exists[fn['evidence']] if fn['evidence'] in evidence_exists
+                else record_store.is_file((ROOT if root is None else root) / path), 'Evidence does not exist')
         heavy.append(fn)
     # Units share headers and most entries share a unit, so resolving include closures once per
     # validation (not once per entry, per worker) is what keeps a full-inventory pass tolerable.
@@ -1391,17 +1461,25 @@ def run(staged=False, then=None, full=False):
         if names:
             return check_staged_scoped(ROOT, names)
     # Check anonymity before metadata/lint diagnostics could quote offending content.
+    started = time.monotonic()
     with sparse.full(ROOT):
+        expanded = time.monotonic()
         content_revision = []
         count = check_git(staged=staged, content_revision=content_revision)
+        scanned = time.monotonic()
         if staged:
             names = subprocess.check_output(['git', 'diff', '--cached', '--name-only', '--no-renames',
                                              '--diff-filter=AM', '-z', '--', 'reconstruction/'], cwd=ROOT)
             check_staged_sources(ROOT, [n for n in names.decode('utf-8').split('\0') if n.endswith(('.cpp', '.h'))])
         with source_digest_cache():
             data = load(staged=staged, publication_revision=content_revision[0] if content_revision else None)
+            validated = time.monotonic()
             if then is not None:
                 then(data)
+    # Where a slow check spends its time, in the job log; never part of a result.
+    print(f'TIMING checkout expansion {expanded - started:.0f}s, publication scan {scanned - expanded:.0f}s, '
+          f'validation {validated - scanned:.0f}s, after-validation step {time.monotonic() - validated:.0f}s',
+          file=sys.stderr)
     return count, data
 
 

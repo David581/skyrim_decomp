@@ -46,6 +46,45 @@ class LookupTests(unittest.TestCase):
         with mock.patch.object(x64_lookup, 'target_signature', return_value=sig):
             return x64_lookup.hints(index or self.dir, pins, self.dir / 'sources', objdump, self.exe, [FN])
 
+    def test_built_matcher_is_saved_and_reused_by_later_runs(self):
+        pins = make_index(self.dir)
+        first, _ = x64_lookup.load_matcher(self.dir, pins)
+        saved = list(self.dir.glob('matcher-*.pickle'))
+        self.assertEqual(len(saved), 1)
+        x64_lookup._loaded.clear()
+        with mock.patch.object(x64_lookup.x64_index, 'unpack', side_effect=AssertionError('index unpacked again')):
+            second, _ = x64_lookup.load_matcher(self.dir, pins)
+        self.assertIsNot(first, second)
+        sig = dict(SIGS[('src_toy_thing', '?Run@Thing@@QEAAXXZ')])
+        self.assertEqual([(s, e['key']) for s, e, _x in second.query(sig)],
+                         [(s, e['key']) for s, e, _x in first.query(sig)])
+
+    def test_a_damaged_or_foreign_matcher_file_is_rebuilt(self):
+        pins = make_index(self.dir)
+        x64_lookup.load_matcher(self.dir, pins)
+        (saved,) = self.dir.glob('matcher-*.pickle')
+        for junk in (b'not a pickle', __import__('pickle').dumps({'not': 'a matcher'})):
+            saved.write_bytes(junk)
+            x64_lookup._loaded.clear()
+            matcher, _ = x64_lookup.load_matcher(self.dir, pins)
+            self.assertIsInstance(matcher, x64_lookup.Matcher)
+            self.assertEqual(len(matcher.entries), 2)
+
+    def test_a_changed_index_file_does_not_reuse_the_old_matcher(self):
+        pins = make_index(self.dir)
+        x64_lookup.load_matcher(self.dir, pins)
+        other = dict(SIGS)
+        other[('src_toy_third', '?Hop@Third@@QEAAXXZ')] = {'mn': MN, 'calls': 2, 'imms': [1], 'strs': []}
+        blob = x64_index.pack(other, 'fnv', REV, REV)
+        (self.dir / 'idx.json.gz').write_bytes(blob)
+        doc = json.loads(pins.read_text())
+        doc['assets']['fnv']['sha256'] = hashlib.sha256(blob).hexdigest()
+        pins.write_text(json.dumps(doc))
+        x64_lookup._loaded.clear()
+        matcher, _ = x64_lookup.load_matcher(self.dir, pins)
+        self.assertEqual(len(matcher.entries), 3)
+        self.assertEqual(len(list(self.dir.glob('matcher-*.pickle'))), 1)
+
     def test_exact_shape_hit_points_at_the_transplant_tool(self):
         src = self.dir / 'sources/fnv_decomp/src'
         src.mkdir(parents=True)

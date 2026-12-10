@@ -8,6 +8,7 @@
 // BSFixedString, BSString, TESFileArray, TESFile, TESObjectREFR, Actor, TESWaterForm, NiAVObject, BGSVoiceType, BGSSoundDescriptorForm, BGSKeyword: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); forward declarations or a pointer-sized reduction
 // TESObjectDOOR::kSliding: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // TESObjectDOOR::IsSliding: GUESS(low)
+// BSTArray::Clear: GUESS(low); callee at 0xce0ed0
 #pragma once
 
 #include <cstdint>
@@ -232,6 +233,9 @@ template <class T>
 class BSTArray
 {
 public:
+    // callee at 0xce0ed0: frees the buffer and zeroes data and capacity
+    void Clear();
+
     T*            _data;      // 00
     std::uint32_t _capacity;  // 08
     std::uint32_t pad0C;      // 0C

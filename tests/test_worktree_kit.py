@@ -18,7 +18,7 @@ class WorktreeKit(unittest.TestCase):
         base = Path(self.tmp.name).resolve()
         self.main = base / 'main/.local'
         self.tree = base / 'tree'
-        for rel in ('sources/clone', 'x64', 'analysis/origin-index', 'contrib/x64-index', 'f3x64'):
+        for rel in ('sources/clone', 'x64', 'analysis/origin-index', 'contrib/x64-index', 'contrib/wineprefix', 'f3x64'):
             (self.main / rel).mkdir(parents=True)
         for rel in ('analysis/functions.jsonl', 'analysis/fnv_index.jsonl', 'analysis/fnv_index.meta.json',
                     'verifier/runners.json'):
@@ -43,6 +43,8 @@ class WorktreeKit(unittest.TestCase):
         self.assertIn('sources', added)
         self.assertIn('analysis/functions.jsonl', added)
         self.assertIn('contrib/x64-index', added)
+        self.assertIn('contrib/wineprefix', added)
+        self.assertEqual((self.tree / '.local/contrib/wineprefix').resolve(), (self.main / 'contrib/wineprefix').resolve())
         self.assertIn('contrib/analysis/fnv_index.jsonl', added)
         self.assertTrue((self.tree / '.local/sources').is_symlink())
         self.assertEqual((self.tree / '.local/sources/clone').is_dir(), True)
