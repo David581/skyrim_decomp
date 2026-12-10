@@ -763688,7 +763688,7 @@
     "notes": "Inventory and exclusions have not been established. No completion percentage is meaningful yet."
   },
   "target_build_id": "sse-steam-1-7-104",
-  "updated_at": "2026-12-10T08:13:53Z",
+  "updated_at": "2026-12-10T08:17:20Z",
   "work_items": [
     {
       "id": "pin-target",
