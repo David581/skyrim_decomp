@@ -2,6 +2,7 @@
 // Code origin: original reconstruction from the pinned image listing.
 // SPDX-License-Identifier: CC0-1.0
 // 0xaa77d0 Functionaa77d0
+// CI hash: 0xaa77d0 ?Functionaa77d0@@YAXPEAX@Z
 // Adapted bodies: none
 // Recipe: reconstruction/recipes/o2-os.json
 #include "FreeFunction_aa77d0.h"

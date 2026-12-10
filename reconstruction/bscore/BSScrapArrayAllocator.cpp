@@ -2,6 +2,7 @@
 // Code origin: original reconstruction from the pinned image listing.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // 0xce11f0 BSScrapArrayAllocator::Deallocate
+// CI hash: 0xce11f0 ?Deallocate@BSScrapArrayAllocator@@QEAAXXZ
 // Adapted bodies: none
 #include "BSScrapArrayAllocator.h"
 

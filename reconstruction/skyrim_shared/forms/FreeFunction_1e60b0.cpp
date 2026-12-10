@@ -2,6 +2,7 @@
 // Code origin: original reconstruction from the pinned image listing.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // 0x1e60b0 SetInitialized
+// CI hash: 0x1e60b0 ?SetInitialized@@YAXPEAVTESForm@@_N@Z
 // Adapted bodies: none
 #include "FreeFunction_1e60b0.h"
 
