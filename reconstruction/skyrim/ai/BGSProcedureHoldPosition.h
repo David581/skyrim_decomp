@@ -4,7 +4,6 @@
 // Adapted bodies: none. Body synthesized from the bounded leaf template.
 // BGSProcedureHoldPosition: EXE_RTTI STANDIN; the base from the image's run-time type information
 // Slot17: GUESS(low)
-// member, padding: GUESS(low); storage names invented for the measured member offset
 #pragma once
 #include "BGSProcedureBase.h"
 #include <cstdint>

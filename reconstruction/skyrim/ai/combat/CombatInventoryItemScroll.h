@@ -4,7 +4,6 @@
 // CombatInventoryItemScroll: EXE_RTTI
 // GetType: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // CombatInventoryItemMagic: EXE_RTTI; the base
-// member, padding: GUESS(low); storage names invented for the measured member offset
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 #pragma once
 #include "CombatInventoryItemMagic.h"
@@ -13,5 +12,5 @@
 class CombatInventoryItemScroll : public CombatInventoryItemMagic
 {
 public:
-    virtual std::uint32_t GetType() const;
+    std::uint32_t GetType() const override;
 };

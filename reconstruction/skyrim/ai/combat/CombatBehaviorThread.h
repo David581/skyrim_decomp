@@ -39,6 +39,7 @@ public:
     void Ascend();
     void Push(const CombatBehaviorTreeNode* const* node);
     void Descend(unsigned int index);
-    // The object of the behavior at the current frame.
+    // The object of the behavior at the current frame. The stack is raw storage the behaviors are built in, so the
+    // object is found by its offset in the buffer.
     template <class T> T& GetObject() { return *reinterpret_cast<T*>(stack.buffer + stackPos); }
 };

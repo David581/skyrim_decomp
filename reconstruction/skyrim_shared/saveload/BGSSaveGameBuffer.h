@@ -4,7 +4,7 @@
 // BGSSaveGameBuffer::GetActor, BGSSaveGameBuffer::GetForm, BGSSaveGameBuffer::GetReference: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // Actor, TESForm, TESObjectREFR: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // unknown08: GUESS(low)
-// SaveData: GUESS(low); the non-virtual write the combat behaviors' saves call with one pointer
+// SaveData: GUESS(low); guess: a non-virtual write taking one pointer, as the combat behaviors' saves call it
 #pragma once
 
 #include <cstdint>
