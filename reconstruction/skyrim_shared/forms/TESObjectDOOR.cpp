@@ -45,10 +45,13 @@ bool TESObjectDOOR::Function284a70() const
     return randomTeleports._size > 0;
 }
 
+// kClearContext: GUESS(low); value observed in the pinned listing
+constexpr std::uint32_t kClearContext = 0x65;
+
 // Release the random-teleport list under the memory context the original uses in ClearData.
 void TESObjectDOOR::ClearData()
 {
-    AutoMemContext context(0x65);
+    AutoMemContext context(kClearContext);
     BSTArray<TESForm*>& list = randomTeleports;
     if (list._data) {
         list.Clear();

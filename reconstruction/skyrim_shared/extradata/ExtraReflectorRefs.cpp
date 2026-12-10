@@ -15,10 +15,13 @@ std::uint32_t ExtraReflectorRefs::GetType() const
     return 0x62;
 }
 
+// kClearContext: GUESS(low); value observed in the pinned listing
+constexpr std::uint32_t kClearContext = 0x61;
+
 // Release the reflector list under the memory-context guard the original uses for it.
 void ExtraReflectorRefs::Clear()
 {
-    AutoMemContext context(0x61);
+    AutoMemContext context(kClearContext);
     ExtraReflectorRefArray& list = refs;
     if (list.data) {
         list.Clear();
