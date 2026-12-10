@@ -27,6 +27,7 @@ public:
         _InterlockedDecrement(&ms_uiObjects);
     }
 
+    // volatile: the live-object count is changed by interlocked operations from several threads
     static volatile long ms_uiObjects;
 
     std::uint8_t unk08[0x8];  // 08

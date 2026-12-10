@@ -4,8 +4,8 @@
 // GFxValue, GFxValue::ObjectInterface, SetArraySize, a_data, a_size, _movieRoot, GFxMovieRoot: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // SetArraySize: CRASHLOGGER_PDB(59818@2026.10.24)
 // GASRefCountBase, GASObjectInterface, GASObject: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); only the base order and sizes
-// unk08, refCount, pad14, unk18: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); NG declares them in GASRefCountBase and its base GRefCountBaseGC
-// unk08Interface: GUESS(low); members not used here
+// unk08, refCount, unk18: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); NG declares them in GASRefCountBase and its base GRefCountBaseGC
+// unk08Interface, unk14: GUESS(low); members not used here
 // GASArrayObject, Resize: GUESS(low); the array object behind the value data, callee signature from the listing
 #pragma once
 
@@ -20,7 +20,7 @@ public:
 
     void*         unk08;     // 08
     std::uint32_t refCount;  // 10
-    std::uint32_t pad14;     // 14
+    std::uint32_t unk14;     // 14
     std::uint64_t unk18;     // 18
 };
 static_assert(sizeof(GASRefCountBase) == 0x20, "NG places GASObjectInterface at 0x20 of GASObject");

@@ -1,4 +1,4 @@
-// Source exposure: mixed (the pinned image listing; CrashLogger PDB names; sibling-build symbol names; sibling names).
+// Source exposure: mixed (the pinned image listing; CrashLogger PDB names; sibling-build symbol names; RTTI).
 // Code origin: original, from the pinned image listing.
 // 0xfb9e00 NiPSysSphereEmitter::NiPSysSphereEmitter
 // CI hash: 0xfb9e00 ??0NiPSysSphereEmitter@@QEAA@XZ

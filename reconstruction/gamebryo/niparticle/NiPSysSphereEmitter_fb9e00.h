@@ -1,7 +1,7 @@
-// Source exposure: mixed (the pinned image listing; CrashLogger PDB names; sibling-build symbol names; sibling names).
+// Source exposure: mixed (the pinned image listing; CrashLogger PDB names; sibling-build symbol names; RTTI).
 // Code origin: original, from the pinned image listing.
 // NiPSysSphereEmitter, NiPSysSphereEmitter::NiPSysSphereEmitter: CRASHLOGGER_PDB(59818@2026.10.24)
-// NiPSysVolumeEmitter: STANDIN SIBLING(momusdigital/fnv_decomp@2b07cb3e, CC0-1.0); not taken from it, the RTTI base; size and constructor only
+// NiPSysVolumeEmitter: STANDIN EXE_RTTI; the RTTI base; size and constructor only
 // Unk_00, unknown08: GUESS(low)
 // m_fEmitterRadius: SYMBOLS(fo4-pdb); a float at 0x78 in that layout, as the constructor's store fits
 #pragma once
