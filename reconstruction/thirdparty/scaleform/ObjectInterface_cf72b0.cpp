@@ -1,16 +1,17 @@
-// Source exposure: mixed (pinned image listing; CrashLogger PDB names).
-// Code origin: original, from the pinned image listing; names also from the CrashLogger PDB.
-// 0xcf72b0 ObjectInterface::SetArraySize
-// CI hash: 0xcf72b0 ?SetArraySize@ObjectInterface@@QEAA_NPEAXI@Z
+// Source exposure: mixed (pinned image listing; CrashLogger PDB names; community headers).
+// Code origin: original, from the pinned image listing; names also from the CrashLogger PDB and community declarations.
+// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
+// 0xcf72b0 GFxValue::ObjectInterface::SetArraySize
+// CI hash: 0xcf72b0 ?SetArraySize@ObjectInterface@GFxValue@@QEAA_NPEAXI@Z
 // Adapted bodies: none
+// array: GUESS(low)
 #include "ObjectInterface_cf72b0.h"
 
-// Sets the element count of an array value. The owner is the object that holds the value;
-// a null value gives a null owner. Always reports success.
-bool ObjectInterface::SetArraySize(void* a_value, std::uint32_t a_count)
+// The value data of an array points at the object interface inside its array object;
+// resizes that array and always reports success.
+bool GFxValue::ObjectInterface::SetArraySize(void* a_data, std::uint32_t a_size)
 {
-    char* base = static_cast<char*>(a_value) - 0x20;
-    void* owner = a_value == nullptr ? nullptr : base;
-    ObjectInterfaceResizeArray(owner, a_count);
+    auto array = static_cast<GASArrayObject*>(static_cast<GASObjectInterface*>(a_data));
+    array->Resize(a_size);
     return true;
 }
