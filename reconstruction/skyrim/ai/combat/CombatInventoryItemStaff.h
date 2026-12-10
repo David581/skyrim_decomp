@@ -5,7 +5,6 @@
 // CombatInventoryItemStaff: EXE_RTTI
 // GetType: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // CombatInventoryItemMagic: EXE_RTTI; the base
-// member, padding: GUESS(low); storage names invented for the measured member offset
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 #pragma once
 #include "CombatInventoryItemMagic.h"
@@ -21,7 +20,7 @@ struct OwnerView
 class CombatInventoryItemStaff : public CombatInventoryItemMagic
 {
 public:
-    virtual std::uint32_t GetType() const;
+    std::uint32_t GetType() const override;
     std::uint64_t Function82f150();  // compared: 0x82f150
 
     // The object at 0x10 is the inherited member10, read here as an OwnerView.

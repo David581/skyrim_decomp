@@ -3,7 +3,6 @@
 // Adapted bodies: none. Body synthesized from the bounded leaf template.
 // CombatInventoryItemMagic: EXE_RTTI
 // GetType: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// member, padding: GUESS(low); storage names invented for the measured member offset
 // CombatInventoryItem, tacticalDuration: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); the base and the member the magic items' GetCategory reads
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 #pragma once
@@ -13,12 +12,11 @@
 class CombatInventoryItemMagic : public CombatInventoryItem
 {
 public:
-    virtual std::uint32_t GetType() const;
+    std::uint32_t GetType() const override;
     // CombatInventoryItemMagic::Function82ed80: GUESS(low); true when both pointers are set
     bool Function82ed80() const;
 
-    // members, unk08, unk18, unk3C: GUESS(low); storage at the offsets the compared test reads
-    std::uint8_t unk08[0x8];  // 08
+    // members, unk18, unk3C: GUESS(low); storage at the offsets the compared test reads; 0x08 is NiRefObject's
     void* member10;           // 10
     std::uint8_t unk18[0x20]; // 18
     float tacticalDuration;   // 38

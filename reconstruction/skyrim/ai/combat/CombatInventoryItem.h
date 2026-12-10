@@ -30,4 +30,35 @@ SOFTWARE.
 
 */
 #pragma once
-class BGSSaveGameBuffer; class BGSLoadGameBuffer; class BGSEquipSlot; class NiRefObject { public: virtual ~NiRefObject(); virtual void DeleteThis(); }; class CombatObject: public NiRefObject { public: virtual unsigned GetObjectType()=0; virtual void SaveGame(BGSSaveGameBuffer*); virtual void LoadGame(BGSLoadGameBuffer*); }; class CombatInventoryItem: public CombatObject { public: enum class TYPE { kNone }; virtual float GetMinRange(); virtual float GetMaxRange(); virtual float GetOptimalRange(); virtual float GetEquipRange(); virtual TYPE GetType(); virtual TYPE GetEquipType(unsigned int); enum class CATEGORY { kTotal = 7 }; static constexpr CATEGORY kMagicLasting = static_cast<CATEGORY>(4); static constexpr CATEGORY kMagicTactical = static_cast<CATEGORY>(5); virtual CATEGORY GetCategory() = 0; };
+
+#include "CombatObject.h"
+#include <cstdint>
+
+class BGSEquipSlot;
+
+class CombatInventoryItem : public CombatObject
+{
+public:
+    enum class TYPE
+    {
+        kNone
+    };
+
+    enum class CATEGORY
+    {
+        kTotal = 7
+    };
+
+    static constexpr CATEGORY kMagicLasting = static_cast<CATEGORY>(4);
+    static constexpr CATEGORY kMagicTactical = static_cast<CATEGORY>(5);
+
+    virtual float GetMinRange();      // 05
+    virtual float GetMaxRange();      // 06
+    virtual float GetOptimalRange();  // 07
+    virtual float GetEquipRange();    // 08
+    // The item kinds' matched overrides are accepted as const and returning a 32-bit value, so the slot is declared
+    // that way rather than returning TYPE.
+    virtual std::uint32_t GetType() const;  // 09
+    virtual TYPE GetEquipType(unsigned int);  // 0A
+    virtual CATEGORY GetCategory() = 0;  // 0B
+};

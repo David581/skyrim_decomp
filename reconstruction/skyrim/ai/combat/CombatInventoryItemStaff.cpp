@@ -6,7 +6,6 @@
 // Adapted bodies: none. Body synthesized from the bounded leaf template.
 // CombatInventoryItemStaff: EXE_RTTI
 // GetType: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// member, padding: GUESS(low); storage names invented for the measured member offset
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 #include "CombatInventoryItemStaff.h"
 
