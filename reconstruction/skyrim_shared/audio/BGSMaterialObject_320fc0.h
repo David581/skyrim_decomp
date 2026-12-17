@@ -1,4 +1,4 @@
-// Source exposure: mixed (community headers and the pinned image listing; through bscore/AutoMemContext.h, FO4 PDB hints and sibling sources).
+// Source exposure: mixed (community headers, CrashLogger PDB names, and the pinned image listing; through bscore/AutoMemContext.h, FO4 PDB hints and sibling sources).
 // Code origin: original reconstruction from the pinned image listing; declarations as labelled below.
 // Adapted bodies: none in this unit; the shared header it includes names its own.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
@@ -15,8 +15,8 @@
 // TESFile, TESFile::GetCurrentSubRecordType, TESFile::SeekNextSubrecord, TESFile::ReadData: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // MemoryManager, MemoryManager::Allocate, MemoryManager::Deallocate: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // BSTArrayBase, BSTArrayBase::BSTArrayBase, BSTArrayBase::IAllocatorFunctor, IAllocatorFunctor::Allocate, IAllocatorFunctor::Reallocate, IAllocatorFunctor::Deallocate, IAllocatorFunctor::~IAllocatorFunctor, BSTArrayBase::_size, BSTArrayHeapAllocator, BSTArrayHeapAllocator::BSTArrayHeapAllocator, BSTArrayHeapAllocator::_data, BSTArrayHeapAllocator::_capacity: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// AutoScrapBuffer: CRASHLOGGER_PDB(59818@2026.10.24)
-// AutoScrapBuffer::QPtr, BSTArrayBase::~BSTArrayBase, BSTArrayBase::PreparePush, BSTArrayHeapAllocator::~BSTArrayHeapAllocator, BSTArrayHeapAllocator::Free, BSTArrayHeapAllocator::unk0C: GUESS(low)
+// AutoScrapBuffer: STANDIN CRASHLOGGER_PDB(59818@2026.10.24)
+// AutoScrapBuffer::QPtr, AutoScrapBuffer::ptr_, BSTArrayBase::~BSTArrayBase, BSTArrayBase::PreparePush, BSTArrayHeapAllocator::~BSTArrayHeapAllocator, BSTArrayHeapAllocator::Free, BSTArrayHeapAllocator::unk0C: GUESS(low)
 // PropertyArray, PropertyArray::Clear, FileDataArray, FileDataArray::Clear, FileDataArray::PushBack, FileDataArray::Functor, Functor::array: GUESS(low) STANDIN
 // MemoryManager::EnsureInit, g_memoryManager, g_memoryManagerState, GetMemoryManager, AllocMem: GUESS(low)
 // TESForm::PrepareLoad, TESForm::LoadScriptData, TESForm::SetInitialized, TESModel::LoadModelChunk, ReadDirectionalData, BGSMaterialObject::LoadFileChunk, BSMaterialObject::DIRECTIONAL_DATA::unk34, TESFile::chunkSize, TESModel::unk08, TESForm::unk1B, TESForm::unk1C, TESFile::unk000, TESFile::unk2A4, kNoSlot: GUESS(low)
@@ -175,6 +175,7 @@ public:
         virtual bool Allocate(std::uint32_t a_num, std::uint32_t a_elemSize) = 0;  // 00
         virtual bool Reallocate(std::uint32_t a_minNewSizeInItems, std::uint32_t a_frontCopyCount, std::uint32_t a_shiftCount, std::uint32_t a_backCopyCount, std::uint32_t a_elemSize) = 0;  // 01
         virtual void Deallocate() = 0;  // 02
+        // Virtual base destructor for the allocator callback interface.
         virtual ~IAllocatorFunctor() {}  // 03
     };
 
@@ -371,10 +372,12 @@ public:
     public:
         struct Functor : public BSTArrayBase::IAllocatorFunctor
         {
+            // Binds this functor to the owning FileDataArray.
             explicit Functor(FileDataArray* a_array) : array(a_array) {}
             bool Allocate(std::uint32_t a_num, std::uint32_t a_elemSize) override;
             bool Reallocate(std::uint32_t a_minNewSizeInItems, std::uint32_t a_frontCopyCount, std::uint32_t a_shiftCount, std::uint32_t a_backCopyCount, std::uint32_t a_elemSize) override;
             void Deallocate() override;
+            // Restores the base vtable on teardown.
             ~Functor() override {}
 
             FileDataArray* array;  // 08
