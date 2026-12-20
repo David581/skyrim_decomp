@@ -9,5 +9,5 @@ class NiOBBLeaf
   public:
     NiOBBLeaf();
     virtual ~NiOBBLeaf();
-    char padding_[176];
+    char unk08[0xB0];
 };

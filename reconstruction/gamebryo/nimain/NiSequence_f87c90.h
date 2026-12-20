@@ -9,5 +9,5 @@ class NiSequence
   public:
     NiSequence();
     virtual ~NiSequence();
-    char padding_[80];
+    char unk08[0x50];
 };

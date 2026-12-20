@@ -7,6 +7,7 @@
 // Adapted bodies: none
 // 0x11b530 std::_Func_impl_no_alloc<CallableTable1b58418, void>::_Move
 // 0x11b550 std::_Func_impl_no_alloc<CallableTable1b58418, void>::_Copy
+// 0x1227b0 std::_Func_impl_no_alloc<CallableTable1b58df8, void>::_Move
 // 0x1227d0 std::_Func_impl_no_alloc<CallableTable1b58df8, void>::_Copy
 // 0x122820 std::_Func_impl_no_alloc<CallableTable1b58e68, void>::_Move
 // 0x122840 std::_Func_impl_no_alloc<CallableTable1b58e68, void>::_Copy
@@ -46,6 +47,7 @@
 // 0x1441f0 std::_Func_impl_no_alloc<CallableTable1b5b7e0, void>::_Copy
 // CI hash: 0x11b530 ?_Move@?$_Func_impl_no_alloc@UCallableTable1b58418@@X$$V@std@@EEAAPEAV?$_Func_base@X$$V@2@PEAX@Z
 // CI hash: 0x11b550 ?_Copy@?$_Func_impl_no_alloc@UCallableTable1b58418@@X$$V@std@@EEBAPEAV?$_Func_base@X$$V@2@PEAX@Z
+// CI hash: 0x1227b0 ?_Move@?$_Func_impl_no_alloc@UCallableTable1b58df8@@X$$V@std@@EEAAPEAV?$_Func_base@X$$V@2@PEAX@Z
 // CI hash: 0x1227d0 ?_Copy@?$_Func_impl_no_alloc@UCallableTable1b58df8@@X$$V@std@@EEBAPEAV?$_Func_base@X$$V@2@PEAX@Z
 // CI hash: 0x122820 ?_Move@?$_Func_impl_no_alloc@UCallableTable1b58e68@@X$$V@std@@EEAAPEAV?$_Func_base@X$$V@2@PEAX@Z
 // CI hash: 0x122840 ?_Copy@?$_Func_impl_no_alloc@UCallableTable1b58e68@@X$$V@std@@EEBAPEAV?$_Func_base@X$$V@2@PEAX@Z
