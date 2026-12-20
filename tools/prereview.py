@@ -168,9 +168,8 @@ def origin_problems(hits, headers):
             continue
         if str(hit['repo']).startswith('fo4-private'):
             # Private sibling: its file layout is not public and outside contributors cannot read it.
-            out.append((hit['file'], f'{hit["function"]} is close to a body in a private sibling source '
-                        'that the unit header does not declare; fix: rewrite the body in your own words '
-                        '(this source is not public, so it cannot be declared from a contributor clone)'))
+            out.append((hit['file'], f'{hit["function"]} resembles a private sibling body; '
+                        'fix: rewrite it in your own words (not public, cannot be declared)'))
             continue
         out.append((hit['file'], f'{hit["function"]} is close to a body in {hit["repo"]} '
                     f'({hit["path"]}) but the unit header does not name it with that file; '

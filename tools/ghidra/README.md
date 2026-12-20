@@ -24,7 +24,7 @@ A private config, by default `.local/config/export_pack.json`, holds every machi
 | key | meaning |
 |---|---|
 | `analyze_headless`, `java_home`, `maxmem` | Ghidra 12.2 `support/analyzeHeadless`, a JDK it accepts, heap size |
-| `project_dir`, `project_name`, `program` | an analysed project of the pinned image, opened `-readOnly` |
+| `project_dir`, `project_name`, `program` | an analysed project of the pinned image, opened `-readOnly`. Ghidra rejects a project path with a dot-prefixed folder such as `.local`; the tools then open it through a temporary junction (Windows) or symlink, so no manual junction is needed |
 | `image` | the pinned executable; its SHA-256 must equal `builds/target.json` or the tool stops |
 | `addrlib` | Address Library database for the pinned version (format 5, as shipped for 1.7.x) |
 | `ng_root`, `ng_revision` | CommonLibSSE-NG checkout (MIT) and its commit |
@@ -77,7 +77,11 @@ pass (16 s), both cached under `.local/analysis/cache/`, then writes in about 10
 vftable: chain, slot targets, size from the deleting destructor, checks C1 to C4, RTTI name and base
 chain per community source, slot names from passing classes or meh321) and `callsites.json`. Timings
 go to `table-meta.json`. The config key `meh321_names` names meh321's rename list; `objdump` the
-disassembler. `--write-scope` adds the sanitized area and class breakdown to `data/scope.json`.
+disassembler. `--write-scope` adds the sanitized area and class breakdown to `data/scope.json`, and
+writes `data/scope-map.json` beside it: each function's scope bucket (its kind, or the area and, for a
+class `scope.json` names, the class of its code) as runs over the RVA order, which the progress
+pictures use to place accepted functions (#1567). `--write-scope-map data/scope-map.json --from-table`
+rewrites only that file from the `functions.jsonl` and `classes.jsonl` already in `--out`.
 
 `class_skeleton.py` turns a class row into a header: base chain as stand-ins, every slot in order
 (checked names or `Unk_NN`, overrides under the base's name), size as `OBSERVED` comment, padding and
@@ -104,9 +108,19 @@ cookbook rules the listings point to, and the FNV sibling pointers.
 
 ### Missed functions and the byte reconciliation
 
-Every table build partitions `.text` into bytes of rows, padding (int3, nop and zero fill) and
-unexplained bytes, writes the counts to `table-meta.json` (`reconciliation`), prints one line and
-exits non-zero when more than `--max-unexplained` (default 0.001 of `.text`) is unexplained. Rows
+Every table build partitions `.text` into bytes of rows, padding (int3, nop and zero fill, and the
+multi-byte alignment NOPs: `66`-prefixed `90`, and `0F 1F /0` with a zero displacement), switch
+tables and unexplained bytes, writes the counts to `table-meta.json` (`reconciliation`), prints one
+line and exits non-zero when more than `--max-unexplained` (default 0.001 of `.text`) is unexplained.
+All of these are byte patterns, not decoded instructions. A switch table counts only when the table's
+rva occurs as 4 little-endian bytes in the row before it (where a switch's disp32 would hold it),
+and a byte-index table after it only when its rva occurs there too; the tail of an alignment NOP
+that a row's extent cuts is padding. Two hints split the unexplained bytes
+and stay inside them: `unexplained_rip_referenced_bytes` (a raw-byte rip-relative `lea`/`mov` points
+in) and `unexplained_no_reference_found_bytes` (the raw-byte scan for `.pdata`, DIR64, rel32 calls,
+jumps and conditional jumps, and those `lea`/`mov` found nothing). The scan is not a disassembly: it
+misses short jumps, SSE and 32-bit operand forms and computed addresses, so the second hint is not
+evidence that nothing uses those bytes. Rows
 outside `.text` (the executable also has other code blocks) are counted apart and left out of the
 scope figures.
 
@@ -126,12 +140,37 @@ python3 tools/ghidra/build_function_table.py --config <config> --out <dir> --rer
 Give each pass its own result file (`created-1.tsv`, `created-2.tsv`, ...). With `--write-scope`, pass
 every one of them, one `--created <file>` each, so the method text counts all created functions.
 
-The candidates are `.pdata` begins, DIR64 relocation targets and, as byte heuristics, code on a
-16-byte boundary right after an int3 or right after a function that ends on that boundary. Ghidra's
-own body rules decide each extent. A function so created is an analysis result, not a proven
-boundary. A new function can expose the next one, so repeat the three commands until the candidate
-list stops shrinking. A chained `.pdata` entry is never a candidate (it continues another function),
-and neither byte heuristic takes a start that looks like a switch table.
+The candidates are `.pdata` begins, DIR64 relocation targets, runs of `FF 25` jumps through an import
+address table slot (the IAT directory or a delay-load IAT) at the start of an uncovered range, and, as
+byte heuristics, code on a 16-byte boundary right after an int3 (`island`) or right after a function
+that ends on that boundary (`adjacent`). Inside the ranges that still hold unexplained bytes two more
+heuristics take any alignment: `after-int3` (the first code byte after an int3 run) and
+`after-transfer` (the range's first byte when the bytes before it, past any alignment fill, match a
+ret or an unconditional jump, or it opens `.text`). Ghidra's flow analysis did not reach those
+bytes from the function before them, so a start there splits no analysed function. Such a range
+that opens with code after anything else is listed as `fall-through`: `CreateFunctions.java`
+creates no function for it, and when the decoded instruction before it falls through to exactly
+that byte and a function holds that instruction, it disassembles there and lets Ghidra recompute
+that function's body (`extended`). The new body must keep all of the old one, or the old body is put
+back (`extend-failed`). An `after-transfer` start whose decoded preceding instruction falls through
+to it inside a function is handled the same way, since its transfer test is only a byte pattern.
+Ghidra's own body rules decide each extent. A function so created is an analysis result, not a
+proven boundary.
+
+When an earlier analysis decoded a run of instructions a few bytes after a candidate (inside the
+instruction that really starts there), no function holds that run, and a trial decode at the
+candidate overlaps it, `CreateFunctions.java` clears the run's code units, disassembles at the
+candidate, removes the error bookmarks over it and reports `created-after-clear`
+(`extended-after-clear` for a `fall-through`). If disassembly still fails, the run is disassembled
+again and the outcome is `no-disassembly`.
+
+A new function can expose the next one, so repeat the three commands until the candidate list is
+empty or a `CreateFunctions.java` pass changes nothing (no `created`, `created-after-clear`,
+`extended` or `extended-after-clear` line in its result file). Neither the build's
+exit code 0 nor a candidate count that holds is the end: on the pinned build the table passes
+`--max-unexplained` after the second pass, and the fifth pass still creates one function while the
+count stays at three. A chained `.pdata` entry is never a candidate (it continues another function),
+and no byte heuristic takes a start that looks like a switch table.
 
 `--write-scope data/scope.json` writes only when the reconciliation passes. Add
 `--created <dir>/created-<n>.tsv` (once per pass, for every result file) so that its method text says how many of the
@@ -192,20 +231,26 @@ functions with class material 11.5 s (9.3 s Ghidra); `refresh --tasks` for them 
 `unsupported` when any of these hold (each is a contract v2 refusal, `docs/comparator-contract.md`,
 or something the exporter cannot give the map): `unwind-version`, `unsupported-unwind` (a chain
 combined with a handler), `unsupported-eh-handler` (a handler outside the contract's list, such as
-`__CxxFrameHandler4`), `eh-handler-unidentified` (no import thunk, configured name or community
-name names the handler RVA; add it to `eh_handler_names` in the private config, `{"0x<rva>": "<name>"}`),
+`__CxxFrameHandler4`), `eh-handler-unidentified` (no import thunk, configured name, committed CrashLogger
+PDB name (`reconstruction/generated/crashlogger_pdb/names/`, which names the statically linked `/GS` handlers) or
+community name names the handler RVA; add it to `eh_handler_names` in the private config, `{"0x<rva>": "<name>"}`),
 `eh-funcinfo-unsupported`, `eh-funclet-without-pdata`, `eh-code-outside-function-and-funclets`,
 `multiple-pdata` (a `.pdata` entry in the range that is neither chained to the function nor one of its
 funclets), `pdata-not-at-entry`, `split-body` (analysis body or a chained entry outside the
 function's contiguous range and funclets), `addr64` (a DIR64 base relocation patches the range),
-`jump-table` (two or more recovered switch targets but no table after the code), `thunk`,
+`jump-table` (two or more recovered switch targets, not counting the import slots of tail jumps
+through them, but no table after the code and no table the function references inside its range;
+when the analysis reports fewer computed jumps or targets than there are import tail jumps or
+slots, nothing is taken out), `thunk`,
 `import-thunk`, `unresolvable-reference` (a reference into the middle of another function, or
 outside the image), `not-a-function`.
 
 Exception handlers, chained unwind and switch tables are not reasons by themselves. The size runs
 to the last chained `.pdata` entry and then over the switch tables after the code (a dword table
-of image-relative entries into the function, and a byte index table when the function references
-the byte after it). The handler data is walked with the comparator's own layouts
+of image-relative entries into the function after int3 or one-nop alignment, and a byte index
+table when the function references the byte after it). When no table follows the code (as when the
+last `.pdata` entry already covers the tables), the size stays and a table counts when the function
+has a read or data reference to it at a 4-byte aligned address inside the range. The handler data is walked with the comparator's own layouts
 (`tools/pecoff.py`: `unwind_header`, `EH_HANDLERS`, `EH_LAYOUTS`) on the image: the handler and each
 caught type are listed as references (`eh-handler` with the handler's name, `eh-type` with the
 `??_R0...@8` TypeDescriptor symbol read from the image) and so reach the task's `symbols.json`;

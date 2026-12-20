@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x2bf1e0",
+  "records": [
+    {
+      "category": "eh-frame",
+      "tried": [
+        "a lock guard over the spin lock, a two-variable fallback chain for the result, and the manager word returned directly when set",
+        "an early-return spelling",
+        "null initialisation in an else branch"
+      ],
+      "still_differs": "Every code byte is accounted for by alignment, but the target emits its pair of zeroed registers after the first call where mine schedules them before, and the ip-to-state map has a different entry count.",
+      "suspected_cause": "one unwind state more or fewer than the target, from where an object's lifetime starts; the compare reports only the field name",
+      "best_similarity": 100.0,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "GLM-5.4",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/2bf1e0.cpp"
+      }
+    }
+  ]
+}

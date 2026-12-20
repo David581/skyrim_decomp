@@ -89,6 +89,30 @@ def scan_line(line, private=(), path=None, digests_ok=False):
     return hits
 
 
+def censor_line(line, private=(), passes=8):
+    """`line` with every span a rule flags replaced by `<rule-code>`, the rest kept, for a status that must still say
+    what went wrong (the PR bot quotes a failing tool's error this way). A line that still scans dirty after
+    `passes` rounds is replaced whole, so nothing a rule flags is ever returned.
+
+    The rules are line-anchored (`asm-mnemonic`, `#include`), so give one source line at a time: a disassembly
+    line joined after other text no longer scans as one. An `asm-mnemonic` line is replaced whole, since replacing
+    the mnemonic alone would still show its operands."""
+    for _ in range(passes):
+        hits = scan_line(line, private)
+        if not hits:
+            return line
+        if 'asm-mnemonic' in hits:
+            return '<asm-mnemonic>'
+        for code, rx in RULES:
+            line = rx.sub(f'<{code}>', line)
+        if 'include-outside-roots' in hits:
+            line = INCLUDE.sub('<include-outside-roots>', line)
+        for name in private:
+            line = re.sub(re.escape(name), '<private-name>', line, flags=re.I)
+    hits = scan_line(line, private)
+    return line if not hits else '<withheld: %s>' % ', '.join(sorted(set(hits)))
+
+
 def added_lines(diff):
     """Yield (file, new line number, text) for each added line of a zero-context unified diff."""
     name, number = None, 0

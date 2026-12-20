@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xf19a60",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "a member initialised constructor with the data created as the base constructor argument (kept)",
+        "the base constructor parameter typed as the strips data",
+        "non const pointer parameters",
+        "a static inline create helper on the data class",
+        "typed point and count pointer parameters",
+        "a 32 bit first count in both constructors",
+        "a cast of the new expression to the base data type",
+        "a delegating constructor",
+        "the compiler setting sweep (default kept)"
+      ],
+      "still_differs": "same length, calls, branches and exception data; only the callee saved registers holding this and two register arguments across the allocation are rotated",
+      "suspected_cause": "register choice; versions 19.11 to 19.15 of the compiler are not installed here and were not tried",
+      "best_similarity": 79.28,
+      "similarity_basis": "matched bytes of the best compare of the draft (first or second pass)",
+      "model": "claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/f19a60.cpp"
+      }
+    }
+  ]
+}

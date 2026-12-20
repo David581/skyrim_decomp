@@ -12,24 +12,59 @@ from check_source_digest import include_closure, source_digest_cache
 from contrib_validation import accepted_records
 
 
+def checkout_is(ctx, head):
+    """True when `head` is the checkout's own commit and its reconstruction/ holds exactly that tree.
+
+    Then copying the tree out (minutes for the whole folder) is not needed. `git status` alone does not
+    prove it: an ignored file is not listed, and a tracked file marked assume-unchanged or skip-worktree
+    is not compared, yet include resolution would read either in place.
+    """
+    def run(*argv):
+        done = subprocess.run(['git', *argv], cwd=ctx.repo, capture_output=True, text=True)
+        return done.stdout.strip() if done.returncode == 0 else None
+    wanted = run('rev-parse', '--verify', '--quiet', f'{head}^{{commit}}')
+    if wanted is None or wanted != run('rev-parse', '--verify', 'HEAD^{commit}'):
+        return False
+    if run('status', '--porcelain', '--untracked-files=all', '--', 'reconstruction') != '':
+        return False
+    if run('ls-files', '--others', '--ignored', '--exclude-standard', '--directory', '--', 'reconstruction') != '':
+        return False
+    # `ls-files -v` tags an assume-unchanged file in lower case and a skip-worktree one with S.
+    tags = run('ls-files', '-v', '--', 'reconstruction')
+    return tags is not None and not any(line[:1].islower() or line[:1] == 'S' for line in tags.splitlines())
+
+
 @contextmanager
 def source_tree(ctx, head, work):
     from sparse_checkouts import active
     from contrib import git
 
-    if head is None and not active(ctx.repo):
+    if not active(ctx.repo) and (head is None or checkout_is(ctx, head)):
         yield ctx.repo
         return
     root = work / 'source'
     root.mkdir()
     # Read the immutable index tree, including files omitted by a sparse working checkout.
     revision = head or git(ctx, 'write-tree')
-    with subprocess.Popen(['git', 'archive', revision, 'reconstruction'], cwd=ctx.repo,
-                          stdout=subprocess.PIPE, stderr=subprocess.PIPE) as proc:
-        with tarfile.open(fileobj=proc.stdout, mode='r|') as archive:
-            archive.extractall(root, filter='data')
-        if proc.wait():
-            raise ValueError('could not read reconstruction from the index tree')
+    # stderr goes to a file: an undrained pipe can fill while stdout is still being read, and then
+    # neither git nor tarfile moves (#2123).
+    with tempfile.TemporaryFile() as errors:
+        with subprocess.Popen(['git', 'archive', revision, 'reconstruction'], cwd=ctx.repo,
+                              stdout=subprocess.PIPE, stderr=errors) as proc:
+            unreadable = None
+            try:
+                with tarfile.open(fileobj=proc.stdout, mode='r|') as archive:
+                    archive.extractall(root, filter='data')
+            except tarfile.ReadError as exc:
+                # Usually git printed no archive (a bad revision, say); its own message below says why.
+                unreadable = exc
+            failed = proc.wait()
+        if unreadable and not failed:
+            raise unreadable
+        if failed:
+            errors.seek(0)
+            tail = errors.read()[-400:].decode('utf-8', 'replace').strip()
+            raise ValueError('could not read reconstruction from the index tree' + (f': {tail}' if tail else ''))
     if head is None:
         # The index supplies omitted sparse files. The actual working edits take precedence.
         unstaged = git(ctx, 'diff', '--name-only', '--no-renames', '-z', '--', 'reconstruction/')
@@ -126,6 +161,238 @@ def prefetch_objects(ctx, root, jobs, work, build_id):
         return objects
 
 
+class _MsvcNameScanner:
+    """Minimal MSVC x64 decorated-name scanner that records U/V (struct/class) UDT tag indices."""
+
+    _SIMPLE_PRIMS = frozenset('XCDEFGHIJKMNO')
+    _CC_CHARS = frozenset('ABCDEFGHI')
+
+    def __init__(self, s):
+        self.s = s
+        self.n = len(s)
+        self.pos = 0
+        self.tags = set()
+
+    def _peek(self):
+        return self.s[self.pos] if self.pos < self.n else ''
+
+    def _eat(self, ch):
+        if self._peek() != ch:
+            return False
+        self.pos += 1
+        return True
+
+    def _parse_ident(self):
+        start = self.pos
+        while self.pos < self.n and (self.s[self.pos].isalnum() or self.s[self.pos] == '_'):
+            self.pos += 1
+        return self.pos > start and self._eat('@')
+
+    def _parse_template_args(self):
+        while self.pos < self.n:
+            if self._eat('@'):
+                return True
+            ch = self._peek()
+            if ch == '$':
+                # Non-type template argument (e.g. $0<encoded-int>, $H, etc.).
+                self.pos += 1
+                if self._peek() == '0':
+                    self.pos += 1
+                    if self._peek() == '?':
+                        self.pos += 1
+                    if self._peek().isdigit():
+                        self.pos += 1
+                    else:
+                        while self.pos < self.n and self.s[self.pos] != '@':
+                            self.pos += 1
+                        if not self._eat('@'):
+                            return False
+                else:
+                    return False
+            elif not self._parse_type():
+                return False
+        return False
+
+    def _parse_name_part(self):
+        if self.s.startswith('?$', self.pos):
+            self.pos += 2
+            return self._parse_ident() and self._parse_template_args()
+        if self._peek() == '?':
+            # Special name (ctor ?0, dtor ?1, operator ?2..?_ etc.).
+            self.pos += 1
+            if self.pos >= self.n:
+                return False
+            if self.s[self.pos] == '_':
+                self.pos += 2
+            else:
+                self.pos += 1
+            return True
+        if self._peek().isdigit():
+            # Name backreference (0-9).
+            self.pos += 1
+            return True
+        return self._parse_ident()
+
+    def _parse_qual_name(self):
+        if not self._parse_name_part():
+            return False
+        while self.pos < self.n:
+            if self._eat('@'):
+                return True
+            if not self._parse_name_part():
+                return False
+        return False
+
+    def _parse_func_props(self):
+        # Calling-convention / access / cv-qualifier encoding for MSVC x64 functions.
+        ch = self._peek()
+        if ch in ('Y', 'S'):
+            self.pos += 1
+            return self._peek() in self._CC_CHARS and self._eat(self._peek())
+        if ch in ('A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'I', 'J', 'K', 'L',
+                  'M', 'N', 'O', 'P', 'Q', 'R', 'U', 'V', 'W'):
+            self.pos += 1
+            # Optional 64-bit __ptr64 marker 'E', optional unaligned 'F', optional __restrict 'I'.
+            if self._peek() == 'E':
+                self.pos += 1
+            if self._peek() == 'F':
+                self.pos += 1
+            if self._peek() == 'I':
+                self.pos += 1
+            # cv-qualifier for `this` (A..D).
+            if self._peek() not in ('A', 'B', 'C', 'D'):
+                return False
+            self.pos += 1
+            return self._peek() in self._CC_CHARS and self._eat(self._peek())
+        return False
+
+    def _parse_type(self):
+        if self.pos >= self.n:
+            return False
+        ch = self.s[self.pos]
+        if ch in ('U', 'V'):
+            self.tags.add(self.pos)
+            self.pos += 1
+            return self._parse_qual_name()
+        if ch == 'T':
+            self.pos += 1
+            return self._parse_qual_name()
+        if ch == 'W':
+            self.pos += 1
+            if self._peek() not in '01234567':
+                return False
+            self.pos += 1
+            return self._parse_qual_name()
+        if self.s.startswith('$$Q', self.pos):
+            self.pos += 3
+            if self._peek() == 'E':
+                self.pos += 1
+            if self._peek() == 'I':
+                self.pos += 1
+            if self._peek() not in ('A', 'B', 'C', 'D'):
+                return False
+            self.pos += 1
+            return self._parse_type()
+        if ch in ('P', 'Q', 'R', 'S', 'A', 'B'):
+            self.pos += 1
+            if self._peek() == '6':
+                # Function pointer: P6<cc><ret><params>@Z
+                self.pos += 1
+                if self._peek() not in self._CC_CHARS:
+                    return False
+                self.pos += 1
+                return self._parse_type() and self._parse_params()
+            if self._peek() == 'E':
+                self.pos += 1
+            if self._peek() == 'F':
+                self.pos += 1
+            if self._peek() == 'I':
+                self.pos += 1
+            if self._peek() not in ('A', 'B', 'C', 'D'):
+                return False
+            self.pos += 1
+            return self._parse_type()
+        if ch.isdigit():
+            self.pos += 1
+            return True
+        if ch == '_':
+            self.pos += 2
+            return self.pos <= self.n
+        if ch in self._SIMPLE_PRIMS:
+            self.pos += 1
+            return True
+        return False
+
+    def _parse_params(self):
+        if self._eat('X'):
+            return self._eat('Z')
+        while self.pos < self.n:
+            if self._eat('@'):
+                return self._eat('Z')
+            if self._eat('Z'):
+                return True
+            if not self._parse_type():
+                return False
+        return False
+
+    def parse_function(self):
+        if not self._eat('?'):
+            return None
+        if not self._parse_qual_name():
+            return None
+        if not self._parse_func_props():
+            return None
+        # Constructors/destructors omit the return type and start params after '@'.
+        if not self._eat('@') and not self._parse_type():
+            return None
+        if not self._parse_params():
+            return None
+        return self.tags if self.pos == self.n else None
+
+
+def _udt_tag_positions(symbol):
+    """Return the set of `U`/`V` UDT type-tag indices in an MSVC x64 function symbol, or None if unparseable."""
+    return _MsvcNameScanner(symbol).parse_function()
+
+
+def _is_keyword_only_variant(old_symbol, new_symbol):
+    """True when two MSVC decorated names differ only in `class` (`V`) vs `struct` (`U`) type tags."""
+    if len(old_symbol) != len(new_symbol) or old_symbol == new_symbol:
+        return False
+    diffs = [i for i, (a, b) in enumerate(zip(old_symbol, new_symbol)) if a != b]
+    if not all({old_symbol[i], new_symbol[i]} == {'U', 'V'} for i in diffs):
+        return False
+    tags = _udt_tag_positions(old_symbol)
+    if tags is None:
+        return False
+    return all(i in tags for i in diffs)
+
+
+def _keyword_only_match(blob, symbol, target, hashes):
+    """The unique code-section symbol differing only by `class`/`struct` mangling that still hash-matches, else None."""
+    from pecoff import CoffObject, Reject, SCN_CNT_CODE, STORAGE_EXTERNAL
+    try:
+        obj = CoffObject(blob)
+        matches = []
+        for sym in obj.symbols.values():
+            if sym.section <= 0 or sym.section > len(obj.sections) or sym.storage != STORAGE_EXTERNAL:
+                continue
+            if not (obj.section(sym.section).flags & SCN_CNT_CODE):
+                continue
+            if _is_keyword_only_variant(symbol, sym.name):
+                matches.append(sym.name)
+    except (ValueError, Reject):
+        return None
+    if len(matches) != 1:
+        return None
+    alt = matches[0]
+    try:
+        verdict = hashes.candidate(blob, alt, target)
+    except (ValueError, Reject):
+        return None
+    return alt if verdict == 'hash-match' else None
+
+
 def compare_units(ctx, root, work, units, manifest):
     from contrib import Stop, apply_wine_env, check_toolchain, compile_unit, DEFAULT_RECIPE, unit_recipe
     from pecoff import Reject
@@ -183,8 +450,15 @@ def compare_units(ctx, root, work, units, manifest):
                 else:
                     try:
                         verdict = hashes.candidate(blob, symbol, target)
-                    except (ValueError, Reject):
-                        row['reason'] = 'accepted symbol or object layout changed'
+                    except (ValueError, Reject) as exc:
+                        alt = (_keyword_only_match(blob, symbol, target, hashes)
+                               if isinstance(exc, Reject) and exc.reason == 'function-symbol-missing'
+                               else None)
+                        if alt is not None:
+                            row.update(result='hash-match', re_recorded=True, old_symbol=symbol, new_symbol=alt,
+                                       reason='symbol keyword changed (mangling only); bytes match')
+                        else:
+                            row['reason'] = 'accepted symbol or object layout changed'
                     else:
                         if verdict == 'hash-match':
                             row['result'] = verdict
@@ -217,6 +491,13 @@ def recheck(ctx, files, head):
                         rows = compare_units(ctx, root, work, units, load_manifest(ctx.repo))
     elapsed = round(time.monotonic() - started, 2)
     matched = sum(row['result'] == 'hash-match' for row in rows)
-    ctx.say(f'dependent recheck: {len(units)} unit(s), {len(rows)} function(s), '
-            f'{matched} hash match(es) in {elapsed:.2f} s')
+    re_recorded = [row for row in rows if row.get('re_recorded')]
+    summary = (f'dependent recheck: {len(units)} unit(s), {len(rows)} function(s), '
+               f'{matched} hash match(es) in {elapsed:.2f} s')
+    if re_recorded:
+        summary += f' ({len(re_recorded)} re-recorded symbol(s))'
+    ctx.say(summary)
+    for row in re_recorded:
+        ctx.say(f'dependent recheck re-recorded {row["rva"]} {row.get("name") or ""} in {row["unit"]}: '
+                f'{row["old_symbol"]} -> {row["new_symbol"]} (name in PR description per #2266)')
     return dict(units=len(units), seconds=elapsed, functions=rows)

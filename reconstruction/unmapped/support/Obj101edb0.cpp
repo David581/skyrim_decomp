@@ -1,0 +1,10 @@
+// Source exposure: binary-analysis (the pinned image listing).
+// Code origin: original reconstruction written from the pinned image listing.
+// SPDX-License-Identifier: CC0-1.0
+// 0x101edb0 Obj101edb0::Function101edb0
+// CI hash: 0x101edb0 ?Function101edb0@Obj101edb0@@QEAAXXZ
+// Adapted bodies: none.
+#include "Obj101edb0.h"
+void Obj101edb0::Function101edb0()
+{
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xa02ba0",
+  "records": [
+    {
+      "category": "layout-unknown",
+      "tried": [
+        "16-byte request struct with const-ref callee (248 B vs 253 B before Rule 39 smart-pointer local copy)",
+        "24-byte request struct with Rule 39 smart-pointer release (exact 248 B and 62 instructions, request placed 8 bytes lower on stack)",
+        "By-value request struct and by-value BSFixedStringCI helper (moves request to target stack offset but adds parameter spill)"
+      ],
+      "still_differs": "With 24-byte request struct, all 62 instructions and 248 bytes match except the request struct sits 8 bytes lower on the stack frame than in the target; with 16-byte struct, the frame shrinks by 16 bytes unless an extra spill slot is introduced",
+      "suspected_cause": "Unknown 8-byte stack object or alignment padding between the unwind-help slot and the 16-byte request struct",
+      "best_similarity": 81.45,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "gemini-4-neon-high",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

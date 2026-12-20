@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x3e8140",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "an early-return find loop",
+        "a ternary sentinel",
+        "an assign-then-correct loop",
+        "both condition orders",
+        "a signed and an unsigned index",
+        "a named not-found constant shared with the call"
+      ],
+      "still_differs": "The target keeps the minus-one sentinel in a callee-saved register across the grow call, has a frame one slot pair smaller and the conditional move the other way round.",
+      "suspected_cause": "an allocator constant live-range decision",
+      "best_similarity": 37.18,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "GLM-5.4",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

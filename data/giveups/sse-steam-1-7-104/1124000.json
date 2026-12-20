@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x1124000",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Initialized both polymorphic bases explicitly, then tried in-class defaults for the base fields.",
+        "Modeled the secondary base as a member and tried assigning inherited fields in the derived constructor body."
+      ],
+      "still_differs": "The 52-byte constructor still differs in initialization scheduling.",
+      "suspected_cause": "The point at which the two base subobjects finish initialization may affect scheduling.",
+      "best_similarity": 86.54,
+      "similarity_basis": "45/52 aligned matching bytes",
+      "model": "deepseek-v4.1-flash assisted by gpt-6.3-astra",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "note",
+        "ref": "docs/cookbook-notes/1124000-two-base-constructor-order.md"
+      }
+    }
+  ]
+}

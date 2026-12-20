@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x2d9f10",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "the value read once into a named local",
+        "separate ifs instead of a logical or",
+        "a nested if with the store inside the guarded region",
+        "a pointer-to-const parameter"
+      ],
+      "still_differs": "At the early-out the target loads the value into a register, tests that register and reuses it on the skip path's store; my build tests memory and reloads at the store.",
+      "suspected_cause": "a partial-redundancy hoist of the first load that none of the four spellings triggers",
+      "best_similarity": 96.17,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "GLM-5.4",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/2d9f10.cpp"
+      }
+    }
+  ]
+}

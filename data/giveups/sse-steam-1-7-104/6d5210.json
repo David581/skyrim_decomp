@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x6d5210",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Secondary-base override, member vs free GetRandomNumber call, signed vs unsigned arg, and if-wrapped exits"
+      ],
+      "still_differs": "300/300 B size and 297/300 aligned; immediate arg load and RNG pointer copy before GetRandomNumber stay swapped",
+      "suspected_cause": "MSVC 19.16 /O2 argument scheduling after singleton getter call",
+      "best_similarity": 99.0,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "gemini-4-neon-high",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

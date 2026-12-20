@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x3e84f0",
+  "records": [
+    {
+      "category": "inline-set",
+      "tried": [
+        "a break exit against assigning the loop bound",
+        "direct row indexing against a hoisted row pointer",
+        "several modulo spellings",
+        "reversed mask operand order"
+      ],
+      "still_differs": "The target lowers the bit test as a subtract-back modulo, a shift and a memory test; my build emits a masked count and folds the test into a bit test with a load.",
+      "suspected_cause": "modulo lowering plus register allocation",
+      "best_similarity": 33.33,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "GLM-5.4",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

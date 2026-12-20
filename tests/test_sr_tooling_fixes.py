@@ -302,6 +302,8 @@ class MultiTaskSubmitTests(unittest.TestCase):
         (self.repo / '.github/PULL_REQUEST_TEMPLATE').mkdir(parents=True)
         (self.repo / '.github/PULL_REQUEST_TEMPLATE/function.md').write_text(
             '{{functions_table}}\n{{report_json}}\n{{drafted_by}}\n{{label_findings}}\n{{origin_findings}}\n{{tool_revision}}\n')
+        (self.repo / 'builds').mkdir(exist_ok=True)
+        (self.repo / 'builds/target.json').write_text(json.dumps({'build_id': 'sse-test'}))
 
         def summary(unit, rva):
             return {'unit': unit, 'source_revision': 's', 'recipe': 'r', 'recipe_sha256': 'h', 'compiler': 'pinned',
@@ -313,6 +315,12 @@ class MultiTaskSubmitTests(unittest.TestCase):
         self.assertIn('`0x1`', body)
         self.assertIn('`0x2`', body)
         self.assertEqual(len(json.loads(body[body.index('['):body.rindex(']') + 1])), 2)
+        # The short title names no address, so the open PR holds its functions through this block.
+        import claims
+        held = claims.parse_issue({'number': 7, 'title': 'Reconstruct 2 X functions', 'body': body,
+                                   'pull_request': {}, 'user': {'login': 'me'}})
+        self.assertEqual((held['build_id'], held['entries']), ('sse-test', [(0x1, 0x2), (0x2, 0x3)]))
+        self.assertTrue(held['pull_request'])
 
 
 if __name__ == '__main__':

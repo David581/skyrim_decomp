@@ -205,13 +205,15 @@ def plan_window(root, metadata, progress, known, wanted, reserved, low_water, sl
     """(offered {rva: class or None}, newly added {rva: class or None}, claimable left before the refill).
 
     Offered rows stay offered until recorded, so a claimed function never leaves the list; only an unclaimed
-    one an internal worker has since reserved is withdrawn. A chunk is added when fewer than `low_water`
-    functions are left to claim (the next `slice_size` by address) or, whatever is left, when `rva_range`
-    names one.
+    one an internal worker has since reserved is withdrawn. A row stays even when this host's private table
+    does not have its RVA: the bot runs on several operators' machines, each with its own table, and one
+    built before a missed-function pass would otherwise drop rows another host published (collect then takes
+    the size from the published row). A chunk is added when fewer than `low_water` functions are left to
+    claim (the next `slice_size` by address) or, whatever is left, when `rva_range` names one.
     """
     withdrawn = set(reserved) - set(wanted)
     classes = {rva: cls for rva, cls in claimable.offered_window(root).items()
-               if rva in metadata and rva not in known and rva not in withdrawn}
+               if rva not in known and rva not in withdrawn}
     left = sum(1 for c in contrib.candidates(root, progress, published=True) if c['startable'])
     added = {}
     if rva_range or left < low_water:
@@ -226,8 +228,9 @@ def select_on_demand(metadata, known, extra, retained=()):
 
     The window's rules, minus its class filter (the PR brings its own unit): the RVA must be a function
     start of an on-demand kind with a size that the private table's local analysis supports, and must not be
-    recorded yet. `retained` are earlier on-demand rows still wanted; one that has since been recorded or no
-    longer qualifies is dropped without a refusal. Only these RVAs, sizes and hashes are ever published.
+    recorded yet. `retained` are earlier on-demand rows still wanted; one that has since been recorded, or that
+    this table has and no longer supports, is dropped without a refusal. One this table does not have is kept:
+    another host's table published it. Only these RVAs, sizes and hashes are ever published.
     """
     accepted, refused = set(), {}
     for rva in sorted(set(extra)):
@@ -252,10 +255,24 @@ def select_on_demand(metadata, known, extra, retained=()):
     kept = set()
     for rva in retained:
         fn = metadata.get(rva)
-        if rva not in known and fn and not fn.get('outside_text') and fn.get('kind') in ON_DEMAND_KINDS \
-                and fn.get('size') and (fn.get('v2') or {}).get('verdict') in VERDICT_RANK:
+        if rva in known:
+            continue
+        # A row this host's table does not have at all was published from another operator's table (one built
+        # after a missed-function pass, say); dropping it would take the hash away from the PR that claims it.
+        # A row the table has and no longer supports is dropped, as before.
+        if fn is None or (not fn.get('outside_text') and fn.get('kind') in ON_DEMAND_KINDS and fn.get('size')
+                          and (fn.get('v2') or {}).get('verdict') in VERDICT_RANK):
             kept.add(rva)
     return sorted(set(fresh) | kept), refused
+
+
+def published_sizes(root):
+    """{rva: size} of the rows in the published offered list; {} when it cannot be read."""
+    try:
+        rows = claimable.sharded_json(root, hashes.OFFERED, 'functions')['functions']
+    except (OSError, ValueError, KeyError):
+        return {}
+    return {row['rva']: row.get('size') or 0 for row in rows}
 
 
 def retained_on_demand(root):
@@ -289,9 +306,11 @@ def collect(root, image_bytes, function_table, claims, low_water=LOW_WATER, slic
     on_demand=set(on_demand)-wanted-set(classes)
     wanted|=on_demand
     rows=[];unresolved=[]
+    published=published_sizes(root)  # a kept row this host's table lacks keeps the size another host published
     for rva in sorted((wanted|next_)-known.keys()):
         fn=metadata.get(rva)
         if fn and fn.get('size',0)>0:size,source=fn['size'],'local-function-table'
+        elif published.get(rva,0)>0:size,source=published[rva],'published-row'
         elif rva in pdata:size,source=pdata[rva],'single-pdata-entry'
         else:unresolved.append(rva);continue
         image.read(rva,size,'offered target boundary')

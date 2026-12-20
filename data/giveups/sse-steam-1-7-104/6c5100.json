@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x6c5100",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "ActorValueOwner member with static_cast pointer and reference casts under o2 and o2-fpfast",
+        "Actor virtual override of ActorValueOwner::ModActorValue under o2-fpfast",
+        "inlined Actor helper method receiving derived pointer"
+      ],
+      "still_differs": "Compiler keeps the base subobject pointer in a callee-saved register and subtracts the base offset twice instead of once in the prologue.",
+      "suspected_cause": "Strength-reduction of derived-member storage offsets folds the base offset into field accesses before register selection.",
+      "best_similarity": 59.36,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "gemini-4-neon-high",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

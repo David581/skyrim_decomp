@@ -301,9 +301,27 @@ class Index:
             return 'global'
         rtti = f'RTTI_{"__".join(parts)}'
         if rtti in self.tokens or (scope_hint and f'RTTI_{scope_hint}__{ident}' in self.tokens) \
-                or (len(parts) == 1 and any(t.startswith(rtti + '__') for t in self.tokens)):
+                or (len(parts) == 1 and rtti in self.rtti_prefixes()):
             return 'rtti'
         return None
+
+    def rtti_prefixes(self):
+        """Every `p` for which some `RTTI_` token starts with `p + '__'`.
+
+        One set lookup instead of a scan of every token per label name (#2170). Tokens are only ever
+        added, so the cache is rebuilt when the set has grown.
+        """
+        if getattr(self, '_rtti_size', None) != len(self.tokens):
+            prefixes = set()
+            for token in self.tokens:
+                if not token.startswith('RTTI_'):
+                    continue
+                at = token.find('__')
+                while at != -1:
+                    prefixes.add(token[:at])
+                    at = token.find('__', at + 1)
+            self._rtti_prefixes, self._rtti_size = prefixes, len(self.tokens)
+        return self._rtti_prefixes
 
 
 def unit_scopes(text):

@@ -1,0 +1,10 @@
+// Source exposure: binary-analysis (the pinned image listing).
+// Code origin: original reconstruction written from the pinned image listing.
+// SPDX-License-Identifier: CC0-1.0
+// Obj138d30, Function138d30: GUESS(low) STANDIN; original owner is unknown
+#pragma once
+class Obj138d30
+{
+public:
+    Obj138d30* Function138d30();
+};

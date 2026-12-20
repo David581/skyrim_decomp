@@ -6,9 +6,11 @@ on:
 permissions:
   contents: read
   actions: read
+# A started run finishes; later pushes wait, and only the newest waiting run is kept.
+# Cancelling in progress meant merges closer together than one build never deployed.
 concurrency:
   group: pages
-  cancel-in-progress: true
+  cancel-in-progress: false
 jobs:
   build:
     runs-on: ubuntu-latest

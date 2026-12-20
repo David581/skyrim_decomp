@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xce0c10",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Reversed the growth comparison operands and improved from 116 to 121. An early return after the zero count call tied that result."
+      ],
+      "still_differs": "Both versions have 39 operations. Two register assignments still differ.",
+      "suspected_cause": "Value lifetimes across virtual calls may differ. The growth comparison variant is a candidate for an Engineer permuter run.",
+      "best_similarity": 95.28,
+      "similarity_basis": "121 of 127 aligned matching bytes in best comparison",
+      "model": "deepseek-v4.1-flash",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

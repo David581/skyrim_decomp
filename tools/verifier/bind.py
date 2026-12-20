@@ -123,6 +123,7 @@ A hint whose RVA is a compared function's RVA names that function's decorated or
 Use hints for targets without a community name, template members and renamed stand-ins; give
 only RVAs listed in the function's pack (never guessed ones).
 """
+import bisect
 import json
 import os
 from pathlib import Path
@@ -135,8 +136,8 @@ import sys
 HERE = Path(__file__).resolve().parent
 REPO = HERE.parents[1]
 sys.path.insert(0, str(REPO / 'tools'))
-from pecoff import (CoffObject, PeImage, Reject, SCN_CNT_CODE, STORAGE_EXTERNAL, SYM_UNDEFINED,  # noqa: E402
-                    UNW_FLAG_EHANDLER, UNW_FLAG_UHANDLER, unwind_header)
+from pecoff import (CoffObject, FUNCINFO_MAGIC, PeImage, Reject, SCN_CNT_CODE, STORAGE_EXTERNAL,  # noqa: E402
+                    SYM_UNDEFINED, UNW_FLAG_CHAININFO, UNW_FLAG_EHANDLER, UNW_FLAG_UHANDLER, unwind_header)
 import literal_content  # noqa: E402
 import local_load  # noqa: E402
 import symbol_map as symbol_maps  # noqa: E402
@@ -416,6 +417,55 @@ def _handler_data_names(obj, section, target):
                 if rel.offset == field and (symbol.section, symbol.value + addend) == (target.section, target.value):
                     return True
     return False
+
+
+def image_unwind_places(image, fn_rva, fn_size=None, entries=None):
+    """{state: funclet_rva} from the target image's own .pdata/UNWIND_INFO/FH3 FuncInfo for `fn_rva`.
+
+    Used when a pack's `object_lifetimes` omits a state's funclet address (for example, a member destructor
+    called only from an unwind funclet), so position-based binding can still inspect the target funclet.
+    `entries` is the image's `.pdata` sorted by start RVA, so a caller binding many functions reads it once.
+    Only FuncInfo version 0x19930522 is read, as `pecoff.funcinfo_entries` does for evidence.
+    """
+    places = {}
+    end_limit = fn_rva + fn_size if fn_size is not None else fn_rva + 1
+    seen = set()
+    if entries is None:
+        try:
+            entries = sorted(image.runtime_functions())
+        except Reject:
+            return places
+    at = bisect.bisect_left(entries, (fn_rva,))
+    queue = []
+    while at < len(entries) and entries[at][0] < end_limit:
+        queue.append(entries[at][2])
+        at += 1
+    while queue:
+        unwind_rva = queue.pop()
+        if not unwind_rva or unwind_rva in seen:
+            continue
+        seen.add(unwind_rva)
+        try:
+            flags, length = unwind_header(image.read(unwind_rva, 4, 'bind')[1], 'unwind info')
+            if flags & UNW_FLAG_CHAININFO:
+                parent = struct.unpack_from('<I', image.read(unwind_rva + length + 8, 4, 'bind')[1])[0]
+                queue.append(parent)
+                continue
+            if not flags & (UNW_FLAG_EHANDLER | UNW_FLAG_UHANDLER):
+                continue
+            funcinfo_rva = struct.unpack_from('<I', image.read(unwind_rva + length + 4, 4, 'bind')[1])[0]
+            if not funcinfo_rva:
+                continue
+            magic, max_state, umap_rva = struct.unpack_from('<III', image.read(funcinfo_rva, 12, 'bind')[1])
+            if magic != FUNCINFO_MAGIC or not umap_rva or max_state > 4096:
+                continue
+            for state in range(max_state):
+                _to_state, action_rva = struct.unpack_from('<iI', image.read(umap_rva + 8 * state, 8, 'bind')[1])
+                if action_rva:
+                    places.setdefault(state, action_rva)
+        except (Reject, struct.error):
+            continue
+    return places
 
 
 def lifetime_calls(repo, fn):
@@ -1544,6 +1594,7 @@ def bind(task_dir, obj_path, image_path=None, objdump=None, repo=REPO, *, source
     starts = function_starts(repo)
     own = set(compared)
     defined_sections = set(defined.values())
+    pdata = None  # the image's sorted .pdata, read once when a funclet's address must come from the image
     for name, fn in compared.items():
         fn_rva = parse_rva(fn['rva'])
         refs = pack_references(repo, fn)
@@ -1552,6 +1603,16 @@ def bind(task_dir, obj_path, image_path=None, objdump=None, repo=REPO, *, source
         life_known = {r for entries in calls.values() for r, _ in entries}
         life_refs = [(r, [n]) for entries in calls.values() for r, n in entries if n]
         extra = funclets(obj, defined[name], defined_sections)
+        if image is not None and any(where and where[0] not in places for where in extra.values()):
+            # The pack names no address for a funclet's state: take it from the target's own unwind map.
+            if pdata is None:
+                try:
+                    pdata = sorted(image.runtime_functions())
+                except Reject:
+                    pdata = []
+            fn_size = parse_rva(fn['size']) if fn.get('size') is not None else None
+            for st, action_rva in image_unwind_places(image, fn_rva, fn_size, pdata).items():
+                places.setdefault(st, action_rva)
         # (section, target RVA of its start or None, lifetime state or None, is a funclet)
         parts = [(defined[name], fn_rva, None, False)]
         for index, where in sorted(extra.items()):

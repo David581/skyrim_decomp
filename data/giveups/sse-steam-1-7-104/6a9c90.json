@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x6a9c90",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Volatile member, single and multiple inheritance RefCounted base, InterlockedExchangeAdd vs Decrement, nested-if exits"
+      ],
+      "still_differs": "312 vs 313 B (282/313 aligned); target computes refcount address before controller null test and feeds destructor",
+      "suspected_cause": "Intrusive smart-pointer refcount base offset hoisting in MSVC 19.16 /O2",
+      "best_similarity": 90.1,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "gemini-4-neon-high",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xaaae10",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Transposed basis using interleaved row pairs and local copies"
+      ],
+      "still_differs": "Input loading and intermediate vector allocation differ",
+      "suspected_cause": "The original may copy the three inputs before transposing them",
+      "best_similarity": 16.33,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "gpt-6.3-astra",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

@@ -18,6 +18,22 @@
       "best_code": {
         "kind": "none"
       }
+    },
+    {
+      "category": "register-schedule",
+      "tried": [
+        "an append of a copied preset record through the array grow callee, with a pair-step copy loop"
+      ],
+      "still_differs": "The prologue saves registers in the opposite order, which shifts every later byte; the instruction mix is nearly identical.",
+      "suspected_cause": "prologue save order and functor slot placement",
+      "best_similarity": 13.55,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "GLM-5.4",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }

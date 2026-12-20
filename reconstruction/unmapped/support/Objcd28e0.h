@@ -1,0 +1,11 @@
+// Source exposure: binary-analysis (the pinned image listing).
+// Code origin: original reconstruction written from the pinned image listing.
+// SPDX-License-Identifier: CC0-1.0
+// Objcd28e0, unk00, a_other: GUESS(low) STANDIN; original owner is unknown
+#pragma once
+class Objcd28e0
+{
+public:
+    Objcd28e0(const Objcd28e0& a_other);
+    void* unk00;  // 00
+};

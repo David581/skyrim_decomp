@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xfde800",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Copied the float bits into an unsigned integer and separated sign and rounding logic."
+      ],
+      "still_differs": "The best equal length result still has different register assignments.",
+      "suspected_cause": "The lifetimes of rounding intermediates may overlap differently.",
+      "best_similarity": 69.14,
+      "similarity_basis": "112 of 162 aligned matching bytes in best comparison",
+      "model": "deepseek-v4.1-flash",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

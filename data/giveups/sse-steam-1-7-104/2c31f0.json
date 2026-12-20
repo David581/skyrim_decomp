@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x2c31f0",
+  "records": [
+    {
+      "category": "eh-frame",
+      "tried": [
+        "brace-initialisation against field assignment for the message",
+        "a pointer-to-pointer spelling for the queue callee's message argument",
+        "two guard spellings"
+      ],
+      "still_differs": "Every code byte matches; only the entry count of the ip-to-state map differs. The queue callee receives a pointer to the message pointer.",
+      "suspected_cause": "the same state-table transition as 0x2c2f70",
+      "best_similarity": 100.0,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "GLM-5.4",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/2c31f0.cpp"
+      }
+    }
+  ]
+}

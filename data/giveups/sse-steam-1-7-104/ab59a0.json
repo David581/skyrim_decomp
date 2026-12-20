@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xab59a0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Counted leading sentinel keys with a separate wide index and a result counter."
+      ],
+      "still_differs": "The counter and index registers have exchanged roles.",
+      "suspected_cause": "Two induction variables with different widths may affect register assignment.",
+      "best_similarity": 41.03,
+      "similarity_basis": "16 of 39 aligned matching bytes in best comparison",
+      "model": "deepseek-v4.1-flash",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

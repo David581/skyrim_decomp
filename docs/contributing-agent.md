@@ -4,6 +4,9 @@ You are helping an **external contributor** match functions of Skyrim Special Ed
 here runs on the contributor's computer. Do not use the project's internal runners, queues or
 verifier hosts.
 
+New here? Follow [go.md](go.md) first: it is the whole route, batch by batch. This guide is the
+reference for each step, and [the playbook](contributor-playbook.md) explains what works and why.
+
 Follow [Self-review before any review](../AGENTS.md#self-review-before-any-review) and use [the fresh-context brief](self-review.md).
 
 ## The flow
@@ -264,7 +267,8 @@ The repository carries names and layouts generated from the community "CrashLogg
 A PR that only names functions touches `data/progress.json` and, optionally, new `findings/*.md`:
 
 - Append entries to `functions` only: status `mapped`, the existing entry fields, no `report` or `matched`; change
-  nothing else in the file and keep its layout. Add no RVA that is already present.
+  nothing else in the file and keep its layout (one compact entry per line; `python3 tools/progress_io.py`
+  rewrites the file in that layout). Add no RVA that is already present.
 - Each entry's `evidence` is a findings file that exists; a guessed name has `GUESS(` in `name_source`.
 - Leave out `docs/progress.svg` and `reconstruction/INDEX.md`; the bot regenerates them after the merge.
 - The `mapping` check and `tools/mapping_check.py` run these rules; one review checks names, evidence and that

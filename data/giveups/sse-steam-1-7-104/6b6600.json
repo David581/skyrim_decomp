@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x6b6600",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Passing temporary AllocFunctor6b6600 to match base vftable restore after allocation (257 -> 269 B)",
+        "Inline HasOppositeGenderAnims and AdjustBehaviorGraphSex helpers on Actor and TESNPC",
+        "Conditional expression and ternary forms for opposite-gender sex flip (272/271 B)"
+      ],
+      "still_differs": "Every other block matches including temporary functor vftable restore, but the candidate keeps the sex index in the accumulator register and reloads baseForm into the counter register instead of vice versa, making the sign-extension 2 bytes shorter",
+      "suspected_cause": "MSVC 19.16 register allocation preference between accumulator and counter register after IsFemale call",
+      "best_similarity": 86.35,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "gemini-4-neon-high",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

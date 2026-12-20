@@ -6,6 +6,9 @@
 // GMemoryHeap::Free: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // GMemoryHeap, gGlobalHeap, refCount, TextureTable, TextureTable::unk00, TextureTable::entries, TextureEntries, TextureEntries::unk00: GUESS(low)
 // Slot01, Slot02, Slot03, Slot04, Slot05, Slot06, Slot07, Slot08, Slot09, Slot0A, Slot0B: GUESS(low)
+// GFxState::StateType, GFxState::kNone, GFxState::kImageLoader: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); only two of the enumerators
+// GFxState::GFxState, a_st: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// TextureEntries::capacity, TextureEntries::freeCount, TextureEntries::good, TextureEntries::sentinel, TextureEntries::entries, TextureEntries::unk18, gEmptyHashSentinel: GUESS(low); laid out like a scatter table; unk18 is not used here
 #pragma once
 
 #include <cstddef>
@@ -37,6 +40,8 @@ extern GMemoryHeap* gGlobalHeap;
 class GRefCountImplCore
 {
 public:
+    // Starts the reference count at one.
+    GRefCountImplCore() : refCount(1) {}
     virtual ~GRefCountImplCore();
 
     static void operator delete(void* a_block)
@@ -45,12 +50,21 @@ public:
     }
 
     // 08
-    std::int32_t refCount;
+    // volatile: NG declares GRefCountImplCore::_refCount volatile
+    volatile std::int32_t refCount;
 };
 
 class GFxState : public GRefCountImplCore
 {
 public:
+    enum StateType : std::uint32_t
+    {
+        kNone = 0,
+        kImageLoader = 5
+    };
+
+    // Stores the state type.
+    explicit GFxState(StateType a_st = kNone) : stateType(a_st) {}
     ~GFxState() override {}
 
     // 10
@@ -60,18 +74,30 @@ public:
 class GFxImageLoader : public GFxState
 {
 public:
-    GFxImageLoader();
+    // Constructs the state as an image loader state.
+    GFxImageLoader() : GFxState(kImageLoader) {}
     ~GFxImageLoader() override {}
 };
 static_assert(sizeof(GFxImageLoader) == 0x18, "image loader base ends at 0x18");
 
+extern const std::uint32_t gEmptyHashSentinel;
+
 // The hash table part of the texture map; it frees its entries in its own destructor.
 struct TextureEntries
 {
+    // Starts the table empty, pointing at the shared empty sentinel.
+    TextureEntries() : capacity(0), freeCount(0), good(0), sentinel(&gEmptyHashSentinel), entries(nullptr) {}
     ~TextureEntries();
 
-    std::uint8_t unk00[0x28];
+    std::uint32_t unk00;      // 00
+    std::uint32_t capacity;   // 04
+    std::uint32_t freeCount;  // 08
+    std::uint32_t good;       // 0C
+    const void*   sentinel;   // 10
+    std::uint64_t unk18;      // 18
+    void*         entries;    // 20
 };
+static_assert(sizeof(TextureEntries) == 0x28, "entry part of the table is 0x28 bytes");
 
 struct TextureTable
 {

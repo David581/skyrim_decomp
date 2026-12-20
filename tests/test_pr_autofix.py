@@ -163,6 +163,20 @@ class FixUnitTests(unittest.TestCase):
         text = '// 0x1000 Thing::Alpha\n' + BODY
         self.assertEqual(pr_autofix.fix_unit('reconstruction/x.cpp', text, text, self.ACCEPTED), (text, []))
 
+    def test_only_with_new_does_not_revert_intentional_fix_to_accepted_unit(self):
+        # #1663 / PR #3216 / PR #3217: bot autofix reverted intentional literal/constant fixes on accepted units.
+        main = '// 0x1000 Thing::Alpha\n' + BODY
+        mine = main.replace('return a_x + 1;', 'return a_x + 2;')
+        self.assertEqual(pr_autofix.fix_unit('reconstruction/x.cpp', mine, main, self.ACCEPTED, only_with_new=True),
+                         (mine, []))
+
+    def test_only_with_new_still_restores_accepted_neighbor_when_file_adds_new_rva(self):
+        main = '// 0x1000 Thing::Alpha\n' + BODY
+        added = '\n// 0x2000 Thing::Gamma\nint Thing::Gamma() { return 3; }\n'
+        mine = main.replace('return a_x + 1;', 'return a_x + 2;') + added
+        self.assertEqual(pr_autofix.fix_unit('reconstruction/x.cpp', mine, main, self.ACCEPTED, only_with_new=True),
+                         (main + added, ['accepted']))
+
 
 if __name__ == '__main__':
     unittest.main()

@@ -1,0 +1,11 @@
+// Source exposure: binary-analysis (the pinned image listing).
+// Code origin: original reconstruction written from the pinned image listing.
+// SPDX-License-Identifier: CC0-1.0
+// Obj29ccb0, Function29ccb0, unk00: GUESS(low) STANDIN; original owner is unknown
+#pragma once
+class Obj29ccb0
+{
+public:
+    void* Function29ccb0() const;
+    void* unk00;  // 00
+};

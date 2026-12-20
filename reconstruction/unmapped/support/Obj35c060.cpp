@@ -1,0 +1,11 @@
+// Source exposure: binary-analysis (the pinned image listing).
+// Code origin: original reconstruction written from the pinned image listing.
+// SPDX-License-Identifier: CC0-1.0
+// 0x35c060 Obj35c060::Function35c060
+// CI hash: 0x35c060 ?Function35c060@Obj35c060@@QEAA_NXZ
+// Adapted bodies: none.
+#include "Obj35c060.h"
+bool Obj35c060::Function35c060()
+{
+    return true;
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xb69ab0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Tried vector operators and explicit products for point impulse"
+      ],
+      "still_differs": "The linear and angular calculation share one inverse vector load",
+      "suspected_cause": "The original helper boundaries may affect reuse of the inverse vector",
+      "best_similarity": 50.0,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "gpt-6.3-astra",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

@@ -18,6 +18,22 @@
         "kind": "draft",
         "ref": "drafts/sse-steam-1-7-104/ce25f0.cpp"
       }
+    },
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Used a loop over eight bytes and updated the table driven checksum at each step."
+      ],
+      "still_differs": "The operation counts agree but the copies occur in a different order.",
+      "suspected_cause": "The input and checksum may stay live over different parts of the loop.",
+      "best_similarity": 49.49,
+      "similarity_basis": "98 of 198 aligned matching bytes in best comparison",
+      "model": "deepseek-v4.1-flash",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x2c2f70",
+  "records": [
+    {
+      "category": "eh-frame",
+      "tried": [
+        "the chain built through the address of the parameter, which closed every code byte",
+        "three guard spellings: the shared header, a template and a local noexcept guard"
+      ],
+      "still_differs": "Every code byte matches; the only difference is the entry count of the function's ip-to-state map.",
+      "suspected_cause": "the target's state table has a transition no tried spelling produces; both maps would have to be printed side by side to name the entry",
+      "best_similarity": 100.0,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "GLM-5.4",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/2c2f70.cpp"
+      }
+    }
+  ]
+}

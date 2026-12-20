@@ -60,6 +60,11 @@ compared by the ordinary comparator. A generated unit is a candidate, never a pa
 [generator-leaves-selection](../findings/generator-leaves-selection.md) and
 [static-context-resource-lineage](../findings/static-context-resource-lineage.md).
 
+A generator that adds inventory rows writes `data/progress.json` with `json.dumps(indent=2)`, which
+`tools/check.py` refuses. Run `python3 tools/progress_io.py` once afterwards: it rewrites the file in the
+canonical form without changing the data. The generators keep their own writer because accepted family specs
+pin their SHA-256 (#3116). A new generator should call `progress_io.write()`.
+
 | Generator | Family it emits | Verification | Command | Credit | Findings |
 | --- | --- | --- | --- | --- | --- |
 | `tools/adjustor_thunk_generate_v3.py` | member-local tail-call adjustor thunks with image-relative RTTI binding | decode plus RTTI bind, then the comparator | `python3 tools/adjustor_thunk_generate_v3.py --selection <selection.json>` | @awarebayes | - |

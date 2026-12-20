@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x6ca380",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Direct ActorRef local",
+        "Two-stage TargetHandleRef wrapper matching all 3 EH states and 73 of 74 instructions",
+        "Const TargetHandleRef and ownership-transfer Release helper"
+      ],
+      "still_differs": "Before the smart-pointer release check at function exit, the candidate reloads the pointer slot from stack while the target keeps the pointer live in its callee-saved register",
+      "suspected_cause": "Address-taken handle lookup out-parameter prevents MSVC alias analysis from keeping the member pointer live across perk entry calls",
+      "best_similarity": 79.35,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "gemini-4-neon-high",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

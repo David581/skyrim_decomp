@@ -17,6 +17,7 @@ under .local/ only; the tool itself contains no game data.
 import argparse
 import bisect
 from collections import Counter, defaultdict
+from contextlib import contextmanager
 import hashlib
 import json
 import os
@@ -27,10 +28,13 @@ import shutil
 import struct
 import subprocess
 import sys
+import tempfile
 import time
 
 HERE = Path(__file__).resolve().parent
 REPO = HERE.parents[1]
+# The checkout whose committed CrashLogger names map names statically linked EH handlers.
+CRASHLOGGER_ROOT = REPO
 
 
 def class_dirname(cls):
@@ -42,6 +46,7 @@ def class_dirname(cls):
 
 sys.path.insert(0, str(REPO / 'tools'))
 sys.path.insert(0, str(HERE))
+import crashlogger_pdb  # noqa: E402
 from pecoff import (EH_HANDLERS, EH_LAYOUTS, FUNCINFO_MAGIC, TYPE_DESCRIPTOR_NAME, UNW_FLAG_CHAININFO,  # noqa: E402
                     UNW_FLAG_EHANDLER, UNW_FLAG_UHANDLER, CoffObject, PeImage, Reject, eh_size, unwind_header)
 import community_ids  # noqa: E402
@@ -247,6 +252,16 @@ def is_padding(blob):
     return all(b == 0xCC for b in blob)
 
 
+# The fill MSVC puts between a switch's code and its 4-byte aligned table: int3, or one nop of the
+# gap's width. Measured with 19.16: `66 90` before a table in a leaf function. `90` and `0f 1f 00` are
+# the one-instruction nops of the other two widths, assumed by analogy, not measured.
+TABLE_ALIGN_NOPS = {b'\x90', b'\x66\x90', b'\x0f\x1f\x00'}
+
+
+def is_table_alignment(blob):
+    return is_padding(blob) or blob in TABLE_ALIGN_NOPS
+
+
 def function_extent(img, rva, end):
     """(end, chained entries, split): the range grows over chained entries that follow it with
     only int3 padding between; a chained entry elsewhere means a split function (unsupported)."""
@@ -271,13 +286,13 @@ def switch_tables(img, rva, code_end, referenced):
     """End of the switch tables MSVC places after the code in the function's section, or code_end.
 
     A dword table is a run of two or more image-relative entries into [rva, code_end), starting at
-    the next 4-byte boundary after int3 padding. A byte index table follows it when the function
+    the next 4-byte boundary after int3 or nop alignment. A byte index table follows it when the function
     references the byte after the dword table (`referenced`: data targets the analysis saw); its
     length is not encoded anywhere, so it runs to int3 padding or the next .pdata entry.
     """
     limit = next_boundary(img, code_end)
     start = (code_end + 3) & ~3
-    if start + 8 > limit or not is_padding(img.read(code_end, start - code_end)):
+    if start + 8 > limit or not is_table_alignment(img.read(code_end, start - code_end)):
         return code_end, 0
     pos, entries = start, 0
     while pos + 4 <= limit and rva <= struct.unpack('<I', img.read(pos, 4))[0] < code_end:
@@ -289,6 +304,31 @@ def switch_tables(img, rva, code_end, referenced):
         while pos < limit and img.read(pos, 1)[0] < entries:
             pos += 1
     return pos, entries
+
+
+def tables_in_range(img, rva, end, referenced):
+    """Entries of switch tables that already lie inside the compared range [rva, end).
+
+    MSVC places a switch's tables after the code in the function's section; when the last .pdata
+    entry (often a chained one) also covers them, the range from .pdata already holds them and
+    `switch_tables` finds nothing after it. A table here is a run of two or more image-relative
+    entries into [rva, end) at a 4-byte aligned address the function references (`referenced`: the
+    DATA and READ targets the analysis saw). A byte index table after it needs nothing more: it is inside the
+    range and compared as bytes. Returns the number of dword entries found; a reference into a table
+    already counted (its base and base+4, say) does not count that table again.
+    """
+    total, counted_to = 0, rva
+    for t in sorted(x for x in referenced if rva <= x < end and not x & 3):
+        if t < counted_to:
+            continue
+        pos, entries = t, 0
+        while pos + 4 <= end and rva <= struct.unpack('<I', img.read(pos, 4))[0] < end:
+            pos += 4
+            entries += 1
+        if entries >= 2:
+            total += entries
+            counted_to = pos
+    return total
 
 
 def handler_name(img, handler_rva, addrlib, communities):
@@ -304,6 +344,12 @@ def handler_name(img, handler_rva, addrlib, communities):
             return img.imports[slot][1]
     named = getattr(img, 'handler_names', {}).get(handler_rva)
     if named:
+        return named
+    # Statically linked CRT handlers (__GSHandlerCheck, __GSHandlerCheck_EH) have no import; the
+    # committed CrashLogger PDB names map (docs/authorizations.md) names them. A wrong name costs
+    # nothing: the comparator binds the handler by RVA and checks its data layout.
+    named = crashlogger_pdb.committed_name(CRASHLOGGER_ROOT, handler_rva)
+    if named in EH_HANDLERS:
         return named
     for c in communities:
         for n in c.names(addrlib['by_rva'].get(handler_rva, [])):
@@ -555,13 +601,42 @@ def short_name(name):
 # ---------------------------------------------------------------------------------------------
 # Ghidra run.
 
+@contextmanager
+def project_locator(project_dir):
+    """A project directory Ghidra will open. Ghidra 12.2 rejects any path element starting with '.'
+    in a project locator ('Path element starting with '.' is not permitted'), which every project
+    under .local/ has (issue #2140); such a directory is opened through a temporary junction
+    (Windows) or symlink elsewhere. The project itself stays where it is."""
+    resolved = Path(project_dir).resolve()
+    if not any(part.startswith('.') for part in resolved.parts[1:]):
+        yield str(resolved)  # the path checked, so a relative or linked path cannot reintroduce a dot
+        return
+    with tempfile.TemporaryDirectory(prefix='sr-ghidra-') as temp:
+        alias = Path(temp) / 'project'
+        if any(part.startswith('.') for part in alias.parts[1:]):
+            raise SystemExit(f'project_dir {project_dir} has a dot-prefixed folder, which Ghidra rejects, and '
+                             f'the temporary folder {temp} has one too; set TMP/TEMP to a folder without one')
+        if sys.platform == 'win32':
+            import _winapi
+            _winapi.CreateJunction(str(resolved), str(alias))
+        else:
+            alias.symlink_to(resolved, target_is_directory=True)
+        try:
+            yield str(alias)
+        finally:
+            if sys.platform == 'win32':
+                os.rmdir(alias)  # removes the junction only, never the project behind it
+            else:
+                alias.unlink()
+
+
 def run_ghidra(cfg, selector, out_dir, mode, log):
     env = dict(os.environ, JAVA_HOME=cfg['java_home'], GHIDRA_HEADLESS_MAXMEM=cfg.get('maxmem', '8G'))
-    cmd = [cfg['analyze_headless'], cfg['project_dir'], cfg['project_name'], '-process', cfg['program'],
-           '-noanalysis', '-readOnly', '-scriptPath', str(HERE), '-postScript', 'ExportPack.java',
-           selector, str(out_dir), mode]
     t0 = time.monotonic()
-    with open(log, 'w') as fh:
+    with open(log, 'w') as fh, project_locator(cfg['project_dir']) as project_dir:
+        cmd = [cfg['analyze_headless'], project_dir, cfg['project_name'], '-process', cfg['program'],
+               '-noanalysis', '-readOnly', '-scriptPath', str(HERE), '-postScript', 'ExportPack.java',
+               selector, str(out_dir), mode]
         rc = subprocess.call(cmd, stdout=fh, stderr=subprocess.STDOUT, env=env)
     if rc != 0 or not (Path(out_dir) / 'meta.tsv').is_file():
         raise SystemExit(f'Ghidra failed (exit {rc}); see {log}')
@@ -736,7 +811,10 @@ def classify(img, addrlib, communities, rva, gmeta, grefs):
                 cautions.append('code, not int3 padding, follows the analysis body: an unaligned compiler '
                                 'thunk (adjustor, EH helper) or a wrong size')
     # A switch's tables follow the code inside the function's section, so they belong to its size.
+    data_targets = {r['target'] for r in grefs if r['ref_type'] in ('DATA', 'READ')}
     table_end, tables = switch_tables(img, rva, rva + size, {r['target'] for r in grefs})
+    if not tables:
+        tables = tables_in_range(img, rva, rva + size, data_targets)
     size = table_end - rva
     if own:
         try:
@@ -765,10 +843,25 @@ def classify(img, addrlib, communities, rva, gmeta, grefs):
             reasons.append('unwind-version')
     if img.dir64_in(rva, rva + size):
         reasons.append('addr64')
-    if gmeta['computed_targets'] >= 2 and not tables:
-        # Recovered switch targets but no table after the code: a layout contract v2 does not compare.
+    # A tail jump through an import slot (`jmp [rip+__imp_X]`) is an ordinary import reference to the
+    # comparator, not a switch. To the analysis it is a computed jump whose INDIRECTION reference is a flow
+    # reference, so the slot is one of the computed targets: ExportPack.java counts `computed_jumps` per
+    # instruction and `computed_targets` per distinct target, and two jumps through one slot add one target.
+    # So take the distinct slots out of the targets and the instructions out of the jumps. When the analysis
+    # did not count them (more import jumps or slots than it reports, or targets left with no computed jump
+    # to own them), take nothing out: a switch must not lose its reason to counts that do not add up.
+    import_rows = [r for r in grefs if r['mnemonic'] == 'JMP' and r['ref_type'] == 'INDIRECTION'
+                   and r['target'] in img.imports]
+    import_jumps = len({r['offset'] for r in import_rows})
+    import_slots = len({r['target'] for r in import_rows})
+    if (import_jumps > gmeta['computed_jumps'] or import_slots > gmeta['computed_targets']
+            or (gmeta['computed_targets'] > import_slots and gmeta['computed_jumps'] == import_jumps)):
+        import_jumps = import_slots = 0
+    if gmeta['computed_targets'] - import_slots >= 2 and not tables:
+        # Recovered switch targets but no table after the code or inside the range: a layout contract
+        # v2 does not compare.
         reasons.append('jump-table')
-    elif gmeta['computed_jumps'] and not tables:
+    elif gmeta['computed_jumps'] > import_jumps and not tables:
         cautions.append('indirect jump without recovered targets (tail call through a register or memory, '
                         'or an unrecovered switch)')
     if funclets:

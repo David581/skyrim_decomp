@@ -18,6 +18,11 @@ import target_hash_store  # noqa: E402
 import target_hash_offers  # noqa: E402
 
 BUILD = 'synthetic-fixture'
+# The scattered-claim guard (#3128), measured on Windows: the linear path takes about 0.1 CPU s for
+# 40,000 functions, the quadratic one it replaced 4 to 6.5 s across runs; the limit leaves a slow runner
+# about 6x headroom.
+SCATTERED_COUNT = 40000
+SCATTERED_CPU_LIMIT = 1.5
 
 
 def mapped(rva, size, name):
@@ -81,8 +86,9 @@ class ClaimableTests(Fixture):
         with self.assertRaises(contrib.Stop):
             contrib.claim_selection(ctx, argparse.Namespace(rva=['0x999'], lists=[], classes=[], ranges=[]), self.data)
 
-    def test_thousands_of_scattered_claims_finish_within_the_cpu_budget(self):
-        inventory_rvas = range(0x1000, 0x1000 + 20000 * 32, 32)
+    def scattered_claim_seconds(self, count):
+        """CPU seconds to select, overlap-check and split a claim of every 13th of `count` scattered functions."""
+        inventory_rvas = range(0x1000, 0x1000 + count * 32, 32)
         offered_rvas = [rva + 4 for rva in inventory_rvas]
         self.data['functions'] = [mapped(rva, 4, 'Foo::Bar') for rva in inventory_rvas]
         shard = 'data/target-hashes/scattered.thb'
@@ -105,7 +111,14 @@ class ClaimableTests(Fixture):
         self.assertEqual([fn['rva'] for fn in functions], sorted(wanted))
         self.assertEqual(hits, [other])
         self.assertEqual([rva for _, _, chunk in parts for rva, _ in chunk], sorted(wanted))
-        self.assertLess(elapsed, 3, f'scattered claim took {elapsed:.2f} CPU seconds')
+        return elapsed
+
+    def test_thousands_of_scattered_claims_finish_within_the_cpu_budget(self):
+        # A complexity guard, not a speed test. The 3 s limit at 20,000 failed at 3.13 s on a slow CI runner
+        # (#3128) because load_table was quadratic; linear now, 40,000 take about 0.1 s and the old code 4-6.5 s.
+        elapsed = self.scattered_claim_seconds(SCATTERED_COUNT)
+        self.assertLess(elapsed, SCATTERED_CPU_LIMIT,
+                        f'scattered claim took {elapsed:.2f} CPU seconds for {SCATTERED_COUNT} functions')
 
     def test_next_prefers_small_functions_and_never_invents_an_inventory_entry(self):
         rows = contrib.candidates(self.repo, self.data, published=True)
@@ -302,6 +315,16 @@ class WindowPolicyTests(Fixture):
         self.assertEqual(claimable.offered_window(self.repo), {})
         with self.assertRaises(ValueError):
             claimable.sharded_json(self.repo, claimable.OFFERED, 'functions')
+
+    def test_offered_rows_stay_when_this_hosts_table_lacks_them(self):
+        # Another operator's table, built after a missed-function pass, published 0x300 and 0x500; this host's
+        # table only has 0x200. A refill here keeps every row, and the published sizes stand in for the table's.
+        table = {0x200: meta(0x200, 20)[1]}
+        classes, added, _left = target_hash_offers.plan_window(
+            self.repo, table, self.data, {0x100: {}}, set(), set(), 0, 5)
+        self.assertEqual(added, {})
+        self.assertTrue({0x200, 0x300, 0x500} <= set(classes))
+        self.assertEqual(target_hash_offers.published_sizes(self.repo)[0x300], 150)
 
     def test_an_unclaimed_reserved_row_is_withdrawn_but_a_claimed_one_stays(self):
         table = {0x200: meta(0x200, 20)[1], 0x300: meta(0x300, 150)[1], 0x500: meta(0x500, 300)[1]}

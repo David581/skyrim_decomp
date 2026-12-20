@@ -22,6 +22,22 @@
       "best_code": {
         "kind": "none"
       }
+    },
+    {
+      "category": "control-flow",
+      "tried": [
+        "Advanced two unsigned byte pointers together. Indexing the second string by its offset scored lower."
+      ],
+      "still_differs": "The best loop has nineteen operations against twelve.",
+      "suspected_cause": "The mismatch return may expand into additional branches.",
+      "best_similarity": 18.52,
+      "similarity_basis": "5 of 27 aligned matching bytes in best comparison",
+      "model": "deepseek-v4.1-flash",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }

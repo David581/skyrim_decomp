@@ -373,6 +373,23 @@ public:
         self.assertEqual(check_labels.check([h], self.checkouts, root=self.root), [])
 
 
+class RttiPrefixTests(unittest.TestCase):
+    def test_the_prefix_set_answers_like_a_scan_of_every_token(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            (Path(tmp) / 'include').mkdir()
+            (Path(tmp) / 'include/R.h').write_text(
+                'int RTTI_Outer__Inner__Leaf; int RTTI_Solo; int RTTI_Odd___Tail; int Other__Thing;\n')
+            index = check_labels.Index(tmp)
+            for name in ('Outer', 'Outer__Inner', 'Odd', 'Odd_', 'Solo', 'Other', 'Missing', 'Leaf'):
+                rtti = f'RTTI_{name}'
+                scanned = any(t.startswith(rtti + '__') for t in index.tokens)
+                self.assertEqual(rtti in index.rtti_prefixes(), scanned, name)
+            self.assertEqual(index.has('Outer'), 'rtti')
+            self.assertIsNone(index.has('Other'))
+            index.tokens.add('RTTI_Late__X')
+            self.assertEqual(index.has('Late'), 'rtti')
+
+
 class ConfirmNoteTests(unittest.TestCase):
     def setUp(self):
         loader = SourceFileLoader('confirm_script', str(TOOLS / 'verifier/confirm'))

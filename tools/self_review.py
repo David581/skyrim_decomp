@@ -77,7 +77,12 @@ def coverage_template(expected):
 
 
 def coverage(lines):
-    """{rva: (unit, status)} from Coverage lines, {} for `- None.`, None when malformed or repeated."""
+    """{(unit, rva): status} from Coverage lines, {} for `- None.`, None when malformed or repeated.
+
+    Keyed by unit and RVA: a PR can claim one RVA in two units (a function moved while a stale claim line stayed
+    behind), and the brief then lists it under both. Keying by RVA alone turned the filled-in brief into a
+    "repeat" and the result into "no Coverage section" (#3156).
+    """
     if lines == ['- None.']:
         return {}
     out = {}
@@ -87,9 +92,10 @@ def coverage(lines):
             return None
         for item in match[2].split(', '):
             rva, state = item.split(' ')
-            if state not in STATUSES or int(rva, 16) in out:
+            key = (match[1], int(rva, 16))
+            if state not in STATUSES or key in out:
                 return None
-            out[int(rva, 16)] = (match[1], state)
+            out[key] = state
     return out or None
 
 
@@ -104,15 +110,19 @@ def coverage_problems(found, expected, limit=None):
         return []
     if found is None:
         return ['no Coverage section']
-    wanted = {rva: (unit, old) for unit, rvas in expected.items() for rva, old in rvas.items()}
+    wanted = {(unit, rva): old for unit, rvas in expected.items() for rva, old in rvas.items()}
+    absent = {rva for _, rva in set(wanted) - set(found)}
+    surplus = {rva for _, rva in set(found) - set(wanted)}
+    moved = absent & surplus
     problems = []
-    if missing := sorted(set(wanted) - set(found)):
+    if missing := sorted(absent - moved):
         problems.append('missing ' + rva_list(missing, limit))
-    if extra := sorted(set(found) - set(wanted)):
+    if extra := sorted(surplus - moved):
         problems.append('not in the PR ' + rva_list(extra, limit))
-    if moved := sorted(r for r in set(found) & set(wanted) if found[r][0] != wanted[r][0]):
-        problems.append('listed under another unit ' + rva_list(moved, limit))
-    if new := sorted(r for r, (_, state) in found.items() if state == 'unchanged' and not wanted.get(r, ('', True))[1]):
+    if moved:
+        problems.append('listed under another unit ' + rva_list(sorted(moved), limit))
+    if new := sorted({rva for (unit, rva), state in found.items()
+                      if state == 'unchanged' and wanted.get((unit, rva)) is False}):
         problems.append('marked unchanged but new in the PR ' + rva_list(new, limit))
     return problems
 
@@ -136,7 +146,7 @@ def report(lines):
     lines, covered = split_coverage(lines)
     if covered is not None:
         found = coverage(covered)
-        if found is None or (any(state == 'blocking' for _, state in found.values())
+        if found is None or (any(state == 'blocking' for state in found.values())
                              and lines[1:2] == ['Verdict: ready']):
             return None
     if len(lines) < end + 2 or lines[2] != 'Checked' or lines[end] != 'Findings':
@@ -231,7 +241,7 @@ def leak_hits(body, head, private_list):
 
 
 def body_coverage(body):
-    """{rva: (unit, status)} from a posted comment, None when it has no Coverage section."""
+    """{(unit, rva): status} from a posted comment, None when it has no Coverage section."""
     _, covered = split_coverage([line for line in body.strip().splitlines() if line.strip()])
     return None if covered is None else coverage(covered)
 

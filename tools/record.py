@@ -32,6 +32,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import build_index  # noqa: E402
 import claimable  # noqa: E402
 import giveup  # noqa: E402
+import progress_io  # noqa: E402
 from claims import ClaimIntervals  # noqa: E402
 import record_store  # noqa: E402
 import symbol_map  # noqa: E402
@@ -301,7 +302,7 @@ def apply(root, build_id, rvas, review_blob, *, model, task_id, author=None, rec
         for fn in changed:
             out['files'] += giveup.retire(root, build_id, fn['rva'])
         data['updated_at'] = when.strftime('%Y-%m-%dT%H:%M:%SZ')
-        (root / PROGRESS).write_text(json.dumps(data, indent=2, ensure_ascii=False) + '\n')
+        progress_io.write(root / PROGRESS, data)
         if created:
             build_index.write_index(data, root)
             out['files'].append(build_index.INDEX)

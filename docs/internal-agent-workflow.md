@@ -108,9 +108,13 @@ Cargo/build/cache instructions here or modify its checkout as part of a research
   immediately before the tooling commit as above.
 - [Superseded, pending deletion: the lane receipt.] The lane waits for exact-SHA CI and records it in its finished receipt. Record that commit
   and CI result in the handoff before reporting the work as done; do not repeat a successful
-  lane CI wait. For a publication outside the lane, use
-  `python3 tools/ci_status.py --commit <full sha> --wait 600`. A red `main` is fixed, or its cause reported to the maintainer,
-  before any further push of unrelated work. Green CI proves publication hygiene only, never a match.
+  lane CI wait.
+- After a push to `main`, a maintainer's merge included, wait for that exact commit's CI: list its
+  runs with `gh run list --commit <full sha>` and wait on each with
+  `gh run watch <run id> --exit-status`. A run can take a minute to appear; a pending or missing
+  workflow is not green. (`tools/ci_status.py` left with the lane in #225.) A red `main` is fixed,
+  or its cause reported to the maintainer, before any further push of unrelated work. Green CI
+  proves publication hygiene only, never a match.
 - PRs describe evidence and limitations. Do not claim CI proves legality or gameplay parity.
 - Protect the research/implementation boundary. Do not port reconstructed functions into Mudcrab
   or declare a specification clean-room-safe just because it is prose or lives in another repo.

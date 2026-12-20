@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xce2240",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Dispatched on the mode before computing a string checksum with optional case conversion."
+      ],
+      "still_differs": "The loop load order and register assignment differ.",
+      "suspected_cause": "The widths of character and checksum intermediates may affect scheduling.",
+      "best_similarity": 29.08,
+      "similarity_basis": "73 of 251 aligned matching bytes in best comparison",
+      "model": "deepseek-v4.1-flash",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

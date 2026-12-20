@@ -3,6 +3,7 @@
 // SPDX-License-Identifier: CC0-1.0
 // NiOBBRoot: EXE_RTTI
 // NiOBBRoot::TestCollision, NiOBBNode, Unk00..Unk02, TestNodes, node, stamp, peer, ownerData, otherData, ownerMotion, otherMotion, mode, flags, results, otherStamp, unknown08, unk18: GUESS(low)
+// NiOBBRoot::ForwardToNode, NiOBBNode::Unk04: GUESS(low)
 // Adapted bodies: none
 #pragma once
 
@@ -16,6 +17,7 @@ public:
     virtual void Unk01();
     virtual void Unk02();
     virtual int TestNodes(NiOBBNode* peer, void* ownerData, void* otherData, void* ownerMotion, void* otherMotion, std::uint32_t mode, std::uint32_t flags, std::uint32_t stamp, std::uint32_t otherStamp, void* results);
+    virtual int Unk04(void* ownerData, void* otherData, void* ownerMotion, void* otherMotion);
 };
 
 class NiOBBRoot
@@ -25,6 +27,8 @@ public:
     virtual void Unk01();
     // 0 when both roots are the same tree; otherwise the node tree's answer.
     virtual int TestCollision(NiOBBRoot* peer, void* ownerData, void* otherData, void* ownerMotion, void* otherMotion, std::uint32_t mode, std::uint32_t flags, void* results);
+
+    int ForwardToNode(void* ownerData, void* otherData, void* ownerMotion, void* otherMotion);
 
     // 08
     std::uint64_t unknown08;

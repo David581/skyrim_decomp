@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x15b6170",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "Tested offset growth and rebased the dictionary using a loop with one volatile read per entry."
+      ],
+      "still_differs": "The branch was closer but extra pointer updates remained.",
+      "suspected_cause": "The plain loop may be subject to conditional conversion.",
+      "best_similarity": 15.38,
+      "similarity_basis": "22 of 143 aligned matching bytes in best comparison",
+      "model": "deepseek-v4.1-flash",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

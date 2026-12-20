@@ -127,7 +127,7 @@ def convert(root, hashes):
             path.unlink()
     manifest.update(shards=shards, function_count=len(every),
                     normalizer_sha256=hashes.digest((root / 'tools/target_hashes.py').read_bytes()))
-    (root / hashes.MANIFEST).write_text(json.dumps(manifest, indent=2) + '\n')
+    (root / hashes.MANIFEST).write_text(json.dumps(manifest, indent=2) + '\n', encoding='utf-8', newline='\n')
     print(f'{len(every)} rows in {len(shards)} shards')
     return 0
 

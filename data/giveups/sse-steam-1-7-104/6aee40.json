@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x6aee40",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "Static const and non-const BSFixedString for graph variable name",
+        "Derived BSFixedStringCS and boxed BSFixedStringBox6aee40 wrappers",
+        "Aggregate struct holder which matched movement-mode branch hoisting but dropped thread-init unwind state",
+        "Early-return split for movement-mode bit set and clear calls"
+      ],
+      "still_differs": "Candidate jump-threads the sneak flag check past the movement-mode setup and omits the empty nested unwind state after the static string constructor",
+      "suspected_cause": "MSVC 19.16 exception-aware jump-threading and nested static-initializer unwind state shape differ from direct function-local static BSFixedString",
+      "best_similarity": 88.19,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "gemini-4-neon-high",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

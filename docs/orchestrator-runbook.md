@@ -32,7 +32,9 @@ test modules through both base/current import and file-reference graphs; opaque 
 are retained and unmapped inputs fall back to all tests. Shared comparator, validator,
 acceptance, digest and lane changes always select the full suite. `test_suite.py
 --changed-since <base>` is local only; CI keeps every shard and rejects combining that option
-with sharding. The check and suite overlap; the site follows the check so it can reuse only
+with sharding. `test_suite.py --only <prefix>` (repeatable) runs just the modules whose name starts
+with the prefix, in parallel, for a local check of one area such as `--only test_pr_bot --jobs 8`;
+CI never passes it. The check and suite overlap; the site follows the check so it can reuse only
 the validator's existing exact-content cache after its own fresh publication scan. No rendered
 site or acceptance result is trusted from a previous candidate.
 

@@ -37,6 +37,25 @@ public class ExportPack extends GhidraScript {
         return out.isEmpty() ? "-" : String.join(" | ", out);
     }
 
+    // Disassemble and create an explicit requested function in memory when the local Ghidra project
+    // lacks it (e.g. a fresh ./sr setup project missing #2165's created functions). Under -readOnly
+    // nothing is saved back to disk. The guards are the basic ones of CreateFunctions.java (skip
+    // inside a function, outside executable memory, mid-instruction or on defined data); it does
+    // not clear conflicting stray instruction runs, so such a start stays missing (found=0).
+    private Function createMissing(Address a, FunctionManager fm, Listing listing) {
+        if (fm.getFunctionContaining(a) != null) return null;
+        MemoryBlock block = currentProgram.getMemory().getBlock(a);
+        if (block == null || !block.isExecute()) return null;
+        if (listing.getInstructionAt(a) == null) {
+            if (listing.getInstructionContaining(a) != null) return null;
+            if (listing.getDefinedDataContaining(a) != null) return null;
+            disassemble(a);
+            if (listing.getInstructionAt(a) == null) return null;
+        }
+        Function f = createFunction(a, null);
+        return (f != null && fm.getFunctionAt(a) != null) ? f : null;
+    }
+
     private List<Long> selectRvas(String spec, FunctionManager fm) throws IOException {
         List<Long> rvas = new ArrayList<>();
         if (spec.equals("@all")) {
@@ -80,12 +99,23 @@ public class ExportPack extends GhidraScript {
         outDir.mkdirs();
         PrintWriter meta = new PrintWriter(new FileWriter(new File(outDir, "meta.tsv")));
         PrintWriter refs = new PrintWriter(new FileWriter(new File(outDir, "refs.tsv")));
+        Listing listing = currentProgram.getListing();
+        Set<Long> createdHere = new HashSet<>();
+        if (contributor) {
+            for (long rva : rvas) {
+                if (monitor.isCancelled()) break;
+                Address entry = toAddr(base + rva);
+                if (fm.getFunctionAt(entry) == null && createMissing(entry, fm, listing) != null) {
+                    createdHere.add(rva);
+                }
+            }
+            if (!createdHere.isEmpty()) analyzeChanges(currentProgram);
+        }
         DecompInterface di = null;
         if (full) {
             di = new DecompInterface();
             di.openProgram(currentProgram);
         }
-        Listing listing = currentProgram.getListing();
         for (long rva : rvas) {
             if (monitor.isCancelled()) break;
             Address entry = toAddr(base + rva);
@@ -145,6 +175,10 @@ public class ExportPack extends GhidraScript {
                     if (contributor) {
                         w.println("// PRIVATE DECOMPILER HINT: never paste publicly; untrusted, not evidence");
                         w.println("// Use for control flow/types only; byte matching requires listing and compare.");
+                        if (createdHere.contains(rva)) {
+                            w.println("// This project lacked the function; it was created in memory for this hint, so its");
+                            w.println("// body is this project's analysis and may differ from the function table's extent.");
+                        }
                         w.println("// Direct callees' signatures (Ghidra guesses):");
                         List<Function> callees = new ArrayList<>(f.getCalledFunctions(monitor));
                         callees.sort(Comparator.comparing(g -> g.getEntryPoint()));

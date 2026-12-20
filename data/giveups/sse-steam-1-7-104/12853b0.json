@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x12853b0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Saved the managed block before checking shared heap initialization and releasing it."
+      ],
+      "still_differs": "Scheduling and the final call differ.",
+      "suspected_cause": "The lifetime of the block pointer may affect tail call selection.",
+      "best_similarity": 60.27,
+      "similarity_basis": "44 of 73 aligned matching bytes in best comparison",
+      "model": "deepseek-v4.1-flash",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

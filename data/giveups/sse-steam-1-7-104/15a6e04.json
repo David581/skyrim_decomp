@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x15a6e04",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Allocated a facet list node, filled it on success and assigned the result to the list head."
+      ],
+      "still_differs": "The candidate is 51 bytes for a 56-byte target. The allocation path still differs in temporary storage.",
+      "suspected_cause": "The allocator declaration or compiler settings may affect whether the temporary gets a stack slot.",
+      "best_similarity": 66.07,
+      "similarity_basis": "37/56 aligned matching bytes",
+      "model": "deepseek-v4.1-flash",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

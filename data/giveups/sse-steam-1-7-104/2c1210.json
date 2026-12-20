@@ -33,6 +33,23 @@
       "best_code": {
         "kind": "none"
       }
+    },
+    {
+      "category": "other",
+      "tried": [
+        "an honest stub returning zero",
+        "the earlier give-ups' dead locals, aligned temporaries and try-catch"
+      ],
+      "still_differs": "The target reserves and releases a small stack frame around a zero return; the honest stub has no frame, and any spelling that reserves dead stack is fake code.",
+      "suspected_cause": "a frame kept from code removed late in compilation",
+      "best_similarity": 27.27,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "GLM-5.4",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }

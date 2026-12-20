@@ -125,12 +125,30 @@ section offset in a local-static guard or in an access to the block obtained thr
 TLS index. A block access may encode the offset as a memory displacement, add it to the block
 pointer (either operand order) or use it as the index of a `[block + offset]` operand. The block and
 offset registers are followed through conditional branches and, for non-volatile registers, through
-calls; an unconditional jump or return ends the run. Other internal branches and unrelated immediates
-stay unmasked. A function that passes the local comparator but reports `no-target` or `mismatch` only
-because a thread-local field was not inferred is a normaliser defect: fix the normaliser and regenerate
-the rows. It is never a contributor strike (the ledger in `data/contributor-strikes.json` is written
-only by a maintainer, for a claim the completed comparison contradicts).
-This is labelled `linked-reference-inference`, **not a claim of recovered original relocations**.
+calls; an unconditional jump or return ends the run. MSVC reads a global table through a register
+loaded by a RIP-relative `lea` of the image base (address 0). While a register holds the image base,
+the positive four-byte displacement of a memory operand that uses it as base or index is inferred as
+an image-relative (`ADDR32NB`) field. The register is followed the same way, and a write to it ends
+the run. Like every inferred field, an `ADDR32NB` field is masked, so host 1 does not see which table
+the function reads. Other internal branches and unrelated immediates stay unmasked.
+
+On the candidate side a `jmp`/`jcc rel32` whose relocation names the function's own symbol and lands
+inside it (a self-recursive tail call) is resolved as the linker resolves it, so it compares with the
+target's in-range branch; a self call stays a REL32 field on both sides.
+
+A function that passes the local comparator but reports `no-target` or `mismatch` only because a
+field was not inferred is a normaliser defect: fix the normaliser and regenerate the rows. Such a
+defect is never a contributor strike (the ledger in `data/contributor-strikes.json` is written only
+by a maintainer, for a claim the completed comparison contradicts).
+
+The job gives a bound function whose relocation layout differs the row reason
+`target-layout-differs`, so the PR bot no longer reports it as an unbound symbol. A differing layout
+alone does not say which side is wrong: a reference the source adds, drops or changes in kind differs
+the same way. The bot therefore calls it a tooling gap (`layout`, `needs_review`) only when host 2
+matched the bytes. Otherwise it names both causes (`layout-or-source`): a `mismatch` when host 2
+failed too, and `needs_review` while host 2 has shown no difference.
+
+The target-side extraction is labelled `linked-reference-inference`, **not a claim of recovered original relocations**.
 Other relocation forms, linker transformations and unusual instruction streams can require additional
 local evidence. An optional private layout file can supply comparator-checked fields; it never
 leaves `.local/`. Undecodable ranges receive an explicitly unmasked digest and

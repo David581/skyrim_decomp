@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x2c85f0",
+  "records": [
+    {
+      "category": "inline-set",
+      "tried": [
+        "a plain struct, a 64-bit vector type, a 128-bit vector type and two float arguments for the sine-and-cosine callee",
+        "a ternary against if/else for the height",
+        "named sine and cosine locals",
+        "the fast-float recipe"
+      ],
+      "still_differs": "Float instruction selection differs and the input and output pointers swap home registers; the target reads the sine and cosine packed in the low half of the return register.",
+      "suspected_cause": "the float ABI of the sine-and-cosine callee plus register allocation",
+      "best_similarity": 24.07,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "GLM-5.4",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

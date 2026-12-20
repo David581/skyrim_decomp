@@ -26,6 +26,24 @@
         "kind": "draft",
         "ref": "drafts/sse-steam-1-7-104/2db4f0.cpp"
       }
+    },
+    {
+      "category": "register-schedule",
+      "tried": [
+        "the published near-miss draft shape with the end cursor re-evaluated in the loop condition",
+        "a visitor whose body compiles away, to home the count",
+        "default-initialised then filled begin and end cursors"
+      ],
+      "still_differs": "The target keeps the returned count in its home slot across the lock and caches the table pointer for the whole function; my build folds the count to a constant and re-reads the table.",
+      "suspected_cause": "one shared zero register feeds the cursor initialisation, the found-flag constant and the count store; no spelling creates it without growing the code",
+      "best_similarity": 49.34,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "GLM-5.4",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }

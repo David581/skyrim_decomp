@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x148f380",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "Moved the reference decrement from after the retry loop to the successful exchange branch.",
+        "Used a loop condition to test the masked owner pointer in place of an early exit."
+      ],
+      "still_differs": "Each variant produced 64 bytes for a 46-byte target. The retry path and function entry both differ.",
+      "suspected_cause": "Carrying the previous exchange result into the next iteration may extend live ranges around the owner check.",
+      "best_similarity": 17.39,
+      "similarity_basis": "8/46 aligned matching bytes",
+      "model": "deepseek-v4.1-flash",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

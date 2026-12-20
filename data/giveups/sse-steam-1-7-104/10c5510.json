@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x10c5510",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "a constructor and a free function zeroing the 32-byte member with a byte loop, a float loop, value initialisation and a memory fill: eight-byte integer stores",
+        "two packed-float members assigned a zeroed vector in a constructor, by init list and in the body: the same shape with unaligned stores",
+        "an aligned store intrinsic through the object pointer: the compiler lowers it to an unaligned store because the pointer's alignment is not proven",
+        "copying a 32-byte aligned block from a zero temporary into the member: aligned stores, but loaded from a stack temporary instead of a zero register"
+      ],
+      "still_differs": "the aligned vector stores appear only when the source of the copy is a stack temporary; with a zero register the compiler always chooses the unaligned store form, so the two store opcodes never match together with the zero register",
+      "suspected_cause": "the original was probably built with whole-program optimisation, where the alignment of the object pointer is known from its allocation; a standalone compile of the unit cannot prove it",
+      "best_similarity": 61.9,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "account:zai-individual-coding-plan/GLM-5.4",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+// Source exposure: mixed (pinned-image analysis, sibling source f3_decomp, and community boundary metadata).
+// Code origin: adapted from the CC0-1.0 sibling RemoveAll loop cited below. Stamped as a twin of matched 0x17bfd0 (leaves/SimpleListDeletingDtor): source copied, names replaced by placeholders.
+// Adapted bodies: RemoveAll (momusdigital/f3_decomp@f5bac1b5, CC0-1.0).
+// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/bssystem/archive.cpp:5561
+// Owner17bf40, Tag_17bf40: GUESS(low) STANDIN; stand-in tag type and wrapper
+#pragma once
+#include "SimpleListDeletingDtor.h"
+
+struct Tag_17bf40;
+
+struct Owner17bf40 {
+    static void Trigger17bf40(BSSimpleList<Tag_17bf40*>* p);
+};

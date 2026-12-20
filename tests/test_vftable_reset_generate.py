@@ -140,7 +140,7 @@ class VftableResetTests(unittest.TestCase):
                         root, path.relative_to(root).as_posix(), 'synthetic', compact=True), [])
             units = check_code_rules.analyse(root)
             match_findings = [(name, f) for name, unit in units.items()
-                              for f in unit.findings if f[1] in check_code_rules.MATCH_RULES]
+                              for f in unit.findings if check_code_rules.is_match(f[1], f[2])]
             self.assertEqual(match_findings, [])
 
 

@@ -28,6 +28,26 @@
         "kind": "draft",
         "ref": "drafts/sse-steam-1-7-104/2ca1a0.cpp"
       }
+    },
+    {
+      "category": "register-schedule",
+      "tried": [
+        "a holder whose constructor performs the lookup",
+        "a raw out slot with a counted-pointer copy",
+        "a second explicit local",
+        "direct member reads"
+      ],
+      "still_differs": "After the second call the target reuses the pointer it cached before it; my build reloads it from the stack slot and is two bytes longer.",
+      "suspected_cause": "the target's compiler knew the second callee cannot write that slot; source cannot say so",
+      "best_similarity": 89.13,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "GLM-5.4",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/2ca1a0.cpp"
+      }
     }
   ]
 }

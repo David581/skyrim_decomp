@@ -1,0 +1,10 @@
+// Source exposure: binary-analysis (the pinned image listing).
+// Code origin: original reconstruction written from the pinned image listing.
+// SPDX-License-Identifier: CC0-1.0
+// Objdd5110, Functiondd5110: GUESS(low) STANDIN; original owner is unknown
+#pragma once
+class Objdd5110
+{
+public:
+    void Functiondd5110();
+};

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xaaefd0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Passed the address of a local byte through the stream interface and returned the original object."
+      ],
+      "still_differs": "The byte store and stream load are scheduled differently at entry.",
+      "suspected_cause": "Taking the address of the byte may change its stack placement.",
+      "best_similarity": 78.57,
+      "similarity_basis": "33 of 42 aligned matching bytes in best comparison",
+      "model": "deepseek-v4.1-flash",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

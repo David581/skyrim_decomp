@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x12fce70",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "Tested a cached global and two flags with explicit zero checks, named booleans and direct truth tests."
+      ],
+      "still_differs": "All three forms had eleven operations against thirteen.",
+      "suspected_cause": "Caching the global may have eliminated a second read or test.",
+      "best_similarity": 20.0,
+      "similarity_basis": "8 of 40 aligned matching bytes in best comparison",
+      "model": "deepseek-v4.1-flash",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

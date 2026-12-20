@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xf6a250",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "stores in target order with one zero constant reused",
+        "the table pointer loaded into a local first"
+      ],
+      "still_differs": "the zero stores use one register where the target alternates two, and the table load sits later than in the target",
+      "suspected_cause": "the original clears a wider field or a pair of fields with one wide store and loads the table before clearing",
+      "best_similarity": 36.67,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "account:zai-individual-coding-plan/GLM-5.4",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

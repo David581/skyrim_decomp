@@ -22,6 +22,25 @@
         "kind": "draft",
         "ref": "drafts/sse-steam-1-7-104/2bf490.cpp"
       }
+    },
+    {
+      "category": "register-schedule",
+      "tried": [
+        "a per-iteration raw out slot with a counted-pointer copy, which fixed the earlier reload wall on the main path",
+        "a destructor-free explicit release",
+        "a holder with an empty destructor plus an explicit release"
+      ],
+      "still_differs": "The main path matches instruction for instruction; my unwind funclet needs the pointer register, so the loop spills it and the frame grows by one slot pair.",
+      "suspected_cause": "the target's unwind funclet reads memory where mine forwards a register; that needs knowledge of the callee",
+      "best_similarity": 83.7,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "GLM-5.4",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/2bf490.cpp"
+      }
     }
   ]
 }

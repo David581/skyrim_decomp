@@ -66,9 +66,12 @@ jobs:
           BASE_SHA: ${{ github.event.pull_request.base.sha }}
           PR_HEAD: ${{ github.event.pull_request.head.sha }}
         run: python tools/scope_check.py --base "$BASE_SHA" --head "$PR_HEAD"
+  # A draft is not compiled: contributor PRs open as drafts until their self-review is posted, and the
+  # compile runs once, on ready_for_review, against the base of that moment. The bot's own draft/ready
+  # rerun request still compiles, since it ends on ready_for_review.
   hash:
     needs: shape
-    if: needs.shape.outputs.mapping != 'true' && needs.shape.outputs.tooling != 'true'
+    if: needs.shape.outputs.mapping != 'true' && needs.shape.outputs.tooling != 'true' && !github.event.pull_request.draft
     runs-on: windows-2022
     timeout-minutes: 35
     steps:

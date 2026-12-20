@@ -21,8 +21,7 @@ For manual work, self-assign in GitHub before writing to the PR.
 Only a maintainer assignment counts, and each bot skips PRs held by another maintainer.
 The default cap is 10 open claims per operator. Set `SR_PR_CLAIM_LIMIT` to change it. The bot returns the
 claim of a PR that only waits on its author, so the cap counts PRs that need work.
-By default outside contributors' PRs go first, in GitHub's order, then the maintainers' PRs oldest first.
-Set `SR_PR_ORDER=oldest` to take every PR in number order instead, so a backlog drains from the oldest PR.
+PRs are processed oldest first by PR number so no backlog item starves behind newer pushes.
 A bot under the service pins each new `origin/main` by itself. To keep a hand-deployed revision that is not on
 `origin/main` yet, set `SR_BOT_WATCH_MAIN=0` in the service's `extra_env`; remove it to follow `main` again.
 The assignment lapses after 24 hours without activity from its holder. A sticky edit, a bot

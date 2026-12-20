@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x74c380",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Inline TestFlagBit(boolBits, 30) and two-stage HandleRef74c380 matching 66 of 67 instructions",
+        "Inverted condition ordering and boolBits 32-bit bitfield",
+        "Swapped TestFlagBit argument order and State31df408::IsFlagB1 inline accessor"
+      ],
+      "still_differs": "All 67 instructions match except the bit-30 shift-and-test uses the accumulator register instead of the counter register, making the low-byte test instruction 1 byte shorter",
+      "suspected_cause": "MSVC 19.16 scratch register tie-break between accumulator and counter register after loading the global state pointer",
+      "best_similarity": 86.89,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "gemini-4-neon-high",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

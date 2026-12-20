@@ -9,6 +9,7 @@ from pathlib import Path
 import sys
 import tempfile
 import unittest
+from unittest import mock
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'tests'))
@@ -28,7 +29,7 @@ def gmeta(rva, size, computed_jumps=0, computed_targets=0):
 
 
 class ExportV2Tests(unittest.TestCase):
-    def facts(self, unit, symbol, analysed_size=None, **g):
+    def facts(self, unit, symbol, analysed_size=None, grefs=(), imports=None, **g):
         image = unit.link(fx.image_externals())
         self.tmp = tempfile.TemporaryDirectory()
         self.addCleanup(self.tmp.cleanup)
@@ -37,9 +38,11 @@ class ExportV2Tests(unittest.TestCase):
         img = ep.ImageFacts(path)
         # The synthetic thunks import nothing; name them as the private config would.
         img.handler_names = {rva: name for name, rva in fx.HANDLER_THUNKS.items()}
+        img.imports.update(imports or {})
         rva = fx.section_rva(unit, symbol)
         size = len(unit.sections[next(s for s in unit.symbols if s[0] == symbol)[2] - 1][1])
-        fact = ep.classify(img, ADDRLIB, [], rva, gmeta(rva, analysed_size or size, **g), [])
+        refs = [dict(r, target=r['target'](rva) if callable(r['target']) else r['target']) for r in grefs]
+        fact = ep.classify(img, ADDRLIB, [], rva, gmeta(rva, analysed_size or size, **g), refs)
         return fact, image, rva, size
 
     def comparator_with_exporter_map(self, unit, symbol, fact, image):
@@ -69,10 +72,138 @@ class ExportV2Tests(unittest.TestCase):
         self.assertEqual(self.comparator_with_exporter_map(fx.switch_unit(), fx.SWITCH_FUNCTION, fact, image)['result'],
                          'pass')
 
+    def test_switch_table_after_nop_alignment(self):
+        # MSVC 19.16 fills the gap before a leaf function's table with one nop: `66 90` measured;
+        # this 3-byte `0f 1f 00` is the same rule at another width, assumed rather than measured.
+        unit = fx.switch_unit(align=bytes.fromhex('0f1f00'))
+        fact, image, rva, size = self.facts(unit, fx.SWITCH_FUNCTION, analysed_size=0x31,
+                                            computed_jumps=1, computed_targets=3)
+        self.assertEqual((fact['size'], fact['switch_table_entries']), (size, 3))
+        self.assertNotIn('jump-table', fact['reasons'])
+        self.assertEqual(self.comparator_with_exporter_map(unit, fx.SWITCH_FUNCTION, fact, image)['result'], 'pass')
+
+    def test_switch_table_inside_the_pdata_range(self):
+        # The .pdata entry already covers the table, so nothing follows the range; the table read
+        # the analysis lists inside it is the evidence.
+        unit = fx.switch_unit(pdata=True)
+        table_read = {'offset': 0x0f, 'ref_type': 'READ', 'target': lambda rva: rva + fx.SWITCH_TABLE,
+                      'mnemonic': 'MOV', 'operand': 1, 'ghidra_names': '', 'target_entry': -1}
+        fact, image, rva, size = self.facts(unit, fx.SWITCH_FUNCTION, grefs=[table_read],
+                                            computed_jumps=1, computed_targets=3)
+        self.assertEqual((fact['size'], fact['switch_table_entries']), (size, 3))
+        self.assertNotIn('jump-table', fact['reasons'])
+        self.assertEqual(self.comparator_with_exporter_map(unit, fx.SWITCH_FUNCTION, fact, image)['result'], 'pass')
+
+    def test_two_references_into_one_in_range_table_count_it_once(self):
+        unit = fx.switch_unit(pdata=True)
+        reads = [{'offset': off, 'ref_type': kind, 'target': lambda rva, d=delta: rva + fx.SWITCH_TABLE + d,
+                  'mnemonic': 'MOV', 'operand': 1, 'ghidra_names': '', 'target_entry': -1}
+                 for off, kind, delta in ((0x0f, 'READ', 0), (0x13, 'DATA', 4))]
+        fact, *_ = self.facts(unit, fx.SWITCH_FUNCTION, grefs=reads, computed_jumps=1, computed_targets=3)
+        self.assertEqual(fact['switch_table_entries'], 3)
+        self.assertNotIn('jump-table', fact['reasons'])
+
+    def test_table_inside_the_range_needs_a_table_read(self):
+        unit = fx.switch_unit(pdata=True)
+        fact, *_ = self.facts(unit, fx.SWITCH_FUNCTION, computed_jumps=1, computed_targets=3)
+        self.assertIn('jump-table', fact['reasons'])
+
+    def test_import_tail_jumps_are_not_a_switch(self):
+        slots = {0x7000: ('synthetic.dll', 'Exit'), 0x7008: ('synthetic.dll', 'Abort')}
+        refs = [{'offset': off, 'ref_type': 'INDIRECTION', 'target': slot, 'mnemonic': 'JMP', 'operand': 0,
+                 'ghidra_names': '', 'target_entry': -1} for off, slot in ((0x20, 0x7000), (0x26, 0x7008))]
+        fact, *_ = self.facts(fx.chain_unit(), fx.CHAIN_FUNCTION, grefs=refs, imports=slots,
+                              computed_jumps=2, computed_targets=2)
+        self.assertNotIn('jump-table', fact['reasons'])
+        self.assertFalse(any(c.startswith('indirect jump') for c in fact['cautions']))
+
+    @staticmethod
+    def slot_jumps(*pairs):
+        return [{'offset': off, 'ref_type': 'INDIRECTION', 'target': slot, 'mnemonic': 'JMP', 'operand': 0,
+                 'ghidra_names': '', 'target_entry': -1} for off, slot in pairs]
+
+    def test_a_switch_next_to_import_tail_jumps_keeps_its_reason(self):
+        # Two jumps through one slot add one computed target: a 2-target switch plus them is
+        # 3 jumps and 3 targets, and only the one slot comes out of the targets.
+        slots = {0x7000: ('synthetic.dll', 'Exit')}
+        fact, *_ = self.facts(fx.chain_unit(), fx.CHAIN_FUNCTION, grefs=self.slot_jumps((0x20, 0x7000), (0x26, 0x7000)),
+                              imports=slots, computed_jumps=3, computed_targets=3)
+        self.assertIn('jump-table', fact['reasons'])
+
+    def test_import_jumps_the_analysis_did_not_count_take_nothing_out(self):
+        # More import tail jumps than computed jumps: the counts do not add up, so the switch keeps its reason.
+        slots = {0x7000: ('synthetic.dll', 'Exit'), 0x7008: ('synthetic.dll', 'Abort')}
+        fact, *_ = self.facts(fx.chain_unit(), fx.CHAIN_FUNCTION, grefs=self.slot_jumps((0x20, 0x7000), (0x26, 0x7008)),
+                              imports=slots, computed_jumps=1, computed_targets=3)
+        self.assertIn('jump-table', fact['reasons'])
+
+    def test_targets_left_without_a_computed_jump_take_nothing_out(self):
+        # One computed jump and two targets, plus one import tail jump: if that jump were the counted one,
+        # the second target would have no jump. So the import jump was not counted, and the switch stays.
+        slots = {0x7000: ('synthetic.dll', 'Exit')}
+        fact, *_ = self.facts(fx.chain_unit(), fx.CHAIN_FUNCTION, grefs=self.slot_jumps((0x20, 0x7000)),
+                              imports=slots, computed_jumps=1, computed_targets=2)
+        self.assertIn('jump-table', fact['reasons'])
+
+    def test_a_jump_through_a_slot_that_is_not_an_import_still_counts(self):
+        fact, *_ = self.facts(fx.chain_unit(), fx.CHAIN_FUNCTION, grefs=self.slot_jumps((0x20, 0x7000), (0x26, 0x7008)),
+                              computed_jumps=2, computed_targets=2)
+        self.assertIn('jump-table', fact['reasons'])
+
     def test_switch_without_table_after_code_stays_unsupported(self):
         unit = fx.chain_unit()
         fact, *_ = self.facts(unit, fx.CHAIN_FUNCTION, computed_jumps=1, computed_targets=3)
         self.assertIn('jump-table', fact['reasons'])
+
+    def test_static_gs_handler_is_named_by_the_committed_crashlogger_map(self):
+        unit = fx.seh_unit('__GSHandlerCheck_SEH', fx.dwords(0x61))
+        image = unit.link(fx.image_externals())
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / 'image.bin'
+            path.write_bytes(image)
+            img = ep.ImageFacts(path)
+            img.handler_names = {}
+            rva = fx.section_rva(unit, fx.SEH_FUNCTION)
+            size = len(fx.SEH_CODE)
+            names = Path(tmp) / 'reconstruction/generated/crashlogger_pdb/names'
+            names.mkdir(parents=True)
+            with mock.patch.object(ep, 'CRASHLOGGER_ROOT', Path(tmp)):
+                fact = ep.classify(img, ADDRLIB, [], rva, gmeta(rva, size), [])
+                self.assertIn('eh-handler-unidentified', fact['reasons'])
+                (names / '00.tsv').write_text('# CRASHLOGGER_PDB(59818@2026.10.24)\n0x%x\tFID_conflict:__GSHandlerCheck_SEH\n'
+                                              % fx.HANDLER_THUNKS['__GSHandlerCheck_SEH'])
+                ep.crashlogger_pdb._COMMITTED.clear()
+                fact = ep.classify(img, ADDRLIB, [], rva, gmeta(rva, size), [])
+            ep.crashlogger_pdb._COMMITTED.clear()
+        self.assertEqual(fact['reasons'], [])
+        self.assertEqual(fact['eh']['handlers'], {'__GSHandlerCheck_SEH': hex(fx.HANDLER_THUNKS['__GSHandlerCheck_SEH'])})
+        self.assertEqual(self.comparator_with_exporter_map(unit, fx.SEH_FUNCTION, fact, image)['result'], 'pass')
+
+    def test_committed_name_must_be_a_handler_and_a_configured_name_comes_first(self):
+        unit = fx.seh_unit('__GSHandlerCheck_SEH', fx.dwords(0x61))
+        image = unit.link(fx.image_externals())
+        handler = fx.HANDLER_THUNKS['__GSHandlerCheck_SEH']
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / 'image.bin'
+            path.write_bytes(image)
+            img = ep.ImageFacts(path)
+            rva = fx.section_rva(unit, fx.SEH_FUNCTION)
+            size = len(fx.SEH_CODE)
+            names = Path(tmp) / 'reconstruction/generated/crashlogger_pdb/names'
+            names.mkdir(parents=True)
+            (names / '00.tsv').write_text('# CRASHLOGGER_PDB(59818@2026.10.24)\n0x%x\tFID_conflict:memcpy\n' % handler)
+            ep.crashlogger_pdb._COMMITTED.clear()
+            try:
+                with mock.patch.object(ep, 'CRASHLOGGER_ROOT', Path(tmp)):
+                    img.handler_names = {}
+                    unnamed = ep.classify(img, ADDRLIB, [], rva, gmeta(rva, size), [])
+                    img.handler_names = {handler: '__GSHandlerCheck_SEH'}
+                    configured = ep.classify(img, ADDRLIB, [], rva, gmeta(rva, size), [])
+            finally:
+                ep.crashlogger_pdb._COMMITTED.clear()
+        self.assertIn('eh-handler-unidentified', unnamed['reasons'])  # a name that is no EH handler is not taken
+        self.assertEqual(configured['reasons'], [])
+        self.assertEqual(configured['eh']['handlers'], {'__GSHandlerCheck_SEH': hex(handler)})
 
     def test_cxx_catch_emits_handler_caught_type_and_funclets(self):
         unit = fx.catch_unit()

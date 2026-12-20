@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xaf0820",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "an early-return guard for a negative product followed by a ternary upper clamp",
+        "the same clamp written as one conditional expression",
+        "the further spellings tried on its twin function, whose listing is identical: the same single row differs"
+      ],
+      "still_differs": "all but one return path agree; the zero return comes from a fresh zero constant instead of the cleared register",
+      "suspected_cause": "both clamp ends probably share one cleared temporary in the original source",
+      "best_similarity": 90.91,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "account:zai-individual-coding-plan/GLM-5.4",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

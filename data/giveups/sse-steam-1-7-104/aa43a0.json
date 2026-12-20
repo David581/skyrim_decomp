@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xaa43a0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Used aligned vector loads in a descending loop. This improved on scalar arithmetic and wrapped rows."
+      ],
+      "still_differs": "Both versions have 27 operations but differ in width, register assignment and ordering.",
+      "suspected_cause": "The counter width and pointer advancement may affect the loop.",
+      "best_similarity": 50.0,
+      "similarity_basis": "48 of 96 aligned matching bytes in best comparison",
+      "model": "deepseek-v4.1-flash",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

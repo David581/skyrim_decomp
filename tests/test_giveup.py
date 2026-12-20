@@ -153,6 +153,22 @@ class Tool(Repo):
             giveup.add(self.root, '0x1000', record(best_similarity=99), draft_from=source)
         self.assertEqual((draft.read_bytes(), path.read_bytes()), before)
 
+    def test_the_unverified_mark_does_not_hide_a_higher_scoring_draft(self):
+        # A published draft without the mark still guards against a lower score with it (#2163), and
+        # republishing the same draft with the mark is a repeat, not a second record.
+        (self.root / 'data').mkdir()
+        (self.root / 'data/progress.json').write_text('{"functions": []}')
+        source = self.root / 'Toy.cpp'
+        source.write_text('// Source exposure: black-box\n// 0x1000 Toy\n\nint Toy() { return 2; }\n')
+        basis = 'aligned matching bytes of the shared draft, from a fresh compare'
+        giveup.add(self.root, '0x1000', record(best_similarity=90, similarity_basis=basis), draft_from=source)
+        with self.assertRaisesRegex(ValueError, 'higher-scoring public draft'):
+            giveup.add(self.root, '0x1000', record(best_similarity=80, similarity_basis=basis + giveup.UNVERIFIED),
+                       draft_from=source)
+        marked = record(best_similarity=90, similarity_basis=basis + giveup.UNVERIFIED)
+        self.assertFalse(giveup.add(self.root, '0x1000', marked, draft_from=source)[1])
+        self.assertEqual(len(giveup.load(self.root, '0x1000')), 1)
+
     def test_header_only_changes_are_checked_with_the_draft(self):
         (self.root / 'data').mkdir()
         (self.root / 'data/progress.json').write_text('{"functions": []}')
@@ -217,6 +233,121 @@ class Release(Repo):
         args.still_differs = 'mov eax, ecx'
         with mock.patch.object(contrib, 'load_config', lambda c: {}), self.assertRaises(contrib.Stop):
             contrib.file_giveup(ctx, 0x2000, args)
+
+    def release(self, rva, progress=None, **given):
+        """file_giveup for `rva` with one task whose last compare measured `progress`; the written record."""
+        import contrib
+        import types
+        from unittest import mock
+        private = self.root / 'private'
+        task = private / 'tasks' / f't{rva:x}'
+        task.mkdir(parents=True, exist_ok=True)
+        (task / 'last-compare.json').write_text(json.dumps(dict(
+            model='claude-sonnet-5-5', functions=[dict(rva=f'0x{rva:x}')],
+            progress={f'0x{rva:x}': progress} if progress else {})))
+        ctx = types.SimpleNamespace(repo=self.root, private=private, cli='./sr', say=lambda *a: None)
+        args = types.SimpleNamespace(category='control-flow', tried=['a short try'], still_differs='the loop exits elsewhere',
+                                     suspected_cause='a different loop shape', note=None, **given)
+        with mock.patch.object(contrib, 'load_config', lambda c: {}):
+            contrib.file_giveup(ctx, rva, args)
+        return giveup.load(self.root, f'0x{rva:x}')[-1]
+
+    def test_a_typed_aligned_score_must_agree_with_the_measured_one(self):
+        # #2163: the explicit 84 was written although the compare measured 21 of 100.
+        import contrib
+        aligned = dict(metric='aligned_matching_bytes', value=21, total=100, best=30)
+        with self.assertRaises(contrib.Stop) as caught:
+            self.release(0x1000, aligned, best_similarity=84.0)
+        self.assertIn('21 of 100 (21%)', str(caught.exception.args))
+        self.assertIn('30 of 100 (30%)', str(caught.exception.args))
+        with self.assertRaises(contrib.Stop):
+            self.release(0x1000, aligned, best_similarity=84.0, similarity_basis='aligned matching bytes')
+        self.assertEqual(giveup.load(self.root, '0x1000'), [])
+        # The measured value, the task's best or a one-decimal rounding of either is accepted and labelled.
+        rec = self.release(0x1000, aligned, best_similarity=30.0)
+        self.assertEqual((rec['best_similarity'], rec['similarity_basis']),
+                         (30.0, 'best aligned matching bytes over the task compares'))
+        rec = self.release(0x1100, dict(aligned, value=7, total=71, best=7), best_similarity=9.9)
+        self.assertEqual(rec['similarity_basis'], 'aligned matching bytes of the last compare')
+
+    def test_every_task_that_measured_the_function_is_a_receipt(self):
+        # Two tasks measured the RVA; the task `release` adds (t1000, sorted last) lists it unmeasured.
+        # That one must not erase the others' measurements, and a score from either compare is accepted.
+        import contrib
+        private = self.root / 'private'
+        for name, value in (('contrib-a', 21), ('practice-a', 40)):
+            task = private / 'tasks' / name
+            task.mkdir(parents=True)
+            (task / 'last-compare.json').write_text(json.dumps(dict(
+                model='claude-sonnet-5-5', functions=[dict(rva='0x1000')],
+                progress={'0x1000': dict(metric='aligned_matching_bytes', value=value, total=100)})))
+        with self.assertRaises(contrib.Stop) as caught:
+            self.release(0x1000, None, best_similarity=84.0)
+        self.assertIn('21 of 100 (21%)', str(caught.exception.args))
+        self.assertIn('40 of 100 (40%)', str(caught.exception.args))
+        for score in (21.0, 40.0):
+            rec = self.release(0x1000, None, best_similarity=score)
+            self.assertEqual(rec['similarity_basis'], 'aligned matching bytes of the last compare')
+
+    def test_another_measure_is_kept_and_an_unmeasured_aligned_score_is_unverified(self):
+        aligned = dict(metric='aligned_matching_bytes', value=21, total=100)
+        rec = self.release(0x1000, aligned, best_similarity=84.0, similarity_basis='aligned shape similarity')
+        self.assertEqual((rec['best_similarity'], rec['similarity_basis']), (84.0, 'aligned shape similarity'))
+        rec = self.release(0x1200, None, best_similarity=84.0, similarity_basis='aligned matching bytes')
+        self.assertEqual(rec['similarity_basis'], 'aligned matching bytes (unverified)')
+        rec = self.release(0x1300, None, best_similarity=84.0)
+        self.assertEqual(rec['similarity_basis'], 'explicit value (unverified)')
+        # A score for a shared draft (--draft-from) is not this task's compare: no receipts, so unverified.
+        # The most common published draft basis still fits the 80-character cap with the mark.
+        import contrib
+        draft = 'aligned matching bytes of the shared draft, from a fresh compare'
+        self.assertEqual(contrib.explicit_basis(84.0, draft, {}), draft + ' (unverified)')
+        self.assertEqual(giveup.text_problems(draft + ' (unverified)', 80), [])
+        with self.assertRaises(contrib.Stop):
+            contrib.explicit_basis(84.0, 'aligned matching bytes ' + 'x' * 60, {})
+
+    def test_a_measured_score_is_labelled_by_the_metric_that_produced_it(self):
+        rec = self.release(0x1000, dict(metric='compared_code_bytes', value=50, total=100))
+        self.assertEqual((rec['best_similarity'], rec['similarity_basis']),
+                         (50.0, 'compared code bytes of the last compare'))
+
+    def test_stated_counts_must_give_the_score(self):
+        rec = dict(category='control-flow', tried=['a short try'], still_differs='the loop exits elsewhere',
+                   suspected_cause='a different loop shape', model='m', harness='sr', lane='contributor',
+                   best_code=dict(kind='none'), best_similarity=8.0, similarity_basis='aligned matching bytes 15 of 188')
+        self.assertEqual(giveup.record_problems(rec), [])
+        rec['best_similarity'] = 84.0
+        self.assertEqual(giveup.record_problems(rec), ['similarity-basis-counts'])
+        rec['similarity_basis'] = 'aligned_matching_bytes 54/80 alone, 70/80 in task'
+        rec['best_similarity'] = 87.5
+        self.assertEqual(giveup.record_problems(rec), [])
+        rec['similarity_basis'] = 'aligned shape similarity 3 of 4'
+        self.assertEqual(giveup.record_problems(rec), [])
+
+    def test_the_documented_drafter_credit_becomes_a_model_id(self):
+        import contrib
+        import types
+        from unittest import mock
+        private = self.root / 'private'
+        (private / 'tasks').mkdir(parents=True)
+        ctx = types.SimpleNamespace(repo=self.root, private=private, cli='./sr', say=lambda *a: None)
+        args = types.SimpleNamespace(category='control-flow', tried=['a short try'], still_differs='the loop exits elsewhere',
+                                     suspected_cause='a different loop shape', note=None)
+        credit = {'drafted_by': 'Some Person, assisted by claude-haiku-5-5 and claude-sonnet-5-5.'}
+        with mock.patch.object(contrib, 'load_config', lambda c: credit):
+            contrib.file_giveup(ctx, 0x1000, args)
+        self.assertEqual(giveup.load(self.root, '0x1000')[0]['model'], 'claude-haiku-5-5+claude-sonnet-5-5')
+        self.assertEqual(contrib.giveup_model('claude-opus-5-5'), 'claude-opus-5-5')
+        self.assertEqual(contrib.giveup_model('a, assisted by gpt-6.2-sol'), 'gpt-6.2-sol')
+        self.assertEqual(contrib.giveup_model(''), 'unknown')
+
+    def test_the_add_command_runs_without_draft_options(self):
+        code = giveup.main(['--root', str(self.root), 'add', '0x1000', '--category', 'control-flow',
+                            '--tried', 'a short try', '--still-differs', 'the loop exits elsewhere',
+                            '--suspected-cause', 'a different loop shape', '--model', 'claude-haiku-5-5',
+                            '--harness', 'sr.cmd', '--lane', 'contributor'])
+        self.assertEqual(code, 0)
+        self.assertEqual(giveup.load(self.root, '0x1000')[0]['model'], 'claude-haiku-5-5')
 
 
 class Scope(unittest.TestCase):

@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x2c3b80",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "explicit temporaries for the parent and for the file",
+        "reversed compare operands",
+        "an if/else assignment into one local",
+        "one conditional expression"
+      ],
+      "still_differs": "The target keeps the selected object and the file result in the other pair of registers and compares them in the other order; every build swaps the pair.",
+      "suspected_cause": "a register preference for a conditional selection that no tried spelling changes",
+      "best_similarity": 87.7,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "GLM-5.4",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    },
+    {
+      "category": "register-schedule",
+      "tried": [
+        "explicit temporaries for the parent and for the file",
+        "reversed compare operands",
+        "an if/else assignment into one local",
+        "one conditional expression"
+      ],
+      "still_differs": "The target keeps the selected object and the file result in the other pair of registers and compares them in the other order; every build swaps the pair.",
+      "suspected_cause": "a register preference for a conditional selection that no tried spelling changes",
+      "best_similarity": 87.7,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "GLM-5.4",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/2c3b80.cpp"
+      }
+    }
+  ]
+}

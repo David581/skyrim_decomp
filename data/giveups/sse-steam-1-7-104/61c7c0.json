@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x61c7c0",
+  "records": [
+    {
+      "category": "eh-frame",
+      "tried": [
+        "stand-in twin from matched 0x61c130",
+        "placeholder declarations to bind every reference by position"
+      ],
+      "still_differs": "EH cleanup funclet relocation target differs from main call target",
+      "suspected_cause": "the original cleanup funclet references a distinct tail-jump forwarder that the source cannot name separately",
+      "model": "opencode-go/deepseek-v4.1-flash",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

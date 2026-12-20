@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xaa3f40",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Computed quaternion products with packed operations and grouped the three row stores at the end.",
+        "Replaced aligned float arrays for the masks with vector constants."
+      ],
+      "still_differs": "The grouped stores gave 149 bytes for a 151-byte target. The product order and vector register assignments differ.",
+      "suspected_cause": "Keeping several products live through the last row calculation may change register allocation.",
+      "best_similarity": 25.83,
+      "similarity_basis": "39/151 aligned matching bytes",
+      "model": "deepseek-v4.1-flash",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

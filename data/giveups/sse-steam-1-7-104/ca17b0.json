@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xca17b0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Saved the old offset and advanced it before loading, both with and without a named pointer.",
+        "Tried loading before the update and copying the value with memcpy."
+      ],
+      "still_differs": "The highest score came from a 14-byte body that folded the address into the load. The 16-byte forms scored lower.",
+      "suspected_cause": "The address may need an independent use to stay live separately from the offset.",
+      "best_similarity": 25.0,
+      "similarity_basis": "4/16 aligned matching bytes",
+      "model": "deepseek-v4.1-flash",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

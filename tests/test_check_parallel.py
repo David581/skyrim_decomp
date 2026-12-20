@@ -1,3 +1,4 @@
+import json
 import multiprocessing
 import os
 import sys
@@ -187,6 +188,123 @@ class ShardOrder(unittest.TestCase):
         self.assertEqual(check._shard_key({'report': None}), '')
         self.assertEqual(check._shard_key({}), '')
         self.assertEqual(check._shard_key({'report': 'elsewhere/0x10.json'}), '')
+
+
+class Unpicklable(Exception):
+    def __reduce__(self):
+        raise TypeError('not picklable')
+
+
+class InProcessRun(unittest.TestCase):
+    """Without a pool (one job, a small inventory, or no fork) entries still run shard by shard."""
+
+    def test_each_shard_is_unpacked_once_and_outcomes_keep_inventory_order(self):
+        import record_store
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            build = root / 'reports' / 'b'
+            build.mkdir(parents=True)
+            rvas = [((i * 7) % 5) * 0x10000 + i * 0x10 for i in range(60)]
+            for rva in rvas:
+                (build / f'0x{rva:x}.json').write_text(f'{{"rva": {rva}}}\n', newline='\n')
+            record_store.pack_build(build)
+            entries = [{'id': f'f{i}', 'status': 'mapped', 'report': f'reports/b/0x{rva:x}.json'}
+                       for i, rva in enumerate(rvas)]
+
+            def reads(fn, target, root):
+                return fn['id'], json.loads(record_store.read_bytes(root / fn['report']))['rva']
+
+            unpacked = []
+            real = record_store.lzma.decompress
+            record_store._cache.clear()
+            for method in ('fork', 'spawn'):
+                with self.subTest(method=method):
+                    unpacked.clear()
+                    record_store._cache.clear()
+                    with mock.patch.object(check, '_check_function', reads), \
+                            mock.patch.object(check, '_start_method', lambda: method), \
+                            mock.patch.object(record_store, 'CACHE_SHARDS', 1), \
+                            mock.patch.object(record_store.lzma, 'decompress',
+                                              lambda blob: unpacked.append(1) or real(blob)), \
+                            mock.patch.dict(os.environ, {'SR_CHECK_JOBS': '1'}):
+                        outcomes = list(check._check_functions(entries, {}, root))
+                    self.assertEqual(outcomes, [(f'f{i}', rva) for i, rva in enumerate(rvas)])
+                    self.assertEqual(len(unpacked), 5)  # in inventory order it would be 60
+            record_store._cache.clear()
+
+    def test_an_exception_is_raised_as_it_was_not_as_a_pool_would_carry_it(self):
+        def fake(fn, target, root):
+            if fn['id'] == 'f5':
+                raise Unpicklable('kept')
+            return None
+        with mock.patch.object(check, '_check_function', fake), mock.patch.dict(os.environ, {'SR_CHECK_JOBS': '1'}):
+            seen = []
+            with self.assertRaises(Unpicklable):
+                for outcome in check._check_functions(mixed_entries(30), {}, None):
+                    seen.append(outcome)
+        self.assertEqual(seen, [None] * 5)
+
+    def test_without_fork_a_small_inventory_does_not_start_a_pool(self):
+        with mock.patch.object(check, '_start_method', lambda: 'spawn'), \
+                mock.patch.object(check, '_check_function', lambda fn, target, root: fn['id']), \
+                mock.patch.object(check.multiprocessing, 'get_context', side_effect=AssertionError('pool')), \
+                mock.patch.dict(os.environ, {'SR_CHECK_JOBS': '4'}):
+            entries = mixed_entries(check._SPAWN_MIN - 1)
+            self.assertEqual(list(check._check_functions(entries, {}, None)), [e['id'] for e in entries])
+
+
+class SpawnPool(unittest.TestCase):
+    """A spawned pool runs the real record checks, so the entries are ones they settle without files."""
+
+    def entries(self):
+        # `mapped` entries without a record pass; `named` on one that is not matched fails.
+        entries = mixed_entries(90)
+        for fn in entries:
+            fn['status'], fn['report'] = 'mapped', None
+        for index in (61, 23, 80):
+            entries[index]['named'] = True
+        return entries
+
+    def run_with(self, method, jobs):
+        seen, raised = [], None
+        with mock.patch.object(check.multiprocessing, 'get_context', wraps=multiprocessing.get_context) as contexts, \
+                mock.patch.object(check, '_start_method', lambda: method), \
+                mock.patch.object(check, '_SPAWN_MIN', 1), mock.patch.object(check, '_PARALLEL_MIN', 1), \
+                mock.patch.object(check.local_load, 'limit', lambda: None), \
+                mock.patch.dict(os.environ, {'SR_CHECK_JOBS': jobs}):
+            with check.staleness_scope():
+                try:
+                    for outcome in check._check_functions(self.entries(), {}, None):
+                        seen.append(outcome)
+                except ValueError as exc:
+                    raised = str(exc)
+        return seen, raised, [c.args for c in contexts.call_args_list]
+
+    def test_a_spawned_pool_reports_what_an_in_process_run_reports(self):
+        serial = self.run_with('spawn', '1')
+        self.assertEqual(serial, ([None] * 23, 'Function f23: named is set on an entry that is not matched', []))
+        self.assertEqual(self.run_with('spawn', '2'), serial[:2] + ([('spawn',)],))
+
+    def test_spawned_workers_are_given_the_tree_this_process_resolved(self):
+        # A spawned worker imports its own check module, so a ROOT set here would not reach it.
+        real = multiprocessing.get_context('spawn')
+        given = []
+
+        class Context:
+            def Pool(self, processes, initializer, initargs):
+                given.append(initargs)
+                return real.Pool(processes, initializer, initargs)
+
+        with tempfile.TemporaryDirectory() as tmp, \
+                mock.patch.object(check, 'ROOT', Path(tmp)), \
+                mock.patch.object(check.multiprocessing, 'get_context', lambda method: Context()), \
+                mock.patch.object(check, '_start_method', lambda: 'spawn'), \
+                mock.patch.object(check, '_SPAWN_MIN', 1), \
+                mock.patch.object(check.local_load, 'limit', lambda: None), \
+                mock.patch.dict(os.environ, {'SR_CHECK_JOBS': '2'}):
+            entries = [fn for fn in self.entries() if 'named' not in fn]
+            self.assertEqual(list(check._check_functions(entries, {}, None)), [None] * len(entries))
+        self.assertEqual(given, [({}, Path(tmp))])
 
 
 class EvidenceLookups(unittest.TestCase):

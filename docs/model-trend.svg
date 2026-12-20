@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2375 340" role="img" aria-label="Gross accepted bytes per UTC day by model family">
-<rect width="2375" height="340" rx="12" fill="#0d1117"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2635 340" role="img" aria-label="Gross accepted bytes per UTC day by model family">
+<rect width="2635" height="340" rx="12" fill="#0d1117"/>
 <g font-family="sans-serif"><text x="24" y="32" fill="#e6edf3" font-size="18">New accepted bytes by model family</text>
 <text x="24" y="52" fill="#9ba3ad" font-size="12">Gross acceptances · KiB · UTC</text>
 <rect x="24" y="60" width="10" height="10" fill="#e5796b"/>
@@ -14,15 +14,15 @@
 <text x="299" y="84" fill="#c9d1d9" font-size="11">Scripts and tools</text>
 <rect x="544" y="74" width="10" height="10" fill="#6e7681"/>
 <text x="559" y="84" fill="#c9d1d9" font-size="11">Not reported</text>
-<path d="M65 250H2350" stroke="#30363d"/>
+<path d="M65 250H2610" stroke="#30363d"/>
 <text x="57" y="254" fill="#9ba3ad" font-size="11" text-anchor="end">0.0</text>
-<path d="M65 213H2350" stroke="#30363d"/>
+<path d="M65 213H2610" stroke="#30363d"/>
 <text x="57" y="217" fill="#9ba3ad" font-size="11" text-anchor="end">170.8</text>
-<path d="M65 176H2350" stroke="#30363d"/>
+<path d="M65 176H2610" stroke="#30363d"/>
 <text x="57" y="180" fill="#9ba3ad" font-size="11" text-anchor="end">341.7</text>
-<path d="M65 139H2350" stroke="#30363d"/>
+<path d="M65 139H2610" stroke="#30363d"/>
 <text x="57" y="143" fill="#9ba3ad" font-size="11" text-anchor="end">512.5</text>
-<path d="M65 102H2350" stroke="#30363d"/>
+<path d="M65 102H2610" stroke="#30363d"/>
 <text x="57" y="106" fill="#9ba3ad" font-size="11" text-anchor="end">683.3</text>
 <rect x="78.50" y="249.86" width="38.00" height="0.14" fill="#e5796b"/>
 <text x="97.50" y="272" fill="#9ba3ad" font-size="11" text-anchor="middle">11-11</text>
@@ -169,4 +169,17 @@
 <rect x="2288.50" y="234.91" width="38.00" height="15.09" fill="#6e7681"/>
 <text x="2307.50" y="272" fill="#9ba3ad" font-size="11" text-anchor="middle">12-16</text>
 <text x="2307.50" y="296" fill="#c9d1d9" font-size="11" text-anchor="middle">0</text>
+<rect x="2353.50" y="239.85" width="38.00" height="10.15" fill="#6e7681"/>
+<text x="2372.50" y="272" fill="#9ba3ad" font-size="11" text-anchor="middle">12-17</text>
+<text x="2372.50" y="296" fill="#c9d1d9" font-size="11" text-anchor="middle">0</text>
+<rect x="2418.50" y="249.99" width="38.00" height="0.01" fill="#58a6ff"/>
+<rect x="2418.50" y="240.33" width="38.00" height="9.66" fill="#6e7681"/>
+<text x="2437.50" y="272" fill="#9ba3ad" font-size="11" text-anchor="middle">12-18</text>
+<text x="2437.50" y="296" fill="#c9d1d9" font-size="11" text-anchor="middle">1</text>
+<rect x="2483.50" y="238.46" width="38.00" height="11.54" fill="#6e7681"/>
+<text x="2502.50" y="272" fill="#9ba3ad" font-size="11" text-anchor="middle">12-19</text>
+<text x="2502.50" y="296" fill="#c9d1d9" font-size="11" text-anchor="middle">0</text>
+<rect x="2548.50" y="246.26" width="38.00" height="3.74" fill="#6e7681"/>
+<text x="2567.50" y="272" fill="#9ba3ad" font-size="11" text-anchor="middle">12-20</text>
+<text x="2567.50" y="296" fill="#c9d1d9" font-size="11" text-anchor="middle">0</text>
 <text x="24" y="296" fill="#9ba3ad" font-size="11">Models</text></g></svg>

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xb69200",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Separated impulse and torque calculations and reordered cross products"
+      ],
+      "still_differs": "The inverse vector stays live across the linear update",
+      "suspected_cause": "An inlined helper may change when the angular calculation reloads state",
+      "best_similarity": 50.0,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "gpt-6.3-astra",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

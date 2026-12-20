@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x6a4030",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Tested o2-fpfast with early return vs guarded body, separate ambientMod int32 vs float conversion, cap local, and clamp ordering"
+      ],
+      "still_differs": "Target saves and zeroes a callee-saved floating-point register in the prologue before the currentProcess null check, loads g_lightModCap before the sky channel max, and schedules g_lightClamp after subtraction with the floating-point minimum into the return register",
+      "suspected_cause": "Floating-point constant hoisting into a callee-saved floating-point register and instruction scheduling under MSVC 19.16 /O2 /fp:fast",
+      "best_similarity": 45.62,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "gemini-4-neon-high",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

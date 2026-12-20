@@ -143,11 +143,18 @@ class AutofixTests(WorkDir):
         self.assertIn('trimmed', bot.comments[0]['body'])
         self.assertEqual((bot.tree / self.NAME).read_text(), text)  # the scratch tree is left as it was
 
-    def test_a_function_accepted_on_main_goes_back_to_mains_copy(self):
+    def test_a_function_accepted_on_main_goes_back_to_mains_copy_when_the_file_adds_a_new_one(self):
+        main = '// 0x1000 Thing::Alpha\n' + BODY
+        added = '\n// 0x2000 Thing::Gamma\nint Thing::Gamma() { return 3; }\n'
+        bot = self.tree_bot(main.replace('a_x + 1', 'a_x + 2') + added, main, ['Thing::Alpha'])
+        self.assertTrue(bot.autofix(PR, pr_bot.State(self.dir / 'state', 5, HEAD), bot.files))
+        self.assertEqual(bot.pushed[0][0][self.NAME], main + added)
+
+    def test_an_edit_to_only_accepted_functions_is_left_for_the_stale_gate(self):
         main = '// 0x1000 Thing::Alpha\n' + BODY
         bot = self.tree_bot(main.replace('a_x + 1', 'a_x + 2'), main, ['Thing::Alpha'])
-        self.assertTrue(bot.autofix(PR, pr_bot.State(self.dir / 'state', 5, HEAD), bot.files))
-        self.assertEqual(bot.pushed[0][0][self.NAME], main)
+        self.assertFalse(bot.autofix(PR, pr_bot.State(self.dir / 'state', 5, HEAD), bot.files))
+        self.assertEqual((bot.pushed, bot.comments), ([], []))
 
     def test_nothing_to_repair_pushes_nothing(self):
         text = '// 0x1000 Thing::Alpha\n' + BODY

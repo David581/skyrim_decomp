@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x696bc0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "if/else vs switch layer dispatch",
+        "nested vs combined null checks and GetCharController inline helper",
+        "o2 vs o2-fpfast recipes",
+        "3-arg TESObjectREFR base ProcessInWater tail call"
+      ],
+      "still_differs": "body matches, but target pushes the this register, shrink-wraps the controller register inside the non-null process branch, and holds water height in a higher XMM slot, producing two short early-return epilogues and 9 extra bytes",
+      "suspected_cause": "MSVC register allocator picks different push vs home-slot callee-saved registers and XMM slot, blocking shrink-wrapping of the controller register",
+      "best_similarity": 68.93,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "gemini-4-neon-high",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

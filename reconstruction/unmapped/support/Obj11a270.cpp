@@ -1,0 +1,10 @@
+// Source exposure: binary-analysis (the pinned image listing).
+// Code origin: original reconstruction written from the pinned image listing.
+// SPDX-License-Identifier: CC0-1.0
+// 0x11a270 Obj11a270::Function11a270
+// CI hash: 0x11a270 ?Function11a270@Obj11a270@@QEAAXXZ
+// Adapted bodies: none.
+#include "Obj11a270.h"
+void Obj11a270::Function11a270()
+{
+}

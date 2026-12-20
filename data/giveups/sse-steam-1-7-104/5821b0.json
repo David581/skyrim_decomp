@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x5821b0",
+  "records": [
+    {
+      "category": "eh-frame",
+      "tried": [
+        "Used a separate button array constructor and an empty message box constructor body.",
+        "Replaced two defaulted fields following the short member with reserved storage."
+      ],
+      "still_differs": "The best constructor is 114 bytes for a 126-byte target. Call setup and cleanup state handling still differ.",
+      "suspected_cause": "The member declarations may leave out a cleanup obligation during partial construction.",
+      "best_similarity": 63.49,
+      "similarity_basis": "80/126 aligned matching bytes",
+      "model": "deepseek-v4.1-flash",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

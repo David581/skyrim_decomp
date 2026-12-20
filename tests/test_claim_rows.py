@@ -54,8 +54,10 @@ class OnDemandSelectionTests(unittest.TestCase):
         self.assertEqual(set(second), set(table))
 
     def test_earlier_rows_stay_until_recorded_or_no_longer_valid(self):
+        # 0x2400 is recorded and 0x2300 is no longer supported here, so both go. 0x9999 is not in this host's
+        # table at all: another operator's table published it, so it stays.
         got, refused = offers.select_on_demand(self.TABLE, {0x2400}, [], retained=[0x2000, 0x2400, 0x2300, 0x9999])
-        self.assertEqual((got, refused), ([0x2000], {}))
+        self.assertEqual((got, refused), ([0x2000, 0x9999], {}))
 
     def test_on_demand_refuses_outside_text_but_allows_unreferenced_claims(self):
         table = {0x2000: dict(row(), outside_text=True), 0x2100: dict(row(), unreferenced=True)}
@@ -371,16 +373,16 @@ class BlockCommentFindingsTests(unittest.TestCase):
 
 
 class OutsideFirstTests(unittest.TestCase):
-    def test_outside_prs_are_submitted_before_maintainers_and_maintainers_oldest_first(self):
+    def test_all_prs_are_submitted_oldest_first_regardless_of_author(self):
         def pr(number, login):
             return {'number': number, 'author': {'login': login}}
         maintainers = frozenset({'first-maintainer', 'second-maintainer'})
         listed = [pr(582, 'first-maintainer'), pr(579, 'SECOND-MAINTAINER'), pr(574, 'aivv73'), pr(570, 'first-maintainer'),
                   pr(550, 'eclepso')]
-        self.assertEqual([p['number'] for p in pr_bot.outside_first(listed, maintainers)], [574, 550, 570, 579, 582])
+        self.assertEqual([p['number'] for p in pr_bot.outside_first(listed, maintainers)], [550, 570, 574, 579, 582])
 
 
-    def test_oldest_order_puts_every_pr_in_number_order(self):
+    def test_sr_pr_order_env_var_does_not_change_oldest_first_order(self):
         def pr(number, login):
             return {'number': number, 'author': {'login': login}}
         maintainers = frozenset({'first-maintainer'})
@@ -388,7 +390,7 @@ class OutsideFirstTests(unittest.TestCase):
         with mock.patch.dict(os.environ, {'SR_PR_ORDER': 'oldest'}):
             self.assertEqual([p['number'] for p in pr_bot.outside_first(listed, maintainers)], [550, 570, 574, 582])
         with mock.patch.dict(os.environ, {'SR_PR_ORDER': ''}):
-            self.assertEqual([p['number'] for p in pr_bot.outside_first(listed, maintainers)], [574, 550, 570, 582])
+            self.assertEqual([p['number'] for p in pr_bot.outside_first(listed, maintainers)], [550, 570, 574, 582])
 
 
 class RepublishRowsTests(unittest.TestCase):

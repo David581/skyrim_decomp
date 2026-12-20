@@ -1,0 +1,10 @@
+// Source exposure: binary-analysis (the pinned image listing).
+// Code origin: original reconstruction written from the pinned image listing.
+// SPDX-License-Identifier: CC0-1.0
+// 0xc03480 Objc03480::Functionc03480
+// CI hash: 0xc03480 ?Functionc03480@Objc03480@@QEAAXXZ
+// Adapted bodies: none.
+#include "Objc03480.h"
+void Objc03480::Functionc03480()
+{
+}

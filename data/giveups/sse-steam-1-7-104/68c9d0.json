@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x68c9d0",
+  "records": [
+    {
+      "category": "other",
+      "tried": [
+        "By-value TestBit8 helper with shift and mask",
+        "Unsigned and bool bitfield declarations at offset 0x28",
+        "Modulo-2 oddness check and shift-assign helper on the byte flag"
+      ],
+      "still_differs": "Every control-flow branch and call matches except the final flag check at offset 0x28, which the compiler folds into a single memory bit-test instruction instead of loading the byte, shifting right by six bits, and testing the low bit.",
+      "suspected_cause": "MSVC folds single-byte right-shift-and-mask predicates into a direct memory mask test unless prevented by an unknown upstream wrapper or helper shape.",
+      "best_similarity": 88.25,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "gemini-4-neon-high",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

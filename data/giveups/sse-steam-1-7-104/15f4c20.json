@@ -23,6 +23,34 @@
         "kind": "draft",
         "ref": "drafts/sse-steam-1-7-104/15f4c20.cpp"
       }
+    },
+    {
+      "category": "register-schedule",
+      "tried": [
+        "the early return when both centres equal, then all four edges shifted (kept)",
+        "the half as a named local, and as a constant global",
+        "nested ifs that store the x edges first (longer)",
+        "the positive condition wrapping the shift",
+        "inline midpoint helpers and centre accessors",
+        "divide by two instead of multiply by a half",
+        "both centres computed up front (longer)",
+        "the shift compared with zero first (longer)",
+        "point struct shapes for the centre and the target (worse)",
+        "the whole body in an inline helper taking floats or a point by value and by reference",
+        "operand orders of the adds and multiplies, a named copy of the y argument",
+        "the compiler setting sweep (only the fast float setting reaches the best)"
+      ],
+      "still_differs": "same instructions, loads, stores and size; only two float registers are swapped: the half constant and the copy of the y argument",
+      "suspected_cause": "register choice between two volatile float registers; no source shape moved it",
+      "best_similarity": 77.25,
+      "similarity_basis": "matched bytes of the best compare of the draft (first or second pass)",
+      "model": "claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/15f4c20.cpp"
+      }
     }
   ]
 }

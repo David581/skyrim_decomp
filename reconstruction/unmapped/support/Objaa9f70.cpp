@@ -1,0 +1,10 @@
+// Source exposure: binary-analysis (the pinned image listing).
+// Code origin: original reconstruction written from the pinned image listing.
+// SPDX-License-Identifier: CC0-1.0
+// 0xaa9f70 Objaa9f70::Functionaa9f70
+// CI hash: 0xaa9f70 ?Functionaa9f70@Objaa9f70@@QEAAXXZ
+// Adapted bodies: none.
+#include "Objaa9f70.h"
+void Objaa9f70::Functionaa9f70()
+{
+}

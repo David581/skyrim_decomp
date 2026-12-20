@@ -92,7 +92,7 @@ class ToolchainCacheTests(unittest.TestCase):
     def tearDown(self):
         shutil.rmtree(self.tmp, ignore_errors=True)
 
-    def install(self, vsdownload_rc):
+    def install(self, vsdownload_rc, sdk_path=0):
         manifest = json.dumps({'packages': [{'id': 'Microsoft.VisualStudio.Product.BuildTools', 'localizedResources': [
             {'language': 'en-us', 'license': 'https://example.invalid/licence'}]}]}).encode()
         pins = dict(contrib.recipe_constants(ROOT), VSMAN_SHA256=hashlib.sha256(manifest).hexdigest())
@@ -118,12 +118,31 @@ class ToolchainCacheTests(unittest.TestCase):
                           as_json=True, private=self.private,
                           runner=runner)
         with unittest.mock.patch.object(contrib, 'recipe_constants', return_value=pins), \
-                unittest.mock.patch.object(contrib, 'main_checkout_local', return_value=None):
+                unittest.mock.patch.object(contrib, 'main_checkout_local', return_value=None), \
+                unittest.mock.patch.object(contrib, 'SDK_LONGEST_RELATIVE_PATH', sdk_path):
             try:
                 result = contrib.install_toolchain(ctx, accept=True)
             except contrib.Stop as exc:
                 result = exc
         return ran, work / 'cache', result
+
+    def test_long_unpack_path_stops_before_the_licence_and_download(self):
+        ran, cache, result = self.install(vsdownload_rc=0, sdk_path=contrib.MSI_MAX_PATH)
+        self.assertIsInstance(result, contrib.Stop)
+        self.assertEqual(result.code, contrib.USAGE)
+        self.assertIn('nothing was downloaded', result.message)
+        self.assertIn('SR_MSVC', result.next_action)
+        self.assertFalse(any(any(str(x).endswith('vsdownload.py') for x in c) for c in ran))
+
+    def test_unpack_path_limit_is_the_msi_limit_on_windows_only(self):
+        ctx = contrib.Ctx(repo=ROOT, platform='win32', env={'PATH': ''}, as_json=True, private=self.private)
+        fits = 'C:\\' + 'd' * (contrib.MSI_MAX_PATH - contrib.SDK_LONGEST_RELATIVE_PATH - len('C:\\\\unpack') - 1)
+        with unittest.mock.patch.object(contrib.os.path, 'abspath', side_effect=lambda p: str(p).replace('/', '\\')):
+            contrib.check_unpack_path(ctx, fits)
+            with self.assertRaises(contrib.Stop):
+                contrib.check_unpack_path(ctx, fits + 'd')
+            ctx.platform = 'linux'
+            contrib.check_unpack_path(ctx, fits + 'd' * 100)
 
     def test_interrupted_download_keeps_finished_payloads(self):
         ran, cache, result = self.install(vsdownload_rc=1)

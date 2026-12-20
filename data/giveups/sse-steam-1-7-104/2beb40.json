@@ -27,6 +27,25 @@
         "kind": "draft",
         "ref": "drafts/sse-steam-1-7-104/2beb40.cpp"
       }
+    },
+    {
+      "category": "register-schedule",
+      "tried": [
+        "the earlier draft's shape, with the layer helper returning the unmasked word and the call site masking",
+        "a free layer helper taking the body pointer",
+        "re-reading the body at both uses",
+        "reordering the conjuncts"
+      ],
+      "still_differs": "The target chains the body through one register and keeps the filter in the other, so its compare is one byte shorter than mine.",
+      "suspected_cause": "register colouring",
+      "best_similarity": 80.21,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "GLM-5.4",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }

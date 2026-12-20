@@ -2461,6 +2461,22 @@
         "?SetFlagBit@TESActorBaseData@@QEAAXI_N0@Z",
         "??1TESActorBase@@UEAA@XZ"
       ]
+    },
+    {
+      "sha256": "d1367946e1c8e001011e759144fc3ecbd1ab36be052181cd2b0b807760b456de",
+      "base": 89,
+      "added": [
+        "__GSHandlerCheck",
+        "__GSHandlerCheck_EH"
+      ]
+    },
+    {
+      "sha256": "da8626722485f32c81207191fc70360bf52e5049aaaeb427984b97d693a82272",
+      "base": 90,
+      "added": [
+        "__security_check_cookie",
+        "__security_cookie"
+      ]
     }
   ]
 }

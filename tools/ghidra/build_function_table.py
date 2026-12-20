@@ -16,8 +16,8 @@ Writes, all private (game-derived) under `.local/analysis/`:
 - `callsites.json`: per callee, what direct callers set up before the call (P5 evidence).
 - `function-bytes.csv`: one line per row (rva, size, ghidra_size, kind, group, name), largest first.
 - `table-meta.json`: inputs, their hashes, the time each stage took and the byte reconciliation of
-  `.text` (rows, padding, unexplained). The run exits non-zero when the unexplained bytes exceed
-  `--max-unexplained`, a fraction of `.text`.
+  `.text` (rows, padding, switch tables, unexplained, with two reference hints inside unexplained).
+  The run exits non-zero when the unexplained bytes exceed `--max-unexplained`, a fraction of `.text`.
 
 `--write-scope` writes only when that check passes.
 
@@ -765,11 +765,64 @@ def row_ranges(row, body):
     return out
 
 
+def intel_nop_len(blob, i):
+    """Length of an alignment NOP starting at `blob[i]`, or 0: one or more 0x66 prefixes on 0x90, or
+    `0F 1F /0` with a memory operand whose displacement is zero, after any 0x66 prefixes and at most
+    one 0x2E segment prefix (the forms compilers emit for alignment fill). The ModRM reg field must
+    be 0 and the whole instruction at most 15 bytes; a register operand (mod 3) does not count."""
+    n = len(blob)
+    j = i
+    while j < n and blob[j] == 0x66:
+        j += 1
+    if j > i and j < n and blob[j] == 0x90:
+        return j - i + 1 if j - i + 1 <= 15 else 0
+    if j < n and blob[j] == 0x2E:
+        j += 1
+    if not (j + 2 < n and blob[j] == 0x0F and blob[j + 1] == 0x1F):
+        return 0
+    modrm = blob[j + 2]
+    mod, reg, rm = modrm >> 6, (modrm >> 3) & 7, modrm & 7
+    if reg or mod == 3:
+        return 0
+    k = j + 3
+    sib_base = None
+    if rm == 4:  # a SIB byte follows; with mod 0 and base 5 it carries a disp32
+        if k >= n:
+            return 0
+        sib_base = blob[k] & 7
+        k += 1
+    if mod == 1:
+        disp = 1
+    elif mod == 2 or (rm == 5 if sib_base is None else sib_base == 5):
+        disp = 4
+    else:
+        disp = 0
+    ln = k + disp - i
+    if ln > 15 or i + ln > n or any(blob[k:k + disp]):
+        return 0
+    return ln
+
+
+def is_intel_nop_padding(blob):
+    """True when `blob` holds only int3, nop and zero bytes and the alignment NOPs of `intel_nop_len`."""
+    i, n = 0, len(blob)
+    while i < n:
+        if blob[i] in PADDING:
+            i += 1
+            continue
+        ln = intel_nop_len(blob, i)
+        if not ln:
+            return False
+        i += ln
+    return True
+
+
 def padding_bytes(blob, start):
-    """Padding in one uncovered range starting at rva `start`. A range of only int3, nop and zero
-    bytes is all padding; otherwise only the int3 runs that open the range, close it or reach a
-    16-byte boundary count (alignment fill), so a 0xCC inside an instruction does not."""
-    if not blob.strip(PADDING):
+    """Padding in one uncovered range starting at rva `start`. A range of only int3, nop, zero,
+    or canonical Intel multi-byte NOP bytes is all padding; otherwise only the int3 runs that open
+    the range, close it or reach a 16-byte boundary count (alignment fill), so a 0xCC inside an
+    instruction does not."""
+    if is_intel_nop_padding(blob):
         return len(blob)
     total = 0
     for m in PADDING_RUN.finditer(blob):
@@ -778,28 +831,312 @@ def padding_bytes(blob, start):
     return total
 
 
-def reconcile(rows, bodies, text_rva, text):
+def switch_table_gap_bytes(blob, start, prev_rva, code=b''):
+    """If `blob` (the uncovered range at rva `start`, after the row that starts at `prev_rva`) holds
+    only switch tables and padding, the table byte count, else 0. A table is a run of at least two
+    dword RVAs into `[prev_rva, start)` whose own rva occurs as 4 little-endian bytes somewhere in
+    `code` (the bytes of `[prev_rva, start)`), where the disp32 of an x64 switch's
+    image-base-relative load would hold it. That is a byte match, not a decoded operand. A
+    byte-index table may follow it when its rva occurs in `code` the same way and every byte is
+    below the dword count. A table whose rva does not occur in that row's bytes is not counted."""
+    if prev_rva is None or not code:
+        return 0
+
+    def named(i):
+        return struct.pack('<I', start + i) in code
+
+    n = len(blob)
+    i = 0
+    while i < n and blob[i] in PADDING:
+        i += 1
+    tables = 0
+    accounted = 0
+    while i + 8 <= n:
+        d = 0
+        while i + (d + 1) * 4 <= n and prev_rva <= struct.unpack_from('<I', blob, i + d * 4)[0] < start:
+            d += 1
+        if d < 2 or not named(i):
+            break
+        tables += 1
+        i += d * 4
+        accounted += d * 4
+        # Optional byte-index table (a byte index can only address < 256 targets)
+        if d <= 255 and i < n and named(i):
+            ib = 0
+            while i + ib < n and blob[i + ib] < d:
+                ib += 1
+            # Do not absorb trailing 0x00 alignment fill into the index table.
+            while ib > 0 and blob[i + ib - 1] == 0x00 and not blob[i + ib:].strip(PADDING):
+                ib -= 1
+            i += ib
+            accounted += ib
+        # Skip padding between consecutive tables
+        j = i
+        while j < n and blob[j] in PADDING:
+            j += 1
+        i = j
+    if tables and not blob[i:].strip(PADDING):
+        return accounted
+    return 0
+
+
+def import_thunk_starts(gaps, text_rva, text, iat_ranges):
+    """RVAs of consecutive 6-byte `FF 25 [rip+disp32]` jumps through an import address table slot
+    (`iat_ranges`: the IAT directory and the delay-load IATs, see `iat_ranges`) at the start of an
+    uncovered range (after any padding), so Ghidra can create the `import-thunk` rows. Each jump
+    ends its thunk, so what follows the run does not matter: `code_starts` lists it. A jump through
+    any other pointer is not an import thunk and is left alone."""
+    if not iat_ranges:
+        return []
+
+    def in_data(rva):
+        return any(lo <= rva < hi for lo, hi in iat_ranges)
+
+    out = []
+    for a, b in gaps:
+        i = a - text_rva
+        end = b - text_rva
+        while i < end and text[i] in PADDING:
+            i += 1
+        found = []
+        while i + 6 <= end and text[i] == 0xFF and text[i + 1] == 0x25:
+            disp = struct.unpack_from('<i', text, i + 2)[0]
+            if not in_data(text_rva + i + 6 + disp):
+                break
+            found.append(text_rva + i)
+            i += 6
+        out.extend(found)
+    return out
+
+
+def ends_in_transfer(text, i):
+    """True when the bytes just before offset `i` of `text` match an unconditional transfer: ret,
+    ret imm16, jmp rel8/rel32, or a jmp through a rip-relative pointer (with or without REX.W). A
+    byte pattern, not a decode: the match can be the tail of another instruction's immediate."""
+    def at(k, pat):
+        return k >= 0 and text[k:k + len(pat)] == pat
+    return (at(i - 1, b'\xc3') or at(i - 3, b'\xc2') or at(i - 2, b'\xeb') or at(i - 5, b'\xe9')
+            or at(i - 6, b'\xff\x25') or at(i - 7, b'\x48\xff\x25'))
+
+
+def before_fill(text, i):
+    """Offset of `text` before the alignment fill that ends at offset `i`: walks back over
+    int3/nop/zero bytes and alignment NOPs (`intel_nop_len`) that end exactly where the walk is."""
+    while i > 0:
+        k = next((k for k in range(2, min(15, i) + 1) if intel_nop_len(text, i - k) == k), 0)
+        if k:
+            i -= k
+        elif text[i - 1] in PADDING:
+            i -= 1
+        else:
+            break
+    return i
+
+
+def code_starts(gaps, text_rva, text):
+    """[(rva, source)] of possible function starts at any alignment inside uncovered ranges that are
+    not wholly padding: `after-int3`, the first byte after a run of int3 (that is not itself padding
+    or an alignment NOP), and `after-transfer`, the range's first byte when the bytes before it,
+    ignoring alignment fill (`before_fill`), end in an unconditional transfer by byte pattern
+    (`ends_in_transfer`; `CreateFunctions.java` checks the decoded instruction) or it opens `.text`.
+    Ghidra's flow analysis
+    did not reach these bytes from the function before them (its body ends before the range), so a
+    start there splits no analysed function; whether code begins there is Ghidra's decision. A
+    range that opens with code after anything else is listed as `fall-through`: not a start but a
+    continuation of the function before it, which `CreateFunctions.java` extends only when that
+    function's last instruction falls through to exactly that byte."""
+    out = []
+    for a, b in gaps:
+        blob = text[a - text_rva:b - text_rva]
+        if is_intel_nop_padding(blob):
+            continue
+
+        def code(k):
+            return blob[k] not in PADDING and not intel_nop_len(blob, k)
+        if code(0):
+            i = a - text_rva
+            # Test the boundary itself first: a jump's displacement can end in 00 or 90 bytes,
+            # which `before_fill` would otherwise walk back over as fill.
+            if a == text_rva or ends_in_transfer(text, i) or ends_in_transfer(text, before_fill(text, i)):
+                out.append((a, 'after-transfer'))
+            else:
+                out.append((a, 'fall-through'))
+        for m in PADDING_RUN.finditer(blob):
+            if m.end() < len(blob) and code(m.end()):
+                out.append((a + m.end(), 'after-int3'))
+    return out
+
+
+def nop_tail(text, i):
+    """Bytes at offset `i` of `text` that finish an alignment NOP (`intel_nop_len`) begun before `i`:
+    a row whose extent ends inside such a NOP leaves its tail uncovered. 0 when there is none. It
+    tries every start up to 14 bytes back, so it is a byte pattern that does not know the
+    instruction boundaries; the zero-displacement `0F 1F /0` forms it needs are rare elsewhere."""
+    for k in range(1, 15):
+        if i - k < 0:
+            break
+        ln = intel_nop_len(text, i - k)
+        if ln > k:
+            return min(ln - k, len(text) - i)
+    return 0
+
+
+def classify_residual_gaps(unexp_gaps, text_rva, text, pdata_begins=(), reloc_targets=()):
+    """(rip_referenced, no_reference_found): two hints about the unexplained bytes `rem` of each
+    residual range `(a, b, rem)`, both still unexplained. A range with a `.pdata` begin, a DIR64
+    target or a raw-byte `E8`/`E9`/`0F 8x` rel32 target inside it gets neither. Of the rest, one that a
+    raw-byte `48`/`4C` `8D`/`8B` rip-relative operand points into is `rip_referenced`, any other
+    `no_reference_found`. The scan is not a disassembly: it reads every byte offset, so it can see
+    references that are not instructions, and it misses short jumps, other opcodes and prefixes
+    (SSE loads, 32-bit forms, cmp/test) and computed addresses. `no_reference_found` is therefore
+    not evidence that nothing uses the bytes."""
+    if not unexp_gaps:
+        return 0, 0
+    pdata = sorted(set(pdata_begins))
+    relocs = sorted(set(reloc_targets))
+
+    def has_in_range(sorted_vals, a, b):
+        i = bisect.bisect_left(sorted_vals, a)
+        return i < len(sorted_vals) and sorted_vals[i] < b
+    pages = {}
+    for a, b, rem in unexp_gaps:
+        for pg in range(a >> 12, ((b - 1) >> 12) + 1):
+            pages.setdefault(pg, []).append((a, b))
+
+    code_refs = set()
+    data_refs = set()
+    tlen = len(text)
+    # (opcode bytes, opcode length): call/jmp rel32 and the 0F 80..8F jcc rel32 forms
+    rel32 = [(b'\xe8', 1), (b'\xe9', 1)] + [(bytes([0x0F, op]), 2) for op in range(0x80, 0x90)]
+    for op, oplen in rel32:
+        pos = 0
+        while True:
+            idx = text.find(op, pos)
+            if idx < 0 or idx + oplen + 4 > tlen:
+                break
+            pos = idx + 1
+            tgt = text_rva + idx + oplen + 4 + struct.unpack_from('<i', text, idx + oplen)[0]
+            for a, b in pages.get(tgt >> 12, ()):
+                if a <= tgt < b:
+                    code_refs.add((a, b))
+
+    for pat in (b'\x48\x8d', b'\x4c\x8d', b'\x48\x8b', b'\x4c\x8b'):
+        pos = 0
+        while True:
+            idx = text.find(pat, pos)
+            if idx < 0 or idx + 7 > tlen:
+                break
+            pos = idx + 1
+            if (text[idx + 2] & 0xC7) != 0x05:
+                continue
+            tgt = text_rva + idx + 7 + struct.unpack_from('<i', text, idx + 3)[0]
+            for a, b in pages.get(tgt >> 12, ()):
+                if a <= tgt < b:
+                    data_refs.add((a, b))
+
+    rip_bytes = 0
+    none_bytes = 0
+    for a, b, rem in unexp_gaps:
+        if has_in_range(pdata, a, b) or has_in_range(relocs, a, b) or (a, b) in code_refs:
+            continue
+        if (a, b) in data_refs:
+            rip_bytes += rem
+        else:
+            none_bytes += rem
+    return rip_bytes, none_bytes
+
+
+def reconcile(rows, bodies, text_rva, text, pdata_begins=(), reloc_targets=(), residual_out=None):
     """(counts, gaps): the partition of .text (`text`, at rva `text_rva`) into bytes of rows,
-    padding and unexplained bytes. `bodies`: {rva: [(lo, hi)]} analysis body ranges. Rows that start
-    outside .text are counted apart and take no part."""
+    padding, switch tables that the preceding row's code names, and unexplained bytes.
+    `unexplained_rip_referenced_bytes` and `unexplained_no_reference_found_bytes` are parts of
+    `unexplained_bytes` (hints from `classify_residual_gaps`), not further explained bytes.
+    `bodies`: {rva: [(lo, hi)]} analysis body ranges. Rows that start outside .text are counted
+    apart and take no part. The tail of an alignment NOP that a row's extent cuts is padding.
+    `residual_out`, a list, receives the `(lo, hi)` uncovered ranges that hold unexplained bytes."""
     lo, hi = text_rva, text_rva + len(text)
-    inside = [r for r in rows if lo <= r['rva'] < hi]
+    inside = sorted((r for r in rows if lo <= r['rva'] < hi), key=lambda r: r['rva'])
     outside = [r for r in rows if not lo <= r['rva'] < hi]
+    rvas_sorted = [r['rva'] for r in inside]
     covered = merge_ranges((x for r in inside for x in row_ranges(r, bodies.get(r['rva']))), lo, hi)
     gaps = list(gaps_of(covered, lo, hi))
     row_bytes = sum(b - a for a, b in covered)
-    padding = sum(padding_bytes(text[a - lo:b - lo], a) for a, b in gaps)
-    unexplained = len(text) - row_bytes - padding
+    padding = 0
+    switch_bytes = 0
+    residual = []
+    for a, b in gaps:
+        # The tail of an alignment NOP that a row's extent cut is padding.
+        tail = nop_tail(text, a - lo) if a > lo else 0
+        padding += min(tail, b - a)
+        a += min(tail, b - a)
+        if a >= b:
+            continue
+        blob = text[a - lo:b - lo]
+        idx = bisect.bisect_right(rvas_sorted, a) - 1
+        prev_rva = rvas_sorted[idx] if idx >= 0 else None
+        code = text[prev_rva - lo:a - lo] if prev_rva is not None else b''
+        sw = switch_table_gap_bytes(blob, a, prev_rva, code)
+        if sw:
+            # switch_table_gap_bytes() only succeeds when every other byte in `blob` is in PADDING,
+            # so partition the gap directly without double-counting 0xCC or leaking 0x00/0x90.
+            switch_bytes += sw
+            padding += (b - a) - sw
+            continue
+        pad = padding_bytes(blob, a)
+        padding += pad
+        rem = (b - a) - pad
+        if rem > 0:
+            residual.append((a, b, rem))
+    if residual_out is not None:
+        residual_out.extend((a, b) for a, b, _ in residual)
+    rip_ref, no_ref = classify_residual_gaps(residual, text_rva, text, pdata_begins, reloc_targets)
+    unexplained = len(text) - row_bytes - padding - switch_bytes
     return {'text_bytes': len(text), 'rows': len(inside), 'row_bytes': row_bytes, 'padding_bytes': padding,
-            'unexplained_bytes': unexplained,
+            'switch_table_bytes': switch_bytes, 'unexplained_bytes': unexplained,
+            'unexplained_rip_referenced_bytes': rip_ref, 'unexplained_no_reference_found_bytes': no_ref,
             'unexplained_fraction': round(unexplained / len(text), 6) if text else 0.0,
             'rows_outside_text': len(outside), 'rows_outside_text_bytes': sum(r['size'] or 0 for r in outside)}, gaps
 
 
 def reconcile_line(c):
-    return ('.text %d bytes = rows %d + padding %d + unexplained %d (%.3f%%); %d rows outside .text (%d bytes)'
-            % (c['text_bytes'], c['row_bytes'], c['padding_bytes'], c['unexplained_bytes'],
-               100 * c['unexplained_fraction'], c['rows_outside_text'], c['rows_outside_text_bytes']))
+    switch = ' + switch tables %d' % c['switch_table_bytes'] if c.get('switch_table_bytes') else ''
+    hints = ''
+    if c.get('unexplained_rip_referenced_bytes') or c.get('unexplained_no_reference_found_bytes'):
+        hints = (' [of which rip-referenced %d, no reference found %d]'
+                 % (c.get('unexplained_rip_referenced_bytes', 0), c.get('unexplained_no_reference_found_bytes', 0)))
+    return ('.text %d bytes = rows %d + padding %d%s + unexplained %d (%.3f%%)%s; %d rows outside .text (%d bytes)'
+            % (c['text_bytes'], c['row_bytes'], c['padding_bytes'], switch, c['unexplained_bytes'],
+               100 * c['unexplained_fraction'], hints, c['rows_outside_text'], c['rows_outside_text_bytes']))
+
+
+def iat_ranges(img):
+    """[(lo, hi)] rva ranges of the import address tables: the IAT data directory and, from the
+    delay-load descriptors, each delay-load IAT (8-byte slots up to its zero terminator). A
+    descriptor with no IAT rva, or one outside the image, is skipped; a table is read for at most
+    65536 slots and stops at the first unreadable one."""
+    out = []
+    rva, size = img.dirs[12]
+    if rva and size:
+        out.append((rva, rva + size))
+    rva, size = img.dirs[13]
+    if rva and size:
+        pos = rva
+        while pos + 32 <= rva + size:
+            attrs, name, _, iat, _int = struct.unpack('<IIIII', img.read(pos, 20))
+            if not (attrs or name or iat):
+                break
+            pos += 32
+            if not iat or iat >= img.size_of_image:
+                continue
+            slots = 0
+            try:
+                while slots < 65536 and struct.unpack('<Q', img.read(iat + 8 * slots, 8))[0]:
+                    slots += 1
+            except Exception:
+                pass
+            if slots:
+                out.append((iat, iat + 8 * slots))
+    return out
 
 
 def chained_begins(img):
@@ -808,14 +1145,18 @@ def chained_begins(img):
     return {begin for begin, _, unwind in img.pdata if ep.chain_root(img, begin, unwind) != begin}
 
 
-def candidate_starts(gaps, text_rva, text, pdata_begins, pointer_targets, chained=()):
+def candidate_starts(gaps, text_rva, text, pdata_begins, pointer_targets, chained=(), iat=(), residual=()):
     """[(rva, source)] of probably missed functions inside the uncovered ranges, strongest evidence
-    first: `pdata` (a .pdata begin), `reloc` (a DIR64 relocated pointer targets it), then two byte
-    heuristics for a non-padding byte on a 16-byte boundary: `island` (right after an int3) and
-    `adjacent` (right after a row that ends on the boundary, so no padding separates them). Both
-    heuristics skip a start that opens with two image-relative pointers to code shortly before it,
-    as a switch table does. No source lists an address in `chained` or one whose first byte is
-    padding. Each address is listed once."""
+    first: `pdata` (a .pdata begin), `reloc` (a DIR64 relocated pointer targets it), `import-thunk`
+    (runs of 6-byte `FF 25 [rip+disp32]` jumps through a slot of the `iat` ranges), then byte
+    heuristics: for a non-padding byte on a 16-byte boundary `island` (right after an int3) and
+    `adjacent` (right after a row that ends on the boundary, so no padding separates them), and at
+    any alignment, only inside the `residual` ranges (`(lo, hi)` that are neither padding nor
+    counted switch tables, from `reconcile(..., residual_out=...)`), `after-transfer` and
+    `after-int3` (`code_starts`), and last `fall-through`, a continuation of the function before
+    it rather than a start. Every heuristic skips a start that opens with two image-relative
+    pointers to code shortly before it, as a switch table does. No source lists an address in
+    `chained` or one whose first byte is padding. Each address is listed once."""
     starts = [a for a, _ in gaps]
 
     def uncovered(x):
@@ -829,6 +1170,8 @@ def candidate_starts(gaps, text_rva, text, pdata_begins, pointer_targets, chaine
         lo = max(text_rva, rva - SWITCH_REACH)
         return all(lo <= v < rva for v in struct.unpack_from('<II', text, i))
 
+    thunks = import_thunk_starts(gaps, text_rva, text, iat)
+    loose = [(rva, src) for rva, src in code_starts(residual, text_rva, text) if not table(rva)]
     islands, adjacent = [], []
     for a, b in gaps:
         for rva in range((a + 15) & ~15, b, 16):
@@ -840,8 +1183,11 @@ def candidate_starts(gaps, text_rva, text, pdata_begins, pointer_targets, chaine
             elif rva == a:
                 adjacent.append(rva)
     out, seen = [], set(chained)
-    for source, found in (('pdata', pdata_begins), ('reloc', pointer_targets), ('island', islands),
-                          ('adjacent', adjacent)):
+    for source, found in (('pdata', pdata_begins), ('reloc', pointer_targets), ('import-thunk', thunks),
+                          ('island', islands), ('adjacent', adjacent),
+                          ('after-transfer', [r for r, s in loose if s == 'after-transfer']),
+                          ('after-int3', [r for r, s in loose if s == 'after-int3']),
+                          ('fall-through', [r for r, s in loose if s == 'fall-through'])):
         for rva in sorted(set(found)):
             if rva not in seen and uncovered(rva) and text[rva - text_rva] not in PADDING:
                 seen.add(rva)
@@ -1393,8 +1739,10 @@ def build(cfg, ghidra_dir, out_dir, rerun_ghidra=False, rerun_disasm=False, cand
 
     t = time.monotonic()
     text_rva, text = text_section(img)
-    counts, gaps = reconcile(rows, {r: m['ranges'] for r, m in funcs.items()}, text_rva, text)
     reloc_targets = set(pointer_targets(img, base))
+    residual = []
+    counts, gaps = reconcile(rows, {r: m['ranges'] for r, m in funcs.items()}, text_rva, text,
+                             pdata_begins=img.pdata_begins, reloc_targets=reloc_targets, residual_out=residual)
     for r in rows:
         if not text_rva <= r['rva'] < text_rva + len(text):
             r['outside_text'] = True
@@ -1402,7 +1750,7 @@ def build(cfg, ghidra_dir, out_dir, rerun_ghidra=False, rerun_disasm=False, cand
             r['unreferenced'] = True
     if candidates:
         found = candidate_starts(gaps, text_rva, text, img.pdata_begins, reloc_targets,
-                                 chained_begins(img))
+                                 chained_begins(img), iat=iat_ranges(img), residual=residual)
         Path(candidates).parent.mkdir(parents=True, exist_ok=True)
         Path(candidates).write_text(''.join(f'{rva:#x} {source}\n' for rva, source in found))
     timing['reconcile_s'] = round(time.monotonic() - t, 1)
@@ -1440,6 +1788,65 @@ def display_class(name):
     if '$' in name or len(name) > 48:
         name = name.split('::')[0] + '::...'
     return name
+
+
+SCOPE_MAP = 'data/scope-map.json'
+
+
+def row_bucket(r, classes, listed=frozenset()):
+    """The scope bucket of one table row: its kind, or for ordinary code the area of its measured class, as
+    `<area>/<class>` when data/scope.json names that class in the area (`listed`: (area, class) pairs)."""
+    if r.get('outside_text'):
+        return 'outside-text'
+    if r['kind'] != 'ordinary':
+        return r['kind']
+    owner = r.get('owner') or {}
+    if owner.get('how') in MEASURED_OWNER:
+        c = classes.get(owner['class'])
+        area = c['area'] if c else area_of(owner['class'])
+        name = display_class(owner['class'])
+        return f'{area}/{name}' if (area, name) in listed else area
+    return 'unattributed'
+
+
+def scope_map(rows, classes, build_id):
+    """Which scope bucket each function of the table falls in, as runs: no bytes.
+
+    The progress pictures need to place each accepted function (#1567): a static initializer or teardown is
+    compiler-generated, a thunk is outside the denominator, and an area, or a class the class map names, is known
+    only per function. A run starts at a table row whose bucket differs from the row before and lasts until the
+    next run; starts are stored as differences from the previous start. Class names are the ones data/scope.json
+    already publishes.
+    """
+    listed = {(b['id'], c['name']) for b in scope_areas(rows, classes) for c in b['classes']}
+    buckets, runs, last, prev = [], [], None, 0
+    counts = Counter()
+    for r in sorted(rows, key=lambda r: r['rva']):
+        b = row_bucket(r, classes, listed)
+        counts[b] += 1
+        if b == last:
+            continue
+        if b not in buckets:
+            buckets.append(b)
+        runs.append([r['rva'] - prev, buckets.index(b)])
+        prev, last = r['rva'], b
+    return {'schema': 1, 'build_id': build_id,
+            'note': ('Scope bucket of every function entry of the private function table '
+                     '(tools/ghidra/build_function_table.py), as runs over the RVA order: [start minus the previous '
+                     'start, bucket index]. A function is in the bucket of the last run that starts at or before its '
+                     'RVA. Buckets are the table kinds, and for ordinary code the area of its measured class '
+                     '(data/scope.json areas), as area/class for the classes data/scope.json names. `functions` '
+                     'counts the table rows of each bucket, so the map can be checked against data/scope.json. '
+                     'No bytes.'),
+            'buckets': buckets, 'functions': [counts[b] for b in buckets], 'runs': runs}
+
+
+def write_scope_map(path, rows, classes, build_id):
+    data = scope_map(rows, classes, build_id)
+    # One run per line keeps a rebuilt table's diff readable; the file stays well under the 1 MiB cap.
+    body = ',\n'.join(json.dumps(run, separators=(',', ':')) for run in data.pop('runs'))
+    head = json.dumps(data, indent=2)[:-2]
+    Path(path).write_text(f'{head},\n  "runs": [\n{body}\n]\n}}\n', newline='\n')
 
 
 def scope_areas(rows, classes, top=30):
@@ -1497,12 +1904,13 @@ def scope_areas(rows, classes, top=30):
 
 
 def created_starts(paths):
-    """RVAs that CreateFunctions.java result files report as `created`."""
+    """RVAs that CreateFunctions.java result files report as `created` or `created-after-clear`
+    (a `fall-through` line's `extended` creates no function and is not counted)."""
     out = set()
     for path in paths:
         for line in Path(path).read_text().splitlines():
             fields = line.split('\t')
-            if len(fields) == 3 and fields[2] == 'created':
+            if len(fields) == 3 and fields[2] in ('created', 'created-after-clear'):
                 out.add(int(fields[0], 16))
     return out
 
@@ -1614,9 +2022,24 @@ def main(argv=None):
                         '(default %(default)s)')
     p.add_argument('--write-candidates', default=None, metavar='FILE',
                    help='Write the probably missed function starts for CreateFunctions.java (private)')
+    p.add_argument('--write-scope-map', default=None, metavar=SCOPE_MAP,
+                   help='Write the per-function scope buckets the progress pictures place accepted functions with; '
+                        '--write-scope also writes it next to the scope file')
+    p.add_argument('--from-table', action='store_true',
+                   help='With --write-scope-map: read functions.jsonl and classes.jsonl from --out instead of '
+                        'rebuilding the table')
     a = p.parse_args(argv)
-    cfg = ep.load_config(a.config)
     out = Path(a.out)
+    build_id = json.loads((REPO / 'builds/target.json').read_text())['build_id']
+    if a.from_table:
+        if not a.write_scope_map or a.write_scope:
+            p.error('--from-table writes only --write-scope-map')
+        rows = [json.loads(line) for line in (out / 'functions.jsonl').read_text().splitlines() if line]
+        classes = {c['class']: c for c in map(json.loads, (out / 'classes.jsonl').read_text().splitlines()) if c}
+        write_scope_map(a.write_scope_map, rows, classes, build_id)
+        print(f'wrote {a.write_scope_map} from {len(rows):,} table rows')
+        return
+    cfg = ep.load_config(a.config)
     gdir = Path(a.ghidra_dir) if a.ghidra_dir else out / 'cache' / 'ghidra-all'
     t0 = time.monotonic()
     rows, classes, m = build(cfg, gdir, out, a.rerun_ghidra, a.rerun_disasm, a.write_candidates)
@@ -1627,6 +2050,9 @@ def main(argv=None):
     check_reconciliation(m['reconciliation'], a.max_unexplained)
     if a.write_scope:
         write_scope(a.write_scope, rows, classes, m, created_starts(a.created), a.ghidra_functions)
+    if a.write_scope or a.write_scope_map:
+        # The map must describe the same table as the scope file, so a scope rewrite always rewrites it.
+        write_scope_map(a.write_scope_map or Path(a.write_scope).with_name('scope-map.json'), rows, classes, build_id)
 
 
 def check_reconciliation(counts, limit):

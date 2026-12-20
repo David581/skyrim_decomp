@@ -55,12 +55,49 @@ def section_hash(section):
                 layout_sha256=layout_hash(len(section.data), spans))
 
 
+REL32 = 0x04
+
+
+def resolve_self_branches(obj, sym, section):
+    """`section` with each jump to the function's own code resolved, as the linker does (#1403, #2778).
+
+    MSVC emits a self-recursive tail call as `jmp rel32` with a REL32 relocation to the function's own
+    symbol. The linked image holds the resolved displacement, and `target_section` keeps a branch that
+    lands inside the function as plain bytes, so the two layouts never agreed. Only a `jmp` or `jcc rel32`
+    whose relocation names the function symbol itself and lands inside the section is resolved; a call
+    to itself stays a relocation on both sides, and every other byte and relocation is kept as it was.
+    """
+    keep, data = [], bytearray(section.data)
+    for rel in section.relocs:
+        target = obj.symbols.get(rel.symbol)
+        at = rel.offset
+        jump = at >= 1 and (data[at - 1] == 0xE9 or (at >= 2 and data[at - 2] == 0x0F and 0x80 <= data[at - 1] <= 0x8F))
+        if rel.kind == REL32 and target is sym and jump and at + 4 <= len(data):
+            lands = sym.value + struct.unpack_from('<i', data, at)[0]
+            if 0 <= lands < len(data):
+                struct.pack_into('<i', data, at, lands - (at + 4))
+                continue
+        keep.append(rel)
+    if len(keep) == len(section.relocs):
+        return section
+    out = Section(section.index, section.name, section.vsize, section.vaddr, section.raw_size, section.raw_ptr,
+                  section.reloc_ptr, len(keep), section.flags)
+    out.data, out.relocs = bytes(data), keep
+    return out
+
+
 def target_section(data, rva, tls_index=None, tls_size=None):
-    """Infer link-dependent REL32 and TLS SECREL fields from the linked image.
+    """Infer link-dependent REL32, TLS SECREL and image-relative ADDR32NB fields from the linked image.
 
     A linked PE has no original COFF relocation table. These inferred fields are advisory;
     other relocation shapes and linker transformations can use a private, checked override.
     No other immediates, register operands, internal branches or padding are erased.
+
+    ADDR32NB (#2778): MSVC reads a global table as `lea r, [rip+__ImageBase]` followed by
+    `[r + index*scale + disp32]`, where disp32 is the table's RVA. A register is taken to hold the
+    image base from a rip-relative `lea` of address 0 until it is written, until a call when it is
+    volatile, or until control flow other than a conditional branch; a positive disp32 of a memory
+    operand that uses it as base or index is then such a field.
     """
     from iced_x86 import (Decoder, FlowControl, InstructionInfoFactory, Mnemonic, OpAccess,
                           OpKind, Register, RegisterExt)
@@ -74,6 +111,8 @@ def target_section(data, rva, tls_index=None, tls_size=None):
     offset_loads = {}
     guard_loads = {}
     guard_start = None
+    image_base_regs = set()
+    addr32nb_fields = set()
     writes = {OpAccess.WRITE, OpAccess.COND_WRITE, OpAccess.READ_WRITE, OpAccess.READ_COND_WRITE}
     full = RegisterExt.full_register
 
@@ -86,6 +125,26 @@ def target_section(data, rva, tls_index=None, tls_size=None):
         fields = decoder.get_constant_offsets(ins)
         offset = ins.ip - rva
         memory = any(ins.op_kind(k) == OpKind.MEMORY for k in range(ins.op_count))
+        image_base_lea = (ins.mnemonic == Mnemonic.LEA and ins.is_ip_rel_memory_operand
+                          and ins.ip_rel_memory_address == 0 and ins.op0_kind == OpKind.REGISTER
+                          and RegisterExt.size(ins.op0_register) == 8)
+        if image_base_regs:
+            # [image base + index*scale + disp32]: disp32 is an RVA the linker wrote (ADDR32NB).
+            uses = {full(ins.memory_base), full(ins.memory_index)} - {Register.NONE} if memory else set()
+            if (uses & image_base_regs and not ins.is_ip_rel_memory_operand and fields.displacement_size == 4
+                    and 0 < ins.memory_displacement < 1 << 31):
+                addr32nb_fields.add(offset + fields.displacement_offset)
+            if info is None:
+                info = InstructionInfoFactory()
+            for used in info.info(ins).used_registers():
+                if used.access in writes:
+                    image_base_regs.discard(full(used.register))
+            if ins.flow_control in (FlowControl.CALL, FlowControl.INDIRECT_CALL):
+                image_base_regs.difference_update(CALL_CLOBBERED)
+            elif ins.flow_control not in (FlowControl.NEXT, FlowControl.CONDITIONAL_BRANCH):
+                image_base_regs.clear()
+        if image_base_lea:
+            image_base_regs.add(full(ins.op0_register))
         tls_array = (memory and ins.memory_segment == Register.GS and ins.memory_base == Register.NONE
                      and ins.memory_index == Register.NONE and ins.memory_displacement == 0x58)
         imm32_load = (ins.mnemonic == Mnemonic.MOV and ins.op0_kind == OpKind.REGISTER
@@ -187,6 +246,7 @@ def target_section(data, rva, tls_index=None, tls_size=None):
                 relocs.append(Reloc(offset + fields.immediate_offset, 0, 0x04))
     sec = Section(1, '.text', 0, 0, 0, 0, 0, 0, 0)
     relocs.extend(Reloc(field, 0, compare.SECREL) for field in secrel_fields)
+    relocs.extend(Reloc(field, 0, compare.ADDR32NB) for field in addr32nb_fields)
     sec.data, sec.relocs = data, sorted(relocs, key=lambda r: r.offset)
     layout(sec)
     return sec
@@ -241,10 +301,11 @@ def load_manifest(root):
 def candidate(blob, symbol, target):
     if target.get('extraction') == 'unmasked-unsupported':
         return 'no-target'
-    _sym, section = compare.find_function(CoffObject(blob), symbol)
+    obj = CoffObject(blob)
+    sym, section = compare.find_function(obj, symbol)
     if len(section.data) != target['size']:
         return 'mismatch'
-    got = section_hash(section)
+    got = section_hash(resolve_self_branches(obj, sym, section))
     # A different relocation layout is not comparable with this target extraction.
     if got['layout_sha256'] != target['layout_sha256']:
         return 'no-target'
@@ -328,7 +389,7 @@ def main(argv=None):
             if stale.resolve() not in kept:
                 stale.unlink()
         report.update(shards=shards, function_count=len(rows))
-        a.out.write_text(json.dumps(report, indent=2) + '\n')
+        a.out.write_text(json.dumps(report, indent=2) + '\n', encoding='utf-8', newline='\n')  # LF on Windows too
         print(json.dumps(dict(hashes=len(rows), unsupported=len(unsupported),
                               normalization_version=VERSION, acceptance='not-evaluated')))
     except (ValueError, OSError, KeyError, Reject, ImportError) as exc:

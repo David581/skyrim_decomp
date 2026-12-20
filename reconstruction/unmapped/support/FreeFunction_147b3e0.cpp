@@ -1,0 +1,13 @@
+// Source exposure: binary-analysis (the pinned image listing).
+// Code origin: original; written from the pinned image listing
+// SPDX-License-Identifier: CC0-1.0
+// 0x147b3e0 Function147b3e0
+// Adapted bodies: none
+#include "FreeFunction_147b3e0.h"
+
+// guess: reports true when the chained record is absent or carries either of its two marker bytes.
+bool Function147b3e0(const Owner147b3e0* a_self)
+{
+    const Entry147b3e0* entry = a_self->unk00->unk00;
+    return entry == nullptr || entry->unk1D2 != 0 || entry->unk1D0 != 0;
+}

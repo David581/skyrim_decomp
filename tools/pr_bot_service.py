@@ -417,7 +417,8 @@ def start_command(config, env):
             if candidate != pin:
                 if pr_bot_deploy.needs_deploy(config.source, pin, candidate, git_bin=executable, env=env):
                     timeout = pr_bot_deploy.dry_run_timeout_from_env(env) + 300
-                    subprocess.run([sys.executable, str(SCRIPT.with_name('pr_bot_deploy.py')), candidate],
+                    subprocess.run([sys.executable, str(SCRIPT.with_name('pr_bot_deploy.py')),
+                                    '--allow-stale', candidate],
                                    cwd=config.root, env=env, check=True, timeout=timeout,
                                    stdout=sys.stdout, stderr=sys.stderr)
                     pin = config.pin.read_text(encoding='utf-8').strip()

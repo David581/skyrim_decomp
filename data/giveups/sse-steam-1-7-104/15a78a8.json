@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x15a78a8",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "Selected between two registration calls using a branch after rotating the combined state.",
+        "Combined the rotation operands and selected the registration call with a conditional expression."
+      ],
+      "still_differs": "Both variants emitted identical 95-byte code for a 79-byte target. The aligned score changed between comparisons. Verify reference bindings before retrying.",
+      "suspected_cause": "The state check and the shared return path may be keeping extra temporaries live across the calls.",
+      "best_similarity": 60.76,
+      "similarity_basis": "48/79 aligned matching bytes",
+      "model": "deepseek-v4.1-flash",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

@@ -54,6 +54,14 @@ LABEL = re.compile(r'[A-Za-z0-9][A-Za-z0-9 ._:/@+-]{0,59}\Z')
 INSTRUCTION = re.compile(r'\b(?:mov|movzx|movss|movaps|lea|cmp|test|xor|call|jmp|push|pop|add|sub|imul)\s+'
                          r'(?:[re]?[abcd]x\b|r\d{1,2}\b|[re]?[sd]i\b|xmm\d|\[|(?:byte|word|dword|qword)\s+ptr)', re.I)
 HEX_RUN = re.compile(r'0x[0-9a-fA-F]{9,}|\b[0-9a-fA-F]{16,}\b')
+# A basis that says the score is the comparator's aligned matching bytes (#2163). Other bases
+# (shape similarity, exact byte coverage, an extent) are separate measures and are not checked against it.
+ALIGNED_BASIS = re.compile(r'aligned[ _]matching[ _]bytes', re.I)
+COUNT_PAIR = re.compile(r'(\d+)\s*(?:/|\bof)\s*(\d+)')
+# A score agrees with a count when it is the same percentage up to rounding to one decimal place.
+SCORE_SLACK = 0.06
+# Appended by `release` to a score it had no compare to check against; the same measure without it.
+UNVERIFIED = ' (unverified)'
 NOTE_REF = re.compile(r'docs/cookbook-notes/[0-9a-f]{3,8}-[a-z0-9][a-z0-9-]{0,60}\.md\Z')
 LOCAL_REF = re.compile(r'\.local/giveups/[A-Za-z0-9._/-]{1,200}\Z')
 
@@ -97,6 +105,14 @@ def text_problems(value, limit=MAX_TEXT):
     return codes
 
 
+def count_conflict(basis, score):
+    """True when an aligned-matching-bytes basis states counts (`45/52`, `54 of 62`) none of which is the score."""
+    if not isinstance(basis, str) or not ALIGNED_BASIS.search(basis):
+        return False
+    pairs = [(int(n), int(t)) for n, t in COUNT_PAIR.findall(basis) if 0 <= int(n) <= int(t) and int(t) > 0]
+    return bool(pairs) and not any(abs(100 * n / t - score) <= SCORE_SLACK for n, t in pairs)
+
+
 def record_problems(rec):
     """Fixed reason codes for one record (never the text); [] when it is acceptable."""
     if not isinstance(rec, dict):
@@ -124,6 +140,8 @@ def record_problems(rec):
         codes.append('best-distance')
     if rec.get('similarity_basis') is not None:
         codes += ['similarity-basis-' + c for c in text_problems(rec['similarity_basis'], 80)]
+        if 'best-similarity' not in codes and sim is not None and count_conflict(rec['similarity_basis'], sim):
+            codes.append('similarity-basis-counts')
     for key in ('model', 'harness'):
         if not isinstance(rec[key], str) or not LABEL.fullmatch(rec[key]):
             codes.append(key)
@@ -445,6 +463,20 @@ def retire(root, build, rva):
     return [p.relative_to(root).as_posix() for p in (draft, record, *headers)]
 
 
+def same_measure(a, b):
+    """True when two similarity bases name the same measure: the unverified mark does not make another one."""
+    def strip(basis):
+        return basis[:-len(UNVERIFIED)] if isinstance(basis, str) and basis.endswith(UNVERIFIED) else basis
+    return strip(a) == strip(b)
+
+
+def same_record(a, b):
+    """True when two records are equal apart from the unverified mark on the basis."""
+    return (same_measure(a.get('similarity_basis'), b.get('similarity_basis'))
+            and {k: v for k, v in a.items() if k != 'similarity_basis'}
+            == {k: v for k, v in b.items() if k != 'similarity_basis'})
+
+
 def add(root, rva, rec, draft_from=None, draft_declarations=None):
     """Append `rec` to the function's file; returns (path, added) and refuses an invalid or repeated record."""
     root = Path(root)
@@ -496,13 +528,13 @@ def add(root, rva, rec, draft_from=None, draft_declarations=None):
             last = active[-1]
             if ('best_distance' in last and 'best_distance' in rec and last['best_distance'] < rec['best_distance']
                     or 'best_similarity' in last and 'best_similarity' in rec
-                    and last.get('similarity_basis') == rec.get('similarity_basis')
+                    and same_measure(last.get('similarity_basis'), rec.get('similarity_basis'))
                     and last['best_similarity'] > rec['best_similarity']):
                 raise ValueError('a higher-scoring public draft already exists')
-        if active and rec == active[-1] and all((root / p).is_file() and (root / p).read_bytes() == blob
-                                                for p, blob in bundle.items()):
+        if active and same_record(rec, active[-1]) and all((root / p).is_file() and (root / p).read_bytes() == blob
+                                                           for p, blob in bundle.items()):
             return path, False
-        records = [r for r in records if r != rec]
+        records = [r for r in records if not same_record(r, rec)]
     if len(records) >= MAX_RECORDS:
         raise ValueError(f'{norm_rva(rva)} already holds {MAX_RECORDS} give-ups; read them with `show` before adding more')
     doc = dict(schema=1, build_id=build, rva=norm_rva(rva), records=records + [rec])
@@ -646,6 +678,8 @@ def main(argv=None):
     where.add_argument('--best-from', nargs='+', metavar='FILE', help='copy the best source files under .local/giveups/')
     where.add_argument('--note', help='docs/cookbook-notes/<rva>-<slug>.md that holds the lesson')
     where.add_argument('--draft-from', type=Path, help='publish original best source with --best-similarity')
+    s.add_argument('--draft-declarations', type=Path, metavar='DIR',
+                   help='with --draft-from: directory holding the declarations if separate from the draft source')
     s.set_defaults(func=command_add)
     s = sub.add_parser('show')
     s.add_argument('rva')

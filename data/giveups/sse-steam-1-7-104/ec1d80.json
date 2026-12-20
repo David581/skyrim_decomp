@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xec1d80",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Indexed the stage array directly and through a local array pointer.",
+        "Declared the stage in the condition before testing the thread handle with a zero timeout."
+      ],
+      "still_differs": "All variants produced the same 61-byte body. Alignment flags register differences at five points.",
+      "suspected_cause": "The stage and thread indices may remain live for different parts of the lookup.",
+      "best_similarity": 73.77,
+      "similarity_basis": "45/61 aligned matching bytes",
+      "model": "deepseek-v4.1-flash",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

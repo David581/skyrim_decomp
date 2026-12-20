@@ -15,6 +15,7 @@ import revision_cache as cache
 import git_context
 import ci_target_hash_check as ci
 import check
+import progress_io
 import validation_reads
 
 
@@ -321,7 +322,8 @@ class RevisionTests(unittest.TestCase):
             check.file_sha256(self.root, 'builds/target.json')
             self.assertIn(path.absolute(), validation_reads._READS.get())
             raise ValueError('synthetic validation refusal')
-        self.write('data/progress.json', '{}')
+        # The canonical spelling of {}: check.load refuses any other before validate runs.
+        self.write('data/progress.json', progress_io.dumps({}))
         self.write('builds/target.json', '{}')
         for _ in range(2):
             # This fixture checks the read scope, so it need not compete for the host's

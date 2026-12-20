@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x2da010",
+  "records": [
+    {
+      "category": "eh-frame",
+      "tried": [
+        "three loop and branch spellings",
+        "a local noexcept guard",
+        "noexcept on the release callee"
+      ],
+      "still_differs": "A dead prologue store of the saved memory-context value, which a cleanup funclet reads, and a pad before the loop header remain; the target has the state slot without a handler.",
+      "suspected_cause": "a state slot committed while a throwing cleanup existed and kept after the cleanup was removed; no spelling removes the handler and keeps the slot",
+      "best_similarity": 90.09,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "GLM-5.4",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/2da010.cpp"
+      }
+    }
+  ]
+}

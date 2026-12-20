@@ -7,8 +7,14 @@ import unittest
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'tools' / 'verifier'))
 import pipeline  # noqa: E402
-from importlib.machinery import SourceFileLoader
-attempt = SourceFileLoader('attempt_output_test', str(ROOT / 'tools/verifier/attempt')).load_module()
+import importlib.util  # noqa: E402
+from importlib.machinery import SourceFileLoader  # noqa: E402
+
+# `attempt` has no .py suffix, so name its loader explicitly (load_module() is gone in Python 3.15).
+_loader = SourceFileLoader('attempt_output_test', str(ROOT / 'tools/verifier/attempt'))
+_spec = importlib.util.spec_from_file_location('attempt_output_test', _loader.path, loader=_loader)
+attempt = importlib.util.module_from_spec(_spec)
+_spec.loader.exec_module(attempt)
 
 
 class CompileWarnings(unittest.TestCase):

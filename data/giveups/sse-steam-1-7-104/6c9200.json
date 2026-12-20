@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x6c9200",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Named refcount local (Rule 29), direct field access, GetActorBase helper, free call, nested AttackDataForm smart pointer"
+      ],
+      "still_differs": "311/311 B size and 300/311 aligned with matching EH/unwind; only intermediate register holding baseForm differs",
+      "suspected_cause": "MSVC 19.16 /O2 scratch register choice on chained pointer dereference",
+      "best_similarity": 96.46,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "gemini-4-neon-high",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

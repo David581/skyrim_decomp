@@ -827,9 +827,12 @@ SWITCH_CODE = bytes.fromhex(
 SWITCH_TABLE = 0x34
 
 
-def switch_unit():
+def switch_unit(align=None, pdata=False):
+    """`align` replaces the int3 fill before the table (MSVC 19.16 also uses one nop of the gap's
+    width); `pdata` adds a .pdata entry that covers the table too, as the image's last entry often does."""
+    code = SWITCH_CODE if align is None else SWITCH_CODE[:0x31] + align + SWITCH_CODE[SWITCH_TABLE:]
     u = Unit()
-    f = u.section('.text$mn', SWITCH_CODE, SCN_TEXT)
+    f = u.section('.text$mn', code, SCN_TEXT)
     u.define(SWITCH_FUNCTION, f, storage=STORAGE_EXTERNAL, function=True)
     u.define('$LN7', f, SWITCH_TABLE, STORAGE_STATIC)
     for label, at in (('$LN2', 0x1F), ('$LN3', 0x25), ('$LN4', 0x2B)):
@@ -839,6 +842,14 @@ def switch_unit():
     u.reloc(f, 0x12, '$LN7', ADDR32NB)
     for i, label in enumerate(('$LN2', '$LN3', '$LN4')):
         u.reloc(f, SWITCH_TABLE + 4 * i, label, ADDR32NB)
+    if pdata:
+        u.define('$LN8', f, 0, STORAGE_LABEL)
+        xd = u.section('.xdata', bytes.fromhex('01000000'), SCN_XDATA)    # version 1, no codes
+        u.define('$unwind$SyntheticSwitch', xd)
+        pd = u.section('.pdata', dwords(0, len(code), 0), SCN_XDATA)
+        u.reloc(pd, 0, '$LN8', ADDR32NB)
+        u.reloc(pd, 4, '$LN8', ADDR32NB)
+        u.reloc(pd, 8, '$unwind$SyntheticSwitch', ADDR32NB)
     return u
 
 

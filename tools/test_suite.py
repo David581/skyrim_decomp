@@ -7,11 +7,13 @@ import multiprocessing
 from multiprocessing.connection import wait
 import os
 from pathlib import Path
+import re
 import subprocess
 import sys
 import tempfile
 import threading
 import time
+import traceback
 import unittest
 
 
@@ -78,11 +80,116 @@ def read_report(path):
         return None
 
 
+# A path in a failure line could name a contributor's home folder or a private input; it is replaced.
+# An absolute path in quotes, as an OSError or a repr prints it, goes whole, spaces and all; an unquoted
+# one goes up to the next space. An absolute path starts `/`, `C:\` or `\\`: a lone backslash is a repr's
+# escape (`'one\ntwo'`), not a path.
+# An unquoted path must start a word, so `tools/x/y.py`, a URL or `12/19/2026` keeps its text.
+PATH_START = r'(?:[A-Za-z]:[\\/]|/|\\\\)'
+QUOTED_PATH = re.compile(r'''(['"])''' + PATH_START + r'''(?:(?!\1)[^\n])*\1''')
+PATH_TOKEN = re.compile(r'(?<![\w.~:/\\-])' + PATH_START + r'''[^\s'"<>|]*[\\/][^\s'"<>|]*''')
+ANSI = re.compile(r'\x1b\[[0-9;]*m')  # Python 3.14's unittest colours tracebacks under FORCE_COLOR
+TRACEBACK_HEADER = 'Traceback (most recent call last):'
+LINE_LIMIT = 300
+# GitHub keeps 10 error annotations per step and drops the rest unannounced. A shard names its first
+# eight failures and then one line that counts the others, leaving room in case the runner's own
+# "Process completed with exit code 1" counts against the same limit.
+ANNOTATED_FAILURES = 8
+
+
+def clip(text, limit=LINE_LIMIT):
+    return text if len(text) <= limit else text[:limit - 3] + '...'
+
+
+def clean(line):
+    """One failure line as published: colour codes dropped, paths replaced, cut short."""
+    line = ANSI.sub('', line).strip()
+    return clip(PATH_TOKEN.sub('<path>', QUOTED_PATH.sub(r'\1<path>\1', line)))
+
+
+def first_unindented(lines):
+    # Frames, their source and caret lines, and a SyntaxError's location are indented; the exception
+    # line is the first that is not. Later unindented lines are its message's diff or its notes.
+    return next((line for line in lines if line.strip() and not line[0].isspace()), None)
+
+
+def exception_line(exc):
+    """`Type: first line of the message` from the exception object (`ExceptionGroup: grp (2 sub-exceptions)`)."""
+    return first_unindented(''.join(traceback.format_exception_only(exc)).splitlines()) or type(exc).__name__
+
+
+def failure_line(trace):
+    """The first line of the final exception, parsed from unittest's formatted traceback.
+
+    The fallback for a failure NamingResult did not see. Not the traceback's last line: an assertEqual of
+    lists, dicts or long strings ends in a diff, and a note follows the exception, so the last line can be
+    `?   ^` or `+ three`. Text is ambiguous where the object is not: an assertion message that quotes a
+    child process's traceback has a later header, and an ExceptionGroup's lines are all indented.
+    """
+    lines = ANSI.sub('', trace or '').splitlines()
+    starts = [i for i, line in enumerate(lines) if line.startswith(TRACEBACK_HEADER)]
+    line = first_unindented(lines[starts[-1] + 1:] if starts else lines)
+    return clean(line or next((line for line in reversed(lines) if line.strip()), 'no traceback'))
+
+
+class NamingResult(unittest.TextTestResult):
+    """Keeps each failure's exception line, read from the exception itself rather than its formatted text."""
+
+    def __init__(self, *args, **kwargs):
+        super().__init__(*args, **kwargs)
+        # By id(): a test or subtest stays alive in failures/errors, and subtests of one method compare equal.
+        self.exception_lines = {}
+
+    def name(self, test, err):
+        try:
+            self.exception_lines[id(test)] = exception_line(err[1])
+        except Exception:  # naming a failure must never lose it; failure_line parses the text instead
+            pass
+
+    def addError(self, test, err):
+        self.name(test, err)
+        super().addError(test, err)
+
+    def addFailure(self, test, err):
+        self.name(test, err)
+        super().addFailure(test, err)
+
+    def addSubTest(self, test, subtest, err):
+        if err is not None:
+            self.name(subtest, err)
+        super().addSubTest(test, subtest, err)
+
+
+def failures_of(result):
+    """[{id, kind, line}] for each failed or errored test (an unexpected success counts as a failure)."""
+    named = getattr(result, 'exception_lines', {})
+    out = [dict(id=test.id(), kind=kind,
+                line=clean(named[id(test)]) if id(test) in named else failure_line(trace))
+           for kind, items in (('fail', result.failures), ('error', result.errors)) for test, trace in items]
+    out += [dict(id=test.id(), kind='fail', line='unexpected success') for test in result.unexpectedSuccesses]
+    return out
+
+
 def run_module(ids, result_path):
     suite = unittest.defaultTestLoader.loadTestsFromNames(ids)
-    result = unittest.TextTestRunner(stream=sys.stdout, verbosity=2).run(suite)
-    result_path.write_text(json.dumps(dict(run=result.testsRun, skipped=len(result.skipped))))
+    result = unittest.TextTestRunner(stream=sys.stdout, verbosity=2, resultclass=NamingResult).run(suite)
+    result_path.write_text(json.dumps(dict(run=result.testsRun, skipped=len(result.skipped),
+                                           failures=failures_of(result))))
     return 0 if result.wasSuccessful() else 1
+
+
+def escape_data(text):
+    """A GitHub workflow-command message: `%`, CR and LF are encoded so one failure stays one annotation."""
+    return text.replace('%', '%25').replace('\r', '%0D').replace('\n', '%0A')
+
+
+def escape_property(text):
+    return escape_data(text).replace(':', '%3A').replace(',', '%2C')
+
+
+def annotation(module, message):
+    """One `::error` line, readable through the check-run annotations API while the run is still going."""
+    return f'::error title={escape_property(module)}::{escape_data(message)}'
 
 
 def inherited_worker(ids, result, log):
@@ -155,34 +262,78 @@ def shard_modules(modules, index, count):
     return shards[index]
 
 
-def run(root, jobs, listing=False, shard_index=0, shard_count=1):
+def select_modules(modules, prefixes):
+    """The test groups whose module name starts with one of `prefixes`; every group when there are none.
+
+    For a local run of one area (`--only test_pr_bot`). CI passes no prefix and runs the whole inventory.
+    """
+    if not prefixes:
+        return modules
+    if any(not prefix.strip() for prefix in prefixes):
+        raise ValueError('--only prefix must not be empty')
+    unmatched = [prefix for prefix in prefixes
+                 if not any(name.split('.', 1)[0].startswith(prefix) for name in modules)]
+    if unmatched:
+        raise ValueError(f'no test module starts with {", ".join(unmatched)}')
+    return {name: ids for name, ids in modules.items() if name.split('.', 1)[0].startswith(tuple(prefixes))}
+
+
+def run(root, jobs, listing=False, shard_index=0, shard_count=1, only=()):
     modules = inventory(root)
     discovered = sum(map(len, modules.values()))
+    try:
+        modules = select_modules(modules, only)
+    except ValueError as exc:
+        print(f'test_suite: {exc}', file=sys.stderr)
+        return 2
     modules = shard_modules(modules, shard_index, shard_count)
     if listing:
         print(json.dumps(modules, indent=2))
         return 0
     expected = sum(map(len, modules.values()))
-    started, total, skipped, failed = time.monotonic(), 0, 0, False
+    started, total, skipped, failed, failures = time.monotonic(), 0, 0, False, []
+    annotate = os.environ.get('GITHUB_ACTIONS') == 'true'
     # Module fixtures, class fixtures and their ordering stay inside one normal unittest run.
     with tempfile.TemporaryDirectory(prefix='test-suite-') as tmp:
         for module, ids, (code, output, report) in module_results(modules, root, Path(tmp), jobs):
             print(output, end='', flush=True)
+            found = [dict(item, module=module) for item in (report or {}).get('failures') or ()]
             if report is None or code or report['run'] != len(ids):
                 failed = True
-                print(f'FAIL: {module}: worker exit {code}, expected {len(ids)} tests, report {report}', flush=True)
+                print(f'FAIL: {module}: worker exit {code}, expected {len(ids)} tests, '
+                      f'report {report and {k: report[k] for k in ("run", "skipped")}}', flush=True)
+                if not found:
+                    found = [dict(module=module, id=module, kind='error',
+                                  line=f'worker exit {code}; {report["run"] if report else 0} of {len(ids)} tests reported')]
+            room = max(0, ANNOTATED_FAILURES - len(failures))
+            failures += found
+            if annotate:
+                # Printed as each module finishes, so a failed shard says why before the whole run ends (#3128).
+                for item in found[:room]:
+                    print(annotation(module, f'{item["id"]}: {item["line"]}'), flush=True)
             if report:
                 total += report['run']
                 skipped += report['skipped']
     failed |= total != expected
     seconds = time.monotonic()-started
-    report = root / ('.local/test-suite-results.json' if shard_count == 1 else
+    # A filtered run never overwrites the full run's report.
+    report = root / ('.local/test-suite-results-only.json' if only else
+                     '.local/test-suite-results.json' if shard_count == 1 else
                      f'.local/test-suite-results-{shard_index}-of-{shard_count}.json')
     report.parent.mkdir(parents=True, exist_ok=True)
     report.write_text(json.dumps(dict(discovered=discovered, selected=expected, executed=total,
-                                      shard_index=shard_index, shard_count=shard_count,
-                                      skipped=skipped, failed=failed,
+                                      shard_index=shard_index, shard_count=shard_count, only=list(only),
+                                      skipped=skipped, failed=failed, failures=failures,
                                       jobs=jobs, seconds=seconds, python=sys.version.split()[0]), indent=2)+'\n')
+    if annotate and len(failures) > ANNOTATED_FAILURES:
+        rest = failures[ANNOTATED_FAILURES:]
+        print(annotation('more failures', clip(f'{len(rest)} more failed or errored in this shard, listed before '
+                                               f'the log\'s summary line: ' + ', '.join(item['id'] for item in rest),
+                                               1000)), flush=True)
+    if failures:
+        print(f'\n{len(failures)} failed or errored:')
+        for item in failures:
+            print(f'- {item["id"]} ({item["kind"]}): {item["line"]}')
     print(f'\nRan {total} tests in {time.monotonic()-started:.3f}s; discovered {discovered}; '
           f'selected {expected}; shard {shard_index}/{shard_count}; module processes {jobs}')
     print('FAILED' if failed else f'OK (skipped={skipped}; existing unittest decorators only)')
@@ -196,6 +347,8 @@ def main():
     p.add_argument('--list', action='store_true')
     p.add_argument('--shard-index', type=int, default=0, help='zero-based CI shard (whole modules)')
     p.add_argument('--shard-count', type=int, default=1)
+    p.add_argument('--only', action='append', default=[], metavar='PREFIX',
+                   help='local runs: only test modules whose name starts with PREFIX (repeatable)')
     p.add_argument('--worker', action='store_true', help=argparse.SUPPRESS)
     p.add_argument('--result', type=Path, help=argparse.SUPPRESS)
     a = p.parse_args()
@@ -207,6 +360,8 @@ def main():
         p.error('--jobs must be positive')
     if a.shard_count < 1 or not 0 <= a.shard_index < a.shard_count:
         p.error('require --shard-count > 0 and 0 <= --shard-index < --shard-count')
+    if a.only and a.shard_count != 1:
+        p.error('--only cannot be combined with sharding')
     root = a.root.resolve()
     os.chdir(root)
     sys.path.insert(0, str(root / 'tests'))
@@ -216,7 +371,7 @@ def main():
         # import environment (including legacy path setup) in each isolated worker.
         inventory(root)
         return run_module(ids, a.result)
-    return run(root, a.jobs, a.list, a.shard_index, a.shard_count)
+    return run(root, a.jobs, a.list, a.shard_index, a.shard_count, a.only)
 
 
 if __name__ == '__main__':

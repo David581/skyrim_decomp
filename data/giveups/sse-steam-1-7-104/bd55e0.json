@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xbd55e0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "a do while over the chain returning inside the loop (kept)",
+        "operand order of the key compare",
+        "a break form with a shared tail (longer)",
+        "the older compiler (other block layout)",
+        "the name table lookup helper plus a 16 byte value getter",
+        "a lookup returning a pointer to the stored index (longer)",
+        "the slot in a named local",
+        "the value getter returning a const reference"
+      ],
+      "still_differs": "the same lookup colouring as the float getter at 0xbd3420, plus a rotated found path (entry, index and word temporaries)",
+      "suspected_cause": "register choice; the same wall as 0xbd3420, a fix there should carry here",
+      "best_similarity": 53.8,
+      "similarity_basis": "matched bytes of the best compare of the draft (first or second pass)",
+      "model": "claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/bd55e0.cpp"
+      }
+    }
+  ]
+}

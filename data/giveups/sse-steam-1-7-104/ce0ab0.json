@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xce0ab0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Handled counted array growth through virtual calls and explicit data movement."
+      ],
+      "still_differs": "The frame size and saved registers differ even where branches agree.",
+      "suspected_cause": "Pointers kept live across calls may affect the frame.",
+      "best_similarity": 61.0,
+      "similarity_basis": "208 of 341 aligned matching bytes in best comparison",
+      "model": "deepseek-v4.1-flash",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

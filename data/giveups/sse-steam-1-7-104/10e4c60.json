@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x10e4c60",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "stores in target order from one zero constant",
+        "the pointer loaded into a local before the stores"
+      ],
+      "still_differs": "several stores name different registers than the target and the constant's address load comes later",
+      "suspected_cause": "the original sets the pointer first and clears the words through the register that holds the count",
+      "best_similarity": 36.59,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "account:zai-individual-coding-plan/GLM-5.4",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

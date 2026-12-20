@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xaab1e0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Reversed per-row products and inline vector operators"
+      ],
+      "still_differs": "The scale and row operands trade places and later rows load early",
+      "suspected_cause": "Aliasing between the factor and the in-place basis may affect scheduling",
+      "best_similarity": 46.88,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "gpt-6.3-astra",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    },
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Reversed vector product operands and named row temporaries. Both tied the direct vector form. Scalar code was longer."
+      ],
+      "still_differs": "At equal size and operation count the scheduling, registers and displacements differ.",
+      "suspected_cause": "Possible aliasing may affect when the scale vector is reloaded.",
+      "best_similarity": 46.88,
+      "similarity_basis": "15 of 32 aligned matching bytes in best comparison",
+      "model": "deepseek-v4.1-flash",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

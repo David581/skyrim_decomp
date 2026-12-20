@@ -340,7 +340,7 @@ def retry_alternatives(task, host, task_dir, dest, image, objdump=None, force=Fa
     if not options or not failed:
         return []
     frames = None
-    if any(a['requires'] == 'target-no-eh-frame' for a in options) and image and Path(image).is_file():
+    if any(a['requires'] in alts.REQUIRES for a in options) and image and Path(image).is_file():
         try:
             frames = alts.EhFrames.from_bytes(Path(image).read_bytes())
         except (OSError, ValueError, Reject):

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x6d4b90",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Early return for casting source 4 with ScopedCtx_147420 TLS guard (232 B, flipped branch layout)",
+        "Guarded if (source != 4) with caster local (exact 232 B and 56 instructions, pure swap of two callee-saved registers)",
+        "Rule 34 single result local and early return on existing magicCasters entry (174 B reload or same 232 B swap of two callee-saved registers)"
+      ],
+      "still_differs": "All 56 instructions, 232-byte size, unwind, and EH maps match except the two callee-saved registers assigned to the TLS memory-context address and the indexed caster slot base are swapped",
+      "suspected_cause": "MSVC callee-saved register allocator priority tie (Rule 12) between the TLS scope pointer and the indexed array base",
+      "best_similarity": 80.17,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "gemini-4-neon-high",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

@@ -22,6 +22,9 @@ and a byte match under them is still a byte match.
 
 `requires` limits which functions a retry is spent on. `target-no-eh-frame`: the pinned image's unwind
 data gives the function no exception handler, so a unit built without `/EHsc` is a candidate for it.
+`target-gs-handler`: the function's handler is one of the `/GS` handlers (`__GSHandlerCheck`,
+`__GSHandlerCheck_EH`, `__GSHandlerCheck_SEH`), named by the committed CrashLogger PDB names map, so the
+function checks a security cookie and a unit built with `/GS` is a candidate for it.
 The condition only saves compiles; the byte comparison alone decides.
 """
 import argparse
@@ -32,13 +35,16 @@ import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from pecoff import PeImage, Reject, UNW_FLAG_EHANDLER, UNW_FLAG_UHANDLER  # noqa: E402
+import crashlogger_pdb  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 REGISTRY = 'data/recipe-alternatives.json'
-REQUIRES = ('target-no-eh-frame',)
+REQUIRES = ('target-no-eh-frame', 'target-gs-handler')
+GS_HANDLERS = ('__GSHandlerCheck', '__GSHandlerCheck_EH', '__GSHandlerCheck_SEH')
 # The base recipes an alternative is generated for, and each alternative's id and change.
 GENERATED = {
     'noeh': dict(remove=['/EHsc'], add=[], suffix='noeh', requires='target-no-eh-frame'),
+    'gs': dict(remove=['/GS-'], add=['/GS'], suffix='gs', requires='target-gs-handler'),
 }
 BASES = ('msvc-19.16.27054-o2', 'o2-fpfast', 'o2-os', 'msvc-19.00.23918-o2', 'msvc-19.00.23918-o2-fpfast')
 VARIANTS = ('', '-reconstruction', '-root-includes')
@@ -49,9 +55,17 @@ def recipe_path(base, alt_id, variant):
 
 
 def derived(base_recipe, remove, add):
-    """The alternative recipe's content: the base's flags without `remove` and with `add` appended."""
-    flags = [f for f in base_recipe['flags'] if f not in remove] + list(add)
-    return dict(base_recipe, flags=flags)
+    """The alternative recipe's content: the base's flags without `remove`, each `add` flag in the place of
+    a removed one in order (so `/GS` stands where `/GS-` stood and include-root variants stay their base plus
+    the root), and any further `add` flags appended."""
+    pending, flags = list(add), []
+    for f in base_recipe['flags']:
+        if f in remove:
+            if pending:
+                flags.append(pending.pop(0))
+        else:
+            flags.append(f)
+    return dict(base_recipe, flags=flags + pending)
 
 
 def expected_registry():
@@ -166,12 +180,13 @@ def match_line(root, alt):
 class EhFrames:
     """Which functions of an image have an exception handler in their unwind data."""
 
-    def __init__(self, image):
+    def __init__(self, image, root=ROOT):
         self.image = image
         entries = sorted(image.runtime_functions())
         self.begins = [b for b, _e, _u in entries]
         self.entries = entries
         self.cache = {}
+        self.root = root
 
     @classmethod
     def from_bytes(cls, blob):
@@ -200,6 +215,33 @@ class EhFrames:
         return self.cache[key]
 
 
+    def handler(self, unwind):
+        """RVA of the language-specific handler an unwind info names, or None."""
+        head = self.image.read(unwind, 4, 'unwind info')[1]
+        if head[0] & 0x7 != 1 or not (head[0] >> 3) & (UNW_FLAG_EHANDLER | UNW_FLAG_UHANDLER):
+            return None
+        at = unwind + 4 + 2 * ((head[2] + 1) & ~1)
+        return int.from_bytes(self.image.read(at, 4, 'unwind handler')[1], 'little')
+
+    def has_gs_handler(self, rva, size):
+        """True when a `.pdata` entry that starts inside [rva, rva + size) names a `/GS` handler."""
+        key = ('gs', rva, size)
+        if key not in self.cache:
+            found = False
+            i = bisect.bisect_left(self.begins, rva)
+            while i < len(self.entries) and self.entries[i][0] < rva + size:
+                try:
+                    h = self.handler(self.entries[i][2])
+                except Reject:
+                    h = None
+                if h is not None and crashlogger_pdb.committed_name(self.root, h) in GS_HANDLERS:
+                    found = True
+                    break
+                i += 1
+            self.cache[key] = found
+        return self.cache[key]
+
+
 def applies(alt, frames, rva, size, force=False):
     """Whether a retry under `alt` is worth a compile for the function at `rva`; True when it cannot be judged.
 
@@ -208,6 +250,8 @@ def applies(alt, frames, rva, size, force=False):
         return True
     if alt['requires'] == 'target-no-eh-frame':
         return frames is None or not frames.has_handler(rva, size)
+    if alt['requires'] == 'target-gs-handler':
+        return frames is None or frames.has_gs_handler(rva, size)
     return True
 
 

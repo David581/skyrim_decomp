@@ -1,0 +1,10 @@
+// Source exposure: binary-analysis (the pinned image listing).
+// Code origin: original reconstruction written from the pinned image listing.
+// SPDX-License-Identifier: CC0-1.0
+// 0x3f4110 Obj3f4110::Function3f4110
+// CI hash: 0x3f4110 ?Function3f4110@Obj3f4110@@QEAAXXZ
+// Adapted bodies: none.
+#include "Obj3f4110.h"
+void Obj3f4110::Function3f4110()
+{
+}

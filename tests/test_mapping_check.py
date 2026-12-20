@@ -10,6 +10,7 @@ import unittest
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'tools'))
 import mapping_check  # noqa: E402
+import progress_io  # noqa: E402
 
 BUILD = 'sse-steam-1-7-104'
 
@@ -54,7 +55,7 @@ class Repo:
         path.write_text(text)
 
     def write_progress(self, doc, canonical=True):
-        text = json.dumps(doc, indent=2, ensure_ascii=False) + '\n'
+        text = progress_io.dumps(doc)
         self.write('data/progress.json', text if canonical else text.replace('\n', '\r\n'))
 
     def head(self, doc, files=None, canonical=True):
@@ -179,6 +180,15 @@ class MappingCheckTests(unittest.TestCase):
 
     def test_a_reformatted_file_is_refused(self):
         self.assertEqual(self.codes(self.doc(entry(0x3000)), canonical=False), ['json'])
+
+    def test_the_old_indented_layout_is_refused(self):
+        """A head in json.dumps(indent=2) form is what tools/check.py refuses too (#3116)."""
+        head = self.repo.head(self.doc(entry(0x3000)))
+        self.repo.write('data/progress.json', json.dumps(self.doc(entry(0x3000)), indent=2, ensure_ascii=False) + '\n')
+        self.repo.git('add', '-A')
+        self.repo.commit('indent=2')
+        self.assertNotEqual(self.repo.rev(), head)
+        self.assertEqual(mapping_check.check(self.repo.root, self.repo.base_sha, self.repo.rev(), None, False), ['json'])
 
     @unittest.skipIf(sys.platform == 'win32', 'the workflow filter is awk, which a Windows host does not have')
     def test_workflow_shape_filter_agrees_with_the_python_shape(self):

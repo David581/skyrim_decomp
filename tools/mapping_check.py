@@ -15,6 +15,9 @@ import re
 import subprocess
 import sys
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import progress_io  # noqa: E402
+
 ROOT = Path(__file__).resolve().parents[1]
 PROGRESS = 'data/progress.json'
 FINDING = re.compile(r'findings/[^/]+\.md')
@@ -137,7 +140,8 @@ def load(repo, ref):
             isinstance(f, dict) and isinstance(f.get('rva'), int) for f in doc['functions'])
     except ValueError:
         return None, False
-    return (doc if ok else None), ok and text == json.dumps(doc, indent=2, ensure_ascii=False) + '\n'
+    # The canonical layout is the one tools/check.py requires: progress_io's one row per line.
+    return (doc if ok else None), ok and text == progress_io.dumps(doc)
 
 
 def run_leakgrep(repo, base, head):

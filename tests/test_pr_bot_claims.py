@@ -242,14 +242,34 @@ class PrClaimTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as path:
             bot = self.claim_bot(path, rows)
             state = pr_bot.State(bot.work / 'state', 1, rows[0]['headRefOid'])
-            state.set('failure', dict(signature='x', count=9, next=2 ** 40, posted=True))  # backing off
+            state.set('failure', dict(signature='x', count=1, next=0, posted=False))  # retried at once
             bot.warm = lambda pr: None
             bot.attempt = lambda pr: seen.append(pr['number'])
             with contextlib.redirect_stdout(io.StringIO()) as output:
-                pr_bot.poll(bot, 0, workers=1, sleep=lambda _: None, rounds=1)
-        self.assertEqual(seen, [])
+                # Two slots, so #2 is turned away by the claim cap and not by a busy slot.
+                pr_bot.poll(bot, 0, workers=2, sleep=lambda _: None, rounds=1)
+        self.assertEqual(seen, [1])
         self.assertIn('first holds 1 PR claims (limit 1); 1 PR(s) wait for a claim: #2', output.getvalue())
         self.assertEqual(self.api.assignees[1], {'first'})
+
+    def test_at_the_cap_a_head_backing_off_gives_its_claim_to_the_next_pr(self):
+        # #3048: a head waiting out the backoff after repeated identical failures held its claim, so the cap
+        # starved intake and the other bot could not try the head on its own host.
+        self.first = self.manager('first', cap=1)
+        self.first.take(1)
+        rows = [self.row(1), self.row(2)]
+        seen = []
+        with tempfile.TemporaryDirectory() as path:
+            bot = self.claim_bot(path, rows)
+            state = pr_bot.State(bot.work / 'state', 1, rows[0]['headRefOid'])
+            state.set('failure', dict(signature='HostFailure: x', count=9, next=2 ** 40, posted=True))  # backing off
+            bot.warm = lambda pr: None
+            bot.attempt = lambda pr: seen.append(pr['number'])
+            with contextlib.redirect_stdout(io.StringIO()):
+                pr_bot.poll(bot, 0, workers=1, sleep=lambda _: None, rounds=1)
+        self.assertEqual(seen, [2])
+        self.assertEqual(self.api.assignees[1], set())
+        self.assertEqual(self.api.assignees[2], {'first'})
 
     def test_a_held_self_review_is_rechecked_while_the_only_slot_is_busy(self):
         rows = [self.row(2), self.row(1)]

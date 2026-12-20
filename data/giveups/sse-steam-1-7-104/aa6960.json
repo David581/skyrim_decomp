@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xaa6960",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Probed entries with a cached mask and returned the supplied fallback for an absent key."
+      ],
+      "still_differs": "Memory comparisons and register assignments differ.",
+      "suspected_cause": "The way the entry address is formed may affect whether the key stays in a register.",
+      "best_similarity": 4.65,
+      "similarity_basis": "4 of 86 aligned matching bytes in best comparison",
+      "model": "deepseek-v4.1-flash",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

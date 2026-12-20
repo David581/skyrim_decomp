@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x41faf0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Tried a static member and updated the floating-point parameters in place.",
+        "Cached the minimum and maximum power before the checks, then varied where the scale was copied."
+      ],
+      "still_differs": "Caching the bounds gave 100 bytes for a 98-byte target. The zero comparison and maximum load use different registers.",
+      "suspected_cause": "The lifetime of the upper bound across the scale fallback may affect floating-point register allocation.",
+      "best_similarity": 37.76,
+      "similarity_basis": "37/98 aligned matching bytes",
+      "model": "deepseek-v4.1-flash",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

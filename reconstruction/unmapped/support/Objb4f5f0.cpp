@@ -1,0 +1,13 @@
+// Source exposure: binary-analysis (the pinned image listing).
+// Code origin: original reconstruction written from the pinned image listing.
+// SPDX-License-Identifier: CC0-1.0
+// Recipe: reconstruction/recipes/msvc-19.00.23918-o2.json
+// 0xb4f5f0 Objb4f5f0::Functionb4f5f0
+// CI hash: 0xb4f5f0 ?Functionb4f5f0@Objb4f5f0@@QEAAXAEBT__m128@@@Z
+// Adapted bodies: none.
+#include "Objb4f5f0.h"
+
+void Objb4f5f0::Functionb4f5f0(const __m128& a_value)
+{
+    unkF0 = a_value;
+}

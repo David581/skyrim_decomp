@@ -1,12 +1,12 @@
 // Source exposure: mixed (community headers; CrashLogger PDB names; executable RTTI; the pinned image listing).
-// Code origin: original reconstruction from the pinned image listing; names as labelled below
+// Code origin: original reconstruction from the pinned image listing; names as labelled below.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Adapted bodies: none known. The origin check reports NiPointer::~NiPointer as similar to momusdigital/fnv_decomp@2b07cb3e src/bsmenu/debugtext_ob1_variant.cpp:1535 (CC0-1.0) and momusdigital/f3_decomp@f5bac1b5 src/bsshader/imagespaceshadermenuunpack.cpp:36 (CC0-1.0); those files were not opened while drafting; nothing was adapted from them.
 // Sibling source: momusdigital/fnv_decomp@2b07cb3e src/bsmenu/debugtext_ob1_variant.cpp:1535 (NiPointer::~NiPointer resembles it, found by the origin check after drafting; the body was not opened while drafting; nothing was adapted from it; CC0-1.0)
 // Sibling source: momusdigital/f3_decomp@f5bac1b5 src/bsshader/imagespaceshadermenuunpack.cpp:36 (NiPointer::~NiPointer resembles it, found by the origin check after drafting; the body was not opened while drafting; nothing was adapted from it; CC0-1.0)
 // TESObjectCELL, TESObjectREFR: EXE_RTTI
 // BSHandleRefObject, BSHandleRefObject::DeleteThis, BSHandleRefObject::DecRefCount, NiPointer, kRefCountMask: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// TESObjectCELL::Function2bf490, TESObjectCELL::unk000, TESObjectCELL::refData, CellRefData2bf490, CellRefData2bf490::unk000, CellRefData2bf490::handleData, CellRefData2bf490::handleCapacity, CellRefData2bf490::unk154, CellRefData2bf490::handleCount, TESObjectREFR::unk00, TESObjectREFR::handleRefObject, TESObjectREFR::Slot00 to TESObjectREFR::Slot92, TESObjectREFR::Slot93, LookupRefrByHandle17ebe0, HandleRefPointer2bf490, handle, count, index, ref, BSHandleRefObject::refCount: GUESS(low)
+// TESObjectCELL::Function2bf490, TESObjectCELL::refData, CellRefData2bf490, CellRefData2bf490::handleData, CellRefData2bf490::handleCount, TESObjectREFR::unk08, TESObjectREFR::handleRefObject, TESObjectREFR::Slot01 to TESObjectREFR::Slot92, TESObjectREFR::Slot93, LookupRefrByHandle17ebe0, handle, count, index, lookedUp, ref: GUESS(low)
 #pragma once
 
 #include <cstddef>
@@ -198,6 +198,9 @@ public:
     NiPointer() :
         ptr(nullptr) {}
 
+    explicit NiPointer(T* a_init) :
+        ptr(a_init) {}
+
     ~NiPointer()
     {
         if (ptr) {
@@ -223,25 +226,16 @@ struct CellRefData2bf490
 };
 static_assert(0x158 == offsetof(CellRefData2bf490, handleCount), "handle count offset");
 
-// Looks the reference for a handle up and stores it in out.
-void LookupRefrByHandle17ebe0(const std::uint32_t& handle, NiPointer<TESObjectREFR>& out);
-
-// A smart pointer that looks its reference up from a handle when it is built.
-class HandleRefPointer2bf490 : public NiPointer<TESObjectREFR>
-{
-public:
-    explicit HandleRefPointer2bf490(const std::uint32_t& handle)
-    {
-        LookupRefrByHandle17ebe0(handle, *this);
-    }
-
-    ~HandleRefPointer2bf490() {}
-};
+// Guess: looks the reference for a handle up and stores it in out. Stand-in signature: the
+// engine passes the pointer slot of the counted pointer, which a reference to a raw pointer
+// names just as well.
+void LookupRefrByHandle17ebe0(const std::uint32_t& a_handle, TESObjectREFR*& a_out);
 
 class TESObjectCELL
 {
 public:
-    // Looks up every reference handle of the cell and calls its slot 0x93 on each reference that is found.
+    // Looks up every reference handle of the cell and calls its slot 0x93 on each reference that
+    // is found; the counted pointer drops again at the end of each pass.
     void Function2bf490();
 
     // 000

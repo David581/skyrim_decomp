@@ -27,6 +27,34 @@
         "kind": "draft",
         "ref": "drafts/sse-steam-1-7-104/1213650.cpp"
       }
+    },
+    {
+      "category": "register-schedule",
+      "tried": [
+        "a for loop with the break inside and ternary selects in both orders",
+        "a select helper in several operand and parameter orders",
+        "the loop condition in the for header",
+        "the find in a separate inline function",
+        "a hoisted count, an entry local and a 32 bit index",
+        "an if assignment through an inline fixed string equality, entry first (best, kept)",
+        "the same with the name first (same instructions, every loop register shifted)",
+        "raw text pointer equality in both orders",
+        "a cursor struct with comparison, increment and dereference operators (longer)",
+        "a find index member on the array by const reference (longer)",
+        "a no throw read scope guard (exception data matches)",
+        "the compiler setting sweep (default kept)"
+      ],
+      "still_differs": "same size; the name parameter is kept in another callee saved register, the size load comes after the counter is zeroed, and the key and entry are loaded in the opposite order",
+      "suspected_cause": "register choice in the find loop (cookbook rule 44); key load order and colouring trade against each other in every form tried",
+      "best_similarity": 68.88,
+      "similarity_basis": "matched bytes of the best compare of the draft (first or second pass)",
+      "model": "claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/1213650.cpp"
+      }
     }
   ]
 }

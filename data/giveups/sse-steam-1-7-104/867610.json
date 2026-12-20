@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x867610",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "if/else returning FLT_MAX vs speed in both polarities",
+        "switch and ternary return expressions on the projectile type field",
+        "bitfield declaration and o2-fpfast recipe"
+      ],
+      "still_differs": "The final two-way return places the register-held speed return ahead of the FLT_MAX constant return.",
+      "suspected_cause": "MSVC block-layout heuristic prefers falling through to the cheaper register return rather than the constant load.",
+      "best_similarity": 94.12,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "gemini-4-neon-high",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

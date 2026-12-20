@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x427c80",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "Expressed the node check as both a free function and an instance method.",
+        "Replaced early success returns for null pointers with nested checks and a default true result."
+      ],
+      "still_differs": "All forms produced the same 28-byte body. Alignment shows one missing operation in the 30-byte target range.",
+      "suspected_cause": "The compiler may be folding a separate step in the child state test.",
+      "best_similarity": 23.33,
+      "similarity_basis": "7/30 aligned matching bytes",
+      "model": "deepseek-v4.1-flash",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

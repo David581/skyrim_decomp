@@ -59,6 +59,31 @@ Wall times include polling (one second for analysis, half a second for export/pa
 RSS was sampled across the worker's process tree every second, with the helper's own analysis
 sampler at two seconds; export RSS used half-second samples. Sampling can miss spikes, and RSS
 does not count nonresident memory or define how much free RAM another machine needs.
-Native Windows and Linux decompiler runs remain **unverified**. Offline tests cover
-archive hashes, installation reuse, platform/native-build selection, checkpoints, OOM rejection,
-private pack layout and publication rejection; those tests do not establish another OS run.
+
+**The macOS peak is not a Windows planning figure.** A native Windows 11 x64 run reported in
+[issue #1351](https://github.com/Mudcrab-Team/skyrim_decomp/issues/1351) (31.4 GiB RAM, four analysis
+CPUs, Ghidra 12.2, Temurin 25.0.1) completed analysis in **688 seconds** with a worker-reported
+`peak_rss_bytes` of **17,920,671,744 (16.7 GiB)**: `java` sat at its 16 GiB heap cap with 1.5 GiB of
+system RAM left. The helper's 18 GiB available-RAM gate held for that run. Expect memory pressure
+near the cap, and do not close applications just to squeeze under the gate.
+Native Linux decompiler runs remain **unverified**. Offline tests cover archive hashes, installation
+reuse, platform/native-build selection, checkpoints, OOM rejection, private pack layout and
+publication rejection; those tests do not establish another OS run.
+
+<a id="windows-setup-paths"></a>
+
+## Windows setup paths
+
+Two path limits on native Windows, both checked by the helper before the slow step (#1351):
+
+- **Compiler and SDK.** Windows Installer ignores `LongPathsEnabled`, and the Windows SDK's longest
+  file has a 213-character path under the toolchain root, so `setup` stops before the 0.75 GB download
+  when `<toolchain root>\unpack` is longer than 45 characters. The default root is
+  `<checkout>\.local\contrib\msvc`, which fits only a checkout of 18 characters or fewer, such as
+  `C:\skyrim`. Otherwise set `SR_MSVC` to a short empty folder, for example
+  `$env:SR_MSVC = "C:\sr-msvc"`, and rerun setup. It records the folder in the private config.
+- **Decompiler.** `cmd.exe` misreads parentheses inside Ghidra's launch script. An executable in the
+  default Steam library (`C:\Program Files (x86)\...`) is imported from a hard link, or a copy if the
+  link fails, kept under the private project only for the import. A checkout or `TEMP` folder with
+  parentheses stops setup with a message. An analysis that fails within its first seconds is
+  reported by `setup` as `failed`, not `starting`, with the private `analysis.log` and `worker.log`.

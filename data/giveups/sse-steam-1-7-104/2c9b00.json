@@ -23,6 +23,23 @@
         "kind": "draft",
         "ref": "drafts/sse-steam-1-7-104/2c9b00.cpp"
       }
+    },
+    {
+      "category": "inline-set",
+      "tried": [
+        "the whole keyed lookup inlined: hash callee, table, mask and sentinel as one stand-in, a chained walk and one found flag",
+        "the earlier give-ups' dead reads, wrappers and guards"
+      ],
+      "still_differs": "The target loads the thread-local index and block base in its prologue and never uses them; my build has no such loads, and it folds the exhausted-chain return to a constant.",
+      "suspected_cause": "an inlined thread-local construct whose use disappears only after the frame is laid out",
+      "best_similarity": 34.88,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "GLM-5.4",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }

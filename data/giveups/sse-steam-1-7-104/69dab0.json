@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x69dab0",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "Tested o2 and o2-fpfast recipes, uint32_t vs int32_t stolenValue, early returns vs result local before and after GetCrimeFaction call"
+      ],
+      "still_differs": "Candidate keeps a separate zero-return epilogue or allocates result into a callee-saved register instead of initializing the return value to zero before the post-call null check and sharing case 6 epilogue",
+      "suspected_cause": "Switch result-variable lifetime and jump-table register allocation in MSVC 19.16 /O2 /fp:fast",
+      "best_similarity": 5.36,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "gemini-4-neon-high",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

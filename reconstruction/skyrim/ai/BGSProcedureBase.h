@@ -1,13 +1,53 @@
-// Source exposure: mixed (the image's run-time type information; the pinned image listing; community declarations and sibling symbol-file names through the included header).
+// Source exposure: mixed (the image's run-time type information; the pinned image listing; CrashLogger PDB names; community declarations and sibling symbol-file names through the included header).
 // Code origin: original; the base, slot count and member offsets read from the image's vftable and constructor
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // BGSProcedureBase: EXE_RTTI STANDIN
+// BSTArrayHeapAllocator: CRASHLOGGER_PDB(59818@2026.10.24) STANDIN
+// BSTArrayBase: CRASHLOGGER_PDB(59818@2026.10.24) STANDIN
 // Slot31, Slot32, Slot33, unk28, unk30: GUESS(low)
-// unk08: GUESS(low) STANDIN; storage for an array object and a flag that the out-of-line constructor sets up
+// ProcedureArrayData, ProcedureArray, flag18, unk00, unk08: GUESS(low) STANDIN; array subobject and flag initialized by the constructor
 #pragma once
 
 #include "IProcedure.h"
 #include <cstdint>
+
+class BSTArrayHeapAllocator
+{
+public:
+    BSTArrayHeapAllocator();
+    ~BSTArrayHeapAllocator();
+
+    void*         unk00;  // 00
+    std::uint32_t unk08;  // 08
+};
+static_assert(sizeof(BSTArrayHeapAllocator) == 0x10, "BSTArrayHeapAllocator size");
+
+class BSTArrayBase
+{
+public:
+    BSTArrayBase();
+    ~BSTArrayBase();
+
+    std::uint32_t unk00;  // 00
+};
+static_assert(sizeof(BSTArrayBase) == 0x4, "BSTArrayBase size");
+
+struct ProcedureArray : public BSTArrayHeapAllocator, public BSTArrayBase
+{
+    ProcedureArray() = default;
+    ~ProcedureArray() = default;
+};
+static_assert(sizeof(ProcedureArray) == 0x18, "ProcedureArray size");
+
+struct ProcedureArrayData
+{
+    ProcedureArrayData() : flag18(0) {}
+    ~ProcedureArrayData() = default;
+
+    ProcedureArray unk00;   // 00
+    std::uint8_t   flag18;  // 18
+};
+static_assert(sizeof(ProcedureArrayData) == 0x20, "ProcedureArrayData size");
 
 // The base of the package procedures. Its vftable adds slots 31 to 33 to IProcedure's; slot 32 is
 // the matched Slot32. The procedures keep an array object and a flag, a 32-bit value and a pointer here,
@@ -21,8 +61,8 @@ public:
     virtual std::uint8_t Slot32() const;  // 32
     virtual void         Slot33();        // 33
 
-    std::uint8_t  unk08[0x20];  // 08
-    std::uint32_t unk28;        // 28
-    void*         unk30;        // 30
+    ProcedureArrayData unk08;  // 08
+    std::uint32_t      unk28;  // 28
+    void*              unk30;  // 30
 };
 static_assert(sizeof(BGSProcedureBase) == 0x38, "BGSProcedureBase size");

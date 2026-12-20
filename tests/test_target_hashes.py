@@ -78,6 +78,55 @@ class TargetHashTest(unittest.TestCase):
         recursive = h.target_section(bytes.fromhex('e8fbffffffc3'), 0x1000)
         self.assertEqual(h.layout(recursive), [(1, 5, fx.REL32)])
 
+    def test_a_self_recursive_tail_jump_is_resolved_like_the_linker_and_a_self_call_is_not(self):
+        # #1403: `test rcx, rcx; je +5; jmp <self>; ret`, the jmp's REL32 naming the function itself.
+        code = bytes.fromhex('4885c9' '7405' 'e900000000' 'c3')
+        blob = fx.coff_object(code=code, relocs=((6, fx.FUNCTION, fx.REL32),), unwind=False)
+        linked = bytearray(code)
+        struct.pack_into('<i', linked, 6, 0 - (6 + 4))  # the linker's displacement back to the start
+        target = h.Section(1, '.text', 0, 0, 0, 0, 0, 0, 0)
+        target.data = bytes(linked)  # an in-range branch: no field, as target_section infers it
+        row = dict(size=len(code), extraction='linked-reference-inference', **h.section_hash(target))
+        self.assertEqual(h.candidate(blob, fx.FUNCTION, row), 'hash-match')
+        # The resolved displacement is real code: another landing point is a byte difference.
+        wrong = fx.coff_object(code=code[:6] + struct.pack('<i', 2) + code[10:],
+                               relocs=((6, fx.FUNCTION, fx.REL32),), unwind=False)
+        self.assertEqual(h.candidate(wrong, fx.FUNCTION, row), 'mismatch')
+        # A jump to another symbol, or one landing outside the function, keeps its relocation.
+        other = fx.coff_object(code=code, relocs=((6, fx.CALLEE, fx.REL32),), unwind=False)
+        self.assertEqual(h.candidate(other, fx.FUNCTION, row), 'no-target')
+        outside = fx.coff_object(code=code[:6] + struct.pack('<i', 0x40) + code[10:],
+                                 relocs=((6, fx.FUNCTION, fx.REL32),), unwind=False)
+        self.assertEqual(h.candidate(outside, fx.FUNCTION, row), 'no-target')
+        # A call to itself stays a REL32 field on both sides.
+        call = bytes.fromhex('e800000000' 'c3')
+        target.data = bytes.fromhex('e8fbffffff' 'c3')
+        target.relocs = [h.Reloc(1, 0, fx.REL32)]
+        row = dict(size=len(call), extraction='linked-reference-inference', **h.section_hash(target))
+        self.assertEqual(h.candidate(fx.coff_object(code=call, relocs=((1, fx.FUNCTION, fx.REL32),), unwind=False),
+                                     fx.FUNCTION, row), 'hash-match')
+
+    def test_image_relative_table_displacements_are_inferred_after_an_image_base_lea(self):
+        # #2778: `lea rax, [rip+<image base>]; mov eax, [rax+rcx*4+<table rva>]; ret`.
+        try:
+            import iced_x86
+        except ImportError:
+            self.skipTest('local generator dependency iced-x86==1.21.0 not installed')
+        lea = bytes.fromhex('488d05') + struct.pack('<i', -0x1007)  # rip after it is 0x1007: address 0
+        load = bytes.fromhex('8b8488') + struct.pack('<i', 0x2010)
+        fields = lambda code: [(a, k) for a, _, k in h.layout(h.target_section(code, 0x1000))]
+        self.assertEqual(fields(lea + load + b'\xc3'), [(3, fx.REL32), (10, fx.ADDR32NB)])
+        # Kept across a conditional branch, as the compiler's table reads are.
+        self.assertEqual(fields(lea + bytes.fromhex('85c97402') + load + b'\xc3'),
+                         [(3, fx.REL32), (14, fx.ADDR32NB)])
+        # A write to the register, a volatile register across a call, or a lea of another address ends it.
+        self.assertEqual(fields(lea + bytes.fromhex('89c8') + load + b'\xc3'), [(3, fx.REL32)])
+        self.assertEqual(fields(lea + bytes.fromhex('e800000000') + load + b'\xc3'), [(3, fx.REL32), (8, fx.REL32)])
+        other = bytes.fromhex('488d05') + struct.pack('<i', -0x1007 + 0x10)
+        self.assertEqual(fields(other + load + b'\xc3'), [(3, fx.REL32)])
+        # A register that never held the image base is not read as one.
+        self.assertEqual(fields(bytes.fromhex('8b8488') + struct.pack('<i', 0x2010) + b'\xc3'), [])
+
     def test_thread_local_epoch_offset_is_inferred_only_in_the_guard_shape(self):
         try:
             import iced_x86  # noqa: F401

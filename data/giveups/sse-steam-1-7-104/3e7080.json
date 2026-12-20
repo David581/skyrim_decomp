@@ -18,6 +18,23 @@
       "best_code": {
         "kind": "none"
       }
+    },
+    {
+      "category": "register-schedule",
+      "tried": [
+        "a temporary against a named functor",
+        "a constructor returning a pointer against one returning nothing"
+      ],
+      "still_differs": "The target spills the allocation result to the stack before its null test and homes the saved registers differently.",
+      "suspected_cause": "a dead store my builds never emit",
+      "best_similarity": 77.33,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "GLM-5.4",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }

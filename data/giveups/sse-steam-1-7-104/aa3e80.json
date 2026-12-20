@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xaa3e80",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Called the destructor before testing the flag mask and conditionally forwarding the object."
+      ],
+      "still_differs": "The length matches but the final moves are ordered differently.",
+      "suspected_cause": "The original object must stay live across both calls.",
+      "best_similarity": 87.27,
+      "similarity_basis": "48 of 55 aligned matching bytes in best comparison",
+      "model": "deepseek-v4.1-flash",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

@@ -277,11 +277,75 @@ class DecompilerTests(unittest.TestCase):
                 contrib.cmd_go(self.ctx, args)
             claim.assert_not_called()
 
+    def test_executable_under_program_files_x86_is_staged_without_parentheses(self):
+        steam = self.root / 'Program Files (x86)' / 'Steam'
+        steam.mkdir(parents=True)
+        exe = steam / 'SkyrimSE.exe'
+        exe.write_bytes(b'synthetic image')
+        self.ctx.platform = 'linux'
+        self.assertEqual(d.ghidra_input(self.ctx, exe, self.project), exe)  # only cmd.exe misreads them
+        self.ctx.platform = 'win32'
+        staged = d.ghidra_input(self.ctx, exe, self.project)
+        self.assertEqual(staged.name, 'SkyrimSE.exe')
+        self.assertFalse(d.unsafe_for_batch(staged.relative_to(self.root)))
+        self.assertEqual(staged.read_bytes(), b'synthetic image')
+        plain = self.root / 'SkyrimSE.exe'
+        plain.write_bytes(b'synthetic image')
+        self.assertEqual(d.ghidra_input(self.ctx, plain, self.project), plain)
+
+    def test_checkout_with_parentheses_stops_before_any_download(self):
+        self.ctx.platform = 'win32'
+        with patch.object(d, 'install') as install:
+            with self.assertRaisesRegex(contrib.Stop, 'parentheses'):
+                d.setup_locked(self.ctx, 'synthetic.exe', self.root / 'copy (2)' / 'project', False)
+            install.assert_not_called()
+        with patch.object(d, 'identity', return_value=('synthetic.exe', self.project)), \
+                patch.object(d, 'resource_problem', return_value=None), \
+                patch.object(d, 'check_batch_paths', side_effect=contrib.Stop(contrib.USAGE, 'synthetic reason')):
+            self.assertIn('synthetic reason', d.recommended_setup(self.ctx)['reason'])
+
+    def test_early_outcome_reports_failure_and_stops_waiting_once_analysis_runs(self):
+        started = {'state': 'starting', 'pid': 1234, 'project': str(self.project)}
+        d.write_json(self.project / 'state.json', dict(state='failed', phase='see-private-log', elapsed_seconds=0.3))
+        result = d.early_outcome(self.project, started)
+        self.assertEqual(result['state'], 'failed')
+        self.assertIn('0.3 s', result['reason'])
+        self.assertIn('analysis.log', result['reason'])
+        self.assertIn('worker.log', result['reason'])  # helper failures before Ghidra land there
+        d.write_json(self.project / 'state.json', dict(state='running', phase='analysis', pid=1234, started=0))
+        with patch.object(d, 'process_alive', return_value=True):
+            self.assertEqual(d.early_outcome(self.project, started), started)
+
+    def test_setup_reports_a_worker_that_dies_at_once(self):
+        with patch.object(d, 'identity', return_value=('synthetic.exe', self.project)), \
+                patch.object(d, 'install'), patch.object(contrib, 'public_names', return_value={}), \
+                patch.object(d.subprocess, 'Popen', return_value=Mock(pid=1234)), \
+                patch.object(d, 'process_alive', return_value=False):
+            result = d.setup(self.ctx)
+        self.assertEqual(result['state'], 'failed')
+        self.assertIn('worker.log', result['reason'])
+
+    def test_ordinary_setup_shows_a_failed_decompiler_reason(self):
+        failed = {'state': 'failed', 'reason': 'the analysis stopped after 0.3 s'}
+        with patch.object(d, 'recommended_setup', return_value=failed):
+            code, data, _ = self.ordinary_setup()
+        self.assertEqual(code, contrib.OK)
+        detail = next(s['detail'] for s in data['steps'] if s['step'] == 'decompiler')
+        self.assertIn('stopped after 0.3 s', detail)
+        self.assertIn('setup later to retry', detail)
+        # A state read from state.json while another process holds the lock carries no reason.
+        with patch.object(d, 'recommended_setup', return_value={'state': 'failed'}):
+            code, data, _ = self.ordinary_setup()
+        self.assertEqual(code, contrib.OK)
+        self.assertIn('private decompiler logs', next(s['detail'] for s in data['steps']
+                                                      if s['step'] == 'decompiler'))
+
     def test_background_setup_is_idempotent(self):
         worker = Mock(pid=1234)
         with patch.object(d, 'identity', return_value=('synthetic.exe', self.project)), \
                 patch.object(d, 'install'), patch.object(contrib, 'public_names', return_value={}), \
                 patch.object(d.subprocess, 'Popen', return_value=worker) as start, \
+                patch.object(d, 'EARLY_FAILURE_SECONDS', 0), \
                 patch.object(d, 'process_alive', return_value=True):
             self.assertEqual(d.setup(self.ctx)['state'], 'starting')
             self.assertEqual(d.setup(self.ctx)['state'], 'starting')
@@ -374,6 +438,17 @@ class DecompilerTests(unittest.TestCase):
             with self.assertRaises(contrib.Stop):
                 d.decompile(self.ctx, 0x1234, self.root)
 
+    def test_failed_export_is_optional_for_a_pack_and_fatal_for_decomp(self):
+        d.write_json(self.project / 'state.json', dict(state='ready'))
+        dest = self.ctx.private / 'packs/synthetic-build/0x1234'
+        # The headless run exits 0 but writes no decomp.c (the function was not found or created).
+        self.ctx.runner = lambda cmd, **kw: subprocess.CompletedProcess(cmd, 0)
+        with patch.object(d, 'identity', return_value=('synthetic.exe', self.project)):
+            self.assertIsNone(d.decompile(self.ctx, 0x1234, dest, required=False))
+            self.assertFalse((dest / 'decomp.c').exists())
+            with self.assertRaisesRegex(contrib.Stop, 'local decompilation failed'):
+                d.decompile(self.ctx, 0x1234, dest)
+
     def test_write_pack_adds_optional_hint_beside_existing_listing(self):
         exe = self.root / 'synthetic.exe'
         exe.write_bytes(b'synthetic')
@@ -444,6 +519,59 @@ class DecompilerTests(unittest.TestCase):
         for body in [('// ' + d.WARNING).encode(), b'// private-project.gpr', b'// private-project.rep/data']:
             self.assertIn('private-decompiler-output',
                           contrib_screen.screen(body, 'reconstruction/synthetic/Synthetic.cpp'))
+
+
+@unittest.skipUnless(sys.platform == 'win32', 'Windows byte-range locks')
+class WindowsLockTests(unittest.TestCase):
+    """#3156: a second drafter got Errno 13 instead of waiting, because the lock byte was read before locking."""
+
+    def test_a_held_lock_is_reported_as_held_not_as_an_error(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            project = Path(tmp)
+            with d.project_lock(project) as first:
+                with d.project_lock(project) as second:
+                    self.assertEqual((first, second), (True, False))
+            with d.project_lock(project) as again:
+                self.assertTrue(again)
+
+    def test_a_blocking_wait_lasts_until_the_holder_lets_go(self):
+        import msvcrt
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / 'decompile.lock'
+            with path.open('a+b') as holder, path.open('a+b') as waiter:
+                self.assertTrue(d.windows_lock(holder, False))
+                waits = []
+
+                def release(_seconds):
+                    waits.append(_seconds)
+                    if len(waits) == 3:
+                        holder.seek(0)
+                        msvcrt.locking(holder.fileno(), msvcrt.LK_UNLCK, 1)
+                self.assertTrue(d.windows_lock(waiter, True, sleep=release))
+                self.assertEqual(len(waits), 3)
+                waiter.seek(0)
+                msvcrt.locking(waiter.fileno(), msvcrt.LK_UNLCK, 1)
+
+    def test_a_blocking_wait_gives_up_after_its_deadline(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / 'decompile.lock'
+            with path.open('a+b') as holder, path.open('a+b') as waiter:
+                self.assertTrue(d.windows_lock(holder, False))
+                ticks = iter(range(0, 1000, 10))
+                self.assertFalse(d.windows_lock(waiter, True, sleep=lambda _s: None, wait=60,
+                                                clock=lambda: next(ticks)))
+                holder.seek(0)
+                import msvcrt
+                msvcrt.locking(holder.fileno(), msvcrt.LK_UNLCK, 1)
+
+    def test_an_error_that_is_not_a_held_lock_is_raised(self):
+        import errno
+        from unittest import mock
+        with tempfile.TemporaryDirectory() as tmp:
+            with (Path(tmp) / 'decompile.lock').open('a+b') as lock:
+                with mock.patch('msvcrt.locking', side_effect=OSError(errno.EBADF, 'bad handle')):
+                    with self.assertRaises(OSError):
+                        d.windows_lock(lock, True, sleep=lambda _s: self.fail('retried'))
 
 
 if __name__ == '__main__':

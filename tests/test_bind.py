@@ -885,6 +885,16 @@ class FuncletTests(unittest.TestCase):
         path.write_text(''.join(json.dumps({'rva': r}) + '\n' for r in rvas))
         return mock.patch.dict(os.environ, {'SR_FUNCTION_TABLE': str(path)})
 
+    def test_unlisted_destructor_binds_from_image_unwind_map_without_pack_funclet(self):
+        # Issue #1361: pack lacks object_lifetimes funclet address; read it from the PE image's FH3 unwind map.
+        self.setup_task([], hints={fx.BASE: hex(self.externals[fx.BASE])}, funclet=False)
+        with self.table(DTOR_RVA, 0x1000):
+            report, symbols = self.run_bind()
+        self.assertEqual(report['unbound_references'], [])
+        got = {r['symbol']: r for r in report['references']}
+        self.assertEqual((got[DTOR]['how'], got[DTOR]['from']), ('unwind funclet position', 'funclet'))
+        self.assertEqual(symbols[DTOR]['rva'], DTOR_RVA)
+
     def test_unlisted_destructor_binds_when_the_target_is_a_function_start(self):
         # The pack lists no destructor call at all, as for a compiler-generated local destructor.
         self.setup_task([], hints={fx.BASE: hex(self.externals[fx.BASE])})

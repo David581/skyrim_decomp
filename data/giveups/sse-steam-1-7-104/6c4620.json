@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x6c4620",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "Inline TestFlagBit and ProcessSub50::HasFlag23 returning bool with non-zero comparison",
+        "32-bit bitfield member for bit 23",
+        "Returning uint8_t masked bit from HasFlag23"
+      ],
+      "still_differs": "Target masks bit 23 at 32-bit width before testing the low byte and swaps argument setup order for the movement-mode bit test",
+      "suspected_cause": "Original flag helper expression or bit-extraction width before bool conversion differs from standard shift-and-mask lowering",
+      "best_similarity": 92.03,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "gemini-4-neon-high",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

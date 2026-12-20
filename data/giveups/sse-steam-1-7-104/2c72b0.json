@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x2c72b0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "the cursor and table shape that works for the sibling function",
+        "default-initialised then filled begin and end cursors"
+      ],
+      "still_differs": "The target homes the bool parameter and re-reads it per call, keeps the object pointer in a volatile register and stores the counted-pointer member twice around the barrier.",
+      "suspected_cause": "the same shared-zero-register cascade as 0x2db4f0, plus where the parameter is homed",
+      "best_similarity": 20.17,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "GLM-5.4",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

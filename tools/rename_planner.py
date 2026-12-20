@@ -53,6 +53,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from check_code_rules import PLACEHOLDERS  # noqa: E402
 from rva_headers import leading_lines  # noqa: E402
 from symbol_corroboration import MAP_PUBLIC, grouped_digest  # noqa: E402
+import progress_io  # noqa: E402
 import symbol_align  # noqa: E402
 
 PLAN = 'data/rename-plan.json'
@@ -517,7 +518,7 @@ def apply_inventory(doc, root=ROOT):
             entry['name_origin'] = 'CRASHLOGGER_PDB'
             entry['name_source'] = name_source(row['rva'], True)
             count += 1
-    path.write_text(json.dumps(progress, indent=2, ensure_ascii=False) + '\n', encoding='utf-8')
+    progress_io.write(path, progress)
     return count
 
 

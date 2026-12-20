@@ -547,7 +547,8 @@ def now_utc():
 
 
 def write_progress(root, data):
-    (root / PROGRESS).write_text(json.dumps(data, indent=2, ensure_ascii=False) + '\n')
+    import progress_io
+    progress_io.write(root / PROGRESS, data)
 
 
 def unchanged_elsewhere(before, after, indices):

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x53ff20",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Initialized the current entry before computing the end pointer and kept the found flag in the loop condition.",
+        "Cached the event time before writing it and tried both float and unsigned integer fields."
+      ],
+      "still_differs": "The revised loop reached 61 bytes. Register choices still differ at two points on the matching entry path.",
+      "suspected_cause": "The overlap between the entry pointer and the output value may constrain register reuse.",
+      "best_similarity": 88.52,
+      "similarity_basis": "54/61 aligned matching bytes",
+      "model": "deepseek-v4.1-flash",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

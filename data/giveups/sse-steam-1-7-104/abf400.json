@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xabf400",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "Guarded the sentinel scan with a nonnegative count test and used a wide index up to the inclusive limit."
+      ],
+      "still_differs": "The guard width differs and the candidate repeats an entry test.",
+      "suspected_cause": "Mixing counter widths may prevent elimination of the extra guard.",
+      "best_similarity": 84.62,
+      "similarity_basis": "33 of 39 aligned matching bytes in best comparison",
+      "model": "deepseek-v4.1-flash",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

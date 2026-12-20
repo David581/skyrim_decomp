@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x1373d0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Passed a local allocator functor to the array insertion helper."
+      ],
+      "still_differs": "Entry sequence and stack slot placement differ.",
+      "suspected_cause": "The lifetime of the local functor may change the call frame.",
+      "best_similarity": 49.46,
+      "similarity_basis": "46 of 93 aligned matching bytes in best comparison",
+      "model": "deepseek-v4.1-flash",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

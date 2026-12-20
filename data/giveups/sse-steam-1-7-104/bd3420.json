@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xbd3420",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "a while loop with the end test after the next link (longer)",
+        "a do while over the chain with the end marker reloaded (kept shape)",
+        "locals for the entries and the slot",
+        "an inline name table lookup returning the index plus a value getter (kept)",
+        "a find returning the entry pointer, as in a merged map unit",
+        "an inline fixed string equality in both orders and a local key copy",
+        "a 64 bit slot index and pointer arithmetic for the slot",
+        "a found flag loop and early return callers",
+        "the hash from an inline helper by value and by reference",
+        "the older compiler (one register off, but the class builds with the default compiler)",
+        "the compiler setting sweep"
+      ],
+      "still_differs": "calls, branches and the found path agree; three volatile temporaries of the lookup (the entries pointer, the slot and the hoisted key) sit in other registers",
+      "suspected_cause": "register choice in the hashed lookup; the int and float getters share the target code, so one source form serves both and was not found",
+      "best_similarity": 76.22,
+      "similarity_basis": "matched bytes of the best compare of the draft (first or second pass)",
+      "model": "claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/bd3420.cpp"
+      }
+    }
+  ]
+}

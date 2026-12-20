@@ -18,6 +18,22 @@
         "kind": "draft",
         "ref": "drafts/sse-steam-1-7-104/ce2570.cpp"
       }
+    },
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Expanded the four table lookups using shifted portions of the input word."
+      ],
+      "still_differs": "The order of intermediate values and register choices differ.",
+      "suspected_cause": "The width of the intermediate shifts may change their reuse.",
+      "best_similarity": 25.45,
+      "similarity_basis": "28 of 110 aligned matching bytes in best comparison",
+      "model": "deepseek-v4.1-flash",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }

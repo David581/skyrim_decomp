@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xaaae50",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Cached three matrix rows and transformed the source rows in reverse order."
+      ],
+      "still_differs": "Vector operations agree but the source and destination base pointers have different roles.",
+      "suspected_cause": "Indexing both arrays with a common counter may change which base the compiler keeps.",
+      "best_similarity": 80.72,
+      "similarity_basis": "67 of 83 aligned matching bytes in best comparison",
+      "model": "deepseek-v4.1-flash",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

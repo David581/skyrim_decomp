@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x6a9700",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "BSTSmartPointer copy construction with inline atomic refcount",
+        "BSIntrusiveRefCounted base subobject inheritance at offset 8",
+        "separate null guard nesting and default-construct plus copy-assignment"
+      ],
+      "still_differs": "Refcount pointer computation stays inside the null check branch and uses three callee-saved registers instead of four.",
+      "suspected_cause": "Different smart-pointer wrapper or inlined getter changes SSA value splitting and callee-saved register allocation.",
+      "best_similarity": 50.0,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "gemini-4-neon-high",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

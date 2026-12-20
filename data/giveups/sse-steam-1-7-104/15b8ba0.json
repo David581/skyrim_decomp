@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x15b8ba0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Computed the seeded hash in blocks with a separate tail."
+      ],
+      "still_differs": "Two variants produced the same oversized function.",
+      "suspected_cause": "Accumulator lifetimes may account for the longer body.",
+      "best_similarity": 81.9,
+      "similarity_basis": "457 of 558 aligned matching bytes in best comparison",
+      "model": "deepseek-v4.1-flash",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xaa7200",
+  "records": [
+    {
+      "category": "inline-set",
+      "tried": [
+        "Expanded the point transform with scalar arithmetic on the matrix rows."
+      ],
+      "still_differs": "The scalar candidate is much longer and lacks the expected vector operations.",
+      "suspected_cause": "The transform may need vector types and a different compiler generation.",
+      "best_similarity": 1.01,
+      "similarity_basis": "1 of 99 aligned matching bytes in best comparison",
+      "model": "deepseek-v4.1-flash",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

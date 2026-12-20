@@ -47,6 +47,9 @@ MAX_CLAIMS_PER_UNIT = 2000
 # Same pattern as cookbook_notes.NOTE_FILE (a test keeps them equal); that module pulls in POSIX-only imports
 # that this job's Windows runner cannot load.
 NOTE_FILE = re.compile(r'docs/cookbook-notes/[0-9a-f]{3,8}-[a-z0-9][a-z0-9-]{0,60}\.md\Z')
+# A row's reason when the symbol bound but its relocation layout differs from the published target's;
+# pr_bot.LAYOUT_DIFFERS repeats it (a test keeps them equal; the bot does not import this module).
+LAYOUT_DIFFERS = 'target-layout-differs'
 CI_INPUTS = ('data/target-hashes/', 'tools/toolchain/', 'tools/ci_', 'tools/verifier/toolsets.py',
              'tools/verifier/vs2015', 'tools/verifier/pinned/',
              'tools/target_hashes.py', 'tools/contrib.py', 'tools/contributor_standing.py',
@@ -481,13 +484,14 @@ def static_helper(obj, symbol):
 
 def candidate(blob, symbol, target):
     """hashes.candidate, extended to the admitted static helpers with the same size, layout and hash checks."""
-    found = static_helper(CoffObject(blob), symbol)
+    obj = CoffObject(blob)
+    found = static_helper(obj, symbol)
     if found is None or target.get('extraction') == 'unmasked-unsupported':
         return hashes.candidate(blob, symbol, target)
-    section = found[1]
+    sym, section = found
     if len(section.data) != target['size']:
         return 'mismatch'
-    got = hashes.section_hash(section)
+    got = hashes.section_hash(hashes.resolve_self_branches(obj, sym, section))
     if got['layout_sha256'] != target['layout_sha256']:
         return 'no-target'
     return 'hash-match' if got['normalized_sha256'] == target['normalized_sha256'] else 'mismatch'
@@ -666,6 +670,9 @@ def compile_requests(root, tree, requests_, bindir, work, manifest):
                     symbols = [symbol]
                 if row['result'] == 'hash-match':
                     row['symbols'] = symbols
+                elif row['result'] == 'no-target':
+                    # Bound, but the relocation layout differs from the published target's (#2778).
+                    row['reason'] = LAYOUT_DIFFERS
                 row['source_sha256'] = tu_digest(tree, include_closure(tree, ref['unit']))
                 row['recipe_sha256'] = hashes.digest((root / ref['recipe']).read_bytes())
                 if toolset != toolsets.DEFAULT:

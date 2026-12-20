@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xaa6700",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Used a masked probe with an explicit index and returned the index or the table limit."
+      ],
+      "still_differs": "The best candidate has the correct size but computes the table entry address differently.",
+      "suspected_cause": "Holding a pointer across probes may alter address calculation.",
+      "best_similarity": 60.0,
+      "similarity_basis": "48 of 80 aligned matching bytes in best comparison",
+      "model": "deepseek-v4.1-flash",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

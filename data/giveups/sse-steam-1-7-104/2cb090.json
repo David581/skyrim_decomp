@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x2cb090",
+  "records": [
+    {
+      "category": "eh-frame",
+      "tried": [
+        "a declared thread variable with a guard that takes its address",
+        "a thread variable defined in the unit",
+        "a read-and-compute helper taking the offset",
+        "plain locals without a guard, whose score collapses because the unwind slot needs the guard"
+      ],
+      "still_differs": "The thread-local address is emitted in its relocated form where the target has a plain immediate, and the guard's member is stored to the stack where the target keeps it in a register.",
+      "suspected_cause": "the unwind-help slot plus an address form no spelling reproduces",
+      "best_similarity": 16.67,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "GLM-5.4",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

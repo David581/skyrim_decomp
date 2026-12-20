@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x2cc790",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "a release helper method",
+        "a local noexcept guard",
+        "restructured branches"
+      ],
+      "still_differs": "The target has a one-byte pad after the reference-release call that mine lacks, and the saved context and the incoming callee-saved register swap home slots.",
+      "suspected_cause": "the home-slot choice for the incoming callee-saved save",
+      "best_similarity": 89.13,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "GLM-5.4",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/2cc790.cpp"
+      }
+    }
+  ]
+}

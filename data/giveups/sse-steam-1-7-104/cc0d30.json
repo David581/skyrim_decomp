@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xcc0d30",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Handled a positive block count first and computed the base pointer before caching the offsets.",
+        "Reversed the local declarations and tried recomputing the two endpoints directly."
+      ],
+      "still_differs": "The best block name lookup reached 61 bytes with one ordering difference and register differences at three points.",
+      "suspected_cause": "The lifetimes of the base pointer and offset table may overlap differently when storing the two endpoints.",
+      "best_similarity": 77.05,
+      "similarity_basis": "47/61 aligned matching bytes",
+      "model": "deepseek-v4.1-flash",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

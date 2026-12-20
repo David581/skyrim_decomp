@@ -14,7 +14,8 @@ import time
 DRY_RUN_TIMEOUT = 3600  # seconds, as before this change; override with SR_BOT_DRY_RUN_TIMEOUT
 PIPE_DRAIN = 10  # seconds to read what is left after the replay exits; a surviving grandchild can hold a pipe open
 NOTHING_RAN_EXIT = 75  # the dry run's exit status when every sampled PR was skipped for a temporary reason
-REPLAY_RETRY_AFTER = 600  # seconds before such a revision is replayed again
+REPLAY_RETRY_AFTER = 600  # seconds before a skipped revision is replayed again
+REFUSED_RETRY_AFTER = 1800  # seconds before a failed/refused revision is replayed again
 
 
 class ReplaySkipped(ValueError):
@@ -194,9 +195,10 @@ class MainWatcher:
     cheap when nothing changed (one `git fetch`); commits that touch only reconstruction content, reports,
     charts or inventory data keep the current pin without a replay or restart. A changed bot/policy head runs
     the replay, writes the pin, and the poll loop's own pin watch then drains and exits. A head whose replay
-    failed is not replayed again until origin/main moves, so a broken candidate costs one replay, not one per
-    check. A replay that ran no PR (CI still running, GitHub down) says nothing about the head, so it is tried
-    again after REPLAY_RETRY_AFTER.
+    failed is retried after REFUSED_RETRY_AFTER (or immediately when origin/main moves), so a broken candidate
+    costs one replay per backoff window while transient failures never freeze the bot permanently. A replay
+    that ran no PR (CI still running, GitHub down) says nothing about the head, so it is tried again after
+    REPLAY_RETRY_AFTER.
     """
 
     def __init__(self, root, source, python, pin, sample_limit=10, deploy_fn=deploy, run=subprocess.run,
@@ -204,7 +206,7 @@ class MainWatcher:
         self.root, self.source, self.python, self.pin = root, source, python, pin
         self.dry_run_timeout = dry_run_timeout
         self.sample_limit, self.deploy_fn, self.run, self.clock, self.log = sample_limit, deploy_fn, run, clock, log
-        self.refused = None
+        self.refused = None  # (head, clock time before which it is not replayed again)
         self.deferred = None  # (head, clock time before which it is not replayed again)
         self.skipped = None
 
@@ -228,37 +230,38 @@ class MainWatcher:
             return 'unreachable'
         pinned = self.pinned()
         if candidate == pinned:
-            self.refused = None
+            self.refused = None  # (head, clock time before which it is not replayed again)
             self.skipped = None
             self.deferred = None
             return 'current'
         if not needs_deploy(self.source, pinned, candidate, run=self.run):
-            self.refused = None
+            self.refused = None  # (head, clock time before which it is not replayed again)
             self.deferred = None
             if candidate != self.skipped:
                 self.skipped = candidate
                 self.log(f'auto-deploy: {candidate[:10]} changes no bot/runtime files since {pinned[:10]}; keeping pin',
                          flush=True)
             return 'current'
-        if candidate == self.refused:
+        if self.refused and self.refused[0] == candidate and self.clock() < self.refused[1]:
             return 'failed'
         if self.deferred and self.deferred[0] == candidate and self.clock() < self.deferred[1]:
             return 'failed'
         began = self.clock()
         try:
             self.deploy_fn(candidate, self.root, self.source, self.python, self.pin, self.sample_limit,
-                           dry_run_timeout=self.dry_run_timeout)
+                           allow_stale=True, dry_run_timeout=self.dry_run_timeout)
         except ReplaySkipped as exc:
             self.deferred = (candidate, self.clock() + REPLAY_RETRY_AFTER)
             self.log(f'auto-deploy: {candidate[:10]} not pinned yet ({exc}); '
                      f'trying again in {REPLAY_RETRY_AFTER // 60} min', file=sys.stderr, flush=True)
             return 'failed'
         except (OSError, ValueError, subprocess.SubprocessError) as exc:
-            self.refused = candidate
+            self.refused = (candidate, self.clock() + REFUSED_RETRY_AFTER)
             self.log(f'auto-deploy: {candidate[:10]} not pinned ({type(exc).__name__}: {exc}); '
-                     'waiting for a newer origin/main', file=sys.stderr, flush=True)
+                     f'retrying in {REFUSED_RETRY_AFTER // 60} min or on a newer origin/main',
+                     file=sys.stderr, flush=True)
             return 'failed'
-        self.refused = None
+        self.refused = None  # (head, clock time before which it is not replayed again)
         self.skipped = None
         self.deferred = None
         self.log(f'auto-deploy: pinned {candidate[:10]} {self.clock() - began:.0f}s after the replay started',

@@ -206,6 +206,21 @@ class Names:
         return None
 
 
+_COMMITTED = {}
+
+
+def committed_name(repo, rva):
+    """The committed map's name for an RVA without Ghidra's `FID_conflict:` marker, or None.
+
+    For code that needs a name and has no PDB of its own (the exporter naming a statically linked
+    exception handler). The map is read once per repository root."""
+    key = str(Path(repo).resolve())
+    if key not in _COMMITTED:
+        _COMMITTED[key] = Names(repo, {}, None)
+    found = _COMMITTED[key].committed(rva)
+    return found[0].split('FID_conflict:', 1)[-1] if found else None
+
+
 def open_names(repo, env, cache):
     """Names from the committed map and/or a local PDB, or None (silently) when there is neither."""
     publics, tag = {}, None

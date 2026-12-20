@@ -23,6 +23,23 @@
         "kind": "draft",
         "ref": "drafts/sse-steam-1-7-104/2c01d0.cpp"
       }
+    },
+    {
+      "category": "register-schedule",
+      "tried": [
+        "the memory context inlined on the thread-local at 0x768, with a counted pointer resolved by the lookup callee",
+        "a raw out slot with a pointer copy"
+      ],
+      "still_differs": "The target keeps the object pointer and the looked-up pointer in callee-saved registers across both calls; my build keeps the thread-local base there and reloads the slot.",
+      "suspected_cause": "the two callees were probably compiled in the same translation unit as this function",
+      "best_similarity": 69.46,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "GLM-5.4",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }

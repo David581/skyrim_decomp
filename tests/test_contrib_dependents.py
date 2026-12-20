@@ -56,6 +56,65 @@ class DependentChecks(unittest.TestCase):
                 dict(source=dict(compiled=unit, translation_unit=closure),
                      runs=[{'report': dict(contract_version=2, function={'symbol': fx.FUNCTION})}]))
 
+    def commit_all(self):
+        self.git('init', '-q')
+        self.git('add', '.')
+        self.git('-c', 'user.name=t', '-c', 'user.email=t@t', 'commit', '-qm', 'toy')
+
+    def test_a_clean_checkout_at_head_is_used_in_place_and_an_edited_one_is_copied(self):
+        self.commit_all()
+        self.assertTrue(dependents.checkout_is(self.ctx, 'HEAD'))
+        with tempfile.TemporaryDirectory() as work, dependents.source_tree(self.ctx, 'HEAD', Path(work)) as root:
+            self.assertEqual(root, self.repo)
+        self.write(self.other, 'int Unrelated = 2;\n')
+        self.assertFalse(dependents.checkout_is(self.ctx, 'HEAD'))
+        self.assertFalse(dependents.checkout_is(self.ctx, 'no-such-revision'))
+        with tempfile.TemporaryDirectory() as work, dependents.source_tree(self.ctx, 'HEAD', Path(work)) as root:
+            self.assertNotEqual(root, self.repo)
+            self.assertEqual((root / self.other).read_text(), 'int Unrelated = 1;\n')
+
+    def test_a_failed_archive_names_what_git_said(self):
+        self.commit_all()
+        self.write(self.other, 'int Unrelated = 2;\n')
+        with tempfile.TemporaryDirectory() as work, self.assertRaises(Exception) as caught:
+            with dependents.source_tree(self.ctx, 'HEAD~5', Path(work)):
+                pass
+        self.assertIn('HEAD~5', str(caught.exception))
+
+    def test_files_git_status_does_not_show_keep_the_copy(self):
+        self.commit_all()
+        self.assertTrue(dependents.checkout_is(self.ctx, 'HEAD'))
+        # An ignored header is read in place but is not in HEAD's tree.
+        self.write('.gitignore', 'reconstruction/toy/Scratch.h\n')
+        self.git('add', '.gitignore')
+        self.git('-c', 'user.name=t', '-c', 'user.email=t@t', 'commit', '-qm', 'ignore')
+        self.write('reconstruction/toy/Scratch.h', 'int Scratch;\n')
+        self.assertFalse(dependents.checkout_is(self.ctx, 'HEAD'))
+        (self.repo / 'reconstruction/toy/Scratch.h').unlink()
+        self.assertTrue(dependents.checkout_is(self.ctx, 'HEAD'))
+        # A tracked file whose edit git is told not to look at, either way.
+        for flag in ('--assume-unchanged', '--skip-worktree'):
+            self.git('update-index', flag, self.other)
+            self.write(self.other, 'int Unrelated = 2;\n')
+            self.assertEqual(self.git('status', '--porcelain', '--', 'reconstruction'), '')
+            self.assertFalse(dependents.checkout_is(self.ctx, 'HEAD'), flag)
+            self.git('update-index', flag.replace('--', '--no-'), self.other)
+            self.git('checkout', '--', self.other)
+        self.assertTrue(dependents.checkout_is(self.ctx, 'HEAD'))
+
+    def test_the_preflight_problem_carries_the_snapshot_error(self):
+        problems, warnings = [], []
+        failure = ValueError('could not read reconstruction from the index tree: fatal: not a valid object name')
+        with patch.object(dependents, 'recheck', side_effect=failure):
+            self.assertIsNone(contrib.check_dependents(self.ctx, [('M', self.shared)], 'HEAD', problems, warnings))
+        self.assertEqual(len(problems), 1)
+        self.assertIn('fatal: not a valid object name', problems[0])
+        # check_dependents does nothing once a problem is known, so the empty-message case starts afresh.
+        problems = []
+        with patch.object(dependents, 'recheck', side_effect=OSError()):
+            contrib.check_dependents(self.ctx, [('M', self.shared)], 'HEAD', problems, warnings)
+        self.assertEqual(problems, ['dependent recheck could not read the source snapshot or published target manifest'])
+
     def test_staged_preflight_rechecks_transitive_includes_and_deduplicates_the_compile(self):
         self.git('init', '-q')
         self.git('add', '--', 'reconstruction')
@@ -144,6 +203,133 @@ class DependentChecks(unittest.TestCase):
         batch.return_value.run.assert_called_once()
         self.assertEqual([row['result'] for row in rows], ['hash-match'] * 2)
         compiled.assert_not_called()
+
+    def test_keyword_only_variant_detection(self):
+        # Issue #2266: U (struct) vs V (class) in MSVC UDT type-tag positions is a mangling-only change.
+        cases_true = [
+            ('?Update@NiNode@@QEAAXPEAVNiUpdateData@@@Z', '?Update@NiNode@@QEAAXPEAUNiUpdateData@@@Z'),
+            # Name backreference (self-referencing method parameter).
+            ('?Copy@NiUpdateData@@QEAAXAEBV1@@Z', '?Copy@NiUpdateData@@QEAAXAEBU1@@Z'),
+            # Nested/namespaced type.
+            ('?Func@Foo@@QEAAXPEAUGeometryGroup@BSBatchRenderer@@@Z',
+             '?Func@Foo@@QEAAXPEAVGeometryGroup@BSBatchRenderer@@@Z'),
+            # Templated type parameter.
+            ('?Func@Foo@@QEAAXPEAU?$BSTArray@H@@@Z', '?Func@Foo@@QEAAXPEAV?$BSTArray@H@@@Z'),
+            # UDT tag inside template argument of qualified name.
+            ('?Func@?$Container@VNiUpdateData@@@@QEAAXXZ', '?Func@?$Container@UNiUpdateData@@@@QEAAXXZ'),
+            # Constructor parameter.
+            ('??0NiNode@@QEAA@PEAVNiAVObject@@@Z', '??0NiNode@@QEAA@PEAUNiAVObject@@@Z'),
+        ]
+        for old, new in cases_true:
+            self.assertTrue(dependents._is_keyword_only_variant(old, new), f'{old} -> {new}')
+            self.assertTrue(dependents._is_keyword_only_variant(new, old), f'{new} -> {old}')
+        # Identifier mutations (not UDT tag positions) and structural mismatches must NOT match.
+        cases_false = [
+            ('?GetU@NiNode@@QEAAXXZ', '?GetV@NiNode@@QEAAXXZ'),
+            ('?GetValue@@YAXXZ', '?GetUalue@@YAXXZ'),
+            ('?Update@NiVertex@@QEAAXXZ', '?Update@NiUertex@@QEAAXXZ'),
+            ('?Update@NiNode@@QEAAXPEAVNiVector@@@Z', '?Update@NiNode@@QEAAXPEAVNiUector@@@Z'),
+            ('?Update@NiNode@@QEAAXPEAVNiUpdateData@@@Z', '?Update@NiNode@@QEAAXPEAVNiUpdateData@@@Z'),
+            ('?Update@NiNode@@QEAAXPEAVNiUpdateData@@@Z', '?Update@NiNode@@QEAAXPEAUNiUpdateData@@@ZX'),
+            ('not_a_mangled_name_U', 'not_a_mangled_name_V'),
+        ]
+        for old, new in cases_false:
+            self.assertFalse(dependents._is_keyword_only_variant(old, new), f'{old} -> {new}')
+
+    def test_keyword_only_match_edge_cases(self):
+        from types import SimpleNamespace
+        from pecoff import Reject
+        old = '?Update@NiNode@@QEAAXPEAVNiUpdateData@@@Z'
+        new = '?Update@NiNode@@QEAAXPEAUNiUpdateData@@@Z'
+        code_sec = SimpleNamespace(flags=0x00000020)
+        data_sec = SimpleNamespace(flags=0x00000040)
+
+        def make_obj(syms, sections=(code_sec,)):
+            return SimpleNamespace(
+                symbols={i: s for i, s in enumerate(syms)},
+                sections=list(sections),
+                section=lambda idx: sections[idx - 1],
+            )
+
+        # Unique code-section external symbol matching hash -> accepted.
+        obj = make_obj([SimpleNamespace(name=new, section=1, storage=2)])
+        with patch('pecoff.CoffObject', return_value=obj), \
+                patch.object(hashes, 'candidate', return_value='hash-match') as cand:
+            self.assertEqual(dependents._keyword_only_match(b'obj', old, {}, hashes), new)
+            cand.assert_called_once_with(b'obj', new, {})
+        # Hash mismatch or Reject from candidate -> None.
+        with patch('pecoff.CoffObject', return_value=obj), \
+                patch.object(hashes, 'candidate', return_value='mismatch'):
+            self.assertIsNone(dependents._keyword_only_match(b'obj', old, {}, hashes))
+        with patch('pecoff.CoffObject', return_value=obj), \
+                patch.object(hashes, 'candidate', side_effect=Reject('hash-error', 'bad')):
+            self.assertIsNone(dependents._keyword_only_match(b'obj', old, {}, hashes))
+        # Non-code section, non-external storage, out-of-range section -> None.
+        for bad_syms in (
+            [SimpleNamespace(name=new, section=2, storage=2)],
+            [SimpleNamespace(name=new, section=1, storage=3)],
+            [SimpleNamespace(name=new, section=99, storage=2)],
+        ):
+            with patch('pecoff.CoffObject', return_value=make_obj(bad_syms, (code_sec, data_sec))):
+                self.assertIsNone(dependents._keyword_only_match(b'obj', old, {}, hashes))
+        # Ambiguous candidates -> None.
+        ambig = make_obj([
+            SimpleNamespace(name=new, section=1, storage=2),
+            SimpleNamespace(name=new, section=1, storage=2),
+        ])
+        with patch('pecoff.CoffObject', return_value=ambig):
+            self.assertIsNone(dependents._keyword_only_match(b'obj', old, {}, hashes))
+        # Out-of-range section raising Reject inside section() is caught cleanly.
+        bad_sec_obj = SimpleNamespace(
+            symbols={0: SimpleNamespace(name=new, section=1, storage=2)},
+            sections=[code_sec],
+            section=lambda _idx: (_ for _ in ()).throw(Reject('malformed-object', 'bad section')),
+        )
+        with patch('pecoff.CoffObject', return_value=bad_sec_obj):
+            self.assertIsNone(dependents._keyword_only_match(b'obj', old, {}, hashes))
+
+    def test_compare_units_gates_keyword_only_fallback_and_check_dependents_warns(self):
+        from pecoff import Reject
+        old = '?Update@NiNode@@QEAAXPEAVNiUpdateData@@@Z'
+        new = '?Update@NiNode@@QEAAXPEAUNiUpdateData@@@Z'
+        rec = (dict(rva=0x1000, name='NiNode::Update', status='matched'),
+               dict(source=dict(compiled=self.unit, translation_unit=[self.unit, self.header]),
+                    runs=[{'report': dict(contract_version=2, function={'symbol': old})}]))
+        units = [(self.unit, [rec], [self.header], [self.unit, self.header])]
+        manifest = dict(build_id='toy', recipe_sha256={self.recipe: hashes.digest(b'{}')},
+                        functions=[dict(rva=0x1000, size=1, extraction='linked-reference-inference')])
+        obj_path = self.repo / 'fake.obj'
+        obj_path.write_bytes(self.good)
+        # Missing symbol -> fallback accepts unique keyword-only hash-match and marks re_recorded.
+        with patch('contrib.check_toolchain', return_value={}), \
+                patch('contrib_dependents.prefetch_objects', return_value={}), \
+                patch('contrib.compile_unit', return_value={'object': obj_path}), \
+                patch.object(hashes, 'candidate', side_effect=Reject('function-symbol-missing', 'gone')), \
+                patch.object(dependents, '_keyword_only_match', return_value=new) as kw:
+            rows = dependents.compare_units(self.ctx, self.repo, self.repo, units, manifest)
+        kw.assert_called_once()
+        self.assertEqual(rows[0]['result'], 'hash-match')
+        self.assertTrue(rows[0]['re_recorded'])
+        self.assertEqual(rows[0]['old_symbol'], old)
+        self.assertEqual(rows[0]['new_symbol'], new)
+        # Non-function-symbol-missing Reject must NOT trigger fallback.
+        with patch('contrib.check_toolchain', return_value={}), \
+                patch('contrib_dependents.prefetch_objects', return_value={}), \
+                patch('contrib.compile_unit', return_value={'object': obj_path}), \
+                patch.object(hashes, 'candidate', side_effect=Reject('candidate-boundary-unsupported', 'bad')), \
+                patch.object(dependents, '_keyword_only_match') as kw:
+            rows_no_fb = dependents.compare_units(self.ctx, self.repo, self.repo, units, manifest)
+        kw.assert_not_called()
+        self.assertEqual(rows_no_fb[0]['result'], 'mismatch')
+        # contrib.check_dependents surfaces re_recorded rows as warnings naming old -> new.
+        problems, warnings = [], []
+        with patch.object(dependents, 'recheck', return_value=dict(units=1, seconds=0.0, functions=rows)):
+            contrib.check_dependents(self.ctx, [('M', self.header)], 'HEAD', problems, warnings)
+        self.assertEqual(problems, [])
+        self.assertEqual(len(warnings), 1)
+        self.assertIn(old, warnings[0])
+        self.assertIn(new, warnings[0])
+        self.assertIn('0x1000', warnings[0])
 
 
 if __name__ == '__main__':

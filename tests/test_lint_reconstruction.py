@@ -63,6 +63,15 @@ class LintTests(unittest.TestCase):
     def test_good_unit_passes(self):
         self.assertEqual(self.problems(), [])
 
+    def test_a_bhk_class_names_its_unit_like_an_hk_class(self):
+        (self.root / 'reconstruction/misc/Widget.h').unlink()
+        (self.root / 'reconstruction/misc/Widget.cpp').unlink()
+        (self.root / 'reconstruction/misc/bhkWidget.h').write_text(HEADER.replace('Widget', 'bhkWidget'))
+        (self.root / 'reconstruction/misc/bhkWidget.cpp').write_text(SOURCE.replace('Widget', 'bhkWidget'))
+        self.assertEqual(self.problems(), [])
+        self.assertTrue(lint.SOURCE.fullmatch('reconstruction/bshavok/bhkCharacterState.h'))
+        self.assertFalse(lint.SOURCE.fullmatch('reconstruction/bshavok/bkCharacterState.h'))
+
     def test_free_function_header_requires_a_labelled_declaration(self):
         path = 'reconstruction/misc/FreeFunction_1234.h'
         header = '// Source exposure: binary-analysis\n// RunExample: GUESS(low)\n#pragma once\n'

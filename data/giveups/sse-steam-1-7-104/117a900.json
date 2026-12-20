@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x117a900",
+  "records": [
+    {
+      "category": "inline-set",
+      "tried": [
+        "Moved the reference count initializer into the base constructor.",
+        "Declared the base destructor out of line and supplied empty overrides in two intermediate classes."
+      ],
+      "still_differs": "All three delegate constructor variants produced the same 36-byte body for a 46-byte target.",
+      "suspected_cause": "An intermediate base may have initialization work missing from these declarations.",
+      "best_similarity": 47.83,
+      "similarity_basis": "22/46 aligned matching bytes",
+      "model": "deepseek-v4.1-flash",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

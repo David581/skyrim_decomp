@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x10917a0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Compared both pairs of virtual results after the base equality check. Saving the results separately improved the score."
+      ],
+      "still_differs": "The best candidate has five extra operations and differs in entry and unwind handling.",
+      "suspected_cause": "Keeping both comparisons live may increase register pressure.",
+      "best_similarity": 48.84,
+      "similarity_basis": "63 of 129 aligned matching bytes in best comparison",
+      "model": "deepseek-v4.1-flash",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

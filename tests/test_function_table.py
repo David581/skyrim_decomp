@@ -440,6 +440,32 @@ class ScopeTests(unittest.TestCase):
         self.assertEqual(blocks['havok']['treatment'], 'out_of_scope')
         self.assertEqual(blocks['unattributed']['adjacent_estimate']['functions'], 1)
 
+    def test_scope_map_places_every_row_and_reads_back_from_the_table(self):
+        # #1567: the progress pictures place each accepted function by these buckets.
+        classes = {'TESAlpha': {'area': 'forms'}, 'hkpGamma': {'area': 'havok'}}
+        rows = [row(0x100, 'TESAlpha'), row(0x110, 'TESAlpha'), row(0x120, 'hkpGamma'),
+                dict(row(0x130, 'X'), owner=None), dict(row(0x140, 'X'), kind='static-initializer'),
+                dict(row(0x150, 'X'), kind='thunk'), dict(row(0x160, 'X'), owner=None, outside_text=True)]
+        data = bft.scope_map(rows, classes, 'b1')
+        find = {}
+        at = 0
+        for delta, index in data['runs']:
+            at += delta
+            find[at] = data['buckets'][index]
+        self.assertEqual(find, {0x100: 'forms/TESAlpha', 0x120: 'havok/hkpGamma', 0x130: 'unattributed',
+                                0x140: 'static-initializer', 0x150: 'thunk', 0x160: 'outside-text'})
+        with tempfile.TemporaryDirectory() as d:
+            out = Path(d)
+            (out / 'functions.jsonl').write_text(''.join(json.dumps(r) + '\n' for r in rows))
+            (out / 'classes.jsonl').write_text(''.join(json.dumps(dict(c, **{'class': k})) + '\n'
+                                                       for k, c in classes.items()))
+            with mock.patch('builtins.print'):
+                bft.main(['--out', d, '--from-table', '--write-scope-map', str(out / 'scope-map.json')])
+            written = json.loads((out / 'scope-map.json').read_text())
+            self.assertEqual((written['buckets'], written['runs']), (data['buckets'], data['runs']))
+            with self.assertRaises(SystemExit), mock.patch('sys.stderr'):
+                bft.main(['--out', d, '--from-table'])
+
 
 class CommandLineTests(unittest.TestCase):
     def test_main_reaches_the_private_config(self):
@@ -578,6 +604,183 @@ class HarvestHandlersTests(unittest.TestCase):
         self.assertEqual(out[0x3000]['name'], 'FactoryType0')
         self.assertEqual(out[0x3000]['source'], 'exe-reg')
         self.assertEqual(bft.community_label('exe-reg', {}), 'OBSERVED')
+
+
+class ResidualAccountingTests(unittest.TestCase):
+    def test_intel_nop_len_handles_sib_disp32_and_max_length(self):
+        self.assertEqual(bft.intel_nop_len(b'\x66\x90', 0), 2)
+        self.assertEqual(bft.intel_nop_len(b'\x0f\x1f\x40\x00', 0), 4)
+        # mod=0, rm=4, sib=(base=5 -> disp32): 0F 1F 04 25 00 00 00 00 is 8 bytes
+        self.assertEqual(bft.intel_nop_len(b'\x0f\x1f\x04\x25\x00\x00\x00\x00', 0), 8)
+        self.assertTrue(bft.is_intel_nop_padding(b'\xcc\x0f\x1f\x04\x25\x00\x00\x00\x00\x66\x90'))
+        # x86-64 max instruction length is 15 bytes
+        too_long = b'\x66' * 12 + b'\x0f\x1f\x40\x00'
+        self.assertEqual(bft.intel_nop_len(too_long, 0), 0)
+        self.assertFalse(bft.is_intel_nop_padding(too_long))
+        self.assertEqual(bft.intel_nop_len(b'\x66\x66\x90', 0), 3)
+        self.assertEqual(bft.intel_nop_len(b'\x66\x2e\x0f\x1f\x84\x00\x00\x00\x00\x00', 0), 10)
+
+    def test_intel_nop_len_refuses_non_alignment_forms(self):
+        self.assertEqual(bft.intel_nop_len(b'\x0f\x1f\x78\x00', 0), 0)  # reg field 7, not /0
+        self.assertEqual(bft.intel_nop_len(b'\x0f\x1f\x40\x41', 0), 0)  # non-zero displacement
+        self.assertEqual(bft.intel_nop_len(b'\x0f\x1f\xc0', 0), 0)      # register operand
+        self.assertEqual(bft.intel_nop_len(b'\x90', 0), 0)              # plain nop is PADDING's job
+        self.assertFalse(bft.is_intel_nop_padding(b'\xcc\x0f\x1f\x40\x41'))
+
+    def test_import_thunk_starts_finds_ff25_runs_through_the_iat(self):
+        import struct
+        # Two consecutive FF 25 [rip+disp32] through IAT slots 0x20000 and 0x20008, plus trailing 0xCC pad.
+        text_rva = 0x1000
+        disp0 = 0x20000 - (0x1000 + 6)
+        disp1 = 0x20008 - (0x1006 + 6)
+        text = b'\xff\x25' + struct.pack('<i', disp0) + b'\xff\x25' + struct.pack('<i', disp1) + b'\xcc\xcc\xcc\xcc'
+        gaps = [(0x1000, 0x1010)]
+        self.assertEqual(bft.import_thunk_starts(gaps, text_rva, text, [(0x20000, 0x21000)]), [0x1000, 0x1006])
+        self.assertEqual(bft.import_thunk_starts(gaps, text_rva, text, [(0x30000, 0x31000)]), [])
+
+    def test_switch_table_gap_bytes_no_double_count_and_respects_256_limit(self):
+        import struct
+        # 2 dword entries pointing into [0x1000, 0x1020) followed by 2-byte index table and 0x00/0xCC pad;
+        # the row's code names the dword table (0x1020) and the index table (0x1028) as disp32s.
+        tbl = struct.pack('<II', 0x1004, 0x1008) + bytes([0, 1]) + b'\x00\x00\xcc\xcc'
+        code = (b'\x90' * 8 + b'\x8b\x8c\x82' + struct.pack('<I', 0x1020) + b'\x0f\xb6\x84\x02'
+                + struct.pack('<I', 0x1028)).ljust(0x20, b'\x90')
+        self.assertEqual(bft.switch_table_gap_bytes(tbl, 0x1020, 0x1000, code), 10)
+        # Reconcile must not double-count or leak padding.
+        text = code + tbl
+        rows = [{'rva': 0x1000, 'size': 0x20, 'kind': 'ordinary'}]
+        counts, _ = bft.reconcile(rows, {0x1000: [(0x1000, 0x1020)]}, 0x1000, text)
+        self.assertEqual(counts['row_bytes'], 0x20)
+        self.assertEqual(counts['switch_table_bytes'], 10)
+        self.assertEqual(counts['padding_bytes'], 4)
+        self.assertEqual(counts['unexplained_bytes'], 0)
+        # A 256-entry table must NOT treat arbitrary trailing bytes as a byte-index table.
+        big_tbl = b''.join(struct.pack('<I', 0x1004) for _ in range(256)) + b'\x41\x42\x43\x44'
+        named = struct.pack('<II', 0x1100, 0x1500)
+        self.assertEqual(bft.switch_table_gap_bytes(big_tbl, 0x1100, 0x1000, named), 0)
+
+    def test_switch_table_gap_bytes_needs_the_rows_code_to_name_each_table(self):
+        import struct
+        tbl = struct.pack('<II', 0x1004, 0x1008) + bytes([0, 1]) + b'\xcc\xcc'
+        self.assertEqual(bft.switch_table_gap_bytes(tbl, 0x1020, 0x1000), 0)
+        self.assertEqual(bft.switch_table_gap_bytes(tbl, 0x1020, 0x1000, b'\x90' * 0x20), 0)
+        # dword table named but the index table not: its bytes stay unaccounted, so the range does not count
+        self.assertEqual(bft.switch_table_gap_bytes(tbl, 0x1020, 0x1000, struct.pack('<I', 0x1020)), 0)
+        # without an index table, a named dword table followed by padding counts
+        self.assertEqual(bft.switch_table_gap_bytes(tbl[:8] + b'\xcc' * 4, 0x1020, 0x1000,
+                                                    struct.pack('<I', 0x1020)), 8)
+
+    def test_classify_residual_gaps_separates_data_unref_and_code(self):
+        import struct
+        # Gap 0x1020..0x1028 referenced by lea [rip+disp32] at 0x1000
+        # Gap 0x1030..0x1038 referenced by call rel32 at 0x1007
+        # Gap 0x1040..0x1048 unreferenced
+        lea_disp = 0x1020 - (0x1000 + 7)
+        call_disp = 0x1030 - (0x1007 + 5)
+        text = bytearray(0x50)
+        text[0:7] = b'\x48\x8d\x05' + struct.pack('<i', lea_disp)
+        text[7:12] = b'\xe8' + struct.pack('<i', call_disp)
+        gaps = [(0x1020, 0x1028, 8), (0x1030, 0x1038, 8), (0x1040, 0x1048, 8)]
+        data_b, unref_b = bft.classify_residual_gaps(gaps, 0x1000, bytes(text))
+        self.assertEqual((data_b, unref_b), (8, 8))
+
+    def test_import_thunk_run_may_be_followed_by_code(self):
+        import struct
+        text = b'\xff\x25' + struct.pack('<i', 0x20000 - 0x1006) + b'\x33\xc0\xc3'
+        self.assertEqual(bft.import_thunk_starts([(0x1000, 0x1009)], 0x1000, text, [(0x20000, 0x21000)]),
+                         [0x1000])
+
+    def test_ends_in_transfer(self):
+        self.assertTrue(bft.ends_in_transfer(b'\x90\xc3', 2))
+        self.assertTrue(bft.ends_in_transfer(b'\xc2\x08\x00', 3))
+        self.assertTrue(bft.ends_in_transfer(b'\xeb\x05', 2))
+        self.assertTrue(bft.ends_in_transfer(b'\xe9\x00\x00\x00\x00', 5))
+        self.assertTrue(bft.ends_in_transfer(b'\x48\xff\x25\x00\x00\x00\x00', 7))
+        self.assertFalse(bft.ends_in_transfer(b'\x48\x8b\xc1', 3))
+        self.assertFalse(bft.ends_in_transfer(b'', 0))
+
+    def test_code_starts_lists_starts_after_int3_and_after_a_transfer(self):
+        # row [0x1000, 0x1004) ends in ret; uncovered [0x1004, 0x1010): code, int3, code, int3
+        text = b'\x33\xc0\x90\xc3' + b'\x48\x8b\xc1\xc3' + b'\xcc\xcc' + b'\x33\xc0\xc3' + b'\xcc\xcc\xcc'
+        self.assertEqual(bft.code_starts([(0x1004, 0x1011)], 0x1000, text),
+                         [(0x1004, 'after-transfer'), (0x100a, 'after-int3')])
+        # the range start after a non-transfer is a fall-through, not a start; .text's first byte is a start
+        self.assertEqual(bft.code_starts([(0x1001, 0x1004)], 0x1000, b'\x48\x33\xc0\xc3'),
+                         [(0x1001, 'fall-through')])
+        self.assertEqual(bft.code_starts([(0x1000, 0x1004)], 0x1000, b'\x48\x33\xc0\xc3'),
+                         [(0x1000, 'after-transfer')])
+        # an int3 run followed by an alignment NOP or a wholly padding range lists nothing
+        self.assertEqual(bft.code_starts([(0x1004, 0x100a)], 0x1000, b'\x90' * 4 + b'\xcc\x66\x90\xcc\x00\x00'), [])
+
+    def test_after_transfer_looks_past_alignment_fill(self):
+        # ret, then `0F 1F 00` whose tail [0x1003, 0x1005) a row cut, then code at 0x1005
+        text = b'\x33\xc0\xc3\x0f\x1f\x00\x48\x8b\xc1\xc3'
+        self.assertEqual(bft.before_fill(text, 6), 3)
+        self.assertEqual(bft.before_fill(text, 3), 3)
+        self.assertEqual(bft.code_starts([(0x1006, 0x100a)], 0x1000, text), [(0x1006, 'after-transfer')])
+        # without the ret before the fill it is a fall-through
+        text2 = b'\x33\xc0\x90\x0f\x1f\x00\x48\x8b\xc1\xc3'
+        self.assertEqual(bft.code_starts([(0x1006, 0x100a)], 0x1000, text2), [(0x1006, 'fall-through')])
+        # a jmp rel32 whose displacement ends in 00 is a transfer at the boundary, not fill
+        text3 = b'\xe9\x10\x20\x30\x00' + b'\x48\x8b\xc1\xc3'
+        self.assertEqual(bft.code_starts([(0x1005, 0x1009)], 0x1000, text3), [(0x1005, 'after-transfer')])
+
+    def test_iat_ranges_reads_delay_load_iats_and_skips_bad_descriptors(self):
+        import struct
+
+        class Img:
+            size_of_image = 0x10000
+            mem = bytearray(0x10000)
+
+            def __init__(self, dirs):
+                self.dirs = dirs
+
+            def read(self, rva, size):
+                if rva + size > len(self.mem):
+                    raise ValueError('unmapped')
+                return bytes(self.mem[rva:rva + size])
+        img = Img([(0, 0)] * 12 + [(0x2000, 0x40), (0x3000, 96)] + [(0, 0)] * 2)
+        struct.pack_into('<IIIII', img.mem, 0x3000, 1, 0x3100, 0, 0x4000, 0)     # 2 slots at 0x4000
+        struct.pack_into('<IIIII', img.mem, 0x3020, 1, 0x3110, 0, 0, 0)          # no IAT rva: skipped
+        struct.pack_into('<QQ', img.mem, 0x4000, 0x5000, 0x5010)
+        self.assertEqual(bft.iat_ranges(img), [(0x2000, 0x2040), (0x4000, 0x4010)])
+        struct.pack_into('<IIIII', img.mem, 0x3020, 1, 0x3110, 0, 0x20000, 0)    # outside the image
+        self.assertEqual(bft.iat_ranges(img), [(0x2000, 0x2040), (0x4000, 0x4010)])
+
+    def test_candidate_starts_takes_loose_starts_only_from_residual_ranges(self):
+        text = b'\x33\xc0\x90\xc3' + b'\x48\x8b\xc1\xc3' + b'\xcc' * 8
+        gaps = [(0x1004, 0x1010)]
+        self.assertEqual(bft.candidate_starts(gaps, 0x1000, text, [], []), [])
+        self.assertEqual(bft.candidate_starts(gaps, 0x1000, text, [], [], residual=[(0x1004, 0x1010)]),
+                         [(0x1004, 'after-transfer')])
+
+    def test_nop_tail_cut_by_a_row_is_padding(self):
+        # row [0x1000, 0x1004) ends one byte into `0F 1F 00`; its tail and the int3 after it are padding
+        text = b'\x33\xc0\xc3\x0f\x1f\x00\xcc\xcc'
+        self.assertEqual(bft.nop_tail(text, 4), 2)
+        self.assertEqual(bft.nop_tail(text, 6), 0)
+        rows = [{'rva': 0x1000, 'size': 4, 'kind': 'ordinary'}]
+        counts, _ = bft.reconcile(rows, {0x1000: [(0x1000, 0x1004)]}, 0x1000, text)
+        self.assertEqual((counts['padding_bytes'], counts['unexplained_bytes']), (4, 0))
+
+    def test_classify_residual_gaps_counts_jcc_rel32_as_code(self):
+        import struct
+        text = bytearray(0x50)
+        text[0:6] = b'\x0f\x84' + struct.pack('<i', 0x1040 - (0x1000 + 6))
+        self.assertEqual(bft.classify_residual_gaps([(0x1040, 0x1048, 8)], 0x1000, bytes(text)), (0, 0))
+
+    def test_reference_hints_stay_unexplained(self):
+        import struct
+        # row [0x1000, 0x1010) with a lea to 0x1020; uncovered [0x1010, 0x1030) of non-padding bytes
+        text = bytearray(b'\x90' * 0x10 + b'\x41' * 0x20)
+        text[0:7] = b'\x48\x8d\x05' + struct.pack('<i', 0x1020 - (0x1000 + 7))
+        rows = [{'rva': 0x1000, 'size': 0x10, 'kind': 'ordinary'}]
+        counts, _ = bft.reconcile(rows, {0x1000: [(0x1000, 0x1010)]}, 0x1000, bytes(text))
+        self.assertEqual(counts['unexplained_bytes'], 0x20)
+        self.assertEqual(counts['unexplained_rip_referenced_bytes'], 0x20)
+        self.assertEqual(counts['unexplained_no_reference_found_bytes'], 0)
+        self.assertIn('unexplained 32 (', bft.reconcile_line(counts))
+        self.assertIn('rip-referenced 32', bft.reconcile_line(counts))
 
 
 if __name__ == '__main__':

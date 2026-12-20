@@ -34,6 +34,12 @@ class PrCheckWorkflow(unittest.TestCase):
         self.assertEqual(self.text.count("if: needs.shape.outputs.mapping == 'true'"), 1)
         self.assertNotIn('secrets.', self.text)
 
+    def test_a_draft_is_compiled_once_when_marked_ready(self):
+        # Contributor PRs open as drafts; compiling the draft too would run the hash job twice per PR.
+        hash_condition = self.text.split('\n  hash:', 1)[1].split('runs-on:', 1)[0]
+        self.assertIn('!github.event.pull_request.draft', hash_condition)
+        self.assertIn('ready_for_review', self.text.split('jobs:', 1)[0])
+
 
 class CheckWorkflowCacheCleanup(unittest.TestCase):
     text = (WORKFLOWS / 'check.yml').read_text()

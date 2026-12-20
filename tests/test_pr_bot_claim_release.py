@@ -88,6 +88,34 @@ class ReleaseIdleClaims(unittest.TestCase):
         self.finish(pr, summary={'blocked': 'record', 'merge': False, 'verdicts': {}})
         self.assertEqual(self.run_pass([pr]), [])
 
+    def test_a_head_backing_off_after_repeated_failures_gives_its_claim_back_until_it_is_due(self):
+        pr = listing(14)
+        state = pr_bot.State(self.dir, 14, pr['headRefOid'])
+        state.set('failure', dict(signature='HostFailure: x', count=pr_bot.FAILURE_THRESHOLD, next=5000.0,
+                                  posted=True))
+        self.assertEqual(pr_bot.release_idle_claims(self.bot, [pr], self.dir, set(), None, self.gh, now=4000.0), [14])
+        self.claims.released.clear()
+        # Due again (or below the threshold, still retried every tick): the bot is working on it and keeps it.
+        self.assertEqual(pr_bot.release_idle_claims(self.bot, [pr], self.dir, set(), None, self.gh, now=6000.0), [])
+        state.set('failure', dict(signature='HostFailure: x', count=1, next=5000.0, posted=False))
+        self.assertEqual(pr_bot.release_idle_claims(self.bot, [pr], self.dir, set(), None, self.gh, now=4000.0), [])
+
+    def test_a_head_backing_off_on_a_wait_keeps_its_claim(self):
+        # Another host would wait on the same hash run or red main, and would repeat the compare already run here.
+        pr = listing(17)
+        state = pr_bot.State(self.dir, 17, pr['headRefOid'])
+        for why in ('hash check has not finished; slot released for waiting PRs', 'main red at abc1234; holding merges'):
+            state.set('failure', dict(signature=f'Waiting: {why}', count=pr_bot.FAILURE_THRESHOLD + 2, next=5000.0,
+                                      posted=False))
+            self.assertEqual(pr_bot.release_idle_claims(self.bot, [pr], self.dir, set(), None, self.gh, now=4000.0),
+                             [])
+
+    def test_a_head_the_breaker_blocked_gives_its_claim_back(self):
+        pr = listing(15)
+        pr_bot.State(self.dir, 15, pr['headRefOid'])
+        self.bot.bot_error_blocked = lambda p: p['number'] == 15
+        self.assertEqual(self.run_pass([pr, listing(16)]), [15])
+
     def test_a_dry_run_releases_nothing(self):
         pr = listing(11, mergeable='CONFLICTING')
         self.finish(pr, summary={'blocked': 'conflict', 'merge': False, 'verdicts': {}})

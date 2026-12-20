@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x69bba0",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "Early return on null process with inline RTTI loop (209 vs 231 B)",
+        "Outer if(currentProcess) with nested if(!face) and CastToFaceGenNiNode helper (226 vs 231 B, shrink-wraps a callee-saved register)",
+        "Early return on cached face and early return on resolved faceNode (181 B and 216 B)"
+      ],
+      "still_differs": "Candidate either merges the cached-face and non-playable-race exits into one shared return block or assigns the resolved face pointer into the cached-face register instead of returning it via a separate epilogue",
+      "suspected_cause": "MSVC exit-block deduplication and register shrink-wrapping interact with the three separate return paths of the original RTTI lookup",
+      "best_similarity": 57.14,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "gemini-4-neon-high",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

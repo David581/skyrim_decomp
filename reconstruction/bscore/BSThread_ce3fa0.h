@@ -1,68 +1,40 @@
-// Source exposure: mixed (names and declarations from the sibling decompilation; the pinned image listing).
-// Code origin: adapted from the sibling decompilation named in the .cpp; stand-in declarations come from it too.
+// Source exposure: mixed (CrashLogger PDB declarations; compared functions from the pinned image).
+// Code origin: original; the listing and CrashLogger PDB declarations only
 // SPDX-License-Identifier: CC0-1.0
-// BSThread: CRASHLOGGER_PDB(59818@2026.10.24)
-// BSThread::ctor: CRASHLOGGER_PDB(59818@2026.10.24)
-// BSThread: GUESS(low); placeholder name
+// BSThread, BSThread::ctor, lock, thread, ownerThread, threadID, ownerThreadID, initialized: CRASHLOGGER_PDB(59818@2026.10.24)
+// BSThreadCriticalSection, InitializeCriticalSection, pad49, pad4A, pad4C: GUESS(low)
 #pragma once
 
-extern void(* Data00fdf054)(void*);
+#include <cstddef>
+#include <cstdint>
 
-struct BSThreadCriticalSectionPC;
+struct BSThreadCriticalSection
+{
+    void* debugInfo;          // 00
+    std::int32_t lockCount;   // 08
+    std::int32_t recursionCount;  // 0C
+    void* owningThread;       // 10
+    void* lockSemaphore;      // 18
+    std::uintptr_t spinCount; // 20
+};
+static_assert(sizeof(BSThreadCriticalSection) == 0x28, "BSThreadCriticalSection size");
 
-class BSThreadCriticalSectionPC
+extern "C" __declspec(dllimport) void __stdcall InitializeCriticalSection(BSThreadCriticalSection* a_criticalSection);
+
+class BSThread
 {
 public:
-    void* DebugInfo;
-    long LockCount;
-    long RecursionCount;
-    void* OwningThread;
-    void* LockSemaphore;
-    unsigned long SpinCount;
+    BSThread();  // compared: 0xce3fa0
+    virtual ~BSThread();
+
+    BSThreadCriticalSection lock;  // 08
+    void* thread;                  // 30
+    void* ownerThread;             // 38
+    std::uint32_t threadID;        // 40
+    std::uint32_t ownerThreadID;   // 44
+    bool initialized;              // 48
+    std::uint8_t pad49;            // 49
+    std::uint16_t pad4A;           // 4A
+    std::uint32_t pad4C;           // 4C
 };
-
-class ctor
-{
-public:
-    enum StackSize  // values: Xbox PDB ctor::StackSize
-    {
-        INHERIT_MAIN = 0,
-        SMALL_STACK_SIZE = 16384,
-        MEDIUM_STACK_SIZE = 32768,
-        LARGE_STACK_SIZE = 65536,
-        MAINTHREAD_STACK_SIZE = 131072
-    };
-
-    ctor();
-    virtual ~ctor();
-    virtual unsigned int ThreadProc();
-
-    void Initialize(StackSize aeStackSize, const char* apName, bool bSuspend);
-    void Initialize(int aeStackSize, const char* apName, bool bSuspend);
-    void SetThreadPriority(int aiPriority);
-    void SetSchedulingPriority(unsigned int priority);
-    void SetSchedulingPriority(int priority);
-    void SetName(const char* apName);
-    void SetPriority(int priority);
-    void Wakeup();
-    void Run();
-    unsigned int GetThreadID();
-    bool TESAnimGroup_GetDecal();
-    void Func00aa6430(int aeStackSize, const char* apName, bool bSuspend);
-    void Func00aa6540(const char* apName);
-    void Func00aa6550(unsigned int priority);
-    void Func00aa6550(int priority);
-    void Func00aa6560(int aiPriority);
-
-    BSThreadCriticalSectionPC CriticalSection;
-    void* m_pThreadHandle;
-    void* m_pCurrentThreadHandle;
-    unsigned int m_uiCreatedThreadId;
-    unsigned int m_uiCurrentThreadId;
-    bool m_bThreadStarted;
-    unsigned char unk2D[3];
-};
-
-struct BSThread
-{
-};
+static_assert(sizeof(BSThread) == 0x50, "BSThread size");

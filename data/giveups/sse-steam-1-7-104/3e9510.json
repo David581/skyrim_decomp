@@ -18,6 +18,26 @@
       "best_code": {
         "kind": "none"
       }
+    },
+    {
+      "category": "register-schedule",
+      "tried": [
+        "a plain word loop, which the compiler fully unrolls (the earlier give-up's cause)",
+        "a pair-step loop, which reproduces the target's five-step counted loop",
+        "direct indexing against a record reference",
+        "a local values pointer",
+        "two parameter type spellings"
+      ],
+      "still_differs": "The destination, key, object and index sit in other registers, and the record address is split rather than folded.",
+      "suspected_cause": "register allocation",
+      "best_similarity": 57.42,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "GLM-5.4",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }

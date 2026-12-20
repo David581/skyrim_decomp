@@ -1,0 +1,11 @@
+// Source exposure: binary-analysis (the pinned image listing).
+// Code origin: original reconstruction written from the pinned image listing.
+// SPDX-License-Identifier: CC0-1.0
+// 0x918eb0 Obj918eb0::Obj918eb0
+// CI hash: 0x918eb0 ??0Obj918eb0@@QEAA@PEAX@Z
+// Adapted bodies: none.
+#include "Obj918eb0.h"
+Obj918eb0::Obj918eb0(void* a_value) :
+    unk00(a_value)
+{
+}

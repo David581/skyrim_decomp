@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x2bb9a0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "a result variable against plain returns",
+        "mutating the parameter, a separate local and a self-referencing ternary for the form-type filter",
+        "a signed return on the NPC callee",
+        "explicit greater-than-zero forms",
+        "a merged tail"
+      ],
+      "still_differs": "The result flag, the shared epilogue and all branch shapes match; the target homes the object and the form argument the other way round.",
+      "suspected_cause": "the NPC callee's one-argument signature, needed for the third argument setup",
+      "best_similarity": 46.63,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "GLM-5.4",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+// Source exposure: binary-analysis (the pinned image listing).
+// Code origin: original reconstruction written from the pinned image listing.
+// SPDX-License-Identifier: CC0-1.0
+// 0x643d80 Obj643d80::Obj643d80
+// CI hash: 0x643d80 ??0Obj643d80@@QEAA@AEBV0@@Z
+// Adapted bodies: none.
+#include "Obj643d80.h"
+Obj643d80::Obj643d80(const Obj643d80& a_other) :
+    unk00(a_other.unk00)
+{
+}

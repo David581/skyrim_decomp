@@ -1,21 +1,13 @@
-// Source exposure: mixed (community headers and the pinned image listing).
-// Code origin: existing unit plus original reconstruction of Function3ab500. Stamped as a twin of matched 0x3ab280 (skyrim_shared/quest/BGSSceneActionDialogue): source copied, names replaced by placeholders.
-// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// 0xc363a0 Ownerc363a0::GetEmotionType
+// Source exposure: mixed (existing project stand-ins and the pinned image listing).
+// Code origin: original field reader from the listing, retaining the project's placeholder owner name
+// SPDX-License-Identifier: CC0-1.0
+// 0xc363a0 Ownerc363a0::GetValue38
+// CI hash: 0xc363a0 ?GetValue38@Ownerc363a0@@QEBAIXZ
+// Adapted bodies: none
 #include "Ownerc363a0.h"
 
-template <class T>
-static T& RawAt(const void* a_base, std::ptrdiff_t a_offset)
+// Return the stored 32-bit value.
+std::uint32_t Ownerc363a0::GetValue38() const
 {
-    return *reinterpret_cast<T*>(const_cast<std::uint8_t*>(reinterpret_cast<const std::uint8_t*>(a_base)) + a_offset);
-}
-
-Ownerc363a0::Ownerc363a0()
-{
-}
-
-// guess: same compiled code as matched 0x3ab280 apart from relocated fields; its role here is not established.
-EmotionType Ownerc363a0::GetEmotionType() const
-{
-    return static_cast<EmotionType>(RawAt<std::uint32_t>(this, 0x38));
+    return value38;
 }

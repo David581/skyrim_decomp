@@ -69,6 +69,36 @@ class Hops(unittest.TestCase):
             problems = contrib_validation.source_problems(root, ['reconstruction/a/Widget.h'], 'build')
             self.assertTrue(any('assembly-or-pragma-operator' in p for p in problems), problems)
 
+    def test_unchanged_companion_without_code_origin_and_paired_header_match_prereview(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            write(root, 'reconstruction/a/Shared.h',
+                  '// Source exposure: binary-analysis\n// Widget: GUESS(low)\n#pragma once\nclass Widget {};\n')
+            write(root, 'reconstruction/a/Shared.cpp',
+                  '// Source exposure: binary-analysis\n// Code origin: original\n#include "Shared.h"\n')
+            write(root, 'reconstruction/a/Legacy.cpp',
+                  '#include "Shared.h"\nvoid LegacyFn() {}\n')
+            # Real unmocked linters: neither unchanged Legacy.cpp nor paired Shared.h triggers missing Code origin.
+            problems = contrib_validation.source_problems(
+                root, ['reconstruction/a/Shared.h'], 'build', companions=['reconstruction/a/Legacy.cpp'])
+            self.assertFalse(any('missing reconstruction origin statement' in p for p in problems), problems)
+            self.assertFalse(any('Legacy.cpp' in p for p in problems), problems)
+
+    def test_guard_still_runs_on_unchanged_companions(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            self.make(root, '')
+            write(root, 'reconstruction/a/Legacy.cpp', '#include "Widget.h"\nvoid LegacyFn() {}\n')
+
+            def refuse(name, _blob):
+                if name.endswith('Legacy.cpp'):
+                    raise ValueError('blocked')
+
+            problems = contrib_validation.source_problems(
+                root, ['reconstruction/a/Widget.h'], 'build',
+                guard=refuse, companions=['reconstruction/a/Legacy.cpp'])
+            self.assertTrue(any('Legacy.cpp' in p and 'publication guard: blocked' in p for p in problems), problems)
+
 
 if __name__ == '__main__':
     unittest.main()

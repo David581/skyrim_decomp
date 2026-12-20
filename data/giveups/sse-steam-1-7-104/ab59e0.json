@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xab59e0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Started at the next index and skipped sentinel keys up to the inclusive limit."
+      ],
+      "still_differs": "At equal size the table limit copy and register assignments differ.",
+      "suspected_cause": "The lifetime of the limit may depend on the initial bounds test.",
+      "best_similarity": 56.36,
+      "similarity_basis": "31 of 55 aligned matching bytes in best comparison",
+      "model": "deepseek-v4.1-flash",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

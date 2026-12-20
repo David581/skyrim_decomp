@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xbbea80",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "a ternary that keeps zero for a negative product and a standard minimum against one otherwise",
+        "the fast-float recipe so the comparison has no unordered test",
+        "the bounds written as nested minimum and maximum calls in either order: a branchless layout that does not match",
+        "the lower bound as a named constant, as an integer literal and as a double literal: the same single row differs"
+      ],
+      "still_differs": "one short return path differs: the candidate builds the zero result again where the target copies the register the compare already cleared",
+      "suspected_cause": "the original probably returned the same cleared value through a spelling that lets the compiler copy it, such as a named zero local shared by both paths",
+      "best_similarity": 90.91,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "account:zai-individual-coding-plan/GLM-5.4",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}
