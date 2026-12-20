@@ -28,7 +28,7 @@ BSShadowFrustumLight::BSShadowFrustumLight(float a_fov, float a_arg2, float a_ne
     // the half angle is kept between one and one hundred sixty degrees, in radians
     float rawAngle = a_fov * 0.5f;
     float cappedAngle = rawAngle < 2.792527f ? rawAngle : 2.792527f;
-    unk560 = tanf(cappedAngle > 0.01745329f ? cappedAngle : 0.01745329f);
+    unk560 = tanf(cappedAngle > 0.017453292f ? cappedAngle : 0.017453292f);
     unk564 = unk560;
     NiCamera* camera = shadowmapDescriptors[0].camera;
     NiFrustum frustum(false);

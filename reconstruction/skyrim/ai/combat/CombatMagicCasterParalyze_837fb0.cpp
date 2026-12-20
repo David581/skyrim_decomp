@@ -8,5 +8,5 @@
 // Returns 5 when the target's value at 0x38 is below the threshold, otherwise 4.
 std::int32_t CombatMagicCasterParalyze::Function837fb0()
 {
-    return 4 + static_cast<std::int32_t>(target10->value38 < 0.5f);
+    return 4 + static_cast<std::int32_t>(target10->value38 < 10.0f);
 }

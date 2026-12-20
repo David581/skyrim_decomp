@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x326010",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "User-defined BSTArray destructor with base inheritance (exact 115 bytes, EH and unwind match, pure callee-saved register swap)",
+        "BSTArray composition with Clear helper and member-destructor LoopData wrapper (same 115-byte register swap)",
+        "Explicit cuePoints.Clear call in destructor body (matches target callee-saved register, 110 vs 115 bytes on size reset)",
+        "Allocator base plus count member in BSTArray (same 115-byte register swap)"
+      ],
+      "still_differs": "With user-defined array destructor, all 30 instructions, 115-byte size, unwind and EH data match except the callee-saved register chosen for this; calling Clear explicitly chooses the right register but shortens the size-zeroing path by 5 bytes",
+      "suspected_cause": "MSVC callee-saved register priority tie (Rule 12) between this and the folded array pointer inside the destructor EH frame",
+      "best_similarity": 73.91,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "gemini-4-neon-high",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

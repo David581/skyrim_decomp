@@ -9,5 +9,5 @@
 // otherwise 4.
 std::int32_t CombatMagicCasterBoundItem::Function836be0()
 {
-    return 4 + (0.5f > data->value38);
+    return 4 + (30.0f > data->value38);
 }

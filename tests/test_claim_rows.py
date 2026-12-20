@@ -281,7 +281,7 @@ class Host1LateRowTests(unittest.TestCase):
 
     def test_a_retry_merges_main_into_the_branch_so_the_base_moves(self):
         merged = []
-        self.bot.merge_main_into_branch = lambda pr: merged.append(pr) or 'f' * 40
+        self.bot.merge_main_into_branch = lambda pr, **_: merged.append(pr) or 'f' * 40
         with self.assertRaises(pr_bot.Waiting):
             self.bot.host1(7, HEAD, [0x10, 0x20], self.state, {})
         self.assertEqual(merged, [{'number': 7, 'headRefOid': HEAD}])

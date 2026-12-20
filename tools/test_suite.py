@@ -2,6 +2,7 @@
 """Run the full unittest inventory in isolated processes, with no exclusions."""
 import argparse
 from concurrent.futures import ProcessPoolExecutor, as_completed
+import http.client
 import json
 import multiprocessing
 from multiprocessing.connection import wait
@@ -15,13 +16,14 @@ import threading
 import time
 import traceback
 import unittest
+from unittest import mock
 
 
 # Whole-tree fixtures, mutation sweeps and bot replays take more time per test than
 # the usual small synthetic cases. Keep their observed costs spread across runners.
 SHARD_WEIGHTS = {
     'test_pr_bot_replay.ChunkedReviewTests': 185,
-    'test_contrib.IntakeTests': 180,
+    'test_contrib.IntakeTests': 55,
     'test_match_gate.IntegratedRecordFirst': 160,
     'test_match_gate.IntegratedRecordSecond': 160,
     'test_match_gate.IntegratedRecordThird': 160,
@@ -170,9 +172,15 @@ def failures_of(result):
     return out
 
 
+def _forbid_http(conn):
+    raise AssertionError(f'unmocked HTTP connection in unit test: {conn.host}:{conn.port}')
+
+
 def run_module(ids, result_path):
     suite = unittest.defaultTestLoader.loadTestsFromNames(ids)
-    result = unittest.TextTestRunner(stream=sys.stdout, verbosity=2, resultclass=NamingResult).run(suite)
+    with mock.patch.object(http.client.HTTPConnection, 'connect', _forbid_http), \
+            mock.patch.object(http.client.HTTPSConnection, 'connect', _forbid_http):
+        result = unittest.TextTestRunner(stream=sys.stdout, verbosity=2, resultclass=NamingResult).run(suite)
     result_path.write_text(json.dumps(dict(run=result.testsRun, skipped=len(result.skipped),
                                            failures=failures_of(result))))
     return 0 if result.wasSuccessful() else 1

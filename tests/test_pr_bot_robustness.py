@@ -451,9 +451,16 @@ class AttemptTests(WorkDir):
 
     def test_the_same_host_failure_again_and_again_stops_the_retries_until_a_push_or_deploy(self):
         bot = self.bot_failing_with(pr_bot.HostFailure('verifier host timed out (t-0)'))
+        released = []
+        class _Claims:
+            def release(self, number, missing_ok=False):
+                released.append((number, missing_ok))
+                return True
+        bot.pr_claims = _Claims()
         now = self.fail_until_blocked(bot)
         self.assertEqual(bot.runs, pr_bot.HOST_BREAKER_THRESHOLD)
         self.assertTrue(bot.bot_error_blocked(PR))
+        self.assertEqual(released, [(7, True)])
         body = bot.comments[0]['body']
         self.assertIn('stopped retrying', body)
         self.assertIn(f'Same failure {pr_bot.HOST_BREAKER_THRESHOLD} times in a row', body)
@@ -465,6 +472,43 @@ class AttemptTests(WorkDir):
         # A new head has its own ledger and runs at once.
         with self.assertRaises(pr_bot.HostFailure):
             bot.attempt(dict(PR, headRefOid='b' * 40), now=now)
+
+    def bot_whose_release_fails_with(self, exc):
+        bot = self.bot_failing_with(pr_bot.HostFailure('verifier host timed out (t-0)'))
+        tries = []
+
+        class _Claims:
+            def release(self, number, missing_ok=False):
+                tries.append(number)
+                raise exc
+        bot.pr_claims = _Claims()
+        return bot, tries
+
+    def test_a_failed_claim_release_at_the_breaker_leaves_the_block_and_the_retry_to_the_idle_sweep(self):
+        bot, tries = self.bot_whose_release_fails_with(pr_bot.pr_claims.ClaimError('PR #7 is an issue, not a PR'))
+        err = io.StringIO()
+        with contextlib.redirect_stderr(err):
+            self.fail_until_blocked(bot)
+        self.assertEqual(tries, [7])
+        self.assertTrue(bot.bot_error_blocked(PR))
+        self.assertIn('stopped retrying', bot.comments[0]['body'])
+        self.assertIn('release_idle_claims will retry', err.getvalue())
+
+    def test_a_gh_failure_releasing_the_claim_at_the_breaker_is_raised_for_the_backoff_and_the_block_stands(self):
+        bot, tries = self.bot_whose_release_fails_with(pr_bot.GhFailure('HTTP 503', 'server'))
+        now = 1000.0
+        with contextlib.redirect_stderr(io.StringIO()):
+            for _ in range(pr_bot.HOST_BREAKER_THRESHOLD - 1):
+                with self.assertRaises(pr_bot.HostFailure):
+                    bot.attempt(PR, now=now)
+                now = pr_bot.State(self.work / 'state', 7, HEAD).get('failure')['next'] + 1
+            with self.assertRaises(pr_bot.GhFailure):
+                bot.attempt(PR, now=now)
+        self.assertEqual(tries, [7])
+        self.assertTrue(bot.bot_error_blocked(PR))
+        self.assertIn('stopped retrying', bot.comments[0]['body'])
+        self.assertIsNone(bot.attempt(PR, now=now + 10 ** 6))  # blocked: no run and no second release
+        self.assertEqual((bot.runs, tries), (pr_bot.HOST_BREAKER_THRESHOLD, [7]))
 
     def test_after_a_deploy_a_blocked_head_runs_again_with_a_fresh_count(self):
         bot = self.bot_failing_with(pr_bot.HostFailure('verifier host timed out (t-0)'))

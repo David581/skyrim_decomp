@@ -10,7 +10,7 @@
 
 float g_sunriseEnd;
 float g_sunsetBegin;
-static const float kSunTimeScale = 1.0f / 255.0f;
+static const float kSunTimeScale = 1.0f / 6.0f;
 
 float Sky::CalcSunriseEnd()
 {

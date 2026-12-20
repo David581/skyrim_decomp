@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x147b3e0",
+  "records": [
+    {
+      "category": "other",
+      "tried": [
+        "plain bool members at offsets 0x1D0 and 0x1D2 with short-circuit null and flag checks"
+      ],
+      "still_differs": "non-volatile flag reads fold into direct memory comparisons and require an explicit false-path zeroing step (35 bytes vs 37 bytes) instead of separate register loads whose zero result falls through",
+      "suspected_cause": "target reads std::atomic<bool> or std::atomic<uint8_t> members whose MSVC load implementation prevents memory-compare folding, which cannot be represented without <atomic> or volatile",
+      "best_similarity": 40.54,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "gemini-4-neon-high",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

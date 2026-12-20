@@ -75,7 +75,7 @@ void TESWaterForm::Function307460(BSWaterShaderMaterial* a_material)
     }
     a_material->unk15C = diff;
 
-    float f154 = unk154 * 100.0f;
+    float f154 = unk154 * 4.0f;
     if (f154 < 1.0f)
     {
         f154 = 1.0f;

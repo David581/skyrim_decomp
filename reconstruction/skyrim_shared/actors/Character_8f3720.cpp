@@ -9,5 +9,5 @@
 void Character::Function8f3720()
 {
     Actor* actor = Actor::Function6c8000();
-    return Function8f1b70(actor->unk44, -1.0f, 0.5f);
+    return Function8f1b70(actor->unk44, g_unk20a3730, g_unk20a3748);
 }

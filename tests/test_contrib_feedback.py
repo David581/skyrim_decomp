@@ -177,8 +177,13 @@ class GhTests(unittest.TestCase):
         self.reviews, self.comments, self.checks = [review()], [comment()], []
         self.failure = None
         self.pr_files, self.blobs = [], {}  # blobs: {(ref, path): text} the self-review coverage query reads
+        self.git_handler = None
 
     def run_gh(self, argv, **kw):
+        if argv[0] == 'git':
+            if self.git_handler is not None:
+                return self.git_handler(argv, **kw)
+            return subprocess.CompletedProcess(argv, 1, b'', b'not a git repository')
         self.calls.append(argv)
         if self.failure:
             if isinstance(self.failure, Exception):
@@ -584,6 +589,83 @@ class GhTests(unittest.TestCase):
         self.assertEqual(self_review.parse(posts[-1]), (HEAD, 'ready', model))
         self.assertEqual(self_review.body_coverage(posts[-1]),
                          {(unit, 0x10): 'unchanged', (unit, 0x20): 'advisory', (unit, 0x30): 'ok'})
+
+    def test_self_review_post_fails_locally_without_github_calls(self):
+        path = Path(self.tmp.name) / 'self-review.txt'
+        path.write_text('not a valid report\n', encoding='utf-8')
+        code, data = self.invoke(('self-review', '1', '--post', str(path), '--json'))
+        self.assertEqual(code, contrib.USAGE)
+        self.assertIn('invalid self-review format', data['error'])
+        self.assertEqual(self.calls, [])
+
+    def test_self_review_post_head_mismatch_stops_before_files_or_blobs(self):
+        path = Path(self.tmp.name) / 'self-review.txt'
+        model = 'test-model'
+        checks = '\n'.join(f'- {label}: none found' for label in self_review.CHECKS)
+        path.write_text(f'Model: {model} · {self_review.CONTEXT} · Head: {OLD}\n\n'
+                        f'Verdict: ready\n\nChecked\n\n{checks}\n\nFindings\n\n- None.\n', encoding='utf-8')
+        code, data = self.invoke(('self-review', '1', '--post', str(path), '--json'))
+        self.assertEqual(code, contrib.FAILED)
+        self.assertIn('head differs', data['error'])
+        self.assertFalse(any('/files?' in ' '.join(c) or '/compare/' in ' '.join(c) or 'graphql' in c for c in self.calls))
+
+    def test_self_review_local_cat_file_batch_skips_graphql(self):
+        unit = 'reconstruction/core/Example.cpp'
+        hdr = 'reconstruction/core/Example.h'
+        self.pr_files = [dict(filename=unit, status='modified')]
+        blobs = {
+            f'{HEAD}:{hdr}': b'',
+            f'{HEAD}:{unit}': b'// 0x10 One\n// 0x20 Two\n',
+            f'{OLD}:{hdr}': b'',
+            f'{OLD}:{unit}': b'// 0x10 One\n',
+        }
+
+        def fake_git(argv, **kw):
+            if argv[1:] == ['cat-file', '--batch-check']:
+                out = f'{HEAD} commit 123\n{OLD} commit 123\n'.encode('ascii')
+                return subprocess.CompletedProcess(argv, 0, out, b'')
+            if argv[1:] == ['cat-file', '--batch']:
+                chunks = []
+                for spec in kw['input'].decode('utf-8').splitlines():
+                    if spec in blobs:
+                        raw = blobs[spec]
+                        chunks.append(f'{"a" * 40} blob {len(raw)}\n'.encode('ascii') + raw + b'\n')
+                    else:
+                        chunks.append(f'{spec} missing\n'.encode('ascii'))
+                return subprocess.CompletedProcess(argv, 0, b''.join(chunks), b'')
+            return subprocess.CompletedProcess(argv, 1, b'', b'')
+
+        self.git_handler = fake_git
+        code, data = self.invoke(('self-review', '1', '--json'))
+        self.assertEqual(code, contrib.OK, data)
+        self.assertIn(f'- {unit}: 0x10 <status or unchanged>, 0x20 <status>', data['brief'])
+        self.assertFalse(any('graphql' in c for c in self.calls))
+
+    def test_self_review_local_cat_file_falls_back_on_errors_and_truncation(self):
+        unit = 'reconstruction/core/Example.cpp'
+        wanted = [(unit, HEAD, unit), (unit, OLD, unit)]
+        bad_outputs = [
+            subprocess.CompletedProcess(['git'], 0, f'{"a" * 40} blob 10\nshort\n'.encode('ascii'), b''),
+            subprocess.CompletedProcess(['git'], 0, f'{"a" * 40} blob 2\nabX'.encode('ascii'), b''),
+            subprocess.CompletedProcess(['git'], 0, f'{"a" * 40} blob notanint\n'.encode('ascii'), b''),
+            subprocess.CompletedProcess(['git'], 0, f'{"a" * 40} blob 1\na\nextra'.encode('ascii'), b''),
+        ]
+        for bad in bad_outputs:
+            def run_bad(argv, **kw):
+                if argv[1:] == ['cat-file', '--batch-check']:
+                    return subprocess.CompletedProcess(argv, 0, f'{HEAD} commit 1\n{OLD} commit 1\n'.encode('ascii'), b'')
+                return bad
+            self.assertIsNone(contrib._local_unit_texts(self.ctx.repo, HEAD, OLD, [unit], wanted, run=run_bad))
+        for exc in (FileNotFoundError('git'), subprocess.TimeoutExpired('git', 10)):
+            def run_exc(argv, **kw):
+                raise exc
+            self.assertIsNone(contrib._local_unit_texts(self.ctx.repo, HEAD, OLD, [unit], wanted, run=run_exc))
+        def run_non_blob(argv, **kw):
+            if argv[1:] == ['cat-file', '--batch-check']:
+                return subprocess.CompletedProcess(argv, 0, f'{HEAD} commit 1\n{OLD} commit 1\n'.encode('ascii'), b'')
+            return subprocess.CompletedProcess(argv, 0, f'{"a" * 40} tree 1\na\n'.encode('ascii'), b'')
+        with self.assertRaises(ValueError):
+            contrib._local_unit_texts(self.ctx.repo, HEAD, OLD, [unit], wanted, run=run_non_blob)
 
     def test_go_and_submit_print_advisory_without_changing_their_result(self):
         for command in ('go', 'submit'):

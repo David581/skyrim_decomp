@@ -174,6 +174,13 @@ def report(lines):
     return Review(metadata[2], verdict, metadata[1])
 
 
+def check_coverage(body, expected):
+    """Raise FormatError when a built comment's Coverage does not account for every expected function."""
+    if expected is not None and (problems := coverage_problems(body_coverage(body), expected)):
+        raise FormatError('self-review coverage does not account for every function in the PR: '
+                          + '; '.join(problems) + '. Rerun with the current brief, which lists them.')
+
+
 def build_comment(result, expected_model=None, expected=None):
     """Add the tool-owned header and disclosure to a fresh subagent's result.
 
@@ -190,10 +197,6 @@ def build_comment(result, expected_model=None, expected=None):
     if expected_model is not None and expected_model != review.model:
         raise FormatError('--model differs from the subagent’s self-reported model ID')
     lines, covered = split_coverage(lines)
-    if expected is not None and (problems := coverage_problems(
-            None if covered is None else coverage(covered), expected)):
-        raise FormatError('self-review coverage does not account for every function in the PR: '
-                          + '; '.join(problems) + '. Rerun with the current brief, which lists them.')
     end = 3 + len(CHECKS)
     sections = [f'<!-- self-review v2 head={review.head} model={review.model} -->', DISCLOSURE,
                 f'Model: {review.model} · {CONTEXT} · Head: {review.head[:8]}', lines[1], lines[2],
@@ -201,6 +204,7 @@ def build_comment(result, expected_model=None, expected=None):
     if covered is not None:
         sections += [COVERAGE, '\n'.join(covered)]
     body = '\n\n'.join(sections) + '\n'
+    check_coverage(body, expected)
     if len(body) > MAX_LENGTH:
         raise FormatError('self-review comment exceeds 60000 characters')
     return body, review

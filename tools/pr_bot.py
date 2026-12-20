@@ -46,6 +46,11 @@ many lines over and which lines count. A claimed RVA with no published target ro
 in the sticky comment.
 Each PR gets at most one bot comment, marked with STICKY, which is edited in place on every new
 head or verdict and never posted again.
+Fix deadline: a status that names something for the author to do (a rejection, a self-review or claim-link hold,
+a conflict, a finished decision with an author-side finding) ends with a "Fix deadline" line, and a PR whose head has
+waited 24 hours from that line is closed by the bot (`close_overdue_prs`), which frees its functions for claims. A
+hold that is the bot's own fault (a host failure, the error breaker, a record, the scan, an unreadable review, a failed
+merge of main, a bot-side verdict) or that leaves nothing to fix never counts.
 """
 import argparse
 import collections
@@ -805,7 +810,8 @@ CONFLICT_COMMENT = 'This PR conflicts with main; merge main into your branch and
 CONFLICT_FILES_LINE = 'Conflicting files:'
 CONFLICT_SHOWN = 8
 # Bumped when `conflicting` learns to resolve or say more, so a head settled on a conflict is looked at again once.
-CONFLICT_LOGIC = 2
+# 3: records whether the bot's own merge of main failed (`conflict_merge_error`), which the fix deadline needs.
+CONFLICT_LOGIC = 3
 
 MAIN_MERGE_MESSAGE = 'Merge main into {branch}'
 
@@ -946,6 +952,48 @@ def conflict_cleared(state, pr):
 # Verdicts that come from the bot's own checks and hosts rather than from a judgement of the PR's content, so a
 # fix to the bot can change them. A review rejection is a paid judgement and is never in this set.
 BOT_SIDE_VERDICTS = frozenset({'fail:record', 'fail:missing', 'fail:host1', 'fail:host2', 'fail:precheck'})
+# Fix deadline (claims policy): a PR whose current head has waited on its author for this long is closed by the
+# bot, and its functions are free to claim again. The clock starts only once the author has been told: the bot's
+# status for that head carries FIX_DEADLINE_NOTICE. A push is a new head, so it starts again. Only a hold with
+# positive evidence of something the author must do counts (`decision_waits_on_author`, `waits_on_author`); a
+# status that says the bot is at fault, or that leaves nothing for the author to fix, never does.
+FIX_DEADLINE = 24 * 3600
+# A head the sweep has not seen waiting for this long (the bot was down, the PR was a draft or moved base) starts
+# its clock again, with the notice, instead of being closed on sight.
+FIX_DEADLINE_RESUME_GAP = 3600
+# Sticky kinds (peer metadata) that wait on the author. `settled` does when its meta carries author=1.
+AUTHOR_WAIT_KINDS = frozenset({'rejected', 'self-review', 'conflict'})
+# Finished decisions blocked on something only the author can change: files outside the allowed paths, a
+# notes/findings review that did not approve, a header change that broke a matched function, re-recorded symbols
+# the PR body must name.
+AUTHOR_BLOCKS = frozenset({'scope', 'review', 'regression', 'rerecord'})
+FIX_DEADLINE_NOTICE = ('**Fix deadline:** this head waits on you. Do what this status asks (push a fix, or post the '
+                       'self-review or claim link it names) within 24 hours, or the bot closes this PR and its '
+                       'functions become free for anyone to claim (claims policy, docs/go.md).')
+OVERDUE_CLOSE_COMMENT = (
+    'Closed: this head waited 24 hours on its author after the bot status below (fix deadline, claims policy in '
+    'docs/go.md). Its functions are free to claim again. To continue, claim them again (`./sr claim`) and open a new '
+    'PR; someone else may claim them first.')
+
+
+def decision_waits_on_author(decision):
+    """True when a finished decision names something the author must fix: a leak the review found, a block in
+    AUTHOR_BLOCKS, or (unblocked, or blocked on companion/stale functions) a failing verdict that is not bot-side.
+    An unreadable review, a decision whose functions are only debt or all match, and every bot-side block do not."""
+    if not decision or decision.get('merge'):
+        return False
+    if BOT_SIDE_VERDICTS & set((decision.get('verdicts') or {}).values()):
+        # As in `decision_meta`: one bot-side verdict makes the whole status the bot's to retry, with no notice.
+        return False
+    blocked = decision.get('blocked')
+    if blocked == 'leak':
+        return decision.get('leak_source') == 'review'
+    if blocked in AUTHOR_BLOCKS:
+        return True
+    if blocked not in (None, 'companion', 'stale'):
+        return False
+    return any(str(v).startswith('fail:') and v not in BOT_SIDE_VERDICTS
+               for v in (decision.get('verdicts') or {}).values())
 # A retry preserves the review and the hash-run result. The scan has its own cache key.
 RETRY_DROPS = ('done', 'commented', 'final_comment', 'summary', 'decision', 'host2', 'host2_why', 'host2_base',
                'precheck', 'records', 'failure', 'bot_error', 'blocked', 'probe_blocked')
@@ -1852,9 +1900,12 @@ def parse_bot_state(body):
 
 
 def visible_sticky(body):
-    """The human-visible sticky body without trailing claim-activity or peer-sync HTML tags."""
+    """The human-visible sticky body without trailing claim-activity or peer-sync HTML tags, and without the fix
+    deadline line, which `sticky_body` derives from the status kind (so a peer's sticky from before the line
+    existed still compares equal)."""
     text = pr_claims.ACTIVITY.sub('', body or '')
     text = BOT_STATE_RE.sub('', text)
+    text = text.replace('\n\n' + FIX_DEADLINE_NOTICE, '')
     return text.strip()
 
 
@@ -1882,6 +1933,8 @@ def decision_meta(head, decision, code_sha=None, leak_policy=None):
                         retry='1' if is_bot_side else '0')
             if blocked:
                 meta['blocked'] = blocked
+            if not is_bot_side and blocked != 'tooling' and decision_waits_on_author(decision):
+                meta['author'] = '1'
             if is_scan and leak_policy:
                 meta['policy'] = leak_policy
     if code_sha and code_sha != 'unknown':
@@ -1889,18 +1942,36 @@ def decision_meta(head, decision, code_sha=None, leak_policy=None):
     return meta
 
 
+def waits_on_author_meta(meta):
+    """True when a sticky with this peer metadata leaves the PR waiting on its author: a rejection, a
+    self-review or claim-link hold, a conflict with main the bot did not fail to resolve itself, or a finished
+    decision that names something for the author to fix (`decision_meta` sets author=1)."""
+    if not meta:
+        return False
+    kind = meta.get('kind')
+    if kind == 'conflict':
+        return meta.get('merge_error') != '1'
+    return kind in AUTHOR_WAIT_KINDS or (kind == 'settled' and meta.get('retry') == '0' and meta.get('author') == '1')
+
+
 def sticky_body(sha, text, batch=False, *, meta=None):
-    """The whole bot comment: current head and outcome only, since earlier heads no longer matter."""
+    """The whole bot comment: current head and outcome only, since earlier heads no longer matter. A status
+    that waits on the author ends with the fix deadline (FIX_DEADLINE_NOTICE)."""
     lines = [STICKY, f'Bot status for head {sha[:8]} (this comment is updated in place on each push).', '', text]
     if batch:
         lines += ['', BATCH_LINE]
+    # Added after any cut below, so a long status keeps it.
+    deadline = ('\n\n' + FIX_DEADLINE_NOTICE) if (waits_on_author_meta(meta) or FIX_DEADLINE_NOTICE in text) else ''
+    if deadline:
+        lines[3] = text.replace('\n\n' + FIX_DEADLINE_NOTICE, '').replace(FIX_DEADLINE_NOTICE, '').rstrip()
     body = '\n'.join(lines)
     tag = format_bot_state(meta) if meta else ''
-    limit = GITHUB_COMMENT_LIMIT - (len(tag) + 1 if tag else 0)
+    limit = GITHUB_COMMENT_LIMIT - (len(tag) + 1 if tag else 0) - len(deadline)
     if len(body) > limit:
         # The sticky marker stays at the top; only the tail is dropped, never a half-line of it.
         notice = '\n\n(comment cut at the GitHub size limit; the checks ran in full)'
         body = body[:limit - len(notice)].rsplit('\n', 1)[0] + notice
+    body += deadline
     return f'{body}\n{tag}' if tag else body
 
 
@@ -5555,9 +5626,9 @@ class Bot:
                     meta = dict(head=head, kind='host-failure',
                                 code=(self.code_sha if self.code_sha != 'unknown' else None))
                     if record['count'] >= HOST_BREAKER_THRESHOLD:
-                        # Stop retrying the same result; release_idle_claims then gives the PR back (#3048). The
-                        # block alone holds the head on this revision, so the backoff is cleared: a deploy retries
-                        # it at once instead of after the last delay.
+                        # Stop retrying the same result and give the PR back below; release_idle_claims retries a
+                        # failed release (#3048). The block alone holds the head on this revision, so the backoff is
+                        # cleared: a deploy retries it at once instead of after the last delay.
                         record['next'] = at
                         state.set('failure', record)
                         state.set('bot_error', dict(signature=error_signature(exc), count=record['count'],
@@ -5571,6 +5642,18 @@ class Bot:
                                                          meta=meta))
                         except (Stop, subprocess.SubprocessError, OSError):
                             pass  # the block stands; the comment is only a courtesy
+                        if self.pr_claims is not None:
+                            try:
+                                self.pr_claims.release(number, missing_ok=True)
+                            except GhFailure as rel_exc:
+                                # The block is saved; a gh failure still belongs to the bot's backoff.
+                                print(f'{stamp()} pr {number}: releasing the claim after host-failure block failed '
+                                      f'({rel_exc}); release_idle_claims will retry', file=sys.stderr, flush=True)
+                                raise
+                            except (Stop, subprocess.SubprocessError, OSError, ValueError, KeyError,
+                                    pr_claims.ClaimError) as rel_exc:
+                                print(f'{stamp()} pr {number}: releasing the claim after host-failure block failed '
+                                      f'({rel_exc}); release_idle_claims will retry', file=sys.stderr, flush=True)
                         return None
                     # Said on every retry past the threshold, so the count and the next try stay current. The ledger
                     # is saved first: a failed comment write must not lose the count, or the breaker never trips.
@@ -7172,12 +7255,15 @@ class Bot:
         summary = dict(pr=pr['number'], head=pr['headRefOid'], blocked='conflict', merge=False, verdicts={})
         if self.dry_run:
             return summary
+        merge_error = False
         try:
-            merged = self.merge_main_into_branch(pr)
+            merged = self.merge_main_into_branch(pr, push_error=True)
         except (Stop, subprocess.SubprocessError, OSError, ValueError) as exc:
             print(f'{stamp()} pr {pr["number"]}: merging main into the branch failed ({type(exc).__name__}: {exc}); '
                   f'asking the author instead', file=sys.stderr, flush=True)
             merged = None
+            # The bot's own attempt failed: the author is asked, but the fix deadline does not run on it.
+            merge_error = True
         if merged:
             summary = dict(pr=pr['number'], head=pr['headRefOid'], blocked=None, merge=False, verdicts={},
                            main_merged=merged)
@@ -7185,8 +7271,11 @@ class Bot:
             self.say(pr['number'], sticky_body(pr['headRefOid'], MAIN_MERGED_COMMENT), create=False)
         else:
             meta = dict(head=pr['headRefOid'], kind='conflict', conflict_logic=CONFLICT_LOGIC,
-                        code=(self.code_sha if self.code_sha != 'unknown' else None))
+                        code=(self.code_sha if self.code_sha != 'unknown' else None),
+                        merge_error='1' if merge_error else None)
             self.say(pr['number'], sticky_body(pr['headRefOid'], conflict_text(self.conflict_files(pr)), meta=meta))
+        # Set either way: a conflict head from before CONFLICT_LOGIC 3 has no value and never counts for the deadline.
+        state.set('conflict_merge_error', merge_error)
         state.set('summary', summary)
         state.set('commented', True)
         state.set('conflict_logic', CONFLICT_LOGIC)
@@ -7215,7 +7304,7 @@ class Bot:
                 names.append(line)
         return names
 
-    def merge_main_into_branch(self, pr, *, dedupe=False):
+    def merge_main_into_branch(self, pr, *, dedupe=False, push_error=False):
         """Merge origin/main into the contributor's branch and push the merge commit; the new head SHA, else None.
 
         Never rebases or force-pushes, so the author's commits stay as they are. Done in a scratch worktree
@@ -7313,6 +7402,10 @@ class Bot:
                               check=False, pr_number=number)
             if pushed.returncode == 0 and self.pr_claims is not None:
                 self.note_claim_activity(number)
+            if pushed.returncode and push_error:
+                # A refused push (auth, network or a race with the author) is the bot's attempt failing, not a
+                # conflict the author left.
+                raise Stop(f'pushing the merge of main to PR #{number} failed')
             return sha if pushed.returncode == 0 else None
         finally:
             with self.root_lock:
@@ -7945,6 +8038,172 @@ def release_idle_claims(bot, prs, directory, inflight, leak_policy, gh, now=None
     return released
 
 
+def waits_on_author(bot, pr, state, leak_policy, now):
+    """True when the bot is done with this head and something only the author can do is named: a rejected
+    precheck, a self-review or claim-link hold the author was told about, a conflict with main the bot did not fail
+    to resolve itself, or a finished decision that `decision_waits_on_author` accepts. A head the bot is stuck on
+    (`idle_on_failure`), a merged one and any hold that is the bot's own fault never wait on the author."""
+    if state.get('merged') or idle_on_failure(bot, pr, state, now):
+        return False
+    summary = state.get('summary') or {}
+    if summary.get('blocked') == 'self-review':
+        said = state.get('self_review_said') or ''
+        # A linked claim the bot could not read may be a GitHub failure on the bot's side.
+        return bool(said) and batch_claims.UNREAD_CLAIM not in said
+    if bot.already_rejected(pr):
+        return True
+    is_newer = getattr(bot, 'code_is_newer', None)
+    if not settled(state, pr, bot.code_sha, leak_policy, is_newer=is_newer):
+        return False
+    if summary.get('blocked') == 'conflict':
+        # False only when `conflicting` (CONFLICT_LOGIC 3) recorded that the bot's own merge of main did not fail.
+        return state.get('conflict_merge_error') is False
+    return decision_waits_on_author({**summary, **(state.get('decision') or {})})
+
+
+def told_status(bot, pr):
+    """(text, body, meta) of this bot's own sticky for the PR's current head, or None when the author was not told
+    this head's status by this bot (no sticky, one for another head, or a peer's, which that peer handles). The text
+    leaves out the deadline line (`sticky_text`)."""
+    comments = bot.bot_comments(pr['number'])
+    if not comments:
+        return None
+    current = comments[-1]
+    body = current.get('body') or ''
+    if (current.get('login') or '').casefold() != bot.login or f'Bot status for head {pr["headRefOid"][:8]} ' not in body:
+        return None
+    return sticky_text(body), body, parse_bot_state(body) or {}
+
+
+def deadline_write(bot, pr, body):
+    """Write the sticky under this bot's claim on the PR, then give the claim back: the head only waits on its
+    author, so the claim would only hold the operator's cap (`release_idle_claims` does the same). A failed write
+    gives it back too."""
+    with bot.claim_pr(pr):
+        try:
+            bot.say(pr['number'], body)
+        finally:
+            if bot.pr_claims is not None:
+                bot.pr_claims.release(pr['number'], missing_ok=True)
+
+
+def start_deadline_clock(bot, pr, state, record, now):
+    """Start (or resume) the head's fix-deadline clock, once its author has been told: the bot's own sticky for the
+    head ends with FIX_DEADLINE_NOTICE, which is added now when it is missing. A clock paused while the head was
+    retried (a deploy) resumes with its old start only when the status text is the same and the head was seen
+    waiting within FIX_DEADLINE_RESUME_GAP; otherwise it starts now. Returns True when the clock runs."""
+    told = told_status(bot, pr)
+    if told is None or told[2].get('kind') == 'closed-overdue':
+        return False
+    text, body, meta = told
+    if FIX_DEADLINE_NOTICE not in body:
+        deadline_write(bot, pr, sticky_body(pr['headRefOid'], text + '\n\n' + FIX_DEADLINE_NOTICE, meta=meta or None))
+    resume = (bool(record) and record.get('text') == text
+              and now - record.get('seen', record['since']) <= FIX_DEADLINE_RESUME_GAP)
+    state.set('waiting', dict(since=record['since'] if resume else now, text=text, meta=meta, seen=now))
+    return True
+
+
+def reopened_overdue(bot, pr, state, record):
+    """A PR this bot closed past the deadline is listed as open again. When GitHub agrees (a listing can lag a
+    close), its sticky gets back the status it waited on in place of the close text, and the clock starts again.
+    True when it was reopened."""
+    live = bot.gh_json('pr', 'view', str(pr['number']), '-R', REPOSITORY, '--json', 'state,headRefOid')
+    if live.get('state') != 'OPEN' or live.get('headRefOid') != pr['headRefOid']:
+        return False
+    state.drop('closed_overdue')
+    state.drop('waiting')
+    told = told_status(bot, pr)
+    if record and told and told[2].get('kind') == 'closed-overdue':
+        deadline_write(bot, pr, sticky_body(pr['headRefOid'], record['text'], meta=record.get('meta') or None))
+    return True
+
+
+def close_overdue_prs(bot, prs, directory, inflight, leak_policy, gh, now=None):
+    """Close every PR whose current head has waited on its author for FIX_DEADLINE after being told (claims
+    policy). The clock (`waiting` in the head's state) starts only once the bot's own status for that head carries
+    the deadline notice (`start_deadline_clock`); a push is a new head, so it starts again. A head that stops
+    waiting pauses its clock; it resumes only with the same status text and within FIX_DEADLINE_RESUME_GAP of last
+    being seen waiting, so a head unseen that long (bot down, draft, other base, a long bot-side hold) starts again.
+    At the deadline the sticky is read again and must still be this bot's, for this head, with the notice and the
+    text the clock started on (otherwise the clock pauses or starts again); the PR is read again and must still be
+    open on the same head; and a self-review or claim-link hold must have been rechecked since its last update.
+    The PR is closed first, then the sticky says why and keeps the status it waited on. A reopened PR gets that
+    status back and starts again. Returns the closed PR numbers; a gh failure stops the pass and backs off."""
+    closed = []
+    if bot.dry_run:
+        return closed
+    now = time.time() if now is None else now
+    for pr in prs:
+        number, head = pr['number'], pr['headRefOid']
+        if number in inflight:
+            continue
+        state = State(directory, number, head)
+        record = state.get('waiting')
+        try:
+            if state.get('closed_overdue') is not None:
+                if not reopened_overdue(bot, pr, state, record):
+                    continue
+                record = None
+            if not waits_on_author(bot, pr, state, leak_policy, now):
+                if record and not record.get('paused'):
+                    state.set('waiting', dict(record, paused=True))
+                continue
+            if not record or record.get('paused') or now - record.get('seen', now) > FIX_DEADLINE_RESUME_GAP:
+                start_deadline_clock(bot, pr, state, record, now)
+                continue
+            if now - record.get('seen', now) >= 600:  # keep the gap check without a state write on every tick
+                state.set('waiting', dict(record, seen=now))
+            if now - record['since'] < FIX_DEADLINE:
+                continue
+            summary = state.get('summary') or {}
+            if summary.get('blocked') == 'self-review' and \
+                    (state.get('recheck_seen') or {}).get('updated') != pr.get('updatedAt'):
+                continue  # answered since the last recheck, perhaps: the recheck lane looks first
+            told = told_status(bot, pr)
+            if told is None:
+                # A peer's status (perhaps a bot fault) replaced this bot's, or the sticky is gone: not told.
+                state.set('waiting', dict(record, seen=now, paused=True))
+                continue
+            if FIX_DEADLINE_NOTICE not in told[1] or told[0] != record['text']:
+                state.set('waiting', dict(record, paused=True))
+                start_deadline_clock(bot, pr, state, None, now)  # a new status: the 24 hours start again
+                continue
+            live = bot.gh_json('pr', 'view', str(number), '-R', REPOSITORY, '--json', 'state,headRefOid')
+            if live.get('state') != 'OPEN' or live.get('headRefOid') != head:
+                continue
+            meta = dict(head=head, kind='closed-overdue', code=(bot.code_sha if bot.code_sha != 'unknown' else None))
+            with bot.claim_pr(pr):
+                try:
+                    bot.run(['gh', 'pr', 'close', str(number), '-R', REPOSITORY], pr_number=number)
+                    state.set('closed_overdue', now)
+                    closed.append(number)
+                    try:
+                        bot.say(number, sticky_body(head, OVERDUE_CLOSE_COMMENT + '\n\nThe status it waited on:\n\n'
+                                                    + record['text'], meta=meta))
+                    except (Stop, subprocess.SubprocessError, OSError, pr_claims.ClaimError) as exc:
+                        print(f'{stamp()} poll: PR #{number} closed past the fix deadline, but its sticky could not '
+                              f'say so ({exc})', file=sys.stderr, flush=True)
+                finally:
+                    # Given back whether or not the close went through; a failed close is tried again next tick.
+                    if bot.pr_claims is not None:
+                        bot.pr_claims.release(number, missing_ok=True)
+        except pr_claims.ClaimError as exc:
+            # Another bot host holds the PR (or this one is at its cap): it, or a later tick, writes or closes it.
+            print(f'{stamp()} poll: PR #{number} waits on its author, but its claim is taken ({exc}); '
+                  'the fix deadline looks again next tick', flush=True)
+            continue
+        except (Stop, subprocess.SubprocessError, OSError, ValueError, KeyError) as exc:
+            delay = gh.failed(exc)
+            print(f'{stamp()} poll: closing overdue PR #{number} failed ({exc}); GitHub calls back off '
+                  f'for {delay:.0f}s', file=sys.stderr, flush=True)
+            break
+    if closed:
+        print(f'{stamp()} poll: closed {len(closed)} PR(s) past the 24-hour fix deadline: '
+              + ', '.join(f'#{n}' for n in closed), flush=True)
+    return closed
+
+
 POOL_SIZE = 3
 # A PR handed to a worker straight from this tick's listing is not read again; one that waited longer for a free
 # slot is, so a head that moved meanwhile is not verified and reviewed for nothing.
@@ -8545,6 +8804,12 @@ def _poll(bot, interval, restart_after, workers, gh, sleep, rounds, refill_every
                 release_idle_claims(bot, pollable(prs, bot.maintainers), directory, inflight, leak_policy, gh)
             except Exception as exc:
                 print(f'{stamp()} poll: releasing idle claims: {error_signature(exc)}', file=sys.stderr, flush=True)
+            try:
+                for number in close_overdue_prs(bot, pollable(prs, bot.maintainers), directory, inflight,
+                                                leak_policy, gh):
+                    candidates = [pr for pr in candidates if pr['number'] != number]
+            except Exception as exc:
+                print(f'{stamp()} poll: closing overdue PRs: {error_signature(exc)}', file=sys.stderr, flush=True)
             audits = 0
             for pr in candidates:
                 try:

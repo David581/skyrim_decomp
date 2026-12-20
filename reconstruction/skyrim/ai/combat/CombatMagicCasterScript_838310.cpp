@@ -9,5 +9,5 @@
 // The owner is kept as the file's class: the listing shows no destructor, vtable store or factory call.
 std::uint32_t CombatMagicCasterScript::Function838310()
 {
-    return !(state->unk38 < 0.5f) ? 4 : 0;
+    return !(state->unk38 < 30.0f) ? 4 : 0;
 }

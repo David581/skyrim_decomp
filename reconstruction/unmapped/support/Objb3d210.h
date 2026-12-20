@@ -1,0 +1,12 @@
+// Source exposure: binary-analysis (the pinned image listing).
+// Code origin: original reconstruction written from the pinned image listing.
+// SPDX-License-Identifier: CC0-1.0
+// Objb3d210, Functionb3d210: GUESS(low) STANDIN; original owner is unknown
+#pragma once
+class Objb3d210
+{
+public:
+    virtual ~Objb3d210();
+};
+
+void Functionb3d210(Objb3d210* a_object);

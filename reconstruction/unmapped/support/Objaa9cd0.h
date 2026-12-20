@@ -1,0 +1,13 @@
+// Source exposure: binary-analysis (the pinned image listing).
+// Code origin: original reconstruction written from the pinned image listing.
+// SPDX-License-Identifier: CC0-1.0
+// Objaa9cd0, g_unk325b020, Functionaa9cd0: GUESS(low) STANDIN; original owner is unknown
+#pragma once
+#include <cstdint>
+extern std::uint8_t g_unk325b020;
+
+class Objaa9cd0
+{
+public:
+    static std::uint8_t* Functionaa9cd0();
+};

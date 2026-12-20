@@ -9,7 +9,7 @@
 // Checks whether the file header version exceeds the supported version and formats a warning.
 bool TESFile::IsHigherVersionThanSupported() const
 {
-    if (!(version <= 1.71f)) {
+    if (!(version <= 1.7101f)) {
         // atomic counter: shared warning-suppression counter modified with interlocked ops
         _InterlockedDecrement(&g_warningSuppressionCount);
         if (g_warningSuppressionCount < 0) {
@@ -17,7 +17,7 @@ bool TESFile::IsHigherVersionThanSupported() const
         }
 
         char message[260];
-        FormatWarningMessage(message, sizeof(message), g_higherVersionFormat, fileName, static_cast<double>(version), 1.71);
+        FormatWarningMessage(message, sizeof(message), g_higherVersionFormat, fileName, static_cast<double>(version), static_cast<double>(1.71f));
 
         // atomic counter: restore shared warning-suppression counter after formatting
         _InterlockedIncrement(&g_warningSuppressionCount);

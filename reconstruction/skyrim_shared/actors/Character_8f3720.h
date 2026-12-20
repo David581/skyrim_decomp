@@ -1,7 +1,7 @@
 // Source exposure: binary-analysis (the pinned image listing).
 // Code origin: original, from the pinned image listing.
 // Character, Function8f3720, Function8f1b70: GUESS(low)
-// Actor, Function6c8000, unk44: GUESS(low)
+// Actor, Function6c8000, unk44, g_unk20a3730, g_unk20a3748: GUESS(low)
 #pragma once
 
 #include <cstddef>
@@ -24,6 +24,9 @@ public:
     float         unk44;  // 44
 };
 static_assert(offsetof(Actor, unk44) == 0x44, "Actor::unk44 offset");
+
+extern const float g_unk20a3730;  // 0x20a3730
+extern const float g_unk20a3748;  // 0x20a3748
 
 class Character
 {

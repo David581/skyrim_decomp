@@ -14,13 +14,13 @@ bool Obj330690::GetStartingAngle(Ref330690* ref, std::uintptr_t axis, void*, dou
         ref->GetStartingAngle(&angle);
         switch (static_cast<std::uint32_t>(axis)) {
         case 'X':
-            *result = static_cast<double>(angle.x * 57.29578f);
+            *result = static_cast<double>(angle.x * 57.295776f);
             break;
         case 'Y':
-            *result = static_cast<double>(angle.y * 57.29578f);
+            *result = static_cast<double>(angle.y * 57.295776f);
             break;
         case 'Z':
-            *result = static_cast<double>(angle.z * 57.29578f);
+            *result = static_cast<double>(angle.z * 57.295776f);
             break;
         default:
             break;

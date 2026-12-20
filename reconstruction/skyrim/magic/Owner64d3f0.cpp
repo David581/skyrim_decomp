@@ -6,4 +6,4 @@
 #include "Owner64d3f0.h"
 
 // guess: same compiled code as matched 0x5e5c10 apart from relocated fields; its role here is not established.
-float Owner64d3f0::Function64d3f0() const { return 3.0f; }
+float Owner64d3f0::Function64d3f0() const { return 1.0f; }

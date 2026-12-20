@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x18a8c0",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "Ternary fade-node init with o2-fpfast and Rule 16 bit-index helper",
+        "Nested arrow-pointer check with early return on null fade node",
+        "Inline GetFadeNode accessor per Rule 40 before both fade checks"
+      ],
+      "still_differs": "Candidate threads the null arrow pointer straight to the true return instead of clearing the fade node local and re-testing it before the second fade check (98 vs 105 bytes)",
+      "suspected_cause": "MSVC jump-threads the null arrow branch past the second null check, matching the open Rule 40 control-flow wall",
+      "best_similarity": 73.33,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "gemini-4-neon-high",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

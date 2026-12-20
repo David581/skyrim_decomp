@@ -16,6 +16,8 @@ import java.util.*;
 
 import ghidra.app.decompiler.*;
 import ghidra.app.script.GhidraScript;
+import ghidra.app.util.PseudoDisassembler;
+import ghidra.app.util.PseudoInstruction;
 import ghidra.program.model.address.*;
 import ghidra.program.model.listing.*;
 import ghidra.program.model.mem.*;
@@ -37,11 +39,37 @@ public class ExportPack extends GhidraScript {
         return out.isEmpty() ? "-" : String.join(" | ", out);
     }
 
+    // The run of function-less instructions that an earlier analysis decoded a few bytes after `a`,
+    // inside the instruction that really starts at `a` (as in CreateFunctions.java): [start, end] of
+    // the contiguous instructions from the first one after `a`, up to the first gap, function or
+    // 4096 bytes. Null unless a trial decode at `a` (nothing committed) overlaps that first one.
+    private AddressRange strayRun(Address a, FunctionManager fm, Listing listing) {
+        Instruction ins = listing.getInstructionAfter(a);
+        if (ins == null || ins.getMinAddress().subtract(a) > 15) return null;
+        PseudoInstruction trial;
+        try {
+            trial = new PseudoDisassembler(currentProgram).disassemble(a);
+        } catch (Exception e) {
+            return null;
+        }
+        if (trial == null || a.add(trial.getLength()).compareTo(ins.getMinAddress()) <= 0) return null;
+        Address start = ins.getMinAddress(), end = null;
+        while (ins != null && fm.getFunctionContaining(ins.getMinAddress()) == null
+                && ins.getMaxAddress().subtract(start) < 4096) {
+            end = ins.getMaxAddress();
+            Instruction next = listing.getInstructionAfter(end);
+            if (next == null || !next.getMinAddress().equals(end.next())) break;
+            ins = next;
+        }
+        return end == null ? null : new AddressRangeImpl(start, end);
+    }
+
     // Disassemble and create an explicit requested function in memory when the local Ghidra project
     // lacks it (e.g. a fresh ./sr setup project missing #2165's created functions). Under -readOnly
-    // nothing is saved back to disk. The guards are the basic ones of CreateFunctions.java (skip
-    // inside a function, outside executable memory, mid-instruction or on defined data); it does
-    // not clear conflicting stray instruction runs, so such a start stays missing (found=0).
+    // nothing is saved back to disk. The guards are those of CreateFunctions.java: skip inside a
+    // function, outside executable memory, mid-instruction or on defined data; when disassembly
+    // conflicts with a stray run (`strayRun`), clear only that run's code units and retry, and
+    // disassemble the run again if the retry fails too.
     private Function createMissing(Address a, FunctionManager fm, Listing listing) {
         if (fm.getFunctionContaining(a) != null) return null;
         MemoryBlock block = currentProgram.getMemory().getBlock(a);
@@ -50,7 +78,17 @@ public class ExportPack extends GhidraScript {
             if (listing.getInstructionContaining(a) != null) return null;
             if (listing.getDefinedDataContaining(a) != null) return null;
             disassemble(a);
-            if (listing.getInstructionAt(a) == null) return null;
+            if (listing.getInstructionAt(a) == null) {
+                AddressRange run = strayRun(a, fm, listing);
+                if (run == null) return null;
+                listing.clearCodeUnits(run.getMinAddress(), run.getMaxAddress(), false);
+                listing.clearCodeUnits(a, a, false);
+                disassemble(a);
+                if (listing.getInstructionAt(a) == null) {
+                    disassemble(run.getMinAddress());
+                    return null;
+                }
+            }
         }
         Function f = createFunction(a, null);
         return (f != null && fm.getFunctionAt(a) != null) ? f : null;

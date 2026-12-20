@@ -9,7 +9,7 @@
 // Returns true when active, startTime exceeds threshold, and elapsed time exceeds duration.
 bool Obj2a7630::Function2a7630(float a_startTime) const
 {
-    if (!active || a_startTime <= 0.0001f) {
+    if (!active || a_startTime <= -10001.0f) {
         return false;
     }
     return (g_currentTime2a7630 - a_startTime) > duration;

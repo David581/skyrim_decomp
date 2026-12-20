@@ -902,12 +902,15 @@ class ProcessTests(unittest.TestCase):
             bot.process(PR)
         self.assertEqual(bot.seen('git', 'merge'), [])
 
-    def test_the_bot_never_closes_a_contributor_pr(self):
+    def test_only_the_probe_and_fix_deadline_sweeps_close_a_pr(self):
         source = (ROOT / 'tools/pr_bot.py').read_text()
-        # The one close is the owner-only probe sweep, which is tested on its own.
+        # The closes are the owner-only probe sweep and the fix-deadline sweep (a head left waiting on its author for
+        # 24 hours, tests/test_pr_bot_fix_deadline.py); both are tested on their own. A review never closes a PR.
         sweep = source[source.index('    def sweep_probes'):source.index('    def hash_run_completed')]
+        overdue = source[source.index('def close_overdue_prs'):source.index('POOL_SIZE = ')]
         self.assertEqual(sweep.count("'pr', 'close'"), 1)
-        self.assertNotRegex(source.replace(sweep, ''), r"""['"]close['"]|pr close""")
+        self.assertEqual(overdue.count("'pr', 'close'"), 1)
+        self.assertNotRegex(source.replace(sweep, '').replace(overdue, ''), r"""['"]close['"]|pr close""")
         scenarios = [dict(), dict(h2={0x10: 'fail', 0x20: 'fail'}), dict(grep=(True, ['asm-mnemonic'])),
                      dict(files=[{'filename': 'tools/x.py', 'status': 'modified'}]),
                      dict(review=json.dumps({'leak': 'yes', 'functions': {}})), dict(landed=[]), dict(history='leak')]

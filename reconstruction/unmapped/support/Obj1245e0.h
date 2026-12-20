@@ -1,0 +1,12 @@
+// Source exposure: binary-analysis (the pinned image listing).
+// Code origin: original reconstruction written from the pinned image listing.
+// SPDX-License-Identifier: CC0-1.0
+// Obj1245e0, Function1245e0: GUESS(low) STANDIN; original owner is unknown
+#pragma once
+#include "Global369ae40.h"
+
+class Obj1245e0
+{
+public:
+    static std::uint8_t* Function1245e0();
+};

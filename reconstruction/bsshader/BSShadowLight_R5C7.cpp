@@ -24,11 +24,11 @@ BSShadowFrustumLight::BSShadowFrustumLight(float a_fovX, float a_fovY, float a_a
     unk570 = a_farPlane;
     float rawX = a_fovX * 0.5f;
     float cappedX = rawX < 2.792527f ? rawX : 2.792527f;
-    float halfAngleX = cappedX > 0.01745329f ? cappedX : 0.01745329f;
+    float halfAngleX = cappedX > 0.017453292f ? cappedX : 0.017453292f;
     unk560 = tanf(halfAngleX);
     float rawY = a_fovY * 0.5f;
     float cappedY = rawY < 2.792527f ? rawY : 2.792527f;
-    float halfAngleY = cappedY > 0.01745329f ? cappedY : 0.01745329f;
+    float halfAngleY = cappedY > 0.017453292f ? cappedY : 0.017453292f;
     unk564 = tanf(halfAngleY);
     NiCamera* camera = shadowmapDescriptors[0].camera;
     NiFrustum frustum(false);

@@ -6,4 +6,4 @@
 #include "Ownerc53c80.h"
 
 // guess: same compiled code as matched 0x5e5c10 apart from relocated fields; its role here is not established.
-float Ownerc53c80::Functionc53c80() const { return 3.0f; }
+float Ownerc53c80::Functionc53c80() const { return 0.00048828125f; }
