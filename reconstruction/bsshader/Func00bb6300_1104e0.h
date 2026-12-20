@@ -10,7 +10,7 @@ class Owner1104e0
   public:
     Owner1104e0();
     virtual ~Owner1104e0();
-    char unk08[0xF0];
+    char unk08[240];
 };
 
 struct Func00bb6300

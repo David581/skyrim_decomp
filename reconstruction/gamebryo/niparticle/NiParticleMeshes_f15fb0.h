@@ -9,5 +9,5 @@ class NiParticleMeshes
   public:
     NiParticleMeshes();
     virtual ~NiParticleMeshes();
-    char unk08[0x168];
+    char unk08[360];
 };
