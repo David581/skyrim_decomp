@@ -1,8 +1,8 @@
 // Source exposure: binary-analysis (the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below.
 // SPDX-License-Identifier: CC0-1.0
-// BSWaterShaderProperty_152d3a0: STANDIN; the property whose functions surround this one
-// BSGeometry_152d3a0: STANDIN; the merged BSGeometry of BSWaterShaderProperty_152cec0.h has the same member
+// BSWaterShaderProperty_152d3a0: STANDIN EXE_RTTI; the property whose functions surround this one
+// BSGeometry_152d3a0: STANDIN EXE_RTTI; the merged BSGeometry of BSWaterShaderProperty_152cec0.h has the same member
 // HasVertexColors, GetAttributeOffset, kColor, unk000, vertexDesc, a_geometry, a_attribute: GUESS(low)
 #pragma once
 

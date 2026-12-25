@@ -1,7 +1,7 @@
 // Source exposure: mixed (CrashLogger PDB names; community headers; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// TESObjectCELL_2bf7f0: STANDIN; the cell, whose functions surround this one. The merged TESObjectCELL_2bf750.h has cellFlags at the same place
+// TESObjectCELL_2bf7f0: STANDIN EXE_RTTI; the cell, whose functions surround this one. The merged TESObjectCELL_2bf750.h has cellFlags at the same place
 // cellFlags: CRASHLOGGER_PDB(59818@2026.10.24)
 // kIsInteriorCell, kCanTravelFromHere: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // SetCanTravelFromHere, unk00, a_canTravel: GUESS(low)
