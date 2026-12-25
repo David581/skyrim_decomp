@@ -8,5 +8,5 @@
 // Turns a 24-bit sample, kept in the high bits of 32, into a number from -1 to 1.
 float Function34f0(const std::int32_t* a_sample)
 {
-    return ToFloat(*a_sample >> kUnusedBits) / kScale;
+    return SampleConverter::ToFloat(*a_sample >> kUnusedBits) / kScale;
 }

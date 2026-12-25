@@ -8,5 +8,5 @@
 // Turns an unsigned 8-bit sample into a number from -1 to 1.
 float Function35a0(const std::uint8_t* a_sample)
 {
-    return (ToFloat(*a_sample) - kMiddle) / kMiddle;
+    return (SampleConverter::ToFloat(*a_sample) - kMiddle) / kMiddle;
 }

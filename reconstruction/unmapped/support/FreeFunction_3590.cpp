@@ -8,5 +8,5 @@
 // Turns a 16-bit sample into a number from -1 to 1.
 float Function3590(const std::int16_t* a_sample)
 {
-    return ToFloat(*a_sample) / kScale;
+    return SampleConverter::ToFloat(*a_sample) / kScale;
 }
