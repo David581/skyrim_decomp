@@ -7,7 +7,7 @@
 
 #include <cstdint>
 
-#include "SampleToFloat_34e0.h"
+#include "FreeFunction_34e0_ToFloat.h"
 
 // The value of a full-scale sample.
 constexpr float kScale = 8388608.0f;

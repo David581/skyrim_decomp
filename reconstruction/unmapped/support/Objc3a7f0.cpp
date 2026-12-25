@@ -10,9 +10,9 @@
 Objc3a7f0::Objc3a7f0() :
     unk00(0),
     unk04(0),
-    unk10(_mm_setzero_ps()),  // vector unit: clears four lanes
-    unk20(_mm_setzero_ps()),
-    unk30(_mm_setzero_ps()),
-    unk40(_mm_setzero_ps())
+    unk10(ZeroVector()),
+    unk20(ZeroVector()),
+    unk30(ZeroVector()),
+    unk40(ZeroVector())
 {
 }

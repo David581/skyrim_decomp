@@ -7,7 +7,7 @@
 
 #include <cstdint>
 
-#include "SampleToFloat_34e0.h"
+#include "FreeFunction_34e0_ToFloat.h"
 
 // The value of silence, and of a full-scale sample counted from there.
 constexpr float kMiddle = 128.0f;
