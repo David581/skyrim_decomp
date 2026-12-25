@@ -3,8 +3,7 @@
 // SPDX-License-Identifier: CC0-1.0
 // 0x1470830 Object1470580::AsyncSlot00
 // Adapted bodies: none
-// Object1470580, PrimaryBase130a390, AsyncSlot00, Slot04, flag11: declared and labelled in the included headers
-#include "Object13cb690.h"
+#include "Object1470580_1470830.h"
 
 #include <intrin.h>
 
