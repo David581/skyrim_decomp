@@ -1,7 +1,7 @@
 // Source exposure: binary-analysis (the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below.
 // SPDX-License-Identifier: CC0-1.0
-// TextView12f2780, TextBuffer12f2780, GetData, GetSize, data, inlineEnd, unk10, size, local, a_buffer, a_data, a_size: GUESS(low); the merged TextView1262a20.h has this pair for 27 other functions
+// TextView12f2780, TextBuffer12f2780, GetData, GetSize, data, inlineEnd, unk10, size, local, a_buffer, a_data, a_size: GUESS(low); the merged TextView1262a20.h has this pair for 26 other functions
 #pragma once
 
 #include <cstdint>

@@ -17,7 +17,7 @@ std::uint32_t Function1559660(std::uint32_t a_technique)
         shader = 1;
         break;
     }
-    if (g_flag3336405) {
+    if (g_bool3336405) {
         shader |= kFlagBit;
     }
     return shader;

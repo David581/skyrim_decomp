@@ -8,6 +8,7 @@
 // Returns 2 for the three named kinds and 1 for all others.
 std::int32_t Function12f7680(Kind12f7680 a_kind)
 {
+    // The cases stay apart although they agree, each for its own kind.
     std::int32_t result = 1;
     switch (a_kind) {
     case Kind12f7680::kKind2:

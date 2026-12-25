@@ -5,7 +5,7 @@
 // Adapted bodies: none
 #include "AsyncJob_1467700.h"
 
-// Returns how far the job is; a finished one is complete.
+// Returns the progress, or 1 once flag11 is set.
 float AsyncJob_1467700::AsyncSlot01()
 {
     return flag11 ? 1.0f : progress;

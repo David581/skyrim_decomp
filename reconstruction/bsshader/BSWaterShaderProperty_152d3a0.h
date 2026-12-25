@@ -1,9 +1,10 @@
-// Source exposure: binary-analysis (the pinned image listing).
+// Source exposure: mixed (type names in the pinned image; community headers; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below.
-// SPDX-License-Identifier: CC0-1.0
+// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // BSWaterShaderProperty_152d3a0: STANDIN EXE_RTTI; the property whose functions surround this one
 // BSGeometry_152d3a0: STANDIN EXE_RTTI; the merged BSGeometry of BSWaterShaderProperty_152cec0.h has the same member
-// HasVertexColors, GetAttributeOffset, kColor, unk000, vertexDesc, a_geometry, a_attribute: GUESS(low)
+// vertexDesc: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// HasVertexColors, GetAttributeOffset, kColor, unk000, a_geometry, a_attribute: GUESS(low)
 #pragma once
 
 #include <cstddef>

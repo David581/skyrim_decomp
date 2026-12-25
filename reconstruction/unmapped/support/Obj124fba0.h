@@ -1,7 +1,7 @@
 // Source exposure: binary-analysis (the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below.
 // SPDX-License-Identifier: CC0-1.0
-// Obj124fba0, Mesh124fba0, Vertex124fba0, Target11f27c0, Function124fba0, x, y, z, unk00, vertices, mesh, center, g_tolerance20d4d68, g_tolerance20d4d80, a_index: GUESS(low)
+// Obj124fba0, Mesh124fba0, Vertex124fba0, Target11f27c0, Function124fba0, x, y, z, unk00, vertices, mesh, center, g_tolerance20d4d68, g_tolerance20d4d80, a_left, a_right, a_first, a_second, a_index: GUESS(low)
 #pragma once
 
 #include <cstddef>

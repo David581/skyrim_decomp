@@ -5,7 +5,7 @@
 // Adapted bodies: none
 #include "Obj3fdbf0.h"
 
-// Marks the object as closed.
+// Marks the object as closed, if it is not already.
 Obj3fdbf0::~Obj3fdbf0()
 {
     if (isOpen) {
