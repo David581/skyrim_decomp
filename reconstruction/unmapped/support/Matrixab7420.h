@@ -5,7 +5,7 @@
 #pragma once
 
 #include <cstdint>
-#include <emmintrin.h>
+#include <intrin.h>
 
 // Four columns of four numbers.
 struct Matrixab7420

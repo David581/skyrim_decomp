@@ -5,7 +5,7 @@
 // Objfcbaa0, GetNext, g_entrySizes20cf6a8: GUESS(low)
 #pragma once
 
-#include <xmmintrin.h>
+#include <intrin.h>
 #include <cstdint>
 
 #include "Objfcb910_fcb910.h"
