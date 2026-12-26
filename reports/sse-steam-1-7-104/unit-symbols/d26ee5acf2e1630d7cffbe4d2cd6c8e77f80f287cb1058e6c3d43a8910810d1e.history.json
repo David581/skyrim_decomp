@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/d26ee5acf2e1630d7cffbe4d2cd6c8e77f80f287cb1058e6c3d43a8910810d1e.json",
+  "versions": [
+    {
+      "sha256": "d26ee5acf2e1630d7cffbe4d2cd6c8e77f80f287cb1058e6c3d43a8910810d1e",
+      "base": null,
+      "added": [
+        "__imp_DeleteCriticalSection",
+        "??1hkpMultiThreadedSimulation@@UEAA@XZ",
+        "??_7hkpMultiThreadedSimulation@@6B@",
+        "?s_alloc@hkContainerHeapAllocator@@2UAllocator@1@A",
+        "??_7hkpBroadPhaseListener@@6B@",
+        "??1hkpContinuousSimulation@@UEAA@XZ"
+      ]
+    }
+  ]
+}

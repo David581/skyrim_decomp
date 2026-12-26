@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/ac957b24a55f61de1c8b195d337826b2707d6e2580299c83ce8ff4804b35abcf.json",
+  "versions": [
+    {
+      "sha256": "ac957b24a55f61de1c8b195d337826b2707d6e2580299c83ce8ff4804b35abcf",
+      "base": null,
+      "added": [
+        "??0GASButtonProto@@QEAA@PEAVGASStringContext@@PEAVGASObject@@AEBUFunctionRef@@@Z",
+        "??0GASObject@@QEAA@PEAVGASStringContext@@@Z",
+        "??_7ButtonObjectdd63a0@@6BCollectedBase@@@",
+        "??_7ButtonObjectdd63a0@@6BGASObjectInterface@@@",
+        "?Set__proto__@GASObjectInterface@@UEAAXPEAVGASStringContext@@PEAVGASObject@@@Z",
+        "??_7?$ScriptPrototype@VButtonObjectdd63a0@@@@6BCollectedBase@@@",
+        "??_7?$ScriptPrototype@VButtonObjectdd63a0@@@@6BGASObjectInterface@@@",
+        "??_7?$ScriptPrototype@VButtonObjectdd63a0@@@@6B@",
+        "?Attachd13210@GASPrototypeBase@@QEAAXPEAVGASObject@@PEAVGASStringContext@@AEBUFunctionRef@@@Z",
+        "??_7GASButtonProto@@6BCollectedBase@@@",
+        "?g_functions1a38c90@@3QBUNameFunction@@B",
+        "??_7GASButtonProto@@6BGASObjectInterface@@@",
+        "??_7GASButtonProto@@6B@",
+        "?AddFunctionsd13360@GASPrototypeBase@@QEAAXPEAVGASObject@@PEAVGASStringContext@@PEBUNameFunction@@AEBUMemberFlags@@@Z",
+        "?SetMember0A@GASObject@@UEAA_NPEAVGASStringContext@@AEBUGASString@@AEBVGASValue@@AEBUMemberFlags@@@Z",
+        "??1GASValue@@QEAA@XZ",
+        "?g_text1a29770@@3QBDB",
+        "?StringBased09b20@GASStringManager@@QEAAPEAUGASStringNode@@PEBD_KI@Z",
+        "?ReleaseNode@GASStringNode@@QEAAXXZ",
+        "?g_string1842800@@3QBDB",
+        "?g_text1a29820@@3QBDB",
+        "?g_text1a297c8@@3QBDB",
+        "?g_text1a29798@@3QBDB"
+      ]
+    }
+  ]
+}

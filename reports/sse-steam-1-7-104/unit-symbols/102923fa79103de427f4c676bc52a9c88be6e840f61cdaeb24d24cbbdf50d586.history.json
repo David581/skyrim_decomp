@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/102923fa79103de427f4c676bc52a9c88be6e840f61cdaeb24d24cbbdf50d586.json",
+  "versions": [
+    {
+      "sha256": "102923fa79103de427f4c676bc52a9c88be6e840f61cdaeb24d24cbbdf50d586",
+      "base": null,
+      "added": [
+        "__real@3f800000",
+        "?Function1001b80@@YA_NPEAUBSParentVelocityModifier_1001b80@@MPEAUParticles_1001b80@@@Z",
+        "?g_point331c458@@3UPoint_1001b80@@B"
+      ]
+    }
+  ]
+}

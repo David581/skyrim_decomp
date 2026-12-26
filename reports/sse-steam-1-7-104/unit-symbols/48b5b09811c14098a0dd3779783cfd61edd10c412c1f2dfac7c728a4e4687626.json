@@ -1,0 +1,210 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "__std_terminate": {
+      "rva": 22714318,
+      "size": 6
+    },
+    "?WriteToSaveGame@FleePackage@@QEAAXPEAVBGSSaveGameBuffer@@@Z": {
+      "rva": 8107184,
+      "size": 471
+    },
+    "?ReadFromSaveGame@FleePackage@@QEAAXPEAVBGSLoadGameBuffer@@@Z": {
+      "rva": 8107664,
+      "size": 419
+    },
+    "?WriteToSaveGame@TESPackage@@QEAAXPEAVBGSSaveGameBuffer@@@Z": {
+      "rva": 4838656,
+      "size": null
+    },
+    "?SaveDataEndian@BGSSaveGameBuffer@@QEAAXPEBXIII@Z": {
+      "rva": 6528768,
+      "size": null
+    },
+    "?SaveReference@BGSSaveGameBuffer@@QEAAXAEBV?$BSPointerHandle@VTESObjectREFR@@@@I@Z": {
+      "rva": 1551744,
+      "size": null
+    },
+    "?SaveVariable639cd0@@YAXPEAVBGSSaveGameBuffer@@I@Z": {
+      "rva": 6528208,
+      "size": null
+    },
+    "?GetSmartPointer@?$HandleManager17ebe0@VTESObjectREFR@@@@SA_NAEBV?$BSPointerHandle@VTESObjectREFR@@@@AEAV?$NiPointer@VTESObjectREFR@@@@@Z": {
+      "rva": 1567712,
+      "size": null
+    },
+    "?SaveForm@BGSSaveGameBuffer@@QEAAXPEAVTESForm@@I@Z": {
+      "rva": 6527744,
+      "size": null
+    },
+    "??1?$BSPointerHandleSmartPointer@V?$HandleManager17ebe0@VTESObjectREFR@@@@@@QEAA@XZ": {
+      "rva": 1553952,
+      "size": null
+    },
+    "??1?$NiPointer@VTESObjectREFR@@@@QEAA@XZ": {
+      "rva": 1555616,
+      "size": null
+    },
+    "?LoadPackage49d600@@YAXPEAVTESPackage@@PEAVBGSLoadGameBuffer@@@Z": {
+      "rva": 4838912,
+      "size": null
+    },
+    "?LoadDataEndian@BGSLoadGameBuffer@@QEAAXPEAXII@Z": {
+      "rva": 6520432,
+      "size": null
+    },
+    "?LoadReferenceHandle17a940@@YA_NPEAVBGSLoadGameBuffer@@PEAV?$BSPointerHandle@VTESObjectREFR@@@@@Z": {
+      "rva": 1550656,
+      "size": null
+    },
+    "?LoadVariable637e10@@YAIPEAVBGSLoadGameBuffer@@@Z": {
+      "rva": 6520336,
+      "size": null
+    },
+    "?Reserve@HeapStorage_79b410@@QEAA_NII@Z": {
+      "rva": 13503696,
+      "size": null
+    },
+    "?Grow@HeapStorage_79b410@@QEAA_NIIIII@Z": {
+      "rva": 13503824,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__std_terminate",
+        "rva": "0x15a97ce",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?WriteToSaveGame@FleePackage@@QEAAXPEAVBGSSaveGameBuffer@@@Z",
+        "rva": "0x7bb4b0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ReadFromSaveGame@FleePackage@@QEAAXPEAVBGSLoadGameBuffer@@@Z",
+        "rva": "0x7bb690",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?WriteToSaveGame@TESPackage@@QEAAXPEAVBGSSaveGameBuffer@@@Z",
+        "rva": "0x49d500",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SaveDataEndian@BGSSaveGameBuffer@@QEAAXPEBXIII@Z",
+        "rva": "0x639f00",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SaveReference@BGSSaveGameBuffer@@QEAAXAEBV?$BSPointerHandle@VTESObjectREFR@@@@I@Z",
+        "rva": "0x17ad80",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SaveVariable639cd0@@YAXPEAVBGSSaveGameBuffer@@I@Z",
+        "rva": "0x639cd0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetSmartPointer@?$HandleManager17ebe0@VTESObjectREFR@@@@SA_NAEBV?$BSPointerHandle@VTESObjectREFR@@@@AEAV?$NiPointer@VTESObjectREFR@@@@@Z",
+        "rva": "0x17ebe0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SaveForm@BGSSaveGameBuffer@@QEAAXPEAVTESForm@@I@Z",
+        "rva": "0x639b00",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$BSPointerHandleSmartPointer@V?$HandleManager17ebe0@VTESObjectREFR@@@@@@QEAA@XZ",
+        "rva": "0x17b620",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$NiPointer@VTESObjectREFR@@@@QEAA@XZ",
+        "rva": "0x17bca0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?LoadPackage49d600@@YAXPEAVTESPackage@@PEAVBGSLoadGameBuffer@@@Z",
+        "rva": "0x49d600",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?LoadDataEndian@BGSLoadGameBuffer@@QEAAXPEAXII@Z",
+        "rva": "0x637e70",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?LoadReferenceHandle17a940@@YA_NPEAVBGSLoadGameBuffer@@PEAV?$BSPointerHandle@VTESObjectREFR@@@@@Z",
+        "rva": "0x17a940",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?LoadVariable637e10@@YAIPEAVBGSLoadGameBuffer@@@Z",
+        "rva": "0x637e10",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Reserve@HeapStorage_79b410@@QEAA_NII@Z",
+        "rva": "0xce0cd0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Grow@HeapStorage_79b410@@QEAA_NIIIII@Z",
+        "rva": "0xce0d50",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

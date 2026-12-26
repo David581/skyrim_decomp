@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/3762fe683cd018b15688b1b8df621e241dcaa6c418454b5ad22f3792a7b2e9e4.json",
+  "versions": [
+    {
+      "sha256": "3762fe683cd018b15688b1b8df621e241dcaa6c418454b5ad22f3792a7b2e9e4",
+      "base": null,
+      "added": [
+        "??0hkpBroadPhaseListenerTable@@QEAA@XZ",
+        "??_7hkpNullBroadPhaseListener@@6BhkReferencedObject@@@",
+        "??_7hkpNullBroadPhaseListener@@6BhkpBroadPhaseListener@@@"
+      ]
+    }
+  ]
+}

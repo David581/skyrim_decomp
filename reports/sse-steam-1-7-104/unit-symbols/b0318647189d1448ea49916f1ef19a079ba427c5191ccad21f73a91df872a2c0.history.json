@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/b0318647189d1448ea49916f1ef19a079ba427c5191ccad21f73a91df872a2c0.json",
+  "versions": [
+    {
+      "sha256": "b0318647189d1448ea49916f1ef19a079ba427c5191ccad21f73a91df872a2c0",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?ReportContent@Mods@bnet@@YA_KPEAURequestAgent@@VBSContentId@BSPlatform@@HPEBDV?$function@$$A6AXW4BNetResult@BSPlatform@@_K@Z@std@@@Z",
+        "?Function1252f90@Obj1252f90@@QEAA_NXZ",
+        "?GetText@BSContentId@BSPlatform@@QEBAPEBDXZ",
+        "?ToReportReason_12b43b0@@YA_KH@Z",
+        "??_7?$CopyableCallable@UHandler_1ae01b0@@@?$FunctionImpl@UCopyable@attrib@detail@bnet_std@@$$A6AX$$QEAU?$CallbackParams@Uvoid_t@bnet_std@@VHttpResponseInfo@bnet@@@bnet@@@Z@detail@bnet_std@@6B@",
+        "?Destroy_12cbb30@@YAXPEAVICopyableCallable@?$FunctionImpl@UCopyable@attrib@detail@bnet_std@@$$A6AX$$QEAU?$CallbackParams@Uvoid_t@bnet_std@@VHttpResponseInfo@bnet@@@bnet@@@Z@detail@bnet_std@@@Z",
+        "??_7?$Callback@Uvoid_t@bnet_std@@VHttpResponseInfo@bnet@@@bnet@@6B@",
+        "?GetService@@YAPEAPEAVService_12e8b90@@XZ",
+        "?SendReportContent@@YA?AVAsyncOperationProxy@bnet@@PEAVService_12e8b90@@PEBUReportInfo_12c4c60@@AEBV?$Callback@Uvoid_t@bnet_std@@VHttpResponseInfo@bnet@@@2@@Z",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??0?$BSAsyncRequest@V?$function@$$A6AXW4BNetResult@BSPlatform@@_K@Z@std@@@BSPlatform@@QEAA@AEBVAsyncOperationProxy@bnet@@$$QEAV?$function@$$A6AXW4BNetResult@BSPlatform@@_K@Z@std@@@Z",
+        "?RegisterRequest@BSPlatform@@YAX_KPEAVBSAsyncRequestBase@1@@Z",
+        "?gRequestName_1adfc50@@3QBDB",
+        "?NameRequest@BSPlatform@@YAX_KPEBD@Z",
+        "?Clear@AsyncOperationHandle@bnet@@QEAAXXZ",
+        "??1BSContentId@BSPlatform@@QEAA@XZ",
+        "??1?$function@$$A6AXW4BNetResult@BSPlatform@@_K@Z@std@@QEAA@XZ",
+        "??1?$Callback@Uvoid_t@bnet_std@@VHttpResponseInfo@bnet@@@bnet@@UEAA@XZ",
+        "??1AsyncOperationProxy@bnet@@QEAA@XZ",
+        "??3?$BSAsyncRequest@V?$function@$$A6AXW4BNetResult@BSPlatform@@_K@Z@std@@@BSPlatform@@SAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

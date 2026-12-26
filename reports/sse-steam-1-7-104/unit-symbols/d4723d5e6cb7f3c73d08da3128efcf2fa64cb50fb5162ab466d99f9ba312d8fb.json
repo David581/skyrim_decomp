@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?Stop@VisualEffect@papyrus@@SAXPEAVVM@@IPEAVBGSReferenceEffect@@PEAVTESObjectREFR@@@Z": {
+      "rva": 10602960,
+      "size": 115
+    },
+    "?g_processLists219e570@@3PEAVProcessLists@@EA": {
+      "rva": 35251568,
+      "size": null
+    },
+    "?MarkModelEffectsFinished@ProcessLists@@QEAAXPEAVTESObjectREFR@@PEAVBGSArtObject@@@Z": {
+      "rva": 7885856,
+      "size": null
+    },
+    "?MarkShaderEffectsFinished@ProcessLists@@QEAAXPEAVTESObjectREFR@@PEAVTESEffectShader@@@Z": {
+      "rva": 7885584,
+      "size": null
+    },
+    "?kText199c5d0@@3QBDB": {
+      "rva": 26854864,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?Stop@VisualEffect@papyrus@@SAXPEAVVM@@IPEAVBGSReferenceEffect@@PEAVTESObjectREFR@@@Z",
+        "rva": "0xa1c9d0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_processLists219e570@@3PEAVProcessLists@@EA",
+        "rva": "0x219e570",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?MarkModelEffectsFinished@ProcessLists@@QEAAXPEAVTESObjectREFR@@PEAVBGSArtObject@@@Z",
+        "rva": "0x785420",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?MarkShaderEffectsFinished@ProcessLists@@QEAAXPEAVTESObjectREFR@@PEAVTESEffectShader@@@Z",
+        "rva": "0x785310",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kText199c5d0@@3QBDB",
+        "rva": "0x199c5d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

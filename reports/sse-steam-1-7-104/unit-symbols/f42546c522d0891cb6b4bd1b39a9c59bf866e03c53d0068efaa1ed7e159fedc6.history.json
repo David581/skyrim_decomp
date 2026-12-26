@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/f42546c522d0891cb6b4bd1b39a9c59bf866e03c53d0068efaa1ed7e159fedc6.json",
+  "versions": [
+    {
+      "sha256": "f42546c522d0891cb6b4bd1b39a9c59bf866e03c53d0068efaa1ed7e159fedc6",
+      "base": null,
+      "added": [
+        "?Functione9800@@YAXXZ",
+        "?g_zeroVec_e9800@@3UVec3_e9800@@A",
+        "?g_state_e9800@@3UState_e9800@@A",
+        "?ResetState_e9800@@YAXPEAUState_e9800@@@Z"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,244 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__imp_GetCurrentThreadId": {
+      "rva": 24937536,
+      "size": null
+    },
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "?SetIntImpl@IAnimationGraphManagerHolder@@QEAA_NAEBVBSFixedString@@AEBH@Z": {
+      "rva": 5592304,
+      "size": 342
+    },
+    "?SetFloatImpl@IAnimationGraphManagerHolder@@QEAA_NAEBVBSFixedString@@AEBM@Z": {
+      "rva": 5592656,
+      "size": 363
+    },
+    "?Function555950@IAnimationGraphManagerHolder@@QEAA_NAEBVBSFixedString@@AEBVNiQuaternion@@@Z": {
+      "rva": 5593424,
+      "size": 356
+    },
+    "?SetBoolImpl@IAnimationGraphManagerHolder@@QEAA_NAEBVBSFixedString@@AEB_N@Z": {
+      "rva": 5593792,
+      "size": 344
+    },
+    "?g_memoryContext_tls_0x768@@3IA": {
+      "kind": "thread-local",
+      "tls_offset": 1896,
+      "size": null
+    },
+    "??0BSFixedString@@QEAA@AEBV0@@Z": {
+      "rva": 15405120,
+      "size": null
+    },
+    "??0SpinGuard_6b7b30@@QEAA@AEAVBSSpinLock@@@Z": {
+      "rva": 1679264,
+      "size": null
+    },
+    "?Functionbd31d0@BShkbAnimationGraph@@QEAA_NAEBVBSFixedString@@H@Z": {
+      "rva": 12399056,
+      "size": null
+    },
+    "??1BSFixedString@@QEAA@XZ": {
+      "rva": 15405312,
+      "size": null
+    },
+    "??1GraphManagerPtr_6b7b30@@QEAA@XZ": {
+      "rva": 1555504,
+      "size": null
+    },
+    "??1?$SetVariableFunctor@H@@QEAA@XZ": {
+      "rva": 5594416,
+      "size": null
+    },
+    "??1AutoMemContext@@QEAA@XZ": {
+      "rva": 1340448,
+      "size": null
+    },
+    "??1SpinGuard_6b7b30@@QEAA@XZ": {
+      "rva": 1553872,
+      "size": null
+    },
+    "?Functionbd3100@BShkbAnimationGraph@@QEAA_NAEBVBSFixedString@@M@Z": {
+      "rva": 12398848,
+      "size": null
+    },
+    "??1?$SetVariableFunctor@M@@QEAA@XZ": {
+      "rva": 5594432,
+      "size": null
+    },
+    "?Functionbd32e0@BShkbAnimationGraph@@QEAA_NAEBVBSFixedString@@AEBVNiQuaternion@@@Z": {
+      "rva": 12399328,
+      "size": null
+    },
+    "??1?$SetVariableFunctor@VNiQuaternion@@@@QEAA@XZ": {
+      "rva": 5594464,
+      "size": null
+    },
+    "?Functionbd3040@BShkbAnimationGraph@@QEAA_NAEBVBSFixedString@@_N@Z": {
+      "rva": 12398656,
+      "size": null
+    },
+    "??1?$SetVariableFunctor@_N@@QEAA@XZ": {
+      "rva": 5594480,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__imp_GetCurrentThreadId",
+        "rva": "0x17c8440",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetIntImpl@IAnimationGraphManagerHolder@@QEAA_NAEBVBSFixedString@@AEBH@Z",
+        "rva": "0x5554f0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetFloatImpl@IAnimationGraphManagerHolder@@QEAA_NAEBVBSFixedString@@AEBM@Z",
+        "rva": "0x555650",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function555950@IAnimationGraphManagerHolder@@QEAA_NAEBVBSFixedString@@AEBVNiQuaternion@@@Z",
+        "rva": "0x555950",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetBoolImpl@IAnimationGraphManagerHolder@@QEAA_NAEBVBSFixedString@@AEB_N@Z",
+        "rva": "0x555ac0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_memoryContext_tls_0x768@@3IA",
+        "tls_offset": "0x768",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from a tls: bind hint or the tls_0x<offset> name; the offset is the one the target code adds to the TLS block, the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0BSFixedString@@QEAA@AEBV0@@Z",
+        "rva": "0xeb1040",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0SpinGuard_6b7b30@@QEAA@AEAVBSSpinLock@@@Z",
+        "rva": "0x199fa0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Functionbd31d0@BShkbAnimationGraph@@QEAA_NAEBVBSFixedString@@H@Z",
+        "rva": "0xbd31d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1BSFixedString@@QEAA@XZ",
+        "rva": "0xeb1100",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1GraphManagerPtr_6b7b30@@QEAA@XZ",
+        "rva": "0x17bc30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$SetVariableFunctor@H@@QEAA@XZ",
+        "rva": "0x555d30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1AutoMemContext@@QEAA@XZ",
+        "rva": "0x147420",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1SpinGuard_6b7b30@@QEAA@XZ",
+        "rva": "0x17b5d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Functionbd3100@BShkbAnimationGraph@@QEAA_NAEBVBSFixedString@@M@Z",
+        "rva": "0xbd3100",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$SetVariableFunctor@M@@QEAA@XZ",
+        "rva": "0x555d40",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Functionbd32e0@BShkbAnimationGraph@@QEAA_NAEBVBSFixedString@@AEBVNiQuaternion@@@Z",
+        "rva": "0xbd32e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$SetVariableFunctor@VNiQuaternion@@@@QEAA@XZ",
+        "rva": "0x555d60",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Functionbd3040@BShkbAnimationGraph@@QEAA_NAEBVBSFixedString@@_N@Z",
+        "rva": "0xbd3040",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$SetVariableFunctor@_N@@QEAA@XZ",
+        "rva": "0x555d70",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

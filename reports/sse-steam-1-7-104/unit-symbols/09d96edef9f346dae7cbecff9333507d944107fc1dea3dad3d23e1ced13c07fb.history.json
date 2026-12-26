@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/09d96edef9f346dae7cbecff9333507d944107fc1dea3dad3d23e1ced13c07fb.json",
+  "versions": [
+    {
+      "sha256": "09d96edef9f346dae7cbecff9333507d944107fc1dea3dad3d23e1ced13c07fb",
+      "base": null,
+      "added": [
+        "??0hkpPointToPathConstraintData@@QEAA@XZ",
+        "??_7hkpPointToPathConstraintData@@6B@",
+        "?init@BridgeAtom@@QEAAXPEAVhkpConstraintData@@@Z"
+      ]
+    }
+  ]
+}

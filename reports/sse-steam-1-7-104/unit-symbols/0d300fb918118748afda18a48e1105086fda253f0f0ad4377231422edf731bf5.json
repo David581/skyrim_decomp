@@ -1,0 +1,112 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "?Function11bb0d0@Pathing@@QEAA_NAEAVBSPathingLocation@@AEBUNiPoint3@@PEAVBSNavmesh@@GPEAV2@PEAUCheckLineOfSightFilter@BSPathing@@@Z": {
+      "rva": 18591952,
+      "size": 318
+    },
+    "?g_memoryContext_tls_0x768@@3IA": {
+      "kind": "thread-local",
+      "tls_offset": 1896,
+      "size": null
+    },
+    "??0BSPathingLocation@@QEAA@XZ": {
+      "rva": 18572736,
+      "size": null
+    },
+    "?Function11bae60@Pathing@@QEAA_NAEAVBSPathingLocation@@AEBUNiPoint3@@PEAV2@PEAUCheckLineOfSightFilter@BSPathing@@@Z": {
+      "rva": 18591328,
+      "size": null
+    },
+    "?GetNavMeshAndTriangle@BSPathingLocation@@QEBA_NAEAV?$BSTSmartPointer@VBSNavmesh@@@@AEAG@Z": {
+      "rva": 18575136,
+      "size": null
+    },
+    "??1BSPathingLocation@@QEAA@XZ": {
+      "rva": 18574000,
+      "size": null
+    },
+    "??1AutoMemContext@@QEAA@XZ": {
+      "rva": 1340448,
+      "size": null
+    },
+    "??1?$BSTSmartPointer@VBSNavmesh@@@@QEAA@XZ": {
+      "rva": 4980912,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function11bb0d0@Pathing@@QEAA_NAEAVBSPathingLocation@@AEBUNiPoint3@@PEAVBSNavmesh@@GPEAV2@PEAUCheckLineOfSightFilter@BSPathing@@@Z",
+        "rva": "0x11bb0d0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_memoryContext_tls_0x768@@3IA",
+        "tls_offset": "0x768",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from a tls: bind hint or the tls_0x<offset> name; the offset is the one the target code adds to the TLS block, the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0BSPathingLocation@@QEAA@XZ",
+        "rva": "0x11b65c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function11bae60@Pathing@@QEAA_NAEAVBSPathingLocation@@AEBUNiPoint3@@PEAV2@PEAUCheckLineOfSightFilter@BSPathing@@@Z",
+        "rva": "0x11bae60",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetNavMeshAndTriangle@BSPathingLocation@@QEBA_NAEAV?$BSTSmartPointer@VBSNavmesh@@@@AEAG@Z",
+        "rva": "0x11b6f20",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1BSPathingLocation@@QEAA@XZ",
+        "rva": "0x11b6ab0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1AutoMemContext@@QEAA@XZ",
+        "rva": "0x147420",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$BSTSmartPointer@VBSNavmesh@@@@QEAA@XZ",
+        "rva": "0x4c00b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

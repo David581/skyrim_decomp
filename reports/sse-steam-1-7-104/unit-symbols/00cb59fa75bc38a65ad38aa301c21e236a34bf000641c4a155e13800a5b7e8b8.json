@@ -1,0 +1,265 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__GSHandlerCheck_EH": {
+      "rva": 22710608,
+      "size": null
+    },
+    "__std_terminate": {
+      "rva": 22714318,
+      "size": 6
+    },
+    "?ConvertItem_14786a0@@YAXPEAXPEAVFulfillmentItem_14786a0@@PEAUJsonFieldExtractors1JsonErrorState@@PEAUJsonFieldExtractors1JsonErrorBuf@@@Z": {
+      "rva": 21464736,
+      "size": 551
+    },
+    "__security_cookie": {
+      "rva": 34448520,
+      "size": null
+    },
+    "Text_1b170b0": {
+      "rva": 28405936,
+      "size": null
+    },
+    "Text_1b1a3b0": {
+      "rva": 28418992,
+      "size": null
+    },
+    "?ReadUnsigned_1448b90@@YA_NPEAUJsonFieldExtractors1JsonReader@@PEBDPEA_K_N3@Z": {
+      "rva": 21269392,
+      "size": null
+    },
+    "Text_1b1a3d0": {
+      "rva": 28419024,
+      "size": null
+    },
+    "?ReadText_144ea40@@YA_NPEAUJsonFieldExtractors1JsonReader@@PEBDPEAX_N3@Z": {
+      "rva": 21293632,
+      "size": null
+    },
+    "Text_1b1a3c0": {
+      "rva": 28419008,
+      "size": null
+    },
+    "?ReadBool_1448430@@YA_NPEAUJsonFieldExtractors1JsonReader@@PEBDPEA_N_N@Z": {
+      "rva": 21267504,
+      "size": null
+    },
+    "Text_1b171a0": {
+      "rva": 28406176,
+      "size": null
+    },
+    "?ReadInt64_1448370@@YA_NPEAUJsonFieldExtractors1JsonReader@@PEBDPEA_J_N3@Z": {
+      "rva": 21267312,
+      "size": null
+    },
+    "Text_1b1a3e0": {
+      "rva": 28419040,
+      "size": null
+    },
+    "Text_19739bc": {
+      "rva": 26687932,
+      "size": null
+    },
+    "?ReadText_1477a50@@YA_NPEAUJsonFieldExtractors1JsonReader@@PEBDPEAX_N3@Z": {
+      "rva": 21461584,
+      "size": null
+    },
+    "Text_1b1ec78": {
+      "rva": 28437624,
+      "size": null
+    },
+    "?CompareNoCase_128eb20@@YAHPEBD0@Z": {
+      "rva": 19458848,
+      "size": null
+    },
+    "?gGlobalAllocFn@@3P6APEAX_K@ZEA": {
+      "rva": 53830504,
+      "size": null
+    },
+    "?gGlobalFreeFn@@3P6AXPEAX@ZEA": {
+      "rva": 53830512,
+      "size": null
+    },
+    "?ConvertDetails_1478170@@YAXPEAXPEAVFulfillmentDetails_1478170@@PEAUJsonFieldExtractors1JsonErrorState@@PEAUJsonFieldExtractors1JsonErrorBuf@@@Z": {
+      "rva": 21463408,
+      "size": null
+    },
+    "__security_check_cookie": {
+      "rva": 22710752,
+      "size": null
+    },
+    "??1?$ServiceText@$0GE@$00@@QEAA@XZ": {
+      "rva": 20790048,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__GSHandlerCheck_EH",
+        "rva": "0x15a8950",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__std_terminate",
+        "rva": "0x15a97ce",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ConvertItem_14786a0@@YAXPEAXPEAVFulfillmentItem_14786a0@@PEAUJsonFieldExtractors1JsonErrorState@@PEAUJsonFieldExtractors1JsonErrorBuf@@@Z",
+        "rva": "0x14786a0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__security_cookie",
+        "rva": "0x20da488",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "Text_1b170b0",
+        "rva": "0x1b170b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "Text_1b1a3b0",
+        "rva": "0x1b1a3b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ReadUnsigned_1448b90@@YA_NPEAUJsonFieldExtractors1JsonReader@@PEBDPEA_K_N3@Z",
+        "rva": "0x1448b90",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "Text_1b1a3d0",
+        "rva": "0x1b1a3d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ReadText_144ea40@@YA_NPEAUJsonFieldExtractors1JsonReader@@PEBDPEAX_N3@Z",
+        "rva": "0x144ea40",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "Text_1b1a3c0",
+        "rva": "0x1b1a3c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ReadBool_1448430@@YA_NPEAUJsonFieldExtractors1JsonReader@@PEBDPEA_N_N@Z",
+        "rva": "0x1448430",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "Text_1b171a0",
+        "rva": "0x1b171a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ReadInt64_1448370@@YA_NPEAUJsonFieldExtractors1JsonReader@@PEBDPEA_J_N3@Z",
+        "rva": "0x1448370",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "Text_1b1a3e0",
+        "rva": "0x1b1a3e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "Text_19739bc",
+        "rva": "0x19739bc",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ReadText_1477a50@@YA_NPEAUJsonFieldExtractors1JsonReader@@PEBDPEAX_N3@Z",
+        "rva": "0x1477a50",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "Text_1b1ec78",
+        "rva": "0x1b1ec78",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?CompareNoCase_128eb20@@YAHPEBD0@Z",
+        "rva": "0x128eb20",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?gGlobalAllocFn@@3P6APEAX_K@ZEA",
+        "rva": "0x3356368",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?gGlobalFreeFn@@3P6AXPEAX@ZEA",
+        "rva": "0x3356370",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ConvertDetails_1478170@@YAXPEAXPEAVFulfillmentDetails_1478170@@PEAUJsonFieldExtractors1JsonErrorState@@PEAUJsonFieldExtractors1JsonErrorBuf@@@Z",
+        "rva": "0x1478170",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__security_check_cookie",
+        "rva": "0x15a89e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$ServiceText@$0GE@$00@@QEAA@XZ",
+        "rva": "0x13d3b20",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

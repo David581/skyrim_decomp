@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/a17beaa59fd68445a05fbdc204abe45c1b309be381958b1017aa0aa1b41bb8da.json",
+  "versions": [
+    {
+      "sha256": "a17beaa59fd68445a05fbdc204abe45c1b309be381958b1017aa0aa1b41bb8da",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function1322c70@@YA?AVAsyncOperationProxy@bnet@@PEAVService_12e8b90@@AEBV?$Callback@V?$UniquePtr@UResponse1322c70@@@bnet@@VHttpResponseInfo@2@@2@@Z",
+        "?Function1325a60@@YA?AVAsyncOperationProxy@bnet@@PEAVService_12e8b90@@_JPEBDAEBV?$Callback@UResponse1325a60@@VHttpResponseInfo@bnet@@@2@@Z",
+        "?Function1325e60@@YA?AVAsyncOperationProxy@bnet@@PEAVService_12e8b90@@_JAEBV?$Callback@V?$UniquePtr@UResponse1325e60@@@bnet@@VHttpResponseInfo@2@@2@@Z",
+        "?Function1326270@@YA?AVAsyncOperationProxy@bnet@@PEAVService_12e8b90@@AEBULookupParams1326270@@AEBV?$Callback@V?$UniquePtr@V?$vector@VItem@Entitlements@bnet@@V?$StdAllocator@VItem@Entitlements@bnet@@@impl@3@@std@@@bnet@@VHttpResponseInfo@2@@2@@Z",
+        "?Function132ac30@@YA?AVAsyncOperationProxy@bnet@@PEAVService_12e8b90@@AEBUTelemetryEvent132ac30@@AEBV?$Callback@VEventResponse@Telemetry@bnet@@VHttpResponseInfo@3@@2@@Z",
+        "?IsReady_12fce70@@YA_NXZ",
+        "?FailRequest_131f420@@YA?AVAsyncOperationProxy@bnet@@_K$$QEAV?$UniquePtr@V?$Callback@V?$UniquePtr@UResponse1322c70@@@bnet@@VHttpResponseInfo@2@@bnet@@@2@@Z",
+        "?FindSession_13050d0@@YA?AV?$shared_ptr@VSession@@@std@@PEAVService_12e8b90@@@Z",
+        "?g_noSession_3358f98@@3V?$shared_ptr@VSession@@@std@@A",
+        "?gGlobalAllocFn@@3P6APEAX_K@ZEA",
+        "??0AccountRequest13addd0@@QEAA@V?$shared_ptr@VSession@@@std@@$$QEAV?$UniquePtr@V?$Callback@V?$UniquePtr@UResponse1322c70@@@bnet@@VHttpResponseInfo@2@@bnet@@@bnet@@@Z",
+        "?DeleteRequest_12ede90@@YAXPEAVServiceRequestBase@@@Z",
+        "?GetContext_12fc5f0@@YAPEAUOnlineContext@@XZ",
+        "?Submit_13485b0@OnlineClient@@QEAA?AVAsyncOperationProxy@bnet@@$$QEAV?$UniquePtr@VServiceRequestBase@@@3@@Z",
+        "??1?$UniquePtr@V?$Callback@V?$UniquePtr@UResponse1322c70@@@bnet@@VHttpResponseInfo@2@@bnet@@@bnet@@QEAA@XZ",
+        "??1?$shared_ptr@VSession@@@std@@QEAA@XZ",
+        "??1?$UniquePtr@VServiceRequestBase@@@bnet@@QEAA@XZ",
+        "?FailRequest_1325840@@YA?AVAsyncOperationProxy@bnet@@_K$$QEAV?$UniquePtr@V?$Callback@UResponse1325a60@@VHttpResponseInfo@bnet@@@bnet@@@2@@Z",
+        "?Function1305bc0@@YA_NV?$shared_ptr@X@std@@@Z",
+        "??0SpendRequest13d0b20@@QEAA@V?$shared_ptr@VSession@@@std@@_JPEBD$$QEAV?$UniquePtr@V?$Callback@UResponse1325a60@@VHttpResponseInfo@bnet@@@bnet@@@bnet@@@Z",
+        "??1?$UniquePtr@V?$Callback@UResponse1325a60@@VHttpResponseInfo@bnet@@@bnet@@@bnet@@QEAA@XZ",
+        "?FailRequest_13256e0@@YA?AVAsyncOperationProxy@bnet@@_K$$QEAV?$UniquePtr@V?$Callback@V?$UniquePtr@UResponse1325e60@@@bnet@@VHttpResponseInfo@2@@bnet@@@2@@Z",
+        "??0ProductRequest13cf240@@QEAA@V?$shared_ptr@VSession@@@std@@_J$$QEAV?$UniquePtr@V?$Callback@V?$UniquePtr@UResponse1325e60@@@bnet@@VHttpResponseInfo@2@@bnet@@@bnet@@@Z",
+        "??1?$UniquePtr@V?$Callback@V?$UniquePtr@UResponse1325e60@@@bnet@@VHttpResponseInfo@2@@bnet@@@bnet@@QEAA@XZ",
+        "?FailRequest_1325790@@YA?AVAsyncOperationProxy@bnet@@_K$$QEAV?$UniquePtr@V?$Callback@V?$UniquePtr@V?$vector@VItem@Entitlements@bnet@@V?$StdAllocator@VItem@Entitlements@bnet@@@impl@3@@std@@@bnet@@VHttpResponseInfo@2@@bnet@@@2@@Z",
+        "??0LookupRequest13cd870@@QEAA@V?$shared_ptr@VSession@@@std@@AEBULookupParams1326270@@$$QEAV?$UniquePtr@V?$Callback@V?$UniquePtr@V?$vector@VItem@Entitlements@bnet@@V?$StdAllocator@VItem@Entitlements@bnet@@@impl@3@@std@@@bnet@@VHttpResponseInfo@2@@bnet@@@bnet@@@Z",
+        "??1?$UniquePtr@V?$Callback@V?$UniquePtr@V?$vector@VItem@Entitlements@bnet@@V?$StdAllocator@VItem@Entitlements@bnet@@@impl@3@@std@@@bnet@@VHttpResponseInfo@2@@bnet@@@bnet@@QEAA@XZ",
+        "?FailRequest_1327fe0@@YA?AVAsyncOperationProxy@bnet@@$$QEAV?$UniquePtr@V?$Callback@VEventResponse@Telemetry@bnet@@VHttpResponseInfo@3@@bnet@@@2@@Z",
+        "??0TelemetryRequest1328100@@QEAA@V?$shared_ptr@VSession@@@std@@AEBUTelemetryEvent132ac30@@$$QEAV?$UniquePtr@V?$Callback@VEventResponse@Telemetry@bnet@@VHttpResponseInfo@3@@bnet@@@bnet@@@Z",
+        "??1?$UniquePtr@V?$Callback@VEventResponse@Telemetry@bnet@@VHttpResponseInfo@3@@bnet@@@bnet@@QEAA@XZ"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "??0hkbPoseMatchingGenerator@@QEAA@XZ": {
+      "rva": 11550912,
+      "size": 324
+    },
+    "??_7hkbNode@@6B@": {
+      "rva": 27002880,
+      "size": null
+    },
+    "??0hkStringPtr@@QEAA@XZ": {
+      "rva": 11171520,
+      "size": null
+    },
+    "??_7hkbPoseMatchingGenerator@@6B@": {
+      "rva": 27125936,
+      "size": null
+    },
+    "?g_vector19ba510@@3UhkVector4@@B": {
+      "rva": 26977552,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "??0hkbPoseMatchingGenerator@@QEAA@XZ",
+        "rva": "0xb040c0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7hkbNode@@6B@",
+        "rva": "0x19c0800",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0hkStringPtr@@QEAA@XZ",
+        "rva": "0xaa76c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7hkbPoseMatchingGenerator@@6B@",
+        "rva": "0x19de8b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_vector19ba510@@3UhkVector4@@B",
+        "rva": "0x19ba510",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

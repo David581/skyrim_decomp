@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/d2c186f9768fe474ba460b9b278d7f694d68c0aa3929a45ae529937cc4a5987c.json",
+  "versions": [
+    {
+      "sha256": "d2c186f9768fe474ba460b9b278d7f694d68c0aa3929a45ae529937cc4a5987c",
+      "base": null,
+      "added": [
+        "?ParseStatus_1401aa0@@YA?AUOptionalStatus_1401aa0@@PEBD@Z",
+        "?gStatusName1b0ae50@@3QBDB",
+        "?CompareNoCase_128eb20@@YAHPEBD0@Z",
+        "?gStatusName1b0ae60@@3QBDB",
+        "?gStatusName1b0ae70@@3QBDB",
+        "?gStatusName1b0ae80@@3QBDB",
+        "?gStatusName1b0aea0@@3QBDB",
+        "?gStatusName1b0aeb8@@3QBDB",
+        "?gStatusName1b0aed0@@3QBDB",
+        "?gStatusName1b0aee8@@3QBDB",
+        "?gStatusName1b0af00@@3QBDB",
+        "?gStatusName1b0af18@@3QBDB",
+        "?gStatusName1b0af30@@3QBDB",
+        "?gStatusName1b0af48@@3QBDB",
+        "?gStatusName1b0af60@@3QBDB",
+        "?gStatusName1b0af80@@3QBDB",
+        "?gStatusName1b0afa0@@3QBDB",
+        "?gStatusName1b0afc0@@3QBDB",
+        "?gStatusName1b0afe0@@3QBDB",
+        "?gStatusName1b0aff8@@3QBDB"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/746d9a2672e5ca26d88cbce5fc7fac9bdcaab334158a7332cc4a8cf64972bc07.json",
+  "versions": [
+    {
+      "sha256": "746d9a2672e5ca26d88cbce5fc7fac9bdcaab334158a7332cc4a8cf64972bc07",
+      "base": null,
+      "added": [
+        "?SetMask@GFxSprite_d66070@@QEAAXPEAV1@@Z",
+        "?SetMaskOwner_d66180@GFxSprite_d66070@@QEAAXPEAV1@@Z",
+        "?Release@GRefCountNTSImpl@@QEAAXXZ"
+      ]
+    }
+  ]
+}

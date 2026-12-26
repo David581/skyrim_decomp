@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/2ca0dcf466942f9ed83b8e45ef5783f56096a45514d3bba57e6f8968f3768d0e.json",
+  "versions": [
+    {
+      "sha256": "2ca0dcf466942f9ed83b8e45ef5783f56096a45514d3bba57e6f8968f3768d0e",
+      "base": null,
+      "added": [
+        "__real@2e4ccccd",
+        "__real@3dcccccd",
+        "__imp_qsort",
+        "?Function11e5b60@@YAXAEBUNavMeshGeometry@@AEAUNavCrossing@@GAEBUNavXY@@HAEAUFlatCircle@@@Z",
+        "?Function11fc6c0@Owner11fc6c0@@SA_NAEBUFlatCircle@@AEBUCircleSegment@@AEAUCircleIntersections@@@Z",
+        "?Function11e78b0@BSNavmesh@@SAHPEBUNavmeshIntersection@@0@Z",
+        "?Op1ea850@StaticSingleton@@SAPEAUSingle_1ea850@@XZ",
+        "?GetRandomNumber@@YAIPEAXI@Z"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "__std_terminate": {
+      "rva": 22714318,
+      "size": 6
+    },
+    "??1BSCullingProcess@@UEAA@XZ": {
+      "rva": 16701664,
+      "size": 379
+    },
+    "??_7BSCullingProcess@@6B@": {
+      "rva": 27717520,
+      "size": null
+    },
+    "?Free@BSTArrayHeapAllocator@@QEAAXXZ": {
+      "rva": 13504208,
+      "size": null
+    },
+    "??1BSTArrayBase@@QEAA@XZ": {
+      "rva": 13503648,
+      "size": null
+    },
+    "??1BSTArrayHeapAllocator@@QEAA@XZ": {
+      "rva": 13504304,
+      "size": null
+    },
+    "?KillTable@?$BSTScatterTableBase@UKeyfeed20@@UValuefeed20@@@@QEAAXXZ": {
+      "rva": 16706848,
+      "size": null
+    },
+    "??1ObjectArray@@QEAA@XZ": {
+      "rva": 2238848,
+      "size": null
+    },
+    "??1NiCullingProcess@@UEAA@XZ": {
+      "rva": 15746848,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__std_terminate",
+        "rva": "0x15a97ce",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1BSCullingProcess@@UEAA@XZ",
+        "rva": "0xfed8e0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7BSCullingProcess@@6B@",
+        "rva": "0x1a6ef90",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Free@BSTArrayHeapAllocator@@QEAAXXZ",
+        "rva": "0xce0ed0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1BSTArrayBase@@QEAA@XZ",
+        "rva": "0xce0ca0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1BSTArrayHeapAllocator@@QEAA@XZ",
+        "rva": "0xce0f30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?KillTable@?$BSTScatterTableBase@UKeyfeed20@@UValuefeed20@@@@QEAAXXZ",
+        "rva": "0xfeed20",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1ObjectArray@@QEAA@XZ",
+        "rva": "0x222980",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1NiCullingProcess@@UEAA@XZ",
+        "rva": "0xf04720",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

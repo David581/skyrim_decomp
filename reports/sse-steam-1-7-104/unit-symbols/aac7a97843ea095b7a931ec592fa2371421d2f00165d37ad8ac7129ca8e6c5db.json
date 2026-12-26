@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "??1BGSGamebryoSequenceGenerator_baf420@@UEAA@XZ": {
+      "rva": 12252192,
+      "size": 182
+    },
+    "??_7BGSGamebryoSequenceGenerator_baf420@@6B@": {
+      "rva": 27244552,
+      "size": null
+    },
+    "?Release@BGSGamebryoSequenceGenerator_baf420Ref@@QEAAXXZ": {
+      "rva": 11151216,
+      "size": null
+    },
+    "?g_unk_20bce08@@3UBGSGamebryoSequenceGenerator_baf420Allocator@@A": {
+      "rva": 34328072,
+      "size": null
+    },
+    "??1BGSGamebryoSequenceGenerator_baf420Name@@QEAA@XZ": {
+      "rva": 11171792,
+      "size": null
+    },
+    "??1BGSGamebryoSequenceGenerator_baf420Base@@UEAA@XZ": {
+      "rva": 11344496,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "??1BGSGamebryoSequenceGenerator_baf420@@UEAA@XZ",
+        "rva": "0xbaf420",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7BGSGamebryoSequenceGenerator_baf420@@6B@",
+        "rva": "0x19fb808",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Release@BGSGamebryoSequenceGenerator_baf420Ref@@QEAAXXZ",
+        "rva": "0xaa2770",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_unk_20bce08@@3UBGSGamebryoSequenceGenerator_baf420Allocator@@A",
+        "rva": "0x20bce08",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1BGSGamebryoSequenceGenerator_baf420Name@@QEAA@XZ",
+        "rva": "0xaa77d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1BGSGamebryoSequenceGenerator_baf420Base@@UEAA@XZ",
+        "rva": "0xad1a70",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

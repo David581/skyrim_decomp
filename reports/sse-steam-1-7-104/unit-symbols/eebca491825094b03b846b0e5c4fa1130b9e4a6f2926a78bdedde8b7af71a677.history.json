@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/eebca491825094b03b846b0e5c4fa1130b9e4a6f2926a78bdedde8b7af71a677.json",
+  "versions": [
+    {
+      "sha256": "eebca491825094b03b846b0e5c4fa1130b9e4a6f2926a78bdedde8b7af71a677",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?SaveGame@CombatPathingSearchPolicyStandard@@QEAAXPEAVBGSSaveGameBuffer@@@Z",
+        "??0PathingStreamSaveGame@@QEAA@PEAVBGSSaveGameBuffer@@@Z",
+        "?SaveDataEndian@BGSSaveGameBuffer@@QEAAXPEBXIII@Z",
+        "??1PathingStreamSaveGame@@QEAA@XZ",
+        "??1?$BSTSmartPointer@VBSPathingRequest@@VBSTSmartPointerIntrusiveRefCount@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

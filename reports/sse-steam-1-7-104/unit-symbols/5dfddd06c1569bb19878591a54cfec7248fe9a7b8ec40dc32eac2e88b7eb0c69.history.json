@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/5dfddd06c1569bb19878591a54cfec7248fe9a7b8ec40dc32eac2e88b7eb0c69.json",
+  "versions": [
+    {
+      "sha256": "5dfddd06c1569bb19878591a54cfec7248fe9a7b8ec40dc32eac2e88b7eb0c69",
+      "base": null,
+      "added": [
+        "?SaveGame@CombatEquipment@@QEAAXPEAVBGSSaveGameBuffer@@@Z",
+        "?SaveVariable639cd0@@YAXPEAVBGSSaveGameBuffer@@I@Z",
+        "?SaveObject854fa0@@YAXPEAVBGSSaveGameBuffer@@PEAVCombatObject@@@Z",
+        "?SaveDataEndian@BGSSaveGameBuffer@@QEAAXPEBXIII@Z"
+      ]
+    }
+  ]
+}

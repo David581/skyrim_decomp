@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?CheckTarget@CombatInventoryItemOneHandedBlock_82e1e0@@QEAA_NPEAUCombatTarget_82e1e0@@@Z": {
+      "rva": 8577504,
+      "size": 167
+    },
+    "?IsExcluded_561300@CombatTarget_82e1e0@@QEAA_NXZ": {
+      "rva": 5640960,
+      "size": null
+    },
+    "?GetRightHandEquip_38fa40@@YAPEAVBGSEquipSlot@@XZ": {
+      "rva": 3734080,
+      "size": null
+    },
+    "?GetSlotMask_825340@Combatant_82e1e0@@QEAAIPEAVBGSEquipSlot@@@Z": {
+      "rva": 8540992,
+      "size": null
+    },
+    "?Find_823510@ItemList_82e1e0@@QEAAPEAVCombatItem_82e1e0@@I@Z": {
+      "rva": 8533264,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?CheckTarget@CombatInventoryItemOneHandedBlock_82e1e0@@QEAA_NPEAUCombatTarget_82e1e0@@@Z",
+        "rva": "0x82e1e0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?IsExcluded_561300@CombatTarget_82e1e0@@QEAA_NXZ",
+        "rva": "0x561300",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetRightHandEquip_38fa40@@YAPEAVBGSEquipSlot@@XZ",
+        "rva": "0x38fa40",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetSlotMask_825340@Combatant_82e1e0@@QEAAIPEAVBGSEquipSlot@@@Z",
+        "rva": "0x825340",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Find_823510@ItemList_82e1e0@@QEAAPEAVCombatItem_82e1e0@@I@Z",
+        "rva": "0x823510",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

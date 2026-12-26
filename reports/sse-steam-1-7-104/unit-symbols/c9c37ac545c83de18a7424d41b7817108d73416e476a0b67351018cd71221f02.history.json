@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/c9c37ac545c83de18a7424d41b7817108d73416e476a0b67351018cd71221f02.json",
+  "versions": [
+    {
+      "sha256": "c9c37ac545c83de18a7424d41b7817108d73416e476a0b67351018cd71221f02",
+      "base": null,
+      "added": [
+        "__real@37c9116d",
+        "__real@3f4ccccd",
+        "__CxxFrameHandler3",
+        "?Begin@BleedoutCameraState@@UEAAXXZ",
+        "_Init_thread_epoch",
+        "?g_identityMatrix@@3VNiMatrix3@@B",
+        "?$TSS0@?1??Begin@BleedoutCameraState@@UEAAXXZ@4HA",
+        "?rng@?1??Begin@BleedoutCameraState@@UEAAXXZ@4VBleedoutRandom@@A",
+        "?GetRandomNumber@@YAIPEAXI@Z",
+        "?g_global935090@@3PADA",
+        "?Call935090@@YAXPEAD@Z",
+        "?g_vats31a5720@@3PEAVVATS@@EA",
+        "?SetMagicTimeSlowdown@VATS@@QEAAXMM@Z",
+        "?g_magicShoutSlowTimeSound20ba038@@3PEBDEB",
+        "?GetSingleton@BSAudioManager@@SAPEAV1@XZ",
+        "?GetSoundHandleByName@BSAudioManager@@QEAAXPEAVBSSoundHandle@@PEBDI@Z",
+        "?PlaySoundHandle@@YA_NPEAVBSSoundHandle@@@Z",
+        "_Init_thread_header",
+        "??0BleedoutRandom@@QEAA@XZ",
+        "??__Frng@?1??Begin@BleedoutCameraState@@UEAAXXZ@YAXXZ",
+        "atexit",
+        "_Init_thread_footer",
+        "_Init_thread_abort"
+      ]
+    }
+  ]
+}

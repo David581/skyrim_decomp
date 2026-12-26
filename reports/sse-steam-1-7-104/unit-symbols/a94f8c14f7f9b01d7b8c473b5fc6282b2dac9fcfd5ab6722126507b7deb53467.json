@@ -1,0 +1,122 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "__std_terminate": {
+      "rva": 22714318,
+      "size": 6
+    },
+    "??0NiPathInterpolator@@QEAA@PEAVNiPosData@@PEAVNiFloatData@@@Z": {
+      "rva": 16142144,
+      "size": 196
+    },
+    "??0NiKeyBasedInterpolator@@QEAA@XZ": {
+      "rva": 16181696,
+      "size": null
+    },
+    "??_7NiPathInterpolator@@6B@": {
+      "rva": 27607936,
+      "size": null
+    },
+    "?kInvalidQuaternion@@3UNiQuaternion@@A": {
+      "rva": 53603472,
+      "size": null
+    },
+    "?kInvalidPoint3@@3UNiPoint3@@A": {
+      "rva": 34403008,
+      "size": null
+    },
+    "??1NiKeyBasedInterpolator@@UEAA@XZ": {
+      "rva": 16180736,
+      "size": null
+    },
+    "??1?$NiPointer@VNiPosData@@@@QEAA@XZ": {
+      "rva": 16150560,
+      "size": null
+    },
+    "??1?$NiPointer@VNiFloatData@@@@QEAA@XZ": {
+      "rva": 16126320,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__std_terminate",
+        "rva": "0x15a97ce",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0NiPathInterpolator@@QEAA@PEAVNiPosData@@PEAVNiFloatData@@@Z",
+        "rva": "0xf64f40",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0NiKeyBasedInterpolator@@QEAA@XZ",
+        "rva": "0xf6e9c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7NiPathInterpolator@@6B@",
+        "rva": "0x1a54380",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kInvalidQuaternion@@3UNiQuaternion@@A",
+        "rva": "0x331ec90",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kInvalidPoint3@@3UNiPoint3@@A",
+        "rva": "0x20cf2c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1NiKeyBasedInterpolator@@UEAA@XZ",
+        "rva": "0xf6e600",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$NiPointer@VNiPosData@@@@QEAA@XZ",
+        "rva": "0xf67020",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$NiPointer@VNiFloatData@@@@QEAA@XZ",
+        "rva": "0xf61170",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

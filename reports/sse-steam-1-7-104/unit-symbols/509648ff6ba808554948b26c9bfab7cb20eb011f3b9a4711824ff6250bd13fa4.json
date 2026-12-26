@@ -1,0 +1,89 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__imp_Sleep": {
+      "rva": 24937544,
+      "size": null
+    },
+    "?Function5095b0@@YAXPEAUEntryDB5095b0@@PEAUResourceEntry50ee90@@@Z": {
+      "rva": 5281200,
+      "size": 581
+    },
+    "?Push@Obj509820@@SAXPEAUQueue509820@@PEAVNode509820@@I@Z": {
+      "rva": 5281824,
+      "size": null
+    },
+    "?LoadEntry_509420@EntryDB5095b0@@QEAAIPEAUResourceEntry50ee90@@PEBDAEBUEntry507c50@@I@Z": {
+      "rva": 5280800,
+      "size": null
+    },
+    "?Function507c50@@YAXPEAUPool507c50@@PEAUEntry507c50@@@Z": {
+      "rva": 5274704,
+      "size": null
+    },
+    "?ClearName507c50@@YAXPEAPEAX@Z": {
+      "rva": 15405312,
+      "size": null
+    },
+    "?Release507c50@@YAXPEAX@Z": {
+      "rva": 2415648,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__imp_Sleep",
+        "rva": "0x17c8448",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function5095b0@@YAXPEAUEntryDB5095b0@@PEAUResourceEntry50ee90@@@Z",
+        "rva": "0x5095b0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Push@Obj509820@@SAXPEAUQueue509820@@PEAVNode509820@@I@Z",
+        "rva": "0x509820",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?LoadEntry_509420@EntryDB5095b0@@QEAAIPEAUResourceEntry50ee90@@PEBDAEBUEntry507c50@@I@Z",
+        "rva": "0x509420",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function507c50@@YAXPEAUPool507c50@@PEAUEntry507c50@@@Z",
+        "rva": "0x507c50",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ClearName507c50@@YAXPEAPEAX@Z",
+        "rva": "0xeb1100",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Release507c50@@YAXPEAX@Z",
+        "rva": "0x24dc20",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

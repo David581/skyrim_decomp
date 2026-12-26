@@ -1,0 +1,254 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "??0hkpTriggerVolume@@QEAA@PEAVhkpEntity@@@Z": {
+      "rva": 12204240,
+      "size": 211
+    },
+    "??1hkpTriggerVolume@@UEAA@XZ": {
+      "rva": 12205232,
+      "size": 378
+    },
+    "??_7hkpTriggerVolume@@6BhkReferencedObject@@@": {
+      "rva": 27242512,
+      "size": null
+    },
+    "??_7hkpTriggerVolume@@6BhkpContactListener@@@": {
+      "rva": 27242560,
+      "size": null
+    },
+    "??_7hkpTriggerVolume@@6BhkpWorldPostSimulationListener@@@": {
+      "rva": 27242624,
+      "size": null
+    },
+    "??_7hkpTriggerVolume@@6BhkpEntityListener@@@": {
+      "rva": 27242656,
+      "size": null
+    },
+    "?addContactListener@hkpEntity@@QEAAXPEAVhkpContactListener@@@Z": {
+      "rva": 11841184,
+      "size": null
+    },
+    "?addEntityListener@hkpEntity@@QEAAXPEAVhkpEntityListener@@@Z": {
+      "rva": 11840432,
+      "size": null
+    },
+    "?setProperty@hkpEntity@@QEAAXIUhkpPropertyValue@@@Z": {
+      "rva": 11917008,
+      "size": null
+    },
+    "?g_int32664f4@@3HA": {
+      "rva": 52847860,
+      "size": null
+    },
+    "?addTriggerVolume@hkpTriggerVolume@@QEAAXPEAVhkpWorld@@@Z": {
+      "rva": 12206864,
+      "size": null
+    },
+    "?addReference@hkReferencedObject@@QEBAXXZ": {
+      "rva": 11151024,
+      "size": null
+    },
+    "?removeProperty@hkpEntity@@QEAA?AUhkpPropertyValue@@I@Z": {
+      "rva": 11917168,
+      "size": null
+    },
+    "?removeEntityListener@hkpEntity@@QEAAXPEAVhkpEntityListener@@@Z": {
+      "rva": 11840672,
+      "size": null
+    },
+    "?removeContactListener@hkpEntity@@QEAAXPEAVhkpContactListener@@@Z": {
+      "rva": 11841344,
+      "size": null
+    },
+    "?removeReferences@@YAXPEBQEBVhkReferencedObject@@HH@Z": {
+      "rva": 11151792,
+      "size": null
+    },
+    "?removeReference@hkReferencedObject@@QEBAXXZ": {
+      "rva": 11151216,
+      "size": null
+    },
+    "?s_alloc@hkContainerHeapAllocator@@2UAllocator@1@A": {
+      "rva": 34328072,
+      "size": null
+    },
+    "??_7hkpEntityListener@@6B@": {
+      "rva": 25313256,
+      "size": null
+    },
+    "??_7hkpWorldPostSimulationListener@@6B@": {
+      "rva": 26315256,
+      "size": null
+    },
+    "??_7hkpContactListener@@6B@": {
+      "rva": 25584816,
+      "size": null
+    },
+    "??_7hkBaseObject@@6B@": {
+      "rva": 25299864,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "??0hkpTriggerVolume@@QEAA@PEAVhkpEntity@@@Z",
+        "rva": "0xba38d0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1hkpTriggerVolume@@UEAA@XZ",
+        "rva": "0xba3cb0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7hkpTriggerVolume@@6BhkReferencedObject@@@",
+        "rva": "0x19fb010",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7hkpTriggerVolume@@6BhkpContactListener@@@",
+        "rva": "0x19fb040",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7hkpTriggerVolume@@6BhkpWorldPostSimulationListener@@@",
+        "rva": "0x19fb080",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7hkpTriggerVolume@@6BhkpEntityListener@@@",
+        "rva": "0x19fb0a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?addContactListener@hkpEntity@@QEAAXPEAVhkpContactListener@@@Z",
+        "rva": "0xb4aea0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?addEntityListener@hkpEntity@@QEAAXPEAVhkpEntityListener@@@Z",
+        "rva": "0xb4abb0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?setProperty@hkpEntity@@QEAAXIUhkpPropertyValue@@@Z",
+        "rva": "0xb5d6d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_int32664f4@@3HA",
+        "rva": "0x32664f4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?addTriggerVolume@hkpTriggerVolume@@QEAAXPEAVhkpWorld@@@Z",
+        "rva": "0xba4310",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?addReference@hkReferencedObject@@QEBAXXZ",
+        "rva": "0xaa26b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?removeProperty@hkpEntity@@QEAA?AUhkpPropertyValue@@I@Z",
+        "rva": "0xb5d770",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?removeEntityListener@hkpEntity@@QEAAXPEAVhkpEntityListener@@@Z",
+        "rva": "0xb4aca0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?removeContactListener@hkpEntity@@QEAAXPEAVhkpContactListener@@@Z",
+        "rva": "0xb4af40",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?removeReferences@@YAXPEBQEBVhkReferencedObject@@HH@Z",
+        "rva": "0xaa29b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?removeReference@hkReferencedObject@@QEBAXXZ",
+        "rva": "0xaa2770",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?s_alloc@hkContainerHeapAllocator@@2UAllocator@1@A",
+        "rva": "0x20bce08",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7hkpEntityListener@@6B@",
+        "rva": "0x1823fe8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7hkpWorldPostSimulationListener@@6B@",
+        "rva": "0x19189f8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7hkpContactListener@@6B@",
+        "rva": "0x18664b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7hkBaseObject@@6B@",
+        "rva": "0x1820b98",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

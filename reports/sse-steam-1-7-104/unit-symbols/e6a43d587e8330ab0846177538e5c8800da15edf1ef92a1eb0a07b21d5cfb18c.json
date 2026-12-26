@@ -1,0 +1,276 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__imp_TlsGetValue": {
+      "rva": 24937496,
+      "size": null
+    },
+    "?Functionbac890@hkpConstraintInstance@@QEBAPEAV1@PEAVhkpConstraintMotor@@UhkBool@@@Z": {
+      "rva": 12241040,
+      "size": 621
+    },
+    "??0hkErrStream@@QEAA@PEAXH@Z": {
+      "rva": 11169424,
+      "size": null
+    },
+    "?g_text19fb610@@3QBDB": {
+      "rva": 27244048,
+      "size": null
+    },
+    "??6hkOstream@@QEAAAEAV0@PEBD@Z": {
+      "rva": 11202560,
+      "size": null
+    },
+    "?g_text19fb630@@3QBDB": {
+      "rva": 27244080,
+      "size": null
+    },
+    "?g_hkError@@3PEAVhkError@@EA": {
+      "rva": 52799640,
+      "size": null
+    },
+    "?g_sourceFile19fb650@@3QBDB": {
+      "rva": 27244112,
+      "size": null
+    },
+    "??1hkOstream@@UEAA@XZ": {
+      "rva": 11202256,
+      "size": null
+    },
+    "?g_text19fb680@@3QBDB": {
+      "rva": 27244160,
+      "size": null
+    },
+    "?g_hkMemoryRouterTlsSlot@@3IA": {
+      "rva": 52799556,
+      "size": null
+    },
+    "??0hkpRagdollConstraintData@@QEAA@XZ": {
+      "rva": 11947648,
+      "size": null
+    },
+    "?CopyRagdollAtoms_bada00@@YAXPEBUhkpSetLocalTransformsConstraintAtom@@PEAU1@@Z": {
+      "rva": 12245504,
+      "size": null
+    },
+    "?SetFirstMotor@hkpRagdollConstraintData@@QEAAXPEAVhkpConstraintMotor@@@Z": {
+      "rva": 11950064,
+      "size": null
+    },
+    "?SetSecondMotor@hkpRagdollConstraintData@@QEAAXPEAVhkpConstraintMotor@@@Z": {
+      "rva": 11950144,
+      "size": null
+    },
+    "?SetThirdMotor@hkpRagdollConstraintData@@QEAAXPEAVhkpConstraintMotor@@@Z": {
+      "rva": 11950096,
+      "size": null
+    },
+    "?SetMotorsEnabled_b65880@@YAXPEAVhkpRagdollConstraintData@@PEAVhkpConstraintRuntime@@UhkBool@@@Z": {
+      "rva": 11950208,
+      "size": null
+    },
+    "??0hkpLimitedHingeConstraintData_bac890@@QEAA@XZ": {
+      "rva": 11944976,
+      "size": null
+    },
+    "?CopyLimitedHingeAtoms_bad9d0@@YAXPEBUhkpSetLocalTransformsConstraintAtom@@PEAU1@@Z": {
+      "rva": 12245456,
+      "size": null
+    },
+    "?SetMotor@hkpLimitedHingeConstraintData_bac890@@QEAAXPEAVhkpConstraintMotor@@@Z": {
+      "rva": 11947168,
+      "size": null
+    },
+    "?SetMotorEnabled@hkpLimitedHingeConstraintData_bac890@@QEAAXPEAVhkpConstraintRuntime@@UhkBool@@@Z": {
+      "rva": 11947104,
+      "size": null
+    },
+    "??0hkpConstraintInstance@@QEAA@PEAVhkpEntity@@0PEAVhkpConstraintData@@W4ConstraintPriority@0@@Z": {
+      "rva": 11941504,
+      "size": null
+    },
+    "?removeReference@hkpConstraintData@@QEAAXXZ": {
+      "rva": 11151216,
+      "size": null
+    },
+    "?Assign@hkStringPtr_bac890@@QEAAXPEBD@Z": {
+      "rva": 11171824,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__imp_TlsGetValue",
+        "rva": "0x17c8418",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Functionbac890@hkpConstraintInstance@@QEBAPEAV1@PEAVhkpConstraintMotor@@UhkBool@@@Z",
+        "rva": "0xbac890",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0hkErrStream@@QEAA@PEAXH@Z",
+        "rva": "0xaa6e90",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_text19fb610@@3QBDB",
+        "rva": "0x19fb610",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??6hkOstream@@QEAAAEAV0@PEBD@Z",
+        "rva": "0xaaf000",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_text19fb630@@3QBDB",
+        "rva": "0x19fb630",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_hkError@@3PEAVhkError@@EA",
+        "rva": "0x325a898",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_sourceFile19fb650@@3QBDB",
+        "rva": "0x19fb650",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1hkOstream@@UEAA@XZ",
+        "rva": "0xaaeed0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_text19fb680@@3QBDB",
+        "rva": "0x19fb680",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_hkMemoryRouterTlsSlot@@3IA",
+        "rva": "0x325a844",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0hkpRagdollConstraintData@@QEAA@XZ",
+        "rva": "0xb64e80",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?CopyRagdollAtoms_bada00@@YAXPEBUhkpSetLocalTransformsConstraintAtom@@PEAU1@@Z",
+        "rva": "0xbada00",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetFirstMotor@hkpRagdollConstraintData@@QEAAXPEAVhkpConstraintMotor@@@Z",
+        "rva": "0xb657f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetSecondMotor@hkpRagdollConstraintData@@QEAAXPEAVhkpConstraintMotor@@@Z",
+        "rva": "0xb65840",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetThirdMotor@hkpRagdollConstraintData@@QEAAXPEAVhkpConstraintMotor@@@Z",
+        "rva": "0xb65810",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetMotorsEnabled_b65880@@YAXPEAVhkpRagdollConstraintData@@PEAVhkpConstraintRuntime@@UhkBool@@@Z",
+        "rva": "0xb65880",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0hkpLimitedHingeConstraintData_bac890@@QEAA@XZ",
+        "rva": "0xb64410",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?CopyLimitedHingeAtoms_bad9d0@@YAXPEBUhkpSetLocalTransformsConstraintAtom@@PEAU1@@Z",
+        "rva": "0xbad9d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetMotor@hkpLimitedHingeConstraintData_bac890@@QEAAXPEAVhkpConstraintMotor@@@Z",
+        "rva": "0xb64ca0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetMotorEnabled@hkpLimitedHingeConstraintData_bac890@@QEAAXPEAVhkpConstraintRuntime@@UhkBool@@@Z",
+        "rva": "0xb64c60",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0hkpConstraintInstance@@QEAA@PEAVhkpEntity@@0PEAVhkpConstraintData@@W4ConstraintPriority@0@@Z",
+        "rva": "0xb63680",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?removeReference@hkpConstraintData@@QEAAXXZ",
+        "rva": "0xaa2770",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Assign@hkStringPtr_bac890@@QEAAXPEBD@Z",
+        "rva": "0xaa77f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?Collapse@NiFloatInterpolator@@UEAAXXZ": {
+      "rva": 16128144,
+      "size": 226
+    },
+    "?g_unsetFloat1a5590c@@3MB": {
+      "rva": 27613452,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?Collapse@NiFloatInterpolator@@UEAAXXZ",
+        "rva": "0xf61890",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_unsetFloat1a5590c@@3MB",
+        "rva": "0x1a5590c",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?SetProto@GASObject_cf8630@@QEAAXPEAUGASStringContext_cf8630@@PEAUGCObject_cf8630@@@Z": {
+      "rva": 13600304,
+      "size": 139
+    },
+    "??1GASValue_cf8630@@QEAA@XZ": {
+      "rva": 13680176,
+      "size": null
+    },
+    "?Release_cf6c80@GCObject_cf8630@@QEAAXXZ": {
+      "rva": 13593728,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?SetProto@GASObject_cf8630@@QEAAXPEAUGASStringContext_cf8630@@PEAUGCObject_cf8630@@@Z",
+        "rva": "0xcf8630",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1GASValue_cf8630@@QEAA@XZ",
+        "rva": "0xd0be30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Release_cf6c80@GCObject_cf8630@@QEAAXXZ",
+        "rva": "0xcf6c80",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

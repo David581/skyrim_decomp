@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/e2561ab116d4f13441324daa0250b1caced553eba6e0be47f72aed25e279def2.json",
+  "versions": [
+    {
+      "sha256": "e2561ab116d4f13441324daa0250b1caced553eba6e0be47f72aed25e279def2",
+      "base": null,
+      "added": [
+        "__imp_GetCurrentThreadId",
+        "__imp_Sleep",
+        "__imp__errno",
+        "__imp__invalid_parameter_noinfo",
+        "__CxxFrameHandler3",
+        "?Function75c430@PlayerCharacter@@QEAAXPEAVTESTopicInfo@@@Z",
+        "?g_lock3244cf8@@3VBSSpinLock@@A",
+        "?HashKeyce2570@@YAXPEAII@Z",
+        "??1BSSpinLockGuard@@QEAA@XZ"
+      ]
+    }
+  ]
+}

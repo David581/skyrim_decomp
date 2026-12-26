@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/00547c118acdcd25d47edef45ac299b0c360c9f7565fecfa7f7c824d2cdbd7db.json",
+  "versions": [
+    {
+      "sha256": "00547c118acdcd25d47edef45ac299b0c360c9f7565fecfa7f7c824d2cdbd7db",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "??1TESImageSpaceModifier@@UEAA@XZ",
+        "??_7TESImageSpaceModifier@@6B@",
+        "?ClearData@TESImageSpaceModifier@@UEAAXXZ",
+        "??1BSString@@QEAA@XZ",
+        "??1?$NiPointer@VNiInterpolator@@@@QEAA@XZ",
+        "??_M@YAXPEAX_K1P6AX0@Z@Z",
+        "??1TESForm@@UEAA@XZ"
+      ]
+    }
+  ]
+}

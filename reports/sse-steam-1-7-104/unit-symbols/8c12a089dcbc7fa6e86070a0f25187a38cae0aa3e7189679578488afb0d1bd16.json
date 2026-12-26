@@ -1,0 +1,122 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "??1hkTrackerLayoutCalculator@@UEAA@XZ": {
+      "rva": 11286672,
+      "size": 164
+    },
+    "??_7hkTrackerLayoutCalculator@@6B@": {
+      "rva": 27002240,
+      "size": null
+    },
+    "?clear@hkTrackerLayoutCalculator@@QEAAXXZ": {
+      "rva": 11283232,
+      "size": null
+    },
+    "?s_alloc@hkContainerHeapAllocator@@2UAllocator@1@A": {
+      "rva": 34328072,
+      "size": null
+    },
+    "?clearAndDeallocate@hkPointerMap@@QEAAXAEAVhkMemoryAllocator@@@Z": {
+      "rva": 11167408,
+      "size": null
+    },
+    "?destroy@hkPointerMap@@QEAAXXZ": {
+      "rva": 11166992,
+      "size": null
+    },
+    "?clear@CachedMap@@QEAAXXZ": {
+      "rva": 11290448,
+      "size": null
+    },
+    "??1ObjectMap@@QEAA@XZ": {
+      "rva": 11228592,
+      "size": null
+    },
+    "?removeReference@hkReferencedObject@@QEBAXXZ": {
+      "rva": 11151216,
+      "size": null
+    },
+    "??_7hkBaseObject@@6B@": {
+      "rva": 25299864,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "??1hkTrackerLayoutCalculator@@UEAA@XZ",
+        "rva": "0xac3890",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7hkTrackerLayoutCalculator@@6B@",
+        "rva": "0x19c0580",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?clear@hkTrackerLayoutCalculator@@QEAAXXZ",
+        "rva": "0xac2b20",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?s_alloc@hkContainerHeapAllocator@@2UAllocator@1@A",
+        "rva": "0x20bce08",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?clearAndDeallocate@hkPointerMap@@QEAAXAEAVhkMemoryAllocator@@@Z",
+        "rva": "0xaa66b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?destroy@hkPointerMap@@QEAAXXZ",
+        "rva": "0xaa6510",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?clear@CachedMap@@QEAAXXZ",
+        "rva": "0xac4750",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1ObjectMap@@QEAA@XZ",
+        "rva": "0xab55b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?removeReference@hkReferencedObject@@QEBAXXZ",
+        "rva": "0xaa2770",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7hkBaseObject@@6B@",
+        "rva": "0x1820b98",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "?PursueWithFourParameters@TESCustomPackageData49f360@@QEAAXXZ": {
+      "rva": 4846432,
+      "size": 215
+    },
+    "?PursueWithThreeParameters@TESCustomPackageData49f360@@QEAAXXZ": {
+      "rva": 4846960,
+      "size": 198
+    },
+    "?g_text18cf178@@3QBDB": {
+      "rva": 26014072,
+      "size": null
+    },
+    "??0FixedString49f360@@QEAA@PEBD@Z": {
+      "rva": 15404944,
+      "size": null
+    },
+    "?CreateProcedure472700@@YAPEAVProcedureBase49f360@@AEBVFixedString49f360@@@Z": {
+      "rva": 4663040,
+      "size": null
+    },
+    "??1FixedString49f360@@QEAA@XZ": {
+      "rva": 15405312,
+      "size": null
+    },
+    "?g_procedureItemName@@3VFixedString49f360@@B": {
+      "rva": 52349320,
+      "size": null
+    },
+    "?CreateTreeItem48d100@@YAPEAVProcedureTreeItem49f360@@AEBVFixedString49f360@@@Z": {
+      "rva": 4772096,
+      "size": null
+    },
+    "?SetProcedure@ProcedureTreeItem49f360@@QEAAXPEAVProcedureBase49f360@@@Z": {
+      "rva": 4761664,
+      "size": null
+    },
+    "?StoreUIDs@ParameterArray49f360@@QEAAXPEBVBGSPackageDataList49f360@@@Z": {
+      "rva": 4572496,
+      "size": null
+    },
+    "?SetParamByUID@ParameterArray49f360@@QEAAXIE@Z": {
+      "rva": 4572672,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?PursueWithFourParameters@TESCustomPackageData49f360@@QEAAXXZ",
+        "rva": "0x49f360",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?PursueWithThreeParameters@TESCustomPackageData49f360@@QEAAXXZ",
+        "rva": "0x49f570",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_text18cf178@@3QBDB",
+        "rva": "0x18cf178",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0FixedString49f360@@QEAA@PEBD@Z",
+        "rva": "0xeb0f90",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?CreateProcedure472700@@YAPEAVProcedureBase49f360@@AEBVFixedString49f360@@@Z",
+        "rva": "0x472700",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1FixedString49f360@@QEAA@XZ",
+        "rva": "0xeb1100",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_procedureItemName@@3VFixedString49f360@@B",
+        "rva": "0x31ec988",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?CreateTreeItem48d100@@YAPEAVProcedureTreeItem49f360@@AEBVFixedString49f360@@@Z",
+        "rva": "0x48d100",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetProcedure@ProcedureTreeItem49f360@@QEAAXPEAVProcedureBase49f360@@@Z",
+        "rva": "0x48a840",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?StoreUIDs@ParameterArray49f360@@QEAAXPEBVBGSPackageDataList49f360@@@Z",
+        "rva": "0x45c550",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetParamByUID@ParameterArray49f360@@QEAAXIE@Z",
+        "rva": "0x45c600",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

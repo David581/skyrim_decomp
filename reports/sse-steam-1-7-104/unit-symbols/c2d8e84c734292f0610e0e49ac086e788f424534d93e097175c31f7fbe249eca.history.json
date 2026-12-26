@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/c2d8e84c734292f0610e0e49ac086e788f424534d93e097175c31f7fbe249eca.json",
+  "versions": [
+    {
+      "sha256": "c2d8e84c734292f0610e0e49ac086e788f424534d93e097175c31f7fbe249eca",
+      "base": null,
+      "added": [
+        "??1GFxMeshStore@@UEAA@XZ",
+        "??_7GFxMeshStore@@6B@",
+        "?Clear@GFxMeshStore@@QEAAXXZ",
+        "??1GLock@@QEAA@XZ",
+        "?g_globalHeap@@3PEAVGMemoryHeap@@EA",
+        "??_7GFxMeshStoreListener@@6B@",
+        "??1GRefCountImplCore@@UEAA@XZ"
+      ]
+    }
+  ]
+}

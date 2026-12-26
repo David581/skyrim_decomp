@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/d8179c393668742b9b1d8d48dc9e1d86b4ede908482d4a58f6dd0f41181977ed.json",
+  "versions": [
+    {
+      "sha256": "d8179c393668742b9b1d8d48dc9e1d86b4ede908482d4a58f6dd0f41181977ed",
+      "base": null,
+      "added": [
+        "__imp_GetCurrentThreadId",
+        "?AddNavMeshes_2bcdf0@TESObjectCELL_2bcdf0@@QEAA_NAEBUNavMeshPtr_2bcdf0@@0@Z",
+        "?Lock@BSSpinLock@@QEAAXI@Z",
+        "?GetFile_1e5ae0@NavMesh_2bcdf0@@QEAAPEAUCellFile_2bcdf0@@H@Z",
+        "?IsMaster_1ce3e0@CellFile_2bcdf0@@QEAA_NXZ",
+        "?Add_2d3f60@NavMeshArray_2bcdf0@@QEAAXUNavMeshPtr_2bcdf0@@_N@Z",
+        "?Add_4c1e80@NavMeshArray_2bcdf0@@QEAAXUNavMeshPtr_2bcdf0@@@Z"
+      ]
+    }
+  ]
+}

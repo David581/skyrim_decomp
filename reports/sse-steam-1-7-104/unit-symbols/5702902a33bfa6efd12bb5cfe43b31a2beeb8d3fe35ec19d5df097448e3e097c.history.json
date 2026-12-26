@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/5702902a33bfa6efd12bb5cfe43b31a2beeb8d3fe35ec19d5df097448e3e097c.json",
+  "versions": [
+    {
+      "sha256": "5702902a33bfa6efd12bb5cfe43b31a2beeb8d3fe35ec19d5df097448e3e097c",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function11be7d0@Pathing@@QEAAXAEAVBSPathingSolution@@M@Z",
+        "??0BSTArrayBase@@QEAA@XZ",
+        "?Function11c7210@PathTangentPass11c7210@@QEAAXXZ",
+        "?Deallocate@BSScrapArrayAllocator@@QEAAXXZ",
+        "??1BSTArrayBase@@QEAA@XZ",
+        "??1?$BSScrapArray@V?$BSTSmartPointer@VBSNavmesh@@@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

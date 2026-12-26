@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/079c74b80f8fb5d77fe5b68f4b58d36aaa781c49dbfc58fe9898e06819b95fcf.json",
+  "versions": [
+    {
+      "sha256": "079c74b80f8fb5d77fe5b68f4b58d36aaa781c49dbfc58fe9898e06819b95fcf",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?SendGetCuratedList@@YA?AVAsyncOperationProxy@bnet@@AEBUCuratedListInfo@@AEBV?$Callback@V?$UniquePtr@VGetCuratedListResponse@Mods@bnet@@@bnet@@VHttpResponseInfo@2@@2@@Z",
+        "?IsReady_12fce70@@YA_NXZ",
+        "??$FailRequest@V?$Callback@V?$UniquePtr@VGetCuratedListResponse@Mods@bnet@@@bnet@@VHttpResponseInfo@2@@bnet@@@@YA?AVAsyncOperationProxy@bnet@@_K$$QEAV?$UniquePtr@V?$Callback@V?$UniquePtr@VGetCuratedListResponse@Mods@bnet@@@bnet@@VHttpResponseInfo@2@@bnet@@@1@@Z",
+        "??0?$FixedList@UBuffer126dff0@@_K$08@@QEAA@AEBU0@@Z",
+        "?CheckPlatforms_12e9ed0@@YA_KU?$FixedList@UBuffer126dff0@@_K$08@@@Z",
+        "?gGlobalAllocFn@@3P6APEAX_K@ZEA",
+        "??0CuratedListRequest_1359b30@@QEAA@HAEBUCuratedListInfo@@$$QEAV?$UniquePtr@V?$Callback@V?$UniquePtr@VGetCuratedListResponse@Mods@bnet@@@bnet@@VHttpResponseInfo@2@@bnet@@@bnet@@@Z",
+        "?DeleteRequest_12d7280@@YAXPEAX@Z",
+        "?GetContext_12fc5f0@@YAPEAUServiceContext@@XZ",
+        "?Submit_13485b0@RequestClient@@QEAA?AVAsyncOperationProxy@bnet@@$$QEAV?$UniquePtr@VServiceRequestBase@@@3@@Z",
+        "??1?$UniquePtr@V?$Callback@V?$UniquePtr@VGetCuratedListResponse@Mods@bnet@@@bnet@@VHttpResponseInfo@2@@bnet@@@bnet@@QEAA@XZ",
+        "??1?$UniquePtr@VCuratedListRequest_1359b30@@@bnet@@QEAA@XZ",
+        "??1?$UniquePtr@VServiceRequestBase@@@bnet@@QEAA@XZ"
+      ]
+    }
+  ]
+}

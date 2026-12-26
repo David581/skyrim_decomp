@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/cd03bbcf4e5a1902a1c65c0fbc3b661c25e4014c6d2784c9520b075ac060743f.json",
+  "versions": [
+    {
+      "sha256": "cd03bbcf4e5a1902a1c65c0fbc3b661c25e4014c6d2784c9520b075ac060743f",
+      "base": null,
+      "added": [
+        "__imp__errno",
+        "__imp__invalid_parameter_noinfo",
+        "__imp_GetCurrentThreadId",
+        "__CxxFrameHandler3",
+        "?CloseUserLog@SkyrimVM@@QEAAXAEBQEBD@Z",
+        "?allocationContext_tls_0x768@@3IA",
+        "?Lock@BSSpinLock@@QEAAXI@Z",
+        "?HashLogName@@YAXAEAIPEBD@Z",
+        "?ReleaseUserLogName@@YAXPEAPEBD@Z",
+        "??1SpinLockGuard@?A0x325f042f@@QEAA@XZ",
+        "??1ScriptAllocationScope@?A0x325f042f@@QEAA@XZ"
+      ]
+    }
+  ]
+}

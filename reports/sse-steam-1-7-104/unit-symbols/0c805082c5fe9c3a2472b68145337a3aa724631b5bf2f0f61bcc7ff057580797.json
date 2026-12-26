@@ -1,0 +1,221 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "__std_terminate": {
+      "rva": 22714318,
+      "size": 6
+    },
+    "??1Owner126eab0@@QEAA@XZ": {
+      "rva": 19327664,
+      "size": 852
+    },
+    "?clear@?$FixedVector1281c90@URecord126eab0@@$07@@QEAAXXZ": {
+      "rva": 19350992,
+      "size": null
+    },
+    "?_Tidy@?$vector@URecord126eab0@@V?$HookAllocator1281c90@URecord126eab0@@@@@std@@AEAAXXZ": {
+      "rva": 19348960,
+      "size": null
+    },
+    "?gGlobalAllocFn@@3P6APEAX_K@ZEA": {
+      "rva": 53830504,
+      "size": null
+    },
+    "?gGlobalFreeFn@@3P6AXPEAX@ZEA": {
+      "rva": 53830512,
+      "size": null
+    },
+    "??1Owner126ee30@@QEAA@XZ": {
+      "rva": 19328560,
+      "size": null
+    },
+    "??1Buffer126dff0@@QEAA@XZ": {
+      "rva": 19324912,
+      "size": null
+    },
+    "??1Buffer126ded0@@QEAA@XZ": {
+      "rva": 19324624,
+      "size": null
+    },
+    "?clear@?$FixedVector1281c90@VElement1264f50@@$03@@QEAAXXZ": {
+      "rva": 19350816,
+      "size": null
+    },
+    "??$_Destroy_range@V?$HookAllocator1281c90@VElement1264f50@@@@@std@@YAXPEAVElement1264f50@@0AEAV?$HookAllocator1281c90@VElement1264f50@@@@@Z": {
+      "rva": 19287888,
+      "size": null
+    },
+    "?clear@?$FixedVector1281c90@VElement1264e70@@$03@@QEAAXXZ": {
+      "rva": 19350464,
+      "size": null
+    },
+    "??$_Destroy_range@V?$HookAllocator1281c90@VElement1264e70@@@@@std@@YAXPEAVElement1264e70@@0AEAV?$HookAllocator1281c90@VElement1264e70@@@@@Z": {
+      "rva": 19287664,
+      "size": null
+    },
+    "?Clear@?$MaybeValue126eab0@_K@@QEAAXXZ": {
+      "rva": 19342672,
+      "size": null
+    },
+    "??1Obj126db50@@QEAA@XZ": {
+      "rva": 19323728,
+      "size": null
+    },
+    "??1Obj126dce0@@QEAA@XZ": {
+      "rva": 19324128,
+      "size": null
+    },
+    "??1Buffer126e050@@QEAA@XZ": {
+      "rva": 19325008,
+      "size": null
+    },
+    "??1Obj126dbf0@@QEAA@XZ": {
+      "rva": 19323888,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__std_terminate",
+        "rva": "0x15a97ce",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1Owner126eab0@@QEAA@XZ",
+        "rva": "0x126eab0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?clear@?$FixedVector1281c90@URecord126eab0@@$07@@QEAAXXZ",
+        "rva": "0x12745d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?_Tidy@?$vector@URecord126eab0@@V?$HookAllocator1281c90@URecord126eab0@@@@@std@@AEAAXXZ",
+        "rva": "0x1273de0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?gGlobalAllocFn@@3P6APEAX_K@ZEA",
+        "rva": "0x3356368",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?gGlobalFreeFn@@3P6AXPEAX@ZEA",
+        "rva": "0x3356370",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1Owner126ee30@@QEAA@XZ",
+        "rva": "0x126ee30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1Buffer126dff0@@QEAA@XZ",
+        "rva": "0x126dff0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1Buffer126ded0@@QEAA@XZ",
+        "rva": "0x126ded0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?clear@?$FixedVector1281c90@VElement1264f50@@$03@@QEAAXXZ",
+        "rva": "0x1274520",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??$_Destroy_range@V?$HookAllocator1281c90@VElement1264f50@@@@@std@@YAXPEAVElement1264f50@@0AEAV?$HookAllocator1281c90@VElement1264f50@@@@@Z",
+        "rva": "0x1264f50",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?clear@?$FixedVector1281c90@VElement1264e70@@$03@@QEAAXXZ",
+        "rva": "0x12743c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??$_Destroy_range@V?$HookAllocator1281c90@VElement1264e70@@@@@std@@YAXPEAVElement1264e70@@0AEAV?$HookAllocator1281c90@VElement1264e70@@@@@Z",
+        "rva": "0x1264e70",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Clear@?$MaybeValue126eab0@_K@@QEAAXXZ",
+        "rva": "0x1272550",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1Obj126db50@@QEAA@XZ",
+        "rva": "0x126db50",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1Obj126dce0@@QEAA@XZ",
+        "rva": "0x126dce0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1Buffer126e050@@QEAA@XZ",
+        "rva": "0x126e050",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1Obj126dbf0@@QEAA@XZ",
+        "rva": "0x126dbf0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

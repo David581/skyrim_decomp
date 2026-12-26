@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/ca69aa0fa200b872f90294296783a41990ce9bc8de77e6c3346becf18833b314.json",
+  "versions": [
+    {
+      "sha256": "ca69aa0fa200b872f90294296783a41990ce9bc8de77e6c3346becf18833b314",
+      "base": null,
+      "added": [
+        "?Function129da40@@YA?AUSpan_129da40@@PEBURange_129da40@@@Z"
+      ]
+    }
+  ]
+}

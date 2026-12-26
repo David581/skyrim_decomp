@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/8c12a089dcbc7fa6e86070a0f25187a38cae0aa3e7189679578488afb0d1bd16.json",
+  "versions": [
+    {
+      "sha256": "8c12a089dcbc7fa6e86070a0f25187a38cae0aa3e7189679578488afb0d1bd16",
+      "base": null,
+      "added": [
+        "??1hkTrackerLayoutCalculator@@UEAA@XZ",
+        "??_7hkTrackerLayoutCalculator@@6B@",
+        "?clear@hkTrackerLayoutCalculator@@QEAAXXZ",
+        "?s_alloc@hkContainerHeapAllocator@@2UAllocator@1@A",
+        "?clearAndDeallocate@hkPointerMap@@QEAAXAEAVhkMemoryAllocator@@@Z",
+        "?destroy@hkPointerMap@@QEAAXXZ",
+        "?clear@CachedMap@@QEAAXXZ",
+        "??1ObjectMap@@QEAA@XZ",
+        "?removeReference@hkReferencedObject@@QEBAXXZ",
+        "??_7hkBaseObject@@6B@"
+      ]
+    }
+  ]
+}

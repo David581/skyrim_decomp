@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/0c805082c5fe9c3a2472b68145337a3aa724631b5bf2f0f61bcc7ff057580797.json",
+  "versions": [
+    {
+      "sha256": "0c805082c5fe9c3a2472b68145337a3aa724631b5bf2f0f61bcc7ff057580797",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "??1Owner126eab0@@QEAA@XZ",
+        "?clear@?$FixedVector1281c90@URecord126eab0@@$07@@QEAAXXZ",
+        "?_Tidy@?$vector@URecord126eab0@@V?$HookAllocator1281c90@URecord126eab0@@@@@std@@AEAAXXZ",
+        "?gGlobalAllocFn@@3P6APEAX_K@ZEA",
+        "?gGlobalFreeFn@@3P6AXPEAX@ZEA",
+        "??1Owner126ee30@@QEAA@XZ",
+        "??1Buffer126dff0@@QEAA@XZ",
+        "??1Buffer126ded0@@QEAA@XZ",
+        "?clear@?$FixedVector1281c90@VElement1264f50@@$03@@QEAAXXZ",
+        "??$_Destroy_range@V?$HookAllocator1281c90@VElement1264f50@@@@@std@@YAXPEAVElement1264f50@@0AEAV?$HookAllocator1281c90@VElement1264f50@@@@@Z",
+        "?clear@?$FixedVector1281c90@VElement1264e70@@$03@@QEAAXXZ",
+        "??$_Destroy_range@V?$HookAllocator1281c90@VElement1264e70@@@@@std@@YAXPEAVElement1264e70@@0AEAV?$HookAllocator1281c90@VElement1264e70@@@@@Z",
+        "?Clear@?$MaybeValue126eab0@_K@@QEAAXXZ",
+        "??1Obj126db50@@QEAA@XZ",
+        "??1Obj126dce0@@QEAA@XZ",
+        "??1Buffer126e050@@QEAA@XZ",
+        "??1Obj126dbf0@@QEAA@XZ"
+      ]
+    }
+  ]
+}

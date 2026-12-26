@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/46e5d2970db0b58b299559776d248622d9bc7584709327c4353b2395c113c6c8.json",
+  "versions": [
+    {
+      "sha256": "46e5d2970db0b58b299559776d248622d9bc7584709327c4353b2395c113c6c8",
+      "base": null,
+      "added": [
+        "__ImageBase",
+        "?SkipBitStream@Argument@ByteCode@BSScript@@SAXAEAUBitReader14a3ab0@@II@Z",
+        "?Function14a3ab0@@YA_KPEAUBitReader14a3ab0@@_K@Z"
+      ]
+    }
+  ]
+}

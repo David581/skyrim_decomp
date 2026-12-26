@@ -1,0 +1,166 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "__std_terminate": {
+      "rva": 22714318,
+      "size": 6
+    },
+    "?Start@WerewolfEffect@@UEAAXXZ": {
+      "rva": 6192000,
+      "size": 224
+    },
+    "?GetSmartPointer@?$BSPointerHandleManagerInterface@VActor@@@@SA_NAEBV?$BSPointerHandle@VActor@@@@AEAV?$NiPointer@VActor@@@@@Z": {
+      "rva": 2520768,
+      "size": null
+    },
+    "?Function66fca0@Actor@@QEAAXXZ": {
+      "rva": 6749344,
+      "size": null
+    },
+    "?g_actor31df300@@3PEAVActor@@EA": {
+      "rva": 52294400,
+      "size": null
+    },
+    "?g_playerControls31a5698@@3PEAVPlayerControls@@EA": {
+      "rva": 52057752,
+      "size": null
+    },
+    "?Function7ae150@PlayerControls@@QEAAXE@Z": {
+      "rva": 8053072,
+      "size": null
+    },
+    "?g_global31dfd78@@3PEAVMenuControls@@EA": {
+      "rva": 52297080,
+      "size": null
+    },
+    "?Function95f730@MenuControls@@QEAAXE@Z": {
+      "rva": 9828144,
+      "size": null
+    },
+    "?GetBaseObject@ActiveEffect@@QEBAPEBUEffectSetting@@XZ": {
+      "rva": 6008976,
+      "size": null
+    },
+    "?PreloadRaceModels@Actor@@QEAAXPEAVTESRace@@@Z": {
+      "rva": 7001072,
+      "size": null
+    },
+    "??1?$BSPointerHandleSmartPointer@V?$BSPointerHandleManagerInterface@VActor@@@@@@QEAA@XZ": {
+      "rva": 1632656,
+      "size": null
+    },
+    "??1?$NiPointer@VActor@@@@QEAA@XZ": {
+      "rva": 1633056,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__std_terminate",
+        "rva": "0x15a97ce",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Start@WerewolfEffect@@UEAAXXZ",
+        "rva": "0x5e7b80",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetSmartPointer@?$BSPointerHandleManagerInterface@VActor@@@@SA_NAEBV?$BSPointerHandle@VActor@@@@AEAV?$NiPointer@VActor@@@@@Z",
+        "rva": "0x2676c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function66fca0@Actor@@QEAAXXZ",
+        "rva": "0x66fca0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_actor31df300@@3PEAVActor@@EA",
+        "rva": "0x31df300",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_playerControls31a5698@@3PEAVPlayerControls@@EA",
+        "rva": "0x31a5698",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function7ae150@PlayerControls@@QEAAXE@Z",
+        "rva": "0x7ae150",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_global31dfd78@@3PEAVMenuControls@@EA",
+        "rva": "0x31dfd78",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function95f730@MenuControls@@QEAAXE@Z",
+        "rva": "0x95f730",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetBaseObject@ActiveEffect@@QEBAPEBUEffectSetting@@XZ",
+        "rva": "0x5bb090",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?PreloadRaceModels@Actor@@QEAAXPEAVTESRace@@@Z",
+        "rva": "0x6ad3f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$BSPointerHandleSmartPointer@V?$BSPointerHandleManagerInterface@VActor@@@@@@QEAA@XZ",
+        "rva": "0x18e990",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$NiPointer@VActor@@@@QEAA@XZ",
+        "rva": "0x18eb20",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

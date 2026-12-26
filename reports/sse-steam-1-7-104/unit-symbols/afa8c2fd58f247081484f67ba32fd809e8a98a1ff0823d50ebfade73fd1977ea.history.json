@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/afa8c2fd58f247081484f67ba32fd809e8a98a1ff0823d50ebfade73fd1977ea.json",
+  "versions": [
+    {
+      "sha256": "afa8c2fd58f247081484f67ba32fd809e8a98a1ff0823d50ebfade73fd1977ea",
+      "base": null,
+      "added": [
+        "local-as2agzgg-yqd3krcc-v4stzcom-awh4se3d-c2n62vqw-7u6i5ea4-52aa",
+        "_Init_thread_epoch",
+        "?QInstanceS_472ad0@@YAPEBV?$BGSPackageDataTypeCheck@VIAITarget@@VBGSPackageDataRef@@@@XZ",
+        "?kProcedureFollowToParamTypes@@3QBUBGSProcedureParamInfo@@B",
+        "?s_paramName_18cbd20@@3QBDB",
+        "?$TSS0@?1???$QInstanceS@VIPackageDataAIWorldLocationHandle@@VBGSPackageDataRef@@@@YAPEBV?$BGSPackageDataTypeCheck@VIPackageDataAIWorldLocationHandle@@VBGSPackageDataRef@@@@XZ@4HA",
+        "?Instance@?1???$QInstanceS@VIPackageDataAIWorldLocationHandle@@VBGSPackageDataRef@@@@YAPEBV?$BGSPackageDataTypeCheck@VIPackageDataAIWorldLocationHandle@@VBGSPackageDataRef@@@@XZ@4V1@A",
+        "?s_paramName_18cbcc8@@3QBDB",
+        "?QInstanceS_468030@@YAPEBV?$BGSPackageDataTypeCheck@VBGSPackageDataFloat@@V1@@@XZ",
+        "?s_paramName_18cbcd8@@3QBDB",
+        "?s_paramName_18cbce8@@3QBDB",
+        "?QInstanceS_45ee70@@YAPEBV?$BGSPackageDataTypeCheck@VBGSPackageDataBool@@V1@@@XZ",
+        "?s_paramName_18ca7a8@@3QBDB",
+        "?s_paramName_18cbcf8@@3QBDB",
+        "_Init_thread_header",
+        "??_7?$BGSPackageDataTypeCheck@VIPackageDataAIWorldLocationHandle@@VBGSPackageDataRef@@@@6B@",
+        "??__FInstance@?1???$QInstanceS@VIPackageDataAIWorldLocationHandle@@VBGSPackageDataRef@@@@YAPEBV?$BGSPackageDataTypeCheck@VIPackageDataAIWorldLocationHandle@@VBGSPackageDataRef@@@@XZ@YAXXZ",
+        "atexit",
+        "_Init_thread_footer"
+      ]
+    }
+  ]
+}

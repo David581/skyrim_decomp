@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__imp_TlsGetValue": {
+      "rva": 24937496,
+      "size": null
+    },
+    "?collectActiveNodesLeafFirst@hkbGenerator_aef940@@QEAAXPEAVhkbBehaviorGraph_accb40@@_NAEAU?$hkArray@UhkbNodeInfo_accb40@@@@PEAVObjaa6680@@PEAU?$hkArray@H@@PEAXAEAV4@AEAUhkbContext_accb40@@15@Z": {
+      "rva": 11467072,
+      "size": 581
+    },
+    "?g_hkMonitorStreamTlsIndex@@3IA": {
+      "rva": 52799712,
+      "size": null
+    },
+    "?g_timerName19e37b8@@3QBDB": {
+      "rva": 27146168,
+      "size": null
+    },
+    "?collectActiveNodesLeafFirstRecurse@hkbNode_aef940@@QEAAXAEAUhkbContext_accb40@@PEAVhkbBehaviorGraph_accb40@@PEAU?$hkArray@H@@PEAXAEAVObjaa6680@@AEAU?$hkArray@UhkbNodeInfo_accb40@@@@PEAV5@_N@Z": {
+      "rva": 11473072,
+      "size": null
+    },
+    "?g_timerEnd@@3QBDB": {
+      "rva": 27003328,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__imp_TlsGetValue",
+        "rva": "0x17c8418",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?collectActiveNodesLeafFirst@hkbGenerator_aef940@@QEAAXPEAVhkbBehaviorGraph_accb40@@_NAEAU?$hkArray@UhkbNodeInfo_accb40@@@@PEAVObjaa6680@@PEAU?$hkArray@H@@PEAXAEAV4@AEAUhkbContext_accb40@@15@Z",
+        "rva": "0xaef940",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_hkMonitorStreamTlsIndex@@3IA",
+        "rva": "0x325a8e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_timerName19e37b8@@3QBDB",
+        "rva": "0x19e37b8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?collectActiveNodesLeafFirstRecurse@hkbNode_aef940@@QEAAXAEAUhkbContext_accb40@@PEAVhkbBehaviorGraph_accb40@@PEAU?$hkArray@H@@PEAXAEAVObjaa6680@@AEAU?$hkArray@UhkbNodeInfo_accb40@@@@PEAV5@_N@Z",
+        "rva": "0xaf10b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_timerEnd@@3QBDB",
+        "rva": "0x19c09c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

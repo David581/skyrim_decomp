@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/3c1c9df34ca55bea146a5081a762aa1fb0889abd8d124937f90483ab4251d053.json",
+  "versions": [
+    {
+      "sha256": "3c1c9df34ca55bea146a5081a762aa1fb0889abd8d124937f90483ab4251d053",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?RegisterLocationAliasNatives@@YAXAEAV?$BSTSmartPointer@VIVirtualMachine@BSScript@@@@@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "?Data_199a8c8@@3QBDB",
+        "?Data_199ab18@@3QBDB",
+        "??0NativeFunctionBase_a34130@@QEAA@PEBD0_NI@Z",
+        "??_7?$NativeFunction0_a16d00@VBGSLocAlias@@X@@6B@",
+        "?ClearAlias@Ownera16c30@@SAXPEAUHosta16c30@@IPEAUAliasa16c30@@@Z",
+        "?Data_199ab20@@3QBDB",
+        "??_7?$NativeFunction0_a16d00@VBGSLocAlias@@PEAVBGSLocation@@@@6B@",
+        "?Functiona16c80@@YAIPEAX0PEBUHosta16c80@@@Z",
+        "?Find@Obja16b70@@SA?AVResulta16b70@@PEAVSourcea16b70@@@Z",
+        "?Data_199ab30@@3QBDB",
+        "??_7?$NativeFunction1_a34130@VBGSLocAlias@@XPEAVBGSLocation@@@@6B@",
+        "?Functiona16ca0@@YAXPEAVTargetA16ca0@@IPEAUSrcA16ca0@@PEAX@Z",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z",
+        "??1NativeFunctionBase_a34130@@UEAA@XZ"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/a942fb4a855627700f04e208b912f913b433938fae7af8d0b4c389ed5f9c9efd.json",
+  "versions": [
+    {
+      "sha256": "a942fb4a855627700f04e208b912f913b433938fae7af8d0b4c389ed5f9c9efd",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "??0ItemList@@QEAA@AEBV?$GPtr@VGFxMovieView@@@@AEBVGFxValue@@@Z",
+        "??1ItemList@@QEAA@XZ",
+        "?GetSelectedItem@ItemList@@QEAAPEAUItem@1@XZ",
+        "?AddRef@GFxMovieView@@QEAAXXZ",
+        "??0BSTArrayHeapAllocator@@QEAA@XZ",
+        "??0BSTArrayBase@@QEAA@XZ",
+        "??4GFxValue@@QEAAAEAV0@AEBV0@@Z",
+        "?g_memberName196f628@@3QBDB",
+        "?GetMember@ObjectInterface@GFxValue@@QEBA_NPEAXPEBDPEAV2@_N@Z",
+        "?ObjectRelease@ObjectInterface@GFxValue@@QEAAXPEAV2@PEAX@Z",
+        "??1?$GPtr@VGFxMovieView@@@@QEAA@XZ",
+        "??1GFxValue@@QEAA@XZ",
+        "??1?$BSTArray@PEAUItem@ItemList@@@@QEAA@XZ",
+        "??1BSTArrayHeapAllocator@@QEAA@XZ",
+        "?Function904f70@ItemList@@QEAAXXZ",
+        "?Free@BSTArrayHeapAllocator@@QEAAXXZ",
+        "??1BSTArrayBase@@QEAA@XZ",
+        "?g_memberName196f650@@3QBDB"
+      ]
+    }
+  ]
+}

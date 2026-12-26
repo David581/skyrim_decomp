@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?GetClosestPoints@TransformAgentQueries@@SAXAEBUhkpCdBody@@0AEBUCollisionInputc8a290@@AEAVhkpCdPointCollector@@@Z": {
+      "rva": 13148816,
+      "size": 180
+    },
+    "?GetPenetrations@TransformAgentQueries@@SAXAEBUhkpCdBody@@0AEBUCollisionInputc8a290@@AEAVhkpCdBodyPairCollector@@@Z": {
+      "rva": 13149184,
+      "size": 180
+    },
+    "?setMul@hkTransform@@QEAAXAEBV1@0@Z": {
+      "rva": 11158432,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?GetClosestPoints@TransformAgentQueries@@SAXAEBUhkpCdBody@@0AEBUCollisionInputc8a290@@AEAVhkpCdPointCollector@@@Z",
+        "rva": "0xc8a290",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetPenetrations@TransformAgentQueries@@SAXAEBUhkpCdBody@@0AEBUCollisionInputc8a290@@AEAVhkpCdBodyPairCollector@@@Z",
+        "rva": "0xc8a400",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?setMul@hkTransform@@QEAAXAEBV1@0@Z",
+        "rva": "0xaa43a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

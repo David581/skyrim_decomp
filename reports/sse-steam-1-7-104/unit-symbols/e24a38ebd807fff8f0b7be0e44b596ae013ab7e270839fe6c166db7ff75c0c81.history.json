@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/e24a38ebd807fff8f0b7be0e44b596ae013ab7e270839fe6c166db7ff75c0c81.json",
+  "versions": [
+    {
+      "sha256": "e24a38ebd807fff8f0b7be0e44b596ae013ab7e270839fe6c166db7ff75c0c81",
+      "base": null,
+      "added": [
+        "?AddTexturePercentAll@TESObjectLAND@@QEAAXEGPEAVTESLandTexture@@M@Z",
+        "?AddTexturePercent@TESObjectLAND@@QEAAXEGPEAVTESLandTexture@@M@Z",
+        "?GetCellX@TESObjectCELL@@QEBAHXZ",
+        "?GetCellY@TESObjectCELL@@QEBAHXZ",
+        "?CellAtCoordinates@TESWorldSpace@@QEBAPEAVTESObjectCELL@@HH@Z",
+        "?GetLand@TESObjectCELL@@QEAAPEAVTESObjectLAND@@XZ"
+      ]
+    }
+  ]
+}

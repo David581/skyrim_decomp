@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/aa9f2f3ab908e7111dadc64b96b624e314a68ec3cd87a9e22060657f4f523a03.json",
+  "versions": [
+    {
+      "sha256": "aa9f2f3ab908e7111dadc64b96b624e314a68ec3cd87a9e22060657f4f523a03",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?Initialize@HighActorCuller@@QEAAXPEAVNiCamera@@@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?SetFrustum@NiCullingProcess@@QEAAXAEBUNiFrustum@@@Z",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??0BSMultiBoundSphere@@QEAA@XZ",
+        "??0BSMultiBound@@QEAA@XZ",
+        "??0BSMultiBoundNode@@QEAA@XZ",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

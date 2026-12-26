@@ -1,0 +1,21 @@
+{
+  "build_id": "sse-steam-1-7-104",
+  "code_section_sha256": "61673050255628b86b4e0c3ea679caed60ce30e5fd0f1902b1e53452254f2dd9",
+  "escalation_category": "none",
+  "function_id": "sse-steam-1-7-104-0xbd58f0",
+  "naming_findings": [],
+  "previous_code_section_sha256": null,
+  "previous_review_sha256": null,
+  "previous_source_digest": null,
+  "review_date": "2026-12-25",
+  "review_kind": "full",
+  "review_record_schema": 3,
+  "review_sha256": "239dbacdb9a231ec6d814eb8cbf430bca986d8099399f8926b0c09887118fb80",
+  "review_task_id": "pr-bot-4478-b790f786",
+  "reviewer_model": "gemini-4-neon-high",
+  "rva": 12409072,
+  "size": 220,
+  "source_digest": "f0d505de9bee5f47cca8e46ee523ecc8acac09dd3bf5fc788ed4417dd011ce16",
+  "source_digest_method": "tu-sha256-v2",
+  "verdict": "approve"
+}

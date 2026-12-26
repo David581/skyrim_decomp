@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/e89e3d8f7b738d505e31c18185e2abeefa5686f92a5be3b6859fe194a81974db.json",
+  "versions": [
+    {
+      "sha256": "e89e3d8f7b738d505e31c18185e2abeefa5686f92a5be3b6859fe194a81974db",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "??0NiTriStrips_f19670@@QEAA@GU?$TPtrAllocation@VNiPoint3@@@NiGeometryData@@0U?$TPtrAllocation@UNiColorA@@@2@U?$TPtrAllocation@VNiPoint2@@@2@IGGPEAG3@Z",
+        "??0NiTriStrips_f19670@@QEAA@GU?$TPtrAllocation@VNiPoint3@@@NiGeometryData@@0U?$TPtrAllocation@VNiPoint2@@@2@IGGPEAG2@Z",
+        "??0NiTriStrips_f19670@@QEAA@GU?$TPtrAllocation@VNiPoint3@@@NiGeometryData@@U?$TPtrAllocation@VNiPoint2@@@2@GGPEAG2@Z",
+        "??0NiTriStrips_f19670@@QEAA@GU?$TPtrAllocation@VNiPoint3@@@NiGeometryData@@0U?$TPtrAllocation@UNiColorA@@@2@IGGPEAG2@Z",
+        "??0NiTriStrips_f19670@@QEAA@GU?$TPtrAllocation@VNiPoint3@@@NiGeometryData@@U?$TPtrAllocation@UNiColorA@@@2@GGPEAG2@Z",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??0NiTriStripsData_f18a70@@QEAA@GU?$TPtrAllocation@VNiPoint3@@@NiGeometryData@@0U?$TPtrAllocation@UNiColorA@@@2@U?$TPtrAllocation@VNiPoint2@@@2@IGGPEAG3@Z",
+        "??0NiTriBasedGeom_f17ca0@@QEAA@PEAVNiTriBasedGeomData@@@Z",
+        "??_7NiTriStrips_f19670@@6B@",
+        "??3@YAXPEAX_K@Z",
+        "??0NiTriStripsData_f18a70@@QEAA@GU?$TPtrAllocation@VNiPoint3@@@NiGeometryData@@0U?$TPtrAllocation@VNiPoint2@@@2@IGGPEAG2@Z",
+        "??0NiTriStripsData_f18a70@@QEAA@GU?$TPtrAllocation@VNiPoint3@@@NiGeometryData@@U?$TPtrAllocation@VNiPoint2@@@2@GGPEAG2@Z",
+        "??0NiTriStripsData_f18a70@@QEAA@GU?$TPtrAllocation@VNiPoint3@@@NiGeometryData@@0U?$TPtrAllocation@UNiColorA@@@2@IGGPEAG2@Z",
+        "??0NiTriStripsData_f18a70@@QEAA@GU?$TPtrAllocation@VNiPoint3@@@NiGeometryData@@U?$TPtrAllocation@UNiColorA@@@2@GGPEAG2@Z"
+      ]
+    }
+  ]
+}

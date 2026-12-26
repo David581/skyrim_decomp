@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/df17b7993783347124831f0a83ebde1309e33c0fe6a4045ff6f9dc5159fc9214.json",
+  "versions": [
+    {
+      "sha256": "df17b7993783347124831f0a83ebde1309e33c0fe6a4045ff6f9dc5159fc9214",
+      "base": null,
+      "added": [
+        "??0Obj134d980@@QEAA@XZ",
+        "??0Obj134f4e0@@QEAA@XZ",
+        "??0Obj1353c00@@QEAA@XZ",
+        "memset",
+        "??0Part134ddb0@@QEAA@XZ",
+        "??0Numbers134f9d0@@QEAA@XZ"
+      ]
+    }
+  ]
+}

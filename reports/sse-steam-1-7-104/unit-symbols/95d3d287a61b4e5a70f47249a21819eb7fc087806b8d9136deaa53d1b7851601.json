@@ -1,0 +1,166 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?Format@?$InlineWideText1343080@$0DB@@@QEAAHPEB_WPEAD@Z": {
+      "rva": 20197504,
+      "size": 426
+    },
+    "?Format@?$InlineWideText1343080@$0P@@@QEAAHPEB_WPEAD@Z": {
+      "rva": 21480112,
+      "size": 426
+    },
+    "?Write@WideTextFormat128f180@@SAHPEA_W_KPEB_WPEAD@Z": {
+      "rva": 19460480,
+      "size": null
+    },
+    "gLogChannel_20d5024": {
+      "rva": 34426916,
+      "size": null
+    },
+    "LogFilter_128c360": {
+      "rva": 19448672,
+      "size": null
+    },
+    "LogConsoleEn_128c380": {
+      "rva": 19448704,
+      "size": null
+    },
+    "LogVerbosity_128c340": {
+      "rva": 19448640,
+      "size": null
+    },
+    "?text1acfa70@InlineTextShared@@2QBDB": {
+      "rva": 28113520,
+      "size": null
+    },
+    "Text_1acd380": {
+      "rva": 28103552,
+      "size": null
+    },
+    "LogConsole_12586a0": {
+      "rva": 19236512,
+      "size": null
+    },
+    "LogSinkEn_128c1a0": {
+      "rva": 19448224,
+      "size": null
+    },
+    "LogSink_12586e0": {
+      "rva": 19236576,
+      "size": null
+    },
+    "?_Reallocate_exactly@?$vector@_WU?$HookAllocator12655f0@_W@@@std@@AEAAX_K@Z": {
+      "rva": 20197248,
+      "size": null
+    },
+    "?_Xlength@?$vector@_WU?$HookAllocator12655f0@_W@@@std@@CAXXZ": {
+      "rva": 19833808,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?Format@?$InlineWideText1343080@$0DB@@@QEAAHPEB_WPEAD@Z",
+        "rva": "0x1343080",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Format@?$InlineWideText1343080@$0P@@@QEAAHPEB_WPEAD@Z",
+        "rva": "0x147c2b0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Write@WideTextFormat128f180@@SAHPEA_W_KPEB_WPEAD@Z",
+        "rva": "0x128f180",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "gLogChannel_20d5024",
+        "rva": "0x20d5024",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "LogFilter_128c360",
+        "rva": "0x128c360",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "LogConsoleEn_128c380",
+        "rva": "0x128c380",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "LogVerbosity_128c340",
+        "rva": "0x128c340",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?text1acfa70@InlineTextShared@@2QBDB",
+        "rva": "0x1acfa70",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "Text_1acd380",
+        "rva": "0x1acd380",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "LogConsole_12586a0",
+        "rva": "0x12586a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "LogSinkEn_128c1a0",
+        "rva": "0x128c1a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "LogSink_12586e0",
+        "rva": "0x12586e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?_Reallocate_exactly@?$vector@_WU?$HookAllocator12655f0@_W@@@std@@AEAAX_K@Z",
+        "rva": "0x1342f80",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?_Xlength@?$vector@_WU?$HookAllocator12655f0@_W@@@std@@CAXXZ",
+        "rva": "0x12ea3d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

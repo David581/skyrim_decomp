@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/ff239fbe95a349af680ea3fe0e7e28b7734460c47bf1ccdd8b9f78ce25939668.json",
+  "versions": [
+    {
+      "sha256": "ff239fbe95a349af680ea3fe0e7e28b7734460c47bf1ccdd8b9f78ce25939668",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?CreateVirtualMachine@BSScript@@YA_NAEAV?$BSTSmartPointer1496e70@VIVirtualMachine@BSScript@@@@AEAPEAVIVMSaveLoadInterface@1@AEAPEAVIVMDebugInterface@1@AEAVErrorLogger@1@AEAUIMemoryPagePolicy@1@AEAVIObjectHandlePolicy@1@AEAVObjectBindPolicy@1@AEAVIClientVM@1@AEAVIStackCallbackSaveInterface@1@PEAVIProfilePolicy@1@AEAVISavePatcherInterface@1@@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??0VirtualMachine@Internal@BSScript@@QEAA@AEAVErrorLogger@2@AEAUIMemoryPagePolicy@2@AEAVIObjectHandlePolicy@2@AEAVObjectBindPolicy@2@AEAVIClientVM@2@AEAVIStackCallbackSaveInterface@2@PEAVIProfilePolicy@2@AEAVISavePatcherInterface@2@@Z",
+        "?Initialize@VirtualMachine@Internal@BSScript@@QEAA_NXZ",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?Function3d17c0@TESQuest@@QEAAXPEAV?$BSTArray@PEAVTESQuestTarget@@@@PEBVObjectiveSet3d17c0@@_N@Z": {
+      "rva": 4003776,
+      "size": 308
+    },
+    "?Function3d1900@TESQuest@@QEAAXPEAV?$BSScrapArray@PEAVTESQuestTarget@@@@PEBVObjectiveSet3d17c0@@_N@Z": {
+      "rva": 4004096,
+      "size": 308
+    },
+    "??0BGSInstancedQuestObjective@@QEAA@PEAVBGSQuestObjective@@I@Z": {
+      "rva": 3742608,
+      "size": null
+    },
+    "?SizeOf64@CRC32Calculator@@SAXAEAI_K@Z": {
+      "rva": 13510128,
+      "size": null
+    },
+    "?Function3dd910@@YAXPEAVBGSQuestObjective@@PEAU?$TargetRequest3d17c0@V?$BSTArray@PEAVTESQuestTarget@@@@@@@Z": {
+      "rva": 4053264,
+      "size": null
+    },
+    "?Function3dd6b0@@YAXPEAVBGSQuestObjective@@PEAU?$TargetRequest3d17c0@V?$BSScrapArray@PEAVTESQuestTarget@@@@@@@Z": {
+      "rva": 4052656,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?Function3d17c0@TESQuest@@QEAAXPEAV?$BSTArray@PEAVTESQuestTarget@@@@PEBVObjectiveSet3d17c0@@_N@Z",
+        "rva": "0x3d17c0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function3d1900@TESQuest@@QEAAXPEAV?$BSScrapArray@PEAVTESQuestTarget@@@@PEBVObjectiveSet3d17c0@@_N@Z",
+        "rva": "0x3d1900",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0BGSInstancedQuestObjective@@QEAA@PEAVBGSQuestObjective@@I@Z",
+        "rva": "0x391b90",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SizeOf64@CRC32Calculator@@SAXAEAI_K@Z",
+        "rva": "0xce25f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function3dd910@@YAXPEAVBGSQuestObjective@@PEAU?$TargetRequest3d17c0@V?$BSTArray@PEAVTESQuestTarget@@@@@@@Z",
+        "rva": "0x3dd910",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function3dd6b0@@YAXPEAVBGSQuestObjective@@PEAU?$TargetRequest3d17c0@V?$BSScrapArray@PEAVTESQuestTarget@@@@@@@Z",
+        "rva": "0x3dd6b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

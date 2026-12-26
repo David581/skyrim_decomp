@@ -1,0 +1,229 @@
+{
+  "build": {
+    "added_flags": [
+      "/showIncludes"
+    ],
+    "claim": "Build facts are self-reported by each compile host (tools/verifier/unit_build.py build record). tools/check.py verifies only that they are present and consistent with the runs and the translation unit.",
+    "cleared_environment": [
+      "CL",
+      "EXTERNAL_INCLUDE",
+      "INCLUDE",
+      "LIB",
+      "LIBPATH",
+      "_CL_"
+    ],
+    "hosts": {
+      "mac-wine": {
+        "command_flags": [
+          "/nologo",
+          "/c",
+          "/O2",
+          "/MD",
+          "/GS-",
+          "/EHsc",
+          "/GR",
+          "/fp:precise",
+          "/Gy",
+          "/I",
+          "reconstruction",
+          "/showIncludes"
+        ],
+        "object_sha256": "9f5e76e85d8f55317dce12f5d53f72f082738ed2c70063ff7d38afe5382a1766",
+        "opened_equals_closure": true,
+        "repository_files_opened": [
+          "reconstruction/bscore/AutoMemContext.h",
+          "reconstruction/gamebryo/nianimation/AnimationFileManagerSingleton_be81b0.cpp",
+          "reconstruction/gamebryo/nianimation/AnimationFileManagerSingleton_be81b0.h"
+        ]
+      }
+    }
+  },
+  "ci_confirmation": {
+    "base_sha": "a86808ad691f230d3cf51ba7b1b8c78dd63f953d",
+    "build_id": "sse-steam-1-7-104",
+    "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
+    "conclusion": "success",
+    "event": "pull_request",
+    "first_host": {
+      "host_id": "mac-wine",
+      "loader": "wine",
+      "machine": "maintainer-mac",
+      "os": "macos"
+    },
+    "head_sha": "095f3e35344b0d2289be1bb5025d2ea3cff35fac",
+    "host_id": "github-windows-native",
+    "job": "hash",
+    "kind": "pr-check-hash",
+    "layout_sha256": "1fae85882e5a3a7a59bc633f855f2c62097a7aab7f0d788b9936ea2555f82467",
+    "loader": "native",
+    "machine": "github-hosted-windows",
+    "map_status": "pass",
+    "normalized_sha256": "29479024132c561efbad82236a096f37ccf67d70cba8f114fa8f50162de8c771",
+    "os": "windows",
+    "recipe_sha256": "1698d9007b615136ca0b49cc9429352698c68e3ff6b29a322f01b867d3d843d2",
+    "result": "hash-match",
+    "run_attempt": 1,
+    "run_id": 51868112507,
+    "rva": "0xbe81b0",
+    "schema": 2,
+    "source_sha256": "0e406a96a01e21a90ec62c48e91c79834121122af41a63f30bf3fccb8aa286d0",
+    "status": "pass",
+    "symbols": [
+      "?LoadFromSource@AnimationFileManagerSingleton_be81b0@@QEAAPEAUResult_be81b0@@IPEAX0PEAUSource_be81b0@@@Z"
+    ],
+    "target": {
+      "extraction": "linked-reference-inference",
+      "layout_sha256": "1fae85882e5a3a7a59bc633f855f2c62097a7aab7f0d788b9936ea2555f82467",
+      "normalized_sha256": "29479024132c561efbad82236a096f37ccf67d70cba8f114fa8f50162de8c771",
+      "rva": 12485040,
+      "size": 264
+    },
+    "toolset": "MATCH",
+    "unit": "reconstruction/gamebryo/nianimation/AnimationFileManagerSingleton_be81b0.cpp",
+    "workflow": ".github/workflows/pr-check.yml"
+  },
+  "drafter_model": "claude-opus-5-5",
+  "function_id": "sse-steam-1-7-104-0xbe81b0",
+  "match_record_schema": 2,
+  "notes": [
+    "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
+  ],
+  "recipe": {
+    "path": "reconstruction/recipes/msvc-19.16.27054-o2-reconstruction.json",
+    "sha256": "1698d9007b615136ca0b49cc9429352698c68e3ff6b29a322f01b867d3d843d2"
+  },
+  "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
+  "runs": [
+    {
+      "compared_on": "mac-wine",
+      "compiled_on": "mac-wine",
+      "report": {
+        "acceptance": "not-evaluated",
+        "candidate": {
+          "code_section_sha256": "e81f3d21295cbc864262dd3101f7787f24ea45f92df86d0baad332e8dc5e7149",
+          "code_sections": 3,
+          "object_sha256": "9f5e76e85d8f55317dce12f5d53f72f082738ed2c70063ff7d38afe5382a1766"
+        },
+        "comparator": {
+          "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
+          "version": "0.6.1-runtime"
+        },
+        "contract_version": 2,
+        "coverage": {
+          "aliases_declared": [],
+          "code_bytes_by_reference": 28,
+          "code_bytes_exact": 236,
+          "code_bytes_total": 264,
+          "eh": {
+            "bytes": 132,
+            "handlers": {
+              "__CxxFrameHandler3": 1
+            },
+            "int_fields": 13,
+            "ref_fields": 13,
+            "structures": {
+              "funcinfo": 1,
+              "ip_to_state": 4,
+              "unwind_map_entry": 3
+            },
+            "type_names_compared": 0
+          },
+          "funclet_bytes_by_reference": 8,
+          "funclet_bytes_exact": 16,
+          "funclet_bytes_total": 24,
+          "funclet_end_evidence": {
+            "compared-code": 1,
+            "funclet-entry": 1
+          },
+          "funclet_ranges": [
+            [
+              23989625,
+              12
+            ],
+            [
+              23989637,
+              12
+            ]
+          ],
+          "funclet_sections": 2,
+          "relocations_by_type": {
+            "REL32": 8,
+            "SECREL": 1
+          },
+          "runtime_actions": [
+            {
+              "iat_rva": 24939104,
+              "import": "__std_terminate",
+              "module": "vcruntime140.dll",
+              "rva": 22714318,
+              "size": 6,
+              "symbol": "__std_terminate"
+            }
+          ],
+          "self_rva_fields": 0,
+          "unwind": "covered",
+          "unwind_bytes_exact": 28,
+          "unwind_chained_entries": 0,
+          "unwind_entries": 1
+        },
+        "detail": "all contract v2 checks passed",
+        "function": {
+          "build_id": "sse-steam-1-7-104",
+          "rva": 12485040,
+          "size": 264,
+          "symbol": "?LoadFromSource@AnimationFileManagerSingleton_be81b0@@QEAAPEAUResult_be81b0@@IPEAX0PEAUSource_be81b0@@@Z"
+        },
+        "reason": "all-checks-passed",
+        "recipe": {
+          "compiler_binary_sha256": "5d118b3d66dd574616ea5be3b74d20793a4f37a0fa067cf09c52388a8c492e7e",
+          "compiler_version": "19.16.27054 for x64 (toolset dir 14.16.27023, VS 2017 15.9.85 manifest)",
+          "flags": [
+            "/nologo",
+            "/c",
+            "/O2",
+            "/MD",
+            "/GS-",
+            "/EHsc",
+            "/GR",
+            "/fp:precise",
+            "/Gy",
+            "/I",
+            "reconstruction"
+          ],
+          "recipe_sha256": "1698d9007b615136ca0b49cc9429352698c68e3ff6b29a322f01b867d3d843d2"
+        },
+        "report_schema": 1,
+        "result": "pass",
+        "source": {
+          "path": "reconstruction/gamebryo/nianimation/AnimationFileManagerSingleton_be81b0.cpp",
+          "source_revision": "0e406a96a01e21a90ec62c48e91c79834121122af41a63f30bf3fccb8aa286d0"
+        },
+        "symbol_map_sha256": "8de810779bfc38d7790c8d4f3c9eca19e0fbbf6fd853ee73346029fdd2f7f7db",
+        "target": {
+          "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
+          "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
+        },
+        "task_id": "sse-steam-1-7-104-0xbe81b0"
+      }
+    }
+  ],
+  "source": {
+    "compiled": "reconstruction/gamebryo/nianimation/AnimationFileManagerSingleton_be81b0.cpp",
+    "digest": "0e406a96a01e21a90ec62c48e91c79834121122af41a63f30bf3fccb8aa286d0",
+    "digest_method": "tu-sha256-v2",
+    "translation_unit": [
+      "reconstruction/bscore/AutoMemContext.h",
+      "reconstruction/gamebryo/nianimation/AnimationFileManagerSingleton_be81b0.cpp",
+      "reconstruction/gamebryo/nianimation/AnimationFileManagerSingleton_be81b0.h"
+    ]
+  },
+  "submitter": "bencorbin91",
+  "symbol_map": {
+    "path": "reports/sse-steam-1-7-104/unit-symbols/8de810779bfc38d7790c8d4f3c9eca19e0fbbf6fd853ee73346029fdd2f7f7db.json",
+    "sha256": "8de810779bfc38d7790c8d4f3c9eca19e0fbbf6fd853ee73346029fdd2f7f7db"
+  },
+  "toolchain_pin": {
+    "path": "tools/verifier/pinned.sha256",
+    "sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf"
+  }
+}

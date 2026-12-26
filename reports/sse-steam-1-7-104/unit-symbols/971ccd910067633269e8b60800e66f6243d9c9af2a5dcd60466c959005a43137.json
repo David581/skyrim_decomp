@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?Append@GFxFillStyles@@QEAAXAEBVGFxFillStyle@@@Z": {
+      "rva": 15104240,
+      "size": 181
+    },
+    "??1GFxFillStyle@@QEAA@XZ": {
+      "rva": 14694992,
+      "size": null
+    },
+    "?Reserve@GFxFillStyles@@QEAAXPEBX_K@Z": {
+      "rva": 14857072,
+      "size": null
+    },
+    "??0GFxFillStyle@@QEAA@AEBV0@@Z": {
+      "rva": 14694160,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?Append@GFxFillStyles@@QEAAXAEBVGFxFillStyle@@@Z",
+        "rva": "0xe678f0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1GFxFillStyle@@QEAA@XZ",
+        "rva": "0xe03a50",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Reserve@GFxFillStyles@@QEAAXPEBX_K@Z",
+        "rva": "0xe2b370",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0GFxFillStyle@@QEAA@AEBV0@@Z",
+        "rva": "0xe03710",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

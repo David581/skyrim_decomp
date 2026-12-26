@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/f854b10808cccc816e8691dd41b63220e169d6ba8a3054dd6a14377492e92fba.json",
+  "versions": [
+    {
+      "sha256": "f854b10808cccc816e8691dd41b63220e169d6ba8a3054dd6a14377492e92fba",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?QueueRequest@UISaveLoadManager_98f550@@QEAAXXZ",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??0SaveRequest_98f550@@QEAA@II@Z",
+        "?g_saveLoadManager_3223e60@@3PEAVSaveLoadManager_98f550@@EA",
+        "?QueueRequest_6259e0@SaveLoadManager_98f550@@QEAAXAEAVRequestPointer_98f550@@@Z",
+        "??3@YAXPEAX_K@Z",
+        "??1RequestPointer_98f550@@QEAA@XZ"
+      ]
+    }
+  ]
+}

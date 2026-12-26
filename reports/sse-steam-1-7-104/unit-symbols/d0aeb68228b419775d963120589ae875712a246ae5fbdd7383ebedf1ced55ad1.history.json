@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/d0aeb68228b419775d963120589ae875712a246ae5fbdd7383ebedf1ced55ad1.json",
+  "versions": [
+    {
+      "sha256": "d0aeb68228b419775d963120589ae875712a246ae5fbdd7383ebedf1ced55ad1",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?SetData@EnchantmentEntry@EnchantConstructMenu@CraftingSubMenus@@UEAAXPEAVGFxValue@@@Z",
+        "?kNameMember18eecd4@@3QBDB",
+        "?SetMember@ObjectInterface@GFxValue@@QEAA_NPEAXPEBDAEBV2@_N@Z",
+        "?ObjectRelease@ObjectInterface@GFxValue@@QEAAXPEAV2@PEAX@Z",
+        "??1GFxValue@@QEAA@XZ"
+      ]
+    }
+  ]
+}

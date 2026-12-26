@@ -1,0 +1,109 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "??$_Emplace_reallocate@AEBW4StdElement12fbb0@@@?$vector@W4StdElement12fbb0@@V?$allocator@W4StdElement12fbb0@@@std@@@std@@QEAAPEAW4StdElement12fbb0@@PEAW42@AEBW42@@Z": {
+      "rva": 1244080,
+      "size": 280
+    },
+    "??$_Emplace_reallocate@AEBW4StdElement12fcf0@@@?$vector@W4StdElement12fcf0@@V?$allocator@W4StdElement12fcf0@@@std@@@std@@QEAAPEAW4StdElement12fcf0@@PEAW42@AEBW42@@Z": {
+      "rva": 1244400,
+      "size": 280
+    },
+    "??$_Allocate@$0BA@U_Default_allocate_traits@std@@$0A@@std@@YAPEAX_K@Z": {
+      "rva": 1109072,
+      "size": null
+    },
+    "memmove": {
+      "rva": 22714354,
+      "size": null
+    },
+    "?_Change_array@?$vector@W4StdElement12fbb0@@V?$allocator@W4StdElement12fbb0@@@std@@@std@@AEAAXQEAW4StdElement12fbb0@@_K1@Z": {
+      "rva": 1245760,
+      "size": null
+    },
+    "?_Xlength@?$vector@W4StdElement12fbb0@@V?$allocator@W4StdElement12fbb0@@@std@@@std@@CAXXZ": {
+      "rva": 1245728,
+      "size": null
+    },
+    "?_Change_array@?$vector@W4StdElement12fcf0@@V?$allocator@W4StdElement12fcf0@@@std@@@std@@AEAAXQEAW4StdElement12fcf0@@_K1@Z": {
+      "rva": 1245760,
+      "size": null
+    },
+    "?_Xlength@?$vector@W4StdElement12fcf0@@V?$allocator@W4StdElement12fcf0@@@std@@@std@@CAXXZ": {
+      "rva": 1245728,
+      "size": null
+    }
+  },
+  "folds": [
+    [
+      "?_Change_array@?$vector@W4StdElement12fbb0@@V?$allocator@W4StdElement12fbb0@@@std@@@std@@AEAAXQEAW4StdElement12fbb0@@_K1@Z",
+      "?_Change_array@?$vector@W4StdElement12fcf0@@V?$allocator@W4StdElement12fcf0@@@std@@@std@@AEAAXQEAW4StdElement12fcf0@@_K1@Z"
+    ],
+    [
+      "?_Xlength@?$vector@W4StdElement12fbb0@@V?$allocator@W4StdElement12fbb0@@@std@@@std@@CAXXZ",
+      "?_Xlength@?$vector@W4StdElement12fcf0@@V?$allocator@W4StdElement12fcf0@@@std@@@std@@CAXXZ"
+    ]
+  ],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "??$_Emplace_reallocate@AEBW4StdElement12fbb0@@@?$vector@W4StdElement12fbb0@@V?$allocator@W4StdElement12fbb0@@@std@@@std@@QEAAPEAW4StdElement12fbb0@@PEAW42@AEBW42@@Z",
+        "rva": "0x12fbb0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??$_Emplace_reallocate@AEBW4StdElement12fcf0@@@?$vector@W4StdElement12fcf0@@V?$allocator@W4StdElement12fcf0@@@std@@@std@@QEAAPEAW4StdElement12fcf0@@PEAW42@AEBW42@@Z",
+        "rva": "0x12fcf0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??$_Allocate@$0BA@U_Default_allocate_traits@std@@$0A@@std@@YAPEAX_K@Z",
+        "rva": "0x10ec50",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "memmove",
+        "rva": "0x15a97f2",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?_Change_array@?$vector@W4StdElement12fbb0@@V?$allocator@W4StdElement12fbb0@@@std@@@std@@AEAAXQEAW4StdElement12fbb0@@_K1@Z",
+        "rva": "0x130240",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?_Xlength@?$vector@W4StdElement12fbb0@@V?$allocator@W4StdElement12fbb0@@@std@@@std@@CAXXZ",
+        "rva": "0x130220",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?_Change_array@?$vector@W4StdElement12fcf0@@V?$allocator@W4StdElement12fcf0@@@std@@@std@@AEAAXQEAW4StdElement12fcf0@@_K1@Z",
+        "rva": "0x130240",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?_Xlength@?$vector@W4StdElement12fcf0@@V?$allocator@W4StdElement12fcf0@@@std@@@std@@CAXXZ",
+        "rva": "0x130220",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

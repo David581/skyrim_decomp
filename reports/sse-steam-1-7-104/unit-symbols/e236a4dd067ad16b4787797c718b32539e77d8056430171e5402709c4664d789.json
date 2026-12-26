@@ -1,0 +1,144 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__imp_TlsGetValue": {
+      "rva": 24937496,
+      "size": null
+    },
+    "?CastRayImpl@hkpConvexTransformShape@@UEBA?AUhkBool@@AEBUhkpShapeRayCastInput@@AEAUhkpShapeRayCastOutput@@@Z": {
+      "rva": 11803744,
+      "size": 441
+    },
+    "?CastRayWithCollectorImpl@hkpConvexTransformShape@@UEBAXAEBUhkpShapeRayCastInput@@AEBUhkpCdBody@@AEAVhkpRayHitCollector@@@Z": {
+      "rva": 11804192,
+      "size": 428
+    },
+    "?CastRayImpl@hkpTransformShape@@UEBA?AUhkBool@@AEBUhkpShapeRayCastInput@@AEAUhkpShapeRayCastOutput@@@Z": {
+      "rva": 11822976,
+      "size": 447
+    },
+    "?CastRayWithCollectorImpl@hkpTransformShape@@UEBAXAEBUhkpShapeRayCastInput@@AEBUhkpCdBody@@AEAVhkpRayHitCollector@@@Z": {
+      "rva": 11823440,
+      "size": 428
+    },
+    "?g_hkMonitorStreamTlsIndex@@3IA": {
+      "rva": 52799712,
+      "size": null
+    },
+    "?g_timerName19eb1e0@@3QBDB": {
+      "rva": 27177440,
+      "size": null
+    },
+    "?TransformDirection_aa7180@VectorTransforms@@SAXPEAT__m128@@PEBUBasis@TransformData@@PEBT2@@Z": {
+      "rva": 11170176,
+      "size": null
+    },
+    "?g_timerEnd@@3QBDB": {
+      "rva": 27003328,
+      "size": null
+    },
+    "?g_timerName19eb1f0@@3QBDB": {
+      "rva": 27177456,
+      "size": null
+    },
+    "?setMul@hkTransform@@QEAAXAEBV1@0@Z": {
+      "rva": 11158432,
+      "size": null
+    },
+    "?g_timerName19eb348@@3QBDB": {
+      "rva": 27177800,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__imp_TlsGetValue",
+        "rva": "0x17c8418",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?CastRayImpl@hkpConvexTransformShape@@UEBA?AUhkBool@@AEBUhkpShapeRayCastInput@@AEAUhkpShapeRayCastOutput@@@Z",
+        "rva": "0xb41c60",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?CastRayWithCollectorImpl@hkpConvexTransformShape@@UEBAXAEBUhkpShapeRayCastInput@@AEBUhkpCdBody@@AEAVhkpRayHitCollector@@@Z",
+        "rva": "0xb41e20",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?CastRayImpl@hkpTransformShape@@UEBA?AUhkBool@@AEBUhkpShapeRayCastInput@@AEAUhkpShapeRayCastOutput@@@Z",
+        "rva": "0xb46780",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?CastRayWithCollectorImpl@hkpTransformShape@@UEBAXAEBUhkpShapeRayCastInput@@AEBUhkpCdBody@@AEAVhkpRayHitCollector@@@Z",
+        "rva": "0xb46950",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_hkMonitorStreamTlsIndex@@3IA",
+        "rva": "0x325a8e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_timerName19eb1e0@@3QBDB",
+        "rva": "0x19eb1e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?TransformDirection_aa7180@VectorTransforms@@SAXPEAT__m128@@PEBUBasis@TransformData@@PEBT2@@Z",
+        "rva": "0xaa7180",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_timerEnd@@3QBDB",
+        "rva": "0x19c09c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_timerName19eb1f0@@3QBDB",
+        "rva": "0x19eb1f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?setMul@hkTransform@@QEAAXAEBV1@0@Z",
+        "rva": "0xaa43a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_timerName19eb348@@3QBDB",
+        "rva": "0x19eb348",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/004ad3e08cc72bbe24329625e78cff29325db3e9d426245754ef638b37c76955.json",
+  "versions": [
+    {
+      "sha256": "004ad3e08cc72bbe24329625e78cff29325db3e9d426245754ef638b37c76955",
+      "base": null,
+      "added": [
+        "__real@30000000",
+        "__CxxFrameHandler3",
+        "?RandomSpread@TESWindListener_409b80@@QEAAMM@Z",
+        "_Init_thread_epoch",
+        "?$TSS0@?1??RandomSpread@TESWindListener_409b80@@QEAAMM@Z@4HA",
+        "?random@?1??RandomSpread@TESWindListener_409b80@@QEAAMM@Z@4VRandom_409b80@@A",
+        "?Next@Random_409b80@@QEAAII@Z",
+        "_Init_thread_header",
+        "??0Random_409b80@@QEAA@XZ",
+        "??__Frandom@?1??RandomSpread@TESWindListener_409b80@@QEAAMM@Z@YAXXZ",
+        "atexit",
+        "_Init_thread_footer",
+        "_Init_thread_abort"
+      ]
+    }
+  ]
+}

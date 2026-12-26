@@ -1,0 +1,100 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__imp_TlsGetValue": {
+      "rva": 24937496,
+      "size": null
+    },
+    "??0hkbBlenderGeneratorChild@@QEAA@AEBV0@@Z": {
+      "rva": 11538992,
+      "size": 281
+    },
+    "??_7hkbBindable@@6B@": {
+      "rva": 27002840,
+      "size": null
+    },
+    "?AddReference@hkReferencedObject@@QEAAXXZ": {
+      "rva": 11151024,
+      "size": null
+    },
+    "??_7hkbBlenderGeneratorChild@@6B@": {
+      "rva": 27123944,
+      "size": null
+    },
+    "?RemoveReference@hkReferencedObject@@QEAAXXZ": {
+      "rva": 11151216,
+      "size": null
+    },
+    "?g_hkMemoryRouterTlsSlot@@3IA": {
+      "rva": 52799556,
+      "size": null
+    },
+    "??0hkbBoneWeightArray@@QEAA@AEBV0@@Z": {
+      "rva": 11539344,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__imp_TlsGetValue",
+        "rva": "0x17c8418",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0hkbBlenderGeneratorChild@@QEAA@AEBV0@@Z",
+        "rva": "0xb01230",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7hkbBindable@@6B@",
+        "rva": "0x19c07d8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AddReference@hkReferencedObject@@QEAAXXZ",
+        "rva": "0xaa26b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7hkbBlenderGeneratorChild@@6B@",
+        "rva": "0x19de0e8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?RemoveReference@hkReferencedObject@@QEAAXXZ",
+        "rva": "0xaa2770",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_hkMemoryRouterTlsSlot@@3IA",
+        "rva": "0x325a844",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0hkbBoneWeightArray@@QEAA@AEBV0@@Z",
+        "rva": "0xb01390",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

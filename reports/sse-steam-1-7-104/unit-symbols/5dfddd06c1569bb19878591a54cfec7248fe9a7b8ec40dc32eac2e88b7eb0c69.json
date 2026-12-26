@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?SaveGame@CombatEquipment@@QEAAXPEAVBGSSaveGameBuffer@@@Z": {
+      "rva": 8533792,
+      "size": 247
+    },
+    "?SaveVariable639cd0@@YAXPEAVBGSSaveGameBuffer@@I@Z": {
+      "rva": 6528208,
+      "size": null
+    },
+    "?SaveObject854fa0@@YAXPEAVBGSSaveGameBuffer@@PEAVCombatObject@@@Z": {
+      "rva": 8736672,
+      "size": null
+    },
+    "?SaveDataEndian@BGSSaveGameBuffer@@QEAAXPEBXIII@Z": {
+      "rva": 6528768,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?SaveGame@CombatEquipment@@QEAAXPEAVBGSSaveGameBuffer@@@Z",
+        "rva": "0x823720",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SaveVariable639cd0@@YAXPEAVBGSSaveGameBuffer@@I@Z",
+        "rva": "0x639cd0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SaveObject854fa0@@YAXPEAVBGSSaveGameBuffer@@PEAVCombatObject@@@Z",
+        "rva": "0x854fa0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SaveDataEndian@BGSSaveGameBuffer@@QEAAXPEBXIII@Z",
+        "rva": "0x639f00",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

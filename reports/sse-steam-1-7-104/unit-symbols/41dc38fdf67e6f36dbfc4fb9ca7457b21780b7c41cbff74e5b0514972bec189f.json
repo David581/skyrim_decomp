@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__imp_Sleep": {
+      "rva": 24937544,
+      "size": null
+    },
+    "??$VisitSorted@V?$Entry@V?$NiPointer@VNiNode@@@@UCArgs@?$EntryDBTraits@UDBTraits@BSModelDB@@V?$EntryDB@UDBTraits@BSModelDB@@@BSResource@@@BSResource@@@BSResource@@$07U?$LoadOnly@UDBTraits@BSModelDB@@@2@@BSResource@@YAXAEAU?$EntryQueueRing@V?$Entry@V?$NiPointer@VNiNode@@@@UCArgs@?$EntryDBTraits@UDBTraits@BSModelDB@@V?$EntryDB@UDBTraits@BSModelDB@@@BSResource@@@BSResource@@@BSResource@@$07@0@AEAU?$LoadOnly@UDBTraits@BSModelDB@@@0@PEAX@Z": {
+      "rva": 2139968,
+      "size": 588
+    },
+    "??$VisitSorted@V?$Entry@PEAUFileData@ScaleformFile@@UCArgs@?$EntryDBTraits@UDBTraits@ScaleformFile@@V?$EntryDB@UDBTraits@ScaleformFile@@@BSResource@@@BSResource@@@BSResource@@$07U?$LoadAndCount@UDBTraits@ScaleformFile@@@2@@BSResource@@YAXAEAU?$EntryQueueRing@V?$Entry@PEAUFileData@ScaleformFile@@UCArgs@?$EntryDBTraits@UDBTraits@ScaleformFile@@V?$EntryDB@UDBTraits@ScaleformFile@@@BSResource@@@BSResource@@@BSResource@@$07@0@AEAU?$LoadAndCount@UDBTraits@ScaleformFile@@@0@PEAX@Z": {
+      "rva": 18302608,
+      "size": 606
+    },
+    "?LoadEntry@?$EntryLoader@UDBTraits@BSModelDB@@@BSResource@@QEAAXPEAV?$Entry@V?$NiPointer@VNiNode@@@@UCArgs@?$EntryDBTraits@UDBTraits@BSModelDB@@V?$EntryDB@UDBTraits@BSModelDB@@@BSResource@@@BSResource@@@2@@Z": {
+      "rva": 2146384,
+      "size": null
+    },
+    "?LoadEntry@?$EntryLoader@UDBTraits@ScaleformFile@@@BSResource@@QEAAXPEAV?$Entry@PEAUFileData@ScaleformFile@@UCArgs@?$EntryDBTraits@UDBTraits@ScaleformFile@@V?$EntryDB@UDBTraits@ScaleformFile@@@BSResource@@@BSResource@@@2@@Z": {
+      "rva": 18312880,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__imp_Sleep",
+        "rva": "0x17c8448",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??$VisitSorted@V?$Entry@V?$NiPointer@VNiNode@@@@UCArgs@?$EntryDBTraits@UDBTraits@BSModelDB@@V?$EntryDB@UDBTraits@BSModelDB@@@BSResource@@@BSResource@@@BSResource@@$07U?$LoadOnly@UDBTraits@BSModelDB@@@2@@BSResource@@YAXAEAU?$EntryQueueRing@V?$Entry@V?$NiPointer@VNiNode@@@@UCArgs@?$EntryDBTraits@UDBTraits@BSModelDB@@V?$EntryDB@UDBTraits@BSModelDB@@@BSResource@@@BSResource@@@BSResource@@$07@0@AEAU?$LoadOnly@UDBTraits@BSModelDB@@@0@PEAX@Z",
+        "rva": "0x20a740",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??$VisitSorted@V?$Entry@PEAUFileData@ScaleformFile@@UCArgs@?$EntryDBTraits@UDBTraits@ScaleformFile@@V?$EntryDB@UDBTraits@ScaleformFile@@@BSResource@@@BSResource@@@BSResource@@$07U?$LoadAndCount@UDBTraits@ScaleformFile@@@2@@BSResource@@YAXAEAU?$EntryQueueRing@V?$Entry@PEAUFileData@ScaleformFile@@UCArgs@?$EntryDBTraits@UDBTraits@ScaleformFile@@V?$EntryDB@UDBTraits@ScaleformFile@@@BSResource@@@BSResource@@@BSResource@@$07@0@AEAU?$LoadAndCount@UDBTraits@ScaleformFile@@@0@PEAX@Z",
+        "rva": "0x1174690",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?LoadEntry@?$EntryLoader@UDBTraits@BSModelDB@@@BSResource@@QEAAXPEAV?$Entry@V?$NiPointer@VNiNode@@@@UCArgs@?$EntryDBTraits@UDBTraits@BSModelDB@@V?$EntryDB@UDBTraits@BSModelDB@@@BSResource@@@BSResource@@@2@@Z",
+        "rva": "0x20c050",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?LoadEntry@?$EntryLoader@UDBTraits@ScaleformFile@@@BSResource@@QEAAXPEAV?$Entry@PEAUFileData@ScaleformFile@@UCArgs@?$EntryDBTraits@UDBTraits@ScaleformFile@@V?$EntryDB@UDBTraits@ScaleformFile@@@BSResource@@@BSResource@@@2@@Z",
+        "rva": "0x1176eb0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

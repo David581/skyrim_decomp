@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__imp_TlsGetValue": {
+      "rva": 24937496,
+      "size": null
+    },
+    "??0hkbBehaviorGraph_acb240@@QEAA@XZ": {
+      "rva": 11317824,
+      "size": 391
+    },
+    "??0hkbBehaviorGraph_acb240@@QEAA@PEAVhkReferencedObject@@0@Z": {
+      "rva": 11318224,
+      "size": 449
+    },
+    "??0hkbBehaviorGraph_acb240@@QEAA@PEAVhkReferencedObject@@0_N@Z": {
+      "rva": 11333744,
+      "size": 449
+    },
+    "??_7hkbNode_b03a80@@6B@": {
+      "rva": 27002880,
+      "size": null
+    },
+    "??0hkStringPtr_b03a80@@QEAA@XZ": {
+      "rva": 11171520,
+      "size": null
+    },
+    "??_7hkbBehaviorGraph_acb240@@6B@": {
+      "rva": 27003376,
+      "size": null
+    },
+    "?g_hkMemoryRouterTlsSlot@@3IA": {
+      "rva": 52799556,
+      "size": null
+    },
+    "?AddReference@hkReferencedObject@@QEAAXXZ": {
+      "rva": 11151024,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__imp_TlsGetValue",
+        "rva": "0x17c8418",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0hkbBehaviorGraph_acb240@@QEAA@XZ",
+        "rva": "0xacb240",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0hkbBehaviorGraph_acb240@@QEAA@PEAVhkReferencedObject@@0@Z",
+        "rva": "0xacb3d0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0hkbBehaviorGraph_acb240@@QEAA@PEAVhkReferencedObject@@0_N@Z",
+        "rva": "0xacf070",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7hkbNode_b03a80@@6B@",
+        "rva": "0x19c0800",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0hkStringPtr_b03a80@@QEAA@XZ",
+        "rva": "0xaa76c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7hkbBehaviorGraph_acb240@@6B@",
+        "rva": "0x19c09f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_hkMemoryRouterTlsSlot@@3IA",
+        "rva": "0x325a844",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AddReference@hkReferencedObject@@QEAAXXZ",
+        "rva": "0xaa26b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

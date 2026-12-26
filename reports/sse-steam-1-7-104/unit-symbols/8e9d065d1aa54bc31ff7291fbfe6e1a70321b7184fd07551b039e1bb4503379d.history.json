@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/8e9d065d1aa54bc31ff7291fbfe6e1a70321b7184fd07551b039e1bb4503379d.json",
+  "versions": [
+    {
+      "sha256": "8e9d065d1aa54bc31ff7291fbfe6e1a70321b7184fd07551b039e1bb4503379d",
+      "base": null,
+      "added": [
+        "__real@3f800000",
+        "__real@ff7fffff",
+        "__real@3727c5ac",
+        "__real@00000000",
+        "?BlendValues@NiBlendAccumTransformInterpolator_f6b930@@IEAA_NMPEAVNiObjectNET_f6b930@@AEAVNiQuatTransform_f6b930@@@Z",
+        "?g_point331c458@@3VNiPoint3_f6b930@@B",
+        "??0NiQuaternion_f6b930@@QEAA@MMMM@Z",
+        "?g_object20cf010@@3VNiQuaternion_f6b930@@B",
+        "??GNiQuaternion_f6b930@@QEBA?AV0@XZ",
+        "?g_object20cf250@@3VNiPoint3_f6b930@@B",
+        "?g_object331dde8@@3VNiQuaternion_f6b930@@B",
+        "?g_number1a53380@@3MB",
+        "??DNiQuatTransform_f6b930@@QEBA?AV0@AEBV0@@Z"
+      ]
+    }
+  ]
+}

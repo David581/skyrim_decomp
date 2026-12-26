@@ -1,0 +1,101 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__real@3f800000": {
+      "rva": 28687912,
+      "size": null
+    },
+    "?SelectCell@TESDataHandler_1bcc70@@QEAAPEAVTESObjectCELL_1bcc70@@AEAVNiPoint3_1bcc70@@PEA_NPEAVTESWorldSpace_1bcc70@@@Z": {
+      "rva": 1821808,
+      "size": 338
+    },
+    "?g_suppressCellCreation_tls_0x5d8@@3_NA": {
+      "kind": "thread-local",
+      "tls_offset": 1496,
+      "size": null
+    },
+    "?g_tes32303b8@@3PEAVTES_1bcc70@@EA": {
+      "rva": 52626360,
+      "size": null
+    },
+    "?GetWorldSpace@TES_1bcc70@@QEBAPEAVTESWorldSpace_1bcc70@@XZ": {
+      "rva": 1713680,
+      "size": null
+    },
+    "?Function1b4b50@TESWorldSpace_1bcc70@@QEAAPEAVTESObjectCELL_1bcc70@@HH@Z": {
+      "rva": 1788752,
+      "size": null
+    },
+    "?kEmptyString@@3QBDB": {
+      "rva": 28672032,
+      "size": null
+    },
+    "?NewCell@TESDataHandler_1bcc70@@QEAAPEAVTESObjectCELL_1bcc70@@PEBDHHPEAVTESWorldSpace_1bcc70@@@Z": {
+      "rva": 1813344,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__real@3f800000",
+        "rva": "0x1b5be28",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SelectCell@TESDataHandler_1bcc70@@QEAAPEAVTESObjectCELL_1bcc70@@AEAVNiPoint3_1bcc70@@PEA_NPEAVTESWorldSpace_1bcc70@@@Z",
+        "rva": "0x1bcc70",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_suppressCellCreation_tls_0x5d8@@3_NA",
+        "tls_offset": "0x5d8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from a tls: bind hint or the tls_0x<offset> name; the offset is the one the target code adds to the TLS block, the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_tes32303b8@@3PEAVTES_1bcc70@@EA",
+        "rva": "0x32303b8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetWorldSpace@TES_1bcc70@@QEBAPEAVTESWorldSpace_1bcc70@@XZ",
+        "rva": "0x1a2610",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function1b4b50@TESWorldSpace_1bcc70@@QEAAPEAVTESObjectCELL_1bcc70@@HH@Z",
+        "rva": "0x1b4b50",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kEmptyString@@3QBDB",
+        "rva": "0x1b58020",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?NewCell@TESDataHandler_1bcc70@@QEAAPEAVTESObjectCELL_1bcc70@@PEBDHHPEAVTESWorldSpace_1bcc70@@@Z",
+        "rva": "0x1bab60",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

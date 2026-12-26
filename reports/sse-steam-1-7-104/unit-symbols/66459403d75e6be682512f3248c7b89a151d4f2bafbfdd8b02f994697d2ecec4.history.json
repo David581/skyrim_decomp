@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/66459403d75e6be682512f3248c7b89a151d4f2bafbfdd8b02f994697d2ecec4.json",
+  "versions": [
+    {
+      "sha256": "66459403d75e6be682512f3248c7b89a151d4f2bafbfdd8b02f994697d2ecec4",
+      "base": null,
+      "added": [
+        "__GSHandlerCheck_EH",
+        "__std_terminate",
+        "?Read@MediaUploadInitiateRequest_1363a60@@UEAA?AV?$ObjectOwner@VBaseCallback@bnet@@@@AEAVServiceReply@@@Z",
+        "__security_cookie",
+        "?Function1363ea0@MediaUploadInitiateRequest_1363a60@@QEAAXAEAVServiceReply@@@Z",
+        "?Function133fbb0@@YA_KHH_K@Z",
+        "?Function13e0e90@Obj13e0e90@@QEBA_NXZ",
+        "?HttpResponse_GetData@@YAPEAXPEAUHttpResponse13e05f0@@@Z",
+        "Text_1af2d60",
+        "?FindJson_13e6bd0@@YAHPEAXPEBDPEAPEAX@Z",
+        "Text_1af2d78",
+        "gLogChannel_20d5040",
+        "LogFilter_128c360",
+        "LogConsoleEn_128c380",
+        "LogVerbosity_128c340",
+        "Text_1af7360",
+        "LogConsole_12d7c70",
+        "LogSinkEn_128c1a0",
+        "LogSink_12d7cb0",
+        "?ConvertMediaUploadCompleteResponse_1400da0@@YAXPEAXPEAVMediaUpload_1363a60@@PEAUJsonFieldExtractors1JsonErrorState@@PEAUJsonFieldExtractors1JsonErrorBuf@@@Z",
+        "?gGlobalAllocFn@@3P6APEAX_K@ZEA",
+        "?gGlobalFreeFn@@3P6AXPEAX@ZEA",
+        "?Append@?$ServiceText@$0CI@$00@@QEAAXPEBD_K@Z",
+        "?Function1309e30@@YAXPEAX@Z",
+        "__security_check_cookie",
+        "??1MediaUpload_1363a60@@QEAA@XZ"
+      ]
+    }
+  ]
+}

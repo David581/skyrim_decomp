@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/f05eb8ff214ba021447df289b31c1b17c543353c667f35f403f1c987fa97404d.json",
+  "versions": [
+    {
+      "sha256": "f05eb8ff214ba021447df289b31c1b17c543353c667f35f403f1c987fa97404d",
+      "base": null,
+      "added": [
+        "__xmm@3f8000003f8000003f8000003f800000",
+        "__xmm@ff7fffeeff7fffeeff7fffeeff7fffee",
+        "??0hkpExtendedMeshShape@@QEAA@MH@Z",
+        "??1hkpExtendedMeshShape@@UEAA@XZ",
+        "??0hkpShapeCollection@@QEAA@W4hkpShapeType@@W4CollectionType@0@@Z",
+        "??_7hkpExtendedMeshShape@@6BhkpShape@@@",
+        "??_7hkpExtendedMeshShape@@6BhkpShapeContainer@@@",
+        "?g_vector19ba510@@3UhkVector4@@B",
+        "?s_alloc@hkContainerHeapAllocator@@2UAllocator@1@A",
+        "??1ShapesSubpart@hkpExtendedMeshShape@@QEAA@XZ",
+        "??_7hkpShapeContainer@@6B@",
+        "??_7hkBaseObject@@6B@"
+      ]
+    }
+  ]
+}

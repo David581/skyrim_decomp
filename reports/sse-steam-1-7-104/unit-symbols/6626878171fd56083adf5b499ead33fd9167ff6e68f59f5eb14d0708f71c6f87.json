@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?Function9c86d0@Owner9c86d0@@QEAA_NAEAVBSStorage@@@Z": {
+      "rva": 10258128,
+      "size": 172
+    },
+    "?Reserve@BSStorage@@QEAA?AW4ErrorCode@BSStorageDefs@@I@Z": {
+      "rva": 3140608,
+      "size": null
+    },
+    "?Function9c94f0@Table9c86d0@@QEAAXAEAUSaver9c86d0@@@Z": {
+      "rva": 10261744,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?Function9c86d0@Owner9c86d0@@QEAA_NAEAVBSStorage@@@Z",
+        "rva": "0x9c86d0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Reserve@BSStorage@@QEAA?AW4ErrorCode@BSStorageDefs@@I@Z",
+        "rva": "0x2fec00",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function9c94f0@Table9c86d0@@QEAAXAEAUSaver9c86d0@@@Z",
+        "rva": "0x9c94f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

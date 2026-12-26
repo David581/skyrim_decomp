@@ -1,0 +1,179 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?LoadObject@BGSLoadGameBuffer@@QEAAPEAVCombatObject@@XZ": {
+      "rva": 8736912,
+      "size": 429
+    },
+    "_Init_thread_epoch": {
+      "kind": "thread-local",
+      "tls_offset": 10760,
+      "size": null
+    },
+    "?g_savedCombatObjects_tls_0x698@@3PEAVSavedCombatObjects855090@@EA": {
+      "kind": "thread-local",
+      "tls_offset": 1688,
+      "size": null
+    },
+    "?LoadDataEndian@BGSLoadGameBuffer@@QEAAXPEAXII@Z": {
+      "rva": 6520432,
+      "size": null
+    },
+    "?$TSS0@?1??GetSingleton@CombatCreators855090@@SAAEAV2@XZ@4HA": {
+      "rva": 52773544,
+      "size": null
+    },
+    "?SizeOf32@CRC32Calculator@@SAXAEAII@Z": {
+      "rva": 13510000,
+      "size": null
+    },
+    "?singleton@?1??GetSingleton@CombatCreators855090@@SAAEAV2@XZ@4V2@A": {
+      "rva": 52767360,
+      "size": null
+    },
+    "?Add@SavedCombatObjects855090@@QEAAXIPEAVCombatObject@@@Z": {
+      "rva": 8738704,
+      "size": null
+    },
+    "?Find@SavedCombatObjects855090@@QEAAPEAVCombatObject@@I@Z": {
+      "rva": 8737872,
+      "size": null
+    },
+    "_Init_thread_header": {
+      "rva": 22707468,
+      "size": null
+    },
+    "memset": {
+      "rva": 22714360,
+      "size": null
+    },
+    "?g_sentinel20b96b0@@3UCreatorEntry@CombatCreatorTableBase855090@@B": {
+      "rva": 34313904,
+      "size": null
+    },
+    "??__Fsingleton@?1??GetSingleton@CombatCreators855090@@SAAEAV1@XZ@YAXXZ": {
+      "rva": 24777280,
+      "size": null
+    },
+    "atexit": {
+      "rva": 22706480,
+      "size": null
+    },
+    "_Init_thread_footer": {
+      "rva": 22707372,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?LoadObject@BGSLoadGameBuffer@@QEAAPEAVCombatObject@@XZ",
+        "rva": "0x855090",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "_Init_thread_epoch",
+        "tls_offset": "0x2a08",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from a tls: bind hint or the tls_0x<offset> name; the offset is the one the target code adds to the TLS block, the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_savedCombatObjects_tls_0x698@@3PEAVSavedCombatObjects855090@@EA",
+        "tls_offset": "0x698",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from a tls: bind hint or the tls_0x<offset> name; the offset is the one the target code adds to the TLS block, the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?LoadDataEndian@BGSLoadGameBuffer@@QEAAXPEAXII@Z",
+        "rva": "0x637e70",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?$TSS0@?1??GetSingleton@CombatCreators855090@@SAAEAV2@XZ@4HA",
+        "rva": "0x32542a8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SizeOf32@CRC32Calculator@@SAXAEAII@Z",
+        "rva": "0xce2570",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?singleton@?1??GetSingleton@CombatCreators855090@@SAAEAV2@XZ@4V2@A",
+        "rva": "0x3252a80",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Add@SavedCombatObjects855090@@QEAAXIPEAVCombatObject@@@Z",
+        "rva": "0x855790",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Find@SavedCombatObjects855090@@QEAAPEAVCombatObject@@I@Z",
+        "rva": "0x855450",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "_Init_thread_header",
+        "rva": "0x15a7d0c",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "memset",
+        "rva": "0x15a97f8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_sentinel20b96b0@@3UCreatorEntry@CombatCreatorTableBase855090@@B",
+        "rva": "0x20b96b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??__Fsingleton@?1??GetSingleton@CombatCreators855090@@SAAEAV1@XZ@YAXXZ",
+        "rva": "0x17a1240",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "atexit",
+        "rva": "0x15a7930",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "_Init_thread_footer",
+        "rva": "0x15a7cac",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

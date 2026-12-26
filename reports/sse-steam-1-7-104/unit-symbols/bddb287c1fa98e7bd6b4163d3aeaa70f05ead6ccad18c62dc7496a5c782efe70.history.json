@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/bddb287c1fa98e7bd6b4163d3aeaa70f05ead6ccad18c62dc7496a5c782efe70.json",
+  "versions": [
+    {
+      "sha256": "bddb287c1fa98e7bd6b4163d3aeaa70f05ead6ccad18c62dc7496a5c782efe70",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?InitGlobalPreloadParent@BSTempEffectSimpleDecal_4b0f70@@SAXXZ",
+        "?g_allocContext_tls_0x768@@3IA",
+        "?g_preloadParent_31ecc18@@3UNodePtr_4b0f70@@A",
+        "?MemMgrGuard_369ac98@@3IA",
+        "?MemMgrInst_369a810@@3PAEA",
+        "?MemMgrEnsure_cde810@@YAXPEAXPEAI@Z",
+        "?MemMgrAlloc_cde250@@YAPEAXPEAX_KI_N@Z",
+        "??0Node_4b0f70@@QEAA@HH@Z",
+        "??1ContextScope_4b0f70@@QEAA@XZ",
+        "??3Node_4b0f70@@SAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

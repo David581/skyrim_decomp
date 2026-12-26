@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/819e59dd2bccbce1290c2a01eddc45d9e899c7a20f642f14cc413634362d35f0.json",
+  "versions": [
+    {
+      "sha256": "819e59dd2bccbce1290c2a01eddc45d9e899c7a20f642f14cc413634362d35f0",
+      "base": null,
+      "added": [
+        "?insertCallStack@CallTree_ab28b0@@QEAAHPEB_KH@Z",
+        "?getFreeNode@CallTree_ab28b0@@IEAAHXZ"
+      ]
+    }
+  ]
+}

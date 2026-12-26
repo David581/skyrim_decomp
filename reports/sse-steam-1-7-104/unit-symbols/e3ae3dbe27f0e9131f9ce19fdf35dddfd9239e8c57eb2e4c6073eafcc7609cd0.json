@@ -1,0 +1,144 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "__std_terminate": {
+      "rva": 22714318,
+      "size": 6
+    },
+    "?Send139aa40@WebSocketOwner139aa40@@QEAA?AVRequest139aa40@@GGPEAUUnk1397980@@PEAUCompletion1397980@@@Z": {
+      "rva": 20556352,
+      "size": 200
+    },
+    "?Send139ac00@WebSocketOwner139aa40@@QEAA?AVRequest139aa40@@GGPEAXPEAUUnk1397980@@PEAUCompletion1397980@@@Z": {
+      "rva": 20556800,
+      "size": 225
+    },
+    "?AcquireSRWLockShared@@YAXPEAULock13052c0@@@Z": {
+      "rva": 20455936,
+      "size": null
+    },
+    "?RefuseDisconnected1397980@WebSocketOwner139aa40@@AEAAXPEAUUnk1397980@@PEAUCompletion1397980@@@Z": {
+      "rva": 20543872,
+      "size": null
+    },
+    "??0Request139aa40@@QEAA@XZ": {
+      "rva": 19846512,
+      "size": null
+    },
+    "?ReleaseSRWLockShared@@YAXPEAULock13052c0@@@Z": {
+      "rva": 20456032,
+      "size": null
+    },
+    "?NoteActivity139adf0@WebSocketOwner139aa40@@AEAAXXZ": {
+      "rva": 20557296,
+      "size": null
+    },
+    "?Send1420400@Connection1420400@@QEAA?AVRequest139aa40@@GGPEAUUnk1397980@@PEAUCompletion1397980@@@Z": {
+      "rva": 21103616,
+      "size": null
+    },
+    "??1SharedLockGuard13052c0@@QEAA@XZ": {
+      "rva": 19897136,
+      "size": null
+    },
+    "?Send14206f0@Connection1420400@@QEAA?AVRequest139aa40@@GGPEAXPEAUUnk1397980@@PEAUCompletion1397980@@@Z": {
+      "rva": 21104368,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__std_terminate",
+        "rva": "0x15a97ce",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Send139aa40@WebSocketOwner139aa40@@QEAA?AVRequest139aa40@@GGPEAUUnk1397980@@PEAUCompletion1397980@@@Z",
+        "rva": "0x139aa40",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Send139ac00@WebSocketOwner139aa40@@QEAA?AVRequest139aa40@@GGPEAXPEAUUnk1397980@@PEAUCompletion1397980@@@Z",
+        "rva": "0x139ac00",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AcquireSRWLockShared@@YAXPEAULock13052c0@@@Z",
+        "rva": "0x1382200",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?RefuseDisconnected1397980@WebSocketOwner139aa40@@AEAAXPEAUUnk1397980@@PEAUCompletion1397980@@@Z",
+        "rva": "0x1397980",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0Request139aa40@@QEAA@XZ",
+        "rva": "0x12ed570",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ReleaseSRWLockShared@@YAXPEAULock13052c0@@@Z",
+        "rva": "0x1382260",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?NoteActivity139adf0@WebSocketOwner139aa40@@AEAAXXZ",
+        "rva": "0x139adf0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Send1420400@Connection1420400@@QEAA?AVRequest139aa40@@GGPEAUUnk1397980@@PEAUCompletion1397980@@@Z",
+        "rva": "0x1420400",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1SharedLockGuard13052c0@@QEAA@XZ",
+        "rva": "0x12f9b30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Send14206f0@Connection1420400@@QEAA?AVRequest139aa40@@GGPEAXPEAUUnk1397980@@PEAUCompletion1397980@@@Z",
+        "rva": "0x14206f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

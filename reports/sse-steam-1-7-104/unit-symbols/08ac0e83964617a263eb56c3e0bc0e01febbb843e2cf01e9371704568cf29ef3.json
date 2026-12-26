@@ -1,0 +1,89 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__real@bf800000": {
+      "rva": 25045024,
+      "size": null
+    },
+    "?HandleTarget@ActorProcess_6f5730@@QEAAXPEAUActor_6f5730@@PEAUReference_6f5730@@@Z": {
+      "rva": 7296816,
+      "size": 227
+    },
+    "?GetNpc_3bea80@@YAPEAUNpc_6f5730@@PEAUBaseObject_6f5730@@@Z": {
+      "rva": 3926656,
+      "size": null
+    },
+    "?ReactToNpc_732c80@ActorProcess_6f5730@@QEAAXPEAUActor_6f5730@@PEAUNpc_6f5730@@PEAUReference_6f5730@@@Z": {
+      "rva": 7548032,
+      "size": null
+    },
+    "?GetPackage_721f50@ActorProcess_6f5730@@QEAAPEAUPackage_6f5730@@XZ": {
+      "rva": 7479120,
+      "size": null
+    },
+    "?GetHandle_2f60c0@Reference_6f5730@@QEAA?AUHandle_6f5730@@XZ": {
+      "rva": 3104960,
+      "size": null
+    },
+    "?SetTarget_7baad0@Package_6f5730@@QEAAXAEBUHandle_6f5730@@@Z": {
+      "rva": 8104656,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__real@bf800000",
+        "rva": "0x17e2820",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?HandleTarget@ActorProcess_6f5730@@QEAAXPEAUActor_6f5730@@PEAUReference_6f5730@@@Z",
+        "rva": "0x6f5730",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetNpc_3bea80@@YAPEAUNpc_6f5730@@PEAUBaseObject_6f5730@@@Z",
+        "rva": "0x3bea80",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ReactToNpc_732c80@ActorProcess_6f5730@@QEAAXPEAUActor_6f5730@@PEAUNpc_6f5730@@PEAUReference_6f5730@@@Z",
+        "rva": "0x732c80",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetPackage_721f50@ActorProcess_6f5730@@QEAAPEAUPackage_6f5730@@XZ",
+        "rva": "0x721f50",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetHandle_2f60c0@Reference_6f5730@@QEAA?AUHandle_6f5730@@XZ",
+        "rva": "0x2f60c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetTarget_7baad0@Package_6f5730@@QEAAXAEBUHandle_6f5730@@@Z",
+        "rva": "0x7baad0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/747fae2967221f433b9e0bb4481b09d3c6edc5b62f5230da2fa6969071ea5311.json",
+  "versions": [
+    {
+      "sha256": "747fae2967221f433b9e0bb4481b09d3c6edc5b62f5230da2fa6969071ea5311",
+      "base": null,
+      "added": [
+        "__real@30c90fdb",
+        "__real@2f800000",
+        "?Function4d7d70@Pathing@@QEAAXAEBV?$BSTSmartPointer@VRequest4d7d70@@@@AEAUNiPoint3@@@Z",
+        "?Function4d7ec0@Pathing@@QEAA_NAEBV?$BSTSmartPointer@VRequest4d7d70@@@@AEAUNiPoint3@@@Z",
+        "?GetRandomGenerator@@YAPEAVRandomGenerator@@XZ",
+        "?Next@RandomGenerator@@QEAAII@Z",
+        "__libm_sse2_sincosf_",
+        "?GetPathingCell@BSPathingLocation@@QEBAAEBV?$BSTSmartPointer@VBSPathingCell@@@@XZ",
+        "?GetCell@PathingCell@@QEAAPEAVTESObjectCELL@@XZ",
+        "?GetLandHeight@TESObjectCELL@@QEAA_NAEBUNiPoint3@@AEAM@Z"
+      ]
+    }
+  ]
+}

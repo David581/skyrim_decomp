@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/fbd6fb570e8feef6c96eec68db2fbba24c1eee26fefad66c7cb91675e2b534fb.json",
+  "versions": [
+    {
+      "sha256": "fbd6fb570e8feef6c96eec68db2fbba24c1eee26fefad66c7cb91675e2b534fb",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?Function132d540@@YA_KPEAXVRequest_132d540@@V?$function@$$A6AXPEAX@Z@std@@@Z",
+        "??$_Global_new@V?$_Func_impl_no_alloc@V<lambda_4e15506b3fde8b8e11e39f8b66e7ac7e>@@X$$V@std@@V<lambda_4e15506b3fde8b8e11e39f8b66e7ac7e>@@@std@@YAPEAV?$_Func_impl_no_alloc@V<lambda_4e15506b3fde8b8e11e39f8b66e7ac7e>@@X$$V@0@$$QEAV<lambda_4e15506b3fde8b8e11e39f8b66e7ac7e>@@@Z",
+        "?g_empty_132d540@@3QBDB",
+        "?Submit_132d540@@YA_KPEBDV?$function@$$A6AXXZ@std@@@Z",
+        "??1Request_132d540@@QEAA@XZ",
+        "??1?$function@$$A6AXPEAX@Z@std@@QEAA@XZ",
+        "??1?$_Func_class@XPEAX@std@@QEAA@XZ",
+        "??1<lambda_4e15506b3fde8b8e11e39f8b66e7ac7e>@@QEAA@XZ",
+        "??1?$_Func_class@X$$V@std@@QEAA@XZ"
+      ]
+    }
+  ]
+}

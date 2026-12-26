@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/399e770f33bba2f3793b94b296182ff702d0d9f49b77ce0b69aa96ab3d5b0642.json",
+  "versions": [
+    {
+      "sha256": "399e770f33bba2f3793b94b296182ff702d0d9f49b77ce0b69aa96ab3d5b0642",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?SendGetContentHere@@YA?AVAsyncOperationProxy@bnet@@AEBUGetContentInfo@@AEBV?$Callback@V?$UniquePtr@VContent@Mods@bnet@@@bnet@@VHttpResponseInfo@2@@2@@Z",
+        "?IsReady_12fce70@@YA_NXZ",
+        "??$FailRequest@V?$Callback@V?$UniquePtr@VContent@Mods@bnet@@@bnet@@VHttpResponseInfo@2@@bnet@@@@YA?AVAsyncOperationProxy@bnet@@_K$$QEAV?$UniquePtr@V?$Callback@V?$UniquePtr@VContent@Mods@bnet@@@bnet@@VHttpResponseInfo@2@@bnet@@@1@@Z",
+        "?gGlobalAllocFn@@3P6APEAX_K@ZEA",
+        "??0ContentRequest_1357630@@QEAA@AEBUGetContentInfo@@$$QEAV?$UniquePtr@V?$Callback@V?$UniquePtr@VContent@Mods@bnet@@@bnet@@VHttpResponseInfo@2@@bnet@@@bnet@@@Z",
+        "?DeleteRequest_12d7200@@YAXPEAX@Z",
+        "?GetContext_12fc5f0@@YAPEAUServiceContext@@XZ",
+        "?Submit_13485b0@RequestClient@@QEAA?AVAsyncOperationProxy@bnet@@$$QEAV?$UniquePtr@VServiceRequestBase@@@3@@Z",
+        "gLogChannel_20d5040",
+        "?Function128c360@@YA_NHH@Z",
+        "?Function128c380@@YA_NXZ",
+        "?Function128c340@Owner128c340@@SAIH@Z",
+        "?gText_1ae3b40@@3QBDB",
+        "?Function12d7c70@Obj12d7c70@@SAXIPEBDZZ",
+        "?Function128c1a0@@YA_NHH@Z",
+        "?Function12d7cb0@Obj12d7cb0@@SAXIPEBDZZ",
+        "??1?$UniquePtr@V?$Callback@V?$UniquePtr@VContent@Mods@bnet@@@bnet@@VHttpResponseInfo@2@@bnet@@@bnet@@QEAA@XZ",
+        "??1?$UniquePtr@VContentRequest_1357630@@@bnet@@QEAA@XZ",
+        "??1?$UniquePtr@VServiceRequestBase@@@bnet@@QEAA@XZ"
+      ]
+    }
+  ]
+}

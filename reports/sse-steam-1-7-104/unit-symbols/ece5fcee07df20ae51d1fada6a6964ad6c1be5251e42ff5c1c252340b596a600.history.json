@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/ece5fcee07df20ae51d1fada6a6964ad6c1be5251e42ff5c1c252340b596a600.json",
+  "versions": [
+    {
+      "sha256": "ece5fcee07df20ae51d1fada6a6964ad6c1be5251e42ff5c1c252340b596a600",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?SetPackageStartLocation@ExtraDataList@@QEAAXPEAVTESForm@@0AEBUNiPoint3@@M@Z",
+        "?SetPackageExtra@ExtraDataList@@QEAAXPEAVTESPackage@@HAEBVObjectRefHandle@@_N22@Z",
+        "?SetRagDollData@ExtraDataList@@QEAAXPEAVTESObjectREFR@@@Z",
+        "?SetRagDollDataFromCopy@ExtraDataList@@QEAAXPEBURagDollData@@@Z",
+        "?SetStartingLocation@ExtraDataList@@QEAAXPEAVBGSLocation@@@Z",
+        "?SetWaterCurrentZoneLinearVelocity@ExtraDataList@@QEAAXAEBUNiPoint3@@@Z",
+        "?SetWaterCurrentZoneAngularVelocity@ExtraDataList@@QEAAXAEBUNiPoint3@@@Z",
+        "?AddGroupConstraint@ExtraDataList@@QEAAXHAEBVObjectRefHandle@@AEBVBSFixedString@@1AEBUNiPoint3@@2IM@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?LockForWrite@BSReadWriteLock@@QEAAXXZ",
+        "?GetByType@ExtraDataListBase@@QEBAPEAVBSExtraData@@W4ExtraDataType@@@Z",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??0ExtraPackageStartLocation@@QEAA@PEAVTESForm@@0AEBUNiPoint3@@M@Z",
+        "?Add@ExtraDataListBase@@QEAAPEAVBSExtraData@@PEAV2@@Z",
+        "?UnlockForWrite@BSReadWriteLock@@QEAAXXZ",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??1BSWriteLockGuard@@QEAA@XZ",
+        "??3BSExtraData@@SAXPEAX_K@Z",
+        "?Function497360@TESPackage@@QEBA_NXZ",
+        "?Function497410@TESPackage@@QEBA_NXZ",
+        "??0ExtraPackage@@QEAA@PEAVTESPackage@@HVObjectRefHandle@@_N22@Z",
+        "?Remove@ExtraDataListBase@@QEAAXPEAVBSExtraData@@_N@Z",
+        "?SetFromReference@RagDollData@@QEAA_NPEAVTESObjectREFR@@@Z",
+        "??_7ExtraRagDollData@@6B@",
+        "??0RagDollData@@QEAA@XZ",
+        "??3RagDollData@@SAXPEAX_K@Z",
+        "?CopyFrom@RagDollData@@QEAAXPEBU1@@Z",
+        "??_7ExtraStartingPosition@@6B@",
+        "?g_zeroPoint331c458@@3UNiPoint3@@B",
+        "??0ExtraWaterCurrentZoneData@@QEAA@XZ",
+        "??0ExtraGroupConstraint@@QEAA@HVObjectRefHandle@@AEBVBSFixedString@@1AEBUNiPoint3@@2IM@Z",
+        "?Copy@BSFixedString@@QEAAXAEBV1@@Z"
+      ]
+    }
+  ]
+}

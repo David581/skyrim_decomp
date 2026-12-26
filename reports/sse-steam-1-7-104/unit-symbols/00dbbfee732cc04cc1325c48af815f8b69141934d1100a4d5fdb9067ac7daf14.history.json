@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/00dbbfee732cc04cc1325c48af815f8b69141934d1100a4d5fdb9067ac7daf14.json",
+  "versions": [
+    {
+      "sha256": "00dbbfee732cc04cc1325c48af815f8b69141934d1100a4d5fdb9067ac7daf14",
+      "base": null,
+      "added": [
+        "?InitializeShader@BSLightingShaderProperty@@QEAAXPEAVBSGeometry@@@Z",
+        "?g_defaultWhiteTexture@@3V?$NiPointer@VNiSourceTexture@@@@A"
+      ]
+    }
+  ]
+}

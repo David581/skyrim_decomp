@@ -1,0 +1,166 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "??0BitmapFilterPrototype@@QEAA@PEAVGASStringContext@@PEAVGASObject@@AEBUFunctionRef@@@Z": {
+      "rva": 14538192,
+      "size": 379
+    },
+    "??0GASObject@@QEAA@PEAVGASStringContext@@@Z": {
+      "rva": 13701104,
+      "size": null
+    },
+    "??_7?$FilterObject@$0CF@@@6BCollectedBase@@@": {
+      "rva": 27498920,
+      "size": null
+    },
+    "??_7?$FilterObject@$0CF@@@6BGASObjectInterface@@@": {
+      "rva": 27498992,
+      "size": null
+    },
+    "??0Cxformd6dcf0@@QEAA@XZ": {
+      "rva": 14081264,
+      "size": null
+    },
+    "??1GASValue@@QEAA@XZ": {
+      "rva": 13680176,
+      "size": null
+    },
+    "?ReleaseNodecf6c80@CollectedBase@@QEAAXXZ": {
+      "rva": 13593728,
+      "size": null
+    },
+    "??_7?$ScriptPrototype@V?$FilterObject@$0CF@@@@@6BCollectedBase@@@": {
+      "rva": 27499160,
+      "size": null
+    },
+    "??_7?$ScriptPrototype@V?$FilterObject@$0CF@@@@@6BGASObjectInterface@@@": {
+      "rva": 27499232,
+      "size": null
+    },
+    "??_7?$ScriptPrototype@V?$FilterObject@$0CF@@@@@6B@": {
+      "rva": 27499400,
+      "size": null
+    },
+    "?Attachd13210@GASPrototypeBase@@QEAAXPEAVGASObject@@PEAVGASStringContext@@AEBUFunctionRef@@@Z": {
+      "rva": 13709840,
+      "size": null
+    },
+    "??_7BitmapFilterPrototype@@6BCollectedBase@@@": {
+      "rva": 27499408,
+      "size": null
+    },
+    "??_7BitmapFilterPrototype@@6BGASObjectInterface@@@": {
+      "rva": 27499480,
+      "size": null
+    },
+    "??_7BitmapFilterPrototype@@6B@": {
+      "rva": 27499648,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "??0BitmapFilterPrototype@@QEAA@PEAVGASStringContext@@PEAVGASObject@@AEBUFunctionRef@@@Z",
+        "rva": "0xddd5d0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0GASObject@@QEAA@PEAVGASStringContext@@@Z",
+        "rva": "0xd10ff0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7?$FilterObject@$0CF@@@6BCollectedBase@@@",
+        "rva": "0x1a399a8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7?$FilterObject@$0CF@@@6BGASObjectInterface@@@",
+        "rva": "0x1a399f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0Cxformd6dcf0@@QEAA@XZ",
+        "rva": "0xd6dcf0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1GASValue@@QEAA@XZ",
+        "rva": "0xd0be30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ReleaseNodecf6c80@CollectedBase@@QEAAXXZ",
+        "rva": "0xcf6c80",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7?$ScriptPrototype@V?$FilterObject@$0CF@@@@@6BCollectedBase@@@",
+        "rva": "0x1a39a98",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7?$ScriptPrototype@V?$FilterObject@$0CF@@@@@6BGASObjectInterface@@@",
+        "rva": "0x1a39ae0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7?$ScriptPrototype@V?$FilterObject@$0CF@@@@@6B@",
+        "rva": "0x1a39b88",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Attachd13210@GASPrototypeBase@@QEAAXPEAVGASObject@@PEAVGASStringContext@@AEBUFunctionRef@@@Z",
+        "rva": "0xd13210",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7BitmapFilterPrototype@@6BCollectedBase@@@",
+        "rva": "0x1a39b90",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7BitmapFilterPrototype@@6BGASObjectInterface@@@",
+        "rva": "0x1a39bd8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7BitmapFilterPrototype@@6B@",
+        "rva": "0x1a39c80",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

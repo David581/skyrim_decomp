@@ -1,0 +1,402 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "__GSHandlerCheck_EH": {
+      "rva": 22710608,
+      "size": null
+    },
+    "__std_terminate": {
+      "rva": 22714318,
+      "size": 6
+    },
+    "??$allocate_shared@VSocketPart145fec0@@U?$ContainerAllocator_126cb90@VSocketPart145fec0@@@@AEAVWebSocketJob1463b30@@PEAXUSocketReply145fec0@@@std@@YA?AV?$shared_ptr@VSocketPart145fec0@@@0@AEBU?$ContainerAllocator_126cb90@VSocketPart145fec0@@@@AEAVWebSocketJob1463b30@@$$QEAPEAX$$QEAUSocketReply145fec0@@@Z": {
+      "rva": 21364416,
+      "size": 470
+    },
+    "??$allocate_shared@VSocketPart14600a0@@U?$ContainerAllocator_126cb90@VSocketPart14600a0@@@@AEAVWebSocketJob1463b30@@PEAXUSocketReply14600a0@@@std@@YA?AV?$shared_ptr@VSocketPart14600a0@@@0@AEBU?$ContainerAllocator_126cb90@VSocketPart14600a0@@@@AEAVWebSocketJob1463b30@@$$QEAPEAX$$QEAUSocketReply14600a0@@@Z": {
+      "rva": 21364896,
+      "size": 470
+    },
+    "__security_cookie": {
+      "rva": 34448520,
+      "size": null
+    },
+    "?g_allocator3356368@@3UAllocator3356368@@A": {
+      "rva": 53830504,
+      "size": null
+    },
+    "??_7?$_Ref_count_obj_alloc@VSocketPart145fec0@@U?$ContainerAllocator_126cb90@VSocketPart145fec0@@@@@std@@6B@": {
+      "rva": 28432440,
+      "size": null
+    },
+    "??_7?$CopyableCallable@USocketReply145fec0@@@?$FunctionImpl@UCopyable@attrib@detail@bnet_std@@$$A6AX$$QEAU?$CallbackParams@Uvoid_t@bnet_std@@V?$InlineReplyText@$0CAA@@bnet@@@bnet@@@Z@detail@bnet_std@@6B@": {
+      "rva": 28433448,
+      "size": null
+    },
+    "?Destroy@SocketReply145fec0@@SAXPEAVICopyableCallable@?$FunctionImpl@UCopyable@attrib@detail@bnet_std@@$$A6AX$$QEAU?$CallbackParams@Uvoid_t@bnet_std@@V?$InlineReplyText@$0CAA@@bnet@@@bnet@@@Z@detail@bnet_std@@@Z": {
+      "rva": 21411664,
+      "size": null
+    },
+    "??_7SocketCallback145fec0@@6B@": {
+      "rva": 28428920,
+      "size": null
+    },
+    "??_7SocketInterface145fec0@@6B@": {
+      "rva": 28428328,
+      "size": null
+    },
+    "??_7?$InstanceCounted@UCounted3356640@@@@6B@": {
+      "rva": 28428568,
+      "size": null
+    },
+    "?live@?$InstanceCounted@UCounted3356640@@@@2VInstanceCounter@@A": {
+      "rva": 53831232,
+      "size": null
+    },
+    "??_7SocketPart145fec0@@6BSocketInterface145fec0@@@": {
+      "rva": 28428576,
+      "size": null
+    },
+    "??_7SocketPart145fec0@@6B?$InstanceCounted@UCounted3356640@@@@@": {
+      "rva": 28428656,
+      "size": null
+    },
+    "??0Socket1481210@@QEAA@AEAVTaskOwner1382d60@@AEBQEAXAEBV?$Callback@Uvoid_t@bnet_std@@V?$InlineReplyText@$0CAA@@bnet@@@bnet@@@Z": {
+      "rva": 21500432,
+      "size": null
+    },
+    "?gGlobalAllocFn@@3P6APEAX_K@ZEA": {
+      "rva": 53830504,
+      "size": null
+    },
+    "?gGlobalFreeFn@@3P6AXPEAX@ZEA": {
+      "rva": 53830512,
+      "size": null
+    },
+    "__security_check_cookie": {
+      "rva": 22710752,
+      "size": null
+    },
+    "?deallocate@?$_Normal_allocator_traits@U?$ContainerAllocator_126cb90@V?$_Ref_count_obj_alloc@VSocketPart145fec0@@U?$ContainerAllocator_126cb90@VSocketPart145fec0@@@@@std@@@@@std@@SAXAEAU?$ContainerAllocator_126cb90@V?$_Ref_count_obj_alloc@VSocketPart145fec0@@U?$ContainerAllocator_126cb90@VSocketPart145fec0@@@@@std@@@@PEAV?$_Ref_count_obj_alloc@VSocketPart145fec0@@U?$ContainerAllocator_126cb90@VSocketPart145fec0@@@@@2@_K@Z": {
+      "rva": 21422352,
+      "size": null
+    },
+    "_CxxThrowException": {
+      "rva": 22714396,
+      "size": null
+    },
+    "??1SocketCallback145fec0@@UEAA@XZ": {
+      "rva": 21370080,
+      "size": null
+    },
+    "??1SocketInterface145fec0@@UEAA@XZ": {
+      "rva": 21373200,
+      "size": null
+    },
+    "??1?$InstanceCounted@UCounted3356640@@@@UEAA@XZ": {
+      "rva": 21371456,
+      "size": null
+    },
+    "??_7?$_Ref_count_obj_alloc@VSocketPart14600a0@@U?$ContainerAllocator_126cb90@VSocketPart14600a0@@@@@std@@6B@": {
+      "rva": 28432472,
+      "size": null
+    },
+    "??_7?$CopyableCallable@USocketReply14600a0@@@?$FunctionImpl@UCopyable@attrib@detail@bnet_std@@$$A6AX$$QEAU?$CallbackParams@Uvoid_t@bnet_std@@V?$InlineReplyText@$0CAA@@bnet@@@bnet@@@Z@detail@bnet_std@@6B@": {
+      "rva": 28433512,
+      "size": null
+    },
+    "?Destroy@SocketReply14600a0@@SAXPEAVICopyableCallable@?$FunctionImpl@UCopyable@attrib@detail@bnet_std@@$$A6AX$$QEAU?$CallbackParams@Uvoid_t@bnet_std@@V?$InlineReplyText@$0CAA@@bnet@@@bnet@@@Z@detail@bnet_std@@@Z": {
+      "rva": 21411568,
+      "size": null
+    },
+    "??_7?$InstanceCounted@UCounted3351410@@@@6B@": {
+      "rva": 28428408,
+      "size": null
+    },
+    "?live@?$InstanceCounted@UCounted3351410@@@@2VInstanceCounter@@A": {
+      "rva": 53810192,
+      "size": null
+    },
+    "??_7SocketPart14600a0@@6BSocketInterface145fec0@@@": {
+      "rva": 28428416,
+      "size": null
+    },
+    "??_7SocketPart14600a0@@6B?$InstanceCounted@UCounted3351410@@@@@": {
+      "rva": 28428496,
+      "size": null
+    },
+    "??0Socket14795f0@@QEAA@AEAVTaskOwner1382d60@@AEBQEAXAEBV?$Callback@Uvoid_t@bnet_std@@V?$InlineReplyText@$0CAA@@bnet@@@bnet@@@Z": {
+      "rva": 21468656,
+      "size": null
+    },
+    "?deallocate@?$_Normal_allocator_traits@U?$ContainerAllocator_126cb90@V?$_Ref_count_obj_alloc@VSocketPart14600a0@@U?$ContainerAllocator_126cb90@VSocketPart14600a0@@@@@std@@@@@std@@SAXAEAU?$ContainerAllocator_126cb90@V?$_Ref_count_obj_alloc@VSocketPart14600a0@@U?$ContainerAllocator_126cb90@VSocketPart14600a0@@@@@std@@@@PEAV?$_Ref_count_obj_alloc@VSocketPart14600a0@@U?$ContainerAllocator_126cb90@VSocketPart14600a0@@@@@2@_K@Z": {
+      "rva": 21422384,
+      "size": null
+    },
+    "??1?$InstanceCounted@UCounted3351410@@@@UEAA@XZ": {
+      "rva": 21371488,
+      "size": null
+    }
+  },
+  "folds": [
+    [
+      "?g_allocator3356368@@3UAllocator3356368@@A",
+      "?gGlobalAllocFn@@3P6APEAX_K@ZEA"
+    ]
+  ],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__GSHandlerCheck_EH",
+        "rva": "0x15a8950",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__std_terminate",
+        "rva": "0x15a97ce",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??$allocate_shared@VSocketPart145fec0@@U?$ContainerAllocator_126cb90@VSocketPart145fec0@@@@AEAVWebSocketJob1463b30@@PEAXUSocketReply145fec0@@@std@@YA?AV?$shared_ptr@VSocketPart145fec0@@@0@AEBU?$ContainerAllocator_126cb90@VSocketPart145fec0@@@@AEAVWebSocketJob1463b30@@$$QEAPEAX$$QEAUSocketReply145fec0@@@Z",
+        "rva": "0x145fec0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??$allocate_shared@VSocketPart14600a0@@U?$ContainerAllocator_126cb90@VSocketPart14600a0@@@@AEAVWebSocketJob1463b30@@PEAXUSocketReply14600a0@@@std@@YA?AV?$shared_ptr@VSocketPart14600a0@@@0@AEBU?$ContainerAllocator_126cb90@VSocketPart14600a0@@@@AEAVWebSocketJob1463b30@@$$QEAPEAX$$QEAUSocketReply14600a0@@@Z",
+        "rva": "0x14600a0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__security_cookie",
+        "rva": "0x20da488",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_allocator3356368@@3UAllocator3356368@@A",
+        "rva": "0x3356368",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7?$_Ref_count_obj_alloc@VSocketPart145fec0@@U?$ContainerAllocator_126cb90@VSocketPart145fec0@@@@@std@@6B@",
+        "rva": "0x1b1d838",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7?$CopyableCallable@USocketReply145fec0@@@?$FunctionImpl@UCopyable@attrib@detail@bnet_std@@$$A6AX$$QEAU?$CallbackParams@Uvoid_t@bnet_std@@V?$InlineReplyText@$0CAA@@bnet@@@bnet@@@Z@detail@bnet_std@@6B@",
+        "rva": "0x1b1dc28",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Destroy@SocketReply145fec0@@SAXPEAVICopyableCallable@?$FunctionImpl@UCopyable@attrib@detail@bnet_std@@$$A6AX$$QEAU?$CallbackParams@Uvoid_t@bnet_std@@V?$InlineReplyText@$0CAA@@bnet@@@bnet@@@Z@detail@bnet_std@@@Z",
+        "rva": "0x146b750",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7SocketCallback145fec0@@6B@",
+        "rva": "0x1b1ca78",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7SocketInterface145fec0@@6B@",
+        "rva": "0x1b1c828",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7?$InstanceCounted@UCounted3356640@@@@6B@",
+        "rva": "0x1b1c918",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?live@?$InstanceCounted@UCounted3356640@@@@2VInstanceCounter@@A",
+        "rva": "0x3356640",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7SocketPart145fec0@@6BSocketInterface145fec0@@@",
+        "rva": "0x1b1c920",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7SocketPart145fec0@@6B?$InstanceCounted@UCounted3356640@@@@@",
+        "rva": "0x1b1c970",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0Socket1481210@@QEAA@AEAVTaskOwner1382d60@@AEBQEAXAEBV?$Callback@Uvoid_t@bnet_std@@V?$InlineReplyText@$0CAA@@bnet@@@bnet@@@Z",
+        "rva": "0x1481210",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?gGlobalAllocFn@@3P6APEAX_K@ZEA",
+        "rva": "0x3356368",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?gGlobalFreeFn@@3P6AXPEAX@ZEA",
+        "rva": "0x3356370",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__security_check_cookie",
+        "rva": "0x15a89e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?deallocate@?$_Normal_allocator_traits@U?$ContainerAllocator_126cb90@V?$_Ref_count_obj_alloc@VSocketPart145fec0@@U?$ContainerAllocator_126cb90@VSocketPart145fec0@@@@@std@@@@@std@@SAXAEAU?$ContainerAllocator_126cb90@V?$_Ref_count_obj_alloc@VSocketPart145fec0@@U?$ContainerAllocator_126cb90@VSocketPart145fec0@@@@@std@@@@PEAV?$_Ref_count_obj_alloc@VSocketPart145fec0@@U?$ContainerAllocator_126cb90@VSocketPart145fec0@@@@@2@_K@Z",
+        "rva": "0x146e110",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "_CxxThrowException",
+        "rva": "0x15a981c",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1SocketCallback145fec0@@UEAA@XZ",
+        "rva": "0x14614e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1SocketInterface145fec0@@UEAA@XZ",
+        "rva": "0x1462110",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$InstanceCounted@UCounted3356640@@@@UEAA@XZ",
+        "rva": "0x1461a40",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7?$_Ref_count_obj_alloc@VSocketPart14600a0@@U?$ContainerAllocator_126cb90@VSocketPart14600a0@@@@@std@@6B@",
+        "rva": "0x1b1d858",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7?$CopyableCallable@USocketReply14600a0@@@?$FunctionImpl@UCopyable@attrib@detail@bnet_std@@$$A6AX$$QEAU?$CallbackParams@Uvoid_t@bnet_std@@V?$InlineReplyText@$0CAA@@bnet@@@bnet@@@Z@detail@bnet_std@@6B@",
+        "rva": "0x1b1dc68",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Destroy@SocketReply14600a0@@SAXPEAVICopyableCallable@?$FunctionImpl@UCopyable@attrib@detail@bnet_std@@$$A6AX$$QEAU?$CallbackParams@Uvoid_t@bnet_std@@V?$InlineReplyText@$0CAA@@bnet@@@bnet@@@Z@detail@bnet_std@@@Z",
+        "rva": "0x146b6f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7?$InstanceCounted@UCounted3351410@@@@6B@",
+        "rva": "0x1b1c878",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?live@?$InstanceCounted@UCounted3351410@@@@2VInstanceCounter@@A",
+        "rva": "0x3351410",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7SocketPart14600a0@@6BSocketInterface145fec0@@@",
+        "rva": "0x1b1c880",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7SocketPart14600a0@@6B?$InstanceCounted@UCounted3351410@@@@@",
+        "rva": "0x1b1c8d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0Socket14795f0@@QEAA@AEAVTaskOwner1382d60@@AEBQEAXAEBV?$Callback@Uvoid_t@bnet_std@@V?$InlineReplyText@$0CAA@@bnet@@@bnet@@@Z",
+        "rva": "0x14795f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?deallocate@?$_Normal_allocator_traits@U?$ContainerAllocator_126cb90@V?$_Ref_count_obj_alloc@VSocketPart14600a0@@U?$ContainerAllocator_126cb90@VSocketPart14600a0@@@@@std@@@@@std@@SAXAEAU?$ContainerAllocator_126cb90@V?$_Ref_count_obj_alloc@VSocketPart14600a0@@U?$ContainerAllocator_126cb90@VSocketPart14600a0@@@@@std@@@@PEAV?$_Ref_count_obj_alloc@VSocketPart14600a0@@U?$ContainerAllocator_126cb90@VSocketPart14600a0@@@@@2@_K@Z",
+        "rva": "0x146e130",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$InstanceCounted@UCounted3351410@@@@UEAA@XZ",
+        "rva": "0x1461a60",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

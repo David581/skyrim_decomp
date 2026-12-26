@@ -1,0 +1,133 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?Register@?$ScriptClassSetup@VGASButtonCtorFunction@@VButtonPrototypedd63a0@@@@SA?AUFunctionRef@@PEAVGASGlobalContext@@@Z": {
+      "rva": 14527760,
+      "size": 502
+    },
+    "?Functiondd8b70@@YAXXZ": {
+      "rva": 14519152,
+      "size": null
+    },
+    "??0GASCFunctionObject@@QEAA@PEAVGASStringContext@@P6AXXZ@Z": {
+      "rva": 13721728,
+      "size": null
+    },
+    "??_7GASButtonCtorFunction@@6BCollectedBase@@@": {
+      "rva": 27496416,
+      "size": null
+    },
+    "??_7GASButtonCtorFunction@@6BGASObjectInterface@@@": {
+      "rva": 27496552,
+      "size": null
+    },
+    "?FindPrototyped27de0@GASGlobalContext@@QEAAPEAVGASObject@@H@Z": {
+      "rva": 13794784,
+      "size": null
+    },
+    "??0ButtonPrototypedd63a0@@QEAA@PEAVGASStringContext@@PEAVGASObject@@AEBUFunctionRef@@@Z": {
+      "rva": 14508960,
+      "size": null
+    },
+    "?Insertd1bc20@PrototypeTable@@AEAAXPEAXAEBUEntry@1@_K@Z": {
+      "rva": 13745184,
+      "size": null
+    },
+    "?ReleaseNodecf6c80@CollectedBase@@QEAAXXZ": {
+      "rva": 13593728,
+      "size": null
+    },
+    "??0GASValue@@QEAA@AEBUFunctionRef@@@Z": {
+      "rva": 13679264,
+      "size": null
+    },
+    "??1GASValue@@QEAA@XZ": {
+      "rva": 13680176,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?Register@?$ScriptClassSetup@VGASButtonCtorFunction@@VButtonPrototypedd63a0@@@@SA?AUFunctionRef@@PEAVGASGlobalContext@@@Z",
+        "rva": "0xddad10",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Functiondd8b70@@YAXXZ",
+        "rva": "0xdd8b70",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0GASCFunctionObject@@QEAA@PEAVGASStringContext@@P6AXXZ@Z",
+        "rva": "0xd16080",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7GASButtonCtorFunction@@6BCollectedBase@@@",
+        "rva": "0x1a38fe0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7GASButtonCtorFunction@@6BGASObjectInterface@@@",
+        "rva": "0x1a39068",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?FindPrototyped27de0@GASGlobalContext@@QEAAPEAVGASObject@@H@Z",
+        "rva": "0xd27de0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0ButtonPrototypedd63a0@@QEAA@PEAVGASStringContext@@PEAVGASObject@@AEBUFunctionRef@@@Z",
+        "rva": "0xdd63a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Insertd1bc20@PrototypeTable@@AEAAXPEAXAEBUEntry@1@_K@Z",
+        "rva": "0xd1bc20",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ReleaseNodecf6c80@CollectedBase@@QEAAXXZ",
+        "rva": "0xcf6c80",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0GASValue@@QEAA@AEBUFunctionRef@@@Z",
+        "rva": "0xd0baa0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1GASValue@@QEAA@XZ",
+        "rva": "0xd0be30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

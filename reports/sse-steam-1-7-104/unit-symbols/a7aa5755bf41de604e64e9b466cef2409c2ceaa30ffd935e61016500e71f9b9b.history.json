@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/a7aa5755bf41de604e64e9b466cef2409c2ceaa30ffd935e61016500e71f9b9b.json",
+  "versions": [
+    {
+      "sha256": "a7aa5755bf41de604e64e9b466cef2409c2ceaa30ffd935e61016500e71f9b9b",
+      "base": null,
+      "added": [
+        "__imp_Sleep",
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "??1SimpleAnimationGraphManagerHolder_556240@@UEAA@XZ",
+        "??_7SimpleAnimationGraphManagerHolder_556240@@6B@",
+        "?Function554b40@LoadingTask_556240@@QEAAXXZ",
+        "??1TableStoreLeaf553600@@UEAA@XZ"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/8689f11031388e210e841fe57e6007abba94e21e2b8f2bcdcc12f6ebdd15edd4.json",
+  "versions": [
+    {
+      "sha256": "8689f11031388e210e841fe57e6007abba94e21e2b8f2bcdcc12f6ebdd15edd4",
+      "base": null,
+      "added": [
+        "__imp_DeleteCriticalSection",
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "??1Actor@@UEAA@XZ",
+        "??_GActor@@UEAAPEAXI@Z",
+        "??_7Actor@@6BTESForm@@@",
+        "??_7Actor@@6BBSHandleRefObject@@@",
+        "??_7Actor@@6B?$BSTEventSink@VBSAnimationGraphEvent@@@@@",
+        "??_7Actor@@6BIAnimationGraphManagerHolder@@@",
+        "??_7Actor@@6BMagicTarget@@@",
+        "??_7Actor@@6BActorValueOwner@@@",
+        "??_7Actor@@6BActorState@@@",
+        "??_7Actor@@6B?$BSTEventSink@VBSTransformDeltaEvent@@@@@",
+        "??_7Actor@@6B?$BSTEventSink@VbhkCharacterMoveFinishEvent@@@@@",
+        "??_7Actor@@6BIPostAnimationChannelUpdateFunctor@@@",
+        "?Predestroy@Actor@@QEAAXXZ",
+        "??1BipedAnim@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z",
+        "??1Host6e2bc0@@QEAA@XZ",
+        "?Free@?$BSTSmallArrayHeapAllocator@$07@@QEAAXXZ",
+        "??1BSTArrayBase@@QEAA@XZ",
+        "??1IPostAnimationChannelUpdateFunctor@@UEAA@XZ",
+        "??_7?$BSTEventSink@VbhkCharacterMoveFinishEvent@@@@6B@",
+        "??_7?$BSTEventSink@VBSTransformDeltaEvent@@@@6B@",
+        "??_7IMovementState@@6B@",
+        "??1IMovementInterface@@UEAA@XZ",
+        "??_7ActorValueOwner@@6B@",
+        "??1MagicTarget@@UEAA@XZ",
+        "??1TESObjectREFR@@UEAA@XZ"
+      ]
+    }
+  ]
+}

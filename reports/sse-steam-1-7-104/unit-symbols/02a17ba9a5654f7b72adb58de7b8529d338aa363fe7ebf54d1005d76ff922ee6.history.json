@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/02a17ba9a5654f7b72adb58de7b8529d338aa363fe7ebf54d1005d76ff922ee6.json",
+  "versions": [
+    {
+      "sha256": "02a17ba9a5654f7b72adb58de7b8529d338aa363fe7ebf54d1005d76ff922ee6",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function73cf80@MountInteraction_73cf80@@QEAAIXZ",
+        "?GetSmartPointer@ActorHandleManager_18ff80@@SA_NAEBV?$BSPointerHandle@VActor_73cf80@@@@AEAV?$NiPointer@VActor_73cf80@@@@@Z",
+        "?Function78c890@MountInteraction_73cf80@@QEAA_NAEAV?$NiPointer@VActor_73cf80@@@@@Z",
+        "?Function78d580@MountInteraction_73cf80@@QEAA_NXZ",
+        "?g_unk_219e570@@3PEAVInteractionQueue_788650@@EA",
+        "?Add@InteractionQueue_788650@@QEAAXAEBVInteractionPointer_73cf80@@@Z",
+        "?Function73d5e0@MountInteraction_73cf80@@QEAAIAEAV?$NiPointer@VActor_73cf80@@@@0@Z",
+        "??1?$BSPointerHandleSmartPointer@VActorHandleManager_18ff80@@@@QEAA@XZ",
+        "??1?$NiPointer@VActor_73cf80@@@@QEAA@XZ",
+        "??1InteractionPointer_73cf80@@QEAA@XZ"
+      ]
+    }
+  ]
+}

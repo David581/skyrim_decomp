@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/72272ce604085466e36d917cdfe20fdc1455ca5c069a84efec0bf298eac631fb.json",
+  "versions": [
+    {
+      "sha256": "72272ce604085466e36d917cdfe20fdc1455ca5c069a84efec0bf298eac631fb",
+      "base": null,
+      "added": [
+        "??$ReadNumbers@UNumbers3ca5d0@@@TESFileNumbers@@SA_NAEAVTESFile@@AEAUNumbers3ca5d0@@@Z",
+        "?ReadData@TESFile@@QEAA_NPEAXI@Z"
+      ]
+    }
+  ]
+}

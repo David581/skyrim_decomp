@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/9fa1e8e498f61d304c0e4c2c5d33d8f98b31ea2b1d6a11bff4170bd80f3b4840.json",
+  "versions": [
+    {
+      "sha256": "9fa1e8e498f61d304c0e4c2c5d33d8f98b31ea2b1d6a11bff4170bd80f3b4840",
+      "base": null,
+      "added": [
+        "__GSHandlerCheck_EH",
+        "__std_terminate",
+        "?Read@GetContentsRequest_1442500@@UEAA?AV?$ObjectOwner@VBaseCallback@bnet@@@@AEAVServiceReply@@@Z",
+        "__security_cookie",
+        "?Function14428a0@GetContentsRequest_1442500@@QEAAXAEAVServiceReply@@@Z",
+        "?Function13406c0@@YA_KHH_K@Z",
+        "?Function13e0e90@Obj13e0e90@@QEBA_NXZ",
+        "?HttpResponse_GetData@@YAPEAXPEAUHttpResponse13e05f0@@@Z",
+        "Text_1af2d60",
+        "?FindJson_13e6bd0@@YAHPEAXPEBDPEAPEAX@Z",
+        "Text_1af2d78",
+        "?gGlobalAllocFn@@3P6APEAX_K@ZEA",
+        "?Function1441380@@YAXPEAX@Z",
+        "?ConvertContents_1454bd0@@YAXPEAXPEAVCatalogContents_1442500@@PEAUJsonFieldExtractors1JsonErrorState@@PEAUJsonFieldExtractors1JsonErrorBuf@@H@Z",
+        "?Function1309e30@@YAXPEAX@Z",
+        "__security_check_cookie",
+        "??1?$ObjectOwner@VCatalogContents_1442500@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

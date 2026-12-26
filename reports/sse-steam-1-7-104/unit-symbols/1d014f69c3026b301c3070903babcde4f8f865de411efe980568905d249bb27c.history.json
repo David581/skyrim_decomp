@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/1d014f69c3026b301c3070903babcde4f8f865de411efe980568905d249bb27c.json",
+  "versions": [
+    {
+      "sha256": "1d014f69c3026b301c3070903babcde4f8f865de411efe980568905d249bb27c",
+      "base": null,
+      "added": [
+        "??0hkpPointToPlaneConstraintData@@QEAA@XZ",
+        "??_7hkpPointToPlaneConstraintData@@6B@"
+      ]
+    }
+  ]
+}

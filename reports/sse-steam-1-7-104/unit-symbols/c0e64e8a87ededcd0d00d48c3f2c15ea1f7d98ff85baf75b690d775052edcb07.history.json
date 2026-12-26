@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/c0e64e8a87ededcd0d00d48c3f2c15ea1f7d98ff85baf75b690d775052edcb07.json",
+  "versions": [
+    {
+      "sha256": "c0e64e8a87ededcd0d00d48c3f2c15ea1f7d98ff85baf75b690d775052edcb07",
+      "base": null,
+      "added": [
+        "?LoadGame@Owner817b90@@QEAAXPEAVBGSLoadGameBuffer@@@Z",
+        "?Function442b40@@YA_NPEAVBGSLoadGameBuffer@@PEAI@Z",
+        "?LoadDataEndian@BGSLoadGameBuffer@@QEAAXPEAXII@Z",
+        "?LoadGame@List817b90@@QEAAXPEAVBGSLoadGameBuffer@@@Z",
+        "?LoadGame@Stamp817b90@@QEAAXPEAVBGSLoadGameBuffer@@@Z"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/f468968da9eb434214b5898011cc1ca1c80ad0230ad9610102d2f40cf6ae4658.json",
+  "versions": [
+    {
+      "sha256": "f468968da9eb434214b5898011cc1ca1c80ad0230ad9610102d2f40cf6ae4658",
+      "base": null,
+      "added": [
+        "?Functionaf4600@hkbStateMachine_af4600@@QEAAXHAEAUhkbContext_accb40@@_N11@Z",
+        "?Functionaf51f0@hkbStateMachine_af4600@@QEAA_NPEAVhkbBehaviorGraph_accb40@@@Z",
+        "?Functionaf5a90@hkbStateMachine_af4600@@QEAAXPEAVhkbBehaviorGraph_accb40@@HHH_N1PEAVhkReferencedObject@@AEAUhkbContext_accb40@@AEAU?$hkArray@UTransitionRecord_af4600@@@@@Z",
+        "?Functionaf6700@hkbStateMachine_af4600@@QEAAXAEAUhkbContext_accb40@@AEBU?$hkArray@UTransitionRecord_af4600@@@@H_N2@Z",
+        "?unk@Global20bce08@@2VHeapAllocator20bce08@@A",
+        "?Functionaf7730@hkbStateMachine_af4600@@QEAAXHAEAUhkbContext_accb40@@@Z",
+        "?Functionaf7e60@hkbStateMachine_af4600@@QEAAXH_NAEAUhkbContext_accb40@@0@Z",
+        "?Functionaf8b20@hkbStateMachine_af4600@@QEAAXAEAUhkbContext_accb40@@H@Z"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/f7329c83efd0a00d290ead7b5830cb3ec937771001531f412013e896c623a169.json",
+  "versions": [
+    {
+      "sha256": "f7329c83efd0a00d290ead7b5830cb3ec937771001531f412013e896c623a169",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "??1SummonCreatureEffect@@UEAA@XZ",
+        "??_7SummonCreatureEffect@@6B@",
+        "?Function5bcbc0@ActiveEffect@@QEAAXXZ",
+        "??1ActiveEffect@@UEAA@XZ"
+      ]
+    }
+  ]
+}

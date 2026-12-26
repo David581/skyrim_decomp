@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/d4723d5e6cb7f3c73d08da3128efcf2fa64cb50fb5162ab466d99f9ba312d8fb.json",
+  "versions": [
+    {
+      "sha256": "d4723d5e6cb7f3c73d08da3128efcf2fa64cb50fb5162ab466d99f9ba312d8fb",
+      "base": null,
+      "added": [
+        "?Stop@VisualEffect@papyrus@@SAXPEAVVM@@IPEAVBGSReferenceEffect@@PEAVTESObjectREFR@@@Z",
+        "?g_processLists219e570@@3PEAVProcessLists@@EA",
+        "?MarkModelEffectsFinished@ProcessLists@@QEAAXPEAVTESObjectREFR@@PEAVBGSArtObject@@@Z",
+        "?MarkShaderEffectsFinished@ProcessLists@@QEAAXPEAVTESObjectREFR@@PEAVTESEffectShader@@@Z",
+        "?kText199c5d0@@3QBDB"
+      ]
+    }
+  ]
+}

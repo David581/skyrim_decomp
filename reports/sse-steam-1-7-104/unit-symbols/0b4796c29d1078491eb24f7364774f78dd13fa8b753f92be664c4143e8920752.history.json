@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/0b4796c29d1078491eb24f7364774f78dd13fa8b753f92be664c4143e8920752.json",
+  "versions": [
+    {
+      "sha256": "0b4796c29d1078491eb24f7364774f78dd13fa8b753f92be664c4143e8920752",
+      "base": null,
+      "added": [
+        "?Function81a690@@YA_NPEAUEntryTable_81a690@@PEAUHandleSource_81a690@@PEAHPEAUScalar_81a690@@PEA_N4@Z",
+        "?GetHandle_81a690@@YAPEBIPEAUHandleSource_81a690@@PEAI@Z"
+      ]
+    }
+  ]
+}

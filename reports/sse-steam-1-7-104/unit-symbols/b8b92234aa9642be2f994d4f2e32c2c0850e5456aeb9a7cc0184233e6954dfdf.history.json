@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/b8b92234aa9642be2f994d4f2e32c2c0850e5456aeb9a7cc0184233e6954dfdf.json",
+  "versions": [
+    {
+      "sha256": "b8b92234aa9642be2f994d4f2e32c2c0850e5456aeb9a7cc0184233e6954dfdf",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?RegisterSoundNatives@@YAXAEAV?$BSTSmartPointer@VIVirtualMachine@BSScript@@@@@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?g_instance3259130@@3PEAXEA",
+        "?g_storage325a3e0@@3PAEA",
+        "?Function9cd2c0@@YAPEAVSoundCallbackMgr@SkyrimScript@@PEAX@Z",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "?Data_1845468@@3QBDB",
+        "?Data_199c790@@3QBDB",
+        "??0NativeFunctionBase_a2ebd0@@QEAA@PEBD0_NI@Z",
+        "??_7?$NativeFunction1_a2ebd0@VTESSound@@IPEAVTESObjectREFR@@@@6B@",
+        "?Play@Sound@papyrus@@SAIPEAVVM@@IPEAVTESSound@@PEAVTESObjectREFR@@@Z",
+        "?Find@Obj9fece0@@SA?AVResult9fece0@@PEAVSource9fece0@@@Z",
+        "?Data_19b17b8@@3QBDB",
+        "??_7?$NativeFunction1_a2ebd0@VTESSound@@_NPEAVTESObjectREFR@@@@6B@",
+        "?PlayAndWait@Sound@papyrus@@SA_NPEAVVM@@IPEAVTESSound@@PEAVTESObjectREFR@@@Z",
+        "??_7?$NativeLatentFunction1_a62a00@VTESSound@@_NPEAVTESObjectREFR@@@@6B@",
+        "?Data_19b17c8@@3QBDB",
+        "??_7?$NativeFunction1_a2ebd0@UStaticFunctionTag@BSScript@@XI@@6B@",
+        "?StopInstance@Sound@papyrus@@SAXPEAVVM@@IPEAUStaticFunctionTag@BSScript@@I@Z",
+        "?Data_19b17d8@@3QBDB",
+        "??_7?$NativeFunction2_a3b180@UStaticFunctionTag@BSScript@@XIM@@6B@",
+        "?SetInstanceVolume@Sound@papyrus@@SAXPEAVVM@@IPEAUStaticFunctionTag@BSScript@@IM@Z",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z",
+        "??1NativeFunctionBase_a2ebd0@@UEAA@XZ"
+      ]
+    }
+  ]
+}

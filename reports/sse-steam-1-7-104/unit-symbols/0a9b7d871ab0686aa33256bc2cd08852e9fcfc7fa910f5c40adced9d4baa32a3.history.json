@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/0a9b7d871ab0686aa33256bc2cd08852e9fcfc7fa910f5c40adced9d4baa32a3.json",
+  "versions": [
+    {
+      "sha256": "0a9b7d871ab0686aa33256bc2cd08852e9fcfc7fa910f5c40adced9d4baa32a3",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?SearchDefaultContent_127c840@@YA_KPEAXVBSContentId@BSPlatform@@V?$function@$$A6AXW4BNetResult@BSPlatform@@_KVBSContentId@2@@Z@std@@@Z",
+        "?gClient_31e0138@@3PEAVObj1252f90@@EA",
+        "??0BSContentId@BSPlatform@@QEAA@AEBV01@@Z",
+        "?IsLegacyId_125b030@@YA_NAEBVBSContentId@BSPlatform@@@Z",
+        "??1BSContentId@BSPlatform@@QEAA@XZ",
+        "?GetLegacyNumber_125b260@@YA_KVBSContentId@BSPlatform@@@Z",
+        "??_7?$CopyableCallable@UHandler_1ad1cd8@@@?$FunctionImpl@UCopyable@attrib@detail@bnet_std@@$$A6AX$$QEAU?$CallbackParams@V?$UniquePtr@VGetContentIdFromLegacyIdResponse@Mods@bnet@@@bnet@@VHttpResponseInfo@2@@bnet@@@Z@detail@bnet_std@@6B@",
+        "?Destroy_1284e60@@YAXPEAVICopyableCallable@?$FunctionImpl@UCopyable@attrib@detail@bnet_std@@$$A6AX$$QEAU?$CallbackParams@V?$UniquePtr@VGetContentIdFromLegacyIdResponse@Mods@bnet@@@bnet@@VHttpResponseInfo@2@@bnet@@@Z@detail@bnet_std@@@Z",
+        "??_7?$Callback@V?$UniquePtr@VGetContentIdFromLegacyIdResponse@Mods@bnet@@@bnet@@VHttpResponseInfo@2@@bnet@@6B@",
+        "?SendSearchDefaultContent@@YA?AVAsyncOperationProxy@bnet@@_KAEBV?$Callback@V?$UniquePtr@VGetContentIdFromLegacyIdResponse@Mods@bnet@@@bnet@@VHttpResponseInfo@2@@2@@Z",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??0BSAsyncRequestBase@BSPlatform@@QEAA@AEBVAsyncOperationProxy@bnet@@@Z",
+        "??_7?$BSAsyncRequest@V?$function@$$A6AXW4BNetResult@BSPlatform@@_KVBSContentId@2@@Z@std@@@BSPlatform@@6B@",
+        "?RegisterRequest@BSPlatform@@YAX_KPEAVBSAsyncRequestBase@1@@Z",
+        "?gRequestName_1ad18f0@@3QBDB",
+        "?NameRequest@BSPlatform@@YAX_KPEBD@Z",
+        "?Clear@AsyncOperationHandle@bnet@@QEAAXXZ",
+        "??1?$function@$$A6AXW4BNetResult@BSPlatform@@_KVBSContentId@2@@Z@std@@QEAA@XZ",
+        "??1?$Callback@V?$UniquePtr@VGetContentIdFromLegacyIdResponse@Mods@bnet@@@bnet@@VHttpResponseInfo@2@@bnet@@UEAA@XZ",
+        "??1AsyncOperationProxy@bnet@@QEAA@XZ",
+        "??3?$BSAsyncRequest@V?$function@$$A6AXW4BNetResult@BSPlatform@@_KVBSContentId@2@@Z@std@@@BSPlatform@@SAXPEAX_K@Z",
+        "??1BSAsyncRequestBase@BSPlatform@@UEAA@XZ",
+        "??1?$_Func_class@XW4BNetResult@BSPlatform@@_KVBSContentId@2@@std@@QEAA@XZ"
+      ]
+    }
+  ]
+}

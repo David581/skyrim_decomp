@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/f54af12cde3b3a2b9070338a487d4e2ae62d7ff4401960e21dc37a87fbb41f67.json",
+  "versions": [
+    {
+      "sha256": "f54af12cde3b3a2b9070338a487d4e2ae62d7ff4401960e21dc37a87fbb41f67",
+      "base": null,
+      "added": [
+        "__ImageBase",
+        "??$ReadField@V?$FixedText1259ff0@$0PP@UParts13ede40@@@@@JsonText13ede40@@SA_NPEAUJsonFieldExtractors1JsonReader@@PEBDPEAV?$FixedText1259ff0@$0PP@UParts13ede40@@@@_N3@Z",
+        "??$ReadField@V?$FixedText1259ff0@$0EP@UParts13eeea0@@@@@JsonText13ede40@@SA_NPEAUJsonFieldExtractors1JsonReader@@PEBDPEAV?$FixedText1259ff0@$0EP@UParts13eeea0@@@@_N3@Z",
+        "??$ReadField@V?$FixedText1259ff0@$0PP@UParts1438650@@@@@JsonText13ede40@@SA_NPEAUJsonFieldExtractors1JsonReader@@PEBDPEAV?$FixedText1259ff0@$0PP@UParts1438650@@@@_N3@Z",
+        "JsonLookup_13e71d0",
+        "??$AppendTo@V?$FixedText1259ff0@$0PP@UParts13ede40@@@@@UnescapedText13710a0@@SA_KPEBD_KPEAV?$FixedText1259ff0@$0PP@UParts13ede40@@@@@Z",
+        "?text1acd350@InlineTextShared@@2QBDB",
+        "?Wrap125a2a0@GuardedLogEmitters1@@SAXPEAX_NPEBD@Z",
+        "?Copy@CheckedCopy1406000@@SAHPEAX_KPEBX1@Z",
+        "Text_1b01720",
+        "Text_1b01760",
+        "JsonFormatErr_13a06d0",
+        "gLogChannel_20d5040",
+        "LogFilter_128c360",
+        "LogConsoleEn_128c380",
+        "LogVerbosity_128c340",
+        "Text_1b01780",
+        "LogConsole_12d7c70",
+        "LogSinkEn_128c1a0",
+        "LogSink_12d7cb0",
+        "Text_1b0fdc8",
+        "Text_1b01740",
+        "??$AppendTo@V?$FixedText1259ff0@$0EP@UParts13eeea0@@@@@UnescapedText13710a0@@SA_KPEBD_KPEAV?$FixedText1259ff0@$0EP@UParts13eeea0@@@@@Z",
+        "?Wrap12720d0@GuardedLogEmitters1@@SAXPEAX_NPEBD@Z",
+        "??$AppendTo@V?$FixedText1259ff0@$0PP@UParts1438650@@@@@UnescapedText13710a0@@SA_KPEBD_KPEAV?$FixedText1259ff0@$0PP@UParts1438650@@@@@Z",
+        "?Wrap125a220@GuardedLogEmitters1@@SAXPEAX_NPEBD@Z",
+        "?Copy@CheckedCopy143b740@@SAHPEAX_KPEBX1@Z"
+      ]
+    }
+  ]
+}

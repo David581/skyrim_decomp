@@ -1,0 +1,216 @@
+{
+  "build": {
+    "added_flags": [
+      "/showIncludes"
+    ],
+    "claim": "Build facts are self-reported by each compile host (tools/verifier/unit_build.py build record). tools/check.py verifies only that they are present and consistent with the runs and the translation unit.",
+    "cleared_environment": [
+      "CL",
+      "EXTERNAL_INCLUDE",
+      "INCLUDE",
+      "LIB",
+      "LIBPATH",
+      "_CL_"
+    ],
+    "hosts": {
+      "local-native": {
+        "command_flags": [
+          "/nologo",
+          "/c",
+          "/O2",
+          "/MD",
+          "/GS-",
+          "/EHsc",
+          "/GR",
+          "/fp:precise",
+          "/Gy",
+          "/Ireconstruction",
+          "/showIncludes"
+        ],
+        "object_sha256": "8d4e35b3e566de37ce8e703272a884a85942e2b9002e0d0eb43e8c5d01cd693f",
+        "opened_equals_closure": true,
+        "repository_files_opened": [
+          "reconstruction/bsscaleform/GMemoryHeap.h",
+          "reconstruction/skyrim/interface/CraftingMenu_91d350.cpp",
+          "reconstruction/skyrim/interface/CraftingMenu_91d350.h",
+          "reconstruction/skyrim/interface/IMenu.h"
+        ]
+      }
+    }
+  },
+  "ci_confirmation": {
+    "base_sha": "32051e092376557dcb68a40e60ebb23504328357",
+    "build_id": "sse-steam-1-7-104",
+    "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
+    "conclusion": "success",
+    "event": "pull_request",
+    "first_host": {
+      "host_id": "local-native",
+      "loader": "native",
+      "machine": "operator-workstation",
+      "os": "windows"
+    },
+    "head_sha": "5432137bd14e2b411e2a88810186c546f94f4e02",
+    "host_id": "github-windows-native",
+    "job": "hash",
+    "kind": "pr-check-hash",
+    "layout_sha256": "224a79e42b9e7ac63cba9e18a93a0ceb23e1a9d525ee890070499f493ea12747",
+    "loader": "native",
+    "machine": "github-hosted-windows",
+    "map_status": "pass",
+    "normalized_sha256": "04866e08ee28a61565344b5c0cdf9576b6c31e5ae8cfaf1e421b2638fb0b2e9d",
+    "os": "windows",
+    "recipe_sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc",
+    "result": "hash-match",
+    "run_attempt": 1,
+    "run_id": 51851695763,
+    "rva": "0x91d350",
+    "schema": 2,
+    "source_sha256": "cb9de6eaefaf48886a897ad099755a0ebbc910c72c5d6ba665db952e0cff252d",
+    "status": "pass",
+    "symbols": [
+      "??_GCraftingMenu@@UEAAPEAXI@Z"
+    ],
+    "target": {
+      "extraction": "linked-reference-inference",
+      "layout_sha256": "224a79e42b9e7ac63cba9e18a93a0ceb23e1a9d525ee890070499f493ea12747",
+      "normalized_sha256": "04866e08ee28a61565344b5c0cdf9576b6c31e5ae8cfaf1e421b2638fb0b2e9d",
+      "rva": 9556816,
+      "size": 193
+    },
+    "toolset": "MATCH",
+    "unit": "reconstruction/skyrim/interface/CraftingMenu_91d350.cpp",
+    "workflow": ".github/workflows/pr-check.yml"
+  },
+  "drafter_model": "qwen4 and claude-opus-5-6",
+  "function_id": "sse-steam-1-7-104-0x91d350",
+  "match_record_schema": 2,
+  "notes": [
+    "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
+  ],
+  "recipe": {
+    "path": "reconstruction/recipes/msvc-19.16.27054-o2-root-includes.json",
+    "sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc"
+  },
+  "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
+  "runs": [
+    {
+      "compared_on": "local-native",
+      "compiled_on": "local-native",
+      "report": {
+        "acceptance": "not-evaluated",
+        "candidate": {
+          "code_section_sha256": "d090ce0038c0b3dba52515c343452b8c175346b345ef215af7c6c098bca75431",
+          "code_sections": 1,
+          "object_sha256": "8d4e35b3e566de37ce8e703272a884a85942e2b9002e0d0eb43e8c5d01cd693f"
+        },
+        "comparator": {
+          "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
+          "version": "0.6.1-runtime"
+        },
+        "contract_version": 2,
+        "coverage": {
+          "aliases_declared": [],
+          "code_bytes_by_reference": 48,
+          "code_bytes_exact": 145,
+          "code_bytes_total": 193,
+          "eh": {
+            "bytes": 108,
+            "handlers": {
+              "__CxxFrameHandler3": 1
+            },
+            "int_fields": 12,
+            "ref_fields": 12,
+            "structures": {
+              "funcinfo": 1,
+              "ip_to_state": 4,
+              "unwind_map_entry": 2
+            },
+            "type_names_compared": 0
+          },
+          "funclet_bytes_by_reference": 0,
+          "funclet_bytes_exact": 0,
+          "funclet_bytes_total": 0,
+          "funclet_end_evidence": {},
+          "funclet_ranges": [],
+          "funclet_sections": 0,
+          "relocations_by_type": {
+            "REL32": 12
+          },
+          "runtime_actions": [
+            {
+              "iat_rva": 24939104,
+              "import": "__std_terminate",
+              "module": "vcruntime140.dll",
+              "rva": 22714318,
+              "size": 6,
+              "symbol": "__std_terminate"
+            }
+          ],
+          "self_rva_fields": 0,
+          "unwind": "covered",
+          "unwind_bytes_exact": 12,
+          "unwind_chained_entries": 0,
+          "unwind_entries": 1
+        },
+        "detail": "all contract v2 checks passed",
+        "function": {
+          "build_id": "sse-steam-1-7-104",
+          "rva": 9556816,
+          "size": 193,
+          "symbol": "??_GCraftingMenu@@UEAAPEAXI@Z"
+        },
+        "reason": "all-checks-passed",
+        "recipe": {
+          "compiler_binary_sha256": "5d118b3d66dd574616ea5be3b74d20793a4f37a0fa067cf09c52388a8c492e7e",
+          "compiler_version": "19.16.27054 for x64 (toolset dir 14.16.27023, VS 2017 15.9.85 manifest)",
+          "flags": [
+            "/nologo",
+            "/c",
+            "/O2",
+            "/MD",
+            "/GS-",
+            "/EHsc",
+            "/GR",
+            "/fp:precise",
+            "/Gy",
+            "/Ireconstruction"
+          ],
+          "recipe_sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc"
+        },
+        "report_schema": 1,
+        "result": "pass",
+        "source": {
+          "path": "reconstruction/skyrim/interface/CraftingMenu_91d350.cpp",
+          "source_revision": "cb9de6eaefaf48886a897ad099755a0ebbc910c72c5d6ba665db952e0cff252d"
+        },
+        "symbol_map_sha256": "1adc7da8050e486a4239aeb60561f53c88300bae1ae22fd279107c65c03fa56e",
+        "target": {
+          "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
+          "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
+        },
+        "task_id": "sse-steam-1-7-104-0x91d350"
+      }
+    }
+  ],
+  "source": {
+    "compiled": "reconstruction/skyrim/interface/CraftingMenu_91d350.cpp",
+    "digest": "cb9de6eaefaf48886a897ad099755a0ebbc910c72c5d6ba665db952e0cff252d",
+    "digest_method": "tu-sha256-v2",
+    "translation_unit": [
+      "reconstruction/bsscaleform/GMemoryHeap.h",
+      "reconstruction/skyrim/interface/CraftingMenu_91d350.cpp",
+      "reconstruction/skyrim/interface/CraftingMenu_91d350.h",
+      "reconstruction/skyrim/interface/IMenu.h"
+    ]
+  },
+  "submitter": "camerongbell",
+  "symbol_map": {
+    "path": "reports/sse-steam-1-7-104/unit-symbols/1adc7da8050e486a4239aeb60561f53c88300bae1ae22fd279107c65c03fa56e.json",
+    "sha256": "1adc7da8050e486a4239aeb60561f53c88300bae1ae22fd279107c65c03fa56e"
+  },
+  "toolchain_pin": {
+    "path": "tools/verifier/pinned.sha256",
+    "sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf"
+  }
+}

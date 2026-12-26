@@ -1,0 +1,202 @@
+{
+  "build": {
+    "added_flags": [
+      "/showIncludes"
+    ],
+    "claim": "Build facts are self-reported by each compile host (tools/verifier/unit_build.py build record). tools/check.py verifies only that they are present and consistent with the runs and the translation unit.",
+    "cleared_environment": [
+      "CL",
+      "EXTERNAL_INCLUDE",
+      "INCLUDE",
+      "LIB",
+      "LIBPATH",
+      "_CL_"
+    ],
+    "hosts": {
+      "homelab-wine": {
+        "command_flags": [
+          "/nologo",
+          "/c",
+          "/O2",
+          "/MD",
+          "/GS-",
+          "/GR",
+          "/fp:precise",
+          "/Gy",
+          "/Ireconstruction",
+          "/showIncludes"
+        ],
+        "object_sha256": "b92f73abf5baa5ba5c70ec36e192256279b2097b8c249f23d961b25cf2cee1b7",
+        "opened_equals_closure": true,
+        "repository_files_opened": [
+          "reconstruction/bshavok/BSSynchronizedClipGenerator_bb04f0.cpp",
+          "reconstruction/bshavok/BSSynchronizedClipGenerator_bb04f0.h",
+          "reconstruction/bshavok/hkBool.h",
+          "reconstruction/bshavok/hkContainerHeapAllocator.h",
+          "reconstruction/bshavok/hkMemoryAllocator_aaa830.h",
+          "reconstruction/bshavok/hkReferencedObject_af3a50.h"
+        ]
+      }
+    }
+  },
+  "ci_confirmation": {
+    "base_sha": "4640204b62e754484f05aa683c21be83ff6c0a3f",
+    "build_id": "sse-steam-1-7-104",
+    "compiler_pins_sha256": "084cfde04a6f5e00b99382c90d8121d5c3f6a5be4cb11a2cae6252c3b356db84",
+    "conclusion": "success",
+    "event": "pull_request",
+    "first_host": {
+      "host_id": "homelab-wine",
+      "loader": "wine",
+      "machine": "homelab-podman",
+      "os": "linux"
+    },
+    "head_sha": "7869768469c3dd0db32336c85ea93c45e2bbe7d5",
+    "host_id": "github-windows-native",
+    "job": "hash",
+    "kind": "pr-check-hash",
+    "layout_sha256": "a5e35f2b7915d7de3769debaa73272eedb82b45ac63c9275ed35980953c91efb",
+    "loader": "native",
+    "machine": "github-hosted-windows",
+    "map_status": "pass",
+    "normalized_sha256": "d939d0f4cc2ba3104eb0ed87f2ab9444499aec504cb0f6bc5511415146895d81",
+    "os": "windows",
+    "recipe_sha256": "5572f5fe875a414aa3a0948aa5afbd8d7acb71e5bcba2c0b9e01d79b0f42eb9f",
+    "result": "hash-match",
+    "run_attempt": 1,
+    "run_id": 51710939753,
+    "rva": "0xbb04f0",
+    "schema": 2,
+    "source_sha256": "9172d646254372700622647e6a9fa47451bda2f4ab4b44b834f836893594f19a",
+    "status": "pass",
+    "symbols": [
+      "??0BSSynchronizedClipGenerator@@QEAA@XZ"
+    ],
+    "target": {
+      "extraction": "linked-reference-inference",
+      "layout_sha256": "a5e35f2b7915d7de3769debaa73272eedb82b45ac63c9275ed35980953c91efb",
+      "normalized_sha256": "d939d0f4cc2ba3104eb0ed87f2ab9444499aec504cb0f6bc5511415146895d81",
+      "rva": 12256496,
+      "size": 305
+    },
+    "toolset": "MATCH",
+    "unit": "reconstruction/bshavok/BSSynchronizedClipGenerator_bb04f0.cpp",
+    "workflow": ".github/workflows/pr-check.yml"
+  },
+  "drafter_model": "claude-opus-5-6",
+  "function_id": "sse-steam-1-7-104-0xbb04f0",
+  "match_record_schema": 2,
+  "notes": [
+    "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
+  ],
+  "recipe": {
+    "path": "reconstruction/recipes/msvc-19.00.23918-o2-noeh-root-includes.json",
+    "sha256": "5572f5fe875a414aa3a0948aa5afbd8d7acb71e5bcba2c0b9e01d79b0f42eb9f"
+  },
+  "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
+  "runs": [
+    {
+      "compared_on": "homelab-wine",
+      "compiled_on": "homelab-wine",
+      "report": {
+        "acceptance": "not-evaluated",
+        "candidate": {
+          "code_section_sha256": "1b7eb3ed1e3cd140280ae2f0394c82e0b20f6c5cbdae57a9a22f20ada1802260",
+          "code_sections": 1,
+          "object_sha256": "b92f73abf5baa5ba5c70ec36e192256279b2097b8c249f23d961b25cf2cee1b7"
+        },
+        "comparator": {
+          "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
+          "version": "0.6.1-runtime"
+        },
+        "contract_version": 2,
+        "coverage": {
+          "aliases_declared": [],
+          "code_bytes_by_reference": 48,
+          "code_bytes_exact": 257,
+          "code_bytes_total": 305,
+          "eh": {
+            "bytes": 12,
+            "handlers": {},
+            "int_fields": 0,
+            "ref_fields": 0,
+            "structures": {},
+            "type_names_compared": 0
+          },
+          "funclet_bytes_by_reference": 0,
+          "funclet_bytes_exact": 0,
+          "funclet_bytes_total": 0,
+          "funclet_end_evidence": {},
+          "funclet_ranges": [],
+          "funclet_sections": 0,
+          "relocations_by_type": {
+            "REL32": 12
+          },
+          "self_rva_fields": 0,
+          "unwind": "covered",
+          "unwind_bytes_exact": 12,
+          "unwind_chained_entries": 0,
+          "unwind_entries": 1
+        },
+        "detail": "all contract v2 checks passed",
+        "function": {
+          "build_id": "sse-steam-1-7-104",
+          "rva": 12256496,
+          "size": 305,
+          "symbol": "??0BSSynchronizedClipGenerator@@QEAA@XZ"
+        },
+        "reason": "all-checks-passed",
+        "recipe": {
+          "compiler_binary_sha256": "6eb5a82907d122084c992c75c3f5700da764aebee8fa5371fb816a9bff770902",
+          "compiler_version": "19.00.23918 for x64 (toolset dir 14.00.23918, VS 2015 Update 2 packages of Microsoft's vs2015.2.com_enu image)",
+          "flags": [
+            "/nologo",
+            "/c",
+            "/O2",
+            "/MD",
+            "/GS-",
+            "/GR",
+            "/fp:precise",
+            "/Gy",
+            "/Ireconstruction"
+          ],
+          "recipe_sha256": "5572f5fe875a414aa3a0948aa5afbd8d7acb71e5bcba2c0b9e01d79b0f42eb9f"
+        },
+        "report_schema": 1,
+        "result": "pass",
+        "source": {
+          "path": "reconstruction/bshavok/BSSynchronizedClipGenerator_bb04f0.cpp",
+          "source_revision": "9172d646254372700622647e6a9fa47451bda2f4ab4b44b834f836893594f19a"
+        },
+        "symbol_map_sha256": "c41d6a74e6c8eb78eda08dde3c8cd0be81f6ad60d835a67868b1824bc8e8414f",
+        "target": {
+          "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
+          "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
+        },
+        "task_id": "sse-steam-1-7-104-0xbb04f0"
+      }
+    }
+  ],
+  "source": {
+    "compiled": "reconstruction/bshavok/BSSynchronizedClipGenerator_bb04f0.cpp",
+    "digest": "9172d646254372700622647e6a9fa47451bda2f4ab4b44b834f836893594f19a",
+    "digest_method": "tu-sha256-v2",
+    "translation_unit": [
+      "reconstruction/bshavok/BSSynchronizedClipGenerator_bb04f0.cpp",
+      "reconstruction/bshavok/BSSynchronizedClipGenerator_bb04f0.h",
+      "reconstruction/bshavok/hkBool.h",
+      "reconstruction/bshavok/hkContainerHeapAllocator.h",
+      "reconstruction/bshavok/hkMemoryAllocator_aaa830.h",
+      "reconstruction/bshavok/hkReferencedObject_af3a50.h"
+    ]
+  },
+  "submitter": "bencorbin91",
+  "symbol_map": {
+    "path": "reports/sse-steam-1-7-104/unit-symbols/c41d6a74e6c8eb78eda08dde3c8cd0be81f6ad60d835a67868b1824bc8e8414f.json",
+    "sha256": "c41d6a74e6c8eb78eda08dde3c8cd0be81f6ad60d835a67868b1824bc8e8414f"
+  },
+  "toolchain_pin": {
+    "path": "tools/verifier/pinned/19.00.23918.sha256",
+    "sha256": "084cfde04a6f5e00b99382c90d8121d5c3f6a5be4cb11a2cae6252c3b356db84"
+  }
+}

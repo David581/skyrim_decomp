@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/5e0a0560da2d3ab3269a5e9d08d1c088c8d9efbb2684f5821e262a70b2515395.json",
+  "versions": [
+    {
+      "sha256": "5e0a0560da2d3ab3269a5e9d08d1c088c8d9efbb2684f5821e262a70b2515395",
+      "base": null,
+      "added": [
+        "__ImageBase",
+        "?ForIndex@BGSMovementType_393860@@SAPEAU1@H@Z",
+        "?LookupDefaultForm_154440@@YAPEAUTESForm_393860@@H@Z"
+      ]
+    }
+  ]
+}

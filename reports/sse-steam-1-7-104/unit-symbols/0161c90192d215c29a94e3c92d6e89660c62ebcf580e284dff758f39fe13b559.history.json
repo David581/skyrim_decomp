@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/0161c90192d215c29a94e3c92d6e89660c62ebcf580e284dff758f39fe13b559.json",
+  "versions": [
+    {
+      "sha256": "0161c90192d215c29a94e3c92d6e89660c62ebcf580e284dff758f39fe13b559",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?DetachAllChildren@NiNode@@QEAAXXZ",
+        "??1?$NiPointer@VNiAVObject@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

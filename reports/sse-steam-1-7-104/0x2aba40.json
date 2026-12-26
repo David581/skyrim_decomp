@@ -1,0 +1,198 @@
+{
+  "build": {
+    "added_flags": [
+      "/showIncludes"
+    ],
+    "claim": "Build facts are self-reported by each compile host (tools/verifier/unit_build.py build record). tools/check.py verifies only that they are present and consistent with the runs and the translation unit.",
+    "cleared_environment": [
+      "CL",
+      "EXTERNAL_INCLUDE",
+      "INCLUDE",
+      "LIB",
+      "LIBPATH",
+      "_CL_"
+    ],
+    "hosts": {
+      "homelab-wine": {
+        "command_flags": [
+          "/nologo",
+          "/c",
+          "/O2",
+          "/MD",
+          "/GS-",
+          "/EHsc",
+          "/GR",
+          "/fp:precise",
+          "/Gy",
+          "/showIncludes"
+        ],
+        "object_sha256": "7fcf6f5d5f90ab7862a1256b8dede00c15a114e5679b4c9915ef35f5ec4cb192",
+        "opened_equals_closure": true,
+        "repository_files_opened": [
+          "reconstruction/skyrim_shared/forms/TESForm.h",
+          "reconstruction/skyrim_shared/world/TESObjectLAND.h",
+          "reconstruction/unmapped/support/TESObjectLAND_2aba40.cpp",
+          "reconstruction/unmapped/support/TESObjectLAND_2aba40.h"
+        ]
+      }
+    }
+  },
+  "ci_confirmation": {
+    "base_sha": "d3b9d961f33d81f49580323dec9a5f84e2ad7f2c",
+    "build_id": "sse-steam-1-7-104",
+    "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
+    "conclusion": "success",
+    "event": "pull_request",
+    "first_host": {
+      "host_id": "homelab-wine",
+      "loader": "wine",
+      "machine": "homelab-podman",
+      "os": "linux"
+    },
+    "head_sha": "6b44ea6a7c86f5bf2e7a77af60fafd5c39791866",
+    "host_id": "github-windows-native",
+    "job": "hash",
+    "kind": "pr-check-hash",
+    "layout_sha256": "bc7f4224827ecb31d82a9e3e419734e62492e576d21f3ebc54de4c3055a3ad69",
+    "loader": "native",
+    "machine": "github-hosted-windows",
+    "map_status": "pass",
+    "normalized_sha256": "abd8941ee4854f281417a17dfabe5466e920a8222e90d1d1cfa952ab9a43ef89",
+    "os": "windows",
+    "recipe_sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838",
+    "result": "hash-match",
+    "run_attempt": 1,
+    "run_id": 51871240131,
+    "rva": "0x2aba40",
+    "schema": 2,
+    "source_sha256": "43e85e2cd572584565206e4f9aeca7f8682e2e7d8f06cc5129551cdb46159b80",
+    "status": "pass",
+    "symbols": [
+      "?AddTexturePercentAll@TESObjectLAND@@QEAAXEGPEAVTESLandTexture@@M@Z"
+    ],
+    "target": {
+      "extraction": "linked-reference-inference",
+      "layout_sha256": "bc7f4224827ecb31d82a9e3e419734e62492e576d21f3ebc54de4c3055a3ad69",
+      "normalized_sha256": "abd8941ee4854f281417a17dfabe5466e920a8222e90d1d1cfa952ab9a43ef89",
+      "rva": 2800192,
+      "size": 1777
+    },
+    "toolset": "MATCH",
+    "unit": "reconstruction/unmapped/support/TESObjectLAND_2aba40.cpp",
+    "workflow": ".github/workflows/pr-check.yml"
+  },
+  "drafter_model": "claude-opus-5-6 and claude-sonnet-5-6",
+  "function_id": "sse-steam-1-7-104-0x2aba40",
+  "match_record_schema": 2,
+  "notes": [
+    "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
+  ],
+  "recipe": {
+    "path": "reconstruction/recipes/msvc-19.16.27054-o2.json",
+    "sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838"
+  },
+  "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
+  "runs": [
+    {
+      "compared_on": "homelab-wine",
+      "compiled_on": "homelab-wine",
+      "report": {
+        "acceptance": "not-evaluated",
+        "candidate": {
+          "code_section_sha256": "5799b4d9be5c625abb3aa7e6701cbcc33adb3ffbc2373d9fbf271fde16098c64",
+          "code_sections": 1,
+          "object_sha256": "7fcf6f5d5f90ab7862a1256b8dede00c15a114e5679b4c9915ef35f5ec4cb192"
+        },
+        "comparator": {
+          "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
+          "version": "0.6.1-runtime"
+        },
+        "contract_version": 2,
+        "coverage": {
+          "aliases_declared": [],
+          "code_bytes_by_reference": 136,
+          "code_bytes_exact": 1641,
+          "code_bytes_total": 1777,
+          "eh": {
+            "bytes": 32,
+            "handlers": {},
+            "int_fields": 0,
+            "ref_fields": 0,
+            "structures": {},
+            "type_names_compared": 0
+          },
+          "funclet_bytes_by_reference": 0,
+          "funclet_bytes_exact": 0,
+          "funclet_bytes_total": 0,
+          "funclet_end_evidence": {},
+          "funclet_ranges": [],
+          "funclet_sections": 0,
+          "relocations_by_type": {
+            "REL32": 34
+          },
+          "self_rva_fields": 0,
+          "unwind": "covered",
+          "unwind_bytes_exact": 32,
+          "unwind_chained_entries": 0,
+          "unwind_entries": 1
+        },
+        "detail": "all contract v2 checks passed",
+        "function": {
+          "build_id": "sse-steam-1-7-104",
+          "rva": 2800192,
+          "size": 1777,
+          "symbol": "?AddTexturePercentAll@TESObjectLAND@@QEAAXEGPEAVTESLandTexture@@M@Z"
+        },
+        "reason": "all-checks-passed",
+        "recipe": {
+          "compiler_binary_sha256": "5d118b3d66dd574616ea5be3b74d20793a4f37a0fa067cf09c52388a8c492e7e",
+          "compiler_version": "19.16.27054 for x64 (toolset dir 14.16.27023, VS 2017 15.9.85 manifest)",
+          "flags": [
+            "/nologo",
+            "/c",
+            "/O2",
+            "/MD",
+            "/GS-",
+            "/EHsc",
+            "/GR",
+            "/fp:precise",
+            "/Gy"
+          ],
+          "recipe_sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838"
+        },
+        "report_schema": 1,
+        "result": "pass",
+        "source": {
+          "path": "reconstruction/unmapped/support/TESObjectLAND_2aba40.cpp",
+          "source_revision": "43e85e2cd572584565206e4f9aeca7f8682e2e7d8f06cc5129551cdb46159b80"
+        },
+        "symbol_map_sha256": "e24a38ebd807fff8f0b7be0e44b596ae013ab7e270839fe6c166db7ff75c0c81",
+        "target": {
+          "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
+          "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
+        },
+        "task_id": "sse-steam-1-7-104-0x2aba40"
+      }
+    }
+  ],
+  "source": {
+    "compiled": "reconstruction/unmapped/support/TESObjectLAND_2aba40.cpp",
+    "digest": "43e85e2cd572584565206e4f9aeca7f8682e2e7d8f06cc5129551cdb46159b80",
+    "digest_method": "tu-sha256-v2",
+    "translation_unit": [
+      "reconstruction/skyrim_shared/forms/TESForm.h",
+      "reconstruction/skyrim_shared/world/TESObjectLAND.h",
+      "reconstruction/unmapped/support/TESObjectLAND_2aba40.cpp",
+      "reconstruction/unmapped/support/TESObjectLAND_2aba40.h"
+    ]
+  },
+  "submitter": "schmuck176",
+  "symbol_map": {
+    "path": "reports/sse-steam-1-7-104/unit-symbols/e24a38ebd807fff8f0b7be0e44b596ae013ab7e270839fe6c166db7ff75c0c81.json",
+    "sha256": "e24a38ebd807fff8f0b7be0e44b596ae013ab7e270839fe6c166db7ff75c0c81"
+  },
+  "toolchain_pin": {
+    "path": "tools/verifier/pinned.sha256",
+    "sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf"
+  }
+}

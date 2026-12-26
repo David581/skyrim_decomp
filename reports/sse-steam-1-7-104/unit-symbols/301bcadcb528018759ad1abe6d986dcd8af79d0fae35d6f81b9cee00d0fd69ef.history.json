@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/301bcadcb528018759ad1abe6d986dcd8af79d0fae35d6f81b9cee00d0fd69ef.json",
+  "versions": [
+    {
+      "sha256": "301bcadcb528018759ad1abe6d986dcd8af79d0fae35d6f81b9cee00d0fd69ef",
+      "base": null,
+      "added": [
+        "?resizeTable@hkMapBase_c78f00@@QEAAXAEAVhkMemoryAllocator@@H@Z",
+        "?insert@hkMapBase_c78f00@@QEAAHAEAVhkMemoryAllocator@@_KUValue@1@@Z"
+      ]
+    }
+  ]
+}

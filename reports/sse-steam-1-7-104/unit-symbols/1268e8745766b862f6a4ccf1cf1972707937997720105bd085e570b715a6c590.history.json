@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/1268e8745766b862f6a4ccf1cf1972707937997720105bd085e570b715a6c590.json",
+  "versions": [
+    {
+      "sha256": "1268e8745766b862f6a4ccf1cf1972707937997720105bd085e570b715a6c590",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?Show@HelpMessageManager@@SAXXZ",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?g_instance@?$BSTSingletonSDM@VHelpMessageManager@@@@0PEAVHelpMessageManager@@EA",
+        "?g_storage@?$BSTSingletonSDM@VHelpMessageManager@@@@0PADA",
+        "??_7HelpMessageManager@@6B@",
+        "??0BSTArrayHeapAllocator@@QEAA@XZ",
+        "??0BSTArrayBase@@QEAA@XZ",
+        "?g_interfaceStrings21a05c8@@3PEBVInterfaceStrings@@EB",
+        "?g_uiMessageQueue21a05c0@@3PEAVUIMessageQueue@@EA",
+        "?AddMessage@UIMessageQueue@@QEAAXAEBVBSFixedString@@W4UI_MESSAGE_TYPE@@PEAVIUIMessageData@@@Z",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??1?$BSTSingletonSDM@VHelpMessageManager@@@@QEAA@XZ",
+        "??1?$BSTEventSink@PEAVInputEvent@@@@UEAA@XZ",
+        "??1?$BSTArray@VData@HelpMessageManager@@@@QEAA@XZ",
+        "??1BSTArrayHeapAllocator@@QEAA@XZ"
+      ]
+    }
+  ]
+}

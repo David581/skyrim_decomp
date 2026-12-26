@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__imp_TlsGetValue": {
+      "rva": 24937496,
+      "size": null
+    },
+    "??0hkpBallGun@@QEAA@I@Z": {
+      "rva": 12218240,
+      "size": 156
+    },
+    "??0hkpFirstPersonGun@@QEAA@XZ": {
+      "rva": 12216944,
+      "size": null
+    },
+    "??_7hkpBallGun@@6B@": {
+      "rva": 27243112,
+      "size": null
+    },
+    "?g_ballGunName@@3QBDB": {
+      "rva": 27243184,
+      "size": null
+    },
+    "??4hkStringPtr@@QEAAAEAV0@PEBD@Z": {
+      "rva": 11171824,
+      "size": null
+    },
+    "?g_hkMemoryRouterTlsSlot@@3IA": {
+      "rva": 52799556,
+      "size": null
+    },
+    "??0hkpBallQueue@@QEAA@XZ": {
+      "rva": 12219728,
+      "size": null
+    },
+    "?setCapacity@hkpBallQueue@@QEAAXH@Z": {
+      "rva": 12219968,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__imp_TlsGetValue",
+        "rva": "0x17c8418",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0hkpBallGun@@QEAA@I@Z",
+        "rva": "0xba6f80",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0hkpFirstPersonGun@@QEAA@XZ",
+        "rva": "0xba6a70",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7hkpBallGun@@6B@",
+        "rva": "0x19fb268",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_ballGunName@@3QBDB",
+        "rva": "0x19fb2b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??4hkStringPtr@@QEAAAEAV0@PEBD@Z",
+        "rva": "0xaa77f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_hkMemoryRouterTlsSlot@@3IA",
+        "rva": "0x325a844",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0hkpBallQueue@@QEAA@XZ",
+        "rva": "0xba7550",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?setCapacity@hkpBallQueue@@QEAAXH@Z",
+        "rva": "0xba7640",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

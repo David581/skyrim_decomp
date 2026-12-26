@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/70897e0c60d0ab25a5bfbf1a5c8afef02fe65063b3bfe994d9b3b7fb4a8a94fd.json",
+  "versions": [
+    {
+      "sha256": "70897e0c60d0ab25a5bfbf1a5c8afef02fe65063b3bfe994d9b3b7fb4a8a94fd",
+      "base": null,
+      "added": [
+        "?NotifyLoadInit@MovieClipLoaderd85f20@@UEAAXPEAUEnvironmentd85f20@@PEAVCharacterd0bc90@@@Z",
+        "?NotifyLoadStart@MovieClipLoaderd85f20@@UEAAXPEAUEnvironmentd85f20@@PEAVCharacterd0bc90@@@Z",
+        "?NotifyLoad@DataLoaderd883f0@@QEAAXPEAUEnvironmentd85f20@@_N@Z",
+        "?NotifyLoad@DataLoadere56100@@QEAAXPEAUEnvironmentd85f20@@_N@Z",
+        "?EnterPage@?$PagedStackcf69d0@VGASValuecf69d0@@@@QEAAXXZ",
+        "??0GASValuecf69d0@@QEAA@PEAVCharacterd0bc90@@@Z",
+        "?g_text1a2d928@@3QBDB",
+        "?FindOrCreate@StringManagerd09b20@@QEAAPEAUStringNoded0a7e0@@PEBD_KI@Z",
+        "?BroadcastMessage@GASAsBroadcaster@@SA_NPEAX0PEBXII@Z",
+        "?ReleaseNode@StringNoded0a7e0@@QEAAXXZ",
+        "??1GASValuecf69d0@@QEAA@XZ",
+        "?LeavePage@?$PagedStackcf69d0@VGASValuecf69d0@@@@QEAAXXZ",
+        "?g_text1a2d8f8@@3QBDB",
+        "?g_text1a2d870@@3QBDB"
+      ]
+    }
+  ]
+}

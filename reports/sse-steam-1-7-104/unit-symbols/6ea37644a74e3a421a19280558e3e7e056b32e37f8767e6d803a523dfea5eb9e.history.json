@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/6ea37644a74e3a421a19280558e3e7e056b32e37f8767e6d803a523dfea5eb9e.json",
+  "versions": [
+    {
+      "sha256": "6ea37644a74e3a421a19280558e3e7e056b32e37f8767e6d803a523dfea5eb9e",
+      "base": null,
+      "added": [
+        "?Register@?$ScriptClassSetup@VGASButtonCtorFunction@@VButtonPrototypedd63a0@@@@SA?AUFunctionRef@@PEAVGASGlobalContext@@@Z",
+        "?Functiondd8b70@@YAXXZ",
+        "??0GASCFunctionObject@@QEAA@PEAVGASStringContext@@P6AXXZ@Z",
+        "??_7GASButtonCtorFunction@@6BCollectedBase@@@",
+        "??_7GASButtonCtorFunction@@6BGASObjectInterface@@@",
+        "?FindPrototyped27de0@GASGlobalContext@@QEAAPEAVGASObject@@H@Z",
+        "??0ButtonPrototypedd63a0@@QEAA@PEAVGASStringContext@@PEAVGASObject@@AEBUFunctionRef@@@Z",
+        "?Insertd1bc20@PrototypeTable@@AEAAXPEAXAEBUEntry@1@_K@Z",
+        "?ReleaseNodecf6c80@CollectedBase@@QEAAXXZ",
+        "??0GASValue@@QEAA@AEBUFunctionRef@@@Z",
+        "??1GASValue@@QEAA@XZ"
+      ]
+    }
+  ]
+}

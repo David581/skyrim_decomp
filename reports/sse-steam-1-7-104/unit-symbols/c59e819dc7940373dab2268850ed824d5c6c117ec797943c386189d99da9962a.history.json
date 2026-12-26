@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/c59e819dc7940373dab2268850ed824d5c6c117ec797943c386189d99da9962a.json",
+  "versions": [
+    {
+      "sha256": "c59e819dc7940373dab2268850ed824d5c6c117ec797943c386189d99da9962a",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function1200650@BSPathingLOSGridMap@@QEAA_NAEBV?$BSTSmartPointer@VBSPathingLOSMap@@@@@Z",
+        "?LockForRead@BSReadWriteLock@@QEAAXXZ",
+        "??0BSTArrayBase@@QEAA@XZ",
+        "??_7?$BSTArrayAllocatorFunctor@VBSScrapArrayAllocator@@@@6B@",
+        "?InitialReserve@BSTArrayBase@@QEAA_NAEAVIAllocatorFunctor@1@II@Z",
+        "??_7IAllocatorFunctor@BSTArrayBase@@6B@",
+        "?GetNavMesh@BSNavmeshInfo@@QEBA_NAEAV?$BSTSmartPointer@VBSNavmesh@@@@@Z",
+        "?AddUninitialized@BSTArrayBase@@QEAAIAEBVIAllocatorFunctor@1@II@Z",
+        "?Function1202cb0@BSPathingLOSMap@@QEAA_NAEAV?$BSScrapArray@V?$BSTSmartPointer@VBSNavmesh@@@@@@@Z",
+        "?Function12014f0@BSPathingLOSGrid@@QEAAXAEBV?$BSTSmartPointer@VBSPathingLOSMap@@@@@Z",
+        "?UnlockForRead@BSReadWriteLock@@QEAAXXZ",
+        "?Deallocate@BSScrapArrayAllocator@@QEAAXXZ",
+        "??1BSTArrayBase@@QEAA@XZ",
+        "??1?$BSScrapArray@V?$BSTSmartPointer@VBSNavmesh@@@@@@QEAA@XZ",
+        "??1?$BSTSmartPointer@VBSNavmesh@@@@QEAA@XZ",
+        "??1?$BSTArrayAllocatorFunctor@VBSScrapArrayAllocator@@@@UEAA@XZ"
+      ]
+    }
+  ]
+}

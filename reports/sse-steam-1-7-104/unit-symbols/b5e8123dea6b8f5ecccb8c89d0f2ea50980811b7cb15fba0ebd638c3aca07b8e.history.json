@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/b5e8123dea6b8f5ecccb8c89d0f2ea50980811b7cb15fba0ebd638c3aca07b8e.json",
+  "versions": [
+    {
+      "sha256": "b5e8123dea6b8f5ecccb8c89d0f2ea50980811b7cb15fba0ebd638c3aca07b8e",
+      "base": null,
+      "added": [
+        "__imp_GetCurrentThreadId",
+        "__CxxFrameHandler3",
+        "?Slot02@StaticAvoidNodeManager@@UEAAXPEBXPEAUAvoidNodeArray@@@Z",
+        "??0BSSpinLockGuard@@QEAA@AEAVBSSpinLock@@@Z",
+        "?HashKeyce25f0@@YAXPEAIPEBX@Z",
+        "?Function7b62b0@AvoidNodeList@@QEAAXPEAUAvoidNodeArray@@@Z",
+        "??1BSSpinLockGuard@@QEAA@XZ"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/c0aa62fbf4b5d90eaf129d7854e238a360e56333c0596a662dbb0e2d2f8d7be0.json",
+  "versions": [
+    {
+      "sha256": "c0aa62fbf4b5d90eaf129d7854e238a360e56333c0596a662dbb0e2d2f8d7be0",
+      "base": null,
+      "added": [
+        "__ImageBase",
+        "??$updateBindingInt@C@hkbVariableBindingSetUtils@@SAXAEAUVariableBindingState@@AEBUVariableBinding@@PEAUhkbVariableValue@@HPEAX_N44@Z"
+      ]
+    }
+  ]
+}

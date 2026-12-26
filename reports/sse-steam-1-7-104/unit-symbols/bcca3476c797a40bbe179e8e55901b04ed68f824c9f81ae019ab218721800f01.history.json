@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/bcca3476c797a40bbe179e8e55901b04ed68f824c9f81ae019ab218721800f01.json",
+  "versions": [
+    {
+      "sha256": "bcca3476c797a40bbe179e8e55901b04ed68f824c9f81ae019ab218721800f01",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?SendDownloadFile@@YA?AVAsyncOperationProxy@bnet@@AEBUDownloadParams_12e4300@@AEBV?$Callback@V?$shared_ptr@VFileChunk@bnet@@@std@@VHttpResponseInfo@bnet@@@2@@Z",
+        "?IsReady_12fce70@@YA_NXZ",
+        "??$FailRequest@V?$Callback@V?$shared_ptr@VFileChunk@bnet@@@std@@VHttpResponseInfo@bnet@@@bnet@@@@YA?AVAsyncOperationProxy@bnet@@_K$$QEAV?$UniquePtr@V?$Callback@V?$shared_ptr@VFileChunk@bnet@@@std@@VHttpResponseInfo@bnet@@@bnet@@@1@@Z",
+        "?Start@DownloadStarter@@QEAA?AVAsyncOperationProxy@bnet@@AEBUDownloadParams_12e4300@@AEBV?$Callback@V?$shared_ptr@VFileChunk@bnet@@@std@@VHttpResponseInfo@bnet@@@3@@Z",
+        "??1?$UniquePtr@V?$Callback@V?$shared_ptr@VFileChunk@bnet@@@std@@VHttpResponseInfo@bnet@@@bnet@@@bnet@@QEAA@XZ"
+      ]
+    }
+  ]
+}

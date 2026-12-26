@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/8b508ad9d763077aa8c0a83d76b096a1ae6bf766434a177d10d5f5892d6b8908.json",
+  "versions": [
+    {
+      "sha256": "8b508ad9d763077aa8c0a83d76b096a1ae6bf766434a177d10d5f5892d6b8908",
+      "base": null,
+      "added": [
+        "?SaveBinary@PackedStripsData_1085b30@@QEAAXPEAUBinaryStream_1085b30@@@Z",
+        "?kTriangleSizes_20d2218@@3PAIA",
+        "?kVectorSizes_20d2234@@3PAIA"
+      ]
+    }
+  ]
+}

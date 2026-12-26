@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/bf069383d7d32fc5448d9773afc17b94823969829c033b1e42a50b55e588d17f.json",
+  "versions": [
+    {
+      "sha256": "bf069383d7d32fc5448d9773afc17b94823969829c033b1e42a50b55e588d17f",
+      "base": null,
+      "added": [
+        "?Collapse@NiColorInterpolator@@UEAAXXZ",
+        "?g_unsetColor20cf2d0@@3VNiColorA@@B"
+      ]
+    }
+  ]
+}

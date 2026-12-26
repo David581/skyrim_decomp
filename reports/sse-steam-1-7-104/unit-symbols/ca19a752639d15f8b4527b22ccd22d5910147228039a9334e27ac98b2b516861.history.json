@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/ca19a752639d15f8b4527b22ccd22d5910147228039a9334e27ac98b2b516861.json",
+  "versions": [
+    {
+      "sha256": "ca19a752639d15f8b4527b22ccd22d5910147228039a9334e27ac98b2b516861",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?Function95f780@@YAXPEAX@Z",
+        "?g_allocContext_tls_0x768@@3IA",
+        "?g_mapMarkerHost@@3PEAUMapMarkerHost@@EA",
+        "?g_mapMarkerTarget@@3PEAUMapMarkerTarget@@EA",
+        "?Apply@MapMarkerTarget@@QEAAXPEAXII@Z",
+        "??1AllocContextGuard@@QEAA@XZ"
+      ]
+    }
+  ]
+}

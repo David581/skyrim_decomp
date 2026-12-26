@@ -1,0 +1,189 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "__std_terminate": {
+      "rva": 22714318,
+      "size": 6
+    },
+    "?DismountActor@GameFunctions@@SA_NPEBUSCRIPT_PARAMETER@@PEAUScriptData@SCRIPT_FUNCTION@@PEAVTESObjectREFR@@2PEAVScript@@PEAVScriptLocals@@AEANAEAI@Z": {
+      "rva": 3581648,
+      "size": 378
+    },
+    "?Script_tls_0x600@@3_NA": {
+      "kind": "thread-local",
+      "tls_offset": 1536,
+      "size": null
+    },
+    "?ParseParameters@Script@@SA_NPEBUSCRIPT_PARAMETER@@PEAUScriptData@SCRIPT_FUNCTION@@AEAIPEAVTESObjectREFR@@3PEAV1@PEAVScriptLocals@@ZZ": {
+      "rva": 3427488,
+      "size": null
+    },
+    "?LockForRead@BSReadWriteLock@@QEAAXXZ": {
+      "rva": 13513296,
+      "size": null
+    },
+    "?HasExtraData_Unsafe@ExtraDataList@@QEBA_NI@Z": {
+      "rva": 1405920,
+      "size": null
+    },
+    "?UnlockForRead@BSReadWriteLock@@QEAAXXZ": {
+      "rva": 13514000,
+      "size": null
+    },
+    "?Dismount@Actor@@QEAA_NXZ": {
+      "rva": 6996576,
+      "size": null
+    },
+    "?g_format183f338@@3QBDB": {
+      "rva": 25424696,
+      "size": null
+    },
+    "?g_format183f358@@3QBDB": {
+      "rva": 25424728,
+      "size": null
+    },
+    "?g_format183f378@@3QBDB": {
+      "rva": 25424760,
+      "size": null
+    },
+    "?g_31dfb70@@3PEAVConsoleLog@@EA": {
+      "rva": 52296560,
+      "size": null
+    },
+    "?Function90f1b0@ConsoleLog@@QEAAHPEBDZZ": {
+      "rva": 9499056,
+      "size": null
+    },
+    "?g_format183f398@@3QBDB": {
+      "rva": 25424792,
+      "size": null
+    },
+    "??1BSReadLockGuard@@QEAA@XZ": {
+      "rva": 1553808,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__std_terminate",
+        "rva": "0x15a97ce",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?DismountActor@GameFunctions@@SA_NPEBUSCRIPT_PARAMETER@@PEAUScriptData@SCRIPT_FUNCTION@@PEAVTESObjectREFR@@2PEAVScript@@PEAVScriptLocals@@AEANAEAI@Z",
+        "rva": "0x36a6d0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Script_tls_0x600@@3_NA",
+        "tls_offset": "0x600",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from a tls: bind hint or the tls_0x<offset> name; the offset is the one the target code adds to the TLS block, the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ParseParameters@Script@@SA_NPEBUSCRIPT_PARAMETER@@PEAUScriptData@SCRIPT_FUNCTION@@AEAIPEAVTESObjectREFR@@3PEAV1@PEAVScriptLocals@@ZZ",
+        "rva": "0x344ca0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?LockForRead@BSReadWriteLock@@QEAAXXZ",
+        "rva": "0xce3250",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?HasExtraData_Unsafe@ExtraDataList@@QEBA_NI@Z",
+        "rva": "0x1573e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?UnlockForRead@BSReadWriteLock@@QEAAXXZ",
+        "rva": "0xce3510",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Dismount@Actor@@QEAA_NXZ",
+        "rva": "0x6ac260",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_format183f338@@3QBDB",
+        "rva": "0x183f338",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_format183f358@@3QBDB",
+        "rva": "0x183f358",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_format183f378@@3QBDB",
+        "rva": "0x183f378",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_31dfb70@@3PEAVConsoleLog@@EA",
+        "rva": "0x31dfb70",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function90f1b0@ConsoleLog@@QEAAHPEBDZZ",
+        "rva": "0x90f1b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_format183f398@@3QBDB",
+        "rva": "0x183f398",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1BSReadLockGuard@@QEAA@XZ",
+        "rva": "0x17b590",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

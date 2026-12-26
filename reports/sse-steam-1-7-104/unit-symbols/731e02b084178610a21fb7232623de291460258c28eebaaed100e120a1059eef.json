@@ -1,0 +1,133 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__imp_TlsGetValue": {
+      "rva": 24937496,
+      "size": null
+    },
+    "?populateFromWorld@hkpPhysicsData@@QEAAXPEBVhkpWorld@@_N@Z": {
+      "rva": 12197008,
+      "size": 294
+    },
+    "?g_hkMemoryRouterTlsSlot@@3IA": {
+      "rva": 52799556,
+      "size": null
+    },
+    "??0hkpWorldCinfo@@QEAA@XZ": {
+      "rva": 11853728,
+      "size": null
+    },
+    "?getCinfo@hkpWorld@@QEBAXPEAVhkpWorldCinfo@@@Z": {
+      "rva": 11880400,
+      "size": null
+    },
+    "?getPhysicsSystems@hkpWorld@@QEBAXAEAV?$hkArray@PEAVhkpPhysicsSystem@@@@@Z": {
+      "rva": 11908256,
+      "size": null
+    },
+    "??0hkpPhysicsSystem@@QEAA@XZ": {
+      "rva": 12034976,
+      "size": null
+    },
+    "??_7hkpPhysicsSystemWithContacts@@6B@": {
+      "rva": 27240336,
+      "size": null
+    },
+    "?saveContacts@ContactSaver@@QEAAXPEBVhkpWorld@@PEAVhkpPhysicsSystemWithContacts@@@Z": {
+      "rva": 12227472,
+      "size": null
+    },
+    "?s_alloc@hkContainerHeapAllocator@@2UAllocator@1@A": {
+      "rva": 34328072,
+      "size": null
+    },
+    "?_reserveMore@hkArrayUtil@@SAXAEAVhkMemoryAllocator@@PEAXH@Z": {
+      "rva": 11155328,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__imp_TlsGetValue",
+        "rva": "0x17c8418",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?populateFromWorld@hkpPhysicsData@@QEAAXPEBVhkpWorld@@_N@Z",
+        "rva": "0xba1c90",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_hkMemoryRouterTlsSlot@@3IA",
+        "rva": "0x325a844",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0hkpWorldCinfo@@QEAA@XZ",
+        "rva": "0xb4dfa0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?getCinfo@hkpWorld@@QEBAXPEAVhkpWorldCinfo@@@Z",
+        "rva": "0xb547d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?getPhysicsSystems@hkpWorld@@QEBAXAEAV?$hkArray@PEAVhkpPhysicsSystem@@@@@Z",
+        "rva": "0xb5b4a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0hkpPhysicsSystem@@QEAA@XZ",
+        "rva": "0xb7a3a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7hkpPhysicsSystemWithContacts@@6B@",
+        "rva": "0x19fa790",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?saveContacts@ContactSaver@@QEAAXPEBVhkpWorld@@PEAVhkpPhysicsSystemWithContacts@@@Z",
+        "rva": "0xba9390",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?s_alloc@hkContainerHeapAllocator@@2UAllocator@1@A",
+        "rva": "0x20bce08",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?_reserveMore@hkArrayUtil@@SAXAEAVhkMemoryAllocator@@PEAXH@Z",
+        "rva": "0xaa3780",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

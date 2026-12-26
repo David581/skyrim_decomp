@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/0478fb5337d8d38fbef82c3854d444b3b8187509f8b4862dbc42feb32f5d29a9.json",
+  "versions": [
+    {
+      "sha256": "0478fb5337d8d38fbef82c3854d444b3b8187509f8b4862dbc42feb32f5d29a9",
+      "base": null,
+      "added": [
+        "?Function9912d0@UISaveLoadManager_9912d0@@QEAAXAEBUParams9912d0@@@Z",
+        "?g_saveLoadManager_3223e60@@3PEAUSaveLoadManager9912d0@@EA",
+        "?GetSaves_6239f0@SaveLoadManager9912d0@@QEAAPEAUSaveList9912d0@@XZ",
+        "?IsUnusable_614900@SaveEntry9912d0@@QEAA_NXZ",
+        "?g_factory_3258b70@@3UFactory9912d0@@A",
+        "?Create_62e6a0@Factory9912d0@@QEAAPEAUMessageData9912d0@@XZ",
+        "?g_string_3258b38@@3UString9912d0@@A",
+        "?Set_eb11e0@String9912d0@@QEAAAEAU1@AEBU1@@Z",
+        "?g_names_31e0140@@3PEAUNames9912d0@@EA",
+        "?g_queue_21a05c0@@3PEAUMessageQueue9912d0@@EA",
+        "?AddMessage_1b47f0@MessageQueue9912d0@@QEAAXAEBUString9912d0@@IPEAUMessageData9912d0@@@Z",
+        "?g_button_20abc78@@3PEBDEB",
+        "?g_text_20ac3f8@@3PEBDEB",
+        "?ShowMessage_9625f0@@YAXPEBDPEAX1II00@Z"
+      ]
+    }
+  ]
+}

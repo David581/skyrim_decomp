@@ -1,0 +1,195 @@
+{
+  "build": {
+    "added_flags": [
+      "/showIncludes"
+    ],
+    "claim": "Build facts are self-reported by each compile host (tools/verifier/unit_build.py build record). tools/check.py verifies only that they are present and consistent with the runs and the translation unit.",
+    "cleared_environment": [
+      "CL",
+      "EXTERNAL_INCLUDE",
+      "INCLUDE",
+      "LIB",
+      "LIBPATH",
+      "_CL_"
+    ],
+    "hosts": {
+      "homelab-wine": {
+        "command_flags": [
+          "/nologo",
+          "/c",
+          "/O2",
+          "/MD",
+          "/GS-",
+          "/GR",
+          "/fp:precise",
+          "/Gy",
+          "/Ireconstruction",
+          "/showIncludes"
+        ],
+        "object_sha256": "d3645af0134875a8cc293ae4c9d7a42eb45dff7779b04ee945d8703cb18eaa1f",
+        "opened_equals_closure": true,
+        "repository_files_opened": [
+          "reconstruction/skyrim_shared/quest/BGSStoryManager_5340e0.cpp",
+          "reconstruction/skyrim_shared/quest/BGSStoryManager_5340e0.h"
+        ]
+      }
+    }
+  },
+  "ci_confirmation": {
+    "base_sha": "d85af000575ebe5e3dfde8ae42a9fb78abb72426",
+    "build_id": "sse-steam-1-7-104",
+    "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
+    "conclusion": "success",
+    "event": "pull_request",
+    "first_host": {
+      "host_id": "homelab-wine",
+      "loader": "wine",
+      "machine": "homelab-podman",
+      "os": "linux"
+    },
+    "head_sha": "47a34af0dba1743209ce6005cf089569c08b6740",
+    "host_id": "github-windows-native",
+    "job": "hash",
+    "kind": "pr-check-hash",
+    "layout_sha256": "684b6fb62217aa452b78875fa6e3aecbd27b6031b5b5e0e58dcae45c65b16775",
+    "loader": "native",
+    "machine": "github-hosted-windows",
+    "map_status": "pass",
+    "normalized_sha256": "d70d597788bf91b35e7b720fa023edc119833a9f512141b0a971379f5ceddd00",
+    "os": "windows",
+    "recipe_sha256": "929086d8f29db0b424a0df7b40092b0ffcf094dfb2f78936f3f3c6a0a4d75f6b",
+    "result": "hash-match",
+    "run_attempt": 1,
+    "run_id": 51771320685,
+    "rva": "0x5340e0",
+    "schema": 2,
+    "source_sha256": "232efccbc92b88e53e20b77f4bd310af653f097ae7f34cdd20b4c8028717b4c7",
+    "status": "pass",
+    "symbols": [
+      "??1BGSStoryManager@@UEAA@XZ"
+    ],
+    "target": {
+      "extraction": "linked-reference-inference",
+      "layout_sha256": "684b6fb62217aa452b78875fa6e3aecbd27b6031b5b5e0e58dcae45c65b16775",
+      "normalized_sha256": "d70d597788bf91b35e7b720fa023edc119833a9f512141b0a971379f5ceddd00",
+      "rva": 5456096,
+      "size": 103
+    },
+    "toolset": "MATCH",
+    "unit": "reconstruction/skyrim_shared/quest/BGSStoryManager_5340e0.cpp",
+    "workflow": ".github/workflows/pr-check.yml"
+  },
+  "drafter_model": "claude-opus-5-5",
+  "function_id": "sse-steam-1-7-104-0x5340e0",
+  "match_record_schema": 2,
+  "notes": [
+    "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
+  ],
+  "recipe": {
+    "path": "reconstruction/recipes/msvc-19.16.27054-o2-noeh-root-includes.json",
+    "sha256": "929086d8f29db0b424a0df7b40092b0ffcf094dfb2f78936f3f3c6a0a4d75f6b"
+  },
+  "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
+  "runs": [
+    {
+      "compared_on": "homelab-wine",
+      "compiled_on": "homelab-wine",
+      "report": {
+        "acceptance": "not-evaluated",
+        "candidate": {
+          "code_section_sha256": "90ef44a2068f484d6d41f5e5361ff892348bbd914f17e55a38acb6573ec6ab07",
+          "code_sections": 1,
+          "object_sha256": "d3645af0134875a8cc293ae4c9d7a42eb45dff7779b04ee945d8703cb18eaa1f"
+        },
+        "comparator": {
+          "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
+          "version": "0.6.1-runtime"
+        },
+        "contract_version": 2,
+        "coverage": {
+          "aliases_declared": [],
+          "code_bytes_by_reference": 20,
+          "code_bytes_exact": 83,
+          "code_bytes_total": 103,
+          "eh": {
+            "bytes": 12,
+            "handlers": {},
+            "int_fields": 0,
+            "ref_fields": 0,
+            "structures": {},
+            "type_names_compared": 0
+          },
+          "funclet_bytes_by_reference": 0,
+          "funclet_bytes_exact": 0,
+          "funclet_bytes_total": 0,
+          "funclet_end_evidence": {},
+          "funclet_ranges": [],
+          "funclet_sections": 0,
+          "relocations_by_type": {
+            "REL32": 4,
+            "REL32_4": 1
+          },
+          "self_rva_fields": 0,
+          "unwind": "covered",
+          "unwind_bytes_exact": 12,
+          "unwind_chained_entries": 0,
+          "unwind_entries": 1
+        },
+        "detail": "all contract v2 checks passed",
+        "function": {
+          "build_id": "sse-steam-1-7-104",
+          "rva": 5456096,
+          "size": 103,
+          "symbol": "??1BGSStoryManager@@UEAA@XZ"
+        },
+        "reason": "all-checks-passed",
+        "recipe": {
+          "compiler_binary_sha256": "5d118b3d66dd574616ea5be3b74d20793a4f37a0fa067cf09c52388a8c492e7e",
+          "compiler_version": "19.16.27054 for x64 (toolset dir 14.16.27023, VS 2017 15.9.85 manifest)",
+          "flags": [
+            "/nologo",
+            "/c",
+            "/O2",
+            "/MD",
+            "/GS-",
+            "/GR",
+            "/fp:precise",
+            "/Gy",
+            "/Ireconstruction"
+          ],
+          "recipe_sha256": "929086d8f29db0b424a0df7b40092b0ffcf094dfb2f78936f3f3c6a0a4d75f6b"
+        },
+        "report_schema": 1,
+        "result": "pass",
+        "source": {
+          "path": "reconstruction/skyrim_shared/quest/BGSStoryManager_5340e0.cpp",
+          "source_revision": "232efccbc92b88e53e20b77f4bd310af653f097ae7f34cdd20b4c8028717b4c7"
+        },
+        "symbol_map_sha256": "3cb6e8f7499f3849fa76acbb2e80c122dc26b80eec7f715d0fd4930a8101ce32",
+        "target": {
+          "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
+          "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
+        },
+        "task_id": "sse-steam-1-7-104-0x5340e0"
+      }
+    }
+  ],
+  "source": {
+    "compiled": "reconstruction/skyrim_shared/quest/BGSStoryManager_5340e0.cpp",
+    "digest": "232efccbc92b88e53e20b77f4bd310af653f097ae7f34cdd20b4c8028717b4c7",
+    "digest_method": "tu-sha256-v2",
+    "translation_unit": [
+      "reconstruction/skyrim_shared/quest/BGSStoryManager_5340e0.cpp",
+      "reconstruction/skyrim_shared/quest/BGSStoryManager_5340e0.h"
+    ]
+  },
+  "submitter": "nathanhikarov",
+  "symbol_map": {
+    "path": "reports/sse-steam-1-7-104/unit-symbols/3cb6e8f7499f3849fa76acbb2e80c122dc26b80eec7f715d0fd4930a8101ce32.json",
+    "sha256": "3cb6e8f7499f3849fa76acbb2e80c122dc26b80eec7f715d0fd4930a8101ce32"
+  },
+  "toolchain_pin": {
+    "path": "tools/verifier/pinned.sha256",
+    "sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf"
+  }
+}

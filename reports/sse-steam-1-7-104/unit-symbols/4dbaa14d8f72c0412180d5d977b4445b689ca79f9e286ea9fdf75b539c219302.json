@@ -1,0 +1,155 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?Function75f920@PlayerCharacter_75f920@@QEAAX_N@Z": {
+      "rva": 7731488,
+      "size": 286
+    },
+    "?GetChanges_164c20@ExtraList_75f920@@QEAAPEAUChanges_75f920@@XZ": {
+      "rva": 1461280,
+      "size": null
+    },
+    "?g_ref_3230778@@3PEAURef_75f920@@EA": {
+      "rva": 52627320,
+      "size": null
+    },
+    "?Helper_23b240@Changes_75f920@@QEAAXPEAURef_75f920@@PEAX1_N2@Z": {
+      "rva": 2339392,
+      "size": null
+    },
+    "?Helper_2381a0@Changes_75f920@@QEAAXXZ": {
+      "rva": 2326944,
+      "size": null
+    },
+    "?Helper_23b540@Changes_75f920@@QEAAXPEAURef_75f920@@0@Z": {
+      "rva": 2340160,
+      "size": null
+    },
+    "?GetBase_69dcd0@Ref_75f920@@QEBAPEAUBaseObject_75f920@@XZ": {
+      "rva": 6937808,
+      "size": null
+    },
+    "?Helper_23b5c0@Changes_75f920@@QEAAXPEAUBaseObject_75f920@@@Z": {
+      "rva": 2340288,
+      "size": null
+    },
+    "?g_form_31df2b0@@3PEAUForm_75f920@@EA": {
+      "rva": 52294320,
+      "size": null
+    },
+    "?Helper_22c310@Changes_75f920@@QEAAXPEAUForm_75f920@@PEAXH1@Z": {
+      "rva": 2278160,
+      "size": null
+    },
+    "?GetLevel_1dd3b0@ActorData_75f920@@QEBAGXZ": {
+      "rva": 1954736,
+      "size": null
+    },
+    "?Helper_233f90@Changes_75f920@@QEAAXPEAUOutfit_75f920@@G@Z": {
+      "rva": 2310032,
+      "size": null
+    },
+    "?Helper_233fd0@Changes_75f920@@QEAAXPEAUOutfit_75f920@@PEAUPlayerCharacter_75f920@@@Z": {
+      "rva": 2310096,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?Function75f920@PlayerCharacter_75f920@@QEAAX_N@Z",
+        "rva": "0x75f920",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetChanges_164c20@ExtraList_75f920@@QEAAPEAUChanges_75f920@@XZ",
+        "rva": "0x164c20",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_ref_3230778@@3PEAURef_75f920@@EA",
+        "rva": "0x3230778",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Helper_23b240@Changes_75f920@@QEAAXPEAURef_75f920@@PEAX1_N2@Z",
+        "rva": "0x23b240",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Helper_2381a0@Changes_75f920@@QEAAXXZ",
+        "rva": "0x2381a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Helper_23b540@Changes_75f920@@QEAAXPEAURef_75f920@@0@Z",
+        "rva": "0x23b540",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetBase_69dcd0@Ref_75f920@@QEBAPEAUBaseObject_75f920@@XZ",
+        "rva": "0x69dcd0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Helper_23b5c0@Changes_75f920@@QEAAXPEAUBaseObject_75f920@@@Z",
+        "rva": "0x23b5c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_form_31df2b0@@3PEAUForm_75f920@@EA",
+        "rva": "0x31df2b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Helper_22c310@Changes_75f920@@QEAAXPEAUForm_75f920@@PEAXH1@Z",
+        "rva": "0x22c310",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetLevel_1dd3b0@ActorData_75f920@@QEBAGXZ",
+        "rva": "0x1dd3b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Helper_233f90@Changes_75f920@@QEAAXPEAUOutfit_75f920@@G@Z",
+        "rva": "0x233f90",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Helper_233fd0@Changes_75f920@@QEAAXPEAUOutfit_75f920@@PEAUPlayerCharacter_75f920@@@Z",
+        "rva": "0x233fd0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

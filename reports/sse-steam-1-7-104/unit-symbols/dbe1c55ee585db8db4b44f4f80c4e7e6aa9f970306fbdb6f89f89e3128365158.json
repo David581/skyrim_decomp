@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__imp_GetCurrentThreadId": {
+      "rva": 24937536,
+      "size": null
+    },
+    "?UpdateEffects@ProcessLists_784e70@@QEAAXM@Z": {
+      "rva": 7884400,
+      "size": 307
+    },
+    "?Update_78a070@EffectList_784e70@@QEAAXAEBUEffectUpdate_784e70@@@Z": {
+      "rva": 7905392,
+      "size": null
+    },
+    "?g_updatingMagicEffects_3211920@@3_NA": {
+      "rva": 52500768,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__imp_GetCurrentThreadId",
+        "rva": "0x17c8440",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?UpdateEffects@ProcessLists_784e70@@QEAAXM@Z",
+        "rva": "0x784e70",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Update_78a070@EffectList_784e70@@QEAAXAEBUEffectUpdate_784e70@@@Z",
+        "rva": "0x78a070",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_updatingMagicEffects_3211920@@3_NA",
+        "rva": "0x3211920",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

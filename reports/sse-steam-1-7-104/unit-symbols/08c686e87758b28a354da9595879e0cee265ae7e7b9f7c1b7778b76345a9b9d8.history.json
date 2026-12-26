@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/08c686e87758b28a354da9595879e0cee265ae7e7b9f7c1b7778b76345a9b9d8.json",
+  "versions": [
+    {
+      "sha256": "08c686e87758b28a354da9595879e0cee265ae7e7b9f7c1b7778b76345a9b9d8",
+      "base": null,
+      "added": [
+        "?ResetKeyframes@BSFaceGenAnimationData_4236d0@@QEAAXM_N00@Z",
+        "?SetValue_430870@Keyframe_4236d0@@QEAAXM@Z"
+      ]
+    }
+  ]
+}

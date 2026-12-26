@@ -1,0 +1,188 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?Add@?$InlineVector139c0d0@UElement139c0d0@@$07@@QEAAX$$QEAUElement139c0d0@@@Z": {
+      "rva": 20562128,
+      "size": 597
+    },
+    "??$emplace_back@UElement139c0d0@@@?$vector@UElement139c0d0@@U?$HookAllocator12655f0@UElement139c0d0@@@@@std@@QEAAX$$QEAUElement139c0d0@@@Z": {
+      "rva": 20564640,
+      "size": null
+    },
+    "gLogChannel_20d5024": {
+      "rva": 34426916,
+      "size": null
+    },
+    "LogFilter_128c360": {
+      "rva": 19448672,
+      "size": null
+    },
+    "LogConsoleEn_128c380": {
+      "rva": 19448704,
+      "size": null
+    },
+    "LogVerbosity_128c340": {
+      "rva": 19448640,
+      "size": null
+    },
+    "?text1acf9a0@@3QBDB": {
+      "rva": 28113312,
+      "size": null
+    },
+    "?text1acf9f0@@3QBDB": {
+      "rva": 28113392,
+      "size": null
+    },
+    "LogConsole_12586a0": {
+      "rva": 19236512,
+      "size": null
+    },
+    "LogSinkEn_128c1a0": {
+      "rva": 19448224,
+      "size": null
+    },
+    "LogSink_12586e0": {
+      "rva": 19236576,
+      "size": null
+    },
+    "?_Reallocate_exactly@?$vector@UElement139c0d0@@U?$HookAllocator12655f0@UElement139c0d0@@@@@std@@AEAAX_K@Z": {
+      "rva": 20558944,
+      "size": null
+    },
+    "??0List139c0d0@@QEAA@$$QEAU0@@Z": {
+      "rva": 20513632,
+      "size": null
+    },
+    "??$_Emplace_reallocate@UElement139c0d0@@@?$vector@UElement139c0d0@@U?$HookAllocator12655f0@UElement139c0d0@@@@@std@@QEAAPEAUElement139c0d0@@QEAU2@$$QEAU2@@Z": {
+      "rva": 20504704,
+      "size": null
+    },
+    "??1List139c0d0@@QEAA@XZ": {
+      "rva": 20516032,
+      "size": null
+    },
+    "?_Xlength@?$vector@UElement139c0d0@@U?$HookAllocator12655f0@UElement139c0d0@@@@@std@@CAXXZ": {
+      "rva": 20559952,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?Add@?$InlineVector139c0d0@UElement139c0d0@@$07@@QEAAX$$QEAUElement139c0d0@@@Z",
+        "rva": "0x139c0d0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??$emplace_back@UElement139c0d0@@@?$vector@UElement139c0d0@@U?$HookAllocator12655f0@UElement139c0d0@@@@@std@@QEAAX$$QEAUElement139c0d0@@@Z",
+        "rva": "0x139caa0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "gLogChannel_20d5024",
+        "rva": "0x20d5024",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "LogFilter_128c360",
+        "rva": "0x128c360",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "LogConsoleEn_128c380",
+        "rva": "0x128c380",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "LogVerbosity_128c340",
+        "rva": "0x128c340",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?text1acf9a0@@3QBDB",
+        "rva": "0x1acf9a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?text1acf9f0@@3QBDB",
+        "rva": "0x1acf9f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "LogConsole_12586a0",
+        "rva": "0x12586a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "LogSinkEn_128c1a0",
+        "rva": "0x128c1a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "LogSink_12586e0",
+        "rva": "0x12586e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?_Reallocate_exactly@?$vector@UElement139c0d0@@U?$HookAllocator12655f0@UElement139c0d0@@@@@std@@AEAAX_K@Z",
+        "rva": "0x139b460",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0List139c0d0@@QEAA@$$QEAU0@@Z",
+        "rva": "0x1390360",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??$_Emplace_reallocate@UElement139c0d0@@@?$vector@UElement139c0d0@@U?$HookAllocator12655f0@UElement139c0d0@@@@@std@@QEAAPEAUElement139c0d0@@QEAU2@$$QEAU2@@Z",
+        "rva": "0x138e080",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1List139c0d0@@QEAA@XZ",
+        "rva": "0x1390cc0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?_Xlength@?$vector@UElement139c0d0@@U?$HookAllocator12655f0@UElement139c0d0@@@@@std@@CAXXZ",
+        "rva": "0x139b850",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

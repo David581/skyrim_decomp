@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/8003cdb32d769a7866dd44dff2c7f92198ccc9dd979f91025ad1dae3f5509733.json",
+  "versions": [
+    {
+      "sha256": "8003cdb32d769a7866dd44dff2c7f92198ccc9dd979f91025ad1dae3f5509733",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "??1CountedObject1307f30@@UEAA@XZ",
+        "??_7CountedObject1307f30@@6B@",
+        "?Acquire@Lock1305930@@QEAAXXZ",
+        "?Release@Lock1305930@@QEAAXXZ",
+        "gLogChannel_20d5040",
+        "?Function128c360@@YA_NHH@Z",
+        "?Function128c380@@YA_NXZ",
+        "?Function128c340@Owner128c340@@SAIH@Z",
+        "?g_objectCount33514b0@@3_JA",
+        "?g_format1ae83b8@@3QBDB",
+        "?Function12d7c70@Obj12d7c70@@SAXIPEBDZZ",
+        "?Function128c1a0@@YA_NHH@Z",
+        "?Function12d7cb0@Obj12d7cb0@@SAXIPEBDZZ",
+        "?gGlobalAllocFn@@3P6APEAX_K@ZEA",
+        "?gGlobalFreeFn@@3P6AXPEAX@ZEA",
+        "?Clear@?$OperationHandle1309010@VOperation1309010@@@@QEAAXXZ",
+        "??_7CountedBase1307f30@@6B@"
+      ]
+    }
+  ]
+}

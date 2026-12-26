@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/5406bb3b516d2a05b180f9a8c7bf58e46d532e76ea83c7d77ba73cefe982c299.json",
+  "versions": [
+    {
+      "sha256": "5406bb3b516d2a05b180f9a8c7bf58e46d532e76ea83c7d77ba73cefe982c299",
+      "base": null,
+      "added": [
+        "?GetGraphVariableInt@GameFunctions_369a90@@SA_NPEBUSCRIPT_PARAMETER@@PEAVScriptData@@PEAVTESObjectREFR@@2PEAVScript@@PEAVScriptLocals@@AEANAEAI@Z",
+        "?GetGraphVariableFloat@GameFunctions_369a90@@SA_NPEBUSCRIPT_PARAMETER@@PEAVScriptData@@PEAVTESObjectREFR@@2PEAVScript@@PEAVScriptLocals@@AEANAEAI@Z",
+        "?Script_tls_0x600@@3_NA",
+        "?ParseParameters@Script@@SA_NPEBUSCRIPT_PARAMETER@@PEAVScriptData@@AEAIPEAVTESObjectREFR@@3PEAV1@PEAVScriptLocals@@ZZ",
+        "?GetGraphVariableInt@Obj33e980@@SA_NPEAURef33e980@@PEBXPEAXPEAN@Z",
+        "?g_text183f008@@3QBDB",
+        "?g_31dfb70@@3PEAVConsoleLog@@EA",
+        "?Function90f1b0@ConsoleLog@@QEAAHPEBDZZ",
+        "?GetGraphVariableFloat@Obj33e9e0@@SA_NPEAURef33e9e0@@PEBXPEAXPEAN@Z",
+        "?g_text183f028@@3QBDB"
+      ]
+    }
+  ]
+}

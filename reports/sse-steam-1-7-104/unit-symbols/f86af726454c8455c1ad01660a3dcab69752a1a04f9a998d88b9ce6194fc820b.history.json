@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/f86af726454c8455c1ad01660a3dcab69752a1a04f9a998d88b9ce6194fc820b.json",
+  "versions": [
+    {
+      "sha256": "f86af726454c8455c1ad01660a3dcab69752a1a04f9a998d88b9ce6194fc820b",
+      "base": null,
+      "added": [
+        "__ImageBase",
+        "?Function12b1dc0@@YAXPEBUErrorRecord_12b1dc0@@@Z",
+        "?FindResultKind_12b4840@@YAI_K@Z",
+        "?g_unknown_1909270@@3QBDB",
+        "?g_initialization_1ad8d08@@3QBDB",
+        "?g_configuration_1ad8d18@@3QBDB",
+        "?g_threadManagement_1ad8d28@@3QBDB",
+        "?g_sessionRefresh_1ad8d40@@3QBDB",
+        "?g_runtime_1ad8d50@@3QBDB",
+        "?g_telemetry_1ad8d58@@3QBDB",
+        "?g_null_1ad26f8@@3QBDB",
+        "?GetResultText_1326980@@YAPEBD_K@Z",
+        "?GetKindName_12b4f70@@YAPEBDI@Z",
+        "?g_errorFormat_1ad8de8@@3QBDB",
+        "?LogError_12b1d30@@YAXPEBDZZ"
+      ]
+    }
+  ]
+}

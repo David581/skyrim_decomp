@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/8aee2a593861f9e34a80c9044d567a815baf8c7e18bd022a80975aafbea993bb.json",
+  "versions": [
+    {
+      "sha256": "8aee2a593861f9e34a80c9044d567a815baf8c7e18bd022a80975aafbea993bb",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Update@BGSProcedureAcquire_45df30@@QEAAXPEAUBGSProcedureAcquire_45df30ExecState@@@Z",
+        "?GetMoveModeBits_6e1530@BGSProcedureAcquire_45df30ActorState@@QEBA_NI@Z",
+        "?LockForRead@BSReadWriteLock@@QEAAXXZ",
+        "?HasType_1573e0@BGSProcedureAcquire_45df30ExtraList@@QEBA_NI@Z",
+        "?UnlockForRead@BSReadWriteLock@@QEAAXXZ",
+        "?Acquire_45dd80@BGSProcedureAcquire_45df30@@QEAAXPEAUBGSProcedureAcquire_45df30ExecState@@@Z",
+        "??1BSReadLockGuard@@QEAA@XZ"
+      ]
+    }
+  ]
+}

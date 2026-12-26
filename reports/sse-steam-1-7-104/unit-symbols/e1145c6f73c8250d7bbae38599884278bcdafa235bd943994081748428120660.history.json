@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/e1145c6f73c8250d7bbae38599884278bcdafa235bd943994081748428120660.json",
+  "versions": [
+    {
+      "sha256": "e1145c6f73c8250d7bbae38599884278bcdafa235bd943994081748428120660",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?RegisterSoundCategoryNatives@@YAXAEAV?$BSTSmartPointer@VIVirtualMachine@BSScript@@@@@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??_7?$NativeFunction0_a1b7d0@VBGSSoundCategory@@X@@6B@",
+        "?Data_1845a88@@3QBDB",
+        "?Data_18a9e84@@3QBDB",
+        "??0NativeFunctionBase_a1b7d0@@QEAA@PEBD0_NI@Z",
+        "?Functiona1e4a0@@YAXPEAVVM@@IPEAVBGSSoundCategory@@@Z",
+        "?Data_199d108@@3QBDB",
+        "?Functiona1e4e0@@YAXPEAVVM@@IPEAVBGSSoundCategory@@@Z",
+        "?Data_199d110@@3QBDB",
+        "?Functiona1e520@@YAXPEAVVM@@IPEAVBGSSoundCategory@@@Z",
+        "?Data_199d118@@3QBDB",
+        "?Functiona1e560@@YAXPEAVVM@@IPEAVBGSSoundCategory@@@Z",
+        "??_7?$NativeFunction1_a1b7d0@VBGSSoundCategory@@XM@@6B@",
+        "?Data_199d120@@3QBDB",
+        "?Functiona1e5a0@@YAXPEAVVM@@IPEAVBGSSoundCategory@@M@Z",
+        "?Data_199d130@@3QBDB",
+        "?Functiona1e5e0@@YAXPEAVVM@@IPEAVBGSSoundCategory@@M@Z",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

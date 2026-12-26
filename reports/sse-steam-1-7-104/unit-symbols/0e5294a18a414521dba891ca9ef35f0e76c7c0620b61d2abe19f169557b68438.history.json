@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/0e5294a18a414521dba891ca9ef35f0e76c7c0620b61d2abe19f169557b68438.json",
+  "versions": [
+    {
+      "sha256": "0e5294a18a414521dba891ca9ef35f0e76c7c0620b61d2abe19f169557b68438",
+      "base": null,
+      "added": [
+        "?UploadInstanceFade@BSGrassShader_1523440@@QEAAXPEBUInstanceFades_1523440@@PEAU2@@Z",
+        "?SetFadeCount_151dbf0@InstanceFades_1523440@@QEAAXI@Z",
+        "?g_unk_3331f40@@3UConstantBufferPool_1523440@@A",
+        "?Allocate_10104f0@ConstantBufferPool_1523440@@QEAAPEAPEAXIPEAPEAXI@Z",
+        "?g_unk_3331f30@@3PEAUDeviceContext_1523440@@EA"
+      ]
+    }
+  ]
+}

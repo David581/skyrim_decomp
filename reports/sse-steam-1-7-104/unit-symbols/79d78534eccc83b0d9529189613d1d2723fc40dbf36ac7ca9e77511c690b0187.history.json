@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/79d78534eccc83b0d9529189613d1d2723fc40dbf36ac7ca9e77511c690b0187.json",
+  "versions": [
+    {
+      "sha256": "79d78534eccc83b0d9529189613d1d2723fc40dbf36ac7ca9e77511c690b0187",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?AllocateBufferforMasters@TESDataHandler@@QEAAXI@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?IsESM@TESFile@@QEBA_NXZ",
+        "?SetBufferSize@TESFile@@QEAAXI@Z",
+        "??1AutoMemContext@@QEAA@XZ"
+      ]
+    }
+  ]
+}

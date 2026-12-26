@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/3a813d9204898f326991953be1d23f4b0f373f3b5412493b2e7f72eb159ae509.json",
+  "versions": [
+    {
+      "sha256": "3a813d9204898f326991953be1d23f4b0f373f3b5412493b2e7f72eb159ae509",
+      "base": null,
+      "added": [
+        "?HasEventHandler@GFxSprite_d62d50@@QEAA_NAEBUEventId_d62d50@@@Z",
+        "?HasClipEventHandler@GFxSprite_d62d50@@QEAA_NAEBUEventId_d62d50@@@Z",
+        "?GetFunctionName@EventId_d62d50@@QEBA?AUStringRef_d62d50@@PEAUStringContext_d62d50@@@Z",
+        "??1Value_d62d50@@QEAA@XZ",
+        "?ReleaseNode@StringNode_d62d50@@QEAAXXZ"
+      ]
+    }
+  ]
+}

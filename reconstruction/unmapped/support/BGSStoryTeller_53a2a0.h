@@ -1,8 +1,13 @@
-// Source exposure: mixed (CrashLogger PDB names; compared function from the pinned image).
+// Source exposure: mixed (CrashLogger PDB names; compared function from the pinned image; locations in the Fallout siblings reported by the origin check, not opened).
 // Code origin: original reconstruction for this project.
 // SPDX-License-Identifier: CC0-1.0
+// BGSStoryTeller::sub_1404D7880: CRASHLOGGER_PDB(59818@2026.10.24)
 // BGSStoryTeller, BGSStoryEventManager, AutoMemContext, AutoMemContext::~AutoMemContext: CRASHLOGGER_PDB(59818@2026.10.24)
-// StoryEventPayload, StoryEventEntry, StoryEventQueue, gStoryMemContext, EnqueueStoryEvent, GetSingleton, LookupEvent, Push, prevContext, unk00, eventId, flag20, unk10, primaryQueue, secondaryQueue: GUESS(low)
+// StoryEventPayload, StoryEventEntry, StoryEventQueue, gStoryMemContext, LookupEvent, Push, prevContext, unk00, eventId, flag20, primaryQueue, secondaryQueue: GUESS(low)
+// BGSStoryEventManager::GetSingleton: GUESS(low)
+// context, payload: GUESS(low)
+// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_005e0000_o2.cpp:27019 resembles AutoMemContext::AutoMemContext (not opened while drafting; nothing was adapted from it; CC0-1.0)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_14008c8d0.cpp:120 resembles AutoMemContext::AutoMemContext (not opened while drafting; nothing was adapted from it; CC0-1.0)
 #pragma once
 
 #include <cstddef>
@@ -12,12 +17,14 @@ extern __declspec(thread) std::uint32_t gStoryMemContext;
 
 struct AutoMemContext
 {
+    // Remembers the current memory context and switches to the given one.
     explicit AutoMemContext(std::uint32_t context)
         : prevContext(gStoryMemContext)
     {
         gStoryMemContext = context;
     }
 
+    // Restores the remembered context.
     ~AutoMemContext()
     {
         gStoryMemContext = prevContext;
@@ -58,7 +65,7 @@ static_assert(sizeof(StoryEventQueue) == 0x18, "StoryEventQueue size");
 class BGSStoryTeller
 {
 public:
-    void EnqueueStoryEvent(const StoryEventPayload* payload);  // compared: 0x53a2a0
+    void sub_1404D7880(const StoryEventPayload* payload);  // compared: 0x53a2a0
 
     std::uint8_t unk00[0x10];
     StoryEventQueue primaryQueue;

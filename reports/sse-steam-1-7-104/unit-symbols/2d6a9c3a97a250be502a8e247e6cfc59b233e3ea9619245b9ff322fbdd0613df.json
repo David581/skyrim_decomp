@@ -1,0 +1,188 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "??0CraftingMenu@@QEAA@XZ": {
+      "rva": 9527360,
+      "size": 243
+    },
+    "??0IMenu@@QEAA@XZ": {
+      "rva": 18279744,
+      "size": null
+    },
+    "??_7CraftingMenu@@6B@": {
+      "rva": 26687592,
+      "size": null
+    },
+    "?g_movieName1974138@@3QBDB": {
+      "rva": 26689848,
+      "size": null
+    },
+    "?g_scaleformManager369b060@@3PEAVBSScaleformManager@@EA": {
+      "rva": 57258080,
+      "size": null
+    },
+    "?LoadMovie@BSScaleformManager@@QEAA_NPEAVIMenu@@AEAV?$GPtr@VGFxMovieView@@@@PEBDW4ScaleModeType@@M@Z": {
+      "rva": 18283936,
+      "size": null
+    },
+    "?kModeName196f478@@3QBDB": {
+      "rva": 26670200,
+      "size": null
+    },
+    "?PushHUDMode@SendHUDMessage@@SAXPEBD@Z": {
+      "rva": 9654416,
+      "size": null
+    },
+    "?g_controlMap31a5690@@3PEAVControlMap@@EA": {
+      "rva": 52057744,
+      "size": null
+    },
+    "?StoreControls@ControlMap@@QEAAXXZ": {
+      "rva": 13564720,
+      "size": null
+    },
+    "?ToggleControls@ControlMap@@QEAAXW4USER_EVENT_FLAG@UserEvents@@_N1@Z": {
+      "rva": 13564576,
+      "size": null
+    },
+    "?g_global3230018@@3PEAVUIBlurManager@@EA": {
+      "rva": 52625432,
+      "size": null
+    },
+    "?IncrementBlurCount@UIBlurManager@@QEAAXXZ": {
+      "rva": 10013280,
+      "size": null
+    },
+    "??1IMenu@@UEAA@XZ": {
+      "rva": 18279808,
+      "size": null
+    },
+    "??1?$GPtr@VCraftingSubMenu@CraftingSubMenus@@@@QEAA@XZ": {
+      "rva": 9551840,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0CraftingMenu@@QEAA@XZ",
+        "rva": "0x916040",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0IMenu@@QEAA@XZ",
+        "rva": "0x116ed40",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7CraftingMenu@@6B@",
+        "rva": "0x1973868",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_movieName1974138@@3QBDB",
+        "rva": "0x1974138",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_scaleformManager369b060@@3PEAVBSScaleformManager@@EA",
+        "rva": "0x369b060",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?LoadMovie@BSScaleformManager@@QEAA_NPEAVIMenu@@AEAV?$GPtr@VGFxMovieView@@@@PEBDW4ScaleModeType@@M@Z",
+        "rva": "0x116fda0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kModeName196f478@@3QBDB",
+        "rva": "0x196f478",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?PushHUDMode@SendHUDMessage@@SAXPEBD@Z",
+        "rva": "0x935090",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_controlMap31a5690@@3PEAVControlMap@@EA",
+        "rva": "0x31a5690",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?StoreControls@ControlMap@@QEAAXXZ",
+        "rva": "0xcefb30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ToggleControls@ControlMap@@QEAAXW4USER_EVENT_FLAG@UserEvents@@_N1@Z",
+        "rva": "0xcefaa0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_global3230018@@3PEAVUIBlurManager@@EA",
+        "rva": "0x3230018",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?IncrementBlurCount@UIBlurManager@@QEAAXXZ",
+        "rva": "0x98ca60",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1IMenu@@UEAA@XZ",
+        "rva": "0x116ed80",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$GPtr@VCraftingSubMenu@CraftingSubMenus@@@@QEAA@XZ",
+        "rva": "0x91bfe0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

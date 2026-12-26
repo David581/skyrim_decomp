@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/d61b2d0a9174ad15c55d4d0ed05f33e124f976b2de2c8c045ba69615076c08be.json",
+  "versions": [
+    {
+      "sha256": "d61b2d0a9174ad15c55d4d0ed05f33e124f976b2de2c8c045ba69615076c08be",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Update@FreeCameraState@@UEAAXAEAV?$BSTSmartPointer@VTESCameraState@@@@@Z",
+        "?Function8f62c0@FreeCameraState@@QEAAXXZ",
+        "?GetNode@TESCamera@@QEAA_NAEAV?$NiPointer@VNiNode@@@@@Z",
+        "?ToRotation@NiQuaternion@@QEBAXAEAVNiMatrix3@@@Z",
+        "?Functionee0930@NiAVObject@@QEAAXAEAVNiUpdateData@@@Z",
+        "??1?$NiPointer@VNiNode@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

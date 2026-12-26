@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/1277891ccfd6ad7782e3b5d08015f3698692197cb8b51d3d69d981f4eee1e522.json",
+  "versions": [
+    {
+      "sha256": "1277891ccfd6ad7782e3b5d08015f3698692197cb8b51d3d69d981f4eee1e522",
+      "base": null,
+      "added": [
+        "?Function57d410@@YAXH@Z",
+        "?g_busy_57d410@@3_NA",
+        "?g_pending_57d410@@3_NA",
+        "GetThreadState_57d410",
+        "?HandleEvent_57d410@@YAXXZ",
+        "?ApplyThreadState_57d410@@YAXPEAUThreadState_57d410@@@Z",
+        "?g_callback_57d410@@3P6AXH@ZEA",
+        "?g_player_57d410@@3PEAUPlayer_57d410@@EA",
+        "?g_manager_57d410@@3PEAXEA",
+        "?PostCommand_57d410@@YAXPEAX0H0@Z",
+        "?g_message_57d410@@3QBDB",
+        "?g_started_57d410@@3_NA",
+        "?g_finished_57d410@@3_NA",
+        "?LogMessage_57d410@@YAXPEBD@Z",
+        "?g_stateObject_57d410@@3PAEA",
+        "?SetState_57d410@@YAXPEAX_N@Z",
+        "?g_queue_57d410@@3PEAXEA",
+        "??_7?$_Func_impl_no_alloc@P6AXXZX$$V@std@@6B@",
+        "?TaskCallback_57d410@@YAXXZ",
+        "?RunTask_57d410@@YA_JPEAXV?$function@$$A6AXXZ@std@@@Z",
+        "?Shutdown_57d410@@YAXH@Z",
+        "?DefaultEvent_57d410@@YAXH@Z"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "??0?$BuiltinPrototype@VNumberObject@@$1?g_functions1a33720@@3QBUNameFunction@@B@@QEAA@PEAVGASStringContext@@PEAVGASObject@@AEBUFunctionRef@@@Z": {
+      "rva": 14370992,
+      "size": 391
+    },
+    "??0GASObject@@QEAA@PEAVGASStringContext@@@Z": {
+      "rva": 13701104,
+      "size": null
+    },
+    "??_7NumberObject@@6BCollectedBase@@@": {
+      "rva": 27473920,
+      "size": null
+    },
+    "??_7NumberObject@@6BGASObjectInterface@@@": {
+      "rva": 27473992,
+      "size": null
+    },
+    "??0StringLH@Scaleform@@QEAA@XZ": {
+      "rva": 13619632,
+      "size": null
+    },
+    "??1GASValue@@QEAA@XZ": {
+      "rva": 13680176,
+      "size": null
+    },
+    "?ReleaseNodecf6c80@CollectedBase@@QEAAXXZ": {
+      "rva": 13593728,
+      "size": null
+    },
+    "??_7?$ScriptPrototype@VNumberObject@@@@6BCollectedBase@@@": {
+      "rva": 27474160,
+      "size": null
+    },
+    "??_7?$ScriptPrototype@VNumberObject@@@@6BGASObjectInterface@@@": {
+      "rva": 27474232,
+      "size": null
+    },
+    "??_7?$ScriptPrototype@VNumberObject@@@@6B@": {
+      "rva": 27474400,
+      "size": null
+    },
+    "?Attachd13210@GASPrototypeBase@@QEAAXPEAVGASObject@@PEAVGASStringContext@@AEBUFunctionRef@@@Z": {
+      "rva": 13709840,
+      "size": null
+    },
+    "??_7?$BuiltinPrototype@VNumberObject@@$1?g_functions1a33720@@3QBUNameFunction@@B@@6BCollectedBase@@@": {
+      "rva": 27474408,
+      "size": null
+    },
+    "?g_functions1a33720@@3QBUNameFunction@@B": {
+      "rva": 27473696,
+      "size": null
+    },
+    "??_7?$BuiltinPrototype@VNumberObject@@$1?g_functions1a33720@@3QBUNameFunction@@B@@6BGASObjectInterface@@@": {
+      "rva": 27474480,
+      "size": null
+    },
+    "??_7?$BuiltinPrototype@VNumberObject@@$1?g_functions1a33720@@3QBUNameFunction@@B@@6B@": {
+      "rva": 27474648,
+      "size": null
+    },
+    "?AddFunctionsd13360@GASPrototypeBase@@QEAAXPEAVGASObject@@PEAVGASStringContext@@PEBUNameFunction@@AEBUMemberFlags@@@Z": {
+      "rva": 13710176,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "??0?$BuiltinPrototype@VNumberObject@@$1?g_functions1a33720@@3QBUNameFunction@@B@@QEAA@PEAVGASStringContext@@PEAVGASObject@@AEBUFunctionRef@@@Z",
+        "rva": "0xdb48b0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0GASObject@@QEAA@PEAVGASStringContext@@@Z",
+        "rva": "0xd10ff0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7NumberObject@@6BCollectedBase@@@",
+        "rva": "0x1a33800",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7NumberObject@@6BGASObjectInterface@@@",
+        "rva": "0x1a33848",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0StringLH@Scaleform@@QEAA@XZ",
+        "rva": "0xcfd1b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1GASValue@@QEAA@XZ",
+        "rva": "0xd0be30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ReleaseNodecf6c80@CollectedBase@@QEAAXXZ",
+        "rva": "0xcf6c80",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7?$ScriptPrototype@VNumberObject@@@@6BCollectedBase@@@",
+        "rva": "0x1a338f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7?$ScriptPrototype@VNumberObject@@@@6BGASObjectInterface@@@",
+        "rva": "0x1a33938",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7?$ScriptPrototype@VNumberObject@@@@6B@",
+        "rva": "0x1a339e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Attachd13210@GASPrototypeBase@@QEAAXPEAVGASObject@@PEAVGASStringContext@@AEBUFunctionRef@@@Z",
+        "rva": "0xd13210",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7?$BuiltinPrototype@VNumberObject@@$1?g_functions1a33720@@3QBUNameFunction@@B@@6BCollectedBase@@@",
+        "rva": "0x1a339e8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_functions1a33720@@3QBUNameFunction@@B",
+        "rva": "0x1a33720",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7?$BuiltinPrototype@VNumberObject@@$1?g_functions1a33720@@3QBUNameFunction@@B@@6BGASObjectInterface@@@",
+        "rva": "0x1a33a30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7?$BuiltinPrototype@VNumberObject@@$1?g_functions1a33720@@3QBUNameFunction@@B@@6B@",
+        "rva": "0x1a33ad8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AddFunctionsd13360@GASPrototypeBase@@QEAAXPEAVGASObject@@PEAVGASStringContext@@PEBUNameFunction@@AEBUMemberFlags@@@Z",
+        "rva": "0xd13360",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

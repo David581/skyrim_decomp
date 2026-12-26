@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/ca8495d0f9db228b834f0e0c565010a5c2d71ad8107d6f34f1a18e8e7d8d9070.json",
+  "versions": [
+    {
+      "sha256": "ca8495d0f9db228b834f0e0c565010a5c2d71ad8107d6f34f1a18e8e7d8d9070",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?Function6f31a0@ActorProcess@@QEAAXPEAVTESObjectREFR@@@Z",
+        "_Init_thread_epoch",
+        "?manager@?1??GetDefaultObjectManager@@YAPEAVBGSDefaultObjectManager@@XZ@4V2@A",
+        "??_7TESActionData@@6B@",
+        "?$TSS0@?1??GetDefaultObjectManager@@YAPEAVBGSDefaultObjectManager@@XZ@4HA",
+        "??0ActionInput@@QEAA@IPEAVTESObjectREFR@@PEAVBGSAction@@0@Z",
+        "??0ActionOutput@@QEAA@XZ",
+        "?Process@TESActionData@@UEAA_NXZ",
+        "??_7BGSActionData@@6B@",
+        "??1BSFixedString@@QEAA@XZ",
+        "??1ActionInput@@UEAA@XZ",
+        "_Init_thread_header",
+        "??0BGSDefaultObjectManager@@QEAA@XZ",
+        "??__Fmanager@?1??GetDefaultObjectManager@@YAPEAVBGSDefaultObjectManager@@XZ@YAXXZ",
+        "atexit",
+        "_Init_thread_footer",
+        "??1TESActionData@@UEAA@XZ",
+        "_Init_thread_abort"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__imp_Sleep": {
+      "rva": 24937544,
+      "size": null
+    },
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "?ReleaseQueries@BGSDecalManager_1fff20@@QEAAXXZ": {
+      "rva": 2096928,
+      "size": 224
+    },
+    "?g_decalLock_21a3df0@@3JA": {
+      "rva": 35274224,
+      "size": null
+    },
+    "?g_renderer_3331f40@@3VRenderer_1fff20@@A": {
+      "rva": 53681984,
+      "size": null
+    },
+    "?Lock@Renderer_1fff20@@QEAAXXZ": {
+      "rva": 16817392,
+      "size": null
+    },
+    "?ReleaseQuery@Renderer_1fff20@@QEAAXPEAX@Z": {
+      "rva": 16844448,
+      "size": null
+    },
+    "?Unlock@Renderer_1fff20@@QEAAXXZ": {
+      "rva": 16817424,
+      "size": null
+    },
+    "??1SpinGuard_1fff20@@QEAA@XZ": {
+      "rva": 1860112,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__imp_Sleep",
+        "rva": "0x17c8448",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ReleaseQueries@BGSDecalManager_1fff20@@QEAAXXZ",
+        "rva": "0x1fff20",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_decalLock_21a3df0@@3JA",
+        "rva": "0x21a3df0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_renderer_3331f40@@3VRenderer_1fff20@@A",
+        "rva": "0x3331f40",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Lock@Renderer_1fff20@@QEAAXXZ",
+        "rva": "0x1009cf0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ReleaseQuery@Renderer_1fff20@@QEAAXPEAX@Z",
+        "rva": "0x10106a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Unlock@Renderer_1fff20@@QEAAXXZ",
+        "rva": "0x1009d10",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1SpinGuard_1fff20@@QEAA@XZ",
+        "rva": "0x1c6210",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

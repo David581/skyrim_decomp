@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/520ec2749639563cf2b7b2831f450c585738ac599fd8d8877a3096de7526cc2c.json",
+  "versions": [
+    {
+      "sha256": "520ec2749639563cf2b7b2831f450c585738ac599fd8d8877a3096de7526cc2c",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?Create@MovementMessagePlayIdle@@SAPEAV1@PEAX@Z",
+        "_Init_thread_epoch",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??_7MovementMessagePlayIdle@@6B@",
+        "?$TSS0@?1??NoName@@YAAEBVBSFixedString@@XZ@4HA",
+        "?name@?1??NoName@@YAAEBVBSFixedString@@XZ@4V2@A",
+        "??0BSFixedString@@QEAA@AEBV0@@Z",
+        "?Function1218830@Obj1218830@@QEAAAEAV1@XZ",
+        "_Init_thread_header",
+        "??_C@_00CNPNBAHC@@",
+        "??0BSFixedString@@QEAA@PEBD@Z",
+        "??__Fname@?1??NoName@@YAAEBVBSFixedString@@XZ@YAXXZ",
+        "atexit",
+        "_Init_thread_footer",
+        "??3@YAXPEAX_K@Z",
+        "??1MovementMessage@@UEAA@XZ",
+        "??1IdleName@@QEAA@XZ",
+        "_Init_thread_abort"
+      ]
+    }
+  ]
+}

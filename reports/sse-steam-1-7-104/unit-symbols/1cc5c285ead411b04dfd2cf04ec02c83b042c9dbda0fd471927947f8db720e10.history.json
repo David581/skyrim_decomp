@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/1cc5c285ead411b04dfd2cf04ec02c83b042c9dbda0fd471927947f8db720e10.json",
+  "versions": [
+    {
+      "sha256": "1cc5c285ead411b04dfd2cf04ec02c83b042c9dbda0fd471927947f8db720e10",
+      "base": null,
+      "added": [
+        "__GSHandlerCheck_EH",
+        "__std_terminate",
+        "?Read@GetReleaseNotesRequest_135b8c0@@UEAA?AV?$ObjectOwner@VBaseCallback@bnet@@@@AEAVServiceReply@@@Z",
+        "__security_cookie",
+        "?Function135bc70@GetReleaseNotesRequest_135b8c0@@QEAAXAEAVServiceReply@@@Z",
+        "?Function133fbb0@@YA_KHH_K@Z",
+        "?Function13e0e90@Obj13e0e90@@QEBA_NXZ",
+        "?HttpResponse_GetData@@YAPEAXPEAUHttpResponse13e05f0@@@Z",
+        "Text_1af2d60",
+        "?FindJson_13e6bd0@@YAHPEAXPEBDPEAPEAX@Z",
+        "Text_1af2d78",
+        "gLogChannel_20d5040",
+        "LogFilter_128c360",
+        "LogConsoleEn_128c380",
+        "LogVerbosity_128c340",
+        "Text_1af5680",
+        "LogConsole_12d7c70",
+        "LogSinkEn_128c1a0",
+        "LogSink_12d7cb0",
+        "?gGlobalAllocFn@@3P6APEAX_K@ZEA",
+        "memset",
+        "??1PlatformReleaseNotes@@QEAA@XZ",
+        "??0PlatformReleaseNotes@@QEAA@XZ",
+        "??_L@YAXPEAX_K1P6AX0@Z2@Z",
+        "?Function135b0f0@@YAXPEAX@Z",
+        "?Convert_13ffe80@@YAXPEAXPEAV?$array@VPlatformReleaseNotes@@$0M@@std@@PEAUJsonFieldExtractors1JsonErrorState@@PEAUJsonFieldExtractors1JsonErrorBuf@@@Z",
+        "?Function1309e30@@YAXPEAX@Z",
+        "__security_check_cookie",
+        "??1?$ObjectOwner@V?$array@VPlatformReleaseNotes@@$0M@@std@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

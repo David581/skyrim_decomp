@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?Resize@?$WordMapaa6d30@_K@@QEAAXAEAVhkMemoryAllocator@@H@Z": {
+      "rva": 11169072,
+      "size": 232
+    },
+    "?Resize@?$WordMapaa6d30@I@@QEAAXAEAVhkMemoryAllocator@@H@Z": {
+      "rva": 13078032,
+      "size": 232
+    },
+    "?Insert@?$WordMapaa6d30@_K@@QEAA_NAEAVhkMemoryAllocator@@_K1@Z": {
+      "rva": 11168352,
+      "size": null
+    },
+    "?Insert@?$WordMapaa6d30@I@@QEAA_NAEAVhkMemoryAllocator@@_KI@Z": {
+      "rva": 13075984,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?Resize@?$WordMapaa6d30@_K@@QEAAXAEAVhkMemoryAllocator@@H@Z",
+        "rva": "0xaa6d30",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Resize@?$WordMapaa6d30@I@@QEAAXAEAVhkMemoryAllocator@@H@Z",
+        "rva": "0xc78e10",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Insert@?$WordMapaa6d30@_K@@QEAA_NAEAVhkMemoryAllocator@@_K1@Z",
+        "rva": "0xaa6a60",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Insert@?$WordMapaa6d30@I@@QEAA_NAEAVhkMemoryAllocator@@_KI@Z",
+        "rva": "0xc78610",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

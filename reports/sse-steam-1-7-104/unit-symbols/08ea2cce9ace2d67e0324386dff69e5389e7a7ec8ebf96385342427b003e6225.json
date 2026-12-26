@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?SaveAddedEntries@TESLeveledList_1ea3a0@@QEAAXPEAUSaveBuffer_1ea3a0@@@Z": {
+      "rva": 2007968,
+      "size": 233
+    },
+    "?Write_639f00@SaveBuffer_1ea3a0@@QEAAXPEBXIII@Z": {
+      "rva": 6528768,
+      "size": null
+    },
+    "?SaveForm_639b00@SaveBuffer_1ea3a0@@QEAAXPEAUForm_1ea3a0@@I@Z": {
+      "rva": 6527744,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?SaveAddedEntries@TESLeveledList_1ea3a0@@QEAAXPEAUSaveBuffer_1ea3a0@@@Z",
+        "rva": "0x1ea3a0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Write_639f00@SaveBuffer_1ea3a0@@QEAAXPEBXIII@Z",
+        "rva": "0x639f00",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SaveForm_639b00@SaveBuffer_1ea3a0@@QEAAXPEAUForm_1ea3a0@@I@Z",
+        "rva": "0x639b00",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/94494a97905802581d5f1c8e836094449108ade8442d766f913ea5ad2fda63af.json",
+  "versions": [
+    {
+      "sha256": "94494a97905802581d5f1c8e836094449108ade8442d766f913ea5ad2fda63af",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?ComputeDistanceFromPathAndGoal@ActorMover792160@@QEBA_NAEBVBSPathingLocation@@AEAUDistanceFromPointToPathInfo@@@Z",
+        "?CurrentMovementController@Actor792160@@QEBAAEBQEAVMovementControllerNPC792160@@XZ",
+        "?g_movementInterfaceKey3350988@@3UMovementInterfaceKey@@B",
+        "?ComputeDistanceFromPathAndGoal@BSPathingSolution792160@@QEAA_NAEBVBSPathingLocation@@AEAUDistanceFromPointToPathInfo@@@Z",
+        "??1BSPathingSolution792160@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z",
+        "??1MovementControllerRef792160@@QEAA@XZ",
+        "??1?$BSTSmartPointer@VBSPathingSolution792160@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

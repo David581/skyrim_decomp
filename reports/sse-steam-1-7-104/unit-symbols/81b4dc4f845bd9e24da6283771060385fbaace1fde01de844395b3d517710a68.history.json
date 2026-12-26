@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/81b4dc4f845bd9e24da6283771060385fbaace1fde01de844395b3d517710a68.json",
+  "versions": [
+    {
+      "sha256": "81b4dc4f845bd9e24da6283771060385fbaace1fde01de844395b3d517710a68",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?PursueWithFourParameters@TESCustomPackageData49f360@@QEAAXXZ",
+        "?PursueWithThreeParameters@TESCustomPackageData49f360@@QEAAXXZ",
+        "?g_text18cf178@@3QBDB",
+        "??0FixedString49f360@@QEAA@PEBD@Z",
+        "?CreateProcedure472700@@YAPEAVProcedureBase49f360@@AEBVFixedString49f360@@@Z",
+        "??1FixedString49f360@@QEAA@XZ",
+        "?g_procedureItemName@@3VFixedString49f360@@B",
+        "?CreateTreeItem48d100@@YAPEAVProcedureTreeItem49f360@@AEBVFixedString49f360@@@Z",
+        "?SetProcedure@ProcedureTreeItem49f360@@QEAAXPEAVProcedureBase49f360@@@Z",
+        "?StoreUIDs@ParameterArray49f360@@QEAAXPEBVBGSPackageDataList49f360@@@Z",
+        "?SetParamByUID@ParameterArray49f360@@QEAAXIE@Z"
+      ]
+    }
+  ]
+}

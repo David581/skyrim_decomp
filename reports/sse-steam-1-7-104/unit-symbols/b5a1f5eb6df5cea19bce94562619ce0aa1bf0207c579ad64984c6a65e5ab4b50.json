@@ -1,0 +1,155 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "__std_terminate": {
+      "rva": 22714318,
+      "size": 6
+    },
+    "?FreeFunction_7da400@@YAPEAXPEAX0II00_N@Z": {
+      "rva": 8233984,
+      "size": 245
+    },
+    "?FreeFunction_7da500@@YAPEAXPEAX0II000_N@Z": {
+      "rva": 8234240,
+      "size": 258
+    },
+    "?g_animationFileSource31e09f8@@3PEAVAnimationFileSource31e09f8@@EA": {
+      "rva": 52300280,
+      "size": null
+    },
+    "?g_animationFileManager31e0b30@@3PEAVAnimationFileManagerSingleton@@EA": {
+      "rva": 52300592,
+      "size": null
+    },
+    "??0BSTArrayBase_ce0970@@QEAA@XZ": {
+      "rva": 13502832,
+      "size": null
+    },
+    "?CollectFiles@AnimationFileSource31e09f8@@QEAAXPEAX0AEAVAnimationFileList7da400@@@Z": {
+      "rva": 5520592,
+      "size": null
+    },
+    "?RequestFiles@AnimationFileManagerSingleton@@QEAAPEAXIAEBVAnimationFileList7da400@@IPEAX1_N@Z": {
+      "rva": 12481552,
+      "size": null
+    },
+    "?Free@BSScrapArrayAllocator@@QEAAXXZ": {
+      "rva": 13505008,
+      "size": null
+    },
+    "??1BSTArrayBase@@QEAA@XZ": {
+      "rva": 13503648,
+      "size": null
+    },
+    "??1AnimationFileList7da400@@QEAA@XZ": {
+      "rva": 1681616,
+      "size": null
+    },
+    "?RequestFilesWithResult@AnimationFileManagerSingleton@@QEAAPEAXIAEBVAnimationFileList7da400@@IPEAX11_N@Z": {
+      "rva": 12482000,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__std_terminate",
+        "rva": "0x15a97ce",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?FreeFunction_7da400@@YAPEAXPEAX0II00_N@Z",
+        "rva": "0x7da400",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?FreeFunction_7da500@@YAPEAXPEAX0II000_N@Z",
+        "rva": "0x7da500",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_animationFileSource31e09f8@@3PEAVAnimationFileSource31e09f8@@EA",
+        "rva": "0x31e09f8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_animationFileManager31e0b30@@3PEAVAnimationFileManagerSingleton@@EA",
+        "rva": "0x31e0b30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0BSTArrayBase_ce0970@@QEAA@XZ",
+        "rva": "0xce0970",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?CollectFiles@AnimationFileSource31e09f8@@QEAAXPEAX0AEAVAnimationFileList7da400@@@Z",
+        "rva": "0x543cd0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?RequestFiles@AnimationFileManagerSingleton@@QEAAPEAXIAEBVAnimationFileList7da400@@IPEAX1_N@Z",
+        "rva": "0xbe7410",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Free@BSScrapArrayAllocator@@QEAAXXZ",
+        "rva": "0xce11f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1BSTArrayBase@@QEAA@XZ",
+        "rva": "0xce0ca0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1AnimationFileList7da400@@QEAA@XZ",
+        "rva": "0x19a8d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?RequestFilesWithResult@AnimationFileManagerSingleton@@QEAAPEAXIAEBVAnimationFileList7da400@@IPEAX11_N@Z",
+        "rva": "0xbe75d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

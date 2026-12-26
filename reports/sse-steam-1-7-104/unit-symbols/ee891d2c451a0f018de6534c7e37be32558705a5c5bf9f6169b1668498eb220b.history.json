@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/ee891d2c451a0f018de6534c7e37be32558705a5c5bf9f6169b1668498eb220b.json",
+  "versions": [
+    {
+      "sha256": "ee891d2c451a0f018de6534c7e37be32558705a5c5bf9f6169b1668498eb220b",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?UpdateTarget@FlameProjectile_802230@@QEAAXXZ",
+        "?GetSmartPointer@?$BSPointerHandleManagerInterface@VRef_802230@@@@SA_NAEBV?$BSPointerHandle@VRef_802230@@@@AEAV?$NiPointer@VRef_802230@@@@@Z",
+        "?IsKnockedDown@Actor_802230@@QEAA_NXZ",
+        "?Check_6c8a60@Actor_802230@@QEAA_NXZ",
+        "?Apply_7f6360@Ref_802230@@QEAAXPEAVFlameProjectile_802230@@@Z",
+        "??1?$BSPointerHandleSmartPointer@V?$BSPointerHandleManagerInterface@VRef_802230@@@@@@QEAA@XZ",
+        "??1?$NiPointer@VRef_802230@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

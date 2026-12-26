@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/38e2b3c7f73a90b7d5a2f8262556492b52f68c8616ae4ba3a3914254ac443f3d.json",
+  "versions": [
+    {
+      "sha256": "38e2b3c7f73a90b7d5a2f8262556492b52f68c8616ae4ba3a3914254ac443f3d",
+      "base": null,
+      "added": [
+        "?Function2e57b0@@YA_NPEAUSceneObject_2e57b0@@@Z",
+        "?g_collisionType_2e57b0@@3UTypeInfo_2e57b0@@B",
+        "?IsActive@Body_2e57b0@@QEBA?AUFlag_2e57b0@@XZ"
+      ]
+    }
+  ]
+}

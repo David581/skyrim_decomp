@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?ProcessButton@DirectionHandler_960e50@@QEAA_NPEAVButtonEvent_960e50@@@Z": {
+      "rva": 9834064,
+      "size": 360
+    },
+    "?g_userEvents32048d0@@3PEAUUserEvents_960e50@@EA": {
+      "rva": 52447440,
+      "size": null
+    },
+    "?Function9623d0@DirectionHandler_960e50@@QEAA_NM@Z": {
+      "rva": 9839568,
+      "size": null
+    },
+    "?Function961f70@DirectionHandler_960e50@@QEAAXII@Z": {
+      "rva": 9838448,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?ProcessButton@DirectionHandler_960e50@@QEAA_NPEAVButtonEvent_960e50@@@Z",
+        "rva": "0x960e50",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_userEvents32048d0@@3PEAUUserEvents_960e50@@EA",
+        "rva": "0x32048d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function9623d0@DirectionHandler_960e50@@QEAA_NM@Z",
+        "rva": "0x9623d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function961f70@DirectionHandler_960e50@@QEAAXII@Z",
+        "rva": "0x961f70",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

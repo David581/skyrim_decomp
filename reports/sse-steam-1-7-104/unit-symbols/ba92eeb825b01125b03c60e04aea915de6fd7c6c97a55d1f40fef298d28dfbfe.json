@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__real@3f800000": {
+      "rva": 28687912,
+      "size": null
+    },
+    "??0hkpMotion@@QEAA@AEBUhkVector4@@0_N@Z": {
+      "rva": 11858896,
+      "size": 218
+    },
+    "??_7hkpMotion@@6B@": {
+      "rva": 27178064,
+      "size": null
+    },
+    "?initMotionState@hkMotionState@@QEAAXAEBUhkVector4@@0@Z": {
+      "rva": 12591968,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__real@3f800000",
+        "rva": "0x1b5be28",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0hkpMotion@@QEAA@AEBUhkVector4@@0_N@Z",
+        "rva": "0xb4f3d0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7hkpMotion@@6B@",
+        "rva": "0x19eb450",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?initMotionState@hkMotionState@@QEAAXAEBUhkVector4@@0@Z",
+        "rva": "0xc02360",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

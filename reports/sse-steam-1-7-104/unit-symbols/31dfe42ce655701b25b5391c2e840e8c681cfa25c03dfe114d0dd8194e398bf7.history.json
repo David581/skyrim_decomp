@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/31dfe42ce655701b25b5391c2e840e8c681cfa25c03dfe114d0dd8194e398bf7.json",
+  "versions": [
+    {
+      "sha256": "31dfe42ce655701b25b5391c2e840e8c681cfa25c03dfe114d0dd8194e398bf7",
+      "base": null,
+      "added": [
+        "?Register@?$ScriptClassSetup@VGASTextSnapshotCtorFunction@@VTextSnapshotPrototype@@@@SA?AUFunctionRef@@PEAVGASGlobalContext@@@Z",
+        "??0GASCFunctionObject@@QEAA@PEAVGASStringContext@@P6AXXZ@Z",
+        "??_7GASTextSnapshotCtorFunction@@6BCollectedBase@@@",
+        "??_7GASTextSnapshotCtorFunction@@6BGASObjectInterface@@@",
+        "?FindPrototyped27de0@GASGlobalContext@@QEAAPEAVGASObject@@H@Z",
+        "??0GASObject@@QEAA@PEAVGASStringContext@@@Z",
+        "??_7TextSnapshotObject@@6BCollectedBase@@@",
+        "??_7TextSnapshotObject@@6BGASObjectInterface@@@",
+        "??0GFxStaticTextCharacter@@QEAA@XZ",
+        "??1GASValue@@QEAA@XZ",
+        "?ReleaseNodecf6c80@CollectedBase@@QEAAXXZ",
+        "??_7?$ScriptPrototype@VTextSnapshotObject@@@@6BCollectedBase@@@",
+        "??_7?$ScriptPrototype@VTextSnapshotObject@@@@6BGASObjectInterface@@@",
+        "??_7?$ScriptPrototype@VTextSnapshotObject@@@@6B@",
+        "?Attachd13210@GASPrototypeBase@@QEAAXPEAVGASObject@@PEAVGASStringContext@@AEBUFunctionRef@@@Z",
+        "??_7TextSnapshotPrototype@@6BCollectedBase@@@",
+        "?g_functions1a37bf0@@3QBUNameFunction@@B",
+        "??_7TextSnapshotPrototype@@6BGASObjectInterface@@@",
+        "??_7TextSnapshotPrototype@@6B@",
+        "?AddFunctionsd13360@GASPrototypeBase@@QEAAXPEAVGASObject@@PEAVGASStringContext@@PEBUNameFunction@@AEBUMemberFlags@@@Z",
+        "?Insertd1bc20@PrototypeTable@@AEAAXPEAXAEBUEntry@1@_K@Z",
+        "??0GASValue@@QEAA@AEBUFunctionRef@@@Z"
+      ]
+    }
+  ]
+}

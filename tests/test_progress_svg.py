@@ -10,6 +10,7 @@ from unittest import mock
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'tools'))
 import build_progress_svg as gen
+from scoped_memo import memo_scope  # noqa: E402
 import record_store
 
 ROOT = gen.ROOT
@@ -30,6 +31,25 @@ class ProgressSvgTests(unittest.TestCase):
                 mock.patch.object(gen, 'stats', return_value=cls.stats):
             cls.svg = gen.render(ROOT)
             cls.map = gen.render_map(ROOT)
+
+    def test_pictures_with_a_scope_map_match_full_stats_without_opening_records(self):
+        with mock.patch.object(gen, 'load', return_value=(self.progress, self.scope)) as load, \
+                mock.patch.object(gen, 'units_of', side_effect=AssertionError('unexpected record read')):
+            self.assertEqual(gen.render_both(ROOT), (self.svg, self.map))
+        load.assert_called_once_with(ROOT)
+
+    def test_a_new_pair_reads_the_new_inventory_and_a_missing_map_uses_unit_names(self):
+        fn = dict(rva=0x1000, size=4, status='matched')
+        before = dict(target_build_id='test', functions=[])
+        after = dict(before, functions=[fn])
+        scope = dict(self.scope, map=None)
+        with mock.patch.object(gen, 'load', side_effect=[(before, self.scope), (after, self.scope), (after, scope)]), \
+                mock.patch.object(gen, 'units_of', return_value=[('forms', 'TESNPC')]) as units, memo_scope():
+            self.assertNotIn('of the 1 accepted functions', gen.render_both(ROOT)[1])
+            self.assertIn('of the 1 accepted functions', gen.render_both(ROOT)[1])
+            units.assert_not_called()
+            gen.render_both(ROOT)
+        units.assert_called_once_with([fn], ROOT)
 
     def test_the_tracked_map_and_the_scope_file_describe_one_table(self):
         smap = self.scope['map']
@@ -470,10 +490,21 @@ class UnitReadOrderTests(unittest.TestCase):
 
     def test_two_pictures_in_one_scope_read_the_records_once(self):
         def twice():
-            with gen.memo_scope():
+            with memo_scope():
                 return gen.units_of(self.fns, self.root), gen.units_of(self.fns, self.root)
         (first, second), reads = self.count_decompressions(twice)
         self.assertEqual((first, reads), (second, 3))
+
+    def test_a_later_run_reads_only_the_shard_that_changed(self):
+        units = lambda: gen.units_of(self.fns, self.root)  # noqa: E731
+        before, reads = self.count_decompressions(units)
+        self.assertEqual((reads, self.count_decompressions(units)), (3, (before, 0)))
+        moved = Path(self.fns[0]['report'])
+        pack = self.root / 'reports/b1/packs' / f'{"-".join(record_store.shard_of(moved.name))}.xz'
+        entries = record_store.expand_payload(f'reports/b1/packs/{pack.name}', pack.read_bytes())
+        pack.write_bytes(record_store.encode({Path(name).name: text for name, text in entries} | {
+            moved.name: '{"source": {"compiled": "reconstruction/Gamma/New.cpp"}}'}))
+        self.assertEqual(self.count_decompressions(units), ([('Gamma', 'New')] + before[1:], 1))
 
     def test_a_function_without_a_usable_record_has_no_known_unit(self):
         (self.root / 'reports/b1/0x900000.json').write_text('[]')

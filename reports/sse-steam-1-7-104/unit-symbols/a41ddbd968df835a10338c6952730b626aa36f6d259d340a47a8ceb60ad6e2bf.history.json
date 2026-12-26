@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/a41ddbd968df835a10338c6952730b626aa36f6d259d340a47a8ceb60ad6e2bf.json",
+  "versions": [
+    {
+      "sha256": "a41ddbd968df835a10338c6952730b626aa36f6d259d340a47a8ceb60ad6e2bf",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Slot37@bhkConstraintChain@@UEAA_NPEAVbhkWorld@@_N@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?LockForWrite@bhkWorld@@QEAAXXZ",
+        "??0hkOstream@@QEAA@PEAXHUhkBool@@@Z",
+        "?g_warning1a861a0@@3QBDB",
+        "??6hkOstream@@QEAAAEAV0@PEBD@Z",
+        "?g_hkError@@3PEAVhkError@@EA",
+        "?g_sourceFile1a973c0@@3QBDB",
+        "??1hkOstream@@UEAA@XZ",
+        "?Function104b6d0@bhkWorld@@QEAAPEAVhkpWorldObject@@XZ",
+        "?UnlockForWrite@bhkWorld@@QEAAXXZ",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??1WorldLock@@QEAA@XZ"
+      ]
+    }
+  ]
+}

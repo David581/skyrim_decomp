@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/a1a72979d70c81cf6310524a5d2110048d275f98ce018214729988653be96f69.json",
+  "versions": [
+    {
+      "sha256": "a1a72979d70c81cf6310524a5d2110048d275f98ce018214729988653be96f69",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Trigger@ImageSpaceModifierInstanceForm@@SAPEAV1@PEAVTESImageSpaceModifier@@MPEAVNiAVObject@@@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "?g_defaultIModDuration@@3MB",
+        "??0ImageSpaceModifierInstanceForm@@QEAA@PEAVTESImageSpaceModifier@@MMPEAVNiAVObject@@@Z",
+        "?g_TES@@3PEAUTESModifiersHolder@@EA",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z",
+        "??1?$NiPointer@VImageSpaceModifierInstance@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

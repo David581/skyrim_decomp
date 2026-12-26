@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "__std_terminate": {
+      "rva": 22714318,
+      "size": 6
+    },
+    "?Function47a480@BGSProcedurePatrol_47a480@@QEBAXAEBUPatrolContext_47a480@@@Z": {
+      "rva": 4695168,
+      "size": 190
+    },
+    "?Helper_6a6c90@Actor_47a480@@QEAAXXZ": {
+      "rva": 6974608,
+      "size": null
+    },
+    "?GetHandle_7bc520@PatrolState_47a480@@QEBAPEAV?$BSPointerHandle@VRef_47a480@@@@PEAV2@@Z": {
+      "rva": 8111392,
+      "size": null
+    },
+    "?GetSmartPointer@?$HandleManager17ebe0@VRef_47a480@@@@SA_NAEBV?$BSPointerHandle@VRef_47a480@@@@AEAV?$NiPointer@VRef_47a480@@@@@Z": {
+      "rva": 1567712,
+      "size": null
+    },
+    "?Helper_6f5500@ActorProcess_47a480@@QEAAXM@Z": {
+      "rva": 7296256,
+      "size": null
+    },
+    "??1?$BSPointerHandleSmartPointer@V?$HandleManager17ebe0@VRef_47a480@@@@@@QEAA@XZ": {
+      "rva": 1553952,
+      "size": null
+    },
+    "??1?$NiPointer@VRef_47a480@@@@QEAA@XZ": {
+      "rva": 1555616,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__std_terminate",
+        "rva": "0x15a97ce",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function47a480@BGSProcedurePatrol_47a480@@QEBAXAEBUPatrolContext_47a480@@@Z",
+        "rva": "0x47a480",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Helper_6a6c90@Actor_47a480@@QEAAXXZ",
+        "rva": "0x6a6c90",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetHandle_7bc520@PatrolState_47a480@@QEBAPEAV?$BSPointerHandle@VRef_47a480@@@@PEAV2@@Z",
+        "rva": "0x7bc520",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetSmartPointer@?$HandleManager17ebe0@VRef_47a480@@@@SA_NAEBV?$BSPointerHandle@VRef_47a480@@@@AEAV?$NiPointer@VRef_47a480@@@@@Z",
+        "rva": "0x17ebe0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Helper_6f5500@ActorProcess_47a480@@QEAAXM@Z",
+        "rva": "0x6f5500",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$BSPointerHandleSmartPointer@V?$HandleManager17ebe0@VRef_47a480@@@@@@QEAA@XZ",
+        "rva": "0x17b620",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$NiPointer@VRef_47a480@@@@QEAA@XZ",
+        "rva": "0x17bca0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

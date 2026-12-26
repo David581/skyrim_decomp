@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/f59fe07c56fca3f2845fb0dc6edd143664e04411642dcedb2877c86e188bdcc5.json",
+  "versions": [
+    {
+      "sha256": "f59fe07c56fca3f2845fb0dc6edd143664e04411642dcedb2877c86e188bdcc5",
+      "base": null,
+      "added": [
+        "?PushBack13e50f0@@YAXAEAVFixedVec13e50f0@@AEBUElem13e50f0@@@Z",
+        "?push_back@?$vector@UElem13e50f0@@V?$allocator@UElem13e50f0@@@std@@@std@@QEAAXAEBUElem13e50f0@@@Z",
+        "gLogChannel_20d5024",
+        "LogFilter_128c360",
+        "LogConsoleEn_128c380",
+        "LogVerbosity_128c340",
+        "?g_capacityExceeded_1acf9a0@@3QBDB",
+        "?g_fixedVectorWarning_1acf9f0@@3QBDB",
+        "LogConsole_12586a0",
+        "LogSinkEn_128c1a0",
+        "LogSink_12586e0",
+        "?_Reallocate_exactly@?$vector@UElem13e50f0@@V?$allocator@UElem13e50f0@@@std@@@std@@AEAAX_K@Z",
+        "??0SubA13e50f0@@QEAA@AEBU0@@Z",
+        "??0SubB13e50f0@@QEAA@AEBU0@@Z",
+        "??$_Emplace_reallocate@AEBUElem13e50f0@@@?$vector@UElem13e50f0@@V?$allocator@UElem13e50f0@@@std@@@std@@QEAAPEAUElem13e50f0@@QEAU2@AEBU2@@Z",
+        "??1SubB13e50f0@@QEAA@XZ",
+        "??1SubA13e50f0@@QEAA@XZ",
+        "?_Xlength@?$vector@UElem13e50f0@@V?$allocator@UElem13e50f0@@@std@@@std@@CAXXZ"
+      ]
+    }
+  ]
+}

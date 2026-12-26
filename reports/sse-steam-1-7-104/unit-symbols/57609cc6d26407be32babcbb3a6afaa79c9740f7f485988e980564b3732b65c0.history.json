@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/57609cc6d26407be32babcbb3a6afaa79c9740f7f485988e980564b3732b65c0.json",
+  "versions": [
+    {
+      "sha256": "57609cc6d26407be32babcbb3a6afaa79c9740f7f485988e980564b3732b65c0",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "??$_Pop_heap_hole_by_index@PEAVTextRecord13c24f0@@V1@UTextOrder13c1580@@@std@@YAXPEAVTextRecord13c24f0@@_J1$$QEAV1@UTextOrder13c1580@@@Z",
+        "?CompareTexts128ec10@@YAHPEBD0@Z",
+        "?gGlobalAllocFn@@3P6APEAX_K@ZEA",
+        "?gGlobalFreeFn@@3P6AXPEAX@ZEA",
+        "?append@?$FixedString@$0CI@$00$00V?$StdAllocator@D@impl@bnet@@@impl@bnet@@QEAAXPEBD_K@Z",
+        "?append@?$FixedString@$0EA@$00$0A@V?$StdAllocator@D@impl@bnet@@@impl@bnet@@QEAAXPEBD_K@Z",
+        "??4TextRecord13c24f0@@QEAAAEAV0@$$QEAV0@@Z",
+        "??$_Push_heap_by_index@PEAVTextRecord13c24f0@@V1@UTextOrder13c1580@@@std@@YAXPEAVTextRecord13c24f0@@_J1$$QEAV1@UTextOrder13c1580@@@Z"
+      ]
+    }
+  ]
+}

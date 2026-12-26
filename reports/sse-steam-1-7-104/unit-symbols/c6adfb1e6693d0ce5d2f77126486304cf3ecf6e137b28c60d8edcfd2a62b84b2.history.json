@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/c6adfb1e6693d0ce5d2f77126486304cf3ecf6e137b28c60d8edcfd2a62b84b2.json",
+  "versions": [
+    {
+      "sha256": "c6adfb1e6693d0ce5d2f77126486304cf3ecf6e137b28c60d8edcfd2a62b84b2",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?Function96b930@RaceSexMenu_96b930@@QEAAXXZ",
+        "?g_player_96b930@@3PEAUPlayer_96b930@@EA",
+        "?EnableGraph_972110@@YAIAEAV?$BSTSmartPointer@VCountedObject@@@@@Z",
+        "?VisitGraphs_9723f0@@YAXPEAVCountedObject@@P6AIAEAV?$BSTSmartPointer@VCountedObject@@@@@Z@Z",
+        "?g_graphVariable_32584f8@@3VBSFixedString@@A",
+        "?g_unk_20bb860@@3MA",
+        "?SetGraphVariableFloat@GraphHolder_96b930@@QEAA_NAEBVBSFixedString@@M@Z",
+        "??_7ThumbstickEvent@@6B@",
+        "??1BSFixedString@@QEAA@XZ",
+        "??_7InputEvent@@6B@",
+        "??1?$BSTSmartPointer@VCountedObject@@@@QEAA@XZ",
+        "??1ThumbstickEvent@@UEAA@XZ"
+      ]
+    }
+  ]
+}

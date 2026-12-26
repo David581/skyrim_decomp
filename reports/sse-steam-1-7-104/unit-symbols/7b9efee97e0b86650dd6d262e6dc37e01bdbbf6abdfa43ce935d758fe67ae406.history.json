@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/7b9efee97e0b86650dd6d262e6dc37e01bdbbf6abdfa43ce935d758fe67ae406.json",
+  "versions": [
+    {
+      "sha256": "7b9efee97e0b86650dd6d262e6dc37e01bdbbf6abdfa43ce935d758fe67ae406",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?SaveGame@SummonPlacementEffect@@UEAAXPEAVSummonSaveBuffer@@@Z",
+        "?SaveGame@SummonReferenceEffect@@UEAAXPEAVSummonSaveBuffer@@@Z",
+        "?SaveForm@SummonSaveBuffer@@QEAAXPEAXI@Z",
+        "?SaveDataEndian@SummonSaveBuffer@@QEAAXPEBXIII@Z",
+        "??_7SummonAnimSaveStream@@6B@",
+        "?ReserveSize@SummonSaveBuffer@@QEAAIXZ",
+        "?g_summonSaveLoadGame@@3PEAUSummonSaveLoadGame@@EA",
+        "?SaveAnimGraph@SummonAnimGraphHolder@@QEAAXPEAVSummonAnimSaveStream@@_N@Z",
+        "?WriteSize@SummonSaveBuffer@@QEAAXII@Z",
+        "??1SummonAnimSaveStream@@UEAA@XZ"
+      ]
+    }
+  ]
+}

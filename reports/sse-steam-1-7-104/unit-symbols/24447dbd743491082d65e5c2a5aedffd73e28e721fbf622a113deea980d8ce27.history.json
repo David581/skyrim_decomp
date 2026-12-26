@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/24447dbd743491082d65e5c2a5aedffd73e28e721fbf622a113deea980d8ce27.json",
+  "versions": [
+    {
+      "sha256": "24447dbd743491082d65e5c2a5aedffd73e28e721fbf622a113deea980d8ce27",
+      "base": null,
+      "added": [
+        "?Function1053180@NiAVObject_1053180@@SAXPEAU1@M@Z",
+        "?GetCollisionObject_1900a0@NiAVObject_1053180@@QEAAPEAUCollision_1053180@@XZ",
+        "?GetRigidBody_2fa190@@YAPEAURigidBody_1053180@@PEAUCollision_1053180@@@Z",
+        "?g_zeroVector_19ba670@@3UVector_1053180@@B",
+        "?SetLinearVelocity@RigidBody_1053180@@QEAAXAEBUVector_1053180@@@Z",
+        "?SetAngularVelocity@RigidBody_1053180@@QEAAXAEBUVector_1053180@@@Z"
+      ]
+    }
+  ]
+}

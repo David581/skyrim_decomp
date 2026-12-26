@@ -1,0 +1,166 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__real@3c23d70a": {
+      "rva": 28687824,
+      "size": null
+    },
+    "__ImageBase": {
+      "rva": 0,
+      "size": null
+    },
+    "__xmm@7fffffff7fffffff7fffffff7fffffff": {
+      "rva": 25089728,
+      "size": null
+    },
+    "?GetGenerateChance@TESRegionGrassObject_2541c0@@UEAAMAEBVNiPoint3_2541c0@@PEAVTESWorldSpace_2541c0@@_N@Z": {
+      "rva": 2441664,
+      "size": 740
+    },
+    "??0TESRegionPoint_2541c0@@QEAA@XZ": {
+      "rva": 2462096,
+      "size": null
+    },
+    "?g_dataHandler219ded8@@3PEAVTESDataHandler_2541c0@@EA": {
+      "rva": 35249880,
+      "size": null
+    },
+    "?CreateCellAtPosition@TESDataHandler_2541c0@@QEAAPEAVTESObjectCELL_2541c0@@MMPEAVTESWorldSpace_2541c0@@_N@Z": {
+      "rva": 1815680,
+      "size": null
+    },
+    "?GetLand@TESObjectCELL_2541c0@@QEAAPEAVTESObjectLAND_2541c0@@XZ": {
+      "rva": 2870256,
+      "size": null
+    },
+    "?Function2aaa70@TESObjectLAND_2541c0@@QEAAPEAVTESLandTexture_2541c0@@AEBVNiPoint3_2541c0@@@Z": {
+      "rva": 2796144,
+      "size": null
+    },
+    "?GetExteriorWaterHeight@TESObjectCELL_2541c0@@QEBAMXZ": {
+      "rva": 2878976,
+      "size": null
+    },
+    "?Function2b04b0@TESObjectLAND_2541c0@@QEAA_NAEBVNiPoint3_2541c0@@AEAM@Z": {
+      "rva": 2819248,
+      "size": null
+    },
+    "?Function2b1af0@TESObjectLAND_2541c0@@QEAA_NAEBVNiPoint3_2541c0@@AEAV2@1@Z": {
+      "rva": 2824944,
+      "size": null
+    },
+    "?Function258540@@YAMVNiPoint3_2541c0@@@Z": {
+      "rva": 2458944,
+      "size": null
+    },
+    "?Function2c4690@@YAMPEAVTESObjectCELL_2541c0@@PEAVTESRegionPoint_2541c0@@HPEAVTESRegionGrassObject_2541c0@@@Z": {
+      "rva": 2901648,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__real@3c23d70a",
+        "rva": "0x1b5bdd0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__ImageBase",
+        "rva": "0x0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__xmm@7fffffff7fffffff7fffffff7fffffff",
+        "rva": "0x17ed6c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetGenerateChance@TESRegionGrassObject_2541c0@@UEAAMAEBVNiPoint3_2541c0@@PEAVTESWorldSpace_2541c0@@_N@Z",
+        "rva": "0x2541c0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0TESRegionPoint_2541c0@@QEAA@XZ",
+        "rva": "0x259190",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_dataHandler219ded8@@3PEAVTESDataHandler_2541c0@@EA",
+        "rva": "0x219ded8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?CreateCellAtPosition@TESDataHandler_2541c0@@QEAAPEAVTESObjectCELL_2541c0@@MMPEAVTESWorldSpace_2541c0@@_N@Z",
+        "rva": "0x1bb480",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetLand@TESObjectCELL_2541c0@@QEAAPEAVTESObjectLAND_2541c0@@XZ",
+        "rva": "0x2bcbf0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function2aaa70@TESObjectLAND_2541c0@@QEAAPEAVTESLandTexture_2541c0@@AEBVNiPoint3_2541c0@@@Z",
+        "rva": "0x2aaa70",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetExteriorWaterHeight@TESObjectCELL_2541c0@@QEBAMXZ",
+        "rva": "0x2bee00",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function2b04b0@TESObjectLAND_2541c0@@QEAA_NAEBVNiPoint3_2541c0@@AEAM@Z",
+        "rva": "0x2b04b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function2b1af0@TESObjectLAND_2541c0@@QEAA_NAEBVNiPoint3_2541c0@@AEAV2@1@Z",
+        "rva": "0x2b1af0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function258540@@YAMVNiPoint3_2541c0@@@Z",
+        "rva": "0x258540",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function2c4690@@YAMPEAVTESObjectCELL_2541c0@@PEAVTESRegionPoint_2541c0@@HPEAVTESRegionGrassObject_2541c0@@@Z",
+        "rva": "0x2c4690",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

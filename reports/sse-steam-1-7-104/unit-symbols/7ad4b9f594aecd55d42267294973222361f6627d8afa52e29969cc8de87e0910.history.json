@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/7ad4b9f594aecd55d42267294973222361f6627d8afa52e29969cc8de87e0910.json",
+  "versions": [
+    {
+      "sha256": "7ad4b9f594aecd55d42267294973222361f6627d8afa52e29969cc8de87e0910",
+      "base": null,
+      "added": [
+        "?Callee9a0600@@YAXXZ",
+        "?g_unk9a0360_6@@3EA",
+        "?g_unk9a0360_0@@3EA",
+        "?g_unk9a0360_4@@3EA",
+        "?Callee9a0ba0@@YAXPEAVObj9a0360@@@Z",
+        "?g_global333d40a0@@3PEAUGlobal333d40a0@@EA",
+        "?g_waterAttached3258d20@@3_NA",
+        "?g_flag332e440@@3_NA",
+        "?g_flag20b3369@@3_NA",
+        "?AttachWater@BGSTerrainChunk_9a0600@@SAX_N@Z",
+        "?Function511630@@YAXE@Z",
+        "?Function505920@@YAXE@Z",
+        "?g_tes32303b8@@3PEAVTES@@EA",
+        "?PerformWeatherStateOp@Sky@@QEAAXW4WeatherStateOperation@1@@Z",
+        "?g_weatherWatcher21a36f0@@3PEAUWeatherWatcher21a36f0@@EA",
+        "?g_savedWeather3258d28@@3PEAVTESWeather@@EA",
+        "?g_savedFlag3258d25@@3_NA",
+        "?g_waterSystem21a05e8@@3PEAVTESWaterSystem@@EA",
+        "?Function14eeb00@Unk14eeb00@@QEAAX_K@Z",
+        "?ResetToBaseData@Global333d40a0@@QEAAXXZ",
+        "?g_savedLighting3258d30@@3PEAVBGSLightingTemplate@@EA",
+        "?Update@Sky@@QEAAXM@Z",
+        "?ClearStoredCloudTextures@Sky@@QEAAXXZ",
+        "?Function52cf60@TESWaterSystem@@QEAAPEAUWaterItem@@_N@Z",
+        "?g_unk9a0360_1@@3EA"
+      ]
+    }
+  ]
+}

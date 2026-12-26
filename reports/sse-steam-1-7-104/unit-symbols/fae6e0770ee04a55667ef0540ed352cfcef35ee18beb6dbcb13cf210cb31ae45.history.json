@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/fae6e0770ee04a55667ef0540ed352cfcef35ee18beb6dbcb13cf210cb31ae45.json",
+  "versions": [
+    {
+      "sha256": "fae6e0770ee04a55667ef0540ed352cfcef35ee18beb6dbcb13cf210cb31ae45",
+      "base": null,
+      "added": [
+        "__imp__invalid_parameter_noinfo_noreturn",
+        "?Function15cfde0@@YAXXZ",
+        "?g_registeredItems15cfde0@@3VRegisteredItemList15cfde0@@A",
+        "??3@YAXPEAX_K@Z",
+        "?Free@BSTArrayHeapAllocator@@QEAAXXZ"
+      ]
+    }
+  ]
+}

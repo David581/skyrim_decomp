@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/1165ea4b0d68e3436466ff54653c531f52997e3b9e216f26b0e1de2c35732fda.json",
+  "versions": [
+    {
+      "sha256": "1165ea4b0d68e3436466ff54653c531f52997e3b9e216f26b0e1de2c35732fda",
+      "base": null,
+      "added": [
+        "?SaveGame@Sky@@QEAAXPEAVBGSSaveGameBuffer@@@Z",
+        "?SaveForm@BGSSaveGameBuffer@@QEAAXPEAVTESForm@@I@Z",
+        "?SaveDataEndian@BGSSaveGameBuffer@@QEAAXPEBXIII@Z"
+      ]
+    }
+  ]
+}

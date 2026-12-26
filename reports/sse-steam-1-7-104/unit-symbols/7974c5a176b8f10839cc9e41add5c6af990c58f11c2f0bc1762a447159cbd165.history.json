@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/7974c5a176b8f10839cc9e41add5c6af990c58f11c2f0bc1762a447159cbd165.json",
+  "versions": [
+    {
+      "sha256": "7974c5a176b8f10839cc9e41add5c6af990c58f11c2f0bc1762a447159cbd165",
+      "base": null,
+      "added": [
+        "__imp_Sleep",
+        "__CxxFrameHandler3",
+        "?ReleaseQueries@BGSDecalManager_1fff20@@QEAAXXZ",
+        "?g_decalLock_21a3df0@@3JA",
+        "?g_renderer_3331f40@@3VRenderer_1fff20@@A",
+        "?Lock@Renderer_1fff20@@QEAAXXZ",
+        "?ReleaseQuery@Renderer_1fff20@@QEAAXPEAX@Z",
+        "?Unlock@Renderer_1fff20@@QEAAXXZ",
+        "??1SpinGuard_1fff20@@QEAA@XZ"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "__std_terminate": {
+      "rva": 22714318,
+      "size": 6
+    },
+    "?Function302ef0@TESObjectREFR_302ef0@@QEAAXAEBV?$BSPointerHandle@VTESObjectREFR_302ef0@@@@_N@Z": {
+      "rva": 3157744,
+      "size": 245
+    },
+    "?Function165560@ExtraDataList_302ef0@@QEBAXAEAV?$BSPointerHandle@VTESObjectREFR_302ef0@@@@@Z": {
+      "rva": 1463648,
+      "size": null
+    },
+    "?GetSmartPointer@?$BSPointerHandleManagerInterface@VTESObjectREFR_302ef0@@@@SA_NAEBV?$BSPointerHandle@VTESObjectREFR_302ef0@@@@AEAV?$NiPointer@VTESObjectREFR_302ef0@@@@@Z": {
+      "rva": 1568000,
+      "size": null
+    },
+    "?CreateRefHandle@TESObjectREFR_302ef0@@QEAAPEAV?$BSPointerHandle@VTESObjectREFR_302ef0@@@@PEAV2@@Z": {
+      "rva": 3104960,
+      "size": null
+    },
+    "?Function165ad0@ExtraDataList_302ef0@@QEAAXAEBV?$BSPointerHandle@VTESObjectREFR_302ef0@@@@@Z": {
+      "rva": 1465040,
+      "size": null
+    },
+    "?GetSmartPointer@?$HandleManager17ebe0@VTESObjectREFR_302ef0@@@@SA_NAEBV?$BSPointerHandle@VTESObjectREFR_302ef0@@@@AEAV?$NiPointer@VTESObjectREFR_302ef0@@@@@Z": {
+      "rva": 1567712,
+      "size": null
+    },
+    "?Function165660@ExtraDataList_302ef0@@QEAAXAEBV?$BSPointerHandle@VTESObjectREFR_302ef0@@@@@Z": {
+      "rva": 1463904,
+      "size": null
+    },
+    "??1?$BSPointerHandleSmartPointer@V?$BSPointerHandleManagerInterface@VTESObjectREFR_302ef0@@@@@@QEAA@XZ": {
+      "rva": 1553952,
+      "size": null
+    },
+    "??1?$BSPointerHandleSmartPointer@V?$HandleManager17ebe0@VTESObjectREFR_302ef0@@@@@@QEAA@XZ": {
+      "rva": 1553952,
+      "size": null
+    },
+    "??1?$NiPointer@VTESObjectREFR_302ef0@@@@QEAA@XZ": {
+      "rva": 1555616,
+      "size": null
+    }
+  },
+  "folds": [
+    [
+      "??1?$BSPointerHandleSmartPointer@V?$BSPointerHandleManagerInterface@VTESObjectREFR_302ef0@@@@@@QEAA@XZ",
+      "??1?$BSPointerHandleSmartPointer@V?$HandleManager17ebe0@VTESObjectREFR_302ef0@@@@@@QEAA@XZ"
+    ]
+  ],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__std_terminate",
+        "rva": "0x15a97ce",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function302ef0@TESObjectREFR_302ef0@@QEAAXAEBV?$BSPointerHandle@VTESObjectREFR_302ef0@@@@_N@Z",
+        "rva": "0x302ef0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function165560@ExtraDataList_302ef0@@QEBAXAEAV?$BSPointerHandle@VTESObjectREFR_302ef0@@@@@Z",
+        "rva": "0x165560",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetSmartPointer@?$BSPointerHandleManagerInterface@VTESObjectREFR_302ef0@@@@SA_NAEBV?$BSPointerHandle@VTESObjectREFR_302ef0@@@@AEAV?$NiPointer@VTESObjectREFR_302ef0@@@@@Z",
+        "rva": "0x17ed00",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?CreateRefHandle@TESObjectREFR_302ef0@@QEAAPEAV?$BSPointerHandle@VTESObjectREFR_302ef0@@@@PEAV2@@Z",
+        "rva": "0x2f60c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function165ad0@ExtraDataList_302ef0@@QEAAXAEBV?$BSPointerHandle@VTESObjectREFR_302ef0@@@@@Z",
+        "rva": "0x165ad0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetSmartPointer@?$HandleManager17ebe0@VTESObjectREFR_302ef0@@@@SA_NAEBV?$BSPointerHandle@VTESObjectREFR_302ef0@@@@AEAV?$NiPointer@VTESObjectREFR_302ef0@@@@@Z",
+        "rva": "0x17ebe0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function165660@ExtraDataList_302ef0@@QEAAXAEBV?$BSPointerHandle@VTESObjectREFR_302ef0@@@@@Z",
+        "rva": "0x165660",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$BSPointerHandleSmartPointer@V?$BSPointerHandleManagerInterface@VTESObjectREFR_302ef0@@@@@@QEAA@XZ",
+        "rva": "0x17b620",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$BSPointerHandleSmartPointer@V?$HandleManager17ebe0@VTESObjectREFR_302ef0@@@@@@QEAA@XZ",
+        "rva": "0x17b620",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$NiPointer@VTESObjectREFR_302ef0@@@@QEAA@XZ",
+        "rva": "0x17bca0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

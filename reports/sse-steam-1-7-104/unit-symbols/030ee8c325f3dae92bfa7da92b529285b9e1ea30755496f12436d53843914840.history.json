@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/030ee8c325f3dae92bfa7da92b529285b9e1ea30755496f12436d53843914840.json",
+  "versions": [
+    {
+      "sha256": "030ee8c325f3dae92bfa7da92b529285b9e1ea30755496f12436d53843914840",
+      "base": null,
+      "added": [
+        "?Read@PathingRequestClosestGoal@@UEAAXPEAVBSPathingStreamRead@@@Z",
+        "?Read@PathingRequest@@UEAAXPEAVBSPathingStreamRead@@@Z",
+        "?Resize@?$BSTArray@VBSPathingLocation@@@@QEAA_NI@Z",
+        "?Read@BSPathingLocation@@QEAAXAEAVBSPathingStreamRead@@@Z"
+      ]
+    }
+  ]
+}

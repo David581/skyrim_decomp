@@ -1,0 +1,287 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "__std_terminate": {
+      "rva": 22714318,
+      "size": 6
+    },
+    "??1JournalMenu@@UEAA@XZ": {
+      "rva": 10140848,
+      "size": 372
+    },
+    "??_7JournalMenu@@6BJournalMenuBase@@@": {
+      "rva": 26779032,
+      "size": null
+    },
+    "??_7JournalMenu@@6BJournalMenuInput@@@": {
+      "rva": 26779112,
+      "size": null
+    },
+    "??_7JournalMenu@@6BJournalMenuSink@@@": {
+      "rva": 26779184,
+      "size": null
+    },
+    "?g_journalMenuManager@@3PEAXEA": {
+      "rva": 52627968,
+      "size": null
+    },
+    "?JournalMenuSetOpen@@YAXPEAX_N@Z": {
+      "rva": 10005952,
+      "size": null
+    },
+    "?Remove@JournalMenuDelegate@@QEAAXPEAUJournalMenuPanel@@@Z": {
+      "rva": 18327952,
+      "size": null
+    },
+    "?g_journalMenuEvent@@3QBDB": {
+      "rva": 26779216,
+      "size": null
+    },
+    "?JournalMenuSend@@YAXPEBD@Z": {
+      "rva": 9654432,
+      "size": null
+    },
+    "?g_journalMenuInput@@3PEAXEA": {
+      "rva": 52297080,
+      "size": null
+    },
+    "?JournalMenuDetach@@YAXPEAXPEAUJournalMenuInput@@@Z": {
+      "rva": 9827712,
+      "size": null
+    },
+    "?JournalMenuGetSystem@@YAPEAUJournalMenuSystem@@XZ": {
+      "rva": 22646512,
+      "size": null
+    },
+    "?JournalMenuUnregister@@YAXPEAPEAXPEAUJournalMenuSink@@@Z": {
+      "rva": 1793808,
+      "size": null
+    },
+    "?g_journalMenuBlur@@3PEAXEA": {
+      "rva": 52625432,
+      "size": null
+    },
+    "?JournalMenuUnblur@@YAXPEAX@Z": {
+      "rva": 10013344,
+      "size": null
+    },
+    "??1JournalMenuLastPanel@@UEAA@XZ": {
+      "rva": 10116624,
+      "size": null
+    },
+    "??_7JournalMenuMiddlePanel@@6B@": {
+      "rva": 26771184,
+      "size": null
+    },
+    "??_7JournalMenuPanel@@6B@": {
+      "rva": 26687568,
+      "size": null
+    },
+    "??1JournalMenuRef@@UEAA@XZ": {
+      "rva": 13578496,
+      "size": null
+    },
+    "??1JournalMenuFirstPanel@@UEAA@XZ": {
+      "rva": 10097840,
+      "size": null
+    },
+    "??_7JournalMenuSink@@6B@": {
+      "rva": 25116272,
+      "size": null
+    },
+    "??_7JournalMenuInput@@6B@": {
+      "rva": 26149600,
+      "size": null
+    },
+    "??1JournalMenuBase@@UEAA@XZ": {
+      "rva": 18279808,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__std_terminate",
+        "rva": "0x15a97ce",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1JournalMenu@@UEAA@XZ",
+        "rva": "0x9abcb0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7JournalMenu@@6BJournalMenuBase@@@",
+        "rva": "0x1989d98",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7JournalMenu@@6BJournalMenuInput@@@",
+        "rva": "0x1989de8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7JournalMenu@@6BJournalMenuSink@@@",
+        "rva": "0x1989e30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_journalMenuManager@@3PEAXEA",
+        "rva": "0x3230a00",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?JournalMenuSetOpen@@YAXPEAX_N@Z",
+        "rva": "0x98adc0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Remove@JournalMenuDelegate@@QEAAXPEAUJournalMenuPanel@@@Z",
+        "rva": "0x117a990",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_journalMenuEvent@@3QBDB",
+        "rva": "0x1989e50",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?JournalMenuSend@@YAXPEBD@Z",
+        "rva": "0x9350a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_journalMenuInput@@3PEAXEA",
+        "rva": "0x31dfd78",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?JournalMenuDetach@@YAXPEAXPEAUJournalMenuInput@@@Z",
+        "rva": "0x95f580",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?JournalMenuGetSystem@@YAPEAUJournalMenuSystem@@XZ",
+        "rva": "0x1598ef0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?JournalMenuUnregister@@YAXPEAPEAXPEAUJournalMenuSink@@@Z",
+        "rva": "0x1b5f10",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_journalMenuBlur@@3PEAXEA",
+        "rva": "0x3230018",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?JournalMenuUnblur@@YAXPEAX@Z",
+        "rva": "0x98caa0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1JournalMenuLastPanel@@UEAA@XZ",
+        "rva": "0x9a5e10",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7JournalMenuMiddlePanel@@6B@",
+        "rva": "0x1987ef0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7JournalMenuPanel@@6B@",
+        "rva": "0x1973850",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1JournalMenuRef@@UEAA@XZ",
+        "rva": "0xcf3100",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1JournalMenuFirstPanel@@UEAA@XZ",
+        "rva": "0x9a14b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7JournalMenuSink@@6B@",
+        "rva": "0x17f3e70",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7JournalMenuInput@@6B@",
+        "rva": "0x18f02e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1JournalMenuBase@@UEAA@XZ",
+        "rva": "0x116ed80",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

@@ -1,0 +1,222 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__imp_TlsGetValue": {
+      "rva": 24937496,
+      "size": null
+    },
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "??0bhkConvexVerticesShape_10af440@@QEAA@PEAUbhkConvexVerticesShapeCinfo@@@Z": {
+      "rva": 17495104,
+      "size": 316
+    },
+    "?g_memoryContext_tls_0x768@@3IA": {
+      "kind": "thread-local",
+      "tls_offset": 1896,
+      "size": null
+    },
+    "??0bhkRefObject@@QEAA@XZ": {
+      "rva": 17310992,
+      "size": null
+    },
+    "??_7bhkShape@@6B@": {
+      "rva": 25325256,
+      "size": null
+    },
+    "?objectCount@bhkShape@@2IA": {
+      "rva": 53704792,
+      "size": null
+    },
+    "??_7bhkSphereRepShape_10af440@@6B@": {
+      "rva": 25329192,
+      "size": null
+    },
+    "?objectCount@bhkSphereRepShape_10af440@@2IA": {
+      "rva": 53704904,
+      "size": null
+    },
+    "??_7bhkConvexShape_10af440@@6B@": {
+      "rva": 25329632,
+      "size": null
+    },
+    "?objectCount@bhkConvexShape_10af440@@2IA": {
+      "rva": 53704928,
+      "size": null
+    },
+    "??_7bhkConvexVerticesShape_10af440@@6B@": {
+      "rva": 27838088,
+      "size": null
+    },
+    "?g_hkMemoryRouterTlsSlot@@3IA": {
+      "rva": 52799556,
+      "size": null
+    },
+    "??0hkpConvexVerticesShape@@QEAA@AEBUSpacedVectors@@AEBU?$hkArray@UhkVector4@@@@M@Z": {
+      "rva": 12822640,
+      "size": null
+    },
+    "?removeReference@hkpSphereRepShape@@QEAAXXZ": {
+      "rva": 11151216,
+      "size": null
+    },
+    "?objectCount@bhkConvexVerticesShape_10af440@@2IA": {
+      "rva": 53708944,
+      "size": null
+    },
+    "??1bhkConvexShape_10af440@@UEAA@XZ": {
+      "rva": 17316816,
+      "size": null
+    },
+    "??1AutoMemContext@@QEAA@XZ": {
+      "rva": 1340448,
+      "size": null
+    },
+    "??3hkpConvexVerticesShape@@SAXPEAX_K@Z": {
+      "rva": 17495680,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__imp_TlsGetValue",
+        "rva": "0x17c8418",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0bhkConvexVerticesShape_10af440@@QEAA@PEAUbhkConvexVerticesShapeCinfo@@@Z",
+        "rva": "0x10af440",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_memoryContext_tls_0x768@@3IA",
+        "tls_offset": "0x768",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from a tls: bind hint or the tls_0x<offset> name; the offset is the one the target code adds to the TLS block, the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0bhkRefObject@@QEAA@XZ",
+        "rva": "0x1082510",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7bhkShape@@6B@",
+        "rva": "0x1826ec8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?objectCount@bhkShape@@2IA",
+        "rva": "0x3337858",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7bhkSphereRepShape_10af440@@6B@",
+        "rva": "0x1827e28",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?objectCount@bhkSphereRepShape_10af440@@2IA",
+        "rva": "0x33378c8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7bhkConvexShape_10af440@@6B@",
+        "rva": "0x1827fe0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?objectCount@bhkConvexShape_10af440@@2IA",
+        "rva": "0x33378e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7bhkConvexVerticesShape_10af440@@6B@",
+        "rva": "0x1a8c688",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_hkMemoryRouterTlsSlot@@3IA",
+        "rva": "0x325a844",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0hkpConvexVerticesShape@@QEAA@AEBUSpacedVectors@@AEBU?$hkArray@UhkVector4@@@@M@Z",
+        "rva": "0xc3a870",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?removeReference@hkpSphereRepShape@@QEAAXXZ",
+        "rva": "0xaa2770",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?objectCount@bhkConvexVerticesShape_10af440@@2IA",
+        "rva": "0x3338890",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1bhkConvexShape_10af440@@UEAA@XZ",
+        "rva": "0x1083bd0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1AutoMemContext@@QEAA@XZ",
+        "rva": "0x147420",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??3hkpConvexVerticesShape@@SAXPEAX_K@Z",
+        "rva": "0x10af680",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

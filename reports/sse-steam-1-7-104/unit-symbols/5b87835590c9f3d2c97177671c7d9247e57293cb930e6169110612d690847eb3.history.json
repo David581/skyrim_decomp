@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/5b87835590c9f3d2c97177671c7d9247e57293cb930e6169110612d690847eb3.json",
+  "versions": [
+    {
+      "sha256": "5b87835590c9f3d2c97177671c7d9247e57293cb930e6169110612d690847eb3",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?LoadGame@BGSProcedureTreeSimultaneousExecState@@UEAAXPEAVBGSLoadGameBuffer@@PEAX@Z",
+        "?LoadVariable637e10@@YAIPEAVBGSLoadGameBuffer@@@Z",
+        "?Reserve@HeapStorage_79b410@@QEAA_NII@Z",
+        "?Grow@HeapStorage_79b410@@QEAA_NIIIII@Z",
+        "?Construct@SimChildArray@@QEAAXII@Z",
+        "?LoadDataEndian@BGSLoadGameBuffer@@QEAAXPEAXII@Z",
+        "?ReadBSFixedString637c30@@YAXPEAVBGSLoadGameBuffer@@PEAVBSFixedString@@@Z",
+        "?Get45adc0@ExecStateFactories@@SAPEAV1@XZ",
+        "?HashKeyce25f0@@YAXPEAIPEBX@Z",
+        "??1BSFixedString@@QEAA@XZ"
+      ]
+    }
+  ]
+}

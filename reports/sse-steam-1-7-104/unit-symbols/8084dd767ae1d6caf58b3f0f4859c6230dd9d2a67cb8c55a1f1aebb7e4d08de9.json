@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__ImageBase": {
+      "rva": 0,
+      "size": null
+    },
+    "?Function497580@TESPackage@@AEBAPEAVPackageLocation@@XZ": {
+      "rva": 4814208,
+      "size": 241
+    },
+    "?Function4a3480@PackageLocation@@QEAAHXZ": {
+      "rva": 4863104,
+      "size": null
+    },
+    "?GetProcedureDataPointer@TESPackage@@QEBAPEAXXZ": {
+      "rva": 4814128,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__ImageBase",
+        "rva": "0x0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function497580@TESPackage@@AEBAPEAVPackageLocation@@XZ",
+        "rva": "0x497580",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function4a3480@PackageLocation@@QEAAHXZ",
+        "rva": "0x4a3480",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetProcedureDataPointer@TESPackage@@QEBAPEAXXZ",
+        "rva": "0x497530",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

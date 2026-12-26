@@ -1,0 +1,228 @@
+{
+  "build": {
+    "added_flags": [
+      "/showIncludes"
+    ],
+    "claim": "Build facts are self-reported by each compile host (tools/verifier/unit_build.py build record). tools/check.py verifies only that they are present and consistent with the runs and the translation unit.",
+    "cleared_environment": [
+      "CL",
+      "EXTERNAL_INCLUDE",
+      "INCLUDE",
+      "LIB",
+      "LIBPATH",
+      "_CL_"
+    ],
+    "hosts": {
+      "mac-wine": {
+        "command_flags": [
+          "/nologo",
+          "/c",
+          "/O2",
+          "/MD",
+          "/GS-",
+          "/EHsc",
+          "/GR",
+          "/fp:precise",
+          "/Gy",
+          "/I",
+          "reconstruction",
+          "/showIncludes"
+        ],
+        "object_sha256": "b90b09364a6c5647e8106af2af91eb4fee0539d587b4ad0b8ed8e7fa23dcdee7",
+        "opened_equals_closure": true,
+        "repository_files_opened": [
+          "reconstruction/contrib_arrowprojectile/ArrowProjectile_7f4e80.cpp",
+          "reconstruction/contrib_arrowprojectile/ArrowProjectile_7f4e80.h",
+          "reconstruction/skyrim_shared/refs/BSPointerHandleLookup.h"
+        ]
+      }
+    }
+  },
+  "ci_confirmation": {
+    "base_sha": "a86808ad691f230d3cf51ba7b1b8c78dd63f953d",
+    "build_id": "sse-steam-1-7-104",
+    "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
+    "conclusion": "success",
+    "event": "pull_request",
+    "first_host": {
+      "host_id": "mac-wine",
+      "loader": "wine",
+      "machine": "maintainer-mac",
+      "os": "macos"
+    },
+    "head_sha": "095f3e35344b0d2289be1bb5025d2ea3cff35fac",
+    "host_id": "github-windows-native",
+    "job": "hash",
+    "kind": "pr-check-hash",
+    "layout_sha256": "8638bf8eb4c1859b30bbd8d024b13464fdd5377daddf1290ff6a746c0688e04b",
+    "loader": "native",
+    "machine": "github-hosted-windows",
+    "map_status": "pass",
+    "normalized_sha256": "e88410972be5eb0ff2e5b3b403afa86a7c26585ae12db4a0807a50fc06f1828a",
+    "os": "windows",
+    "recipe_sha256": "1698d9007b615136ca0b49cc9429352698c68e3ff6b29a322f01b867d3d843d2",
+    "result": "hash-match",
+    "run_attempt": 1,
+    "run_id": 51868112507,
+    "rva": "0x7f4e80",
+    "schema": 2,
+    "source_sha256": "0897fca7967e6956f7b3b8c84b28d92a01ec0072ddf2924302e32b150e692932",
+    "status": "pass",
+    "symbols": [
+      "?UpdateImpact@ArrowProjectile_7f4e80@@QEAAXXZ"
+    ],
+    "target": {
+      "extraction": "linked-reference-inference",
+      "layout_sha256": "8638bf8eb4c1859b30bbd8d024b13464fdd5377daddf1290ff6a746c0688e04b",
+      "normalized_sha256": "e88410972be5eb0ff2e5b3b403afa86a7c26585ae12db4a0807a50fc06f1828a",
+      "rva": 8343168,
+      "size": 264
+    },
+    "toolset": "MATCH",
+    "unit": "reconstruction/contrib_arrowprojectile/ArrowProjectile_7f4e80.cpp",
+    "workflow": ".github/workflows/pr-check.yml"
+  },
+  "drafter_model": "claude-opus-5-5",
+  "function_id": "sse-steam-1-7-104-0x7f4e80",
+  "match_record_schema": 2,
+  "notes": [
+    "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
+  ],
+  "recipe": {
+    "path": "reconstruction/recipes/msvc-19.16.27054-o2-reconstruction.json",
+    "sha256": "1698d9007b615136ca0b49cc9429352698c68e3ff6b29a322f01b867d3d843d2"
+  },
+  "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
+  "runs": [
+    {
+      "compared_on": "mac-wine",
+      "compiled_on": "mac-wine",
+      "report": {
+        "acceptance": "not-evaluated",
+        "candidate": {
+          "code_section_sha256": "4e71aaa5d8cb58fe37b50e13b976fd1f6cee843c1541568d34d9bcf8d329f26a",
+          "code_sections": 3,
+          "object_sha256": "b90b09364a6c5647e8106af2af91eb4fee0539d587b4ad0b8ed8e7fa23dcdee7"
+        },
+        "comparator": {
+          "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
+          "version": "0.6.1-runtime"
+        },
+        "contract_version": 2,
+        "coverage": {
+          "aliases_declared": [],
+          "code_bytes_by_reference": 20,
+          "code_bytes_exact": 244,
+          "code_bytes_total": 264,
+          "eh": {
+            "bytes": 120,
+            "handlers": {
+              "__CxxFrameHandler3": 1
+            },
+            "int_fields": 13,
+            "ref_fields": 13,
+            "structures": {
+              "funcinfo": 1,
+              "ip_to_state": 4,
+              "unwind_map_entry": 3
+            },
+            "type_names_compared": 0
+          },
+          "funclet_bytes_by_reference": 8,
+          "funclet_bytes_exact": 16,
+          "funclet_bytes_total": 24,
+          "funclet_end_evidence": {
+            "compared-code": 1,
+            "int3-padding": 1
+          },
+          "funclet_ranges": [
+            [
+              23746451,
+              12
+            ],
+            [
+              23746463,
+              12
+            ]
+          ],
+          "funclet_sections": 2,
+          "relocations_by_type": {
+            "REL32": 7
+          },
+          "runtime_actions": [
+            {
+              "iat_rva": 24939104,
+              "import": "__std_terminate",
+              "module": "vcruntime140.dll",
+              "rva": 22714318,
+              "size": 6,
+              "symbol": "__std_terminate"
+            }
+          ],
+          "self_rva_fields": 0,
+          "unwind": "covered",
+          "unwind_bytes_exact": 16,
+          "unwind_chained_entries": 0,
+          "unwind_entries": 1
+        },
+        "detail": "all contract v2 checks passed",
+        "function": {
+          "build_id": "sse-steam-1-7-104",
+          "rva": 8343168,
+          "size": 264,
+          "symbol": "?UpdateImpact@ArrowProjectile_7f4e80@@QEAAXXZ"
+        },
+        "reason": "all-checks-passed",
+        "recipe": {
+          "compiler_binary_sha256": "5d118b3d66dd574616ea5be3b74d20793a4f37a0fa067cf09c52388a8c492e7e",
+          "compiler_version": "19.16.27054 for x64 (toolset dir 14.16.27023, VS 2017 15.9.85 manifest)",
+          "flags": [
+            "/nologo",
+            "/c",
+            "/O2",
+            "/MD",
+            "/GS-",
+            "/EHsc",
+            "/GR",
+            "/fp:precise",
+            "/Gy",
+            "/I",
+            "reconstruction"
+          ],
+          "recipe_sha256": "1698d9007b615136ca0b49cc9429352698c68e3ff6b29a322f01b867d3d843d2"
+        },
+        "report_schema": 1,
+        "result": "pass",
+        "source": {
+          "path": "reconstruction/contrib_arrowprojectile/ArrowProjectile_7f4e80.cpp",
+          "source_revision": "0897fca7967e6956f7b3b8c84b28d92a01ec0072ddf2924302e32b150e692932"
+        },
+        "symbol_map_sha256": "3a68a4e2ce7e24319aac810ac0be7481c508205e46b111b9865a3ae3e0c7d88d",
+        "target": {
+          "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
+          "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
+        },
+        "task_id": "sse-steam-1-7-104-0x7f4e80"
+      }
+    }
+  ],
+  "source": {
+    "compiled": "reconstruction/contrib_arrowprojectile/ArrowProjectile_7f4e80.cpp",
+    "digest": "0897fca7967e6956f7b3b8c84b28d92a01ec0072ddf2924302e32b150e692932",
+    "digest_method": "tu-sha256-v2",
+    "translation_unit": [
+      "reconstruction/contrib_arrowprojectile/ArrowProjectile_7f4e80.cpp",
+      "reconstruction/contrib_arrowprojectile/ArrowProjectile_7f4e80.h",
+      "reconstruction/skyrim_shared/refs/BSPointerHandleLookup.h"
+    ]
+  },
+  "submitter": "bencorbin91",
+  "symbol_map": {
+    "path": "reports/sse-steam-1-7-104/unit-symbols/3a68a4e2ce7e24319aac810ac0be7481c508205e46b111b9865a3ae3e0c7d88d.json",
+    "sha256": "3a68a4e2ce7e24319aac810ac0be7481c508205e46b111b9865a3ae3e0c7d88d"
+  },
+  "toolchain_pin": {
+    "path": "tools/verifier/pinned.sha256",
+    "sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/2d60f80d5e9d1dee61fa136d7b2c9009c115767dc0df7c1dafde517083affe33.json",
+  "versions": [
+    {
+      "sha256": "2d60f80d5e9d1dee61fa136d7b2c9009c115767dc0df7c1dafde517083affe33",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?CollectObjects@BSMasterParticleSystem_ffc290@@SAHPEAUSceneObject_ffc290@@AEAUCollector_ffc290@@@Z",
+        "??_7AllocatorFunctor_ffc290@@6B@",
+        "?PrepareForPush@ArrayBase_ce0a20@@QEAAIAEAUAllocatorFunctor_ffc290@@II@Z",
+        "??1AllocatorFunctor_ffc290@@UEAA@XZ"
+      ]
+    }
+  ]
+}

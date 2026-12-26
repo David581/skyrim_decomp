@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/165b57b05203a829f8aa79cf6df0e863abe5ab87e8021c82412f72a1e33ff8ed.json",
+  "versions": [
+    {
+      "sha256": "165b57b05203a829f8aa79cf6df0e863abe5ab87e8021c82412f72a1e33ff8ed",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?Job_Non_render_safe_AI@@YAXPEAX@Z",
+        "?g_threadBit_tls_0x688@@3IA",
+        "?g_lastThreadBit20b6ec0@@3JA",
+        "?g_threadMask3244170@@3IA",
+        "?GetJobListByIndex@@YAPEAVJobList@@H@Z",
+        "?Functionec1d30@@YAXI@Z",
+        "?g_processLists219e570@@3PEAVProcessLists@@EA",
+        "?Function783f20@ProcessLists@@QEAAX_N@Z",
+        "??0JobScope@@QEAA@PEAVJobList@@@Z",
+        "?Function783f40@ProcessLists@@QEAAXPEAVJobList@@@Z",
+        "??1JobScope@@QEAA@XZ",
+        "?Submit@JobList@@QEAAXPEAV1@_N@Z",
+        "?Finish@JobList@@QEAAXXZ",
+        "?CallClear@JobList@@QEAAXXZ",
+        "?g_frameSeconds3275608@@3MA",
+        "?Function784770@ProcessLists@@QEAAXM@Z",
+        "?g_player3230778@@3PEAVPlayerCharacter@@EA",
+        "?sub_1406A4EA0@PlayerCharacter@@QEAAXXZ",
+        "?Function720d90@AIProcess@@QEAAXPEAVActor@@@Z",
+        "?ChangeThreadBit@@YAX_N@Z",
+        "?singleton@Main@@2PEAV1@EA",
+        "?Function65b1f0@Main@@QEAAXXZ",
+        "??1ThreadBitScope@@QEAA@XZ"
+      ]
+    }
+  ]
+}

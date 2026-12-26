@@ -1,0 +1,194 @@
+{
+  "build": {
+    "added_flags": [
+      "/showIncludes"
+    ],
+    "claim": "Build facts are self-reported by each compile host (tools/verifier/unit_build.py build record). tools/check.py verifies only that they are present and consistent with the runs and the translation unit.",
+    "cleared_environment": [
+      "CL",
+      "EXTERNAL_INCLUDE",
+      "INCLUDE",
+      "LIB",
+      "LIBPATH",
+      "_CL_"
+    ],
+    "hosts": {
+      "mac-wine": {
+        "command_flags": [
+          "/nologo",
+          "/c",
+          "/O2",
+          "/MD",
+          "/GS-",
+          "/EHsc",
+          "/GR",
+          "/fp:precise",
+          "/Gy",
+          "/showIncludes"
+        ],
+        "object_sha256": "e22a13d521a0eb67aca0f399ed2c86065acd40c7eafb84919450e97aae386962",
+        "opened_equals_closure": true,
+        "repository_files_opened": [
+          "reconstruction/bssystem/LocationTree_ed13b0.h",
+          "reconstruction/bssystem/LocationTree_ed1c20.cpp",
+          "reconstruction/bssystem/LocationTree_ed1c20.h"
+        ]
+      }
+    }
+  },
+  "ci_confirmation": {
+    "base_sha": "0b853713a23a7baac4ff5192b44b0234987e7dbc",
+    "build_id": "sse-steam-1-7-104",
+    "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
+    "conclusion": "success",
+    "event": "pull_request",
+    "first_host": {
+      "host_id": "mac-wine",
+      "loader": "wine",
+      "machine": "maintainer-mac",
+      "os": "macos"
+    },
+    "head_sha": "31dbb09f6106d917d70c9fb5667298cec35c4608",
+    "host_id": "github-windows-native",
+    "job": "hash",
+    "kind": "pr-check-hash",
+    "layout_sha256": "9c6e91c6267b8eb6324f1f2f5ce628de3db4504de77c1f9beeb75cfad2105659",
+    "loader": "native",
+    "machine": "github-hosted-windows",
+    "map_status": "pass",
+    "normalized_sha256": "130503dfccb7fc631f4b7b2cb4c86cdaac65f0bf3370cc0f2919814dedd87038",
+    "os": "windows",
+    "recipe_sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838",
+    "result": "hash-match",
+    "run_attempt": 1,
+    "run_id": 51856230974,
+    "rva": "0xed1c20",
+    "schema": 2,
+    "source_sha256": "5d1615280fc6d7dd83dea86fd57c2e62abb5456fbce5432ad792de0a6b1c570a",
+    "status": "pass",
+    "symbols": [
+      "?DoGetInfo1@LocationTree@BSResource@@UEAA?AW4ErrorCode@2@PEBDAEAUInfo@2@AEAPEAVLocation@2@@Z"
+    ],
+    "target": {
+      "extraction": "linked-reference-inference",
+      "layout_sha256": "9c6e91c6267b8eb6324f1f2f5ce628de3db4504de77c1f9beeb75cfad2105659",
+      "normalized_sha256": "130503dfccb7fc631f4b7b2cb4c86cdaac65f0bf3370cc0f2919814dedd87038",
+      "rva": 15539232,
+      "size": 98
+    },
+    "toolset": "MATCH",
+    "unit": "reconstruction/bssystem/LocationTree_ed1c20.cpp",
+    "workflow": ".github/workflows/pr-check.yml"
+  },
+  "drafter_model": "claude-sonnet-5-6",
+  "function_id": "sse-steam-1-7-104-0xed1c20",
+  "match_record_schema": 2,
+  "notes": [
+    "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
+  ],
+  "recipe": {
+    "path": "reconstruction/recipes/msvc-19.16.27054-o2.json",
+    "sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838"
+  },
+  "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
+  "runs": [
+    {
+      "compared_on": "mac-wine",
+      "compiled_on": "mac-wine",
+      "report": {
+        "acceptance": "not-evaluated",
+        "candidate": {
+          "code_section_sha256": "23dd96f382212175639ed5b7c89ab8375f68c2e26a844b6f1f69df016a5087bf",
+          "code_sections": 1,
+          "object_sha256": "e22a13d521a0eb67aca0f399ed2c86065acd40c7eafb84919450e97aae386962"
+        },
+        "comparator": {
+          "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
+          "version": "0.6.1-runtime"
+        },
+        "contract_version": 2,
+        "coverage": {
+          "aliases_declared": [],
+          "code_bytes_by_reference": 0,
+          "code_bytes_exact": 98,
+          "code_bytes_total": 98,
+          "eh": {
+            "bytes": 20,
+            "handlers": {},
+            "int_fields": 0,
+            "ref_fields": 0,
+            "structures": {},
+            "type_names_compared": 0
+          },
+          "funclet_bytes_by_reference": 0,
+          "funclet_bytes_exact": 0,
+          "funclet_bytes_total": 0,
+          "funclet_end_evidence": {},
+          "funclet_ranges": [],
+          "funclet_sections": 0,
+          "relocations_by_type": {},
+          "self_rva_fields": 0,
+          "unwind": "covered",
+          "unwind_bytes_exact": 20,
+          "unwind_chained_entries": 0,
+          "unwind_entries": 1
+        },
+        "detail": "all contract v2 checks passed",
+        "function": {
+          "build_id": "sse-steam-1-7-104",
+          "rva": 15539232,
+          "size": 98,
+          "symbol": "?DoGetInfo1@LocationTree@BSResource@@UEAA?AW4ErrorCode@2@PEBDAEAUInfo@2@AEAPEAVLocation@2@@Z"
+        },
+        "reason": "all-checks-passed",
+        "recipe": {
+          "compiler_binary_sha256": "5d118b3d66dd574616ea5be3b74d20793a4f37a0fa067cf09c52388a8c492e7e",
+          "compiler_version": "19.16.27054 for x64 (toolset dir 14.16.27023, VS 2017 15.9.85 manifest)",
+          "flags": [
+            "/nologo",
+            "/c",
+            "/O2",
+            "/MD",
+            "/GS-",
+            "/EHsc",
+            "/GR",
+            "/fp:precise",
+            "/Gy"
+          ],
+          "recipe_sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838"
+        },
+        "report_schema": 1,
+        "result": "pass",
+        "source": {
+          "path": "reconstruction/bssystem/LocationTree_ed1c20.cpp",
+          "source_revision": "5d1615280fc6d7dd83dea86fd57c2e62abb5456fbce5432ad792de0a6b1c570a"
+        },
+        "symbol_map_sha256": "65094871a17d44107ab8b57c0b988f58baccf358592c8b6439bda4456be80a68",
+        "target": {
+          "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
+          "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
+        },
+        "task_id": "sse-steam-1-7-104-0xed1c20"
+      }
+    }
+  ],
+  "source": {
+    "compiled": "reconstruction/bssystem/LocationTree_ed1c20.cpp",
+    "digest": "5d1615280fc6d7dd83dea86fd57c2e62abb5456fbce5432ad792de0a6b1c570a",
+    "digest_method": "tu-sha256-v2",
+    "translation_unit": [
+      "reconstruction/bssystem/LocationTree_ed13b0.h",
+      "reconstruction/bssystem/LocationTree_ed1c20.cpp",
+      "reconstruction/bssystem/LocationTree_ed1c20.h"
+    ]
+  },
+  "submitter": "camerongbell",
+  "symbol_map": {
+    "path": "reports/sse-steam-1-7-104/unit-symbols/65094871a17d44107ab8b57c0b988f58baccf358592c8b6439bda4456be80a68.json",
+    "sha256": "65094871a17d44107ab8b57c0b988f58baccf358592c8b6439bda4456be80a68"
+  },
+  "toolchain_pin": {
+    "path": "tools/verifier/pinned.sha256",
+    "sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf"
+  }
+}

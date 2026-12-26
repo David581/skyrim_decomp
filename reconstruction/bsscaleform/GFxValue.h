@@ -1,11 +1,15 @@
-// Source exposure: mixed (the pinned image listing; community headers).
-// Code origin: original; the release follows the pinned image listing
+// Source exposure: mixed (the pinned image listing; community headers; the public Fallout 4 sibling, named by the origin check only).
+// Code origin: original, except SetMember, which is adapted from the community source; the release follows the pinned image listing
+// Adapted bodies: GFxValue::SetMember from CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/G/GFxValue.cpp (MIT). Changes: defined inside the class, without the assertion.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // GFxValue, GFxValue::ObjectInterface, GFxValue::ObjectInterface::ObjectRelease: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // GFxValue::kManagedBit: GUESS(low); the index of the bit that the community header gives as a mask
-// GFxValue::unk0C, GFxValue::IsManaged, GFxValue::~GFxValue, GFxValue::GFxValue, GFxValue::number: GUESS(low)
-// GFxValue::kNumber: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// GFxValue::unk0C, GFxValue::IsManaged, GFxValue::~GFxValue, a_string, a_data, a_name, a_value, a_object, a_isDObj: GUESS(low)
+// GFxValue::GFxValue, GFxValue::number, GFxValue::string, GFxValue::kNumber, GFxValue::kString, GFxValue::kDisplayObject, GFxValue::kTypeMask, GFxValue::IsDisplayObject, GFxValue::SetMember, GFxValue::ObjectInterface::SetMember: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // GFxValue::objectInterface, GFxValue::type, GFxValue::value: GUESS(low)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140a20000_b_f4.cpp:126 resembles GFxValue::~GFxValue (not opened while drafting; nothing was adapted from it; CC0-1.0)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140af0000_a_o2.cpp:198 resembles GFxValue::IsManaged (not opened while drafting; nothing was adapted from it; CC0-1.0)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_141260000_7_f4.cpp:61 resembles GFxValue::IsDisplayObject (not opened while drafting; nothing was adapted from it; CC0-1.0)
 #pragma once
 
 #include <cstdint>
@@ -18,15 +22,26 @@ public:
     {
     public:
         void ObjectRelease(GFxValue* a_value, void* a_object);  // callee at 0xcf6890
+        bool SetMember(void* a_data, const char* a_name, const GFxValue& a_value, bool a_isDObj);  // external: 0xcf8350
     };
 
     static constexpr std::uint32_t kManagedBit = 6;
     static constexpr std::uint32_t kNumber = 3;  // the type of a number
+    static constexpr std::uint32_t kString = 4;  // the type of a string
+    static constexpr std::uint32_t kDisplayObject = 8;  // the type of a clip on the stage
+    static constexpr std::uint32_t kTypeMask = 0x8F;  // keeps bits 0 to 3 and bit 7; the managed bit is not among them
 
     // Starts as the undefined value.
     GFxValue() :
         objectInterface(nullptr),
         type(0)
+    {}
+
+    // Holds a string that the caller keeps alive.
+    explicit GFxValue(const char* a_string) :
+        objectInterface(nullptr),
+        type(kString),
+        string(a_string)
     {}
 
     ~GFxValue()
@@ -39,6 +54,15 @@ public:
 
     bool IsManaged() const { return ((type >> kManagedBit) & 1) != 0; }
 
+    // Whether the value refers to a clip on the stage.
+    bool IsDisplayObject() const { return (type & kTypeMask) == kDisplayObject; }
+
+    // Sets a named member of the script object this value refers to.
+    bool SetMember(const char* a_name, const GFxValue& a_value)
+    {
+        return objectInterface->SetMember(value, a_name, a_value, IsDisplayObject());
+    }
+
     ObjectInterface* objectInterface;  // 00
     std::uint32_t type;                // 08
     std::uint32_t unk0C;               // 0C
@@ -46,6 +70,7 @@ public:
     {
         void* value;    // 10
         double number;  // 10
+        const char* string;  // 10
     };
 };
 static_assert(sizeof(GFxValue) == 0x18, "GFxValue size");

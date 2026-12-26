@@ -1,0 +1,244 @@
+{
+  "build": {
+    "added_flags": [
+      "/showIncludes"
+    ],
+    "claim": "Build facts are self-reported by each compile host (tools/verifier/unit_build.py build record). tools/check.py verifies only that they are present and consistent with the runs and the translation unit.",
+    "cleared_environment": [
+      "CL",
+      "EXTERNAL_INCLUDE",
+      "INCLUDE",
+      "LIB",
+      "LIBPATH",
+      "_CL_"
+    ],
+    "hosts": {
+      "mac-wine": {
+        "command_flags": [
+          "/nologo",
+          "/c",
+          "/O2",
+          "/MD",
+          "/GS-",
+          "/EHsc",
+          "/GR",
+          "/fp:precise",
+          "/Gy",
+          "/I",
+          "reconstruction",
+          "/showIncludes"
+        ],
+        "object_sha256": "15507ede4b6f8b4129e2583065afb187074c878fb99518186c6c258e20ffe039",
+        "opened_equals_closure": true,
+        "repository_files_opened": [
+          "reconstruction/bscore/BSReadWriteLock.h",
+          "reconstruction/bscore/MemoryManager.h",
+          "reconstruction/gamebryo/nimain/NiAVObject_f09600.h",
+          "reconstruction/gamebryo/nimain/NiGeometryData_ef9cc0.h",
+          "reconstruction/gamebryo/nimain/NiGeometry_f0aa30.h",
+          "reconstruction/gamebryo/nimain/NiObject.h",
+          "reconstruction/gamebryo/nimain/NiPointer_ef9cc0.h",
+          "reconstruction/gamebryo/nimain/NiSkinData_f0db80.h",
+          "reconstruction/gamebryo/nimain/NiSkinInstance_f09600.h",
+          "reconstruction/gamebryo/nimain/NiSkinPartition_f06bd0.h",
+          "reconstruction/gamebryo/nimain/NiStream_f06bd0.h",
+          "reconstruction/gamebryo/nimain/NiTransform_f09600.h",
+          "reconstruction/gamebryo/nimain/NiTriBasedGeom_f17ca0.h",
+          "reconstruction/gamebryo/nimain/NiTriStripsData_f18a70.h",
+          "reconstruction/gamebryo/nimain/NiTriStrips_f19560.cpp",
+          "reconstruction/gamebryo/nimain/NiTriStrips_f19560.h",
+          "reconstruction/gamebryo/nimain/NiTriStrips_f19670.h",
+          "reconstruction/unmapped/support/NiTriStripsData_f19280.h"
+        ]
+      }
+    }
+  },
+  "ci_confirmation": {
+    "base_sha": "8aa7939350e93017be24d6547c37045da6f9c0f9",
+    "build_id": "sse-steam-1-7-104",
+    "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
+    "conclusion": "success",
+    "event": "pull_request",
+    "first_host": {
+      "host_id": "mac-wine",
+      "loader": "wine",
+      "machine": "maintainer-mac",
+      "os": "macos"
+    },
+    "head_sha": "eba06234a02c6d4ef0695ebe1f7fcc27e8732a95",
+    "host_id": "github-windows-native",
+    "job": "hash",
+    "kind": "pr-check-hash",
+    "layout_sha256": "ff0216ba3e1a108b4a5f836bce33ed4f66ca488432753b8514bbdac6c55cfd13",
+    "loader": "native",
+    "machine": "github-hosted-windows",
+    "map_status": "pass",
+    "normalized_sha256": "5d4f748fe1ec49480c28fc22148de5c059c901104d56482a7e4612166eeddd6d",
+    "os": "windows",
+    "recipe_sha256": "1698d9007b615136ca0b49cc9429352698c68e3ff6b29a322f01b867d3d843d2",
+    "result": "hash-match",
+    "run_attempt": 1,
+    "run_id": 51713115071,
+    "rva": "0xf19870",
+    "schema": 2,
+    "source_sha256": "4d0f7c508e1f339b915b7c2df885cbaa17cf3be915363e97f826e4e14cca5d57",
+    "status": "pass",
+    "symbols": [
+      "??0NiTriStrips_f19670@@QEAA@GU?$TPtrAllocation@VNiPoint3@@@NiGeometryData@@U?$TPtrAllocation@VNiPoint2@@@2@GGPEAG2@Z"
+    ],
+    "target": {
+      "extraction": "linked-reference-inference",
+      "layout_sha256": "ff0216ba3e1a108b4a5f836bce33ed4f66ca488432753b8514bbdac6c55cfd13",
+      "normalized_sha256": "5d4f748fe1ec49480c28fc22148de5c059c901104d56482a7e4612166eeddd6d",
+      "rva": 15833200,
+      "size": 222
+    },
+    "toolset": "MATCH",
+    "unit": "reconstruction/gamebryo/nimain/NiTriStrips_f19560.cpp",
+    "workflow": ".github/workflows/pr-check.yml"
+  },
+  "drafter_model": "claude-sonnet-5-6 and claude-opus-5-6",
+  "function_id": "sse-steam-1-7-104-0xf19870",
+  "match_record_schema": 2,
+  "notes": [
+    "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
+  ],
+  "recipe": {
+    "path": "reconstruction/recipes/msvc-19.16.27054-o2-reconstruction.json",
+    "sha256": "1698d9007b615136ca0b49cc9429352698c68e3ff6b29a322f01b867d3d843d2"
+  },
+  "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
+  "runs": [
+    {
+      "compared_on": "mac-wine",
+      "compiled_on": "mac-wine",
+      "report": {
+        "acceptance": "not-evaluated",
+        "candidate": {
+          "code_section_sha256": "892bfc3e4482c5f8eced21f644ff26492228de5a7f1966701d79cdab787de4bc",
+          "code_sections": 2,
+          "object_sha256": "15507ede4b6f8b4129e2583065afb187074c878fb99518186c6c258e20ffe039"
+        },
+        "comparator": {
+          "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
+          "version": "0.6.1-runtime"
+        },
+        "contract_version": 2,
+        "coverage": {
+          "aliases_declared": [],
+          "code_bytes_by_reference": 36,
+          "code_bytes_exact": 186,
+          "code_bytes_total": 222,
+          "eh": {
+            "bytes": 108,
+            "handlers": {
+              "__CxxFrameHandler3": 1
+            },
+            "int_fields": 10,
+            "ref_fields": 10,
+            "structures": {
+              "funcinfo": 1,
+              "ip_to_state": 3,
+              "unwind_map_entry": 1
+            },
+            "type_names_compared": 0
+          },
+          "funclet_bytes_by_reference": 4,
+          "funclet_bytes_exact": 25,
+          "funclet_bytes_total": 29,
+          "funclet_end_evidence": {
+            "pdata-end": 1
+          },
+          "funclet_ranges": [
+            [
+              24018364,
+              29
+            ]
+          ],
+          "funclet_sections": 1,
+          "relocations_by_type": {
+            "REL32": 9,
+            "REL32_1": 1
+          },
+          "self_rva_fields": 0,
+          "unwind": "covered",
+          "unwind_bytes_exact": 28,
+          "unwind_chained_entries": 0,
+          "unwind_entries": 2
+        },
+        "detail": "all contract v2 checks passed",
+        "function": {
+          "build_id": "sse-steam-1-7-104",
+          "rva": 15833200,
+          "size": 222,
+          "symbol": "??0NiTriStrips_f19670@@QEAA@GU?$TPtrAllocation@VNiPoint3@@@NiGeometryData@@U?$TPtrAllocation@VNiPoint2@@@2@GGPEAG2@Z"
+        },
+        "reason": "all-checks-passed",
+        "recipe": {
+          "compiler_binary_sha256": "5d118b3d66dd574616ea5be3b74d20793a4f37a0fa067cf09c52388a8c492e7e",
+          "compiler_version": "19.16.27054 for x64 (toolset dir 14.16.27023, VS 2017 15.9.85 manifest)",
+          "flags": [
+            "/nologo",
+            "/c",
+            "/O2",
+            "/MD",
+            "/GS-",
+            "/EHsc",
+            "/GR",
+            "/fp:precise",
+            "/Gy",
+            "/I",
+            "reconstruction"
+          ],
+          "recipe_sha256": "1698d9007b615136ca0b49cc9429352698c68e3ff6b29a322f01b867d3d843d2"
+        },
+        "report_schema": 1,
+        "result": "pass",
+        "source": {
+          "path": "reconstruction/gamebryo/nimain/NiTriStrips_f19560.cpp",
+          "source_revision": "4d0f7c508e1f339b915b7c2df885cbaa17cf3be915363e97f826e4e14cca5d57"
+        },
+        "symbol_map_sha256": "e89e3d8f7b738d505e31c18185e2abeefa5686f92a5be3b6859fe194a81974db",
+        "target": {
+          "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
+          "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
+        },
+        "task_id": "sse-steam-1-7-104-0xf19870"
+      }
+    }
+  ],
+  "source": {
+    "compiled": "reconstruction/gamebryo/nimain/NiTriStrips_f19560.cpp",
+    "digest": "4d0f7c508e1f339b915b7c2df885cbaa17cf3be915363e97f826e4e14cca5d57",
+    "digest_method": "tu-sha256-v2",
+    "translation_unit": [
+      "reconstruction/bscore/BSReadWriteLock.h",
+      "reconstruction/bscore/MemoryManager.h",
+      "reconstruction/gamebryo/nimain/NiAVObject_f09600.h",
+      "reconstruction/gamebryo/nimain/NiGeometryData_ef9cc0.h",
+      "reconstruction/gamebryo/nimain/NiGeometry_f0aa30.h",
+      "reconstruction/gamebryo/nimain/NiObject.h",
+      "reconstruction/gamebryo/nimain/NiPointer_ef9cc0.h",
+      "reconstruction/gamebryo/nimain/NiSkinData_f0db80.h",
+      "reconstruction/gamebryo/nimain/NiSkinInstance_f09600.h",
+      "reconstruction/gamebryo/nimain/NiSkinPartition_f06bd0.h",
+      "reconstruction/gamebryo/nimain/NiStream_f06bd0.h",
+      "reconstruction/gamebryo/nimain/NiTransform_f09600.h",
+      "reconstruction/gamebryo/nimain/NiTriBasedGeom_f17ca0.h",
+      "reconstruction/gamebryo/nimain/NiTriStripsData_f18a70.h",
+      "reconstruction/gamebryo/nimain/NiTriStrips_f19560.cpp",
+      "reconstruction/gamebryo/nimain/NiTriStrips_f19560.h",
+      "reconstruction/gamebryo/nimain/NiTriStrips_f19670.h",
+      "reconstruction/unmapped/support/NiTriStripsData_f19280.h"
+    ]
+  },
+  "submitter": "schmuck176",
+  "symbol_map": {
+    "path": "reports/sse-steam-1-7-104/unit-symbols/e89e3d8f7b738d505e31c18185e2abeefa5686f92a5be3b6859fe194a81974db.json",
+    "sha256": "e89e3d8f7b738d505e31c18185e2abeefa5686f92a5be3b6859fe194a81974db"
+  },
+  "toolchain_pin": {
+    "path": "tools/verifier/pinned.sha256",
+    "sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf"
+  }
+}

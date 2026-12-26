@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/93ccd7d2accfdc144bde410de5f74d52bac6dc630b71e5b8d3f8f3fbf180f755.json",
+  "versions": [
+    {
+      "sha256": "93ccd7d2accfdc144bde410de5f74d52bac6dc630b71e5b8d3f8f3fbf180f755",
+      "base": null,
+      "added": [
+        "??0GASBitmapDataProto@@QEAA@PEAVGASStringContext@@PEAVGASObject@@AEBUFunctionRef@@@Z",
+        "??0GASObject@@QEAA@PEAVGASStringContext@@@Z",
+        "??_7BitmapDataObject@@6BCollectedBase@@@",
+        "??_7BitmapDataObject@@6BGASObjectInterface@@@",
+        "??1GASValue@@QEAA@XZ",
+        "?ReleaseNodecf6c80@CollectedBase@@QEAAXXZ",
+        "??_7?$ScriptPrototype@VBitmapDataObject@@@@6BCollectedBase@@@",
+        "??_7?$ScriptPrototype@VBitmapDataObject@@@@6BGASObjectInterface@@@",
+        "??_7?$ScriptPrototype@VBitmapDataObject@@@@6B@",
+        "?Attachd13210@GASPrototypeBase@@QEAAXPEAVGASObject@@PEAVGASStringContext@@AEBUFunctionRef@@@Z",
+        "??_7GASBitmapDataProto@@6BCollectedBase@@@",
+        "?g_functions1a32240@@3QBUNameFunction@@B",
+        "??_7GASBitmapDataProto@@6BGASObjectInterface@@@",
+        "??_7GASBitmapDataProto@@6B@",
+        "?AddFunctionsd13360@GASPrototypeBase@@QEAAXPEAVGASObject@@PEAVGASStringContext@@PEBUNameFunction@@AEBUMemberFlags@@@Z"
+      ]
+    }
+  ]
+}

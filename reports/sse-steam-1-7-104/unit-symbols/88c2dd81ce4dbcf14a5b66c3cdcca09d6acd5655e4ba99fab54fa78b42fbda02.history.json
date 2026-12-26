@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/88c2dd81ce4dbcf14a5b66c3cdcca09d6acd5655e4ba99fab54fa78b42fbda02.json",
+  "versions": [
+    {
+      "sha256": "88c2dd81ce4dbcf14a5b66c3cdcca09d6acd5655e4ba99fab54fa78b42fbda02",
+      "base": null,
+      "added": [
+        "?ClearTextures@Moon40e770@@QEAAXXZ",
+        "?g_skyShaderPropertyType@@3URuntimeType40e770@@B",
+        "?g_fixedString331d820@@3VBSFixedString@@A",
+        "?Copy@BSFixedString@@QEAAXAEBV1@@Z"
+      ]
+    }
+  ]
+}

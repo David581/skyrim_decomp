@@ -1,0 +1,89 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "__std_terminate": {
+      "rva": 22714318,
+      "size": 6
+    },
+    "?SendDownloadFile@@YA?AVAsyncOperationProxy@bnet@@AEBUDownloadParams_12e4300@@AEBV?$Callback@V?$shared_ptr@VFileChunk@bnet@@@std@@VHttpResponseInfo@bnet@@@2@@Z": {
+      "rva": 19809024,
+      "size": 155
+    },
+    "?IsReady_12fce70@@YA_NXZ": {
+      "rva": 19910256,
+      "size": null
+    },
+    "??$FailRequest@V?$Callback@V?$shared_ptr@VFileChunk@bnet@@@std@@VHttpResponseInfo@bnet@@@bnet@@@@YA?AVAsyncOperationProxy@bnet@@_K$$QEAV?$UniquePtr@V?$Callback@V?$shared_ptr@VFileChunk@bnet@@@std@@VHttpResponseInfo@bnet@@@bnet@@@1@@Z": {
+      "rva": 19771824,
+      "size": null
+    },
+    "?Start@DownloadStarter@@QEAA?AVAsyncOperationProxy@bnet@@AEBUDownloadParams_12e4300@@AEBV?$Callback@V?$shared_ptr@VFileChunk@bnet@@@std@@VHttpResponseInfo@bnet@@@3@@Z": {
+      "rva": 20391600,
+      "size": null
+    },
+    "??1?$UniquePtr@V?$Callback@V?$shared_ptr@VFileChunk@bnet@@@std@@VHttpResponseInfo@bnet@@@bnet@@@bnet@@QEAA@XZ": {
+      "rva": 19777728,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__std_terminate",
+        "rva": "0x15a97ce",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SendDownloadFile@@YA?AVAsyncOperationProxy@bnet@@AEBUDownloadParams_12e4300@@AEBV?$Callback@V?$shared_ptr@VFileChunk@bnet@@@std@@VHttpResponseInfo@bnet@@@2@@Z",
+        "rva": "0x12e4300",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?IsReady_12fce70@@YA_NXZ",
+        "rva": "0x12fce70",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??$FailRequest@V?$Callback@V?$shared_ptr@VFileChunk@bnet@@@std@@VHttpResponseInfo@bnet@@@bnet@@@@YA?AVAsyncOperationProxy@bnet@@_K$$QEAV?$UniquePtr@V?$Callback@V?$shared_ptr@VFileChunk@bnet@@@std@@VHttpResponseInfo@bnet@@@bnet@@@1@@Z",
+        "rva": "0x12db1b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Start@DownloadStarter@@QEAA?AVAsyncOperationProxy@bnet@@AEBUDownloadParams_12e4300@@AEBV?$Callback@V?$shared_ptr@VFileChunk@bnet@@@std@@VHttpResponseInfo@bnet@@@3@@Z",
+        "rva": "0x13726b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$UniquePtr@V?$Callback@V?$shared_ptr@VFileChunk@bnet@@@std@@VHttpResponseInfo@bnet@@@bnet@@@bnet@@QEAA@XZ",
+        "rva": "0x12dc8c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

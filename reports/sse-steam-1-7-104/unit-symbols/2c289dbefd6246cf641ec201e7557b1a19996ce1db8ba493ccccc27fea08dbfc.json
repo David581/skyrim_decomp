@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?Function5542a0@IAnimationGraphManagerHolder@@QEAA_NPEBUUnkArg5542a0@@PEAPEAUUnkGraph5542a0@@@Z": {
+      "rva": 5587616,
+      "size": 134
+    },
+    "??_C@_00CNPNBAHC@@": {
+      "rva": 28672032,
+      "size": null
+    },
+    "?Functionbcd240@UnkGraph5542a0@@QEAA_NPEBD_N@Z": {
+      "rva": 12374592,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?Function5542a0@IAnimationGraphManagerHolder@@QEAA_NPEBUUnkArg5542a0@@PEAPEAUUnkGraph5542a0@@@Z",
+        "rva": "0x5542a0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_C@_00CNPNBAHC@@",
+        "rva": "0x1b58020",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Functionbcd240@UnkGraph5542a0@@QEAA_NPEBD_N@Z",
+        "rva": "0xbcd240",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

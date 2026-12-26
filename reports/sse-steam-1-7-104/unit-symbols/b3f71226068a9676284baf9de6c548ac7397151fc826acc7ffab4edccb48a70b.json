@@ -1,0 +1,188 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "??0MovementArbiterNames_79beb0@@QEAA@XZ": {
+      "rva": 7978672,
+      "size": 172
+    },
+    "??0MovementArbiterNames_79bf70@@QEAA@XZ": {
+      "rva": 7978864,
+      "size": 188
+    },
+    "??0ArrayCount9af0d0@@QEAA@XZ": {
+      "rva": 13502832,
+      "size": null
+    },
+    "?instance@?$SelfRegistering79beb0@VMovementArbiterNames_79beb0@@@@2PEAVMovementArbiterNames_79beb0@@EA": {
+      "rva": 52700080,
+      "size": null
+    },
+    "?PathManagerArbiter@MovementTypeNames79beb0@@SAAEBVBSFixedString@@XZ": {
+      "rva": 18691296,
+      "size": null
+    },
+    "?Add@?$SmallNameArray79beb0@$07@@QEAAIAEBVBSFixedString@@@Z": {
+      "rva": 8004128,
+      "size": null
+    },
+    "?PlannerArbiter@MovementTypeNames79beb0@@SAAEBVBSFixedString@@XZ": {
+      "rva": 19024384,
+      "size": null
+    },
+    "?VirtualPathFollower@MovementTypeNames79beb0@@SAAEBVBSFixedString@@XZ": {
+      "rva": 19046096,
+      "size": null
+    },
+    "?Add@?$SmallNameArray79beb0@$0CA@@@QEAAIAEBVBSFixedString@@@Z": {
+      "rva": 8003984,
+      "size": null
+    },
+    "??1MovementArbiterLists79beb0@@QEAA@XZ": {
+      "rva": 6688784,
+      "size": null
+    },
+    "??1?$SelfRegistering79beb0@VMovementArbiterNames_79beb0@@@@QEAA@XZ": {
+      "rva": 8003072,
+      "size": null
+    },
+    "??1?$SmallNameArray79beb0@$07@@QEAA@XZ": {
+      "rva": 8003232,
+      "size": null
+    },
+    "?instance@?$SelfRegistering79beb0@VMovementArbiterNames_79bf70@@@@2PEAVMovementArbiterNames_79bf70@@EA": {
+      "rva": 52700072,
+      "size": null
+    },
+    "?PathFollowerFlight@MovementTypeNames79beb0@@SAAEBVBSFixedString@@XZ": {
+      "rva": 19038192,
+      "size": null
+    },
+    "??1?$SelfRegistering79beb0@VMovementArbiterNames_79bf70@@@@QEAA@XZ": {
+      "rva": 8003088,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0MovementArbiterNames_79beb0@@QEAA@XZ",
+        "rva": "0x79beb0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0MovementArbiterNames_79bf70@@QEAA@XZ",
+        "rva": "0x79bf70",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0ArrayCount9af0d0@@QEAA@XZ",
+        "rva": "0xce0970",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?instance@?$SelfRegistering79beb0@VMovementArbiterNames_79beb0@@@@2PEAVMovementArbiterNames_79beb0@@EA",
+        "rva": "0x32423b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?PathManagerArbiter@MovementTypeNames79beb0@@SAAEBVBSFixedString@@XZ",
+        "rva": "0x11d34e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Add@?$SmallNameArray79beb0@$07@@QEAAIAEBVBSFixedString@@@Z",
+        "rva": "0x7a2220",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?PlannerArbiter@MovementTypeNames79beb0@@SAAEBVBSFixedString@@XZ",
+        "rva": "0x1224a00",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?VirtualPathFollower@MovementTypeNames79beb0@@SAAEBVBSFixedString@@XZ",
+        "rva": "0x1229ed0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Add@?$SmallNameArray79beb0@$0CA@@@QEAAIAEBVBSFixedString@@@Z",
+        "rva": "0x7a2190",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1MovementArbiterLists79beb0@@QEAA@XZ",
+        "rva": "0x661010",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$SelfRegistering79beb0@VMovementArbiterNames_79beb0@@@@QEAA@XZ",
+        "rva": "0x7a1e00",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$SmallNameArray79beb0@$07@@QEAA@XZ",
+        "rva": "0x7a1ea0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?instance@?$SelfRegistering79beb0@VMovementArbiterNames_79bf70@@@@2PEAVMovementArbiterNames_79bf70@@EA",
+        "rva": "0x32423a8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?PathFollowerFlight@MovementTypeNames79beb0@@SAAEBVBSFixedString@@XZ",
+        "rva": "0x1227ff0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$SelfRegistering79beb0@VMovementArbiterNames_79bf70@@@@QEAA@XZ",
+        "rva": "0x7a1e10",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

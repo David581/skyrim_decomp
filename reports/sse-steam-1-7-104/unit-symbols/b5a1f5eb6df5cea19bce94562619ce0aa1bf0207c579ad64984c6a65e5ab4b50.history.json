@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/b5a1f5eb6df5cea19bce94562619ce0aa1bf0207c579ad64984c6a65e5ab4b50.json",
+  "versions": [
+    {
+      "sha256": "b5a1f5eb6df5cea19bce94562619ce0aa1bf0207c579ad64984c6a65e5ab4b50",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?FreeFunction_7da400@@YAPEAXPEAX0II00_N@Z",
+        "?FreeFunction_7da500@@YAPEAXPEAX0II000_N@Z",
+        "?g_animationFileSource31e09f8@@3PEAVAnimationFileSource31e09f8@@EA",
+        "?g_animationFileManager31e0b30@@3PEAVAnimationFileManagerSingleton@@EA",
+        "??0BSTArrayBase_ce0970@@QEAA@XZ",
+        "?CollectFiles@AnimationFileSource31e09f8@@QEAAXPEAX0AEAVAnimationFileList7da400@@@Z",
+        "?RequestFiles@AnimationFileManagerSingleton@@QEAAPEAXIAEBVAnimationFileList7da400@@IPEAX1_N@Z",
+        "?Free@BSScrapArrayAllocator@@QEAAXXZ",
+        "??1BSTArrayBase@@QEAA@XZ",
+        "??1AnimationFileList7da400@@QEAA@XZ",
+        "?RequestFilesWithResult@AnimationFileManagerSingleton@@QEAAPEAXIAEBVAnimationFileList7da400@@IPEAX11_N@Z"
+      ]
+    }
+  ]
+}

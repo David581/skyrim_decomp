@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?GetVariableString@BShkbAnimationGraph_bd0560@@QEAA_NAEAUBShkbAnimationGraph_bd0560String@@@Z": {
+      "rva": 12387680,
+      "size": 235
+    },
+    "?GetCurrentVariableSet_bdf360@@YAPEAUBShkbAnimationGraph_bd0560VariableSet@@PEAX@Z": {
+      "rva": 12448608,
+      "size": null
+    },
+    "?g_unk_326fb40@@3UBShkbAnimationGraph_bd0560String@@A": {
+      "rva": 52886336,
+      "size": null
+    },
+    "?HashKey_ce25f0@@YAXPEAIPEBD@Z": {
+      "rva": 13510128,
+      "size": null
+    },
+    "?Copy_eb11e0@BShkbAnimationGraph_bd0560String@@QEAAAEAU1@AEBU1@@Z": {
+      "rva": 15405536,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?GetVariableString@BShkbAnimationGraph_bd0560@@QEAA_NAEAUBShkbAnimationGraph_bd0560String@@@Z",
+        "rva": "0xbd0560",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetCurrentVariableSet_bdf360@@YAPEAUBShkbAnimationGraph_bd0560VariableSet@@PEAX@Z",
+        "rva": "0xbdf360",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_unk_326fb40@@3UBShkbAnimationGraph_bd0560String@@A",
+        "rva": "0x326fb40",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?HashKey_ce25f0@@YAXPEAIPEBD@Z",
+        "rva": "0xce25f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Copy_eb11e0@BShkbAnimationGraph_bd0560String@@QEAAAEAU1@AEBU1@@Z",
+        "rva": "0xeb11e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

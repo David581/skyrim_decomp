@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/63b9f5fe1035aaa0a7397b08bdf1af335dc500ce327e36f84b863c29b0dbb136.json",
+  "versions": [
+    {
+      "sha256": "63b9f5fe1035aaa0a7397b08bdf1af335dc500ce327e36f84b863c29b0dbb136",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function14347f0@@YAXPEAUFlow_14347f0@@AEBUReply_14347f0@@@Z",
+        "?Function13821f0@@YAXPEAULock_14347f0@@@Z",
+        "?Function1433430@@YA_NPEAUFlow_14347f0@@@Z",
+        "?Function14250e0@Steps_14347f0@@QEAAXH_KPEBUStepRecord_14347f0@@@Z",
+        "?Function1305a60@ListenerSource_14347f0@@QEBA?AV?$shared_ptr@UListener_14347f0@@@std@@XZ",
+        "?Function13091c0@Listener_14347f0@@QEAAXAEBUReplyData_14347f0@@@Z",
+        "?Function1382250@@YAXPEAULock_14347f0@@@Z",
+        "??1LockGuard_14347f0@@QEAA@XZ",
+        "??1?$shared_ptr@UListener_14347f0@@@std@@QEAA@XZ"
+      ]
+    }
+  ]
+}

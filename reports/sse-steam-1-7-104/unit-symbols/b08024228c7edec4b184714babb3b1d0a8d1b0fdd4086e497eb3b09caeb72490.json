@@ -1,0 +1,134 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "?Function8bb700@@YA?AVPtr_8bb700@@H@Z": {
+      "rva": 9156352,
+      "size": 238
+    },
+    "?g_context_tls_0x6a0@@3PEAUContext_8bb700@@EA": {
+      "kind": "thread-local",
+      "tls_offset": 1696,
+      "size": null
+    },
+    "?g_poolState_8bb700@@3IA": {
+      "rva": 57257112,
+      "size": null
+    },
+    "?g_pool_8bb700@@3UPool_8bb700@@A": {
+      "rva": 57255952,
+      "size": null
+    },
+    "?Init@Pool_8bb700@@QEAAXPEAI@Z": {
+      "rva": 13494288,
+      "size": null
+    },
+    "?Allocate@Pool_8bb700@@QEAAPEAX_KI_N@Z": {
+      "rva": 13492816,
+      "size": null
+    },
+    "??0Base_8bb700@@QEAA@PEAXH@Z": {
+      "rva": 8429280,
+      "size": null
+    },
+    "??_7Product_8bb700@@6B@": {
+      "rva": 26492840,
+      "size": null
+    },
+    "??1Ptr_8bb700@@QEAA@XZ": {
+      "rva": 9181360,
+      "size": null
+    },
+    "??3Base_8bb700@@SAXPEAX_K@Z": {
+      "rva": 22705212,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function8bb700@@YA?AVPtr_8bb700@@H@Z",
+        "rva": "0x8bb700",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_context_tls_0x6a0@@3PEAUContext_8bb700@@EA",
+        "tls_offset": "0x6a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from a tls: bind hint or the tls_0x<offset> name; the offset is the one the target code adds to the TLS block, the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_poolState_8bb700@@3IA",
+        "rva": "0x369ac98",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_pool_8bb700@@3UPool_8bb700@@A",
+        "rva": "0x369a810",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Init@Pool_8bb700@@QEAAXPEAI@Z",
+        "rva": "0xcde810",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Allocate@Pool_8bb700@@QEAAPEAX_KI_N@Z",
+        "rva": "0xcde250",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0Base_8bb700@@QEAA@PEAXH@Z",
+        "rva": "0x809ee0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7Product_8bb700@@6B@",
+        "rva": "0x1943fa8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1Ptr_8bb700@@QEAA@XZ",
+        "rva": "0x8c18b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??3Base_8bb700@@SAXPEAX_K@Z",
+        "rva": "0x15a743c",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

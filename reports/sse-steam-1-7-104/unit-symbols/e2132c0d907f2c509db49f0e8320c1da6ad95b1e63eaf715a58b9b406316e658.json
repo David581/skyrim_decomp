@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?Append@Ownerfda220@@QEAAXPEAX@Z": {
+      "rva": 16622112,
+      "size": 166
+    },
+    "MemMgrGuard_369ac98": {
+      "rva": 57257112,
+      "size": null
+    },
+    "MemMgrInst_369a810": {
+      "rva": 57255952,
+      "size": null
+    },
+    "MemMgrEnsure_cde810": {
+      "rva": 13494288,
+      "size": null
+    },
+    "MemMgrAlloc_cde250": {
+      "rva": 13492816,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?Append@Ownerfda220@@QEAAXPEAX@Z",
+        "rva": "0xfda220",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "MemMgrGuard_369ac98",
+        "rva": "0x369ac98",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "MemMgrInst_369a810",
+        "rva": "0x369a810",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "MemMgrEnsure_cde810",
+        "rva": "0xcde810",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "MemMgrAlloc_cde250",
+        "rva": "0xcde250",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

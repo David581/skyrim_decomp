@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/d9eadf8c6e00f12f3bcd4855bd07da020d591bc0679826d22821765f68f8e2d0.json",
+  "versions": [
+    {
+      "sha256": "d9eadf8c6e00f12f3bcd4855bd07da020d591bc0679826d22821765f68f8e2d0",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?RegisterScrollNatives@@YAXAEAV?$BSTSmartPointer@VIVirtualMachine@BSScript@@@@@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "?Data_17e37bc@@3QBDB",
+        "?Data_184cda4@@3QBDB",
+        "??0NativeFunctionBase_a34130@@QEAA@PEBD0_NI@Z",
+        "??_7?$NativeFunction2_a34130@VScrollItem@@_NPEAVTESObjectREFR@@PEAV2@@@6B@",
+        "?Cast@Scroll@papyrus@@SA_NPEAVVM@@IPEAVScrollItem@@PEAVTESObjectREFR@@2@Z",
+        "?Find@Obj9fece0@@SA?AVResult9fece0@@PEAVSource9fece0@@@Z",
+        "??_7?$NativeLatentFunction2_a31fb0@VScrollItem@@XPEAVTESObjectREFR@@PEAV2@@@6B@",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z",
+        "??1NativeFunctionBase_a34130@@UEAA@XZ"
+      ]
+    }
+  ]
+}

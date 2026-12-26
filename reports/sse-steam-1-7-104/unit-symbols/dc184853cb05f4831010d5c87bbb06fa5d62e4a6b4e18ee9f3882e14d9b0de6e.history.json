@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/dc184853cb05f4831010d5c87bbb06fa5d62e4a6b4e18ee9f3882e14d9b0de6e.json",
+  "versions": [
+    {
+      "sha256": "dc184853cb05f4831010d5c87bbb06fa5d62e4a6b4e18ee9f3882e14d9b0de6e",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "??_GWebSocketJob1463770@@UEAAPEAXI@Z",
+        "??_7WebSocketJob1463770@@6BPrimaryBase130a390@@@",
+        "??_7WebSocketJob1463770@@6BSecondaryBase130a390@@@",
+        "??_7WebSocketJob1463770@@6B@",
+        "?Function1465bf0@@YAXPEAUOuterNode130a840@@@Z",
+        "?Clear@?$OperationHandle1309010@VOperation146c0b0@@@@QEAAXXZ",
+        "??1Buffer1461830@@QEAA@XZ",
+        "??1Lock12ed480@@QEAA@XZ",
+        "??_7SocketListener1463770@@6B@",
+        "??1CallbackList12f9660@@QEAA@XZ",
+        "??_M@YAXPEAX_K1P6AX0@Z@Z",
+        "??_7ChildBuffer130a390@@6B@",
+        "??1CompositeBase130a390@@UEAA@XZ",
+        "??3@YAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

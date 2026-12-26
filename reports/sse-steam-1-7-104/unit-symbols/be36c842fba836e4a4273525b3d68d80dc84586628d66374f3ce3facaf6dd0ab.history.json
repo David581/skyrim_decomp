@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/be36c842fba836e4a4273525b3d68d80dc84586628d66374f3ce3facaf6dd0ab.json",
+  "versions": [
+    {
+      "sha256": "be36c842fba836e4a4273525b3d68d80dc84586628d66374f3ce3facaf6dd0ab",
+      "base": null,
+      "added": [
+        "?CollectFlaggedParts@BGSBodyPartData_38bca0@@QEAAXPEAUPartList_38bca0@@@Z",
+        "?g_partHeapState_369ac98@@3IA",
+        "?g_partHeap_369a810@@3UPartHeap_38bca0@@A",
+        "?Initialize@PartHeap_38bca0@@QEAAXPEAI@Z",
+        "?Allocate@PartHeap_38bca0@@QEAAPEAX_KI_N@Z"
+      ]
+    }
+  ]
+}

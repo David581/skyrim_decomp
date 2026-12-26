@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/72f102cd21352f2600291e6b04600b8b98921516a6640ee20ac54cc1a57c05c4.json",
+  "versions": [
+    {
+      "sha256": "72f102cd21352f2600291e6b04600b8b98921516a6640ee20ac54cc1a57c05c4",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?ClearActionList@ScriptLocals@@QEAAXXZ",
+        "?ClearVariableList@ScriptLocals@@QEAAXXZ",
+        "??3@YAXPEAX_K@Z",
+        "??_G?$BSSimpleList@PEAUACTION_OBJECT@@@@QEAAPEAXI@Z",
+        "??_G?$BSSimpleList@PEAUScriptVariable@@@@QEAAPEAXI@Z"
+      ]
+    }
+  ]
+}

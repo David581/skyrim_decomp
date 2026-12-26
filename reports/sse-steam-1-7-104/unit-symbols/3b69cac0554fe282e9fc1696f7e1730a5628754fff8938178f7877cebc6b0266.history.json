@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/3b69cac0554fe282e9fc1696f7e1730a5628754fff8938178f7877cebc6b0266.json",
+  "versions": [
+    {
+      "sha256": "3b69cac0554fe282e9fc1696f7e1730a5628754fff8938178f7877cebc6b0266",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?GetTargetPosition@MapCamera_996b90@@QEAA?AUPoint3_996b90@@AEBV?$BSPointerHandle@URefr_996b90@@@@@Z",
+        "?GetSmartPointer@?$HandleManager17ebe0@URefr_996b90@@@@SA_NAEBV?$BSPointerHandle@URefr_996b90@@@@AEAV?$NiPointer@URefr_996b90@@@@@Z",
+        "?g_defaultPosition_20ced88@@3UPoint3_996b90@@B",
+        "?GetWorldSpace_2f3e00@Refr_996b90@@QEAAPEAUWorldSpace_996b90@@XZ",
+        "?AdjustPoint_30e1b0@WorldSpace_996b90@@QEAAXPEAUPoint3_996b90@@_N@Z",
+        "??1?$BSPointerHandleSmartPointer@V?$HandleManager17ebe0@URefr_996b90@@@@@@QEAA@XZ",
+        "??1?$NiPointer@URefr_996b90@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

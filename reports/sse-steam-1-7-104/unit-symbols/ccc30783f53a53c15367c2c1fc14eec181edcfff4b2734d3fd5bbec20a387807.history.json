@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/ccc30783f53a53c15367c2c1fc14eec181edcfff4b2734d3fd5bbec20a387807.json",
+  "versions": [
+    {
+      "sha256": "ccc30783f53a53c15367c2c1fc14eec181edcfff4b2734d3fd5bbec20a387807",
+      "base": null,
+      "added": [
+        "ArrayConstruct_121fc10",
+        "?g_zeroPoint331c458@@3VNiPoint3@@B"
+      ]
+    }
+  ]
+}

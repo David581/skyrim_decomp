@@ -1,0 +1,122 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__xmm@7fffffff7fffffff7fffffff7fffffff": {
+      "rva": 25089728,
+      "size": null
+    },
+    "?Function449940@TESObjectREFR_449940@@QEAA_NPEAV1@M@Z": {
+      "rva": 4495680,
+      "size": 230
+    },
+    "?IsInSameSpace@TESObjectREFR_449940@@QEAA_NPEAV1@_N@Z": {
+      "rva": 3003360,
+      "size": null
+    },
+    "?g_markerBase_31df270@@3PEAXEA": {
+      "rva": 52294256,
+      "size": null
+    },
+    "?g_minHeightRange_20a0298@@3MA": {
+      "rva": 34210456,
+      "size": null
+    },
+    "?g_markerBase_31df268@@3PEAXEA": {
+      "rva": 52294248,
+      "size": null
+    },
+    "?Function2ffa40@TESObjectREFR_449940@@QEAA_NXZ": {
+      "rva": 3144256,
+      "size": null
+    },
+    "?g_flaggedReach_209f9c8@@3MA": {
+      "rva": 34208200,
+      "size": null
+    },
+    "?g_defaultReach_20a0280@@3MA": {
+      "rva": 34210432,
+      "size": null
+    },
+    "?g_markerReach_209f9e0@@3MA": {
+      "rva": 34208224,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__xmm@7fffffff7fffffff7fffffff7fffffff",
+        "rva": "0x17ed6c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function449940@TESObjectREFR_449940@@QEAA_NPEAV1@M@Z",
+        "rva": "0x449940",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?IsInSameSpace@TESObjectREFR_449940@@QEAA_NPEAV1@_N@Z",
+        "rva": "0x2dd3e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_markerBase_31df270@@3PEAXEA",
+        "rva": "0x31df270",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_minHeightRange_20a0298@@3MA",
+        "rva": "0x20a0298",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_markerBase_31df268@@3PEAXEA",
+        "rva": "0x31df268",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function2ffa40@TESObjectREFR_449940@@QEAA_NXZ",
+        "rva": "0x2ffa40",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_flaggedReach_209f9c8@@3MA",
+        "rva": "0x209f9c8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_defaultReach_20a0280@@3MA",
+        "rva": "0x20a0280",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_markerReach_209f9e0@@3MA",
+        "rva": "0x209f9e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

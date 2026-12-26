@@ -1,0 +1,133 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__imp_TlsGetValue": {
+      "rva": 24937496,
+      "size": null
+    },
+    "?CastRay@hkpWorld@@QEBAXAEBUhkpWorldRayCastInput@@AEAUhkpWorldRayCastOutput@@@Z": {
+      "rva": 11901120,
+      "size": 268
+    },
+    "?castRay@hkpWorld@@QEBAXAEBUhkpWorldRayCastInput@@AEAVhkpRayHitCollector@@@Z": {
+      "rva": 11901408,
+      "size": 274
+    },
+    "?g_hkMonitorStreamTlsIndex@@3IA": {
+      "rva": 52799712,
+      "size": null
+    },
+    "?g_timerName19f5470@@3QBDB": {
+      "rva": 27219056,
+      "size": null
+    },
+    "??_7hkpSimpleWorldRayCaster@@6B@": {
+      "rva": 27217680,
+      "size": null
+    },
+    "?sub_140B27C40@hkpSimpleWorldRayCaster@@QEAAXPEBVhkpBroadPhase@@AEBUhkpWorldRayCastInput@@PEBVhkpCollisionFilter@@PEBXAEAUhkpWorldRayCastOutput@@@Z": {
+      "rva": 12601072,
+      "size": null
+    },
+    "?g_timerEnd@@3QBDB": {
+      "rva": 27003328,
+      "size": null
+    },
+    "?g_timerName19f5458@@3QBDB": {
+      "rva": 27219032,
+      "size": null
+    },
+    "??_7hkpWorldRayCaster@@6B@": {
+      "rva": 27217704,
+      "size": null
+    },
+    "?sub_140B28060@hkpWorldRayCaster@@QEAAXPEBVhkpBroadPhase@@AEBUhkpWorldRayCastInput@@PEBVhkpCollisionFilter@@PEBXAEAVhkpRayHitCollector@@@Z": {
+      "rva": 12602128,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__imp_TlsGetValue",
+        "rva": "0x17c8418",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?CastRay@hkpWorld@@QEBAXAEBUhkpWorldRayCastInput@@AEAUhkpWorldRayCastOutput@@@Z",
+        "rva": "0xb598c0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?castRay@hkpWorld@@QEBAXAEBUhkpWorldRayCastInput@@AEAVhkpRayHitCollector@@@Z",
+        "rva": "0xb599e0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_hkMonitorStreamTlsIndex@@3IA",
+        "rva": "0x325a8e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_timerName19f5470@@3QBDB",
+        "rva": "0x19f5470",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7hkpSimpleWorldRayCaster@@6B@",
+        "rva": "0x19f4f10",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?sub_140B27C40@hkpSimpleWorldRayCaster@@QEAAXPEBVhkpBroadPhase@@AEBUhkpWorldRayCastInput@@PEBVhkpCollisionFilter@@PEBXAEAUhkpWorldRayCastOutput@@@Z",
+        "rva": "0xc046f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_timerEnd@@3QBDB",
+        "rva": "0x19c09c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_timerName19f5458@@3QBDB",
+        "rva": "0x19f5458",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7hkpWorldRayCaster@@6B@",
+        "rva": "0x19f4f28",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?sub_140B28060@hkpWorldRayCaster@@QEAAXPEBVhkpBroadPhase@@AEBUhkpWorldRayCastInput@@PEBVhkpCollisionFilter@@PEBXAEAVhkpRayHitCollector@@@Z",
+        "rva": "0xc04b10",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

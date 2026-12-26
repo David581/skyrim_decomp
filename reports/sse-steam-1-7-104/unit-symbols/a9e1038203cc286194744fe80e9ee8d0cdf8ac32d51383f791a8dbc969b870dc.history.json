@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/a9e1038203cc286194744fe80e9ee8d0cdf8ac32d51383f791a8dbc969b870dc.json",
+  "versions": [
+    {
+      "sha256": "a9e1038203cc286194744fe80e9ee8d0cdf8ac32d51383f791a8dbc969b870dc",
+      "base": null,
+      "added": [
+        "?Function3d1540@TESQuest@@QEAAXXZ",
+        "?g_globalState@@3PEAUGlobalState@@EA",
+        "?Function3a76b0@BGSScene@@QEAAXXZ",
+        "?Function3a7970@BGSScene@@QEAAXXZ"
+      ]
+    }
+  ]
+}

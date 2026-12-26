@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?SetUserData@GASObject_d14640@@QEAAXPEAUMovieView_d14640@@PEAUUserData_d14640@@_N@Z": {
+      "rva": 13715008,
+      "size": 211
+    },
+    "?g_heap_3275ae0@@3PEAUHeap_d14640@@EA": {
+      "rva": 52910816,
+      "size": null
+    },
+    "?CreateCharacterHandle@Character_d14640@@QEAAPEAUCharacterHandle_d14640@@XZ": {
+      "rva": 13835408,
+      "size": null
+    },
+    "?SetLastObjectValue@UserData_d14640@@QEAAXPEAUObjectInterface_d14640@@PEAX_N@Z": {
+      "rva": 13599072,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?SetUserData@GASObject_d14640@@QEAAXPEAUMovieView_d14640@@PEAUUserData_d14640@@_N@Z",
+        "rva": "0xd14640",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_heap_3275ae0@@3PEAUHeap_d14640@@EA",
+        "rva": "0x3275ae0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?CreateCharacterHandle@Character_d14640@@QEAAPEAUCharacterHandle_d14640@@XZ",
+        "rva": "0xd31c90",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetLastObjectValue@UserData_d14640@@QEAAXPEAUObjectInterface_d14640@@PEAX_N@Z",
+        "rva": "0xcf8160",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

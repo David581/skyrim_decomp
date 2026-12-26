@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/e56d07be1a1bd60d688ade066452e7e30aa4b749a65f46c4f17921a8b862f41b.json",
+  "versions": [
+    {
+      "sha256": "e56d07be1a1bd60d688ade066452e7e30aa4b749a65f46c4f17921a8b862f41b",
+      "base": null,
+      "added": [
+        "?Function9c92e0@Owner9c92e0@@QEAA_NAEAVBSStorage@@@Z",
+        "?Reserve@BSStorage@@QEAA?AW4ErrorCode@BSStorageDefs@@I@Z",
+        "?Function9c94f0@Table9c86d0@@QEAAXAEAUSaver9c86d0@@@Z"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/e236a4dd067ad16b4787797c718b32539e77d8056430171e5402709c4664d789.json",
+  "versions": [
+    {
+      "sha256": "e236a4dd067ad16b4787797c718b32539e77d8056430171e5402709c4664d789",
+      "base": null,
+      "added": [
+        "__imp_TlsGetValue",
+        "?CastRayImpl@hkpConvexTransformShape@@UEBA?AUhkBool@@AEBUhkpShapeRayCastInput@@AEAUhkpShapeRayCastOutput@@@Z",
+        "?CastRayWithCollectorImpl@hkpConvexTransformShape@@UEBAXAEBUhkpShapeRayCastInput@@AEBUhkpCdBody@@AEAVhkpRayHitCollector@@@Z",
+        "?CastRayImpl@hkpTransformShape@@UEBA?AUhkBool@@AEBUhkpShapeRayCastInput@@AEAUhkpShapeRayCastOutput@@@Z",
+        "?CastRayWithCollectorImpl@hkpTransformShape@@UEBAXAEBUhkpShapeRayCastInput@@AEBUhkpCdBody@@AEAVhkpRayHitCollector@@@Z",
+        "?g_hkMonitorStreamTlsIndex@@3IA",
+        "?g_timerName19eb1e0@@3QBDB",
+        "?TransformDirection_aa7180@VectorTransforms@@SAXPEAT__m128@@PEBUBasis@TransformData@@PEBT2@@Z",
+        "?g_timerEnd@@3QBDB",
+        "?g_timerName19eb1f0@@3QBDB",
+        "?setMul@hkTransform@@QEAAXAEBV1@0@Z",
+        "?g_timerName19eb348@@3QBDB"
+      ]
+    }
+  ]
+}

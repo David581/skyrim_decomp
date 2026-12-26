@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/100604e1d1e64675ee3ec1d3fe6d636b50cc8e67362419422cefe2e69fb3a318.json",
+  "versions": [
+    {
+      "sha256": "100604e1d1e64675ee3ec1d3fe6d636b50cc8e67362419422cefe2e69fb3a318",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?GetLinkedRef@ExtraDataList@@QEBAPEAVTESObjectREFR@@PEBVBGSKeyword@@@Z",
+        "?AddLinkedRefChild@ExtraDataList@@QEAAXAEBVObjectRefHandle@@PEAVBGSKeyword@@@Z",
+        "?RemoveLinkedRefChild@ExtraDataList@@QEAAXAEBVObjectRefHandle@@@Z",
+        "?AddUnique@?$BSTSmallArray@ULinkedRefChild@@$00@@QEAAIAEBULinkedRefChild@@@Z",
+        "?LockForRead@BSReadWriteLock@@QEAAXXZ",
+        "?GetByType@ExtraDataListBase@@QEBAPEAVBSExtraData@@W4ExtraDataType@@@Z",
+        "?UnlockForRead@BSReadWriteLock@@QEAAXXZ",
+        "?LookupByID@TESForm@@SAPEAV1@I@Z",
+        "??1BSReadLockGuard@@QEAA@XZ",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?LockForWrite@BSReadWriteLock@@QEAAXXZ",
+        "?GetSmartPointer@?$HandleManager17ebe0@VTESObjectREFR@@@@SA_NAEBV?$BSPointerHandle@VTESObjectREFR@@@@AEAV?$NiPointer@VTESObjectREFR@@@@@Z",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??_7ExtraLinkedRefChildren@@6B@",
+        "??0BSTSmallArrayBase@@QEAA@XZ",
+        "?Add@ExtraDataListBase@@QEAAPEAVBSExtraData@@PEAV2@@Z",
+        "??_7?$BSTArrayAllocatorFunctor@V?$BSTSmallArrayHeapAllocator@$0BA@@@@@6B@",
+        "?AddUninitialized@BSTArrayBase@@QEAAIAEBVIAllocatorFunctor@1@II@Z",
+        "?UnlockForWrite@BSReadWriteLock@@QEAAXXZ",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??1BSWriteLockGuard@@QEAA@XZ",
+        "??3BSExtraData@@SAXPEAX_K@Z",
+        "??1?$NiPointer@VTESObjectREFR@@@@QEAA@XZ",
+        "??1BSExtraData@@UEAA@XZ",
+        "??1?$BSTArrayAllocatorFunctor@V?$BSTSmallArrayHeapAllocator@$0BA@@@@@UEAA@XZ",
+        "?MoveItems_ce0980@@YAXAEAVBSTArrayBase@@PEAXIIII@Z",
+        "?RemoveByType@ExtraDataListBase@@QEAAXW4ExtraDataType@@@Z"
+      ]
+    }
+  ]
+}

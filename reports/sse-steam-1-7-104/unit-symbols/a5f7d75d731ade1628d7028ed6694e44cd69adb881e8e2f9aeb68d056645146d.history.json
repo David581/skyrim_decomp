@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/a5f7d75d731ade1628d7028ed6694e44cd69adb881e8e2f9aeb68d056645146d.json",
+  "versions": [
+    {
+      "sha256": "a5f7d75d731ade1628d7028ed6694e44cd69adb881e8e2f9aeb68d056645146d",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Insert@NiBezRotKey_f8f310@@KA_NMPEAPEAVNiAnimationKey@@PEAI@Z",
+        "?Insert@NiStepFloatKey_f92840@@KA_NMPEAPEAVNiAnimationKey@@PEAI@Z",
+        "?Insert@NiStepPosKey_f92ec0@@KA_NMPEAPEAVNiAnimationKey@@PEAI@Z",
+        "?Insert@NiStepRotKey_f93630@@KA_NMPEAPEAVNiAnimationKey@@PEAI@Z",
+        "?Functionf60810@@YA_NMPEBXIPEAIE@Z",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??1NiBezRotKey@@QEAA@XZ",
+        "??0NiBezRotKey@@QEAA@XZ",
+        "??_L@YAXPEAX_K1P6AX0@Z2@Z",
+        "memcpy",
+        "?Functionf6fa90@NiRotKey_f8f6e0@@SAXPEAUNiQuaternion@@MPEAVNiAnimationKey@@W4KeyType@3@IE@Z",
+        "??_M@YAXPEAX_K1P6AX0@Z@Z",
+        "??_V@YAXPEAX_K@Z",
+        "?FillDerivedVals@NiBezRotKey_f8f310@@KAXPEAVNiAnimationKey@@IE@Z",
+        "??1NiStepFloatKey@@QEAA@XZ",
+        "??0NiStepFloatKey@@QEAA@XZ",
+        "?GenInterpDefault@NiFloatKey_f8f6e0@@SAMMPEAVNiAnimationKey@@W4KeyType@2@IE@Z",
+        "??1NiStepPosKey@@QEAA@XZ",
+        "??0NiStepPosKey@@QEAA@XZ",
+        "?GenInterpDefault@NiPosKey_f8f6e0@@SAXPEAUNiPoint3@@MPEAVNiPosKey@@W4KeyType@NiAnimationKey@@IE@Z",
+        "??1NiStepRotKey@@QEAA@XZ",
+        "??0NiStepRotKey@@QEAA@XZ",
+        "?FillDerivedVals@NiRotKey_f6f3f0@@KAXPEAVNiAnimationKey@@IE@Z"
+      ]
+    }
+  ]
+}

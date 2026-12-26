@@ -1,0 +1,1145 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?Function66ecb0@@YAXXZ": {
+      "rva": 6745264,
+      "size": 945
+    },
+    "?Function24dec0@@YAXXZ": {
+      "rva": 2416320,
+      "size": null
+    },
+    "?g_harvestToMiscStatHandler20b6558@@3UHarvestToMiscStatHandler@@A": {
+      "rva": 34301272,
+      "size": null
+    },
+    "?AddEventSink@TESHarvestEvent@@SAXPEAV?$BSTEventSink@UItemHarvested@TESHarvestEvent@@@@@Z": {
+      "rva": 2024416,
+      "size": null
+    },
+    "?g_locationClearedIncrementer20b67d0@@3V?$MiscStatIncrementer@UEvent@LocationCleared@@@@A": {
+      "rva": 34301904,
+      "size": null
+    },
+    "?AddEventSink@LocationCleared@@SAXPEAV?$BSTEventSink@UEvent@LocationCleared@@@@@Z": {
+      "rva": 2719888,
+      "size": null
+    },
+    "?g_bookReadToMiscStatHandler20b6580@@3UBookReadToMiscStatHandler@@A": {
+      "rva": 34301312,
+      "size": null
+    },
+    "?AddEventSink@BooksRead@@SAXPEAV?$BSTEventSink@UEvent@BooksRead@@@@@Z": {
+      "rva": 2618560,
+      "size": null
+    },
+    "?g_levelIncreaseToMiscStatHandler20b6588@@3ULevelIncreaseToMiscStatHandler@@A": {
+      "rva": 34301320,
+      "size": null
+    },
+    "?AddEventSink@LevelIncrease@@SAXPEAV?$BSTEventSink@UEvent@LevelIncrease@@@@@Z": {
+      "rva": 7581568,
+      "size": null
+    },
+    "?g_skillIncreaseToMiscStatHandler20b6590@@3USkillIncreaseToMiscStatHandler@@A": {
+      "rva": 34301328,
+      "size": null
+    },
+    "?AddEventSink@SkillIncrease@@SAXPEAV?$BSTEventSink@UEvent@SkillIncrease@@@@@Z": {
+      "rva": 7581424,
+      "size": null
+    },
+    "?g_inventoryToMiscStatHandler20b65a8@@3UInventoryToMiscStatHandler@@A": {
+      "rva": 34301352,
+      "size": null
+    },
+    "?AddEventSink@Inventory@@SAXPEAV?$BSTEventSink@UEvent@Inventory@@@@@Z": {
+      "rva": 2260480,
+      "size": null
+    },
+    "?g_unk31a5048@Obj1745380@@2VBSFixedString@@A": {
+      "rva": 52056136,
+      "size": null
+    },
+    "?AddToStat@@YAHPEBVBSFixedString@@H@Z": {
+      "rva": 2400816,
+      "size": null
+    },
+    "?Lookup154440@@YAPEAVTESBoundObject@@I@Z": {
+      "rva": 1393728,
+      "size": null
+    },
+    "?g_player3230778@@3PEAVPlayerCharacter@@EA": {
+      "rva": 52627320,
+      "size": null
+    },
+    "?GetItemCount@PlayerCharacter@@QEAAHPEAVTESBoundObject@@@Z": {
+      "rva": 3049008,
+      "size": null
+    },
+    "?Function24a380@@YAXPEBVBSFixedString@@@Z": {
+      "rva": 2401152,
+      "size": null
+    },
+    "?g_hoursPassedToMiscStatHandler20b6608@@3UHoursPassedToMiscStatHandler@@A": {
+      "rva": 34301448,
+      "size": null
+    },
+    "?AddEventSink@HoursPassed@@SAXPEAV?$BSTEventSink@UEvent@HoursPassed@@@@@Z": {
+      "rva": 9915424,
+      "size": null
+    },
+    "?g_daysPassedToMiscStatHandler20b6610@@3UDaysPassedToMiscStatHandler@@A": {
+      "rva": 34301456,
+      "size": null
+    },
+    "?AddEventSink@DaysPassed@@SAXPEAV?$BSTEventSink@UEvent@DaysPassed@@@@@Z": {
+      "rva": 6577184,
+      "size": null
+    },
+    "?g_locationDiscoveryToMiscStatHandler20b6648@@3ULocationDiscoveryToMiscStatHandler@@A": {
+      "rva": 34301512,
+      "size": null
+    },
+    "?AddEventSink@LocationDiscovery@@SAXPEAV?$BSTEventSink@UEvent@LocationDiscovery@@@@@Z": {
+      "rva": 7594464,
+      "size": null
+    },
+    "?g_chestsLootedIncrementer20b6668@@3V?$MiscStatIncrementer@UEvent@ChestsLooted@@@@A": {
+      "rva": 34301544,
+      "size": null
+    },
+    "?AddEventSink@ChestsLooted@@SAXPEAV?$BSTEventSink@UEvent@ChestsLooted@@@@@Z": {
+      "rva": 9501552,
+      "size": null
+    },
+    "?g_timesTrainedIncrementer20b6680@@3V?$MiscStatIncrementer@UEvent@TimesTrained@@@@A": {
+      "rva": 34301568,
+      "size": null
+    },
+    "?AddEventSink@TimesTrained@@SAXPEAV?$BSTEventSink@UEvent@TimesTrained@@@@@Z": {
+      "rva": 9982768,
+      "size": null
+    },
+    "?g_timesBarteredIncrementer20b6698@@3V?$MiscStatIncrementer@UEvent@TimesBartered@@@@A": {
+      "rva": 34301592,
+      "size": null
+    },
+    "?AddEventSink@TimesBartered@@SAXPEAV?$BSTEventSink@UEvent@TimesBartered@@@@@Z": {
+      "rva": 9437936,
+      "size": null
+    },
+    "?g_contractedDiseaseIncrementer20b66b0@@3V?$MiscStatIncrementer@UEvent@ContractedDisease@@@@A": {
+      "rva": 34301616,
+      "size": null
+    },
+    "?AddEventSink@ContractedDisease@@SAXPEAV?$BSTEventSink@UEvent@ContractedDisease@@@@@Z": {
+      "rva": 7109520,
+      "size": null
+    },
+    "?g_poisonedWeaponIncrementer20b6728@@3V?$MiscStatIncrementer@UEvent@PoisonedWeapon@@@@A": {
+      "rva": 34301736,
+      "size": null
+    },
+    "?AddEventSink@PoisonedWeapon@@SAXPEAV?$BSTEventSink@UEvent@PoisonedWeapon@@@@@Z": {
+      "rva": 7595232,
+      "size": null
+    },
+    "?g_questStatusToMiscStatHandler20b65e8@@3UQuestStatusToMiscStatHandler@@A": {
+      "rva": 34301416,
+      "size": null
+    },
+    "?AddEventSink@QuestStatus@@SAXPEAV?$BSTEventSink@UEvent@QuestStatus@@@@@Z": {
+      "rva": 3989168,
+      "size": null
+    },
+    "?g_objectiveStateToMiscStatHandler20b65f0@@3UObjectiveStateToMiscStatHandler@@A": {
+      "rva": 34301424,
+      "size": null
+    },
+    "?AddEventSink@ObjectiveState@@SAXPEAV?$BSTEventSink@UEvent@ObjectiveState@@@@@Z": {
+      "rva": 3783072,
+      "size": null
+    },
+    "?g_actorKillToMiscStatHandler20b6560@@3UActorKillToMiscStatHandler@@A": {
+      "rva": 34301280,
+      "size": null
+    },
+    "?AddEventSink@ActorKill@@SAXPEAV?$BSTEventSink@UEvent@ActorKill@@@@@Z": {
+      "rva": 6748672,
+      "size": null
+    },
+    "?g_criticalHitToMiscStatHandler20b6620@@3UCriticalHitToMiscStatHandler@@A": {
+      "rva": 34301472,
+      "size": null
+    },
+    "?AddEventSink@CriticalHitEvent@@SAXPEAV?$BSTEventSink@UEvent@CriticalHitEvent@@@@@Z": {
+      "rva": 7109616,
+      "size": null
+    },
+    "?g_disarmedToMiscStatHandler20b6628@@3UDisarmedToMiscStatHandler@@A": {
+      "rva": 34301480,
+      "size": null
+    },
+    "?AddEventSink@DisarmedEvent@@SAXPEAV?$BSTEventSink@UEvent@DisarmedEvent@@@@@Z": {
+      "rva": 6749056,
+      "size": null
+    },
+    "?g_wordLearnedToMiscStatHandler20b6598@@3UWordLearnedToMiscStatHandler@@A": {
+      "rva": 34301336,
+      "size": null
+    },
+    "?AddEventSink@WordLearned@@SAXPEAV?$BSTEventSink@UEvent@WordLearned@@@@@Z": {
+      "rva": 7595424,
+      "size": null
+    },
+    "?g_wordUnlockedToMiscStatHandler20b65a0@@3UWordUnlockedToMiscStatHandler@@A": {
+      "rva": 34301344,
+      "size": null
+    },
+    "?AddEventSink@WordUnlocked@@SAXPEAV?$BSTEventSink@UEvent@WordUnlocked@@@@@Z": {
+      "rva": 7595568,
+      "size": null
+    },
+    "?g_spellsLearnedIncrementer20b66c8@@3V?$MiscStatIncrementer@UEvent@SpellsLearned@@@@A": {
+      "rva": 34301640,
+      "size": null
+    },
+    "?AddEventSink@SpellsLearned@@SAXPEAV?$BSTEventSink@UEvent@SpellsLearned@@@@@Z": {
+      "rva": 7158816,
+      "size": null
+    },
+    "?g_dragonSoulGainedIncrementer20b66e0@@3V?$MiscStatIncrementer@UEvent@DragonSoulGained@@@@A": {
+      "rva": 34301664,
+      "size": null
+    },
+    "?AddEventSink@DragonSoulGained@@SAXPEAV?$BSTEventSink@UEvent@DragonSoulGained@@@@@Z": {
+      "rva": 7095440,
+      "size": null
+    },
+    "?g_soulGemsUsedIncrementer20b66f8@@3V?$MiscStatIncrementer@UEvent@SoulGemsUsed@@@@A": {
+      "rva": 34301688,
+      "size": null
+    },
+    "?AddEventSink@SoulGemsUsed@@SAXPEAV?$BSTEventSink@UEvent@SoulGemsUsed@@@@@Z": {
+      "rva": 9709728,
+      "size": null
+    },
+    "?g_soulsTrappedIncrementer20b6710@@3V?$MiscStatIncrementer@UEvent@SoulsTrapped@@@@A": {
+      "rva": 34301712,
+      "size": null
+    },
+    "?AddEventSink@SoulsTrapped@@SAXPEAV?$BSTEventSink@UEvent@SoulsTrapped@@@@@Z": {
+      "rva": 7158720,
+      "size": null
+    },
+    "?g_shoutAttackIncrementer20b6740@@3V?$MiscStatIncrementer@UEvent@ShoutAttack@@@@A": {
+      "rva": 34301760,
+      "size": null
+    },
+    "?AddEventSink@ShoutAttack@@SAXPEAV?$BSTEventSink@UEvent@ShoutAttack@@@@@Z": {
+      "rva": 7595136,
+      "size": null
+    },
+    "?g_shoutMasteredIncrementer20b67e8@@3V?$MiscStatIncrementer@UEvent@ShoutMastered@@@@A": {
+      "rva": 34301928,
+      "size": null
+    },
+    "?AddEventSink@ShoutMastered@@SAXPEAV?$BSTEventSink@UEvent@ShoutMastered@@@@@Z": {
+      "rva": 7595712,
+      "size": null
+    },
+    "?g_actorItemEquippedToMiscStatHandler20b6570@@3UActorItemEquippedToMiscStatHandler@@A": {
+      "rva": 34301296,
+      "size": null
+    },
+    "?AddEventSink@ActorItemEquipped@@SAXPEAV?$BSTEventSink@UEvent@ActorItemEquipped@@@@@Z": {
+      "rva": 6748576,
+      "size": null
+    },
+    "?g_itemCraftedToMiscStatHandler20b6640@@3UItemCraftedToMiscStatHandler@@A": {
+      "rva": 34301504,
+      "size": null
+    },
+    "?AddEventSink@ItemCrafted@@SAXPEAV?$BSTEventSink@UEvent@ItemCrafted@@@@@Z": {
+      "rva": 9527264,
+      "size": null
+    },
+    "?g_pickpocketToMiscStatHandler20b6578@@3UPickpocketToMiscStatHandler@@A": {
+      "rva": 34301304,
+      "size": null
+    },
+    "?AddEventSink@Pickpocket@@SAXPEAV?$BSTEventSink@UEvent@Pickpocket@@@@@Z": {
+      "rva": 7594176,
+      "size": null
+    },
+    "?g_locksPickedIncrementer20b67b8@@3V?$MiscStatIncrementer@UEvent@LocksPicked@@@@A": {
+      "rva": 34301880,
+      "size": null
+    },
+    "?AddEventSink@LocksPicked@@SAXPEAV?$BSTEventSink@UEvent@LocksPicked@@@@@Z": {
+      "rva": 9752000,
+      "size": null
+    },
+    "?g_bountyToMiscStatHandler20b65b0@@3VBountyToMiscStatHandler@@A": {
+      "rva": 34301360,
+      "size": null
+    },
+    "?AddEventSink@Bounty@@YAXPEAV?$BSTEventSink@UEvent@Bounty@@@@@Z": {
+      "rva": 7594944,
+      "size": null
+    },
+    "?g_unk31a5300@Obj17451b0@@2VBSFixedString@@A": {
+      "rva": 52056832,
+      "size": null
+    },
+    "?Function62b200@@YA_NPEAVTable62bf20@@AEBIAEBVBSFixedString@@AEBUEmptyArgument62b200@@@Z": {
+      "rva": 6468096,
+      "size": null
+    },
+    "?g_unk31a5308@Obj17451c0@@2VBSFixedString@@A": {
+      "rva": 52056840,
+      "size": null
+    },
+    "?g_unk31a5310@Obj1745240@@2VBSFixedString@@A": {
+      "rva": 52056848,
+      "size": null
+    },
+    "?g_unk31a5318@Obj1745250@@2VBSFixedString@@A": {
+      "rva": 52056856,
+      "size": null
+    },
+    "?g_unk31a5320@Obj1745550@@2VBSFixedString@@A": {
+      "rva": 52056864,
+      "size": null
+    },
+    "?g_unk31a5328@Obj1745560@@2VBSFixedString@@A": {
+      "rva": 52056872,
+      "size": null
+    },
+    "?g_unk31a5330@Obj1745570@@2VBSFixedString@@A": {
+      "rva": 52056880,
+      "size": null
+    },
+    "?g_unk31a5338@Obj17455e0@@2VBSFixedString@@A": {
+      "rva": 52056888,
+      "size": null
+    },
+    "?g_unk31a5340@Obj1745670@@2VBSFixedString@@A": {
+      "rva": 52056896,
+      "size": null
+    },
+    "?g_unk31a5348@Obj1745690@@2VBSFixedString@@A": {
+      "rva": 52056904,
+      "size": null
+    },
+    "?g_trespassToMiscStatHandler20b65f8@@3UTrespassToMiscStatHandler@@A": {
+      "rva": 34301432,
+      "size": null
+    },
+    "?AddEventSink@Trespass@@SAXPEAV?$BSTEventSink@UEvent@Trespass@@@@@Z": {
+      "rva": 8138112,
+      "size": null
+    },
+    "?g_finesPaidToMiscStatHandler20b6600@@3UFinesPaidToMiscStatHandler@@A": {
+      "rva": 34301440,
+      "size": null
+    },
+    "?AddEventSink@FinePaid@@SAXPEAV?$BSTEventSink@UEvent@FinePaid@@@@@Z": {
+      "rva": 7594656,
+      "size": null
+    },
+    "?g_daysJailedToMiscStatHandler20b6618@@3UDaysJailedToMiscStatHandler@@A": {
+      "rva": 34301464,
+      "size": null
+    },
+    "?AddEventSink@DaysJailed@@SAXPEAV?$BSTEventSink@UEvent@DaysJailed@@@@@Z": {
+      "rva": 7595328,
+      "size": null
+    },
+    "?g_itemsPickpocketedToMiscStatHandler20b6630@@3UItemsPickpocketedToMiscStatHandler@@A": {
+      "rva": 34301488,
+      "size": null
+    },
+    "?AddEventSink@ItemsPickpocketed@@SAXPEAV?$BSTEventSink@UEvent@ItemsPickpocketed@@@@@Z": {
+      "rva": 9501648,
+      "size": null
+    },
+    "?g_itemsStolenToMiscStatHandler20b6638@@3UItemsStolenToMiscStatHandler@@A": {
+      "rva": 34301496,
+      "size": null
+    },
+    "?AddEventSink@ItemSteal@@SAXPEAV?$BSTEventSink@UEvent@ItemSteal@@@@@Z": {
+      "rva": 7594320,
+      "size": null
+    },
+    "?g_jailingIncrementer20b6650@@3V?$MiscStatIncrementer@UEvent@Jailing@@@@A": {
+      "rva": 34301520,
+      "size": null
+    },
+    "?AddEventSink@Jailing@@SAXPEAV?$BSTEventSink@UEvent@Jailing@@@@@Z": {
+      "rva": 7594752,
+      "size": null
+    },
+    "?g_jailEscapeIncrementer20b6758@@3V?$MiscStatIncrementer@UEvent@JailEscape@@@@A": {
+      "rva": 34301784,
+      "size": null
+    },
+    "?AddEventSink@JailEscape@@SAXPEAV?$BSTEventSink@UEvent@JailEscape@@@@@Z": {
+      "rva": 7594848,
+      "size": null
+    },
+    "?g_grandTheftHorseIncrementer20b6770@@3V?$MiscStatIncrementer@UEvent@GrandTheftHorse@@@@A": {
+      "rva": 34301808,
+      "size": null
+    },
+    "?AddEventSink@GrandTheftHorse@@SAXPEAV?$BSTEventSink@UEvent@GrandTheftHorse@@@@@Z": {
+      "rva": 6748960,
+      "size": null
+    },
+    "?g_assaultCrimeIncrementer20b6788@@3V?$MiscStatIncrementer@UEvent@AssaultCrime@@@@A": {
+      "rva": 34301832,
+      "size": null
+    },
+    "?AddEventSink@AssaultCrime@@SAXPEAV?$BSTEventSink@UEvent@AssaultCrime@@@@@Z": {
+      "rva": 6748768,
+      "size": null
+    },
+    "?g_murderCrimeIncrementer20b67a0@@3V?$MiscStatIncrementer@UEvent@MurderCrime@@@@A": {
+      "rva": 34301856,
+      "size": null
+    },
+    "?AddEventSink@MurderCrime@@SAXPEAV?$BSTEventSink@UEvent@MurderCrime@@@@@Z": {
+      "rva": 6748864,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?Function66ecb0@@YAXXZ",
+        "rva": "0x66ecb0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function24dec0@@YAXXZ",
+        "rva": "0x24dec0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_harvestToMiscStatHandler20b6558@@3UHarvestToMiscStatHandler@@A",
+        "rva": "0x20b6558",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AddEventSink@TESHarvestEvent@@SAXPEAV?$BSTEventSink@UItemHarvested@TESHarvestEvent@@@@@Z",
+        "rva": "0x1ee3e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_locationClearedIncrementer20b67d0@@3V?$MiscStatIncrementer@UEvent@LocationCleared@@@@A",
+        "rva": "0x20b67d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AddEventSink@LocationCleared@@SAXPEAV?$BSTEventSink@UEvent@LocationCleared@@@@@Z",
+        "rva": "0x298090",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_bookReadToMiscStatHandler20b6580@@3UBookReadToMiscStatHandler@@A",
+        "rva": "0x20b6580",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AddEventSink@BooksRead@@SAXPEAV?$BSTEventSink@UEvent@BooksRead@@@@@Z",
+        "rva": "0x27f4c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_levelIncreaseToMiscStatHandler20b6588@@3ULevelIncreaseToMiscStatHandler@@A",
+        "rva": "0x20b6588",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AddEventSink@LevelIncrease@@SAXPEAV?$BSTEventSink@UEvent@LevelIncrease@@@@@Z",
+        "rva": "0x73af80",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_skillIncreaseToMiscStatHandler20b6590@@3USkillIncreaseToMiscStatHandler@@A",
+        "rva": "0x20b6590",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AddEventSink@SkillIncrease@@SAXPEAV?$BSTEventSink@UEvent@SkillIncrease@@@@@Z",
+        "rva": "0x73aef0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_inventoryToMiscStatHandler20b65a8@@3UInventoryToMiscStatHandler@@A",
+        "rva": "0x20b65a8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AddEventSink@Inventory@@SAXPEAV?$BSTEventSink@UEvent@Inventory@@@@@Z",
+        "rva": "0x227e00",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_unk31a5048@Obj1745380@@2VBSFixedString@@A",
+        "rva": "0x31a5048",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AddToStat@@YAHPEBVBSFixedString@@H@Z",
+        "rva": "0x24a230",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Lookup154440@@YAPEAVTESBoundObject@@I@Z",
+        "rva": "0x154440",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_player3230778@@3PEAVPlayerCharacter@@EA",
+        "rva": "0x3230778",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetItemCount@PlayerCharacter@@QEAAHPEAVTESBoundObject@@@Z",
+        "rva": "0x2e8630",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function24a380@@YAXPEBVBSFixedString@@@Z",
+        "rva": "0x24a380",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_hoursPassedToMiscStatHandler20b6608@@3UHoursPassedToMiscStatHandler@@A",
+        "rva": "0x20b6608",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AddEventSink@HoursPassed@@SAXPEAV?$BSTEventSink@UEvent@HoursPassed@@@@@Z",
+        "rva": "0x974c20",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_daysPassedToMiscStatHandler20b6610@@3UDaysPassedToMiscStatHandler@@A",
+        "rva": "0x20b6610",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AddEventSink@DaysPassed@@SAXPEAV?$BSTEventSink@UEvent@DaysPassed@@@@@Z",
+        "rva": "0x645c20",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_locationDiscoveryToMiscStatHandler20b6648@@3ULocationDiscoveryToMiscStatHandler@@A",
+        "rva": "0x20b6648",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AddEventSink@LocationDiscovery@@SAXPEAV?$BSTEventSink@UEvent@LocationDiscovery@@@@@Z",
+        "rva": "0x73e1e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_chestsLootedIncrementer20b6668@@3V?$MiscStatIncrementer@UEvent@ChestsLooted@@@@A",
+        "rva": "0x20b6668",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AddEventSink@ChestsLooted@@SAXPEAV?$BSTEventSink@UEvent@ChestsLooted@@@@@Z",
+        "rva": "0x90fb70",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_timesTrainedIncrementer20b6680@@3V?$MiscStatIncrementer@UEvent@TimesTrained@@@@A",
+        "rva": "0x20b6680",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AddEventSink@TimesTrained@@SAXPEAV?$BSTEventSink@UEvent@TimesTrained@@@@@Z",
+        "rva": "0x985330",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_timesBarteredIncrementer20b6698@@3V?$MiscStatIncrementer@UEvent@TimesBartered@@@@A",
+        "rva": "0x20b6698",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AddEventSink@TimesBartered@@SAXPEAV?$BSTEventSink@UEvent@TimesBartered@@@@@Z",
+        "rva": "0x9002f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_contractedDiseaseIncrementer20b66b0@@3V?$MiscStatIncrementer@UEvent@ContractedDisease@@@@A",
+        "rva": "0x20b66b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AddEventSink@ContractedDisease@@SAXPEAV?$BSTEventSink@UEvent@ContractedDisease@@@@@Z",
+        "rva": "0x6c7b90",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_poisonedWeaponIncrementer20b6728@@3V?$MiscStatIncrementer@UEvent@PoisonedWeapon@@@@A",
+        "rva": "0x20b6728",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AddEventSink@PoisonedWeapon@@SAXPEAV?$BSTEventSink@UEvent@PoisonedWeapon@@@@@Z",
+        "rva": "0x73e4e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_questStatusToMiscStatHandler20b65e8@@3UQuestStatusToMiscStatHandler@@A",
+        "rva": "0x20b65e8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AddEventSink@QuestStatus@@SAXPEAV?$BSTEventSink@UEvent@QuestStatus@@@@@Z",
+        "rva": "0x3cdeb0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_objectiveStateToMiscStatHandler20b65f0@@3UObjectiveStateToMiscStatHandler@@A",
+        "rva": "0x20b65f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AddEventSink@ObjectiveState@@SAXPEAV?$BSTEventSink@UEvent@ObjectiveState@@@@@Z",
+        "rva": "0x39b9a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_actorKillToMiscStatHandler20b6560@@3UActorKillToMiscStatHandler@@A",
+        "rva": "0x20b6560",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AddEventSink@ActorKill@@SAXPEAV?$BSTEventSink@UEvent@ActorKill@@@@@Z",
+        "rva": "0x66fa00",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_criticalHitToMiscStatHandler20b6620@@3UCriticalHitToMiscStatHandler@@A",
+        "rva": "0x20b6620",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AddEventSink@CriticalHitEvent@@SAXPEAV?$BSTEventSink@UEvent@CriticalHitEvent@@@@@Z",
+        "rva": "0x6c7bf0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_disarmedToMiscStatHandler20b6628@@3UDisarmedToMiscStatHandler@@A",
+        "rva": "0x20b6628",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AddEventSink@DisarmedEvent@@SAXPEAV?$BSTEventSink@UEvent@DisarmedEvent@@@@@Z",
+        "rva": "0x66fb80",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_wordLearnedToMiscStatHandler20b6598@@3UWordLearnedToMiscStatHandler@@A",
+        "rva": "0x20b6598",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AddEventSink@WordLearned@@SAXPEAV?$BSTEventSink@UEvent@WordLearned@@@@@Z",
+        "rva": "0x73e5a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_wordUnlockedToMiscStatHandler20b65a0@@3UWordUnlockedToMiscStatHandler@@A",
+        "rva": "0x20b65a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AddEventSink@WordUnlocked@@SAXPEAV?$BSTEventSink@UEvent@WordUnlocked@@@@@Z",
+        "rva": "0x73e630",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_spellsLearnedIncrementer20b66c8@@3V?$MiscStatIncrementer@UEvent@SpellsLearned@@@@A",
+        "rva": "0x20b66c8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AddEventSink@SpellsLearned@@SAXPEAV?$BSTEventSink@UEvent@SpellsLearned@@@@@Z",
+        "rva": "0x6d3c20",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_dragonSoulGainedIncrementer20b66e0@@3V?$MiscStatIncrementer@UEvent@DragonSoulGained@@@@A",
+        "rva": "0x20b66e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AddEventSink@DragonSoulGained@@SAXPEAV?$BSTEventSink@UEvent@DragonSoulGained@@@@@Z",
+        "rva": "0x6c4490",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_soulGemsUsedIncrementer20b66f8@@3V?$MiscStatIncrementer@UEvent@SoulGemsUsed@@@@A",
+        "rva": "0x20b66f8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AddEventSink@SoulGemsUsed@@SAXPEAV?$BSTEventSink@UEvent@SoulGemsUsed@@@@@Z",
+        "rva": "0x9428a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_soulsTrappedIncrementer20b6710@@3V?$MiscStatIncrementer@UEvent@SoulsTrapped@@@@A",
+        "rva": "0x20b6710",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AddEventSink@SoulsTrapped@@SAXPEAV?$BSTEventSink@UEvent@SoulsTrapped@@@@@Z",
+        "rva": "0x6d3bc0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_shoutAttackIncrementer20b6740@@3V?$MiscStatIncrementer@UEvent@ShoutAttack@@@@A",
+        "rva": "0x20b6740",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AddEventSink@ShoutAttack@@SAXPEAV?$BSTEventSink@UEvent@ShoutAttack@@@@@Z",
+        "rva": "0x73e480",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_shoutMasteredIncrementer20b67e8@@3V?$MiscStatIncrementer@UEvent@ShoutMastered@@@@A",
+        "rva": "0x20b67e8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AddEventSink@ShoutMastered@@SAXPEAV?$BSTEventSink@UEvent@ShoutMastered@@@@@Z",
+        "rva": "0x73e6c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_actorItemEquippedToMiscStatHandler20b6570@@3UActorItemEquippedToMiscStatHandler@@A",
+        "rva": "0x20b6570",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AddEventSink@ActorItemEquipped@@SAXPEAV?$BSTEventSink@UEvent@ActorItemEquipped@@@@@Z",
+        "rva": "0x66f9a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_itemCraftedToMiscStatHandler20b6640@@3UItemCraftedToMiscStatHandler@@A",
+        "rva": "0x20b6640",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AddEventSink@ItemCrafted@@SAXPEAV?$BSTEventSink@UEvent@ItemCrafted@@@@@Z",
+        "rva": "0x915fe0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_pickpocketToMiscStatHandler20b6578@@3UPickpocketToMiscStatHandler@@A",
+        "rva": "0x20b6578",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AddEventSink@Pickpocket@@SAXPEAV?$BSTEventSink@UEvent@Pickpocket@@@@@Z",
+        "rva": "0x73e0c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_locksPickedIncrementer20b67b8@@3V?$MiscStatIncrementer@UEvent@LocksPicked@@@@A",
+        "rva": "0x20b67b8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AddEventSink@LocksPicked@@SAXPEAV?$BSTEventSink@UEvent@LocksPicked@@@@@Z",
+        "rva": "0x94cdc0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_bountyToMiscStatHandler20b65b0@@3VBountyToMiscStatHandler@@A",
+        "rva": "0x20b65b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AddEventSink@Bounty@@YAXPEAV?$BSTEventSink@UEvent@Bounty@@@@@Z",
+        "rva": "0x73e3c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_unk31a5300@Obj17451b0@@2VBSFixedString@@A",
+        "rva": "0x31a5300",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function62b200@@YA_NPEAVTable62bf20@@AEBIAEBVBSFixedString@@AEBUEmptyArgument62b200@@@Z",
+        "rva": "0x62b200",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_unk31a5308@Obj17451c0@@2VBSFixedString@@A",
+        "rva": "0x31a5308",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_unk31a5310@Obj1745240@@2VBSFixedString@@A",
+        "rva": "0x31a5310",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_unk31a5318@Obj1745250@@2VBSFixedString@@A",
+        "rva": "0x31a5318",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_unk31a5320@Obj1745550@@2VBSFixedString@@A",
+        "rva": "0x31a5320",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_unk31a5328@Obj1745560@@2VBSFixedString@@A",
+        "rva": "0x31a5328",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_unk31a5330@Obj1745570@@2VBSFixedString@@A",
+        "rva": "0x31a5330",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_unk31a5338@Obj17455e0@@2VBSFixedString@@A",
+        "rva": "0x31a5338",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_unk31a5340@Obj1745670@@2VBSFixedString@@A",
+        "rva": "0x31a5340",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_unk31a5348@Obj1745690@@2VBSFixedString@@A",
+        "rva": "0x31a5348",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_trespassToMiscStatHandler20b65f8@@3UTrespassToMiscStatHandler@@A",
+        "rva": "0x20b65f8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AddEventSink@Trespass@@SAXPEAV?$BSTEventSink@UEvent@Trespass@@@@@Z",
+        "rva": "0x7c2d80",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_finesPaidToMiscStatHandler20b6600@@3UFinesPaidToMiscStatHandler@@A",
+        "rva": "0x20b6600",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AddEventSink@FinePaid@@SAXPEAV?$BSTEventSink@UEvent@FinePaid@@@@@Z",
+        "rva": "0x73e2a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_daysJailedToMiscStatHandler20b6618@@3UDaysJailedToMiscStatHandler@@A",
+        "rva": "0x20b6618",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AddEventSink@DaysJailed@@SAXPEAV?$BSTEventSink@UEvent@DaysJailed@@@@@Z",
+        "rva": "0x73e540",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_itemsPickpocketedToMiscStatHandler20b6630@@3UItemsPickpocketedToMiscStatHandler@@A",
+        "rva": "0x20b6630",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AddEventSink@ItemsPickpocketed@@SAXPEAV?$BSTEventSink@UEvent@ItemsPickpocketed@@@@@Z",
+        "rva": "0x90fbd0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_itemsStolenToMiscStatHandler20b6638@@3UItemsStolenToMiscStatHandler@@A",
+        "rva": "0x20b6638",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AddEventSink@ItemSteal@@SAXPEAV?$BSTEventSink@UEvent@ItemSteal@@@@@Z",
+        "rva": "0x73e150",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_jailingIncrementer20b6650@@3V?$MiscStatIncrementer@UEvent@Jailing@@@@A",
+        "rva": "0x20b6650",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AddEventSink@Jailing@@SAXPEAV?$BSTEventSink@UEvent@Jailing@@@@@Z",
+        "rva": "0x73e300",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_jailEscapeIncrementer20b6758@@3V?$MiscStatIncrementer@UEvent@JailEscape@@@@A",
+        "rva": "0x20b6758",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AddEventSink@JailEscape@@SAXPEAV?$BSTEventSink@UEvent@JailEscape@@@@@Z",
+        "rva": "0x73e360",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_grandTheftHorseIncrementer20b6770@@3V?$MiscStatIncrementer@UEvent@GrandTheftHorse@@@@A",
+        "rva": "0x20b6770",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AddEventSink@GrandTheftHorse@@SAXPEAV?$BSTEventSink@UEvent@GrandTheftHorse@@@@@Z",
+        "rva": "0x66fb20",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_assaultCrimeIncrementer20b6788@@3V?$MiscStatIncrementer@UEvent@AssaultCrime@@@@A",
+        "rva": "0x20b6788",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AddEventSink@AssaultCrime@@SAXPEAV?$BSTEventSink@UEvent@AssaultCrime@@@@@Z",
+        "rva": "0x66fa60",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_murderCrimeIncrementer20b67a0@@3V?$MiscStatIncrementer@UEvent@MurderCrime@@@@A",
+        "rva": "0x20b67a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AddEventSink@MurderCrime@@SAXPEAV?$BSTEventSink@UEvent@MurderCrime@@@@@Z",
+        "rva": "0x66fac0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

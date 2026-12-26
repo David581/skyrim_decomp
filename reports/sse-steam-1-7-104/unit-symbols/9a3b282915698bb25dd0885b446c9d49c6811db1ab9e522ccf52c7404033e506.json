@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?SetBodyA@hkpBinaryActionc2e410@@QEAAXPEAVCountedObjectaa26b0@@@Z": {
+      "rva": 12772368,
+      "size": 102
+    },
+    "?SetBodyB@hkpBinaryActionc2e410@@QEAAXPEAVCountedObjectaa26b0@@@Z": {
+      "rva": 12772480,
+      "size": 102
+    },
+    "?AddReference@CountedObjectaa26b0@@QEAAXXZ": {
+      "rva": 11151024,
+      "size": null
+    },
+    "?DetachActionFrom@@YAXPEAVhkpWorld@@PEAVhkpAction@@PEAVCountedObjectaa26b0@@@Z": {
+      "rva": 11911472,
+      "size": null
+    },
+    "?RemoveReference@CountedObjectaa26b0@@QEAAXXZ": {
+      "rva": 11151216,
+      "size": null
+    },
+    "?AttachActionTo@@YAXPEAVhkpWorld@@PEAVhkpAction@@PEAVCountedObjectaa26b0@@@Z": {
+      "rva": 11911264,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?SetBodyA@hkpBinaryActionc2e410@@QEAAXPEAVCountedObjectaa26b0@@@Z",
+        "rva": "0xc2e410",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetBodyB@hkpBinaryActionc2e410@@QEAAXPEAVCountedObjectaa26b0@@@Z",
+        "rva": "0xc2e480",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AddReference@CountedObjectaa26b0@@QEAAXXZ",
+        "rva": "0xaa26b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?DetachActionFrom@@YAXPEAVhkpWorld@@PEAVhkpAction@@PEAVCountedObjectaa26b0@@@Z",
+        "rva": "0xb5c130",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?RemoveReference@CountedObjectaa26b0@@QEAAXXZ",
+        "rva": "0xaa2770",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AttachActionTo@@YAXPEAVhkpWorld@@PEAVhkpAction@@PEAVCountedObjectaa26b0@@@Z",
+        "rva": "0xb5c060",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

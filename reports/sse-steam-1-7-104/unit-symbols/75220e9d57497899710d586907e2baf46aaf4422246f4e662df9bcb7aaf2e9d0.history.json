@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/75220e9d57497899710d586907e2baf46aaf4422246f4e662df9bcb7aaf2e9d0.json",
+  "versions": [
+    {
+      "sha256": "75220e9d57497899710d586907e2baf46aaf4422246f4e662df9bcb7aaf2e9d0",
+      "base": null,
+      "added": [
+        "ArrayConstruct_121fb70",
+        "?g_zeroPoint331c458@@3VNiPoint3@@B"
+      ]
+    }
+  ]
+}

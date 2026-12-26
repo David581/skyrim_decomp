@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/009d8473a682c89d94ad1789315ad9f5428d12842affc831b46e99b47cab4084.json",
+  "versions": [
+    {
+      "sha256": "009d8473a682c89d94ad1789315ad9f5428d12842affc831b46e99b47cab4084",
+      "base": null,
+      "added": [
+        "__ImageBase",
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function15a0b0@ExtraDataList@@QEAAXPEAV1@_N@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?LockForRead@BSReadWriteLock@@QEAAXXZ",
+        "?LockForWrite@BSReadWriteLock@@QEAAXXZ",
+        "?UnlockForRead@BSReadWriteLock@@QEAAXXZ",
+        "?Function157900@ExtraDataList@@QEAAXPEAVBSExtraData@@@Z",
+        "?RemoveExtraDataUnsafe@ExtraDataList@@QEAAXPEAVBSExtraData@@_N@Z",
+        "?UnlockForWrite@BSReadWriteLock@@QEAAXXZ",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??1BSReadLockGuard@@QEAA@XZ",
+        "??1BSWriteLockGuard@@QEAA@XZ"
+      ]
+    }
+  ]
+}

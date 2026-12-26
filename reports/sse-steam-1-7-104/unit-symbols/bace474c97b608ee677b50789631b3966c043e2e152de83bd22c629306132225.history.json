@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/bace474c97b608ee677b50789631b3966c043e2e152de83bd22c629306132225.json",
+  "versions": [
+    {
+      "sha256": "bace474c97b608ee677b50789631b3966c043e2e152de83bd22c629306132225",
+      "base": null,
+      "added": [
+        "__imp_WinHttpOpen",
+        "__imp_WinHttpSetOption",
+        "__imp_WinHttpConnect",
+        "?Open@HttpConnection@@QEAA_KAEBUHttpAddress13d2de0@@PEBX@Z",
+        "?g_plainScheme20d6018@@3PEBDEB",
+        "?g_secureScheme20d6020@@3PEBDEB",
+        "?CountCharacters_128eb90@RecordUpdates@@SA_KPEBD@Z",
+        "?AssignScheme1384e20@@YAXPEAU?$WideText13d2c80@$0BAA@@@PEBD_K@Z",
+        "gLogChannel_20d5024",
+        "LogFilter_128c360",
+        "LogConsoleEn_128c380",
+        "LogVerbosity_128c340",
+        "Text_1acd328",
+        "Text_1acd380",
+        "LogConsole_12586a0",
+        "LogSinkEn_128c1a0",
+        "LogSink_12586e0",
+        "?CountWideCharacters_128ebf0@RecordUpdates@@SA_KPEB_W@Z",
+        "?AppendText1384710@@YAXPEAU?$WideText13d2c80@$0BAA@@@PEB_W_K@Z",
+        "?g_agent1b0b048@@3QB_WB",
+        "error_13d2d70",
+        "?Function13d2d70@@YAPEAXPEAUPair_13d2d70@@@Z"
+      ]
+    }
+  ]
+}

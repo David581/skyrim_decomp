@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/bd21a989bf69fe3fff8a8c09cfa514ab700d0442820772bb56231466680bab89.json",
+  "versions": [
+    {
+      "sha256": "bd21a989bf69fe3fff8a8c09cfa514ab700d0442820772bb56231466680bab89",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function95c820@Owner95c820@@QEAAXXZ",
+        "?g_mainMenu57e180Target@@3QBDB",
+        "?g_owner95c820InitLogin@@3QBDB",
+        "?MainMenu57e180SetMember@@YA_NPEAX0PEBDAEBUMainMenu57e180Value@@_N@Z",
+        "?MainMenu57e180Release@@YAXPEAXPEAUMainMenu57e180Value@@0@Z",
+        "?g_owner95c820BeginLogin@@3QBDB",
+        "?g_mainMenu57e180Action1@@3QBDB",
+        "?g_mainMenu57e180Action2@@3QBDB",
+        "?g_mainMenu57e180Action7@@3QBDB",
+        "?g_mainMenu57e180Action8@@3QBDB",
+        "?g_mainMenu57e180Action3@@3QBDB",
+        "?g_mainMenu57e180Action4@@3QBDB",
+        "?g_mainMenu57e180Action5@@3QBDB",
+        "?g_mainMenu57e180Action6@@3QBDB",
+        "?g_owner95c820GetBnetUpdate@@3QBDB",
+        "?g_owner95c820BlockedByBnet@@3QBDB",
+        "?g_owner95c820BlockedByPermissions@@3QBDB",
+        "?g_mainMenu57e180Ready@@3QBDB",
+        "??1MainMenu57e180Value@@QEAA@XZ"
+      ]
+    }
+  ]
+}

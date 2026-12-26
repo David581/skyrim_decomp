@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/d8457c3ffcd671abdc877ecfa31a82bc30404772ed5da15a8ce2733e1bc46162.json",
+  "versions": [
+    {
+      "sha256": "d8457c3ffcd671abdc877ecfa31a82bc30404772ed5da15a8ce2733e1bc46162",
+      "base": null,
+      "added": [
+        "__xmm@7fffffff7fffffff7fffffff7fffffff",
+        "?Function449940@TESObjectREFR_449940@@QEAA_NPEAV1@M@Z",
+        "?IsInSameSpace@TESObjectREFR_449940@@QEAA_NPEAV1@_N@Z",
+        "?g_markerBase_31df270@@3PEAXEA",
+        "?g_minHeightRange_20a0298@@3MA",
+        "?g_markerBase_31df268@@3PEAXEA",
+        "?Function2ffa40@TESObjectREFR_449940@@QEAA_NXZ",
+        "?g_flaggedReach_209f9c8@@3MA",
+        "?g_defaultReach_20a0280@@3MA",
+        "?g_markerReach_209f9e0@@3MA"
+      ]
+    }
+  ]
+}

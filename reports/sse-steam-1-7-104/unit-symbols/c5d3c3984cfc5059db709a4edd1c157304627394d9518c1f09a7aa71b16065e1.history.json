@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/c5d3c3984cfc5059db709a4edd1c157304627394d9518c1f09a7aa71b16065e1.json",
+  "versions": [
+    {
+      "sha256": "c5d3c3984cfc5059db709a4edd1c157304627394d9518c1f09a7aa71b16065e1",
+      "base": null,
+      "added": [
+        "?UpdateCasting@ActorMagicCaster_5bf500@@QEAAXXZ",
+        "?Release_5cd6b0@ActorMagicCaster_5bf500@@QEAAXXZ",
+        "?Check_6d9250@CasterActor_5bf500@@QEAAHXZ",
+        "?g_unk_20b4850@@3PAUSourceEntry_5bf500@@A",
+        "?CanCast_5c2bf0@CasterActor_5bf500@@QEAA_NI@Z",
+        "?Finish_5cdc00@ActorMagicCaster_5bf500@@QEAAXXZ"
+      ]
+    }
+  ]
+}

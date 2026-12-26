@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/35b9433f02c5b8f971667d80bb9020756560434334ef86fb87406d78af2c9320.json",
+  "versions": [
+    {
+      "sha256": "35b9433f02c5b8f971667d80bb9020756560434334ef86fb87406d78af2c9320",
+      "base": null,
+      "added": [
+        "?Function5ccbf0@ActorMagicCaster@@QEAAXPEAUTargetActor@@PEBMPEBUContextOuter@@@Z",
+        "GetStatData260a20",
+        "?g_maxValue20aae98@@3MA",
+        "?g_minValue20aae80@@3MA",
+        "ApplyForce7237c0"
+      ]
+    }
+  ]
+}

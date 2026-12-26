@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/3f4c31a06411acd76c8c68b6c69426c717bdc8b2df5fb994f26d040cb36777eb.json",
+  "versions": [
+    {
+      "sha256": "3f4c31a06411acd76c8c68b6c69426c717bdc8b2df5fb994f26d040cb36777eb",
+      "base": null,
+      "added": [
+        "__imp_GetCurrentThreadId",
+        "__CxxFrameHandler3",
+        "?Function5628c0@@YAXPEAUHolder_5628c0@@PEAX@Z",
+        "InitLockGuard_5628c0",
+        "?MoveItems@Size_5628c0@@QEAAXPEAXIIII@Z",
+        "?Refresh@Holder_5628c0@@QEAAXXZ",
+        "??1LockGuard_5628c0@@QEAA@XZ"
+      ]
+    }
+  ]
+}

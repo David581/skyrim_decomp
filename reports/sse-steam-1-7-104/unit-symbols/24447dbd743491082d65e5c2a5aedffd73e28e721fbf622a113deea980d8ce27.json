@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?Function1053180@NiAVObject_1053180@@SAXPEAU1@M@Z": {
+      "rva": 17117568,
+      "size": 240
+    },
+    "?GetCollisionObject_1900a0@NiAVObject_1053180@@QEAAPEAUCollision_1053180@@XZ": {
+      "rva": 1638560,
+      "size": null
+    },
+    "?GetRigidBody_2fa190@@YAPEAURigidBody_1053180@@PEAUCollision_1053180@@@Z": {
+      "rva": 3121552,
+      "size": null
+    },
+    "?g_zeroVector_19ba670@@3UVector_1053180@@B": {
+      "rva": 26977904,
+      "size": null
+    },
+    "?SetLinearVelocity@RigidBody_1053180@@QEAAXAEBUVector_1053180@@@Z": {
+      "rva": 17141104,
+      "size": null
+    },
+    "?SetAngularVelocity@RigidBody_1053180@@QEAAXAEBUVector_1053180@@@Z": {
+      "rva": 17141312,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?Function1053180@NiAVObject_1053180@@SAXPEAU1@M@Z",
+        "rva": "0x1053180",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetCollisionObject_1900a0@NiAVObject_1053180@@QEAAPEAUCollision_1053180@@XZ",
+        "rva": "0x1900a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetRigidBody_2fa190@@YAPEAURigidBody_1053180@@PEAUCollision_1053180@@@Z",
+        "rva": "0x2fa190",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_zeroVector_19ba670@@3UVector_1053180@@B",
+        "rva": "0x19ba670",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetLinearVelocity@RigidBody_1053180@@QEAAXAEBUVector_1053180@@@Z",
+        "rva": "0x1058d70",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetAngularVelocity@RigidBody_1053180@@QEAAXAEBUVector_1053180@@@Z",
+        "rva": "0x1058e40",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

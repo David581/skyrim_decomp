@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/e6a5b8496f4f35166f1058897a0082b6e35b7da84aac3b31a3f2b9ae5140b948.json",
+  "versions": [
+    {
+      "sha256": "e6a5b8496f4f35166f1058897a0082b6e35b7da84aac3b31a3f2b9ae5140b948",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "??_GTESForm@@UEAAPEAXI@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "??_7TESForm@@6B@",
+        "?Function1e5d60@TESForm@@QEAAX_N@Z",
+        "?g_formCount21a3804@@3IA",
+        "?g_formsByID21a3808@@3PEAUFormIDMap1e7910@@EA",
+        "?KillTable@?$BSTScatterTableBase@UKey1e7540@@UValue1e7540@@@@QEAAXXZ",
+        "??3@YAXPEAX_K@Z",
+        "?g_formsByEditorID21a3c60@@3PEAUEditorIDMap1e7910@@EA",
+        "?DestroyValue@BSTScatterTableEntry_1e7600@@QEAAXPEA_K@Z",
+        "??1BSFixedString_1e7600@@QEAA@XZ",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Deallocate@MemoryManager@@QEAAXPEAX_N@Z",
+        "??1ScatterTable_1e7600@@QEAA@XZ",
+        "??_7BaseFormComponent@@6B@"
+      ]
+    }
+  ]
+}

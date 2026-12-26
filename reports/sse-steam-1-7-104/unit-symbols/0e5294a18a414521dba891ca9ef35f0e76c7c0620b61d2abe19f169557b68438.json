@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?UploadInstanceFade@BSGrassShader_1523440@@QEAAXPEBUInstanceFades_1523440@@PEAU2@@Z": {
+      "rva": 22164544,
+      "size": 322
+    },
+    "?SetFadeCount_151dbf0@InstanceFades_1523440@@QEAAXI@Z": {
+      "rva": 22141936,
+      "size": null
+    },
+    "?g_unk_3331f40@@3UConstantBufferPool_1523440@@A": {
+      "rva": 53681984,
+      "size": null
+    },
+    "?Allocate_10104f0@ConstantBufferPool_1523440@@QEAAPEAPEAXIPEAPEAXI@Z": {
+      "rva": 16844016,
+      "size": null
+    },
+    "?g_unk_3331f30@@3PEAUDeviceContext_1523440@@EA": {
+      "rva": 53681968,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?UploadInstanceFade@BSGrassShader_1523440@@QEAAXPEBUInstanceFades_1523440@@PEAU2@@Z",
+        "rva": "0x1523440",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetFadeCount_151dbf0@InstanceFades_1523440@@QEAAXI@Z",
+        "rva": "0x151dbf0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_unk_3331f40@@3UConstantBufferPool_1523440@@A",
+        "rva": "0x3331f40",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Allocate_10104f0@ConstantBufferPool_1523440@@QEAAPEAPEAXIPEAPEAXI@Z",
+        "rva": "0x10104f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_unk_3331f30@@3PEAUDeviceContext_1523440@@EA",
+        "rva": "0x3331f30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

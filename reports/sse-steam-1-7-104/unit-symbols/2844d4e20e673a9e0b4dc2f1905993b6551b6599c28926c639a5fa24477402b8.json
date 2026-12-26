@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?StopInstance@Sound@papyrus@@SAXPEAVVM@@IPEAUStaticFunctionTag@@I@Z": {
+      "rva": 10889520,
+      "size": 69
+    },
+    "?SetInstanceVolume@Sound@papyrus@@SAXPEAVVM@@IPEAUStaticFunctionTag@@IM@Z": {
+      "rva": 10889600,
+      "size": 75
+    },
+    "?Stop@BSSoundHandle@@QEAA_NXZ": {
+      "rva": 13407904,
+      "size": null
+    },
+    "?kText19b1448@@3QBDB": {
+      "rva": 26940488,
+      "size": null
+    },
+    "?SetVolume@BSSoundHandle@@QEAA_NM@Z": {
+      "rva": 13408336,
+      "size": null
+    },
+    "?kText19b1478@@3QBDB": {
+      "rva": 26940536,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?StopInstance@Sound@papyrus@@SAXPEAVVM@@IPEAUStaticFunctionTag@@I@Z",
+        "rva": "0xa62930",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetInstanceVolume@Sound@papyrus@@SAXPEAVVM@@IPEAUStaticFunctionTag@@IM@Z",
+        "rva": "0xa62980",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Stop@BSSoundHandle@@QEAA_NXZ",
+        "rva": "0xcc96a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kText19b1448@@3QBDB",
+        "rva": "0x19b1448",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetVolume@BSSoundHandle@@QEAA_NM@Z",
+        "rva": "0xcc9850",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kText19b1478@@3QBDB",
+        "rva": "0x19b1478",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__imp_TlsGetValue": {
+      "rva": 24937496,
+      "size": null
+    },
+    "?Functionc79a50@hkpPredGskfAgent@@SAPEAVhkpGskBaseAgent@@PEAX000@Z": {
+      "rva": 13081168,
+      "size": 180
+    },
+    "?g_hkMemoryRouterTlsSlot@@3IA": {
+      "rva": 52799556,
+      "size": null
+    },
+    "??0hkpGskfAgent@@QEAA@PEAX00@Z": {
+      "rva": 13383456,
+      "size": null
+    },
+    "??_7hkpPredGskfAgent@@6B@": {
+      "rva": 27367768,
+      "size": null
+    },
+    "??0hkpGskBaseAgent@@QEAA@PEAX00@Z": {
+      "rva": 13381360,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__imp_TlsGetValue",
+        "rva": "0x17c8418",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Functionc79a50@hkpPredGskfAgent@@SAPEAVhkpGskBaseAgent@@PEAX000@Z",
+        "rva": "0xc79a50",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_hkMemoryRouterTlsSlot@@3IA",
+        "rva": "0x325a844",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0hkpGskfAgent@@QEAA@PEAX00@Z",
+        "rva": "0xcc3720",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7hkpPredGskfAgent@@6B@",
+        "rva": "0x1a19958",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0hkpGskBaseAgent@@QEAA@PEAX00@Z",
+        "rva": "0xcc2ef0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

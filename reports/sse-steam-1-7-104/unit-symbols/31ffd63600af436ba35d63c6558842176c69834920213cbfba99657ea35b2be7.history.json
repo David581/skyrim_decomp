@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/31ffd63600af436ba35d63c6558842176c69834920213cbfba99657ea35b2be7.json",
+  "versions": [
+    {
+      "sha256": "31ffd63600af436ba35d63c6558842176c69834920213cbfba99657ea35b2be7",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?ProcessEvent@MovementAvoidBoxEventAdapter@@UEAA?AW4BSEventNotifyControl@@PEBUPositionPlayerEvent@@PEAV?$BSTEventSource@UPositionPlayerEvent@@@@@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?g_movementManager3230010@@3PEAVMovementManager3230010@@EA",
+        "?Function1210df0@MovementManager3230010@@QEAAXI@Z",
+        "??1AutoMemContext@@QEAA@XZ"
+      ]
+    }
+  ]
+}

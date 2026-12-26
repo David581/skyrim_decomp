@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/96142e2100ed9cde21fce9a6295dfb88b7ba15136d58a1516154dda6dddd1f23.json",
+  "versions": [
+    {
+      "sha256": "96142e2100ed9cde21fce9a6295dfb88b7ba15136d58a1516154dda6dddd1f23",
+      "base": null,
+      "added": [
+        "?Function15a7ac0@@YAPEAXPEAX@Z",
+        "?g_cookie_15a7ac0@@3_KA"
+      ]
+    }
+  ]
+}

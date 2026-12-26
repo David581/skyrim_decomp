@@ -1,0 +1,89 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__ImageBase": {
+      "rva": 0,
+      "size": null
+    },
+    "?GetActorValue@TESActorBase_3b00c0@@UEAAMH@Z": {
+      "rva": 3866816,
+      "size": 363
+    },
+    "?Attribute_1de960@TESActorBase_3b00c0AI@@QEBAEXZ": {
+      "rva": 1960288,
+      "size": null
+    },
+    "?Attribute_1de9a0@TESActorBase_3b00c0AI@@QEBAEXZ": {
+      "rva": 1960352,
+      "size": null
+    },
+    "?Attribute_1dead0@TESActorBase_3b00c0AI@@QEBAEXZ": {
+      "rva": 1960656,
+      "size": null
+    },
+    "?Attribute_1deb20@TESActorBase_3b00c0AI@@QEBAEXZ": {
+      "rva": 1960736,
+      "size": null
+    },
+    "?Attribute_1debb0@TESActorBase_3b00c0AI@@QEBAEXZ": {
+      "rva": 1960880,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__ImageBase",
+        "rva": "0x0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetActorValue@TESActorBase_3b00c0@@UEAAMH@Z",
+        "rva": "0x3b00c0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Attribute_1de960@TESActorBase_3b00c0AI@@QEBAEXZ",
+        "rva": "0x1de960",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Attribute_1de9a0@TESActorBase_3b00c0AI@@QEBAEXZ",
+        "rva": "0x1de9a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Attribute_1dead0@TESActorBase_3b00c0AI@@QEBAEXZ",
+        "rva": "0x1dead0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Attribute_1deb20@TESActorBase_3b00c0AI@@QEBAEXZ",
+        "rva": "0x1deb20",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Attribute_1debb0@TESActorBase_3b00c0AI@@QEBAEXZ",
+        "rva": "0x1debb0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

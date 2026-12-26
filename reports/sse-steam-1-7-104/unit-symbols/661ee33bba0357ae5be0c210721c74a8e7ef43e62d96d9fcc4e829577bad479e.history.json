@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/661ee33bba0357ae5be0c210721c74a8e7ef43e62d96d9fcc4e829577bad479e.json",
+  "versions": [
+    {
+      "sha256": "661ee33bba0357ae5be0c210721c74a8e7ef43e62d96d9fcc4e829577bad479e",
+      "base": null,
+      "added": [
+        "__real@bf7fffef",
+        "__real@3f800000",
+        "__xmm@80000000800000008000000080000000",
+        "?FindHalfSpaceHalfSpaceContact_f3b460@@YA_NMAEBVCollisionHalfSpace_f3b460@@AEBUCollisionVector_f3b460@@01AEAMAEAU2@_N33@Z"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/4fd6f31809798fcdf902408ee78f104f284131a8da3847814e12879f63ff2cc7.json",
+  "versions": [
+    {
+      "sha256": "4fd6f31809798fcdf902408ee78f104f284131a8da3847814e12879f63ff2cc7",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Delete@Owner12f7fc0@@SAXPEAV1@@Z",
+        "?erase@?$_Tree@V?$_Tmap_traits@_KV?$shared_ptr@X@std@@U?$less@_K@2@V?$StdAllocator@U?$pair@$$CB_KV?$shared_ptr@X@std@@@std@@@impl@bnet@@$0A@@std@@@std@@QEAA?AV?$_Tree_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CB_KV?$shared_ptr@X@std@@@std@@@std@@@std@@@2@V?$_Tree_const_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CB_KV?$shared_ptr@X@std@@@std@@@std@@@std@@@2@0@Z",
+        "?gGlobalAllocFn@@3P6APEAX_K@ZEA",
+        "?gGlobalFreeFn@@3P6AXPEAX@ZEA",
+        "??1Part12f9da0@@QEAA@XZ"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/42fdfaf14005dff77579d4c1cc666f38d40e9460aeddca5405f4490daaec5a4d.json",
+  "versions": [
+    {
+      "sha256": "42fdfaf14005dff77579d4c1cc666f38d40e9460aeddca5405f4490daaec5a4d",
+      "base": null,
+      "added": [
+        "__ImageBase",
+        "__real@7f7fffff",
+        "__imp__isnan",
+        "__imp__finite",
+        "?LoadBinary@NiTransformData_f70500@@QEAAXAEAVNiStream@@@Z",
+        "?LoadBaseObject@@YAXPEAVNiObject@@AEAVNiStream@@@Z",
+        "?ms_loaders_331de00@NiAnimationKeyTables_e67e0@@2PAP6APEAVNiAnimationKey@@AEAVNiStream@@I@ZA",
+        "?ms_keysizes_331eb80@NiAnimationKeyTables_e67e0@@2PAEA",
+        "?ms_fillderived_331ea60@NiAnimationKeyTables_e67e0@@2PAP6AXPEAVNiAnimationKey@@IE@ZA",
+        "?ReplaceRotKeys@NiTransformData@@QEAAXPEAXIW4KeyType@@@Z",
+        "?ReplacePosKeys@NiTransformData@@QEAAXPEAXIW4KeyType@@@Z",
+        "?ReplaceScaleKeys@NiTransformData@@QEAAXPEAXIW4KeyType@@@Z"
+      ]
+    }
+  ]
+}

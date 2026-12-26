@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/1d8bd9ffbd15e58946f490c3f86b5a9ab0a9d6be5a3c7333a8c16085a66403a5.json",
+  "versions": [
+    {
+      "sha256": "1d8bd9ffbd15e58946f490c3f86b5a9ab0a9d6be5a3c7333a8c16085a66403a5",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?Bind@DownloadDataBinder@@SA?AV?$ReleasingPtr@VDownloadCallable127f6b0@@@@$$QEAUDownloadDataClosure127f6b0@@PEAX_K@Z",
+        "??_7DownloadCallableBase127f6b0@@6B@",
+        "?_Reset_move@?$_Func_class@_NHH@std@@IEAAX$$QEAV12@@Z",
+        "??_7DownloadCallable127f6b0@@6B@",
+        "?Cleanup_1284e50@@YAXPEAX@Z",
+        "gLogChannel_20d5024",
+        "?Function128c360@@YA_NHH@Z",
+        "?Function128c380@@YA_NXZ",
+        "?Function128c340@Owner128c340@@SAIH@Z",
+        "Text_1acd8d0",
+        "?Function12586a0@Obj12586a0@@SAXIPEBDZZ",
+        "?Function128c1a0@@YA_NHH@Z",
+        "?Function12586e0@Obj12586e0@@SAXIPEBDZZ",
+        "?gGlobalAllocFn@@3P6APEAX_K@ZEA",
+        "?Cleanup_127f300@@YAXPEAX@Z",
+        "??1?$_Func_class@_NHH@std@@QEAA@XZ"
+      ]
+    }
+  ]
+}

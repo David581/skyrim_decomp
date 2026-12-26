@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/7cffa99a2e53015034e2e2320eb19eb70391d119fe035a0c5927e8293b563745.json",
+  "versions": [
+    {
+      "sha256": "7cffa99a2e53015034e2e2320eb19eb70391d119fe035a0c5927e8293b563745",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?CopyConditions@TESQuest_3d0970@@QEAAPEAUConditionList_3d0970@@PEAUConditionSource_3d0970@@@Z",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??0ConditionList_3d0970@@QEAA@XZ",
+        "?Assign_4a6ab0@ConditionList_3d0970@@QEAAXPEBU1@PEAX@Z",
+        "?Function4a6df0@ConditionList_3d0970@@QEAAXXZ",
+        "??0ConditionItem_3d0970@@QEAA@XZ",
+        "?Copy@ConditionItem_3d0970@@QEAAXPEBU1@PEAX@Z",
+        "?Append_4a6c10@ConditionList_3d0970@@QEAAXPEAUConditionItem_3d0970@@@Z",
+        "??3@YAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

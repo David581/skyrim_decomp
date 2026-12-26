@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/ec3991712789b7c3a5fba118c3c509495d70fc633619067f9c182c511765e1d5.json",
+  "versions": [
+    {
+      "sha256": "ec3991712789b7c3a5fba118c3c509495d70fc633619067f9c182c511765e1d5",
+      "base": null,
+      "added": [
+        "?CheckNodeIntersectsViewFrustum2D@BGSTerrainNode_519970@@QEAA_NXZ",
+        "?CheckBoxOnPositiveSideOfLine@BGSTerrainNode_519970@@QEAA_NAEBUNiPoint2_519970@@0QEBU2@@Z"
+      ]
+    }
+  ]
+}

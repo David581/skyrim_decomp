@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/386c20e3b53ef207afeb3d60382ddf6f946bb325dedd03f55cf2fd8a49e18d31.json",
+  "versions": [
+    {
+      "sha256": "386c20e3b53ef207afeb3d60382ddf6f946bb325dedd03f55cf2fd8a49e18d31",
+      "base": null,
+      "added": [
+        "?Append@?$InlineWideText13dde60@$0LLH@UParts13dde60@@@@QEAAXPEB_W_K@Z",
+        "?Append@?$InlineWideText13dde60@$0JF@UParts141de40@@@@QEAAXPEB_W_K@Z",
+        "?Append@?$InlineWideText13dde60@$0DL@UParts14640a0@@@@QEAAXPEB_W_K@Z",
+        "?text1acd350@InlineTextShared@@2QBDB",
+        "?Wrap13de030@GuardedLogEmitters3@@SAXPEAX_NPEBD@Z",
+        "?Copy@CheckedCopy13deac0@@SAHPEAX_KPEBX1@Z",
+        "??$_Resize@V<lambda_30092b2d12257a7871bf41cfc9ce0669>@@@?$vector@_WU?$HookAllocator12655f0@_W@@@std@@AEAAX_KV<lambda_30092b2d12257a7871bf41cfc9ce0669>@@@Z",
+        "gLogChannel_20d5024",
+        "LogFilter_128c360",
+        "LogConsoleEn_128c380",
+        "LogVerbosity_128c340",
+        "Text_1acd328",
+        "Text_1acd380",
+        "LogConsole_12586a0",
+        "LogSinkEn_128c1a0",
+        "LogSink_12586e0",
+        "?Wrap141e110@GuardedLogEmitters4@@SAXPEAX_NPEBD@Z",
+        "?Copy@CheckedCopy1421070@@SAHPEAX_KPEBX1@Z",
+        "?Wrap1464690@GuardedLogEmitters4@@SAXPEAX_NPEBD@Z",
+        "?Copy@CheckedCopy146e6c0@@SAHPEAX_KPEBX1@Z"
+      ]
+    }
+  ]
+}

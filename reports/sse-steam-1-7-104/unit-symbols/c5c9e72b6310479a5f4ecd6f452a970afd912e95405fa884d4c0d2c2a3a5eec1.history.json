@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/c5c9e72b6310479a5f4ecd6f452a970afd912e95405fa884d4c0d2c2a3a5eec1.json",
+  "versions": [
+    {
+      "sha256": "c5c9e72b6310479a5f4ecd6f452a970afd912e95405fa884d4c0d2c2a3a5eec1",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "??1BGSScene@@UEAA@XZ",
+        "??_7BGSScene@@6B@",
+        "??1BGSScenePhase@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z",
+        "?Free@BSTArrayHeapAllocator@@QEAAXXZ",
+        "?Clear@TESCondition@@QEAAXXZ",
+        "??1TESCondition@@QEAA@XZ",
+        "??1BSTArrayBase@@QEAA@XZ",
+        "??1BSTArrayHeapAllocator@@QEAA@XZ",
+        "??1TESForm@@UEAA@XZ"
+      ]
+    }
+  ]
+}

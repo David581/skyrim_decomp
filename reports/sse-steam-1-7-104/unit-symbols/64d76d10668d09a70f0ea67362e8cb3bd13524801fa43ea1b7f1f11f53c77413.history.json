@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/64d76d10668d09a70f0ea67362e8cb3bd13524801fa43ea1b7f1f11f53c77413.json",
+  "versions": [
+    {
+      "sha256": "64d76d10668d09a70f0ea67362e8cb3bd13524801fa43ea1b7f1f11f53c77413",
+      "base": null,
+      "added": [
+        "?WriteFile@SaveStorageWrapper_63a530@@QEAAIIPEBX@Z",
+        "?Reserve_2fec00@SaveStorageWrapper_63a530@@QEAAI_K@Z",
+        "memcpy_s"
+      ]
+    }
+  ]
+}

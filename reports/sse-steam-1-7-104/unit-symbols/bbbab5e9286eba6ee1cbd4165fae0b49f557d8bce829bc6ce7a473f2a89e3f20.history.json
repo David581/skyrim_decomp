@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/bbbab5e9286eba6ee1cbd4165fae0b49f557d8bce829bc6ce7a473f2a89e3f20.json",
+  "versions": [
+    {
+      "sha256": "bbbab5e9286eba6ee1cbd4165fae0b49f557d8bce829bc6ce7a473f2a89e3f20",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?SaveGlobalDataChunks@Win32FileType@@QEAAIII@Z",
+        "??0Win32FileTypeBuffer@@QEAA@XZ",
+        "?Win32FileTypePrepare@@YA_NIPEAUWin32FileTypeBuffer@@@Z",
+        "?Win32FileTypeWrite@@YAXPEAVWin32FileType@@PEBXI@Z",
+        "?flush@Win32FileTypeBuffer@@QEAAXPEAVWin32FileType@@@Z",
+        "?Win32FileTypePosition@@YAIPEAVWin32FileType@@@Z",
+        "??0Win32FileTypeStream@@QEAA@PEAVWin32FileType@@@Z",
+        "?g_Win32FileTypeMessage@@3QBDB",
+        "?Win32FileTypeReport@@YAXPEBDZZ",
+        "?g_Win32FileTypeManager@@3PEAXEA",
+        "?Win32FileTypeSaveSpecial@@YAXPEAXPEAUWin32FileTypeStream@@@Z",
+        "??1Win32FileTypeStream@@QEAA@XZ",
+        "?g_Win32FileTypeBegin@@3IB",
+        "??1Win32FileTypeBuffer@@QEAA@XZ"
+      ]
+    }
+  ]
+}

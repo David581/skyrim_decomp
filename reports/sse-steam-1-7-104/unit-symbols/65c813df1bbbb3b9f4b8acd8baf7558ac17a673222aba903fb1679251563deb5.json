@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?Functiondd7ef0@GFxButtonCharacter@@QEAAPEAVButtonScriptObjectdd7ef0@@XZ": {
+      "rva": 14515952,
+      "size": 365
+    },
+    "?g_globalHeap3275ae0@@3PEAVGMemoryHeap@@EA": {
+      "rva": 52910816,
+      "size": null
+    },
+    "?Acquire@GASGlobalContext@@QEAAPEAXXZ": {
+      "rva": 13793952,
+      "size": null
+    },
+    "??0GASObject@@QEAA@PEAX@Z": {
+      "rva": 13700816,
+      "size": null
+    },
+    "??_7ButtonScriptObjectdd7ef0@@6BGRefCountBaseGC@@@": {
+      "rva": 27495680,
+      "size": null
+    },
+    "??_7ButtonScriptObjectdd7ef0@@6BGASObjectInterface@@@": {
+      "rva": 27495752,
+      "size": null
+    },
+    "?GetWeakProxy@GRefCountNTSImpl@@QEAAPEAUGWeakPtrProxy@@XZ": {
+      "rva": 13578736,
+      "size": null
+    },
+    "??1GASValue@@QEAA@XZ": {
+      "rva": 13680176,
+      "size": null
+    },
+    "?ReleaseInternal@GRefCountBaseGC@@QEAAXXZ": {
+      "rva": 13593728,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?Functiondd7ef0@GFxButtonCharacter@@QEAAPEAVButtonScriptObjectdd7ef0@@XZ",
+        "rva": "0xdd7ef0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_globalHeap3275ae0@@3PEAVGMemoryHeap@@EA",
+        "rva": "0x3275ae0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Acquire@GASGlobalContext@@QEAAPEAXXZ",
+        "rva": "0xd27aa0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0GASObject@@QEAA@PEAX@Z",
+        "rva": "0xd10ed0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7ButtonScriptObjectdd7ef0@@6BGRefCountBaseGC@@@",
+        "rva": "0x1a38d00",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7ButtonScriptObjectdd7ef0@@6BGASObjectInterface@@@",
+        "rva": "0x1a38d48",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetWeakProxy@GRefCountNTSImpl@@QEAAPEAUGWeakPtrProxy@@XZ",
+        "rva": "0xcf31f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1GASValue@@QEAA@XZ",
+        "rva": "0xd0be30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ReleaseInternal@GRefCountBaseGC@@QEAAXXZ",
+        "rva": "0xcf6c80",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/298cfe5bbd609b74097e28336710a46f23e81dd61be62be777db475b64645757.json",
+  "versions": [
+    {
+      "sha256": "298cfe5bbd609b74097e28336710a46f23e81dd61be62be777db475b64645757",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?QueueMovieLoad@BSScaleformManager_1170220@@QEAAXAEAV?$BSTSmartPointer@VMovieLoadTask_1170220@@@@PEAX11HM@Z",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??0MovieLoadTask_1170220@@QEAA@PEAX00HM@Z",
+        "?g_taskQueue_331f570@@3PEAVTaskQueue_1170220@@EA",
+        "??3@YAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

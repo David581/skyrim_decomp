@@ -1,0 +1,219 @@
+{
+  "build": {
+    "added_flags": [
+      "/showIncludes"
+    ],
+    "claim": "Build facts are self-reported by each compile host (tools/verifier/unit_build.py build record). tools/check.py verifies only that they are present and consistent with the runs and the translation unit.",
+    "cleared_environment": [
+      "CL",
+      "EXTERNAL_INCLUDE",
+      "INCLUDE",
+      "LIB",
+      "LIBPATH",
+      "_CL_"
+    ],
+    "hosts": {
+      "local-native": {
+        "command_flags": [
+          "/nologo",
+          "/c",
+          "/O2",
+          "/MD",
+          "/GS-",
+          "/EHsc",
+          "/GR",
+          "/fp:precise",
+          "/Gy",
+          "/showIncludes"
+        ],
+        "object_sha256": "07ee3399fb2357b1d338d979c7fad86328006da98d5646c60da699da330773d3",
+        "opened_equals_closure": true,
+        "repository_files_opened": [
+          "reconstruction/gamebryo/nianimation/NiInterpolator.h",
+          "reconstruction/gamebryo/nimain/NiTMapBase_2d6430.cpp",
+          "reconstruction/gamebryo/nimain/NiTMapBase_2d6430.h"
+        ]
+      }
+    }
+  },
+  "ci_confirmation": {
+    "base_sha": "32051e092376557dcb68a40e60ebb23504328357",
+    "build_id": "sse-steam-1-7-104",
+    "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
+    "conclusion": "success",
+    "event": "pull_request",
+    "first_host": {
+      "host_id": "local-native",
+      "loader": "native",
+      "machine": "operator-workstation",
+      "os": "windows"
+    },
+    "head_sha": "69356eb68c91818ca2ed9a2c968636f052ca3a7a",
+    "host_id": "github-windows-native",
+    "job": "hash",
+    "kind": "pr-check-hash",
+    "layout_sha256": "c53ae7c3b61bee182164eb938167550552a65e40ecbe4a95dfc55fe3a574ceff",
+    "loader": "native",
+    "machine": "github-hosted-windows",
+    "map_status": "pass",
+    "normalized_sha256": "c482a037470e65ca38cb6e96aad662d20d77862d16ab208da6dc4b34a807551e",
+    "os": "windows",
+    "recipe_sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838",
+    "result": "hash-match",
+    "run_attempt": 1,
+    "run_id": 51851655197,
+    "rva": "0x2d6430",
+    "schema": 2,
+    "source_sha256": "c6c1249afc54be217974932572d05d8456d3a9793adbc38820fbc56749609a5e",
+    "status": "pass",
+    "symbols": [
+      "?assign_value@?$NiTMapBase@V?$BSPointerHandle@VTESObjectREFR@@@@V?$NiPointer@VBSMultiBoundNode@@@@@@QEAAXPEAU?$NiTMapItem@V?$BSPointerHandle@VTESObjectREFR@@@@V?$NiPointer@VBSMultiBoundNode@@@@@@V?$BSPointerHandle@VTESObjectREFR@@@@V?$NiPointer@VBSMultiBoundNode@@@@@Z"
+    ],
+    "target": {
+      "extraction": "linked-reference-inference",
+      "layout_sha256": "c53ae7c3b61bee182164eb938167550552a65e40ecbe4a95dfc55fe3a574ceff",
+      "normalized_sha256": "c482a037470e65ca38cb6e96aad662d20d77862d16ab208da6dc4b34a807551e",
+      "rva": 2974768,
+      "size": 123
+    },
+    "toolset": "MATCH",
+    "unit": "reconstruction/gamebryo/nimain/NiTMapBase_2d6430.cpp",
+    "workflow": ".github/workflows/pr-check.yml"
+  },
+  "drafter_model": "claude-sonnet-5-6",
+  "function_id": "sse-steam-1-7-104-0x2d6430",
+  "match_record_schema": 2,
+  "notes": [
+    "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
+  ],
+  "recipe": {
+    "path": "reconstruction/recipes/msvc-19.16.27054-o2.json",
+    "sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838"
+  },
+  "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
+  "runs": [
+    {
+      "compared_on": "local-native",
+      "compiled_on": "local-native",
+      "report": {
+        "acceptance": "not-evaluated",
+        "candidate": {
+          "code_section_sha256": "743cdf1a536f7ecc427562255bc168b69e20dcfb81d3e44c2d1f12fd7cae0706",
+          "code_sections": 2,
+          "object_sha256": "07ee3399fb2357b1d338d979c7fad86328006da98d5646c60da699da330773d3"
+        },
+        "comparator": {
+          "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
+          "version": "0.6.1-runtime"
+        },
+        "contract_version": 2,
+        "coverage": {
+          "aliases_declared": [],
+          "code_bytes_by_reference": 0,
+          "code_bytes_exact": 123,
+          "code_bytes_total": 123,
+          "eh": {
+            "bytes": 92,
+            "handlers": {
+              "__CxxFrameHandler3": 1
+            },
+            "int_fields": 10,
+            "ref_fields": 10,
+            "structures": {
+              "funcinfo": 1,
+              "ip_to_state": 2,
+              "unwind_map_entry": 2
+            },
+            "type_names_compared": 0
+          },
+          "funclet_bytes_by_reference": 4,
+          "funclet_bytes_exact": 8,
+          "funclet_bytes_total": 12,
+          "funclet_end_evidence": {
+            "int3-padding": 1
+          },
+          "funclet_ranges": [
+            [
+              23342624,
+              12
+            ]
+          ],
+          "funclet_sections": 1,
+          "relocations_by_type": {
+            "REL32": 1
+          },
+          "runtime_actions": [
+            {
+              "iat_rva": 24939104,
+              "import": "__std_terminate",
+              "module": "vcruntime140.dll",
+              "rva": 22714318,
+              "size": 6,
+              "symbol": "__std_terminate"
+            }
+          ],
+          "self_rva_fields": 0,
+          "unwind": "covered",
+          "unwind_bytes_exact": 12,
+          "unwind_chained_entries": 0,
+          "unwind_entries": 1
+        },
+        "detail": "all contract v2 checks passed",
+        "function": {
+          "build_id": "sse-steam-1-7-104",
+          "rva": 2974768,
+          "size": 123,
+          "symbol": "?assign_value@?$NiTMapBase@V?$BSPointerHandle@VTESObjectREFR@@@@V?$NiPointer@VBSMultiBoundNode@@@@@@QEAAXPEAU?$NiTMapItem@V?$BSPointerHandle@VTESObjectREFR@@@@V?$NiPointer@VBSMultiBoundNode@@@@@@V?$BSPointerHandle@VTESObjectREFR@@@@V?$NiPointer@VBSMultiBoundNode@@@@@Z"
+        },
+        "reason": "all-checks-passed",
+        "recipe": {
+          "compiler_binary_sha256": "5d118b3d66dd574616ea5be3b74d20793a4f37a0fa067cf09c52388a8c492e7e",
+          "compiler_version": "19.16.27054 for x64 (toolset dir 14.16.27023, VS 2017 15.9.85 manifest)",
+          "flags": [
+            "/nologo",
+            "/c",
+            "/O2",
+            "/MD",
+            "/GS-",
+            "/EHsc",
+            "/GR",
+            "/fp:precise",
+            "/Gy"
+          ],
+          "recipe_sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838"
+        },
+        "report_schema": 1,
+        "result": "pass",
+        "source": {
+          "path": "reconstruction/gamebryo/nimain/NiTMapBase_2d6430.cpp",
+          "source_revision": "c6c1249afc54be217974932572d05d8456d3a9793adbc38820fbc56749609a5e"
+        },
+        "symbol_map_sha256": "7ff04d4906e090d0c0dccd5380a1cff486b569c9aab10cce9b46b6a7d627e3ed",
+        "target": {
+          "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
+          "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
+        },
+        "task_id": "sse-steam-1-7-104-0x2d6430"
+      }
+    }
+  ],
+  "source": {
+    "compiled": "reconstruction/gamebryo/nimain/NiTMapBase_2d6430.cpp",
+    "digest": "c6c1249afc54be217974932572d05d8456d3a9793adbc38820fbc56749609a5e",
+    "digest_method": "tu-sha256-v2",
+    "translation_unit": [
+      "reconstruction/gamebryo/nianimation/NiInterpolator.h",
+      "reconstruction/gamebryo/nimain/NiTMapBase_2d6430.cpp",
+      "reconstruction/gamebryo/nimain/NiTMapBase_2d6430.h"
+    ]
+  },
+  "submitter": "camerongbell",
+  "symbol_map": {
+    "path": "reports/sse-steam-1-7-104/unit-symbols/7ff04d4906e090d0c0dccd5380a1cff486b569c9aab10cce9b46b6a7d627e3ed.json",
+    "sha256": "7ff04d4906e090d0c0dccd5380a1cff486b569c9aab10cce9b46b6a7d627e3ed"
+  },
+  "toolchain_pin": {
+    "path": "tools/verifier/pinned.sha256",
+    "sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf"
+  }
+}

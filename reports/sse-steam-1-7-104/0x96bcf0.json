@@ -1,0 +1,211 @@
+{
+  "build": {
+    "added_flags": [
+      "/showIncludes"
+    ],
+    "claim": "Build facts are self-reported by each compile host (tools/verifier/unit_build.py build record). tools/check.py verifies only that they are present and consistent with the runs and the translation unit.",
+    "cleared_environment": [
+      "CL",
+      "EXTERNAL_INCLUDE",
+      "INCLUDE",
+      "LIB",
+      "LIBPATH",
+      "_CL_"
+    ],
+    "hosts": {
+      "mac-wine": {
+        "command_flags": [
+          "/nologo",
+          "/c",
+          "/O2",
+          "/MD",
+          "/GS-",
+          "/EHsc",
+          "/GR",
+          "/fp:precise",
+          "/Gy",
+          "/Ireconstruction",
+          "/showIncludes"
+        ],
+        "object_sha256": "20c93cf648e4eca9f9f5a8199e8052a32f11c1ef14a1d8cf117e78cc3b613417",
+        "opened_equals_closure": true,
+        "repository_files_opened": [
+          "reconstruction/bscore/BSTSmartPointer.h",
+          "reconstruction/skyrim/interface/RaceSexMenu_96bcf0.cpp",
+          "reconstruction/skyrim/interface/RaceSexMenu_96bcf0.h"
+        ]
+      }
+    }
+  },
+  "ci_confirmation": {
+    "base_sha": "910aafab9b14f35f251b40925783fd4993c2bfe0",
+    "build_id": "sse-steam-1-7-104",
+    "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
+    "conclusion": "success",
+    "event": "pull_request",
+    "first_host": {
+      "host_id": "mac-wine",
+      "loader": "wine",
+      "machine": "maintainer-mac",
+      "os": "macos"
+    },
+    "head_sha": "a3bddca0fc5150b9f144391b5eb5f35fc62b784a",
+    "host_id": "github-windows-native",
+    "job": "hash",
+    "kind": "pr-check-hash",
+    "layout_sha256": "3e640975aac0f507a677ab4112cebeded7f91f9b387c5f63468dbe837c06ca8e",
+    "loader": "native",
+    "machine": "github-hosted-windows",
+    "map_status": "pass",
+    "normalized_sha256": "c9fed0edfc8387ea016bbd48d09627ccfa5a7632134409e24c87b061376aff58",
+    "os": "windows",
+    "recipe_sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc",
+    "result": "hash-match",
+    "run_attempt": 1,
+    "run_id": 51863554946,
+    "rva": "0x96bcf0",
+    "schema": 2,
+    "source_sha256": "09ec955cf9d7f24f167792e40a2ef3db5bd90b5cd32715fb012fbcf4ea8677db",
+    "status": "pass",
+    "symbols": [
+      "?RefreshPlayerBody@RaceSexMenu_96bcf0@@QEAAXXZ"
+    ],
+    "target": {
+      "extraction": "linked-reference-inference",
+      "layout_sha256": "3e640975aac0f507a677ab4112cebeded7f91f9b387c5f63468dbe837c06ca8e",
+      "normalized_sha256": "c9fed0edfc8387ea016bbd48d09627ccfa5a7632134409e24c87b061376aff58",
+      "rva": 9878768,
+      "size": 146
+    },
+    "toolset": "MATCH",
+    "unit": "reconstruction/skyrim/interface/RaceSexMenu_96bcf0.cpp",
+    "workflow": ".github/workflows/pr-check.yml"
+  },
+  "drafter_model": "claude-opus-5-5 and claude-opus-5-6",
+  "function_id": "sse-steam-1-7-104-0x96bcf0",
+  "match_record_schema": 2,
+  "notes": [
+    "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
+  ],
+  "recipe": {
+    "path": "reconstruction/recipes/msvc-19.16.27054-o2-root-includes.json",
+    "sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc"
+  },
+  "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
+  "runs": [
+    {
+      "compared_on": "mac-wine",
+      "compiled_on": "mac-wine",
+      "report": {
+        "acceptance": "not-evaluated",
+        "candidate": {
+          "code_section_sha256": "8c7e57f2433faf413fbb950a63795df318d0efc0b44eab2cf168d6112db6c0eb",
+          "code_sections": 2,
+          "object_sha256": "20c93cf648e4eca9f9f5a8199e8052a32f11c1ef14a1d8cf117e78cc3b613417"
+        },
+        "comparator": {
+          "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
+          "version": "0.6.1-runtime"
+        },
+        "contract_version": 2,
+        "coverage": {
+          "aliases_declared": [],
+          "code_bytes_by_reference": 24,
+          "code_bytes_exact": 122,
+          "code_bytes_total": 146,
+          "eh": {
+            "bytes": 88,
+            "handlers": {
+              "__CxxFrameHandler3": 1
+            },
+            "int_fields": 10,
+            "ref_fields": 10,
+            "structures": {
+              "funcinfo": 1,
+              "ip_to_state": 3,
+              "unwind_map_entry": 1
+            },
+            "type_names_compared": 0
+          },
+          "funclet_bytes_by_reference": 4,
+          "funclet_bytes_exact": 8,
+          "funclet_bytes_total": 12,
+          "funclet_end_evidence": {
+            "funclet-entry": 1
+          },
+          "funclet_ranges": [
+            [
+              23866249,
+              12
+            ]
+          ],
+          "funclet_sections": 1,
+          "relocations_by_type": {
+            "REL32": 7
+          },
+          "self_rva_fields": 0,
+          "unwind": "covered",
+          "unwind_bytes_exact": 8,
+          "unwind_chained_entries": 0,
+          "unwind_entries": 1
+        },
+        "detail": "all contract v2 checks passed",
+        "function": {
+          "build_id": "sse-steam-1-7-104",
+          "rva": 9878768,
+          "size": 146,
+          "symbol": "?RefreshPlayerBody@RaceSexMenu_96bcf0@@QEAAXXZ"
+        },
+        "reason": "all-checks-passed",
+        "recipe": {
+          "compiler_binary_sha256": "5d118b3d66dd574616ea5be3b74d20793a4f37a0fa067cf09c52388a8c492e7e",
+          "compiler_version": "19.16.27054 for x64 (toolset dir 14.16.27023, VS 2017 15.9.85 manifest)",
+          "flags": [
+            "/nologo",
+            "/c",
+            "/O2",
+            "/MD",
+            "/GS-",
+            "/EHsc",
+            "/GR",
+            "/fp:precise",
+            "/Gy",
+            "/Ireconstruction"
+          ],
+          "recipe_sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc"
+        },
+        "report_schema": 1,
+        "result": "pass",
+        "source": {
+          "path": "reconstruction/skyrim/interface/RaceSexMenu_96bcf0.cpp",
+          "source_revision": "09ec955cf9d7f24f167792e40a2ef3db5bd90b5cd32715fb012fbcf4ea8677db"
+        },
+        "symbol_map_sha256": "480541853deaf85b731361a92ec7aeae7651534552080e0b1c9bb68aa6c4ca6e",
+        "target": {
+          "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
+          "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
+        },
+        "task_id": "sse-steam-1-7-104-0x96bcf0"
+      }
+    }
+  ],
+  "source": {
+    "compiled": "reconstruction/skyrim/interface/RaceSexMenu_96bcf0.cpp",
+    "digest": "09ec955cf9d7f24f167792e40a2ef3db5bd90b5cd32715fb012fbcf4ea8677db",
+    "digest_method": "tu-sha256-v2",
+    "translation_unit": [
+      "reconstruction/bscore/BSTSmartPointer.h",
+      "reconstruction/skyrim/interface/RaceSexMenu_96bcf0.cpp",
+      "reconstruction/skyrim/interface/RaceSexMenu_96bcf0.h"
+    ]
+  },
+  "submitter": "bencorbin91",
+  "symbol_map": {
+    "path": "reports/sse-steam-1-7-104/unit-symbols/480541853deaf85b731361a92ec7aeae7651534552080e0b1c9bb68aa6c4ca6e.json",
+    "sha256": "480541853deaf85b731361a92ec7aeae7651534552080e0b1c9bb68aa6c4ca6e"
+  },
+  "toolchain_pin": {
+    "path": "tools/verifier/pinned.sha256",
+    "sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf"
+  }
+}

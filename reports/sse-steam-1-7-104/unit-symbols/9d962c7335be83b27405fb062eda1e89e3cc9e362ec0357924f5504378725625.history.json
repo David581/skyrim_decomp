@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/9d962c7335be83b27405fb062eda1e89e3cc9e362ec0357924f5504378725625.json",
+  "versions": [
+    {
+      "sha256": "9d962c7335be83b27405fb062eda1e89e3cc9e362ec0357924f5504378725625",
+      "base": null,
+      "added": [
+        "?TrySteer@PathFollower_11cf430@@QEAA_NPEAUContext_11cf430@@@Z",
+        "?Steer@Path_11cf430@@QEAA_NAEBUPoint3_11cf430@@M0PEAUContext_11cf430@@@Z"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/a92d0330bc0d83491ce7d442f60d4f4795fdf4bda10c35660e84cdaa43f79d21.json",
+  "versions": [
+    {
+      "sha256": "a92d0330bc0d83491ce7d442f60d4f4795fdf4bda10c35660e84cdaa43f79d21",
+      "base": null,
+      "added": [
+        "__GSHandlerCheck_EH",
+        "__std_terminate",
+        "??0PublishCollectionRequest1365320@@QEAA@V?$shared_ptr@VSession@@@std@@PEBD$$QEAU?$RequestCallback@UReply1356040@@@@@Z",
+        "__chkstk",
+        "__security_cookie",
+        "?g_path1af7758@@3QBDB",
+        "??0Url@bnet@@QEAA@PEBD@Z",
+        "?Append@Url@bnet@@QEAAXPEBD@Z",
+        "?g_path1af7770@@3QBDB",
+        "??0WebRequestBase@@QEAA@IPEAXI_N1@Z",
+        "??_7?$WebRequest@UReply1356040@@@@6B@",
+        "??0WebRequestResult@@QEAA@XZ",
+        "?Prepare@?$WebRequest@UReply1356040@@@@QEAAXXZ",
+        "?g_acceptedType@@3QB_WB",
+        "?g_acceptHeader@@3QB_WB",
+        "?SetHeader@WebRequestBase@@QEAAXPEB_WAEBQEB_W@Z",
+        "?gGlobalAllocFn@@3P6APEAX_K@ZEA",
+        "?gGlobalFreeFn@@3P6AXPEAX@ZEA",
+        "??_7PublishCollectionRequest1365320@@6B@",
+        "?SetDefaultHeaders@WebRequestBase@@QEAAXXZ",
+        "?SetSession@WebRequestBase@@QEAAXV?$shared_ptr@VSession@@@std@@_N@Z",
+        "?SetPlatformHeader@WebRequestBase@@QEAAXXZ",
+        "?SetClientSessionHeader@WebRequestBase@@QEAAXXZ",
+        "?SetSessionHeader13d3f00@WebRequestBase@@QEAAXV?$shared_ptr@VSession@@@std@@@Z",
+        "__security_check_cookie",
+        "??1?$shared_ptr@VSession@@@std@@QEAA@XZ",
+        "??1?$WebRequest@UReply1356040@@@@UEAA@XZ",
+        "??1Url@bnet@@QEAA@XZ",
+        "??1WebRequestBase@@UEAA@XZ",
+        "??1WebRequestResult@@QEAA@XZ",
+        "??1?$RequestCallback@UReply1356040@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

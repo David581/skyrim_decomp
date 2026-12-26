@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?RemoveAnimation@AnimationFileManagerSingleton@@QEAAXPEAULoadedAnimation_be8c20@@@Z": {
+      "rva": 12487712,
+      "size": 148
+    },
+    "?Release_bebc80@@YAXPEAULoadedAnimation_be8c20@@@Z": {
+      "rva": 12500096,
+      "size": null
+    },
+    "?Remove_beab90@AnimationQueue_be8c20@@QEAA_NAEBQEAULoadedAnimation_be8c20@@@Z": {
+      "rva": 12495760,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?RemoveAnimation@AnimationFileManagerSingleton@@QEAAXPEAULoadedAnimation_be8c20@@@Z",
+        "rva": "0xbe8c20",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Release_bebc80@@YAXPEAULoadedAnimation_be8c20@@@Z",
+        "rva": "0xbebc80",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Remove_beab90@AnimationQueue_be8c20@@QEAA_NAEBQEAULoadedAnimation_be8c20@@@Z",
+        "rva": "0xbeab90",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/03f5f9ed4bc0d654839fde85ccd2d1660f627af74fc7a8a4750a685947a71485.json",
+  "versions": [
+    {
+      "sha256": "03f5f9ed4bc0d654839fde85ccd2d1660f627af74fc7a8a4750a685947a71485",
+      "base": null,
+      "added": [
+        "__imp_TlsGetValue",
+        "?staticGetPenetrations@hkpBvTreeAgent@@SAXAEBUhkpCdBody@@0AEBUhkpCollisionInput@@AEAVhkpCdBodyPairCollector@@@Z",
+        "?staticGetClosestPoints@hkpBvTreeAgent@@SAXAEBUhkpCdBody@@0AEBUhkpCollisionInput@@AEAVhkpCdPointCollector@@@Z",
+        "?g_hkMonitorStreamTlsIndex@@3IA",
+        "?g_timerList1a19e68@@3QBDB",
+        "?g_timerName1a11dd0@@3QBDB",
+        "?ApplyTransformToTarget@@YAXAEBUhkpCdBody@@0AEBUhkpCollisionInput@@AEAUhkAabb@@@Z",
+        "?g_timerName1a19e78@@3QBDB",
+        "?g_timerEndList@@3QBDB",
+        "?s_alloc@hkContainerHeapAllocator@@2UAllocator@1@A"
+      ]
+    }
+  ]
+}

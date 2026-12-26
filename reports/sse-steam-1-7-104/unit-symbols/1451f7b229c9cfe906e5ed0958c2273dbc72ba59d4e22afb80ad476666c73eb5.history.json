@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/1451f7b229c9cfe906e5ed0958c2273dbc72ba59d4e22afb80ad476666c73eb5.json",
+  "versions": [
+    {
+      "sha256": "1451f7b229c9cfe906e5ed0958c2273dbc72ba59d4e22afb80ad476666c73eb5",
+      "base": null,
+      "added": [
+        "__real@3f800000",
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?QueryAtPoint@TESWorldSpace_30ded0@@QEAA_NAEBUPoint_30ded0@@PEAX@Z",
+        "?g_cellLock_31df4d0@@3UReadLock_30ded0@@A",
+        "?LockForRead@ReadLock_30ded0@@QEAAXXZ",
+        "?GetCell_1b4b50@TESWorldSpace_30ded0@@QEAAPEAUCell_30ded0@@HH@Z",
+        "?Query_2bee50@Cell_30ded0@@QEAA_NAEBUPoint_30ded0@@PEAX@Z",
+        "?UnlockForRead@ReadLock_30ded0@@QEAAXXZ",
+        "??1ReadLockGuard_30ded0@@QEAA@XZ"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/8e28f081d92ce2b7818f4b0ecd57d982c814d4aa25b648cd1d9fc45fc58c3d57.json",
+  "versions": [
+    {
+      "sha256": "8e28f081d92ce2b7818f4b0ecd57d982c814d4aa25b648cd1d9fc45fc58c3d57",
+      "base": null,
+      "added": [
+        "?SetVisibleFlag@GFxSprite_d67200@@QEAAX_N@Z",
+        "?NotifyHiddenChanged@GFxSprite_d67200@@QEAAXPEAUGFxSprite_d67200_Root@@@Z"
+      ]
+    }
+  ]
+}

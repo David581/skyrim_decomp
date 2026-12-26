@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/4b0631dedee51e5aa1871257bcac5091ea01a6536274850fca97ed0832a43e7f.json",
+  "versions": [
+    {
+      "sha256": "4b0631dedee51e5aa1871257bcac5091ea01a6536274850fca97ed0832a43e7f",
+      "base": null,
+      "added": [
+        "__GSHandlerCheck_EH",
+        "__std_terminate",
+        "?MakeAddress13d6510@@YA?AVWideText13d6510@@PEAVServices13d6510@@IPEBD@Z",
+        "__chkstk",
+        "__security_cookie",
+        "gLogChannel_20d5024",
+        "?Function128c360@@YA_NHH@Z",
+        "?Function128c380@@YA_NXZ",
+        "?Function128c340@Owner128c340@@SAIH@Z",
+        "Text_1acd328",
+        "Text_1acd380",
+        "?Function12586a0@Obj12586a0@@SAXIPEBDZZ",
+        "?Function128c1a0@@YA_NHH@Z",
+        "?Function12586e0@Obj12586e0@@SAXIPEBDZZ",
+        "?CountWideCharacters_128ebf0@RecordUpdates@@SA_KPEB_W@Z",
+        "?Append@InlineWideText13d6510@@QEAAXPEB_W_K@Z",
+        "?CountCharacters_128eb90@RecordUpdates@@SA_KPEBD@Z",
+        "?AssignMultibyte@WideText13d6510@@QEAAXPEBD_K@Z",
+        "?g_allocator3356368@@3UAllocator3356368@@A",
+        "??0WideText13d6510@@QEAA@PEBD@Z",
+        "__security_check_cookie",
+        "??1WideText13d6510@@QEAA@XZ",
+        "??1?$vector@_WU?$HookAllocator12655f0@_W@@@std@@QEAA@XZ",
+        "??1InlineWideText13d6510@@QEAA@XZ"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/b652f9a73b26d856336674819fce6e8ca36a108eb1ffe9669fa7fc0604180b80.json",
+  "versions": [
+    {
+      "sha256": "b652f9a73b26d856336674819fce6e8ca36a108eb1ffe9669fa7fc0604180b80",
+      "base": null,
+      "added": [
+        "?Register@?$PackageClassSetup@VGASImeCtorFunction@@V?$BuiltinPrototype@VImeObject@@$1?g_functions1a38250@@3QBUNameFunction@@B@@$0FDA@@@SA?AUFunctionRef@@PEAVGASGlobalContext@@@Z",
+        "?Functiond12ea0@@YAXXZ",
+        "??0GASCFunctionObject@@QEAA@PEAVGASStringContext@@P6AXXZ@Z",
+        "??_7GASImeCtorFunction@@6BCollectedBase@@@",
+        "??_7GASImeCtorFunction@@6BGASObjectInterface@@@",
+        "?AddListenerMembersdb95c0@@YAXPEAVGASStringContext@@PEAVGASObjectInterface@@@Z",
+        "?g_functions1a382e0@@3QBUNameFunction@@B",
+        "?AddConstMembersd1d920@@YAXPEAVGASObjectInterface@@PEAVGASStringContext@@PEBUNameFunction@@UMemberFlags@@@Z",
+        "?g_numbers1a38350@@3QBUNamedNumberdd3160@@B",
+        "?StringBased09b20@GASStringManager@@QEAAPEAUGASStringNode@@PEBD_KI@Z",
+        "?ReleaseNode@GASStringNode@@QEAAXXZ",
+        "??1GASValue@@QEAA@XZ",
+        "?FindPrototyped27de0@GASGlobalContext@@QEAAPEAVGASObject@@H@Z",
+        "??0GASObject@@QEAA@PEAVGASStringContext@@@Z",
+        "??_7ImeObject@@6BCollectedBase@@@",
+        "??_7ImeObject@@6BGASObjectInterface@@@",
+        "?SetMember0A@GASObject@@UEAA_NPEAVGASStringContext@@AEBUGASString@@AEBVGASValue@@AEBUMemberFlags@@@Z",
+        "?ReleaseNodecf6c80@CollectedBase@@QEAAXXZ",
+        "??_7?$ScriptPrototype@VImeObject@@@@6BCollectedBase@@@",
+        "??_7?$ScriptPrototype@VImeObject@@@@6BGASObjectInterface@@@",
+        "??_7?$ScriptPrototype@VImeObject@@@@6B@",
+        "?Attachd13210@GASPrototypeBase@@QEAAXPEAVGASObject@@PEAVGASStringContext@@AEBUFunctionRef@@@Z",
+        "??_7?$BuiltinPrototype@VImeObject@@$1?g_functions1a38250@@3QBUNameFunction@@B@@6BCollectedBase@@@",
+        "?g_functions1a38250@@3QBUNameFunction@@B",
+        "??_7?$BuiltinPrototype@VImeObject@@$1?g_functions1a38250@@3QBUNameFunction@@B@@6BGASObjectInterface@@@",
+        "??_7?$BuiltinPrototype@VImeObject@@$1?g_functions1a38250@@3QBUNameFunction@@B@@6B@",
+        "?AddFunctionsd13360@GASPrototypeBase@@QEAAXPEAVGASObject@@PEAVGASStringContext@@PEBUNameFunction@@AEBUMemberFlags@@@Z",
+        "?Insertd1bc20@PrototypeTable@@AEAAXPEAXAEBUEntry@1@_K@Z",
+        "??0GASValue@@QEAA@AEBUFunctionRef@@@Z"
+      ]
+    }
+  ]
+}

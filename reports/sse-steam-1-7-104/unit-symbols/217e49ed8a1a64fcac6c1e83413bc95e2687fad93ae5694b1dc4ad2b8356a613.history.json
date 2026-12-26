@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/217e49ed8a1a64fcac6c1e83413bc95e2687fad93ae5694b1dc4ad2b8356a613.json",
+  "versions": [
+    {
+      "sha256": "217e49ed8a1a64fcac6c1e83413bc95e2687fad93ae5694b1dc4ad2b8356a613",
+      "base": null,
+      "added": [
+        "__imp_TlsGetValue",
+        "__xmm@000000003f8000000000000000000000",
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Unk_2E@bhkCharacterRigidBody_10df430@@UEAAXPEAUbhkCinfo@@@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?g_hkMemoryRouterTlsSlot@@3IA",
+        "??0hkpCharacterRigidBody_10df430@@QEAA@PEBVhkpCharacterRigidBodyCinfo_10df370@@@Z",
+        "??_7ahkpCharacterRigidBody@@6BhkReferencedObject@@@",
+        "??_7ahkpCharacterRigidBody@@6BhkpEntityListener@@@",
+        "??_7ahkpCharacterRigidBody@@6BhkpWorldPostSimulationListener@@@",
+        "?removeReference@hkpCharacterRigidBody_10df430@@QEAAXXZ",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??3ahkpCharacterRigidBody@@SAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

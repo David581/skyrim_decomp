@@ -246,7 +246,7 @@ def prepare(root, base, head, work):
             raise DeletionRefused('unit deletion would orphan an accepted function: ' + '; '.join(found))
     if not rows:
         return trusted, []
-    comment_only -= units_with_unrecorded_targets(root, trusted, merge_base, rows, comment_only)
+    comment_only -= units_with_unrecorded_targets(root, trusted, merge_base, rows, comment_only, deleted)
     changed = [name for name, _ in rows if name not in comment_only]
     tree = overlay_source(root, base, rows, work, bool(changed))
     target = json.loads((trusted / 'builds/target.json').read_text())['build_id']
@@ -273,13 +273,14 @@ def published_target_rvas(trusted):
     return found
 
 
-def units_with_unrecorded_targets(root, trusted, merge_base, rows, comment_only):
-    """The comment-only units that claim a function with a published target that is not yet matched at base.
+def units_with_unrecorded_targets(root, trusted, merge_base, rows, comment_only, deleted=()):
+    """The comment-only files whose unit claims a function with a published target that is not yet matched at base.
 
     A comment-only unit asks for no compile because its code cannot differ, which is right for a function that
     is already accepted (its record binds the digest). A function that was never accepted has nothing to carry:
     without a compile it has no CI row, the bot reads that as a missing host result, and the function can never
-    be recorded by an edit that only explains it.
+    be recorded by an edit that only explains it. The claims are read from both files of the unit, whichever one
+    changed: most units name their functions in the .cpp, so a changed header alone shows none.
     """
     if not comment_only:
         return set()
@@ -293,10 +294,11 @@ def units_with_unrecorded_targets(root, trusted, merge_base, rows, comment_only)
     out = set()
     for name in sorted(comment_only):
         pair = [texts[name]]
-        header = str(Path(name).with_suffix('.h'))
-        other = texts.get(header)
-        if other is None:
-            shown = base_text(root, merge_base, header)
+        stem, suffix = posixpath.splitext(name)
+        beside = stem + ('.h' if suffix == '.cpp' else '.cpp')
+        other = texts.get(beside)
+        if other is None and beside not in deleted:
+            shown = base_text(root, merge_base, beside)
             other = shown.encode() if shown is not None else None
         if other is not None:
             pair.append(other)

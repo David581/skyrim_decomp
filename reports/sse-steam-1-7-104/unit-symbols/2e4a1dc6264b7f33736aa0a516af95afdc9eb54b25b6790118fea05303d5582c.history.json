@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/2e4a1dc6264b7f33736aa0a516af95afdc9eb54b25b6790118fea05303d5582c.json",
+  "versions": [
+    {
+      "sha256": "2e4a1dc6264b7f33736aa0a516af95afdc9eb54b25b6790118fea05303d5582c",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?Functioncca650@BSAudioManager_cca650@@SAXXZ",
+        "?g_allocContext_tls_0x768@@3IA",
+        "?Functioncd6830@@YAXXZ",
+        "?MemMgrGuard_369ac98@@3IA",
+        "?MemMgrInst_369a810@@3PAEA",
+        "?MemMgrEnsure_cde810@@YAXPEAXPEAI@Z",
+        "?MemMgrAlloc_cde250@@YAPEAXPEAX_KI_N@Z",
+        "??0Manager_cca650@@QEAA@XZ",
+        "?g_manager_3273930@@3PEAUManager_cca650@@EA",
+        "?Keycd62a0@@YAPEAXXZ",
+        "?Registrycd3540@@YAPEAURegistry_cca650@@XZ",
+        "?Findcd3230@Registry_cca650@@QEAAPEAUEntry_cca650@@PEAX@Z",
+        "?g_service_3273938@@3PEAUService_cca650@@EA",
+        "??1ContextScope_cca650@@QEAA@XZ",
+        "??3Manager_cca650@@SAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

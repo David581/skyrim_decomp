@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/5f7455620442c520820247d6ece8ac50b1b3b66694cf3b78487b32618cb94a87.json",
+  "versions": [
+    {
+      "sha256": "5f7455620442c520820247d6ece8ac50b1b3b66694cf3b78487b32618cb94a87",
+      "base": null,
+      "added": [
+        "?Function1326830@@YAXPEAUDest_1326830@@PEBUSource_1326830@@@Z",
+        "??_C@_00CNPNBAHC@@",
+        "?SetString_1326830@@YAXPEAUStringSlot_1326830@@PEBDI@Z"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/aa1e0fbe45baafe09f37cc19374ba786e5bab21b46a7d437272bb8ed986b45a0.json",
+  "versions": [
+    {
+      "sha256": "aa1e0fbe45baafe09f37cc19374ba786e5bab21b46a7d437272bb8ed986b45a0",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?LoadGame@CombatCoverSearch_814520@@QEAAXPEAVBGSLoadGameBuffer@@@Z",
+        "?LoadBase_854f90@CombatCoverSearch_814520@@QEAAXPEAVBGSLoadGameBuffer@@@Z",
+        "?Load_813f00@CoverData_814520@@QEAAXPEAVBGSLoadGameBuffer@@@Z",
+        "?LoadCombatObject_855090@@YAPEAVNiRefObject@@PEAVBGSLoadGameBuffer@@@Z",
+        "?LoadDataEndian@BGSLoadGameBuffer@@QEAAXPEAXII@Z",
+        "??1?$NiPointer@VNiRefObject@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

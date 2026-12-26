@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/7718a11c917c3c4d7bab0da90aee58d36e3271f1882e9f13793cca7da9e59a23.json",
+  "versions": [
+    {
+      "sha256": "7718a11c917c3c4d7bab0da90aee58d36e3271f1882e9f13793cca7da9e59a23",
+      "base": null,
+      "added": [
+        "__imp_GetCurrentThreadId",
+        "__imp_Sleep",
+        "?Functionce3560@@YAPEAULockGuard_ce3560@@PEAU1@PEAVReadWriteLock_ce3560@@@Z"
+      ]
+    }
+  ]
+}

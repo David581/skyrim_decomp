@@ -1,0 +1,220 @@
+{
+  "build": {
+    "added_flags": [
+      "/showIncludes"
+    ],
+    "claim": "Build facts are self-reported by each compile host (tools/verifier/unit_build.py build record). tools/check.py verifies only that they are present and consistent with the runs and the translation unit.",
+    "cleared_environment": [
+      "CL",
+      "EXTERNAL_INCLUDE",
+      "INCLUDE",
+      "LIB",
+      "LIBPATH",
+      "_CL_"
+    ],
+    "hosts": {
+      "homelab-wine": {
+        "command_flags": [
+          "/nologo",
+          "/c",
+          "/O2",
+          "/MD",
+          "/GS-",
+          "/EHsc",
+          "/GR",
+          "/fp:precise",
+          "/Gy",
+          "/Ireconstruction",
+          "/showIncludes"
+        ],
+        "object_sha256": "9872e7086a43efd7d131194213550839e529c9251ad9af5665b45aabadb8812c",
+        "opened_equals_closure": true,
+        "repository_files_opened": [
+          "reconstruction/bsscript/ActiveEffect_5bada0.h",
+          "reconstruction/gamebryo/nimain/NiPointer.h",
+          "reconstruction/skyrim_shared/magic/Effect_153790.h",
+          "reconstruction/skyrim_shared/magic/SpellItem_155380.h",
+          "reconstruction/skyrim_shared/magic/SummonCreatureEffect_5e2fa0.cpp",
+          "reconstruction/skyrim_shared/magic/SummonCreatureEffect_5e2fa0.h"
+        ]
+      }
+    }
+  },
+  "ci_confirmation": {
+    "base_sha": "cab2743bca054ca29be7e61b7c4760d0dc6b71d7",
+    "build_id": "sse-steam-1-7-104",
+    "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
+    "conclusion": "success",
+    "event": "pull_request",
+    "first_host": {
+      "host_id": "homelab-wine",
+      "loader": "wine",
+      "machine": "homelab-podman",
+      "os": "linux"
+    },
+    "head_sha": "a560a63913614a879e1552b59f1b676a33d9471c",
+    "host_id": "github-windows-native",
+    "job": "hash",
+    "kind": "pr-check-hash",
+    "layout_sha256": "ab12dcf3a0a87271428185c2dce090af5105f7453622054820a90f791593d4f5",
+    "loader": "native",
+    "machine": "github-hosted-windows",
+    "map_status": "pass",
+    "normalized_sha256": "81e4673d277d2b8c1ece29e783d5c03e5e5e11185aea9eec48fc08d06c0af73c",
+    "os": "windows",
+    "recipe_sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc",
+    "result": "hash-match",
+    "run_attempt": 1,
+    "run_id": 51864077343,
+    "rva": "0x5e2fa0",
+    "schema": 2,
+    "source_sha256": "fb3602d096c022d61f3d8142d737029a5530e78cec5edaac99a174ef66cd51f0",
+    "status": "pass",
+    "symbols": [
+      "??1SummonCreatureEffect@@UEAA@XZ"
+    ],
+    "target": {
+      "extraction": "linked-reference-inference",
+      "layout_sha256": "ab12dcf3a0a87271428185c2dce090af5105f7453622054820a90f791593d4f5",
+      "normalized_sha256": "81e4673d277d2b8c1ece29e783d5c03e5e5e11185aea9eec48fc08d06c0af73c",
+      "rva": 6172576,
+      "size": 81
+    },
+    "toolset": "MATCH",
+    "unit": "reconstruction/skyrim_shared/magic/SummonCreatureEffect_5e2fa0.cpp",
+    "workflow": ".github/workflows/pr-check.yml"
+  },
+  "drafter_model": "claude-opus-5-6",
+  "function_id": "sse-steam-1-7-104-0x5e2fa0",
+  "match_record_schema": 2,
+  "notes": [
+    "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
+  ],
+  "recipe": {
+    "path": "reconstruction/recipes/msvc-19.16.27054-o2-root-includes.json",
+    "sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc"
+  },
+  "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
+  "runs": [
+    {
+      "compared_on": "homelab-wine",
+      "compiled_on": "homelab-wine",
+      "report": {
+        "acceptance": "not-evaluated",
+        "candidate": {
+          "code_section_sha256": "57f96d0521658667565b731ed080f783400043174086b0df95bfccc02d1c2454",
+          "code_sections": 1,
+          "object_sha256": "9872e7086a43efd7d131194213550839e529c9251ad9af5665b45aabadb8812c"
+        },
+        "comparator": {
+          "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
+          "version": "0.6.1-runtime"
+        },
+        "contract_version": 2,
+        "coverage": {
+          "aliases_declared": [],
+          "code_bytes_by_reference": 12,
+          "code_bytes_exact": 69,
+          "code_bytes_total": 81,
+          "eh": {
+            "bytes": 80,
+            "handlers": {
+              "__CxxFrameHandler3": 1
+            },
+            "int_fields": 9,
+            "ref_fields": 9,
+            "structures": {
+              "funcinfo": 1,
+              "ip_to_state": 2,
+              "unwind_map_entry": 1
+            },
+            "type_names_compared": 0
+          },
+          "funclet_bytes_by_reference": 0,
+          "funclet_bytes_exact": 0,
+          "funclet_bytes_total": 0,
+          "funclet_end_evidence": {},
+          "funclet_ranges": [],
+          "funclet_sections": 0,
+          "relocations_by_type": {
+            "REL32": 3
+          },
+          "runtime_actions": [
+            {
+              "iat_rva": 24939104,
+              "import": "__std_terminate",
+              "module": "vcruntime140.dll",
+              "rva": 22714318,
+              "size": 6,
+              "symbol": "__std_terminate"
+            }
+          ],
+          "self_rva_fields": 0,
+          "unwind": "covered",
+          "unwind_bytes_exact": 8,
+          "unwind_chained_entries": 0,
+          "unwind_entries": 1
+        },
+        "detail": "all contract v2 checks passed",
+        "function": {
+          "build_id": "sse-steam-1-7-104",
+          "rva": 6172576,
+          "size": 81,
+          "symbol": "??1SummonCreatureEffect@@UEAA@XZ"
+        },
+        "reason": "all-checks-passed",
+        "recipe": {
+          "compiler_binary_sha256": "5d118b3d66dd574616ea5be3b74d20793a4f37a0fa067cf09c52388a8c492e7e",
+          "compiler_version": "19.16.27054 for x64 (toolset dir 14.16.27023, VS 2017 15.9.85 manifest)",
+          "flags": [
+            "/nologo",
+            "/c",
+            "/O2",
+            "/MD",
+            "/GS-",
+            "/EHsc",
+            "/GR",
+            "/fp:precise",
+            "/Gy",
+            "/Ireconstruction"
+          ],
+          "recipe_sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc"
+        },
+        "report_schema": 1,
+        "result": "pass",
+        "source": {
+          "path": "reconstruction/skyrim_shared/magic/SummonCreatureEffect_5e2fa0.cpp",
+          "source_revision": "fb3602d096c022d61f3d8142d737029a5530e78cec5edaac99a174ef66cd51f0"
+        },
+        "symbol_map_sha256": "f7329c83efd0a00d290ead7b5830cb3ec937771001531f412013e896c623a169",
+        "target": {
+          "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
+          "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
+        },
+        "task_id": "sse-steam-1-7-104-0x5e2fa0"
+      }
+    }
+  ],
+  "source": {
+    "compiled": "reconstruction/skyrim_shared/magic/SummonCreatureEffect_5e2fa0.cpp",
+    "digest": "fb3602d096c022d61f3d8142d737029a5530e78cec5edaac99a174ef66cd51f0",
+    "digest_method": "tu-sha256-v2",
+    "translation_unit": [
+      "reconstruction/bsscript/ActiveEffect_5bada0.h",
+      "reconstruction/gamebryo/nimain/NiPointer.h",
+      "reconstruction/skyrim_shared/magic/Effect_153790.h",
+      "reconstruction/skyrim_shared/magic/SpellItem_155380.h",
+      "reconstruction/skyrim_shared/magic/SummonCreatureEffect_5e2fa0.cpp",
+      "reconstruction/skyrim_shared/magic/SummonCreatureEffect_5e2fa0.h"
+    ]
+  },
+  "submitter": "bencorbin91",
+  "symbol_map": {
+    "path": "reports/sse-steam-1-7-104/unit-symbols/f7329c83efd0a00d290ead7b5830cb3ec937771001531f412013e896c623a169.json",
+    "sha256": "f7329c83efd0a00d290ead7b5830cb3ec937771001531f412013e896c623a169"
+  },
+  "toolchain_pin": {
+    "path": "tools/verifier/pinned.sha256",
+    "sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf"
+  }
+}

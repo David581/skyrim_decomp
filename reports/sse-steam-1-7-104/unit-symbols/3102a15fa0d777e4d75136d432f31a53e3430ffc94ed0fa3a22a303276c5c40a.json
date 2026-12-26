@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__real@3ff0000000000000": {
+      "rva": 28687928,
+      "size": null
+    },
+    "?HandleCall@UISaveLoadManager_991430@@QEAAXAEBUCallParams_991430@@@Z": {
+      "rva": 10032176,
+      "size": 153
+    },
+    "?g_saveLoadManager_3223e60@@3PEAUSaveLoadManager_991430@@EA": {
+      "rva": 52575840,
+      "size": null
+    },
+    "?Function_6227f0@SaveLoadManager_991430@@QEAAXHHPEBD@Z": {
+      "rva": 6432752,
+      "size": null
+    },
+    "?GetSaveEntries_6239f0@SaveLoadManager_991430@@QEAAPEAUSaveEntryArray_991430@@XZ": {
+      "rva": 6437360,
+      "size": null
+    },
+    "?Function_6145c0@SaveEntry_991430@@QEAAXXZ": {
+      "rva": 6374848,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__real@3ff0000000000000",
+        "rva": "0x1b5be38",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?HandleCall@UISaveLoadManager_991430@@QEAAXAEBUCallParams_991430@@@Z",
+        "rva": "0x991430",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_saveLoadManager_3223e60@@3PEAUSaveLoadManager_991430@@EA",
+        "rva": "0x3223e60",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function_6227f0@SaveLoadManager_991430@@QEAAXHHPEBD@Z",
+        "rva": "0x6227f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetSaveEntries_6239f0@SaveLoadManager_991430@@QEAAPEAUSaveEntryArray_991430@@XZ",
+        "rva": "0x6239f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function_6145c0@SaveEntry_991430@@QEAAXXZ",
+        "rva": "0x6145c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

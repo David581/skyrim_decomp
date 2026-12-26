@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__imp_DeleteCriticalSection": {
+      "rva": 24937032,
+      "size": null
+    },
+    "??1hkpMultiThreadedSimulation@@UEAA@XZ": {
+      "rva": 17670496,
+      "size": 260
+    },
+    "??_7hkpMultiThreadedSimulation@@6B@": {
+      "rva": 27878584,
+      "size": null
+    },
+    "?s_alloc@hkContainerHeapAllocator@@2UAllocator@1@A": {
+      "rva": 34328072,
+      "size": null
+    },
+    "??_7hkpBroadPhaseListener@@6B@": {
+      "rva": 27217624,
+      "size": null
+    },
+    "??1hkpContinuousSimulation@@UEAA@XZ": {
+      "rva": 17646112,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__imp_DeleteCriticalSection",
+        "rva": "0x17c8248",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1hkpMultiThreadedSimulation@@UEAA@XZ",
+        "rva": "0x10da160",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7hkpMultiThreadedSimulation@@6B@",
+        "rva": "0x1a964b8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?s_alloc@hkContainerHeapAllocator@@2UAllocator@1@A",
+        "rva": "0x20bce08",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7hkpBroadPhaseListener@@6B@",
+        "rva": "0x19f4ed8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1hkpContinuousSimulation@@UEAA@XZ",
+        "rva": "0x10d4220",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

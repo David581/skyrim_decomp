@@ -1,0 +1,122 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "__std_terminate": {
+      "rva": 22714318,
+      "size": 6
+    },
+    "?Func11_1410BD2B0@MovementAgentPathFollowerStandard@@QEAAXAEAUMovementPathWriter@@@Z": {
+      "rva": 18675776,
+      "size": 609
+    },
+    "??0MovementPathContext@@QEAA@AEAUMovementPathPart@@00@Z": {
+      "rva": 18687120,
+      "size": null
+    },
+    "?g_movementPathContextTable@@3QBEB": {
+      "rva": 28042416,
+      "size": null
+    },
+    "?MovementPathClear@@YAXPEAX@Z": {
+      "rva": 13505008,
+      "size": null
+    },
+    "??1MovementPathSize@@QEAA@XZ": {
+      "rva": 13503648,
+      "size": null
+    },
+    "??1MovementPathBase@@QEAA@XZ": {
+      "rva": 19158720,
+      "size": null
+    },
+    "??1MovementPathHandle@@QEAA@XZ": {
+      "rva": 8047136,
+      "size": null
+    },
+    "??1MovementPathContext@@QEAA@XZ": {
+      "rva": 18687952,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__std_terminate",
+        "rva": "0x15a97ce",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Func11_1410BD2B0@MovementAgentPathFollowerStandard@@QEAAXAEAUMovementPathWriter@@@Z",
+        "rva": "0x11cf840",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0MovementPathContext@@QEAA@AEAUMovementPathPart@@00@Z",
+        "rva": "0x11d2490",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_movementPathContextTable@@3QBEB",
+        "rva": "0x1abe4b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?MovementPathClear@@YAXPEAX@Z",
+        "rva": "0xce11f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1MovementPathSize@@QEAA@XZ",
+        "rva": "0xce0ca0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1MovementPathBase@@QEAA@XZ",
+        "rva": "0x12456c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1MovementPathHandle@@QEAA@XZ",
+        "rva": "0x7aca20",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1MovementPathContext@@QEAA@XZ",
+        "rva": "0x11d27d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

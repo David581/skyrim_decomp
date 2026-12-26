@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/aa1f83003fbbffa929de7ae33915813d576c4273022c0cf3af2483ca39ec3990.json",
+  "versions": [
+    {
+      "sha256": "aa1f83003fbbffa929de7ae33915813d576c4273022c0cf3af2483ca39ec3990",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "??_GBGSProcedureTreeRandomExecState@@UEAAPEAXI@Z",
+        "?Free@BSTArrayHeapAllocator@@QEAAXXZ",
+        "??1BSTArrayBase@@QEAA@XZ",
+        "??1BSTArrayHeapAllocator@@QEAA@XZ",
+        "??_7BGSProcedureTreeOneChildExecState@@6B@",
+        "?ReleaseExecState45ab50@@YAXPEAVIProcedureTreeExecState@@@Z",
+        "??_7IProcedureTreeExecState@@6B@",
+        "??3@YAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

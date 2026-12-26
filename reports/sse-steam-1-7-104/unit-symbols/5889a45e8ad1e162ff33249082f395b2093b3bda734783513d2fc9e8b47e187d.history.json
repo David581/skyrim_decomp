@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/5889a45e8ad1e162ff33249082f395b2093b3bda734783513d2fc9e8b47e187d.json",
+  "versions": [
+    {
+      "sha256": "5889a45e8ad1e162ff33249082f395b2093b3bda734783513d2fc9e8b47e187d",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "??1JournalMenu@@UEAA@XZ",
+        "??_7JournalMenu@@6BJournalMenuBase@@@",
+        "??_7JournalMenu@@6BJournalMenuInput@@@",
+        "??_7JournalMenu@@6BJournalMenuSink@@@",
+        "?g_journalMenuManager@@3PEAXEA",
+        "?JournalMenuSetOpen@@YAXPEAX_N@Z",
+        "?Remove@JournalMenuDelegate@@QEAAXPEAUJournalMenuPanel@@@Z",
+        "?g_journalMenuEvent@@3QBDB",
+        "?JournalMenuSend@@YAXPEBD@Z",
+        "?g_journalMenuInput@@3PEAXEA",
+        "?JournalMenuDetach@@YAXPEAXPEAUJournalMenuInput@@@Z",
+        "?JournalMenuGetSystem@@YAPEAUJournalMenuSystem@@XZ",
+        "?JournalMenuUnregister@@YAXPEAPEAXPEAUJournalMenuSink@@@Z",
+        "?g_journalMenuBlur@@3PEAXEA",
+        "?JournalMenuUnblur@@YAXPEAX@Z",
+        "??1JournalMenuLastPanel@@UEAA@XZ",
+        "??_7JournalMenuMiddlePanel@@6B@",
+        "??_7JournalMenuPanel@@6B@",
+        "??1JournalMenuRef@@UEAA@XZ",
+        "??1JournalMenuFirstPanel@@UEAA@XZ",
+        "??_7JournalMenuSink@@6B@",
+        "??_7JournalMenuInput@@6B@",
+        "??1JournalMenuBase@@UEAA@XZ"
+      ]
+    }
+  ]
+}

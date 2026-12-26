@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/3dd1ae3529e995854d33e86a58899a676a698978a1ab8faec72f70bf3e90ad8b.json",
+  "versions": [
+    {
+      "sha256": "3dd1ae3529e995854d33e86a58899a676a698978a1ab8faec72f70bf3e90ad8b",
+      "base": null,
+      "added": [
+        "__imp_GetCurrentThreadId",
+        "__CxxFrameHandler3",
+        "?Function9843b0@@YAXPEAUSubtitleState_9843b0@@@Z",
+        "??0BSSpinLockGuard@@QEAA@AEAVBSSpinLock@@@Z",
+        "?RefreshTexts_9847c0@@YAXPEAUSubtitleState_9843b0@@@Z",
+        "?SortTexts_984aa0@@YAXPEAUTextArray_9843b0@@PEAUSubtitleState_9843b0@@II@Z",
+        "?ShowNext_984530@@YA_NPEAUSubtitleState_9843b0@@@Z",
+        "?g_messageQueue_21a05c0@@3PEAVMessageQueue_9843b0@@EA",
+        "?g_nullHandle_219e55c@@3IB",
+        "?g_hudNames_21a05c8@@3PEAUHudNames_9843b0@@EA",
+        "?CreateMessage_98dab0@@YAPEAXIPEAX@Z",
+        "?AddMessage_1b47f0@MessageQueue_9843b0@@QEAAXPEBQEBDIPEAX@Z",
+        "??1BSSpinLockGuard@@QEAA@XZ"
+      ]
+    }
+  ]
+}

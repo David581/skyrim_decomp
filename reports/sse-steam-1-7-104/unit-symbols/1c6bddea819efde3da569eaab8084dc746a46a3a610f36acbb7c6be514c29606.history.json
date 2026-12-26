@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/1c6bddea819efde3da569eaab8084dc746a46a3a610f36acbb7c6be514c29606.json",
+  "versions": [
+    {
+      "sha256": "1c6bddea819efde3da569eaab8084dc746a46a3a610f36acbb7c6be514c29606",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?RegisterEffectShaderNatives@@YAXAEAV?$BSTSmartPointer@VIVirtualMachine@BSScript@@@@@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "?Data_1810868@@3QBDB",
+        "?Data_199c790@@3QBDB",
+        "??0NativeFunctionBase_a34130@@QEAA@PEBD0_NI@Z",
+        "??_7?$NativeFunction2_a34130@VTESEffectShader@@XPEAVTESObjectREFR@@M@@6B@",
+        "?Play@EffectShader@papyrus@@SAXPEAVVM@@IPEAVTESEffectShader@@PEAVTESObjectREFR@@M@Z",
+        "?Find@Obj9fece0@@SA?AVResult9fece0@@PEAVSource9fece0@@@Z",
+        "?Data_199c798@@3QBDB",
+        "??_7?$NativeFunction1_a34130@VTESEffectShader@@XPEAVTESObjectREFR@@@@6B@",
+        "?Functiona340d0@EffectShader@papyrus@@SAXPEAVVM@@IPEAVTESEffectShader@@PEAVTESObjectREFR@@@Z",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z",
+        "??1NativeFunctionBase_a34130@@UEAA@XZ"
+      ]
+    }
+  ]
+}

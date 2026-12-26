@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/f11cc5b2fc8278438a32be3b1ffc7c82a8d7aaa7ebb259ed64bc6b0673727424.json",
+  "versions": [
+    {
+      "sha256": "f11cc5b2fc8278438a32be3b1ffc7c82a8d7aaa7ebb259ed64bc6b0673727424",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "??$UnpackArgument@AEAVSpellItem@@@BSScript@@YAAEAVSpellItem@@AEBVStackFrame@0@IIAEAVIVirtualMachine@0@@Z",
+        "_Init_thread_epoch",
+        "?$TSS0@?1???$UnpackArgument@AEAVSpellItem@@@BSScript@@YAAEAVSpellItem@@AEBVStackFrame@1@IIAEAVIVirtualMachine@1@@Z@4HA",
+        "?GetStackFrameVariable@Stack@BSScript@@QEAAAEAVVariable@2@PEBVStackFrame@2@II@Z",
+        "?fallback@?1???$UnpackObjectReference@VSpellItem@@@BSScript@@YAAEAVSpellItem@@AEAVVariable@1@@Z@4V2@A",
+        "?$TSS0@?1???$UnpackObjectReference@VSpellItem@@@BSScript@@YAAEAVSpellItem@@AEAVVariable@1@@Z@4HA",
+        "?GetObject@Variable@BSScript@@QEAAAEAV?$BSTSmartPointer@VObject@BSScript@@@@XZ",
+        "?g_objectHandlePolicy@@3PEAUIObjectHandlePolicy@BSScript@@EA",
+        "?GetHandle@Object@BSScript@@QEBA_KXZ",
+        "?fallback@?1???$UnpackArgument@AEAVSpellItem@@@BSScript@@YAAEAVSpellItem@@AEBVStackFrame@1@IIAEAVIVirtualMachine@1@@Z@4V2@A",
+        "_Init_thread_header",
+        "??0SpellItem@@QEAA@XZ",
+        "??__Ffallback@?1???$UnpackObjectReference@VSpellItem@@@BSScript@@YAAEAVSpellItem@@AEAVVariable@0@@Z@YAXXZ",
+        "atexit",
+        "_Init_thread_footer",
+        "??__Ffallback@?1???$UnpackArgument@AEAVSpellItem@@@BSScript@@YAAEAVSpellItem@@AEBVStackFrame@0@IIAEAVIVirtualMachine@0@@Z@YAXXZ",
+        "_Init_thread_abort"
+      ]
+    }
+  ]
+}

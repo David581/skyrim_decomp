@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/b12fa144a1a111779201255e33886981270806b5fcaf3cb8fe603e53c4f23abe.json",
+  "versions": [
+    {
+      "sha256": "b12fa144a1a111779201255e33886981270806b5fcaf3cb8fe603e53c4f23abe",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "??0?$ListReply5f2f00@I@@QEAA@IPEBDIAEBV?$HeapList764ba0@I@@@Z",
+        "??0?$ListReply5f2f00@VBSLegalDocument@BSPlatform@@@@QEAA@IPEBDIAEBV?$HeapList764ba0@VBSLegalDocument@BSPlatform@@@@@Z",
+        "??0?$ListReply5f2f00@VBSFixedString@@@@QEAA@IPEBDIAEBV?$HeapList764ba0@VBSFixedString@@@@@Z",
+        "?Set@BSStringT_5f8e60@@QEAA_NPEBDI@Z",
+        "??0ListStorage_5fa200@@QEAA@XZ",
+        "??0ListSize_5fa200@@QEAA@XZ",
+        "??_7?$BSTArrayAllocatorFunctor@VListStorage_5fa200@@@array_reserve@@6B@",
+        "?Allocate_ce09f0@ListSize_5fa200@@QEAA_NAEAUIAllocatorFunctor@array_reserve@@II@Z",
+        "??_7IAllocatorFunctor@array_reserve@@6B@",
+        "?AppendIndex@BSTArrayAppendBase@ResearchLayouts@@QEAAIAEAVIAllocatorFunctor@2@II@Z",
+        "??1RequestResponse@BNETRequester@@QEAA@XZ",
+        "??1ListStorage_5fa200@@QEAA@XZ",
+        "??1ListSize_5fa200@@QEAA@XZ",
+        "??1?$BSTArrayAllocatorFunctor@VListStorage_5fa200@@@array_reserve@@UEAA@XZ",
+        "??$CopyElement_5fa200@VBSLegalDocument@BSPlatform@@@@YAXPEAVBSLegalDocument@BSPlatform@@AEBV01@@Z",
+        "??0BSFixedString@@QEAA@AEBV0@@Z"
+      ]
+    }
+  ]
+}

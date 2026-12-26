@@ -1,0 +1,202 @@
+{
+  "build": {
+    "added_flags": [
+      "/showIncludes"
+    ],
+    "claim": "Build facts are self-reported by each compile host (tools/verifier/unit_build.py build record). tools/check.py verifies only that they are present and consistent with the runs and the translation unit.",
+    "cleared_environment": [
+      "CL",
+      "EXTERNAL_INCLUDE",
+      "INCLUDE",
+      "LIB",
+      "LIBPATH",
+      "_CL_"
+    ],
+    "hosts": {
+      "mac-wine": {
+        "command_flags": [
+          "/nologo",
+          "/c",
+          "/O2",
+          "/MD",
+          "/GS-",
+          "/EHsc",
+          "/GR",
+          "/fp:precise",
+          "/Gy",
+          "/Ireconstruction",
+          "/showIncludes"
+        ],
+        "object_sha256": "e5e82bd73e6180ac610f10c663b28c621eddbf050d8e9adb0a69720e4d340b70",
+        "opened_equals_closure": true,
+        "repository_files_opened": [
+          "reconstruction/bscore/BSScrapArray.h",
+          "reconstruction/bscore/MemoryManager.h",
+          "reconstruction/skyrim_shared/pathfinding/BSPathingLocation.h",
+          "reconstruction/skyrim_shared/pathfinding/PathingRequestClosestGoal_4f2aa0.cpp",
+          "reconstruction/skyrim_shared/pathfinding/PathingRequestClosestGoal_4f2aa0.h"
+        ]
+      }
+    }
+  },
+  "ci_confirmation": {
+    "base_sha": "7926fe151d735e5820227e15c3fb1638341f485d",
+    "build_id": "sse-steam-1-7-104",
+    "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
+    "conclusion": "success",
+    "event": "pull_request",
+    "first_host": {
+      "host_id": "mac-wine",
+      "loader": "wine",
+      "machine": "maintainer-mac",
+      "os": "macos"
+    },
+    "head_sha": "1c38bc2bcb008573bc73a9dbc53977fc6a8a0698",
+    "host_id": "github-windows-native",
+    "job": "hash",
+    "kind": "pr-check-hash",
+    "layout_sha256": "17f9a64ae11eda34ff9245a4262ec43fad20c0358368068ce7f0b2b1a6fe4a20",
+    "loader": "native",
+    "machine": "github-hosted-windows",
+    "map_status": "pass",
+    "normalized_sha256": "559be9524513970a8f3f5afcde7a694f27509eb04a961c85755f273bc9269cee",
+    "os": "windows",
+    "recipe_sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc",
+    "result": "hash-match",
+    "run_attempt": 1,
+    "run_id": 51877815240,
+    "rva": "0x4f2aa0",
+    "schema": 2,
+    "source_sha256": "b2c11598c1cf5abf9829472fa41f55fce4a69eedf8a3b201366e83bc71fbbe07",
+    "status": "pass",
+    "symbols": [
+      "?Read@PathingRequestClosestGoal@@UEAAXPEAVBSPathingStreamRead@@@Z"
+    ],
+    "target": {
+      "extraction": "linked-reference-inference",
+      "layout_sha256": "17f9a64ae11eda34ff9245a4262ec43fad20c0358368068ce7f0b2b1a6fe4a20",
+      "normalized_sha256": "559be9524513970a8f3f5afcde7a694f27509eb04a961c85755f273bc9269cee",
+      "rva": 5188256,
+      "size": 137
+    },
+    "toolset": "MATCH",
+    "unit": "reconstruction/skyrim_shared/pathfinding/PathingRequestClosestGoal_4f2aa0.cpp",
+    "workflow": ".github/workflows/pr-check.yml"
+  },
+  "drafter_model": "claude-opus-5-6",
+  "function_id": "sse-steam-1-7-104-0x4f2aa0",
+  "match_record_schema": 2,
+  "notes": [
+    "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
+  ],
+  "recipe": {
+    "path": "reconstruction/recipes/msvc-19.16.27054-o2-root-includes.json",
+    "sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc"
+  },
+  "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
+  "runs": [
+    {
+      "compared_on": "mac-wine",
+      "compiled_on": "mac-wine",
+      "report": {
+        "acceptance": "not-evaluated",
+        "candidate": {
+          "code_section_sha256": "e32a41353ce94a796f4e8e40dc516d0750f1ce6fb8a6e1dc1b7d1e877a4a2de3",
+          "code_sections": 1,
+          "object_sha256": "e5e82bd73e6180ac610f10c663b28c621eddbf050d8e9adb0a69720e4d340b70"
+        },
+        "comparator": {
+          "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
+          "version": "0.6.1-runtime"
+        },
+        "contract_version": 2,
+        "coverage": {
+          "aliases_declared": [],
+          "code_bytes_by_reference": 12,
+          "code_bytes_exact": 125,
+          "code_bytes_total": 137,
+          "eh": {
+            "bytes": 20,
+            "handlers": {},
+            "int_fields": 0,
+            "ref_fields": 0,
+            "structures": {},
+            "type_names_compared": 0
+          },
+          "funclet_bytes_by_reference": 0,
+          "funclet_bytes_exact": 0,
+          "funclet_bytes_total": 0,
+          "funclet_end_evidence": {},
+          "funclet_ranges": [],
+          "funclet_sections": 0,
+          "relocations_by_type": {
+            "REL32": 3
+          },
+          "self_rva_fields": 0,
+          "unwind": "covered",
+          "unwind_bytes_exact": 20,
+          "unwind_chained_entries": 0,
+          "unwind_entries": 1
+        },
+        "detail": "all contract v2 checks passed",
+        "function": {
+          "build_id": "sse-steam-1-7-104",
+          "rva": 5188256,
+          "size": 137,
+          "symbol": "?Read@PathingRequestClosestGoal@@UEAAXPEAVBSPathingStreamRead@@@Z"
+        },
+        "reason": "all-checks-passed",
+        "recipe": {
+          "compiler_binary_sha256": "5d118b3d66dd574616ea5be3b74d20793a4f37a0fa067cf09c52388a8c492e7e",
+          "compiler_version": "19.16.27054 for x64 (toolset dir 14.16.27023, VS 2017 15.9.85 manifest)",
+          "flags": [
+            "/nologo",
+            "/c",
+            "/O2",
+            "/MD",
+            "/GS-",
+            "/EHsc",
+            "/GR",
+            "/fp:precise",
+            "/Gy",
+            "/Ireconstruction"
+          ],
+          "recipe_sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc"
+        },
+        "report_schema": 1,
+        "result": "pass",
+        "source": {
+          "path": "reconstruction/skyrim_shared/pathfinding/PathingRequestClosestGoal_4f2aa0.cpp",
+          "source_revision": "b2c11598c1cf5abf9829472fa41f55fce4a69eedf8a3b201366e83bc71fbbe07"
+        },
+        "symbol_map_sha256": "030ee8c325f3dae92bfa7da92b529285b9e1ea30755496f12436d53843914840",
+        "target": {
+          "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
+          "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
+        },
+        "task_id": "sse-steam-1-7-104-0x4f2aa0"
+      }
+    }
+  ],
+  "source": {
+    "compiled": "reconstruction/skyrim_shared/pathfinding/PathingRequestClosestGoal_4f2aa0.cpp",
+    "digest": "b2c11598c1cf5abf9829472fa41f55fce4a69eedf8a3b201366e83bc71fbbe07",
+    "digest_method": "tu-sha256-v2",
+    "translation_unit": [
+      "reconstruction/bscore/BSScrapArray.h",
+      "reconstruction/bscore/MemoryManager.h",
+      "reconstruction/skyrim_shared/pathfinding/BSPathingLocation.h",
+      "reconstruction/skyrim_shared/pathfinding/PathingRequestClosestGoal_4f2aa0.cpp",
+      "reconstruction/skyrim_shared/pathfinding/PathingRequestClosestGoal_4f2aa0.h"
+    ]
+  },
+  "submitter": "bastard07",
+  "symbol_map": {
+    "path": "reports/sse-steam-1-7-104/unit-symbols/030ee8c325f3dae92bfa7da92b529285b9e1ea30755496f12436d53843914840.json",
+    "sha256": "030ee8c325f3dae92bfa7da92b529285b9e1ea30755496f12436d53843914840"
+  },
+  "toolchain_pin": {
+    "path": "tools/verifier/pinned.sha256",
+    "sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf"
+  }
+}

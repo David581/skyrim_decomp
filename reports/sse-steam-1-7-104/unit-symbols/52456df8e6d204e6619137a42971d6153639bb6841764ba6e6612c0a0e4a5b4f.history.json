@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/52456df8e6d204e6619137a42971d6153639bb6841764ba6e6612c0a0e4a5b4f.json",
+  "versions": [
+    {
+      "sha256": "52456df8e6d204e6619137a42971d6153639bb6841764ba6e6612c0a0e4a5b4f",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "??$_Global_new@V?$_Func_impl_no_alloc@ULambda9a7616d9@@XW4BNetResult@BSPlatform@@_KAEBV?$BSTArray@VBSUserContent@BSPlatform@@VBSTArrayHeapAllocator@@@@@std@@AEBULambda9a7616d9@@@std@@YAPEAV?$_Func_impl_no_alloc@ULambda9a7616d9@@XW4BNetResult@BSPlatform@@_KAEBV?$BSTArray@VBSUserContent@BSPlatform@@VBSTArrayHeapAllocator@@@@@0@AEBULambda9a7616d9@@@Z",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??_7?$_Func_impl_no_alloc@ULambda9a7616d9@@XW4BNetResult@BSPlatform@@_KAEBV?$BSTArray@VBSUserContent@BSPlatform@@VBSTArrayHeapAllocator@@@@@std@@6B@",
+        "??$_Deallocate@$0BA@$0A@@std@@YAXPEAX_K@Z",
+        "_CxxThrowException",
+        "??1?$_Func_class@XW4BNetResult@BSPlatform@@_KAEBV?$BSTArray@VBSUserContent@BSPlatform@@VBSTArrayHeapAllocator@@@@@std@@QEAA@XZ"
+      ]
+    }
+  ]
+}

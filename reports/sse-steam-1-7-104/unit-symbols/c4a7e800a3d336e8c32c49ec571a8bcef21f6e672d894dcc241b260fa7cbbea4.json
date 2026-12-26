@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__imp_strcpy_s": {
+      "rva": 24941040,
+      "size": null
+    },
+    "__imp_strcat_s": {
+      "rva": 24941016,
+      "size": null
+    },
+    "?BuildModelPath@TESObjectSTAT_276210@@QEAAXPEAUStaticRef_276210@@PEAD_N@Z": {
+      "rva": 2581008,
+      "size": 233
+    },
+    "?GetModelOverride_2eeb70@StaticRef_276210@@QEAAPEBDXZ": {
+      "rva": 3074928,
+      "size": null
+    },
+    "?GetModelFor_1df750@TESObjectSTAT_276210@@QEAAPEBDPEAUStaticRef_276210@@@Z": {
+      "rva": 1963856,
+      "size": null
+    },
+    "?GetOwnModel_1eb3f0@TESObjectSTAT_276210@@QEAAPEBDXZ": {
+      "rva": 2012144,
+      "size": null
+    },
+    "?g_str_17efaf8@@3QBDB": {
+      "rva": 25099000,
+      "size": null
+    },
+    "?g_str_1814e98@@3QBDB": {
+      "rva": 25251480,
+      "size": null
+    },
+    "?g_str_1814e9c@@3QBDB": {
+      "rva": 25251484,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__imp_strcpy_s",
+        "rva": "0x17c91f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__imp_strcat_s",
+        "rva": "0x17c91d8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?BuildModelPath@TESObjectSTAT_276210@@QEAAXPEAUStaticRef_276210@@PEAD_N@Z",
+        "rva": "0x276210",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetModelOverride_2eeb70@StaticRef_276210@@QEAAPEBDXZ",
+        "rva": "0x2eeb70",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetModelFor_1df750@TESObjectSTAT_276210@@QEAAPEBDPEAUStaticRef_276210@@@Z",
+        "rva": "0x1df750",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetOwnModel_1eb3f0@TESObjectSTAT_276210@@QEAAPEBDXZ",
+        "rva": "0x1eb3f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_str_17efaf8@@3QBDB",
+        "rva": "0x17efaf8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_str_1814e98@@3QBDB",
+        "rva": "0x1814e98",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_str_1814e9c@@3QBDB",
+        "rva": "0x1814e9c",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

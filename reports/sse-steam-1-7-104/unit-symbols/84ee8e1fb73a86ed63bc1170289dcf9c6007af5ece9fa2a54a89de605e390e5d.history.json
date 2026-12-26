@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/84ee8e1fb73a86ed63bc1170289dcf9c6007af5ece9fa2a54a89de605e390e5d.json",
+  "versions": [
+    {
+      "sha256": "84ee8e1fb73a86ed63bc1170289dcf9c6007af5ece9fa2a54a89de605e390e5d",
+      "base": null,
+      "added": [
+        "??0?$BuiltinPrototype@VNumberObject@@$1?g_functions1a33720@@3QBUNameFunction@@B@@QEAA@PEAVGASStringContext@@PEAVGASObject@@AEBUFunctionRef@@@Z",
+        "??0GASObject@@QEAA@PEAVGASStringContext@@@Z",
+        "??_7NumberObject@@6BCollectedBase@@@",
+        "??_7NumberObject@@6BGASObjectInterface@@@",
+        "??0StringLH@Scaleform@@QEAA@XZ",
+        "??1GASValue@@QEAA@XZ",
+        "?ReleaseNodecf6c80@CollectedBase@@QEAAXXZ",
+        "??_7?$ScriptPrototype@VNumberObject@@@@6BCollectedBase@@@",
+        "??_7?$ScriptPrototype@VNumberObject@@@@6BGASObjectInterface@@@",
+        "??_7?$ScriptPrototype@VNumberObject@@@@6B@",
+        "?Attachd13210@GASPrototypeBase@@QEAAXPEAVGASObject@@PEAVGASStringContext@@AEBUFunctionRef@@@Z",
+        "??_7?$BuiltinPrototype@VNumberObject@@$1?g_functions1a33720@@3QBUNameFunction@@B@@6BCollectedBase@@@",
+        "?g_functions1a33720@@3QBUNameFunction@@B",
+        "??_7?$BuiltinPrototype@VNumberObject@@$1?g_functions1a33720@@3QBUNameFunction@@B@@6BGASObjectInterface@@@",
+        "??_7?$BuiltinPrototype@VNumberObject@@$1?g_functions1a33720@@3QBUNameFunction@@B@@6B@",
+        "?AddFunctionsd13360@GASPrototypeBase@@QEAAXPEAVGASObject@@PEAVGASStringContext@@PEBUNameFunction@@AEBUMemberFlags@@@Z"
+      ]
+    }
+  ]
+}

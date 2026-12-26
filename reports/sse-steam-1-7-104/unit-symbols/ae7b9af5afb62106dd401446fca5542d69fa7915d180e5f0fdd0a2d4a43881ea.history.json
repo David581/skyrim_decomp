@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/ae7b9af5afb62106dd401446fca5542d69fa7915d180e5f0fdd0a2d4a43881ea.json",
+  "versions": [
+    {
+      "sha256": "ae7b9af5afb62106dd401446fca5542d69fa7915d180e5f0fdd0a2d4a43881ea",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?Function3f8690@@YA_NPEAVOwner_3f8690@@PEAUSource_3f8690@@PEAUArgument_3f8690@@@Z",
+        "_Init_thread_epoch",
+        "?$TSS0@?1??Function3f8690@@YA_NPEAVOwner_3f8690@@PEAUSource_3f8690@@PEAUArgument_3f8690@@@Z@4HA",
+        "?name@?1??Function3f8690@@YA_NPEAVOwner_3f8690@@PEAUSource_3f8690@@PEAUArgument_3f8690@@@Z@4UName_3f8690@@A",
+        "?FindShared_fddac0_3f8690@@YAPEAVShared_3f8690@@PEAUSource_3f8690@@AEBUName_3f8690@@_N@Z",
+        "_Init_thread_header",
+        "?g_resultName_1864170@@3QBDB",
+        "??0Name_3f8690@@QEAA@PEBD@Z",
+        "??__Fname@?1??Function3f8690@@YA_NPEAVOwner_3f8690@@PEAUSource_3f8690@@PEAUArgument_3f8690@@@Z@YAXXZ",
+        "atexit",
+        "_Init_thread_footer",
+        "_Init_thread_abort"
+      ]
+    }
+  ]
+}

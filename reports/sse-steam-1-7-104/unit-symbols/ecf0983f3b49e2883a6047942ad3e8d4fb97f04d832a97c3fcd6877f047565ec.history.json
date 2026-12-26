@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/ecf0983f3b49e2883a6047942ad3e8d4fb97f04d832a97c3fcd6877f047565ec.json",
+  "versions": [
+    {
+      "sha256": "ecf0983f3b49e2883a6047942ad3e8d4fb97f04d832a97c3fcd6877f047565ec",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "??0EpicAuthInfo131a720@@QEAA@UAuthText131a170@@@Z",
+        "??0GogAuthInfo131a8a0@@QEAA@UAuthText131a170@@@Z",
+        "??0AuthInfo131a170@@QEAA@HAEBUAuthText131a170@@@Z",
+        "??_7EpicAuthInfo131a720@@6B@",
+        "?GetPlatformState12fc810@@YAPEAUPlatformState12fc810@@XZ",
+        "?GetPlatform12fc9a0@@YAHPEBUPlatformState12fc810@@@Z",
+        "gLogChannel_20d5044",
+        "?Function128c360@@YA_NHH@Z",
+        "?Function128c380@@YA_NXZ",
+        "?Function128c340@Owner128c340@@SAIH@Z",
+        "?g_text1aea3d8@@3QBDB",
+        "?Function131a540@Obj131a540@@SAXIPEBDZZ",
+        "?Function128c1a0@@YA_NHH@Z",
+        "?Function131a580@Obj131a580@@SAXIPEBDZZ",
+        "??1AuthInfo131a170@@UEAA@XZ",
+        "??_7GogAuthInfo131a8a0@@6B@",
+        "?g_text1aea410@@3QBDB"
+      ]
+    }
+  ]
+}

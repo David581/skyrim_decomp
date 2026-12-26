@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?allocSegment@Bookkeeper@HeapPT@Scaleform@@AEAAPEAUHeapSegment@23@_K@Z": {
+      "rva": 18427312,
+      "size": 272
+    },
+    "?g_pageTable33408b0@@3PEAVPageTable@HeapPT@Scaleform@@EA": {
+      "rva": 53741744,
+      "size": null
+    },
+    "?MapRange@PageTable@HeapPT@Scaleform@@QEAA_NPEAX_K@Z": {
+      "rva": 18416960,
+      "size": null
+    },
+    "?SetSegmentInRange@PageTable@HeapPT@Scaleform@@QEAAX_K0PEAUHeapSegment@23@@Z": {
+      "rva": 18418224,
+      "size": null
+    },
+    "?InitSegment@AllocBitSet1@HeapPT@Scaleform@@QEAAXPEAUHeapSegment@23@@Z": {
+      "rva": 18504928,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?allocSegment@Bookkeeper@HeapPT@Scaleform@@AEAAPEAUHeapSegment@23@_K@Z",
+        "rva": "0x1192db0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_pageTable33408b0@@3PEAVPageTable@HeapPT@Scaleform@@EA",
+        "rva": "0x33408b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?MapRange@PageTable@HeapPT@Scaleform@@QEAA_NPEAX_K@Z",
+        "rva": "0x1190540",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetSegmentInRange@PageTable@HeapPT@Scaleform@@QEAAX_K0PEAUHeapSegment@23@@Z",
+        "rva": "0x1190a30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?InitSegment@AllocBitSet1@HeapPT@Scaleform@@QEAAXPEAUHeapSegment@23@@Z",
+        "rva": "0x11a5ce0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

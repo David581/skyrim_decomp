@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/1ecebb9eab315c02e0cdd33d78d5505837f8ea2668692e4683dafb22ba5afa9e.json",
+  "versions": [
+    {
+      "sha256": "1ecebb9eab315c02e0cdd33d78d5505837f8ea2668692e4683dafb22ba5afa9e",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?GetTeleportName@ExtraDataList@@QEBAAEBVBSFixedString@@XZ",
+        "?SetWaterEnvMap@ExtraDataList@@QEAAXPEBD@Z",
+        "?GetWaterDataUnk18@ExtraDataList@@QEBAPEAVhkReferencedObject@@XZ",
+        "?GetWaterCurrentActionArray@ExtraDataList@@QEAAPEAVActionArray@BSCurrent@@_NH@Z",
+        "_Init_thread_epoch",
+        "?GetByType@ExtraDataListBase@@QEBAPEAVBSExtraData@@W4ExtraDataType@@@Z",
+        "?$TSS0@?1??GetTeleportName@ExtraDataList@@QEBAAEBVBSFixedString@@XZ@4HA",
+        "?empty@?1??GetTeleportName@ExtraDataList@@QEBAAEBVBSFixedString@@XZ@4V3@B",
+        "_Init_thread_header",
+        "?g_emptyText1b58020@@3QBDB",
+        "??0BSFixedString@@QEAA@PEBD@Z",
+        "??__Fempty@?1??GetTeleportName@ExtraDataList@@QEBAAEBVBSFixedString@@XZ@YAXXZ",
+        "atexit",
+        "_Init_thread_footer",
+        "_Init_thread_abort",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?LockForWrite@BSReadWriteLock@@QEAAXXZ",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??_7ExtraCellWaterEnvMap@@6B@",
+        "??0TESTexture@@QEAA@XZ",
+        "?Add@ExtraDataListBase@@QEAAPEAVBSExtraData@@PEAV2@@Z",
+        "??4BSFixedString@@QEAAAEAV0@PEBD@Z",
+        "?RemoveByType@ExtraDataListBase@@QEAAXW4ExtraDataType@@@Z",
+        "?UnlockForWrite@BSReadWriteLock@@QEAAXXZ",
+        "??1BSWriteLockGuard@@QEAA@XZ",
+        "??3BSExtraData@@SAXPEAX_K@Z",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??1BSExtraData@@UEAA@XZ",
+        "?AddReference@hkReferencedObject@@QEBAXXZ",
+        "?RemoveReference@hkReferencedObject@@QEBAXXZ",
+        "??1?$hkRefPtr@VhkReferencedObject@@@@QEAA@XZ",
+        "??_7ExtraWaterData@@6B@",
+        "??0ActionArray@BSCurrent@@QEAA@H@Z",
+        "??3@YAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

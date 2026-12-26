@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/83f0969ef9d2da2690ad0f0648a3ba1f07165ca9adcecdc88ce8183cf8633780.json",
+  "versions": [
+    {
+      "sha256": "83f0969ef9d2da2690ad0f0648a3ba1f07165ca9adcecdc88ce8183cf8633780",
+      "base": null,
+      "added": [
+        "?GetProjectedPointVelocity@CharacterMotionb69a10@@UEBAXAEBUVector4b670d0@@0AEAM1@Z"
+      ]
+    }
+  ]
+}

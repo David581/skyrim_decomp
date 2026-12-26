@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/d567c3475b710370fdc13a274a05062b3605718ab502dbc0d4ac60686ae3bb1b.json",
+  "versions": [
+    {
+      "sha256": "d567c3475b710370fdc13a274a05062b3605718ab502dbc0d4ac60686ae3bb1b",
+      "base": null,
+      "added": [
+        "local-orhe6hy5-gvqgndlt-dyzyzlaw-mduxkyfo-p4ltfgxg-s5yl2znm-72la",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "??_7?$BSTArrayAllocatorFunctor@VBSTArrayHeapAllocator@@@@6B@",
+        "?MemberArray@PlayerActivateActorEvent_8e520@@1V?$BSTArray@VBGSStoryEventMember@@@@A",
+        "?AddUninitialized@BSTArrayBase@@QEAAIAEBVIAllocatorFunctor@1@II@Z",
+        "??_7IAllocatorFunctor@BSTArrayBase@@6B@",
+        "?g_text_18e5f90@@3QBDB",
+        "?g_text_181cae8@@3QBDB",
+        "??0BGSStoryEventMember@@QEAA@W4DATA_TYPE@0@PEBD1@Z",
+        "?kId_18e5f80@@3QBDB",
+        "?kActorName_1845960@@3QBDB",
+        "?GetSingleton@BGSStoryEventManager@@SAPEAV1@XZ",
+        "?kEventId_18e646c@@3QBDB",
+        "?kEventName_18e6478@@3QBDB",
+        "?RegisterEvent_5330a0@@YAIPEAVBGSStoryEventManager@@PEBD1PEAV?$BSTArray@VBGSStoryEventMember@@@@_N@Z",
+        "?uiIndex@PlayerActivateActorEvent_8e520@@1IA",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??1?$BSTArrayAllocatorFunctor@VBSTArrayHeapAllocator@@@@UEAA@XZ",
+        "__CxxFrameHandler3"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/99343b80f8dd2c11356ce49fb3c61a09252c40cf6151396980a345df4e342a55.json",
+  "versions": [
+    {
+      "sha256": "99343b80f8dd2c11356ce49fb3c61a09252c40cf6151396980a345df4e342a55",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?FindSequenceUsing@NiControllerManager_f52850@@QEAAPEAVSequence_f52850@@PEAVNiRefObject@@_N@Z"
+      ]
+    }
+  ]
+}

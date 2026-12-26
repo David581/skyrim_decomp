@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?Functioncdab70@BSXAudio2GameSound@@UEAAXXZ": {
+      "rva": 13478768,
+      "size": 194
+    },
+    "?Functioncd5880@BSXAudio2GameSound@@QEAA_NXZ": {
+      "rva": 13457536,
+      "size": null
+    },
+    "?Functioncd5830@BSXAudio2GameSound@@QEAA_NXZ": {
+      "rva": 13457456,
+      "size": null
+    },
+    "?QClassType@BSXAudio2GameSound@@QEAAAEBUBSFixedString@@XZ": {
+      "rva": 13480992,
+      "size": null
+    },
+    "?gMessage1a212b0@@3QBDB": {
+      "rva": 27398832,
+      "size": null
+    },
+    "?Function1c9850@Unlock1c9850@@SAHPEAXPEBDZZ": {
+      "rva": 1874000,
+      "size": null
+    },
+    "?Functioncda740@BSXAudio2GameSound@@QEAAXXZ": {
+      "rva": 13477696,
+      "size": null
+    },
+    "?SeekToSample@BSXAudio2GameSound@@QEAAXI@Z": {
+      "rva": 13477456,
+      "size": null
+    },
+    "?Functioncdb0d0@BSXAudio2GameSound@@QEAAHXZ": {
+      "rva": 13480144,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?Functioncdab70@BSXAudio2GameSound@@UEAAXXZ",
+        "rva": "0xcdab70",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Functioncd5880@BSXAudio2GameSound@@QEAA_NXZ",
+        "rva": "0xcd5880",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Functioncd5830@BSXAudio2GameSound@@QEAA_NXZ",
+        "rva": "0xcd5830",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?QClassType@BSXAudio2GameSound@@QEAAAEBUBSFixedString@@XZ",
+        "rva": "0xcdb420",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?gMessage1a212b0@@3QBDB",
+        "rva": "0x1a212b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function1c9850@Unlock1c9850@@SAHPEAXPEBDZZ",
+        "rva": "0x1c9850",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Functioncda740@BSXAudio2GameSound@@QEAAXXZ",
+        "rva": "0xcda740",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SeekToSample@BSXAudio2GameSound@@QEAAXI@Z",
+        "rva": "0xcda650",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Functioncdb0d0@BSXAudio2GameSound@@QEAAHXZ",
+        "rva": "0xcdb0d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

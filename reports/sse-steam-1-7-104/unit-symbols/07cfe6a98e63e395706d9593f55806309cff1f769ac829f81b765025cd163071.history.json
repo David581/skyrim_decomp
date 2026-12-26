@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/07cfe6a98e63e395706d9593f55806309cff1f769ac829f81b765025cd163071.json",
+  "versions": [
+    {
+      "sha256": "07cfe6a98e63e395706d9593f55806309cff1f769ac829f81b765025cd163071",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function55f110@@YAPEAUBufferSlot_55f110@@PEAUBuffer_55f110@@PEAU1@I@Z",
+        "?g_heapState_55f110@@3IA",
+        "?g_heap_55f110@@3PAEA",
+        "?EnsureHeap_55f110@@YAXPEAXPEAI@Z",
+        "?HeapAllocate_55f110@@YAPEAXPEAX_KI_N@Z",
+        "?CopyBytes_55f110@@YAXPEAX_KPEBX1@Z",
+        "?HeapFree_55f110@@YAXPEAX0_N@Z"
+      ]
+    }
+  ]
+}

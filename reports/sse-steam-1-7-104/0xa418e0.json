@@ -1,0 +1,234 @@
+{
+  "build": {
+    "added_flags": [
+      "/showIncludes"
+    ],
+    "claim": "Build facts are self-reported by each compile host (tools/verifier/unit_build.py build record). tools/check.py verifies only that they are present and consistent with the runs and the translation unit.",
+    "cleared_environment": [
+      "CL",
+      "EXTERNAL_INCLUDE",
+      "INCLUDE",
+      "LIB",
+      "LIBPATH",
+      "_CL_"
+    ],
+    "hosts": {
+      "mac-wine": {
+        "command_flags": [
+          "/nologo",
+          "/c",
+          "/O2",
+          "/MD",
+          "/GS-",
+          "/EHsc",
+          "/GR",
+          "/fp:precise",
+          "/Gy",
+          "/showIncludes"
+        ],
+        "object_sha256": "07bc41a7b0aa00a22fec47f79e99670dc33cf6ca88cec2a0cc2bf987df931925",
+        "opened_equals_closure": true,
+        "repository_files_opened": [
+          "reconstruction/skyrim/papyrus/DelayFunctor_a48340.h",
+          "reconstruction/skyrim/papyrus/RemoveItemFunctor_a418e0.cpp",
+          "reconstruction/skyrim/papyrus/RemoveItemFunctor_a418e0.h",
+          "reconstruction/skyrim_shared/refs/BSPointerHandleLookup.h"
+        ]
+      }
+    }
+  },
+  "ci_confirmation": {
+    "base_sha": "ae134c4d2932afc2b3db29b30dec8c99ef961511",
+    "build_id": "sse-steam-1-7-104",
+    "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
+    "conclusion": "success",
+    "event": "pull_request",
+    "first_host": {
+      "host_id": "mac-wine",
+      "loader": "wine",
+      "machine": "maintainer-mac",
+      "os": "macos"
+    },
+    "head_sha": "aa37c5633218bcc60d81a59dcf6ab7d5a90de1c4",
+    "host_id": "github-windows-native",
+    "job": "hash",
+    "kind": "pr-check-hash",
+    "layout_sha256": "2ee2714145832e97664701057af4953674d53eb42f1c8039a60ed0cb4644b408",
+    "loader": "native",
+    "machine": "github-hosted-windows",
+    "map_status": "pass",
+    "normalized_sha256": "ac24806a944ca0ea9e6d0b59599bcb9fc8bd39a811ad2370aabe8d4ac736b8b9",
+    "os": "windows",
+    "recipe_sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838",
+    "result": "hash-match",
+    "run_attempt": 1,
+    "run_id": 51858399867,
+    "rva": "0xa418e0",
+    "schema": 2,
+    "source_sha256": "b02ca67f810f21139ced80b3494c570e7c9f9cda8bf4938801d4d28cfa4ad018",
+    "status": "pass",
+    "symbols": [
+      "??RRemoveItemFunctor@SkyrimScript@@UEAA?AVVariable@BSScript@@XZ"
+    ],
+    "target": {
+      "extraction": "linked-reference-inference",
+      "layout_sha256": "2ee2714145832e97664701057af4953674d53eb42f1c8039a60ed0cb4644b408",
+      "normalized_sha256": "ac24806a944ca0ea9e6d0b59599bcb9fc8bd39a811ad2370aabe8d4ac736b8b9",
+      "rva": 10754272,
+      "size": 659
+    },
+    "toolset": "MATCH",
+    "unit": "reconstruction/skyrim/papyrus/RemoveItemFunctor_a418e0.cpp",
+    "workflow": ".github/workflows/pr-check.yml"
+  },
+  "drafter_model": "claude-opus-5-6, claude-sonnet-5-6 and claude-haiku-5-5",
+  "function_id": "sse-steam-1-7-104-0xa418e0",
+  "match_record_schema": 2,
+  "notes": [
+    "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
+  ],
+  "recipe": {
+    "path": "reconstruction/recipes/msvc-19.16.27054-o2.json",
+    "sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838"
+  },
+  "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
+  "runs": [
+    {
+      "compared_on": "mac-wine",
+      "compiled_on": "mac-wine",
+      "report": {
+        "acceptance": "not-evaluated",
+        "candidate": {
+          "code_section_sha256": "9e6aacf9439d65402ede062a953e8038d0831bf83361b2d7a03a2f856c8e4f70",
+          "code_sections": 5,
+          "object_sha256": "07bc41a7b0aa00a22fec47f79e99670dc33cf6ca88cec2a0cc2bf987df931925"
+        },
+        "comparator": {
+          "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
+          "version": "0.6.1-runtime"
+        },
+        "contract_version": 2,
+        "coverage": {
+          "aliases_declared": [],
+          "code_bytes_by_reference": 88,
+          "code_bytes_exact": 571,
+          "code_bytes_total": 659,
+          "eh": {
+            "bytes": 184,
+            "handlers": {
+              "__CxxFrameHandler3": 1
+            },
+            "int_fields": 20,
+            "ref_fields": 20,
+            "structures": {
+              "funcinfo": 1,
+              "ip_to_state": 8,
+              "unwind_map_entry": 6
+            },
+            "type_names_compared": 0
+          },
+          "funclet_bytes_by_reference": 16,
+          "funclet_bytes_exact": 32,
+          "funclet_bytes_total": 48,
+          "funclet_end_evidence": {
+            "compared-code": 3,
+            "funclet-entry": 1
+          },
+          "funclet_ranges": [
+            [
+              23943720,
+              12
+            ],
+            [
+              23943732,
+              12
+            ],
+            [
+              23943744,
+              12
+            ],
+            [
+              23943756,
+              12
+            ]
+          ],
+          "funclet_sections": 4,
+          "relocations_by_type": {
+            "REL32": 26
+          },
+          "runtime_actions": [
+            {
+              "iat_rva": 24939104,
+              "import": "__std_terminate",
+              "module": "vcruntime140.dll",
+              "rva": 22714318,
+              "size": 6,
+              "symbol": "__std_terminate"
+            }
+          ],
+          "self_rva_fields": 0,
+          "unwind": "covered",
+          "unwind_bytes_exact": 24,
+          "unwind_chained_entries": 0,
+          "unwind_entries": 1
+        },
+        "detail": "all contract v2 checks passed",
+        "function": {
+          "build_id": "sse-steam-1-7-104",
+          "rva": 10754272,
+          "size": 659,
+          "symbol": "??RRemoveItemFunctor@SkyrimScript@@UEAA?AVVariable@BSScript@@XZ"
+        },
+        "reason": "all-checks-passed",
+        "recipe": {
+          "compiler_binary_sha256": "5d118b3d66dd574616ea5be3b74d20793a4f37a0fa067cf09c52388a8c492e7e",
+          "compiler_version": "19.16.27054 for x64 (toolset dir 14.16.27023, VS 2017 15.9.85 manifest)",
+          "flags": [
+            "/nologo",
+            "/c",
+            "/O2",
+            "/MD",
+            "/GS-",
+            "/EHsc",
+            "/GR",
+            "/fp:precise",
+            "/Gy"
+          ],
+          "recipe_sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838"
+        },
+        "report_schema": 1,
+        "result": "pass",
+        "source": {
+          "path": "reconstruction/skyrim/papyrus/RemoveItemFunctor_a418e0.cpp",
+          "source_revision": "b02ca67f810f21139ced80b3494c570e7c9f9cda8bf4938801d4d28cfa4ad018"
+        },
+        "symbol_map_sha256": "64c664af2a9b6ea4dd7b90654db26d57762004145711e633ab9e9fbd2d43d0cb",
+        "target": {
+          "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
+          "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
+        },
+        "task_id": "sse-steam-1-7-104-0xa418e0"
+      }
+    }
+  ],
+  "source": {
+    "compiled": "reconstruction/skyrim/papyrus/RemoveItemFunctor_a418e0.cpp",
+    "digest": "b02ca67f810f21139ced80b3494c570e7c9f9cda8bf4938801d4d28cfa4ad018",
+    "digest_method": "tu-sha256-v2",
+    "translation_unit": [
+      "reconstruction/skyrim/papyrus/DelayFunctor_a48340.h",
+      "reconstruction/skyrim/papyrus/RemoveItemFunctor_a418e0.cpp",
+      "reconstruction/skyrim/papyrus/RemoveItemFunctor_a418e0.h",
+      "reconstruction/skyrim_shared/refs/BSPointerHandleLookup.h"
+    ]
+  },
+  "submitter": "unwit1",
+  "symbol_map": {
+    "path": "reports/sse-steam-1-7-104/unit-symbols/64c664af2a9b6ea4dd7b90654db26d57762004145711e633ab9e9fbd2d43d0cb.json",
+    "sha256": "64c664af2a9b6ea4dd7b90654db26d57762004145711e633ab9e9fbd2d43d0cb"
+  },
+  "toolchain_pin": {
+    "path": "tools/verifier/pinned.sha256",
+    "sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf"
+  }
+}

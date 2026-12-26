@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/370000994e92140c8508de76856cba62adb0e6f4196509930aace3d385496ebf.json",
+  "versions": [
+    {
+      "sha256": "370000994e92140c8508de76856cba62adb0e6f4196509930aace3d385496ebf",
+      "base": null,
+      "added": [
+        "__real@3f800000",
+        "__xmm@7fffffff7fffffff7fffffff7fffffff",
+        "?ApplyZoomInput@ThirdPersonState_8fec50@@QEAAXAEBUNiPoint2@@@Z",
+        "?g_playerControls@@3PEAUPlayerControls@@EA",
+        "?g_zoomInputScale@@3MA",
+        "?g_zoomMinimum@@3MA",
+        "?g_rotationInputScale@@3MA",
+        "?g_rotationSensitivity@@3MA"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/67083b6de6f6324781c4bd0d952bd24a1f38d8200a1413567b46324ad7262514.json",
+  "versions": [
+    {
+      "sha256": "67083b6de6f6324781c4bd0d952bd24a1f38d8200a1413567b46324ad7262514",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function_7c1430@@YAXPEAUList_7c1430@@PEAUPanel_7c1430@@_N@Z",
+        "?GetSmartPointer@?$BSPointerHandleManagerInterface@URefr_7c1430@@@@SA_NAEBV?$BSPointerHandle@URefr_7c1430@@@@AEAV?$NiPointer@URefr_7c1430@@@@@Z",
+        "?ShowTarget_6fe6b0@@YAXPEAUWidget_7c1430@@PEAURefr_7c1430@@@Z",
+        "?SetHidden_6fe7a0@@YAXPEAUWidget_7c1430@@_N@Z",
+        "??1?$BSPointerHandleSmartPointer@V?$BSPointerHandleManagerInterface@URefr_7c1430@@@@@@QEAA@XZ",
+        "??1?$NiPointer@URefr_7c1430@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

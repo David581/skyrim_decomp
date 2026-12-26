@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?ChangeItem@TESObjectREFR_2e7c40@@QEAAXPEAX0H0@Z": {
+      "rva": 3046464,
+      "size": 111
+    },
+    "?GetInventoryChanges_22b2e0@TESObjectREFR_2e7c40@@QEAAPEAUTESObjectREFR_2e7c40Changes@@XZ": {
+      "rva": 2274016,
+      "size": null
+    },
+    "?Apply_22c310@TESObjectREFR_2e7c40Changes@@QEAAXPEAX0H0@Z": {
+      "rva": 2278160,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?ChangeItem@TESObjectREFR_2e7c40@@QEAAXPEAX0H0@Z",
+        "rva": "0x2e7c40",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetInventoryChanges_22b2e0@TESObjectREFR_2e7c40@@QEAAPEAUTESObjectREFR_2e7c40Changes@@XZ",
+        "rva": "0x22b2e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Apply_22c310@TESObjectREFR_2e7c40Changes@@QEAAXPEAX0H0@Z",
+        "rva": "0x22c310",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

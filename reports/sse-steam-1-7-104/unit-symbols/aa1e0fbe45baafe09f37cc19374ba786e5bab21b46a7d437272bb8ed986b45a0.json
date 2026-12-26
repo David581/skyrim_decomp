@@ -1,0 +1,100 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "__std_terminate": {
+      "rva": 22714318,
+      "size": 6
+    },
+    "?LoadGame@CombatCoverSearch_814520@@QEAAXPEAVBGSLoadGameBuffer@@@Z": {
+      "rva": 8471840,
+      "size": 173
+    },
+    "?LoadBase_854f90@CombatCoverSearch_814520@@QEAAXPEAVBGSLoadGameBuffer@@@Z": {
+      "rva": 8736656,
+      "size": null
+    },
+    "?Load_813f00@CoverData_814520@@QEAAXPEAVBGSLoadGameBuffer@@@Z": {
+      "rva": 8470272,
+      "size": null
+    },
+    "?LoadCombatObject_855090@@YAPEAVNiRefObject@@PEAVBGSLoadGameBuffer@@@Z": {
+      "rva": 8736912,
+      "size": null
+    },
+    "?LoadDataEndian@BGSLoadGameBuffer@@QEAAXPEAXII@Z": {
+      "rva": 6520432,
+      "size": null
+    },
+    "??1?$NiPointer@VNiRefObject@@@@QEAA@XZ": {
+      "rva": 8481872,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__std_terminate",
+        "rva": "0x15a97ce",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?LoadGame@CombatCoverSearch_814520@@QEAAXPEAVBGSLoadGameBuffer@@@Z",
+        "rva": "0x814520",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?LoadBase_854f90@CombatCoverSearch_814520@@QEAAXPEAVBGSLoadGameBuffer@@@Z",
+        "rva": "0x854f90",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Load_813f00@CoverData_814520@@QEAAXPEAVBGSLoadGameBuffer@@@Z",
+        "rva": "0x813f00",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?LoadCombatObject_855090@@YAPEAVNiRefObject@@PEAVBGSLoadGameBuffer@@@Z",
+        "rva": "0x855090",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?LoadDataEndian@BGSLoadGameBuffer@@QEAAXPEAXII@Z",
+        "rva": "0x637e70",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$NiPointer@VNiRefObject@@@@QEAA@XZ",
+        "rva": "0x816c50",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/be55c7ae2655d6cb0a2101e3d96d94ce2dc79a85e24891c696cdc19056a6dfc2.json",
+  "versions": [
+    {
+      "sha256": "be55c7ae2655d6cb0a2101e3d96d94ce2dc79a85e24891c696cdc19056a6dfc2",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "??1CrossHairPickData@@QEAA@XZ",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?singleton@?$BSTSingletonExplicit@VCrossHairPickData@@@@2PEAVCrossHairPickData@@EA"
+      ]
+    }
+  ]
+}

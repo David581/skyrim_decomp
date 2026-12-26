@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/aac7a97843ea095b7a931ec592fa2371421d2f00165d37ad8ac7129ca8e6c5db.json",
+  "versions": [
+    {
+      "sha256": "aac7a97843ea095b7a931ec592fa2371421d2f00165d37ad8ac7129ca8e6c5db",
+      "base": null,
+      "added": [
+        "??1BGSGamebryoSequenceGenerator_baf420@@UEAA@XZ",
+        "??_7BGSGamebryoSequenceGenerator_baf420@@6B@",
+        "?Release@BGSGamebryoSequenceGenerator_baf420Ref@@QEAAXXZ",
+        "?g_unk_20bce08@@3UBGSGamebryoSequenceGenerator_baf420Allocator@@A",
+        "??1BGSGamebryoSequenceGenerator_baf420Name@@QEAA@XZ",
+        "??1BGSGamebryoSequenceGenerator_baf420Base@@UEAA@XZ"
+      ]
+    }
+  ]
+}

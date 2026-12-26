@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/e1d1e85567b1e8e3aa04ca7da54808cc633d6fb6da7a57d34f1d0c0e5d7f1a44.json",
+  "versions": [
+    {
+      "sha256": "e1d1e85567b1e8e3aa04ca7da54808cc633d6fb6da7a57d34f1d0c0e5d7f1a44",
+      "base": null,
+      "added": [
+        "?IsObjectiveDisplayed@Quest@papyrus@@SA_NPEAVVM@@IPEAVTESQuest@@I@Z",
+        "?GetObjective@TESQuest@@QEAAPEAVBGSQuestObjective@@I@Z",
+        "?kText19b06a0@@3QBDB",
+        "?Function118990@@YAHPEAD_KPEBDZZ",
+        "?WritePapyrusLog@@YAXPEAVTESForm@@PEBDPEAVVM@@IW4Severity@@@Z"
+      ]
+    }
+  ]
+}

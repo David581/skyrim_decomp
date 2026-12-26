@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/71fe0ac59a64ddba06b4a9c7d65c07e54d7d401af696d65dc6e4fd6a492055bf.json",
+  "versions": [
+    {
+      "sha256": "71fe0ac59a64ddba06b4a9c7d65c07e54d7d401af696d65dc6e4fd6a492055bf",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?ListAuthoredCollection_132e070@@YA_KPEAURequestAgent@@V?$function@$$A6AXW4BNetResult@BSPlatform@@_KAEBV?$BSTArray@VBSUserContentCollection@BSPlatform@@@@@Z@std@@@Z",
+        "?Function1252f90@Obj1252f90@@QEAA_NXZ",
+        "??_7?$CopyableCallable@UHandler_1af01e0@@@?$FunctionImpl@UCopyable@attrib@detail@bnet_std@@$$A6AX$$QEAU?$CallbackParams@V?$UniquePtr@VListCollectionResponse@Mods@bnet@@@bnet@@VHttpResponseInfo@2@@bnet@@@Z@detail@bnet_std@@6B@",
+        "?Destroy_133b810@@YAXPEAVICopyableCallable@?$FunctionImpl@UCopyable@attrib@detail@bnet_std@@$$A6AX$$QEAU?$CallbackParams@V?$UniquePtr@VListCollectionResponse@Mods@bnet@@@bnet@@VHttpResponseInfo@2@@bnet@@@Z@detail@bnet_std@@@Z",
+        "??_7?$Callback@V?$UniquePtr@VListCollectionResponse@Mods@bnet@@@bnet@@VHttpResponseInfo@2@@bnet@@6B@",
+        "?GetService@@YAPEAPEAVService_12e8b90@@XZ",
+        "?SendListAuthoredCollection@@YA?AVAsyncOperationProxy@bnet@@PEAVService_12e8b90@@AEBUCollectionListParams@@AEBV?$Callback@V?$UniquePtr@VListCollectionResponse@Mods@bnet@@@bnet@@VHttpResponseInfo@2@@2@@Z",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??0BSAsyncRequestBase@BSPlatform@@QEAA@AEBVAsyncOperationProxy@bnet@@@Z",
+        "??_7?$BSAsyncRequest@V?$function@$$A6AXW4BNetResult@BSPlatform@@_KAEBV?$BSTArray@VBSUserContentCollection@BSPlatform@@@@@Z@std@@@BSPlatform@@6B@",
+        "?RegisterRequest@BSPlatform@@YAX_KPEAVBSAsyncRequestBase@1@@Z",
+        "?gRequestName_1aef968@@3QBDB",
+        "?NameRequest@BSPlatform@@YAX_KPEBD@Z",
+        "?Clear@AsyncOperationHandle@bnet@@QEAAXXZ",
+        "??1SearchParams@@QEAA@XZ",
+        "??1?$function@$$A6AXW4BNetResult@BSPlatform@@_KAEBV?$BSTArray@VBSUserContentCollection@BSPlatform@@@@@Z@std@@QEAA@XZ",
+        "??1CollectionListParams@@QEAA@XZ",
+        "??1?$Callback@V?$UniquePtr@VListCollectionResponse@Mods@bnet@@@bnet@@VHttpResponseInfo@2@@bnet@@UEAA@XZ",
+        "??1AsyncOperationProxy@bnet@@QEAA@XZ",
+        "??3?$BSAsyncRequest@V?$function@$$A6AXW4BNetResult@BSPlatform@@_KAEBV?$BSTArray@VBSUserContentCollection@BSPlatform@@@@@Z@std@@@BSPlatform@@SAXPEAX_K@Z",
+        "??1BSAsyncRequestBase@BSPlatform@@UEAA@XZ",
+        "??1?$_Func_class@XW4BNetResult@BSPlatform@@_KAEBV?$BSTArray@VBSUserContentCollection@BSPlatform@@@@@std@@QEAA@XZ"
+      ]
+    }
+  ]
+}

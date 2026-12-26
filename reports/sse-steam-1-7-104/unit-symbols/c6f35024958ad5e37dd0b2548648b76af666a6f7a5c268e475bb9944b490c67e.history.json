@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/c6f35024958ad5e37dd0b2548648b76af666a6f7a5c268e475bb9944b490c67e.json",
+  "versions": [
+    {
+      "sha256": "c6f35024958ad5e37dd0b2548648b76af666a6f7a5c268e475bb9944b490c67e",
+      "base": null,
+      "added": [
+        "__imp__errno",
+        "__imp__invalid_parameter_noinfo",
+        "?Function106a720@@YAXPEAUScatterTable106a720@@@Z",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "?SizeOf64@CRC32Calculator@@SAXAEAI_K@Z",
+        "?Deallocate@MemoryManager@@QEAAXPEAX_N@Z"
+      ]
+    }
+  ]
+}

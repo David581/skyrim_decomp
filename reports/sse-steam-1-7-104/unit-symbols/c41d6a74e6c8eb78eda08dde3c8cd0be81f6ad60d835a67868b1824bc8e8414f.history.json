@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/c41d6a74e6c8eb78eda08dde3c8cd0be81f6ad60d835a67868b1824bc8e8414f.json",
+  "versions": [
+    {
+      "sha256": "c41d6a74e6c8eb78eda08dde3c8cd0be81f6ad60d835a67868b1824bc8e8414f",
+      "base": null,
+      "added": [
+        "__imp_TlsGetValue",
+        "??0BSSynchronizedClipGenerator@@QEAA@XZ",
+        "??1BSSynchronizedClipGenerator@@UEAA@XZ",
+        "??_7hkbNode@@6B@",
+        "??0hkStringPtr@@QEAA@XZ",
+        "??_7BSSynchronizedClipGenerator@@6B@",
+        "?g_identity@hkQsTransform@@2U1@A",
+        "?s_alloc@hkContainerHeapAllocator@@2UAllocator@1@A",
+        "?clearAndDeallocate@hkPointerMap@@QEAAXAEAVhkMemoryAllocator@@@Z",
+        "?destroy@hkPointerMap@@QEAAXXZ",
+        "?g_hkMemoryRouterTlsSlot@@3IA",
+        "?removeReference@hkReferencedObject@@QEBAXXZ",
+        "??1hkStringPtr@@QEAA@XZ",
+        "??1hkbBindable@@UEAA@XZ"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/ce8ef590f891081d50937f20918c4b17d3212a22533cf0c6d08910b28a45156f.json",
+  "versions": [
+    {
+      "sha256": "ce8ef590f891081d50937f20918c4b17d3212a22533cf0c6d08910b28a45156f",
+      "base": null,
+      "added": [
+        "__imp_toupper",
+        "__CxxFrameHandler3",
+        "?AddOp@Manager@AppResourceCaching@@QEAAXPEBDAEAVLocation@BSResource@@I@Z",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??0Task@CacheDrive@BSResource@@QEAA@PEBD@Z",
+        "?QPathSeparator@BSResource@@YAIXZ",
+        "??0BSFixedString@@QEAA@PEBD@Z",
+        "??0Op@CacheDrive@BSResource@@QEAA@AEBVBSFixedString@@AEAVLocation@2@@Z",
+        "?AddOp@Task@CacheDrive@BSResource@@QEAAXAEBV?$CountedPointer63d100@VOp@CacheDrive@BSResource@@@@I@Z",
+        "??1BSFixedString@@QEAA@XZ",
+        "??3Counted63d100@@SAXPEAX_K@Z",
+        "??1?$CountedPointer63d100@VOp@CacheDrive@BSResource@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

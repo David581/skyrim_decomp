@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/932b387b899fab44f9305ae280bf72c8791a6620ff8f16c631a918d12d633579.json",
+  "versions": [
+    {
+      "sha256": "932b387b899fab44f9305ae280bf72c8791a6620ff8f16c631a918d12d633579",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?SendViewEvent_12b9cb0@@YA_KPEBUViewInfo_12b9cb0@@V?$function@$$A6AXW4BNetResult@BSPlatform@@_K@Z@std@@@Z",
+        "?gClient_31e0138@@3PEAVObj1252f90@@EA",
+        "?Function1252f90@Obj1252f90@@QEAA_NXZ",
+        "??_7?$CopyableCallable@UHandler_1addd18@@@?$FunctionImpl@UCopyable@attrib@detail@bnet_std@@$$A6AX$$QEAU?$CallbackParams@Uvoid_t@bnet_std@@VHttpResponseInfo@bnet@@@bnet@@@Z@detail@bnet_std@@6B@",
+        "?Destroy_12bd560@@YAXPEAVICopyableCallable@?$FunctionImpl@UCopyable@attrib@detail@bnet_std@@$$A6AX$$QEAU?$CallbackParams@Uvoid_t@bnet_std@@VHttpResponseInfo@bnet@@@bnet@@@Z@detail@bnet_std@@@Z",
+        "??_7?$Callback@Uvoid_t@bnet_std@@VHttpResponseInfo@bnet@@@bnet@@6B@",
+        "?GetService@@YAPEAPEAVService_12e8b90@@XZ",
+        "?SendBundleViewEvent@@YA?AVAsyncOperationProxy@bnet@@PEAVService_12e8b90@@PEBUBundleViewEvent_12b9cb0@@AEBV?$Callback@Uvoid_t@bnet_std@@VHttpResponseInfo@bnet@@@2@@Z",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??0?$BSAsyncRequest@V?$function@$$A6AXW4BNetResult@BSPlatform@@_K@Z@std@@@BSPlatform@@QEAA@AEBVAsyncOperationProxy@bnet@@$$QEAV?$function@$$A6AXW4BNetResult@BSPlatform@@_K@Z@std@@@Z",
+        "?RegisterRequest@BSPlatform@@YAX_KPEAVBSAsyncRequestBase@1@@Z",
+        "?gRequestName_1adda48@@3QBDB",
+        "?NameRequest@BSPlatform@@YAX_KPEBD@Z",
+        "?Clear@AsyncOperationHandle@bnet@@QEAAXXZ",
+        "?gStandard_1adda78@@3QBDB",
+        "??_7?$CopyableCallable@UHandler_1addd68@@@?$FunctionImpl@UCopyable@attrib@detail@bnet_std@@$$A6AX$$QEAU?$CallbackParams@Uvoid_t@bnet_std@@VHttpResponseInfo@bnet@@@bnet@@@Z@detail@bnet_std@@6B@",
+        "?Destroy_12bd580@@YAXPEAVICopyableCallable@?$FunctionImpl@UCopyable@attrib@detail@bnet_std@@$$A6AX$$QEAU?$CallbackParams@Uvoid_t@bnet_std@@VHttpResponseInfo@bnet@@@bnet@@@Z@detail@bnet_std@@@Z",
+        "?SendContentViewEvent@@YA?AVAsyncOperationProxy@bnet@@PEAVService_12e8b90@@PEBUContentViewEvent_12b9cb0@@AEBV?$Callback@Uvoid_t@bnet_std@@VHttpResponseInfo@bnet@@@2@@Z",
+        "?gRequestName_1adda88@@3QBDB",
+        "??1?$function@$$A6AXW4BNetResult@BSPlatform@@_K@Z@std@@QEAA@XZ",
+        "??1?$Callback@Uvoid_t@bnet_std@@VHttpResponseInfo@bnet@@@bnet@@UEAA@XZ",
+        "??1AsyncOperationProxy@bnet@@QEAA@XZ",
+        "??3?$BSAsyncRequest@V?$function@$$A6AXW4BNetResult@BSPlatform@@_K@Z@std@@@BSPlatform@@SAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

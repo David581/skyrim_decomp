@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/628a48dc3d51197c03094f4f9f7c0f254b96fc1cf5a690fb3b2da3aabaa0ebf7.json",
+  "versions": [
+    {
+      "sha256": "628a48dc3d51197c03094f4f9f7c0f254b96fc1cf5a690fb3b2da3aabaa0ebf7",
+      "base": null,
+      "added": [
+        "?ComputeBounds_10caca0@@YAXPEBUVertex_10caca0@@HPEAUVector_10caca0@@1@Z",
+        "?g_unk_1867480@@3T__m128@@B",
+        "?g_unk_1867490@@3T__m128@@B"
+      ]
+    }
+  ]
+}

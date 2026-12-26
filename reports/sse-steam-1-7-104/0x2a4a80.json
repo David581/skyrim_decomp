@@ -1,0 +1,239 @@
+{
+  "build": {
+    "added_flags": [
+      "/showIncludes"
+    ],
+    "claim": "Build facts are self-reported by each compile host (tools/verifier/unit_build.py build record). tools/check.py verifies only that they are present and consistent with the runs and the translation unit.",
+    "cleared_environment": [
+      "CL",
+      "EXTERNAL_INCLUDE",
+      "INCLUDE",
+      "LIB",
+      "LIBPATH",
+      "_CL_"
+    ],
+    "hosts": {
+      "mac-wine": {
+        "command_flags": [
+          "/nologo",
+          "/c",
+          "/O2",
+          "/MD",
+          "/GS-",
+          "/EHsc",
+          "/GR",
+          "/fp:precise",
+          "/Gy",
+          "/Ireconstruction",
+          "/showIncludes"
+        ],
+        "object_sha256": "a6ed9965275cab567f25c6beeb78dda59cb18923eb716ad91ee8fa471f97cc62",
+        "opened_equals_closure": true,
+        "repository_files_opened": [
+          "reconstruction/bscore/AutoMemContext.h",
+          "reconstruction/bscore/MemoryManager.h",
+          "reconstruction/skyrim_shared/world/ImageSpaceModifierInstance.h",
+          "reconstruction/skyrim_shared/world/ImageSpaceModifierInstanceDOF_2a48a0.h",
+          "reconstruction/skyrim_shared/world/ImageSpaceModifierInstanceDOF_2a4a80.cpp",
+          "reconstruction/skyrim_shared/world/ImageSpaceModifierInstanceDOF_2a4a80.h"
+        ]
+      }
+    }
+  },
+  "ci_confirmation": {
+    "base_sha": "6f12746f211c60968b144252b94520afd3e63054",
+    "build_id": "sse-steam-1-7-104",
+    "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
+    "conclusion": "success",
+    "event": "pull_request",
+    "first_host": {
+      "host_id": "mac-wine",
+      "loader": "wine",
+      "machine": "maintainer-mac",
+      "os": "macos"
+    },
+    "head_sha": "830b242b093a0b95e2c7aaef6fdb951ebd99a0fd",
+    "host_id": "github-windows-native",
+    "job": "hash",
+    "kind": "pr-check-hash",
+    "layout_sha256": "c18d179f033dc6e2e6e4f7f107c6aef5a28bbe411ec515d317108e016327f6f9",
+    "loader": "native",
+    "machine": "github-hosted-windows",
+    "map_status": "pass",
+    "normalized_sha256": "b88c175dda0d514e8ac646f0f48343f244ac261fe0c45b49ede7e6d00c03ca67",
+    "os": "windows",
+    "recipe_sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc",
+    "result": "hash-match",
+    "run_attempt": 1,
+    "run_id": 51860685980,
+    "rva": "0x2a4a80",
+    "schema": 2,
+    "source_sha256": "a98e80669cf2fe3b3345bf2887ab3b76534fab6492222835419ff87ed1f3bef2",
+    "status": "pass",
+    "symbols": [
+      "?Function2a4a80@ImageSpaceModifierInstanceDOF@@SAPEAV1@PEAVNiAVObject@@W4DepthOfFieldMode@1@MM@Z"
+    ],
+    "target": {
+      "extraction": "linked-reference-inference",
+      "layout_sha256": "c18d179f033dc6e2e6e4f7f107c6aef5a28bbe411ec515d317108e016327f6f9",
+      "normalized_sha256": "b88c175dda0d514e8ac646f0f48343f244ac261fe0c45b49ede7e6d00c03ca67",
+      "rva": 2771584,
+      "size": 446
+    },
+    "toolset": "MATCH",
+    "unit": "reconstruction/skyrim_shared/world/ImageSpaceModifierInstanceDOF_2a4a80.cpp",
+    "workflow": ".github/workflows/pr-check.yml"
+  },
+  "drafter_model": "claude-opus-5-6",
+  "function_id": "sse-steam-1-7-104-0x2a4a80",
+  "match_record_schema": 2,
+  "notes": [
+    "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
+  ],
+  "recipe": {
+    "path": "reconstruction/recipes/msvc-19.16.27054-o2-root-includes.json",
+    "sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc"
+  },
+  "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
+  "runs": [
+    {
+      "compared_on": "mac-wine",
+      "compiled_on": "mac-wine",
+      "report": {
+        "acceptance": "not-evaluated",
+        "candidate": {
+          "code_section_sha256": "bfbd3543103f9283d5a3da4fb1d818ad368ab999ef1437ffa8820ca9d322c7f1",
+          "code_sections": 4,
+          "object_sha256": "a6ed9965275cab567f25c6beeb78dda59cb18923eb716ad91ee8fa471f97cc62"
+        },
+        "comparator": {
+          "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
+          "version": "0.6.1-runtime"
+        },
+        "contract_version": 2,
+        "coverage": {
+          "aliases_declared": [],
+          "code_bytes_by_reference": 68,
+          "code_bytes_exact": 378,
+          "code_bytes_total": 446,
+          "eh": {
+            "bytes": 164,
+            "handlers": {
+              "__CxxFrameHandler3": 1
+            },
+            "int_fields": 16,
+            "ref_fields": 16,
+            "structures": {
+              "funcinfo": 1,
+              "ip_to_state": 6,
+              "unwind_map_entry": 4
+            },
+            "type_names_compared": 0
+          },
+          "funclet_bytes_by_reference": 12,
+          "funclet_bytes_exact": 41,
+          "funclet_bytes_total": 53,
+          "funclet_end_evidence": {
+            "funclet-entry": 1,
+            "pdata-end": 1,
+            "pdata-start": 1
+          },
+          "funclet_ranges": [
+            [
+              23332646,
+              12
+            ],
+            [
+              23332658,
+              29
+            ],
+            [
+              23332687,
+              12
+            ]
+          ],
+          "funclet_sections": 3,
+          "relocations_by_type": {
+            "REL32": 17,
+            "REL32_1": 2,
+            "SECREL": 1
+          },
+          "runtime_actions": [
+            {
+              "iat_rva": 24939104,
+              "import": "__std_terminate",
+              "module": "vcruntime140.dll",
+              "rva": 22714318,
+              "size": 6,
+              "symbol": "__std_terminate"
+            }
+          ],
+          "self_rva_fields": 0,
+          "unwind": "covered",
+          "unwind_bytes_exact": 36,
+          "unwind_chained_entries": 0,
+          "unwind_entries": 2
+        },
+        "detail": "all contract v2 checks passed",
+        "function": {
+          "build_id": "sse-steam-1-7-104",
+          "rva": 2771584,
+          "size": 446,
+          "symbol": "?Function2a4a80@ImageSpaceModifierInstanceDOF@@SAPEAV1@PEAVNiAVObject@@W4DepthOfFieldMode@1@MM@Z"
+        },
+        "reason": "all-checks-passed",
+        "recipe": {
+          "compiler_binary_sha256": "5d118b3d66dd574616ea5be3b74d20793a4f37a0fa067cf09c52388a8c492e7e",
+          "compiler_version": "19.16.27054 for x64 (toolset dir 14.16.27023, VS 2017 15.9.85 manifest)",
+          "flags": [
+            "/nologo",
+            "/c",
+            "/O2",
+            "/MD",
+            "/GS-",
+            "/EHsc",
+            "/GR",
+            "/fp:precise",
+            "/Gy",
+            "/Ireconstruction"
+          ],
+          "recipe_sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc"
+        },
+        "report_schema": 1,
+        "result": "pass",
+        "source": {
+          "path": "reconstruction/skyrim_shared/world/ImageSpaceModifierInstanceDOF_2a4a80.cpp",
+          "source_revision": "a98e80669cf2fe3b3345bf2887ab3b76534fab6492222835419ff87ed1f3bef2"
+        },
+        "symbol_map_sha256": "91059dcecc56f1ab83abdef21cf0a3e2e18fb73fa393beb0e82c8189daaeca8a",
+        "target": {
+          "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
+          "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
+        },
+        "task_id": "sse-steam-1-7-104-0x2a4a80"
+      }
+    }
+  ],
+  "source": {
+    "compiled": "reconstruction/skyrim_shared/world/ImageSpaceModifierInstanceDOF_2a4a80.cpp",
+    "digest": "a98e80669cf2fe3b3345bf2887ab3b76534fab6492222835419ff87ed1f3bef2",
+    "digest_method": "tu-sha256-v2",
+    "translation_unit": [
+      "reconstruction/bscore/AutoMemContext.h",
+      "reconstruction/bscore/MemoryManager.h",
+      "reconstruction/skyrim_shared/world/ImageSpaceModifierInstance.h",
+      "reconstruction/skyrim_shared/world/ImageSpaceModifierInstanceDOF_2a48a0.h",
+      "reconstruction/skyrim_shared/world/ImageSpaceModifierInstanceDOF_2a4a80.cpp",
+      "reconstruction/skyrim_shared/world/ImageSpaceModifierInstanceDOF_2a4a80.h"
+    ]
+  },
+  "submitter": "computergiraffics",
+  "symbol_map": {
+    "path": "reports/sse-steam-1-7-104/unit-symbols/91059dcecc56f1ab83abdef21cf0a3e2e18fb73fa393beb0e82c8189daaeca8a.json",
+    "sha256": "91059dcecc56f1ab83abdef21cf0a3e2e18fb73fa393beb0e82c8189daaeca8a"
+  },
+  "toolchain_pin": {
+    "path": "tools/verifier/pinned.sha256",
+    "sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf"
+  }
+}

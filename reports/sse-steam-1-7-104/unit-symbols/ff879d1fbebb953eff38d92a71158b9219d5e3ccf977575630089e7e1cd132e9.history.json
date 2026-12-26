@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/ff879d1fbebb953eff38d92a71158b9219d5e3ccf977575630089e7e1cd132e9.json",
+  "versions": [
+    {
+      "sha256": "ff879d1fbebb953eff38d92a71158b9219d5e3ccf977575630089e7e1cd132e9",
+      "base": null,
+      "added": [
+        "??0hkpCogWheelConstraintData@@QEAA@XZ",
+        "??_7hkpCogWheelConstraintData@@6B@"
+      ]
+    }
+  ]
+}

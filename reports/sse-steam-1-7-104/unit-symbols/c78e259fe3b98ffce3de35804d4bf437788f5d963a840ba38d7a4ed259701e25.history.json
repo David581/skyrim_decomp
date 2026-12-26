@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/c78e259fe3b98ffce3de35804d4bf437788f5d963a840ba38d7a4ed259701e25.json",
+  "versions": [
+    {
+      "sha256": "c78e259fe3b98ffce3de35804d4bf437788f5d963a840ba38d7a4ed259701e25",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Create@?$RefHandleCreator@VTESObjectREFR@@@@SA?AV?$RefHandle@VTESObjectREFR@@@@PEAVTESObjectREFR@@@Z",
+        "?Create@?$RefHandleCreator@VHazard@@@@SA?AV?$RefHandle@VHazard@@@@PEAVHazard@@@Z",
+        "?Create@?$RefHandleCreator@VProjectile@@@@SA?AV?$RefHandle@VProjectile@@@@PEAVProjectile@@@Z",
+        "?Create@?$RefHandleCreator@VExplosion@@@@SA?AV?$RefHandle@VExplosion@@@@PEAVExplosion@@@Z",
+        "?g_handleTable@@3PAUHandleTableEntry@@A",
+        "?g_invalidHandle219e55c@@3IB",
+        "?g_handleLock@@3VBSReadWriteLock@@A",
+        "?LockForWrite@BSReadWriteLock@@QEAAXXZ",
+        "?g_freeListHead@@3IC",
+        "??4HandleSmartPointer@@QEAAAEAU0@PEAVHandleTargetObject@@@Z",
+        "?g_freeListTail@@3IC",
+        "?UnlockForWrite@BSReadWriteLock@@QEAAXXZ",
+        "??1BSWriteLockGuard@@QEAA@XZ"
+      ]
+    }
+  ]
+}

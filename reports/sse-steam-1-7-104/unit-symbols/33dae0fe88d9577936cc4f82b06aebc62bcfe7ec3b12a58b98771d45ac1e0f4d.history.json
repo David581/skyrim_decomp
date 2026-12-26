@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/33dae0fe88d9577936cc4f82b06aebc62bcfe7ec3b12a58b98771d45ac1e0f4d.json",
+  "versions": [
+    {
+      "sha256": "33dae0fe88d9577936cc4f82b06aebc62bcfe7ec3b12a58b98771d45ac1e0f4d",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?CloseUserLog@Debug@papyrus@@SAXPEAXI0AEBV?$BSFixedString@D@@@Z",
+        "?OpenUserLog@Debug@papyrus@@SA_NPEAXI0AEBV?$BSFixedString@D@@@Z",
+        "??0?$BSFixedString@D@@QEAA@AEBV0@@Z",
+        "?g_skyrimVM21a36e0@@3PEAVSkyrimVM@@EA",
+        "?CloseUserLog@SkyrimVM@@QEAAXAEBQEBD@Z",
+        "?ReleaseEntry@?$BSFixedString@D@@QEAAXXZ",
+        "??1?$BSFixedString@D@@QEAA@XZ",
+        "?OpenUserLog@SkyrimVM@@QEAA_NAEBQEBD@Z"
+      ]
+    }
+  ]
+}

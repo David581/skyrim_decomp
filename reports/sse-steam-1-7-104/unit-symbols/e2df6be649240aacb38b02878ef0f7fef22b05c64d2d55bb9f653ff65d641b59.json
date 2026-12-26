@@ -1,0 +1,133 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "__std_terminate": {
+      "rva": 22714318,
+      "size": 6
+    },
+    "??_GProfiler@SkyrimScript@@UEAAPEAXI@Z": {
+      "rva": 10245536,
+      "size": 126
+    },
+    "??_7Profiler@SkyrimScript@@6B@": {
+      "rva": 26788576,
+      "size": null
+    },
+    "?Function9c3260@Profiler@SkyrimScript@@QEAAXXZ": {
+      "rva": 10236512,
+      "size": null
+    },
+    "?ReleaseSmoothingBuffer@BSTimer_17ac770@@QEAAXXZ": {
+      "rva": 13516288,
+      "size": null
+    },
+    "?KillTable@?$BSTScatterTableBase@UKey9c5400@@UValue9c5400@@@@QEAAXXZ": {
+      "rva": 10245120,
+      "size": null
+    },
+    "??1ScatterTable_9c5340@@QEAA@XZ": {
+      "rva": 10244928,
+      "size": null
+    },
+    "?KillTable@?$BSTScatterTableBase@UKey9c5280@@UValue9c5280@@@@QEAAXXZ": {
+      "rva": 10244736,
+      "size": null
+    },
+    "??1IProfilePolicy@BSScript@@UEAA@XZ": {
+      "rva": 21612464,
+      "size": null
+    },
+    "??3@YAXPEAX_K@Z": {
+      "rva": 22705212,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__std_terminate",
+        "rva": "0x15a97ce",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_GProfiler@SkyrimScript@@UEAAPEAXI@Z",
+        "rva": "0x9c55a0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7Profiler@SkyrimScript@@6B@",
+        "rva": "0x198c2e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function9c3260@Profiler@SkyrimScript@@QEAAXXZ",
+        "rva": "0x9c3260",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ReleaseSmoothingBuffer@BSTimer_17ac770@@QEAAXXZ",
+        "rva": "0xce3e00",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?KillTable@?$BSTScatterTableBase@UKey9c5400@@UValue9c5400@@@@QEAAXXZ",
+        "rva": "0x9c5400",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1ScatterTable_9c5340@@QEAA@XZ",
+        "rva": "0x9c5340",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?KillTable@?$BSTScatterTableBase@UKey9c5280@@UValue9c5280@@@@QEAAXXZ",
+        "rva": "0x9c5280",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1IProfilePolicy@BSScript@@UEAA@XZ",
+        "rva": "0x149c7b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??3@YAXPEAX_K@Z",
+        "rva": "0x15a743c",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

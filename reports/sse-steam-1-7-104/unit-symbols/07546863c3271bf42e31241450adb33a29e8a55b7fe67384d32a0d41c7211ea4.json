@@ -1,0 +1,89 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?TriTriTestIntersect_f24aa0@@YAHMPEAVNiAVObject@@0AEA_N@Z": {
+      "rva": 15878816,
+      "size": 300
+    },
+    "?TriTriFindIntersect_f24be0@@YAHMPEAVNiAVObject@@0_NAEAUCollisionPair@@AEA_N@Z": {
+      "rva": 15879136,
+      "size": 440
+    },
+    "?Invoke@ReturnLeaff241c0@@QEAAEGAEAPEAVNiPoint3@@00@Z": {
+      "rva": 15876544,
+      "size": null
+    },
+    "??0NiTriIntersect@@QEAA@QEAPEAVNiPoint3@@AEBV1@01@Z": {
+      "rva": 15885040,
+      "size": null
+    },
+    "?Test@NiTriIntersect@@QEAA_NM@Z": {
+      "rva": 15886672,
+      "size": null
+    },
+    "?Find@NiTriIntersect@@QEAA_NMAEAMAEAVNiPoint3@@_NPEAV2@3@Z": {
+      "rva": 15889632,
+      "size": null
+    },
+    "?RunCallbacks@NiCollisionData@@QEAAHPEAUCollisionPair@@II@Z": {
+      "rva": 15874960,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?TriTriTestIntersect_f24aa0@@YAHMPEAVNiAVObject@@0AEA_N@Z",
+        "rva": "0xf24aa0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?TriTriFindIntersect_f24be0@@YAHMPEAVNiAVObject@@0_NAEAUCollisionPair@@AEA_N@Z",
+        "rva": "0xf24be0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Invoke@ReturnLeaff241c0@@QEAAEGAEAPEAVNiPoint3@@00@Z",
+        "rva": "0xf241c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0NiTriIntersect@@QEAA@QEAPEAVNiPoint3@@AEBV1@01@Z",
+        "rva": "0xf262f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Test@NiTriIntersect@@QEAA_NM@Z",
+        "rva": "0xf26950",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Find@NiTriIntersect@@QEAA_NMAEAMAEAVNiPoint3@@_NPEAV2@3@Z",
+        "rva": "0xf274e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?RunCallbacks@NiCollisionData@@QEAAHPEAUCollisionPair@@II@Z",
+        "rva": "0xf23b90",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

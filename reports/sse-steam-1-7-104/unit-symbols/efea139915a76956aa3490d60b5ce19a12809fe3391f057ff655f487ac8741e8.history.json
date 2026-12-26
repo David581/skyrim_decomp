@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/efea139915a76956aa3490d60b5ce19a12809fe3391f057ff655f487ac8741e8.json",
+  "versions": [
+    {
+      "sha256": "efea139915a76956aa3490d60b5ce19a12809fe3391f057ff655f487ac8741e8",
+      "base": null,
+      "added": [
+        "__imp_GetCurrentThreadId",
+        "__CxxFrameHandler3",
+        "?SendToGraph@BSAnimationGraphManager_bc1860@@QEAA_NPEBUGraphEvent_bc1860@@HPEAUGraphName_bc1860@@PEAUGraphArg_bc1860@@@Z",
+        "??0BSSpinLockGuard@@QEAA@AEAVBSSpinLock@@@Z",
+        "??4GraphName_bc1860@@QEAAAEAU0@AEBU0@@Z",
+        "?Handle_bcfbf0@Graph_bc1860@@QEAA_NPEBUGraphEvent_bc1860@@PEAUGraphArg_bc1860@@@Z",
+        "??1BSSpinLockGuard@@QEAA@XZ"
+      ]
+    }
+  ]
+}

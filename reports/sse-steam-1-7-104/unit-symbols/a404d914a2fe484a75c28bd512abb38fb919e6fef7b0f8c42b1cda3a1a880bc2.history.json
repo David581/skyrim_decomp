@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/a404d914a2fe484a75c28bd512abb38fb919e6fef7b0f8c42b1cda3a1a880bc2.json",
+  "versions": [
+    {
+      "sha256": "a404d914a2fe484a75c28bd512abb38fb919e6fef7b0f8c42b1cda3a1a880bc2",
+      "base": null,
+      "added": [
+        "?Func00cf7080@DispatcherCF7080@@QEAAXPEAUPairCF7080@@HPEBUFilterCF7080@@@Z"
+      ]
+    }
+  ]
+}

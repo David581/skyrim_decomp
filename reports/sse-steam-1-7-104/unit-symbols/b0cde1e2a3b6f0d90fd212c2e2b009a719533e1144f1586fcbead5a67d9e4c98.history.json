@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/b0cde1e2a3b6f0d90fd212c2e2b009a719533e1144f1586fcbead5a67d9e4c98.json",
+  "versions": [
+    {
+      "sha256": "b0cde1e2a3b6f0d90fd212c2e2b009a719533e1144f1586fcbead5a67d9e4c98",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?SendMenuNavEvent_12ba6e0@@YA_KPEBUMenuNavEvent_12ba6e0@@V?$function@$$A6AXW4BNetResult@BSPlatform@@_K@Z@std@@@Z",
+        "?gClient_31e0138@@3PEAVObj1252f90@@EA",
+        "?Function1252f90@Obj1252f90@@QEAA_NXZ",
+        "??_7?$CopyableCallable@UHandler_1addef8@@@?$FunctionImpl@UCopyable@attrib@detail@bnet_std@@$$A6AX$$QEAU?$CallbackParams@VEventResponse@Telemetry@bnet@@VHttpResponseInfo@3@@bnet@@@Z@detail@bnet_std@@6B@",
+        "?Destroy_12bd5c0@@YAXPEAVICopyableCallable@?$FunctionImpl@UCopyable@attrib@detail@bnet_std@@$$A6AX$$QEAU?$CallbackParams@VEventResponse@Telemetry@bnet@@VHttpResponseInfo@3@@bnet@@@Z@detail@bnet_std@@@Z",
+        "??_7?$Callback@VEventResponse@Telemetry@bnet@@VHttpResponseInfo@3@@bnet@@6B@",
+        "?GetService@@YAPEAPEAVService_12e8b90@@XZ",
+        "?SendMenuNavEventRequest@@YA?AVAsyncOperationProxy@bnet@@PEAVService_12e8b90@@PEBUMenuNavEvent_12ba6e0@@AEBV?$Callback@VEventResponse@Telemetry@bnet@@VHttpResponseInfo@3@@2@@Z",
+        "?gGlobalAllocFn@@3P6APEAX_K@ZEA",
+        "?gGlobalFreeFn@@3P6AXPEAX@ZEA",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??0?$BSAsyncRequest@V?$function@$$A6AXW4BNetResult@BSPlatform@@_K@Z@std@@@BSPlatform@@QEAA@AEBVAsyncOperationProxy@bnet@@$$QEAV?$function@$$A6AXW4BNetResult@BSPlatform@@_K@Z@std@@@Z",
+        "?RegisterRequest@BSPlatform@@YAX_KPEAVBSAsyncRequestBase@1@@Z",
+        "?gRequestName_1addc20@@3QBDB",
+        "?NameRequest@BSPlatform@@YAX_KPEBD@Z",
+        "?Clear@AsyncOperationHandle@bnet@@QEAAXXZ",
+        "??1?$function@$$A6AXW4BNetResult@BSPlatform@@_K@Z@std@@QEAA@XZ",
+        "??1?$Callback@VEventResponse@Telemetry@bnet@@VHttpResponseInfo@3@@bnet@@UEAA@XZ",
+        "??1AsyncOperationProxy@bnet@@QEAA@XZ",
+        "??3?$BSAsyncRequest@V?$function@$$A6AXW4BNetResult@BSPlatform@@_K@Z@std@@@BSPlatform@@SAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

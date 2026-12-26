@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/a0512498347733755b116f794fd085f7081b38b87705bb627012160ff27d4cd5.json",
+  "versions": [
+    {
+      "sha256": "a0512498347733755b116f794fd085f7081b38b87705bb627012160ff27d4cd5",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?CreateImpl@?$ConcreteFormFactory@VTESObjectSTAT@@$0CC@@@UEAAPEAVTESForm@@XZ",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??0TESBoundObject@@QEAA@XZ",
+        "??0TESModelTextureSwap@@QEAA@XZ",
+        "??_7TESObjectSTAT@@6BTESBoundObject@@@",
+        "??_7TESObjectSTAT@@6BTESModelTextureSwap@@@",
+        "??3@YAXPEAX_K@Z",
+        "??1TESBoundObject@@UEAA@XZ"
+      ]
+    }
+  ]
+}

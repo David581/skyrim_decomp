@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/0ab97238d718e4f76b01e23abbc9b0554fdbfb6eebae01a8690441caf500a157.json",
+  "versions": [
+    {
+      "sha256": "0ab97238d718e4f76b01e23abbc9b0554fdbfb6eebae01a8690441caf500a157",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?ListUnacceptedLegalDocuments@Legal@bnet@@YA_KPEAUAccountAgent@@V?$function@$$A6AXW4BNetResult@BSPlatform@@_KAEBV?$BSTArray@VBSLegalDocument@BSPlatform@@@@@Z@std@@@Z",
+        "?gService_33516e0@@3PEAVService_12e8b90@@EA",
+        "?Function12904a0@@YA_NPEAX@Z",
+        "??_7?$CopyableCallable@UHandler_1ad8ae0@@@?$FunctionImpl@UCopyable@attrib@detail@bnet_std@@$$A6AX$$QEAU?$CallbackParams@V?$UniquePtr@V?$FixedVector@VDocument@Legal@bnet@@$04$00$00V?$StdAllocator@VDocument@Legal@bnet@@@impl@3@@impl@bnet@@@bnet@@VHttpResponseInfo@2@@bnet@@@Z@detail@bnet_std@@6B@",
+        "?Destroy_12b11d0@@YAXPEAVICopyableCallable@?$FunctionImpl@UCopyable@attrib@detail@bnet_std@@$$A6AX$$QEAU?$CallbackParams@V?$UniquePtr@V?$FixedVector@VDocument@Legal@bnet@@$04$00$00V?$StdAllocator@VDocument@Legal@bnet@@@impl@3@@impl@bnet@@@bnet@@VHttpResponseInfo@2@@bnet@@@Z@detail@bnet_std@@@Z",
+        "??_7?$Callback@V?$UniquePtr@V?$FixedVector@VDocument@Legal@bnet@@$04$00$00V?$StdAllocator@VDocument@Legal@bnet@@@impl@3@@impl@bnet@@@bnet@@VHttpResponseInfo@2@@bnet@@6B@",
+        "??0FormatText@@QEAA@H@Z",
+        "?SendListUnacceptedLegalDocuments@@YA?AVAsyncOperationProxy@bnet@@PEAVService_12e8b90@@AEBULegalDocumentFormat@@_NAEBV?$Callback@V?$UniquePtr@V?$FixedVector@VDocument@Legal@bnet@@$04$00$00V?$StdAllocator@VDocument@Legal@bnet@@@impl@3@@impl@bnet@@@bnet@@VHttpResponseInfo@2@@2@@Z",
+        "?gGlobalAllocFn@@3P6APEAX_K@ZEA",
+        "?gGlobalFreeFn@@3P6AXPEAX@ZEA",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??0?$BSAsyncRequest@V?$function@$$A6AXW4BNetResult@BSPlatform@@_KAEBV?$BSTArray@VBSLegalDocument@BSPlatform@@@@@Z@std@@@BSPlatform@@QEAA@AEBVAsyncOperationProxy@bnet@@$$QEAV?$function@$$A6AXW4BNetResult@BSPlatform@@_KAEBV?$BSTArray@VBSLegalDocument@BSPlatform@@@@@Z@std@@@Z",
+        "?RegisterRequest@BSPlatform@@YAX_KPEAVBSAsyncRequestBase@1@@Z",
+        "?gRequestName_1ad8180@@3QBDB",
+        "?NameRequest@BSPlatform@@YAX_KPEBD@Z",
+        "?Clear@AsyncOperationHandle@bnet@@QEAAXXZ",
+        "??1?$function@$$A6AXW4BNetResult@BSPlatform@@_KAEBV?$BSTArray@VBSLegalDocument@BSPlatform@@@@@Z@std@@QEAA@XZ",
+        "??1?$Callback@V?$UniquePtr@V?$FixedVector@VDocument@Legal@bnet@@$04$00$00V?$StdAllocator@VDocument@Legal@bnet@@@impl@3@@impl@bnet@@@bnet@@VHttpResponseInfo@2@@bnet@@UEAA@XZ",
+        "??1LegalDocumentFormat@@QEAA@XZ",
+        "??1AsyncOperationProxy@bnet@@QEAA@XZ",
+        "??3?$BSAsyncRequest@V?$function@$$A6AXW4BNetResult@BSPlatform@@_KAEBV?$BSTArray@VBSLegalDocument@BSPlatform@@@@@Z@std@@@BSPlatform@@SAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

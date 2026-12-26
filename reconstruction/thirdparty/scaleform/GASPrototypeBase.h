@@ -2,9 +2,9 @@
 // Code origin: original reconstruction from the pinned image listing; SDBMHash is adapted from CommonLibSSE-NG (GFixedSizeHash::SDBM_Hash). No Scaleform SDK source was used.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // GASPrototypeBase, GASStringNode, GASStringNode::ReleaseNode, GASStringManager, GASValue, GASValue::~GASValue, GASCFunctionObject: STANDIN CRASHLOGGER_PDB(59818@2026.10.24); partial views
-// GASString, GASObject, GASObjectInterface, GASObjectInterface::Set__proto__, GASStringContext, GASStringContext::globalContext, GASStringContext::version, GASGlobalContext, GASGlobalContext::heap, GASGlobalContext::globalObject, GASGlobalContext::stringManager, GASGlobalContext::unk508, GASGlobalContext::unk528, GASObjectInterface::unk08, GASObject::unk38, GASObject::unk50, GASObject::unk58, GASObject::unk60, GASEnvironment, GMemoryHeap, GFxMovieRoot, SDBMHash (SDBM_Hash there): STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); partial views
+// GASString, GASObject, GASObjectInterface, GASObjectInterface::Set__proto__, GASStringContext, GASStringContext::globalContext, GASStringContext::version, GASGlobalContext, GASGlobalContext::heap, GASGlobalContext::globalObject, GASGlobalContext::stringManager, GASGlobalContext::unk508, GASObjectInterface::unk08, GASObject::unk38, GASObject::unk50, GASObject::unk58, GASObject::unk60, GASEnvironment, GMemoryHeap, GFxMovieRoot, SDBMHash (SDBM_Hash there): STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); partial views
 // GASString::node, text, lowercase, size, unk14, AddReferences, StringBased09b20, Intern, Size, kUndefined, kNull, kString, GASValue::string, unk10, ObjectFromd0e3b0, ReadMember0B, CollectedBase, CollectedBase::AddReference, CollectedBase::DropReference, ReleaseNodecf6c80, kCountMask, kKeptBits, refCount, CollectedSlot00, CollectedSlot01, ObjectSlot03 to ObjectSlot08, InterfaceSlot01 to InterfaceSlot14, SetMember0A, AttachPrototype, InitPrototype, prototype, HeapSlot01 to HeapSlot09, Allocate0A, ScriptPtr, ScriptPtr::object, FunctionRef, FunctionRef::function, FunctionRef::localFrame, FunctionRef::flags, kWeakFunction, kWeakFrame: GUESS(low) STANDIN
-// MemberFlags, kNone, kReadOnly, kPrototypeSlot, kConstant, kUnset, NameFunction, NameFunction::name, NameFunction::function, AddConstMembersd1d920, PrototypeTable, PrototypeTable::Entry, PrototypeTable::Insertd1bc20, PrototypeTable::Set, builtins, prototypes, movieRoot, filterPackage, FindRegisteredd276a0, FindPrototyped27de0, SetPrototype, GlobalObject, BuiltinName, kObjectType, kImeName, kPrototypeName, kBuiltinCount, ScriptPrototype, Attachd13210, AddFunctionsd13360, constructor, type, bits, unk00, CollectedBase::unk08, unk18, unk20, GASPrototypeBase::unk38, unk68: GUESS(low) STANDIN
+// MemberFlags, kNone, kReadOnly, kPrototypeSlot, kConstant, kUnset, NameFunction, NameFunction::name, NameFunction::function, AddConstMembersd1d920, PrototypeTable, PrototypeTable::Entry, PrototypeTable::Insertd1bc20, PrototypeTable::Set, builtins, prototypes, movieRoot, geometryPackage, imePackage, externalPackage, bitmapPackage, filterPackage, FindRegisteredd276a0, FindPrototyped27de0, SetPrototype, GlobalObject, BuiltinName, kObjectType, kImeName, kPrototypeName, kBuiltinCount, ScriptPrototype, Attachd13210, AddFunctionsd13360, constructor, type, bits, unk00, CollectedBase::unk08, unk18, unk20, GASPrototypeBase::unk38, unk68: GUESS(low) STANDIN
 // Adapted bodies: SDBMHash, from GFixedSizeHash::SDBM_Hash in CharmedBaryon/CommonLibSSE-NG@b93280e include/RE/G/GFixedSizeHash.h (MIT)
 #pragma once
 
@@ -381,7 +381,10 @@ public:
     std::uint64_t     unk508[2];                // 508
     GFxMovieRoot*     movieRoot;                // 518
     GMemoryHeap*      heap;                     // 520
-    std::uint64_t     unk528[4];                // 528
+    GASObject*        geometryPackage;          // 528
+    GASObject*        imePackage;               // 530
+    GASObject*        externalPackage;          // 538
+    GASObject*        bitmapPackage;            // 540
     GASObject*        filterPackage;            // 548
     GASObject*        globalObject;             // 550
 };

@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/4452e09e5edf48117c3fdbcd4b73aedbe68d96ba2d7ba072228ef2b6f251c3cb.json",
+  "versions": [
+    {
+      "sha256": "4452e09e5edf48117c3fdbcd4b73aedbe68d96ba2d7ba072228ef2b6f251c3cb",
+      "base": null,
+      "added": [
+        "?ReadColor@StreamReaderd79300@@QEAAXPEAUColord79300@@@Z",
+        "?FillBuffer@StreamReaderd79300@@QEAAXH@Z"
+      ]
+    }
+  ]
+}

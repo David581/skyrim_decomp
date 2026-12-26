@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/e3b1fbfd39c9fe400bb127770104f556d3127c313a535ec06047070f81380122.json",
+  "versions": [
+    {
+      "sha256": "e3b1fbfd39c9fe400bb127770104f556d3127c313a535ec06047070f81380122",
+      "base": null,
+      "added": [
+        "__imp_GetCurrentThreadId",
+        "__CxxFrameHandler3",
+        "?TakeResult@CombatTargetLocationSearchResult_85a890@@QEAA_NAEAUCombatTargetLocationSearchResult_85a890Pointer@@@Z",
+        "??0BSSpinLockGuard@@QEAA@AEAVBSSpinLock@@@Z",
+        "??1BSSpinLockGuard@@QEAA@XZ"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/e294579be3cc9f38213878d18f166d7dc6c05d7c8f79c3e4e08e0d7423bfa9d6.json",
+  "versions": [
+    {
+      "sha256": "e294579be3cc9f38213878d18f166d7dc6c05d7c8f79c3e4e08e0d7423bfa9d6",
+      "base": null,
+      "added": [
+        "__imp_TlsGetValue",
+        "??0hkbBehaviorGraph@@QEAA@UhkFinishLoadedObjectFlag@@@Z",
+        "??_7hkbNode@@6B@",
+        "??0hkStringPtr@@QEAA@UhkFinishLoadedObjectFlag@@@Z",
+        "??_7hkbBehaviorGraph@@6B@",
+        "?g_hkMemoryRouterTlsSlot@@3IA"
+      ]
+    }
+  ]
+}

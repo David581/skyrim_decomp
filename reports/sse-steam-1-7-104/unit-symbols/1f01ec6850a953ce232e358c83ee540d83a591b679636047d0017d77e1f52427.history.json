@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/1f01ec6850a953ce232e358c83ee540d83a591b679636047d0017d77e1f52427.json",
+  "versions": [
+    {
+      "sha256": "1f01ec6850a953ce232e358c83ee540d83a591b679636047d0017d77e1f52427",
+      "base": null,
+      "added": [
+        "?CreateEditorKit@GFxEditTextCharacter@@QEAAPEAVEditorKit@Text@GFx@Scaleform@@XZ",
+        "?CreateEditorKit@DocView@Text@Render@Scaleform@@QEAAPEAVEditorKit@2GFx@4@XZ",
+        "?AddRef@GRefCountImpl@@QEAAHXZ",
+        "?Release@GRefCountImpl@@QEAAXXZ"
+      ]
+    }
+  ]
+}

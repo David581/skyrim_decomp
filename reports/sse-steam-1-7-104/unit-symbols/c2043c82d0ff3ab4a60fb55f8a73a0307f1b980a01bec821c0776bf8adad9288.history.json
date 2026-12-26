@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/c2043c82d0ff3ab4a60fb55f8a73a0307f1b980a01bec821c0776bf8adad9288.json",
+  "versions": [
+    {
+      "sha256": "c2043c82d0ff3ab4a60fb55f8a73a0307f1b980a01bec821c0776bf8adad9288",
+      "base": null,
+      "added": [
+        "?Tell@?$ImeStatusWindowCall@$0BG@$1?kImeEvent1a389b8@@3QBDB@@SAXPEAVGASEnvironment@@@Z",
+        "?Tell@?$ImeStatusWindowCall@$0BF@$1?kImeEvent1a389a0@@3QBDB@@SAXPEAVGASEnvironment@@@Z",
+        "?kSystemName1a291f4@@3QBDB",
+        "?StringBased09b20@GASStringManager@@QEAAPEAUGASStringNode@@PEBD_KI@Z",
+        "?ObjectFromd0e3b0@GASValue@@QEBAPEAVGASObject@@PEAVGASEnvironment@@@Z",
+        "?kImeEvent1a389b8@@3QBDB",
+        "?BroadcastMessage@GASAsBroadcaster@@SA_NPEAVGASEnvironment@@PEAVGASObjectInterface@@AEBUGASString@@II@Z",
+        "?ReleaseNode@GASStringNode@@QEAAXXZ",
+        "??1GASValue@@QEAA@XZ",
+        "?kImeEvent1a389a0@@3QBDB"
+      ]
+    }
+  ]
+}

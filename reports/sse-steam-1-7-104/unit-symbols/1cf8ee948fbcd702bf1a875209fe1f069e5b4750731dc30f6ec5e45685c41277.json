@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__xmm@501502f9501502f9501502f9501502f9": {
+      "rva": 27177360,
+      "size": null
+    },
+    "__xmm@d01502f9d01502f9d01502f9d01502f9": {
+      "rva": 27177376,
+      "size": null
+    },
+    "??0hkpRemoveTerminalsMoppModifier2@@QEAA@PEBVhkpMoppCode@@PEBU?$hkArray@I@@@Z": {
+      "rva": 11800544,
+      "size": 129
+    },
+    "??_7hkpRemoveTerminalsMoppModifier2@@6BhkReferencedObject@@@": {
+      "rva": 27177304,
+      "size": null
+    },
+    "??_7hkpRemoveTerminalsMoppModifier2@@6BhkpMoppModifier@@@": {
+      "rva": 27177336,
+      "size": null
+    },
+    "?Functionb8e3b0@Objb8e3b0@@QEAAX_K0@Z": {
+      "rva": 12116912,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__xmm@501502f9501502f9501502f9501502f9",
+        "rva": "0x19eb190",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__xmm@d01502f9d01502f9d01502f9d01502f9",
+        "rva": "0x19eb1a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0hkpRemoveTerminalsMoppModifier2@@QEAA@PEBVhkpMoppCode@@PEBU?$hkArray@I@@@Z",
+        "rva": "0xb40fe0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7hkpRemoveTerminalsMoppModifier2@@6BhkReferencedObject@@@",
+        "rva": "0x19eb158",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7hkpRemoveTerminalsMoppModifier2@@6BhkpMoppModifier@@@",
+        "rva": "0x19eb178",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Functionb8e3b0@Objb8e3b0@@QEAAX_K0@Z",
+        "rva": "0xb8e3b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

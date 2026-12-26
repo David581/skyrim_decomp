@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/b57c44e9331ded78603f5ae1be70b9553bb1aea267dfc19866013dd91385624e.json",
+  "versions": [
+    {
+      "sha256": "b57c44e9331ded78603f5ae1be70b9553bb1aea267dfc19866013dd91385624e",
+      "base": null,
+      "added": [
+        "?Function75ac60@PlayerCharacter@@QEAAXXZ",
+        "?WeaponSwingCallBack@Actor@@QEAAXXZ",
+        "?GetEquippedWeapon@Actor@@QEAAPEAVTESObjectWEAP@@_N@Z",
+        "?g_dispatch817110@@3PEAVManager817110@@EA",
+        "?Function817110@Manager817110@@QEAAXPEAVActor@@_NHH1PEAX@Z",
+        "?Function76f420@@YAPEAXXZ",
+        "?Function76d1d0@@YAXPEAXPEBUEvent_76d1d0@@@Z",
+        "?Function756d20@PlayerCharacter@@QEAAXHPEAVTESObjectREFR@@@Z"
+      ]
+    }
+  ]
+}

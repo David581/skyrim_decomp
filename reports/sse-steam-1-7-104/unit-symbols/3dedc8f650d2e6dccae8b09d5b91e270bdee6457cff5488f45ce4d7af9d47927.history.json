@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/3dedc8f650d2e6dccae8b09d5b91e270bdee6457cff5488f45ce4d7af9d47927.json",
+  "versions": [
+    {
+      "sha256": "3dedc8f650d2e6dccae8b09d5b91e270bdee6457cff5488f45ce4d7af9d47927",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?SendRequest_12e2d70@@YA?AVAsyncOperationProxy@bnet@@AEBUParams_12e2d70@@AEBV?$Callback@V?$UniquePtr@VResponse_12e2d70@@@bnet@@VHttpResponseInfo@2@@2@@Z",
+        "?IsReady_12fce70@@YA_NXZ",
+        "??$FailRequest@V?$Callback@V?$UniquePtr@VResponse_12e2d70@@@bnet@@VHttpResponseInfo@2@@bnet@@@@YA?AVAsyncOperationProxy@bnet@@_K$$QEAV?$UniquePtr@V?$Callback@V?$UniquePtr@VResponse_12e2d70@@@bnet@@VHttpResponseInfo@2@@bnet@@@1@@Z",
+        "?gGlobalAllocFn@@3P6APEAX_K@ZEA",
+        "??0Request_135b2b0@@QEAA@AEBUParams_12e2d70@@$$QEAV?$UniquePtr@V?$Callback@V?$UniquePtr@VResponse_12e2d70@@@bnet@@VHttpResponseInfo@2@@bnet@@@bnet@@@Z",
+        "?DeleteRequest_12d72c0@@YAXPEAX@Z",
+        "?GetContext_12fc5f0@@YAPEAUServiceContext@@XZ",
+        "?Submit_13485b0@RequestClient@@QEAA?AVAsyncOperationProxy@bnet@@$$QEAV?$UniquePtr@VServiceRequestBase@@@3@@Z",
+        "??1?$UniquePtr@V?$Callback@V?$UniquePtr@VResponse_12e2d70@@@bnet@@VHttpResponseInfo@2@@bnet@@@bnet@@QEAA@XZ",
+        "??1?$UniquePtr@VRequest_135b2b0@@@bnet@@QEAA@XZ",
+        "??1?$UniquePtr@VServiceRequestBase@@@bnet@@QEAA@XZ"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,196 @@
+{
+  "build": {
+    "added_flags": [
+      "/showIncludes"
+    ],
+    "claim": "Build facts are self-reported by each compile host (tools/verifier/unit_build.py build record). tools/check.py verifies only that they are present and consistent with the runs and the translation unit.",
+    "cleared_environment": [
+      "CL",
+      "EXTERNAL_INCLUDE",
+      "INCLUDE",
+      "LIB",
+      "LIBPATH",
+      "_CL_"
+    ],
+    "hosts": {
+      "mac-wine": {
+        "command_flags": [
+          "/nologo",
+          "/c",
+          "/O2",
+          "/MD",
+          "/GS-",
+          "/EHsc",
+          "/GR",
+          "/fp:fast",
+          "/Gy",
+          "/Ireconstruction",
+          "/showIncludes"
+        ],
+        "object_sha256": "f6a663e0bac854ea4b6bc66337a31672683d3145a4fcf04b5a5cc13f22cdd5e9",
+        "opened_equals_closure": true,
+        "repository_files_opened": [
+          "reconstruction/skyrim/interface/UISaveLoadManager_991430.cpp",
+          "reconstruction/skyrim/interface/UISaveLoadManager_991430.h"
+        ]
+      }
+    }
+  },
+  "ci_confirmation": {
+    "base_sha": "dadcc48d6d1cc52e8a4490eb627cafad0ffc0b44",
+    "build_id": "sse-steam-1-7-104",
+    "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
+    "conclusion": "success",
+    "event": "pull_request",
+    "first_host": {
+      "host_id": "mac-wine",
+      "loader": "wine",
+      "machine": "maintainer-mac",
+      "os": "macos"
+    },
+    "head_sha": "114effe102b59486f3f41011986d6b835d1acd0d",
+    "host_id": "github-windows-native",
+    "job": "hash",
+    "kind": "pr-check-hash",
+    "layout_sha256": "39df8e59ee76b90e6076056aab6f28fd76ea812ebeb447a6e2d63cd7754e3cad",
+    "loader": "native",
+    "machine": "github-hosted-windows",
+    "map_status": "pass",
+    "normalized_sha256": "317598c624b83c7152fccb9cd6e8a235258fd2c5dc9c473dfd9cf69785724479",
+    "os": "windows",
+    "recipe_sha256": "a6df3f3f1af44ec7ba9c6e181357718ee3fa4577d33abb58c3176ae33fd52d2c",
+    "result": "hash-match",
+    "run_attempt": 1,
+    "run_id": 51870564248,
+    "rva": "0x991430",
+    "schema": 2,
+    "source_sha256": "b8e4f681d6a6d8e2b95dd43d69f9357a51aa20d42ac966f571fb150fab3978ff",
+    "status": "pass",
+    "symbols": [
+      "?HandleCall@UISaveLoadManager_991430@@QEAAXAEBUCallParams_991430@@@Z"
+    ],
+    "target": {
+      "extraction": "linked-reference-inference",
+      "layout_sha256": "39df8e59ee76b90e6076056aab6f28fd76ea812ebeb447a6e2d63cd7754e3cad",
+      "normalized_sha256": "317598c624b83c7152fccb9cd6e8a235258fd2c5dc9c473dfd9cf69785724479",
+      "rva": 10032176,
+      "size": 153
+    },
+    "toolset": "MATCH",
+    "unit": "reconstruction/skyrim/interface/UISaveLoadManager_991430.cpp",
+    "workflow": ".github/workflows/pr-check.yml"
+  },
+  "drafter_model": "claude-opus-5-5",
+  "function_id": "sse-steam-1-7-104-0x991430",
+  "match_record_schema": 2,
+  "notes": [
+    "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
+  ],
+  "recipe": {
+    "path": "reconstruction/recipes/o2-fpfast-root-includes.json",
+    "sha256": "a6df3f3f1af44ec7ba9c6e181357718ee3fa4577d33abb58c3176ae33fd52d2c"
+  },
+  "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
+  "runs": [
+    {
+      "compared_on": "mac-wine",
+      "compiled_on": "mac-wine",
+      "report": {
+        "acceptance": "not-evaluated",
+        "candidate": {
+          "code_section_sha256": "7ad2304bdfca3f606ee895240979232e07fa4c02712d4c45ed4b083405b997f4",
+          "code_sections": 1,
+          "object_sha256": "f6a663e0bac854ea4b6bc66337a31672683d3145a4fcf04b5a5cc13f22cdd5e9"
+        },
+        "comparator": {
+          "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
+          "version": "0.6.1-runtime"
+        },
+        "contract_version": 2,
+        "coverage": {
+          "aliases_declared": [],
+          "code_bytes_by_reference": 36,
+          "code_bytes_exact": 117,
+          "code_bytes_total": 153,
+          "eh": {
+            "bytes": 84,
+            "handlers": {},
+            "int_fields": 0,
+            "ref_fields": 12,
+            "structures": {},
+            "type_names_compared": 0
+          },
+          "funclet_bytes_by_reference": 0,
+          "funclet_bytes_exact": 0,
+          "funclet_bytes_total": 0,
+          "funclet_end_evidence": {},
+          "funclet_ranges": [],
+          "funclet_sections": 0,
+          "relocations_by_type": {
+            "REL32": 9
+          },
+          "self_rva_fields": 0,
+          "unwind": "covered",
+          "unwind_bytes_exact": 36,
+          "unwind_chained_entries": 4,
+          "unwind_entries": 5
+        },
+        "detail": "all contract v2 checks passed",
+        "function": {
+          "build_id": "sse-steam-1-7-104",
+          "rva": 10032176,
+          "size": 153,
+          "symbol": "?HandleCall@UISaveLoadManager_991430@@QEAAXAEBUCallParams_991430@@@Z"
+        },
+        "reason": "all-checks-passed",
+        "recipe": {
+          "compiler_binary_sha256": "5d118b3d66dd574616ea5be3b74d20793a4f37a0fa067cf09c52388a8c492e7e",
+          "compiler_version": "19.16.27054 for x64 (toolset dir 14.16.27023, VS 2017 15.9.85 manifest)",
+          "flags": [
+            "/nologo",
+            "/c",
+            "/O2",
+            "/MD",
+            "/GS-",
+            "/EHsc",
+            "/GR",
+            "/fp:fast",
+            "/Gy",
+            "/Ireconstruction"
+          ],
+          "recipe_sha256": "a6df3f3f1af44ec7ba9c6e181357718ee3fa4577d33abb58c3176ae33fd52d2c"
+        },
+        "report_schema": 1,
+        "result": "pass",
+        "source": {
+          "path": "reconstruction/skyrim/interface/UISaveLoadManager_991430.cpp",
+          "source_revision": "b8e4f681d6a6d8e2b95dd43d69f9357a51aa20d42ac966f571fb150fab3978ff"
+        },
+        "symbol_map_sha256": "3102a15fa0d777e4d75136d432f31a53e3430ffc94ed0fa3a22a303276c5c40a",
+        "target": {
+          "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
+          "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
+        },
+        "task_id": "sse-steam-1-7-104-0x991430"
+      }
+    }
+  ],
+  "source": {
+    "compiled": "reconstruction/skyrim/interface/UISaveLoadManager_991430.cpp",
+    "digest": "b8e4f681d6a6d8e2b95dd43d69f9357a51aa20d42ac966f571fb150fab3978ff",
+    "digest_method": "tu-sha256-v2",
+    "translation_unit": [
+      "reconstruction/skyrim/interface/UISaveLoadManager_991430.cpp",
+      "reconstruction/skyrim/interface/UISaveLoadManager_991430.h"
+    ]
+  },
+  "submitter": "bencorbin91",
+  "symbol_map": {
+    "path": "reports/sse-steam-1-7-104/unit-symbols/3102a15fa0d777e4d75136d432f31a53e3430ffc94ed0fa3a22a303276c5c40a.json",
+    "sha256": "3102a15fa0d777e4d75136d432f31a53e3430ffc94ed0fa3a22a303276c5c40a"
+  },
+  "toolchain_pin": {
+    "path": "tools/verifier/pinned.sha256",
+    "sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf"
+  }
+}

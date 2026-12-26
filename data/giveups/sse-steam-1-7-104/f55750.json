@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xf55750",
+  "records": [
+    {
+      "category": "other",
+      "tried": [
+        "read listing; mapped 0x260/0x26C to topObjects; checked FNV NiStream; image has no symbols for the RTTI constant"
+      ],
+      "still_differs": "no draft compiled; source shape (double retain, self-assign branch, vtable tail call) unattributed",
+      "suspected_cause": "needs the original function identity before a faithful draft is possible",
+      "model": "llama.cpp/Swift-Qwen4-35B-A3B NVFP4",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/70a32c3578a6278b199fdf798af46e5846660dbb3b5779bbdc1d8dbc8fb19536.json",
+  "versions": [
+    {
+      "sha256": "70a32c3578a6278b199fdf798af46e5846660dbb3b5779bbdc1d8dbc8fb19536",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "??1BSCullingProcess@@UEAA@XZ",
+        "??_7BSCullingProcess@@6B@",
+        "?Free@BSTArrayHeapAllocator@@QEAAXXZ",
+        "??1BSTArrayBase@@QEAA@XZ",
+        "??1BSTArrayHeapAllocator@@QEAA@XZ",
+        "?KillTable@?$BSTScatterTableBase@UKeyfeed20@@UValuefeed20@@@@QEAAXXZ",
+        "??1ObjectArray@@QEAA@XZ",
+        "??1NiCullingProcess@@UEAA@XZ"
+      ]
+    }
+  ]
+}

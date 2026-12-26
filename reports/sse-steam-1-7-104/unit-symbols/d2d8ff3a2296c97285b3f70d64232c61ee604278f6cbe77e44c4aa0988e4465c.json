@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "??8@YA_NAEBVNiString@@PEBD@Z": {
+      "rva": 22473968,
+      "size": 82
+    },
+    "??M@YA_NAEBVNiString@@0@Z": {
+      "rva": 22475104,
+      "size": 83
+    },
+    "??O@YA_NAEBVNiString@@PEBD@Z": {
+      "rva": 22475296,
+      "size": 82
+    },
+    "??N@YA_NAEBVNiString@@PEBD@Z": {
+      "rva": 22475776,
+      "size": 82
+    },
+    "??N@YA_NPEBDAEBVNiString@@@Z": {
+      "rva": 22475968,
+      "size": 83
+    },
+    "??N@YA_NAEBVNiString@@0@Z": {
+      "rva": 22476064,
+      "size": 83
+    },
+    "??P@YA_NAEBVNiString@@PEBD@Z": {
+      "rva": 22476256,
+      "size": 82
+    },
+    "??P@YA_NAEBVNiString@@0@Z": {
+      "rva": 22476544,
+      "size": 83
+    },
+    "??8@YA_NAEBVNiString@@0@Z": {
+      "rva": 22476960,
+      "size": 83
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "??8@YA_NAEBVNiString@@PEBD@Z",
+        "rva": "0x156ecf0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??M@YA_NAEBVNiString@@0@Z",
+        "rva": "0x156f160",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??O@YA_NAEBVNiString@@PEBD@Z",
+        "rva": "0x156f220",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??N@YA_NAEBVNiString@@PEBD@Z",
+        "rva": "0x156f400",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??N@YA_NPEBDAEBVNiString@@@Z",
+        "rva": "0x156f4c0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??N@YA_NAEBVNiString@@0@Z",
+        "rva": "0x156f520",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??P@YA_NAEBVNiString@@PEBD@Z",
+        "rva": "0x156f5e0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??P@YA_NAEBVNiString@@0@Z",
+        "rva": "0x156f700",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??8@YA_NAEBVNiString@@0@Z",
+        "rva": "0x156f8a0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

@@ -1,0 +1,202 @@
+{
+  "build": {
+    "added_flags": [
+      "/showIncludes"
+    ],
+    "claim": "Build facts are self-reported by each compile host (tools/verifier/unit_build.py build record). tools/check.py verifies only that they are present and consistent with the runs and the translation unit.",
+    "cleared_environment": [
+      "CL",
+      "EXTERNAL_INCLUDE",
+      "INCLUDE",
+      "LIB",
+      "LIBPATH",
+      "_CL_"
+    ],
+    "hosts": {
+      "local-native": {
+        "command_flags": [
+          "/nologo",
+          "/c",
+          "/O2",
+          "/MD",
+          "/GS-",
+          "/EHsc",
+          "/GR",
+          "/fp:fast",
+          "/Gy",
+          "/Ireconstruction",
+          "/showIncludes"
+        ],
+        "object_sha256": "7f974a9ccf58014afab5347532dfe909c49099459febe6c34d27fe8e5d3de863",
+        "opened_equals_closure": true,
+        "repository_files_opened": [
+          "reconstruction/bssystem/NiStream_19e930.h",
+          "reconstruction/gamebryo/nianimation/NiBlendInterpolator_f72bc0.h",
+          "reconstruction/gamebryo/nianimation/NiBlendPoint3Interpolator_f73d60.cpp",
+          "reconstruction/gamebryo/nianimation/NiBlendPoint3Interpolator_f73d60.h",
+          "reconstruction/gamebryo/nianimation/NiInterpolator.h"
+        ]
+      }
+    }
+  },
+  "ci_confirmation": {
+    "base_sha": "32051e092376557dcb68a40e60ebb23504328357",
+    "build_id": "sse-steam-1-7-104",
+    "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
+    "conclusion": "success",
+    "event": "pull_request",
+    "first_host": {
+      "host_id": "local-native",
+      "loader": "native",
+      "machine": "operator-workstation",
+      "os": "windows"
+    },
+    "head_sha": "69356eb68c91818ca2ed9a2c968636f052ca3a7a",
+    "host_id": "github-windows-native",
+    "job": "hash",
+    "kind": "pr-check-hash",
+    "layout_sha256": "f4849a93d33ec6ccbe772b610ebba3fef09ed39983b8f7451a2dca3a6c435ecc",
+    "loader": "native",
+    "machine": "github-hosted-windows",
+    "map_status": "pass",
+    "normalized_sha256": "c62291c2fe219354c0e3f42677715e229b4cac45ca56602fa7c3365fb36826e9",
+    "os": "windows",
+    "recipe_sha256": "a6df3f3f1af44ec7ba9c6e181357718ee3fa4577d33abb58c3176ae33fd52d2c",
+    "result": "hash-match",
+    "run_attempt": 1,
+    "run_id": 51851655197,
+    "rva": "0xf74090",
+    "schema": 2,
+    "source_sha256": "8110482651747a9422bedf768e90a5b114c6f2170893d2f98530590286e04f99",
+    "status": "pass",
+    "symbols": [
+      "??0NiBlendPoint3Interpolator@@QEAA@XZ"
+    ],
+    "target": {
+      "extraction": "linked-reference-inference",
+      "layout_sha256": "f4849a93d33ec6ccbe772b610ebba3fef09ed39983b8f7451a2dca3a6c435ecc",
+      "normalized_sha256": "c62291c2fe219354c0e3f42677715e229b4cac45ca56602fa7c3365fb36826e9",
+      "rva": 16203920,
+      "size": 76
+    },
+    "toolset": "MATCH",
+    "unit": "reconstruction/gamebryo/nianimation/NiBlendPoint3Interpolator_f73d60.cpp",
+    "workflow": ".github/workflows/pr-check.yml"
+  },
+  "drafter_model": "claude-opus-5-5",
+  "function_id": "sse-steam-1-7-104-0xf74090",
+  "match_record_schema": 2,
+  "notes": [
+    "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
+  ],
+  "recipe": {
+    "path": "reconstruction/recipes/o2-fpfast-root-includes.json",
+    "sha256": "a6df3f3f1af44ec7ba9c6e181357718ee3fa4577d33abb58c3176ae33fd52d2c"
+  },
+  "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
+  "runs": [
+    {
+      "compared_on": "local-native",
+      "compiled_on": "local-native",
+      "report": {
+        "acceptance": "not-evaluated",
+        "candidate": {
+          "code_section_sha256": "069d5ed4434a30115c137812e85e2214e39e51bf879898466bcc4869dea330c7",
+          "code_sections": 1,
+          "object_sha256": "7f974a9ccf58014afab5347532dfe909c49099459febe6c34d27fe8e5d3de863"
+        },
+        "comparator": {
+          "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
+          "version": "0.6.1-runtime"
+        },
+        "contract_version": 2,
+        "coverage": {
+          "aliases_declared": [],
+          "code_bytes_by_reference": 20,
+          "code_bytes_exact": 56,
+          "code_bytes_total": 76,
+          "eh": {
+            "bytes": 8,
+            "handlers": {},
+            "int_fields": 0,
+            "ref_fields": 0,
+            "structures": {},
+            "type_names_compared": 0
+          },
+          "funclet_bytes_by_reference": 0,
+          "funclet_bytes_exact": 0,
+          "funclet_bytes_total": 0,
+          "funclet_end_evidence": {},
+          "funclet_ranges": [],
+          "funclet_sections": 0,
+          "relocations_by_type": {
+            "REL32": 5
+          },
+          "self_rva_fields": 0,
+          "unwind": "covered",
+          "unwind_bytes_exact": 8,
+          "unwind_chained_entries": 0,
+          "unwind_entries": 1
+        },
+        "detail": "all contract v2 checks passed",
+        "function": {
+          "build_id": "sse-steam-1-7-104",
+          "rva": 16203920,
+          "size": 76,
+          "symbol": "??0NiBlendPoint3Interpolator@@QEAA@XZ"
+        },
+        "reason": "all-checks-passed",
+        "recipe": {
+          "compiler_binary_sha256": "5d118b3d66dd574616ea5be3b74d20793a4f37a0fa067cf09c52388a8c492e7e",
+          "compiler_version": "19.16.27054 for x64 (toolset dir 14.16.27023, VS 2017 15.9.85 manifest)",
+          "flags": [
+            "/nologo",
+            "/c",
+            "/O2",
+            "/MD",
+            "/GS-",
+            "/EHsc",
+            "/GR",
+            "/fp:fast",
+            "/Gy",
+            "/Ireconstruction"
+          ],
+          "recipe_sha256": "a6df3f3f1af44ec7ba9c6e181357718ee3fa4577d33abb58c3176ae33fd52d2c"
+        },
+        "report_schema": 1,
+        "result": "pass",
+        "source": {
+          "path": "reconstruction/gamebryo/nianimation/NiBlendPoint3Interpolator_f73d60.cpp",
+          "source_revision": "8110482651747a9422bedf768e90a5b114c6f2170893d2f98530590286e04f99"
+        },
+        "symbol_map_sha256": "80b571c9dfdd3aa098e3f18de9baf228878e9eda0a7f5a3fec33ff5aad3fc517",
+        "target": {
+          "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
+          "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
+        },
+        "task_id": "sse-steam-1-7-104-0xf74090"
+      }
+    }
+  ],
+  "source": {
+    "compiled": "reconstruction/gamebryo/nianimation/NiBlendPoint3Interpolator_f73d60.cpp",
+    "digest": "8110482651747a9422bedf768e90a5b114c6f2170893d2f98530590286e04f99",
+    "digest_method": "tu-sha256-v2",
+    "translation_unit": [
+      "reconstruction/bssystem/NiStream_19e930.h",
+      "reconstruction/gamebryo/nianimation/NiBlendInterpolator_f72bc0.h",
+      "reconstruction/gamebryo/nianimation/NiBlendPoint3Interpolator_f73d60.cpp",
+      "reconstruction/gamebryo/nianimation/NiBlendPoint3Interpolator_f73d60.h",
+      "reconstruction/gamebryo/nianimation/NiInterpolator.h"
+    ]
+  },
+  "submitter": "johnnyboyy",
+  "symbol_map": {
+    "path": "reports/sse-steam-1-7-104/unit-symbols/80b571c9dfdd3aa098e3f18de9baf228878e9eda0a7f5a3fec33ff5aad3fc517.json",
+    "sha256": "80b571c9dfdd3aa098e3f18de9baf228878e9eda0a7f5a3fec33ff5aad3fc517"
+  },
+  "toolchain_pin": {
+    "path": "tools/verifier/pinned.sha256",
+    "sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf"
+  }
+}

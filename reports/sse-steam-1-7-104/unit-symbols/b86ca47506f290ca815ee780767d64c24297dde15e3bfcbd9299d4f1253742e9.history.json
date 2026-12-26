@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/b86ca47506f290ca815ee780767d64c24297dde15e3bfcbd9299d4f1253742e9.json",
+  "versions": [
+    {
+      "sha256": "b86ca47506f290ca815ee780767d64c24297dde15e3bfcbd9299d4f1253742e9",
+      "base": null,
+      "added": [
+        "?LoadObject@BGSLoadGameBuffer@@QEAAPEAVCombatObject@@XZ",
+        "_Init_thread_epoch",
+        "?g_savedCombatObjects_tls_0x698@@3PEAVSavedCombatObjects855090@@EA",
+        "?LoadDataEndian@BGSLoadGameBuffer@@QEAAXPEAXII@Z",
+        "?$TSS0@?1??GetSingleton@CombatCreators855090@@SAAEAV2@XZ@4HA",
+        "?SizeOf32@CRC32Calculator@@SAXAEAII@Z",
+        "?singleton@?1??GetSingleton@CombatCreators855090@@SAAEAV2@XZ@4V2@A",
+        "?Add@SavedCombatObjects855090@@QEAAXIPEAVCombatObject@@@Z",
+        "?Find@SavedCombatObjects855090@@QEAAPEAVCombatObject@@I@Z",
+        "_Init_thread_header",
+        "memset",
+        "?g_sentinel20b96b0@@3UCreatorEntry@CombatCreatorTableBase855090@@B",
+        "??__Fsingleton@?1??GetSingleton@CombatCreators855090@@SAAEAV1@XZ@YAXXZ",
+        "atexit",
+        "_Init_thread_footer"
+      ]
+    }
+  ]
+}

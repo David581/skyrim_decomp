@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/fd48b8980f6524d206bc929225a5118cf52bb248bb18a14fc654fc0c9b57f43f.json",
+  "versions": [
+    {
+      "sha256": "fd48b8980f6524d206bc929225a5118cf52bb248bb18a14fc654fc0c9b57f43f",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?Functionfd7a40@@YAXPEAUQueue_fd7a40@@AEAVResourceHolder_fd7a40@@_NAEBVText_fd7a40@@@Z",
+        "??0Text_fd7a40@@QEAA@AEBV0@@Z",
+        "??_7SmallStorageFunctor_fd7a40@@6B@",
+        "?AddUninitialized_ce0a20@ArraySize_fd7a40@@QEAAIAEBVAllocatorFunctor_fd7a40@@II@Z",
+        "??_7AllocatorFunctor_fd7a40@@6B@",
+        "??1Text_fd7a40@@QEAA@XZ",
+        "??3Resource_fd7a40@@SAXPEAX@Z",
+        "??1Entry_fd7a40@@QEAA@XZ",
+        "??1ResourceHolder_fd7a40@@QEAA@XZ",
+        "??1SmallStorageFunctor_fd7a40@@UEAA@XZ"
+      ]
+    }
+  ]
+}

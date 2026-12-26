@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/dce85b43f6515ead3d064abe6ebadc0b21687fe3ff6f6d35d0b266031397441a.json",
+  "versions": [
+    {
+      "sha256": "dce85b43f6515ead3d064abe6ebadc0b21687fe3ff6f6d35d0b266031397441a",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?CreateImpl@?$ConcreteFormFactory@VTESObjectLIGH@@$0BP@@@UEAAPEAVTESForm@@XZ",
+        "??0TESObjectLIGH@@QEAA@XZ",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??0TESBoundAnimObject@@QEAA@XZ",
+        "??_7TESFullName@@6B@",
+        "??0Unk20d030@@QEAA@XZ",
+        "??0TESModelTextureSwap@@QEAA@XZ",
+        "??0TESIcon@@QEAA@XZ",
+        "??0BGSMessageIcon@@QEAA@XZ",
+        "??0TESWeightForm@@QEAA@XZ",
+        "??0TESValueForm@@QEAA@XZ",
+        "??0BGSDestructibleObjectForm@@QEAA@XZ",
+        "??0BGSEquipType@@QEAA@XZ",
+        "??_7TESObjectLIGH@@6BTESBoundAnimObject@@@",
+        "??_7TESObjectLIGH@@6BTESFullName@@@",
+        "??_7TESObjectLIGH@@6BTESModelTextureSwap@@@",
+        "??_7TESObjectLIGH@@6BTESIcon@@@",
+        "??_7TESObjectLIGH@@6BBGSMessageIcon@@@",
+        "??_7TESObjectLIGH@@6BTESWeightForm@@@",
+        "??_7TESObjectLIGH@@6BTESValueForm@@@",
+        "??_7TESObjectLIGH@@6BBGSDestructibleObjectForm@@@",
+        "??_7TESObjectLIGH@@6BBGSEquipType@@@",
+        "??3@YAXPEAX_K@Z",
+        "??1TESBoundAnimObject@@UEAA@XZ",
+        "??1TESFullName@@UEAA@XZ",
+        "??1TESModelTextureSwap@@UEAA@XZ",
+        "??1TESIcon@@UEAA@XZ",
+        "??1BGSMessageIcon@@UEAA@XZ",
+        "??1TESWeightForm@@UEAA@XZ",
+        "??1TESValueForm@@UEAA@XZ",
+        "??1BGSDestructibleObjectForm@@UEAA@XZ",
+        "??1BaseFormComponent@@UEAA@XZ"
+      ]
+    }
+  ]
+}

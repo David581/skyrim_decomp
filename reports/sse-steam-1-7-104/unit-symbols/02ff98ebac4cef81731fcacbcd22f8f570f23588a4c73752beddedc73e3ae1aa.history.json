@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/02ff98ebac4cef81731fcacbcd22f8f570f23588a4c73752beddedc73e3ae1aa.json",
+  "versions": [
+    {
+      "sha256": "02ff98ebac4cef81731fcacbcd22f8f570f23588a4c73752beddedc73e3ae1aa",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function12ef8d0@@YAPEAUTicket12ef8d0@@PEAU1@PEAX1@Z",
+        "?g_allocator3356368@@3UAllocator3356368@@A",
+        "?Construct1378020@@YAPEAUJob12ef8d0@@PEAX00@Z",
+        "?DestroyJob12ede90@@YAXPEAUJob12ef8d0@@@Z",
+        "?GetService12fc5f0@@YAPEAUService12ef8d0@@XZ",
+        "?Submit13485b0@@YAXPEAUQueue12ef8d0@@PEAUTicket12ef8d0@@PEAUJobHolder12ef8d0@@@Z",
+        "??1JobHolder12ef8d0@@QEAA@XZ"
+      ]
+    }
+  ]
+}

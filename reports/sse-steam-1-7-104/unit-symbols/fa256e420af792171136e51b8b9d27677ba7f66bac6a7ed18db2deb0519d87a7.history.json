@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/fa256e420af792171136e51b8b9d27677ba7f66bac6a7ed18db2deb0519d87a7.json",
+  "versions": [
+    {
+      "sha256": "fa256e420af792171136e51b8b9d27677ba7f66bac6a7ed18db2deb0519d87a7",
+      "base": null,
+      "added": [
+        "__imp_TlsGetValue",
+        "?constraintAddedCallback@hkpCollisionCallbackUtil@@UEAAXPEAVhkpConstraintInstance@@@Z",
+        "?constraintRemovedCallback@hkpCollisionCallbackUtil@@UEAAXPEAVhkpConstraintInstance@@@Z",
+        "?g_hkMonitorStreamTlsIndex@@3IA",
+        "?g_timerName19f6428@@3QBDB",
+        "?Functionb8d220@hkpSimpleContactConstraintData@@QEAAPEAVhkpSimpleConstraintContactMgr@@XZ",
+        "?Functionb6b200@hkpWorld@@QEAAXAEBUhkpCollisionEvent@@@Z",
+        "?Functionb68660@hkpRigidBody@@QEAAXAEBUhkpCollisionEvent@@@Z",
+        "?g_timerEnd@@3QBDB",
+        "?g_timerName19f6438@@3QBDB",
+        "?Functionb6b360@hkpWorld@@QEAAXAEBUhkpCollisionEvent@@@Z",
+        "?Functionb687d0@hkpRigidBody@@QEAAXAEBUhkpCollisionEvent@@@Z"
+      ]
+    }
+  ]
+}

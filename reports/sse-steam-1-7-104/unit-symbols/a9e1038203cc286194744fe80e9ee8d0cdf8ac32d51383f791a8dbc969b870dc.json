@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?Function3d1540@TESQuest@@QEAAXXZ": {
+      "rva": 4003136,
+      "size": 191
+    },
+    "?g_globalState@@3PEAUGlobalState@@EA": {
+      "rva": 35251648,
+      "size": null
+    },
+    "?Function3a76b0@BGSScene@@QEAAXXZ": {
+      "rva": 3831472,
+      "size": null
+    },
+    "?Function3a7970@BGSScene@@QEAAXXZ": {
+      "rva": 3832176,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?Function3d1540@TESQuest@@QEAAXXZ",
+        "rva": "0x3d1540",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_globalState@@3PEAUGlobalState@@EA",
+        "rva": "0x219e5c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function3a76b0@BGSScene@@QEAAXXZ",
+        "rva": "0x3a76b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function3a7970@BGSScene@@QEAAXXZ",
+        "rva": "0x3a7970",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

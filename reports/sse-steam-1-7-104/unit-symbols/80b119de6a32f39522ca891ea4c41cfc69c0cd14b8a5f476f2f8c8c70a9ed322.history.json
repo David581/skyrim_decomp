@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/80b119de6a32f39522ca891ea4c41cfc69c0cd14b8a5f476f2f8c8c70a9ed322.json",
+  "versions": [
+    {
+      "sha256": "80b119de6a32f39522ca891ea4c41cfc69c0cd14b8a5f476f2f8c8c70a9ed322",
+      "base": null,
+      "added": [
+        "__imp__errno",
+        "__imp__invalid_parameter_noinfo",
+        "?ConditionalRemoveAt@RmTable_1095570@@QEAA_NPEAURmEntry_1095570@@IAEB_KAEAUOutFunctor_1095570@@@Z",
+        "??1Target1095a30@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

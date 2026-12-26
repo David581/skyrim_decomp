@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/82b8304fdab0df619eb002bf490d0c7502a31794b6ca64c0b9458b802d56140a.json",
+  "versions": [
+    {
+      "sha256": "82b8304fdab0df619eb002bf490d0c7502a31794b6ca64c0b9458b802d56140a",
+      "base": null,
+      "added": [
+        "?SwapEndian@EffectSettingData_14ba30@@QEAAXXZ"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/31180d5fee184a25c6881dcc71aac0ab35cdabbcd7ce069491d6397caf6407fc.json",
+  "versions": [
+    {
+      "sha256": "31180d5fee184a25c6881dcc71aac0ab35cdabbcd7ce069491d6397caf6407fc",
+      "base": null,
+      "added": [
+        "__GSHandlerCheck_EH",
+        "__std_terminate",
+        "?ReadDateTime@JsonFieldReader1448540@@QEAA_NPEBDPEA_J_N@Z",
+        "__security_cookie",
+        "?JsonLookup_13e71d0@@YAHPEAVJsonDocument@@PEBDPEAUJsonTextValue1448540@@@Z",
+        "?Append@JsonText1448540@@QEAAXPEBD_K@Z",
+        "?ParseDateTime_1476ad0@@YA_NPEBDPEA_J@Z",
+        "Text_1b18ef0",
+        "?Format@FixedBuffer13a06d0@@QEAAAEAU1@PEBDZZ",
+        "gLogChannel_20d5040",
+        "LogFilter_128c360",
+        "LogConsoleEn_128c380",
+        "LogVerbosity_128c340",
+        "Text_1b18f20",
+        "?Function12d7c70@Obj12d7c70@@SAXIPEBDZZ",
+        "LogSinkEn_128c1a0",
+        "?Function12d7cb0@Obj12d7cb0@@SAXIPEBDZZ",
+        "?g_allocator3356368@@3UAllocator3356368@@A",
+        "Text_1b01760",
+        "Text_1b01780",
+        "__security_check_cookie",
+        "??1JsonText1448540@@QEAA@XZ",
+        "??1?$vector@DU?$HookAllocator12655f0@D@@@std@@QEAA@XZ"
+      ]
+    }
+  ]
+}

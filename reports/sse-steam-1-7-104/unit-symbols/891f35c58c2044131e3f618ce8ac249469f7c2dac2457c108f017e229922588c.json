@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "__std_terminate": {
+      "rva": 22714318,
+      "size": 6
+    },
+    "?Function198680@QueuedActor_198680@@QEAAXXZ": {
+      "rva": 1672832,
+      "size": 269
+    },
+    "?GetSmartPointer@?$BSPointerHandleManagerInterface@VTESObjectREFR_198680@@@@SA_NAEBV?$BSPointerHandle@VTESObjectREFR_198680@@@@AEAV?$NiPointer@VTESObjectREFR_198680@@@@@Z": {
+      "rva": 1568000,
+      "size": null
+    },
+    "?UpdateProcessLevel@Actor_198680@@QEAA_KPEA_N_N1@Z": {
+      "rva": 6850368,
+      "size": null
+    },
+    "?g_garbageCollector_219e5d0@@3PEAVGarbageCollector_198680@@EA": {
+      "rva": 35251664,
+      "size": null
+    },
+    "?Add@GarbageCollector_198680@@QEAAXPEAVTESObjectREFR_198680@@_N@Z": {
+      "rva": 6609584,
+      "size": null
+    },
+    "??1?$BSPointerHandleSmartPointer@V?$BSPointerHandleManagerInterface@VTESObjectREFR_198680@@@@@@QEAA@XZ": {
+      "rva": 1553952,
+      "size": null
+    },
+    "??1?$NiPointer@VTESObjectREFR_198680@@@@QEAA@XZ": {
+      "rva": 1555616,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__std_terminate",
+        "rva": "0x15a97ce",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function198680@QueuedActor_198680@@QEAAXXZ",
+        "rva": "0x198680",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetSmartPointer@?$BSPointerHandleManagerInterface@VTESObjectREFR_198680@@@@SA_NAEBV?$BSPointerHandle@VTESObjectREFR_198680@@@@AEAV?$NiPointer@VTESObjectREFR_198680@@@@@Z",
+        "rva": "0x17ed00",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?UpdateProcessLevel@Actor_198680@@QEAA_KPEA_N_N1@Z",
+        "rva": "0x688740",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_garbageCollector_219e5d0@@3PEAVGarbageCollector_198680@@EA",
+        "rva": "0x219e5d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Add@GarbageCollector_198680@@QEAAXPEAVTESObjectREFR_198680@@_N@Z",
+        "rva": "0x64dab0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$BSPointerHandleSmartPointer@V?$BSPointerHandleManagerInterface@VTESObjectREFR_198680@@@@@@QEAA@XZ",
+        "rva": "0x17b620",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$NiPointer@VTESObjectREFR_198680@@@@QEAA@XZ",
+        "rva": "0x17bca0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

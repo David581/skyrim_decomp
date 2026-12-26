@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/bc8da3832a6acc07843d5409b2f4bcca47ff2fe10ff143d93c1b945c1e08b71d.json",
+  "versions": [
+    {
+      "sha256": "bc8da3832a6acc07843d5409b2f4bcca47ff2fe10ff143d93c1b945c1e08b71d",
+      "base": null,
+      "added": [
+        "?Functioncfd8e0@GString@@QEAAXAEBV1@@Z",
+        "?g_gstringGlobalHeap@@3PEAVGStringHeap@@EA",
+        "?AllocDataCopy2@GString@@QEAAPEAUGStringData@@PEAVGStringHeap@@_K1PEBD121@Z"
+      ]
+    }
+  ]
+}

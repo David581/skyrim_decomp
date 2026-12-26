@@ -1,0 +1,100 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "?sub_1407678C0@CombatCoverSearchDebugData@@QEAAXPEAVCoverSaveBuffer@@@Z": {
+      "rva": 8478288,
+      "size": 277
+    },
+    "?SaveGame@CoverSearchDebugBase@@QEAAXPEAVCoverSaveBuffer@@@Z": {
+      "rva": 8736640,
+      "size": null
+    },
+    "?SaveCoverField10@@YAXPEAVCoverSaveBuffer@@PEAX@Z": {
+      "rva": 8736672,
+      "size": null
+    },
+    "??0CoverDebugStream@@QEAA@PEAVCoverSaveBuffer@@@Z": {
+      "rva": 8045200,
+      "size": null
+    },
+    "?SaveCount@CoverSaveBuffer@@QEAAXI@Z": {
+      "rva": 6528208,
+      "size": null
+    },
+    "?SaveDataEndian@CoverSaveBuffer@@QEAAXPEBXIII@Z": {
+      "rva": 6528768,
+      "size": null
+    },
+    "??1CoverDebugStream@@QEAA@XZ": {
+      "rva": 8045232,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?sub_1407678C0@CombatCoverSearchDebugData@@QEAAXPEAVCoverSaveBuffer@@@Z",
+        "rva": "0x815e50",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SaveGame@CoverSearchDebugBase@@QEAAXPEAVCoverSaveBuffer@@@Z",
+        "rva": "0x854f80",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SaveCoverField10@@YAXPEAVCoverSaveBuffer@@PEAX@Z",
+        "rva": "0x854fa0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0CoverDebugStream@@QEAA@PEAVCoverSaveBuffer@@@Z",
+        "rva": "0x7ac290",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SaveCount@CoverSaveBuffer@@QEAAXI@Z",
+        "rva": "0x639cd0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SaveDataEndian@CoverSaveBuffer@@QEAAXPEBXIII@Z",
+        "rva": "0x639f00",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1CoverDebugStream@@QEAA@XZ",
+        "rva": "0x7ac2b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

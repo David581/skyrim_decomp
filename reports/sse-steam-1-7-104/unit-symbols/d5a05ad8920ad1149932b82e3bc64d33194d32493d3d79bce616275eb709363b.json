@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?Slot0C@BGSProcedureTravel@@UEAAXPEAUTravelContext@@@Z": {
+      "rva": 4751280,
+      "size": 257
+    },
+    "?Function45c380@Unk45c380@@QEAAPEAUTravelParameter@@IPEAX@Z": {
+      "rva": 4572032,
+      "size": null
+    },
+    "?Function6af250@Character@@QEAAHXZ": {
+      "rva": 7008848,
+      "size": null
+    },
+    "?Function4899c0@BGSProcedureTravelExecState@@QEAAXPEAUTravelContext@@_N@Z": {
+      "rva": 4757952,
+      "size": null
+    },
+    "?Function4893d0@BGSProcedureTravelExecState@@QEAAXPEAUTravelContext@@_N@Z": {
+      "rva": 4756432,
+      "size": null
+    },
+    "?Function488980@BGSProcedureTravelExecState@@QEAAXPEAUTravelContext@@_N@Z": {
+      "rva": 4753792,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?Slot0C@BGSProcedureTravel@@UEAAXPEAUTravelContext@@@Z",
+        "rva": "0x487fb0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function45c380@Unk45c380@@QEAAPEAUTravelParameter@@IPEAX@Z",
+        "rva": "0x45c380",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function6af250@Character@@QEAAHXZ",
+        "rva": "0x6af250",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function4899c0@BGSProcedureTravelExecState@@QEAAXPEAUTravelContext@@_N@Z",
+        "rva": "0x4899c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function4893d0@BGSProcedureTravelExecState@@QEAAXPEAUTravelContext@@_N@Z",
+        "rva": "0x4893d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function488980@BGSProcedureTravelExecState@@QEAAXPEAUTravelContext@@_N@Z",
+        "rva": "0x488980",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

@@ -1,0 +1,199 @@
+{
+  "build": {
+    "added_flags": [
+      "/showIncludes"
+    ],
+    "claim": "Build facts are self-reported by each compile host (tools/verifier/unit_build.py build record). tools/check.py verifies only that they are present and consistent with the runs and the translation unit.",
+    "cleared_environment": [
+      "CL",
+      "EXTERNAL_INCLUDE",
+      "INCLUDE",
+      "LIB",
+      "LIBPATH",
+      "_CL_"
+    ],
+    "hosts": {
+      "local-native": {
+        "command_flags": [
+          "/nologo",
+          "/c",
+          "/O2",
+          "/MD",
+          "/GS-",
+          "/EHsc",
+          "/GR",
+          "/fp:fast",
+          "/Gy",
+          "/showIncludes"
+        ],
+        "object_sha256": "53fbbcc9dd58b2e4c386701d78e3b04a6220c5401fc51ed3d4497164dbee7309",
+        "opened_equals_closure": true,
+        "repository_files_opened": [
+          "reconstruction/gamebryo/nianimation/NiBSplineColorInterpolator_f77f10.h",
+          "reconstruction/gamebryo/nianimation/NiBSplineCompColorInterpolator_f78640.cpp",
+          "reconstruction/gamebryo/nianimation/NiBSplineCompColorInterpolator_f78640.h",
+          "reconstruction/gamebryo/nianimation/NiBSplineInterpolator.h",
+          "reconstruction/gamebryo/nianimation/NiInterpolator.h"
+        ]
+      }
+    }
+  },
+  "ci_confirmation": {
+    "base_sha": "32051e092376557dcb68a40e60ebb23504328357",
+    "build_id": "sse-steam-1-7-104",
+    "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
+    "conclusion": "success",
+    "event": "pull_request",
+    "first_host": {
+      "host_id": "local-native",
+      "loader": "native",
+      "machine": "operator-workstation",
+      "os": "windows"
+    },
+    "head_sha": "69356eb68c91818ca2ed9a2c968636f052ca3a7a",
+    "host_id": "github-windows-native",
+    "job": "hash",
+    "kind": "pr-check-hash",
+    "layout_sha256": "ff4d9d88e4c1fa37faf2a91b1577e967801371db757ead5efbed8e9000ae936a",
+    "loader": "native",
+    "machine": "github-hosted-windows",
+    "map_status": "pass",
+    "normalized_sha256": "8d10a776e7df17498761636124e3753b5b6a43991a67bb92434c4bc2b4ff86e0",
+    "os": "windows",
+    "recipe_sha256": "82cadfcb4415b21c1f923d1c9f2f49e7a72cf49fbb5c4765d3fe6f78ad23c4a3",
+    "result": "hash-match",
+    "run_attempt": 1,
+    "run_id": 51851655197,
+    "rva": "0xf78770",
+    "schema": 2,
+    "source_sha256": "edeb51a45201f9f3a53c1623f9a8e08593aa24714bb994a230ac4cce76a30145",
+    "status": "pass",
+    "symbols": [
+      "?IsEqual@NiBSplineCompColorInterpolator@@UEAA_NPEAVNiObject@@@Z"
+    ],
+    "target": {
+      "extraction": "linked-reference-inference",
+      "layout_sha256": "ff4d9d88e4c1fa37faf2a91b1577e967801371db757ead5efbed8e9000ae936a",
+      "normalized_sha256": "8d10a776e7df17498761636124e3753b5b6a43991a67bb92434c4bc2b4ff86e0",
+      "rva": 16222064,
+      "size": 84
+    },
+    "toolset": "MATCH",
+    "unit": "reconstruction/gamebryo/nianimation/NiBSplineCompColorInterpolator_f78640.cpp",
+    "workflow": ".github/workflows/pr-check.yml"
+  },
+  "function_id": "sse-steam-1-7-104-0xf78770",
+  "match_record_schema": 2,
+  "notes": [
+    "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
+  ],
+  "recipe": {
+    "path": "reconstruction/recipes/o2-fpfast.json",
+    "sha256": "82cadfcb4415b21c1f923d1c9f2f49e7a72cf49fbb5c4765d3fe6f78ad23c4a3"
+  },
+  "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
+  "runs": [
+    {
+      "compared_on": "local-native",
+      "compiled_on": "local-native",
+      "report": {
+        "acceptance": "not-evaluated",
+        "candidate": {
+          "code_section_sha256": "2994646cf58424973c5e7c7d1f470cdf292347b500a8f6f1766cbb6893056076",
+          "code_sections": 1,
+          "object_sha256": "53fbbcc9dd58b2e4c386701d78e3b04a6220c5401fc51ed3d4497164dbee7309"
+        },
+        "comparator": {
+          "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
+          "version": "0.6.1-runtime"
+        },
+        "contract_version": 2,
+        "coverage": {
+          "aliases_declared": [],
+          "code_bytes_by_reference": 4,
+          "code_bytes_exact": 80,
+          "code_bytes_total": 84,
+          "eh": {
+            "bytes": 12,
+            "handlers": {},
+            "int_fields": 0,
+            "ref_fields": 0,
+            "structures": {},
+            "type_names_compared": 0
+          },
+          "funclet_bytes_by_reference": 0,
+          "funclet_bytes_exact": 0,
+          "funclet_bytes_total": 0,
+          "funclet_end_evidence": {},
+          "funclet_ranges": [],
+          "funclet_sections": 0,
+          "relocations_by_type": {
+            "REL32": 1
+          },
+          "self_rva_fields": 0,
+          "unwind": "covered",
+          "unwind_bytes_exact": 12,
+          "unwind_chained_entries": 0,
+          "unwind_entries": 1
+        },
+        "detail": "all contract v2 checks passed",
+        "function": {
+          "build_id": "sse-steam-1-7-104",
+          "rva": 16222064,
+          "size": 84,
+          "symbol": "?IsEqual@NiBSplineCompColorInterpolator@@UEAA_NPEAVNiObject@@@Z"
+        },
+        "reason": "all-checks-passed",
+        "recipe": {
+          "compiler_binary_sha256": "5d118b3d66dd574616ea5be3b74d20793a4f37a0fa067cf09c52388a8c492e7e",
+          "compiler_version": "19.16.27054 for x64 (toolset dir 14.16.27023, VS 2017 15.9.85 manifest)",
+          "flags": [
+            "/nologo",
+            "/c",
+            "/O2",
+            "/MD",
+            "/GS-",
+            "/EHsc",
+            "/GR",
+            "/fp:fast",
+            "/Gy"
+          ],
+          "recipe_sha256": "82cadfcb4415b21c1f923d1c9f2f49e7a72cf49fbb5c4765d3fe6f78ad23c4a3"
+        },
+        "report_schema": 1,
+        "result": "pass",
+        "source": {
+          "path": "reconstruction/gamebryo/nianimation/NiBSplineCompColorInterpolator_f78640.cpp",
+          "source_revision": "edeb51a45201f9f3a53c1623f9a8e08593aa24714bb994a230ac4cce76a30145"
+        },
+        "symbol_map_sha256": "1806dedc407e1267dbbb8c3cf938349eb5a1b85d3126e5aa5ae4f40933766b31",
+        "target": {
+          "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
+          "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
+        },
+        "task_id": "sse-steam-1-7-104-0xf78770"
+      }
+    }
+  ],
+  "source": {
+    "compiled": "reconstruction/gamebryo/nianimation/NiBSplineCompColorInterpolator_f78640.cpp",
+    "digest": "edeb51a45201f9f3a53c1623f9a8e08593aa24714bb994a230ac4cce76a30145",
+    "digest_method": "tu-sha256-v2",
+    "translation_unit": [
+      "reconstruction/gamebryo/nianimation/NiBSplineColorInterpolator_f77f10.h",
+      "reconstruction/gamebryo/nianimation/NiBSplineCompColorInterpolator_f78640.cpp",
+      "reconstruction/gamebryo/nianimation/NiBSplineCompColorInterpolator_f78640.h",
+      "reconstruction/gamebryo/nianimation/NiBSplineInterpolator.h",
+      "reconstruction/gamebryo/nianimation/NiInterpolator.h"
+    ]
+  },
+  "submitter": "aivv73",
+  "symbol_map": {
+    "path": "reports/sse-steam-1-7-104/unit-symbols/1806dedc407e1267dbbb8c3cf938349eb5a1b85d3126e5aa5ae4f40933766b31.json",
+    "sha256": "1806dedc407e1267dbbb8c3cf938349eb5a1b85d3126e5aa5ae4f40933766b31"
+  },
+  "toolchain_pin": {
+    "path": "tools/verifier/pinned.sha256",
+    "sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf"
+  }
+}

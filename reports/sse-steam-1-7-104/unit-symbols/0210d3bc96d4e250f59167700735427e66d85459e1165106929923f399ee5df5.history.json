@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/0210d3bc96d4e250f59167700735427e66d85459e1165106929923f399ee5df5.json",
+  "versions": [
+    {
+      "sha256": "0210d3bc96d4e250f59167700735427e66d85459e1165106929923f399ee5df5",
+      "base": null,
+      "added": [
+        "?ReportCastFailure@ActorMagicCaster_5c0760@@QEAAXH@Z",
+        "?g_playerCaster_31df300@@3PEAXEA",
+        "?g_player_3230778@@3PEAUPlayer_5c0760@@EA",
+        "?PlayFailureSound_754790@Player_5c0760@@QEAAXH@Z",
+        "?FlashMeter_98dbe0@@YAXH@Z",
+        "?GetCannotCastString_1537e0@@YAPEBDH@Z",
+        "?ShowNotification_991a30@@YAXPEBD0_N@Z",
+        "?PlayCue_987240@@YAXH@Z",
+        "?g_castTypes_20b4850@@3QBUCastTypeEntry_5c0760@@B",
+        "?ClearPendingCast_5c2bf0@ClearTarget_5c0760@@QEAAXH@Z",
+        "?FinishCast_5cd200@ActorMagicCaster_5c0760@@QEAAX_N@Z"
+      ]
+    }
+  ]
+}

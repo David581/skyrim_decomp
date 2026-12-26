@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/ce6fe0ac3b3c8145b0c16f4e8d2ffae4ca1da3eca0c2c651260f36920f3eab5b.json",
+  "versions": [
+    {
+      "sha256": "ce6fe0ac3b3c8145b0c16f4e8d2ffae4ca1da3eca0c2c651260f36920f3eab5b",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function1320610@@YA?AVAsyncOperationProxy@bnet@@PEAVService_12e8b90@@AEBV?$Callback@V?$UniquePtr@VAuthResult@Account@bnet@@@bnet@@VAuthenticationStatus@Account@2@@2@@Z",
+        "?Function13214d0@@YA?AVAsyncOperationProxy@bnet@@PEAVService_12e8b90@@PEBD1AEBV?$Callback@V?$UniquePtr@VAuthResult@Account@bnet@@@bnet@@VAuthenticationStatus@Account@2@@2@@Z",
+        "?Function13238b0@@YA?AVAsyncOperationProxy@bnet@@PEAVService_12e8b90@@AEBUParams13238b0@@AEBV?$Callback@V?$UniquePtr@VAuthResult@Account@bnet@@@bnet@@VAuthenticationStatus@Account@2@@2@@Z",
+        "?Function1323d20@@YA?AVAsyncOperationProxy@bnet@@PEAVService_12e8b90@@AEBV?$Callback@Uvoid_t@bnet_std@@VHttpResponseInfo@bnet@@@2@@Z",
+        "?Function1324a40@@YA?AVAsyncOperationProxy@bnet@@PEAVService_12e8b90@@AEBV?$Callback@Uvoid_t@bnet_std@@VHttpResponseInfo@bnet@@@2@@Z",
+        "?IsReady_12fce70@@YA_NXZ",
+        "?FailRequest_131f0b0@@YA?AVAsyncOperationProxy@bnet@@_K$$QEAV?$UniquePtr@V?$Callback@V?$UniquePtr@VAuthResult@Account@bnet@@@bnet@@VAuthenticationStatus@Account@2@@bnet@@@2@@Z",
+        "?FindSession_13050d0@@YA?AV?$shared_ptr@VSession@@@std@@PEAVService_12e8b90@@@Z",
+        "?g_noSession_3358f98@@3V?$shared_ptr@VSession@@@std@@A",
+        "?GetContext_12fc5f0@@YAPEAUOnlineContext@@XZ",
+        "?gGlobalAllocFn@@3P6APEAX_K@ZEA",
+        "??0Login13aefa0@@QEAA@V?$shared_ptr@VSession@@@std@@PEAVClientBase08@@AEBVCallbackQueues@@$$QEAV?$UniquePtr@V?$Callback@V?$UniquePtr@VAuthResult@Account@bnet@@@bnet@@VAuthenticationStatus@Account@2@@bnet@@@bnet@@@Z",
+        "?DeleteLogin_131d830@@YAXPEAVLogin13aefa0@@@Z",
+        "??0AsyncOperationProxy@bnet@@QEAA@PEAVAsyncOperation@impl@1@@Z",
+        "??1?$UniquePtr@V?$Callback@V?$UniquePtr@VAuthResult@Account@bnet@@@bnet@@VAuthenticationStatus@Account@2@@bnet@@@bnet@@QEAA@XZ",
+        "??1?$shared_ptr@VSession@@@std@@QEAA@XZ",
+        "??1?$UniquePtr@VLogin13aefa0@@@bnet@@QEAA@XZ",
+        "??1AsyncOperationProxy@bnet@@UEAA@XZ",
+        "??0Login13c8410@@QEAA@V?$shared_ptr@VSession@@@std@@PEBD1PEAVClientBase08@@AEBVCallbackQueues@@$$QEAV?$UniquePtr@V?$Callback@V?$UniquePtr@VAuthResult@Account@bnet@@@bnet@@VAuthenticationStatus@Account@2@@bnet@@@bnet@@@Z",
+        "?DeleteLogin_131d6f0@@YAXPEAVLogin13c8410@@@Z",
+        "??1?$UniquePtr@VLogin13c8410@@@bnet@@QEAA@XZ",
+        "??0Login13afaa0@@QEAA@V?$shared_ptr@VSession@@@std@@AEBUParams13238b0@@PEAVClientBase08@@AEBVCallbackQueues@@$$QEAV?$UniquePtr@V?$Callback@V?$UniquePtr@VAuthResult@Account@bnet@@@bnet@@VAuthenticationStatus@Account@2@@bnet@@@bnet@@@Z",
+        "?DeleteLogin_131d870@@YAXPEAVLogin13afaa0@@@Z",
+        "??1?$UniquePtr@VLogin13afaa0@@@bnet@@QEAA@XZ",
+        "?FailRequest_12da290@@YA?AVAsyncOperationProxy@bnet@@_K$$QEAV?$UniquePtr@V?$Callback@Uvoid_t@bnet_std@@VHttpResponseInfo@bnet@@@bnet@@@2@@Z",
+        "??0Operation13cb3d0@@QEAA@V?$shared_ptr@VSession@@@std@@AEBVCallbackQueues@@$$QEAV?$UniquePtr@V?$Callback@Uvoid_t@bnet_std@@VHttpResponseInfo@bnet@@@bnet@@@bnet@@@Z",
+        "?DeleteOperation_131d8b0@@YAXPEAVOperation13cb3d0@@@Z",
+        "??1?$UniquePtr@V?$Callback@Uvoid_t@bnet_std@@VHttpResponseInfo@bnet@@@bnet@@@bnet@@QEAA@XZ",
+        "??1?$UniquePtr@VOperation13cb3d0@@@bnet@@QEAA@XZ",
+        "??0Operation13b5100@@QEAA@V?$shared_ptr@VSession@@@std@@AEBVCallbackQueues@@$$QEAV?$UniquePtr@V?$Callback@Uvoid_t@bnet_std@@VHttpResponseInfo@bnet@@@bnet@@@bnet@@@Z",
+        "?DeleteOperation_131d7b0@@YAXPEAVOperation13b5100@@@Z",
+        "??1?$UniquePtr@VOperation13b5100@@@bnet@@QEAA@XZ"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,244 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "?RegisterKeywordNatives@@YAXAEAV?$BSTSmartPointer@VIVirtualMachine@BSScript@@@@@Z": {
+      "rva": 10576208,
+      "size": 714
+    },
+    "?g_memoryContext_tls_0x768@@3IA": {
+      "kind": "thread-local",
+      "tls_offset": 1896,
+      "size": null
+    },
+    "?g_memoryManagerState@@3IA": {
+      "rva": 57257112,
+      "size": null
+    },
+    "?g_memoryManager@@3VMemoryManager@@A": {
+      "rva": 57255952,
+      "size": null
+    },
+    "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z": {
+      "rva": 13494288,
+      "size": null
+    },
+    "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z": {
+      "rva": 13492816,
+      "size": null
+    },
+    "?Data_18457a8@@3QBDB": {
+      "rva": 25450408,
+      "size": null
+    },
+    "?Data_199a6d8@@3QBDB": {
+      "rva": 26846936,
+      "size": null
+    },
+    "??0NativeFunctionBase_a34130@@QEAA@PEBD0_NI@Z": {
+      "rva": 21668080,
+      "size": null
+    },
+    "??_7?$NativeFunction5_a16150@VBGSKeyword@@XPEAVBGSLocation@@PEAVTESObjectREFR@@PEAV3@II@@6B@": {
+      "rva": 26846368,
+      "size": null
+    },
+    "?SendStoryEvent@Keyword@papyrus@@SAXPEAVVM@@IPEAVBGSKeyword@@PEAVBGSLocation@@PEAVTESObjectREFR@@3HH@Z": {
+      "rva": 10575728,
+      "size": null
+    },
+    "?Find@Obja16b70@@SA?AVResulta16b70@@PEAVSourcea16b70@@@Z": {
+      "rva": 10578800,
+      "size": null
+    },
+    "?Find@Obj9fece0@@SA?AVResult9fece0@@PEAVSource9fece0@@@Z": {
+      "rva": 10480864,
+      "size": null
+    },
+    "?Data_199a6e8@@3QBDB": {
+      "rva": 26846952,
+      "size": null
+    },
+    "??_7?$NativeFunction5_a16150@VBGSKeyword@@_NPEAVBGSLocation@@PEAVTESObjectREFR@@PEAV3@II@@6B@": {
+      "rva": 26846560,
+      "size": null
+    },
+    "?SendStoryEventAndWait@Keyword@papyrus@@SA_NPEAVVM@@IPEAVBGSKeyword@@PEAVBGSLocation@@PEAVTESObjectREFR@@3HH@Z": {
+      "rva": 10575888,
+      "size": null
+    },
+    "??_7?$NativeLatentFunction5_a16150@VBGSKeyword@@_NPEAVBGSLocation@@PEAVTESObjectREFR@@PEAV3@II@@6B@": {
+      "rva": 26846752,
+      "size": null
+    },
+    "??1AutoMemContext@@QEAA@XZ": {
+      "rva": 1340448,
+      "size": null
+    },
+    "??3@YAXPEAX_K@Z": {
+      "rva": 22705212,
+      "size": null
+    },
+    "??1NativeFunctionBase_a34130@@UEAA@XZ": {
+      "rva": 21668672,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?RegisterKeywordNatives@@YAXAEAV?$BSTSmartPointer@VIVirtualMachine@BSScript@@@@@Z",
+        "rva": "0xa16150",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_memoryContext_tls_0x768@@3IA",
+        "tls_offset": "0x768",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from a tls: bind hint or the tls_0x<offset> name; the offset is the one the target code adds to the TLS block, the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_memoryManagerState@@3IA",
+        "rva": "0x369ac98",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_memoryManager@@3VMemoryManager@@A",
+        "rva": "0x369a810",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "rva": "0xcde810",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "rva": "0xcde250",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Data_18457a8@@3QBDB",
+        "rva": "0x18457a8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Data_199a6d8@@3QBDB",
+        "rva": "0x199a6d8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0NativeFunctionBase_a34130@@QEAA@PEBD0_NI@Z",
+        "rva": "0x14aa0f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7?$NativeFunction5_a16150@VBGSKeyword@@XPEAVBGSLocation@@PEAVTESObjectREFR@@PEAV3@II@@6B@",
+        "rva": "0x199a4a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SendStoryEvent@Keyword@papyrus@@SAXPEAVVM@@IPEAVBGSKeyword@@PEAVBGSLocation@@PEAVTESObjectREFR@@3HH@Z",
+        "rva": "0xa15f70",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Find@Obja16b70@@SA?AVResulta16b70@@PEAVSourcea16b70@@@Z",
+        "rva": "0xa16b70",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Find@Obj9fece0@@SA?AVResult9fece0@@PEAVSource9fece0@@@Z",
+        "rva": "0x9fece0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Data_199a6e8@@3QBDB",
+        "rva": "0x199a6e8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7?$NativeFunction5_a16150@VBGSKeyword@@_NPEAVBGSLocation@@PEAVTESObjectREFR@@PEAV3@II@@6B@",
+        "rva": "0x199a560",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SendStoryEventAndWait@Keyword@papyrus@@SA_NPEAVVM@@IPEAVBGSKeyword@@PEAVBGSLocation@@PEAVTESObjectREFR@@3HH@Z",
+        "rva": "0xa16010",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7?$NativeLatentFunction5_a16150@VBGSKeyword@@_NPEAVBGSLocation@@PEAVTESObjectREFR@@PEAV3@II@@6B@",
+        "rva": "0x199a620",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1AutoMemContext@@QEAA@XZ",
+        "rva": "0x147420",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??3@YAXPEAX_K@Z",
+        "rva": "0x15a743c",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1NativeFunctionBase_a34130@@UEAA@XZ",
+        "rva": "0x14aa340",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

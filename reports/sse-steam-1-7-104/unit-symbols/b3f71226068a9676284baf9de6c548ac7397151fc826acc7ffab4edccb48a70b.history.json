@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/b3f71226068a9676284baf9de6c548ac7397151fc826acc7ffab4edccb48a70b.json",
+  "versions": [
+    {
+      "sha256": "b3f71226068a9676284baf9de6c548ac7397151fc826acc7ffab4edccb48a70b",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "??0MovementArbiterNames_79beb0@@QEAA@XZ",
+        "??0MovementArbiterNames_79bf70@@QEAA@XZ",
+        "??0ArrayCount9af0d0@@QEAA@XZ",
+        "?instance@?$SelfRegistering79beb0@VMovementArbiterNames_79beb0@@@@2PEAVMovementArbiterNames_79beb0@@EA",
+        "?PathManagerArbiter@MovementTypeNames79beb0@@SAAEBVBSFixedString@@XZ",
+        "?Add@?$SmallNameArray79beb0@$07@@QEAAIAEBVBSFixedString@@@Z",
+        "?PlannerArbiter@MovementTypeNames79beb0@@SAAEBVBSFixedString@@XZ",
+        "?VirtualPathFollower@MovementTypeNames79beb0@@SAAEBVBSFixedString@@XZ",
+        "?Add@?$SmallNameArray79beb0@$0CA@@@QEAAIAEBVBSFixedString@@@Z",
+        "??1MovementArbiterLists79beb0@@QEAA@XZ",
+        "??1?$SelfRegistering79beb0@VMovementArbiterNames_79beb0@@@@QEAA@XZ",
+        "??1?$SmallNameArray79beb0@$07@@QEAA@XZ",
+        "?instance@?$SelfRegistering79beb0@VMovementArbiterNames_79bf70@@@@2PEAVMovementArbiterNames_79bf70@@EA",
+        "?PathFollowerFlight@MovementTypeNames79beb0@@SAAEBVBSFixedString@@XZ",
+        "??1?$SelfRegistering79beb0@VMovementArbiterNames_79bf70@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

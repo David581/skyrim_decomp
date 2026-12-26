@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/29f75c14a8913037217f76894f3dd653c24b255da9f373d7a01c176e434308c9.json",
+  "versions": [
+    {
+      "sha256": "29f75c14a8913037217f76894f3dd653c24b255da9f373d7a01c176e434308c9",
+      "base": null,
+      "added": [
+        "?Function988600@@YAXXZ",
+        "?g_state31a5720@@3PEAUState31a5720@@EA",
+        "?g_player3230778@@3PEAVPlayerCharacter@@EA",
+        "?Function75e150@PlayerCharacter@@QEBA_NXZ",
+        "?g_playerHandle3230774@@3VBSPointerHandle@@A",
+        "?g_refrDispatcher31df410@@3PEAURefrDispatcher@@EA",
+        "?Function5503f0@RefrDispatcher@@QEAA_NPEAVBSPointerHandle@@@Z",
+        "?g_playerCamera31a5478@@3PEAVPlayerCamera@@EA",
+        "?HasFurnitureCameraStateNowOrQueued@PlayerCamera@@QEBA_NXZ",
+        "?g_prefSetting20bc7d0@@3V?$SettingT@VINIPrefSettingCollection@@@@A",
+        "?g_saveLoadManager3223e60@@3PEAVBGSSaveLoadManager@@EA",
+        "?IsAutosaveDue@BGSSaveLoadManager@@QEBA_NXZ",
+        "?Function75d3c0@PlayerCharacter@@QEAA_NXZ",
+        "?g_setting20ac4f8@@3V?$SettingT@VGameSettingCollection@@@@A",
+        "?g_flag3258ab0@@3_NA",
+        "?ShowNotification991a30@@YAXPEBD0_N@Z",
+        "?g_interfaceStrings21a05c8@@3PEAVInterfaceStrings@@EA",
+        "?g_uiMessageQueue21a05c0@@3PEAVUIMessageQueue@@EA",
+        "?AddMessage@UIMessageQueue@@QEAAXAEBVBSFixedString@@W4UI_MESSAGE_TYPE@@PEAVIUIMessageData@@@Z"
+      ]
+    }
+  ]
+}

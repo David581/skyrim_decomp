@@ -1,0 +1,232 @@
+{
+  "build": {
+    "added_flags": [
+      "/showIncludes"
+    ],
+    "claim": "Build facts are self-reported by each compile host (tools/verifier/unit_build.py build record). tools/check.py verifies only that they are present and consistent with the runs and the translation unit.",
+    "cleared_environment": [
+      "CL",
+      "EXTERNAL_INCLUDE",
+      "INCLUDE",
+      "LIB",
+      "LIBPATH",
+      "_CL_"
+    ],
+    "hosts": {
+      "mac-wine": {
+        "command_flags": [
+          "/nologo",
+          "/c",
+          "/O2",
+          "/MD",
+          "/GS-",
+          "/EHsc",
+          "/GR",
+          "/fp:precise",
+          "/Gy",
+          "/showIncludes"
+        ],
+        "object_sha256": "6c93d776cfcf56f6718cc6749f5d19fde84e351e812bbfdbd0d1c6c6345a52e3",
+        "opened_equals_closure": true,
+        "repository_files_opened": [
+          "reconstruction/skyrim_shared/extradata/ExtraDataList_164c80.h",
+          "reconstruction/skyrim_shared/quest/TESQuestTarget_3e2be0.cpp",
+          "reconstruction/skyrim_shared/quest/TESQuestTarget_3e2be0.h",
+          "reconstruction/skyrim_shared/refs/BSPointerHandleLock.h",
+          "reconstruction/skyrim_shared/refs/BSPointerHandleLookup.h"
+        ]
+      }
+    }
+  },
+  "ci_confirmation": {
+    "base_sha": "ae134c4d2932afc2b3db29b30dec8c99ef961511",
+    "build_id": "sse-steam-1-7-104",
+    "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
+    "conclusion": "success",
+    "event": "pull_request",
+    "first_host": {
+      "host_id": "mac-wine",
+      "loader": "wine",
+      "machine": "maintainer-mac",
+      "os": "macos"
+    },
+    "head_sha": "aa37c5633218bcc60d81a59dcf6ab7d5a90de1c4",
+    "host_id": "github-windows-native",
+    "job": "hash",
+    "kind": "pr-check-hash",
+    "layout_sha256": "2543cbbe5361e02a18ffe90af40d802343bbfec4e2864afe44407e68d3edd686",
+    "loader": "native",
+    "machine": "github-hosted-windows",
+    "map_status": "pass",
+    "normalized_sha256": "f7a63e098e0e062d143e72980b0a87d1ce70c8767082fe6e3edfcfab074fe58a",
+    "os": "windows",
+    "recipe_sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838",
+    "result": "hash-match",
+    "run_attempt": 1,
+    "run_id": 51858399867,
+    "rva": "0x3e2be0",
+    "schema": 2,
+    "source_sha256": "bec4940b1e50bb7a2b5971afbe3b141283d57cea3a7ddad0bed2f95479eef983",
+    "status": "pass",
+    "symbols": [
+      "?GetTargetReference@TESQuestTarget@@QEBA?AV?$BSPointerHandle@VTESObjectREFR@@@@_NPEAVTESQuest@@@Z"
+    ],
+    "target": {
+      "extraction": "linked-reference-inference",
+      "layout_sha256": "2543cbbe5361e02a18ffe90af40d802343bbfec4e2864afe44407e68d3edd686",
+      "normalized_sha256": "f7a63e098e0e062d143e72980b0a87d1ce70c8767082fe6e3edfcfab074fe58a",
+      "rva": 4074464,
+      "size": 252
+    },
+    "toolset": "MATCH",
+    "unit": "reconstruction/skyrim_shared/quest/TESQuestTarget_3e2be0.cpp",
+    "workflow": ".github/workflows/pr-check.yml"
+  },
+  "drafter_model": "claude-opus-5-5",
+  "function_id": "sse-steam-1-7-104-0x3e2be0",
+  "match_record_schema": 2,
+  "notes": [
+    "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
+  ],
+  "recipe": {
+    "path": "reconstruction/recipes/msvc-19.16.27054-o2.json",
+    "sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838"
+  },
+  "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
+  "runs": [
+    {
+      "compared_on": "mac-wine",
+      "compiled_on": "mac-wine",
+      "report": {
+        "acceptance": "not-evaluated",
+        "candidate": {
+          "code_section_sha256": "ba82215d76cd2ab84048f93c446504b334532a3844b3c07a2b42e534722e19f8",
+          "code_sections": 4,
+          "object_sha256": "6c93d776cfcf56f6718cc6749f5d19fde84e351e812bbfdbd0d1c6c6345a52e3"
+        },
+        "comparator": {
+          "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
+          "version": "0.6.1-runtime"
+        },
+        "contract_version": 2,
+        "coverage": {
+          "aliases_declared": [],
+          "code_bytes_by_reference": 20,
+          "code_bytes_exact": 232,
+          "code_bytes_total": 252,
+          "eh": {
+            "bytes": 148,
+            "handlers": {
+              "__CxxFrameHandler3": 1
+            },
+            "int_fields": 17,
+            "ref_fields": 17,
+            "structures": {
+              "funcinfo": 1,
+              "ip_to_state": 6,
+              "unwind_map_entry": 5
+            },
+            "type_names_compared": 0
+          },
+          "funclet_bytes_by_reference": 12,
+          "funclet_bytes_exact": 24,
+          "funclet_bytes_total": 36,
+          "funclet_end_evidence": {
+            "compared-code": 2,
+            "funclet-entry": 1
+          },
+          "funclet_ranges": [
+            [
+              23385964,
+              12
+            ],
+            [
+              23385976,
+              12
+            ],
+            [
+              23385988,
+              12
+            ]
+          ],
+          "funclet_sections": 3,
+          "relocations_by_type": {
+            "REL32": 8
+          },
+          "runtime_actions": [
+            {
+              "iat_rva": 24939104,
+              "import": "__std_terminate",
+              "module": "vcruntime140.dll",
+              "rva": 22714318,
+              "size": 6,
+              "symbol": "__std_terminate"
+            }
+          ],
+          "self_rva_fields": 0,
+          "unwind": "covered",
+          "unwind_bytes_exact": 12,
+          "unwind_chained_entries": 0,
+          "unwind_entries": 1
+        },
+        "detail": "all contract v2 checks passed",
+        "function": {
+          "build_id": "sse-steam-1-7-104",
+          "rva": 4074464,
+          "size": 252,
+          "symbol": "?GetTargetReference@TESQuestTarget@@QEBA?AV?$BSPointerHandle@VTESObjectREFR@@@@_NPEAVTESQuest@@@Z"
+        },
+        "reason": "all-checks-passed",
+        "recipe": {
+          "compiler_binary_sha256": "5d118b3d66dd574616ea5be3b74d20793a4f37a0fa067cf09c52388a8c492e7e",
+          "compiler_version": "19.16.27054 for x64 (toolset dir 14.16.27023, VS 2017 15.9.85 manifest)",
+          "flags": [
+            "/nologo",
+            "/c",
+            "/O2",
+            "/MD",
+            "/GS-",
+            "/EHsc",
+            "/GR",
+            "/fp:precise",
+            "/Gy"
+          ],
+          "recipe_sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838"
+        },
+        "report_schema": 1,
+        "result": "pass",
+        "source": {
+          "path": "reconstruction/skyrim_shared/quest/TESQuestTarget_3e2be0.cpp",
+          "source_revision": "bec4940b1e50bb7a2b5971afbe3b141283d57cea3a7ddad0bed2f95479eef983"
+        },
+        "symbol_map_sha256": "bda51b129d4d82df9d462ac8628b38aaa12f968576481154af53d90bbc5e0a99",
+        "target": {
+          "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
+          "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
+        },
+        "task_id": "sse-steam-1-7-104-0x3e2be0"
+      }
+    }
+  ],
+  "source": {
+    "compiled": "reconstruction/skyrim_shared/quest/TESQuestTarget_3e2be0.cpp",
+    "digest": "bec4940b1e50bb7a2b5971afbe3b141283d57cea3a7ddad0bed2f95479eef983",
+    "digest_method": "tu-sha256-v2",
+    "translation_unit": [
+      "reconstruction/skyrim_shared/extradata/ExtraDataList_164c80.h",
+      "reconstruction/skyrim_shared/quest/TESQuestTarget_3e2be0.cpp",
+      "reconstruction/skyrim_shared/quest/TESQuestTarget_3e2be0.h",
+      "reconstruction/skyrim_shared/refs/BSPointerHandleLock.h",
+      "reconstruction/skyrim_shared/refs/BSPointerHandleLookup.h"
+    ]
+  },
+  "submitter": "computergiraffics",
+  "symbol_map": {
+    "path": "reports/sse-steam-1-7-104/unit-symbols/bda51b129d4d82df9d462ac8628b38aaa12f968576481154af53d90bbc5e0a99.json",
+    "sha256": "bda51b129d4d82df9d462ac8628b38aaa12f968576481154af53d90bbc5e0a99"
+  },
+  "toolchain_pin": {
+    "path": "tools/verifier/pinned.sha256",
+    "sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf"
+  }
+}

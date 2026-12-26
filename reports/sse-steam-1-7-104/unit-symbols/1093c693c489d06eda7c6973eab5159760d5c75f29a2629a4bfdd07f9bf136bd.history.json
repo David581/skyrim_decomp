@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/1093c693c489d06eda7c6973eab5159760d5c75f29a2629a4bfdd07f9bf136bd.json",
+  "versions": [
+    {
+      "sha256": "1093c693c489d06eda7c6973eab5159760d5c75f29a2629a4bfdd07f9bf136bd",
+      "base": null,
+      "added": [
+        "?Functione5a660@@YAPEAUOwner_e5a660@@PEAU1@I@Z",
+        "?Release@GRefCountImpl@@QEAAXXZ",
+        "?g_pool_e5a660@@3PEAUPool_e5a660@@EA",
+        "??1TableStoreLeafcf3100@@UEAA@XZ",
+        "?dispose_e5a660@@YAXPEAUOwner_e5a660@@I@Z"
+      ]
+    }
+  ]
+}

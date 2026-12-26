@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/028ce8269b3f9ee8f17fa1d423b86c58c08b792806723311c254caad0e6a2356.json",
+  "versions": [
+    {
+      "sha256": "028ce8269b3f9ee8f17fa1d423b86c58c08b792806723311c254caad0e6a2356",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?RegisterSpellNatives@@YAXAEAV?$BSTSmartPointer@VIVirtualMachine@BSScript@@@@@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "?Data_17e3600@@3QBDB",
+        "?Data_184cda4@@3QBDB",
+        "??0NativeFunctionBase_a1b7d0@@QEAA@PEBD0_NI@Z",
+        "??_7?$NativeFunction2_a33140@VSpellItem@@_NPEAVTESObjectREFR@@PEAV2@@@6B@",
+        "?Cast@SPELL@papyrus@@SA_NPEAVVM@@IPEAVSpellItem@@PEAVTESObjectREFR@@2@Z",
+        "?Find@Obj9fece0@@SA?AVResult9fece0@@PEAVSource9fece0@@@Z",
+        "??_7?$NativeLatentFunction2_a33140@VSpellItem@@XPEAVTESObjectREFR@@PEAV2@@@6B@",
+        "?Data_19a3718@@3QBDB",
+        "??_7?$NativeFunction3_a33140@VSpellItem@@_NPEAVTESObjectREFR@@PEAVActor@@PEAV2@@@6B@",
+        "?RemoteCast@SPELL@papyrus@@SA_NPEAVVM@@IPEAVSpellItem@@PEAVTESObjectREFR@@PEAVActor@@2@Z",
+        "??1ObjectTypeInfo@BSScript@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z",
+        "??_7?$NativeLatentFunction3_a33140@VSpellItem@@XPEAVTESObjectREFR@@PEAVActor@@PEAV2@@@6B@",
+        "?kIsHostileName_1999858@@3QBDB",
+        "??_7?$NativeFunction0_a1b7d0@VSpellItem@@_N@@6B@",
+        "?Functiona33f30@@YA_NPEAVNativeVMa33f30@@IPEBUHosta33f30@@@Z",
+        "??_7?$NativeFunction0_a1b7d0@VSpellItem@@X@@6B@",
+        "?Data_19a3728@@3QBDB",
+        "?Functiona33f40@@YAXPEAVVM@@IPEAVSpellItem@@@Z",
+        "?Data_19a3730@@3QBDB",
+        "?Functiona33f50@@YAXPEAVNativeVMa33f50@@IPEAVHosta33f50@@@Z",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??1NativeFunctionBase_a1b7d0@@UEAA@XZ",
+        "??1?$BSTSmartPointer@VObjectTypeInfo@BSScript@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__xmm@3f8000003f8000003f8000003f800000": {
+      "rva": 25334848,
+      "size": null
+    },
+    "??0hkbRagdollDriver@@QEAA@PEAX_N@Z": {
+      "rva": 11299120,
+      "size": 197
+    },
+    "??_7hkbRagdollDriver@@6B@": {
+      "rva": 27002800,
+      "size": null
+    },
+    "?g_vector19ba510@@3UhkVector4@@B": {
+      "rva": 26977552,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__xmm@3f8000003f8000003f8000003f800000",
+        "rva": "0x1829440",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0hkbRagdollDriver@@QEAA@PEAX_N@Z",
+        "rva": "0xac6930",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7hkbRagdollDriver@@6B@",
+        "rva": "0x19c07b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_vector19ba510@@3UhkVector4@@B",
+        "rva": "0x19ba510",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

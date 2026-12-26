@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/880398e3ba3cd05662f6f37ea6eaf11bd6f8a3a18722126eaf5cdd627061d243.json",
+  "versions": [
+    {
+      "sha256": "880398e3ba3cd05662f6f37ea6eaf11bd6f8a3a18722126eaf5cdd627061d243",
+      "base": null,
+      "added": [
+        "?SaveBinary@NiPSysCollider@@UEAAXAEAVNiStream@@@Z",
+        "?SaveBinary@NiObject@@UEAAXAEAVNiStream@@@Z"
+      ]
+    }
+  ]
+}

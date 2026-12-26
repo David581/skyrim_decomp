@@ -1,0 +1,89 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "__std_terminate": {
+      "rva": 22714318,
+      "size": 6
+    },
+    "?QueueMorphJobs_43a3b0@BSFaceGenNiNode_43a3b0@@SAXPEAUJobList_43a3b0@@@Z": {
+      "rva": 4432816,
+      "size": 255
+    },
+    "?g_pendingMorphJobs_31e76b8@@3UMorphJobArray_43a3b0@@A": {
+      "rva": 52328120,
+      "size": null
+    },
+    "?RunMorphJob_43a900@@YAXPEAUMorphJob_43a3b0@@@Z": {
+      "rva": 4434176,
+      "size": null
+    },
+    "?QueueJob_ebb070@JobList_43a3b0@@QEAAXP6AXPEAUMorphJob_43a3b0@@@Z0I@Z": {
+      "rva": 15446128,
+      "size": null
+    },
+    "??1MorphJobPtr_43a3b0@@QEAA@XZ": {
+      "rva": 2223136,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__std_terminate",
+        "rva": "0x15a97ce",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?QueueMorphJobs_43a3b0@BSFaceGenNiNode_43a3b0@@SAXPEAUJobList_43a3b0@@@Z",
+        "rva": "0x43a3b0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_pendingMorphJobs_31e76b8@@3UMorphJobArray_43a3b0@@A",
+        "rva": "0x31e76b8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?RunMorphJob_43a900@@YAXPEAUMorphJob_43a3b0@@@Z",
+        "rva": "0x43a900",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?QueueJob_ebb070@JobList_43a3b0@@QEAAXP6AXPEAUMorphJob_43a3b0@@@Z0I@Z",
+        "rva": "0xebb070",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1MorphJobPtr_43a3b0@@QEAA@XZ",
+        "rva": "0x21ec20",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

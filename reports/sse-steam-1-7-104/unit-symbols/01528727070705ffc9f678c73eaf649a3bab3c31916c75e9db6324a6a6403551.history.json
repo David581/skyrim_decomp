@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/01528727070705ffc9f678c73eaf649a3bab3c31916c75e9db6324a6a6403551.json",
+  "versions": [
+    {
+      "sha256": "01528727070705ffc9f678c73eaf649a3bab3c31916c75e9db6324a6a6403551",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?EnsureScaleCount@BSGrassShaderProperty_151dbf0@@QEAAXI@Z",
+        "??_7?$BSTArrayAllocatorFunctor@VBSTArrayHeapAllocator@@@@6B@",
+        "?SetAllocSize_ce0c10@@YA_NPEAVBSTArrayBase@@AEBVIAllocatorFunctor@1@III@Z",
+        "??1?$BSTArrayAllocatorFunctor@VBSTArrayHeapAllocator@@@@UEAA@XZ"
+      ]
+    }
+  ]
+}

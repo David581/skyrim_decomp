@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/138b015354af8daf29f53e13073b60799be93db6e1c9d2e0aed9de8e0450104d.json",
+  "versions": [
+    {
+      "sha256": "138b015354af8daf29f53e13073b60799be93db6e1c9d2e0aed9de8e0450104d",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function12002f0@BSPathingLOSGridMap@@QEAAXAEBVBSPathingLocation@@M@Z",
+        "?LockForWrite@BSReadWriteLock@@QEAAXXZ",
+        "??4BSPathingLocation@@QEAAAEAV0@AEBV0@@Z",
+        "??0BSTArrayBase@@QEAA@XZ",
+        "?g_instance31eccb8@@3PEAVBSPathingCellManager@@EA",
+        "?Function12010e0@BSPathingLOSGridMap@@QEAA_NAEAV?$BSScrapArray@V?$BSTSmartPointer@VBSNavmesh@@@@@@@Z",
+        "?UnlockForWrite@BSReadWriteLock@@QEAAXXZ",
+        "?Deallocate@BSScrapArrayAllocator@@QEAAXXZ",
+        "??1BSTArrayBase@@QEAA@XZ",
+        "??1?$BSScrapArray@V?$BSTSmartPointer@VBSNavmesh@@@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

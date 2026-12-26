@@ -1,0 +1,331 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__imp_DeleteCriticalSection": {
+      "rva": 24937032,
+      "size": null
+    },
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "__std_terminate": {
+      "rva": 22714318,
+      "size": 6
+    },
+    "??1Actor@@UEAA@XZ": {
+      "rva": 6753824,
+      "size": 483
+    },
+    "??_GActor@@UEAAPEAXI@Z": {
+      "rva": 7062752,
+      "size": 522
+    },
+    "??_7Actor@@6BTESForm@@@": {
+      "rva": 26326344,
+      "size": null
+    },
+    "??_7Actor@@6BBSHandleRefObject@@@": {
+      "rva": 26328720,
+      "size": null
+    },
+    "??_7Actor@@6B?$BSTEventSink@VBSAnimationGraphEvent@@@@@": {
+      "rva": 26328744,
+      "size": null
+    },
+    "??_7Actor@@6BIAnimationGraphManagerHolder@@@": {
+      "rva": 26328768,
+      "size": null
+    },
+    "??_7Actor@@6BMagicTarget@@@": {
+      "rva": 26328928,
+      "size": null
+    },
+    "??_7Actor@@6BActorValueOwner@@@": {
+      "rva": 26329032,
+      "size": null
+    },
+    "??_7Actor@@6BActorState@@@": {
+      "rva": 26329112,
+      "size": null
+    },
+    "??_7Actor@@6B?$BSTEventSink@VBSTransformDeltaEvent@@@@@": {
+      "rva": 26329296,
+      "size": null
+    },
+    "??_7Actor@@6B?$BSTEventSink@VbhkCharacterMoveFinishEvent@@@@@": {
+      "rva": 26329320,
+      "size": null
+    },
+    "??_7Actor@@6BIPostAnimationChannelUpdateFunctor@@@": {
+      "rva": 26329344,
+      "size": null
+    },
+    "?Predestroy@Actor@@QEAAXXZ": {
+      "rva": 6754320,
+      "size": null
+    },
+    "??1BipedAnim@@QEAA@XZ": {
+      "rva": 2194736,
+      "size": null
+    },
+    "??3@YAXPEAX_K@Z": {
+      "rva": 22705212,
+      "size": null
+    },
+    "??1Host6e2bc0@@QEAA@XZ": {
+      "rva": 7220160,
+      "size": null
+    },
+    "?Free@?$BSTSmallArrayHeapAllocator@$07@@QEAAXXZ": {
+      "rva": 13510912,
+      "size": null
+    },
+    "??1BSTArrayBase@@QEAA@XZ": {
+      "rva": 13503648,
+      "size": null
+    },
+    "??1IPostAnimationChannelUpdateFunctor@@UEAA@XZ": {
+      "rva": 12327680,
+      "size": null
+    },
+    "??_7?$BSTEventSink@VbhkCharacterMoveFinishEvent@@@@6B@": {
+      "rva": 26326320,
+      "size": null
+    },
+    "??_7?$BSTEventSink@VBSTransformDeltaEvent@@@@6B@": {
+      "rva": 26326296,
+      "size": null
+    },
+    "??_7IMovementState@@6B@": {
+      "rva": 26326088,
+      "size": null
+    },
+    "??1IMovementInterface@@UEAA@XZ": {
+      "rva": 18964384,
+      "size": null
+    },
+    "??_7ActorValueOwner@@6B@": {
+      "rva": 25552592,
+      "size": null
+    },
+    "??1MagicTarget@@UEAA@XZ": {
+      "rva": 6098272,
+      "size": null
+    },
+    "??1TESObjectREFR@@UEAA@XZ": {
+      "rva": 3004128,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__imp_DeleteCriticalSection",
+        "rva": "0x17c8248",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__std_terminate",
+        "rva": "0x15a97ce",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1Actor@@UEAA@XZ",
+        "rva": "0x670e20",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_GActor@@UEAAPEAXI@Z",
+        "rva": "0x6bc4e0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7Actor@@6BTESForm@@@",
+        "rva": "0x191b548",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7Actor@@6BBSHandleRefObject@@@",
+        "rva": "0x191be90",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7Actor@@6B?$BSTEventSink@VBSAnimationGraphEvent@@@@@",
+        "rva": "0x191bea8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7Actor@@6BIAnimationGraphManagerHolder@@@",
+        "rva": "0x191bec0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7Actor@@6BMagicTarget@@@",
+        "rva": "0x191bf60",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7Actor@@6BActorValueOwner@@@",
+        "rva": "0x191bfc8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7Actor@@6BActorState@@@",
+        "rva": "0x191c018",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7Actor@@6B?$BSTEventSink@VBSTransformDeltaEvent@@@@@",
+        "rva": "0x191c0d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7Actor@@6B?$BSTEventSink@VbhkCharacterMoveFinishEvent@@@@@",
+        "rva": "0x191c0e8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7Actor@@6BIPostAnimationChannelUpdateFunctor@@@",
+        "rva": "0x191c100",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Predestroy@Actor@@QEAAXXZ",
+        "rva": "0x671010",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1BipedAnim@@QEAA@XZ",
+        "rva": "0x217d30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??3@YAXPEAX_K@Z",
+        "rva": "0x15a743c",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1Host6e2bc0@@QEAA@XZ",
+        "rva": "0x6e2bc0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Free@?$BSTSmallArrayHeapAllocator@$07@@QEAAXXZ",
+        "rva": "0xce2900",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1BSTArrayBase@@QEAA@XZ",
+        "rva": "0xce0ca0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1IPostAnimationChannelUpdateFunctor@@UEAA@XZ",
+        "rva": "0xbc1b00",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7?$BSTEventSink@VbhkCharacterMoveFinishEvent@@@@6B@",
+        "rva": "0x191b530",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7?$BSTEventSink@VBSTransformDeltaEvent@@@@6B@",
+        "rva": "0x191b518",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7IMovementState@@6B@",
+        "rva": "0x191b448",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1IMovementInterface@@UEAA@XZ",
+        "rva": "0x1215fa0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7ActorValueOwner@@6B@",
+        "rva": "0x185e6d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1MagicTarget@@UEAA@XZ",
+        "rva": "0x5d0d60",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1TESObjectREFR@@UEAA@XZ",
+        "rva": "0x2dd6e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

@@ -1,0 +1,320 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "__std_terminate": {
+      "rva": 22714318,
+      "size": 6
+    },
+    "?Insert@NiBezRotKey_f8f310@@KA_NMPEAPEAVNiAnimationKey@@PEAI@Z": {
+      "rva": 16316128,
+      "size": 464
+    },
+    "?Insert@NiStepFloatKey_f92840@@KA_NMPEAPEAVNiAnimationKey@@PEAI@Z": {
+      "rva": 16329744,
+      "size": 420
+    },
+    "?Insert@NiStepPosKey_f92ec0@@KA_NMPEAPEAVNiAnimationKey@@PEAI@Z": {
+      "rva": 16331440,
+      "size": 466
+    },
+    "?Insert@NiStepRotKey_f93630@@KA_NMPEAPEAVNiAnimationKey@@PEAI@Z": {
+      "rva": 16333312,
+      "size": 464
+    },
+    "?Functionf60810@@YA_NMPEBXIPEAIE@Z": {
+      "rva": 16123920,
+      "size": null
+    },
+    "?g_memoryManagerState@@3IA": {
+      "rva": 57257112,
+      "size": null
+    },
+    "?g_memoryManager@@3VMemoryManager@@A": {
+      "rva": 57255952,
+      "size": null
+    },
+    "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z": {
+      "rva": 13494288,
+      "size": null
+    },
+    "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z": {
+      "rva": 13492816,
+      "size": null
+    },
+    "??1NiBezRotKey@@QEAA@XZ": {
+      "rva": 16317088,
+      "size": null
+    },
+    "??0NiBezRotKey@@QEAA@XZ": {
+      "rva": 16317040,
+      "size": null
+    },
+    "??_L@YAXPEAX_K1P6AX0@Z2@Z": {
+      "rva": 22708164,
+      "size": null
+    },
+    "memcpy": {
+      "rva": 22714348,
+      "size": null
+    },
+    "?Functionf6fa90@NiRotKey_f8f6e0@@SAXPEAUNiQuaternion@@MPEAVNiAnimationKey@@W4KeyType@3@IE@Z": {
+      "rva": 16186000,
+      "size": null
+    },
+    "??_M@YAXPEAX_K1P6AX0@Z@Z": {
+      "rva": 22707804,
+      "size": null
+    },
+    "??_V@YAXPEAX_K@Z": {
+      "rva": 22708048,
+      "size": null
+    },
+    "?FillDerivedVals@NiBezRotKey_f8f310@@KAXPEAVNiAnimationKey@@IE@Z": {
+      "rva": 16316784,
+      "size": null
+    },
+    "??1NiStepFloatKey@@QEAA@XZ": {
+      "rva": 16330272,
+      "size": null
+    },
+    "??0NiStepFloatKey@@QEAA@XZ": {
+      "rva": 16330256,
+      "size": null
+    },
+    "?GenInterpDefault@NiFloatKey_f8f6e0@@SAMMPEAVNiAnimationKey@@W4KeyType@2@IE@Z": {
+      "rva": 16182912,
+      "size": null
+    },
+    "??1NiStepPosKey@@QEAA@XZ": {
+      "rva": 16332144,
+      "size": null
+    },
+    "??0NiStepPosKey@@QEAA@XZ": {
+      "rva": 16332128,
+      "size": null
+    },
+    "?GenInterpDefault@NiPosKey_f8f6e0@@SAXPEAUNiPoint3@@MPEAVNiPosKey@@W4KeyType@NiAnimationKey@@IE@Z": {
+      "rva": 16188224,
+      "size": null
+    },
+    "??1NiStepRotKey@@QEAA@XZ": {
+      "rva": 16333904,
+      "size": null
+    },
+    "??0NiStepRotKey@@QEAA@XZ": {
+      "rva": 16333856,
+      "size": null
+    },
+    "?FillDerivedVals@NiRotKey_f6f3f0@@KAXPEAVNiAnimationKey@@IE@Z": {
+      "rva": 16184944,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__std_terminate",
+        "rva": "0x15a97ce",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Insert@NiBezRotKey_f8f310@@KA_NMPEAPEAVNiAnimationKey@@PEAI@Z",
+        "rva": "0xf8f6e0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Insert@NiStepFloatKey_f92840@@KA_NMPEAPEAVNiAnimationKey@@PEAI@Z",
+        "rva": "0xf92c10",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Insert@NiStepPosKey_f92ec0@@KA_NMPEAPEAVNiAnimationKey@@PEAI@Z",
+        "rva": "0xf932b0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Insert@NiStepRotKey_f93630@@KA_NMPEAPEAVNiAnimationKey@@PEAI@Z",
+        "rva": "0xf93a00",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Functionf60810@@YA_NMPEBXIPEAIE@Z",
+        "rva": "0xf60810",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_memoryManagerState@@3IA",
+        "rva": "0x369ac98",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_memoryManager@@3VMemoryManager@@A",
+        "rva": "0x369a810",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "rva": "0xcde810",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "rva": "0xcde250",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1NiBezRotKey@@QEAA@XZ",
+        "rva": "0xf8faa0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0NiBezRotKey@@QEAA@XZ",
+        "rva": "0xf8fa70",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_L@YAXPEAX_K1P6AX0@Z2@Z",
+        "rva": "0x15a7fc4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "memcpy",
+        "rva": "0x15a97ec",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Functionf6fa90@NiRotKey_f8f6e0@@SAXPEAUNiQuaternion@@MPEAVNiAnimationKey@@W4KeyType@3@IE@Z",
+        "rva": "0xf6fa90",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_M@YAXPEAX_K1P6AX0@Z@Z",
+        "rva": "0x15a7e5c",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_V@YAXPEAX_K@Z",
+        "rva": "0x15a7f50",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?FillDerivedVals@NiBezRotKey_f8f310@@KAXPEAVNiAnimationKey@@IE@Z",
+        "rva": "0xf8f970",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1NiStepFloatKey@@QEAA@XZ",
+        "rva": "0xf92e20",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0NiStepFloatKey@@QEAA@XZ",
+        "rva": "0xf92e10",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GenInterpDefault@NiFloatKey_f8f6e0@@SAMMPEAVNiAnimationKey@@W4KeyType@2@IE@Z",
+        "rva": "0xf6ee80",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1NiStepPosKey@@QEAA@XZ",
+        "rva": "0xf93570",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0NiStepPosKey@@QEAA@XZ",
+        "rva": "0xf93560",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GenInterpDefault@NiPosKey_f8f6e0@@SAXPEAUNiPoint3@@MPEAVNiPosKey@@W4KeyType@NiAnimationKey@@IE@Z",
+        "rva": "0xf70340",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1NiStepRotKey@@QEAA@XZ",
+        "rva": "0xf93c50",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0NiStepRotKey@@QEAA@XZ",
+        "rva": "0xf93c20",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?FillDerivedVals@NiRotKey_f6f3f0@@KAXPEAVNiAnimationKey@@IE@Z",
+        "rva": "0xf6f670",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

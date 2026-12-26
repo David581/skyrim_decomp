@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/4a354a84b0ac439a4eaaaed204e17232013992c2f4d8d65956b6b29bcdd0f7b9.json",
+  "versions": [
+    {
+      "sha256": "4a354a84b0ac439a4eaaaed204e17232013992c2f4d8d65956b6b29bcdd0f7b9",
+      "base": null,
+      "added": [
+        "?ReleaseTextures@Clouds_40cce0@@QEAAXXZ",
+        "?Release_24dc20@Clouds_40cce0Object@@QEAAXXZ"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?LockAtWrite@StreamBuffer_f01d60@@QEAA?AW4ErrorCode_f01d60@@AEAPEAXAEAI_K@Z": {
+      "rva": 15736160,
+      "size": 424
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?LockAtWrite@StreamBuffer_f01d60@@QEAA?AW4ErrorCode_f01d60@@AEAPEAXAEAI_K@Z",
+        "rva": "0xf01d60",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

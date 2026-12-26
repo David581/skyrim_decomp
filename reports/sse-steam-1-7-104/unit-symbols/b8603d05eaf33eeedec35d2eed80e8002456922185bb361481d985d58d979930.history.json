@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/b8603d05eaf33eeedec35d2eed80e8002456922185bb361481d985d58d979930.json",
+  "versions": [
+    {
+      "sha256": "b8603d05eaf33eeedec35d2eed80e8002456922185bb361481d985d58d979930",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?VisitWornItemsForBiped@TESNPC_3c3fb0@@QEAAXPEAUTESObjectREFR_3c3fb0@@AEBUBipedAnimPtr_3c3fb0@@@Z",
+        "?GetInventoryChanges@TESObjectREFR_3c3fb0@@QEAAPEAUInventoryChanges_3c3fb0@@XZ",
+        "?Lookup_1ef880@TESForm_3c3fb0@@QEAAPEAXXZ",
+        "??_7WornItemVisitor_3c3fb0@@6B@",
+        "?VisitWornItems@InventoryChanges_3c3fb0@@QEAAXAEAUItemVisitor_3c3fb0@@@Z",
+        "??1BipedAnim_3c3fb0@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z",
+        "??1WornItemVisitor_3c3fb0@@UEAA@XZ"
+      ]
+    }
+  ]
+}

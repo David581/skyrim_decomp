@@ -1,0 +1,89 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "?Function_139a090@@YAPEAUResult_139a090@@PEAUOwner_139a090@@PEAU1@GGPEAX2@Z": {
+      "rva": 20553872,
+      "size": 245
+    },
+    "_Lock_shared_ptr_spin_lock": {
+      "rva": 22703862,
+      "size": null
+    },
+    "_Unlock_shared_ptr_spin_lock": {
+      "rva": 22703868,
+      "size": null
+    },
+    "?Fallback_139a090@Owner_139a090@@QEAAXPEAUResult_139a090@@PEAX1@Z": {
+      "rva": 20543472,
+      "size": null
+    },
+    "?Get_139a090@Impl_139a090@@QEAAXPEAUResult_139a090@@GGPEAX1@Z": {
+      "rva": 20556352,
+      "size": null
+    },
+    "??1?$shared_ptr@UImpl_139a090@@@std@@QEAA@XZ": {
+      "rva": 20517104,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function_139a090@@YAPEAUResult_139a090@@PEAUOwner_139a090@@PEAU1@GGPEAX2@Z",
+        "rva": "0x139a090",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "_Lock_shared_ptr_spin_lock",
+        "rva": "0x15a6ef6",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "_Unlock_shared_ptr_spin_lock",
+        "rva": "0x15a6efc",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Fallback_139a090@Owner_139a090@@QEAAXPEAUResult_139a090@@PEAX1@Z",
+        "rva": "0x13977f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Get_139a090@Impl_139a090@@QEAAXPEAUResult_139a090@@GGPEAX1@Z",
+        "rva": "0x139aa40",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$shared_ptr@UImpl_139a090@@@std@@QEAA@XZ",
+        "rva": "0x13910f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

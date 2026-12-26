@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/dbe1c55ee585db8db4b44f4f80c4e7e6aa9f970306fbdb6f89f89e3128365158.json",
+  "versions": [
+    {
+      "sha256": "dbe1c55ee585db8db4b44f4f80c4e7e6aa9f970306fbdb6f89f89e3128365158",
+      "base": null,
+      "added": [
+        "__imp_GetCurrentThreadId",
+        "?UpdateEffects@ProcessLists_784e70@@QEAAXM@Z",
+        "?Update_78a070@EffectList_784e70@@QEAAXAEBUEffectUpdate_784e70@@@Z",
+        "?g_updatingMagicEffects_3211920@@3_NA"
+      ]
+    }
+  ]
+}

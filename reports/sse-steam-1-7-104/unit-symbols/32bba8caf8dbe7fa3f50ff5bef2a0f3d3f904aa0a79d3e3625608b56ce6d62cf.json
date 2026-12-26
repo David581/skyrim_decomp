@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?Function5f18b0@@YA?AW4VisitResult_5f18b0@@AEBUEntryArray_5f18b0@@AEBUContext_5f18b0@@@Z": {
+      "rva": 6232240,
+      "size": 206
+    },
+    "?g_manager_31df408@@3PEAUMenuTopicManager_5f18b0@@EA": {
+      "rva": 52294664,
+      "size": null
+    },
+    "?Function5f1560@MenuTopicManager_5f18b0@@QEAAPEAXPEAUTopic_5f18b0@@PEAX_N@Z": {
+      "rva": 6231392,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?Function5f18b0@@YA?AW4VisitResult_5f18b0@@AEBUEntryArray_5f18b0@@AEBUContext_5f18b0@@@Z",
+        "rva": "0x5f18b0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_manager_31df408@@3PEAUMenuTopicManager_5f18b0@@EA",
+        "rva": "0x31df408",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function5f1560@MenuTopicManager_5f18b0@@QEAAPEAXPEAUTopic_5f18b0@@PEAX_N@Z",
+        "rva": "0x5f1560",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

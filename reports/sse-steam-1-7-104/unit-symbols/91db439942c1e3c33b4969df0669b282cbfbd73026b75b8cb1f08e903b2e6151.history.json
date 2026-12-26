@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/91db439942c1e3c33b4969df0669b282cbfbd73026b75b8cb1f08e903b2e6151.json",
+  "versions": [
+    {
+      "sha256": "91db439942c1e3c33b4969df0669b282cbfbd73026b75b8cb1f08e903b2e6151",
+      "base": null,
+      "added": [
+        "__imp_EnterCriticalSection",
+        "__imp_LeaveCriticalSection",
+        "?ReturnBlock@SmallBlockPool_eb0970@@QEAAXPEAE@Z",
+        "?ReturnBlock@SmallBlockPool3281568@@QEAAXPEAX_K@Z",
+        "?Functioneacd60@@YAXPEAX@Z"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/a94f8c14f7f9b01d7b8c473b5fc6282b2dac9fcfd5ab6722126507b7deb53467.json",
+  "versions": [
+    {
+      "sha256": "a94f8c14f7f9b01d7b8c473b5fc6282b2dac9fcfd5ab6722126507b7deb53467",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "??0NiPathInterpolator@@QEAA@PEAVNiPosData@@PEAVNiFloatData@@@Z",
+        "??0NiKeyBasedInterpolator@@QEAA@XZ",
+        "??_7NiPathInterpolator@@6B@",
+        "?kInvalidQuaternion@@3UNiQuaternion@@A",
+        "?kInvalidPoint3@@3UNiPoint3@@A",
+        "??1NiKeyBasedInterpolator@@UEAA@XZ",
+        "??1?$NiPointer@VNiPosData@@@@QEAA@XZ",
+        "??1?$NiPointer@VNiFloatData@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

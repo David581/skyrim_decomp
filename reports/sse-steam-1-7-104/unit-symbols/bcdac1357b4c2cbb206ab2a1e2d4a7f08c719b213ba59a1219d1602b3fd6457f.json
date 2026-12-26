@@ -1,0 +1,200 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__imp_TlsGetValue": {
+      "rva": 24937496,
+      "size": null
+    },
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "??0bhkOrientHingedBodyAction_10c00b0@@QEAA@PEAUbhkOrientHingedBodyActionCinfo@@@Z": {
+      "rva": 17563824,
+      "size": 306
+    },
+    "?g_memoryContext_tls_0x768@@3IA": {
+      "kind": "thread-local",
+      "tls_offset": 1896,
+      "size": null
+    },
+    "??0bhkRefObject@@QEAA@XZ": {
+      "rva": 17310992,
+      "size": null
+    },
+    "??_7bhkAction_10c00b0@@6B@": {
+      "rva": 25580328,
+      "size": null
+    },
+    "?g_bhkActionCount_3337a98@@3IA": {
+      "rva": 53705368,
+      "size": null
+    },
+    "??_7bhkUnaryAction_10c00b0@@6B@": {
+      "rva": 25580744,
+      "size": null
+    },
+    "?g_bhkUnaryActionCount_3337a50@@3IA": {
+      "rva": 53705296,
+      "size": null
+    },
+    "??_7bhkOrientHingedBodyAction_10c00b0@@6B@": {
+      "rva": 27857456,
+      "size": null
+    },
+    "?g_hkMemoryRouterTlsSlot@@3IA": {
+      "rva": 52799556,
+      "size": null
+    },
+    "??0hkOrientHingedBodyAction@@QEAA@PEAVhkpRigidBody@@AEBUhkVector4@@1MM_K@Z": {
+      "rva": 17752208,
+      "size": null
+    },
+    "?removeReference@hkpAction@@QEAAXXZ": {
+      "rva": 11151216,
+      "size": null
+    },
+    "?objectCount@bhkOrientHingedBodyAction_10c00b0@@2IA": {
+      "rva": 53709480,
+      "size": null
+    },
+    "??1bhkUnaryAction_10c00b0@@UEAA@XZ": {
+      "rva": 17370032,
+      "size": null
+    },
+    "??1AutoMemContext@@QEAA@XZ": {
+      "rva": 1340448,
+      "size": null
+    },
+    "??3hkOrientHingedBodyAction@@SAXPEAX_K@Z": {
+      "rva": 4166128,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__imp_TlsGetValue",
+        "rva": "0x17c8418",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0bhkOrientHingedBodyAction_10c00b0@@QEAA@PEAUbhkOrientHingedBodyActionCinfo@@@Z",
+        "rva": "0x10c00b0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_memoryContext_tls_0x768@@3IA",
+        "tls_offset": "0x768",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from a tls: bind hint or the tls_0x<offset> name; the offset is the one the target code adds to the TLS block, the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0bhkRefObject@@QEAA@XZ",
+        "rva": "0x1082510",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7bhkAction_10c00b0@@6B@",
+        "rva": "0x1865328",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_bhkActionCount_3337a98@@3IA",
+        "rva": "0x3337a98",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7bhkUnaryAction_10c00b0@@6B@",
+        "rva": "0x18654c8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_bhkUnaryActionCount_3337a50@@3IA",
+        "rva": "0x3337a50",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7bhkOrientHingedBodyAction_10c00b0@@6B@",
+        "rva": "0x1a91230",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_hkMemoryRouterTlsSlot@@3IA",
+        "rva": "0x325a844",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0hkOrientHingedBodyAction@@QEAA@PEAVhkpRigidBody@@AEBUhkVector4@@1MM_K@Z",
+        "rva": "0x10ee090",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?removeReference@hkpAction@@QEAAXXZ",
+        "rva": "0xaa2770",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?objectCount@bhkOrientHingedBodyAction_10c00b0@@2IA",
+        "rva": "0x3338aa8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1bhkUnaryAction_10c00b0@@UEAA@XZ",
+        "rva": "0x1090bb0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1AutoMemContext@@QEAA@XZ",
+        "rva": "0x147420",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??3hkOrientHingedBodyAction@@SAXPEAX_K@Z",
+        "rva": "0x3f91f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

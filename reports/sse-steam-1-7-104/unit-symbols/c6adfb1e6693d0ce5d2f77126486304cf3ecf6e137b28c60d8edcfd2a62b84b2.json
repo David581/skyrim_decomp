@@ -1,0 +1,155 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "?Function96b930@RaceSexMenu_96b930@@QEAAXXZ": {
+      "rva": 9877808,
+      "size": 285
+    },
+    "?g_player_96b930@@3PEAUPlayer_96b930@@EA": {
+      "rva": 52627320,
+      "size": null
+    },
+    "?EnableGraph_972110@@YAIAEAV?$BSTSmartPointer@VCountedObject@@@@@Z": {
+      "rva": 9904400,
+      "size": null
+    },
+    "?VisitGraphs_9723f0@@YAXPEAVCountedObject@@P6AIAEAV?$BSTSmartPointer@VCountedObject@@@@@Z@Z": {
+      "rva": 9905136,
+      "size": null
+    },
+    "?g_graphVariable_32584f8@@3VBSFixedString@@A": {
+      "rva": 52790520,
+      "size": null
+    },
+    "?g_unk_20bb860@@3MA": {
+      "rva": 34322528,
+      "size": null
+    },
+    "?SetGraphVariableFloat@GraphHolder_96b930@@QEAA_NAEBVBSFixedString@@M@Z": {
+      "rva": 5584288,
+      "size": null
+    },
+    "??_7ThumbstickEvent@@6B@": {
+      "rva": 26734168,
+      "size": null
+    },
+    "??1BSFixedString@@QEAA@XZ": {
+      "rva": 15405312,
+      "size": null
+    },
+    "??_7InputEvent@@6B@": {
+      "rva": 26431696,
+      "size": null
+    },
+    "??1?$BSTSmartPointer@VCountedObject@@@@QEAA@XZ": {
+      "rva": 1555504,
+      "size": null
+    },
+    "??1ThumbstickEvent@@UEAA@XZ": {
+      "rva": 9906544,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function96b930@RaceSexMenu_96b930@@QEAAXXZ",
+        "rva": "0x96b930",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_player_96b930@@3PEAUPlayer_96b930@@EA",
+        "rva": "0x3230778",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?EnableGraph_972110@@YAIAEAV?$BSTSmartPointer@VCountedObject@@@@@Z",
+        "rva": "0x972110",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?VisitGraphs_9723f0@@YAXPEAVCountedObject@@P6AIAEAV?$BSTSmartPointer@VCountedObject@@@@@Z@Z",
+        "rva": "0x9723f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_graphVariable_32584f8@@3VBSFixedString@@A",
+        "rva": "0x32584f8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_unk_20bb860@@3MA",
+        "rva": "0x20bb860",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetGraphVariableFloat@GraphHolder_96b930@@QEAA_NAEBVBSFixedString@@M@Z",
+        "rva": "0x5535a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7ThumbstickEvent@@6B@",
+        "rva": "0x197ee58",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1BSFixedString@@QEAA@XZ",
+        "rva": "0xeb1100",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7InputEvent@@6B@",
+        "rva": "0x19350d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$BSTSmartPointer@VCountedObject@@@@QEAA@XZ",
+        "rva": "0x17bc30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1ThumbstickEvent@@UEAA@XZ",
+        "rva": "0x972970",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

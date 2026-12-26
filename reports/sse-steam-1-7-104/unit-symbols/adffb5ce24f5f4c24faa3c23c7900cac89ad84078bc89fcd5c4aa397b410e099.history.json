@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/adffb5ce24f5f4c24faa3c23c7900cac89ad84078bc89fcd5c4aa397b410e099.json",
+  "versions": [
+    {
+      "sha256": "adffb5ce24f5f4c24faa3c23c7900cac89ad84078bc89fcd5c4aa397b410e099",
+      "base": null,
+      "added": [
+        "?Functionaf5610@@YAXPEAE0HHH_N100@Z",
+        "?getStateIndex@hkbStateMachine_af5610@@QEBAHH@Z",
+        "?Functionaf5390@@YAXPEAE0FHH_N1100@Z"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/ee6da1ecae6ae1d1ab96f1be8e1fe4ac20a8047485554acc9a49481f64504b2a.json",
+  "versions": [
+    {
+      "sha256": "ee6da1ecae6ae1d1ab96f1be8e1fe4ac20a8047485554acc9a49481f64504b2a",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?Functionec2210@@YA_KPEBUFileList_ec2210@@@Z",
+        "?Length@Name_ec2210@@QEBAIXZ",
+        "??0SystemFile_ec2210@@QEAA@PEBDII_N_K@Z",
+        "?ReadSize@SystemFile_ec2210@@QEAAIPEA_K@Z",
+        "??1SystemFile_ec2210@@QEAA@XZ"
+      ]
+    }
+  ]
+}

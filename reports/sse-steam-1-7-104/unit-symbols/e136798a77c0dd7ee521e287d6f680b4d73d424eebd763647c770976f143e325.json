@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?Function2381a0@InventoryChanges_2381a0@@QEAAXXZ": {
+      "rva": 2326944,
+      "size": 232
+    },
+    "?IsWorn_164630@ExtraList2381a0@@QEAA_N_N0@Z": {
+      "rva": 1459760,
+      "size": null
+    },
+    "?Apply_1602c0@ExtraList2381a0@@QEAAX_N0@Z": {
+      "rva": 1442496,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?Function2381a0@InventoryChanges_2381a0@@QEAAXXZ",
+        "rva": "0x2381a0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?IsWorn_164630@ExtraList2381a0@@QEAA_N_N0@Z",
+        "rva": "0x164630",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Apply_1602c0@ExtraList2381a0@@QEAAX_N0@Z",
+        "rva": "0x1602c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

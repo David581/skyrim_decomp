@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/45b3caa2443f54700bbf4c6df6bddb6c8bd5bdb5aa6c5f6291a00f3df559264f.json",
+  "versions": [
+    {
+      "sha256": "45b3caa2443f54700bbf4c6df6bddb6c8bd5bdb5aa6c5f6291a00f3df559264f",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?Function11bb5b0@Pathing@@QEAA_NAEAVBSPathingLocation@@0MPEAUCheckLineOfSightFilter@BSPathing@@1@Z",
+        "??0BSPathingLocation@@QEAA@XZ",
+        "?Function11bb220@Pathing@@QEAA_NAEAVBSPathingLocation@@0M0PEAUCheckLineOfSightFilter@BSPathing@@1@Z",
+        "??1BSPathingLocation@@QEAA@XZ"
+      ]
+    }
+  ]
+}

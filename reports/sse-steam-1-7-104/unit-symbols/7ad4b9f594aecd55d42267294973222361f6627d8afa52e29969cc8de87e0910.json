@@ -1,0 +1,287 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?Callee9a0600@@YAXXZ": {
+      "rva": 10094080,
+      "size": 336
+    },
+    "?g_unk9a0360_6@@3EA": {
+      "rva": 52792611,
+      "size": null
+    },
+    "?g_unk9a0360_0@@3EA": {
+      "rva": 52792609,
+      "size": null
+    },
+    "?g_unk9a0360_4@@3EA": {
+      "rva": 52441922,
+      "size": null
+    },
+    "?Callee9a0ba0@@YAXPEAVObj9a0360@@@Z": {
+      "rva": 10095520,
+      "size": null
+    },
+    "?g_global333d40a0@@3PEAUGlobal333d40a0@@EA": {
+      "rva": 54345888,
+      "size": null
+    },
+    "?g_waterAttached3258d20@@3_NA": {
+      "rva": 52792608,
+      "size": null
+    },
+    "?g_flag332e440@@3_NA": {
+      "rva": 53666880,
+      "size": null
+    },
+    "?g_flag20b3369@@3_NA": {
+      "rva": 34288489,
+      "size": null
+    },
+    "?AttachWater@BGSTerrainChunk_9a0600@@SAX_N@Z": {
+      "rva": 5314016,
+      "size": null
+    },
+    "?Function511630@@YAXE@Z": {
+      "rva": 5314096,
+      "size": null
+    },
+    "?Function505920@@YAXE@Z": {
+      "rva": 5265696,
+      "size": null
+    },
+    "?g_tes32303b8@@3PEAVTES@@EA": {
+      "rva": 52626360,
+      "size": null
+    },
+    "?PerformWeatherStateOp@Sky@@QEAAXW4WeatherStateOperation@1@@Z": {
+      "rva": 4262144,
+      "size": null
+    },
+    "?g_weatherWatcher21a36f0@@3PEAUWeatherWatcher21a36f0@@EA": {
+      "rva": 35272432,
+      "size": null
+    },
+    "?g_savedWeather3258d28@@3PEAVTESWeather@@EA": {
+      "rva": 52792616,
+      "size": null
+    },
+    "?g_savedFlag3258d25@@3_NA": {
+      "rva": 52792613,
+      "size": null
+    },
+    "?g_waterSystem21a05e8@@3PEAVTESWaterSystem@@EA": {
+      "rva": 35259880,
+      "size": null
+    },
+    "?Function14eeb00@Unk14eeb00@@QEAAX_K@Z": {
+      "rva": 21949184,
+      "size": null
+    },
+    "?ResetToBaseData@Global333d40a0@@QEAAXXZ": {
+      "rva": 21949456,
+      "size": null
+    },
+    "?g_savedLighting3258d30@@3PEAVBGSLightingTemplate@@EA": {
+      "rva": 52792624,
+      "size": null
+    },
+    "?Update@Sky@@QEAAXM@Z": {
+      "rva": 4267712,
+      "size": null
+    },
+    "?ClearStoredCloudTextures@Sky@@QEAAXXZ": {
+      "rva": 4294576,
+      "size": null
+    },
+    "?Function52cf60@TESWaterSystem@@QEAAPEAUWaterItem@@_N@Z": {
+      "rva": 5427040,
+      "size": null
+    },
+    "?g_unk9a0360_1@@3EA": {
+      "rva": 52792610,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?Callee9a0600@@YAXXZ",
+        "rva": "0x9a0600",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_unk9a0360_6@@3EA",
+        "rva": "0x3258d23",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_unk9a0360_0@@3EA",
+        "rva": "0x3258d21",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_unk9a0360_4@@3EA",
+        "rva": "0x3203342",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Callee9a0ba0@@YAXPEAVObj9a0360@@@Z",
+        "rva": "0x9a0ba0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_global333d40a0@@3PEAUGlobal333d40a0@@EA",
+        "rva": "0x33d40a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_waterAttached3258d20@@3_NA",
+        "rva": "0x3258d20",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_flag332e440@@3_NA",
+        "rva": "0x332e440",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_flag20b3369@@3_NA",
+        "rva": "0x20b3369",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AttachWater@BGSTerrainChunk_9a0600@@SAX_N@Z",
+        "rva": "0x5115e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function511630@@YAXE@Z",
+        "rva": "0x511630",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function505920@@YAXE@Z",
+        "rva": "0x505920",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_tes32303b8@@3PEAVTES@@EA",
+        "rva": "0x32303b8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?PerformWeatherStateOp@Sky@@QEAAXW4WeatherStateOperation@1@@Z",
+        "rva": "0x410900",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_weatherWatcher21a36f0@@3PEAUWeatherWatcher21a36f0@@EA",
+        "rva": "0x21a36f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_savedWeather3258d28@@3PEAVTESWeather@@EA",
+        "rva": "0x3258d28",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_savedFlag3258d25@@3_NA",
+        "rva": "0x3258d25",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_waterSystem21a05e8@@3PEAVTESWaterSystem@@EA",
+        "rva": "0x21a05e8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function14eeb00@Unk14eeb00@@QEAAX_K@Z",
+        "rva": "0x14eeb00",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ResetToBaseData@Global333d40a0@@QEAAXXZ",
+        "rva": "0x14eec10",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_savedLighting3258d30@@3PEAVBGSLightingTemplate@@EA",
+        "rva": "0x3258d30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Update@Sky@@QEAAXM@Z",
+        "rva": "0x411ec0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ClearStoredCloudTextures@Sky@@QEAAXXZ",
+        "rva": "0x4187b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function52cf60@TESWaterSystem@@QEAAPEAUWaterItem@@_N@Z",
+        "rva": "0x52cf60",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_unk9a0360_1@@3EA",
+        "rva": "0x3258d22",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

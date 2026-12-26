@@ -1,0 +1,177 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "?SaveGlobalDataChunks@Win32FileType@@QEAAIII@Z": {
+      "rva": 6404064,
+      "size": 441
+    },
+    "??0Win32FileTypeBuffer@@QEAA@XZ": {
+      "rva": 6527232,
+      "size": null
+    },
+    "?Win32FileTypePrepare@@YA_NIPEAUWin32FileTypeBuffer@@@Z": {
+      "rva": 6404512,
+      "size": null
+    },
+    "?Win32FileTypeWrite@@YAXPEAVWin32FileType@@PEBXI@Z": {
+      "rva": 6373696,
+      "size": null
+    },
+    "?flush@Win32FileTypeBuffer@@QEAAXPEAVWin32FileType@@@Z": {
+      "rva": 6527376,
+      "size": null
+    },
+    "?Win32FileTypePosition@@YAIPEAVWin32FileType@@@Z": {
+      "rva": 6416768,
+      "size": null
+    },
+    "??0Win32FileTypeStream@@QEAA@PEAVWin32FileType@@@Z": {
+      "rva": 6529808,
+      "size": null
+    },
+    "?g_Win32FileTypeMessage@@3QBDB": {
+      "rva": 26250416,
+      "size": null
+    },
+    "?Win32FileTypeReport@@YAXPEBDZZ": {
+      "rva": 6373632,
+      "size": null
+    },
+    "?g_Win32FileTypeManager@@3PEAXEA": {
+      "rva": 35272416,
+      "size": null
+    },
+    "?Win32FileTypeSaveSpecial@@YAXPEAXPEAUWin32FileTypeStream@@@Z": {
+      "rva": 10361632,
+      "size": null
+    },
+    "??1Win32FileTypeStream@@QEAA@XZ": {
+      "rva": 6530128,
+      "size": null
+    },
+    "?g_Win32FileTypeBegin@@3IB": {
+      "rva": 27530240,
+      "size": null
+    },
+    "??1Win32FileTypeBuffer@@QEAA@XZ": {
+      "rva": 6527264,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SaveGlobalDataChunks@Win32FileType@@QEAAIII@Z",
+        "rva": "0x61b7e0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0Win32FileTypeBuffer@@QEAA@XZ",
+        "rva": "0x639900",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Win32FileTypePrepare@@YA_NIPEAUWin32FileTypeBuffer@@@Z",
+        "rva": "0x61b9a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Win32FileTypeWrite@@YAXPEAVWin32FileType@@PEBXI@Z",
+        "rva": "0x614140",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?flush@Win32FileTypeBuffer@@QEAAXPEAVWin32FileType@@@Z",
+        "rva": "0x639990",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Win32FileTypePosition@@YAIPEAVWin32FileType@@@Z",
+        "rva": "0x61e980",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0Win32FileTypeStream@@QEAA@PEAVWin32FileType@@@Z",
+        "rva": "0x63a310",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_Win32FileTypeMessage@@3QBDB",
+        "rva": "0x1908cb0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Win32FileTypeReport@@YAXPEBDZZ",
+        "rva": "0x614100",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_Win32FileTypeManager@@3PEAXEA",
+        "rva": "0x21a36e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Win32FileTypeSaveSpecial@@YAXPEAXPEAUWin32FileTypeStream@@@Z",
+        "rva": "0x9e1b20",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1Win32FileTypeStream@@QEAA@XZ",
+        "rva": "0x63a450",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_Win32FileTypeBegin@@3IB",
+        "rva": "0x1a41400",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1Win32FileTypeBuffer@@QEAA@XZ",
+        "rva": "0x639920",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/58180c614f4102812224cf0c8a549c58decfb0df6f84a249de37682b81b30206.json",
+  "versions": [
+    {
+      "sha256": "58180c614f4102812224cf0c8a549c58decfb0df6f84a249de37682b81b30206",
+      "base": null,
+      "added": [
+        "?Register@?$ScriptClassSetup@VGASMathCtorFunction@@VMathPrototype@@@@SA?AUFunctionRef@@PEAVGASGlobalContext@@@Z",
+        "??0GASMathCtorFunction@@QEAA@PEAVGASStringContext@@@Z",
+        "?FindPrototyped27de0@GASGlobalContext@@QEAAPEAVGASObject@@H@Z",
+        "??0GASObject@@QEAA@PEAVGASStringContext@@@Z",
+        "??_7?$BuiltinObject@$0BJ@@@6BCollectedBase@@@",
+        "??_7?$BuiltinObject@$0BJ@@@6BGASObjectInterface@@@",
+        "?SetMember0A@GASObject@@UEAA_NPEAVGASStringContext@@AEBUGASString@@AEBVGASValue@@AEBUMemberFlags@@@Z",
+        "??1GASValue@@QEAA@XZ",
+        "?ReleaseNodecf6c80@CollectedBase@@QEAAXXZ",
+        "??_7?$ScriptPrototype@V?$BuiltinObject@$0BJ@@@@@6BCollectedBase@@@",
+        "??_7?$ScriptPrototype@V?$BuiltinObject@$0BJ@@@@@6BGASObjectInterface@@@",
+        "??_7?$ScriptPrototype@V?$BuiltinObject@$0BJ@@@@@6B@",
+        "?Attachd13210@GASPrototypeBase@@QEAAXPEAVGASObject@@PEAVGASStringContext@@AEBUFunctionRef@@@Z",
+        "??_7MathPrototype@@6BCollectedBase@@@",
+        "??_7MathPrototype@@6BGASObjectInterface@@@",
+        "??_7MathPrototype@@6B@",
+        "?Insertd1bc20@PrototypeTable@@AEAAXPEAXAEBUEntry@1@_K@Z",
+        "??0GASValue@@QEAA@AEBUFunctionRef@@@Z"
+      ]
+    }
+  ]
+}

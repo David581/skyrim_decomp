@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/7582511d0fc97f9efde04f9e98b7132878e14ab5f076c1ef63132a18849cb9fd.json",
+  "versions": [
+    {
+      "sha256": "7582511d0fc97f9efde04f9e98b7132878e14ab5f076c1ef63132a18849cb9fd",
+      "base": null,
+      "added": [
+        "?SetUserData@GASObject_d14640@@QEAAXPEAUMovieView_d14640@@PEAUUserData_d14640@@_N@Z",
+        "?g_heap_3275ae0@@3PEAUHeap_d14640@@EA",
+        "?CreateCharacterHandle@Character_d14640@@QEAAPEAUCharacterHandle_d14640@@XZ",
+        "?SetLastObjectValue@UserData_d14640@@QEAAXPEAUObjectInterface_d14640@@PEAX_N@Z"
+      ]
+    }
+  ]
+}

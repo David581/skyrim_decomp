@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/f7562e64dc9daa96d0ee0285b1edb60b06e41010760481c999fafb52f3697c94.json",
+  "versions": [
+    {
+      "sha256": "f7562e64dc9daa96d0ee0285b1edb60b06e41010760481c999fafb52f3697c94",
+      "base": null,
+      "added": [
+        "__imp_TlsGetValue",
+        "??0hkpBallGun@@QEAA@I@Z",
+        "??0hkpFirstPersonGun@@QEAA@XZ",
+        "??_7hkpBallGun@@6B@",
+        "?g_ballGunName@@3QBDB",
+        "??4hkStringPtr@@QEAAAEAV0@PEBD@Z",
+        "?g_hkMemoryRouterTlsSlot@@3IA",
+        "??0hkpBallQueue@@QEAA@XZ",
+        "?setCapacity@hkpBallQueue@@QEAAXH@Z"
+      ]
+    }
+  ]
+}

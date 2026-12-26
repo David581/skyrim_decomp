@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/ae2da7410ad0290ec0b4a39f0f3ef1e65a1a5b98b964d9eed1780a47a4147df0.json",
+  "versions": [
+    {
+      "sha256": "ae2da7410ad0290ec0b4a39f0f3ef1e65a1a5b98b964d9eed1780a47a4147df0",
+      "base": null,
+      "added": [
+        "?Functionf27990@@YA_NPEAUTracker_f27990@@IAEBUVector_f27990@@111M@Z"
+      ]
+    }
+  ]
+}

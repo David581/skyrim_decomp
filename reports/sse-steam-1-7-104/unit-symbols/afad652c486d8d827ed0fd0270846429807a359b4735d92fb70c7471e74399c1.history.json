@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/afad652c486d8d827ed0fd0270846429807a359b4735d92fb70c7471e74399c1.json",
+  "versions": [
+    {
+      "sha256": "afad652c486d8d827ed0fd0270846429807a359b4735d92fb70c7471e74399c1",
+      "base": null,
+      "added": [
+        "?Function26c030@TESEffectShader_26c030@@QEAAXPEAUShaderEntry_26c030@@@Z",
+        "?Helper_15335a0@ShaderGroup_26c030@@QEAAXPEAUShaderEntry_26c030@@@Z"
+      ]
+    }
+  ]
+}

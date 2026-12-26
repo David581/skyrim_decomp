@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/ab16ed338c93755721989d52bba46d4cdf0aa7e0c212cad70479ba0e799bdfb9.json",
+  "versions": [
+    {
+      "sha256": "ab16ed338c93755721989d52bba46d4cdf0aa7e0c212cad70479ba0e799bdfb9",
+      "base": null,
+      "added": [
+        "?ConvertBundle_13fd240@@YAXPEAXPEAVBundle_13fd240@@PEAUJsonFieldExtractors1JsonErrorState@@PEAUJsonFieldExtractors1JsonErrorBuf@@@Z",
+        "Text_1b0fd28",
+        "?ConvertBundleBase_13fd330@@YAXPEAXPEAVBundle_13fd240@@PEAUJsonFieldExtractors1JsonErrorState@@PEAUJsonFieldExtractors1JsonErrorBuf@@@Z",
+        "Text_1b0f858",
+        "?FindJson_13e6bd0@@YAHPEAXPEBDPEAPEAX@Z",
+        "?ConvertMediaItem_1400a60@@YAXPEAXPEAVMediaItem_1400a60@@PEAUJsonFieldExtractors1JsonErrorState@@PEAUJsonFieldExtractors1JsonErrorBuf@@@Z",
+        "Text_1b0f868",
+        "?ReadMediaItems_13e8e70@@YA_NPEAUJsonFieldExtractors1JsonReader@@PEBDP6AXPEAXPEAVMediaItem_1400a60@@PEAUJsonFieldExtractors1JsonErrorState@@PEAUJsonFieldExtractors1JsonErrorBuf@@@ZPEAV?$InlineList@VMediaItem_1400a60@@$0M@@@_N8@Z",
+        "?ConvertVideoLinkItem_1401fe0@@YAXPEAXPEAVVideoLinkItem_1401fe0@@PEAUJsonFieldExtractors1JsonErrorState@@PEAUJsonFieldExtractors1JsonErrorBuf@@@Z",
+        "Text_1b0f87c",
+        "?ReadVideos_13e9160@@YA_NPEAUJsonFieldExtractors1JsonReader@@PEBDP6AXPEAXPEAVVideoLinkItem_1401fe0@@PEAUJsonFieldExtractors1JsonErrorState@@PEAUJsonFieldExtractors1JsonErrorBuf@@@ZPEAV?$InlineList@VVideoLinkItem_1401fe0@@$0M@@@_N8@Z"
+      ]
+    }
+  ]
+}

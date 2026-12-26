@@ -1,0 +1,199 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?UpdateTimeManager@Main_659d10@@SAXXZ": {
+      "rva": 6659344,
+      "size": 217
+    },
+    "?g_unk_20b5ba8@@3_NA": {
+      "rva": 34298792,
+      "size": null
+    },
+    "?g_unk_32755f0@@3UGameTimer_659d10@@A": {
+      "rva": 52909552,
+      "size": null
+    },
+    "?g_unk_20b5830@@3_NA": {
+      "rva": 34297904,
+      "size": null
+    },
+    "?g_unk_20b5848@@3IA": {
+      "rva": 34297928,
+      "size": null
+    },
+    "?SetTickLimit_ce3b10@GameTimer_659d10@@QEAAXI@Z": {
+      "rva": 13515536,
+      "size": null
+    },
+    "?g_unk_32303b3@@3_NA": {
+      "rva": 52626355,
+      "size": null
+    },
+    "?SyncClock_ce39d0@@YAXXZ": {
+      "rva": 13515216,
+      "size": null
+    },
+    "?CurrentTicks_ce8430@GameTimer_659d10@@QEAA_JXZ": {
+      "rva": 13534256,
+      "size": null
+    },
+    "?g_unk_32755e0@@3MA": {
+      "rva": 52909536,
+      "size": null
+    },
+    "?Update_ce36b0@GameTimer_659d10@@QEAAX_J@Z": {
+      "rva": 13514416,
+      "size": null
+    },
+    "?g_unk_20b6118@@3MA": {
+      "rva": 34300184,
+      "size": null
+    },
+    "?g_unk_31a5720@@3PEAUGameState_659d10@@EA": {
+      "rva": 52057888,
+      "size": null
+    },
+    "?g_unk_20d1770@@3MA": {
+      "rva": 34412400,
+      "size": null
+    },
+    "?g_unk_323042c@@3HA": {
+      "rva": 52626476,
+      "size": null
+    },
+    "?AdvanceWorld_104ab70@@YAXM_N0@Z": {
+      "rva": 17083248,
+      "size": null
+    },
+    "?g_unk_3230524@@3MA": {
+      "rva": 52626724,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?UpdateTimeManager@Main_659d10@@SAXXZ",
+        "rva": "0x659d10",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_unk_20b5ba8@@3_NA",
+        "rva": "0x20b5ba8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_unk_32755f0@@3UGameTimer_659d10@@A",
+        "rva": "0x32755f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_unk_20b5830@@3_NA",
+        "rva": "0x20b5830",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_unk_20b5848@@3IA",
+        "rva": "0x20b5848",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetTickLimit_ce3b10@GameTimer_659d10@@QEAAXI@Z",
+        "rva": "0xce3b10",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_unk_32303b3@@3_NA",
+        "rva": "0x32303b3",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SyncClock_ce39d0@@YAXXZ",
+        "rva": "0xce39d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?CurrentTicks_ce8430@GameTimer_659d10@@QEAA_JXZ",
+        "rva": "0xce8430",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_unk_32755e0@@3MA",
+        "rva": "0x32755e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Update_ce36b0@GameTimer_659d10@@QEAAX_J@Z",
+        "rva": "0xce36b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_unk_20b6118@@3MA",
+        "rva": "0x20b6118",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_unk_31a5720@@3PEAUGameState_659d10@@EA",
+        "rva": "0x31a5720",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_unk_20d1770@@3MA",
+        "rva": "0x20d1770",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_unk_323042c@@3HA",
+        "rva": "0x323042c",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AdvanceWorld_104ab70@@YAXM_N0@Z",
+        "rva": "0x104ab70",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_unk_3230524@@3MA",
+        "rva": "0x3230524",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

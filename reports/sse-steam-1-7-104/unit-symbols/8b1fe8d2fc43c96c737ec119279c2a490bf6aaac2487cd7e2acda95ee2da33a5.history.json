@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/8b1fe8d2fc43c96c737ec119279c2a490bf6aaac2487cd7e2acda95ee2da33a5.json",
+  "versions": [
+    {
+      "sha256": "8b1fe8d2fc43c96c737ec119279c2a490bf6aaac2487cd7e2acda95ee2da33a5",
+      "base": null,
+      "added": [
+        "?ProcessEvent@TES_1aa380@@UEAAHPEBUPositionPlayerEvent_1aa380@@PEAX@Z",
+        "?g_worker_219e5b8@@3PEAUWorker_219e5b8@@EA",
+        "?Function205410@Worker_219e5b8@@QEAAXXZ",
+        "?g_flag_219e5f6@@3_NA",
+        "?GetCellAtGrid@TES_1aa380@@QEAAPEAVTESObjectCELL@@HH@Z",
+        "?CellHelper_1b5930@@YAXPEAVTESObjectCELL@@0PEAVGridCellArray@@@Z",
+        "?g_leaf_31a57b8@@3PEAVLeafForward2a2020@@EA",
+        "?Forward@LeafForward2a2020@@QEAAPEAXXZ",
+        "?Function2050e0@Worker_219e5b8@@QEAAXXZ"
+      ]
+    }
+  ]
+}

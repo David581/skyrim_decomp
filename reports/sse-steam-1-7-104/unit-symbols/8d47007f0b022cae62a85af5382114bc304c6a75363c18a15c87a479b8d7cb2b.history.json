@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/8d47007f0b022cae62a85af5382114bc304c6a75363c18a15c87a479b8d7cb2b.json",
+  "versions": [
+    {
+      "sha256": "8d47007f0b022cae62a85af5382114bc304c6a75363c18a15c87a479b8d7cb2b",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?QueueMorphJobs_43a3b0@BSFaceGenNiNode_43a3b0@@SAXPEAUJobList_43a3b0@@@Z",
+        "?g_pendingMorphJobs_31e76b8@@3UMorphJobArray_43a3b0@@A",
+        "?RunMorphJob_43a900@@YAXPEAUMorphJob_43a3b0@@@Z",
+        "?QueueJob_ebb070@JobList_43a3b0@@QEAAXP6AXPEAUMorphJob_43a3b0@@@Z0I@Z",
+        "??1MorphJobPtr_43a3b0@@QEAA@XZ"
+      ]
+    }
+  ]
+}

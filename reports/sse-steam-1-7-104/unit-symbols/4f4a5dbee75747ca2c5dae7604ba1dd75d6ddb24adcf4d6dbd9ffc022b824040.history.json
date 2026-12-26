@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/4f4a5dbee75747ca2c5dae7604ba1dd75d6ddb24adcf4d6dbd9ffc022b824040.json",
+  "versions": [
+    {
+      "sha256": "4f4a5dbee75747ca2c5dae7604ba1dd75d6ddb24adcf4d6dbd9ffc022b824040",
+      "base": null,
+      "added": [
+        "__real@41a00000",
+        "?GetDisplayMatrix@ObjectInterface_cf59b0@@QEBA_NPEAXPEAUMatrix_cf59b0@@@Z",
+        "?ResolveCharacter_d37030@@YAPEAUCharacter_cf59b0@@PEAXPEAUMovieRoot_cf59b0@@@Z",
+        "?g_unk_20cce10@@3UMatrix_cf59b0@@B"
+      ]
+    }
+  ]
+}

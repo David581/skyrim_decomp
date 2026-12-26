@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/166d318340b074ecd2bb9e5b69f529c80a7c45fa00d39e883d38719ad9bbd2d5.json",
+  "versions": [
+    {
+      "sha256": "166d318340b074ecd2bb9e5b69f529c80a7c45fa00d39e883d38719ad9bbd2d5",
+      "base": null,
+      "added": [
+        "?FindIniSetting@@YAPEAVSetting@@AEBUSettingName@@@Z",
+        "?g_iniSettingCollection@@3PEAVINISettingCollection@@EA",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??_7INISettingCollection@@6B@",
+        "?FindSettingByName@INISettingCollection@@QEAAPEAVSetting@@PEBD@Z",
+        "?Create@INIPrefSettingCollection@@SAPEAV1@XZ"
+      ]
+    }
+  ]
+}

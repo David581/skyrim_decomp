@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/71077d2b0a08c2d44d54350b6a54c4c57f4ba3f163d1caf3ed14c8ef0ff52eb7.json",
+  "versions": [
+    {
+      "sha256": "71077d2b0a08c2d44d54350b6a54c4c57f4ba3f163d1caf3ed14c8ef0ff52eb7",
+      "base": null,
+      "added": [
+        "?Function957cc0@@YAIPEAUItemVisitor_957cc0@@PEAUItemEntry_957cc0@@@Z",
+        "?LookupForm_957cc0@@YAPEAUForm_957cc0@@I@Z",
+        "?GetEnchantment_957cc0@@YAPEAUForm_957cc0@@PEAU1@PEAUExtraList_957cc0@@@Z",
+        "?HashKey_957cc0@@YAXAEAII@Z",
+        "?SetAt@ItemMap_957cc0@@QEAA_NAEBIAEBQEAUItemEntry_957cc0@@AEA_N@Z"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/509648ff6ba808554948b26c9bfab7cb20eb011f3b9a4711824ff6250bd13fa4.json",
+  "versions": [
+    {
+      "sha256": "509648ff6ba808554948b26c9bfab7cb20eb011f3b9a4711824ff6250bd13fa4",
+      "base": null,
+      "added": [
+        "__imp_Sleep",
+        "?Function5095b0@@YAXPEAUEntryDB5095b0@@PEAUResourceEntry50ee90@@@Z",
+        "?Push@Obj509820@@SAXPEAUQueue509820@@PEAVNode509820@@I@Z",
+        "?LoadEntry_509420@EntryDB5095b0@@QEAAIPEAUResourceEntry50ee90@@PEBDAEBUEntry507c50@@I@Z",
+        "?Function507c50@@YAXPEAUPool507c50@@PEAUEntry507c50@@@Z",
+        "?ClearName507c50@@YAXPEAPEAX@Z",
+        "?Release507c50@@YAXPEAX@Z"
+      ]
+    }
+  ]
+}

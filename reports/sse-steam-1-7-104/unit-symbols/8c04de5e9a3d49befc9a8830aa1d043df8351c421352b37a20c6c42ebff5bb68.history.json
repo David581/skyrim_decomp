@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/8c04de5e9a3d49befc9a8830aa1d043df8351c421352b37a20c6c42ebff5bb68.json",
+  "versions": [
+    {
+      "sha256": "8c04de5e9a3d49befc9a8830aa1d043df8351c421352b37a20c6c42ebff5bb68",
+      "base": null,
+      "added": [
+        "__imp_TlsGetValue",
+        "__CxxFrameHandler3",
+        "??0bhkConvexVerticesShape_10af440@@QEAA@PEAUbhkConvexVerticesShapeCinfo@@@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "??0bhkRefObject@@QEAA@XZ",
+        "??_7bhkShape@@6B@",
+        "?objectCount@bhkShape@@2IA",
+        "??_7bhkSphereRepShape_10af440@@6B@",
+        "?objectCount@bhkSphereRepShape_10af440@@2IA",
+        "??_7bhkConvexShape_10af440@@6B@",
+        "?objectCount@bhkConvexShape_10af440@@2IA",
+        "??_7bhkConvexVerticesShape_10af440@@6B@",
+        "?g_hkMemoryRouterTlsSlot@@3IA",
+        "??0hkpConvexVerticesShape@@QEAA@AEBUSpacedVectors@@AEBU?$hkArray@UhkVector4@@@@M@Z",
+        "?removeReference@hkpSphereRepShape@@QEAAXXZ",
+        "?objectCount@bhkConvexVerticesShape_10af440@@2IA",
+        "??1bhkConvexShape_10af440@@UEAA@XZ",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??3hkpConvexVerticesShape@@SAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

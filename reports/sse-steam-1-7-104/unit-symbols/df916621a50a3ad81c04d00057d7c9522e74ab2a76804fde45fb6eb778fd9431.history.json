@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/df916621a50a3ad81c04d00057d7c9522e74ab2a76804fde45fb6eb778fd9431.json",
+  "versions": [
+    {
+      "sha256": "df916621a50a3ad81c04d00057d7c9522e74ab2a76804fde45fb6eb778fd9431",
+      "base": null,
+      "added": [
+        "?Function1532240@@YAXPEAUVolumeDescriptor_1532240@@@Z",
+        "?g_settingsOverridden_3435f45@@3_NA",
+        "?g_settingsOverride_33d3ea8@@3PAMA",
+        "?Update_1532730@VolumeDescriptor_1532240@@QEAAXPEAX0@Z"
+      ]
+    }
+  ]
+}

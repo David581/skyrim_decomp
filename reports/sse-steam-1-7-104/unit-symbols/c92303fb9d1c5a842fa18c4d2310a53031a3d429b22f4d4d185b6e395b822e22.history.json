@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/c92303fb9d1c5a842fa18c4d2310a53031a3d429b22f4d4d185b6e395b822e22.json",
+  "versions": [
+    {
+      "sha256": "c92303fb9d1c5a842fa18c4d2310a53031a3d429b22f4d4d185b6e395b822e22",
+      "base": null,
+      "added": [
+        "?VisitTextureGlyphs@@YAXPEAUTextureGlyphData@@PEAVGlyphVisitor@@@Z"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,200 @@
+{
+  "build": {
+    "added_flags": [
+      "/showIncludes"
+    ],
+    "claim": "Build facts are self-reported by each compile host (tools/verifier/unit_build.py build record). tools/check.py verifies only that they are present and consistent with the runs and the translation unit.",
+    "cleared_environment": [
+      "CL",
+      "EXTERNAL_INCLUDE",
+      "INCLUDE",
+      "LIB",
+      "LIBPATH",
+      "_CL_"
+    ],
+    "hosts": {
+      "mac-wine": {
+        "command_flags": [
+          "/nologo",
+          "/c",
+          "/O2",
+          "/MD",
+          "/GS-",
+          "/EHsc",
+          "/GR",
+          "/fp:precise",
+          "/Gy",
+          "/showIncludes"
+        ],
+        "object_sha256": "bc663f463cf977e4e3bb6341246d10d66d98755e650654707b69e225a8fc35ac",
+        "opened_equals_closure": true,
+        "repository_files_opened": [
+          "reconstruction/bscore/BSStorage.h",
+          "reconstruction/bscore/ByteOrder.h",
+          "reconstruction/bssystem/BSIOStreamTraits.h",
+          "reconstruction/generated/crashlogger_pdb/types/SeekMode.h",
+          "reconstruction/skyrim/papyrus/Store_9ceeb0.cpp",
+          "reconstruction/skyrim/papyrus/Store_9ceeb0.h"
+        ]
+      }
+    }
+  },
+  "ci_confirmation": {
+    "base_sha": "a6321a5199c67ce1c4bab79c50c8630a0a24e9c6",
+    "build_id": "sse-steam-1-7-104",
+    "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
+    "conclusion": "success",
+    "event": "pull_request",
+    "first_host": {
+      "host_id": "mac-wine",
+      "loader": "wine",
+      "machine": "maintainer-mac",
+      "os": "macos"
+    },
+    "head_sha": "6bc27f132b9af653a598d5d3d6990fd65b173bf3",
+    "host_id": "github-windows-native",
+    "job": "hash",
+    "kind": "pr-check-hash",
+    "layout_sha256": "8769c049a7b64c7465e2305ecd538d1a6b4fb47f92c583ababcf50486107190b",
+    "loader": "native",
+    "machine": "github-hosted-windows",
+    "map_status": "pass",
+    "normalized_sha256": "6083c38b77fdd693482f7b08eef55c6b806711f7abc84d3b64b82060dfbfa917",
+    "os": "windows",
+    "recipe_sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838",
+    "result": "hash-match",
+    "run_attempt": 1,
+    "run_id": 51854992687,
+    "rva": "0x9ceeb0",
+    "schema": 2,
+    "source_sha256": "0fd4903e3f452fbba1e7d3bbd51e196c86b4c11c92b2bced318ba1e2458e6dd1",
+    "status": "pass",
+    "symbols": [
+      "?Seek@Store@SkyrimScript@@UEBA?AW4ErrorCode@BSStorageDefs@@HW4SeekMode@@@Z"
+    ],
+    "target": {
+      "extraction": "linked-reference-inference",
+      "layout_sha256": "8769c049a7b64c7465e2305ecd538d1a6b4fb47f92c583ababcf50486107190b",
+      "normalized_sha256": "6083c38b77fdd693482f7b08eef55c6b806711f7abc84d3b64b82060dfbfa917",
+      "rva": 10284720,
+      "size": 150
+    },
+    "toolset": "MATCH",
+    "unit": "reconstruction/skyrim/papyrus/Store_9ceeb0.cpp",
+    "workflow": ".github/workflows/pr-check.yml"
+  },
+  "drafter_model": "qwen4 and claude-opus-5-6",
+  "function_id": "sse-steam-1-7-104-0x9ceeb0",
+  "match_record_schema": 2,
+  "notes": [
+    "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
+  ],
+  "recipe": {
+    "path": "reconstruction/recipes/msvc-19.16.27054-o2.json",
+    "sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838"
+  },
+  "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
+  "runs": [
+    {
+      "compared_on": "mac-wine",
+      "compiled_on": "mac-wine",
+      "report": {
+        "acceptance": "not-evaluated",
+        "candidate": {
+          "code_section_sha256": "7e8ef1f9a4d64a69a5d2f806abe4a48c060351836c34d199fbc53527319708ca",
+          "code_sections": 1,
+          "object_sha256": "bc663f463cf977e4e3bb6341246d10d66d98755e650654707b69e225a8fc35ac"
+        },
+        "comparator": {
+          "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
+          "version": "0.6.1-runtime"
+        },
+        "contract_version": 2,
+        "coverage": {
+          "aliases_declared": [],
+          "code_bytes_by_reference": 0,
+          "code_bytes_exact": 150,
+          "code_bytes_total": 150,
+          "eh": {
+            "bytes": 56,
+            "handlers": {},
+            "int_fields": 0,
+            "ref_fields": 6,
+            "structures": {},
+            "type_names_compared": 0
+          },
+          "funclet_bytes_by_reference": 0,
+          "funclet_bytes_exact": 0,
+          "funclet_bytes_total": 0,
+          "funclet_end_evidence": {},
+          "funclet_ranges": [],
+          "funclet_sections": 0,
+          "relocations_by_type": {},
+          "self_rva_fields": 0,
+          "unwind": "covered",
+          "unwind_bytes_exact": 32,
+          "unwind_chained_entries": 2,
+          "unwind_entries": 3
+        },
+        "detail": "all contract v2 checks passed",
+        "function": {
+          "build_id": "sse-steam-1-7-104",
+          "rva": 10284720,
+          "size": 150,
+          "symbol": "?Seek@Store@SkyrimScript@@UEBA?AW4ErrorCode@BSStorageDefs@@HW4SeekMode@@@Z"
+        },
+        "reason": "all-checks-passed",
+        "recipe": {
+          "compiler_binary_sha256": "5d118b3d66dd574616ea5be3b74d20793a4f37a0fa067cf09c52388a8c492e7e",
+          "compiler_version": "19.16.27054 for x64 (toolset dir 14.16.27023, VS 2017 15.9.85 manifest)",
+          "flags": [
+            "/nologo",
+            "/c",
+            "/O2",
+            "/MD",
+            "/GS-",
+            "/EHsc",
+            "/GR",
+            "/fp:precise",
+            "/Gy"
+          ],
+          "recipe_sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838"
+        },
+        "report_schema": 1,
+        "result": "pass",
+        "source": {
+          "path": "reconstruction/skyrim/papyrus/Store_9ceeb0.cpp",
+          "source_revision": "0fd4903e3f452fbba1e7d3bbd51e196c86b4c11c92b2bced318ba1e2458e6dd1"
+        },
+        "symbol_map_sha256": "2825f7001e1fffedbd5570aef411df28c9116f492b8338dc2864454055b1ee3d",
+        "target": {
+          "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
+          "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
+        },
+        "task_id": "sse-steam-1-7-104-0x9ceeb0"
+      }
+    }
+  ],
+  "source": {
+    "compiled": "reconstruction/skyrim/papyrus/Store_9ceeb0.cpp",
+    "digest": "0fd4903e3f452fbba1e7d3bbd51e196c86b4c11c92b2bced318ba1e2458e6dd1",
+    "digest_method": "tu-sha256-v2",
+    "translation_unit": [
+      "reconstruction/bscore/BSStorage.h",
+      "reconstruction/bscore/ByteOrder.h",
+      "reconstruction/bssystem/BSIOStreamTraits.h",
+      "reconstruction/generated/crashlogger_pdb/types/SeekMode.h",
+      "reconstruction/skyrim/papyrus/Store_9ceeb0.cpp",
+      "reconstruction/skyrim/papyrus/Store_9ceeb0.h"
+    ]
+  },
+  "submitter": "camerongbell",
+  "symbol_map": {
+    "path": "reports/sse-steam-1-7-104/unit-symbols/2825f7001e1fffedbd5570aef411df28c9116f492b8338dc2864454055b1ee3d.json",
+    "sha256": "2825f7001e1fffedbd5570aef411df28c9116f492b8338dc2864454055b1ee3d"
+  },
+  "toolchain_pin": {
+    "path": "tools/verifier/pinned.sha256",
+    "sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf"
+  }
+}

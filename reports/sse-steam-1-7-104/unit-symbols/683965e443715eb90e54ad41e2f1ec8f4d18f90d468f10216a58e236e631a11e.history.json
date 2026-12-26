@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/683965e443715eb90e54ad41e2f1ec8f4d18f90d468f10216a58e236e631a11e.json",
+  "versions": [
+    {
+      "sha256": "683965e443715eb90e54ad41e2f1ec8f4d18f90d468f10216a58e236e631a11e",
+      "base": null,
+      "added": [
+        "??0LoadTaskd3d990@@QEAA@PEAVLoadStatesd3d990@@AEBVStringd3d990@@1UListenerd3d990@@@Z",
+        "??0LoadTaskd3e530@@QEAA@PEAVLoadStatesd3d990@@AEBVStringd3d990@@1UListenerd3d990@@@Z",
+        "?Execute@LoadTaskd3d990@@UEAAXXZ",
+        "?Execute@LoadTaskd3e530@@UEAAXXZ",
+        "??_7CountedCored3d990@@6B@",
+        "??_7Taskd3d990@@6B@",
+        "??_7LoadTaskd3d990@@6B@",
+        "?AddRef@GRefCountImpl@@QEAAHXZ",
+        "??0Stringd3d990@@QEAA@AEBV0@@Z",
+        "?Release@GRefCountImpl@@QEAAXXZ",
+        "??1GASValuecf69d0@@QEAA@XZ",
+        "??_7LoadTaskd3e530@@6B@",
+        "??0Stringd3d990@@QEAA@XZ",
+        "?BuildURL@@YAPEAXPEAVLoadStatesd3d990@@PEAVStringd3d990@@PEBULocationd3d990@@@Z",
+        "??0Stringd3d990@@QEAA@PEBD@Z",
+        "?g_globalHeap@@3PEAVGMemoryHeap@@EA"
+      ]
+    }
+  ]
+}

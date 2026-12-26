@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/f05ba172686d428523dfab4ad31906b4e3b8398e09487266c181139a80be65bc.json",
+  "versions": [
+    {
+      "sha256": "f05ba172686d428523dfab4ad31906b4e3b8398e09487266c181139a80be65bc",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?Function148bd30@@YAHPEAUContext148bd30@@PEAPEAUNode148bd30@@@Z",
+        "??0Name148bd30@@QEAA@AEBU0@@Z",
+        "?WriteName@Stream148bd30@@QEAAXAEBUName148bd30@@@Z",
+        "??1Name148bd30@@QEAA@XZ",
+        "?Reserve@Stream148bd30@@QEAAHI@Z",
+        "?WriteLength148bd30@@YAXPEAUStream148bd30@@I@Z",
+        "?WriteBody148bd30@@YAXPEAUNode148bd30@@UContext148bd30@@@Z"
+      ]
+    }
+  ]
+}

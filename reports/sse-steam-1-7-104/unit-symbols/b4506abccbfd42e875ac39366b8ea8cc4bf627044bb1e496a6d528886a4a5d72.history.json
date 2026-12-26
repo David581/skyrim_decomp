@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/b4506abccbfd42e875ac39366b8ea8cc4bf627044bb1e496a6d528886a4a5d72.json",
+  "versions": [
+    {
+      "sha256": "b4506abccbfd42e875ac39366b8ea8cc4bf627044bb1e496a6d528886a4a5d72",
+      "base": null,
+      "added": [
+        "__imp_CloseHandle",
+        "__imp_DeleteCriticalSection",
+        "??_GBSWin32TaskletManager@@UEAAPEAXI@Z",
+        "??_7BSWin32TaskletManager@@6B@",
+        "??1BSTaskletManager@@UEAA@XZ",
+        "??3@YAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

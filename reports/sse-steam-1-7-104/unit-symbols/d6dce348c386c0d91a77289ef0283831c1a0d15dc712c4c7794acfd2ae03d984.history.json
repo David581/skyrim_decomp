@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/d6dce348c386c0d91a77289ef0283831c1a0d15dc712c4c7794acfd2ae03d984.json",
+  "versions": [
+    {
+      "sha256": "d6dce348c386c0d91a77289ef0283831c1a0d15dc712c4c7794acfd2ae03d984",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function8f7110@HorseCameraState_8f7110@@QEAAXXZ",
+        "?LookupHandle_18ff80@@YA_NAEBIAEAURefPointer_8f7110@@@Z",
+        "?g_unk_20ba318@@3MA",
+        "?g_unk_20ba348@@3MA",
+        "?g_unk_20ba330@@3MA",
+        "??1RefPointer_8f7110@@QEAA@XZ"
+      ]
+    }
+  ]
+}

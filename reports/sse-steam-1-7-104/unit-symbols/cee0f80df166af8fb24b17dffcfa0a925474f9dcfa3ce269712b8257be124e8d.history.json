@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/cee0f80df166af8fb24b17dffcfa0a925474f9dcfa3ce269712b8257be124e8d.json",
+  "versions": [
+    {
+      "sha256": "cee0f80df166af8fb24b17dffcfa0a925474f9dcfa3ce269712b8257be124e8d",
+      "base": null,
+      "added": [
+        "??_GGFxButtonCharacter@@UEAAPEAXI@Z",
+        "?Functiondd8b90@GFxButtonCharacter@@QEAA_NXZ",
+        "??_7GFxButtonCharacter@@6BGRefCountBaseWeakSupport@@@",
+        "??_7GFxButtonCharacter@@6BGFxLogBase@@@",
+        "??_7GFxButtonCharacter@@6B@",
+        "?g_globalHeap@@3PEAVGMemoryHeap@@EA",
+        "?Releasecf6c80@GCNode@@QEAAXXZ",
+        "?Release@GRefCountNTSImpl@@QEAAXXZ",
+        "??1GFxASCharacter@@UEAA@XZ",
+        "?__global_delete@@YAXPEAX_K@Z",
+        "?g_named94da0_1a297b8@@3QBDB",
+        "?Functiond09b20@GASStringManager@@QEAAPEAUGASStringNode@@PEBDII@Z",
+        "?ReleaseNode@GASStringNode@@QEAAXXZ",
+        "?ToBool@GASValue@@QEBA_NPEAVGASEnvironment@@@Z",
+        "??1GASValue@@QEAA@XZ"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/1a38a16278085221daa2850668b114f297196871a07354d665ea9ab7758b84a6.json",
+  "versions": [
+    {
+      "sha256": "1a38a16278085221daa2850668b114f297196871a07354d665ea9ab7758b84a6",
+      "base": null,
+      "added": [
+        "__imp_EnterCriticalSection",
+        "__imp_LeaveCriticalSection",
+        "?CopyFrom@GFxGlyphSettings@@QEAAXPEAVGFxGlyphSettingsSource@@@Z"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?ConvertContent_13fe850@@YAXPEAXPEAVContent_13fe850@@PEAUJsonFieldExtractors1JsonErrorState@@PEAUJsonFieldExtractors1JsonErrorBuf@@@Z": {
+      "rva": 20965456,
+      "size": 326
+    },
+    "Text_1b0f848": {
+      "rva": 28375112,
+      "size": null
+    },
+    "?ConvertContentBase_13fe9a0@@YAXPEAXPEAVContent_13fe850@@PEAUJsonFieldExtractors1JsonErrorState@@PEAUJsonFieldExtractors1JsonErrorBuf@@@Z": {
+      "rva": 20965792,
+      "size": null
+    },
+    "Text_1b0f858": {
+      "rva": 28375128,
+      "size": null
+    },
+    "?FindJson_13e6bd0@@YAHPEAXPEBDPEAPEAX@Z": {
+      "rva": 20868048,
+      "size": null
+    },
+    "?ConvertMediaItem_1400a60@@YAXPEAXPEAVMediaItem_1400a60@@PEAUJsonFieldExtractors1JsonErrorState@@PEAUJsonFieldExtractors1JsonErrorBuf@@@Z": {
+      "rva": 20974176,
+      "size": null
+    },
+    "Text_1b0f868": {
+      "rva": 28375144,
+      "size": null
+    },
+    "?ReadMediaItems_13e8e70@@YA_NPEAUJsonFieldExtractors1JsonReader@@PEBDP6AXPEAXPEAVMediaItem_1400a60@@PEAUJsonFieldExtractors1JsonErrorState@@PEAUJsonFieldExtractors1JsonErrorBuf@@@ZPEAV?$InlineList@VMediaItem_1400a60@@$0M@@@_N8@Z": {
+      "rva": 20876912,
+      "size": null
+    },
+    "?ConvertVideoLinkItem_1401fe0@@YAXPEAXPEAVVideoLinkItem_1401fe0@@PEAUJsonFieldExtractors1JsonErrorState@@PEAUJsonFieldExtractors1JsonErrorBuf@@@Z": {
+      "rva": 20979680,
+      "size": null
+    },
+    "Text_1b0f87c": {
+      "rva": 28375164,
+      "size": null
+    },
+    "?ReadVideos_13e9160@@YA_NPEAUJsonFieldExtractors1JsonReader@@PEBDP6AXPEAXPEAVVideoLinkItem_1401fe0@@PEAUJsonFieldExtractors1JsonErrorState@@PEAUJsonFieldExtractors1JsonErrorBuf@@@ZPEAV?$InlineList@VVideoLinkItem_1401fe0@@$0M@@@_N8@Z": {
+      "rva": 20877664,
+      "size": null
+    },
+    "?Function13ff370@@YAXPEAXPEAURecord_13ff370@@00@Z": {
+      "rva": 20968304,
+      "size": null
+    },
+    "Text_184c658": {
+      "rva": 25478744,
+      "size": null
+    },
+    "?ReadDownloads_13eb5c0@@YA_NPEAUJsonFieldExtractors1JsonReader@@PEBDP6AXPEAXPEAURecord_13ff370@@22@ZPEAV?$HeapBlock@URecord_13ff370@@@@_N6@Z": {
+      "rva": 20886976,
+      "size": null
+    },
+    "Text_1b0f888": {
+      "rva": 28375176,
+      "size": null
+    },
+    "?ConvertReleaseNotesPerHardware_14013a0@@YAXPEBDPEAXPEAV?$array@VPlatformReleaseNotes@@$0M@@std@@PEAUJsonFieldExtractors1JsonErrorState@@PEAUJsonFieldExtractors1JsonErrorBuf@@@Z": {
+      "rva": 20976544,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?ConvertContent_13fe850@@YAXPEAXPEAVContent_13fe850@@PEAUJsonFieldExtractors1JsonErrorState@@PEAUJsonFieldExtractors1JsonErrorBuf@@@Z",
+        "rva": "0x13fe850",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "Text_1b0f848",
+        "rva": "0x1b0f848",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ConvertContentBase_13fe9a0@@YAXPEAXPEAVContent_13fe850@@PEAUJsonFieldExtractors1JsonErrorState@@PEAUJsonFieldExtractors1JsonErrorBuf@@@Z",
+        "rva": "0x13fe9a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "Text_1b0f858",
+        "rva": "0x1b0f858",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?FindJson_13e6bd0@@YAHPEAXPEBDPEAPEAX@Z",
+        "rva": "0x13e6bd0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ConvertMediaItem_1400a60@@YAXPEAXPEAVMediaItem_1400a60@@PEAUJsonFieldExtractors1JsonErrorState@@PEAUJsonFieldExtractors1JsonErrorBuf@@@Z",
+        "rva": "0x1400a60",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "Text_1b0f868",
+        "rva": "0x1b0f868",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ReadMediaItems_13e8e70@@YA_NPEAUJsonFieldExtractors1JsonReader@@PEBDP6AXPEAXPEAVMediaItem_1400a60@@PEAUJsonFieldExtractors1JsonErrorState@@PEAUJsonFieldExtractors1JsonErrorBuf@@@ZPEAV?$InlineList@VMediaItem_1400a60@@$0M@@@_N8@Z",
+        "rva": "0x13e8e70",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ConvertVideoLinkItem_1401fe0@@YAXPEAXPEAVVideoLinkItem_1401fe0@@PEAUJsonFieldExtractors1JsonErrorState@@PEAUJsonFieldExtractors1JsonErrorBuf@@@Z",
+        "rva": "0x1401fe0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "Text_1b0f87c",
+        "rva": "0x1b0f87c",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ReadVideos_13e9160@@YA_NPEAUJsonFieldExtractors1JsonReader@@PEBDP6AXPEAXPEAVVideoLinkItem_1401fe0@@PEAUJsonFieldExtractors1JsonErrorState@@PEAUJsonFieldExtractors1JsonErrorBuf@@@ZPEAV?$InlineList@VVideoLinkItem_1401fe0@@$0M@@@_N8@Z",
+        "rva": "0x13e9160",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function13ff370@@YAXPEAXPEAURecord_13ff370@@00@Z",
+        "rva": "0x13ff370",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "Text_184c658",
+        "rva": "0x184c658",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ReadDownloads_13eb5c0@@YA_NPEAUJsonFieldExtractors1JsonReader@@PEBDP6AXPEAXPEAURecord_13ff370@@22@ZPEAV?$HeapBlock@URecord_13ff370@@@@_N6@Z",
+        "rva": "0x13eb5c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "Text_1b0f888",
+        "rva": "0x1b0f888",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ConvertReleaseNotesPerHardware_14013a0@@YAXPEBDPEAXPEAV?$array@VPlatformReleaseNotes@@$0M@@std@@PEAUJsonFieldExtractors1JsonErrorState@@PEAUJsonFieldExtractors1JsonErrorBuf@@@Z",
+        "rva": "0x14013a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

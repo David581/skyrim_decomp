@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/bcdac1357b4c2cbb206ab2a1e2d4a7f08c719b213ba59a1219d1602b3fd6457f.json",
+  "versions": [
+    {
+      "sha256": "bcdac1357b4c2cbb206ab2a1e2d4a7f08c719b213ba59a1219d1602b3fd6457f",
+      "base": null,
+      "added": [
+        "__imp_TlsGetValue",
+        "__CxxFrameHandler3",
+        "??0bhkOrientHingedBodyAction_10c00b0@@QEAA@PEAUbhkOrientHingedBodyActionCinfo@@@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "??0bhkRefObject@@QEAA@XZ",
+        "??_7bhkAction_10c00b0@@6B@",
+        "?g_bhkActionCount_3337a98@@3IA",
+        "??_7bhkUnaryAction_10c00b0@@6B@",
+        "?g_bhkUnaryActionCount_3337a50@@3IA",
+        "??_7bhkOrientHingedBodyAction_10c00b0@@6B@",
+        "?g_hkMemoryRouterTlsSlot@@3IA",
+        "??0hkOrientHingedBodyAction@@QEAA@PEAVhkpRigidBody@@AEBUhkVector4@@1MM_K@Z",
+        "?removeReference@hkpAction@@QEAAXXZ",
+        "?objectCount@bhkOrientHingedBodyAction_10c00b0@@2IA",
+        "??1bhkUnaryAction_10c00b0@@UEAA@XZ",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??3hkOrientHingedBodyAction@@SAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

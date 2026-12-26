@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/e83c5b8a90162f53de8699269bde58798c866f4cd26d613b608775ffa04813bc.json",
+  "versions": [
+    {
+      "sha256": "e83c5b8a90162f53de8699269bde58798c866f4cd26d613b608775ffa04813bc",
+      "base": null,
+      "added": [
+        "__imp__errno",
+        "__imp__invalid_parameter_noinfo",
+        "?Function158afe0@Function_158afe0@@QEAAXPEBUShaderData_158afe0@@@Z",
+        "?Call1579120@Function_158afe0@@QEAAXIII@Z",
+        "?g_3331f40@@3UAllocator3331f40_158afe0@@A",
+        "?Alloc@Allocator3331f40_158afe0@@QEAAPEAPEAXIPEAPEAXI@Z",
+        "?g_3331f30@@3PEAUContext3331f30_158afe0@@EA"
+      ]
+    }
+  ]
+}

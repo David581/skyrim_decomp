@@ -1,0 +1,100 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?Functionaf4600@hkbStateMachine_af4600@@QEAAXHAEAUhkbContext_accb40@@_N11@Z": {
+      "rva": 11486720,
+      "size": 449
+    },
+    "?Functionaf51f0@hkbStateMachine_af4600@@QEAA_NPEAVhkbBehaviorGraph_accb40@@@Z": {
+      "rva": 11489776,
+      "size": null
+    },
+    "?Functionaf5a90@hkbStateMachine_af4600@@QEAAXPEAVhkbBehaviorGraph_accb40@@HHH_N1PEAVhkReferencedObject@@AEAUhkbContext_accb40@@AEAU?$hkArray@UTransitionRecord_af4600@@@@@Z": {
+      "rva": 11491984,
+      "size": null
+    },
+    "?Functionaf6700@hkbStateMachine_af4600@@QEAAXAEAUhkbContext_accb40@@AEBU?$hkArray@UTransitionRecord_af4600@@@@H_N2@Z": {
+      "rva": 11495168,
+      "size": null
+    },
+    "?unk@Global20bce08@@2VHeapAllocator20bce08@@A": {
+      "rva": 34328072,
+      "size": null
+    },
+    "?Functionaf7730@hkbStateMachine_af4600@@QEAAXHAEAUhkbContext_accb40@@@Z": {
+      "rva": 11499312,
+      "size": null
+    },
+    "?Functionaf7e60@hkbStateMachine_af4600@@QEAAXH_NAEAUhkbContext_accb40@@0@Z": {
+      "rva": 11501152,
+      "size": null
+    },
+    "?Functionaf8b20@hkbStateMachine_af4600@@QEAAXAEAUhkbContext_accb40@@H@Z": {
+      "rva": 11504416,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?Functionaf4600@hkbStateMachine_af4600@@QEAAXHAEAUhkbContext_accb40@@_N11@Z",
+        "rva": "0xaf4600",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Functionaf51f0@hkbStateMachine_af4600@@QEAA_NPEAVhkbBehaviorGraph_accb40@@@Z",
+        "rva": "0xaf51f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Functionaf5a90@hkbStateMachine_af4600@@QEAAXPEAVhkbBehaviorGraph_accb40@@HHH_N1PEAVhkReferencedObject@@AEAUhkbContext_accb40@@AEAU?$hkArray@UTransitionRecord_af4600@@@@@Z",
+        "rva": "0xaf5a90",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Functionaf6700@hkbStateMachine_af4600@@QEAAXAEAUhkbContext_accb40@@AEBU?$hkArray@UTransitionRecord_af4600@@@@H_N2@Z",
+        "rva": "0xaf6700",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?unk@Global20bce08@@2VHeapAllocator20bce08@@A",
+        "rva": "0x20bce08",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Functionaf7730@hkbStateMachine_af4600@@QEAAXHAEAUhkbContext_accb40@@@Z",
+        "rva": "0xaf7730",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Functionaf7e60@hkbStateMachine_af4600@@QEAAXH_NAEAUhkbContext_accb40@@0@Z",
+        "rva": "0xaf7e60",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Functionaf8b20@hkbStateMachine_af4600@@QEAAXAEAUhkbContext_accb40@@H@Z",
+        "rva": "0xaf8b20",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

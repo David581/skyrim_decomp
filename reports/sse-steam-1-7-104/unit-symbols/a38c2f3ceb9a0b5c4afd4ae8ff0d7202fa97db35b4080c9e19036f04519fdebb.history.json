@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/a38c2f3ceb9a0b5c4afd4ae8ff0d7202fa97db35b4080c9e19036f04519fdebb.json",
+  "versions": [
+    {
+      "sha256": "a38c2f3ceb9a0b5c4afd4ae8ff0d7202fa97db35b4080c9e19036f04519fdebb",
+      "base": null,
+      "added": [
+        "__GSHandlerCheck_EH",
+        "__std_terminate",
+        "?Read@GetBundlePreviewListRequest_1440a00@@UEAA?AV?$ObjectOwner@VBaseCallback@bnet@@@@AEAVServiceReply@@@Z",
+        "__security_cookie",
+        "?Function1440ed0@GetBundlePreviewListRequest_1440a00@@QEAAXAEAVServiceReply@@@Z",
+        "?Function13406c0@@YA_KHH_K@Z",
+        "?Function13e0e90@Obj13e0e90@@QEBA_NXZ",
+        "?HttpResponse_GetData@@YAPEAXPEAUHttpResponse13e05f0@@@Z",
+        "Text_1af2d60",
+        "?FindJson_13e6bd0@@YAHPEAXPEBDPEAPEAX@Z",
+        "Text_1af2d78",
+        "?gGlobalAllocFn@@3P6APEAX_K@ZEA",
+        "?Function14403e0@@YAXPEAX@Z",
+        "?ConvertGetBundlePreviewList_1454e30@@YAXPEAXPEAVBundlePreviewList_1440a00@@PEAUJsonFieldExtractors1JsonErrorState@@PEAUJsonFieldExtractors1JsonErrorBuf@@@Z",
+        "?Function1309e30@@YAXPEAX@Z",
+        "__security_check_cookie",
+        "??1?$ObjectOwner@VBundlePreviewList_1440a00@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

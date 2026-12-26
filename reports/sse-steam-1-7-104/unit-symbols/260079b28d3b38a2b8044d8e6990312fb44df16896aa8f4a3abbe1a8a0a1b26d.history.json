@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/260079b28d3b38a2b8044d8e6990312fb44df16896aa8f4a3abbe1a8a0a1b26d.json",
+  "versions": [
+    {
+      "sha256": "260079b28d3b38a2b8044d8e6990312fb44df16896aa8f4a3abbe1a8a0a1b26d",
+      "base": null,
+      "added": [
+        "?Register@BVTreeAnyAgent@@SAXAEAVhkpCollisionDispatcher@@@Z",
+        "?Register@MoppConvexAgent@@SAXAEAVhkpCollisionDispatcher@@@Z",
+        "?Register@MoppAnyAgent@@SAXAEAVhkpCollisionDispatcher@@@Z",
+        "?Register@ConvexListConvexAgent@@SAXAEAVhkpCollisionDispatcher@@@Z",
+        "?CreateFlipped@BVTreeAnyAgent@@SAPEAVhkpCollisionAgent@@AEBVhkpCdBody@@0AEBUhkpCollisionInput@@PEAVhkpContactMgr@@@Z",
+        "?GetPenetrationsFlipped@BVTreeAgentQueries@@SAXAEBVhkpCdBody@@0AEBUhkpCollisionInput@@AEAVhkpCdBodyPairCollector@@@Z",
+        "?GetClosestPointsFlipped@BVTreeAgentQueries@@SAXAEBVhkpCdBody@@0AEBUhkpCollisionInput@@AEAVhkpCdPointCollector@@@Z",
+        "?LinearCastFlipped@BVTreeAgentQueries@@SAXAEBVhkpCdBody@@0AEBUhkpLinearCastCollisionInput@@AEAVhkpCdPointCollector@@PEAV4@@Z",
+        "?RegisterCollisionAgent@hkpCollisionDispatcher@@QEAAXAEBUAgentFuncs@1@W4hkpShapeType@@1@Z",
+        "?Create@BVTreeAnyAgent@@SAPEAVhkpCollisionAgent@@AEBVhkpCdBody@@0AEBUhkpCollisionInput@@PEAVhkpContactMgr@@@Z",
+        "?GetPenetrations@BVTreeAgentQueries@@SAXAEBVhkpCdBody@@0AEBUhkpCollisionInput@@AEAVhkpCdBodyPairCollector@@@Z",
+        "?GetClosestPoints@BVTreeAgentQueries@@SAXAEBVhkpCdBody@@0AEBUhkpCollisionInput@@AEAVhkpCdPointCollector@@@Z",
+        "?LinearCast@BVTreeAgentQueries@@SAXAEBVhkpCdBody@@0AEBUhkpLinearCastCollisionInput@@AEAVhkpCdPointCollector@@PEAV4@@Z",
+        "?CreateForPair@BVTreeAnyAgent@@SAPEAVhkpCollisionAgent@@AEBVhkpCdBody@@0AEBUhkpCollisionInput@@PEAVhkpContactMgr@@@Z",
+        "?CreateFlipped@BVTreeConvexAgent@@SAPEAVhkpCollisionAgent@@AEBVhkpCdBody@@0AEBUhkpCollisionInput@@PEAVhkpContactMgr@@@Z",
+        "?GetPenetrationsFlipped@MoppAgentQueries@@SAXAEBVhkpCdBody@@0AEBUhkpCollisionInput@@AEAVhkpCdBodyPairCollector@@@Z",
+        "?GetClosestPointsFlipped@MoppAgentQueries@@SAXAEBVhkpCdBody@@0AEBUhkpCollisionInput@@AEAVhkpCdPointCollector@@@Z",
+        "?LinearCastFlipped@MoppAgentQueries@@SAXAEBVhkpCdBody@@0AEBUhkpLinearCastCollisionInput@@AEAVhkpCdPointCollector@@PEAV4@@Z",
+        "?Create@BVTreeConvexAgent@@SAPEAVhkpCollisionAgent@@AEBVhkpCdBody@@0AEBUhkpCollisionInput@@PEAVhkpContactMgr@@@Z",
+        "?LinearCast@MoppAgentQueries@@SAXAEBVhkpCdBody@@0AEBUhkpLinearCastCollisionInput@@AEAVhkpCdPointCollector@@PEAV4@@Z",
+        "?CreateForPair@MoppAgentQueries@@SAPEAVhkpCollisionAgent@@AEBVhkpCdBody@@0AEBUhkpCollisionInput@@PEAVhkpContactMgr@@@Z",
+        "?CreateFlipped@ConvexListConvexAgent@@SAPEAVhkpCollisionAgent@@AEBVhkpCdBody@@0AEBUhkpCollisionInput@@PEAVhkpContactMgr@@@Z",
+        "?GetPenetrationsFlipped@ConvexListConvexAgent@@SAXAEBVhkpCdBody@@0AEBUhkpCollisionInput@@AEAVhkpCdBodyPairCollector@@@Z",
+        "?GetClosestPointsFlipped@ConvexListConvexAgent@@SAXAEBVhkpCdBody@@0AEBUhkpCollisionInput@@AEAVhkpCdPointCollector@@@Z",
+        "?LinearCastFlipped@ConvexListConvexAgent@@SAXAEBVhkpCdBody@@0AEBUhkpLinearCastCollisionInput@@AEAVhkpCdPointCollector@@PEAV4@@Z",
+        "?Create@ConvexListConvexAgent@@SAPEAVhkpCollisionAgent@@AEBVhkpCdBody@@0AEBUhkpCollisionInput@@PEAVhkpContactMgr@@@Z",
+        "?GetPenetrations@ConvexListConvexAgent@@SAXAEBVhkpCdBody@@0AEBUhkpCollisionInput@@AEAVhkpCdBodyPairCollector@@@Z",
+        "?GetClosestPoints@ConvexListConvexAgent@@SAXAEBVhkpCdBody@@0AEBUhkpCollisionInput@@AEAVhkpCdPointCollector@@@Z",
+        "?LinearCast@ConvexListConvexAgent@@SAXAEBVhkpCdBody@@0AEBUhkpLinearCastCollisionInput@@AEAVhkpCdPointCollector@@PEAV4@@Z",
+        "?CreateForPair@ConvexListConvexAgent@@SAPEAVhkpCollisionAgent@@AEBVhkpCdBody@@0AEBUhkpCollisionInput@@PEAVhkpContactMgr@@@Z"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__real@3f800000": {
+      "rva": 28687912,
+      "size": null
+    },
+    "__real@ff7fffff": {
+      "rva": 25117256,
+      "size": null
+    },
+    "__real@3727c5ac": {
+      "rva": 25334788,
+      "size": null
+    },
+    "__real@00000000": {
+      "rva": 27328912,
+      "size": null
+    },
+    "?BlendValues@NiBlendAccumTransformInterpolator_f6b930@@IEAA_NMPEAVNiObjectNET_f6b930@@AEAVNiQuatTransform_f6b930@@@Z": {
+      "rva": 16169264,
+      "size": 1575
+    },
+    "?g_point331c458@@3VNiPoint3_f6b930@@B": {
+      "rva": 53593176,
+      "size": null
+    },
+    "??0NiQuaternion_f6b930@@QEAA@MMMM@Z": {
+      "rva": 15698480,
+      "size": null
+    },
+    "?g_object20cf010@@3VNiQuaternion_f6b930@@B": {
+      "rva": 34402320,
+      "size": null
+    },
+    "??GNiQuaternion_f6b930@@QEBA?AV0@XZ": {
+      "rva": 15698704,
+      "size": null
+    },
+    "?g_object20cf250@@3VNiPoint3_f6b930@@B": {
+      "rva": 34402896,
+      "size": null
+    },
+    "?g_object331dde8@@3VNiQuaternion_f6b930@@B": {
+      "rva": 53599720,
+      "size": null
+    },
+    "?g_number1a53380@@3MB": {
+      "rva": 27603840,
+      "size": null
+    },
+    "??DNiQuatTransform_f6b930@@QEBA?AV0@AEBV0@@Z": {
+      "rva": 16120448,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__real@3f800000",
+        "rva": "0x1b5be28",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__real@ff7fffff",
+        "rva": "0x17f4248",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__real@3727c5ac",
+        "rva": "0x1829404",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__real@00000000",
+        "rva": "0x1a10190",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?BlendValues@NiBlendAccumTransformInterpolator_f6b930@@IEAA_NMPEAVNiObjectNET_f6b930@@AEAVNiQuatTransform_f6b930@@@Z",
+        "rva": "0xf6b930",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_point331c458@@3VNiPoint3_f6b930@@B",
+        "rva": "0x331c458",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0NiQuaternion_f6b930@@QEAA@MMMM@Z",
+        "rva": "0xef8a30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_object20cf010@@3VNiQuaternion_f6b930@@B",
+        "rva": "0x20cf010",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??GNiQuaternion_f6b930@@QEBA?AV0@XZ",
+        "rva": "0xef8b10",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_object20cf250@@3VNiPoint3_f6b930@@B",
+        "rva": "0x20cf250",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_object331dde8@@3VNiQuaternion_f6b930@@B",
+        "rva": "0x331dde8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_number1a53380@@3MB",
+        "rva": "0x1a53380",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??DNiQuatTransform_f6b930@@QEBA?AV0@AEBV0@@Z",
+        "rva": "0xf5fa80",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

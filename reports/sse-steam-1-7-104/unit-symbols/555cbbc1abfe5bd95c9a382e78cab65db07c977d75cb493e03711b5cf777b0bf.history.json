@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/555cbbc1abfe5bd95c9a382e78cab65db07c977d75cb493e03711b5cf777b0bf.json",
+  "versions": [
+    {
+      "sha256": "555cbbc1abfe5bd95c9a382e78cab65db07c977d75cb493e03711b5cf777b0bf",
+      "base": null,
+      "added": [
+        "__GSHandlerCheck_EH",
+        "__std_terminate",
+        "?Read@CombinedEntitlementsListRequest_13cfe50@@UEAA?AV?$ObjectOwner@VBaseCallback@bnet@@@@AEAVServiceReply@@@Z",
+        "__security_cookie",
+        "?Function13d01e0@CombinedEntitlementsListRequest_13cfe50@@QEAAXAEAVServiceReply@@@Z",
+        "?Function13401a0@@YA_KHH_K@Z",
+        "?Function13e0e90@Obj13e0e90@@QEBA_NXZ",
+        "?gGlobalAllocFn@@3P6APEAX_K@ZEA",
+        "?Function13ce580@@YAXPEAX@Z",
+        "?HttpResponse_GetData@@YAPEAXPEAUHttpResponse13e05f0@@@Z",
+        "Text_1b0a6c8",
+        "?ConvertMapping_143b100@@YAXPEAXPEAVOwnedEntitlement_143b100@@PEAUJsonFieldExtractors1JsonErrorState@@PEAUJsonFieldExtractors1JsonErrorBuf@@@Z",
+        "Text_1af2d60",
+        "?ReadList_13ce1a0@@YA_NPEAUJsonFieldExtractors1JsonReader@@PEBDP6AXPEAXPEAVOwnedEntitlement_143b100@@PEAUJsonFieldExtractors1JsonErrorState@@PEAUJsonFieldExtractors1JsonErrorBuf@@@ZPEAV?$InlineList@VOwnedEntitlement_143b100@@$00@@_N8@Z",
+        "?Function1309e30@@YAXPEAX@Z",
+        "__security_check_cookie",
+        "??1?$ObjectOwner@V?$InlineList@VOwnedEntitlement_143b100@@$00@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

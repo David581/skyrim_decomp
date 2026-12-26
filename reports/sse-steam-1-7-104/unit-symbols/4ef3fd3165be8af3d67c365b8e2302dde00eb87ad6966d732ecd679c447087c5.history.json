@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/4ef3fd3165be8af3d67c365b8e2302dde00eb87ad6966d732ecd679c447087c5.json",
+  "versions": [
+    {
+      "sha256": "4ef3fd3165be8af3d67c365b8e2302dde00eb87ad6966d732ecd679c447087c5",
+      "base": null,
+      "added": [
+        "__imp_TlsGetValue",
+        "?Function10d59b0@hkpContinuousSimulation@@QEAAIXZ",
+        "?g_hkMonitorStreamTlsIndex@@3IA",
+        "?g_timerName19f5888@@3QBDB",
+        "?g_timerEnd@@3QBDB",
+        "?g_timerName1a962a8@@3QBDB",
+        "?Functionb6dcb0@hkpSimulation@@QEAAIXZ",
+        "?Functionb6e8a0@hkpSimulation@@QEAAMXZ",
+        "?g_timerName1a962c4@@3QBDB",
+        "?Function10d6020@hkpContinuousSimulation@@QEAAIM@Z"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "??_GFILEFile_eaa3f0@@UEAAPEAXI@Z": {
+      "rva": 15377392,
+      "size": 235
+    },
+    "??_7FILEFile_eaa3f0@@6B@": {
+      "rva": 27530016,
+      "size": null
+    },
+    "fclose": {
+      "rva": 22714546,
+      "size": null
+    },
+    "_errno": {
+      "rva": 22714474,
+      "size": null
+    },
+    "?g_fileHeap_3275ae0@@3PEAVFileHeap_eaa3f0@@EA": {
+      "rva": 52910816,
+      "size": null
+    },
+    "??1FileBase_eaa3f0@@UEAA@XZ": {
+      "rva": 13578496,
+      "size": null
+    },
+    "?__global_delete@@YAXPEAX_K@Z": {
+      "rva": 18315904,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "??_GFILEFile_eaa3f0@@UEAAPEAXI@Z",
+        "rva": "0xeaa3f0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7FILEFile_eaa3f0@@6B@",
+        "rva": "0x1a41320",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "fclose",
+        "rva": "0x15a98b2",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "_errno",
+        "rva": "0x15a986a",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_fileHeap_3275ae0@@3PEAVFileHeap_eaa3f0@@EA",
+        "rva": "0x3275ae0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1FileBase_eaa3f0@@UEAA@XZ",
+        "rva": "0xcf3100",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?__global_delete@@YAXPEAX_K@Z",
+        "rva": "0x1177a80",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

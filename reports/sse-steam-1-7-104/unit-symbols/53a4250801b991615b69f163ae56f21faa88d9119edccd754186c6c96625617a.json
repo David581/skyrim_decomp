@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "??0GImageInfo@@QEAA@PEAVGTexture@@II@Z": {
+      "rva": 15122848,
+      "size": 177
+    },
+    "??_7GRefCountImplCore@@6B@": {
+      "rva": 26145680,
+      "size": null
+    },
+    "??_7GImageInfoBaseImpl@@6BGRefCountNTSImpl@@@": {
+      "rva": 27524192,
+      "size": null
+    },
+    "??_7GImageInfoBaseImpl@@6BChangeHandler@GTexture@@@": {
+      "rva": 27524248,
+      "size": null
+    },
+    "??_7GImageInfo@@6BGRefCountNTSImpl@@@": {
+      "rva": 27524272,
+      "size": null
+    },
+    "??_7GImageInfo@@6BChangeHandler@GTexture@@@": {
+      "rva": 27524328,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "??0GImageInfo@@QEAA@PEAVGTexture@@II@Z",
+        "rva": "0xe6c1a0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7GRefCountImplCore@@6B@",
+        "rva": "0x18ef390",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7GImageInfoBaseImpl@@6BGRefCountNTSImpl@@@",
+        "rva": "0x1a3fc60",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7GImageInfoBaseImpl@@6BChangeHandler@GTexture@@@",
+        "rva": "0x1a3fc98",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7GImageInfo@@6BGRefCountNTSImpl@@@",
+        "rva": "0x1a3fcb0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7GImageInfo@@6BChangeHandler@GTexture@@@",
+        "rva": "0x1a3fce8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

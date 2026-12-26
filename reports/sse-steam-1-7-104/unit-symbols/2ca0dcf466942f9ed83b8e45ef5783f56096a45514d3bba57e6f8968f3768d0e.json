@@ -1,0 +1,100 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__real@2e4ccccd": {
+      "rva": 28048736,
+      "size": null
+    },
+    "__real@3dcccccd": {
+      "rva": 28687844,
+      "size": null
+    },
+    "__imp_qsort": {
+      "rva": 24941160,
+      "size": null
+    },
+    "?Function11e5b60@@YAXAEBUNavMeshGeometry@@AEAUNavCrossing@@GAEBUNavXY@@HAEAUFlatCircle@@@Z": {
+      "rva": 18766688,
+      "size": 708
+    },
+    "?Function11fc6c0@Owner11fc6c0@@SA_NAEBUFlatCircle@@AEBUCircleSegment@@AEAUCircleIntersections@@@Z": {
+      "rva": 18859712,
+      "size": null
+    },
+    "?Function11e78b0@BSNavmesh@@SAHPEBUNavmeshIntersection@@0@Z": {
+      "rva": 18774192,
+      "size": null
+    },
+    "?Op1ea850@StaticSingleton@@SAPEAUSingle_1ea850@@XZ": {
+      "rva": 2009168,
+      "size": null
+    },
+    "?GetRandomNumber@@YAIPEAXI@Z": {
+      "rva": 13518048,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__real@2e4ccccd",
+        "rva": "0x1abfd60",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__real@3dcccccd",
+        "rva": "0x1b5bde4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__imp_qsort",
+        "rva": "0x17c9268",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function11e5b60@@YAXAEBUNavMeshGeometry@@AEAUNavCrossing@@GAEBUNavXY@@HAEAUFlatCircle@@@Z",
+        "rva": "0x11e5b60",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function11fc6c0@Owner11fc6c0@@SA_NAEBUFlatCircle@@AEBUCircleSegment@@AEAUCircleIntersections@@@Z",
+        "rva": "0x11fc6c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function11e78b0@BSNavmesh@@SAHPEBUNavmeshIntersection@@0@Z",
+        "rva": "0x11e78b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Op1ea850@StaticSingleton@@SAPEAUSingle_1ea850@@XZ",
+        "rva": "0x1ea850",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetRandomNumber@@YAIPEAXI@Z",
+        "rva": "0xce44e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

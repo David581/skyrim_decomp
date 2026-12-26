@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/0276514907ccf55a8b4a0e2a814f18a18e250696177cfc06785c444a8d7e42ac.json",
+  "versions": [
+    {
+      "sha256": "0276514907ccf55a8b4a0e2a814f18a18e250696177cfc06785c444a8d7e42ac",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?RegisterReferenceAliasNatives@@YAXAEAV?$BSTSmartPointer@VIVirtualMachine@BSScript@@@@@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "?AddInventoryEventFilter@ReferenceAlias@papyrus@@SAXPEAVVM@@IPEAVBGSRefAlias@@PEAVTESForm@@@Z",
+        "?Data_199c088@@3QBDB",
+        "?Data_1993538@@3QBDB",
+        "??0?$NativeFunction1_a1b7d0@VBGSRefAlias@@XPEAVTESForm@@@@QEAA@PEBD0P6AXPEAVVM@@IPEAVBGSRefAlias@@PEAVTESForm@@@ZAEBV?$BSTSmartPointer@VIVirtualMachine@BSScript@@@@@Z",
+        "??_7?$NativeFunction0_a1b7d0@VBGSRefAlias@@X@@6B@",
+        "?Data_199ab18@@3QBDB",
+        "??0NativeFunctionBase_a1b7d0@@QEAA@PEBD0_NI@Z",
+        "?ClearAlias@Ownera1b5d0@@SAXPEAUHosta1b5d0@@IPEAUAliasa1b5d0@@@Z",
+        "?Data_199c398@@3QBDB",
+        "??_7?$NativeFunction0_a1b7d0@VBGSRefAlias@@PEAVTESObjectREFR@@@@6B@",
+        "?Functiona1b620@@YAPEAVTESObjectREFR@@PEAXIPEAVBGSRefAlias@@@Z",
+        "?Find@Obj9fece0@@SA?AVResult9fece0@@PEAVSource9fece0@@@Z",
+        "?Data_199c3a8@@3QBDB",
+        "??_7?$NativeFunction1_a1b7d0@VBGSRefAlias@@XPEAVTESObjectREFR@@@@6B@",
+        "?ForceRefTo@ReferenceAlias@papyrus@@SAXPEAVVM@@IPEAVBGSRefAlias@@PEAVTESObjectREFR@@@Z",
+        "?Data_1993698@@3QBDB",
+        "?RemoveAllInventoryEventFilters@ReferenceAlias@papyrus@@SAXPEAVVM@@IPEAVBGSRefAlias@@@Z",
+        "?RemoveInventoryEventFilter@ReferenceAlias@papyrus@@SAXPEAVVM@@IPEAVBGSRefAlias@@PEAVTESForm@@@Z",
+        "?Data_19936b8@@3QBDB",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z",
+        "??1NativeFunctionBase_a1b7d0@@UEAA@XZ"
+      ]
+    }
+  ]
+}

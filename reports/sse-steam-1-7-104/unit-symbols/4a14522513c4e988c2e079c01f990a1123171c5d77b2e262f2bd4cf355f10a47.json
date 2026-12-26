@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?SetEssential@ActorBase@papyrus@@SAXPEAXIPEAVTESActorBase@@_N@Z": {
+      "rva": 10739888,
+      "size": 72
+    },
+    "?SetProtected@ActorBase@papyrus@@SAXPEAXIPEAVTESActorBase@@_N@Z": {
+      "rva": 10740000,
+      "size": 71
+    },
+    "?SetActorBaseFlag@TESActorBaseData@@QEAAXI_N0@Z": {
+      "rva": 1954496,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?SetEssential@ActorBase@papyrus@@SAXPEAXIPEAVTESActorBase@@_N@Z",
+        "rva": "0xa3e0b0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetProtected@ActorBase@papyrus@@SAXPEAXIPEAVTESActorBase@@_N@Z",
+        "rva": "0xa3e120",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetActorBaseFlag@TESActorBaseData@@QEAAXI_N0@Z",
+        "rva": "0x1dd2c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

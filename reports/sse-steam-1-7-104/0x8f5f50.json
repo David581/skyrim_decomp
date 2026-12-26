@@ -1,0 +1,221 @@
+{
+  "build": {
+    "added_flags": [
+      "/showIncludes"
+    ],
+    "claim": "Build facts are self-reported by each compile host (tools/verifier/unit_build.py build record). tools/check.py verifies only that they are present and consistent with the runs and the translation unit.",
+    "cleared_environment": [
+      "CL",
+      "EXTERNAL_INCLUDE",
+      "INCLUDE",
+      "LIB",
+      "LIBPATH",
+      "_CL_"
+    ],
+    "hosts": {
+      "mac-wine": {
+        "command_flags": [
+          "/nologo",
+          "/c",
+          "/O2",
+          "/MD",
+          "/GS-",
+          "/EHsc",
+          "/GR",
+          "/fp:precise",
+          "/Gy",
+          "/Ireconstruction",
+          "/showIncludes"
+        ],
+        "object_sha256": "e132b73f78e5e8b75c608ec0328a80284aae6058681e35dfe8de481c700fcd33",
+        "opened_equals_closure": true,
+        "repository_files_opened": [
+          "reconstruction/gamebryo/nimain/NiPointer.h",
+          "reconstruction/skyrim/camera/FreeCameraState_8f5f50.cpp",
+          "reconstruction/skyrim/camera/FreeCameraState_8f5f50.h"
+        ]
+      }
+    }
+  },
+  "ci_confirmation": {
+    "base_sha": "d85af000575ebe5e3dfde8ae42a9fb78abb72426",
+    "build_id": "sse-steam-1-7-104",
+    "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
+    "conclusion": "success",
+    "event": "pull_request",
+    "first_host": {
+      "host_id": "mac-wine",
+      "loader": "wine",
+      "machine": "maintainer-mac",
+      "os": "macos"
+    },
+    "head_sha": "689d4c7cb3e90654b91fd6be229961afcdc20889",
+    "host_id": "github-windows-native",
+    "job": "hash",
+    "kind": "pr-check-hash",
+    "layout_sha256": "5e5cf7e4b074ff7b4b81cd77e5f6bd26ca8cec0edc2f7659fb3d903bd7f7bb71",
+    "loader": "native",
+    "machine": "github-hosted-windows",
+    "map_status": "pass",
+    "normalized_sha256": "766b752f7ee56160bdfbd9f6fb4c7c1fd35baab502a3a79598b127b580bff825",
+    "os": "windows",
+    "recipe_sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc",
+    "result": "hash-match",
+    "run_attempt": 1,
+    "run_id": 51878359619,
+    "rva": "0x8f5f50",
+    "schema": 2,
+    "source_sha256": "5e261ceb40492524896c404b4a2ec016bfd66ce3a4feef9d923f8cfe2011a7fd",
+    "status": "pass",
+    "symbols": [
+      "?Update@FreeCameraState@@UEAAXAEAV?$BSTSmartPointer@VTESCameraState@@@@@Z"
+    ],
+    "target": {
+      "extraction": "linked-reference-inference",
+      "layout_sha256": "5e5cf7e4b074ff7b4b81cd77e5f6bd26ca8cec0edc2f7659fb3d903bd7f7bb71",
+      "normalized_sha256": "766b752f7ee56160bdfbd9f6fb4c7c1fd35baab502a3a79598b127b580bff825",
+      "rva": 9396048,
+      "size": 265
+    },
+    "toolset": "MATCH",
+    "unit": "reconstruction/skyrim/camera/FreeCameraState_8f5f50.cpp",
+    "workflow": ".github/workflows/pr-check.yml"
+  },
+  "drafter_model": "deepseek-v4.1-flash",
+  "function_id": "sse-steam-1-7-104-0x8f5f50",
+  "match_record_schema": 2,
+  "notes": [
+    "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
+  ],
+  "recipe": {
+    "path": "reconstruction/recipes/msvc-19.16.27054-o2-root-includes.json",
+    "sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc"
+  },
+  "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
+  "runs": [
+    {
+      "compared_on": "mac-wine",
+      "compiled_on": "mac-wine",
+      "report": {
+        "acceptance": "not-evaluated",
+        "candidate": {
+          "code_section_sha256": "c48cf512c4b43f4bc9155c71a4c6768cb0137b5ab8a4f51e8b36524bfcec9688",
+          "code_sections": 2,
+          "object_sha256": "e132b73f78e5e8b75c608ec0328a80284aae6058681e35dfe8de481c700fcd33"
+        },
+        "comparator": {
+          "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
+          "version": "0.6.1-runtime"
+        },
+        "contract_version": 2,
+        "coverage": {
+          "aliases_declared": [],
+          "code_bytes_by_reference": 16,
+          "code_bytes_exact": 249,
+          "code_bytes_total": 265,
+          "eh": {
+            "bytes": 104,
+            "handlers": {
+              "__CxxFrameHandler3": 1
+            },
+            "int_fields": 12,
+            "ref_fields": 12,
+            "structures": {
+              "funcinfo": 1,
+              "ip_to_state": 4,
+              "unwind_map_entry": 2
+            },
+            "type_names_compared": 0
+          },
+          "funclet_bytes_by_reference": 4,
+          "funclet_bytes_exact": 8,
+          "funclet_bytes_total": 12,
+          "funclet_end_evidence": {
+            "int3-padding": 1
+          },
+          "funclet_ranges": [
+            [
+              23827808,
+              12
+            ]
+          ],
+          "funclet_sections": 1,
+          "relocations_by_type": {
+            "REL32": 5
+          },
+          "runtime_actions": [
+            {
+              "iat_rva": 24939104,
+              "import": "__std_terminate",
+              "module": "vcruntime140.dll",
+              "rva": 22714318,
+              "size": 6,
+              "symbol": "__std_terminate"
+            }
+          ],
+          "self_rva_fields": 0,
+          "unwind": "covered",
+          "unwind_bytes_exact": 8,
+          "unwind_chained_entries": 0,
+          "unwind_entries": 1
+        },
+        "detail": "all contract v2 checks passed",
+        "function": {
+          "build_id": "sse-steam-1-7-104",
+          "rva": 9396048,
+          "size": 265,
+          "symbol": "?Update@FreeCameraState@@UEAAXAEAV?$BSTSmartPointer@VTESCameraState@@@@@Z"
+        },
+        "reason": "all-checks-passed",
+        "recipe": {
+          "compiler_binary_sha256": "5d118b3d66dd574616ea5be3b74d20793a4f37a0fa067cf09c52388a8c492e7e",
+          "compiler_version": "19.16.27054 for x64 (toolset dir 14.16.27023, VS 2017 15.9.85 manifest)",
+          "flags": [
+            "/nologo",
+            "/c",
+            "/O2",
+            "/MD",
+            "/GS-",
+            "/EHsc",
+            "/GR",
+            "/fp:precise",
+            "/Gy",
+            "/Ireconstruction"
+          ],
+          "recipe_sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc"
+        },
+        "report_schema": 1,
+        "result": "pass",
+        "source": {
+          "path": "reconstruction/skyrim/camera/FreeCameraState_8f5f50.cpp",
+          "source_revision": "5e261ceb40492524896c404b4a2ec016bfd66ce3a4feef9d923f8cfe2011a7fd"
+        },
+        "symbol_map_sha256": "d61b2d0a9174ad15c55d4d0ed05f33e124f976b2de2c8c045ba69615076c08be",
+        "target": {
+          "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
+          "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
+        },
+        "task_id": "sse-steam-1-7-104-0x8f5f50"
+      }
+    }
+  ],
+  "source": {
+    "compiled": "reconstruction/skyrim/camera/FreeCameraState_8f5f50.cpp",
+    "digest": "5e261ceb40492524896c404b4a2ec016bfd66ce3a4feef9d923f8cfe2011a7fd",
+    "digest_method": "tu-sha256-v2",
+    "translation_unit": [
+      "reconstruction/gamebryo/nimain/NiPointer.h",
+      "reconstruction/skyrim/camera/FreeCameraState_8f5f50.cpp",
+      "reconstruction/skyrim/camera/FreeCameraState_8f5f50.h"
+    ]
+  },
+  "submitter": "patrickjnr",
+  "symbol_map": {
+    "path": "reports/sse-steam-1-7-104/unit-symbols/d61b2d0a9174ad15c55d4d0ed05f33e124f976b2de2c8c045ba69615076c08be.json",
+    "sha256": "d61b2d0a9174ad15c55d4d0ed05f33e124f976b2de2c8c045ba69615076c08be"
+  },
+  "toolchain_pin": {
+    "path": "tools/verifier/pinned.sha256",
+    "sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf"
+  }
+}

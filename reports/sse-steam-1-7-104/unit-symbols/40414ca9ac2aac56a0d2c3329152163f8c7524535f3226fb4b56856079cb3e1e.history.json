@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/40414ca9ac2aac56a0d2c3329152163f8c7524535f3226fb4b56856079cb3e1e.json",
+  "versions": [
+    {
+      "sha256": "40414ca9ac2aac56a0d2c3329152163f8c7524535f3226fb4b56856079cb3e1e",
+      "base": null,
+      "added": [
+        "?findLastPatchIndexForUid@hkVersionPatchManager@@QEBAH_KI@Z",
+        "?Functionaa6960@Mapb2ebd0@@QEAAPEAXPEBXPEAX@Z",
+        "?strCmp_aa58f0@@YAHPEBD0@Z",
+        "?get@UidFromClassVersion@hkVersionPatchManager@@QEBA_KPEBDH@Z"
+      ]
+    }
+  ]
+}

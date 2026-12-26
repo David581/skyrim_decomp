@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/682f18dd75ca20cf13e3955f381203287855cab66e2280212cc93bb670292b8d.json",
+  "versions": [
+    {
+      "sha256": "682f18dd75ca20cf13e3955f381203287855cab66e2280212cc93bb670292b8d",
+      "base": null,
+      "added": [
+        "__GSHandlerCheck_EH",
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "??$?0URequestUrl@@@VoidDocumentRequest@@QEAA@AEBU?$RequestSettings@URequestUrl@@@@AEBVRequestDocument@@AEBV?$Callback@Uvoid_t@bnet_std@@VHttpResponseInfo@bnet@@@bnet@@@Z",
+        "??$?0PEBD@VoidDocumentRequest@@QEAA@AEBU?$RequestSettings@PEBD@@AEBVRequestDocument@@AEBV?$Callback@Uvoid_t@bnet_std@@VHttpResponseInfo@bnet@@@bnet@@@Z",
+        "??$?0URequestUrl@@@SinkDocumentRequest@@QEAA@AEBU?$RequestSettings@URequestUrl@@@@AEBVRequestDocument@@AEBVResponseSink@@AEBV?$Callback@V?$UniquePtr@VResponseSink@@@bnet@@VHttpResponseInfo@2@@bnet@@@Z",
+        "??$?0PEBD@SinkDocumentRequest@@QEAA@AEBU?$RequestSettings@PEBD@@AEBVRequestDocument@@AEBVResponseSink@@AEBV?$Callback@V?$UniquePtr@VResponseSink@@@bnet@@VHttpResponseInfo@2@@bnet@@@Z",
+        "??$?0URequestUrl@@@SinkDataRequest@@QEAA@AEBU?$RequestSettings@URequestUrl@@@@PEBE_KAEBVResponseSink@@AEBV?$Callback@V?$UniquePtr@VResponseSink@@@bnet@@VHttpResponseInfo@2@@bnet@@_N@Z",
+        "??$?0PEBD@SinkDataRequest@@QEAA@AEBU?$RequestSettings@PEBD@@PEBE_KAEBVResponseSink@@AEBV?$Callback@V?$UniquePtr@VResponseSink@@@bnet@@VHttpResponseInfo@2@@bnet@@_N@Z",
+        "??$?0URequestUrl@@@BufferDataRequest@@QEAA@AEBU?$RequestSettings@URequestUrl@@@@PEBE_KAEBV?$Callback@UByteBuffer@@VHttpResponseInfo@bnet@@@bnet@@_N@Z",
+        "??$?0PEBD@BufferDataRequest@@QEAA@AEBU?$RequestSettings@PEBD@@PEBE_KAEBV?$Callback@UByteBuffer@@VHttpResponseInfo@bnet@@@bnet@@_N@Z",
+        "__chkstk",
+        "__security_cookie",
+        "??$?0URequestUrl@@@?$DocumentRequestBase@Uvoid_t@bnet_std@@@@QEAA@AEBU?$RequestSettings@URequestUrl@@@@$$QEAV?$UniquePtr@V?$Callback@Uvoid_t@bnet_std@@VHttpResponseInfo@bnet@@@bnet@@@bnet@@@Z",
+        "??_7?$DocumentRequest@Uvoid_t@bnet_std@@@@6B@",
+        "?MakeContent_1407e40@@YA?AVRequestContent@@AEBVRequestDocument@@@Z",
+        "??4RequestContent@@QEAAAEAV0@$$QEAV0@@Z",
+        "??1Buffer128b600@@QEAA@XZ",
+        "??_7VoidDocumentRequest@@6B@",
+        "__security_check_cookie",
+        "??1?$UniquePtr@V?$Callback@Uvoid_t@bnet_std@@VHttpResponseInfo@bnet@@@bnet@@@bnet@@QEAA@XZ",
+        "??1?$DocumentRequestBase@Uvoid_t@bnet_std@@@@UEAA@XZ",
+        "??$?0PEBD@?$DocumentRequestBase@Uvoid_t@bnet_std@@@@QEAA@AEBU?$RequestSettings@PEBD@@$$QEAV?$UniquePtr@V?$Callback@Uvoid_t@bnet_std@@VHttpResponseInfo@bnet@@@bnet@@@bnet@@@Z",
+        "??$?0URequestUrl@@@?$DocumentRequestBase@V?$UniquePtr@VResponseSink@@@bnet@@@@QEAA@AEBU?$RequestSettings@URequestUrl@@@@$$QEAV?$UniquePtr@V?$Callback@V?$UniquePtr@VResponseSink@@@bnet@@VHttpResponseInfo@2@@bnet@@@bnet@@@Z",
+        "??_7?$DocumentRequest@V?$UniquePtr@VResponseSink@@@bnet@@@@6B@",
+        "??_7SinkDocumentRequest@@6B@",
+        "??1?$UniquePtr@V?$Callback@V?$UniquePtr@VResponseSink@@@bnet@@VHttpResponseInfo@2@@bnet@@@bnet@@QEAA@XZ",
+        "??1?$DocumentRequest@V?$UniquePtr@VResponseSink@@@bnet@@@@UEAA@XZ",
+        "??1?$DocumentRequestBase@V?$UniquePtr@VResponseSink@@@bnet@@@@UEAA@XZ",
+        "??$?0PEBD@?$DocumentRequestBase@V?$UniquePtr@VResponseSink@@@bnet@@@@QEAA@AEBU?$RequestSettings@PEBD@@$$QEAV?$UniquePtr@V?$Callback@V?$UniquePtr@VResponseSink@@@bnet@@VHttpResponseInfo@2@@bnet@@@bnet@@@Z",
+        "??0?$RequestSettings@URequestUrl@@@@QEAA@AEBU0@@Z",
+        "??$?0URequestUrl@@@?$DataRequestBase@V?$UniquePtr@VResponseSink@@@bnet@@@@QEAA@U?$RequestSettings@URequestUrl@@@@PEBE_K$$QEAV?$UniquePtr@V?$Callback@V?$UniquePtr@VResponseSink@@@bnet@@VHttpResponseInfo@2@@bnet@@@bnet@@_N@Z",
+        "??_7SinkDataRequest@@6B@",
+        "??1?$DataRequestBase@V?$UniquePtr@VResponseSink@@@bnet@@@@UEAA@XZ",
+        "??0?$RequestSettings@PEBD@@QEAA@AEBU0@@Z",
+        "??$?0PEBD@?$DataRequestBase@V?$UniquePtr@VResponseSink@@@bnet@@@@QEAA@U?$RequestSettings@PEBD@@PEBE_K$$QEAV?$UniquePtr@V?$Callback@V?$UniquePtr@VResponseSink@@@bnet@@VHttpResponseInfo@2@@bnet@@@bnet@@_N@Z",
+        "??$?0URequestUrl@@@?$DataRequestBase@UByteBuffer@@@@QEAA@U?$RequestSettings@URequestUrl@@@@PEBE_K$$QEAV?$UniquePtr@V?$Callback@UByteBuffer@@VHttpResponseInfo@bnet@@@bnet@@@bnet@@_N@Z",
+        "??_7BufferDataRequest@@6B@",
+        "??1?$UniquePtr@V?$Callback@UByteBuffer@@VHttpResponseInfo@bnet@@@bnet@@@bnet@@QEAA@XZ",
+        "??$?0PEBD@?$DataRequestBase@UByteBuffer@@@@QEAA@U?$RequestSettings@PEBD@@PEBE_K$$QEAV?$UniquePtr@V?$Callback@UByteBuffer@@VHttpResponseInfo@bnet@@@bnet@@@bnet@@_N@Z"
+      ]
+    }
+  ]
+}

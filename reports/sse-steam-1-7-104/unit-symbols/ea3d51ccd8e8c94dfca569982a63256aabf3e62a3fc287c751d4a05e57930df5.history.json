@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/ea3d51ccd8e8c94dfca569982a63256aabf3e62a3fc287c751d4a05e57930df5.json",
+  "versions": [
+    {
+      "sha256": "ea3d51ccd8e8c94dfca569982a63256aabf3e62a3fc287c751d4a05e57930df5",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Insert@NiTCBRotKey_f95ba0@@KA_NMPEAPEAVNiAnimationKey@@PEAI@Z",
+        "?Functionf60810@@YA_NMPEBXIPEAIE@Z",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??1NiTCBRotKey@@QEAA@XZ",
+        "??0NiTCBRotKey@@QEAA@XZ",
+        "??_L@YAXPEAX_K1P6AX0@Z2@Z",
+        "memcpy",
+        "?Functionf6fa90@NiRotKey_f96220@@SAXPEAUNiQuaternion@@MPEAVNiAnimationKey@@W4KeyType@3@IE@Z",
+        "??_M@YAXPEAX_K1P6AX0@Z@Z",
+        "??_V@YAXPEAX_K@Z",
+        "?FillDerivedVals@NiTCBRotKey_f95ba0@@KAXPEAVNiAnimationKey@@IE@Z"
+      ]
+    }
+  ]
+}

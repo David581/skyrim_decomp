@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/34bf796b49ea97d44279629b7db4efbaada05795e2d3e6f57688c1a27aee6df7.json",
+  "versions": [
+    {
+      "sha256": "34bf796b49ea97d44279629b7db4efbaada05795e2d3e6f57688c1a27aee6df7",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "??$_Emplace_reallocate@$$V@?$vector@URecord144a3c0@@V?$HookAllocator144a3c0@URecord144a3c0@@@@@std@@QEAAPEAURecord144a3c0@@QEAU2@@Z",
+        "?g_allocator3356368@@3UAllocator3356368@@A",
+        "memset",
+        "??0Record144a3c0@@QEAA@$$QEAU0@@Z",
+        "?_Change_array@?$vector@URecord144a3c0@@V?$HookAllocator144a3c0@URecord144a3c0@@@@@std@@AEAAXQEAURecord144a3c0@@_K1@Z",
+        "?_Xlength@?$vector@URecord144a3c0@@V?$HookAllocator144a3c0@URecord144a3c0@@@@@std@@CAXXZ",
+        "?_Destroy@?$vector@URecord144a3c0@@V?$HookAllocator144a3c0@URecord144a3c0@@@@@std@@AEAAXPEAURecord144a3c0@@0@Z",
+        "?deallocate@?$HookAllocator1382db0@URecord144a3c0@@@@QEAAXPEAURecord144a3c0@@_K@Z",
+        "_CxxThrowException"
+      ]
+    }
+  ]
+}

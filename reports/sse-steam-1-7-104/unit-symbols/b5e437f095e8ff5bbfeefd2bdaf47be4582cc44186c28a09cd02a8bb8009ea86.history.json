@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/b5e437f095e8ff5bbfeefd2bdaf47be4582cc44186c28a09cd02a8bb8009ea86.json",
+  "versions": [
+    {
+      "sha256": "b5e437f095e8ff5bbfeefd2bdaf47be4582cc44186c28a09cd02a8bb8009ea86",
+      "base": null,
+      "added": [
+        "??0GASPointProto@@QEAA@PEAVGASStringContext@@PEAVGASObject@@AEBUFunctionRef@@@Z",
+        "??0GASObject@@QEAA@PEAVGASStringContext@@@Z",
+        "??_7PointObjectdaeb20@@6BCollectedBase@@@",
+        "??_7PointObjectdaeb20@@6BGASObjectInterface@@@",
+        "?Set__proto__@GASObjectInterface@@UEAAXPEAVGASStringContext@@PEAVGASObject@@@Z",
+        "??_7?$ScriptPrototype@VPointObjectdaeb20@@@@6BCollectedBase@@@",
+        "??_7?$ScriptPrototype@VPointObjectdaeb20@@@@6BGASObjectInterface@@@",
+        "??_7?$ScriptPrototype@VPointObjectdaeb20@@@@6B@",
+        "?Attachd13210@GASPrototypeBase@@QEAAXPEAVGASObject@@PEAVGASStringContext@@AEBUFunctionRef@@@Z",
+        "??_7GASPointProto@@6BCollectedBase@@@",
+        "?g_functions1a326e0@@3QBUNameFunction@@B",
+        "??_7GASPointProto@@6BGASObjectInterface@@@",
+        "??_7GASPointProto@@6B@",
+        "?AddFunctionsd13360@GASPrototypeBase@@QEAAXPEAVGASObject@@PEAVGASStringContext@@PEBUNameFunction@@AEBUMemberFlags@@@Z",
+        "?g_text1a29854@@3QBDB",
+        "?StringBased09b20@GASStringManager@@QEAAPEAUGASStringNode@@PEBD_KI@Z",
+        "?SetMember0A@GASObject@@UEAA_NPEAVGASStringContext@@AEBUGASString@@AEBVGASValue@@AEBUMemberFlags@@@Z",
+        "?ReleaseNode@GASStringNode@@QEAAXXZ",
+        "??1GASValue@@QEAA@XZ"
+      ]
+    }
+  ]
+}

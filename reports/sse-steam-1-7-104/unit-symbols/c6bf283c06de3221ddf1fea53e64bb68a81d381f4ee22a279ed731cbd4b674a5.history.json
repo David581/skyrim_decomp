@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/c6bf283c06de3221ddf1fea53e64bb68a81d381f4ee22a279ed731cbd4b674a5.json",
+  "versions": [
+    {
+      "sha256": "c6bf283c06de3221ddf1fea53e64bb68a81d381f4ee22a279ed731cbd4b674a5",
+      "base": null,
+      "added": [
+        "__real@3f800000",
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Create@loginMenu@LoginMenu@@SAPEAV12@XZ",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?pGlobalHeap@GMemory@@2PEAVGMemoryHeap@@EA",
+        "??0IMenu@@QEAA@XZ",
+        "??_7GRefCountImplCore@@6B@",
+        "??_7loginMenu@LoginMenu@@6BIMenu@@@",
+        "??_7loginMenu@LoginMenu@@6BGFxFunctionHandler@@@",
+        "?g_loginMovieName18ef420@@3QBDB",
+        "?g_scaleformManager369b060@@3PEAVBSScaleformManager@@EA",
+        "?LoadMovie@BSScaleformManager@@QEAA_NPEAVIMenu@@AEAV?$GPtr@VGFxMovieView@@@@PEBDW4ScaleModeType@@M@Z",
+        "?AddRef@GFxMovieView@@QEAAXXZ",
+        "?g_movie3204d18@@3V?$GPtr@VGFxMovieView@@@@A",
+        "?Function57e180@loginMenu@LoginMenu@@QEAAXXZ",
+        "?g_interfaceStrings21a05c8@@3PEAUInterfaceStrings@@EA",
+        "?g_uiMessageQueue21a05c0@@3PEAVUIMessageQueue@@EA",
+        "?AddMessage@UIMessageQueue@@QEAAXAEBVBSFixedString@@W4UI_MESSAGE_TYPE@@PEAVIUIMessageData@@@Z",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??3loginMenu@LoginMenu@@SAXPEAX@Z",
+        "??1IMenu@@UEAA@XZ",
+        "??1GFxFunctionHandler@@UEAA@XZ"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/736f970774f5df2672f2e36e614b8a0cf5e5f5e5d5a2a66e4297ce4074cb615c.json",
+  "versions": [
+    {
+      "sha256": "736f970774f5df2672f2e36e614b8a0cf5e5f5e5d5a2a66e4297ce4074cb615c",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?CreateReleaseNote1296d20@@YA?AV?$shared_ptr@VBSReleaseNote@BSPlatform@@@std@@VContentKey5f59a0@@@Z",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??0ContentKey5f59a0@@QEAA@AEBV0@@Z",
+        "??0ContentKey5f59a0@@QEAA@XZ",
+        "??0BSTArrayHeapAllocator_ce0cb0@@QEAA@XZ",
+        "??0BSTArrayBase_ce0970@@QEAA@XZ",
+        "??4ContentKey5f59a0@@QEAAAEAV0@AEBV0@@Z",
+        "?Function12985c0@BSReleaseNote@BSPlatform@@QEAAXXZ",
+        "??1ContentKey5f59a0@@QEAA@XZ",
+        "??$_Setp@VBSReleaseNote@BSPlatform@@@?$shared_ptr@VBSReleaseNote@BSPlatform@@@std@@AEAAXPEAVBSReleaseNote@BSPlatform@@U?$integral_constant@_N$0A@@1@@Z",
+        "??3@YAXPEAX_K@Z",
+        "??1BSStringT_5f8e60@@QEAA@XZ",
+        "??1?$BSTArray_ce0cb0@I@@QEAA@XZ",
+        "??1BSTArrayHeapAllocator_ce0cb0@@QEAA@XZ"
+      ]
+    }
+  ]
+}

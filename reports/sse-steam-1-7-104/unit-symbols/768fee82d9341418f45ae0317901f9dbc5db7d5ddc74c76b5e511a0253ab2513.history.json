@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/768fee82d9341418f45ae0317901f9dbc5db7d5ddc74c76b5e511a0253ab2513.json",
+  "versions": [
+    {
+      "sha256": "768fee82d9341418f45ae0317901f9dbc5db7d5ddc74c76b5e511a0253ab2513",
+      "base": null,
+      "added": [
+        "?IsFocusEnabled@GFxSprite@@QEAA_NXZ",
+        "?g_focusEnabledName@@3QBDB",
+        "?Functiond09b20@GASStringManager@@QEAAPEAUGASStringNode@@PEBDII@Z",
+        "?ReleaseNode@GASStringNode@@QEAAXXZ",
+        "?ToBool@GASValue@@QEBA_NPEAVGASEnvironment@@@Z",
+        "??1GASValue@@QEAA@XZ",
+        "?Functiond5b700@GFxSprite@@QEAA_NXZ"
+      ]
+    }
+  ]
+}

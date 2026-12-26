@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/298d302f2a7f8da5b3fd712a5ac134646d15825122e67872081d2a94b463fd33.json",
+  "versions": [
+    {
+      "sha256": "298d302f2a7f8da5b3fd712a5ac134646d15825122e67872081d2a94b463fd33",
+      "base": null,
+      "added": [
+        "?Accept@IsSpellTypeTargetFunctor@@UEAA?AW4ForEachResult@BSContainer@@PEAVActiveEffect@@@Z"
+      ]
+    }
+  ]
+}

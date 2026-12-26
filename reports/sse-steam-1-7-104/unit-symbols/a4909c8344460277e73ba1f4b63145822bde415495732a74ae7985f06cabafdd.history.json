@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/a4909c8344460277e73ba1f4b63145822bde415495732a74ae7985f06cabafdd.json",
+  "versions": [
+    {
+      "sha256": "a4909c8344460277e73ba1f4b63145822bde415495732a74ae7985f06cabafdd",
+      "base": null,
+      "added": [
+        "?ReleaseLocation450980@@YAXPEAVIAIWorldLocation@@@Z",
+        "_Init_thread_epoch",
+        "?$TSS0@?1???$GetFactoryManager@VBGSAIWorldLocationFactory@@@@YAAEAVBGSAIWorldLocationFactory@@XZ@4HA",
+        "?HashKeyce25f0@@YAXPEAIPEBX@Z",
+        "?instance@?1???$GetFactoryManager@VBGSAIWorldLocationFactory@@@@YAAEAVBGSAIWorldLocationFactory@@XZ@4V1@A",
+        "_Init_thread_header",
+        "memset",
+        "?sentinel@?$CreatorTable_a46f0@VBSFixedString@@U?$IBSTCreator@VIAIWorldLocation@@@@$0BA@@@2IA",
+        "??__Finstance@?1???$GetFactoryManager@VBGSAIWorldLocationFactory@@@@YAAEAVBGSAIWorldLocationFactory@@XZ@YAXXZ",
+        "atexit",
+        "_Init_thread_footer"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?Function9a0ba0@@YAXE@Z": {
+      "rva": 10095520,
+      "size": 244
+    },
+    "?Target_9a0ba0@@YAPEAURef_9a0ba0@@XZ": {
+      "rva": 10094800,
+      "size": null
+    },
+    "?g_root_9a0ba0@@3PEAURoot_9a0ba0@@EA": {
+      "rva": 52627320,
+      "size": null
+    },
+    "?GetCell@Ref_9a0ba0@@QEAAPEAUCell_9a0ba0@@XZ": {
+      "rva": 3201824,
+      "size": null
+    },
+    "?Set@Child_9a0ba0@@QEAAX_N@Z": {
+      "rva": 5347344,
+      "size": null
+    },
+    "?GetNext@Ref_9a0ba0@@QEAAPEAU1@XZ": {
+      "rva": 3203216,
+      "size": null
+    },
+    "?g_current_9a0ba0@@3PEAUCell_9a0ba0@@EA": {
+      "rva": 52441928,
+      "size": null
+    },
+    "?g_manager_9a0ba0@@3PEAUManager_9a0ba0@@EA": {
+      "rva": 52626360,
+      "size": null
+    },
+    "?Apply@Manager_9a0ba0@@QEAAXAEAEI@Z": {
+      "rva": 10096224,
+      "size": null
+    },
+    "?Update@Cell_9a0ba0@@QEAAXIE@Z": {
+      "rva": 5336640,
+      "size": null
+    },
+    "?Refresh@Cell_9a0ba0@@QEAAXXZ": {
+      "rva": 5337584,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?Function9a0ba0@@YAXE@Z",
+        "rva": "0x9a0ba0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Target_9a0ba0@@YAPEAURef_9a0ba0@@XZ",
+        "rva": "0x9a08d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_root_9a0ba0@@3PEAURoot_9a0ba0@@EA",
+        "rva": "0x3230778",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetCell@Ref_9a0ba0@@QEAAPEAUCell_9a0ba0@@XZ",
+        "rva": "0x30db20",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Set@Child_9a0ba0@@QEAAX_N@Z",
+        "rva": "0x519810",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetNext@Ref_9a0ba0@@QEAAPEAU1@XZ",
+        "rva": "0x30e090",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_current_9a0ba0@@3PEAUCell_9a0ba0@@EA",
+        "rva": "0x3203348",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_manager_9a0ba0@@3PEAUManager_9a0ba0@@EA",
+        "rva": "0x32303b8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Apply@Manager_9a0ba0@@QEAAXAEAEI@Z",
+        "rva": "0x9a0e60",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Update@Cell_9a0ba0@@QEAAXIE@Z",
+        "rva": "0x516e40",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Refresh@Cell_9a0ba0@@QEAAXXZ",
+        "rva": "0x5171f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

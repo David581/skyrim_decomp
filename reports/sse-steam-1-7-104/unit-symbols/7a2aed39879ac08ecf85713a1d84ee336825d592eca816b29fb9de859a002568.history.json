@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/7a2aed39879ac08ecf85713a1d84ee336825d592eca816b29fb9de859a002568.json",
+  "versions": [
+    {
+      "sha256": "7a2aed39879ac08ecf85713a1d84ee336825d592eca816b29fb9de859a002568",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "??_GBGSCollisionLayer@@UEAAPEAXI@Z",
+        "??_7BGSCollisionLayer@@6BTESForm@@@",
+        "??_7BGSCollisionLayer@@6BTESDescription@@@",
+        "?Free@BSTArrayHeapAllocator@@QEAAXXZ",
+        "??1BSTArrayBase@@QEAA@XZ",
+        "??1BSTArrayHeapAllocator@@QEAA@XZ",
+        "??1BSFixedString@@QEAA@XZ",
+        "??_7BaseFormComponent@@6B@",
+        "??1TESForm@@UEAA@XZ",
+        "??3@YAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

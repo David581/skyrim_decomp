@@ -1,0 +1,224 @@
+{
+  "build": {
+    "added_flags": [
+      "/showIncludes"
+    ],
+    "claim": "Build facts are self-reported by each compile host (tools/verifier/unit_build.py build record). tools/check.py verifies only that they are present and consistent with the runs and the translation unit.",
+    "cleared_environment": [
+      "CL",
+      "EXTERNAL_INCLUDE",
+      "INCLUDE",
+      "LIB",
+      "LIBPATH",
+      "_CL_"
+    ],
+    "hosts": {
+      "mac-wine": {
+        "command_flags": [
+          "/nologo",
+          "/c",
+          "/O2",
+          "/MD",
+          "/GS-",
+          "/EHsc",
+          "/GR",
+          "/fp:fast",
+          "/Gy",
+          "/Ireconstruction",
+          "/showIncludes"
+        ],
+        "object_sha256": "d65cdbd96440e55e35c9abd75e0cc3c010181676fb2c5b281f909f34016f8f0a",
+        "opened_equals_closure": true,
+        "repository_files_opened": [
+          "reconstruction/bscore/AutoMemContext.h",
+          "reconstruction/bscore/MemoryManager.h",
+          "reconstruction/gamebryo/nianimation/NiQuatTransform_f7b600.h",
+          "reconstruction/skyrim/magic/SummonCreatureEffect_5e3050.cpp",
+          "reconstruction/skyrim/magic/SummonCreatureEffect_5e3050.h",
+          "reconstruction/unmapped/support/ActiveEffect_5baa30.h"
+        ]
+      }
+    }
+  },
+  "ci_confirmation": {
+    "base_sha": "d85af000575ebe5e3dfde8ae42a9fb78abb72426",
+    "build_id": "sse-steam-1-7-104",
+    "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
+    "conclusion": "success",
+    "event": "pull_request",
+    "first_host": {
+      "host_id": "mac-wine",
+      "loader": "wine",
+      "machine": "maintainer-mac",
+      "os": "macos"
+    },
+    "head_sha": "953404769f931eb01b8b74da1720ee76fcba93f6",
+    "host_id": "github-windows-native",
+    "job": "hash",
+    "kind": "pr-check-hash",
+    "layout_sha256": "d920a0e7d71b4b18b41c96ee949f4318cbbb7ed679f176b58e761f83000af971",
+    "loader": "native",
+    "machine": "github-hosted-windows",
+    "map_status": "pass",
+    "normalized_sha256": "b774258b4f65b78378410e09f898d6dd73c01a10e40e6fdb67739ac42556b4e1",
+    "os": "windows",
+    "recipe_sha256": "a6df3f3f1af44ec7ba9c6e181357718ee3fa4577d33abb58c3176ae33fd52d2c",
+    "result": "hash-match",
+    "run_attempt": 1,
+    "run_id": 51760347059,
+    "rva": "0x5e3050",
+    "schema": 2,
+    "source_sha256": "cb58fdb2f4088620560b7de05424da88c08db29ca08e7b27d059bc107946c1b8",
+    "status": "pass",
+    "symbols": [
+      "?CreateSummonCreatureEffect_5e3050@@YAPEAVActiveEffect@@PEAUActiveEffectCaster@@PEAUActiveEffectSource@@PEAUActiveEffectItem@@@Z"
+    ],
+    "target": {
+      "extraction": "linked-reference-inference",
+      "layout_sha256": "d920a0e7d71b4b18b41c96ee949f4318cbbb7ed679f176b58e761f83000af971",
+      "normalized_sha256": "b774258b4f65b78378410e09f898d6dd73c01a10e40e6fdb67739ac42556b4e1",
+      "rva": 6172752,
+      "size": 358
+    },
+    "toolset": "MATCH",
+    "unit": "reconstruction/skyrim/magic/SummonCreatureEffect_5e3050.cpp",
+    "workflow": ".github/workflows/pr-check.yml"
+  },
+  "drafter_model": "claude-opus-5-6 and claude-sonnet-5-6",
+  "function_id": "sse-steam-1-7-104-0x5e3050",
+  "match_record_schema": 2,
+  "notes": [
+    "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
+  ],
+  "recipe": {
+    "path": "reconstruction/recipes/o2-fpfast-root-includes.json",
+    "sha256": "a6df3f3f1af44ec7ba9c6e181357718ee3fa4577d33abb58c3176ae33fd52d2c"
+  },
+  "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
+  "runs": [
+    {
+      "compared_on": "mac-wine",
+      "compiled_on": "mac-wine",
+      "report": {
+        "acceptance": "not-evaluated",
+        "candidate": {
+          "code_section_sha256": "e509a5a8a6ace537b4e09e1c59a6cb8ac42a61efcd0d3b55231ceee9732e7bc5",
+          "code_sections": 3,
+          "object_sha256": "d65cdbd96440e55e35c9abd75e0cc3c010181676fb2c5b281f909f34016f8f0a"
+        },
+        "comparator": {
+          "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
+          "version": "0.6.1-runtime"
+        },
+        "contract_version": 2,
+        "coverage": {
+          "aliases_declared": [],
+          "code_bytes_by_reference": 64,
+          "code_bytes_exact": 294,
+          "code_bytes_total": 358,
+          "eh": {
+            "bytes": 120,
+            "handlers": {
+              "__CxxFrameHandler3": 1
+            },
+            "int_fields": 11,
+            "ref_fields": 11,
+            "structures": {
+              "funcinfo": 1,
+              "ip_to_state": 3,
+              "unwind_map_entry": 2
+            },
+            "type_names_compared": 0
+          },
+          "funclet_bytes_by_reference": 8,
+          "funclet_bytes_exact": 33,
+          "funclet_bytes_total": 41,
+          "funclet_end_evidence": {
+            "pdata-end": 1,
+            "pdata-start": 1
+          },
+          "funclet_ranges": [
+            [
+              23608016,
+              12
+            ],
+            [
+              23608028,
+              29
+            ]
+          ],
+          "funclet_sections": 2,
+          "relocations_by_type": {
+            "REL32": 16,
+            "REL32_1": 1,
+            "SECREL": 1
+          },
+          "self_rva_fields": 0,
+          "unwind": "covered",
+          "unwind_bytes_exact": 32,
+          "unwind_chained_entries": 0,
+          "unwind_entries": 2
+        },
+        "detail": "all contract v2 checks passed",
+        "function": {
+          "build_id": "sse-steam-1-7-104",
+          "rva": 6172752,
+          "size": 358,
+          "symbol": "?CreateSummonCreatureEffect_5e3050@@YAPEAVActiveEffect@@PEAUActiveEffectCaster@@PEAUActiveEffectSource@@PEAUActiveEffectItem@@@Z"
+        },
+        "reason": "all-checks-passed",
+        "recipe": {
+          "compiler_binary_sha256": "5d118b3d66dd574616ea5be3b74d20793a4f37a0fa067cf09c52388a8c492e7e",
+          "compiler_version": "19.16.27054 for x64 (toolset dir 14.16.27023, VS 2017 15.9.85 manifest)",
+          "flags": [
+            "/nologo",
+            "/c",
+            "/O2",
+            "/MD",
+            "/GS-",
+            "/EHsc",
+            "/GR",
+            "/fp:fast",
+            "/Gy",
+            "/Ireconstruction"
+          ],
+          "recipe_sha256": "a6df3f3f1af44ec7ba9c6e181357718ee3fa4577d33abb58c3176ae33fd52d2c"
+        },
+        "report_schema": 1,
+        "result": "pass",
+        "source": {
+          "path": "reconstruction/skyrim/magic/SummonCreatureEffect_5e3050.cpp",
+          "source_revision": "cb58fdb2f4088620560b7de05424da88c08db29ca08e7b27d059bc107946c1b8"
+        },
+        "symbol_map_sha256": "b4c649c7d5d5b515503b2fb702cbd7f4b472a106bfa44b5ce66db4549373791d",
+        "target": {
+          "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
+          "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
+        },
+        "task_id": "sse-steam-1-7-104-0x5e3050"
+      }
+    }
+  ],
+  "source": {
+    "compiled": "reconstruction/skyrim/magic/SummonCreatureEffect_5e3050.cpp",
+    "digest": "cb58fdb2f4088620560b7de05424da88c08db29ca08e7b27d059bc107946c1b8",
+    "digest_method": "tu-sha256-v2",
+    "translation_unit": [
+      "reconstruction/bscore/AutoMemContext.h",
+      "reconstruction/bscore/MemoryManager.h",
+      "reconstruction/gamebryo/nianimation/NiQuatTransform_f7b600.h",
+      "reconstruction/skyrim/magic/SummonCreatureEffect_5e3050.cpp",
+      "reconstruction/skyrim/magic/SummonCreatureEffect_5e3050.h",
+      "reconstruction/unmapped/support/ActiveEffect_5baa30.h"
+    ]
+  },
+  "submitter": "schmuck176",
+  "symbol_map": {
+    "path": "reports/sse-steam-1-7-104/unit-symbols/b4c649c7d5d5b515503b2fb702cbd7f4b472a106bfa44b5ce66db4549373791d.json",
+    "sha256": "b4c649c7d5d5b515503b2fb702cbd7f4b472a106bfa44b5ce66db4549373791d"
+  },
+  "toolchain_pin": {
+    "path": "tools/verifier/pinned.sha256",
+    "sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf"
+  }
+}

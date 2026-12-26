@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/c4d51fca6fcaaca45df01a75c8d8b2f6d6a799a924835487531136df5c920105.json",
+  "versions": [
+    {
+      "sha256": "c4d51fca6fcaaca45df01a75c8d8b2f6d6a799a924835487531136df5c920105",
+      "base": null,
+      "added": [
+        "?Register@?$ScriptClassSetup@VGASStringCtorFunction@@VStringPrototype@@@@SA?AUFunctionRef@@PEAVGASGlobalContext@@@Z",
+        "?Functiondb3780@@YAXXZ",
+        "??0GASCFunctionObject@@QEAA@PEAVGASStringContext@@P6AXXZ@Z",
+        "??_7GASStringCtorFunction@@6BCollectedBase@@@",
+        "??_7GASStringCtorFunction@@6BGASObjectInterface@@@",
+        "?g_functions1a33170@@3QBUNameFunction@@B",
+        "?AddConstMembersd1d920@@YAXPEAVGASObjectInterface@@PEAVGASStringContext@@PEBUNameFunction@@UMemberFlags@@@Z",
+        "?FindPrototyped27de0@GASGlobalContext@@QEAAPEAVGASObject@@H@Z",
+        "??0GASObject@@QEAA@PEAVGASStringContext@@@Z",
+        "??_7StringObject@@6BCollectedBase@@@",
+        "??_7StringObject@@6BGASObjectInterface@@@",
+        "??1GASValue@@QEAA@XZ",
+        "?ReleaseNodecf6c80@CollectedBase@@QEAAXXZ",
+        "??_7?$ScriptPrototype@VStringObject@@@@6BCollectedBase@@@",
+        "??_7?$ScriptPrototype@VStringObject@@@@6BGASObjectInterface@@@",
+        "??_7?$ScriptPrototype@VStringObject@@@@6B@",
+        "?Attachd13210@GASPrototypeBase@@QEAAXPEAVGASObject@@PEAVGASStringContext@@AEBUFunctionRef@@@Z",
+        "??_7StringPrototype@@6BCollectedBase@@@",
+        "??_7StringPrototype@@6BGASObjectInterface@@@",
+        "??_7StringPrototype@@6B@",
+        "?ReleaseNode@GASStringNode@@QEAAXXZ",
+        "?g_functions1a33190@@3QBUNameFunction@@B",
+        "?AddFunctionsd13360@GASPrototypeBase@@QEAAXPEAVGASObject@@PEAVGASStringContext@@PEBUNameFunction@@AEBUMemberFlags@@@Z",
+        "?Insertd1bc20@PrototypeTable@@AEAAXPEAXAEBUEntry@1@_K@Z",
+        "??0GASValue@@QEAA@AEBUFunctionRef@@@Z"
+      ]
+    }
+  ]
+}

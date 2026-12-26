@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/1eef57f340287520aab1935fc1b22991830fd381432c20633e32ca46421136b2.json",
+  "versions": [
+    {
+      "sha256": "1eef57f340287520aab1935fc1b22991830fd381432c20633e32ca46421136b2",
+      "base": null,
+      "added": [
+        "__imp_GetCurrentThreadId",
+        "__imp_Sleep",
+        "__imp__errno",
+        "__imp__invalid_parameter_noinfo",
+        "__CxxFrameHandler3",
+        "?ReleaseMaterial@ShaderMaterialManager@@QEAAXPEAVBSShaderMaterial@@@Z",
+        "?g_unk1563ce0_0@@3EA",
+        "?g_lock3698a70@@3VBSSpinLock@@A",
+        "?HashKeyce2570@@YAXPEAII@Z",
+        "??1BSSpinLockGuard@@QEAA@XZ"
+      ]
+    }
+  ]
+}

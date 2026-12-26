@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "??0hkpPointToPathConstraintData@@QEAA@XZ": {
+      "rva": 12007008,
+      "size": 170
+    },
+    "??_7hkpPointToPathConstraintData@@6B@": {
+      "rva": 27209728,
+      "size": null
+    },
+    "?init@BridgeAtom@@QEAAXPEAVhkpConstraintData@@@Z": {
+      "rva": 11993952,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "??0hkpPointToPathConstraintData@@QEAA@XZ",
+        "rva": "0xb73660",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7hkpPointToPathConstraintData@@6B@",
+        "rva": "0x19f3000",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?init@BridgeAtom@@QEAAXPEAVhkpConstraintData@@@Z",
+        "rva": "0xb70360",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

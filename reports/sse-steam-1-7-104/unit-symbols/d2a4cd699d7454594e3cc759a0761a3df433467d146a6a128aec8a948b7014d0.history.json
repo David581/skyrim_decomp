@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/d2a4cd699d7454594e3cc759a0761a3df433467d146a6a128aec8a948b7014d0.json",
+  "versions": [
+    {
+      "sha256": "d2a4cd699d7454594e3cc759a0761a3df433467d146a6a128aec8a948b7014d0",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "??$_Pop_heap_hole_by_index@PEAVTextRecord141af80@@V1@UTextOrder141a1e0@@@std@@YAXPEAVTextRecord141af80@@_J1$$QEAV1@UTextOrder141a1e0@@@Z",
+        "??$_Push_heap_by_index@PEAVTextRecord141af80@@V1@UTextOrder141a1e0@@@std@@YAXPEAVTextRecord141af80@@_J1$$QEAV1@UTextOrder141a1e0@@@Z",
+        "?CompareBytes128ec60@@YAHPEBX0_K@Z",
+        "?gGlobalAllocFn@@3P6APEAX_K@ZEA",
+        "?gGlobalFreeFn@@3P6AXPEAX@ZEA",
+        "?append@?$FixedString@$0CI@$00$00V?$StdAllocator@D@impl@bnet@@@impl@bnet@@QEAAXPEBD_K@Z",
+        "?append@?$FixedString@$0EA@$00$00V?$StdAllocator@D@impl@bnet@@@impl@bnet@@QEAAXPEBD_K@Z",
+        "??4TextRecord141af80@@QEAAAEAV0@$$QEAV0@@Z"
+      ]
+    }
+  ]
+}

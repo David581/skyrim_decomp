@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?GetCachedState@GFxCharacter_d33de0@@QEAAPEAVGFxState_d33de0@@XZ": {
+      "rva": 13843936,
+      "size": 151
+    },
+    "?AddRef_cf31e0@GFxState_d33de0@@QEAAXXZ": {
+      "rva": 13578720,
+      "size": null
+    },
+    "?Release_cf3250@GFxState_d33de0@@QEAAXXZ": {
+      "rva": 13578832,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?GetCachedState@GFxCharacter_d33de0@@QEAAPEAVGFxState_d33de0@@XZ",
+        "rva": "0xd33de0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AddRef_cf31e0@GFxState_d33de0@@QEAAXXZ",
+        "rva": "0xcf31e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Release_cf3250@GFxState_d33de0@@QEAAXXZ",
+        "rva": "0xcf3250",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

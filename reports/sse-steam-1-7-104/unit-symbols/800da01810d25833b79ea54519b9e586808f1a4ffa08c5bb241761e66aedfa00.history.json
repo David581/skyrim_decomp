@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/800da01810d25833b79ea54519b9e586808f1a4ffa08c5bb241761e66aedfa00.json",
+  "versions": [
+    {
+      "sha256": "800da01810d25833b79ea54519b9e586808f1a4ffa08c5bb241761e66aedfa00",
+      "base": null,
+      "added": [
+        "__ImageBase",
+        "?Function26a180@@YAXPEAVStyleForm_26a180@@PEAVDebugTextOutput_26a180@@@Z",
+        "?g_nameFormat_1810710@@3QBDB",
+        "?g_heading_1810728@@3QBDB",
+        "?g_value_207aa50@@3IA",
+        "?g_table_207a9b0@@3PAUStyleSetting_26a180@@A",
+        "?g_settingFormat_1810738@@3QBDB",
+        "?g_heading_1810744@@3QBDB",
+        "?g_value_207aa54@@3IA",
+        "?g_table_207aa60@@3PAUStyleSetting_26a180@@A",
+        "?g_flagSet_1810750@@3QBDB",
+        "?g_flagClear_1810758@@3QBDB",
+        "?g_flagFormat_1810768@@3QBDB",
+        "?g_value_207aa58@@3IA",
+        "?g_table_207aae0@@3PAUStyleSetting_26a180@@A",
+        "?g_heading_1810780@@3QBDB",
+        "?g_value_207aa5c@@3IA",
+        "?g_table_207ab20@@3PAUStyleSetting_26a180@@A",
+        "?g_heading_1810790@@3QBDB",
+        "?g_value_207abb0@@3IA",
+        "?g_table_207ab30@@3PAUStyleSetting_26a180@@A"
+      ]
+    }
+  ]
+}

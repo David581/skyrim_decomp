@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?Function1484c90@@YAMPEAE@Z": {
+      "rva": 21515408,
+      "size": 88
+    },
+    "?g_val0_1484c90@@3MA": {
+      "rva": 28687912,
+      "size": null
+    },
+    "?Helper_12ed8d0@@YA_NPEAX@Z": {
+      "rva": 19847376,
+      "size": null
+    },
+    "?Helper_12ed7e0@@YAMPEAX@Z": {
+      "rva": 19847136,
+      "size": null
+    },
+    "?g_val1_1484c90@@3MA": {
+      "rva": 28687892,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?Function1484c90@@YAMPEAE@Z",
+        "rva": "0x1484c90",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_val0_1484c90@@3MA",
+        "rva": "0x1b5be28",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Helper_12ed8d0@@YA_NPEAX@Z",
+        "rva": "0x12ed8d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Helper_12ed7e0@@YAMPEAX@Z",
+        "rva": "0x12ed7e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_val1_1484c90@@3MA",
+        "rva": "0x1b5be14",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

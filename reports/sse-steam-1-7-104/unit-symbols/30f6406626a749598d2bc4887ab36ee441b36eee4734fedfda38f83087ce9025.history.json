@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/30f6406626a749598d2bc4887ab36ee441b36eee4734fedfda38f83087ce9025.json",
+  "versions": [
+    {
+      "sha256": "30f6406626a749598d2bc4887ab36ee441b36eee4734fedfda38f83087ce9025",
+      "base": null,
+      "added": [
+        "?Function3e2a80@Owner3e2a80@@QEAAXPEAVTESFile@@@Z",
+        "?GetCurrentSubRecordType@TESFile@@QEAAIXZ",
+        "?ReadData@TESFile@@QEAA_NPEAXI@Z"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/32bba8caf8dbe7fa3f50ff5bef2a0f3d3f904aa0a79d3e3625608b56ce6d62cf.json",
+  "versions": [
+    {
+      "sha256": "32bba8caf8dbe7fa3f50ff5bef2a0f3d3f904aa0a79d3e3625608b56ce6d62cf",
+      "base": null,
+      "added": [
+        "?Function5f18b0@@YA?AW4VisitResult_5f18b0@@AEBUEntryArray_5f18b0@@AEBUContext_5f18b0@@@Z",
+        "?g_manager_31df408@@3PEAUMenuTopicManager_5f18b0@@EA",
+        "?Function5f1560@MenuTopicManager_5f18b0@@QEAAPEAXPEAUTopic_5f18b0@@PEAX_N@Z"
+      ]
+    }
+  ]
+}

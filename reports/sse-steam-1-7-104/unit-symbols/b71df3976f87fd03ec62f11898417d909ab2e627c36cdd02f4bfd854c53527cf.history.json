@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/b71df3976f87fd03ec62f11898417d909ab2e627c36cdd02f4bfd854c53527cf.json",
+  "versions": [
+    {
+      "sha256": "b71df3976f87fd03ec62f11898417d909ab2e627c36cdd02f4bfd854c53527cf",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "??$_Emplace_reallocate@AEBUElement1301280@@@?$vector@UElement1301280@@U?$HookAllocator12ffca0@UElement1301280@@@@@std@@QEAAPEAUElement1301280@@QEAU2@AEBU2@@Z",
+        "??$_Emplace_reallocate@AEBUElement13ac0b0@@@?$vector@UElement13ac0b0@@U?$HookAllocator12ffca0@UElement13ac0b0@@@@@std@@QEAAPEAUElement13ac0b0@@QEAU2@AEBU2@@Z",
+        "?g_allocator3356368@@3UAllocator3356368@@A",
+        "?_Change_array@?$vector@UElement1301280@@U?$HookAllocator12ffca0@UElement1301280@@@@@std@@AEAAXQEAUElement1301280@@_K1@Z",
+        "?_Xlength@?$vector@UElement1301280@@U?$HookAllocator12ffca0@UElement1301280@@@@@std@@CAXXZ",
+        "?deallocate@?$HookAllocator12ffca0@UElement1301280@@@@QEAAXPEAUElement1301280@@_K@Z",
+        "_CxxThrowException",
+        "?_Change_array@?$vector@UElement13ac0b0@@U?$HookAllocator12ffca0@UElement13ac0b0@@@@@std@@AEAAXQEAUElement13ac0b0@@_K1@Z",
+        "?_Xlength@?$vector@UElement13ac0b0@@U?$HookAllocator12ffca0@UElement13ac0b0@@@@@std@@CAXXZ",
+        "?deallocate@?$HookAllocator12ffca0@UElement13ac0b0@@@@QEAAXPEAUElement13ac0b0@@_K@Z"
+      ]
+    }
+  ]
+}

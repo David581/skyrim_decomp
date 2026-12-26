@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/15c3219f06055703c476987c77b7f8005108daf70b33b23c7c3642a8cd264108.json",
+  "versions": [
+    {
+      "sha256": "15c3219f06055703c476987c77b7f8005108daf70b33b23c7c3642a8cd264108",
+      "base": null,
+      "added": [
+        "__imp_TlsGetValue",
+        "?AddTrigger@hkbClipGenerator@@QEAAXMAEBUhkbEventProperty@@_N11@Z",
+        "?g_hkMemoryRouterTlsSlot@@3IA",
+        "??_7hkbClipTriggerArray@@6B@",
+        "?RemoveReference@hkReferencedObject@@QEAAXXZ",
+        "?AddReference@hkReferencedObject@@QEAAXXZ",
+        "?s_alloc@hkContainerHeapAllocator@@2UAllocator@1@A",
+        "?_reserveMore@hkArrayUtil@@SAXAEAVhkMemoryAllocator@@PEAXH@Z"
+      ]
+    }
+  ]
+}

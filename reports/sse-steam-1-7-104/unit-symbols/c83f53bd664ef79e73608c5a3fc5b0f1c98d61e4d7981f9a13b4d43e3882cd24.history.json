@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/c83f53bd664ef79e73608c5a3fc5b0f1c98d61e4d7981f9a13b4d43e3882cd24.json",
+  "versions": [
+    {
+      "sha256": "c83f53bd664ef79e73608c5a3fc5b0f1c98d61e4d7981f9a13b4d43e3882cd24",
+      "base": null,
+      "added": [
+        "?NormalizeQuaternionsca6420@@YAXPEAUhkVector4@@H@Z",
+        "?NormalizeRotationsca6530@@YAXPEAUhkQsTransform@@H@Z",
+        "?g_three19ba4a0@@3T__m128@@B",
+        "?g_half19ba490@@3T__m128@@B"
+      ]
+    }
+  ]
+}

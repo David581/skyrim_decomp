@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/1296a12d11608ee8010b2d9c87173308d7955a0e0a4137945f5ba3141e122912.json",
+  "versions": [
+    {
+      "sha256": "1296a12d11608ee8010b2d9c87173308d7955a0e0a4137945f5ba3141e122912",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?ClearEntryFor@CombatThreat_864490@@QEAAXPEBUKey_864490@@@Z",
+        "?LockForWrite@BSReadWriteLock@@QEAAXXZ",
+        "?HashKey_ce2570@@YAXPEAII@Z",
+        "?Find_865270@@YA_NPEAUMap_864490@@PEAUMapEntry_864490@@IPEBIPEAUFinder_864490@@@Z",
+        "?UnlockForWrite@BSReadWriteLock@@QEAAXXZ",
+        "??1BSWriteLockGuard@@QEAA@XZ",
+        "??1?$NiPointer@VValue_864490@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

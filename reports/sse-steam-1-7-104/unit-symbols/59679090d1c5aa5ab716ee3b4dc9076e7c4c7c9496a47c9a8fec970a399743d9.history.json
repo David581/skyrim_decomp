@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/59679090d1c5aa5ab716ee3b4dc9076e7c4c7c9496a47c9a8fec970a399743d9.json",
+  "versions": [
+    {
+      "sha256": "59679090d1c5aa5ab716ee3b4dc9076e7c4c7c9496a47c9a8fec970a399743d9",
+      "base": null,
+      "added": [
+        "?LockAtWrite@StreamBuffer_f01d60@@QEAA?AW4ErrorCode_f01d60@@AEAPEAXAEAI_K@Z"
+      ]
+    }
+  ]
+}

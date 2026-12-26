@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/0f9d065c21e7df3dd83fa8834e5aa0e05cd2f592a051faa64dcb423fb4c7a17d.json",
+  "versions": [
+    {
+      "sha256": "0f9d065c21e7df3dd83fa8834e5aa0e05cd2f592a051faa64dcb423fb4c7a17d",
+      "base": null,
+      "added": [
+        "?RegisterStyleSheete561f0@@YA?AUFunctionRef@@PEAVGASGlobalContext@@@Z",
+        "?Functione55e40@@YAXXZ",
+        "??0GASCFunctionObject@@QEAA@PEAVGASStringContext@@P6AXXZ@Z",
+        "??_7GASStyleSheetCtorFunction@@6BCollectedBase@@@",
+        "??_7GASStyleSheetCtorFunction@@6BGASObjectInterface@@@",
+        "?FindPrototyped27de0@GASGlobalContext@@QEAAPEAVGASObject@@H@Z",
+        "??0GASObject@@QEAA@PEAVGASStringContext@@@Z",
+        "??_7StyleSheetObject@@6BCollectedBase@@@",
+        "??_7StyleSheetObject@@6BGASObjectInterface@@@",
+        "??0StringLH@Scaleform@@QEAA@XZ",
+        "??1GASValue@@QEAA@XZ",
+        "?ReleaseNodecf6c80@CollectedBase@@QEAAXXZ",
+        "??_7?$ScriptPrototype@VStyleSheetObject@@@@6BCollectedBase@@@",
+        "??_7?$ScriptPrototype@VStyleSheetObject@@@@6BGASObjectInterface@@@",
+        "??_7?$ScriptPrototype@VStyleSheetObject@@@@6B@",
+        "?Attachd13210@GASPrototypeBase@@QEAAXPEAVGASObject@@PEAVGASStringContext@@AEBUFunctionRef@@@Z",
+        "??_7?$BuiltinPrototype@VStyleSheetObject@@$1?g_functions1a3f470@@3QBUNameFunction@@B@@6BCollectedBase@@@",
+        "?g_functions1a3f470@@3QBUNameFunction@@B",
+        "??_7?$BuiltinPrototype@VStyleSheetObject@@$1?g_functions1a3f470@@3QBUNameFunction@@B@@6BGASObjectInterface@@@",
+        "??_7?$BuiltinPrototype@VStyleSheetObject@@$1?g_functions1a3f470@@3QBUNameFunction@@B@@6B@",
+        "?AddFunctionsd13360@GASPrototypeBase@@QEAAXPEAVGASObject@@PEAVGASStringContext@@PEBUNameFunction@@AEBUMemberFlags@@@Z",
+        "?Insertd1bc20@PrototypeTable@@AEAAXPEAXAEBUEntry@1@_K@Z",
+        "?SetLocalFramed17890@HeldFunction@@QEAAXPEAVCollectedBase@@_N@Z",
+        "??0GASValue@@QEAA@AEBUFunctionRef@@@Z"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,194 @@
+{
+  "build": {
+    "added_flags": [
+      "/showIncludes"
+    ],
+    "claim": "Build facts are self-reported by each compile host (tools/verifier/unit_build.py build record). tools/check.py verifies only that they are present and consistent with the runs and the translation unit.",
+    "cleared_environment": [
+      "CL",
+      "EXTERNAL_INCLUDE",
+      "INCLUDE",
+      "LIB",
+      "LIBPATH",
+      "_CL_"
+    ],
+    "hosts": {
+      "mac-wine": {
+        "command_flags": [
+          "/nologo",
+          "/c",
+          "/O2",
+          "/MD",
+          "/GS-",
+          "/EHsc",
+          "/GR",
+          "/fp:precise",
+          "/Gy",
+          "/showIncludes"
+        ],
+        "object_sha256": "95ef172fcd419ee07c347287e1ebccabf5b37f9a2e295c37461dc9da951ea865",
+        "opened_equals_closure": true,
+        "repository_files_opened": [
+          "reconstruction/gamebryo/nianimation/IAnimationGraphManagerHolder_5542a0.cpp",
+          "reconstruction/gamebryo/nianimation/IAnimationGraphManagerHolder_5542a0.h"
+        ]
+      }
+    }
+  },
+  "ci_confirmation": {
+    "base_sha": "4f4ea7c43817cafd9ea22da83e9b965374e646b7",
+    "build_id": "sse-steam-1-7-104",
+    "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
+    "conclusion": "success",
+    "event": "pull_request",
+    "first_host": {
+      "host_id": "mac-wine",
+      "loader": "wine",
+      "machine": "maintainer-mac",
+      "os": "macos"
+    },
+    "head_sha": "0cd4cd887a214b2228bfa1399e020b971c524a78",
+    "host_id": "github-windows-native",
+    "job": "hash",
+    "kind": "pr-check-hash",
+    "layout_sha256": "1c5b4fc84cb47e87bae915b5457073cee0bc30822b4dad45451dccb7b4ad89fa",
+    "loader": "native",
+    "machine": "github-hosted-windows",
+    "map_status": "pass",
+    "normalized_sha256": "e46aa5766a6e5b1add542db4631c3397c743d8ff572bda54a362e9a2315400b7",
+    "os": "windows",
+    "recipe_sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838",
+    "result": "hash-match",
+    "run_attempt": 1,
+    "run_id": 51737451182,
+    "rva": "0x5542a0",
+    "schema": 2,
+    "source_sha256": "f7fe44fbd442383f304b8ab5e9bc4a7a54f4841b464056dcb313fdc858507b54",
+    "status": "pass",
+    "symbols": [
+      "?Function5542a0@IAnimationGraphManagerHolder@@QEAA_NPEBUUnkArg5542a0@@PEAPEAUUnkGraph5542a0@@@Z"
+    ],
+    "target": {
+      "extraction": "linked-reference-inference",
+      "layout_sha256": "1c5b4fc84cb47e87bae915b5457073cee0bc30822b4dad45451dccb7b4ad89fa",
+      "normalized_sha256": "e46aa5766a6e5b1add542db4631c3397c743d8ff572bda54a362e9a2315400b7",
+      "rva": 5587616,
+      "size": 134
+    },
+    "toolset": "MATCH",
+    "unit": "reconstruction/gamebryo/nianimation/IAnimationGraphManagerHolder_5542a0.cpp",
+    "workflow": ".github/workflows/pr-check.yml"
+  },
+  "drafter_model": "Gemini",
+  "function_id": "sse-steam-1-7-104-0x5542a0",
+  "match_record_schema": 2,
+  "notes": [
+    "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
+  ],
+  "recipe": {
+    "path": "reconstruction/recipes/msvc-19.16.27054-o2.json",
+    "sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838"
+  },
+  "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
+  "runs": [
+    {
+      "compared_on": "mac-wine",
+      "compiled_on": "mac-wine",
+      "report": {
+        "acceptance": "not-evaluated",
+        "candidate": {
+          "code_section_sha256": "50a41d8672c2bbfd221653086c1cc9ad58217eed89ed2fb981229d98364b92c0",
+          "code_sections": 1,
+          "object_sha256": "95ef172fcd419ee07c347287e1ebccabf5b37f9a2e295c37461dc9da951ea865"
+        },
+        "comparator": {
+          "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
+          "version": "0.6.1-runtime"
+        },
+        "contract_version": 2,
+        "coverage": {
+          "aliases_declared": [],
+          "code_bytes_by_reference": 8,
+          "code_bytes_exact": 126,
+          "code_bytes_total": 134,
+          "eh": {
+            "bytes": 16,
+            "handlers": {},
+            "int_fields": 0,
+            "ref_fields": 0,
+            "structures": {},
+            "type_names_compared": 0
+          },
+          "funclet_bytes_by_reference": 0,
+          "funclet_bytes_exact": 0,
+          "funclet_bytes_total": 0,
+          "funclet_end_evidence": {},
+          "funclet_ranges": [],
+          "funclet_sections": 0,
+          "relocations_by_type": {
+            "REL32": 2
+          },
+          "self_rva_fields": 0,
+          "unwind": "covered",
+          "unwind_bytes_exact": 16,
+          "unwind_chained_entries": 0,
+          "unwind_entries": 1
+        },
+        "detail": "all contract v2 checks passed",
+        "function": {
+          "build_id": "sse-steam-1-7-104",
+          "rva": 5587616,
+          "size": 134,
+          "symbol": "?Function5542a0@IAnimationGraphManagerHolder@@QEAA_NPEBUUnkArg5542a0@@PEAPEAUUnkGraph5542a0@@@Z"
+        },
+        "reason": "all-checks-passed",
+        "recipe": {
+          "compiler_binary_sha256": "5d118b3d66dd574616ea5be3b74d20793a4f37a0fa067cf09c52388a8c492e7e",
+          "compiler_version": "19.16.27054 for x64 (toolset dir 14.16.27023, VS 2017 15.9.85 manifest)",
+          "flags": [
+            "/nologo",
+            "/c",
+            "/O2",
+            "/MD",
+            "/GS-",
+            "/EHsc",
+            "/GR",
+            "/fp:precise",
+            "/Gy"
+          ],
+          "recipe_sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838"
+        },
+        "report_schema": 1,
+        "result": "pass",
+        "source": {
+          "path": "reconstruction/gamebryo/nianimation/IAnimationGraphManagerHolder_5542a0.cpp",
+          "source_revision": "f7fe44fbd442383f304b8ab5e9bc4a7a54f4841b464056dcb313fdc858507b54"
+        },
+        "symbol_map_sha256": "2c289dbefd6246cf641ec201e7557b1a19996ce1db8ba493ccccc27fea08dbfc",
+        "target": {
+          "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
+          "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
+        },
+        "task_id": "sse-steam-1-7-104-0x5542a0"
+      }
+    }
+  ],
+  "source": {
+    "compiled": "reconstruction/gamebryo/nianimation/IAnimationGraphManagerHolder_5542a0.cpp",
+    "digest": "f7fe44fbd442383f304b8ab5e9bc4a7a54f4841b464056dcb313fdc858507b54",
+    "digest_method": "tu-sha256-v2",
+    "translation_unit": [
+      "reconstruction/gamebryo/nianimation/IAnimationGraphManagerHolder_5542a0.cpp",
+      "reconstruction/gamebryo/nianimation/IAnimationGraphManagerHolder_5542a0.h"
+    ]
+  },
+  "submitter": "sresende-ux",
+  "symbol_map": {
+    "path": "reports/sse-steam-1-7-104/unit-symbols/2c289dbefd6246cf641ec201e7557b1a19996ce1db8ba493ccccc27fea08dbfc.json",
+    "sha256": "2c289dbefd6246cf641ec201e7557b1a19996ce1db8ba493ccccc27fea08dbfc"
+  },
+  "toolchain_pin": {
+    "path": "tools/verifier/pinned.sha256",
+    "sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf"
+  }
+}

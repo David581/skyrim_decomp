@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/997432a688c85a0920c46440abe696cdd6a008a07ec8c451cf95739486f7470f.json",
+  "versions": [
+    {
+      "sha256": "997432a688c85a0920c46440abe696cdd6a008a07ec8c451cf95739486f7470f",
+      "base": null,
+      "added": [
+        "?ForceRefTo@ReferenceAlias@papyrus@@SAXPEAVVM@@IPEAVBGSRefAlias@@PEAVTESObjectREFR@@@Z",
+        "?ForceRefIntoAlias@TESQuest@@QEAAXIPEAVTESObjectREFR@@@Z",
+        "?kTexta1b6a0@@3QBDB",
+        "?WritePapyrusLog2@@YAXPEAXPEBDPEAVVM@@IW4Severity@@@Z"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/89454066a0465e94800beb8227a03d0f6c911fba5f8ceae77d4b3dab8bc18a28.json",
+  "versions": [
+    {
+      "sha256": "89454066a0465e94800beb8227a03d0f6c911fba5f8ceae77d4b3dab8bc18a28",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function13203c0@@YA?AVObj13109a0@@_KPEBUInput13203c0@@AEBVCallback13203c0@@@Z",
+        "?Function1320cc0@@YA?AVObj13109a0@@_KPEBUInput13203c0@@AEBVCallback13203c0@@@Z",
+        "?Function1322060@@YA?AVObj13109a0@@_KPEBUInput13203c0@@AEBVCallback13203c0@@@Z",
+        "?Function1322900@@YA?AVObj13109a0@@_KPEBUInput13203c0@@AEBVCallback13203c0@@@Z",
+        "?Function13241d0@@YA?AVObj13109a0@@_KPEBUInput13203c0@@AEBVCallback13203c0@@@Z",
+        "?IsReady_12fce70@@YA_NXZ",
+        "?Fail_131f0b0@@YA?AVObj13109a0@@_K$$QEAV?$UniquePtr13126d0@UResponse13203c0@@@@@Z",
+        "?FindSession_13050d0@@YA?AV?$shared_ptr@VSession@@@std@@_K@Z",
+        "?g_noSession_3358030@@3V?$shared_ptr@VSession@@@std@@A",
+        "?GetContext_12fc5f0@@YAPEAUContext13126d0@@XZ",
+        "?gGlobalAllocFn@@3P6APEAX_K@ZEA",
+        "??0Operation_13b04f0@@QEAA@V?$shared_ptr@VSession@@@std@@PEBUInput13203c0@@PEAVClientPart8@@AEBVSettingsRef@@$$QEAV?$UniquePtr13126d0@UResponse13203c0@@@@@Z",
+        "?DeleteOperation_131d470@@YAXPEAX@Z",
+        "??0Obj13109a0@@QEAA@PEAVAsyncOperation@impl@bnet@@@Z",
+        "??1?$UniquePtr13126d0@UResponse13203c0@@@@QEAA@XZ",
+        "??1?$shared_ptr@VSession@@@std@@QEAA@XZ",
+        "??1?$UniquePtr13126d0@VOperation_13b04f0@@@@QEAA@XZ",
+        "??1Obj13109a0@@UEAA@XZ",
+        "??0Operation_13b1120@@QEAA@V?$shared_ptr@VSession@@@std@@PEBUInput13203c0@@PEAVClientPart8@@AEBVSettingsRef@@$$QEAV?$UniquePtr13126d0@UResponse13203c0@@@@@Z",
+        "?DeleteOperation_131d4b0@@YAXPEAX@Z",
+        "??1?$UniquePtr13126d0@VOperation_13b1120@@@@QEAA@XZ",
+        "??0Operation_13ca480@@QEAA@V?$shared_ptr@VSession@@@std@@PEBUInput13203c0@@PEAVClientPart8@@AEBVSettingsRef@@$$QEAV?$UniquePtr13126d0@UResponse13203c0@@@@@Z",
+        "?DeleteOperation_131d630@@YAXPEAX@Z",
+        "??1?$UniquePtr13126d0@VOperation_13ca480@@@@QEAA@XZ",
+        "??0Operation_13b2530@@QEAA@V?$shared_ptr@VSession@@@std@@PEBUInput13203c0@@PEAVClientPart8@@AEBVSettingsRef@@$$QEAV?$UniquePtr13126d0@UResponse13203c0@@@@@Z",
+        "?DeleteOperation_131d730@@YAXPEAX@Z",
+        "??1?$UniquePtr13126d0@VOperation_13b2530@@@@QEAA@XZ",
+        "??0Operation_13cadd0@@QEAA@V?$shared_ptr@VSession@@@std@@PEBUInput13203c0@@PEAVClientPart8@@AEBVSettingsRef@@$$QEAV?$UniquePtr13126d0@UResponse13203c0@@@@@Z",
+        "?DeleteOperation_131d8f0@@YAXPEAX@Z",
+        "??1?$UniquePtr13126d0@VOperation_13cadd0@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/7c0bcb267c88839cc7bce601ed26fa141d5ec79b3d60b75fe499caddc8e14daa.json",
+  "versions": [
+    {
+      "sha256": "7c0bcb267c88839cc7bce601ed26fa141d5ec79b3d60b75fe499caddc8e14daa",
+      "base": null,
+      "added": [
+        "__real@3f800000",
+        "?Function154c600@@YAXPEAUBuffer_154c600@@PEBUObject_154c600@@PEBUDefaults_154c600@@_N@Z",
+        "?g_slots_154c600@@3PEAUSlots_154c600@@EA",
+        "?g_scale_154c600@@3MA",
+        "?g_bias_154c600@@3MA"
+      ]
+    }
+  ]
+}

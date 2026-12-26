@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/afcbb5cbe05f0fcfa1686aeb4c13034043738d47a12327fade31a350068c630f.json",
+  "versions": [
+    {
+      "sha256": "afcbb5cbe05f0fcfa1686aeb4c13034043738d47a12327fade31a350068c630f",
+      "base": null,
+      "added": [
+        "?InitItemImpl@BGSDialogueBranch@@UEAAXXZ",
+        "?GetFile@BGSDialogueBranch@@QEBAPEAVTESFile@@H@Z",
+        "?AddCompileIndex@BGSDialogueBranch@@SAXAEAIPEAVTESFile@@@Z",
+        "?LookupByID@BGSDialogueBranch@@SAPEAVTESForm@@I@Z",
+        "?Function3dacb0@TESQuest@@QEAAXHPEAVBGSDialogueBranch@@@Z",
+        "?SetFormFlag@BGSDialogueBranch@@QEAAX_N@Z"
+      ]
+    }
+  ]
+}

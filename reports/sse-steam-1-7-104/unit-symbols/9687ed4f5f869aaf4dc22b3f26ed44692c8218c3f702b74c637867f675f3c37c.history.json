@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/9687ed4f5f869aaf4dc22b3f26ed44692c8218c3f702b74c637867f675f3c37c.json",
+  "versions": [
+    {
+      "sha256": "9687ed4f5f869aaf4dc22b3f26ed44692c8218c3f702b74c637867f675f3c37c",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?Create@?$BSTDerivedCreator@VMovementTweenerArbiter@@VMovementArbiter@@@@UEBAPEAVMovementArbiter@@XZ",
+        "?SaveGame@MovementTweenerArbiter@@UEAAXAEAVBSPathingStreamWrite@@@Z",
+        "_Init_thread_epoch",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??0MovementArbiter@@QEAA@XZ",
+        "??_7MovementTweenerArbiter@@6BMovementArbiter@@@",
+        "??_7MovementTweenerArbiter@@6BIMovementSetTweener@@@",
+        "??_7MovementTweenerArbiter@@6BIMovementQueryTweener@@@",
+        "?g_zeroPoint331c458@@3UNiPoint3@@B",
+        "?MakeIdentity@TweenerTransform@@QEAAXXZ",
+        "??0TweenerHistory@@QEAA@XZ",
+        "??0BSTArrayHeapAllocator@@QEAA@XZ",
+        "??0BSTArrayBase@@QEAA@XZ",
+        "?$TSS0@?1??NullTweenerTracker@@YAPEAV?$IMovementAgentDataTracker@UIMovementTweenerAgent@@UMovementTweenerAgentOutputData@@@@XZ@4HA",
+        "?tracker@?1??NullTweenerTracker@@YAPEAV?$IMovementAgentDataTracker@UIMovementTweenerAgent@@UMovementTweenerAgentOutputData@@@@XZ@4V?$MovementAgentNullTracker@UIMovementTweenerAgent@@UMovementTweenerAgentOutputData@@@@A",
+        "_Init_thread_header",
+        "??_7?$MovementAgentNullTracker@UIMovementTweenerAgent@@UMovementTweenerAgentOutputData@@@@6B@",
+        "??__Ftracker@?1??NullTweenerTracker@@YAPEAV?$IMovementAgentDataTracker@UIMovementTweenerAgent@@UMovementTweenerAgentOutputData@@@@XZ@YAXXZ",
+        "atexit",
+        "_Init_thread_footer",
+        "??3@YAXPEAX_K@Z",
+        "??1MovementArbiter@@UEAA@XZ",
+        "??1IMovementSetTweener@@UEAA@XZ",
+        "??1IMovementQueryTweener@@UEAA@XZ",
+        "??1TweenerHistory@@QEAA@XZ",
+        "??1BSTArrayHeapAllocator@@QEAA@XZ",
+        "?Save@TweenerHistory@@QEBAXAEAVBSPathingStreamWrite@@@Z",
+        "?WriteTransform@@YA_NAEAVBSPathingStreamWrite@@AEBUNiTransform@@@Z"
+      ]
+    }
+  ]
+}

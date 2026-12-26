@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/3f84a897dc3e0b8331191e6653e4c5ef6d0c8a8caff5af8a8fe24e00aa0be75f.json",
+  "versions": [
+    {
+      "sha256": "3f84a897dc3e0b8331191e6653e4c5ef6d0c8a8caff5af8a8fe24e00aa0be75f",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?CreatePath@TESObjectREFR_8edcc0@@SAPEAVPathBase_8edcc0@@PEAVPathOwner_8edcc0@@PEAVTargetRef_8edcc0@@I@Z",
+        "?GetHandle_2f60c0@TargetRef_8edcc0@@QEAA?AURefHandle_8edcc0@@XZ",
+        "??0PathTarget_8edcc0@@QEAA@AEBURefHandle_8edcc0@@@Z",
+        "MemMgrGuard_369ac98",
+        "MemMgrInst_369a810",
+        "?MemMgrEnsure_cde810@@YAXPEAXPEAI@Z",
+        "?MemMgrAlloc_cde250@@YAPEAXPEAX_KI_N@Z",
+        "??0PathBase_8edcc0@@QEAA@PEAVPathOwner_8edcc0@@@Z",
+        "??_7TargetPath_8edcc0@@6B@",
+        "?Prepare_8da190@PathBase_8edcc0@@QEAAXXZ",
+        "?SetSpeed_8d95e0@PathBase_8edcc0@@QEAAXI@Z",
+        "??1PathTarget_8edcc0@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

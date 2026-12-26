@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/33e15fca3365d980a36419a368c84a4d13598b02a31122de34a72364a7814698.json",
+  "versions": [
+    {
+      "sha256": "33e15fca3365d980a36419a368c84a4d13598b02a31122de34a72364a7814698",
+      "base": null,
+      "added": [
+        "?HasKeyword@Form@papyrus@@SA_NPEAXIPEAVTESForm@@PEBVBGSKeyword@@@Z",
+        "?Function1d8a50@@YAPEAVBGSKeywordForm@@PEAVTESForm@@@Z"
+      ]
+    }
+  ]
+}

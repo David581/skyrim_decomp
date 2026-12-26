@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/b0c4690d23b21aca03c6a9b0141cb9ec0c0e25d7ee1d6ed0d136d725fb5c1999.json",
+  "versions": [
+    {
+      "sha256": "b0c4690d23b21aca03c6a9b0141cb9ec0c0e25d7ee1d6ed0d136d725fb5c1999",
+      "base": null,
+      "added": [
+        "__GSHandlerCheck_EH",
+        "__std_terminate",
+        "?Function12e0d30@@YA?AUProxy_12e0d30@@PEBX00AEBVCallback_12e0d30@@@Z",
+        "__chkstk",
+        "__security_cookie",
+        "?IsReady_12e0d30@@YA_NXZ",
+        "?FailRequest_12e0d30@@YA?AUProxy_12e0d30@@_K$$QEAUCallbackPtr_12e0d30@@@Z",
+        "?SendRequest_12e0d30@@YA?AUProxy_12e0d30@@AEBUParams_12e0d30@@AEBVCallback_12e0d30@@@Z",
+        "??1Payload_12e0d30@@QEAA@XZ",
+        "__security_check_cookie",
+        "??1CallbackPtr_12e0d30@@QEAA@XZ",
+        "??1Params_12e0d30@@QEAA@XZ"
+      ]
+    }
+  ]
+}

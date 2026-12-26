@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/6ff328eddd2c227874f7a46ee7b18a25b0e9b4434f7ab0ad00240acd5bc314cf.json",
+  "versions": [
+    {
+      "sha256": "6ff328eddd2c227874f7a46ee7b18a25b0e9b4434f7ab0ad00240acd5bc314cf",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?RemoveEntriesFor@PlayerCharacter_756f90@@QEAAXPEAUTrackedRef_756f90@@@Z",
+        "?GetSmartPointer@?$HandleManager17ebe0@UTrackedRef_756f90@@@@SA_NAEBV?$BSPointerHandle@UTrackedRef_756f90@@@@AEAV?$NiPointer@UTrackedRef_756f90@@@@@Z",
+        "??1?$NiPointer@UTrackedRef_756f90@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/c798f008f3324cda1f36c018ec8ecf946567cd9e301628f02a775f44d12c8e0a.json",
+  "versions": [
+    {
+      "sha256": "c798f008f3324cda1f36c018ec8ecf946567cd9e301628f02a775f44d12c8e0a",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "??0TextRecord1452890@@QEAA@$$QEAV0@@Z",
+        "??0?$MovableVector1390360@UEntry1452890@@$01@@QEAA@$$QEAV0@@Z",
+        "??0?$RecordText1364860@$0FA@$00@@QEAA@$$QEAV0@@Z",
+        "??0?$RecordText1364860@$0EA@$00@@QEAA@$$QEAV0@@Z",
+        "??0?$RecordText1364860@$0DC@$00@@QEAA@$$QEAV0@@Z",
+        "?append@?$FixedString@$0BCM@$00$00V?$StdAllocator@D@impl@bnet@@@impl@bnet@@QEAAXPEBD_K@Z",
+        "??0?$RecordText1364860@$0MI@$00@@QEAA@$$QEAV0@@Z",
+        "??0?$RecordText1364860@$0CI@$00@@QEAA@$$QEAV0@@Z",
+        "??0Part1452890@@QEAA@$$QEAU0@@Z",
+        "?clear@?$MovableVector1390360@UItem1452890@@$07@@QEAAXXZ",
+        "??0Item1452890@@QEAA@$$QEAU0@@Z",
+        "?_Tidy@?$vector@UItem1452890@@V?$StdAllocator@UItem1452890@@@impl@bnet@@@std@@AEAAXXZ"
+      ]
+    }
+  ]
+}

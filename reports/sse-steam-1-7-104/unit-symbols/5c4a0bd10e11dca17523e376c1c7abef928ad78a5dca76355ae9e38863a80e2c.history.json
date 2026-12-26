@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/5c4a0bd10e11dca17523e376c1c7abef928ad78a5dca76355ae9e38863a80e2c.json",
+  "versions": [
+    {
+      "sha256": "5c4a0bd10e11dca17523e376c1c7abef928ad78a5dca76355ae9e38863a80e2c",
+      "base": null,
+      "added": [
+        "__GSHandlerCheck_EH",
+        "__std_terminate",
+        "?ConvertExternalAccountInfoResult_142f070@@YAXPEAXPEAVExternalAccount_1436760@@PEAUJsonFieldExtractors1JsonErrorState@@PEAUJsonFieldExtractors1JsonErrorBuf@@@Z",
+        "__security_cookie",
+        "Text_1b14fb8",
+        "Text_1b14fe0",
+        "?Wrap14066f0@JsonFieldExtractors1@@SA_NPEAUJsonFieldExtractors1JsonReader@@PEBDPEAX_N3@Z",
+        "Text_1b15000",
+        "?FindText_13e71d0@@YAHPEAXPEBDPEAVJsonText@@@Z",
+        "?DecodeText_13f07a0@@YAXPEAUJsonFieldExtractors1JsonNode@@PEAX@Z",
+        "Text_1b15020",
+        "?DecodeText_142d110@@YAXPEAUJsonFieldExtractors1JsonNode@@PEAX@Z",
+        "Text_1b15038",
+        "JsonDecode_1406b80",
+        "Text_1b15058",
+        "?ParseCountry_13161b0@@YAHPEBD@Z",
+        "Text_1b15078",
+        "?Format@FixedBuffer13a06d0@@QEAAAEAU1@PEBDZZ",
+        "gLogChannel_20d5040",
+        "LogFilter_128c360",
+        "LogConsoleEn_128c380",
+        "LogVerbosity_128c340",
+        "Text_1b01740",
+        "LogConsole_12d7c70",
+        "LogSinkEn_128c1a0",
+        "LogSink_12d7cb0",
+        "?gGlobalAllocFn@@3P6APEAX_K@ZEA",
+        "?gGlobalFreeFn@@3P6AXPEAX@ZEA",
+        "Text_1b150b8",
+        "JsonDecode_13eff90",
+        "?Function142e620@@YAHPEBD@Z",
+        "Text_1b14cb8",
+        "?FindJson_13e6bd0@@YAHPEAXPEBDPEAPEAX@Z",
+        "Text_1b14cc0",
+        "?DecodeText_142d670@@YAXPEAUJsonFieldExtractors1JsonNode@@PEAX@Z",
+        "__security_check_cookie",
+        "??1?$ServiceText@$0EA@$00@@QEAA@XZ",
+        "??1?$ServiceText@$0CA@$00@@QEAA@XZ"
+      ]
+    }
+  ]
+}

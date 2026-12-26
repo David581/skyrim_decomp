@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/2624adbdc23c3610741e88145650a27fbea265adae46f507ff00c4965cda5447.json",
+  "versions": [
+    {
+      "sha256": "2624adbdc23c3610741e88145650a27fbea265adae46f507ff00c4965cda5447",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?SetTextData@ExtraDataList@@QEAAXPEAVBGSMessage@@PEAVTESQuest@@H@Z",
+        "?SetDecalGroup@ExtraDataList@@QEAAXPEAVBGSDecalGroup@@@Z",
+        "?SetActionRef@ExtraDataList@@QEAAXPEAVTESObjectREFR@@@Z",
+        "?EndInteraction@ExtraDataList@@QEAAXPEAVActor@@@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?GetExtraTextDisplayData@ExtraDataList@@AEAAPEAVExtraTextDisplayData@@XZ",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??_7ExtraTextDisplayData@@6B@",
+        "?GetByType@ExtraDataListBase@@QEBAPEAVBSExtraData@@W4ExtraDataType@@@Z",
+        "?g_invalidRefHandle@@3VObjectRefHandle@@B",
+        "?GetSmartPointer@?$BSPointerHandleManagerInterface@VTESObjectREFR@@@@SA_NAEBV?$BSPointerHandle@VTESObjectREFR@@@@AEAV?$NiPointer@VTESObjectREFR@@@@@Z",
+        "?Add@ExtraDataListBase@@QEAAPEAVBSExtraData@@PEAV2@@Z",
+        "?EmptyName@ExtraTextDisplayData@@SAAEBVBSFixedString@@XZ",
+        "?Copy@BSFixedString@@QEAAXAEBV1@@Z",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??1?$BSPointerHandleSmartPointer@V?$BSPointerHandleManagerInterface@VTESObjectREFR@@@@@@QEAA@XZ",
+        "??1?$NiPointer@VTESObjectREFR@@@@QEAA@XZ",
+        "?LockForWrite@BSReadWriteLock@@QEAAXXZ",
+        "?Free@BSTArrayHeapAllocator@@QEAAXXZ",
+        "??1BSTArrayBase@@QEAA@XZ",
+        "??1BSTArrayHeapAllocator@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z",
+        "??_7ExtraDecalGroup@@6B@",
+        "?RemoveByType@ExtraDataListBase@@QEAAXW4ExtraDataType@@@Z",
+        "?UnlockForWrite@BSReadWriteLock@@QEAAXXZ",
+        "??1BSWriteLockGuard@@QEAA@XZ",
+        "?GetOrCreateAction@ExtraDataList@@AEAAPEAVExtraAction@@XZ",
+        "?Remove@ExtraDataListBase@@QEAAXPEAVBSExtraData@@_N@Z",
+        "?GetActorHandle@Actor@@QEAA?AVActorHandle@@XZ",
+        "?Function78c880@RefrInteraction@@QEAAXXZ",
+        "??1?$BSTSmartPointer@VRefrInteraction@@UBSTSmartPointerIntrusiveRefCount@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

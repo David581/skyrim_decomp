@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/c2ca7ca70a4c3129ea52655f710d2820a0913d1acb84c143f9de69ea0a85806d.json",
+  "versions": [
+    {
+      "sha256": "c2ca7ca70a4c3129ea52655f710d2820a0913d1acb84c143f9de69ea0a85806d",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?LoadTempDataImpl@TESObjectCELL@@QEAA_NPEAVTESFile@@@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?g_suppressCellCreation_tls_0x5d8@@3_NA",
+        "?g_loadingCellData_tls_0x5e9@@3_NA",
+        "?gFlags_tls_0x670@@3IA",
+        "?IsRecordFileLoaded@TESFile@@QEAA_NXZ",
+        "?g_cellRecordType20787c0@@3IA",
+        "?SeekNextForm@TESFile@@QEAA_N_N0@Z",
+        "?Function2c4c60@TESObjectCELL@@SA_NPEBUFORM@@@Z",
+        "?g_groupRecordType2078250@@3IA",
+        "?NextGroup@TESFile@@QEAA_NXZ",
+        "?g_loadingCell21a3670@@3PEAVTESObjectCELL@@EA",
+        "?g_processLists219e570@@3PEAVProcessLists@@EA",
+        "?SetHavokUpdateLock@ProcessLists@@QEAAX_N@Z",
+        "?ConvertFormType@@YA?AW4FormType@@I@Z",
+        "?FormBelongsToFile@@YA_NIPEAVTESFile@@@Z",
+        "?LookupByID@TESForm@@SAPEAV1@I@Z",
+        "?gBGSSaveLoadGame@@3PEAVBGSSaveLoadGame@@EA",
+        "?HasReferenceFormID@BGSSaveLoadGame@@QEAA_NI@Z",
+        "?singleton@TESDataHandler@@2PEAV1@EA",
+        "?ConstructObject@TESDataHandler@@QEAA_NPEAVTESFile@@_NPEAVTESForm@@1@Z",
+        "??2NavMeshArray@@SAPEAX_K@Z",
+        "??0BSTArrayHeapAllocator@@QEAA@XZ",
+        "??0BSTArrayBase@@QEAA@XZ",
+        "?DetachMeshes@NavMeshArray@@QEAAXXZ",
+        "??1?$BSTArray@V?$BSTSmartPointer@VNavMesh@@@@@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z",
+        "?GetNavMesh@NavMeshArray@@QEAA?AV?$BSTSmartPointer@VNavMesh@@@@I@Z",
+        "?AddNavMesh@NavMeshArray@@QEAAIV?$BSTSmartPointer@VNavMesh@@@@_N@Z",
+        "?SetFlagBit@BGSSaveLoadGame@@QEAA_N_N@Z",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??1?$BSTSmartPointer@VNavMesh@@@@QEAA@XZ",
+        "??1BSTArrayHeapAllocator@@QEAA@XZ"
+      ]
+    }
+  ]
+}

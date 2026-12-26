@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/9922875ac47458b1c78bae9347fa1025a7f3497fdaadb2c62672c3cf77c77bc6.json",
+  "versions": [
+    {
+      "sha256": "9922875ac47458b1c78bae9347fa1025a7f3497fdaadb2c62672c3cf77c77bc6",
+      "base": null,
+      "added": [
+        "?sub_1410AD180@Pathing@@QEAAXAEBUPathingRequest@@AEAUPathingRoute@@@Z",
+        "?PathingMeasure@PathingSettings@@QEBAMAEBUPathingStep@@@Z",
+        "?g_PathingMinLengthSquared@@3MB",
+        "?g_PathingManager@@3PEAVPathing@@EA",
+        "?PathingAdjust@Pathing@@QEAA?AUPathingPoint@@MAEBUPathingStep@@M@Z"
+      ]
+    }
+  ]
+}

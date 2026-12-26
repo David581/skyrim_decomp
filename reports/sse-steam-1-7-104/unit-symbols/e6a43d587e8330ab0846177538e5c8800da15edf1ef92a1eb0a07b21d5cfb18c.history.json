@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/e6a43d587e8330ab0846177538e5c8800da15edf1ef92a1eb0a07b21d5cfb18c.json",
+  "versions": [
+    {
+      "sha256": "e6a43d587e8330ab0846177538e5c8800da15edf1ef92a1eb0a07b21d5cfb18c",
+      "base": null,
+      "added": [
+        "__imp_TlsGetValue",
+        "?Functionbac890@hkpConstraintInstance@@QEBAPEAV1@PEAVhkpConstraintMotor@@UhkBool@@@Z",
+        "??0hkErrStream@@QEAA@PEAXH@Z",
+        "?g_text19fb610@@3QBDB",
+        "??6hkOstream@@QEAAAEAV0@PEBD@Z",
+        "?g_text19fb630@@3QBDB",
+        "?g_hkError@@3PEAVhkError@@EA",
+        "?g_sourceFile19fb650@@3QBDB",
+        "??1hkOstream@@UEAA@XZ",
+        "?g_text19fb680@@3QBDB",
+        "?g_hkMemoryRouterTlsSlot@@3IA",
+        "??0hkpRagdollConstraintData@@QEAA@XZ",
+        "?CopyRagdollAtoms_bada00@@YAXPEBUhkpSetLocalTransformsConstraintAtom@@PEAU1@@Z",
+        "?SetFirstMotor@hkpRagdollConstraintData@@QEAAXPEAVhkpConstraintMotor@@@Z",
+        "?SetSecondMotor@hkpRagdollConstraintData@@QEAAXPEAVhkpConstraintMotor@@@Z",
+        "?SetThirdMotor@hkpRagdollConstraintData@@QEAAXPEAVhkpConstraintMotor@@@Z",
+        "?SetMotorsEnabled_b65880@@YAXPEAVhkpRagdollConstraintData@@PEAVhkpConstraintRuntime@@UhkBool@@@Z",
+        "??0hkpLimitedHingeConstraintData_bac890@@QEAA@XZ",
+        "?CopyLimitedHingeAtoms_bad9d0@@YAXPEBUhkpSetLocalTransformsConstraintAtom@@PEAU1@@Z",
+        "?SetMotor@hkpLimitedHingeConstraintData_bac890@@QEAAXPEAVhkpConstraintMotor@@@Z",
+        "?SetMotorEnabled@hkpLimitedHingeConstraintData_bac890@@QEAAXPEAVhkpConstraintRuntime@@UhkBool@@@Z",
+        "??0hkpConstraintInstance@@QEAA@PEAVhkpEntity@@0PEAVhkpConstraintData@@W4ConstraintPriority@0@@Z",
+        "?removeReference@hkpConstraintData@@QEAAXXZ",
+        "?Assign@hkStringPtr_bac890@@QEAAXPEBD@Z"
+      ]
+    }
+  ]
+}

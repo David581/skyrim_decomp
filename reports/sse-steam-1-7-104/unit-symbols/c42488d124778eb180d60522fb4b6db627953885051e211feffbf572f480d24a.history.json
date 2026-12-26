@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/c42488d124778eb180d60522fb4b6db627953885051e211feffbf572f480d24a.json",
+  "versions": [
+    {
+      "sha256": "c42488d124778eb180d60522fb4b6db627953885051e211feffbf572f480d24a",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?AddFirst@NamedCallbacks1599ca0@@QEAAXPEBD@Z",
+        "?AddSecond@NamedCallbacks1599ca0@@QEAAXPEBD@Z",
+        "??0BSFixedString@@QEAA@PEBD@Z",
+        "??_7?$BSTArrayAllocatorFunctor@VBSTArrayHeapAllocator@@@@6B@",
+        "?AddUninitialized@BSTArrayBase@@QEAAIAEBVIAllocatorFunctor@1@II@Z",
+        "??_7IAllocatorFunctor@BSTArrayBase@@6B@",
+        "??0BSFixedString@@QEAA@AEBV0@@Z",
+        "?gFileFinder33016a0@@3PEAVFileFinder@@EA",
+        "?_AddPath@FileFinder@@QEAAXPEBD@Z",
+        "??1BSFixedString@@QEAA@XZ",
+        "??1?$BSTArrayAllocatorFunctor@VBSTArrayHeapAllocator@@@@UEAA@XZ"
+      ]
+    }
+  ]
+}

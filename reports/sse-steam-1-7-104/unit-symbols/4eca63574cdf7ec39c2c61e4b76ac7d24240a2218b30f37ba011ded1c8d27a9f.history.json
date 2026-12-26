@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/4eca63574cdf7ec39c2c61e4b76ac7d24240a2218b30f37ba011ded1c8d27a9f.json",
+  "versions": [
+    {
+      "sha256": "4eca63574cdf7ec39c2c61e4b76ac7d24240a2218b30f37ba011ded1c8d27a9f",
+      "base": null,
+      "added": [
+        "__imp_GetCurrentThreadId",
+        "__CxxFrameHandler3",
+        "?Function6c7cb0@Actor@@QEAA_KH@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "??0SpinGuard_6b7b30@@QEAA@AEAVBSSpinLock@@@Z",
+        "?Visit@GraphVisitor_6b7c40@@QEAA?AW4GraphVisit_6b7b30@@AEAUGraphPtr_6b7b30@@@Z",
+        "?IsInRagdollState@Actor@@QEBA_NXZ",
+        "?Function6c7e50@Actor@@QEAA_K_NH@Z",
+        "?gWeaponSlotMasks@@3QBHB",
+        "??1GraphManagerPtr_6b7b30@@QEAA@XZ",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??1SpinGuard_6b7b30@@QEAA@XZ"
+      ]
+    }
+  ]
+}

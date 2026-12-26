@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/6072480cf22f96cce036c7e0879e29c40e0864eb6c27185db24fb6ddf01f9dc9.json",
+  "versions": [
+    {
+      "sha256": "6072480cf22f96cce036c7e0879e29c40e0864eb6c27185db24fb6ddf01f9dc9",
+      "base": null,
+      "added": [
+        "?Function52d0d0@TESWaterSystem_52d0d0@@QEAAXPEAUWaterRef_52d0d0@@PEAUWorldSpace_52d0d0@@PEAUParentNode_52d0d0@@PEAUChildObject_52d0d0@@_N@Z",
+        "?Test_30dcf0@WorldSpace_52d0d0@@QEAA_NXZ",
+        "?Update_ee0930@ChildObject_52d0d0@@QEAAXAEAUUpdateData_52d0d0@@@Z",
+        "?GetWater_30e490@WorldSpace_52d0d0@@QEAAPEAUWaterForm_52d0d0@@XZ",
+        "?GetSource_3073b0@WaterForm_52d0d0@@QEAAPEAUWaterSource_52d0d0@@XZ",
+        "?g_unk_17ed6a8@@3MA",
+        "?FindSettings_52cee0@TESWaterSystem_52d0d0@@QEAAPEAUWaterSettings_52d0d0@@XZ",
+        "?Helper_52afb0@TESWaterSystem_52d0d0@@QEAAXPEAUWaterRef_52d0d0@@PEAUWaterShape_52d0d0@@MPEAX_N3@Z",
+        "?Refresh_52d260@TESWaterSystem_52d0d0@@QEAAXXZ"
+      ]
+    }
+  ]
+}

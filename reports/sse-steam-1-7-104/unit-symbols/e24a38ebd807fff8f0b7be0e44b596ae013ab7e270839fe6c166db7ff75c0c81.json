@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?AddTexturePercentAll@TESObjectLAND@@QEAAXEGPEAVTESLandTexture@@M@Z": {
+      "rva": 2800192,
+      "size": 1777
+    },
+    "?AddTexturePercent@TESObjectLAND@@QEAAXEGPEAVTESLandTexture@@M@Z": {
+      "rva": 2799296,
+      "size": null
+    },
+    "?GetCellX@TESObjectCELL@@QEBAHXZ": {
+      "rva": 2868768,
+      "size": null
+    },
+    "?GetCellY@TESObjectCELL@@QEBAHXZ": {
+      "rva": 2868800,
+      "size": null
+    },
+    "?CellAtCoordinates@TESWorldSpace@@QEBAPEAVTESObjectCELL@@HH@Z": {
+      "rva": 1788752,
+      "size": null
+    },
+    "?GetLand@TESObjectCELL@@QEAAPEAVTESObjectLAND@@XZ": {
+      "rva": 2870256,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?AddTexturePercentAll@TESObjectLAND@@QEAAXEGPEAVTESLandTexture@@M@Z",
+        "rva": "0x2aba40",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AddTexturePercent@TESObjectLAND@@QEAAXEGPEAVTESLandTexture@@M@Z",
+        "rva": "0x2ab6c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetCellX@TESObjectCELL@@QEBAHXZ",
+        "rva": "0x2bc620",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetCellY@TESObjectCELL@@QEBAHXZ",
+        "rva": "0x2bc640",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?CellAtCoordinates@TESWorldSpace@@QEBAPEAVTESObjectCELL@@HH@Z",
+        "rva": "0x1b4b50",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetLand@TESObjectCELL@@QEAAPEAVTESObjectLAND@@XZ",
+        "rva": "0x2bcbf0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

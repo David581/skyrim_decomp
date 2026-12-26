@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/f5862e171f6c06f7d4d86ee19867d77ef4f01fa158ae4bf4f1323c7121358f2a.json",
+  "versions": [
+    {
+      "sha256": "f5862e171f6c06f7d4d86ee19867d77ef4f01fa158ae4bf4f1323c7121358f2a",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?RegisterKeywordNatives@@YAXAEAV?$BSTSmartPointer@VIVirtualMachine@BSScript@@@@@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "?Data_18457a8@@3QBDB",
+        "?Data_199a6d8@@3QBDB",
+        "??0NativeFunctionBase_a34130@@QEAA@PEBD0_NI@Z",
+        "??_7?$NativeFunction5_a16150@VBGSKeyword@@XPEAVBGSLocation@@PEAVTESObjectREFR@@PEAV3@II@@6B@",
+        "?SendStoryEvent@Keyword@papyrus@@SAXPEAVVM@@IPEAVBGSKeyword@@PEAVBGSLocation@@PEAVTESObjectREFR@@3HH@Z",
+        "?Find@Obja16b70@@SA?AVResulta16b70@@PEAVSourcea16b70@@@Z",
+        "?Find@Obj9fece0@@SA?AVResult9fece0@@PEAVSource9fece0@@@Z",
+        "?Data_199a6e8@@3QBDB",
+        "??_7?$NativeFunction5_a16150@VBGSKeyword@@_NPEAVBGSLocation@@PEAVTESObjectREFR@@PEAV3@II@@6B@",
+        "?SendStoryEventAndWait@Keyword@papyrus@@SA_NPEAVVM@@IPEAVBGSKeyword@@PEAVBGSLocation@@PEAVTESObjectREFR@@3HH@Z",
+        "??_7?$NativeLatentFunction5_a16150@VBGSKeyword@@_NPEAVBGSLocation@@PEAVTESObjectREFR@@PEAV3@II@@6B@",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z",
+        "??1NativeFunctionBase_a34130@@UEAA@XZ"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?Function12978e0@@YAXPEAUDest_12978e0@@PEBUSource_12978e0@@@Z": {
+      "rva": 19495136,
+      "size": 233
+    },
+    "?InitDest_12978e0@@YAXPEAUDest_12978e0@@@Z": {
+      "rva": 19498432,
+      "size": null
+    },
+    "?SetString_12978e0@@YAXPEAUStringSlot_12978e0@@PEBDI@Z": {
+      "rva": 1103632,
+      "size": null
+    },
+    "?ConvertTime_12978e0@@YAXPEA_JPEAUTimeSlot_12978e0@@@Z": {
+      "rva": 19613824,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?Function12978e0@@YAXPEAUDest_12978e0@@PEBUSource_12978e0@@@Z",
+        "rva": "0x12978e0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?InitDest_12978e0@@YAXPEAUDest_12978e0@@@Z",
+        "rva": "0x12985c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetString_12978e0@@YAXPEAUStringSlot_12978e0@@PEBDI@Z",
+        "rva": "0x10d710",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ConvertTime_12978e0@@YAXPEA_JPEAUTimeSlot_12978e0@@@Z",
+        "rva": "0x12b4880",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

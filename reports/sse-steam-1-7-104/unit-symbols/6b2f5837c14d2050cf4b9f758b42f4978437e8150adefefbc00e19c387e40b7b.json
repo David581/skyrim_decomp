@@ -1,0 +1,100 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "??$Rebuild@VAmountOrder903660@@@ItemList_903660@@QEAAXAEAVAmountOrder903660@@@Z": {
+      "rva": 9451104,
+      "size": 266
+    },
+    "??$Rebuild@VWeightOrder903660@@@ItemList_903660@@QEAAXAEAVWeightOrder903660@@@Z": {
+      "rva": 9451376,
+      "size": 266
+    },
+    "?RemoveElements@ScriptObjects903660@@QEAA_NPEAXIH@Z": {
+      "rva": 13594432,
+      "size": null
+    },
+    "?Prepare@AmountOrder903660@@QEAAXPEAVListItem903660@@@Z": {
+      "rva": 9699904,
+      "size": null
+    },
+    "?SortRange@ItemArray903660@@QEAAXAEAVAmountOrder903660@@II@Z": {
+      "rva": 9449664,
+      "size": null
+    },
+    "?PushBack@ScriptObjects903660@@QEAA_NPEAXAEBVScriptValue903660@@@Z": {
+      "rva": 13593264,
+      "size": null
+    },
+    "?Prepare@WeightOrder903660@@QEAAXPEAVListItem903660@@@Z": {
+      "rva": 9699792,
+      "size": null
+    },
+    "?SortRange@ItemArray903660@@QEAAXAEAVWeightOrder903660@@II@Z": {
+      "rva": 9449984,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "??$Rebuild@VAmountOrder903660@@@ItemList_903660@@QEAAXAEAVAmountOrder903660@@@Z",
+        "rva": "0x903660",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??$Rebuild@VWeightOrder903660@@@ItemList_903660@@QEAAXAEAVWeightOrder903660@@@Z",
+        "rva": "0x903770",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?RemoveElements@ScriptObjects903660@@QEAA_NPEAXIH@Z",
+        "rva": "0xcf6f40",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Prepare@AmountOrder903660@@QEAAXPEAVListItem903660@@@Z",
+        "rva": "0x940240",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SortRange@ItemArray903660@@QEAAXAEAVAmountOrder903660@@II@Z",
+        "rva": "0x9030c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?PushBack@ScriptObjects903660@@QEAA_NPEAXAEBVScriptValue903660@@@Z",
+        "rva": "0xcf6ab0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Prepare@WeightOrder903660@@QEAAXPEAVListItem903660@@@Z",
+        "rva": "0x9401d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SortRange@ItemArray903660@@QEAAXAEAVWeightOrder903660@@II@Z",
+        "rva": "0x903200",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

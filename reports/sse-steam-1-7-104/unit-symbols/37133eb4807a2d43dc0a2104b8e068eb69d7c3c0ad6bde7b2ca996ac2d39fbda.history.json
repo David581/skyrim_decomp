@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/37133eb4807a2d43dc0a2104b8e068eb69d7c3c0ad6bde7b2ca996ac2d39fbda.json",
+  "versions": [
+    {
+      "sha256": "37133eb4807a2d43dc0a2104b8e068eb69d7c3c0ad6bde7b2ca996ac2d39fbda",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function65faa0@@YAXXZ",
+        "??0ArrayHeap_65faa0@@QEAA@XZ",
+        "??0ArrayBase_65faa0@@QEAA@XZ",
+        "??_7HeapFunctor_65faa0@@6B@",
+        "?InitialReserve@ArrayBase_65faa0@@QEAA_NAEAVAllocatorFunctor_65faa0@@II@Z",
+        "??_7AllocatorFunctor_65faa0@@6B@",
+        "?ReadPluginNames_65faa0@@YAXAEAVNameArray_65faa0@@_N@Z",
+        "?LoadPluginArchives_65faa0@@YAXPEBD@Z",
+        "??1FixedString_65faa0@@QEAA@XZ",
+        "?Free@ArrayHeap_65faa0@@QEAAXXZ",
+        "??1ArrayBase_65faa0@@QEAA@XZ",
+        "??1ArrayHeap_65faa0@@QEAA@XZ",
+        "??1NameArray_65faa0@@QEAA@XZ",
+        "??1HeapFunctor_65faa0@@UEAA@XZ"
+      ]
+    }
+  ]
+}

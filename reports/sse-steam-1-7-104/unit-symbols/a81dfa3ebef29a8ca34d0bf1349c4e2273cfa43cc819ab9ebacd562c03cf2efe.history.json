@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/a81dfa3ebef29a8ca34d0bf1349c4e2273cfa43cc819ab9ebacd562c03cf2efe.json",
+  "versions": [
+    {
+      "sha256": "a81dfa3ebef29a8ca34d0bf1349c4e2273cfa43cc819ab9ebacd562c03cf2efe",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Create@TextRecord137f4a0@@SAPEAV1@AEBQEBDAEB_K@Z",
+        "?g_allocator3356368@@3UAllocator3356368@@A",
+        "gLogChannel_20d5024",
+        "?Function128c360@@YA_NHH@Z",
+        "?Function128c380@@YA_NXZ",
+        "?Function128c340@Owner128c340@@SAIH@Z",
+        "Text_1acd328",
+        "Text_1acd380",
+        "?Function12586a0@Obj12586a0@@SAXIPEBDZZ",
+        "?Function128c1a0@@YA_NHH@Z",
+        "?Function12586e0@Obj12586e0@@SAXIPEBDZZ",
+        "?CountCharacters_128eb90@RecordUpdates@@SA_KPEBD@Z",
+        "?Append@?$InlineText130c6e0@$0HPP@UText12716a0@@@@QEAAXPEBD_K@Z",
+        "??1Values137f4a0@@QEAA@XZ",
+        "??1?$UniquePtr@UOwned137f4a0@@@bnet@@QEAA@XZ",
+        "??1?$InlineText130c6e0@$0HPP@UText12716a0@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

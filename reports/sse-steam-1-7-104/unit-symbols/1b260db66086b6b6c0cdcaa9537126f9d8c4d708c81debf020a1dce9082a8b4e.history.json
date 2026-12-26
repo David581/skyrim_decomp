@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/1b260db66086b6b6c0cdcaa9537126f9d8c4d708c81debf020a1dce9082a8b4e.json",
+  "versions": [
+    {
+      "sha256": "1b260db66086b6b6c0cdcaa9537126f9d8c4d708c81debf020a1dce9082a8b4e",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function11b94c0@Pathing@@QEAAIAEAVBSPathingLocation@@IPEAX@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?Function11b70b0@BSPathingLocation@@QEAA_NXZ",
+        "?HasNavMeshData@BSPathingLocation@@QEBA_NXZ",
+        "?g_setting20d3d40@@3V?$SettingT@VINISettingCollection@@@@A",
+        "??0BSTArrayBase@@QEAA@XZ",
+        "?g_instance31eccb8@@3PEAVBSPathingCellManager@@EA",
+        "?Function11b9630@Pathing@@QEAA_NAEAVBSPathingLocation@@IAEAV?$BSScrapArray@V?$BSTSmartPointer@VBSNavmesh@@@@@@MPEAX@Z",
+        "?Deallocate@BSScrapArrayAllocator@@QEAAXXZ",
+        "??1BSTArrayBase@@QEAA@XZ",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??1?$BSScrapArray@V?$BSTSmartPointer@VBSNavmesh@@@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

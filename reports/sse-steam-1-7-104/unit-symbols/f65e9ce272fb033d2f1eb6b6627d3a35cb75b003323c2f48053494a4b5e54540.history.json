@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/f65e9ce272fb033d2f1eb6b6627d3a35cb75b003323c2f48053494a4b5e54540.json",
+  "versions": [
+    {
+      "sha256": "f65e9ce272fb033d2f1eb6b6627d3a35cb75b003323c2f48053494a4b5e54540",
+      "base": null,
+      "added": [
+        "__real@3f000000",
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function5f1110@MenuTopicManager_5f1110@@QEAAXPEAX@Z",
+        "?GetSmartPointer@?$HandleManager17ebe0@VRef_5f1110@@@@SA_NAEBV?$BSPointerHandle@VRef_5f1110@@@@AEAV?$NiPointer@VRef_5f1110@@@@@Z",
+        "?Helper_5f1560@MenuTopicManager_5f1110@@QEAAXPEAX0_N@Z",
+        "?g_unk_209ce58@@3PAUTopicKindInfo_5f1110@@A",
+        "?Helper_6f6fa0@Process_5f1110@@QEAAMXZ",
+        "?Helper_5efb90@MenuTopicManager_5f1110@@QEAAX_NPEAX@Z",
+        "?Helper_5f04b0@MenuTopicManager_5f1110@@QEAAXXZ",
+        "??1?$NiPointer@VRef_5f1110@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

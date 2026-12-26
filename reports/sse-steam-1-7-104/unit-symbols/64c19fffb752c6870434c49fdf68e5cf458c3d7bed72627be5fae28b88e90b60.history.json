@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/64c19fffb752c6870434c49fdf68e5cf458c3d7bed72627be5fae28b88e90b60.json",
+  "versions": [
+    {
+      "sha256": "64c19fffb752c6870434c49fdf68e5cf458c3d7bed72627be5fae28b88e90b60",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "??_GCastWornEnchantmentsVisitor@@UEAAPEAXI@Z",
+        "?Free@BSScrapArrayAllocator@@QEAAXXZ",
+        "??1BSTArrayBase@@QEAA@XZ",
+        "??_7IItemChangeVisitor@InventoryChanges@@6B@",
+        "??3@YAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

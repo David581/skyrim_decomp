@@ -24,7 +24,7 @@ import unittest
 from unittest import mock
 
 ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT / 'tools'))
+sys.path[:0] = [str(ROOT / 'tools'), str(ROOT / 'tests')]
 import pr_bot  # noqa: E402
 import prereview  # noqa: E402
 
@@ -128,7 +128,7 @@ class FakeGitHub:
                     headRefName=pr['branch'], headRepository={'name': 'fork'}, headRepositoryOwner={'login': pr['author']})
 
     def handle(self, argv):
-        a = [str(x) for x in argv[1:]]
+        a = [str(x) for x in argv[1:] if x != '-i']  # answered without headers, so nothing is reused
         with self.lock:
             self.calls.append(a)
             return self.route(a)
@@ -148,12 +148,12 @@ class FakeGitHub:
             return self.ok((head + '\n').encode())
         m = re.search(r'pulls/(\d+)/files', line)
         if m:
-            return self.ok([w.files_of(int(m[1]))])
+            return self.ok(w.files_of(int(m[1])))
         m = re.search(r'issues/(\d+)/comments\?per_page=100$', line)
-        if m and a[:3] == ['api', '--paginate', '--slurp']:
+        if m and a[0] == 'api':
             pr = self.prs[int(m[1])]
-            return self.ok([[dict(user=dict(login=pr['author'], type='User'),
-                                  body=f'<!-- self-review v1 head={pr.get("self_reviewed", pr["head"])} -->\nready\nFindings\n- None.')]])
+            return self.ok([dict(user=dict(login=pr['author'], type='User'),
+                                 body=f'<!-- self-review v1 head={pr.get("self_reviewed", pr["head"])} -->\nready\nFindings\n- None.')])
         if a[:3] == ['api', 'graphql', '--paginate']:
             number = int(a[-1].split('=', 1)[1])
             return self.ok(''.join(json.dumps(c) + '\n' for c in self.comments.get(number, [])).encode())
@@ -227,7 +227,7 @@ class FakeGitHub:
             return self.ok()
         if 'check-runs' in line:
             head = re.search(r'commits/(\w+)/check-runs', line)[1]
-            return self.ok([{'check_runs': ci.runs.get(head, [])}])
+            return self.ok({'check_runs': ci.runs.get(head, [])})
         m = re.search(r'actions/runs/(\d+)/artifacts', line)
         if m:
             found = ci.artifacts.get(int(m[1]))
@@ -539,11 +539,8 @@ class ReplayBot(pr_bot.Bot):
     def header_sizes(self, units):
         return {}
 
-    def companions(self, units, files, functions):
-        return {}
-
-    def stale_accepted(self, units, files):
-        return list(self.world.stale)
+    def affected_accepted(self, units, files, functions):
+        return {}, list(self.world.stale)
 
     def removed_accepted(self, units, files, named):
         return []
@@ -631,6 +628,304 @@ class UpdateSelfTest(Replay):
         self.assertTrue(self.merged(7), log)
         self.assertEqual((len(self.w.compiled), len(self.w.recorded)), (1, 1), log)
         self.assertTrue(self.w.reviewers.calls, log)
+
+
+class PeerHoldReplay(Replay):
+    def held(self, number, status='stale'):
+        head = self.w.make_pr(number, {unit_path(number * 0x1000): unit(number * 0x1000)})
+        self.bot.maintainers |= {'peer'}
+        body = pr_bot.sticky_body(head, pr_bot.self_review_hold_text(number, status),
+                                  meta=dict(head=head, kind='self-review', status=status))
+        self.w.github.comments[number] = [dict(id=number, login='peer', body=body, updated_at=OLD)]
+        return head
+
+    def ticks(self, *times):
+        # End each poll between ticks so only persisted state survives a restart.
+        with contextlib.redirect_stdout(io.StringIO()), contextlib.redirect_stderr(io.StringIO()):
+            for now in times:
+                pr_bot.poll(self.bot, 60, workers=1, at_once=1, clock=lambda: now, sleep=lambda _: None, rounds=1)
+
+    def test_an_unchanged_peer_hold_cannot_requeue_a_ready_head_forever(self):
+        self.held(1)
+        # Observed spacing of a stale hold, a ready recheck and the next admission attempt.
+        self.ticks(0, 107)
+        self.assertFalse(self.w.compiled)
+        self.ticks(412)
+        self.assertTrue(self.merged(1))
+        self.assertEqual(len(self.w.compiled), 1)
+
+    def test_a_burst_of_peer_holds_shares_one_slot_with_an_ordinary_pr(self):
+        self.held(1, 'claim-first')
+        self.held(2, 'missing')
+        self.w.make_pr(3, {unit_path(0x3000): unit(0x3000)})
+        self.ticks(0, 90, 180, 270)
+        self.assertEqual([n for n in (1, 2, 3) if self.merged(n)], [1, 2, 3])
+
+    def test_an_edited_peer_hold_is_adopted_and_checked_again(self):
+        self.held(1)
+        self.ticks(0, 60)
+        self.w.github.comments[1][0]['updated_at'] = FUTURE
+        self.ticks(120)
+        self.assertTrue(pr_bot.awaiting_self_review(self.w.state(self.bot, 1)))
+        self.ticks(180, 240)
+        self.assertTrue(self.merged(1))
+
+    def test_a_push_while_waiting_cannot_use_the_cleared_heads_review(self):
+        head = self.held(1)
+        self.ticks(0, 60)
+        self.w.github.prs[1]['self_reviewed'] = head
+        self.w.push_to_pr(1, {unit_path(0x1000): unit(0x1000, 'int another;')})
+        self.ticks(120)
+        self.assertTrue(pr_bot.awaiting_self_review(self.w.state(self.bot, 1)))
+        self.assertFalse(self.w.compiled)
+        self.assertFalse(self.merged(1))
+
+    def test_a_review_removed_after_recheck_still_blocks_work(self):
+        self.held(1)
+        self.ticks(0, 60)
+        self.w.github.prs[1]['self_reviewed'] = 'a' * 40
+        self.ticks(120)
+        self.assertTrue(pr_bot.awaiting_self_review(self.w.state(self.bot, 1)))
+        self.assertFalse(self.w.compiled)
+        self.assertFalse(self.w.reviewers.calls)
+        self.assertFalse(self.merged(1))
+
+
+class RefillReplay(unittest.TestCase):
+    """Real intake and claim calls, with a clock in place of workers and no outside services."""
+
+    observed = [499, 130, 180, 918, 243, 157, 252, 517, 292, 259]
+
+    def replay(self, durations, *, load=0, pause=0, count=80, rounds=60, workers=3, before=None, during=None, **options):
+        from test_pr_bot_claims import FakeGitHub as ClaimGitHub
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        bot = self.bot = pr_bot.Bot(root=ROOT, work=Path(tmp.name), dry_run=True)
+        self.now, self.listed, self.starts, self.finishes, self.calls = 0, [], {}, {}, []
+        api = self.api = ClaimGitHub()
+        bot.login, bot.maintainers = 'local', {'local', 'peer'}
+        self.rows = {n: dict(number=n, headRefOid=f'{n:040x}', author={'login': 'outside'}, baseRefName='main',
+                             isDraft=False, labels=[], mergeable='MERGEABLE') for n in range(1, count + 1)}
+        for n in self.rows:
+            api.assignees[n], api.timeline[n] = set(), []
+
+        def github(*args):
+            self.calls.append(self.now)
+            if args[0] == 'api' and '/pulls/' in args[1]:
+                n = int(args[1].split('/')[-1])
+                row = self.rows[n]
+                return dict(api.issue(n), head=dict(sha=row['headRefOid']), base=dict(ref=row['baseRefName']),
+                            draft=row['isDraft'], labels=row['labels'], mergeable=row['mergeable'] == 'MERGEABLE')
+            return api(*args)
+
+        def advance(seconds):
+            self.now += seconds
+            for n, end in self.finishes.items():
+                if end <= self.now:
+                    api.assignees[n].clear()
+
+        def sleep(seconds):
+            nonlocal during
+            advance(seconds)
+            if during:
+                during()
+                during = None
+
+        def listing(*args):
+            self.assertEqual(args[:2], ('pr', 'list'))
+            self.listed.append(self.now)
+            advance(23)
+            return [dict(row, assignees=api.issue(n)['assignees']) for n, row in self.rows.items()
+                    if self.finishes.get(n, float('inf')) > self.now]
+
+        def submit(fn, slots, gh, pr, *args):
+            n = pr['number']
+            self.starts[n] = self.now
+            end = self.finishes[n] = self.now + durations[(n - 1) % len(durations)]
+            return mock.Mock(done=lambda: self.now >= end)
+
+        bot.gh_json = listing
+        bot.pr_claims = pr_bot.pr_claims.Claims(github, 'test/repo', bot.login, bot.maintainers,
+                                                cap=5, clock=lambda: api.now)
+        self.gh = pr_bot.GhBackoff(clock=lambda: self.now)
+        self.gh.until = pause
+        if before:
+            before()
+        with mock.patch.object(pr_bot, 'ThreadPoolExecutor') as pool, \
+                mock.patch.object(pr_bot.os, 'getloadavg', return_value=(load, 0, 0), create=True), \
+                mock.patch.object(pr_bot.os, 'cpu_count', return_value=12), \
+                contextlib.redirect_stdout(io.StringIO()), contextlib.redirect_stderr(io.StringIO()):
+            dispatch = mock.Mock(side_effect=submit)
+            pool.side_effect = lambda **kw: mock.Mock(submit=dispatch)
+            pr_bot.poll(bot, 60, workers=workers, at_once=workers, clock=lambda: self.now, sleep=sleep,
+                        gh=self.gh, rounds=rounds, **options)
+            self.assertEqual(len(self.starts), dispatch.call_count)
+        self.assertTrue(all(t >= pause for t in self.listed))
+        self.assertTrue(all(b - a == 83 for a, b in zip(self.listed, self.listed[1:])))
+        for t in self.starts.values():
+            active = sum(start <= t < self.finishes[n] for n, start in self.starts.items())
+            self.assertLessEqual(active, 2 if load > 24 else workers)
+        return sum(t <= 3600 for t in self.finishes.values()), sum(t < 3600 for t in self.listed)
+
+    def test_completions_and_listings_per_hour(self):
+        # Repeated prepare-to-outcome times include holds and one long compare.
+        for durations, options, expected in (
+                (self.observed, {}, (30, 44, 165)),
+                ([180], {}, (57, 44, 300)),
+                ([1200] + [90] * 12, {}, (60, 44, 315)),
+                ([180], dict(load=30), (38, 44, 200)),
+                ([180], dict(load=30, pause=600), (32, 37, 170)),
+                ([4000], {}, (0, 44, 15)),
+                ([180], dict(count=0), (0, 44, 0))):
+            with self.subTest(durations=durations, options=options):
+                completed, listed = self.replay(durations, **options)
+                self.assertEqual((completed, listed, sum(t < 3600 for t in self.calls)), expected)
+                self.assertEqual(list(self.starts), list(range(1, len(self.starts) + 1)))
+
+    def test_claim_and_head_are_live_even_for_a_short_wait(self):
+        def change():
+            self.rows[2]['headRefOid'] = 'a' * 40
+            self.api.assign(3, 'peer')
+        self.replay([6], workers=1, rounds=1, during=change)
+        self.assertEqual(self.starts, {1: 23, 4: 29})
+        self.assertEqual([n for n, _, _ in self.api.writes], [1, 4])
+
+    def test_refill_skips_lane_changes_and_a_returned_assignment_without_reclaiming_it(self):
+        def change():
+            self.rows[2]['isDraft'] = True
+            self.rows[3]['baseRefName'] = 'other'
+            self.rows[4]['mergeable'] = 'CONFLICTING'
+            self.api.assign(5, 'peer', add=False)
+
+        self.replay([6], workers=1, rounds=1, before=lambda: self.api.assign(5, 'peer'), during=change)
+        self.assertEqual(self.starts, {1: 23, 6: 29})
+        self.assertEqual([n for n, _, _ in self.api.writes], [1, 6])
+
+    def test_a_peer_claim_between_the_refill_read_and_assignment_wins(self):
+        self.replay([6], workers=1, rounds=1, during=lambda: setattr(self.api, 'contender', 'peer'))
+        self.assertEqual(self.starts, {1: 23, 3: 29})
+        self.assertEqual(self.api.assignees[2], {'peer'})
+        self.assertEqual([write for write in self.api.writes if write[0] == 2],
+                         [(2, 'POST', 'local'), (2, 'DELETE', 'local')])
+
+    def test_a_full_claim_book_and_a_quota_pause_stop_refills(self):
+        def full():
+            for n in range(3, 8):
+                self.api.assign(n, 'local')
+        for block in (full, lambda: self.gh.failed(), lambda: self.state(1).set('failure', dict(signature='fault'))):
+            with self.subTest(block=block):
+                self.replay([6], workers=1, rounds=1, during=block)
+                self.assertEqual(self.starts, {1: 23})
+
+    def state(self, n):
+        return pr_bot.State(self.bot.work / 'dry', n, self.rows[n]['headRefOid'])
+
+    def test_peer_release_during_refill_waits_only_for_the_next_listing(self):
+        self.replay([6], workers=1, count=2, rounds=2, before=lambda: self.api.assign(2, 'peer'),
+                    during=lambda: self.api.assign(2, 'peer', False))
+        self.assertEqual(self.starts, {1: 23, 2: 106})
+
+    def test_a_listed_release_ends_the_delay_but_still_needs_a_live_take(self):
+        self.replay([6], count=1, rounds=2, before=lambda: self.api.assign(1, 'peer'),
+                    during=lambda: self.api.assign(1, 'peer', False))
+        self.assertEqual(self.starts, {1: 106})
+        self.assertEqual(self.api.writes, [(1, 'POST', 'local')])
+
+    def test_a_listed_peer_is_probed_again_for_lapse_even_without_a_listing_change(self):
+        def lapse():
+            self.api.now += pr_bot.pr_claims.CLAIM_LAPSE
+        self.replay([6], workers=1, count=1, rounds=5, before=lambda: self.api.assign(1, 'peer'), during=lapse)
+        self.assertEqual(self.calls[:3], [23, 23, 355])
+        self.assertEqual(self.starts, {1: 355})
+        self.assertEqual(self.api.writes, [(1, 'DELETE', 'peer'), (1, 'POST', 'local')])
+
+    def test_closed_while_queued_is_never_assigned(self):
+        def close():
+            issue = self.api.issue
+            self.api.issue = lambda n: dict(issue(n), state='closed' if n == 2 else 'open')
+        self.replay([6], workers=1, rounds=1, during=close)
+        self.assertEqual(self.starts, {1: 23, 3: 29})
+        self.assertEqual([n for n, _, _ in self.api.writes], [1, 3])
+
+    def test_peer_lookup_failure_backs_off_instead_of_deferring_the_pr(self):
+        def outage():
+            self.api.assign(1, 'peer')
+            self.bot.pr_claims.inspect = mock.Mock(side_effect=pr_bot.GhFailure('offline', 'secondary'))
+        self.replay([6], workers=1, rounds=2, before=outage)
+        self.assertEqual(self.gh.until, 143)
+        self.assertEqual(self.bot.pr_claims.inspect.call_count, 1)
+        self.assertFalse(self.starts)
+
+    def test_a_wait_left_by_the_worker_counts_against_the_limit(self):
+        def begun():
+            self.state(8).set('failure', dict(waiting=True, next=2 ** 40))
+        self.replay([6], workers=1, rounds=1, before=begun,
+                    during=lambda: self.state(8).set('failure', dict(waiting=True, next=0)))
+        self.assertEqual(self.starts, {1: 23, 8: 29})
+
+        def wait():
+            for n in (1, 7, 8):
+                self.state(n).set('failure', dict(waiting=True, next=2 ** 40))
+        self.replay([6], workers=1, rounds=1, during=wait)
+        self.assertEqual(self.starts, {1: 23})
+
+    def test_a_new_pin_and_a_timer_restart_stop_refills(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            pin = Path(tmp) / 'pin'
+            pin.write_text('old')
+            self.replay([6], workers=1, rounds=2, restart_on=pin, during=lambda: pin.write_text('new'))
+            self.assertEqual(self.starts, {1: 23})
+        self.replay([6], workers=1, rounds=2, restart_after=25)
+        self.assertEqual(self.starts, {1: 23})
+        board = mock.Mock(restart=False, hurry=False)
+        board.due.return_value = False
+        self.replay([6], workers=1, rounds=2, board=board, during=lambda: setattr(board, 'restart', True))
+        self.assertEqual(self.starts, {1: 23})
+        board.end.assert_called_once()
+
+    def test_instant_workers_cannot_spin_and_an_interrupt_stops_the_loop(self):
+        self.replay([0], workers=1, rounds=1)
+        self.assertEqual(list(self.starts), [1, 2])
+        self.replay([0], workers=1, rounds=1, during=lambda: self.state(1).set('failure', dict(signature='fault')))
+        self.assertEqual(list(self.starts), [1])
+        with self.assertRaises(KeyboardInterrupt):
+            self.replay([6], workers=1, during=mock.Mock(side_effect=KeyboardInterrupt))
+        self.assertEqual(list(self.starts), [1])
+
+
+class QueuedReviewReplay(Replay):
+    def test_review_withdrawn_during_the_rest_never_reaches_compile(self):
+        self.w.make_pr(1, {unit_path(0x1000): unit(0x1000)})
+        self.w.make_pr(2, {unit_path(0x2000): unit(0x2000)})
+        now, started = 0, []
+        github = self.w.github
+        route = github.route
+
+        def withdraw(args):
+            if now and any('issues/2/comments?' in arg for arg in args):
+                return github.ok([])
+            return route(args)
+
+        def sleep(seconds):
+            nonlocal now
+            now += seconds
+
+        def submit(fn, *args):
+            if fn is pr_bot.work_one:
+                started.append(args[2]['number'])
+                if len(started) == 1:
+                    return mock.Mock(done=lambda: now >= 6)
+                fn(*args)
+            return mock.Mock(done=lambda: True)
+
+        github.route = withdraw
+        with mock.patch.object(pr_bot, 'ThreadPoolExecutor') as pool, \
+                contextlib.redirect_stdout(io.StringIO()), contextlib.redirect_stderr(io.StringIO()):
+            pool.side_effect = lambda **kw: mock.Mock(submit=submit)
+            pr_bot.poll(self.bot, 60, workers=1, at_once=1, clock=lambda: now, sleep=sleep, rounds=1)
+        self.assertEqual(started, [1, 2])
+        self.assertTrue(pr_bot.awaiting_self_review(self.w.state(self.bot, 2)))
+        self.assertFalse(self.w.compiled or self.w.reviewers.calls or self.merged(2))
 
 
 class SelfTestCommandTests(unittest.TestCase):
@@ -848,6 +1143,20 @@ class ExportGroupTests(unittest.TestCase):
 
 
 class ReviewerTests(Replay):
+    def test_unknown_mergeability_retries_the_pinned_merge_without_another_review(self):
+        self.w.make_pr(7, {unit_path(0x1000): unit(0x1000)}, merge_commit=True)
+        github = self.w.github
+        github.merge_failures = 1
+        github.prs[7]['mergeable'] = 'UNKNOWN'
+        with mock.patch.object(pr_bot.time, 'sleep'):
+            log = self.w.poll(self.bot)
+        self.assertTrue(self.merged(7), log)
+        merges = [args for args in github.calls if args[:2] == ['pr', 'merge']]
+        self.assertEqual(len(merges), 2)
+        self.assertEqual(merges[0], merges[1])
+        self.assertEqual(self.w.reviewers.calls, ['codex'])
+        self.assertTrue(self.w.state(self.bot, 7).get('recorded'))
+
     def test_codex_out_of_credits_is_skipped_by_every_slot_and_the_prs_wait(self):
         self.w.reviewers.codex = 'credits'
         self.w.make_pr(7, {unit_path(0x1000): unit(0x1000)})
@@ -1410,6 +1719,32 @@ class StaleRecordedHintTests(Replay):
         self.assertEqual(json.loads((task / 'bind-hints.json').read_text()), {})
         self.assertEqual([f['rva'] for f in json.loads((task / 'task.json').read_text())['functions']], ['0x1000'])
 
+    def test_a_unit_map_the_clean_removed_is_put_back_without_binding(self):
+        smap = {'schema': 1, 'build_id': 'b', 'symbols': {}, 'folds': [], '_provenance': {'entries': []}}
+        name = f'reports/b/unit-symbols/{pr_bot.symbol_map.sha256(pr_bot.symbol_map.serialize(smap))}.json'
+        task, info = self.task({}, unit(0x1000))
+        info['symbols'] = name
+        (task / 'task.json').write_text(json.dumps(info))
+        pr_bot.symbol_map.create(self.bot.tree, name, smap)
+        history = pr_bot.symbol_map.history_name(name)
+        want = [(self.bot.tree / n).read_bytes() for n in (name, history)]
+
+        def clean():
+            for n in (name, history):
+                (self.bot.tree / n).unlink()
+        clean()
+        (task / 'unit-map.json').write_text(json.dumps(smap))
+        self.assertEqual(self.bot.bind_unit_map(task, info, {0x1000}), info)
+        self.assertEqual(self.w.bound, [])
+        self.assertEqual([(self.bot.tree / n).read_bytes() for n in (name, history)], want)
+        # A copy that is not the named map is never used: the map is bound again.
+        clean()
+        (task / 'unit-map.json').write_text(json.dumps(dict(smap, build_id='other')))
+        self.assertIsNotNone(self.bot.bind_unit_map(task, info, {0x1000}))
+        self.assertEqual(self.w.bound, [self.bot.tree.name])
+        # Binding keeps a copy of what it wrote.
+        self.assertEqual((task / 'unit-map.json').read_bytes(), (self.bot.tree / name).read_bytes())
+
     def test_a_hint_the_unit_itself_states_stays_fatal(self):
         self.w.stale_hints = {self.STATED_NAME}
         task, info = self.task({self.STATED_NAME: '0x1000'},
@@ -1427,7 +1762,7 @@ class StaleRecordedHintTests(Replay):
 class ParallelCompareTests(Replay):
     """A PR near the function cap has hundreds of units; their attempts must overlap, and one failure ends the compare."""
 
-    def compare(self, count, attempt, workers=4):
+    def compare(self, count, attempt, workers=4, reuse=False):
         rvas = [0x1000 + 0x10 * i for i in range(count)]
         units = {unit_path(r): [r] for r in rvas}
         tag = '7-abcdef13'
@@ -1437,6 +1772,9 @@ class ParallelCompareTests(Replay):
             (self.bot.tree / cpp).parent.mkdir(parents=True, exist_ok=True)
             (self.bot.tree / cpp).write_text(unit(rs[0]))
         self.bot.config['compare_workers'] = workers
+        script = self.bot.tree / 'tools/verifier/attempt'
+        script.parent.mkdir(parents=True, exist_ok=True)
+        script.write_text('--reuse-local-object' if reuse else '--no-advisory')
 
         def run(argv, **kw):
             name = str(argv[1])
@@ -1452,6 +1790,7 @@ class ParallelCompareTests(Replay):
             if name.endswith('compare_batch.py'):
                 return subprocess.CompletedProcess(argv, 0, b'compare_batch: nothing prefetched\n', b'')
             if name.endswith('attempt'):
+                self.assertEqual('--reuse-local-object' in argv, reuse)
                 return attempt(Path(str(argv[2])))
             raise AssertionError(argv)
         with mock.patch.object(self.bot, 'run', run):
@@ -1467,7 +1806,7 @@ class ParallelCompareTests(Replay):
             seen.append(task.name)
             (report / 'report.json').write_text(json.dumps(dict(result='pass' if len(seen) % 2 else 'fail')))
             return subprocess.CompletedProcess([], 0, b'', b'')
-        result, rvas = self.compare(3, attempt, workers=3)
+        result, rvas = self.compare(3, attempt, workers=3, reuse=True)
         self.assertEqual(sorted(result), rvas)
         self.assertEqual(sorted(result.values()), ['fail', 'pass', 'pass'])
 
@@ -1476,6 +1815,12 @@ class ParallelCompareTests(Replay):
             return subprocess.CompletedProcess([], 5, b'', b'boom\n')
         with self.assertRaises(pr_bot.HostFailure):
             self.compare(6, attempt)
+
+    def test_a_lost_result_archive_is_not_a_mismatch(self):
+        def attempt(task):
+            return subprocess.CompletedProcess([], 1, b'', b'')
+        with self.assertRaises(pr_bot.HostFailure):
+            self.compare(1, attempt)
 
     def test_a_unit_whose_host_dropped_is_run_again_before_the_compare_gives_up(self):
         runs = {}
@@ -1648,6 +1993,113 @@ class OldBaseTests(Replay):
         self.assertEqual(self.w.state(self.bot, 7, self.branch()).get('old_base_merges').__len__(), 1)
         self.assertFalse(self.w.state(self.bot, 7).get('done'))
 
+    def refresh(self):
+        return self.bot.merge_newer_main(self.w.github.view(7), self.w.state(self.bot, 7))
+
+    def test_clean_refresh_needs_no_checkout_and_survives_a_restart_after_push(self):
+        with mock.patch.object(self.bot, 'carry_review', side_effect=KeyboardInterrupt), \
+                self.assertRaises(KeyboardInterrupt):
+            self.refresh()
+        self.assertFalse((self.bot.work / 'merge-scratch').exists())
+        head = self.branch()
+        self.assertNotEqual(head, self.old)
+        self.assertEqual(git(self.w.origin, 'log', '-1', '--format=%s', head), 'Merge main into pr7')
+        restarted = self.w.bot()
+        self.assertEqual(restarted.self_review_status(self.w.github.view(7))[0], 'ready')
+        log = self.w.poll(restarted)
+        self.assertTrue(self.merged(7), log)
+        self.assertEqual(self.w.compiled, [(7, head[:8])])
+        self.assertEqual(self.branch(), head)
+
+    def test_a_push_during_a_clean_refresh_wins(self):
+        plain = self.bot.run
+
+        def run(argv, **kw):
+            if 'push' in argv:
+                self.w.push_to_pr(7, {unit_path(0x2000): unit(0x2000)})
+            return plain(argv, **kw)
+
+        with mock.patch.object(self.bot, 'run', run):
+            self.assertIs(self.refresh(), False)
+        self.assertEqual(git(self.w.origin, 'rev-parse', 'pr7^'), self.old)
+        self.assertEqual(git(self.w.origin, 'log', '-1', '--format=%s', 'pr7'), 'more work')
+
+    def test_a_clean_refresh_requires_the_claim_at_push_and_propagates_github_failures(self):
+        self.bot.pr_claims = mock.Mock()
+        self.bot.active_claim = (7, 'claim')
+        for error in (pr_bot.pr_claims.ClaimError('lost'), pr_bot.GhFailure('offline', 'network')):
+            self.bot.pr_claims.require.side_effect = error
+            with self.assertRaises(type(error)):
+                self.refresh()
+            self.bot.pr_claims.require.assert_called_with(7, 'claim')
+            self.assertEqual(self.branch(), self.old)
+
+    def test_a_refresh_conflict_still_needs_the_scratch_merge_to_resolve_it(self):
+        self.w.move_main({unit_path(0x1000): 'int conflict;\n'})
+        self.assertIsNone(self.refresh())
+        self.assertEqual(self.branch(), self.old)
+        self.assertFalse((self.bot.work / 'merge-scratch/pr7').exists())
+
+    def test_signed_refresh_uses_git_commit(self):
+        plain = self.bot.run
+
+        def run(argv, **kw):
+            if 'commit.gpgSign' in argv:
+                return subprocess.CompletedProcess(argv, 0, b'true\n', b'')
+            self.assertNotIn('commit-tree', argv)
+            return plain(argv, **kw)
+
+        with mock.patch.object(self.bot, 'run', run), self.assertRaises(pr_bot.HeadMoved):
+            self.refresh()
+        self.assertTrue((self.bot.work / 'merge-scratch').is_dir())
+
+    def test_a_missing_commit_id_cannot_turn_a_push_into_a_branch_deletion(self):
+        plain = self.bot.run
+
+        def run(argv, **kw):
+            if 'commit-tree' in argv:
+                return subprocess.CompletedProcess(argv, 0, b'', b'')
+            self.assertNotIn('push', argv)
+            return plain(argv, **kw)
+
+        with mock.patch.object(self.bot, 'run', run):
+            self.assertIs(self.refresh(), False)
+        self.assertEqual(self.branch(), self.old)
+
+    def record_refused(self, why, stale=(0x1000,)):
+        self.bot.precheck = lambda *args, **kw: {}
+        self.w.stale = list(stale)
+
+        def refuse(tag, units, rvas, state):
+            state.set('record_why', {'4096': why})
+            return self.bot.work, {0x1000}
+        self.bot.build_records = refuse
+
+    def test_an_accepted_record_that_binds_newer_text_than_ci_gets_main_merged(self):
+        self.record_refused('source or recipe differs')
+        with self.assertRaisesRegex(pr_bot.HeadMoved, 'the branch was behind main'):
+            self.run_pr()
+        self.assertEqual(git(self.w.origin, 'rev-list', '--parents', '-1', 'pr7').split()[1:],
+                         [self.old, git(self.w.origin, 'rev-parse', 'main')])
+        self.assertEqual(len(self.w.state(self.bot, 7, self.branch()).get('old_base_merges')), 1)
+        self.assertFalse(self.merged(7))
+        raw = b'ValueError: CI confirmation: source or recipe differs [entry a-0x1000, record reports/a/0x1000.json]'
+        self.assertEqual(pr_bot.refusal_reason(raw), pr_bot.OLD_CI_TEXT)
+
+    def test_a_record_refused_for_another_reason_stays_a_fault(self):
+        self.record_refused('compiler inputs changed')
+        with self.assertRaisesRegex(pr_bot.Stop, 'record could not be written'):
+            self.run_pr()
+        self.assertEqual(self.branch(), self.old)
+
+    def test_after_enough_merges_the_record_refusal_stays_a_fault(self):
+        self.record_refused('source or recipe differs')
+        self.w.state(self.bot, 7).set('old_base_merges', [time.time()] * pr_bot.OLD_BASE_MERGES)
+        with self.assertRaisesRegex(pr_bot.Stop, 'record could not be written'):
+            self.run_pr()
+        self.assertEqual(self.branch(), self.old)
+        self.assertFalse(self.merged(7))
+
     def ci_leaves_no_result(self):
         """CI refuses the head before it compiles, and again when the bot asks for a fresh run."""
         self.w.ci.runs.clear()
@@ -1728,7 +2180,7 @@ class OldBaseTests(Replay):
         plain = self.bot.run
 
         def run(argv, **kw):
-            if 'merge' in argv and '--no-commit' in argv:
+            if 'merge-tree' in argv or ('merge' in argv and '--no-commit' in argv):
                 return subprocess.CompletedProcess(argv, 128, b'', b'fatal')
             return plain(argv, **kw)
         with mock.patch.object(self.bot, 'run', run):
@@ -2273,8 +2725,10 @@ class HashYieldAndReportsTests(Replay):
 class IncludeRefusalTests(Replay):
     """The verifier refuses a unit whose header its recipe cannot resolve; that is a finding, not a host failure."""
 
-    def compare(self, code):
+    def compare(self, *codes, status=None):
+        """Compare one unit whose attempts end with `codes` in turn; one with `status` leaves it as its error."""
         cpp, tag = unit_path(0x1000), '7-abcdef12'
+        self.runs = runs = []
         (self.bot.tree / cpp).parent.mkdir(parents=True, exist_ok=True)
         (self.bot.tree / cpp).write_text(unit(0x1000))
         (self.bot.tree / 'builds').mkdir(exist_ok=True)
@@ -2290,6 +2744,14 @@ class IncludeRefusalTests(Replay):
             if name.endswith('compare_batch.py'):
                 return subprocess.CompletedProcess(argv, 0, b'', b'')
             if name.endswith('attempt'):  # the refusal is printed on stdout, so stderr is empty
+                code = codes[min(len(runs), len(codes) - 1)]
+                runs.append(code)
+                kept = task / f'attempts/{len(runs):03d}'
+                (kept / '0x1000').mkdir(parents=True)
+                if code == 0:
+                    (kept / '0x1000/report.json').write_text(json.dumps(dict(result='pass')))
+                elif status:
+                    (kept / 'error.json').write_text(json.dumps(dict(status=status, detail='x')))
                 return subprocess.CompletedProcess(argv, code, b'REFUSED include (not counted)\n', b'')
             raise AssertionError(argv)
         with mock.patch.object(self.bot, 'run', run):
@@ -2303,6 +2765,14 @@ class IncludeRefusalTests(Replay):
         decision = dict(verdicts={0x1000: 'fail:host2'}, host_why={0x1000: {'host2': 'include'}})
         self.assertIn('-root-includes', pr_bot.reason_text(decision, 0x1000, 'host2'))
 
+    def test_a_header_the_host_did_not_recognise_is_not_the_units_fault(self):
+        result, why = self.compare(pr_bot.REFUSED_INCLUDE_EXIT, status='include-outside')
+        self.assertEqual((result, why), ({0x1000: 'fail'}, {0x1000: 'host-include'}))
+        decision = dict(verdicts={0x1000: 'fail:host2'}, host_why={0x1000: {'host2': 'host-include'}})
+        text = pr_bot.reason_text(decision, 0x1000, 'host2')
+        self.assertIn('not your source', text)
+        self.assertNotIn('-root-includes', text)
+
     def test_a_failed_compile_is_not_reported_as_a_byte_difference(self):
         result, why = self.compare(pr_bot.COMPILE_FAILED_EXIT)
         self.assertEqual(result, {0x1000: 'fail'})
@@ -2311,6 +2781,19 @@ class IncludeRefusalTests(Replay):
         text = pr_bot.reason_text(decision, 0x1000, 'host2')
         self.assertIn('did not compile', text)
         self.assertNotIn('byte', text)
+
+    def test_a_compile_that_only_ran_out_of_time_is_tried_again(self):
+        result, why = self.compare(pr_bot.COMPILE_FAILED_EXIT, 0, status='compile-timeout')
+        self.assertEqual((result, why, len(self.runs)), ({0x1000: 'pass'}, {}, 2))
+
+    def test_a_compile_that_runs_out_of_time_twice_is_the_hosts_failure_and_not_the_units(self):
+        with self.assertRaisesRegex(pr_bot.HostFailure, 'compile time'):
+            self.compare(pr_bot.COMPILE_FAILED_EXIT, status='compile-timeout')
+        self.assertEqual(len(self.runs), 2)
+
+    def test_a_real_compile_error_is_not_tried_again(self):
+        result, why = self.compare(pr_bot.COMPILE_FAILED_EXIT)
+        self.assertEqual((result, why, len(self.runs)), ({0x1000: 'fail'}, {0x1000: 'compile'}, 1))
 
     def test_any_other_unexpected_exit_is_still_a_host_failure(self):
         with self.assertRaises(pr_bot.HostFailure):

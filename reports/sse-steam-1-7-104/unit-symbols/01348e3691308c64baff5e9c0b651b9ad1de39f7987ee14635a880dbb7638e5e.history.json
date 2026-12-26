@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/01348e3691308c64baff5e9c0b651b9ad1de39f7987ee14635a880dbb7638e5e.json",
+  "versions": [
+    {
+      "sha256": "01348e3691308c64baff5e9c0b651b9ad1de39f7987ee14635a880dbb7638e5e",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?InitItemImpl@BGSLocation_2996b0@@UEAAXXZ",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?GetFormFile@@YAPEAVTESFile@@PEAVTESForm@@H@Z",
+        "?AddFormCompileIndex@@YAXAEAIPEAVTESFile@@@Z",
+        "?LookupFormByID@@YAPEAVTESForm@@I@Z",
+        "??_R0?AVBGSLocation@@@8",
+        "??_R0?AVTESForm@@@8",
+        "__RTDynamicCast",
+        "??_R0?AVBGSMusicType@@@8",
+        "??_R0?AVTESFaction@@@8",
+        "?gNullHandle@@3IA",
+        "?GetRefHandle@@YA?AVObjectRefHandle@@PEAVLocationRef_2996b0@@@Z",
+        "?RemoveElements@ArrayCount_2996b0@@QEAAXPEAXIIII@Z",
+        "?GetLocationRefType@LocationRef_2996b0@@QEBAPEAVBGSLocationRefType@@XZ",
+        "?Callee1d89d0@@YAXPEAVBGSKeywordForm@@PEAVTESForm@@@Z",
+        "?SetInitialized@@YAXPEAVTESForm@@_N@Z",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??1?$NiPointer@VLocationRef_2996b0@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

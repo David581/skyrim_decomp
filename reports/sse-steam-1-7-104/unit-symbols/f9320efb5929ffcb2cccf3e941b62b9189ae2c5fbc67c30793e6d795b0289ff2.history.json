@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/f9320efb5929ffcb2cccf3e941b62b9189ae2c5fbc67c30793e6d795b0289ff2.json",
+  "versions": [
+    {
+      "sha256": "f9320efb5929ffcb2cccf3e941b62b9189ae2c5fbc67c30793e6d795b0289ff2",
+      "base": null,
+      "added": [
+        "??0hkpTriggerVolume@@QEAA@PEAVhkpEntity@@@Z",
+        "??1hkpTriggerVolume@@UEAA@XZ",
+        "??_7hkpTriggerVolume@@6BhkReferencedObject@@@",
+        "??_7hkpTriggerVolume@@6BhkpContactListener@@@",
+        "??_7hkpTriggerVolume@@6BhkpWorldPostSimulationListener@@@",
+        "??_7hkpTriggerVolume@@6BhkpEntityListener@@@",
+        "?addContactListener@hkpEntity@@QEAAXPEAVhkpContactListener@@@Z",
+        "?addEntityListener@hkpEntity@@QEAAXPEAVhkpEntityListener@@@Z",
+        "?setProperty@hkpEntity@@QEAAXIUhkpPropertyValue@@@Z",
+        "?g_int32664f4@@3HA",
+        "?addTriggerVolume@hkpTriggerVolume@@QEAAXPEAVhkpWorld@@@Z",
+        "?addReference@hkReferencedObject@@QEBAXXZ",
+        "?removeProperty@hkpEntity@@QEAA?AUhkpPropertyValue@@I@Z",
+        "?removeEntityListener@hkpEntity@@QEAAXPEAVhkpEntityListener@@@Z",
+        "?removeContactListener@hkpEntity@@QEAAXPEAVhkpContactListener@@@Z",
+        "?removeReferences@@YAXPEBQEBVhkReferencedObject@@HH@Z",
+        "?removeReference@hkReferencedObject@@QEBAXXZ",
+        "?s_alloc@hkContainerHeapAllocator@@2UAllocator@1@A",
+        "??_7hkpEntityListener@@6B@",
+        "??_7hkpWorldPostSimulationListener@@6B@",
+        "??_7hkpContactListener@@6B@",
+        "??_7hkBaseObject@@6B@"
+      ]
+    }
+  ]
+}

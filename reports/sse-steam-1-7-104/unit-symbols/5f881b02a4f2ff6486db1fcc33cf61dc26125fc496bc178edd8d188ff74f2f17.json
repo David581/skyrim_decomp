@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "??1hkDataWorldNative@@UEAA@XZ": {
+      "rva": 12992576,
+      "size": 207
+    },
+    "??_7hkDataWorldNative@@6B@": {
+      "rva": 27363624,
+      "size": null
+    },
+    "?getIterator@ObjectMap@@QEBAPEAUIteratorTag@@XZ": {
+      "rva": 11229600,
+      "size": null
+    },
+    "?isValid@ObjectMap@@QEBAXAEAUhkBool@@PEAUIteratorTag@@@Z": {
+      "rva": 11230432,
+      "size": null
+    },
+    "?getValue@ObjectMap@@QEBAPEAVhkBaseObject@@PEAUIteratorTag@@@Z": {
+      "rva": 11229856,
+      "size": null
+    },
+    "?getNext@ObjectMap@@QEBAPEAUIteratorTag@@PEAU2@@Z": {
+      "rva": 11229664,
+      "size": null
+    },
+    "??1ObjectMap@@QEAA@XZ": {
+      "rva": 11228592,
+      "size": null
+    },
+    "?removeReference@hkReferencedObject@@QEBAXXZ": {
+      "rva": 11151216,
+      "size": null
+    },
+    "??_7hkBaseObject@@6B@": {
+      "rva": 25299864,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "??1hkDataWorldNative@@UEAA@XZ",
+        "rva": "0xc64040",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7hkDataWorldNative@@6B@",
+        "rva": "0x1a18928",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?getIterator@ObjectMap@@QEBAPEAUIteratorTag@@XZ",
+        "rva": "0xab59a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?isValid@ObjectMap@@QEBAXAEAUhkBool@@PEAUIteratorTag@@@Z",
+        "rva": "0xab5ce0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?getValue@ObjectMap@@QEBAPEAVhkBaseObject@@PEAUIteratorTag@@@Z",
+        "rva": "0xab5aa0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?getNext@ObjectMap@@QEBAPEAUIteratorTag@@PEAU2@@Z",
+        "rva": "0xab59e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1ObjectMap@@QEAA@XZ",
+        "rva": "0xab55b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?removeReference@hkReferencedObject@@QEBAXXZ",
+        "rva": "0xaa2770",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7hkBaseObject@@6B@",
+        "rva": "0x1820b98",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

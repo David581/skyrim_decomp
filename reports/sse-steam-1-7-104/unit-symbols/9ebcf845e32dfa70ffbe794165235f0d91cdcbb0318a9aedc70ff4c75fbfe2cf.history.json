@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/9ebcf845e32dfa70ffbe794165235f0d91cdcbb0318a9aedc70ff4c75fbfe2cf.json",
+  "versions": [
+    {
+      "sha256": "9ebcf845e32dfa70ffbe794165235f0d91cdcbb0318a9aedc70ff4c75fbfe2cf",
+      "base": null,
+      "added": [
+        "?sampleFullPose@hkaQuantizedAnimation@@QEBAXPEAUhkQsTransform@@PEAM11M_NM@Z",
+        "?sampleFullPose@hkaQuantizedAnimation@@SAXPEBEPEAUhkQsTransform@@PEAM22PEBU2@PEBMM_NM@Z"
+      ]
+    }
+  ]
+}

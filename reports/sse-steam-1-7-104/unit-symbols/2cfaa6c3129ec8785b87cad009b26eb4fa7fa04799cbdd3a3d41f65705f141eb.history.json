@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/2cfaa6c3129ec8785b87cad009b26eb4fa7fa04799cbdd3a3d41f65705f141eb.json",
+  "versions": [
+    {
+      "sha256": "2cfaa6c3129ec8785b87cad009b26eb4fa7fa04799cbdd3a3d41f65705f141eb",
+      "base": null,
+      "added": [
+        "?RegisterStreamables@BSAnimNotes@@UEAA_NAEAVNiStream@@@Z",
+        "?RegisterStreamables@NiObject@@UEAA_NAEAVNiStream@@@Z"
+      ]
+    }
+  ]
+}

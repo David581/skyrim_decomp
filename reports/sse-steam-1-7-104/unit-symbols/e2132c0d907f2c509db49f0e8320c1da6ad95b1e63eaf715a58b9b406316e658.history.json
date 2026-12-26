@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/e2132c0d907f2c509db49f0e8320c1da6ad95b1e63eaf715a58b9b406316e658.json",
+  "versions": [
+    {
+      "sha256": "e2132c0d907f2c509db49f0e8320c1da6ad95b1e63eaf715a58b9b406316e658",
+      "base": null,
+      "added": [
+        "?Append@Ownerfda220@@QEAAXPEAX@Z",
+        "MemMgrGuard_369ac98",
+        "MemMgrInst_369a810",
+        "MemMgrEnsure_cde810",
+        "MemMgrAlloc_cde250"
+      ]
+    }
+  ]
+}

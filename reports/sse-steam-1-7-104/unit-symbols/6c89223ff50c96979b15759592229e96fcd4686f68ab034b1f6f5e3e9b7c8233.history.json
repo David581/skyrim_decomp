@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/6c89223ff50c96979b15759592229e96fcd4686f68ab034b1f6f5e3e9b7c8233.json",
+  "versions": [
+    {
+      "sha256": "6c89223ff50c96979b15759592229e96fcd4686f68ab034b1f6f5e3e9b7c8233",
+      "base": null,
+      "added": [
+        "?InitItemImpl@TESAmmo@@UEAAXXZ",
+        "?Function1d2dc0@BGSDestructibleObjectForm@@QEAAXPEAVTESForm@@@Z",
+        "?Function1ed110@TESModelTextureSwap@@QEAAXPEAVTESForm@@@Z",
+        "?Function1db770@BGSPickupPutdownSounds@@QEAAXPEAVTESForm@@@Z",
+        "?Function1d89d0@BGSKeywordForm@@QEAAXPEAVTESForm@@@Z",
+        "?GetFile@TESForm@@QEBAPEAVTESFile@@H@Z",
+        "?AddCompileIndex@TESForm@@SAXAEAIPEAVTESFile@@@Z",
+        "?LookupByID@TESForm@@SAPEAV1@I@Z",
+        "??_R0?AVBGSProjectile@@@8",
+        "??_R0?AVTESForm@@@8",
+        "__RTDynamicCast",
+        "?g_ammoWeightFloor207a980@@3MA",
+        "?SetInitialized@TESForm@@QEAAX_N@Z"
+      ]
+    }
+  ]
+}

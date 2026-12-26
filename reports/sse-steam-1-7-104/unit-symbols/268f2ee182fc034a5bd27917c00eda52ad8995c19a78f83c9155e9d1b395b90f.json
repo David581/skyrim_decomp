@@ -1,0 +1,89 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__imp_GetCurrentThreadId": {
+      "rva": 24937536,
+      "size": null
+    },
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "?Function9bc750@ObjectBindPolicy_9bc750@@QEAAXPEAUObject_9bc750@@@Z": {
+      "rva": 10209104,
+      "size": 214
+    },
+    "??0SpinLockGuard_9bc750@@QEAA@AEAUSpinLock_9bc750@@@Z": {
+      "rva": 1679264,
+      "size": null
+    },
+    "?HashPointer_ce25f0@@YAXAEAIPEAUObject_9bc750@@@Z": {
+      "rva": 13510128,
+      "size": null
+    },
+    "?Function1489380@ObjectBindPolicy_9bc750@@QEAAXPEAUObject_9bc750@@@Z": {
+      "rva": 21533568,
+      "size": null
+    },
+    "??1SpinLockGuard_9bc750@@QEAA@XZ": {
+      "rva": 1553872,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__imp_GetCurrentThreadId",
+        "rva": "0x17c8440",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function9bc750@ObjectBindPolicy_9bc750@@QEAAXPEAUObject_9bc750@@@Z",
+        "rva": "0x9bc750",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0SpinLockGuard_9bc750@@QEAA@AEAUSpinLock_9bc750@@@Z",
+        "rva": "0x199fa0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?HashPointer_ce25f0@@YAXAEAIPEAUObject_9bc750@@@Z",
+        "rva": "0xce25f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function1489380@ObjectBindPolicy_9bc750@@QEAAXPEAUObject_9bc750@@@Z",
+        "rva": "0x1489380",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1SpinLockGuard_9bc750@@QEAA@XZ",
+        "rva": "0x17b5d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

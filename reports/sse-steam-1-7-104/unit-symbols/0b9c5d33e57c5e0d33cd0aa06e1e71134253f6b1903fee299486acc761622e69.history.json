@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/0b9c5d33e57c5e0d33cd0aa06e1e71134253f6b1903fee299486acc761622e69.json",
+  "versions": [
+    {
+      "sha256": "0b9c5d33e57c5e0d33cd0aa06e1e71134253f6b1903fee299486acc761622e69",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?Functionfee7d0@BSCullingProcess@@QEAA_NPEAVNiAVObject@@@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?GenerateCRC_feeb30@@YAXAEAI_K@Z",
+        "??$SetAtImpl@UNoOpPreviousValueFunctor_feeb30@@@ScatterTable_feeb30@@QEAA_NAEB_KAEBEAEAUNoOpPreviousValueFunctor_feeb30@@@Z",
+        "??1AutoMemContext@@QEAA@XZ"
+      ]
+    }
+  ]
+}

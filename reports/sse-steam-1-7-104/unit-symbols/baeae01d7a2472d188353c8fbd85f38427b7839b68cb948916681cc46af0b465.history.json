@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/baeae01d7a2472d188353c8fbd85f38427b7839b68cb948916681cc46af0b465.json",
+  "versions": [
+    {
+      "sha256": "baeae01d7a2472d188353c8fbd85f38427b7839b68cb948916681cc46af0b465",
+      "base": null,
+      "added": [
+        "?Function6dd410@@YAXPEAVManager6dd410@@PEAVActor6dd410@@PEAVObject6dd410@@PEAVSlot6dd410@@@Z",
+        "?DefaultSlot_6dd410@@YAPEAVSlot6dd410@@PEAVManager6dd410@@PEAVActor6dd410@@PEAVObject6dd410@@@Z",
+        "?GetRightSlot_6dd410@@YAPEAVSlot6dd410@@XZ",
+        "?GetLeftSlot_6dd410@@YAPEAVSlot6dd410@@XZ",
+        "?GetOther_6dd410@@YAPEAVObject6dd410@@PEAVActor6dd410@@@Z",
+        "?AltSlot_6dd410@@YAPEAVSlot6dd410@@PEAVManager6dd410@@PEAVActor6dd410@@PEAVObject6dd410@@@Z",
+        "?Remove_6dd410@@YAXPEAVManager6dd410@@PEAVActor6dd410@@PEAVObject6dd410@@AEBURequest6dd410@@@Z",
+        "?Apply_6dd410@@YAXPEAVManager6dd410@@PEAVActor6dd410@@PEAVObject6dd410@@AEBURequest6dd410@@@Z"
+      ]
+    }
+  ]
+}

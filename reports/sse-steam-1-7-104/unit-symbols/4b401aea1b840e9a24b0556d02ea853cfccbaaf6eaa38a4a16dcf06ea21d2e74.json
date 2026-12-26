@@ -1,0 +1,178 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "?Function63e3f0@@YAXXZ": {
+      "rva": 6546416,
+      "size": 244
+    },
+    "?g_memoryContext_tls_0x768@@3IA": {
+      "kind": "thread-local",
+      "tls_offset": 1896,
+      "size": null
+    },
+    "?g_task31a4fb0@@3PEAVIOTask@@EA": {
+      "rva": 52055984,
+      "size": null
+    },
+    "?g_ioManager331f570@@3PEAVIOManager@@EA": {
+      "rva": 53605744,
+      "size": null
+    },
+    "?QueueTask@IOManager@@QEAAXPEAVIOTask@@@Z": {
+      "rva": 16544016,
+      "size": null
+    },
+    "?g_task219dee8@@3PEAVIOTask@@EA": {
+      "rva": 35249896,
+      "size": null
+    },
+    "?g_task31fd0e8@@3PEAVIOTask@@EA": {
+      "rva": 52416744,
+      "size": null
+    },
+    "?g_task31eeb80@@3PEAVIOTask@@EA": {
+      "rva": 52358016,
+      "size": null
+    },
+    "?g_task31f4e38@@3PEAVIOTask@@EA": {
+      "rva": 52383288,
+      "size": null
+    },
+    "?g_task31e1180@@3PEAVIOTask@@EA": {
+      "rva": 52302208,
+      "size": null
+    },
+    "?g_task32045f0@@3PEAVIOTask@@EA": {
+      "rva": 52446704,
+      "size": null
+    },
+    "?g_task31a4300@@3PEAVIOTask@@EA": {
+      "rva": 52052736,
+      "size": null
+    },
+    "?g_task32035e8@@3PEAVIOTask@@EA": {
+      "rva": 52442600,
+      "size": null
+    },
+    "??1AutoMemContext@@QEAA@XZ": {
+      "rva": 1340448,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function63e3f0@@YAXXZ",
+        "rva": "0x63e3f0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_memoryContext_tls_0x768@@3IA",
+        "tls_offset": "0x768",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from a tls: bind hint or the tls_0x<offset> name; the offset is the one the target code adds to the TLS block, the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_task31a4fb0@@3PEAVIOTask@@EA",
+        "rva": "0x31a4fb0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_ioManager331f570@@3PEAVIOManager@@EA",
+        "rva": "0x331f570",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?QueueTask@IOManager@@QEAAXPEAVIOTask@@@Z",
+        "rva": "0xfc7110",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_task219dee8@@3PEAVIOTask@@EA",
+        "rva": "0x219dee8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_task31fd0e8@@3PEAVIOTask@@EA",
+        "rva": "0x31fd0e8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_task31eeb80@@3PEAVIOTask@@EA",
+        "rva": "0x31eeb80",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_task31f4e38@@3PEAVIOTask@@EA",
+        "rva": "0x31f4e38",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_task31e1180@@3PEAVIOTask@@EA",
+        "rva": "0x31e1180",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_task32045f0@@3PEAVIOTask@@EA",
+        "rva": "0x32045f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_task31a4300@@3PEAVIOTask@@EA",
+        "rva": "0x31a4300",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_task32035e8@@3PEAVIOTask@@EA",
+        "rva": "0x32035e8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1AutoMemContext@@QEAA@XZ",
+        "rva": "0x147420",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

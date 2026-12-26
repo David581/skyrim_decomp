@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/480541853deaf85b731361a92ec7aeae7651534552080e0b1c9bb68aa6c4ca6e.json",
+  "versions": [
+    {
+      "sha256": "480541853deaf85b731361a92ec7aeae7651534552080e0b1c9bb68aa6c4ca6e",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?RefreshPlayerBody@RaceSexMenu_96bcf0@@QEAAXXZ",
+        "?g_player_3230778@@3PEAUPlayer_96bcf0@@EA",
+        "?GetActorBase_69dcd0@Player_96bcf0@@QEAAPEAVActorBase_96bcf0@@XZ",
+        "?DoReset3D_739a40@Player_96bcf0@@QEAAX_N@Z",
+        "?VisitGraph_972150@@YAIPEAUGraphPointer_96bcf0@@@Z",
+        "?VisitGraphs_9723f0@AnimationGraphManager_96bcf0@@QEAAXP6AIPEAUGraphPointer_96bcf0@@@Z@Z",
+        "??1?$BSTSmartPointer@VAnimationGraphManager_96bcf0@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

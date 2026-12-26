@@ -1,0 +1,100 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__imp_TlsGetValue": {
+      "rva": 24937496,
+      "size": null
+    },
+    "?Create@hkDefaultBuiltinTypeRegistry@@SAPEAV1@XZ": {
+      "rva": 11724848,
+      "size": 114
+    },
+    "?g_hkRefVariantDispatch@@3PEAVhkRefVariantDispatch@@EA": {
+      "rva": 52889872,
+      "size": null
+    },
+    "?g_unk3270918@@3PEBXEB": {
+      "rva": 52889880,
+      "size": null
+    },
+    "?g_unk3270908@@3PEBXEB": {
+      "rva": 52889864,
+      "size": null
+    },
+    "?g_hkMemoryRouterTlsSlot@@3IA": {
+      "rva": 52799556,
+      "size": null
+    },
+    "??_7hkDefaultBuiltinTypeRegistry@@6B@": {
+      "rva": 27154336,
+      "size": null
+    },
+    "?Initialize@hkDefaultBuiltinTypeRegistry@@QEAAXXZ": {
+      "rva": 11726096,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__imp_TlsGetValue",
+        "rva": "0x17c8418",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Create@hkDefaultBuiltinTypeRegistry@@SAPEAV1@XZ",
+        "rva": "0xb2e830",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_hkRefVariantDispatch@@3PEAVhkRefVariantDispatch@@EA",
+        "rva": "0x3270910",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_unk3270918@@3PEBXEB",
+        "rva": "0x3270918",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_unk3270908@@3PEBXEB",
+        "rva": "0x3270908",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_hkMemoryRouterTlsSlot@@3IA",
+        "rva": "0x325a844",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7hkDefaultBuiltinTypeRegistry@@6B@",
+        "rva": "0x19e57a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Initialize@hkDefaultBuiltinTypeRegistry@@QEAAXXZ",
+        "rva": "0xb2ed10",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

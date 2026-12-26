@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/6c73804f87eb6d81591b095a2e1c4ba9d51eaada2b85344d64da8ec84e1063e3.json",
+  "versions": [
+    {
+      "sha256": "6c73804f87eb6d81591b095a2e1c4ba9d51eaada2b85344d64da8ec84e1063e3",
+      "base": null,
+      "added": [
+        "?Update@CombatBehaviorCastImmediateSpell_8b5230@@QEAAXXZ",
+        "?g_currentThread_tls_0x6a0@@3PEAVCombatBehaviorThread@@EA",
+        "?Function8b4520@CombatCasterData@@QEAAXXZ",
+        "?g_clock324430c@@3MA",
+        "?Function8b4780@CombatCasterData@@QEAAXXZ",
+        "?Ascend@CombatBehaviorThread@@QEAAXXZ",
+        "?Fail@CombatBehaviorAccessors@@SAXXZ",
+        "?Function8b4a00@CombatCasterData@@QEAA_NXZ",
+        "?g_aimAngle20a2a70@@3MB",
+        "?Function8b4b00@CombatCasterData@@QEAA_NM@Z",
+        "?Function5cdc00@MagicCaster@@QEAAXXZ",
+        "?Function80c230@CombatProjectileAimController@@QEAAXXZ"
+      ]
+    }
+  ]
+}

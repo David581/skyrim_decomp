@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/fcbe02f9008037c36141b07c790d690dd20ece4c69143a525e2f95f775ee3f18.json",
+  "versions": [
+    {
+      "sha256": "fcbe02f9008037c36141b07c790d690dd20ece4c69143a525e2f95f775ee3f18",
+      "base": null,
+      "added": [
+        "?Function639a20@BGSSaveGameBuffer@@QEAAXPEAUSaveFile639990@@I@Z",
+        "?g_saveLoadManager3223e60@@3PEAVBGSSaveLoadManager@@EA"
+      ]
+    }
+  ]
+}

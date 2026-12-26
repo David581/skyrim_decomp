@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?Function_733ff0@@YAIPEAUEntry_733ff0@@PEAUWriter_733ff0@@@Z": {
+      "rva": 7553008,
+      "size": 233
+    },
+    "?WriteTag_733ff0@@YAXPEAUWriter_733ff0@@PEAXI@Z": {
+      "rva": 6527744,
+      "size": null
+    },
+    "?FindTable_733ff0@@YAPEAUTable_733ff0@@PEAX@Z": {
+      "rva": 1461280,
+      "size": null
+    },
+    "?IndexOf_733ff0@@YAHPEAUTable_733ff0@@PEAX1@Z": {
+      "rva": 2352272,
+      "size": null
+    },
+    "?WriteBytes_733ff0@@YAXPEAUWriter_733ff0@@PEBXIII@Z": {
+      "rva": 6528768,
+      "size": null
+    },
+    "?Save_733ff0@@YAXPEAUPart_733ff0@@PEAUWriter_733ff0@@@Z": {
+      "rva": 7192544,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?Function_733ff0@@YAIPEAUEntry_733ff0@@PEAUWriter_733ff0@@@Z",
+        "rva": "0x733ff0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?WriteTag_733ff0@@YAXPEAUWriter_733ff0@@PEAXI@Z",
+        "rva": "0x639b00",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?FindTable_733ff0@@YAPEAUTable_733ff0@@PEAX@Z",
+        "rva": "0x164c20",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?IndexOf_733ff0@@YAHPEAUTable_733ff0@@PEAX1@Z",
+        "rva": "0x23e490",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?WriteBytes_733ff0@@YAXPEAUWriter_733ff0@@PEBXIII@Z",
+        "rva": "0x639f00",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Save_733ff0@@YAXPEAUPart_733ff0@@PEAUWriter_733ff0@@@Z",
+        "rva": "0x6dbfe0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

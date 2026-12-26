@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/c2ef7fa846ff63e0468ef5efc3e8a0b9a6b955490a8814e490ca1679a602d759.json",
+  "versions": [
+    {
+      "sha256": "c2ef7fa846ff63e0468ef5efc3e8a0b9a6b955490a8814e490ca1679a602d759",
+      "base": null,
+      "added": [
+        "__real@3c23d70a",
+        "__ImageBase",
+        "__xmm@7fffffff7fffffff7fffffff7fffffff",
+        "?GetGenerateChance@TESRegionGrassObject_2541c0@@UEAAMAEBVNiPoint3_2541c0@@PEAVTESWorldSpace_2541c0@@_N@Z",
+        "??0TESRegionPoint_2541c0@@QEAA@XZ",
+        "?g_dataHandler219ded8@@3PEAVTESDataHandler_2541c0@@EA",
+        "?CreateCellAtPosition@TESDataHandler_2541c0@@QEAAPEAVTESObjectCELL_2541c0@@MMPEAVTESWorldSpace_2541c0@@_N@Z",
+        "?GetLand@TESObjectCELL_2541c0@@QEAAPEAVTESObjectLAND_2541c0@@XZ",
+        "?Function2aaa70@TESObjectLAND_2541c0@@QEAAPEAVTESLandTexture_2541c0@@AEBVNiPoint3_2541c0@@@Z",
+        "?GetExteriorWaterHeight@TESObjectCELL_2541c0@@QEBAMXZ",
+        "?Function2b04b0@TESObjectLAND_2541c0@@QEAA_NAEBVNiPoint3_2541c0@@AEAM@Z",
+        "?Function2b1af0@TESObjectLAND_2541c0@@QEAA_NAEBVNiPoint3_2541c0@@AEAV2@1@Z",
+        "?Function258540@@YAMVNiPoint3_2541c0@@@Z",
+        "?Function2c4690@@YAMPEAVTESObjectCELL_2541c0@@PEAVTESRegionPoint_2541c0@@HPEAVTESRegionGrassObject_2541c0@@@Z"
+      ]
+    }
+  ]
+}

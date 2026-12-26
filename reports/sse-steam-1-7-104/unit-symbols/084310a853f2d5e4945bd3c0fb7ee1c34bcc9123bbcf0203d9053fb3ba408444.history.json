@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/084310a853f2d5e4945bd3c0fb7ee1c34bcc9123bbcf0203d9053fb3ba408444.json",
+  "versions": [
+    {
+      "sha256": "084310a853f2d5e4945bd3c0fb7ee1c34bcc9123bbcf0203d9053fb3ba408444",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?Function4daf00@Pathing@@QEAA_NPEAVTESObjectCELL@@AEAV?$BSTSmartPointer@VBSPathingCell@@@@@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?GetCoordinates@TESObjectCELL@@QEAAXAEAH0@Z",
+        "?Function4db240@Pathing@@QEAA_NAEBUPathingCellInfo@@AEAV?$BSTSmartPointer@VBSPathingCell@@@@@Z",
+        "??1AutoMemContext@@QEAA@XZ"
+      ]
+    }
+  ]
+}

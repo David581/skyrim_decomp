@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/c21611030a4fe29285b5aa948035416c9de80a196dafef31d28ba89d6398f4ef.json",
+  "versions": [
+    {
+      "sha256": "c21611030a4fe29285b5aa948035416c9de80a196dafef31d28ba89d6398f4ef",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?LinkObject@NiSequence@@QEAAXAEAVUnlockee5390@@@Z",
+        "_Init_thread_epoch",
+        "?Invoke@Leafedc7a0@@QEAAXXZ",
+        "?Functionee5390@Unlockee5390@@QEAAPEAXXZ",
+        "?resize@NiMeshArrayFa1710@@QEAAXI@Z",
+        "?$TSS0@?1??set@NiMeshArrayFa1710@@QEAAXIAEBUNiMeshRefFa1710@@@Z@4HA",
+        "?empty@?1??set@NiMeshArrayFa1710@@QEAAXIAEBUNiMeshRefFa1710@@@Z@4U3@B",
+        "_Init_thread_header",
+        "??__Fempty@?1??set@NiMeshArrayFa1710@@QEAAXIAEBUNiMeshRefFa1710@@@Z@YAXXZ",
+        "atexit",
+        "_Init_thread_footer",
+        "??1NiMeshRefFa1710@@QEAA@XZ"
+      ]
+    }
+  ]
+}

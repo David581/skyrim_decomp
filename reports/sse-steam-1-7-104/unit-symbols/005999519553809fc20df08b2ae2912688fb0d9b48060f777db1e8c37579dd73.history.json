@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/005999519553809fc20df08b2ae2912688fb0d9b48060f777db1e8c37579dd73.json",
+  "versions": [
+    {
+      "sha256": "005999519553809fc20df08b2ae2912688fb0d9b48060f777db1e8c37579dd73",
+      "base": null,
+      "added": [
+        "??0NiPSysSphericalCollider@@QEAA@M_N0PEAX1M@Z",
+        "??0SphereColliderBase@@QEAA@M_N0PEAX@Z",
+        "??_7NiPSysSphericalCollider@@6B@",
+        "?g_sphereColliderZeroVec@@3USphereColliderVec3@@A",
+        "?g_sphereColliderIdentityMat@@3USphereColliderMat3@@A"
+      ]
+    }
+  ]
+}

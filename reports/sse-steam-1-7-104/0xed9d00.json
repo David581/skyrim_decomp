@@ -1,0 +1,198 @@
+{
+  "build": {
+    "added_flags": [
+      "/showIncludes"
+    ],
+    "claim": "Build facts are self-reported by each compile host (tools/verifier/unit_build.py build record). tools/check.py verifies only that they are present and consistent with the runs and the translation unit.",
+    "cleared_environment": [
+      "CL",
+      "EXTERNAL_INCLUDE",
+      "INCLUDE",
+      "LIB",
+      "LIBPATH",
+      "_CL_"
+    ],
+    "hosts": {
+      "mac-wine": {
+        "command_flags": [
+          "/nologo",
+          "/c",
+          "/O2",
+          "/MD",
+          "/GS-",
+          "/EHsc",
+          "/GR",
+          "/fp:precise",
+          "/Gy",
+          "/showIncludes"
+        ],
+        "object_sha256": "d580d2c113c13533c6eafe4b848db516c64ba06587ef1852b62bcc0f92df6184",
+        "opened_equals_closure": true,
+        "repository_files_opened": [
+          "reconstruction/bscore/BSTSmartPointer.h",
+          "reconstruction/bssystem/CacheDrive_ed9d00.cpp",
+          "reconstruction/bssystem/CacheDrive_ed9d00.h",
+          "reconstruction/bssystem/CacheDrive_edaa90.h",
+          "reconstruction/bssystem/LocationTree_ed13b0.h"
+        ]
+      }
+    }
+  },
+  "ci_confirmation": {
+    "base_sha": "0b853713a23a7baac4ff5192b44b0234987e7dbc",
+    "build_id": "sse-steam-1-7-104",
+    "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
+    "conclusion": "success",
+    "event": "pull_request",
+    "first_host": {
+      "host_id": "mac-wine",
+      "loader": "wine",
+      "machine": "maintainer-mac",
+      "os": "macos"
+    },
+    "head_sha": "31dbb09f6106d917d70c9fb5667298cec35c4608",
+    "host_id": "github-windows-native",
+    "job": "hash",
+    "kind": "pr-check-hash",
+    "layout_sha256": "b9884dfad664baf9beef269b6edb9063e32c3995f850092e50effea5b3b7f06e",
+    "loader": "native",
+    "machine": "github-hosted-windows",
+    "map_status": "pass",
+    "normalized_sha256": "29955336fb2336b35ccdf46c27e1276a092ce74552cec11929e71b0d25c46fef",
+    "os": "windows",
+    "recipe_sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838",
+    "result": "hash-match",
+    "run_attempt": 1,
+    "run_id": 51856230974,
+    "rva": "0xed9d00",
+    "schema": 2,
+    "source_sha256": "f5dcfe082a097dc642fe4ed374273e1f8b4db4fffb3bdeddb285f9186c627837",
+    "status": "pass",
+    "symbols": [
+      "?DoTraversePrefix@CacheDrive@BSResource@@UEAA?AW4ErrorCode@2@PEBDAEAVLocationTraverser@2@@Z"
+    ],
+    "target": {
+      "extraction": "linked-reference-inference",
+      "layout_sha256": "b9884dfad664baf9beef269b6edb9063e32c3995f850092e50effea5b3b7f06e",
+      "normalized_sha256": "29955336fb2336b35ccdf46c27e1276a092ce74552cec11929e71b0d25c46fef",
+      "rva": 15572224,
+      "size": 95
+    },
+    "toolset": "MATCH",
+    "unit": "reconstruction/bssystem/CacheDrive_ed9d00.cpp",
+    "workflow": ".github/workflows/pr-check.yml"
+  },
+  "drafter_model": "claude-sonnet-5-6",
+  "function_id": "sse-steam-1-7-104-0xed9d00",
+  "match_record_schema": 2,
+  "notes": [
+    "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
+  ],
+  "recipe": {
+    "path": "reconstruction/recipes/msvc-19.16.27054-o2.json",
+    "sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838"
+  },
+  "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
+  "runs": [
+    {
+      "compared_on": "mac-wine",
+      "compiled_on": "mac-wine",
+      "report": {
+        "acceptance": "not-evaluated",
+        "candidate": {
+          "code_section_sha256": "6e94c2bb10832ee3a5cb908fab5d9313bcae26879397085e3501859a951c21f6",
+          "code_sections": 1,
+          "object_sha256": "d580d2c113c13533c6eafe4b848db516c64ba06587ef1852b62bcc0f92df6184"
+        },
+        "comparator": {
+          "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
+          "version": "0.6.1-runtime"
+        },
+        "contract_version": 2,
+        "coverage": {
+          "aliases_declared": [],
+          "code_bytes_by_reference": 0,
+          "code_bytes_exact": 95,
+          "code_bytes_total": 95,
+          "eh": {
+            "bytes": 20,
+            "handlers": {},
+            "int_fields": 0,
+            "ref_fields": 0,
+            "structures": {},
+            "type_names_compared": 0
+          },
+          "funclet_bytes_by_reference": 0,
+          "funclet_bytes_exact": 0,
+          "funclet_bytes_total": 0,
+          "funclet_end_evidence": {},
+          "funclet_ranges": [],
+          "funclet_sections": 0,
+          "relocations_by_type": {},
+          "self_rva_fields": 0,
+          "unwind": "covered",
+          "unwind_bytes_exact": 20,
+          "unwind_chained_entries": 0,
+          "unwind_entries": 1
+        },
+        "detail": "all contract v2 checks passed",
+        "function": {
+          "build_id": "sse-steam-1-7-104",
+          "rva": 15572224,
+          "size": 95,
+          "symbol": "?DoTraversePrefix@CacheDrive@BSResource@@UEAA?AW4ErrorCode@2@PEBDAEAVLocationTraverser@2@@Z"
+        },
+        "reason": "all-checks-passed",
+        "recipe": {
+          "compiler_binary_sha256": "5d118b3d66dd574616ea5be3b74d20793a4f37a0fa067cf09c52388a8c492e7e",
+          "compiler_version": "19.16.27054 for x64 (toolset dir 14.16.27023, VS 2017 15.9.85 manifest)",
+          "flags": [
+            "/nologo",
+            "/c",
+            "/O2",
+            "/MD",
+            "/GS-",
+            "/EHsc",
+            "/GR",
+            "/fp:precise",
+            "/Gy"
+          ],
+          "recipe_sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838"
+        },
+        "report_schema": 1,
+        "result": "pass",
+        "source": {
+          "path": "reconstruction/bssystem/CacheDrive_ed9d00.cpp",
+          "source_revision": "f5dcfe082a097dc642fe4ed374273e1f8b4db4fffb3bdeddb285f9186c627837"
+        },
+        "symbol_map_sha256": "38b2b31bf7d4e3d73114214b83d568931fd10559a833d1a4bc9ec24f8068ff50",
+        "target": {
+          "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
+          "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
+        },
+        "task_id": "sse-steam-1-7-104-0xed9d00"
+      }
+    }
+  ],
+  "source": {
+    "compiled": "reconstruction/bssystem/CacheDrive_ed9d00.cpp",
+    "digest": "f5dcfe082a097dc642fe4ed374273e1f8b4db4fffb3bdeddb285f9186c627837",
+    "digest_method": "tu-sha256-v2",
+    "translation_unit": [
+      "reconstruction/bscore/BSTSmartPointer.h",
+      "reconstruction/bssystem/CacheDrive_ed9d00.cpp",
+      "reconstruction/bssystem/CacheDrive_ed9d00.h",
+      "reconstruction/bssystem/CacheDrive_edaa90.h",
+      "reconstruction/bssystem/LocationTree_ed13b0.h"
+    ]
+  },
+  "submitter": "camerongbell",
+  "symbol_map": {
+    "path": "reports/sse-steam-1-7-104/unit-symbols/38b2b31bf7d4e3d73114214b83d568931fd10559a833d1a4bc9ec24f8068ff50.json",
+    "sha256": "38b2b31bf7d4e3d73114214b83d568931fd10559a833d1a4bc9ec24f8068ff50"
+  },
+  "toolchain_pin": {
+    "path": "tools/verifier/pinned.sha256",
+    "sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/3c753228320b02964cd64da0ef864663f68f3b6b490aa6233973f39b6e8cb8bc.json",
+  "versions": [
+    {
+      "sha256": "3c753228320b02964cd64da0ef864663f68f3b6b490aa6233973f39b6e8cb8bc",
+      "base": null,
+      "added": [
+        "__real@3f800000",
+        "??0hkpBallAndSocketConstraintData@@QEAA@XZ",
+        "??_7hkpBallAndSocketConstraintData@@6B@",
+        "??0hkUFloat8@@QEAA@AEBM@Z"
+      ]
+    }
+  ]
+}

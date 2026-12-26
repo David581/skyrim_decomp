@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/c0757a8a81b48b19635602302b36d332e97e8f81b02df5eadc1a59b65f492229.json",
+  "versions": [
+    {
+      "sha256": "c0757a8a81b48b19635602302b36d332e97e8f81b02df5eadc1a59b65f492229",
+      "base": null,
+      "added": [
+        "__imp_strnlen",
+        "__GSHandlerCheck_EH",
+        "__std_terminate",
+        "?Function143fc80@@YA?AVQueryUrl143fc80@@AEBUInput143fc80@@@Z",
+        "?Function1440bf0@@YA?AVQueryUrl143fc80@@AEBUInput1440bf0@@@Z",
+        "__security_cookie",
+        "?g_path1b17be8@@3QBDB",
+        "??0UrlText_13e5980@@QEAA@PEBD@Z",
+        "?g_format1b58908@@3QBDB",
+        "?SetFormatted@NumberText139deb0@@QEAAAEAV1@PEBDZZ",
+        "?g_name1afa860@@3QBDB",
+        "?AddParameter@QueryUrl143fc80@@QEAAXPEBD0@Z",
+        "?g_allocator3356368@@3UAllocator3356368@@A",
+        "?g_name1afa870@@3QBDB",
+        "?g_name1afa898@@3QBDB",
+        "?g_name1b010f0@@3QBDB",
+        "?g_format1b17ee8@@3QBDB",
+        "??0?$FixedText1259ff0@$0BP@UNoParts@@@@QEAA@PEBDZZ",
+        "?g_name1b01c68@@3QBDB",
+        "__security_check_cookie",
+        "??1QueryUrl143fc80@@QEAA@XZ",
+        "??1NumberText139deb0@@QEAA@XZ",
+        "?g_path1b17ef0@@3QBDB"
+      ]
+    }
+  ]
+}

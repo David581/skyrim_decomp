@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "?VisitWornItemsForBiped@TESNPC_3c3fb0@@QEAAXPEAUTESObjectREFR_3c3fb0@@AEBUBipedAnimPtr_3c3fb0@@@Z": {
+      "rva": 3948464,
+      "size": 201
+    },
+    "?GetInventoryChanges@TESObjectREFR_3c3fb0@@QEAAPEAUInventoryChanges_3c3fb0@@XZ": {
+      "rva": 2273984,
+      "size": null
+    },
+    "?Lookup_1ef880@TESForm_3c3fb0@@QEAAPEAXXZ": {
+      "rva": 2029696,
+      "size": null
+    },
+    "??_7WornItemVisitor_3c3fb0@@6B@": {
+      "rva": 25555800,
+      "size": null
+    },
+    "?VisitWornItems@InventoryChanges_3c3fb0@@QEAAXAEAUItemVisitor_3c3fb0@@@Z": {
+      "rva": 2323200,
+      "size": null
+    },
+    "??1BipedAnim_3c3fb0@@QEAA@XZ": {
+      "rva": 2194736,
+      "size": null
+    },
+    "??3@YAXPEAX_K@Z": {
+      "rva": 22705212,
+      "size": null
+    },
+    "??1WornItemVisitor_3c3fb0@@UEAA@XZ": {
+      "rva": 3978848,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?VisitWornItemsForBiped@TESNPC_3c3fb0@@QEAAXPEAUTESObjectREFR_3c3fb0@@AEBUBipedAnimPtr_3c3fb0@@@Z",
+        "rva": "0x3c3fb0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetInventoryChanges@TESObjectREFR_3c3fb0@@QEAAPEAUInventoryChanges_3c3fb0@@XZ",
+        "rva": "0x22b2c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Lookup_1ef880@TESForm_3c3fb0@@QEAAPEAXXZ",
+        "rva": "0x1ef880",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7WornItemVisitor_3c3fb0@@6B@",
+        "rva": "0x185f358",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?VisitWornItems@InventoryChanges_3c3fb0@@QEAAXAEAUItemVisitor_3c3fb0@@@Z",
+        "rva": "0x237300",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1BipedAnim_3c3fb0@@QEAA@XZ",
+        "rva": "0x217d30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??3@YAXPEAX_K@Z",
+        "rva": "0x15a743c",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1WornItemVisitor_3c3fb0@@UEAA@XZ",
+        "rva": "0x3cb660",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

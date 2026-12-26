@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/c68927b37b8dc774153aa5675f3221685e0c3f7e0595db857ff36bcffa512034.json",
+  "versions": [
+    {
+      "sha256": "c68927b37b8dc774153aa5675f3221685e0c3f7e0595db857ff36bcffa512034",
+      "base": null,
+      "added": [
+        "?GetDynamicDataVersionNumber@PathingStreamLoadGame@@QEAAIXZ"
+      ]
+    }
+  ]
+}

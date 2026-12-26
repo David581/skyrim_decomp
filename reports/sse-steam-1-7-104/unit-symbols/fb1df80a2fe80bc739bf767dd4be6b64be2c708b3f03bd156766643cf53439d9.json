@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?Function203ed0@Owner203ed0@@QEAAXAEAVTESFile@@@Z": {
+      "rva": 2113232,
+      "size": 173
+    },
+    "?Swap@Owner203ed0@@QEAAXXZ": {
+      "rva": 2113488,
+      "size": 47
+    },
+    "??$ReadNumbers@VOwner203ed0@@@TESFileNumbers@@SA_NAEAVTESFile@@AEAVOwner203ed0@@@Z": {
+      "rva": 2113536,
+      "size": 178
+    },
+    "?ReadData@TESFile@@QEAA_NPEAXI@Z": {
+      "rva": 1891600,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?Function203ed0@Owner203ed0@@QEAAXAEAVTESFile@@@Z",
+        "rva": "0x203ed0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Swap@Owner203ed0@@QEAAXXZ",
+        "rva": "0x203fd0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??$ReadNumbers@VOwner203ed0@@@TESFileNumbers@@SA_NAEAVTESFile@@AEAVOwner203ed0@@@Z",
+        "rva": "0x204000",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ReadData@TESFile@@QEAA_NPEAXI@Z",
+        "rva": "0x1cdd10",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

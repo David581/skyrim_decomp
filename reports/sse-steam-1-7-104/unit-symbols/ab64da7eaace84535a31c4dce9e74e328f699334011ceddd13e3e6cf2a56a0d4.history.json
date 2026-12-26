@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/ab64da7eaace84535a31c4dce9e74e328f699334011ceddd13e3e6cf2a56a0d4.json",
+  "versions": [
+    {
+      "sha256": "ab64da7eaace84535a31c4dce9e74e328f699334011ceddd13e3e6cf2a56a0d4",
+      "base": null,
+      "added": [
+        "__GSHandlerCheck",
+        "?Invoke@?$CallableBase@VICopyableCallable@?$FunctionImpl@UCopyable@attrib@detail@bnet_std@@$$A6AX$$QEAURecord_13041c0@@@Z@detail@bnet_std@@UReplyHandler1387b30@@@?$FunctionImpl@UCopyable@attrib@detail@bnet_std@@$$A6AX$$QEAURecord_13041c0@@@Z@detail@bnet_std@@UEAAX$$QEAURecord_13041c0@@@Z",
+        "__security_cookie",
+        "gLogChannel_20d5044",
+        "?Function128c360@@YA_NHH@Z",
+        "?Function128c380@@YA_NXZ",
+        "?Function128c340@Owner128c340@@SAIH@Z",
+        "?g_text1afe1d0@@3QBDB",
+        "?Function131a540@Obj131a540@@SAXIPEBDZZ",
+        "?Function128c1a0@@YA_NHH@Z",
+        "?Function131a580@Obj131a580@@SAXIPEBDZZ",
+        "describe_13041c0",
+        "?g_format1afe200@@3QBDB",
+        "format_13041c0",
+        "emit_13041c0",
+        "__security_check_cookie"
+      ]
+    }
+  ]
+}

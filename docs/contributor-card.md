@@ -184,18 +184,8 @@ pseudo-C; see [the guide](contributing-agent.md).
 
 ## Extending a shared header
 
-A PR may add members or declarations to a shared header, or fold duplicate declarations into one,
-when its new units need them, instead of keeping private copies of those types (R1). The rule is the
-gate itself: every already matched function whose include closure the edit touches must still byte-match
-on both hosts against your version. The bot finds them, compares them with your functions, re-reviews
-only those whose own definition changed, writes their new records into the merge commit and blocks the
-merge if any one fails. `./sr preflight` lists them as `project re-confirmation needed (no action for
-you)`, and `./sr compare --dependents` (or `preflight --base <ref>`) rechecks them locally first.
-`tools/check.py` on your branch reports them as `Stale acceptance (unit changed)`; that is expected
-until the bot merges, and is not a contributor check. Keep the edit additive: a change that moves an
-existing member or alters a matched function's code fails the compare and blocks the PR. The header
-ships in the same PR as the units that use it. A unit header whose class is defined in that shared
-header names it by including the header; it does not repeat the class, even in a comment.
+What a PR may change in a shared header, and what the bot then re-checks, is in
+[the guide](contributing-agent.md#extending-a-shared-header).
 
 ## When a function needs a hint
 

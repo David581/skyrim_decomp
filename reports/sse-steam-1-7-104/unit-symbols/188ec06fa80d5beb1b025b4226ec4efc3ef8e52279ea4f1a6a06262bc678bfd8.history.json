@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/188ec06fa80d5beb1b025b4226ec4efc3ef8e52279ea4f1a6a06262bc678bfd8.json",
+  "versions": [
+    {
+      "sha256": "188ec06fa80d5beb1b025b4226ec4efc3ef8e52279ea4f1a6a06262bc678bfd8",
+      "base": null,
+      "added": [
+        "__real@3f800000",
+        "__imp_TlsGetValue",
+        "__real@3ba3d70a",
+        "__CxxFrameHandler3",
+        "?Unk_2E@bhkTriSampledHeightFieldBvTreeShape@@UEAAXPEAUbhkCinfo@@@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "??0hkpSampledHeightFieldShape@@QEAA@AEBUHeightFieldSettings@@I@Z",
+        "??_7hkBSHeightFieldShape@@6B@",
+        "?g_hkMemoryRouterTlsSlot@@3IA",
+        "??0hkpCompressedSampledHeightFieldShape@@QEAA@PEBVhkpSampledHeightFieldShape@@@Z",
+        "??0hkpTriSampledHeightFieldCollection@@QEAA@PEBVhkpSampledHeightFieldShape@@M@Z",
+        "??0hkpTriSampledHeightFieldBvTreeShape@@QEAA@PEBVhkpTriSampledHeightFieldCollection@@_N@Z",
+        "?Functionb37940@@YAXPEAVhkpShapeCollection@@PEAVhkpShape@@PEAX_N3@Z",
+        "?removeReference@hkpCompressedSampledHeightFieldShape@@QEAAXXZ",
+        "?removeReference@hkpTriSampledHeightFieldBvTreeShape@@QEAAXXZ",
+        "?removeReference@hkpTriSampledHeightFieldCollection@@QEAAXXZ",
+        "??1hkpSampledHeightFieldShape@@UEAA@XZ",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??1hkBSHeightFieldShape@@UEAA@XZ",
+        "??3hkpCompressedSampledHeightFieldShape@@SAXPEAX_K@Z",
+        "??3hkpTriSampledHeightFieldCollection@@SAXPEAX_K@Z",
+        "??3hkpTriSampledHeightFieldBvTreeShape@@SAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

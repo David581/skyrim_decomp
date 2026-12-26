@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/3a0f2f44dc9c0ddf88ec01d6ea48f157418a97a7cbb376ce9d8ac39f3dc37118.json",
+  "versions": [
+    {
+      "sha256": "3a0f2f44dc9c0ddf88ec01d6ea48f157418a97a7cbb376ce9d8ac39f3dc37118",
+      "base": null,
+      "added": [
+        "__imp_TlsGetValue",
+        "??0hkpConstraintChainInstance@@QEAA@PEAVhkpConstraintData@@@Z",
+        "??0hkpConstraintInstance@@QEAA@W4ConstraintPriority@0@@Z",
+        "??_7hkpConstraintChainInstance@@6B@",
+        "?addReference@hkReferencedObject@@QEBAXXZ",
+        "?g_hkMemoryRouterTlsSlot@@3IA",
+        "??_7hkpAction@@6B@",
+        "??0hkStringPtr@@QEAA@XZ",
+        "??_7hkpConstraintChainInstanceAction@@6B@"
+      ]
+    }
+  ]
+}

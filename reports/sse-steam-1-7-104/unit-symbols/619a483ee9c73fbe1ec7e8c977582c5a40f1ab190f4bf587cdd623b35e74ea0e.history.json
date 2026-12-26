@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/619a483ee9c73fbe1ec7e8c977582c5a40f1ab190f4bf587cdd623b35e74ea0e.json",
+  "versions": [
+    {
+      "sha256": "619a483ee9c73fbe1ec7e8c977582c5a40f1ab190f4bf587cdd623b35e74ea0e",
+      "base": null,
+      "added": [
+        "?CommitTerrainUpgrade@BGSQueuedTerrainUpgrade_51a9b0@@QEAAXXZ",
+        "?Function5111e0@@YAXPEAX@Z",
+        "?unk@Global31fd0e8@@2PEAXEA",
+        "?Function514ca0@Queue51a9b0@@QEAAXPEAVEntry51a9b0@@H@Z",
+        "?Function5186a0@TerrainNode_51a9b0@@QEAAXI@Z"
+      ]
+    }
+  ]
+}

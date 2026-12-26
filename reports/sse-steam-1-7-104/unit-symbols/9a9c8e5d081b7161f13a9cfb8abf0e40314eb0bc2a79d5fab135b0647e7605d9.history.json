@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/9a9c8e5d081b7161f13a9cfb8abf0e40314eb0bc2a79d5fab135b0647e7605d9.json",
+  "versions": [
+    {
+      "sha256": "9a9c8e5d081b7161f13a9cfb8abf0e40314eb0bc2a79d5fab135b0647e7605d9",
+      "base": null,
+      "added": [
+        "??0BitmapFilterPrototype@@QEAA@PEAVGASStringContext@@PEAVGASObject@@AEBUFunctionRef@@@Z",
+        "??0GASObject@@QEAA@PEAVGASStringContext@@@Z",
+        "??_7?$FilterObject@$0CF@@@6BCollectedBase@@@",
+        "??_7?$FilterObject@$0CF@@@6BGASObjectInterface@@@",
+        "??0Cxformd6dcf0@@QEAA@XZ",
+        "??1GASValue@@QEAA@XZ",
+        "?ReleaseNodecf6c80@CollectedBase@@QEAAXXZ",
+        "??_7?$ScriptPrototype@V?$FilterObject@$0CF@@@@@6BCollectedBase@@@",
+        "??_7?$ScriptPrototype@V?$FilterObject@$0CF@@@@@6BGASObjectInterface@@@",
+        "??_7?$ScriptPrototype@V?$FilterObject@$0CF@@@@@6B@",
+        "?Attachd13210@GASPrototypeBase@@QEAAXPEAVGASObject@@PEAVGASStringContext@@AEBUFunctionRef@@@Z",
+        "??_7BitmapFilterPrototype@@6BCollectedBase@@@",
+        "??_7BitmapFilterPrototype@@6BGASObjectInterface@@@",
+        "??_7BitmapFilterPrototype@@6B@"
+      ]
+    }
+  ]
+}

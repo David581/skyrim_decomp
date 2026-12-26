@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/5936051f48efd86293a7b64ff9b6e1f98f4ee6afb8ac84078604702bd769fe50.json",
+  "versions": [
+    {
+      "sha256": "5936051f48efd86293a7b64ff9b6e1f98f4ee6afb8ac84078604702bd769fe50",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?CreateTwitchAccountData_1430330@@YA?AV?$ObjectOwner@VTwitchAccount_1430330@@@@PEAXPEAUJsonFieldExtractors1JsonErrorState@@PEAUJsonFieldExtractors1JsonErrorBuf@@@Z",
+        "Text_1b04098",
+        "?FindJson_13e6bd0@@YAHPEAXPEBDPEAPEAX@Z",
+        "Text_1b040a0",
+        "?CountCharacters_128eb90@RecordUpdates@@SA_KPEBD@Z",
+        "Forward_128baf0",
+        "gLogChannel_20d5040",
+        "LogFilter_128c360",
+        "LogConsoleEn_128c380",
+        "LogVerbosity_128c340",
+        "Text_1b151b0",
+        "LogConsole_12d7c70",
+        "LogSinkEn_128c1a0",
+        "LogSink_12d7cb0",
+        "?gGlobalAllocFn@@3P6APEAX_K@ZEA",
+        "?Function13bd0f0@@YAXPEAX@Z",
+        "Text_1b14d70",
+        "Text_1b151f4",
+        "Text_1b14d80",
+        "?FindText_13e71d0@@YAHPEAXPEBDPEAVJsonText@@@Z",
+        "Text_1b14d98",
+        "Text_1b04058",
+        "?DecodeText_13bf730@@YAXPEAUJsonFieldExtractors1JsonNode@@PEAX@Z",
+        "?DecodeText_13f07a0@@YAXPEAUJsonFieldExtractors1JsonNode@@PEAX@Z",
+        "?DecodeText_142d110@@YAXPEAUJsonFieldExtractors1JsonNode@@PEAX@Z",
+        "??1?$ObjectOwner@VTwitchAccount_1430330@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

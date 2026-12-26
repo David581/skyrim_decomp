@@ -1,0 +1,255 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "local-t62ncuwr-efj5dfex-bhxkm3ch-eugk2kcc-5jsjrv2y-x2gk5hsg-nd7a": {
+      "rva": 541440,
+      "size": 467
+    },
+    "_Init_thread_epoch": {
+      "kind": "thread-local",
+      "tls_offset": 10760,
+      "size": null
+    },
+    "?$TSS0@?1???$QInstanceS@VIPackageDataAIWorldLocationHandle@@VBGSPackageDataLocation@@@@YAPEBV?$BGSPackageDataTypeCheck@VIPackageDataAIWorldLocationHandle@@VBGSPackageDataLocation@@@@XZ@4HA": {
+      "rva": 52348640,
+      "size": null
+    },
+    "?Instance@?1???$QInstanceS@VIPackageDataAIWorldLocationHandle@@VBGSPackageDataLocation@@@@YAPEBV?$BGSPackageDataTypeCheck@VIPackageDataAIWorldLocationHandle@@VBGSPackageDataLocation@@@@XZ@4V1@A": {
+      "rva": 52348632,
+      "size": null
+    },
+    "?kProcedureSandboxParamTypes@@3QBUBGSProcedureParamInfo@@B": {
+      "rva": 34282016,
+      "size": null
+    },
+    "?s_paramName_18cf180@@3QBDB": {
+      "rva": 26014080,
+      "size": null
+    },
+    "?QInstanceS_45ee70@@YAPEBV?$BGSPackageDataTypeCheck@VBGSPackageDataBool@@V1@@@XZ": {
+      "rva": 4583024,
+      "size": null
+    },
+    "?s_paramName_18cf190@@3QBDB": {
+      "rva": 26014096,
+      "size": null
+    },
+    "?s_paramName_18cf1a0@@3QBDB": {
+      "rva": 26014112,
+      "size": null
+    },
+    "?s_paramName_18cf1b8@@3QBDB": {
+      "rva": 26014136,
+      "size": null
+    },
+    "?s_paramName_18cf1d0@@3QBDB": {
+      "rva": 26014160,
+      "size": null
+    },
+    "?s_paramName_18cf1e0@@3QBDB": {
+      "rva": 26014176,
+      "size": null
+    },
+    "?s_paramName_18cf1f0@@3QBDB": {
+      "rva": 26014192,
+      "size": null
+    },
+    "?s_paramName_18c2a24@@3QBDB": {
+      "rva": 25963044,
+      "size": null
+    },
+    "?QInstanceS_468030@@YAPEBV?$BGSPackageDataTypeCheck@VBGSPackageDataFloat@@V1@@@XZ": {
+      "rva": 4620336,
+      "size": null
+    },
+    "?s_paramName_18cf208@@3QBDB": {
+      "rva": 26014216,
+      "size": null
+    },
+    "?s_paramName_18cf220@@3QBDB": {
+      "rva": 26014240,
+      "size": null
+    },
+    "_Init_thread_header": {
+      "rva": 22707468,
+      "size": null
+    },
+    "??_7?$BGSPackageDataTypeCheck@VIPackageDataAIWorldLocationHandle@@VBGSPackageDataLocation@@@@6B@": {
+      "rva": 25992616,
+      "size": null
+    },
+    "??__FInstance@?1???$QInstanceS@VIPackageDataAIWorldLocationHandle@@VBGSPackageDataLocation@@@@YAPEBV?$BGSPackageDataTypeCheck@VIPackageDataAIWorldLocationHandle@@VBGSPackageDataLocation@@@@XZ@YAXXZ": {
+      "rva": 24687872,
+      "size": null
+    },
+    "atexit": {
+      "rva": 22706480,
+      "size": null
+    },
+    "_Init_thread_footer": {
+      "rva": 22707372,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "local-t62ncuwr-efj5dfex-bhxkm3ch-eugk2kcc-5jsjrv2y-x2gk5hsg-nd7a",
+        "rva": "0x84300",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "_Init_thread_epoch",
+        "tls_offset": "0x2a08",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from a tls: bind hint or the tls_0x<offset> name; the offset is the one the target code adds to the TLS block, the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?$TSS0@?1???$QInstanceS@VIPackageDataAIWorldLocationHandle@@VBGSPackageDataLocation@@@@YAPEBV?$BGSPackageDataTypeCheck@VIPackageDataAIWorldLocationHandle@@VBGSPackageDataLocation@@@@XZ@4HA",
+        "rva": "0x31ec6e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Instance@?1???$QInstanceS@VIPackageDataAIWorldLocationHandle@@VBGSPackageDataLocation@@@@YAPEBV?$BGSPackageDataTypeCheck@VIPackageDataAIWorldLocationHandle@@VBGSPackageDataLocation@@@@XZ@4V1@A",
+        "rva": "0x31ec6d8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kProcedureSandboxParamTypes@@3QBUBGSProcedureParamInfo@@B",
+        "rva": "0x20b1a20",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?s_paramName_18cf180@@3QBDB",
+        "rva": "0x18cf180",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?QInstanceS_45ee70@@YAPEBV?$BGSPackageDataTypeCheck@VBGSPackageDataBool@@V1@@@XZ",
+        "rva": "0x45ee70",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?s_paramName_18cf190@@3QBDB",
+        "rva": "0x18cf190",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?s_paramName_18cf1a0@@3QBDB",
+        "rva": "0x18cf1a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?s_paramName_18cf1b8@@3QBDB",
+        "rva": "0x18cf1b8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?s_paramName_18cf1d0@@3QBDB",
+        "rva": "0x18cf1d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?s_paramName_18cf1e0@@3QBDB",
+        "rva": "0x18cf1e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?s_paramName_18cf1f0@@3QBDB",
+        "rva": "0x18cf1f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?s_paramName_18c2a24@@3QBDB",
+        "rva": "0x18c2a24",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?QInstanceS_468030@@YAPEBV?$BGSPackageDataTypeCheck@VBGSPackageDataFloat@@V1@@@XZ",
+        "rva": "0x468030",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?s_paramName_18cf208@@3QBDB",
+        "rva": "0x18cf208",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?s_paramName_18cf220@@3QBDB",
+        "rva": "0x18cf220",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "_Init_thread_header",
+        "rva": "0x15a7d0c",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7?$BGSPackageDataTypeCheck@VIPackageDataAIWorldLocationHandle@@VBGSPackageDataLocation@@@@6B@",
+        "rva": "0x18c9da8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??__FInstance@?1???$QInstanceS@VIPackageDataAIWorldLocationHandle@@VBGSPackageDataLocation@@@@YAPEBV?$BGSPackageDataTypeCheck@VIPackageDataAIWorldLocationHandle@@VBGSPackageDataLocation@@@@XZ@YAXXZ",
+        "rva": "0x178b500",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "atexit",
+        "rva": "0x15a7930",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "_Init_thread_footer",
+        "rva": "0x15a7cac",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

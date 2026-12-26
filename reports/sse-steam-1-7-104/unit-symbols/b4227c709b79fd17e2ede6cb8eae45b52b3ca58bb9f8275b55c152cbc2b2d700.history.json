@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/b4227c709b79fd17e2ede6cb8eae45b52b3ca58bb9f8275b55c152cbc2b2d700.json",
+  "versions": [
+    {
+      "sha256": "b4227c709b79fd17e2ede6cb8eae45b52b3ca58bb9f8275b55c152cbc2b2d700",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "??_GBGSTalkingActivator@@UEAAPEAXI@Z",
+        "??_7BGSTalkingActivator@@6BTESBoundAnimObject@@@",
+        "??_7BGSTalkingActivator@@6BTESFullName@@@",
+        "??_7BGSTalkingActivator@@6BTESModelTextureSwap@@@",
+        "??_7BGSTalkingActivator@@6BBGSDestructibleObjectForm@@@",
+        "??_7BGSTalkingActivator@@6BBGSOpenCloseForm@@@",
+        "??_7BGSTalkingActivator@@6BBGSKeywordForm@@@",
+        "?ClearData@TESObjectACTI@@UEAAXXZ",
+        "??1TESObjectACTI@@UEAA@XZ",
+        "??3@YAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

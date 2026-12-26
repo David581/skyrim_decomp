@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/e2df6be649240aacb38b02878ef0f7fef22b05c64d2d55bb9f653ff65d641b59.json",
+  "versions": [
+    {
+      "sha256": "e2df6be649240aacb38b02878ef0f7fef22b05c64d2d55bb9f653ff65d641b59",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "??_GProfiler@SkyrimScript@@UEAAPEAXI@Z",
+        "??_7Profiler@SkyrimScript@@6B@",
+        "?Function9c3260@Profiler@SkyrimScript@@QEAAXXZ",
+        "?ReleaseSmoothingBuffer@BSTimer_17ac770@@QEAAXXZ",
+        "?KillTable@?$BSTScatterTableBase@UKey9c5400@@UValue9c5400@@@@QEAAXXZ",
+        "??1ScatterTable_9c5340@@QEAA@XZ",
+        "?KillTable@?$BSTScatterTableBase@UKey9c5280@@UValue9c5280@@@@QEAAXXZ",
+        "??1IProfilePolicy@BSScript@@UEAA@XZ",
+        "??3@YAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

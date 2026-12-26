@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/e8e04002fc1e701b057328c8ce5067c00c7503a48f549654f919b9836083d8ee.json",
+  "versions": [
+    {
+      "sha256": "e8e04002fc1e701b057328c8ce5067c00c7503a48f549654f919b9836083d8ee",
+      "base": null,
+      "added": [
+        "?Functionbe08c0@@YA_NPEAUHashSet_be08c0@@_K@Z",
+        "?HashKey_be08c0@@YAXPEAI_K@Z",
+        "?AllocNode_be08c0@@YAPEAUNode_be08c0@@PEAUHashSet_be08c0@@@Z"
+      ]
+    }
+  ]
+}

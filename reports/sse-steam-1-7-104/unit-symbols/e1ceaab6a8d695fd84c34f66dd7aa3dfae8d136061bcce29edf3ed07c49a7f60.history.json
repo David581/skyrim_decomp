@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/e1ceaab6a8d695fd84c34f66dd7aa3dfae8d136061bcce29edf3ed07c49a7f60.json",
+  "versions": [
+    {
+      "sha256": "e1ceaab6a8d695fd84c34f66dd7aa3dfae8d136061bcce29edf3ed07c49a7f60",
+      "base": null,
+      "added": [
+        "__real@3ff0000000000000",
+        "?GetTalkedToPCParam@ConditionFunctions@@SA_NPEAVTESObjectREFR@@PEAX1AEAN@Z",
+        "?Script_tls_0x600@@3_NA",
+        "?g_31dfb70@@3PEAVConsoleLog@@EA",
+        "?g_fmt1837188@@3QBDB",
+        "?Function90f1b0@ConsoleLog@@QEAAHPEBDZZ"
+      ]
+    }
+  ]
+}

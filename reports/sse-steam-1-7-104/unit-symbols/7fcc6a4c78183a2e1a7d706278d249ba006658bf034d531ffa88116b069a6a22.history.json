@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/7fcc6a4c78183a2e1a7d706278d249ba006658bf034d531ffa88116b069a6a22.json",
+  "versions": [
+    {
+      "sha256": "7fcc6a4c78183a2e1a7d706278d249ba006658bf034d531ffa88116b069a6a22",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?RegisterLeveledSpellNatives@@YAXAEAV?$BSTSmartPointer@VIVirtualMachine@BSScript@@@@@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "?Data_1813378@@3QBDB",
+        "?Data_19a2500@@3QBDB",
+        "??0NativeFunctionBase_a2ebd0@@QEAA@PEBD0_NI@Z",
+        "??_7?$NativeFunction2_a3b180@VTESLevSpell@@XPEAVTESForm@@I@@6B@",
+        "?Functiona3c230@@YAXPEAVVM@@IPEAVTESLevSpell@@PEAVTESForm@@I@Z",
+        "??1ObjectTypeInfo@BSScript@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z",
+        "?Data_19a2530@@3QBDB",
+        "??_7?$NativeFunction0_a2ebd0@VTESLevSpell@@X@@6B@",
+        "?Functiona3c6f0@@YAXPEAVNativeVMa3c6f0@@IPEAVHosta3c6f0@@@Z",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??1NativeFunctionBase_a2ebd0@@UEAA@XZ",
+        "??1?$BSTSmartPointer@VObjectTypeInfo@BSScript@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/9cd431a0e88292cd9961ab095f51706e8a9d70e79554f2bbe6bc302c4add013e.json",
+  "versions": [
+    {
+      "sha256": "9cd431a0e88292cd9961ab095f51706e8a9d70e79554f2bbe6bc302c4add013e",
+      "base": null,
+      "added": [
+        "__GSHandlerCheck_EH",
+        "__std_terminate",
+        "?AssignWide@?$NarrowText13e4c10@$0PP@UParts13e4c10@@@@QEAAXPEB_W_K@Z",
+        "?AssignWide@?$NarrowText13e4c10@$0HP@UParts146c680@@@@QEAAXPEB_W_K@Z",
+        "__security_cookie",
+        "?Append@?$WideSource13e4c10@$0PP@@@QEAAXPEB_W_K@Z",
+        "?Function128f120@@YA_KPEAX_KPEBD1@Z",
+        "gLogChannel_20d5024",
+        "?Function128c360@@YA_NHH@Z",
+        "?Function128c380@@YA_NXZ",
+        "?Function128c340@Owner128c340@@SAIH@Z",
+        "?g_format1b0d4b0@@3QBDB",
+        "?Function12586a0@Obj12586a0@@SAXIPEBDZZ",
+        "?Function128c1a0@@YA_NHH@Z",
+        "?Function12586e0@Obj12586e0@@SAXIPEBDZZ",
+        "?gGlobalAllocFn@@3P6APEAX_K@ZEA",
+        "?gGlobalFreeFn@@3P6AXPEAX@ZEA",
+        "?Reserve1268070@InlineTextShared@@SAXPEAX_K0@Z",
+        "?Copy@CheckedCopy13e53c0@@SAHPEAX_KPEBX1@Z",
+        "memset",
+        "?g_format1b0d4f8@@3QBDB",
+        "__security_check_cookie",
+        "??1?$WideSource13e4c10@$0PP@@@QEAA@XZ",
+        "??1WideBlock13e4c10@@QEAA@XZ",
+        "?Append@?$WideSource13e4c10@$0HP@@@QEAAXPEB_W_K@Z",
+        "?Copy@CheckedCopy146e6c0@@SAHPEAX_KPEBX1@Z",
+        "??1?$WideSource13e4c10@$0HP@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

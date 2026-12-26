@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/8c3815c643a2427c9a5e5d6e219c53e23d4e867576a72cb4ebc9493dc523c36c.json",
+  "versions": [
+    {
+      "sha256": "8c3815c643a2427c9a5e5d6e219c53e23d4e867576a72cb4ebc9493dc523c36c",
+      "base": null,
+      "added": [
+        "?CheckTarget@CombatInventoryItemOneHandedBlock_82e1e0@@QEAA_NPEAUCombatTarget_82e1e0@@@Z",
+        "?IsExcluded_561300@CombatTarget_82e1e0@@QEAA_NXZ",
+        "?GetRightHandEquip_38fa40@@YAPEAVBGSEquipSlot@@XZ",
+        "?GetSlotMask_825340@Combatant_82e1e0@@QEAAIPEAVBGSEquipSlot@@@Z",
+        "?Find_823510@ItemList_82e1e0@@QEAAPEAVCombatItem_82e1e0@@I@Z"
+      ]
+    }
+  ]
+}

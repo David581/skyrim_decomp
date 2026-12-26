@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/5d0249bd6866c40c0bbdf7c03a0d65ace82e732bb58784bf244560654cbf52ed.json",
+  "versions": [
+    {
+      "sha256": "5d0249bd6866c40c0bbdf7c03a0d65ace82e732bb58784bf244560654cbf52ed",
+      "base": null,
+      "added": [
+        "__imp_TlsGetValue",
+        "?Function115a9b0@@YAXPEBUQueryTree_115a9b0@@PEBUQueryBox_115a9b0@@PEAX@Z",
+        "?Function115ab20@@YAXPEBUQueryTree_115a9b0@@PEBUQueryBox_115a9b0@@PEAX@Z",
+        "?g_hkMonitorStreamTlsIndex@@3IA",
+        "?g_timerName1a995e0@@3QBDB",
+        "?Function115ac20@@YAXPEBX0AEBT__m128@@1PEBUQueryBox_115a9b0@@HPEAX33H@Z",
+        "?g_timerEnd@@3QBDB"
+      ]
+    }
+  ]
+}

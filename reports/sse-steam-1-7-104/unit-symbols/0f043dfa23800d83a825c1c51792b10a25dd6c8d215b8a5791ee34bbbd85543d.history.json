@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/0f043dfa23800d83a825c1c51792b10a25dd6c8d215b8a5791ee34bbbd85543d.json",
+  "versions": [
+    {
+      "sha256": "0f043dfa23800d83a825c1c51792b10a25dd6c8d215b8a5791ee34bbbd85543d",
+      "base": null,
+      "added": [
+        "?CopyMembers@BSLightingShaderMaterialMultiLayerParallax@@UEAAXPEAVBSShaderMaterial@@@Z",
+        "?CopyMembers@BSLightingShaderMaterialBase@@UEAAXPEAVBSShaderMaterial@@@Z"
+      ]
+    }
+  ]
+}

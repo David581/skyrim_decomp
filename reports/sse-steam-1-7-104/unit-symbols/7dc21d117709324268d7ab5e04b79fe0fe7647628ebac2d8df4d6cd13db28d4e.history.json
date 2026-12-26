@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/7dc21d117709324268d7ab5e04b79fe0fe7647628ebac2d8df4d6cd13db28d4e.json",
+  "versions": [
+    {
+      "sha256": "7dc21d117709324268d7ab5e04b79fe0fe7647628ebac2d8df4d6cd13db28d4e",
+      "base": null,
+      "added": [
+        "__GSHandlerCheck_EH",
+        "__std_terminate",
+        "?Read@DeviceAuthenticationGetStatusRequest_13ba2a0@@UEAA?AV?$ObjectOwner@VBaseCallback@bnet@@@@AEAVServiceReply@@@Z",
+        "__security_cookie",
+        "?Function13b9d00@ReplyRequestBase@@QEAAXAEAVServiceReply@@@Z",
+        "?Function13401a0@@YA_KHH_K@Z",
+        "?Function13e0e90@Obj13e0e90@@QEBA_NXZ",
+        "?HttpResponse_GetData@@YAPEAXPEAUHttpResponse13e05f0@@@Z",
+        "Text_1af2d60",
+        "?FindJson_13e6bd0@@YAHPEAXPEBDPEAPEAX@Z",
+        "Text_1afcd38",
+        "gLogChannel_20d5040",
+        "LogFilter_128c360",
+        "LogConsoleEn_128c380",
+        "LogVerbosity_128c340",
+        "Text_1b06650",
+        "LogConsole_12d7c70",
+        "LogSinkEn_128c1a0",
+        "LogSink_12d7cb0",
+        "?gGlobalAllocFn@@3P6APEAX_K@ZEA",
+        "memset",
+        "?Function13b9230@@YAXPEAX@Z",
+        "?ConvertDeviceAuthenticationResponse_142ebb0@@YAXPEAXPEAVDeviceAuthentication_13b9230@@PEAUJsonFieldExtractors1JsonErrorState@@PEAUJsonFieldExtractors1JsonErrorBuf@@@Z",
+        "Text_1b066b0",
+        "?FindHeader_13e0d00@@YAPEBVHeaderText_13e0d00@@PEAVServiceReply@@PEBD@Z",
+        "Text_1b066d0",
+        "?Append@?$ServiceText@$0IA@$00@@QEAAXPEBD_K@Z",
+        "?ParseNumber_13da870@@YA_JPEBD@Z",
+        "?gGlobalFreeFn@@3P6AXPEAX@ZEA",
+        "__security_check_cookie",
+        "??1?$ObjectOwner@VDeviceAuthentication_13b9230@@@@QEAA@XZ",
+        "??1?$ServiceText@$0IA@$00@@QEAA@XZ",
+        "??1?$vector@DV?$StdAllocator@D@impl@bnet@@@std@@QEAA@XZ"
+      ]
+    }
+  ]
+}

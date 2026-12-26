@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/3102a15fa0d777e4d75136d432f31a53e3430ffc94ed0fa3a22a303276c5c40a.json",
+  "versions": [
+    {
+      "sha256": "3102a15fa0d777e4d75136d432f31a53e3430ffc94ed0fa3a22a303276c5c40a",
+      "base": null,
+      "added": [
+        "__real@3ff0000000000000",
+        "?HandleCall@UISaveLoadManager_991430@@QEAAXAEBUCallParams_991430@@@Z",
+        "?g_saveLoadManager_3223e60@@3PEAUSaveLoadManager_991430@@EA",
+        "?Function_6227f0@SaveLoadManager_991430@@QEAAXHHPEBD@Z",
+        "?GetSaveEntries_6239f0@SaveLoadManager_991430@@QEAAPEAUSaveEntryArray_991430@@XZ",
+        "?Function_6145c0@SaveEntry_991430@@QEAAXXZ"
+      ]
+    }
+  ]
+}

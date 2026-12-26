@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/313e7480119af71152b1b6715b8237c5bea6bd4248cac850f918966ad832d696.json",
+  "versions": [
+    {
+      "sha256": "313e7480119af71152b1b6715b8237c5bea6bd4248cac850f918966ad832d696",
+      "base": null,
+      "added": [
+        "__GSHandlerCheck_EH",
+        "__std_terminate",
+        "?MakeHandshakeJob145f040@@YAPEAVHandshakeJob145f040@@AEBV?$shared_ptr@VSocketInterface145f040@@@std@@AEAUKeyText145f040@@AEBUTextView145f040@@2AEBUPlainView145f040@@AEBQEAXAEBUHandshakeReply145f040@@@Z",
+        "__security_cookie",
+        "?g_allocator3356368@@3UAllocator3356368@@A",
+        "??_7?$CopyableCallable@UHandshakeReply145f040@@@?$FunctionImpl@UCopyable@attrib@detail@bnet_std@@$$A6AX$$QEAU?$CallbackParams@Uvoid_t@bnet_std@@V?$InlineReplyText@$0CAA@@bnet@@@bnet@@@Z@detail@bnet_std@@6B@",
+        "?Destroy@HandshakeReply145f040@@SAXPEAVICopyableCallable@?$FunctionImpl@UCopyable@attrib@detail@bnet_std@@$$A6AX$$QEAU?$CallbackParams@Uvoid_t@bnet_std@@V?$InlineReplyText@$0CAA@@bnet@@@bnet@@@Z@detail@bnet_std@@@Z",
+        "??_7HandshakeCallback145f040@@6B@",
+        "??_7HandshakeJob145f040@@6B@",
+        "??0RequestText145f040@@QEAA@UTextView145f040@@0UPlainView145f040@@AEAUKeyText145f040@@@Z",
+        "??0AsyncOperationProxy@@QEAA@XZ",
+        "?gGlobalAllocFn@@3P6APEAX_K@ZEA",
+        "?gGlobalFreeFn@@3P6AXPEAX@ZEA",
+        "__security_check_cookie",
+        "??1HandshakeCallback145f040@@UEAA@XZ",
+        "??1?$shared_ptr@VSocketInterface145f040@@@std@@QEAA@XZ",
+        "??1JobBase145f040@@UEAA@XZ",
+        "??1RequestText145f040@@QEAA@XZ",
+        "??1?$UniquePtr@V?$Callback@Uvoid_t@bnet_std@@V?$InlineReplyText@$0CAA@@bnet@@@bnet@@@bnet@@QEAA@XZ"
+      ]
+    }
+  ]
+}

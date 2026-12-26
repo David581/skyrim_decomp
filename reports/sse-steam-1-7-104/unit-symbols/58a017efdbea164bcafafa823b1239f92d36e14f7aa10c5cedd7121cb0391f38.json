@@ -1,0 +1,267 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "?ProcessEvent@SkyrimVM@@UEAA?AW4BSEventNotifyControl@@PEBUTESCellAttachDetachEvent@@PEAV?$BSTEventSource@UTESCellAttachDetachEvent@@@@@Z": {
+      "rva": 10335936,
+      "size": 473
+    },
+    "_Init_thread_epoch": {
+      "kind": "thread-local",
+      "tls_offset": 10760,
+      "size": null
+    },
+    "?g_memoryContext_tls_0x768@@3IA": {
+      "kind": "thread-local",
+      "tls_offset": 1896,
+      "size": null
+    },
+    "?attachEvent@?1??ProcessEvent@SkyrimVM@@UEAA?AW4BSEventNotifyControl@@PEBUTESCellAttachDetachEvent@@PEAV?$BSTEventSource@UTESCellAttachDetachEvent@@@@@Z@4VScriptEventName@@A": {
+      "rva": 52794408,
+      "size": null
+    },
+    "?$TSS0@?1??ProcessEvent@SkyrimVM@@UEAA?AW4BSEventNotifyControl@@PEBUTESCellAttachDetachEvent@@PEAV?$BSTEventSource@UTESCellAttachDetachEvent@@@@@Z@4HA": {
+      "rva": 52794416,
+      "size": null
+    },
+    "?detachEvent@?1??ProcessEvent@SkyrimVM@@UEAA?AW4BSEventNotifyControl@@PEBUTESCellAttachDetachEvent@@PEAV?$BSTEventSource@UTESCellAttachDetachEvent@@@@@Z@4VScriptEventName@@A": {
+      "rva": 52794424,
+      "size": null
+    },
+    "?$TSS1@?1??ProcessEvent@SkyrimVM@@UEAA?AW4BSEventNotifyControl@@PEBUTESCellAttachDetachEvent@@PEAV?$BSTEventSource@UTESCellAttachDetachEvent@@@@@Z@4HA": {
+      "rva": 52794432,
+      "size": null
+    },
+    "??_7ZeroFunctionArguments@BSScript@@6B@": {
+      "rva": 25428496,
+      "size": null
+    },
+    "?RelayEvent@SkyrimVM@@QEAAX_KAEBVBSFixedString@@PEAVIFunctionArguments@BSScript@@PEAUISendEventFilter@1@@Z": {
+      "rva": 10368384,
+      "size": null
+    },
+    "??1ZeroFunctionArguments@BSScript@@UEAA@XZ": {
+      "rva": 21589232,
+      "size": null
+    },
+    "?Function9ba4a0@HandlePolicy@SkyrimScript@@QEAAXXZ": {
+      "rva": 10200224,
+      "size": null
+    },
+    "_Init_thread_header": {
+      "rva": 22707468,
+      "size": null
+    },
+    "?g_eventName1991f70@@3QBDB": {
+      "rva": 26812272,
+      "size": null
+    },
+    "??0BSFixedString@@QEAA@PEBD@Z": {
+      "rva": 15404944,
+      "size": null
+    },
+    "??__FdetachEvent@?1??ProcessEvent@SkyrimVM@@UEAA?AW4BSEventNotifyControl@@PEBUTESCellAttachDetachEvent@@PEAV?$BSTEventSource@UTESCellAttachDetachEvent@@@@@Z@YAXXZ": {
+      "rva": 24829808,
+      "size": null
+    },
+    "atexit": {
+      "rva": 22706480,
+      "size": null
+    },
+    "_Init_thread_footer": {
+      "rva": 22707372,
+      "size": null
+    },
+    "?g_eventName1991f60@@3QBDB": {
+      "rva": 26812256,
+      "size": null
+    },
+    "??__FattachEvent@?1??ProcessEvent@SkyrimVM@@UEAA?AW4BSEventNotifyControl@@PEBUTESCellAttachDetachEvent@@PEAV?$BSTEventSource@UTESCellAttachDetachEvent@@@@@Z@YAXXZ": {
+      "rva": 24829728,
+      "size": null
+    },
+    "_Init_thread_abort": {
+      "rva": 22707324,
+      "size": null
+    },
+    "??1AutoMemContext@@QEAA@XZ": {
+      "rva": 1340448,
+      "size": null
+    },
+    "??1BSFixedString@@QEAA@XZ": {
+      "rva": 15405312,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ProcessEvent@SkyrimVM@@UEAA?AW4BSEventNotifyControl@@PEBUTESCellAttachDetachEvent@@PEAV?$BSTEventSource@UTESCellAttachDetachEvent@@@@@Z",
+        "rva": "0x9db6c0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "_Init_thread_epoch",
+        "tls_offset": "0x2a08",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from a tls: bind hint or the tls_0x<offset> name; the offset is the one the target code adds to the TLS block, the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_memoryContext_tls_0x768@@3IA",
+        "tls_offset": "0x768",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from a tls: bind hint or the tls_0x<offset> name; the offset is the one the target code adds to the TLS block, the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?attachEvent@?1??ProcessEvent@SkyrimVM@@UEAA?AW4BSEventNotifyControl@@PEBUTESCellAttachDetachEvent@@PEAV?$BSTEventSource@UTESCellAttachDetachEvent@@@@@Z@4VScriptEventName@@A",
+        "rva": "0x3259428",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?$TSS0@?1??ProcessEvent@SkyrimVM@@UEAA?AW4BSEventNotifyControl@@PEBUTESCellAttachDetachEvent@@PEAV?$BSTEventSource@UTESCellAttachDetachEvent@@@@@Z@4HA",
+        "rva": "0x3259430",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?detachEvent@?1??ProcessEvent@SkyrimVM@@UEAA?AW4BSEventNotifyControl@@PEBUTESCellAttachDetachEvent@@PEAV?$BSTEventSource@UTESCellAttachDetachEvent@@@@@Z@4VScriptEventName@@A",
+        "rva": "0x3259438",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?$TSS1@?1??ProcessEvent@SkyrimVM@@UEAA?AW4BSEventNotifyControl@@PEBUTESCellAttachDetachEvent@@PEAV?$BSTEventSource@UTESCellAttachDetachEvent@@@@@Z@4HA",
+        "rva": "0x3259440",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7ZeroFunctionArguments@BSScript@@6B@",
+        "rva": "0x1840210",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?RelayEvent@SkyrimVM@@QEAAX_KAEBVBSFixedString@@PEAVIFunctionArguments@BSScript@@PEAUISendEventFilter@1@@Z",
+        "rva": "0x9e3580",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1ZeroFunctionArguments@BSScript@@UEAA@XZ",
+        "rva": "0x1496cf0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function9ba4a0@HandlePolicy@SkyrimScript@@QEAAXXZ",
+        "rva": "0x9ba4a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "_Init_thread_header",
+        "rva": "0x15a7d0c",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_eventName1991f70@@3QBDB",
+        "rva": "0x1991f70",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0BSFixedString@@QEAA@PEBD@Z",
+        "rva": "0xeb0f90",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??__FdetachEvent@?1??ProcessEvent@SkyrimVM@@UEAA?AW4BSEventNotifyControl@@PEBUTESCellAttachDetachEvent@@PEAV?$BSTEventSource@UTESCellAttachDetachEvent@@@@@Z@YAXXZ",
+        "rva": "0x17adf70",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "atexit",
+        "rva": "0x15a7930",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "_Init_thread_footer",
+        "rva": "0x15a7cac",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_eventName1991f60@@3QBDB",
+        "rva": "0x1991f60",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??__FattachEvent@?1??ProcessEvent@SkyrimVM@@UEAA?AW4BSEventNotifyControl@@PEBUTESCellAttachDetachEvent@@PEAV?$BSTEventSource@UTESCellAttachDetachEvent@@@@@Z@YAXXZ",
+        "rva": "0x17adf20",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "_Init_thread_abort",
+        "rva": "0x15a7c7c",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1AutoMemContext@@QEAA@XZ",
+        "rva": "0x147420",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1BSFixedString@@QEAA@XZ",
+        "rva": "0xeb1100",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

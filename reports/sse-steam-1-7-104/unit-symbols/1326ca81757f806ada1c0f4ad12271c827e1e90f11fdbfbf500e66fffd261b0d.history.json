@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/1326ca81757f806ada1c0f4ad12271c827e1e90f11fdbfbf500e66fffd261b0d.json",
+  "versions": [
+    {
+      "sha256": "1326ca81757f806ada1c0f4ad12271c827e1e90f11fdbfbf500e66fffd261b0d",
+      "base": null,
+      "added": [
+        "__imp_GetCurrentThreadId",
+        "__imp_Sleep",
+        "__CxxFrameHandler3",
+        "?FreeFunction_cee0a0@@YAIHM@Z",
+        "?FreeFunction_cee260@@YAXHMM@Z",
+        "?g_lock3275780@@3VBSSpinLock@@A",
+        "?g_nextNumber3275718@@3IA",
+        "??_7?$BSTArrayAllocatorFunctor@VBSTArrayHeapAllocator@@@@6B@",
+        "?g_entries3275768@@3V?$BSTArray@UNumberedValuecee0a0@@VBSTArrayHeapAllocator@@@@A",
+        "?AddUninitialized@BSTArrayBase@@QEAAIAEBVIAllocatorFunctor@1@II@Z",
+        "?g_entries3275750@@3V?$BSTArray@UNumberedValuecee0a0@@VBSTArrayHeapAllocator@@@@A",
+        "??1BSSpinLockGuard@@QEAA@XZ",
+        "??1?$BSTArrayAllocatorFunctor@VBSTArrayHeapAllocator@@@@UEAA@XZ",
+        "?g_entries3275738@@3V?$BSTArray@UValuePaircee260@@VBSTArrayHeapAllocator@@@@A",
+        "?g_entries3275720@@3V?$BSTArray@UValuePaircee260@@VBSTArrayHeapAllocator@@@@A"
+      ]
+    }
+  ]
+}

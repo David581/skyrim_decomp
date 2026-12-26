@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/95d3d287a61b4e5a70f47249a21819eb7fc087806b8d9136deaa53d1b7851601.json",
+  "versions": [
+    {
+      "sha256": "95d3d287a61b4e5a70f47249a21819eb7fc087806b8d9136deaa53d1b7851601",
+      "base": null,
+      "added": [
+        "?Format@?$InlineWideText1343080@$0DB@@@QEAAHPEB_WPEAD@Z",
+        "?Format@?$InlineWideText1343080@$0P@@@QEAAHPEB_WPEAD@Z",
+        "?Write@WideTextFormat128f180@@SAHPEA_W_KPEB_WPEAD@Z",
+        "gLogChannel_20d5024",
+        "LogFilter_128c360",
+        "LogConsoleEn_128c380",
+        "LogVerbosity_128c340",
+        "?text1acfa70@InlineTextShared@@2QBDB",
+        "Text_1acd380",
+        "LogConsole_12586a0",
+        "LogSinkEn_128c1a0",
+        "LogSink_12586e0",
+        "?_Reallocate_exactly@?$vector@_WU?$HookAllocator12655f0@_W@@@std@@AEAAX_K@Z",
+        "?_Xlength@?$vector@_WU?$HookAllocator12655f0@_W@@@std@@CAXXZ"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/b4c5744e37566dfb23fc53282ebee268edcdfccd6b3b72feedcfff90b582820c.json",
+  "versions": [
+    {
+      "sha256": "b4c5744e37566dfb23fc53282ebee268edcdfccd6b3b72feedcfff90b582820c",
+      "base": null,
+      "added": [
+        "__real@38800100",
+        "__real@3f800000",
+        "__imp_rand",
+        "?Functionfbba40@NiPSysTurbulenceFieldModifier_fbba40@@QEAAXMPEAUNiPSysTurbulenceFieldModifier_fbba40Data@@@Z"
+      ]
+    }
+  ]
+}

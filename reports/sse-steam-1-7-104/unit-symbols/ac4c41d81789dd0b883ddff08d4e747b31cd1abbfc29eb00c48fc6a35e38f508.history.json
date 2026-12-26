@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/ac4c41d81789dd0b883ddff08d4e747b31cd1abbfc29eb00c48fc6a35e38f508.json",
+  "versions": [
+    {
+      "sha256": "ac4c41d81789dd0b883ddff08d4e747b31cd1abbfc29eb00c48fc6a35e38f508",
+      "base": null,
+      "added": [
+        "?ConvertMediaItem_1400a60@@YAXPEAXPEAVMediaItem_1400a60@@PEAUJsonFieldExtractors1JsonErrorState@@PEAUJsonFieldExtractors1JsonErrorBuf@@@Z",
+        "Text_1b0fae0",
+        "Text_1af6ec0",
+        "?Wrap13ee540@JsonFieldExtractors1@@SA_NPEAUJsonFieldExtractors1JsonReader@@PEBDPEAX_N3@Z",
+        "?ParseContentClassification_1400950@@YA?AUOptionalContentClassification_1400950@@PEBD@Z",
+        "Text_1af7738",
+        "?Function13eccb0@@YA_NPEAUJsonFieldExtractors1JsonReader@@PEBDP6A?AUOptionalValue13ecab0@@1@ZPEA_K_N@Z",
+        "?ParseMediaStatus_1400c90@@YA?AUOptionalMediaStatus_1400c90@@PEBD@Z",
+        "Text_1b0faf8",
+        "?Function13eceb0@@YA_NPEAUJsonFieldExtractors1JsonReader@@PEBDP6A?AUOptionalValue13ecab0@@1@ZPEA_K_N@Z",
+        "Text_1b0fb08",
+        "?Wrap13ee900@JsonFieldExtractors1@@SA_NPEAUJsonFieldExtractors1JsonReader@@PEBDPEAX_N3@Z",
+        "Text_1b0fb14",
+        "?Wrap13eecc0@JsonFieldExtractors1@@SA_NPEAUJsonFieldExtractors1JsonReader@@PEBDPEAX_N3@Z",
+        "Text_18eee68",
+        "?Wrap13ef1e0@JsonFieldExtractors1@@SA_NPEAUJsonFieldExtractors1JsonReader@@PEBDPEAX_N3@Z",
+        "Text_1b0fb20",
+        "?Wrap13ed8a0@JsonFieldExtractors1@@SA_NPEAUJsonFieldExtractors1JsonReader@@PEBDPEAX_N3@Z",
+        "Text_18448e8",
+        "?ReadInt32_14481a0@@YA_NPEAUJsonFieldExtractors1JsonReader@@PEBDPEAH_N3@Z",
+        "Text_1844928",
+        "Text_1af6eb8",
+        "?ReadInt64_1448370@@YA_NPEAUJsonFieldExtractors1JsonReader@@PEBDPEA_J_N3@Z",
+        "Text_1af6ff8",
+        "?ReadBool_1447b10@@YA_NPEAUJsonFieldExtractors1JsonReader@@PEBDPEA_N_N3@Z"
+      ]
+    }
+  ]
+}

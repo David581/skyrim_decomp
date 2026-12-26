@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/4b401aea1b840e9a24b0556d02ea853cfccbaaf6eaa38a4a16dcf06ea21d2e74.json",
+  "versions": [
+    {
+      "sha256": "4b401aea1b840e9a24b0556d02ea853cfccbaaf6eaa38a4a16dcf06ea21d2e74",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?Function63e3f0@@YAXXZ",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?g_task31a4fb0@@3PEAVIOTask@@EA",
+        "?g_ioManager331f570@@3PEAVIOManager@@EA",
+        "?QueueTask@IOManager@@QEAAXPEAVIOTask@@@Z",
+        "?g_task219dee8@@3PEAVIOTask@@EA",
+        "?g_task31fd0e8@@3PEAVIOTask@@EA",
+        "?g_task31eeb80@@3PEAVIOTask@@EA",
+        "?g_task31f4e38@@3PEAVIOTask@@EA",
+        "?g_task31e1180@@3PEAVIOTask@@EA",
+        "?g_task32045f0@@3PEAVIOTask@@EA",
+        "?g_task31a4300@@3PEAVIOTask@@EA",
+        "?g_task32035e8@@3PEAVIOTask@@EA",
+        "??1AutoMemContext@@QEAA@XZ"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/83621e6541a01ca806edfed26ea255e1047624e019ebbab5598d30c43c61a820.json",
+  "versions": [
+    {
+      "sha256": "83621e6541a01ca806edfed26ea255e1047624e019ebbab5598d30c43c61a820",
+      "base": null,
+      "added": [
+        "?ConvertBundlePreviewBundleItemFulfillment_14544c0@@YAXPEAXPEAVBundlePreviewBundleItemFulfillment_14544c0@@PEAUJsonFieldExtractors1JsonErrorState@@PEAUJsonFieldExtractors1JsonErrorBuf@@@Z",
+        "Text_1b1a380",
+        "Text_1b1a3b0",
+        "?ReadUnsigned_1448b90@@YA_NPEAUJsonFieldExtractors1JsonReader@@PEBDPEA_K_N3@Z",
+        "Text_1b0fb60",
+        "Text_1b1a350",
+        "?ReadBool_1447b10@@YA_NPEAUJsonFieldExtractors1JsonReader@@PEBDPEA_N_N3@Z",
+        "Text_1b1a3c0",
+        "?ReadBool_1448430@@YA_NPEAUJsonFieldExtractors1JsonReader@@PEBDPEA_N_N@Z",
+        "?ParseFulfillmentType_14788d0@@YA?AUParsedValue142c980@@PEBD@Z",
+        "Text_19739bc",
+        "?ParseField144e660@@YA_NPEAUJsonFieldExtractors1JsonReader@@PEBDP6A?AUParsedValue142c980@@1@ZPEAI_N@Z",
+        "Text_1b1a3d0",
+        "?ReadText_144ea40@@YA_NPEAUJsonFieldExtractors1JsonReader@@PEBDPEAX_N3@Z",
+        "Text_1b171a0",
+        "Text_1b1a3e0"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/d0db283b7183df76a065ce74804f40b288a06ce9c3450f0bfc2a397a1fe34cc3.json",
+  "versions": [
+    {
+      "sha256": "d0db283b7183df76a065ce74804f40b288a06ce9c3450f0bfc2a397a1fe34cc3",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?SetCrosshairTarget@SendHUDMessage@@SAX_NPEBDAEBV?$RefHandle@VTESObjectREFR@@@@0@Z",
+        "?SetSneakCrosshair@SendHUDMessage@@SAXH_N@Z",
+        "?SetFadeOut@SendHUDMessage@@SAXH@Z",
+        "?HideChargeAndArrows@SendHUDMessage@@SAXXZ",
+        "?ShowHUDAmmo@SendHUDMessage@@SAXPEBDH_N@Z",
+        "?RefreshHUD@SendHUDMessage@@SAXXZ",
+        "?WordOfPowerLearned@SendHUDMessage@@SAXPEBDPEAVTESWordOfPower@@@Z",
+        "?DragonSoulAbsorbed@SendHUDMessage@@SAXXZ",
+        "?HeartBeat@SendHUDMessage@@SAXAEBV?$RefHandle@VTESObjectREFR@@@@@Z",
+        "?FlashHudMenuMeter@SendHUDMessage@@SAXH@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?g_uiMessageQueue21a05c0@@3PEAVUIMessageQueue@@EA",
+        "?g_interfaceStrings21a05c8@@3PEBVInterfaceStrings@@EB",
+        "?CreateUIMessageData@UIMessageQueue@@QEAAPEAVIUIMessageData@@AEBVBSFixedString@@@Z",
+        "?g_emptyText1b58020@@3QBDB",
+        "?Set@BSString@@QEAA_NPEBDI@Z",
+        "?AddMessage@UIMessageQueue@@QEAAXAEBVBSFixedString@@W4UI_MESSAGE_TYPE@@PEAVIUIMessageData@@@Z",
+        "??1AutoMemContext@@QEAA@XZ",
+        "?g_menuManager219e5c0@@3PEAVMenuManager@@EA",
+        "?IsMenuOpen@MenuManager@@QEAA_NAEBVBSFixedString@@@Z",
+        "?g_player3230778@@3PEAVPlayerCharacter@@EA",
+        "?Open@TutorialMenu@@SAXH@Z",
+        "?g_compassLocationMaxDist20add88@@3VSetting@@A",
+        "?g_compassLocationMaxDistSquared3257c68@@3MA",
+        "?g_dragonSoulAcquired20aeeb0@@3VSetting@@A"
+      ]
+    }
+  ]
+}

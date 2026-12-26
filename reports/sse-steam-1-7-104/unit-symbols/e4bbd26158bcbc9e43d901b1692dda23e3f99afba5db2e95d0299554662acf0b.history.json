@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/e4bbd26158bcbc9e43d901b1692dda23e3f99afba5db2e95d0299554662acf0b.json",
+  "versions": [
+    {
+      "sha256": "e4bbd26158bcbc9e43d901b1692dda23e3f99afba5db2e95d0299554662acf0b",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?ClearStoredCloudTextures@Sky@@QEAAXXZ",
+        "?Release@BSTArrayHeapAllocator@@QEAAXXZ"
+      ]
+    }
+  ]
+}

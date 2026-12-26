@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/56a2d843b6eae25eb4aada1082051bdf49ecf37c00aa607344251cc6ad91ba75.json",
+  "versions": [
+    {
+      "sha256": "56a2d843b6eae25eb4aada1082051bdf49ecf37c00aa607344251cc6ad91ba75",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?RegisterImageSpaceModifierNatives@@YAXAEAV?$BSTSmartPointer@VIVirtualMachine@BSScript@@@@@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??_7?$NativeFunction1_a1b7d0@VTESImageSpaceModifier@@XM@@6B@",
+        "?Data_19a5af8@@3QBDB",
+        "?Data_199ce90@@3QBDB",
+        "??0NativeFunctionBase_a1b7d0@@QEAA@PEBD0_NI@Z",
+        "?Functiona3a510@@YAXPEAX00M@Z",
+        "?Data_19a5d50@@3QBDB",
+        "?Functiona3a530@@YAXPEAVNativeVMa3a530@@IPEAVHosta3a530@@M@Z",
+        "?Data_19a5d60@@3QBDB",
+        "??_7?$NativeFunction2_a33140@VTESImageSpaceModifier@@XPEAV1@M@@6B@",
+        "?PopTo@ImageSpaceModifier@papyrus@@SAXPEAVVM@@IPEAVTESImageSpaceModifier@@1M@Z",
+        "??1ObjectTypeInfo@BSScript@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z",
+        "?Data_18a6498@@3QBDB",
+        "??_7?$NativeFunction0_a1b7d0@VTESImageSpaceModifier@@X@@6B@",
+        "?Functiona3a580@@YAXPEAVVM@@IPEAVTESImageSpaceModifier@@@Z",
+        "?Data_19a5d68@@3QBDB",
+        "??_7?$NativeFunction1_a1b7d0@UStaticFunctionTag@BSScript@@XM@@6B@",
+        "?Functiona3abe0@@YAMPEAX00M@Z",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??1NativeFunctionBase_a1b7d0@@UEAA@XZ",
+        "??1?$BSTSmartPointer@VObjectTypeInfo@BSScript@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

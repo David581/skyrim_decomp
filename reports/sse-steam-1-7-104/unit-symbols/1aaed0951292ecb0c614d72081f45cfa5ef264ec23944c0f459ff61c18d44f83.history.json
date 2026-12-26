@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/1aaed0951292ecb0c614d72081f45cfa5ef264ec23944c0f459ff61c18d44f83.json",
+  "versions": [
+    {
+      "sha256": "1aaed0951292ecb0c614d72081f45cfa5ef264ec23944c0f459ff61c18d44f83",
+      "base": null,
+      "added": [
+        "?Function74c080@PlayerCharacter_74c080@@QEAAXXZ",
+        "?IsInRagdollState_687c20@PlayerCharacter_74c080@@QEAA_NXZ",
+        "?Refresh_7dd0f0@PlayerCharacter_74c080@@QEAAXXZ",
+        "?IsOnMount_285a30@PlayerCharacter_74c080@@QEAA_NXZ",
+        "?GetMountHandle_6d3120@PlayerCharacter_74c080@@QEAA?AUHandle74c080@@XZ",
+        "?g_invalidHandle_219e55c@@3UHandle74c080@@A",
+        "?HandleMount_784240@@YAXAEBUHandle74c080@@_N@Z",
+        "?g_updateTime_219e5f0@@3MA",
+        "?Update_ee0930@Object74c080@@QEAAXAEAUUpdateData74c080@@@Z",
+        "?Notify_ec1dd0@@YAXII@Z",
+        "?Finish_6b5240@PlayerCharacter_74c080@@QEAAXXZ"
+      ]
+    }
+  ]
+}

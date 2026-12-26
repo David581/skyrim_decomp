@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/720d3da5aa393a6003174bb0277900184503d13d5e7bbdf441181b11e4dc6b02.json",
+  "versions": [
+    {
+      "sha256": "720d3da5aa393a6003174bb0277900184503d13d5e7bbdf441181b11e4dc6b02",
+      "base": null,
+      "added": [
+        "?GetProjectedPointVelocity@KeyframedRigidMotionb670d0@@UEBAXAEBUVector4b670d0@@0AEAM1@Z"
+      ]
+    }
+  ]
+}

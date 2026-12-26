@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/4a14522513c4e988c2e079c01f990a1123171c5d77b2e262f2bd4cf355f10a47.json",
+  "versions": [
+    {
+      "sha256": "4a14522513c4e988c2e079c01f990a1123171c5d77b2e262f2bd4cf355f10a47",
+      "base": null,
+      "added": [
+        "?SetEssential@ActorBase@papyrus@@SAXPEAXIPEAVTESActorBase@@_N@Z",
+        "?SetProtected@ActorBase@papyrus@@SAXPEAXIPEAVTESActorBase@@_N@Z",
+        "?SetActorBaseFlag@TESActorBaseData@@QEAAXI_N0@Z"
+      ]
+    }
+  ]
+}

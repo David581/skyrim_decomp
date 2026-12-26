@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/8065cef633dc15dd5f9b9c934504d0586e8800adb342492624df85d4191389bd.json",
+  "versions": [
+    {
+      "sha256": "8065cef633dc15dd5f9b9c934504d0586e8800adb342492624df85d4191389bd",
+      "base": null,
+      "added": [
+        "__imp_TlsGetValue",
+        "?Update@BSOffsetAnimationGenerator_bb4b70@@QEAAXPEAX@Z",
+        "?g_monitorStreamTlsIndex_325a8e0@@3IA",
+        "?g_timerBegin_1a03aa8@@3QBDB",
+        "?GetClipClass_add7d0@@YAPEBXXZ",
+        "?g_animationLoader_325bb90@@3PEAVAnimationLoader_bb4b70@@EA",
+        "?Advance_bb4e00@BSOffsetAnimationGenerator_bb4b70@@QEAAXPEAX@Z",
+        "?g_timerEnd_19c09c0@@3QBDB"
+      ]
+    }
+  ]
+}

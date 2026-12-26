@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__imp_TlsGetValue": {
+      "rva": 24937496,
+      "size": null
+    },
+    "?registerContactMgrFactories@@YAXPEAVhkpWorld@@PEAVhkpCollisionDispatcher@@@Z": {
+      "rva": 11916416,
+      "size": 284
+    },
+    "?g_hkMemoryRouterTlsSlot@@3IA": {
+      "rva": 52799556,
+      "size": null
+    },
+    "??0hkpSimpleContactMgrFactory@@QEAA@PEAVhkpWorld@@@Z": {
+      "rva": 12049984,
+      "size": null
+    },
+    "??0hkpReportContactMgrFactory@@QEAA@PEAVhkpWorld@@@Z": {
+      "rva": 12053344,
+      "size": null
+    },
+    "??_7hkpNullContactMgrFactory@@6B@": {
+      "rva": 27217584,
+      "size": null
+    },
+    "??_7hkpNullContactMgr@@6B@": {
+      "rva": 27217496,
+      "size": null
+    },
+    "?registerContactMgrFactory@hkpCollisionDispatcher@@QEAAXPEAVhkpContactMgrFactory@@H@Z": {
+      "rva": 11752080,
+      "size": null
+    },
+    "?removeReference@hkReferencedObject@@QEBAXXZ": {
+      "rva": 11151216,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__imp_TlsGetValue",
+        "rva": "0x17c8418",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?registerContactMgrFactories@@YAXPEAVhkpWorld@@PEAVhkpCollisionDispatcher@@@Z",
+        "rva": "0xb5d480",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_hkMemoryRouterTlsSlot@@3IA",
+        "rva": "0x325a844",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0hkpSimpleContactMgrFactory@@QEAA@PEAVhkpWorld@@@Z",
+        "rva": "0xb7de40",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0hkpReportContactMgrFactory@@QEAA@PEAVhkpWorld@@@Z",
+        "rva": "0xb7eb60",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7hkpNullContactMgrFactory@@6B@",
+        "rva": "0x19f4eb0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7hkpNullContactMgr@@6B@",
+        "rva": "0x19f4e58",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?registerContactMgrFactory@hkpCollisionDispatcher@@QEAAXPEAVhkpContactMgrFactory@@H@Z",
+        "rva": "0xb35290",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?removeReference@hkReferencedObject@@QEBAXXZ",
+        "rva": "0xaa2770",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

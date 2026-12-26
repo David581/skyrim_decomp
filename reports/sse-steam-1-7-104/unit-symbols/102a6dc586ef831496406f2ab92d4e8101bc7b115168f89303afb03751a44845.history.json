@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/102a6dc586ef831496406f2ab92d4e8101bc7b115168f89303afb03751a44845.json",
+  "versions": [
+    {
+      "sha256": "102a6dc586ef831496406f2ab92d4e8101bc7b115168f89303afb03751a44845",
+      "base": null,
+      "added": [
+        "?Function1dacd0@BGSOverridePackCollection@@QEAAXPEAVTESForm@@@Z",
+        "?GetFileForForm@@YAPEAVTESFile@@PEBVTESForm@@H@Z",
+        "?AddCompileIndexTo@@YAXAEAIPEAVTESFile@@@Z",
+        "?LookupFormByID@@YAPEAVTESForm@@I@Z",
+        "??_R0?AVBGSListForm@@@8",
+        "??_R0?AVTESForm@@@8",
+        "__RTDynamicCast",
+        "?Function3202f0@BGSListForm@@QEAA_NI@Z"
+      ]
+    }
+  ]
+}

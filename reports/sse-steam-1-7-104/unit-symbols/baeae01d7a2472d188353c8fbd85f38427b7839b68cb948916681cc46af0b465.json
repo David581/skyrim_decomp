@@ -1,0 +1,100 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?Function6dd410@@YAXPEAVManager6dd410@@PEAVActor6dd410@@PEAVObject6dd410@@PEAVSlot6dd410@@@Z": {
+      "rva": 7197712,
+      "size": 241
+    },
+    "?DefaultSlot_6dd410@@YAPEAVSlot6dd410@@PEAVManager6dd410@@PEAVActor6dd410@@PEAVObject6dd410@@@Z": {
+      "rva": 7198224,
+      "size": null
+    },
+    "?GetRightSlot_6dd410@@YAPEAVSlot6dd410@@XZ": {
+      "rva": 3734064,
+      "size": null
+    },
+    "?GetLeftSlot_6dd410@@YAPEAVSlot6dd410@@XZ": {
+      "rva": 3734080,
+      "size": null
+    },
+    "?GetOther_6dd410@@YAPEAVObject6dd410@@PEAVActor6dd410@@@Z": {
+      "rva": 7172240,
+      "size": null
+    },
+    "?AltSlot_6dd410@@YAPEAVSlot6dd410@@PEAVManager6dd410@@PEAVActor6dd410@@PEAVObject6dd410@@@Z": {
+      "rva": 7198496,
+      "size": null
+    },
+    "?Remove_6dd410@@YAXPEAVManager6dd410@@PEAVActor6dd410@@PEAVObject6dd410@@AEBURequest6dd410@@@Z": {
+      "rva": 7204880,
+      "size": null
+    },
+    "?Apply_6dd410@@YAXPEAVManager6dd410@@PEAVActor6dd410@@PEAVObject6dd410@@AEBURequest6dd410@@@Z": {
+      "rva": 7202240,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?Function6dd410@@YAXPEAVManager6dd410@@PEAVActor6dd410@@PEAVObject6dd410@@PEAVSlot6dd410@@@Z",
+        "rva": "0x6dd410",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?DefaultSlot_6dd410@@YAPEAVSlot6dd410@@PEAVManager6dd410@@PEAVActor6dd410@@PEAVObject6dd410@@@Z",
+        "rva": "0x6dd610",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetRightSlot_6dd410@@YAPEAVSlot6dd410@@XZ",
+        "rva": "0x38fa30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetLeftSlot_6dd410@@YAPEAVSlot6dd410@@XZ",
+        "rva": "0x38fa40",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetOther_6dd410@@YAPEAVObject6dd410@@PEAVActor6dd410@@@Z",
+        "rva": "0x6d7090",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AltSlot_6dd410@@YAPEAVSlot6dd410@@PEAVManager6dd410@@PEAVActor6dd410@@PEAVObject6dd410@@@Z",
+        "rva": "0x6dd720",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Remove_6dd410@@YAXPEAVManager6dd410@@PEAVActor6dd410@@PEAVObject6dd410@@AEBURequest6dd410@@@Z",
+        "rva": "0x6df010",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Apply_6dd410@@YAXPEAVManager6dd410@@PEAVActor6dd410@@PEAVObject6dd410@@AEBURequest6dd410@@@Z",
+        "rva": "0x6de5c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/dbb9d162ecb1fb1578d000ec26c4bdae34e50d35b7a9f92661930e7b97980d08.json",
+  "versions": [
+    {
+      "sha256": "dbb9d162ecb1fb1578d000ec26c4bdae34e50d35b7a9f92661930e7b97980d08",
+      "base": null,
+      "added": [
+        "__real@3f800000",
+        "__xmm@7fffffff7fffffff7fffffff7fffffff",
+        "?Function120e980@@YAMPEBUVector_120e980@@PEBM@Z",
+        "?g_minLength_120e980@@3MB"
+      ]
+    }
+  ]
+}

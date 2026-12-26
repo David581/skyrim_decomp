@@ -1,0 +1,213 @@
+{
+  "build": {
+    "added_flags": [
+      "/showIncludes"
+    ],
+    "claim": "Build facts are self-reported by each compile host (tools/verifier/unit_build.py build record). tools/check.py verifies only that they are present and consistent with the runs and the translation unit.",
+    "cleared_environment": [
+      "CL",
+      "EXTERNAL_INCLUDE",
+      "INCLUDE",
+      "LIB",
+      "LIBPATH",
+      "_CL_"
+    ],
+    "hosts": {
+      "mac-wine": {
+        "command_flags": [
+          "/nologo",
+          "/c",
+          "/O2",
+          "/MD",
+          "/GS-",
+          "/EHsc",
+          "/GR",
+          "/fp:precise",
+          "/Gy",
+          "/Ireconstruction",
+          "/showIncludes"
+        ],
+        "object_sha256": "9b84eafa3e5eda2c1107a32a7aed2dc1a28cb627b88e7e1028ae91d15b024126",
+        "opened_equals_closure": true,
+        "repository_files_opened": [
+          "reconstruction/bscore/BSSpinLock.h",
+          "reconstruction/bscore/BSSpinLockGuard_199fa0.h",
+          "reconstruction/skyrim/ai/combat/CombatCoverSearch_8141f0.cpp",
+          "reconstruction/skyrim/ai/combat/CombatCoverSearch_8141f0.h"
+        ]
+      }
+    }
+  },
+  "ci_confirmation": {
+    "base_sha": "dadcc48d6d1cc52e8a4490eb627cafad0ffc0b44",
+    "build_id": "sse-steam-1-7-104",
+    "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
+    "conclusion": "success",
+    "event": "pull_request",
+    "first_host": {
+      "host_id": "mac-wine",
+      "loader": "wine",
+      "machine": "maintainer-mac",
+      "os": "macos"
+    },
+    "head_sha": "114effe102b59486f3f41011986d6b835d1acd0d",
+    "host_id": "github-windows-native",
+    "job": "hash",
+    "kind": "pr-check-hash",
+    "layout_sha256": "a567370343b28567b3ab4bf79dbda4a72737cdb86335f36e13eba5366f0c2ae1",
+    "loader": "native",
+    "machine": "github-hosted-windows",
+    "map_status": "pass",
+    "normalized_sha256": "1b53f5c6b455e7b4f39bb491cb9bca04d2f5f846e98f0f2448d0bc698b624e9b",
+    "os": "windows",
+    "recipe_sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc",
+    "result": "hash-match",
+    "run_attempt": 1,
+    "run_id": 51870564248,
+    "rva": "0x8141f0",
+    "schema": 2,
+    "source_sha256": "416a86d90cdffe7a270f512643faa01ae62d28ff52b338929006dfde96a55c06",
+    "status": "pass",
+    "symbols": [
+      "?SetTarget@CombatCoverSearch_8141f0@@QEAAXAEBV?$Pointer_8141f0@VTarget_8141f0@@@@@Z"
+    ],
+    "target": {
+      "extraction": "linked-reference-inference",
+      "layout_sha256": "a567370343b28567b3ab4bf79dbda4a72737cdb86335f36e13eba5366f0c2ae1",
+      "normalized_sha256": "1b53f5c6b455e7b4f39bb491cb9bca04d2f5f846e98f0f2448d0bc698b624e9b",
+      "rva": 8471024,
+      "size": 201
+    },
+    "toolset": "MATCH",
+    "unit": "reconstruction/skyrim/ai/combat/CombatCoverSearch_8141f0.cpp",
+    "workflow": ".github/workflows/pr-check.yml"
+  },
+  "drafter_model": "claude-opus-5-5",
+  "function_id": "sse-steam-1-7-104-0x8141f0",
+  "match_record_schema": 2,
+  "notes": [
+    "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
+  ],
+  "recipe": {
+    "path": "reconstruction/recipes/msvc-19.16.27054-o2-root-includes.json",
+    "sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc"
+  },
+  "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
+  "runs": [
+    {
+      "compared_on": "mac-wine",
+      "compiled_on": "mac-wine",
+      "report": {
+        "acceptance": "not-evaluated",
+        "candidate": {
+          "code_section_sha256": "554b4666a6d6944041baaeece5ad4c88371418a65d1d17e626c6bdcc2ea5c4d7",
+          "code_sections": 2,
+          "object_sha256": "9b84eafa3e5eda2c1107a32a7aed2dc1a28cb627b88e7e1028ae91d15b024126"
+        },
+        "comparator": {
+          "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
+          "version": "0.6.1-runtime"
+        },
+        "contract_version": 2,
+        "coverage": {
+          "aliases_declared": [],
+          "code_bytes_by_reference": 8,
+          "code_bytes_exact": 193,
+          "code_bytes_total": 201,
+          "eh": {
+            "bytes": 76,
+            "handlers": {
+              "__CxxFrameHandler3": 1
+            },
+            "int_fields": 8,
+            "ref_fields": 8,
+            "structures": {
+              "funcinfo": 1,
+              "ip_to_state": 1,
+              "unwind_map_entry": 1
+            },
+            "type_names_compared": 0
+          },
+          "funclet_bytes_by_reference": 4,
+          "funclet_bytes_exact": 8,
+          "funclet_bytes_total": 12,
+          "funclet_end_evidence": {
+            "funclet-entry": 1
+          },
+          "funclet_ranges": [
+            [
+              23753340,
+              12
+            ]
+          ],
+          "funclet_sections": 1,
+          "relocations_by_type": {
+            "REL32": 3
+          },
+          "self_rva_fields": 0,
+          "unwind": "covered",
+          "unwind_bytes_exact": 12,
+          "unwind_chained_entries": 0,
+          "unwind_entries": 1
+        },
+        "detail": "all contract v2 checks passed",
+        "function": {
+          "build_id": "sse-steam-1-7-104",
+          "rva": 8471024,
+          "size": 201,
+          "symbol": "?SetTarget@CombatCoverSearch_8141f0@@QEAAXAEBV?$Pointer_8141f0@VTarget_8141f0@@@@@Z"
+        },
+        "reason": "all-checks-passed",
+        "recipe": {
+          "compiler_binary_sha256": "5d118b3d66dd574616ea5be3b74d20793a4f37a0fa067cf09c52388a8c492e7e",
+          "compiler_version": "19.16.27054 for x64 (toolset dir 14.16.27023, VS 2017 15.9.85 manifest)",
+          "flags": [
+            "/nologo",
+            "/c",
+            "/O2",
+            "/MD",
+            "/GS-",
+            "/EHsc",
+            "/GR",
+            "/fp:precise",
+            "/Gy",
+            "/Ireconstruction"
+          ],
+          "recipe_sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc"
+        },
+        "report_schema": 1,
+        "result": "pass",
+        "source": {
+          "path": "reconstruction/skyrim/ai/combat/CombatCoverSearch_8141f0.cpp",
+          "source_revision": "416a86d90cdffe7a270f512643faa01ae62d28ff52b338929006dfde96a55c06"
+        },
+        "symbol_map_sha256": "13dec2ba705cc46a4200b6025bc0aee8494095ba2f90f8881c7515c7f583e2f8",
+        "target": {
+          "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
+          "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
+        },
+        "task_id": "sse-steam-1-7-104-0x8141f0"
+      }
+    }
+  ],
+  "source": {
+    "compiled": "reconstruction/skyrim/ai/combat/CombatCoverSearch_8141f0.cpp",
+    "digest": "416a86d90cdffe7a270f512643faa01ae62d28ff52b338929006dfde96a55c06",
+    "digest_method": "tu-sha256-v2",
+    "translation_unit": [
+      "reconstruction/bscore/BSSpinLock.h",
+      "reconstruction/bscore/BSSpinLockGuard_199fa0.h",
+      "reconstruction/skyrim/ai/combat/CombatCoverSearch_8141f0.cpp",
+      "reconstruction/skyrim/ai/combat/CombatCoverSearch_8141f0.h"
+    ]
+  },
+  "submitter": "bencorbin91",
+  "symbol_map": {
+    "path": "reports/sse-steam-1-7-104/unit-symbols/13dec2ba705cc46a4200b6025bc0aee8494095ba2f90f8881c7515c7f583e2f8.json",
+    "sha256": "13dec2ba705cc46a4200b6025bc0aee8494095ba2f90f8881c7515c7f583e2f8"
+  },
+  "toolchain_pin": {
+    "path": "tools/verifier/pinned.sha256",
+    "sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf"
+  }
+}

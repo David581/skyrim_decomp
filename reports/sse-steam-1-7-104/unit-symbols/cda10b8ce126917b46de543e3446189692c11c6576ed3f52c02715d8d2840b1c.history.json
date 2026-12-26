@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/cda10b8ce126917b46de543e3446189692c11c6576ed3f52c02715d8d2840b1c.json",
+  "versions": [
+    {
+      "sha256": "cda10b8ce126917b46de543e3446189692c11c6576ed3f52c02715d8d2840b1c",
+      "base": null,
+      "added": [
+        "__imp_TlsGetValue",
+        "??$createAgent@V?$hkpSymmetricAgentLinearCast@VhkpMultiSphereTriangleAgent@@@@@@YAPEAVhkpCollisionAgent@@AEBUhkpCdBody@@0AEBUhkpCollisionInput@@PEAVhkpContactMgr@@@Z",
+        "?g_memoryRouterTlsSlot@@3IA",
+        "??_7hkpMultiSphereTriangleAgent@@6B@",
+        "?Functionc938a0@@YAXPEBUAgentVector4@@PEAM@Z",
+        "??_7?$hkpSymmetricAgentLinearCast@VhkpMultiSphereTriangleAgent@@@@6B@"
+      ]
+    }
+  ]
+}

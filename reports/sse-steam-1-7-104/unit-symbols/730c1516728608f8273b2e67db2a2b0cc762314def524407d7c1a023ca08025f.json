@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?TestCollision@NiOBBNode@@UEAA_NPEAV1@PEAVNiAVObject@@1IIHH@Z": {
+      "rva": 15985760,
+      "size": 644
+    },
+    "?FindCollisions@NiOBBNode@@UEAAHPEAV1@PEAVNiOBBRoot@@1PEAVNiAVObject@@2IIHHPEAX@Z": {
+      "rva": 15986416,
+      "size": 974
+    },
+    "?Transform@NiOBBox@@QEAAXAEBVNiTransform@@@Z": {
+      "rva": 16033296,
+      "size": null
+    },
+    "?TestIntersection@NiOBBox@@QEAAHAEBV1@@Z": {
+      "rva": 16033872,
+      "size": null
+    },
+    "?Functionf40680@@YAHPEAVNiOBBNode@@0PEAVNiOBBRoot@@1PEAVNiAVObject@@2PEAX@Z": {
+      "rva": 15992448,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?TestCollision@NiOBBNode@@UEAA_NPEAV1@PEAVNiAVObject@@1IIHH@Z",
+        "rva": "0xf3ec60",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?FindCollisions@NiOBBNode@@UEAAHPEAV1@PEAVNiOBBRoot@@1PEAVNiAVObject@@2IIHHPEAX@Z",
+        "rva": "0xf3eef0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Transform@NiOBBox@@QEAAXAEBVNiTransform@@@Z",
+        "rva": "0xf4a610",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?TestIntersection@NiOBBox@@QEAAHAEBV1@@Z",
+        "rva": "0xf4a850",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Functionf40680@@YAHPEAVNiOBBNode@@0PEAVNiOBBRoot@@1PEAVNiAVObject@@2PEAX@Z",
+        "rva": "0xf40680",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/cf78fb30583b6b7f2b176245dfbf729465a0b18e0aa499b4d602b168bf55c8a0.json",
+  "versions": [
+    {
+      "sha256": "cf78fb30583b6b7f2b176245dfbf729465a0b18e0aa499b4d602b168bf55c8a0",
+      "base": null,
+      "added": [
+        "?SetLight@BSLight_1576ad0@@UEAAXPEAVNiLight_1576ad0@@@Z",
+        "?g_object331d7f0@@3UNiRTTI_1576ad0@@B",
+        "?g_object331da58@@3UNiRTTI_1576ad0@@B"
+      ]
+    }
+  ]
+}

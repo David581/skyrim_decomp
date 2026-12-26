@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/547919c1a8cf00d5a3ea23b441384dd6f0c137d19e11a05ffc04a252844ed35b.json",
+  "versions": [
+    {
+      "sha256": "547919c1a8cf00d5a3ea23b441384dd6f0c137d19e11a05ffc04a252844ed35b",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?Function6273f0@BGSSaveLoadManager@@QEAAXXZ",
+        "?g_dataHandler219ded8@@3PEAVTESDataHandler@@EA",
+        "?FindModByFileName_14016D1B0@TESDataHandler@@QEBAPEAVTESFile@@PEBD@Z",
+        "?Op15999d0@StaticSingleton@@SAPEAVBSWin32GameDataSystemUtility@@XZ",
+        "?g_pathFormat17f6430@@3QBDB",
+        "?Format@FixedString260@@QEAAHPEBDZZ",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??_C@_00CNPNBAHC@@",
+        "??0TESFile@@QEAA@PEBD0IIPEAX@Z",
+        "?Function1cc730@TESFile@@QEAAXXZ",
+        "?SetChecked@TESFile@@QEAAX_N@Z",
+        "??1BSFixedString@@QEAA@XZ",
+        "?Free@BSTArrayHeapAllocator@@QEAAXXZ",
+        "??1FixedString260@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

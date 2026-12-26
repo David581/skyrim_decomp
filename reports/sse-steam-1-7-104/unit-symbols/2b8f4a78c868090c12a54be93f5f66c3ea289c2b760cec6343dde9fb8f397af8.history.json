@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/2b8f4a78c868090c12a54be93f5f66c3ea289c2b760cec6343dde9fb8f397af8.json",
+  "versions": [
+    {
+      "sha256": "2b8f4a78c868090c12a54be93f5f66c3ea289c2b760cec6343dde9fb8f397af8",
+      "base": null,
+      "added": [
+        "?Register@?$PackageClassSetup@VGASBitmapDataCtorFunction@@V?$BuiltinPrototype@VBitmapDataObject@@$1?g_functions1a32240@@3QBUNameFunction@@B@@$0FEA@@@SA?AUFunctionRef@@PEAVGASGlobalContext@@@Z",
+        "?Functiondacae0@@YAXXZ",
+        "??0GASCFunctionObject@@QEAA@PEAVGASStringContext@@P6AXXZ@Z",
+        "??_7GASBitmapDataCtorFunction@@6BCollectedBase@@@",
+        "??_7GASBitmapDataCtorFunction@@6BGASObjectInterface@@@",
+        "?g_functions1a32220@@3QBUNameFunction@@B",
+        "?AddConstMembersd1d920@@YAXPEAVGASObjectInterface@@PEAVGASStringContext@@PEBUNameFunction@@UMemberFlags@@@Z",
+        "?FindPrototyped27de0@GASGlobalContext@@QEAAPEAVGASObject@@H@Z",
+        "??0GASObject@@QEAA@PEAVGASStringContext@@@Z",
+        "??_7BitmapDataObject@@6BCollectedBase@@@",
+        "??_7BitmapDataObject@@6BGASObjectInterface@@@",
+        "??1GASValue@@QEAA@XZ",
+        "?ReleaseNodecf6c80@CollectedBase@@QEAAXXZ",
+        "??_7?$ScriptPrototype@VBitmapDataObject@@@@6BCollectedBase@@@",
+        "??_7?$ScriptPrototype@VBitmapDataObject@@@@6BGASObjectInterface@@@",
+        "??_7?$ScriptPrototype@VBitmapDataObject@@@@6B@",
+        "?Attachd13210@GASPrototypeBase@@QEAAXPEAVGASObject@@PEAVGASStringContext@@AEBUFunctionRef@@@Z",
+        "??_7?$BuiltinPrototype@VBitmapDataObject@@$1?g_functions1a32240@@3QBUNameFunction@@B@@6BCollectedBase@@@",
+        "?g_functions1a32240@@3QBUNameFunction@@B",
+        "??_7?$BuiltinPrototype@VBitmapDataObject@@$1?g_functions1a32240@@3QBUNameFunction@@B@@6BGASObjectInterface@@@",
+        "??_7?$BuiltinPrototype@VBitmapDataObject@@$1?g_functions1a32240@@3QBUNameFunction@@B@@6B@",
+        "?AddFunctionsd13360@GASPrototypeBase@@QEAAXPEAVGASObject@@PEAVGASStringContext@@PEBUNameFunction@@AEBUMemberFlags@@@Z",
+        "?Insertd1bc20@PrototypeTable@@AEAAXPEAXAEBUEntry@1@_K@Z",
+        "??0GASValue@@QEAA@AEBUFunctionRef@@@Z"
+      ]
+    }
+  ]
+}

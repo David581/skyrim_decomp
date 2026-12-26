@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/0da66ab330073656e15f57a41084e30a33c507c63ee6c14aff22f8115b3311bd.json",
+  "versions": [
+    {
+      "sha256": "0da66ab330073656e15f57a41084e30a33c507c63ee6c14aff22f8115b3311bd",
+      "base": null,
+      "added": [
+        "??0hkReferencedObjectLock@@QEAA@XZ",
+        "??_7hkReferencedObjectLock@@6B@",
+        "??0hkCriticalSection@@QEAA@H@Z",
+        "?enableChecks@hkMultiThreadCheck@@QEAAIXZ"
+      ]
+    }
+  ]
+}

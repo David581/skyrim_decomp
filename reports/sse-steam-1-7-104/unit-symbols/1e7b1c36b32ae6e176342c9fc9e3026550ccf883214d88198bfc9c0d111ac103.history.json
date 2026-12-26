@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/1e7b1c36b32ae6e176342c9fc9e3026550ccf883214d88198bfc9c0d111ac103.json",
+  "versions": [
+    {
+      "sha256": "1e7b1c36b32ae6e176342c9fc9e3026550ccf883214d88198bfc9c0d111ac103",
+      "base": null,
+      "added": [
+        "?FreeFunction_ddd9e0@@YAPEAVGASObject@@PEAVGASEnvironment@@AEBUFilter@GFxPlaceObjectUnpackedData@@@Z",
+        "?MakeObjectd2c5e0@GASEnvironment@@QEAAPEAVGASObject@@PEAV2@AEBUGASString@@HH@Z"
+      ]
+    }
+  ]
+}

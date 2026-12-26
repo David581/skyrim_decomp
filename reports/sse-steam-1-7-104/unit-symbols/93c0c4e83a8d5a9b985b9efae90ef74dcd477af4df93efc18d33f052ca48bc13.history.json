@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/93c0c4e83a8d5a9b985b9efae90ef74dcd477af4df93efc18d33f052ca48bc13.json",
+  "versions": [
+    {
+      "sha256": "93c0c4e83a8d5a9b985b9efae90ef74dcd477af4df93efc18d33f052ca48bc13",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?Function7d9cd0@@YA_NPEAVTarget_7d9cd0@@PEAVSource_7d9cd0@@PEAVRequest_7d9cd0@@@Z",
+        "_Init_thread_epoch",
+        "?$TSS0@?1??DefaultName_7d9cd0@@YAAEBVText_7d9cd0@@XZ@4HA",
+        "?text@?1??DefaultName_7d9cd0@@YAAEBVText_7d9cd0@@XZ@4V2@B",
+        "??0TextEntry_7d9cd0@@QEAA@AEBV0@@Z",
+        "?FindName_7d9cd0@@YA_NPEAVTarget_7d9cd0@@PEAVSource_7d9cd0@@AEAVText_7d9cd0@@@Z",
+        "?ApplyName_7d9cd0@@YA_NPEAVTarget_7d9cd0@@AEBVText_7d9cd0@@PEAVRequest_7d9cd0@@@Z",
+        "??1TextEntry_7d9cd0@@QEAA@XZ",
+        "_Init_thread_header",
+        "?g_defaultName_1b58020@@3QBDB",
+        "??0TextEntry_7d9cd0@@QEAA@PEBD@Z",
+        "??__Ftext@?1??DefaultName_7d9cd0@@YAAEBVText_7d9cd0@@XZ@YAXXZ",
+        "atexit",
+        "_Init_thread_footer",
+        "??1Text_7d9cd0@@QEAA@XZ",
+        "_Init_thread_abort"
+      ]
+    }
+  ]
+}

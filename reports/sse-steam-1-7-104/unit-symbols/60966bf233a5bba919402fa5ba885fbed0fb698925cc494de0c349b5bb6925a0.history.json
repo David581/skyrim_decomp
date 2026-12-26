@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/60966bf233a5bba919402fa5ba885fbed0fb698925cc494de0c349b5bb6925a0.json",
+  "versions": [
+    {
+      "sha256": "60966bf233a5bba919402fa5ba885fbed0fb698925cc494de0c349b5bb6925a0",
+      "base": null,
+      "added": [
+        "?Function1531820@VolumetricLightingDescriptor_1531820@@QEAAXPEAX@Z",
+        "?Function1531b30@VolumetricLightingDescriptor@@QEAAXPEAX@Z",
+        "?g_obj33346b8@@3URenderResource@@A",
+        "?g_renderer3331f40@@3URenderMgr3331F40@@A",
+        "?Function100f6e0@RenderMgr3331F40@@QEAAXHPEAX@Z",
+        "?g_obj33346d8@@3URenderResource@@A",
+        "?Function100f8b0@RenderMgr3331F40@@QEAAXHH@Z",
+        "?Function100f850@RenderMgr3331F40@@QEAAXHHH@Z",
+        "?Function100f760@RenderMgr3331F40@@QEAAXHPEAX@Z",
+        "?Function100f7a0@RenderMgr3331F40@@QEAAXHPEAX@Z",
+        "?g_constants3435db0@@3UVolumetricLightingConstants@@A",
+        "?Function1010570@RenderMgr3331F40@@QEAAXPEAXH@Z",
+        "?Function100f720@RenderMgr3331F40@@QEAAXHH@Z",
+        "?Function100f660@RenderMgr3331F40@@QEAAXHH@Z"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?FreeLine@GFxTextLineAllocator@@QEAAXPEAUGFxTextLine@@@Z": {
+      "rva": 14888896,
+      "size": 165
+    },
+    "?ReleaseFormats@GFxTextLineAllocator@@SAXPEAUGFxTextLineGlyph@@IPEAX@Z": {
+      "rva": 14890720,
+      "size": null
+    },
+    "?g_globalHeap@@3PEAVGMemoryHeap@@EA": {
+      "rva": 52910816,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?FreeLine@GFxTextLineAllocator@@QEAAXPEAUGFxTextLine@@@Z",
+        "rva": "0xe32fc0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ReleaseFormats@GFxTextLineAllocator@@SAXPEAUGFxTextLineGlyph@@IPEAX@Z",
+        "rva": "0xe336e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_globalHeap@@3PEAVGMemoryHeap@@EA",
+        "rva": "0x3275ae0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

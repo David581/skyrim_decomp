@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/2844d4e20e673a9e0b4dc2f1905993b6551b6599c28926c639a5fa24477402b8.json",
+  "versions": [
+    {
+      "sha256": "2844d4e20e673a9e0b4dc2f1905993b6551b6599c28926c639a5fa24477402b8",
+      "base": null,
+      "added": [
+        "?StopInstance@Sound@papyrus@@SAXPEAVVM@@IPEAUStaticFunctionTag@@I@Z",
+        "?SetInstanceVolume@Sound@papyrus@@SAXPEAVVM@@IPEAUStaticFunctionTag@@IM@Z",
+        "?Stop@BSSoundHandle@@QEAA_NXZ",
+        "?kText19b1448@@3QBDB",
+        "?SetVolume@BSSoundHandle@@QEAA_NM@Z",
+        "?kText19b1478@@3QBDB"
+      ]
+    }
+  ]
+}

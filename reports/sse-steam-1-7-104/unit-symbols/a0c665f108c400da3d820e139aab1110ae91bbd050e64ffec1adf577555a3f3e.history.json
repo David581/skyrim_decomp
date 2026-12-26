@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/a0c665f108c400da3d820e139aab1110ae91bbd050e64ffec1adf577555a3f3e.json",
+  "versions": [
+    {
+      "sha256": "a0c665f108c400da3d820e139aab1110ae91bbd050e64ffec1adf577555a3f3e",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__GSHandlerCheck_EH",
+        "__std_terminate",
+        "??$allocate_shared@VSocketPart145fec0@@U?$ContainerAllocator_126cb90@VSocketPart145fec0@@@@AEAVWebSocketJob1463b30@@PEAXUSocketReply145fec0@@@std@@YA?AV?$shared_ptr@VSocketPart145fec0@@@0@AEBU?$ContainerAllocator_126cb90@VSocketPart145fec0@@@@AEAVWebSocketJob1463b30@@$$QEAPEAX$$QEAUSocketReply145fec0@@@Z",
+        "??$allocate_shared@VSocketPart14600a0@@U?$ContainerAllocator_126cb90@VSocketPart14600a0@@@@AEAVWebSocketJob1463b30@@PEAXUSocketReply14600a0@@@std@@YA?AV?$shared_ptr@VSocketPart14600a0@@@0@AEBU?$ContainerAllocator_126cb90@VSocketPart14600a0@@@@AEAVWebSocketJob1463b30@@$$QEAPEAX$$QEAUSocketReply14600a0@@@Z",
+        "__security_cookie",
+        "?g_allocator3356368@@3UAllocator3356368@@A",
+        "??_7?$_Ref_count_obj_alloc@VSocketPart145fec0@@U?$ContainerAllocator_126cb90@VSocketPart145fec0@@@@@std@@6B@",
+        "??_7?$CopyableCallable@USocketReply145fec0@@@?$FunctionImpl@UCopyable@attrib@detail@bnet_std@@$$A6AX$$QEAU?$CallbackParams@Uvoid_t@bnet_std@@V?$InlineReplyText@$0CAA@@bnet@@@bnet@@@Z@detail@bnet_std@@6B@",
+        "?Destroy@SocketReply145fec0@@SAXPEAVICopyableCallable@?$FunctionImpl@UCopyable@attrib@detail@bnet_std@@$$A6AX$$QEAU?$CallbackParams@Uvoid_t@bnet_std@@V?$InlineReplyText@$0CAA@@bnet@@@bnet@@@Z@detail@bnet_std@@@Z",
+        "??_7SocketCallback145fec0@@6B@",
+        "??_7SocketInterface145fec0@@6B@",
+        "??_7?$InstanceCounted@UCounted3356640@@@@6B@",
+        "?live@?$InstanceCounted@UCounted3356640@@@@2VInstanceCounter@@A",
+        "??_7SocketPart145fec0@@6BSocketInterface145fec0@@@",
+        "??_7SocketPart145fec0@@6B?$InstanceCounted@UCounted3356640@@@@@",
+        "??0Socket1481210@@QEAA@AEAVTaskOwner1382d60@@AEBQEAXAEBV?$Callback@Uvoid_t@bnet_std@@V?$InlineReplyText@$0CAA@@bnet@@@bnet@@@Z",
+        "?gGlobalAllocFn@@3P6APEAX_K@ZEA",
+        "?gGlobalFreeFn@@3P6AXPEAX@ZEA",
+        "__security_check_cookie",
+        "?deallocate@?$_Normal_allocator_traits@U?$ContainerAllocator_126cb90@V?$_Ref_count_obj_alloc@VSocketPart145fec0@@U?$ContainerAllocator_126cb90@VSocketPart145fec0@@@@@std@@@@@std@@SAXAEAU?$ContainerAllocator_126cb90@V?$_Ref_count_obj_alloc@VSocketPart145fec0@@U?$ContainerAllocator_126cb90@VSocketPart145fec0@@@@@std@@@@PEAV?$_Ref_count_obj_alloc@VSocketPart145fec0@@U?$ContainerAllocator_126cb90@VSocketPart145fec0@@@@@2@_K@Z",
+        "_CxxThrowException",
+        "??1SocketCallback145fec0@@UEAA@XZ",
+        "??1SocketInterface145fec0@@UEAA@XZ",
+        "??1?$InstanceCounted@UCounted3356640@@@@UEAA@XZ",
+        "??_7?$_Ref_count_obj_alloc@VSocketPart14600a0@@U?$ContainerAllocator_126cb90@VSocketPart14600a0@@@@@std@@6B@",
+        "??_7?$CopyableCallable@USocketReply14600a0@@@?$FunctionImpl@UCopyable@attrib@detail@bnet_std@@$$A6AX$$QEAU?$CallbackParams@Uvoid_t@bnet_std@@V?$InlineReplyText@$0CAA@@bnet@@@bnet@@@Z@detail@bnet_std@@6B@",
+        "?Destroy@SocketReply14600a0@@SAXPEAVICopyableCallable@?$FunctionImpl@UCopyable@attrib@detail@bnet_std@@$$A6AX$$QEAU?$CallbackParams@Uvoid_t@bnet_std@@V?$InlineReplyText@$0CAA@@bnet@@@bnet@@@Z@detail@bnet_std@@@Z",
+        "??_7?$InstanceCounted@UCounted3351410@@@@6B@",
+        "?live@?$InstanceCounted@UCounted3351410@@@@2VInstanceCounter@@A",
+        "??_7SocketPart14600a0@@6BSocketInterface145fec0@@@",
+        "??_7SocketPart14600a0@@6B?$InstanceCounted@UCounted3351410@@@@@",
+        "??0Socket14795f0@@QEAA@AEAVTaskOwner1382d60@@AEBQEAXAEBV?$Callback@Uvoid_t@bnet_std@@V?$InlineReplyText@$0CAA@@bnet@@@bnet@@@Z",
+        "?deallocate@?$_Normal_allocator_traits@U?$ContainerAllocator_126cb90@V?$_Ref_count_obj_alloc@VSocketPart14600a0@@U?$ContainerAllocator_126cb90@VSocketPart14600a0@@@@@std@@@@@std@@SAXAEAU?$ContainerAllocator_126cb90@V?$_Ref_count_obj_alloc@VSocketPart14600a0@@U?$ContainerAllocator_126cb90@VSocketPart14600a0@@@@@std@@@@PEAV?$_Ref_count_obj_alloc@VSocketPart14600a0@@U?$ContainerAllocator_126cb90@VSocketPart14600a0@@@@@2@_K@Z",
+        "??1?$InstanceCounted@UCounted3351410@@@@UEAA@XZ"
+      ]
+    }
+  ]
+}

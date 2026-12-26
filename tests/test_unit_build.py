@@ -8,10 +8,12 @@ import hashlib
 import json
 import os
 from pathlib import Path
+import posixpath
 import shutil
 import subprocess
 import sys
 import tempfile
+import types
 import unittest
 from unittest import mock
 
@@ -54,6 +56,20 @@ def sha(path):
 
 
 class Pure(unittest.TestCase):
+    def test_an_interrupted_comparison_does_not_supply_a_verdict(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            folder = Path(tmp)
+            args = ROOT, folder, folder / 'candidate.obj', folder / 'image', folder / 'diagnostics.json'
+            with mock.patch('verify_function.run', side_effect=KeyboardInterrupt), \
+                    mock.patch.object(subprocess, 'run') as cli:
+                with self.assertRaises(KeyboardInterrupt):
+                    ub.verify_built(*args)
+                cli.assert_not_called()
+            with mock.patch('verify_function.run', side_effect=OSError(28, 'No space left on device')), \
+                    mock.patch.object(subprocess, 'run', return_value=subprocess.CompletedProcess([], 2, '', 'error')) as cli:
+                self.assertEqual(ub.verify_built(*args), (2, 'error'))
+                self.assertIn(str(ROOT / 'tools/verifier/verify_function.py'), cli.call_args.args[0])
+
     def test_clean_env_removes_search_and_flag_variables(self):
         env = ub.clean_env({'PATH': '/bin', 'INCLUDE': 'x', 'CL': '/Ox', '_CL_': '/FIx.h', 'LIB': 'y',
                             'LIBPATH': 'z', 'EXTERNAL_INCLUDE': 'w', 'HOME': '/h'})
@@ -137,6 +153,26 @@ class Pure(unittest.TestCase):
         paths = [r'reconstruction\a\b.h', r'reconstruction\a\c.h', r'..\repo2\b.h']
         self.assertEqual(ub.fold_case_includes(paths, '/w/repo', ['reconstruction/a/B.h'], []),
                          (['reconstruction/a/B.h'], paths[1:]))
+
+    def test_lower_case_toolchain_paths_count_only_when_they_open_that_file(self):
+        exact = '/Users/A/MSVC/Windows Kits/10/Include/um/DirectXMathConvert.inl'
+        # What Wine prints for a header included by its neighbour: the folder in lower case.
+        printed = 'z:' + (posixpath.dirname(exact).lower() + '/DirectXMathConvert.inl').replace('/', '\\')
+        strangers = ['/users/a/msvc-other/x.h', '/users/a/msvc/../secret.h', 'c:\\users\\a\\msvc\\x.h',
+                     posixpath.dirname(exact).lower() + '/Missing.h']
+
+        def insensitive(a, b):  # a volume that ignores case, as macOS has by default
+            if a.lower() != exact.lower():
+                raise FileNotFoundError(a)
+            return a.lower() == b.lower()
+
+        def fold(opened, samefile):
+            paths = types.SimpleNamespace(join=posixpath.join, realpath=posixpath.normpath, samefile=samefile)
+            with mock.patch.object(ub, 'os', types.SimpleNamespace(path=paths)):
+                return ub.fold_case_toolchain(opened, '/Users/A/repo', '/Users/A/MSVC')
+        self.assertEqual(fold([printed, *strangers], insensitive), (1, strangers))
+        # The path has to open the toolchain's file: a name that only folds to one is still outside.
+        self.assertEqual(fold([printed], lambda a, b: False), (0, [printed]))
 
     def test_closure_difference_both_directions(self):
         closure = ['reconstruction/a/B.cpp', 'reconstruction/a/B.h']

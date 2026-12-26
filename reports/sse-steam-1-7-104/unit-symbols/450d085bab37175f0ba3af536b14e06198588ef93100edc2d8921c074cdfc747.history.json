@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/450d085bab37175f0ba3af536b14e06198588ef93100edc2d8921c074cdfc747.json",
+  "versions": [
+    {
+      "sha256": "450d085bab37175f0ba3af536b14e06198588ef93100edc2d8921c074cdfc747",
+      "base": null,
+      "added": [
+        "__imp_TlsGetValue",
+        "?Functionb87570@@YAXPEAVhkpConstraintInstance@@AEAVhkpConstraintOwner@@@Z",
+        "?g_hkMonitorStreamTlsIndex@@3IA",
+        "?g_timerName19f64e8@@3QBDB",
+        "?Functionb830f0@@YAXPEAVhkpConstraintInstance@@AEAVhkpConstraintOwner@@W4AtomType@hkpConstraintAtom@@@Z",
+        "?g_timerEnd@@3QBDB"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/b76940218de9996f238b020fabc7a547a612bef2ebd27ecb36ed0b6a4241736a.json",
+  "versions": [
+    {
+      "sha256": "b76940218de9996f238b020fabc7a547a612bef2ebd27ecb36ed0b6a4241736a",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "??0PlayerCamera@@QEAA@XZ",
+        "?ToggleFreeCameraMode@PlayerCamera@@QEAAX_N@Z",
+        "??0TESCamera@@QEAA@XZ",
+        "?liveInstance@?$BSTSingletonSDM@VPlayerCamera@@@@2PEAVPlayerCamera@@EA",
+        "??_7PlayerCamera@@6B@",
+        "?kNullHandle@@3IA",
+        "??0BSTArrayBase@@QEAA@XZ",
+        "??1?$BSTSmartPointer@VTESCameraState@@@@QEAA@XZ",
+        "??0?$BSTSmartPointer@VTESCameraState@@@@QEAA@XZ",
+        "??_L@YAXPEAX_K1P6AX0@Z2@Z",
+        "?g_worldFOV20cf9e0@@3MB",
+        "?g_firstPersonFOV20cf9f8@@3MB",
+        "?g_autoVanityMode20ba3f0@@3_NA",
+        "?InitializeCameraShakeMesh@@YAXXZ",
+        "??1TESCamera@@UEAA@XZ",
+        "??1?$BSTSingletonSDM@VPlayerCamera@@@@QEAA@XZ",
+        "??1?$BSTSmallArray@PEAVTESCameraState@@$0N@@@QEAA@XZ",
+        "??_M@YAXPEAX_K1P6AX0@Z@Z",
+        "??1?$NiPointer@VbhkRigidBody@@@@QEAA@XZ",
+        "?Replace8fc200@?$BSTSmallArray@PEAVTESCameraState@@$0N@@@QEAAXPEAVTESCameraState@@@Z",
+        "?Push8fc730@?$BSTSmallArray@PEAVTESCameraState@@$0N@@@QEAAXPEAPEAVTESCameraState@@@Z",
+        "?SetState@TESCamera@@QEAAXPEAVTESCameraState@@@Z",
+        "?SetRotationFromMatrix@FreeCameraState@@QEAAXPEAUOrientation8f60c0@@@Z",
+        "?PopParentCameraState@PlayerCamera@@QEAAPEAVTESCameraState@@XZ",
+        "?singleton@Main@@2PEAV1@EA"
+      ]
+    }
+  ]
+}

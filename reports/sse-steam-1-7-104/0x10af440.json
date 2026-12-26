@@ -1,0 +1,261 @@
+{
+  "build": {
+    "added_flags": [
+      "/showIncludes"
+    ],
+    "claim": "Build facts are self-reported by each compile host (tools/verifier/unit_build.py build record). tools/check.py verifies only that they are present and consistent with the runs and the translation unit.",
+    "cleared_environment": [
+      "CL",
+      "EXTERNAL_INCLUDE",
+      "INCLUDE",
+      "LIB",
+      "LIBPATH",
+      "_CL_"
+    ],
+    "hosts": {
+      "mac-wine": {
+        "command_flags": [
+          "/nologo",
+          "/c",
+          "/O2",
+          "/MD",
+          "/GS-",
+          "/EHsc",
+          "/GR",
+          "/fp:precise",
+          "/Gy",
+          "/showIncludes"
+        ],
+        "object_sha256": "674482b9b45a1403250c8813d5f45990b23a00b55f53849db539969e5970bbc5",
+        "opened_equals_closure": true,
+        "repository_files_opened": [
+          "reconstruction/bscore/AutoMemContext.h",
+          "reconstruction/bscore/BSTArray.h",
+          "reconstruction/bscore/MemoryManager.h",
+          "reconstruction/bshavok/BhkConvexShape_1083d00.h",
+          "reconstruction/bshavok/CinfoTransform.h",
+          "reconstruction/bshavok/Unlock1082fb0.h",
+          "reconstruction/bshavok/bhkCapsuleShape_1088490.h",
+          "reconstruction/bshavok/bhkConvexVerticesShape_10ae460.h",
+          "reconstruction/bshavok/bhkConvexVerticesShape_10af440.cpp",
+          "reconstruction/bshavok/bhkConvexVerticesShape_10af440.h",
+          "reconstruction/bshavok/bhkRigidBody.h",
+          "reconstruction/bshavok/bhkRigidBody_10568d0.h",
+          "reconstruction/bshavok/bhkShapeCinfo.h",
+          "reconstruction/bshavok/hkAabb.h",
+          "reconstruction/bshavok/hkArray.h",
+          "reconstruction/bshavok/hkArrayUtil.h",
+          "reconstruction/bshavok/hkContainerHeapAllocator.h",
+          "reconstruction/bshavok/hkMemoryAllocator_aaa830.h",
+          "reconstruction/bshavok/hkReferencedObject.h",
+          "reconstruction/bshavok/hkVector4.h",
+          "reconstruction/bshavok/hkpWorldObject_b5dc00.h",
+          "reconstruction/gamebryo/nimain/NiObject.h",
+          "reconstruction/leaves/VectorTransforms.h",
+          "reconstruction/unmapped/support/NiPointer.h"
+        ]
+      }
+    }
+  },
+  "ci_confirmation": {
+    "base_sha": "c7c9780d3b1ffddc681a60883e469e205f1b19be",
+    "build_id": "sse-steam-1-7-104",
+    "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
+    "conclusion": "success",
+    "event": "pull_request",
+    "first_host": {
+      "host_id": "mac-wine",
+      "loader": "wine",
+      "machine": "maintainer-mac",
+      "os": "macos"
+    },
+    "head_sha": "c1a4f13bec34a4c74113f990ed92611199b5604f",
+    "host_id": "github-windows-native",
+    "job": "hash",
+    "kind": "pr-check-hash",
+    "layout_sha256": "52b0bb08a11fb7aae1fe58d837d487c9ddcae57c1aa902680182ad4cdf0e241b",
+    "loader": "native",
+    "machine": "github-hosted-windows",
+    "map_status": "pass",
+    "normalized_sha256": "682996dc0c8c70686a323d24d54ef28b5bd33a0fb04de331f1defc18d998bf71",
+    "os": "windows",
+    "recipe_sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838",
+    "result": "hash-match",
+    "run_attempt": 1,
+    "run_id": 51875743546,
+    "rva": "0x10af440",
+    "schema": 2,
+    "source_sha256": "319f2fb72ecad3751afa23bc6a3e84cc05d87bc3eae4098f1e23ae79c3fd487f",
+    "status": "pass",
+    "symbols": [
+      "??0bhkConvexVerticesShape_10af440@@QEAA@PEAUbhkConvexVerticesShapeCinfo@@@Z"
+    ],
+    "target": {
+      "extraction": "linked-reference-inference",
+      "layout_sha256": "52b0bb08a11fb7aae1fe58d837d487c9ddcae57c1aa902680182ad4cdf0e241b",
+      "normalized_sha256": "682996dc0c8c70686a323d24d54ef28b5bd33a0fb04de331f1defc18d998bf71",
+      "rva": 17495104,
+      "size": 316
+    },
+    "toolset": "MATCH",
+    "unit": "reconstruction/bshavok/bhkConvexVerticesShape_10af440.cpp",
+    "workflow": ".github/workflows/pr-check.yml"
+  },
+  "drafter_model": "claude-opus-5-6",
+  "function_id": "sse-steam-1-7-104-0x10af440",
+  "match_record_schema": 2,
+  "notes": [
+    "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
+  ],
+  "recipe": {
+    "path": "reconstruction/recipes/msvc-19.16.27054-o2.json",
+    "sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838"
+  },
+  "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
+  "runs": [
+    {
+      "compared_on": "mac-wine",
+      "compiled_on": "mac-wine",
+      "report": {
+        "acceptance": "not-evaluated",
+        "candidate": {
+          "code_section_sha256": "9ae32c2de5295ffd25c2448449a8c813842ee8c53706543ebd11dc9051f8245f",
+          "code_sections": 4,
+          "object_sha256": "674482b9b45a1403250c8813d5f45990b23a00b55f53849db539969e5970bbc5"
+        },
+        "comparator": {
+          "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
+          "version": "0.6.1-runtime"
+        },
+        "contract_version": 2,
+        "coverage": {
+          "aliases_declared": [],
+          "code_bytes_by_reference": 60,
+          "code_bytes_exact": 256,
+          "code_bytes_total": 316,
+          "eh": {
+            "bytes": 140,
+            "handlers": {
+              "__CxxFrameHandler3": 1
+            },
+            "int_fields": 14,
+            "ref_fields": 14,
+            "structures": {
+              "funcinfo": 1,
+              "ip_to_state": 5,
+              "unwind_map_entry": 3
+            },
+            "type_names_compared": 0
+          },
+          "funclet_bytes_by_reference": 12,
+          "funclet_bytes_exact": 44,
+          "funclet_bytes_total": 56,
+          "funclet_end_evidence": {
+            "int3-padding": 2,
+            "pdata-end": 1
+          },
+          "funclet_ranges": [
+            [
+              24081808,
+              12
+            ],
+            [
+              24081824,
+              12
+            ],
+            [
+              24081840,
+              32
+            ]
+          ],
+          "funclet_sections": 3,
+          "relocations_by_type": {
+            "REL32": 17,
+            "SECREL": 1
+          },
+          "self_rva_fields": 0,
+          "unwind": "covered",
+          "unwind_bytes_exact": 28,
+          "unwind_chained_entries": 0,
+          "unwind_entries": 2
+        },
+        "detail": "all contract v2 checks passed",
+        "function": {
+          "build_id": "sse-steam-1-7-104",
+          "rva": 17495104,
+          "size": 316,
+          "symbol": "??0bhkConvexVerticesShape_10af440@@QEAA@PEAUbhkConvexVerticesShapeCinfo@@@Z"
+        },
+        "reason": "all-checks-passed",
+        "recipe": {
+          "compiler_binary_sha256": "5d118b3d66dd574616ea5be3b74d20793a4f37a0fa067cf09c52388a8c492e7e",
+          "compiler_version": "19.16.27054 for x64 (toolset dir 14.16.27023, VS 2017 15.9.85 manifest)",
+          "flags": [
+            "/nologo",
+            "/c",
+            "/O2",
+            "/MD",
+            "/GS-",
+            "/EHsc",
+            "/GR",
+            "/fp:precise",
+            "/Gy"
+          ],
+          "recipe_sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838"
+        },
+        "report_schema": 1,
+        "result": "pass",
+        "source": {
+          "path": "reconstruction/bshavok/bhkConvexVerticesShape_10af440.cpp",
+          "source_revision": "319f2fb72ecad3751afa23bc6a3e84cc05d87bc3eae4098f1e23ae79c3fd487f"
+        },
+        "symbol_map_sha256": "8c04de5e9a3d49befc9a8830aa1d043df8351c421352b37a20c6c42ebff5bb68",
+        "target": {
+          "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
+          "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
+        },
+        "task_id": "sse-steam-1-7-104-0x10af440"
+      }
+    }
+  ],
+  "source": {
+    "compiled": "reconstruction/bshavok/bhkConvexVerticesShape_10af440.cpp",
+    "digest": "319f2fb72ecad3751afa23bc6a3e84cc05d87bc3eae4098f1e23ae79c3fd487f",
+    "digest_method": "tu-sha256-v2",
+    "translation_unit": [
+      "reconstruction/bscore/AutoMemContext.h",
+      "reconstruction/bscore/BSTArray.h",
+      "reconstruction/bscore/MemoryManager.h",
+      "reconstruction/bshavok/BhkConvexShape_1083d00.h",
+      "reconstruction/bshavok/CinfoTransform.h",
+      "reconstruction/bshavok/Unlock1082fb0.h",
+      "reconstruction/bshavok/bhkCapsuleShape_1088490.h",
+      "reconstruction/bshavok/bhkConvexVerticesShape_10ae460.h",
+      "reconstruction/bshavok/bhkConvexVerticesShape_10af440.cpp",
+      "reconstruction/bshavok/bhkConvexVerticesShape_10af440.h",
+      "reconstruction/bshavok/bhkRigidBody.h",
+      "reconstruction/bshavok/bhkRigidBody_10568d0.h",
+      "reconstruction/bshavok/bhkShapeCinfo.h",
+      "reconstruction/bshavok/hkAabb.h",
+      "reconstruction/bshavok/hkArray.h",
+      "reconstruction/bshavok/hkArrayUtil.h",
+      "reconstruction/bshavok/hkContainerHeapAllocator.h",
+      "reconstruction/bshavok/hkMemoryAllocator_aaa830.h",
+      "reconstruction/bshavok/hkReferencedObject.h",
+      "reconstruction/bshavok/hkVector4.h",
+      "reconstruction/bshavok/hkpWorldObject_b5dc00.h",
+      "reconstruction/gamebryo/nimain/NiObject.h",
+      "reconstruction/leaves/VectorTransforms.h",
+      "reconstruction/unmapped/support/NiPointer.h"
+    ]
+  },
+  "submitter": "computergiraffics",
+  "symbol_map": {
+    "path": "reports/sse-steam-1-7-104/unit-symbols/8c04de5e9a3d49befc9a8830aa1d043df8351c421352b37a20c6c42ebff5bb68.json",
+    "sha256": "8c04de5e9a3d49befc9a8830aa1d043df8351c421352b37a20c6c42ebff5bb68"
+  },
+  "toolchain_pin": {
+    "path": "tools/verifier/pinned.sha256",
+    "sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf"
+  }
+}

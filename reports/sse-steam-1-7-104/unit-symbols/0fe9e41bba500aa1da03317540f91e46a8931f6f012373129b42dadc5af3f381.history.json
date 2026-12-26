@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/0fe9e41bba500aa1da03317540f91e46a8931f6f012373129b42dadc5af3f381.json",
+  "versions": [
+    {
+      "sha256": "0fe9e41bba500aa1da03317540f91e46a8931f6f012373129b42dadc5af3f381",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?Function625a10@BGSSaveLoadManager@@QEAAXPEAVBGSSaveLoadFileEntry@@@Z",
+        "??1BGSSaveLoadFileEntry@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??0BGSSaveLoadFileEntry@@QEAA@PEBDH@Z",
+        "??0Request@saveload@bgs@@QEAA@II@Z",
+        "??_7LoadEntryRequest@saveload@bgs@@6B@",
+        "?sub_14058C2E0@Thread@BGSSaveLoadManager@@QEAAXPEAV?$BSTSmartPointer@VRequest@saveload@bgs@@@@@Z",
+        "??1?$BSTSmartPointer@VRequest@saveload@bgs@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/598ee7742855b234dd6dbd8a722348537f36d40279b1c7581d20d40cf95bba03.json",
+  "versions": [
+    {
+      "sha256": "598ee7742855b234dd6dbd8a722348537f36d40279b1c7581d20d40cf95bba03",
+      "base": null,
+      "added": [
+        "__real@7f7fffff",
+        "__real@3c8efa35",
+        "__xmm@7fffffff7fffffff7fffffff7fffffff",
+        "__real@3f800000",
+        "?DampenTurn@PlayerControls_7b06a0@@QEAAXXZ",
+        "?Update_7aeba0@PlayerControls_7b06a0@@QEAAXPEAM@Z",
+        "?g_unk_3230778@@3PEAXEA",
+        "?Reader_74a350@@YAMPEAX@Z",
+        "?g_unk_31a5478@@3PEAUCamera_7b06a0@@EA",
+        "?g_unk_20b8670@@3MA",
+        "?g_unk_20b8688@@3MA",
+        "?g_unk_20b86a0@@3MA",
+        "?g_unk_20b86b8@@3MA",
+        "?g_unk_20b86d0@@3MA"
+      ]
+    }
+  ]
+}

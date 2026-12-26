@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/04eeb050165ad8e4b92d97e121e7022c81594faa16ccb0d2404f960ae63a310f.json",
+  "versions": [
+    {
+      "sha256": "04eeb050165ad8e4b92d97e121e7022c81594faa16ccb0d2404f960ae63a310f",
+      "base": null,
+      "added": [
+        "__ImageBase",
+        "?Function757dc0@PlayerCharacter@@QEAA_NPEAVInventoryEntryData@@@Z",
+        "?Function228e90@InventoryEntryData@@QEAA_NXZ",
+        "?Function1647c0@ExtraDataList@@QEAA_NXZ"
+      ]
+    }
+  ]
+}

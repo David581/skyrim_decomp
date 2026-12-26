@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/0d982ac3effab20e08992618c22ad95b9bd3d9e5abbd0580ccb13aab7a333d84.json",
+  "versions": [
+    {
+      "sha256": "0d982ac3effab20e08992618c22ad95b9bd3d9e5abbd0580ccb13aab7a333d84",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "??$allocate_shared@VPortEntry1417c50@@U?$HookAllocator1417c50@VPortEntry1417c50@@@@AEBV?$shared_ptr@UPeer1417c50@@@std@@AEBUCounterRef1417c50@@AEAGAEAGAEAG@std@@YA?AV?$shared_ptr@VPortEntry1417c50@@@0@AEBU?$HookAllocator1417c50@VPortEntry1417c50@@@@AEBV?$shared_ptr@UPeer1417c50@@@0@AEBUCounterRef1417c50@@AEAG33@Z",
+        "??$allocate_shared@VPortEntry1417c50@@U?$HookAllocator1417c50@VPortEntry1417c50@@@@AEBV?$shared_ptr@UPeer1417c50@@@std@@AEBUCounterRef1417c50@@GGG@std@@YA?AV?$shared_ptr@VPortEntry1417c50@@@0@AEBU?$HookAllocator1417c50@VPortEntry1417c50@@@@AEBV?$shared_ptr@UPeer1417c50@@@0@AEBUCounterRef1417c50@@$$QEAG33@Z",
+        "?gGlobalAllocFn@@3P6APEAX_K@ZEA",
+        "??_7?$_Ref_count_obj_alloc@VPortEntry1417c50@@U?$HookAllocator1417c50@VPortEntry1417c50@@@@@std@@6B@",
+        "??0PortEntry1417c50@@QEAA@V?$shared_ptr@UPeer1417c50@@@std@@AEBUCounterRef1417c50@@GGG@Z",
+        "?deallocate@?$_Normal_allocator_traits@U?$HookAllocator1417c50@V?$_Ref_count_obj_alloc@VPortEntry1417c50@@U?$HookAllocator1417c50@VPortEntry1417c50@@@@@std@@@@@std@@SAXAEAU?$HookAllocator1417c50@V?$_Ref_count_obj_alloc@VPortEntry1417c50@@U?$HookAllocator1417c50@VPortEntry1417c50@@@@@std@@@@PEAV?$_Ref_count_obj_alloc@VPortEntry1417c50@@U?$HookAllocator1417c50@VPortEntry1417c50@@@@@2@_K@Z",
+        "_CxxThrowException"
+      ]
+    }
+  ]
+}

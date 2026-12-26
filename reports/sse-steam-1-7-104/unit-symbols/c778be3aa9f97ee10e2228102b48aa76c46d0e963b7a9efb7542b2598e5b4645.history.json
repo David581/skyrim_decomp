@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/c778be3aa9f97ee10e2228102b48aa76c46d0e963b7a9efb7542b2598e5b4645.json",
+  "versions": [
+    {
+      "sha256": "c778be3aa9f97ee10e2228102b48aa76c46d0e963b7a9efb7542b2598e5b4645",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?Create@DetectLifeEffect@@SAPEAVActiveEffect@@PEAVMagicTarget@@PEAVMagicItem@@PEAVEffect@@@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??0ActiveEffect@@QEAA@PEAVMagicTarget@@PEAVMagicItem@@PEAVEffect@@@Z",
+        "??_7DetectLifeEffect@@6B@",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

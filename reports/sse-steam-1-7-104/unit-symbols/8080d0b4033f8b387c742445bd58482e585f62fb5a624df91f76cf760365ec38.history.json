@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/8080d0b4033f8b387c742445bd58482e585f62fb5a624df91f76cf760365ec38.json",
+  "versions": [
+    {
+      "sha256": "8080d0b4033f8b387c742445bd58482e585f62fb5a624df91f76cf760365ec38",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?BuildTree@CombatBehaviorTreeCheckUnreachableTarget@@UEAAXXZ",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??0CombatBehaviorTreeNode@@QEAA@XZ",
+        "??_7?$CombatBehaviorTreeNodeObject@VCombatBehaviorCheckUnreachableTarget@@@@6B@",
+        "?g_checkUnreachableTargetName1963930@@3QBDB",
+        "??0TreeBuilder@CombatBehaviorTree_8bcd80@@QEAA@PEBDPEAVCombatBehaviorTreeNode@@@Z",
+        "??_7?$CombatBehaviorTreeNodeObject@VCombatBehaviorRepeat@@@@6B@",
+        "?g_emptyText1b58020@@3QBDB",
+        "??ATreeBuilder@CombatBehaviorTree_8bcd80@@QEAAAEAV01@AEBV01@@Z",
+        "?GetNode@TreeBuilder@CombatBehaviorTree_8bcd80@@QEAAPEAVCombatBehaviorTreeNode@@XZ",
+        "?CreateTree@CombatBehaviorTree_8bcd80@@QEAAXPEAVCombatBehaviorTreeNode@@@Z",
+        "?Free@BSTArrayHeapAllocator@@QEAAXXZ",
+        "??1BSTArrayBase@@QEAA@XZ",
+        "??1BSTArrayHeapAllocator@@QEAA@XZ",
+        "??1TreeBuilder@CombatBehaviorTree_8bcd80@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

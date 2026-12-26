@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/c2262c18e475b1ccfad833adf4d46759625cbdbcd927c5029cf3fb16f5f5fd27.json",
+  "versions": [
+    {
+      "sha256": "c2262c18e475b1ccfad833adf4d46759625cbdbcd927c5029cf3fb16f5f5fd27",
+      "base": null,
+      "added": [
+        "?Function1530670@@YAXPEAUContext_1530670@@PEAXPEAUTarget_1530670@@@Z",
+        "?g_mode_1530670@@3IA",
+        "?g_mgr_1530670@@3EA",
+        "?g_state_1530670@@3IA",
+        "Function1015790",
+        "Function1554f90",
+        "Function1555130",
+        "Function1554640",
+        "?g_buf_1530670@@3EA",
+        "Function152b1b0",
+        "Function1564e30",
+        "Function1015670"
+      ]
+    }
+  ]
+}

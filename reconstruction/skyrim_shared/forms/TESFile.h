@@ -4,7 +4,8 @@
 // Adapted bodies: TESFile::OpenTES from fo4-private@1b765c70 (author-permission), declared in TESFile.cpp;
 // tools/check_origin.py reports no other above its threshold (0.75) at CommonLibSSE-NG b93280e, powerof3/CommonLibSSE 654e55f and momusdigital/fnv_decomp 91e1b6e8.
 // TESFile, TESFile::OpenTES, ::Seek, ::SeekNextSubrecord, ::GetFormType, ::GetCurrentSubRecordType,
-// ::Duplicate: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// ::Duplicate, ::ReadData: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// TESFile::GetChunkSize, ::SwapsBytes: GUESS(low); inline helpers with no address of their own, named for what they do
 // TESFile::threadSafeParent, ::file, ::fileName, ::path, ::currentform, ::currentchunkID: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // TESFile::actualChunkSize, ::filesize, ::fileOffset, ::formoffset, ::chunkoffset: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // TESFile::decompressedFormBuffer, ::decompressedFormBufferSize, ::lastError: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
@@ -84,6 +85,12 @@ public:
     std::uint32_t GetCurrentSubRecordType();
     TESFile* Duplicate(std::uint32_t a_cacheSize = 0x4000);
     void Function1cdf30(std::uint32_t a_arg);
+    bool     ReadData(void* a_buf, std::uint32_t a_size);  // callee at 0x1cdd10
+
+    // The length of the current chunk in bytes.
+    std::uint32_t GetChunkSize() const { return actualChunkSize; }
+    // Tells whether the file has the other byte order.
+    bool SwapsBytes() const { return bigEndian != 0; }
 
 private:
     bool     OpenInternal(char* a_path, char* a_fileName, NiFile::OpenMode a_mode, bool a_lock);

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/ec2c9176d5ecaa2d75032e8fd135951227f67ef5276a1a708c884ec93feefa26.json",
+  "versions": [
+    {
+      "sha256": "ec2c9176d5ecaa2d75032e8fd135951227f67ef5276a1a708c884ec93feefa26",
+      "base": null,
+      "added": [
+        "__imp_TlsGetValue",
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Unk_2E@bhkCharControllerShape@@UEAAXPEAUbhkCinfo@@@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?g_hkMemoryRouterTlsSlot@@3IA",
+        "??0hkpConvexVerticesShape@@QEAA@AEBUSpacedVectors@@AEBU?$hkArray@UhkVector4@@@@M@Z",
+        "??_7hkCharControllerShape@@6B@",
+        "?removeReference@hkpSphereRepShape@@QEAAXXZ",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??3hkpConvexVerticesShape@@SAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

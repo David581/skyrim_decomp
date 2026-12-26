@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/bc8503455336a8a8fc31d8bba405bf0aeac3ad4883bf071e4200746548a73e16.json",
+  "versions": [
+    {
+      "sha256": "bc8503455336a8a8fc31d8bba405bf0aeac3ad4883bf071e4200746548a73e16",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function14493f0@@YA_NPEAUJsonFieldExtractors1JsonReader@@PEBDP6AXPEBUConfigNode@@PEAURecord14493f0@@PEAUJsonFieldExtractors1JsonErrorState@@PEAUJsonFieldExtractors1JsonErrorBuf@@@ZPEAV?$vector@URecord14493f0@@U?$HookAllocator12655f0@URecord14493f0@@@@@std@@_N8@Z",
+        "?Function13e6be0@@YAHPEBUConfigNode@@PEBDPEAPEBU1@I@Z",
+        "?_Reallocate_exactly@?$vector@PEBUConfigNode@@U?$HookAllocator12655f0@PEBUConfigNode@@@@@std@@AEAAX_K@Z",
+        "??$_Emplace_reallocate@AEBQEBUConfigNode@@@?$vector@PEBUConfigNode@@U?$HookAllocator12655f0@PEBUConfigNode@@@@@std@@QEAAPEAPEBUConfigNode@@QEAPEBU2@AEBQEBU2@@Z",
+        "?_Reallocate_exactly@?$vector@URecord14493f0@@U?$HookAllocator12655f0@URecord14493f0@@@@@std@@AEAAX_K@Z",
+        "??$_Emplace_reallocate@$$V@?$vector@URecord14493f0@@U?$HookAllocator12655f0@URecord14493f0@@@@@std@@QEAAPEAURecord14493f0@@QEAU2@@Z",
+        "Text_1b01720",
+        "JsonFormatErr_13a06d0",
+        "gLogChannel_20d5040",
+        "LogFilter_128c360",
+        "LogConsoleEn_128c380",
+        "LogVerbosity_128c340",
+        "Text_1b01740",
+        "LogConsole_12d7c70",
+        "LogSinkEn_128c1a0",
+        "LogSink_12d7cb0",
+        "Text_1b01760",
+        "Text_1b01780",
+        "?g_allocator3356368@@3UAllocator3356368@@A",
+        "?_Xlength@?$vector@URecord14493f0@@U?$HookAllocator12655f0@URecord14493f0@@@@@std@@CAXXZ",
+        "?_Xlength@?$vector@PEBUConfigNode@@U?$HookAllocator12655f0@PEBUConfigNode@@@@@std@@CAXXZ",
+        "??1?$vector@PEBUConfigNode@@U?$HookAllocator12655f0@PEBUConfigNode@@@@@std@@QEAA@XZ"
+      ]
+    }
+  ]
+}

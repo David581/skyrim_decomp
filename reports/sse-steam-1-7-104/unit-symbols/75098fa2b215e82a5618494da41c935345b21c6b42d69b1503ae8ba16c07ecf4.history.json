@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/75098fa2b215e82a5618494da41c935345b21c6b42d69b1503ae8ba16c07ecf4.json",
+  "versions": [
+    {
+      "sha256": "75098fa2b215e82a5618494da41c935345b21c6b42d69b1503ae8ba16c07ecf4",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?NotifyShooter@ArrowProjectile_802f40@@QEAAXPEAUTarget_802f40@@@Z",
+        "?GetSmartPointer@?$BSPointerHandleManagerInterface@VRef_802f40@@@@SA_NAEBV?$BSPointerHandle@VRef_802f40@@@@AEAV?$NiPointer@VRef_802f40@@@@@Z",
+        "?Helper_6cd2f0@Actor_802f40@@QEAAXPEAUTarget_802f40@@PEAVArrowProjectile_802f40@@_N@Z",
+        "??1?$BSPointerHandleSmartPointer@V?$BSPointerHandleManagerInterface@VRef_802f40@@@@@@QEAA@XZ",
+        "??1?$NiPointer@VRef_802f40@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/51ef2177ded63607f669e151b2c1ed6168fc8b5eda4723f268cf16629a31cd04.json",
+  "versions": [
+    {
+      "sha256": "51ef2177ded63607f669e151b2c1ed6168fc8b5eda4723f268cf16629a31cd04",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?CreateMenu@LevelUpMenu@@SAPEAV1@XZ",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "_Init_thread_epoch",
+        "?pGlobalHeap@GMemory@@2PEAVGMemoryHeap@@EA",
+        "??0IMenu@@QEAA@XZ",
+        "??_7LevelUpMenu@@6B@",
+        "?g_levelUpMovieName1978978@@3QBDB",
+        "?g_scaleformManager369b060@@3PEAVBSScaleformManager@@EA",
+        "?LoadMovie@BSScaleformManager@@QEAA_NPEAVIMenu@@AEAV?$GPtr@VGFxMovieView@@@@PEBDW4ScaleModeType@@M@Z",
+        "?$TSS0@?1??GetLevelUpMusic@@YAPEAVBGSMusicType@@XZ@4HA",
+        "?manager@?1??GetLevelUpMusic@@YAPEAVBGSMusicType@@XZ@4VBGSDefaultObjectManager@@A",
+        "?g_musicManager31a57a0@@3PEAVBSMusicManager@@EA",
+        "?g_inputDeviceManager3204b30@@3PEAVBSInputDeviceManager@@EA",
+        "?Functioncf97b0@BSInputDeviceManager@@QEAA_NXZ",
+        "?g_emptyText1b58020@@3QBDB",
+        "?g_captureFocusName1978988@@3QBDB",
+        "?Functiond00200@GFxMovieView@@QEAA_NPEBD0ZZ",
+        "_Init_thread_header",
+        "??0BGSDefaultObjectManager@@QEAA@XZ",
+        "??__Fmanager@?1??GetLevelUpMusic@@YAPEAVBGSMusicType@@XZ@YAXXZ",
+        "atexit",
+        "_Init_thread_footer",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??3LevelUpMenu@@SAXPEAX@Z",
+        "??1IMenu@@UEAA@XZ",
+        "_Init_thread_abort"
+      ]
+    }
+  ]
+}

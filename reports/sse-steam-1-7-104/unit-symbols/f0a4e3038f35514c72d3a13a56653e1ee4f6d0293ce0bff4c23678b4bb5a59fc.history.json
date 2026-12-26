@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/f0a4e3038f35514c72d3a13a56653e1ee4f6d0293ce0bff4c23678b4bb5a59fc.json",
+  "versions": [
+    {
+      "sha256": "f0a4e3038f35514c72d3a13a56653e1ee4f6d0293ce0bff4c23678b4bb5a59fc",
+      "base": null,
+      "added": [
+        "?Function12f56d0@@YAXPEAVJsonBuilder@_impl@bnet@@PEBD@Z",
+        "?Function12f5790@@YAXPEAVJsonBuilder@_impl@bnet@@PEBD1_J@Z",
+        "?Function12f5900@@YAXPEAVJsonBuilder@_impl@bnet@@PEBD1_J@Z",
+        "?Function12f59f0@@YAXPEAVJsonBuilder@_impl@bnet@@PEBD1_J@Z",
+        "_Xtime_get_ticks",
+        "?Function133f160@@YAX_JPEA_J@Z",
+        "?g_text1ae5340@@3QBDB",
+        "?BeginNamedObject_1300ff0@@YAXPEAVJsonBuilder@_impl@bnet@@PEBD@Z",
+        "?g_text1ae5350@@3QBDB",
+        "?Function128ab20@@YAXPEAVJsonBuilder@_impl@bnet@@PEBD1@Z",
+        "?GetRootView_12fc5f0@@YAPEAURootView12f56d0@@XZ",
+        "?Function12f5d20@@YAPEBDH@Z",
+        "?g_text1ae5360@@3QBDB",
+        "?g_text1ae93f8@@3PEBDEB",
+        "?g_text1ae5370@@3QBDB",
+        "?g_text1ae5380@@3QBDB",
+        "?Function12f4df0@@YAXPEAVJsonBuilder@_impl@bnet@@PEBD_J@Z",
+        "?g_text1ae5390@@3QBDB",
+        "?EndObject_13010b0@@YAXPEAVJsonBuilder@_impl@bnet@@@Z",
+        "?GetGameInfo_12fc810@@YAPEAUGameInfo12fc810@@XZ",
+        "?GetText_12fc9f0@@YAPEBDPEAUGameInfo12fc810@@@Z",
+        "?g_text1ae539c@@3QBDB"
+      ]
+    }
+  ]
+}

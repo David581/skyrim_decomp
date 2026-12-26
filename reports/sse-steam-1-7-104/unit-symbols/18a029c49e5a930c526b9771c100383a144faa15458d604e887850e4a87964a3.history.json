@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/18a029c49e5a930c526b9771c100383a144faa15458d604e887850e4a87964a3.json",
+  "versions": [
+    {
+      "sha256": "18a029c49e5a930c526b9771c100383a144faa15458d604e887850e4a87964a3",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function302ef0@TESObjectREFR_302ef0@@QEAAXAEBV?$BSPointerHandle@VTESObjectREFR_302ef0@@@@_N@Z",
+        "?Function165560@ExtraDataList_302ef0@@QEBAXAEAV?$BSPointerHandle@VTESObjectREFR_302ef0@@@@@Z",
+        "?GetSmartPointer@?$BSPointerHandleManagerInterface@VTESObjectREFR_302ef0@@@@SA_NAEBV?$BSPointerHandle@VTESObjectREFR_302ef0@@@@AEAV?$NiPointer@VTESObjectREFR_302ef0@@@@@Z",
+        "?CreateRefHandle@TESObjectREFR_302ef0@@QEAAPEAV?$BSPointerHandle@VTESObjectREFR_302ef0@@@@PEAV2@@Z",
+        "?Function165ad0@ExtraDataList_302ef0@@QEAAXAEBV?$BSPointerHandle@VTESObjectREFR_302ef0@@@@@Z",
+        "?GetSmartPointer@?$HandleManager17ebe0@VTESObjectREFR_302ef0@@@@SA_NAEBV?$BSPointerHandle@VTESObjectREFR_302ef0@@@@AEAV?$NiPointer@VTESObjectREFR_302ef0@@@@@Z",
+        "?Function165660@ExtraDataList_302ef0@@QEAAXAEBV?$BSPointerHandle@VTESObjectREFR_302ef0@@@@@Z",
+        "??1?$BSPointerHandleSmartPointer@V?$BSPointerHandleManagerInterface@VTESObjectREFR_302ef0@@@@@@QEAA@XZ",
+        "??1?$BSPointerHandleSmartPointer@V?$HandleManager17ebe0@VTESObjectREFR_302ef0@@@@@@QEAA@XZ",
+        "??1?$NiPointer@VTESObjectREFR_302ef0@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

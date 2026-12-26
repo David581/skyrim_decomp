@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/e136798a77c0dd7ee521e287d6f680b4d73d424eebd763647c770976f143e325.json",
+  "versions": [
+    {
+      "sha256": "e136798a77c0dd7ee521e287d6f680b4d73d424eebd763647c770976f143e325",
+      "base": null,
+      "added": [
+        "?Function2381a0@InventoryChanges_2381a0@@QEAAXXZ",
+        "?IsWorn_164630@ExtraList2381a0@@QEAA_N_N0@Z",
+        "?Apply_1602c0@ExtraList2381a0@@QEAAX_N0@Z"
+      ]
+    }
+  ]
+}

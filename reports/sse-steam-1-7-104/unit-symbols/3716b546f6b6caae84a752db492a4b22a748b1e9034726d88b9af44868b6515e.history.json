@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/3716b546f6b6caae84a752db492a4b22a748b1e9034726d88b9af44868b6515e.json",
+  "versions": [
+    {
+      "sha256": "3716b546f6b6caae84a752db492a4b22a748b1e9034726d88b9af44868b6515e",
+      "base": null,
+      "added": [
+        "__GSHandlerCheck_EH",
+        "__std_terminate",
+        "?ConvertLanguage_14719d0@@YAXPEAXPEAHPEAUJsonFieldExtractors1JsonErrorState@@PEAUJsonFieldExtractors1JsonErrorBuf@@@Z",
+        "__security_cookie",
+        "?g_emptyText1b58020@@3QBDB",
+        "?FindText_13e71d0@@YAHPEAXPEBDPEAVJsonText@@@Z",
+        "?Append@?$ServiceText@$05$00@@QEAAXPEBD_K@Z",
+        "?ParseLanguage_1301ba0@@YAHPEBD@Z",
+        "?gGlobalAllocFn@@3P6APEAX_K@ZEA",
+        "?gGlobalFreeFn@@3P6AXPEAX@ZEA",
+        "Text_1b1e358",
+        "?CountCharacters_128eb90@RecordUpdates@@SA_KPEBD@Z",
+        "Forward_128baf0",
+        "gLogChannel_20d5040",
+        "LogFilter_128c360",
+        "LogConsoleEn_128c380",
+        "LogVerbosity_128c340",
+        "Text_1b1e390",
+        "LogConsole_12d7c70",
+        "LogSinkEn_128c1a0",
+        "LogSink_12d7cb0",
+        "__security_check_cookie",
+        "??1?$ServiceText@$05$00@@QEAA@XZ",
+        "??1?$vector@DV?$StdAllocator@D@impl@bnet@@@std@@QEAA@XZ"
+      ]
+    }
+  ]
+}

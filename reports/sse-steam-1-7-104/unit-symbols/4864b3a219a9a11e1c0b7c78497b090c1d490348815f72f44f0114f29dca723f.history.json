@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/4864b3a219a9a11e1c0b7c78497b090c1d490348815f72f44f0114f29dca723f.json",
+  "versions": [
+    {
+      "sha256": "4864b3a219a9a11e1c0b7c78497b090c1d490348815f72f44f0114f29dca723f",
+      "base": null,
+      "added": [
+        "__GSHandlerCheck",
+        "?Function1390070@@YAXAEAUEntry_1390070@@0@Z",
+        "__security_cookie",
+        "MoveTable_13916e0_1390070",
+        "DestroyTable_1390c40_1390070",
+        "__security_check_cookie"
+      ]
+    }
+  ]
+}

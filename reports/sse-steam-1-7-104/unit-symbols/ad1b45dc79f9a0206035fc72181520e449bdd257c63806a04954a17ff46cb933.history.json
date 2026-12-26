@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/ad1b45dc79f9a0206035fc72181520e449bdd257c63806a04954a17ff46cb933.json",
+  "versions": [
+    {
+      "sha256": "ad1b45dc79f9a0206035fc72181520e449bdd257c63806a04954a17ff46cb933",
+      "base": null,
+      "added": [
+        "__GSHandlerCheck_EH",
+        "__std_terminate",
+        "??0CheckEmailRequest13b85f0@@QEAA@PEBD$$QEAU?$RequestCallback@UReply13b8930@@@@@Z",
+        "__chkstk",
+        "__security_cookie",
+        "?g_path1b05eb8@@3QBDB",
+        "??0Url@bnet@@QEAA@PEBD@Z",
+        "?Append@Url@bnet@@QEAAXPEBD@Z",
+        "??0WebRequestBase@@QEAA@IPEAXI_N1@Z",
+        "??_7?$WebRequest@UReply13b8930@@@@6B@",
+        "??0WebRequestResult@@QEAA@XZ",
+        "?Prepare@?$WebRequest@UReply13b8930@@@@QEAAXXZ",
+        "?g_acceptedType@@3QB_WB",
+        "?g_acceptHeader@@3QB_WB",
+        "?SetHeader@WebRequestBase@@QEAAXPEB_WAEBQEB_W@Z",
+        "?gGlobalAllocFn@@3P6APEAX_K@ZEA",
+        "?gGlobalFreeFn@@3P6AXPEAX@ZEA",
+        "??_7CheckEmailRequest13b85f0@@6B@",
+        "?g_text1b06148@@3QBDB",
+        "?CountCharacters_128eb90@RecordUpdates@@SA_KPEBD@Z",
+        "?g_tooLongMessage@@3QBDB",
+        "?Wrap1379df0@GuardedLogEmitters3@@SAXPEAX_NPEBD@Z",
+        "?Copy@CheckedCopy13b9020@@SAHPEAX_KPEBX1@Z",
+        "?SetDefaultHeaders@WebRequestBase@@QEAAXXZ",
+        "__security_check_cookie",
+        "??1?$WebRequest@UReply13b8930@@@@UEAA@XZ",
+        "??1Url@bnet@@QEAA@XZ",
+        "??1WebRequestBase@@UEAA@XZ",
+        "??1WebRequestResult@@QEAA@XZ",
+        "??1?$RequestCallback@UReply13b8930@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/df3b48acb8df6019625acf8c5a5bed536be9c84196edb3b3698e12d5df7102ff.json",
+  "versions": [
+    {
+      "sha256": "df3b48acb8df6019625acf8c5a5bed536be9c84196edb3b3698e12d5df7102ff",
+      "base": null,
+      "added": [
+        "__real@42c80000",
+        "?Function78e940@@YAXPEAUHolder_78e940@@@Z",
+        "?g_offset78e940@@3MA",
+        "?g_base78e940@@3MA",
+        "Function4454e0",
+        "?g_player78e940@@3PEAUPlayer78e940@@EA",
+        "?g_exp78e940@@3MA",
+        "powf"
+      ]
+    }
+  ]
+}

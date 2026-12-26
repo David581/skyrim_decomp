@@ -1,0 +1,222 @@
+{
+  "build": {
+    "added_flags": [
+      "/showIncludes"
+    ],
+    "claim": "Build facts are self-reported by each compile host (tools/verifier/unit_build.py build record). tools/check.py verifies only that they are present and consistent with the runs and the translation unit.",
+    "cleared_environment": [
+      "CL",
+      "EXTERNAL_INCLUDE",
+      "INCLUDE",
+      "LIB",
+      "LIBPATH",
+      "_CL_"
+    ],
+    "hosts": {
+      "local-native": {
+        "command_flags": [
+          "/nologo",
+          "/c",
+          "/O2",
+          "/MD",
+          "/GS-",
+          "/EHsc",
+          "/GR",
+          "/fp:precise",
+          "/Gy",
+          "/Ireconstruction",
+          "/showIncludes"
+        ],
+        "object_sha256": "b09f26af3d98015e71216f1db12c94fc8f915a30bb3ae0597b6a04de59374520",
+        "opened_equals_closure": true,
+        "repository_files_opened": [
+          "reconstruction/bsaudio/BSMusicManager_11b46e0.h",
+          "reconstruction/skyrim/interface/IMenu_929240.h",
+          "reconstruction/skyrim/interface/LevelUpMenu_94a920.cpp",
+          "reconstruction/skyrim/interface/LevelUpMenu_94a920.h",
+          "reconstruction/skyrim_shared/world/BGSDefaultObjectManager.h"
+        ]
+      }
+    }
+  },
+  "ci_confirmation": {
+    "base_sha": "a6cc50fc263ebb1c8a2ab71e2f2388fa1d7d16ba",
+    "build_id": "sse-steam-1-7-104",
+    "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
+    "conclusion": "success",
+    "event": "pull_request",
+    "first_host": {
+      "host_id": "local-native",
+      "loader": "native",
+      "machine": "operator-workstation",
+      "os": "windows"
+    },
+    "head_sha": "39b744d82a975336c5e73509ceeccd689d0857a8",
+    "host_id": "github-windows-native",
+    "job": "hash",
+    "kind": "pr-check-hash",
+    "layout_sha256": "689fd29ef041470963c2b7761cc71c1473a38c8ee1dc88f11535a14417d77e40",
+    "loader": "native",
+    "machine": "github-hosted-windows",
+    "map_status": "pass",
+    "normalized_sha256": "34a38a4bd105e9e78114b34ad2764a1c53c189b2d8d58dee0b0e0e8c9ba510c2",
+    "os": "windows",
+    "recipe_sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc",
+    "result": "hash-match",
+    "run_attempt": 1,
+    "run_id": 51876253529,
+    "rva": "0x94a920",
+    "schema": 2,
+    "source_sha256": "6ba51685de40de4a73bfb123c6e11ae01aa729e73ad2162148663b158de1d1cf",
+    "status": "pass",
+    "symbols": [
+      "??0LevelUpMenu@@QEAA@XZ"
+    ],
+    "target": {
+      "extraction": "linked-reference-inference",
+      "layout_sha256": "689fd29ef041470963c2b7761cc71c1473a38c8ee1dc88f11535a14417d77e40",
+      "normalized_sha256": "34a38a4bd105e9e78114b34ad2764a1c53c189b2d8d58dee0b0e0e8c9ba510c2",
+      "rva": 9742624,
+      "size": 334
+    },
+    "toolset": "MATCH",
+    "unit": "reconstruction/skyrim/interface/LevelUpMenu_94a920.cpp",
+    "workflow": ".github/workflows/pr-check.yml"
+  },
+  "drafter_model": "claude-opus-5-6",
+  "function_id": "sse-steam-1-7-104-0x94a920",
+  "match_record_schema": 2,
+  "notes": [
+    "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
+  ],
+  "recipe": {
+    "path": "reconstruction/recipes/msvc-19.16.27054-o2-root-includes.json",
+    "sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc"
+  },
+  "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
+  "runs": [
+    {
+      "compared_on": "local-native",
+      "compiled_on": "local-native",
+      "report": {
+        "acceptance": "not-evaluated",
+        "candidate": {
+          "code_section_sha256": "6e9f8dfbc7a8ade7c302ce358ff16f2e792a7a7672b5c61245ac065b8a3015d0",
+          "code_sections": 3,
+          "object_sha256": "b09f26af3d98015e71216f1db12c94fc8f915a30bb3ae0597b6a04de59374520"
+        },
+        "comparator": {
+          "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
+          "version": "0.6.1-runtime"
+        },
+        "contract_version": 2,
+        "coverage": {
+          "aliases_declared": [],
+          "code_bytes_by_reference": 100,
+          "code_bytes_exact": 234,
+          "code_bytes_total": 334,
+          "eh": {
+            "bytes": 108,
+            "handlers": {
+              "__CxxFrameHandler3": 1
+            },
+            "int_fields": 12,
+            "ref_fields": 12,
+            "structures": {
+              "funcinfo": 1,
+              "ip_to_state": 4,
+              "unwind_map_entry": 2
+            },
+            "type_names_compared": 0
+          },
+          "funclet_bytes_by_reference": 12,
+          "funclet_bytes_exact": 12,
+          "funclet_bytes_total": 24,
+          "funclet_end_evidence": {
+            "compared-code": 1,
+            "funclet-entry": 1
+          },
+          "funclet_ranges": [
+            [
+              23855120,
+              12
+            ],
+            [
+              23855132,
+              12
+            ]
+          ],
+          "funclet_sections": 2,
+          "relocations_by_type": {
+            "REL32": 26,
+            "REL32_1": 1,
+            "SECREL": 1
+          },
+          "self_rva_fields": 0,
+          "unwind": "covered",
+          "unwind_bytes_exact": 12,
+          "unwind_chained_entries": 0,
+          "unwind_entries": 1
+        },
+        "detail": "all contract v2 checks passed",
+        "function": {
+          "build_id": "sse-steam-1-7-104",
+          "rva": 9742624,
+          "size": 334,
+          "symbol": "??0LevelUpMenu@@QEAA@XZ"
+        },
+        "reason": "all-checks-passed",
+        "recipe": {
+          "compiler_binary_sha256": "5d118b3d66dd574616ea5be3b74d20793a4f37a0fa067cf09c52388a8c492e7e",
+          "compiler_version": "19.16.27054 for x64 (toolset dir 14.16.27023, VS 2017 15.9.85 manifest)",
+          "flags": [
+            "/nologo",
+            "/c",
+            "/O2",
+            "/MD",
+            "/GS-",
+            "/EHsc",
+            "/GR",
+            "/fp:precise",
+            "/Gy",
+            "/Ireconstruction"
+          ],
+          "recipe_sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc"
+        },
+        "report_schema": 1,
+        "result": "pass",
+        "source": {
+          "path": "reconstruction/skyrim/interface/LevelUpMenu_94a920.cpp",
+          "source_revision": "6ba51685de40de4a73bfb123c6e11ae01aa729e73ad2162148663b158de1d1cf"
+        },
+        "symbol_map_sha256": "a82585f3d75bd5bb477a22c529d3cf62af182ef6ba848b3627ca6c19ad45a3c0",
+        "target": {
+          "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
+          "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
+        },
+        "task_id": "sse-steam-1-7-104-0x94a920"
+      }
+    }
+  ],
+  "source": {
+    "compiled": "reconstruction/skyrim/interface/LevelUpMenu_94a920.cpp",
+    "digest": "6ba51685de40de4a73bfb123c6e11ae01aa729e73ad2162148663b158de1d1cf",
+    "digest_method": "tu-sha256-v2",
+    "translation_unit": [
+      "reconstruction/bsaudio/BSMusicManager_11b46e0.h",
+      "reconstruction/skyrim/interface/IMenu_929240.h",
+      "reconstruction/skyrim/interface/LevelUpMenu_94a920.cpp",
+      "reconstruction/skyrim/interface/LevelUpMenu_94a920.h",
+      "reconstruction/skyrim_shared/world/BGSDefaultObjectManager.h"
+    ]
+  },
+  "submitter": "computergiraffics",
+  "symbol_map": {
+    "path": "reports/sse-steam-1-7-104/unit-symbols/a82585f3d75bd5bb477a22c529d3cf62af182ef6ba848b3627ca6c19ad45a3c0.json",
+    "sha256": "a82585f3d75bd5bb477a22c529d3cf62af182ef6ba848b3627ca6c19ad45a3c0"
+  },
+  "toolchain_pin": {
+    "path": "tools/verifier/pinned.sha256",
+    "sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf"
+  }
+}

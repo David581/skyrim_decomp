@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/474eaeb00596161da64a5fba94f9c30c5cd5bbb285941c60249366f44e0ccb43.json",
+  "versions": [
+    {
+      "sha256": "474eaeb00596161da64a5fba94f9c30c5cd5bbb285941c60249366f44e0ccb43",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?SaveAnimationGraphs@BGSSaveFormBuffer_7dab90@@QEAA_NPEAUGraph_7dab90@@PEAUGraphArray_7dab90@@_N@Z",
+        "??_7AnimationStreamSaveGame_7dab90@@6B@",
+        "?g_unk_31e0b30@@3PEAUAnimationGraphSaver_7dab90@@EA",
+        "?SaveArray_be7f20@AnimationGraphSaver_7dab90@@QEAAXPEAUGraphArray_7dab90@@PEAVAnimationStream_7dab90@@_N@Z",
+        "?SaveGraph_be7dc0@AnimationGraphSaver_7dab90@@QEAAXPEAUGraph_7dab90@@PEAVAnimationStream_7dab90@@@Z",
+        "??1AnimationStream_7dab90@@UEAA@XZ",
+        "??1AnimationStreamSaveGame_7dab90@@UEAA@XZ"
+      ]
+    }
+  ]
+}

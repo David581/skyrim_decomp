@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/96441744481f9bff248e80f1cec2f663abdd0cf0796a305fda196f820caf867c.json",
+  "versions": [
+    {
+      "sha256": "96441744481f9bff248e80f1cec2f663abdd0cf0796a305fda196f820caf867c",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?SetMultiBound@ExtraDataList@@QEAAXPEAVBSMultiBound@@@Z",
+        "?SetOcclusionShape@ExtraDataList@@QEAAXPEAVBSOcclusionShape@@@Z",
+        "?SetPortal@ExtraDataList@@QEAAXPEAVBSPortal@@@Z",
+        "?SetRoom@ExtraDataList@@QEAAXPEAVBSMultiBoundRoom@@@Z",
+        "?SetCell3D@ExtraDataList@@QEAAXPEAVNiNode@@@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?LockForWrite@BSReadWriteLock@@QEAAXXZ",
+        "?GetByType@ExtraDataListBase@@QEBAPEAVBSExtraData@@W4ExtraDataType@@@Z",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??_7ExtraMultiBound@@6B@",
+        "?Add@ExtraDataListBase@@QEAAPEAVBSExtraData@@PEAV2@@Z",
+        "?RemoveByType@ExtraDataListBase@@QEAAXW4ExtraDataType@@@Z",
+        "?UnlockForWrite@BSReadWriteLock@@QEAAXXZ",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??1BSWriteLockGuard@@QEAA@XZ",
+        "??0ExtraOcclusionShape@@QEAA@XZ",
+        "??3BSExtraData@@SAXPEAX_K@Z",
+        "??0ExtraPortal@@QEAA@XZ",
+        "??_7ExtraRoom@@6B@",
+        "?Remove@ExtraDataListBase@@QEAAXPEAVBSExtraData@@_N@Z",
+        "??_7ExtraCell3D@@6B@"
+      ]
+    }
+  ]
+}

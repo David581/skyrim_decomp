@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?Read@PathingRequestClosestGoal@@UEAAXPEAVBSPathingStreamRead@@@Z": {
+      "rva": 5188256,
+      "size": 137
+    },
+    "?Read@PathingRequest@@UEAAXPEAVBSPathingStreamRead@@@Z": {
+      "rva": 5125008,
+      "size": null
+    },
+    "?Resize@?$BSTArray@VBSPathingLocation@@@@QEAA_NI@Z": {
+      "rva": 5193200,
+      "size": null
+    },
+    "?Read@BSPathingLocation@@QEAAXAEAVBSPathingStreamRead@@@Z": {
+      "rva": 18579936,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?Read@PathingRequestClosestGoal@@UEAAXPEAVBSPathingStreamRead@@@Z",
+        "rva": "0x4f2aa0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Read@PathingRequest@@UEAAXPEAVBSPathingStreamRead@@@Z",
+        "rva": "0x4e3390",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Resize@?$BSTArray@VBSPathingLocation@@@@QEAA_NI@Z",
+        "rva": "0x4f3df0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Read@BSPathingLocation@@QEAAXAEAVBSPathingStreamRead@@@Z",
+        "rva": "0x11b81e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

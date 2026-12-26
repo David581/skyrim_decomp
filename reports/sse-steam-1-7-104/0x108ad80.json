@@ -1,0 +1,256 @@
+{
+  "build": {
+    "added_flags": [
+      "/showIncludes"
+    ],
+    "claim": "Build facts are self-reported by each compile host (tools/verifier/unit_build.py build record). tools/check.py verifies only that they are present and consistent with the runs and the translation unit.",
+    "cleared_environment": [
+      "CL",
+      "EXTERNAL_INCLUDE",
+      "INCLUDE",
+      "LIB",
+      "LIBPATH",
+      "_CL_"
+    ],
+    "hosts": {
+      "mac-wine": {
+        "command_flags": [
+          "/nologo",
+          "/c",
+          "/O2",
+          "/MD",
+          "/GS-",
+          "/EHsc",
+          "/GR",
+          "/fp:precise",
+          "/Gy",
+          "/showIncludes"
+        ],
+        "object_sha256": "6b73daf4e23808a4e37f933e0177a240b3e5df2824999466f7fc9735762a2f70",
+        "opened_equals_closure": true,
+        "repository_files_opened": [
+          "reconstruction/bscore/AutoMemContext.h",
+          "reconstruction/bscore/BSTArray.h",
+          "reconstruction/bscore/MemoryManager.h",
+          "reconstruction/bshavok/BhkConvexShape_1083d00.h",
+          "reconstruction/bshavok/CinfoTransform.h",
+          "reconstruction/bshavok/Unlock1082fb0.h",
+          "reconstruction/bshavok/bhkCapsuleShape_1088490.h",
+          "reconstruction/bshavok/bhkNiTriStripsShape_108ad80.cpp",
+          "reconstruction/bshavok/bhkNiTriStripsShape_108ad80.h",
+          "reconstruction/bshavok/bhkRigidBody.h",
+          "reconstruction/bshavok/bhkRigidBody_10568d0.h",
+          "reconstruction/bshavok/bhkShapeCinfo.h",
+          "reconstruction/bshavok/hkAabb.h",
+          "reconstruction/bshavok/hkArray.h",
+          "reconstruction/bshavok/hkArrayUtil.h",
+          "reconstruction/bshavok/hkContainerHeapAllocator.h",
+          "reconstruction/bshavok/hkMemoryAllocator_aaa830.h",
+          "reconstruction/bshavok/hkReferencedObject.h",
+          "reconstruction/bshavok/hkVector4.h",
+          "reconstruction/bshavok/hkpWorldObject_b5dc00.h",
+          "reconstruction/gamebryo/nimain/NiObject.h",
+          "reconstruction/leaves/VectorTransforms.h",
+          "reconstruction/unmapped/support/NiPointer.h"
+        ]
+      }
+    }
+  },
+  "ci_confirmation": {
+    "base_sha": "c7c9780d3b1ffddc681a60883e469e205f1b19be",
+    "build_id": "sse-steam-1-7-104",
+    "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
+    "conclusion": "success",
+    "event": "pull_request",
+    "first_host": {
+      "host_id": "mac-wine",
+      "loader": "wine",
+      "machine": "maintainer-mac",
+      "os": "macos"
+    },
+    "head_sha": "c1a4f13bec34a4c74113f990ed92611199b5604f",
+    "host_id": "github-windows-native",
+    "job": "hash",
+    "kind": "pr-check-hash",
+    "layout_sha256": "83e17f305eaef6ab2e425e7547c0284173e21fde42e126076cdf0f413cabaf64",
+    "loader": "native",
+    "machine": "github-hosted-windows",
+    "map_status": "pass",
+    "normalized_sha256": "dd5ea3888e58a1f0b7e108a45f5a20ff7a2513e24e9e479c4e1081b9525c24e9",
+    "os": "windows",
+    "recipe_sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838",
+    "result": "hash-match",
+    "run_attempt": 1,
+    "run_id": 51875743546,
+    "rva": "0x108ad80",
+    "schema": 2,
+    "source_sha256": "ac394298a140f8b103e3b88933e27463063f44a107ba4a2ee2df1757c074fd9c",
+    "status": "pass",
+    "symbols": [
+      "?Unk_2F@bhkNiTriStripsShape@@UEAAPEAUbhkCinfo@@AEA_N@Z"
+    ],
+    "target": {
+      "extraction": "linked-reference-inference",
+      "layout_sha256": "83e17f305eaef6ab2e425e7547c0284173e21fde42e126076cdf0f413cabaf64",
+      "normalized_sha256": "dd5ea3888e58a1f0b7e108a45f5a20ff7a2513e24e9e479c4e1081b9525c24e9",
+      "rva": 17345920,
+      "size": 328
+    },
+    "toolset": "MATCH",
+    "unit": "reconstruction/bshavok/bhkNiTriStripsShape_108ad80.cpp",
+    "workflow": ".github/workflows/pr-check.yml"
+  },
+  "drafter_model": "claude-opus-5-6",
+  "function_id": "sse-steam-1-7-104-0x108ad80",
+  "match_record_schema": 2,
+  "notes": [
+    "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
+  ],
+  "recipe": {
+    "path": "reconstruction/recipes/msvc-19.16.27054-o2.json",
+    "sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838"
+  },
+  "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
+  "runs": [
+    {
+      "compared_on": "mac-wine",
+      "compiled_on": "mac-wine",
+      "report": {
+        "acceptance": "not-evaluated",
+        "candidate": {
+          "code_section_sha256": "a40c8c53f27d9bfa619e1961d1578466ec86e512ba2a3e8c9873c1246df4c333",
+          "code_sections": 3,
+          "object_sha256": "6b73daf4e23808a4e37f933e0177a240b3e5df2824999466f7fc9735762a2f70"
+        },
+        "comparator": {
+          "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
+          "version": "0.6.1-runtime"
+        },
+        "contract_version": 2,
+        "coverage": {
+          "aliases_declared": [],
+          "code_bytes_by_reference": 48,
+          "code_bytes_exact": 280,
+          "code_bytes_total": 328,
+          "eh": {
+            "bytes": 124,
+            "handlers": {
+              "__CxxFrameHandler3": 1
+            },
+            "int_fields": 12,
+            "ref_fields": 12,
+            "structures": {
+              "funcinfo": 1,
+              "ip_to_state": 4,
+              "unwind_map_entry": 2
+            },
+            "type_names_compared": 0
+          },
+          "funclet_bytes_by_reference": 8,
+          "funclet_bytes_exact": 32,
+          "funclet_bytes_total": 40,
+          "funclet_end_evidence": {
+            "pdata-end": 1,
+            "pdata-start": 1
+          },
+          "funclet_ranges": [
+            [
+              24074606,
+              12
+            ],
+            [
+              24074618,
+              28
+            ]
+          ],
+          "funclet_sections": 2,
+          "relocations_by_type": {
+            "REL32": 12,
+            "REL32_1": 1,
+            "SECREL": 1
+          },
+          "self_rva_fields": 0,
+          "unwind": "covered",
+          "unwind_bytes_exact": 28,
+          "unwind_chained_entries": 0,
+          "unwind_entries": 2
+        },
+        "detail": "all contract v2 checks passed",
+        "function": {
+          "build_id": "sse-steam-1-7-104",
+          "rva": 17345920,
+          "size": 328,
+          "symbol": "?Unk_2F@bhkNiTriStripsShape@@UEAAPEAUbhkCinfo@@AEA_N@Z"
+        },
+        "reason": "all-checks-passed",
+        "recipe": {
+          "compiler_binary_sha256": "5d118b3d66dd574616ea5be3b74d20793a4f37a0fa067cf09c52388a8c492e7e",
+          "compiler_version": "19.16.27054 for x64 (toolset dir 14.16.27023, VS 2017 15.9.85 manifest)",
+          "flags": [
+            "/nologo",
+            "/c",
+            "/O2",
+            "/MD",
+            "/GS-",
+            "/EHsc",
+            "/GR",
+            "/fp:precise",
+            "/Gy"
+          ],
+          "recipe_sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838"
+        },
+        "report_schema": 1,
+        "result": "pass",
+        "source": {
+          "path": "reconstruction/bshavok/bhkNiTriStripsShape_108ad80.cpp",
+          "source_revision": "ac394298a140f8b103e3b88933e27463063f44a107ba4a2ee2df1757c074fd9c"
+        },
+        "symbol_map_sha256": "8e8755cdb068300aabbddf942324cfeb117c039933867235e454e025f9f3f147",
+        "target": {
+          "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
+          "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
+        },
+        "task_id": "sse-steam-1-7-104-0x108ad80"
+      }
+    }
+  ],
+  "source": {
+    "compiled": "reconstruction/bshavok/bhkNiTriStripsShape_108ad80.cpp",
+    "digest": "ac394298a140f8b103e3b88933e27463063f44a107ba4a2ee2df1757c074fd9c",
+    "digest_method": "tu-sha256-v2",
+    "translation_unit": [
+      "reconstruction/bscore/AutoMemContext.h",
+      "reconstruction/bscore/BSTArray.h",
+      "reconstruction/bscore/MemoryManager.h",
+      "reconstruction/bshavok/BhkConvexShape_1083d00.h",
+      "reconstruction/bshavok/CinfoTransform.h",
+      "reconstruction/bshavok/Unlock1082fb0.h",
+      "reconstruction/bshavok/bhkCapsuleShape_1088490.h",
+      "reconstruction/bshavok/bhkNiTriStripsShape_108ad80.cpp",
+      "reconstruction/bshavok/bhkNiTriStripsShape_108ad80.h",
+      "reconstruction/bshavok/bhkRigidBody.h",
+      "reconstruction/bshavok/bhkRigidBody_10568d0.h",
+      "reconstruction/bshavok/bhkShapeCinfo.h",
+      "reconstruction/bshavok/hkAabb.h",
+      "reconstruction/bshavok/hkArray.h",
+      "reconstruction/bshavok/hkArrayUtil.h",
+      "reconstruction/bshavok/hkContainerHeapAllocator.h",
+      "reconstruction/bshavok/hkMemoryAllocator_aaa830.h",
+      "reconstruction/bshavok/hkReferencedObject.h",
+      "reconstruction/bshavok/hkVector4.h",
+      "reconstruction/bshavok/hkpWorldObject_b5dc00.h",
+      "reconstruction/gamebryo/nimain/NiObject.h",
+      "reconstruction/leaves/VectorTransforms.h",
+      "reconstruction/unmapped/support/NiPointer.h"
+    ]
+  },
+  "submitter": "computergiraffics",
+  "symbol_map": {
+    "path": "reports/sse-steam-1-7-104/unit-symbols/8e8755cdb068300aabbddf942324cfeb117c039933867235e454e025f9f3f147.json",
+    "sha256": "8e8755cdb068300aabbddf942324cfeb117c039933867235e454e025f9f3f147"
+  },
+  "toolchain_pin": {
+    "path": "tools/verifier/pinned.sha256",
+    "sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf"
+  }
+}

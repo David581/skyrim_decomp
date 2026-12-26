@@ -817,6 +817,42 @@ class CompareTests(Base):
         self.assertEqual(set(row), {'at', 'checkout', 'command', 'outcome', 'seconds', 'phases', 'task', 'unit',
                                     'functions'})
 
+    def test_compare_warns_of_what_submit_refuses_except_in_practice(self):
+        path = self.private / 'tasks/contrib-synthetic/task.json'
+        task = json.loads(path.read_text())
+        unit = self.repo / task['compiled']
+        unit.write_text('// see ../other/Unit.h\n' + unit.read_text())
+        for practice in (False, True):
+            task['contrib'] = dict(task.get('contrib', {}), practice=practice)
+            path.write_text(json.dumps(task))
+            code, data, _ = contrib.run_compare(self.ctx_)
+            self.assertEqual((code, len(data['refused_source'])), (contrib.OK, 0 if practice else 1))
+
+    def test_a_ci_hash_line_must_name_a_symbol_the_object_defines(self):
+        path = self.private / 'tasks/contrib-synthetic/task.json'
+        task = json.loads(path.read_text())
+        unit, fn = self.repo / task['compiled'], task['functions'][0]
+        source = unit.read_text()
+        self.assertEqual(contrib.run_compare(self.ctx_)[0], contrib.OK)
+        symbol = json.loads(path.read_text())['functions'][0]['symbol']
+        gone = '?Gone@Synthetic@@QEAAXXZ'
+        for space, name, passes in ((' ', symbol, True), ('  ', gone, False), ('', gone, False), (' ', gone, False)):
+            unit.write_text(f'// CI hash:{space}{fn["rva"]} {name}\n' + source)
+            code, data, _ = contrib.run_compare(self.ctx_)
+            self.assertEqual([r['result'] for r in data['functions']], ['pass'])
+            self.assertEqual(code, contrib.OK if passes else contrib.FAILED)
+            blockers, _ = contrib.submit_task_blockers(self.ctx_, path.parent, json.loads(path.read_text()))
+            self.assertEqual([b for b in blockers if 'CI hash line' in b], data['stale_ci_hashes'])
+            self.assertEqual(len(data['stale_ci_hashes']), 0 if passes else 1)
+        self.assertTrue(data['stale_ci_hashes'][0].endswith(f'fix: write {symbol}'))
+        # The line is a comment, so a corrected one leaves the compare current; submit reads it again.
+        unit.write_text(f'// CI hash: {fn["rva"]} {symbol}\n' + source)
+        blockers, _ = contrib.submit_task_blockers(self.ctx_, path.parent, json.loads(path.read_text()))
+        self.assertFalse([b for b in blockers if 'CI hash line' in b or 'changed since' in b])
+        unit.unlink()
+        blockers, _ = contrib.submit_task_blockers(self.ctx_, path.parent, json.loads(path.read_text()))
+        self.assertTrue(any('source closure cannot be resolved' in b for b in blockers))
+
     def test_a_refused_compare_is_logged_as_stopped(self):
         self.image.write_bytes(b'MZ other build')
         with self.assertRaises(contrib.Stop):
@@ -1167,6 +1203,43 @@ class TaskRoutingTests(Base):
         selected = self.private / 'tasks/contrib-owner-more/task.json'
         self.assertEqual(json.loads(selected.read_text())['compiled'], self.large)
         self.assertEqual(json.loads((task / 'task.json').read_text())['compiled'], self.small)
+
+    def test_start_compare_only_makes_the_task_without_the_drafting_hints(self):
+        fn = {'id': 'toy-fn', 'build_id': 'toy', 'rva': 0x33, 'size': 1, 'name': 'Owner::Large', 'status': 'mapped'}
+        args = contrib.parser().parse_args(['start', '0x33', '--unit', self.large, '--compare-only'])
+        from unit_skeleton import BODY_MARKER
+        with open(self.repo / self.large, 'a') as source:  # a skeleton, which a plain start would extend
+            source.write(f'// {BODY_MARKER}\n')
+        report = self.repo / 'reports/toy/symbol-map.json'
+        report.parent.mkdir(parents=True)
+        report.write_text('{"symbols": {}}')
+        before = (self.repo / self.large).read_bytes()
+        unused = AssertionError('compare-only looked up a drafting hint')
+        with unittest.mock.patch.object(contrib, 'inventory', return_value={'functions': [fn]}), \
+                unittest.mock.patch.object(contrib, 'target_manifest', return_value={'build_id': 'toy'}), \
+                unittest.mock.patch.object(contrib, 'require_exe', return_value={'path': self.tmp / 'image'}), \
+                unittest.mock.patch.object(contrib, 'write_pack', return_value=(self.tmp / 'pack', {})) as pack, \
+                unittest.mock.patch.object(contrib, 'start_claim_conflicts', side_effect=unused), \
+                unittest.mock.patch.object(contrib, 'prefetch_overlap_inputs', side_effect=unused), \
+                unittest.mock.patch.object(contrib, 'pdb_fact_lines', side_effect=unused), \
+                unittest.mock.patch.object(contrib, 'pdb_names', side_effect=unused), \
+                unittest.mock.patch('x64_lookup.hints', side_effect=unused):
+            code, result, _ = contrib.start(self.ctx_, args)
+        self.assertEqual(code, contrib.OK)
+        self.assertIs(pack.call_args.kwargs['decompile'], False)
+        self.assertIsNone(result['branch'])
+        self.assertEqual((self.repo / self.large).read_bytes(), before)
+        task = json.loads((self.private / 'tasks' / result['task'] / 'task.json').read_text())
+        self.assertEqual((task['compiled'], [f['rva'] for f in task['functions']]), (self.large, ['0x33']))
+
+    def test_start_compare_only_refuses_a_unit_that_is_not_written(self):
+        fn = {'id': 'toy-new', 'build_id': 'toy', 'rva': 0x44, 'size': 1, 'name': 'Widget::Spin', 'status': 'mapped'}
+        args = contrib.parser().parse_args(['start', '0x44', '--no-branch', '--compare-only', '--area', 'skyrim/ai'])
+        with unittest.mock.patch.object(contrib, 'inventory', return_value={'functions': [fn]}), \
+                unittest.mock.patch.object(contrib, 'target_manifest', return_value={'build_id': 'toy'}), \
+                self.assertRaises(contrib.Stop) as stopped:
+            contrib.start(self.ctx_, args)
+        self.assertIn('--compare-only needs a written unit', stopped.exception.message)
 
     def test_start_lists_units_for_an_unclaimed_function(self):
         args = contrib.parser().parse_args(['start', '0x33'])
@@ -1848,6 +1921,9 @@ class FollowUpTests(Base):
                 self.assertEqual((code, data['resumed'], data['passed']), (contrib.OK, True, passed))
                 self.assertIn('submit contrib-a --dry-run' if passed else 'compare contrib-a', nxt)
                 claim.assert_not_called()
+        (d / 'last-compare.json').write_text(json.dumps({'functions': [{'result': 'pass'}], 'stale_ci_hashes': ['x']}))
+        with unittest.mock.patch.object(contrib, 'cmd_setup', return_value=(0, {}, None)):
+            self.assertFalse(contrib.cmd_go(self.ctx(), args)[1]['passed'])
 
     def test_go_sends_a_returning_contributor_to_a_batch(self):
         d = self.private / 'tasks' / 'contrib-a'

@@ -1,0 +1,425 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "__std_terminate": {
+      "rva": 22714318,
+      "size": 6
+    },
+    "?SetPackageStartLocation@ExtraDataList@@QEAAXPEAVTESForm@@0AEBUNiPoint3@@M@Z": {
+      "rva": 1447440,
+      "size": 311
+    },
+    "?SetPackageExtra@ExtraDataList@@QEAAXPEAVTESPackage@@HAEBVObjectRefHandle@@_N22@Z": {
+      "rva": 1448128,
+      "size": 514
+    },
+    "?SetRagDollData@ExtraDataList@@QEAAXPEAVTESObjectREFR@@@Z": {
+      "rva": 1449904,
+      "size": 388
+    },
+    "?SetRagDollDataFromCopy@ExtraDataList@@QEAAXPEBURagDollData@@@Z": {
+      "rva": 1450304,
+      "size": 388
+    },
+    "?SetStartingLocation@ExtraDataList@@QEAAXPEAVBGSLocation@@@Z": {
+      "rva": 1483632,
+      "size": 329
+    },
+    "?SetWaterCurrentZoneLinearVelocity@ExtraDataList@@QEAAXAEBUNiPoint3@@@Z": {
+      "rva": 1524928,
+      "size": 247
+    },
+    "?SetWaterCurrentZoneAngularVelocity@ExtraDataList@@QEAAXAEBUNiPoint3@@@Z": {
+      "rva": 1525184,
+      "size": 247
+    },
+    "?AddGroupConstraint@ExtraDataList@@QEAAXHAEBVObjectRefHandle@@AEBVBSFixedString@@1AEBUNiPoint3@@2IM@Z": {
+      "rva": 1525760,
+      "size": 474
+    },
+    "?g_memoryContext_tls_0x768@@3IA": {
+      "kind": "thread-local",
+      "tls_offset": 1896,
+      "size": null
+    },
+    "?LockForWrite@BSReadWriteLock@@QEAAXXZ": {
+      "rva": 13513424,
+      "size": null
+    },
+    "?GetByType@ExtraDataListBase@@QEBAPEAVBSExtraData@@W4ExtraDataType@@@Z": {
+      "rva": 1566784,
+      "size": null
+    },
+    "?g_memoryManagerState@@3IA": {
+      "rva": 57257112,
+      "size": null
+    },
+    "?g_memoryManager@@3VMemoryManager@@A": {
+      "rva": 57255952,
+      "size": null
+    },
+    "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z": {
+      "rva": 13494288,
+      "size": null
+    },
+    "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z": {
+      "rva": 13492816,
+      "size": null
+    },
+    "??0ExtraPackageStartLocation@@QEAA@PEAVTESForm@@0AEBUNiPoint3@@M@Z": {
+      "rva": 1579232,
+      "size": null
+    },
+    "?Add@ExtraDataListBase@@QEAAPEAVBSExtraData@@PEAV2@@Z": {
+      "rva": 1564896,
+      "size": null
+    },
+    "?UnlockForWrite@BSReadWriteLock@@QEAAXXZ": {
+      "rva": 13514016,
+      "size": null
+    },
+    "??1AutoMemContext@@QEAA@XZ": {
+      "rva": 1340448,
+      "size": null
+    },
+    "??1BSWriteLockGuard@@QEAA@XZ": {
+      "rva": 1553840,
+      "size": null
+    },
+    "??3BSExtraData@@SAXPEAX_K@Z": {
+      "rva": 22705212,
+      "size": null
+    },
+    "?Function497360@TESPackage@@QEBA_NXZ": {
+      "rva": 4813664,
+      "size": null
+    },
+    "?Function497410@TESPackage@@QEBA_NXZ": {
+      "rva": 4813840,
+      "size": null
+    },
+    "??0ExtraPackage@@QEAA@PEAVTESPackage@@HVObjectRefHandle@@_N22@Z": {
+      "rva": 1579552,
+      "size": null
+    },
+    "?Remove@ExtraDataListBase@@QEAAXPEAVBSExtraData@@_N@Z": {
+      "rva": 1571376,
+      "size": null
+    },
+    "?SetFromReference@RagDollData@@QEAA_NPEAVTESObjectREFR@@@Z": {
+      "rva": 2405600,
+      "size": null
+    },
+    "??_7ExtraRagDollData@@6B@": {
+      "rva": 25075032,
+      "size": null
+    },
+    "??0RagDollData@@QEAA@XZ": {
+      "rva": 2404560,
+      "size": null
+    },
+    "??3RagDollData@@SAXPEAX_K@Z": {
+      "rva": 22705212,
+      "size": null
+    },
+    "?CopyFrom@RagDollData@@QEAAXPEBU1@@Z": {
+      "rva": 2405184,
+      "size": null
+    },
+    "??_7ExtraStartingPosition@@6B@": {
+      "rva": 25074328,
+      "size": null
+    },
+    "?g_zeroPoint331c458@@3UNiPoint3@@B": {
+      "rva": 53593176,
+      "size": null
+    },
+    "??0ExtraWaterCurrentZoneData@@QEAA@XZ": {
+      "rva": 1553664,
+      "size": null
+    },
+    "??0ExtraGroupConstraint@@QEAA@HVObjectRefHandle@@AEBVBSFixedString@@1AEBUNiPoint3@@2IM@Z": {
+      "rva": 1623488,
+      "size": null
+    },
+    "?Copy@BSFixedString@@QEAAXAEBV1@@Z": {
+      "rva": 15405536,
+      "size": null
+    }
+  },
+  "folds": [
+    [
+      "??3BSExtraData@@SAXPEAX_K@Z",
+      "??3RagDollData@@SAXPEAX_K@Z"
+    ]
+  ],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__std_terminate",
+        "rva": "0x15a97ce",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetPackageStartLocation@ExtraDataList@@QEAAXPEAVTESForm@@0AEBUNiPoint3@@M@Z",
+        "rva": "0x161610",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetPackageExtra@ExtraDataList@@QEAAXPEAVTESPackage@@HAEBVObjectRefHandle@@_N22@Z",
+        "rva": "0x1618c0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetRagDollData@ExtraDataList@@QEAAXPEAVTESObjectREFR@@@Z",
+        "rva": "0x161fb0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetRagDollDataFromCopy@ExtraDataList@@QEAAXPEBURagDollData@@@Z",
+        "rva": "0x162140",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetStartingLocation@ExtraDataList@@QEAAXPEAVBGSLocation@@@Z",
+        "rva": "0x16a370",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetWaterCurrentZoneLinearVelocity@ExtraDataList@@QEAAXAEBUNiPoint3@@@Z",
+        "rva": "0x1744c0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetWaterCurrentZoneAngularVelocity@ExtraDataList@@QEAAXAEBUNiPoint3@@@Z",
+        "rva": "0x1745c0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AddGroupConstraint@ExtraDataList@@QEAAXHAEBVObjectRefHandle@@AEBVBSFixedString@@1AEBUNiPoint3@@2IM@Z",
+        "rva": "0x174800",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_memoryContext_tls_0x768@@3IA",
+        "tls_offset": "0x768",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from a tls: bind hint or the tls_0x<offset> name; the offset is the one the target code adds to the TLS block, the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?LockForWrite@BSReadWriteLock@@QEAAXXZ",
+        "rva": "0xce32d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetByType@ExtraDataListBase@@QEBAPEAVBSExtraData@@W4ExtraDataType@@@Z",
+        "rva": "0x17e840",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_memoryManagerState@@3IA",
+        "rva": "0x369ac98",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_memoryManager@@3VMemoryManager@@A",
+        "rva": "0x369a810",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "rva": "0xcde810",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "rva": "0xcde250",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0ExtraPackageStartLocation@@QEAA@PEAVTESForm@@0AEBUNiPoint3@@M@Z",
+        "rva": "0x1818e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Add@ExtraDataListBase@@QEAAPEAVBSExtraData@@PEAV2@@Z",
+        "rva": "0x17e0e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?UnlockForWrite@BSReadWriteLock@@QEAAXXZ",
+        "rva": "0xce3520",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1AutoMemContext@@QEAA@XZ",
+        "rva": "0x147420",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1BSWriteLockGuard@@QEAA@XZ",
+        "rva": "0x17b5b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??3BSExtraData@@SAXPEAX_K@Z",
+        "rva": "0x15a743c",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function497360@TESPackage@@QEBA_NXZ",
+        "rva": "0x497360",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function497410@TESPackage@@QEBA_NXZ",
+        "rva": "0x497410",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0ExtraPackage@@QEAA@PEAVTESPackage@@HVObjectRefHandle@@_N22@Z",
+        "rva": "0x181a20",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Remove@ExtraDataListBase@@QEAAXPEAVBSExtraData@@_N@Z",
+        "rva": "0x17fa30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetFromReference@RagDollData@@QEAA_NPEAVTESObjectREFR@@@Z",
+        "rva": "0x24b4e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7ExtraRagDollData@@6B@",
+        "rva": "0x17e9d58",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0RagDollData@@QEAA@XZ",
+        "rva": "0x24b0d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??3RagDollData@@SAXPEAX_K@Z",
+        "rva": "0x15a743c",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?CopyFrom@RagDollData@@QEAAXPEBU1@@Z",
+        "rva": "0x24b340",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7ExtraStartingPosition@@6B@",
+        "rva": "0x17e9a98",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_zeroPoint331c458@@3UNiPoint3@@B",
+        "rva": "0x331c458",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0ExtraWaterCurrentZoneData@@QEAA@XZ",
+        "rva": "0x17b500",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0ExtraGroupConstraint@@QEAA@HVObjectRefHandle@@AEBVBSFixedString@@1AEBUNiPoint3@@2IM@Z",
+        "rva": "0x18c5c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Copy@BSFixedString@@QEAAXAEBV1@@Z",
+        "rva": "0xeb11e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

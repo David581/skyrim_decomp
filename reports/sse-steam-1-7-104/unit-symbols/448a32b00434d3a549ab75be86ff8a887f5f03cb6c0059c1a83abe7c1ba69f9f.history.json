@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/448a32b00434d3a549ab75be86ff8a887f5f03cb6c0059c1a83abe7c1ba69f9f.json",
+  "versions": [
+    {
+      "sha256": "448a32b00434d3a549ab75be86ff8a887f5f03cb6c0059c1a83abe7c1ba69f9f",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?SetReferenceHandle@ExtraDataList@@QEAAXAEBVObjectRefHandle@@@Z",
+        "?AddFriendHit@ExtraDataList@@QEAAIXZ",
+        "?SetOriginalReferenceExtra@ExtraDataList@@QEAAXAEBVObjectRefHandle@@@Z",
+        "?GetEnableStateParent@ExtraDataList@@QEBA?AVObjectRefHandle@@XZ",
+        "?GetAttachRef@ExtraDataList@@QEBAXAEAV?$NiPointer@VTESObjectREFR@@@@@Z",
+        "?SetAshPileRef@ExtraDataList@@QEAAXAEBVObjectRefHandle@@@Z",
+        "?SetOpenCloseActivateRef@ExtraDataList@@QEAAXAEBVObjectRefHandle@@@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?LockForWrite@BSReadWriteLock@@QEAAXXZ",
+        "?GetSmartPointer@?$HandleManager17ebe0@VTESObjectREFR@@@@SA_NAEBV?$BSPointerHandle@VTESObjectREFR@@@@AEAV?$NiPointer@VTESObjectREFR@@@@@Z",
+        "?IsPersistent@TESForm@@QEBA_NXZ",
+        "?GetByType@ExtraDataListBase@@QEBAPEAVBSExtraData@@W4ExtraDataType@@@Z",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??_7ExtraReferenceHandle@@6B@",
+        "?Add@ExtraDataListBase@@QEAAPEAVBSExtraData@@PEAV2@@Z",
+        "?UnlockForWrite@BSReadWriteLock@@QEAAXXZ",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??1BSWriteLockGuard@@QEAA@XZ",
+        "??1?$BSPointerHandleSmartPointer@V?$HandleManager17ebe0@VTESObjectREFR@@@@@@QEAA@XZ",
+        "??1?$NiPointer@VTESObjectREFR@@@@QEAA@XZ",
+        "??0ExtraFriendHits@@QEAA@XZ",
+        "?AddHit@ExtraFriendHits@@QEAAXXZ",
+        "?GetHitCount@ExtraFriendHits@@QEAAIXZ",
+        "??3BSExtraData@@SAXPEAX_K@Z",
+        "??_7ExtraOriginalReference@@6B@",
+        "?LockForRead@BSReadWriteLock@@QEAAXXZ",
+        "?g_invalidRefHandle@@3VObjectRefHandle@@B",
+        "?UnlockForRead@BSReadWriteLock@@QEAAXXZ",
+        "?LookupByID@TESForm@@SAPEAV1@I@Z",
+        "?GetHandle@TESObjectREFR@@QEAA?AVObjectRefHandle@@XZ",
+        "??1BSReadLockGuard@@QEAA@XZ",
+        "??4?$NiPointer@VTESObjectREFR@@@@QEAAAEAV0@PEAVTESObjectREFR@@@Z",
+        "??_7ExtraAshPileRef@@6B@",
+        "?Remove@ExtraDataListBase@@QEAAXPEAVBSExtraData@@_N@Z",
+        "??_7ExtraOpenCloseActivateRef@@6B@",
+        "?RemoveByType@ExtraDataListBase@@QEAAXW4ExtraDataType@@@Z"
+      ]
+    }
+  ]
+}

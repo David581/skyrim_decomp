@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/951c3f2f1452ac6f7108cce003b5fec34895994867ab8c1bc67be99a7955cbc9.json",
+  "versions": [
+    {
+      "sha256": "951c3f2f1452ac6f7108cce003b5fec34895994867ab8c1bc67be99a7955cbc9",
+      "base": null,
+      "added": [
+        "?allocSegment@Bookkeeper@HeapPT@Scaleform@@AEAAPEAUHeapSegment@23@_K@Z",
+        "?g_pageTable33408b0@@3PEAVPageTable@HeapPT@Scaleform@@EA",
+        "?MapRange@PageTable@HeapPT@Scaleform@@QEAA_NPEAX_K@Z",
+        "?SetSegmentInRange@PageTable@HeapPT@Scaleform@@QEAAX_K0PEAUHeapSegment@23@@Z",
+        "?InitSegment@AllocBitSet1@HeapPT@Scaleform@@QEAAXPEAUHeapSegment@23@@Z"
+      ]
+    }
+  ]
+}

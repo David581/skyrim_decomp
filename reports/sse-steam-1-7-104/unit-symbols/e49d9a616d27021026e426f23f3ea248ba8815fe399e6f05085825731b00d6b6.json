@@ -1,0 +1,199 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "??0hkpStorageExtendedMeshShape@@QEAA@PEBVhkpExtendedMeshShape@@@Z": {
+      "rva": 12751328,
+      "size": 447
+    },
+    "??1hkpStorageExtendedMeshShape@@UEAA@XZ": {
+      "rva": 12751792,
+      "size": 388
+    },
+    "??0hkpStorageExtendedMeshShape@@QEAA@UhkFinishLoadedObjectFlag@@@Z": {
+      "rva": 12755808,
+      "size": 434
+    },
+    "??0hkpExtendedMeshShape@@QEAA@MH@Z": {
+      "rva": 12938688,
+      "size": null
+    },
+    "??_7hkpStorageExtendedMeshShape@@6BhkpShape@@@": {
+      "rva": 27329656,
+      "size": null
+    },
+    "??_7hkpStorageExtendedMeshShape@@6BhkpShapeContainer@@@": {
+      "rva": 27329784,
+      "size": null
+    },
+    "?addTrianglesSubpart@hkpStorageExtendedMeshShape@@QEAAXAEBUTrianglesSubpart@hkpExtendedMeshShape@@@Z": {
+      "rva": 12752192,
+      "size": null
+    },
+    "?addShapesSubpart@hkpStorageExtendedMeshShape@@QEAAXAEBUShapesSubpart@hkpExtendedMeshShape@@@Z": {
+      "rva": 12754640,
+      "size": null
+    },
+    "?s_alloc@hkContainerHeapAllocator@@2UAllocator@1@A": {
+      "rva": 34328072,
+      "size": null
+    },
+    "?recalculateAabbExtents@hkpExtendedMeshShape@@QEAAXXZ": {
+      "rva": 12944480,
+      "size": null
+    },
+    "?removeReference@hkReferencedObject@@QEBAXXZ": {
+      "rva": 11151216,
+      "size": null
+    },
+    "??1ShapesSubpart@hkpExtendedMeshShape@@QEAA@XZ": {
+      "rva": 12938528,
+      "size": null
+    },
+    "?g_class3271810@@3VhkClass@@B": {
+      "rva": 52893712,
+      "size": null
+    },
+    "??1hkpExtendedMeshShape@@UEAA@XZ": {
+      "rva": 12939904,
+      "size": null
+    },
+    "??0hkpExtendedMeshShape@@QEAA@UhkFinishLoadedObjectFlag@@@Z": {
+      "rva": 12944992,
+      "size": null
+    },
+    "??0MeshSubpartStorage@hkpStorageExtendedMeshShape@@QEAA@UhkFinishLoadedObjectFlag@@@Z": {
+      "rva": 12756256,
+      "size": null
+    },
+    "??0ShapeSubpartStorage@hkpStorageExtendedMeshShape@@QEAA@UhkFinishLoadedObjectFlag@@@Z": {
+      "rva": 12756288,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "??0hkpStorageExtendedMeshShape@@QEAA@PEBVhkpExtendedMeshShape@@@Z",
+        "rva": "0xc291e0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1hkpStorageExtendedMeshShape@@UEAA@XZ",
+        "rva": "0xc293b0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0hkpStorageExtendedMeshShape@@QEAA@UhkFinishLoadedObjectFlag@@@Z",
+        "rva": "0xc2a360",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0hkpExtendedMeshShape@@QEAA@MH@Z",
+        "rva": "0xc56dc0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7hkpStorageExtendedMeshShape@@6BhkpShape@@@",
+        "rva": "0x1a10478",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7hkpStorageExtendedMeshShape@@6BhkpShapeContainer@@@",
+        "rva": "0x1a104f8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?addTrianglesSubpart@hkpStorageExtendedMeshShape@@QEAAXAEBUTrianglesSubpart@hkpExtendedMeshShape@@@Z",
+        "rva": "0xc29540",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?addShapesSubpart@hkpStorageExtendedMeshShape@@QEAAXAEBUShapesSubpart@hkpExtendedMeshShape@@@Z",
+        "rva": "0xc29ed0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?s_alloc@hkContainerHeapAllocator@@2UAllocator@1@A",
+        "rva": "0x20bce08",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?recalculateAabbExtents@hkpExtendedMeshShape@@QEAAXXZ",
+        "rva": "0xc58460",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?removeReference@hkReferencedObject@@QEBAXXZ",
+        "rva": "0xaa2770",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1ShapesSubpart@hkpExtendedMeshShape@@QEAA@XZ",
+        "rva": "0xc56d20",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_class3271810@@3VhkClass@@B",
+        "rva": "0x3271810",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1hkpExtendedMeshShape@@UEAA@XZ",
+        "rva": "0xc57280",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0hkpExtendedMeshShape@@QEAA@UhkFinishLoadedObjectFlag@@@Z",
+        "rva": "0xc58660",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0MeshSubpartStorage@hkpStorageExtendedMeshShape@@QEAA@UhkFinishLoadedObjectFlag@@@Z",
+        "rva": "0xc2a520",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0ShapeSubpartStorage@hkpStorageExtendedMeshShape@@QEAA@UhkFinishLoadedObjectFlag@@@Z",
+        "rva": "0xc2a540",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

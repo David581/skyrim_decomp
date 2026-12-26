@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/6e0ce6390d3558bc1b1812a223239c2d8575fa44901fb00568276f0aae80ed52.json",
+  "versions": [
+    {
+      "sha256": "6e0ce6390d3558bc1b1812a223239c2d8575fa44901fb00568276f0aae80ed52",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?LoadGame@TESObjectCELL@@UEAAXPEAVBGSLoadFormBuffer@@@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?LoadGame@TESForm@@UEAAXPEAVBGSLoadFormBuffer@@@Z",
+        "?LoadDataEndian@BGSLoadGameBuffer@@QEAAXPEAXII@Z",
+        "?GetSeenData@ExtraDataList@@QEAAPEAVSeenData@@XZ",
+        "?gMemoryManagerState@@3IA",
+        "?gMemoryManager@@3VMemoryManager@@A",
+        "?EnsureInit@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KI_N@Z",
+        "??0IntSeenData@@QEAA@CC@Z",
+        "??0SeenData@@QEAA@XZ",
+        "?SetSeenData@ExtraDataList@@QEAAXPEAVSeenData@@@Z",
+        "?LoadString@BGSLoadGameBuffer@@QEAAXPEAD@Z",
+        "?Set@BSFixedString@@QEAAXPEBD@Z",
+        "?ReadFormID@BGSLoadGameBuffer@@QEAA_NAEAI@Z",
+        "?LookupByID@@YAPEAVTESForm@@I@Z",
+        "?SetOwnerForm@ExtraDataList@@QEAAXPEAVTESForm@@@Z",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

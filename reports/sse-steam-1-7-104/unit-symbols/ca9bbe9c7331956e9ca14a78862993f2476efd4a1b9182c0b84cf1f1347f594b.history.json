@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/ca9bbe9c7331956e9ca14a78862993f2476efd4a1b9182c0b84cf1f1347f594b.json",
+  "versions": [
+    {
+      "sha256": "ca9bbe9c7331956e9ca14a78862993f2476efd4a1b9182c0b84cf1f1347f594b",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?CleanUpPointersOnDisable@Projectile@@QEAAXXZ",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?Function6d1e90@TESObjectREFR@@QEAAXXZ",
+        "?ReleaseActorCause@@YAXPEAVActorCause@@@Z",
+        "??3@YAXPEAX_K@Z",
+        "??1AutoMemContext@@QEAA@XZ"
+      ]
+    }
+  ]
+}

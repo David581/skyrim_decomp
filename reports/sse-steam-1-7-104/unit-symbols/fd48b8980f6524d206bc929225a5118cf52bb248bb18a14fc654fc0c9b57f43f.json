@@ -1,0 +1,133 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "?Functionfd7a40@@YAXPEAUQueue_fd7a40@@AEAVResourceHolder_fd7a40@@_NAEBVText_fd7a40@@@Z": {
+      "rva": 16611904,
+      "size": 237
+    },
+    "??0Text_fd7a40@@QEAA@AEBV0@@Z": {
+      "rva": 15405120,
+      "size": null
+    },
+    "??_7SmallStorageFunctor_fd7a40@@6B@": {
+      "rva": 25163680,
+      "size": null
+    },
+    "?AddUninitialized_ce0a20@ArraySize_fd7a40@@QEAAIAEBVAllocatorFunctor_fd7a40@@II@Z": {
+      "rva": 13503008,
+      "size": null
+    },
+    "??_7AllocatorFunctor_fd7a40@@6B@": {
+      "rva": 25039880,
+      "size": null
+    },
+    "??1Text_fd7a40@@QEAA@XZ": {
+      "rva": 15405312,
+      "size": null
+    },
+    "??3Resource_fd7a40@@SAXPEAX@Z": {
+      "rva": 2415648,
+      "size": null
+    },
+    "??1Entry_fd7a40@@QEAA@XZ": {
+      "rva": 16610752,
+      "size": null
+    },
+    "??1ResourceHolder_fd7a40@@QEAA@XZ": {
+      "rva": 2415232,
+      "size": null
+    },
+    "??1SmallStorageFunctor_fd7a40@@UEAA@XZ": {
+      "rva": 2140992,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Functionfd7a40@@YAXPEAUQueue_fd7a40@@AEAVResourceHolder_fd7a40@@_NAEBVText_fd7a40@@@Z",
+        "rva": "0xfd7a40",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0Text_fd7a40@@QEAA@AEBV0@@Z",
+        "rva": "0xeb1040",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7SmallStorageFunctor_fd7a40@@6B@",
+        "rva": "0x17ff7a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AddUninitialized_ce0a20@ArraySize_fd7a40@@QEAAIAEBVAllocatorFunctor_fd7a40@@II@Z",
+        "rva": "0xce0a20",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7AllocatorFunctor_fd7a40@@6B@",
+        "rva": "0x17e1408",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1Text_fd7a40@@QEAA@XZ",
+        "rva": "0xeb1100",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??3Resource_fd7a40@@SAXPEAX@Z",
+        "rva": "0x24dc20",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1Entry_fd7a40@@QEAA@XZ",
+        "rva": "0xfd75c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1ResourceHolder_fd7a40@@QEAA@XZ",
+        "rva": "0x24da80",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1SmallStorageFunctor_fd7a40@@UEAA@XZ",
+        "rva": "0x20ab40",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

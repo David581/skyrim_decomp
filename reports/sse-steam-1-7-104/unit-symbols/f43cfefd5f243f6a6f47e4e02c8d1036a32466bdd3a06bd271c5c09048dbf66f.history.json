@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/f43cfefd5f243f6a6f47e4e02c8d1036a32466bdd3a06bd271c5c09048dbf66f.json",
+  "versions": [
+    {
+      "sha256": "f43cfefd5f243f6a6f47e4e02c8d1036a32466bdd3a06bd271c5c09048dbf66f",
+      "base": null,
+      "added": [
+        "?SetStrips_f19030@NiTriStripsDataStandin@@QEAAXGPEAG0@Z",
+        "?Functionf06bb0@@YAXPEBUOwnerf06bb0@@@Z",
+        "??3@YAXPEAX_K@Z",
+        "?Functioneaca30@Unlockeaca30@@SAXPEAX@Z"
+      ]
+    }
+  ]
+}

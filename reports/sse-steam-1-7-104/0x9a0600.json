@@ -1,0 +1,212 @@
+{
+  "build": {
+    "added_flags": [
+      "/showIncludes"
+    ],
+    "claim": "Build facts are self-reported by each compile host (tools/verifier/unit_build.py build record). tools/check.py verifies only that they are present and consistent with the runs and the translation unit.",
+    "cleared_environment": [
+      "CL",
+      "EXTERNAL_INCLUDE",
+      "INCLUDE",
+      "LIB",
+      "LIBPATH",
+      "_CL_"
+    ],
+    "hosts": {
+      "homelab-wine": {
+        "command_flags": [
+          "/nologo",
+          "/c",
+          "/O2",
+          "/MD",
+          "/GS-",
+          "/EHsc",
+          "/GR",
+          "/fp:precise",
+          "/Gy",
+          "/showIncludes"
+        ],
+        "object_sha256": "beba58f7a2406303e6e57b6adc59d35add4c35ae6c347c2302ef14993082c953",
+        "opened_equals_closure": true,
+        "repository_files_opened": [
+          "reconstruction/bsmain/TES_1a4c20.h",
+          "reconstruction/bsshader/ImageSpaceEffect.h",
+          "reconstruction/skyrim_shared/sky/Sky_4181d0.h",
+          "reconstruction/skyrim_shared/world/TESWaterSystem_52cf60.h",
+          "reconstruction/unmapped/leaves/Unk14eeb00_14eeb00.h",
+          "reconstruction/unmapped/support/FreeFunction_505920.h",
+          "reconstruction/unmapped/support/FreeFunction_511630.h",
+          "reconstruction/unmapped/support/FreeFunction_9a0600.cpp",
+          "reconstruction/unmapped/support/FreeFunction_9a0600.h",
+          "reconstruction/unmapped/support/Obj9a0360.h"
+        ]
+      }
+    }
+  },
+  "ci_confirmation": {
+    "base_sha": "d3b9d961f33d81f49580323dec9a5f84e2ad7f2c",
+    "build_id": "sse-steam-1-7-104",
+    "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
+    "conclusion": "success",
+    "event": "pull_request",
+    "first_host": {
+      "host_id": "homelab-wine",
+      "loader": "wine",
+      "machine": "homelab-podman",
+      "os": "linux"
+    },
+    "head_sha": "6b44ea6a7c86f5bf2e7a77af60fafd5c39791866",
+    "host_id": "github-windows-native",
+    "job": "hash",
+    "kind": "pr-check-hash",
+    "layout_sha256": "bfb1aaf32af0043ac2921de8ac3ccf7a7cf978230dfb6ad9653e1711530bbc7e",
+    "loader": "native",
+    "machine": "github-hosted-windows",
+    "map_status": "pass",
+    "normalized_sha256": "cec9337623c00343ec52a32f6cd5b3ce6876081db8c5449f39f9fb21045b9f91",
+    "os": "windows",
+    "recipe_sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838",
+    "result": "hash-match",
+    "run_attempt": 1,
+    "run_id": 51871240131,
+    "rva": "0x9a0600",
+    "schema": 2,
+    "source_sha256": "7c647962539154d8039748d34107601cf9f9e48f986939d0c986b81083779bd5",
+    "status": "pass",
+    "symbols": [
+      "?Callee9a0600@@YAXXZ"
+    ],
+    "target": {
+      "extraction": "linked-reference-inference",
+      "layout_sha256": "bfb1aaf32af0043ac2921de8ac3ccf7a7cf978230dfb6ad9653e1711530bbc7e",
+      "normalized_sha256": "cec9337623c00343ec52a32f6cd5b3ce6876081db8c5449f39f9fb21045b9f91",
+      "rva": 10094080,
+      "size": 336
+    },
+    "toolset": "MATCH",
+    "unit": "reconstruction/unmapped/support/FreeFunction_9a0600.cpp",
+    "workflow": ".github/workflows/pr-check.yml"
+  },
+  "drafter_model": "claude-opus-5-6 and claude-sonnet-5-6",
+  "function_id": "sse-steam-1-7-104-0x9a0600",
+  "match_record_schema": 2,
+  "notes": [
+    "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
+  ],
+  "recipe": {
+    "path": "reconstruction/recipes/msvc-19.16.27054-o2.json",
+    "sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838"
+  },
+  "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
+  "runs": [
+    {
+      "compared_on": "homelab-wine",
+      "compiled_on": "homelab-wine",
+      "report": {
+        "acceptance": "not-evaluated",
+        "candidate": {
+          "code_section_sha256": "98cc8f21ee1521184e6593addc91cb1d5564ec3085984abfb10c7660df6f99de",
+          "code_sections": 1,
+          "object_sha256": "beba58f7a2406303e6e57b6adc59d35add4c35ae6c347c2302ef14993082c953"
+        },
+        "comparator": {
+          "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
+          "version": "0.6.1-runtime"
+        },
+        "contract_version": 2,
+        "coverage": {
+          "aliases_declared": [],
+          "code_bytes_by_reference": 120,
+          "code_bytes_exact": 216,
+          "code_bytes_total": 336,
+          "eh": {
+            "bytes": 44,
+            "handlers": {},
+            "int_fields": 0,
+            "ref_fields": 6,
+            "structures": {},
+            "type_names_compared": 0
+          },
+          "funclet_bytes_by_reference": 0,
+          "funclet_bytes_exact": 0,
+          "funclet_bytes_total": 0,
+          "funclet_end_evidence": {},
+          "funclet_ranges": [],
+          "funclet_sections": 0,
+          "relocations_by_type": {
+            "REL32": 21,
+            "REL32_1": 7,
+            "REL32_4": 2
+          },
+          "self_rva_fields": 0,
+          "unwind": "covered",
+          "unwind_bytes_exact": 20,
+          "unwind_chained_entries": 2,
+          "unwind_entries": 3
+        },
+        "detail": "all contract v2 checks passed",
+        "function": {
+          "build_id": "sse-steam-1-7-104",
+          "rva": 10094080,
+          "size": 336,
+          "symbol": "?Callee9a0600@@YAXXZ"
+        },
+        "reason": "all-checks-passed",
+        "recipe": {
+          "compiler_binary_sha256": "5d118b3d66dd574616ea5be3b74d20793a4f37a0fa067cf09c52388a8c492e7e",
+          "compiler_version": "19.16.27054 for x64 (toolset dir 14.16.27023, VS 2017 15.9.85 manifest)",
+          "flags": [
+            "/nologo",
+            "/c",
+            "/O2",
+            "/MD",
+            "/GS-",
+            "/EHsc",
+            "/GR",
+            "/fp:precise",
+            "/Gy"
+          ],
+          "recipe_sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838"
+        },
+        "report_schema": 1,
+        "result": "pass",
+        "source": {
+          "path": "reconstruction/unmapped/support/FreeFunction_9a0600.cpp",
+          "source_revision": "7c647962539154d8039748d34107601cf9f9e48f986939d0c986b81083779bd5"
+        },
+        "symbol_map_sha256": "7ad4b9f594aecd55d42267294973222361f6627d8afa52e29969cc8de87e0910",
+        "target": {
+          "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
+          "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
+        },
+        "task_id": "sse-steam-1-7-104-0x9a0600"
+      }
+    }
+  ],
+  "source": {
+    "compiled": "reconstruction/unmapped/support/FreeFunction_9a0600.cpp",
+    "digest": "7c647962539154d8039748d34107601cf9f9e48f986939d0c986b81083779bd5",
+    "digest_method": "tu-sha256-v2",
+    "translation_unit": [
+      "reconstruction/bsmain/TES_1a4c20.h",
+      "reconstruction/bsshader/ImageSpaceEffect.h",
+      "reconstruction/skyrim_shared/sky/Sky_4181d0.h",
+      "reconstruction/skyrim_shared/world/TESWaterSystem_52cf60.h",
+      "reconstruction/unmapped/leaves/Unk14eeb00_14eeb00.h",
+      "reconstruction/unmapped/support/FreeFunction_505920.h",
+      "reconstruction/unmapped/support/FreeFunction_511630.h",
+      "reconstruction/unmapped/support/FreeFunction_9a0600.cpp",
+      "reconstruction/unmapped/support/FreeFunction_9a0600.h",
+      "reconstruction/unmapped/support/Obj9a0360.h"
+    ]
+  },
+  "submitter": "schmuck176",
+  "symbol_map": {
+    "path": "reports/sse-steam-1-7-104/unit-symbols/7ad4b9f594aecd55d42267294973222361f6627d8afa52e29969cc8de87e0910.json",
+    "sha256": "7ad4b9f594aecd55d42267294973222361f6627d8afa52e29969cc8de87e0910"
+  },
+  "toolchain_pin": {
+    "path": "tools/verifier/pinned.sha256",
+    "sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf"
+  }
+}

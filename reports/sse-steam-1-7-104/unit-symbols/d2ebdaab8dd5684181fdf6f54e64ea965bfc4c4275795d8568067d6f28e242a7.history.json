@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/d2ebdaab8dd5684181fdf6f54e64ea965bfc4c4275795d8568067d6f28e242a7.json",
+  "versions": [
+    {
+      "sha256": "d2ebdaab8dd5684181fdf6f54e64ea965bfc4c4275795d8568067d6f28e242a7",
+      "base": null,
+      "added": [
+        "?Function4cde40@NavMeshObstacleManager_4cde40@@QEAA_NAEAUMeshRef4cde40@@AEBUSide4cde40@@01@Z",
+        "?AddLink_11df430@Navmesh4cde40@@QEAAGAEBULink4cde40@@@Z"
+      ]
+    }
+  ]
+}

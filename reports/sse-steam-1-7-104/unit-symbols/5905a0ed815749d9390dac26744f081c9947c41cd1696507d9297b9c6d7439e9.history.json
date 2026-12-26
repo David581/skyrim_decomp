@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/5905a0ed815749d9390dac26744f081c9947c41cd1696507d9297b9c6d7439e9.json",
+  "versions": [
+    {
+      "sha256": "5905a0ed815749d9390dac26744f081c9947c41cd1696507d9297b9c6d7439e9",
+      "base": null,
+      "added": [
+        "?Function1200fc0@BSPathingLOSGridMap@@UEAAXPEAVBSPathingStreamWrite@@@Z",
+        "?Write@BSPathingLocation@@QEBAXAEAVBSPathingStreamWrite@@@Z"
+      ]
+    }
+  ]
+}

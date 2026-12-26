@@ -1,0 +1,216 @@
+{
+  "build": {
+    "added_flags": [
+      "/showIncludes"
+    ],
+    "claim": "Build facts are self-reported by each compile host (tools/verifier/unit_build.py build record). tools/check.py verifies only that they are present and consistent with the runs and the translation unit.",
+    "cleared_environment": [
+      "CL",
+      "EXTERNAL_INCLUDE",
+      "INCLUDE",
+      "LIB",
+      "LIBPATH",
+      "_CL_"
+    ],
+    "hosts": {
+      "local-native": {
+        "command_flags": [
+          "/nologo",
+          "/c",
+          "/O2",
+          "/MD",
+          "/GS-",
+          "/EHsc",
+          "/GR",
+          "/fp:precise",
+          "/Gy",
+          "/Ireconstruction",
+          "/showIncludes"
+        ],
+        "object_sha256": "8f25e90da1e7862f99751c82199444be6cb57b22fb54964d54ed26cf01337505",
+        "opened_equals_closure": true,
+        "repository_files_opened": [
+          "reconstruction/bscore/BSFixedString_eb1280.h",
+          "reconstruction/bscore/MemoryManager.h",
+          "reconstruction/bsscript/Script_3463b0.h",
+          "reconstruction/skyrim_shared/world/ImageSpaceModifierInstanceForm_2a37d0.cpp",
+          "reconstruction/skyrim_shared/world/ImageSpaceModifierInstanceForm_2a37d0.h"
+        ]
+      }
+    }
+  },
+  "ci_confirmation": {
+    "base_sha": "a6cc50fc263ebb1c8a2ab71e2f2388fa1d7d16ba",
+    "build_id": "sse-steam-1-7-104",
+    "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
+    "conclusion": "success",
+    "event": "pull_request",
+    "first_host": {
+      "host_id": "local-native",
+      "loader": "native",
+      "machine": "operator-workstation",
+      "os": "windows"
+    },
+    "head_sha": "39b744d82a975336c5e73509ceeccd689d0857a8",
+    "host_id": "github-windows-native",
+    "job": "hash",
+    "kind": "pr-check-hash",
+    "layout_sha256": "7e6214639825f37c091ba6bdd69274699e62cb5d9ad421e0ecfeda379ec0f727",
+    "loader": "native",
+    "machine": "github-hosted-windows",
+    "map_status": "pass",
+    "normalized_sha256": "02f317134117915bed64bfd2041e28cf92beecdc0be0188911e3ca95bab7bc5e",
+    "os": "windows",
+    "recipe_sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc",
+    "result": "hash-match",
+    "run_attempt": 1,
+    "run_id": 51876253529,
+    "rva": "0x2a37d0",
+    "schema": 2,
+    "source_sha256": "2bd2f997eb005fefe529afd01a679e33ac53379a996a4facb51dc0b557d82514",
+    "status": "pass",
+    "symbols": [
+      "?Function2a37d0@ImageSpaceModifierInstanceForm@@SAPEAV1@AEBVBSFixedString@@@Z"
+    ],
+    "target": {
+      "extraction": "linked-reference-inference",
+      "layout_sha256": "7e6214639825f37c091ba6bdd69274699e62cb5d9ad421e0ecfeda379ec0f727",
+      "normalized_sha256": "02f317134117915bed64bfd2041e28cf92beecdc0be0188911e3ca95bab7bc5e",
+      "rva": 2766800,
+      "size": 349
+    },
+    "toolset": "MATCH",
+    "unit": "reconstruction/skyrim_shared/world/ImageSpaceModifierInstanceForm_2a37d0.cpp",
+    "workflow": ".github/workflows/pr-check.yml"
+  },
+  "drafter_model": "claude-opus-5-6",
+  "function_id": "sse-steam-1-7-104-0x2a37d0",
+  "match_record_schema": 2,
+  "notes": [
+    "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
+  ],
+  "recipe": {
+    "path": "reconstruction/recipes/msvc-19.16.27054-o2-root-includes.json",
+    "sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc"
+  },
+  "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
+  "runs": [
+    {
+      "compared_on": "local-native",
+      "compiled_on": "local-native",
+      "report": {
+        "acceptance": "not-evaluated",
+        "candidate": {
+          "code_section_sha256": "48b290d0a43f54222c8e0fac91f8369a78c64aed74bd374716596f1c7b40ce8e",
+          "code_sections": 2,
+          "object_sha256": "8f25e90da1e7862f99751c82199444be6cb57b22fb54964d54ed26cf01337505"
+        },
+        "comparator": {
+          "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
+          "version": "0.6.1-runtime"
+        },
+        "contract_version": 2,
+        "coverage": {
+          "aliases_declared": [],
+          "code_bytes_by_reference": 40,
+          "code_bytes_exact": 309,
+          "code_bytes_total": 349,
+          "eh": {
+            "bytes": 112,
+            "handlers": {
+              "__CxxFrameHandler3": 1
+            },
+            "int_fields": 10,
+            "ref_fields": 10,
+            "structures": {
+              "funcinfo": 1,
+              "ip_to_state": 3,
+              "unwind_map_entry": 1
+            },
+            "type_names_compared": 0
+          },
+          "funclet_bytes_by_reference": 4,
+          "funclet_bytes_exact": 25,
+          "funclet_bytes_total": 29,
+          "funclet_end_evidence": {
+            "pdata-end": 1
+          },
+          "funclet_ranges": [
+            [
+              23332380,
+              29
+            ]
+          ],
+          "funclet_sections": 1,
+          "relocations_by_type": {
+            "REL32": 10,
+            "REL32_1": 1
+          },
+          "self_rva_fields": 0,
+          "unwind": "covered",
+          "unwind_bytes_exact": 32,
+          "unwind_chained_entries": 0,
+          "unwind_entries": 2
+        },
+        "detail": "all contract v2 checks passed",
+        "function": {
+          "build_id": "sse-steam-1-7-104",
+          "rva": 2766800,
+          "size": 349,
+          "symbol": "?Function2a37d0@ImageSpaceModifierInstanceForm@@SAPEAV1@AEBVBSFixedString@@@Z"
+        },
+        "reason": "all-checks-passed",
+        "recipe": {
+          "compiler_binary_sha256": "5d118b3d66dd574616ea5be3b74d20793a4f37a0fa067cf09c52388a8c492e7e",
+          "compiler_version": "19.16.27054 for x64 (toolset dir 14.16.27023, VS 2017 15.9.85 manifest)",
+          "flags": [
+            "/nologo",
+            "/c",
+            "/O2",
+            "/MD",
+            "/GS-",
+            "/EHsc",
+            "/GR",
+            "/fp:precise",
+            "/Gy",
+            "/Ireconstruction"
+          ],
+          "recipe_sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc"
+        },
+        "report_schema": 1,
+        "result": "pass",
+        "source": {
+          "path": "reconstruction/skyrim_shared/world/ImageSpaceModifierInstanceForm_2a37d0.cpp",
+          "source_revision": "2bd2f997eb005fefe529afd01a679e33ac53379a996a4facb51dc0b557d82514"
+        },
+        "symbol_map_sha256": "9396ba6d29428f0003912317f5ea7eaafe1f916592f4cb8fd65a7a72725fe68d",
+        "target": {
+          "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
+          "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
+        },
+        "task_id": "sse-steam-1-7-104-0x2a37d0"
+      }
+    }
+  ],
+  "source": {
+    "compiled": "reconstruction/skyrim_shared/world/ImageSpaceModifierInstanceForm_2a37d0.cpp",
+    "digest": "2bd2f997eb005fefe529afd01a679e33ac53379a996a4facb51dc0b557d82514",
+    "digest_method": "tu-sha256-v2",
+    "translation_unit": [
+      "reconstruction/bscore/BSFixedString_eb1280.h",
+      "reconstruction/bscore/MemoryManager.h",
+      "reconstruction/bsscript/Script_3463b0.h",
+      "reconstruction/skyrim_shared/world/ImageSpaceModifierInstanceForm_2a37d0.cpp",
+      "reconstruction/skyrim_shared/world/ImageSpaceModifierInstanceForm_2a37d0.h"
+    ]
+  },
+  "submitter": "computergiraffics",
+  "symbol_map": {
+    "path": "reports/sse-steam-1-7-104/unit-symbols/9396ba6d29428f0003912317f5ea7eaafe1f916592f4cb8fd65a7a72725fe68d.json",
+    "sha256": "9396ba6d29428f0003912317f5ea7eaafe1f916592f4cb8fd65a7a72725fe68d"
+  },
+  "toolchain_pin": {
+    "path": "tools/verifier/pinned.sha256",
+    "sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf"
+  }
+}

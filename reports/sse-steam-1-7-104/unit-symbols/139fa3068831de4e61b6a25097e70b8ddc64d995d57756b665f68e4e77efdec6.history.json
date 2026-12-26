@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/139fa3068831de4e61b6a25097e70b8ddc64d995d57756b665f68e4e77efdec6.json",
+  "versions": [
+    {
+      "sha256": "139fa3068831de4e61b6a25097e70b8ddc64d995d57756b665f68e4e77efdec6",
+      "base": null,
+      "added": [
+        "__real@3f800000",
+        "__CxxFrameHandler3",
+        "?GetRenderPasses@BSEffectShaderProperty@@UEAAPEAURenderPassArray@BSShaderProperty@@PEAVBSGeometry@@IPEAVBSShaderAccumulator@@@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?g_forcedLODMode20d683b@@3EA",
+        "?SetAlpha@BSEffectShaderProperty@@QEAAXM@Z",
+        "?Clear@RenderPassArray@BSShaderProperty@@QEAAXXZ",
+        "?Function152a2b0@BSEffectShaderProperty@@QEAAIPEAVBSGeometry@@PEAVNiAlphaProperty@@@Z",
+        "?g_effectShader34866e8@@3PEAVBSShader@@EA",
+        "?AppendNew@RenderPassArray@BSShaderProperty@@QEAAPEAUBSRenderPass@@PEAVBSShader@@PEAV2@PEAVBSGeometry@@IEPEAUBSLight@@333@Z",
+        "?g_lightFlag33d4db8@@3_NA",
+        "?CalculateActiveNonShadowCasterLights@@YAIPEAUBSShaderPropertyLightData@@PEAPEAUBSLight@@IPEAHPEAVShadowSceneNode@@PEAVBSShaderProperty@@_NPEA_N5I@Z",
+        "?SetLights@BSRenderPass@@QEAAXEPEAPEAUBSLight@@@Z",
+        "?MakeRenderPass@BSShader@@QEAAPEAUBSRenderPass@@PEAVBSShaderProperty@@PEAVBSGeometry@@IEPEAPEAUBSLight@@@Z",
+        "?SetNext@BSRenderPass@@QEAAXPEAU1@@Z",
+        "??1AutoMemContext@@QEAA@XZ"
+      ]
+    }
+  ]
+}

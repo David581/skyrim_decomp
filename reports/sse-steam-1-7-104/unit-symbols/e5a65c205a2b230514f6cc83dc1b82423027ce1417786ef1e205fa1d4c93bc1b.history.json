@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/e5a65c205a2b230514f6cc83dc1b82423027ce1417786ef1e205fa1d4c93bc1b.json",
+  "versions": [
+    {
+      "sha256": "e5a65c205a2b230514f6cc83dc1b82423027ce1417786ef1e205fa1d4c93bc1b",
+      "base": null,
+      "added": [
+        "?Functione65250@@YAXPEAXPEAUPoint2_e65250@@@Z",
+        "__xmm@7fffffffffffffff7fffffffffffffff",
+        "__real@46fffe00",
+        "__real@c7000000"
+      ]
+    }
+  ]
+}

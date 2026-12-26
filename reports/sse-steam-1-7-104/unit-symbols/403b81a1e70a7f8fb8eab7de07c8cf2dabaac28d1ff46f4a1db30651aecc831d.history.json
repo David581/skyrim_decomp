@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/403b81a1e70a7f8fb8eab7de07c8cf2dabaac28d1ff46f4a1db30651aecc831d.json",
+  "versions": [
+    {
+      "sha256": "403b81a1e70a7f8fb8eab7de07c8cf2dabaac28d1ff46f4a1db30651aecc831d",
+      "base": null,
+      "added": [
+        "__imp__errno",
+        "__imp__invalid_parameter_noinfo",
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?UnreserveTarget@CombatTargetMap812630@@QEAAXPEAVCombatTargetLocation812630@@@Z",
+        "?LockForWrite@BSReadWriteLock@@QEAAXXZ",
+        "?HashKeyce2570@@YAXPEAII@Z",
+        "?UnreserveTarget@CombatTargetReservation812630@@QEAA_NPEAVCombatTargetLocation812630@@@Z",
+        "?Free@BSTArrayHeapAllocator@@QEAAXXZ",
+        "??1BSTArrayBase@@QEAA@XZ",
+        "??1BSTArrayHeapAllocator@@QEAA@XZ",
+        "??3CombatTargetReservation812630@@SAXPEAX_K@Z",
+        "?UnlockForWrite@BSReadWriteLock@@QEAAXXZ",
+        "??1BSWriteLockGuard@@QEAA@XZ"
+      ]
+    }
+  ]
+}

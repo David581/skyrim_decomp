@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?Function52d0d0@TESWaterSystem_52d0d0@@QEAAXPEAUWaterRef_52d0d0@@PEAUWorldSpace_52d0d0@@PEAUParentNode_52d0d0@@PEAUChildObject_52d0d0@@_N@Z": {
+      "rva": 5427408,
+      "size": 283
+    },
+    "?Test_30dcf0@WorldSpace_52d0d0@@QEAA_NXZ": {
+      "rva": 3202288,
+      "size": null
+    },
+    "?Update_ee0930@ChildObject_52d0d0@@QEAAXAEAUUpdateData_52d0d0@@@Z": {
+      "rva": 15599920,
+      "size": null
+    },
+    "?GetWater_30e490@WorldSpace_52d0d0@@QEAAPEAUWaterForm_52d0d0@@XZ": {
+      "rva": 3204240,
+      "size": null
+    },
+    "?GetSource_3073b0@WaterForm_52d0d0@@QEAAPEAUWaterSource_52d0d0@@XZ": {
+      "rva": 3175344,
+      "size": null
+    },
+    "?g_unk_17ed6a8@@3MA": {
+      "rva": 25089704,
+      "size": null
+    },
+    "?FindSettings_52cee0@TESWaterSystem_52d0d0@@QEAAPEAUWaterSettings_52d0d0@@XZ": {
+      "rva": 5426912,
+      "size": null
+    },
+    "?Helper_52afb0@TESWaterSystem_52d0d0@@QEAAXPEAUWaterRef_52d0d0@@PEAUWaterShape_52d0d0@@MPEAX_N3@Z": {
+      "rva": 5418928,
+      "size": null
+    },
+    "?Refresh_52d260@TESWaterSystem_52d0d0@@QEAAXXZ": {
+      "rva": 5427808,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?Function52d0d0@TESWaterSystem_52d0d0@@QEAAXPEAUWaterRef_52d0d0@@PEAUWorldSpace_52d0d0@@PEAUParentNode_52d0d0@@PEAUChildObject_52d0d0@@_N@Z",
+        "rva": "0x52d0d0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Test_30dcf0@WorldSpace_52d0d0@@QEAA_NXZ",
+        "rva": "0x30dcf0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Update_ee0930@ChildObject_52d0d0@@QEAAXAEAUUpdateData_52d0d0@@@Z",
+        "rva": "0xee0930",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetWater_30e490@WorldSpace_52d0d0@@QEAAPEAUWaterForm_52d0d0@@XZ",
+        "rva": "0x30e490",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetSource_3073b0@WaterForm_52d0d0@@QEAAPEAUWaterSource_52d0d0@@XZ",
+        "rva": "0x3073b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_unk_17ed6a8@@3MA",
+        "rva": "0x17ed6a8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?FindSettings_52cee0@TESWaterSystem_52d0d0@@QEAAPEAUWaterSettings_52d0d0@@XZ",
+        "rva": "0x52cee0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Helper_52afb0@TESWaterSystem_52d0d0@@QEAAXPEAUWaterRef_52d0d0@@PEAUWaterShape_52d0d0@@MPEAX_N3@Z",
+        "rva": "0x52afb0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Refresh_52d260@TESWaterSystem_52d0d0@@QEAAXXZ",
+        "rva": "0x52d260",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/d77261446ed86e266052fe4407e3f74e3246909e8e4ed32ee5a5b65f21e4c1cf.json",
+  "versions": [
+    {
+      "sha256": "d77261446ed86e266052fe4407e3f74e3246909e8e4ed32ee5a5b65f21e4c1cf",
+      "base": null,
+      "added": [
+        "?Functionaa32e0@hkLifoAllocator_aa32e0@@QEAAXXZ"
+      ]
+    }
+  ]
+}

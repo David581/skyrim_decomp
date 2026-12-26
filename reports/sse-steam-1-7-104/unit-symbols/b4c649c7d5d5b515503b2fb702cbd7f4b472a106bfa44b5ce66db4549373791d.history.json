@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/b4c649c7d5d5b515503b2fb702cbd7f4b472a106bfa44b5ce66db4549373791d.json",
+  "versions": [
+    {
+      "sha256": "b4c649c7d5d5b515503b2fb702cbd7f4b472a106bfa44b5ce66db4549373791d",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?CreateSummonCreatureEffect_5e3050@@YAPEAVActiveEffect@@PEAUActiveEffectCaster@@PEAUActiveEffectSource@@PEAUActiveEffectItem@@@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??0ActiveEffect@@QEAA@PEAUActiveEffectCaster@@PEAUActiveEffectSource@@PEAUActiveEffectItem@@@Z",
+        "??_7SummonCreatureEffect@@6B@",
+        "?g_zeroPoint331c458@@3UNiPoint3@@B",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

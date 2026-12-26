@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/57d8d53c7aabc7650b97981af75fee20c362656e417fb40cb8590cc9f328f8f6.json",
+  "versions": [
+    {
+      "sha256": "57d8d53c7aabc7650b97981af75fee20c362656e417fb40cb8590cc9f328f8f6",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?GetClosedDoorInfoForTriangle@BSNavmesh11e6ed0@@QEAA_NGAEAVDoorArray11e6ed0@@@Z",
+        "??_7?$BSTArrayAllocatorFunctor@VBSScrapArrayAllocator_ec2770@@@@6B@",
+        "?SetAllocSize_ce0c10@@YA_NPEAVBSTArrayBase@@AEBVIAllocatorFunctor@1@III@Z",
+        "??_7IAllocatorFunctor@BSTArrayBase@@6B@",
+        "?AddUninitialized@BSTArrayBase@@QEAAIAEBVIAllocatorFunctor@1@II@Z",
+        "??1?$BSTArrayAllocatorFunctor@VBSScrapArrayAllocator_ec2770@@@@UEAA@XZ"
+      ]
+    }
+  ]
+}

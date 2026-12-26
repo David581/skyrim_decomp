@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/29b6fc84bd7abb8c6daa0e1bdf1312c7eec6925ab4b2946abdf7c098919b390e.json",
+  "versions": [
+    {
+      "sha256": "29b6fc84bd7abb8c6daa0e1bdf1312c7eec6925ab4b2946abdf7c098919b390e",
+      "base": null,
+      "added": [
+        "?GetCrimeByIndex@ProcessLists@@QEBAPEAUCrime@@HG@Z"
+      ]
+    }
+  ]
+}

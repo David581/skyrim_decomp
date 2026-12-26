@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?ForceRefTo@ReferenceAlias@papyrus@@SAXPEAVVM@@IPEAVBGSRefAlias@@PEAVTESObjectREFR@@@Z": {
+      "rva": 10598048,
+      "size": 70
+    },
+    "?ForceRefIntoAlias@TESQuest@@QEAAXIPEAVTESObjectREFR@@@Z": {
+      "rva": 4018080,
+      "size": null
+    },
+    "?kTexta1b6a0@@3QBDB": {
+      "rva": 26853384,
+      "size": null
+    },
+    "?WritePapyrusLog2@@YAXPEAXPEBDPEAVVM@@IW4Severity@@@Z": {
+      "rva": 10287168,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?ForceRefTo@ReferenceAlias@papyrus@@SAXPEAVVM@@IPEAVBGSRefAlias@@PEAVTESObjectREFR@@@Z",
+        "rva": "0xa1b6a0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ForceRefIntoAlias@TESQuest@@QEAAXIPEAVTESObjectREFR@@@Z",
+        "rva": "0x3d4fa0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kTexta1b6a0@@3QBDB",
+        "rva": "0x199c008",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?WritePapyrusLog2@@YAXPEAXPEBDPEAVVM@@IW4Severity@@@Z",
+        "rva": "0x9cf840",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

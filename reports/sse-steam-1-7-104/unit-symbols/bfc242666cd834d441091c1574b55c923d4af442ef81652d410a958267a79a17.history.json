@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/bfc242666cd834d441091c1574b55c923d4af442ef81652d410a958267a79a17.json",
+  "versions": [
+    {
+      "sha256": "bfc242666cd834d441091c1574b55c923d4af442ef81652d410a958267a79a17",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?SendInventoryUpdateMessage@@YAXPEAVTESObjectREFR@@PEBVTESBoundObject@@@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?g_menuManager219e5c0@@3PEAVMenuManager@@EA",
+        "?g_inventoryUpdatesBlocked3258ac8@@3_NA",
+        "?g_interfaceStrings21a05c8@@3PEBVInterfaceStrings@@EB",
+        "?Create@MessageDataFactoryManager@@SAPEAVIUIMessageData@@AEBVBSFixedString@@@Z",
+        "?g_invalidHandle219e55c@@3IB",
+        "?Create@?$RefHandleCreator@VTESObjectREFR@@@@SA?AV?$RefHandle@VTESObjectREFR@@@@PEAVTESObjectREFR@@@Z",
+        "?g_uiMessageQueue21a05c0@@3PEAVUIMessageQueue@@EA",
+        "?AddMessage@UIMessageQueue@@QEAAXAEBVBSFixedString@@W4UI_MESSAGE_TYPE@@PEAVIUIMessageData@@@Z",
+        "??1AutoMemContext@@QEAA@XZ"
+      ]
+    }
+  ]
+}

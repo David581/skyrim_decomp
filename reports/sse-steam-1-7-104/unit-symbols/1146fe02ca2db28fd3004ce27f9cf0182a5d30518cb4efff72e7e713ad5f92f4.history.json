@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/1146fe02ca2db28fd3004ce27f9cf0182a5d30518cb4efff72e7e713ad5f92f4.json",
+  "versions": [
+    {
+      "sha256": "1146fe02ca2db28fd3004ce27f9cf0182a5d30518cb4efff72e7e713ad5f92f4",
+      "base": null,
+      "added": [
+        "__GSHandlerCheck_EH",
+        "__std_terminate",
+        "??0UpdateMediaRequest1362ed0@@QEAA@V?$shared_ptr@VSession@@@std@@AEBUMediaParams1362ed0@@$$QEAU?$RequestCallback@UReply1362720@@@@@Z",
+        "__chkstk",
+        "__security_cookie",
+        "?g_path1af6ee0@@3QBDB",
+        "??0Url@bnet@@QEAA@PEBD@Z",
+        "?Append@Url@bnet@@QEAAXPEBD@Z",
+        "??0WebRequestBase@@QEAA@IPEAXI_N1@Z",
+        "??_7?$WebRequest@UReply1362720@@@@6B@",
+        "??0WebRequestResult@@QEAA@XZ",
+        "?Prepare@?$WebRequest@UReply1362720@@@@QEAAXXZ",
+        "?g_acceptedType@@3QB_WB",
+        "?g_acceptHeader@@3QB_WB",
+        "?SetHeader@WebRequestBase@@QEAAXPEB_WAEBQEB_W@Z",
+        "?gGlobalAllocFn@@3P6APEAX_K@ZEA",
+        "?gGlobalFreeFn@@3P6AXPEAX@ZEA",
+        "??_7UpdateMediaRequest1362ed0@@6B@",
+        "?SetDefaultHeaders@WebRequestBase@@QEAAXXZ",
+        "?SetSession@WebRequestBase@@QEAAXV?$shared_ptr@VSession@@@std@@_N@Z",
+        "?BeginObject@WebRequestResult@@QEAAXXZ",
+        "?g_name1af6ff8@@3QBDB",
+        "?Add@WebRequestResult@@QEAAXPEBD_N@Z",
+        "?EndObject@WebRequestResult@@QEAAXXZ",
+        "__security_check_cookie",
+        "??1?$shared_ptr@VSession@@@std@@QEAA@XZ",
+        "??1?$WebRequest@UReply1362720@@@@UEAA@XZ",
+        "??1Url@bnet@@QEAA@XZ",
+        "??1WebRequestBase@@UEAA@XZ",
+        "??1WebRequestResult@@QEAA@XZ",
+        "??1?$RequestCallback@UReply1362720@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

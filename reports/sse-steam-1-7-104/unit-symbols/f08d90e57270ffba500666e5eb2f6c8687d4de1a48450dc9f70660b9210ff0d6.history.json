@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/f08d90e57270ffba500666e5eb2f6c8687d4de1a48450dc9f70660b9210ff0d6.json",
+  "versions": [
+    {
+      "sha256": "f08d90e57270ffba500666e5eb2f6c8687d4de1a48450dc9f70660b9210ff0d6",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Start@VampireLordEffect@@UEAAXXZ",
+        "?GetSmartPointer@?$BSPointerHandleManagerInterface@VActor@@@@SA_NAEBV?$BSPointerHandle@VActor@@@@AEAV?$NiPointer@VActor@@@@@Z",
+        "?Function66fca0@Actor@@QEAAXXZ",
+        "?g_actor31df300@@3PEAVActor@@EA",
+        "?g_playerControls31a5698@@3PEAVPlayerControls@@EA",
+        "?Function7ae150@PlayerControls@@QEAAXE@Z",
+        "?g_global31dfd78@@3PEAVMenuControls@@EA",
+        "?Function95f730@MenuControls@@QEAAXE@Z",
+        "?GetBaseObject@ActiveEffect@@QEBAPEBUEffectSetting@@XZ",
+        "?PreloadRaceModels@Actor@@QEAAXPEAVTESRace@@@Z",
+        "??1?$BSPointerHandleSmartPointer@V?$BSPointerHandleManagerInterface@VActor@@@@@@QEAA@XZ",
+        "??1?$NiPointer@VActor@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

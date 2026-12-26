@@ -1,0 +1,211 @@
+{
+  "build": {
+    "added_flags": [
+      "/showIncludes"
+    ],
+    "claim": "Build facts are self-reported by each compile host (tools/verifier/unit_build.py build record). tools/check.py verifies only that they are present and consistent with the runs and the translation unit.",
+    "cleared_environment": [
+      "CL",
+      "EXTERNAL_INCLUDE",
+      "INCLUDE",
+      "LIB",
+      "LIBPATH",
+      "_CL_"
+    ],
+    "hosts": {
+      "local-native": {
+        "command_flags": [
+          "/nologo",
+          "/c",
+          "/O2",
+          "/MD",
+          "/GS-",
+          "/EHsc",
+          "/GR",
+          "/fp:precise",
+          "/Gy",
+          "/Ireconstruction",
+          "/showIncludes"
+        ],
+        "object_sha256": "e28df30251ca4db7d1160b5ecbe809e0fd1aa7ca64bd17cb43fde975018876d0",
+        "opened_equals_closure": true,
+        "repository_files_opened": [
+          "reconstruction/bsaudio/BSXAudio2GameSound_cd9510.cpp",
+          "reconstruction/bsaudio/BSXAudio2GameSound_cd9510.h"
+        ]
+      }
+    }
+  },
+  "ci_confirmation": {
+    "base_sha": "ec0390dd1795e2e666e1ea615b2c44cab14a0c49",
+    "build_id": "sse-steam-1-7-104",
+    "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
+    "conclusion": "success",
+    "event": "pull_request",
+    "first_host": {
+      "host_id": "local-native",
+      "loader": "native",
+      "machine": "operator-workstation",
+      "os": "windows"
+    },
+    "head_sha": "b5d0284027e68e004a801d093ac5db8c73c13bce",
+    "host_id": "github-windows-native",
+    "job": "hash",
+    "kind": "pr-check-hash",
+    "layout_sha256": "712af4e6b31c37b968bd2a37b4f9ae92f1685ff5ee7670e9fdcc7c7874f8fa0e",
+    "loader": "native",
+    "machine": "github-hosted-windows",
+    "map_status": "pass",
+    "normalized_sha256": "2fefec8de3edf4dee0bec7bab458c647790d9a3e88df71056713ac03f7b05994",
+    "os": "windows",
+    "recipe_sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc",
+    "result": "hash-match",
+    "run_attempt": 1,
+    "run_id": 51681583119,
+    "rva": "0xcd9510",
+    "schema": 2,
+    "source_sha256": "8e1938da97d6a6a8eff360795a449fe79953ddc092a7a63333ff0a4fe0141807",
+    "status": "pass",
+    "symbols": [
+      "?FinishLoad@BSXAudio2GameSound_cd9510@@QEAAXXZ"
+    ],
+    "target": {
+      "extraction": "linked-reference-inference",
+      "layout_sha256": "712af4e6b31c37b968bd2a37b4f9ae92f1685ff5ee7670e9fdcc7c7874f8fa0e",
+      "normalized_sha256": "2fefec8de3edf4dee0bec7bab458c647790d9a3e88df71056713ac03f7b05994",
+      "rva": 13473040,
+      "size": 215
+    },
+    "toolset": "MATCH",
+    "unit": "reconstruction/bsaudio/BSXAudio2GameSound_cd9510.cpp",
+    "workflow": ".github/workflows/pr-check.yml"
+  },
+  "drafter_model": "claude-opus-5-5",
+  "function_id": "sse-steam-1-7-104-0xcd9510",
+  "match_record_schema": 2,
+  "notes": [
+    "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
+  ],
+  "recipe": {
+    "path": "reconstruction/recipes/msvc-19.16.27054-o2-root-includes.json",
+    "sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc"
+  },
+  "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
+  "runs": [
+    {
+      "compared_on": "local-native",
+      "compiled_on": "local-native",
+      "report": {
+        "acceptance": "not-evaluated",
+        "candidate": {
+          "code_section_sha256": "902a27de26e508be60ce93247c1f18c1be0757b9c5cd85f0d797b102570a56e0",
+          "code_sections": 2,
+          "object_sha256": "e28df30251ca4db7d1160b5ecbe809e0fd1aa7ca64bd17cb43fde975018876d0"
+        },
+        "comparator": {
+          "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
+          "version": "0.6.1-runtime"
+        },
+        "contract_version": 2,
+        "coverage": {
+          "aliases_declared": [],
+          "code_bytes_by_reference": 32,
+          "code_bytes_exact": 183,
+          "code_bytes_total": 215,
+          "eh": {
+            "bytes": 92,
+            "handlers": {
+              "__CxxFrameHandler3": 1
+            },
+            "int_fields": 9,
+            "ref_fields": 9,
+            "structures": {
+              "funcinfo": 1,
+              "ip_to_state": 2,
+              "unwind_map_entry": 1
+            },
+            "type_names_compared": 0
+          },
+          "funclet_bytes_by_reference": 4,
+          "funclet_bytes_exact": 8,
+          "funclet_bytes_total": 12,
+          "funclet_end_evidence": {
+            "funclet-entry": 1
+          },
+          "funclet_ranges": [
+            [
+              23995298,
+              12
+            ]
+          ],
+          "funclet_sections": 1,
+          "relocations_by_type": {
+            "REL32": 7,
+            "REL32_1": 1,
+            "SECREL": 1
+          },
+          "self_rva_fields": 0,
+          "unwind": "covered",
+          "unwind_bytes_exact": 20,
+          "unwind_chained_entries": 0,
+          "unwind_entries": 1
+        },
+        "detail": "all contract v2 checks passed",
+        "function": {
+          "build_id": "sse-steam-1-7-104",
+          "rva": 13473040,
+          "size": 215,
+          "symbol": "?FinishLoad@BSXAudio2GameSound_cd9510@@QEAAXXZ"
+        },
+        "reason": "all-checks-passed",
+        "recipe": {
+          "compiler_binary_sha256": "5d118b3d66dd574616ea5be3b74d20793a4f37a0fa067cf09c52388a8c492e7e",
+          "compiler_version": "19.16.27054 for x64 (toolset dir 14.16.27023, VS 2017 15.9.85 manifest)",
+          "flags": [
+            "/nologo",
+            "/c",
+            "/O2",
+            "/MD",
+            "/GS-",
+            "/EHsc",
+            "/GR",
+            "/fp:precise",
+            "/Gy",
+            "/Ireconstruction"
+          ],
+          "recipe_sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc"
+        },
+        "report_schema": 1,
+        "result": "pass",
+        "source": {
+          "path": "reconstruction/bsaudio/BSXAudio2GameSound_cd9510.cpp",
+          "source_revision": "8e1938da97d6a6a8eff360795a449fe79953ddc092a7a63333ff0a4fe0141807"
+        },
+        "symbol_map_sha256": "9d9d0cc5a120d8b7492d7958ce358d2161f2d6dbec32ffb09ce7e6cfa3b86715",
+        "target": {
+          "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
+          "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
+        },
+        "task_id": "sse-steam-1-7-104-0xcd9510"
+      }
+    }
+  ],
+  "source": {
+    "compiled": "reconstruction/bsaudio/BSXAudio2GameSound_cd9510.cpp",
+    "digest": "8e1938da97d6a6a8eff360795a449fe79953ddc092a7a63333ff0a4fe0141807",
+    "digest_method": "tu-sha256-v2",
+    "translation_unit": [
+      "reconstruction/bsaudio/BSXAudio2GameSound_cd9510.cpp",
+      "reconstruction/bsaudio/BSXAudio2GameSound_cd9510.h"
+    ]
+  },
+  "submitter": "bencorbin91",
+  "symbol_map": {
+    "path": "reports/sse-steam-1-7-104/unit-symbols/9d9d0cc5a120d8b7492d7958ce358d2161f2d6dbec32ffb09ce7e6cfa3b86715.json",
+    "sha256": "9d9d0cc5a120d8b7492d7958ce358d2161f2d6dbec32ffb09ce7e6cfa3b86715"
+  },
+  "toolchain_pin": {
+    "path": "tools/verifier/pinned.sha256",
+    "sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf"
+  }
+}

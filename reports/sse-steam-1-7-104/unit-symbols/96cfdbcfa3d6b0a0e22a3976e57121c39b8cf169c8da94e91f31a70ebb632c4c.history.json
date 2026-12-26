@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/96cfdbcfa3d6b0a0e22a3976e57121c39b8cf169c8da94e91f31a70ebb632c4c.json",
+  "versions": [
+    {
+      "sha256": "96cfdbcfa3d6b0a0e22a3976e57121c39b8cf169c8da94e91f31a70ebb632c4c",
+      "base": null,
+      "added": [
+        "__ImageBase",
+        "__CxxFrameHandler3",
+        "?Function5936a0@Owner5936a0@@QEAA_NV?$shared_ptr@UModListRequestResponse@BNETRequester@@@std@@@Z",
+        "?Function594300@Owner5936a0@@QEAA_NV?$shared_ptr@UModListRequestResponse@BNETRequester@@@std@@@Z",
+        "?Function594480@Owner5936a0@@QEAA_NIV?$shared_ptr@UModListRequestResponse@BNETRequester@@@std@@_N@Z",
+        "?Function594600@Owner5936a0@@QEAA_NIV?$shared_ptr@UCollectionListRequestResponse@BNETRequester@@@std@@@Z",
+        "?Function587640@@YAXIAEBV?$BSTArray_5f8e60@VContent_5fbd30@@@@I_N@Z",
+        "??1?$shared_ptr@UModListRequestResponse@BNETRequester@@@std@@QEAA@XZ",
+        "?Function587e10@@YAXIAEBV?$CopiedList_5fa200@VBSUserContentCollection@BSPlatform@@@@I@Z",
+        "??1?$shared_ptr@UCollectionListRequestResponse@BNETRequester@@@std@@QEAA@XZ"
+      ]
+    }
+  ]
+}

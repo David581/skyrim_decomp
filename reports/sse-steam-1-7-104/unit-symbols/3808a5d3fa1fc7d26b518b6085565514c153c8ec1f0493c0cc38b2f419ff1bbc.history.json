@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/3808a5d3fa1fc7d26b518b6085565514c153c8ec1f0493c0cc38b2f419ff1bbc.json",
+  "versions": [
+    {
+      "sha256": "3808a5d3fa1fc7d26b518b6085565514c153c8ec1f0493c0cc38b2f419ff1bbc",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "??0InitiateUploadRequest136ae20@@QEAA@V?$shared_ptr@VSession@@@std@@AEBUUploadParams136ae20@@AEBUUploadParts136ae20@@$$QEAU?$RequestCallback@UReply136b0f0@@@@@Z",
+        "?g_path1af8960@@3QBDB",
+        "??0WebRequestBase@@QEAA@IPEAXI_N1@Z",
+        "??_7?$WebRequest@UReply136b0f0@@@@6B@",
+        "??0WebRequestResult@@QEAA@XZ",
+        "?Prepare@?$WebRequest@UReply136b0f0@@@@QEAAXXZ",
+        "?g_acceptedType@@3QB_WB",
+        "?g_acceptHeader@@3QB_WB",
+        "?SetHeader@WebRequestBase@@QEAAXPEB_WAEBQEB_W@Z",
+        "??_7InitiateUploadRequest136ae20@@6B@",
+        "?SetDefaultHeaders@WebRequestBase@@QEAAXXZ",
+        "?SetSession@WebRequestBase@@QEAAXV?$shared_ptr@VSession@@@std@@_N@Z",
+        "?g_jsonContentType@@3QBDB",
+        "?SetContentType@WebRequestBase@@QEAAXPEBD@Z",
+        "?WriteBody@InitiateUploadRequest136ae20@@QEAAXAEBUUploadParams136ae20@@AEBUUploadParts136ae20@@@Z",
+        "??1?$shared_ptr@VSession@@@std@@QEAA@XZ",
+        "??1?$WebRequest@UReply136b0f0@@@@UEAA@XZ",
+        "??1WebRequestBase@@UEAA@XZ",
+        "??1WebRequestResult@@QEAA@XZ",
+        "??1?$RequestCallback@UReply136b0f0@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,194 @@
+{
+  "build": {
+    "added_flags": [
+      "/showIncludes"
+    ],
+    "claim": "Build facts are self-reported by each compile host (tools/verifier/unit_build.py build record). tools/check.py verifies only that they are present and consistent with the runs and the translation unit.",
+    "cleared_environment": [
+      "CL",
+      "EXTERNAL_INCLUDE",
+      "INCLUDE",
+      "LIB",
+      "LIBPATH",
+      "_CL_"
+    ],
+    "hosts": {
+      "mac-wine": {
+        "command_flags": [
+          "/nologo",
+          "/c",
+          "/O2",
+          "/MD",
+          "/GS-",
+          "/EHsc",
+          "/GR",
+          "/fp:precise",
+          "/Gy",
+          "/showIncludes"
+        ],
+        "object_sha256": "ee6251d60e2aa46a03ed5f31b025a3fc2f97f2ab87509b36c76b21b006410c6b",
+        "opened_equals_closure": true,
+        "repository_files_opened": [
+          "reconstruction/skyrim/papyrus/Sound_a62690.cpp",
+          "reconstruction/skyrim/papyrus/Sound_a62690.h"
+        ]
+      }
+    }
+  },
+  "ci_confirmation": {
+    "base_sha": "ba528e983b5aab0192eeceed98464514c94a28f6",
+    "build_id": "sse-steam-1-7-104",
+    "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
+    "conclusion": "success",
+    "event": "pull_request",
+    "first_host": {
+      "host_id": "mac-wine",
+      "loader": "wine",
+      "machine": "maintainer-mac",
+      "os": "macos"
+    },
+    "head_sha": "38c4e393b8f65e82352c413b079f7192b5d21966",
+    "host_id": "github-windows-native",
+    "job": "hash",
+    "kind": "pr-check-hash",
+    "layout_sha256": "5fd62abfa91b7328b90510b69ae207952fc1b23ed4e488007193be23846b4b70",
+    "loader": "native",
+    "machine": "github-hosted-windows",
+    "map_status": "pass",
+    "normalized_sha256": "7b08381ba5b9808b17a3a57dc0eb534ce6f5fb99e8508eb525feed107a7b91d0",
+    "os": "windows",
+    "recipe_sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838",
+    "result": "hash-match",
+    "run_attempt": 1,
+    "run_id": 51862121206,
+    "rva": "0xa62690",
+    "schema": 2,
+    "source_sha256": "b6930e81a0a5dde93f2bc0a87b6ca2c497dd7277473f4205f511605a30ea1e2b",
+    "status": "pass",
+    "symbols": [
+      "?Play@Sound@papyrus@@SAIPEAVVM@@IPEAVTESSound@@PEAVTESObjectREFR@@@Z"
+    ],
+    "target": {
+      "extraction": "linked-reference-inference",
+      "layout_sha256": "5fd62abfa91b7328b90510b69ae207952fc1b23ed4e488007193be23846b4b70",
+      "normalized_sha256": "7b08381ba5b9808b17a3a57dc0eb534ce6f5fb99e8508eb525feed107a7b91d0",
+      "rva": 10888848,
+      "size": 282
+    },
+    "toolset": "MATCH",
+    "unit": "reconstruction/skyrim/papyrus/Sound_a62690.cpp",
+    "workflow": ".github/workflows/pr-check.yml"
+  },
+  "drafter_model": "claude-opus-5-5",
+  "function_id": "sse-steam-1-7-104-0xa62690",
+  "match_record_schema": 2,
+  "notes": [
+    "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
+  ],
+  "recipe": {
+    "path": "reconstruction/recipes/msvc-19.16.27054-o2.json",
+    "sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838"
+  },
+  "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
+  "runs": [
+    {
+      "compared_on": "mac-wine",
+      "compiled_on": "mac-wine",
+      "report": {
+        "acceptance": "not-evaluated",
+        "candidate": {
+          "code_section_sha256": "d4e05146ac96474830a8e70ac2967508fd5a5e58c6229cbd6b1c62b8a1be24e0",
+          "code_sections": 1,
+          "object_sha256": "ee6251d60e2aa46a03ed5f31b025a3fc2f97f2ab87509b36c76b21b006410c6b"
+        },
+        "comparator": {
+          "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
+          "version": "0.6.1-runtime"
+        },
+        "contract_version": 2,
+        "coverage": {
+          "aliases_declared": [],
+          "code_bytes_by_reference": 32,
+          "code_bytes_exact": 250,
+          "code_bytes_total": 282,
+          "eh": {
+            "bytes": 92,
+            "handlers": {},
+            "int_fields": 0,
+            "ref_fields": 12,
+            "structures": {},
+            "type_names_compared": 0
+          },
+          "funclet_bytes_by_reference": 0,
+          "funclet_bytes_exact": 0,
+          "funclet_bytes_total": 0,
+          "funclet_end_evidence": {},
+          "funclet_ranges": [],
+          "funclet_sections": 0,
+          "relocations_by_type": {
+            "REL32": 8
+          },
+          "self_rva_fields": 0,
+          "unwind": "covered",
+          "unwind_bytes_exact": 44,
+          "unwind_chained_entries": 4,
+          "unwind_entries": 5
+        },
+        "detail": "all contract v2 checks passed",
+        "function": {
+          "build_id": "sse-steam-1-7-104",
+          "rva": 10888848,
+          "size": 282,
+          "symbol": "?Play@Sound@papyrus@@SAIPEAVVM@@IPEAVTESSound@@PEAVTESObjectREFR@@@Z"
+        },
+        "reason": "all-checks-passed",
+        "recipe": {
+          "compiler_binary_sha256": "5d118b3d66dd574616ea5be3b74d20793a4f37a0fa067cf09c52388a8c492e7e",
+          "compiler_version": "19.16.27054 for x64 (toolset dir 14.16.27023, VS 2017 15.9.85 manifest)",
+          "flags": [
+            "/nologo",
+            "/c",
+            "/O2",
+            "/MD",
+            "/GS-",
+            "/EHsc",
+            "/GR",
+            "/fp:precise",
+            "/Gy"
+          ],
+          "recipe_sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838"
+        },
+        "report_schema": 1,
+        "result": "pass",
+        "source": {
+          "path": "reconstruction/skyrim/papyrus/Sound_a62690.cpp",
+          "source_revision": "b6930e81a0a5dde93f2bc0a87b6ca2c497dd7277473f4205f511605a30ea1e2b"
+        },
+        "symbol_map_sha256": "fd58ad73777e836c67b75aefdaa0028cd7fed1ad1484532f39b35e976c715d7c",
+        "target": {
+          "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
+          "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
+        },
+        "task_id": "sse-steam-1-7-104-0xa62690"
+      }
+    }
+  ],
+  "source": {
+    "compiled": "reconstruction/skyrim/papyrus/Sound_a62690.cpp",
+    "digest": "b6930e81a0a5dde93f2bc0a87b6ca2c497dd7277473f4205f511605a30ea1e2b",
+    "digest_method": "tu-sha256-v2",
+    "translation_unit": [
+      "reconstruction/skyrim/papyrus/Sound_a62690.cpp",
+      "reconstruction/skyrim/papyrus/Sound_a62690.h"
+    ]
+  },
+  "submitter": "computergiraffics",
+  "symbol_map": {
+    "path": "reports/sse-steam-1-7-104/unit-symbols/fd58ad73777e836c67b75aefdaa0028cd7fed1ad1484532f39b35e976c715d7c.json",
+    "sha256": "fd58ad73777e836c67b75aefdaa0028cd7fed1ad1484532f39b35e976c715d7c"
+  },
+  "toolchain_pin": {
+    "path": "tools/verifier/pinned.sha256",
+    "sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf"
+  }
+}

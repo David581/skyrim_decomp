@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/f283cddd3613636e4fecfa7ad848842c7768c0b25ba2ff60983409fe68caf108.json",
+  "versions": [
+    {
+      "sha256": "f283cddd3613636e4fecfa7ad848842c7768c0b25ba2ff60983409fe68caf108",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?OpenFile@BSScaleformFileOpener@@UEAAPEAVGFile@@PEBDHH@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "??1AutoMemContext@@QEAA@XZ"
+      ]
+    }
+  ]
+}

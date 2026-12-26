@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/a227ab7c62ea99b5f72b18ff91b2b91ce5d2f740436b13f877c9b1f31832fb94.json",
+  "versions": [
+    {
+      "sha256": "a227ab7c62ea99b5f72b18ff91b2b91ce5d2f740436b13f877c9b1f31832fb94",
+      "base": null,
+      "added": [
+        "?FreeLine@GFxTextLineAllocator@@QEAAXPEAUGFxTextLine@@@Z",
+        "?ReleaseFormats@GFxTextLineAllocator@@SAXPEAUGFxTextLineGlyph@@IPEAX@Z",
+        "?g_globalHeap@@3PEAVGMemoryHeap@@EA"
+      ]
+    }
+  ]
+}

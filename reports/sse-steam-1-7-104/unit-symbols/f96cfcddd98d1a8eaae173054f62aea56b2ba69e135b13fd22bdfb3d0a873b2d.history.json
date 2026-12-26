@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/f96cfcddd98d1a8eaae173054f62aea56b2ba69e135b13fd22bdfb3d0a873b2d.json",
+  "versions": [
+    {
+      "sha256": "f96cfcddd98d1a8eaae173054f62aea56b2ba69e135b13fd22bdfb3d0a873b2d",
+      "base": null,
+      "added": [
+        "local-jbdpqkvk-7wsk4ekp-ytt5usve-3auesalv-coak4nbz-aji5h2ew-xccq",
+        "?g_text1ad4cb0@@3QBDB",
+        "?g_stringTable3351620@@3PAUStringTableEntry@@A",
+        "??0BSFixedString@@QEAA@PEBD@Z",
+        "?g_text1ad4cd8@@3QBDB",
+        "?g_text1ad4d00@@3QBDB",
+        "?g_text1ad4d28@@3QBDB",
+        "?g_text1ad4d50@@3QBDB",
+        "?g_text1ad4d78@@3QBDB",
+        "?g_text1ad4da0@@3QBDB",
+        "?g_text1ad4dc8@@3QBDB",
+        "?g_text1ad4df0@@3QBDB",
+        "?g_text1ad4e18@@3QBDB",
+        "?g_emptyText1b58020@@3QBDB",
+        "?g_text1ad4e40@@3QBDB",
+        "local-gwckt3j4-i3545e26-t5b2aavc-byx7robu-ymmzml4z-iedywdj2-xeua",
+        "atexit",
+        "??1StringTableEntry@@QEAA@XZ",
+        "__CxxFrameHandler3"
+      ]
+    }
+  ]
+}

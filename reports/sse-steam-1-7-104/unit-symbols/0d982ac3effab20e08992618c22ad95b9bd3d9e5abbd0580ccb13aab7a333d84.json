@@ -1,0 +1,100 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "??$allocate_shared@VPortEntry1417c50@@U?$HookAllocator1417c50@VPortEntry1417c50@@@@AEBV?$shared_ptr@UPeer1417c50@@@std@@AEBUCounterRef1417c50@@AEAGAEAGAEAG@std@@YA?AV?$shared_ptr@VPortEntry1417c50@@@0@AEBU?$HookAllocator1417c50@VPortEntry1417c50@@@@AEBV?$shared_ptr@UPeer1417c50@@@0@AEBUCounterRef1417c50@@AEAG33@Z": {
+      "rva": 21068208,
+      "size": 232
+    },
+    "??$allocate_shared@VPortEntry1417c50@@U?$HookAllocator1417c50@VPortEntry1417c50@@@@AEBV?$shared_ptr@UPeer1417c50@@@std@@AEBUCounterRef1417c50@@GGG@std@@YA?AV?$shared_ptr@VPortEntry1417c50@@@0@AEBU?$HookAllocator1417c50@VPortEntry1417c50@@@@AEBV?$shared_ptr@UPeer1417c50@@@0@AEBUCounterRef1417c50@@$$QEAG33@Z": {
+      "rva": 21068448,
+      "size": 232
+    },
+    "?gGlobalAllocFn@@3P6APEAX_K@ZEA": {
+      "rva": 53830504,
+      "size": null
+    },
+    "??_7?$_Ref_count_obj_alloc@VPortEntry1417c50@@U?$HookAllocator1417c50@VPortEntry1417c50@@@@@std@@6B@": {
+      "rva": 28384984,
+      "size": null
+    },
+    "??0PortEntry1417c50@@QEAA@V?$shared_ptr@UPeer1417c50@@@std@@AEBUCounterRef1417c50@@GGG@Z": {
+      "rva": 21068880,
+      "size": null
+    },
+    "?deallocate@?$_Normal_allocator_traits@U?$HookAllocator1417c50@V?$_Ref_count_obj_alloc@VPortEntry1417c50@@U?$HookAllocator1417c50@VPortEntry1417c50@@@@@std@@@@@std@@SAXAEAU?$HookAllocator1417c50@V?$_Ref_count_obj_alloc@VPortEntry1417c50@@U?$HookAllocator1417c50@VPortEntry1417c50@@@@@std@@@@PEAV?$_Ref_count_obj_alloc@VPortEntry1417c50@@U?$HookAllocator1417c50@VPortEntry1417c50@@@@@2@_K@Z": {
+      "rva": 21071552,
+      "size": null
+    },
+    "_CxxThrowException": {
+      "rva": 22714396,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??$allocate_shared@VPortEntry1417c50@@U?$HookAllocator1417c50@VPortEntry1417c50@@@@AEBV?$shared_ptr@UPeer1417c50@@@std@@AEBUCounterRef1417c50@@AEAGAEAGAEAG@std@@YA?AV?$shared_ptr@VPortEntry1417c50@@@0@AEBU?$HookAllocator1417c50@VPortEntry1417c50@@@@AEBV?$shared_ptr@UPeer1417c50@@@0@AEBUCounterRef1417c50@@AEAG33@Z",
+        "rva": "0x14179b0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??$allocate_shared@VPortEntry1417c50@@U?$HookAllocator1417c50@VPortEntry1417c50@@@@AEBV?$shared_ptr@UPeer1417c50@@@std@@AEBUCounterRef1417c50@@GGG@std@@YA?AV?$shared_ptr@VPortEntry1417c50@@@0@AEBU?$HookAllocator1417c50@VPortEntry1417c50@@@@AEBV?$shared_ptr@UPeer1417c50@@@0@AEBUCounterRef1417c50@@$$QEAG33@Z",
+        "rva": "0x1417aa0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?gGlobalAllocFn@@3P6APEAX_K@ZEA",
+        "rva": "0x3356368",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7?$_Ref_count_obj_alloc@VPortEntry1417c50@@U?$HookAllocator1417c50@VPortEntry1417c50@@@@@std@@6B@",
+        "rva": "0x1b11ed8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0PortEntry1417c50@@QEAA@V?$shared_ptr@UPeer1417c50@@@std@@AEBUCounterRef1417c50@@GGG@Z",
+        "rva": "0x1417c50",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?deallocate@?$_Normal_allocator_traits@U?$HookAllocator1417c50@V?$_Ref_count_obj_alloc@VPortEntry1417c50@@U?$HookAllocator1417c50@VPortEntry1417c50@@@@@std@@@@@std@@SAXAEAU?$HookAllocator1417c50@V?$_Ref_count_obj_alloc@VPortEntry1417c50@@U?$HookAllocator1417c50@VPortEntry1417c50@@@@@std@@@@PEAV?$_Ref_count_obj_alloc@VPortEntry1417c50@@U?$HookAllocator1417c50@VPortEntry1417c50@@@@@2@_K@Z",
+        "rva": "0x14186c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "_CxxThrowException",
+        "rva": "0x15a981c",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

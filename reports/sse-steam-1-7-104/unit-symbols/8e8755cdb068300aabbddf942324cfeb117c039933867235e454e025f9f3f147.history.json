@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/8e8755cdb068300aabbddf942324cfeb117c039933867235e454e025f9f3f147.json",
+  "versions": [
+    {
+      "sha256": "8e8755cdb068300aabbddf942324cfeb117c039933867235e454e025f9f3f147",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?Unk_2F@bhkNiTriStripsShape@@UEAAPEAUbhkCinfo@@AEA_N@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?GetThreadScrapHeap@@YAPEAVScrapHeap@@PEAVMemoryManager@@I@Z",
+        "?Allocate@ScrapHeap@@QEAAPEAX_K0@Z",
+        "??_7?$NiTLargeObjectArray@VhkNiTriStripsData@@@@6B@",
+        "?CopyCinfo@bhkShape@@QEAAXPEAUbhkShapeCinfo@@@Z",
+        "?Function1084920@hkNiTriStripsShape@@QEBAXPEAUbhkNiTriStripsShapeCinfo@@@Z",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??3bhkNiTriStripsShapeCinfo@@SAXPEAX0@Z"
+      ]
+    }
+  ]
+}

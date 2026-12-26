@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/b3d197ad23e1140192cef2d0fc70336485fcf0dd9aab62dd4d005039fc1cc547.json",
+  "versions": [
+    {
+      "sha256": "b3d197ad23e1140192cef2d0fc70336485fcf0dd9aab62dd4d005039fc1cc547",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?GetEmpty@NamedRecord@@SAAEBV1@XZ",
+        "_Init_thread_epoch",
+        "?$TSS0@?1??GetEmpty@NamedRecord@@SAAEBV2@XZ@4HA",
+        "?emptyRecord@?1??GetEmpty@NamedRecord@@SAAEBV2@XZ@4V2@A",
+        "?typeString@?1??QClassType@ClassTypeLeaf17eed0@@SAAEBVBSFixedString@@XZ@4V3@A",
+        "??0BSFixedString@@QEAA@AEBV0@@Z",
+        "??__FemptyRecord@?1??GetEmpty@NamedRecord@@SAAEBV1@XZ@YAXXZ",
+        "atexit",
+        "_Init_thread_footer",
+        "_Init_thread_header",
+        "?$TSS0@?1??QClassType@ClassTypeLeaf17eed0@@SAAEBVBSFixedString@@XZ@4HA",
+        "?g_emptyText1b58020@@3QBDB",
+        "??0BSFixedString@@QEAA@PEBD@Z",
+        "??__FtypeString@?1??QClassType@ClassTypeLeaf17eed0@@SAAEBVBSFixedString@@XZ@YAXXZ",
+        "_Init_thread_abort"
+      ]
+    }
+  ]
+}

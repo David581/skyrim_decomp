@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/9766f98e62cb4afea490bde83221f99e5786ce5130ffaf508d3b03c2eaca75d0.json",
+  "versions": [
+    {
+      "sha256": "9766f98e62cb4afea490bde83221f99e5786ce5130ffaf508d3b03c2eaca75d0",
+      "base": null,
+      "added": [
+        "?Run@BGSProcedureTreeProcedure_48cfd0@@QEAAXPEAUItem_48cfd0@@@Z",
+        "?Track_6e0db0@@YAXPEAUState_48cfd0@@PEAX@Z",
+        "?Function_498840@Package_48cfd0@@QEAAHXZ",
+        "?Update_6eaa30@Process_48cfd0@@QEAAXPEAUActor_48cfd0@@_N@Z",
+        "?IsEngagingInCombat_6c9870@Actor_48cfd0@@QEAA_NXZ",
+        "?Notify_6f5b00@Process_48cfd0@@QEAAXPEAUActor_48cfd0@@H_N@Z"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/3f687efb738e222eb132d6618eb542036253221dc436de55c0e5e9a1b6f4472d.json",
+  "versions": [
+    {
+      "sha256": "3f687efb738e222eb132d6618eb542036253221dc436de55c0e5e9a1b6f4472d",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?Function4d74c0@Pathing@@QEAA?AVBSPathingLocation@@AEBUNiPoint3@@PEBVTESWorldSpace@@@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?GetKeyForWorldCoord@TESWorldSpace@@SAIAEBUNiPoint3@@@Z",
+        "?Function4db240@Pathing@@QEAA_NAEBUPathingCellInfo@@AEAV?$BSTSmartPointer@VBSPathingCell@@@@@Z",
+        "??0BSPathingLocation@@QEAA@AEBUNiPoint3@@AEBV?$BSTSmartPointer@VBSPathingCell@@@@@Z",
+        "??1?$BSTSmartPointer@VBSPathingCell@@@@QEAA@XZ",
+        "??1AutoMemContext@@QEAA@XZ"
+      ]
+    }
+  ]
+}

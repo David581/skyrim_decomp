@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/0448c35dadda7b1a6bac14bc5b8ae5589125f4e303fa6ead2be738b0b3e14dd9.json",
+  "versions": [
+    {
+      "sha256": "0448c35dadda7b1a6bac14bc5b8ae5589125f4e303fa6ead2be738b0b3e14dd9",
+      "base": null,
+      "added": [
+        "??0Obje68510@@QEAA@PEAX@Z",
+        "??1Obje68780@@QEAA@XZ",
+        "?Functione8d500@Obje68780@@QEAAXXZ",
+        "??_7GRefCountImplCore@@6B@",
+        "??_7Obje68510@@6B@",
+        "??0Obje68780@@QEAA@XZ",
+        "?Functione963c0@Obje963c0@@QEAAAEAV1@XZ",
+        "?Functione86aa0@@YAPEAUStatee86aa0@@PEAU1@PEAXII@Z",
+        "?Functione68a70@Obje68a70@@QEAAXXZ",
+        "?Functione690a0@Obje690a0@@QEAAXXZ",
+        "?Functione68e60@Obje68e60@@QEAAXXZ",
+        "?Functione68ef0@Obje68ef0@@QEAAXXZ",
+        "?Functione69010@Obje69010@@QEAAXXZ",
+        "?Functione68b90@Obje68b90@@QEAAXXZ",
+        "?pGlobalHeap@GMemory@@2PEAVGMemoryHeap@@EA",
+        "?Functione68cb0@Obje68cb0@@QEAAXXZ",
+        "?Functione68d40@Obje68d40@@QEAAXXZ",
+        "?Functione68b00@Obje68b00@@QEAAXXZ",
+        "?Functione68dd0@Obje68dd0@@QEAAXXZ",
+        "?Functione68c20@Obje68c20@@QEAAXXZ",
+        "?Functione68f80@Obje68f80@@QEAAXXZ",
+        "?Functione8d080@Obje8d080@@QEAAXXZ",
+        "?Functione8d350@Obje8d350@@QEAAXXZ",
+        "?Functione8cff0@Obje8cff0@@QEAAXXZ",
+        "?Functione8d1a0@Obje8d1a0@@QEAAXXZ",
+        "?Functione8ced0@Obje8ced0@@QEAAXXZ",
+        "?Functione8d110@Obje8d110@@QEAAXXZ",
+        "?Functione8cf60@Obje8cf60@@QEAAXXZ",
+        "?Functione8d3e0@Obje8d3e0@@QEAAXXZ",
+        "?Functione8d2c0@Obje8d2c0@@QEAAXXZ",
+        "?Functione8d230@Obje8d230@@QEAAXXZ",
+        "?Functione8ce40@Obje8ce40@@QEAAXXZ",
+        "?Functione8d470@Obje8d470@@QEAAXXZ"
+      ]
+    }
+  ]
+}

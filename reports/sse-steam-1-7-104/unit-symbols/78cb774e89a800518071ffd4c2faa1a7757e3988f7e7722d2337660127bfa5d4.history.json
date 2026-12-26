@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/78cb774e89a800518071ffd4c2faa1a7757e3988f7e7722d2337660127bfa5d4.json",
+  "versions": [
+    {
+      "sha256": "78cb774e89a800518071ffd4c2faa1a7757e3988f7e7722d2337660127bfa5d4",
+      "base": null,
+      "added": [
+        "__imp__errno",
+        "__imp__invalid_parameter_noinfo",
+        "?Functionbdb040@Function_bdb040@@QEAAXXZ",
+        "?Allocate@Allocator148d7c0@Function_148d7c0@@QEAAPEAX_KI@Z",
+        "??0BSCRC32@Function_148d7c0@@QEAA@_K@Z",
+        "?Deallocate@Allocator148d7c0@Function_148d7c0@@QEAAXPEAX@Z"
+      ]
+    }
+  ]
+}

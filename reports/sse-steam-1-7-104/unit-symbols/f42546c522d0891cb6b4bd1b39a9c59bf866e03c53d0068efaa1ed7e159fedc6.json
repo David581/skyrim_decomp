@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?Functione9800@@YAXXZ": {
+      "rva": 956416,
+      "size": 84
+    },
+    "?g_zeroVec_e9800@@3UVec3_e9800@@A": {
+      "rva": 53593176,
+      "size": null
+    },
+    "?g_state_e9800@@3UState_e9800@@A": {
+      "rva": 34405376,
+      "size": null
+    },
+    "?ResetState_e9800@@YAXPEAUState_e9800@@@Z": {
+      "rva": 16861680,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?Functione9800@@YAXXZ",
+        "rva": "0xe9800",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_zeroVec_e9800@@3UVec3_e9800@@A",
+        "rva": "0x331c458",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_state_e9800@@3UState_e9800@@A",
+        "rva": "0x20cfc00",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ResetState_e9800@@YAXPEAUState_e9800@@@Z",
+        "rva": "0x10149f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

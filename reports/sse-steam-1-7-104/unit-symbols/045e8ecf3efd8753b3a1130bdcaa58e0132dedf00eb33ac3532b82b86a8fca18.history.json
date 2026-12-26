@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/045e8ecf3efd8753b3a1130bdcaa58e0132dedf00eb33ac3532b82b86a8fca18.json",
+  "versions": [
+    {
+      "sha256": "045e8ecf3efd8753b3a1130bdcaa58e0132dedf00eb33ac3532b82b86a8fca18",
+      "base": null,
+      "added": [
+        "__imp_EnterCriticalSection",
+        "__imp_LeaveCriticalSection",
+        "?RemoveIfUnpinned@GFxResourceWeakLib_d08000@@UEAAXPEAVResource_d08000@@@Z",
+        "?Find@ResourceTable_d08000@@QEAAPEAUResourceNode_d08000@@AEBUResourceKey_d08000@@@Z",
+        "?Remove@ResourceTable_d08000@@QEAAXAEBUResourceKey_d08000@@@Z"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/8f41b39e21380b2fcb8618d4a61edc8168c1e16fec378ec2135b54e9d51ff1f4.json",
+  "versions": [
+    {
+      "sha256": "8f41b39e21380b2fcb8618d4a61edc8168c1e16fec378ec2135b54e9d51ff1f4",
+      "base": null,
+      "added": [
+        "__real@bf800000",
+        "__real@42c80000",
+        "?ApplyDamageStage@BGSDestructibleObjectForm_1d5d00@@SAMPEAURef_1d5d00@@MMPEAUStage_1d5d00@@@Z",
+        "?GetDestructible_1d3490@@YAPEAUBGSDestructibleObjectForm_1d5d00@@PEAUBase_1d5d00@@@Z",
+        "?GetHealth_170dc0@ExtraList_1d5d00@@QEAAMXZ",
+        "?RoundUp_1d6a60@@YAMM@Z",
+        "?ApplyStage_1d5de0@BGSDestructibleObjectForm_1d5d00@@QEAAMHMMPEAUStage_1d5d00@@@Z"
+      ]
+    }
+  ]
+}

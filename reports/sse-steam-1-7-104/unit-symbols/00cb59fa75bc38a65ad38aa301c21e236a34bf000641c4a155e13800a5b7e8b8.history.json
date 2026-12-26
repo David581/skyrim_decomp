@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/00cb59fa75bc38a65ad38aa301c21e236a34bf000641c4a155e13800a5b7e8b8.json",
+  "versions": [
+    {
+      "sha256": "00cb59fa75bc38a65ad38aa301c21e236a34bf000641c4a155e13800a5b7e8b8",
+      "base": null,
+      "added": [
+        "__GSHandlerCheck_EH",
+        "__std_terminate",
+        "?ConvertItem_14786a0@@YAXPEAXPEAVFulfillmentItem_14786a0@@PEAUJsonFieldExtractors1JsonErrorState@@PEAUJsonFieldExtractors1JsonErrorBuf@@@Z",
+        "__security_cookie",
+        "Text_1b170b0",
+        "Text_1b1a3b0",
+        "?ReadUnsigned_1448b90@@YA_NPEAUJsonFieldExtractors1JsonReader@@PEBDPEA_K_N3@Z",
+        "Text_1b1a3d0",
+        "?ReadText_144ea40@@YA_NPEAUJsonFieldExtractors1JsonReader@@PEBDPEAX_N3@Z",
+        "Text_1b1a3c0",
+        "?ReadBool_1448430@@YA_NPEAUJsonFieldExtractors1JsonReader@@PEBDPEA_N_N@Z",
+        "Text_1b171a0",
+        "?ReadInt64_1448370@@YA_NPEAUJsonFieldExtractors1JsonReader@@PEBDPEA_J_N3@Z",
+        "Text_1b1a3e0",
+        "Text_19739bc",
+        "?ReadText_1477a50@@YA_NPEAUJsonFieldExtractors1JsonReader@@PEBDPEAX_N3@Z",
+        "Text_1b1ec78",
+        "?CompareNoCase_128eb20@@YAHPEBD0@Z",
+        "?gGlobalAllocFn@@3P6APEAX_K@ZEA",
+        "?gGlobalFreeFn@@3P6AXPEAX@ZEA",
+        "?ConvertDetails_1478170@@YAXPEAXPEAVFulfillmentDetails_1478170@@PEAUJsonFieldExtractors1JsonErrorState@@PEAUJsonFieldExtractors1JsonErrorBuf@@@Z",
+        "__security_check_cookie",
+        "??1?$ServiceText@$0GE@$00@@QEAA@XZ"
+      ]
+    }
+  ]
+}

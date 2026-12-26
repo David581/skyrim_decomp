@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/d0bf86623943eeee8395c7ee7a4b9b05bc96b93082bad5f20aebaebf2c247bda.json",
+  "versions": [
+    {
+      "sha256": "d0bf86623943eeee8395c7ee7a4b9b05bc96b93082bad5f20aebaebf2c247bda",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?ProcessEvent@SkyrimVM@@UEAA?AW4BSEventNotifyControl@@PEBUTESCombatEvent@@PEAV?$BSTEventSource@UTESCombatEvent@@@@@Z",
+        "_Init_thread_epoch",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?$TSS0@?1??ProcessEvent@SkyrimVM@@UEAA?AW4BSEventNotifyControl@@PEBUTESCombatEvent@@PEAV?$BSTEventSource@UTESCombatEvent@@@@@Z@4HA",
+        "??_7OnCombatStateChangedArguments@?A0x66034aee@@6B@",
+        "?eventName@?1??ProcessEvent@SkyrimVM@@UEAA?AW4BSEventNotifyControl@@PEBUTESCombatEvent@@PEAV?$BSTEventSource@UTESCombatEvent@@@@@Z@4VScriptEventName@@A",
+        "?RelayEvent@SkyrimVM@@QEAAX_KAEBVBSFixedString@@PEAVIFunctionArguments@BSScript@@PEAUISendEventFilter@1@@Z",
+        "??1IFunctionArguments@BSScript@@UEAA@XZ",
+        "_Init_thread_header",
+        "?g_eventName1991f80@@3QBDB",
+        "??0BSFixedString@@QEAA@PEBD@Z",
+        "??__FeventName@?1??ProcessEvent@SkyrimVM@@UEAA?AW4BSEventNotifyControl@@PEBUTESCombatEvent@@PEAV?$BSTEventSource@UTESCombatEvent@@@@@Z@YAXXZ",
+        "atexit",
+        "_Init_thread_footer",
+        "_Init_thread_abort",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??1OnCombatStateChangedArguments@?A0x66034aee@@UEAA@XZ",
+        "??1BSFixedString@@QEAA@XZ"
+      ]
+    }
+  ]
+}

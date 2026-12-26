@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/959f6a235d83c838fc7dad3f9db799a1bae02bbb0b9cf14096ed403b122a17f1.json",
+  "versions": [
+    {
+      "sha256": "959f6a235d83c838fc7dad3f9db799a1bae02bbb0b9cf14096ed403b122a17f1",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "??0LogoutRequest1435630@@QEAA@VSessionHolder1435630@@$$QEAU?$RequestCallback@UReply1362720@@@@@Z",
+        "?g_path1b16320@@3QBDB",
+        "??0WebRequestBase@@QEAA@IPEAXI_N1@Z",
+        "??_7?$WebRequest@UReply1362720@@@@6B@",
+        "??0WebRequestResult@@QEAA@XZ",
+        "?Prepare@?$WebRequest@UReply1362720@@@@QEAAXXZ",
+        "?g_acceptedType@@3QB_WB",
+        "?g_acceptHeader@@3QB_WB",
+        "?SetHeader@WebRequestBase@@QEAAXPEB_WAEBQEB_W@Z",
+        "??_7LogoutRequest1435630@@6B@",
+        "?g_name1b06fb0@@3QBDB",
+        "?HideRequestFieldValue@WebRequestBase@@QEAAXPEBD@Z",
+        "?GetSession13056d0@SessionHolder1435630@@QEBA?AV?$shared_ptr@VSession@@@std@@XZ",
+        "?GetUnk1305380@Session@@QEAA_KXZ",
+        "?SetUnk13d70e0@WebRequestBase@@QEAAX_K@Z",
+        "?SetDefaultHeaders@WebRequestBase@@QEAAXXZ",
+        "?DoNothing13d4070@WebRequestBase@@QEAAXXZ",
+        "?g_jsonContentType@@3QBDB",
+        "?SetContentType@WebRequestBase@@QEAAXPEBD@Z",
+        "?BeginObject@WebRequestResult@@QEAAXXZ",
+        "?GetToken1305a30@SessionHolder1435630@@QEBA?AV?$shared_ptr@VSessionToken1435630@@@std@@XZ",
+        "?GetText1308c10@SessionToken1435630@@QEAAPEBDXZ",
+        "?Add@WebRequestResult@@QEAAXPEBD0@Z",
+        "?EndObject@WebRequestResult@@QEAAXXZ",
+        "??_7?$InstanceCounted@UCounted33513f0@@@@6B@",
+        "?live@?$InstanceCounted@UCounted33513f0@@@@2VInstanceCounter@@A",
+        "??1SessionHolder1435630@@UEAA@XZ",
+        "??1?$WebRequest@UReply1362720@@@@UEAA@XZ",
+        "??1?$shared_ptr@VSession@@@std@@QEAA@XZ",
+        "??1?$shared_ptr@VSessionToken1435630@@@std@@QEAA@XZ",
+        "??1WebRequestBase@@UEAA@XZ",
+        "??1WebRequestResult@@QEAA@XZ",
+        "??1?$RequestCallback@UReply1362720@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

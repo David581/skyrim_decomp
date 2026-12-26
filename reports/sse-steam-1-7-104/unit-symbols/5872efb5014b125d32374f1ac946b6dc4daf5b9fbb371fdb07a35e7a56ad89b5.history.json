@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/5872efb5014b125d32374f1ac946b6dc4daf5b9fbb371fdb07a35e7a56ad89b5.json",
+  "versions": [
+    {
+      "sha256": "5872efb5014b125d32374f1ac946b6dc4daf5b9fbb371fdb07a35e7a56ad89b5",
+      "base": null,
+      "added": [
+        "?IncrementSkillFromPapyrus@@YAXAEBVBSFixedString@@IPEAVIVirtualMachine@BSScript@@I@Z",
+        "?Function443320@@YAHPEBD@Z",
+        "?kFormat199f678@@3QBDB",
+        "?Function118990@@YAHPEAD_KPEBDZZ",
+        "?g_player3230778@@3PEAVPlayerCharacter@@EA",
+        "?IncrementSkill@PlayerCharacter@@QEAAXHI@Z"
+      ]
+    }
+  ]
+}

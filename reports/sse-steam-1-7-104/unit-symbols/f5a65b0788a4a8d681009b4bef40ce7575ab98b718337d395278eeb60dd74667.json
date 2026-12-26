@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?Function310d90@TESWorldSpace@@QEAAXPEAVTESObjectREFR@@_N@Z": {
+      "rva": 3214736,
+      "size": 260
+    },
+    "?Function310ea0@TESWorldSpace@@QEAAXPEAVTESObjectREFR@@_N@Z": {
+      "rva": 3215008,
+      "size": 260
+    },
+    "?Function2c1720@TESObjectCELL@@QEAAXPEAVTESObjectREFR@@@Z": {
+      "rva": 2889504,
+      "size": null
+    },
+    "?g_dataHandler219ded8@@3PEAUDataHandler310d90@@EA": {
+      "rva": 35249880,
+      "size": null
+    },
+    "?Function2c1800@TESObjectCELL@@QEAAXPEAVTESObjectREFR@@@Z": {
+      "rva": 2889728,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?Function310d90@TESWorldSpace@@QEAAXPEAVTESObjectREFR@@_N@Z",
+        "rva": "0x310d90",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function310ea0@TESWorldSpace@@QEAAXPEAVTESObjectREFR@@_N@Z",
+        "rva": "0x310ea0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function2c1720@TESObjectCELL@@QEAAXPEAVTESObjectREFR@@@Z",
+        "rva": "0x2c1720",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_dataHandler219ded8@@3PEAUDataHandler310d90@@EA",
+        "rva": "0x219ded8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function2c1800@TESObjectCELL@@QEAAXPEAVTESObjectREFR@@@Z",
+        "rva": "0x2c1800",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

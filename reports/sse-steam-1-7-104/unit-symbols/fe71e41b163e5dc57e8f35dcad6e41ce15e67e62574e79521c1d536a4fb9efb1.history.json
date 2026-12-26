@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/fe71e41b163e5dc57e8f35dcad6e41ce15e67e62574e79521c1d536a4fb9efb1.json",
+  "versions": [
+    {
+      "sha256": "fe71e41b163e5dc57e8f35dcad6e41ce15e67e62574e79521c1d536a4fb9efb1",
+      "base": null,
+      "added": [
+        "?ParseAuthScheme_1309750@@YA?AV?$OptionalField@W4AuthScheme_1309750@@@@PEBD@Z",
+        "Text_1ae846c",
+        "?CompareNoCase_128eb20@@YAHPEBD0@Z",
+        "Text_1ae8478",
+        "Text_1ae8488",
+        "Text_1ae84a0",
+        "Text_1ae84b0",
+        "Text_1ae84c0",
+        "Text_1ae84c8",
+        "Text_1ae84cc",
+        "Text_1ae84d0",
+        "Text_1ae84d8",
+        "gLogChannel_20d5040",
+        "LogFilter_128c360",
+        "LogConsoleEn_128c380",
+        "LogVerbosity_128c340",
+        "Text_1ae84e8",
+        "LogConsole_12d7c70",
+        "LogSinkEn_128c1a0",
+        "LogSink_12d7cb0"
+      ]
+    }
+  ]
+}

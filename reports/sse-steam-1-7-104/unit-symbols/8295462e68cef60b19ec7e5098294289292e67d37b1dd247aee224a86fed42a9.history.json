@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/8295462e68cef60b19ec7e5098294289292e67d37b1dd247aee224a86fed42a9.json",
+  "versions": [
+    {
+      "sha256": "8295462e68cef60b19ec7e5098294289292e67d37b1dd247aee224a86fed42a9",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?CopyBlock@TESObjectLAND_2aa120@@QEAA_NPEAPEAXPEAIPEBULandBlock_2aa120@@@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "MemMgrGuard_369ac98",
+        "MemMgrInst_369a810",
+        "?MemMgrEnsure_cde810@@YAXPEAXPEAI@Z",
+        "?MemMgrAlloc_cde250@@YAPEAXPEAX_KI_N@Z",
+        "memcpy",
+        "??1AutoMemContext@@QEAA@XZ"
+      ]
+    }
+  ]
+}

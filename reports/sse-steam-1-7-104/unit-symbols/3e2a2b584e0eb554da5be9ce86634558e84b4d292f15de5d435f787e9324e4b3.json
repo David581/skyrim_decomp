@@ -1,0 +1,166 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "??0GASAmpMarkerProto@@QEAA@PEAVGASStringContext@@PEAVGASObject@@AEBVScriptFunctionHandle@@@Z": {
+      "rva": 14444704,
+      "size": 322
+    },
+    "??0GASObject@@QEAA@PEAVGASStringContext@@@Z": {
+      "rva": 13701104,
+      "size": null
+    },
+    "??_7GASAmpMarkerObject@@6BGRefCountBaseGC@@@": {
+      "rva": 27487576,
+      "size": null
+    },
+    "??_7GASAmpMarkerObject@@6BGASObjectInterface@@@": {
+      "rva": 27487648,
+      "size": null
+    },
+    "?StoreMember@GASObjectInterface@@QEAAXPEAVGASStringContext@@AEBUGASString@@AEBVGASValue@@AEBVScriptMemberFlags@@@Z": {
+      "rva": 13714176,
+      "size": null
+    },
+    "??1GASValue@@QEAA@XZ": {
+      "rva": 13680176,
+      "size": null
+    },
+    "?OnReleased@GRefCountBaseGC@@QEAAXXZ": {
+      "rva": 13593728,
+      "size": null
+    },
+    "??_7?$GASPrototype@VGASAmpMarkerObject@@@@6BGRefCountBaseGC@@@": {
+      "rva": 27487816,
+      "size": null
+    },
+    "??_7?$GASPrototype@VGASAmpMarkerObject@@@@6BGASObjectInterface@@@": {
+      "rva": 27487888,
+      "size": null
+    },
+    "??_7?$GASPrototype@VGASAmpMarkerObject@@@@6B@": {
+      "rva": 27488056,
+      "size": null
+    },
+    "?Init@GASPrototypeBase@@QEAAXPEAVGASObject@@PEAVGASStringContext@@AEBVScriptFunctionHandle@@@Z": {
+      "rva": 13709840,
+      "size": null
+    },
+    "??_7GASAmpMarkerProto@@6BGRefCountBaseGC@@@": {
+      "rva": 27488064,
+      "size": null
+    },
+    "??_7GASAmpMarkerProto@@6BGASObjectInterface@@@": {
+      "rva": 27488136,
+      "size": null
+    },
+    "??_7GASAmpMarkerProto@@6B@": {
+      "rva": 27488304,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "??0GASAmpMarkerProto@@QEAA@PEAVGASStringContext@@PEAVGASObject@@AEBVScriptFunctionHandle@@@Z",
+        "rva": "0xdc68a0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0GASObject@@QEAA@PEAVGASStringContext@@@Z",
+        "rva": "0xd10ff0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7GASAmpMarkerObject@@6BGRefCountBaseGC@@@",
+        "rva": "0x1a36d58",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7GASAmpMarkerObject@@6BGASObjectInterface@@@",
+        "rva": "0x1a36da0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?StoreMember@GASObjectInterface@@QEAAXPEAVGASStringContext@@AEBUGASString@@AEBVGASValue@@AEBVScriptMemberFlags@@@Z",
+        "rva": "0xd14300",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1GASValue@@QEAA@XZ",
+        "rva": "0xd0be30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?OnReleased@GRefCountBaseGC@@QEAAXXZ",
+        "rva": "0xcf6c80",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7?$GASPrototype@VGASAmpMarkerObject@@@@6BGRefCountBaseGC@@@",
+        "rva": "0x1a36e48",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7?$GASPrototype@VGASAmpMarkerObject@@@@6BGASObjectInterface@@@",
+        "rva": "0x1a36e90",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7?$GASPrototype@VGASAmpMarkerObject@@@@6B@",
+        "rva": "0x1a36f38",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Init@GASPrototypeBase@@QEAAXPEAVGASObject@@PEAVGASStringContext@@AEBVScriptFunctionHandle@@@Z",
+        "rva": "0xd13210",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7GASAmpMarkerProto@@6BGRefCountBaseGC@@@",
+        "rva": "0x1a36f40",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7GASAmpMarkerProto@@6BGASObjectInterface@@@",
+        "rva": "0x1a36f88",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7GASAmpMarkerProto@@6B@",
+        "rva": "0x1a37030",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

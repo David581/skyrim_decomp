@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/29de39e5cbd4b77fc6c372d04b2028e2fdb238ecb9a4f77d1dc8b65813565509.json",
+  "versions": [
+    {
+      "sha256": "29de39e5cbd4b77fc6c372d04b2028e2fdb238ecb9a4f77d1dc8b65813565509",
+      "base": null,
+      "added": [
+        "__imp_GetCurrentThreadId",
+        "__imp_Sleep",
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?FreeFunction_442410@@YAXPEAVBGSSaveGameBuffer@@@Z",
+        "?g_nextCauseID31e7738@@3IA",
+        "?SaveDataEndian@BGSSaveGameBuffer@@QEAAXPEBXIII@Z",
+        "?g_lock31e7750@@3VBSSpinLock@@A",
+        "?BeginBlock639c70@@YAIPEAVBGSSaveGameBuffer@@@Z",
+        "?g_list31e7740@@3V?$BSSimpleList@PEAVActorCause@@@@A",
+        "?GetSmartPointer@?$HandleManager18ff80@VActor@@@@SA_NAEBV?$BSPointerHandle@VActor@@@@AEAV?$NiPointer@VActor@@@@@Z",
+        "?SaveForm@BGSSaveGameBuffer@@QEAAXPEAVTESForm@@I@Z",
+        "?PatchVariable639de0@@YAXPEAVBGSSaveGameBuffer@@II@Z",
+        "??1BSSpinLockGuard@@QEAA@XZ",
+        "??1?$BSPointerHandleSmartPointer@V?$HandleManager18ff80@VActor@@@@@@QEAA@XZ",
+        "??1?$NiPointer@VActor@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

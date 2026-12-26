@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/28621e8966de119337b7dc5e0b8618725434b6483278c6f165a502e4f7e36367.json",
+  "versions": [
+    {
+      "sha256": "28621e8966de119337b7dc5e0b8618725434b6483278c6f165a502e4f7e36367",
+      "base": null,
+      "added": [
+        "__imp_TlsGetValue",
+        "?CastRayWithCollectorImpl@hkpShapeCollection@@UEBAXAEBUhkpShapeRayCastInput@@AEBUhkpCdBody@@AEAVhkpRayHitCollector@@@Z",
+        "?g_hkMonitorStreamTlsIndex@@3IA",
+        "?g_timerName19eb320@@3QBDB",
+        "?g_timerEnd@@3QBDB"
+      ]
+    }
+  ]
+}

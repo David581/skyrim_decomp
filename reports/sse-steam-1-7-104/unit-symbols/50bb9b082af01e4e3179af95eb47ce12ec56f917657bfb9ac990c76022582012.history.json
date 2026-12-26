@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/50bb9b082af01e4e3179af95eb47ce12ec56f917657bfb9ac990c76022582012.json",
+  "versions": [
+    {
+      "sha256": "50bb9b082af01e4e3179af95eb47ce12ec56f917657bfb9ac990c76022582012",
+      "base": null,
+      "added": [
+        "?LoadBinary@NiSequence@@QEAAXAEAUNiStream@@_K@Z",
+        "?LoadBinary@NiObject@@QEAAXAEAUNiStream@@@Z",
+        "?ReadFixedString@NiStream@@QEAAXAEAPEBD@Z",
+        "?LoadLinkID@NiStream@@QEAAXXZ",
+        "?SetSize@NiSeqStringArray@@QEAAXI@Z"
+      ]
+    }
+  ]
+}

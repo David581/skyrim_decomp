@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/27da22962602e60403c5fc15a026d245291a78f9feb4860bc2f1581380a363e8.json",
+  "versions": [
+    {
+      "sha256": "27da22962602e60403c5fc15a026d245291a78f9feb4860bc2f1581380a363e8",
+      "base": null,
+      "added": [
+        "__std_terminate",
+        "?AddNew@?$InlineVector1456a60@UElement1456a60@@$07@@QEAAAEAUElement1456a60@@XZ",
+        "?Add@?$InlineVector1456a60@UElement1472400@@$04@@QEAAX$$QEAUElement1472400@@@Z",
+        "memset",
+        "??0Element1456a60@@QEAA@XZ",
+        "??$_Emplace_reallocate@$$V@?$vector@UElement1456a60@@U?$HookAllocator12655f0@UElement1456a60@@@@@std@@QEAAPEAUElement1456a60@@QEAU2@@Z",
+        "gLogChannel_20d5024",
+        "LogFilter_128c360",
+        "LogConsoleEn_128c380",
+        "LogVerbosity_128c340",
+        "?text1acf9a0@@3QBDB",
+        "?text1acf9f0@@3QBDB",
+        "LogConsole_12586a0",
+        "LogSinkEn_128c1a0",
+        "LogSink_12586e0",
+        "?_Reallocate_exactly@?$vector@UElement1456a60@@U?$HookAllocator12655f0@UElement1456a60@@@@@std@@AEAAX_K@Z",
+        "??0Element1456a60@@QEAA@$$QEAU0@@Z",
+        "??$_Emplace_reallocate@UElement1456a60@@@?$vector@UElement1456a60@@U?$HookAllocator12655f0@UElement1456a60@@@@@std@@QEAAPEAUElement1456a60@@QEAU2@$$QEAU2@@Z",
+        "?EndItems1453c30@@YAXAEAV?$InlineVector1456a60@UElement1456a60@@$07@@@Z",
+        "??$emplace_back@$$V@?$vector@UElement1456a60@@U?$HookAllocator12655f0@UElement1456a60@@@@@std@@QEAAXXZ",
+        "?_Xlength@?$vector@UElement1456a60@@U?$HookAllocator12655f0@UElement1456a60@@@@@std@@CAXXZ",
+        "??0Element1472400@@QEAA@$$QEAU0@@Z",
+        "??$_Emplace_reallocate@UElement1472400@@@?$vector@UElement1472400@@U?$HookAllocator12655f0@UElement1472400@@@@@std@@QEAAPEAUElement1472400@@QEAU2@$$QEAU2@@Z",
+        "?_Reallocate_exactly@?$vector@UElement1472400@@U?$HookAllocator12655f0@UElement1472400@@@@@std@@AEAAX_K@Z",
+        "??1Element1472400@@QEAA@XZ",
+        "?_Xlength@?$vector@UElement1472400@@U?$HookAllocator12655f0@UElement1472400@@@@@std@@CAXXZ"
+      ]
+    }
+  ]
+}

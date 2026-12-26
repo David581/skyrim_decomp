@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "?Function11bc7f0@Pathing@@QEAA_NAEBV?$BSTSmartPointer@VBSNavmesh@@@@GHAEAUSphere@@AEBUAngleSinCosArc@@PEAUBSFastNavmeshEdgeLocation@@PEAUBSFastNavmeshTriLocation@@PEAUCheckLineOfSightFilter@BSPathing@@@Z": {
+      "rva": 18597872,
+      "size": 181
+    },
+    "?Function11bc8b0@Pathing@@QEAA_NPEAVBSNavmesh@@GHAEAUSphere@@AEBUAngleSinCosArc@@PEAUBSFastNavmeshEdgeLocation@@PEAUBSFastNavmeshTriLocation@@PEAUCheckLineOfSightFilter@BSPathing@@@Z": {
+      "rva": 18598064,
+      "size": null
+    },
+    "??1?$BSTSmartPointer@VBSNavmesh@@@@QEAA@XZ": {
+      "rva": 4980912,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function11bc7f0@Pathing@@QEAA_NAEBV?$BSTSmartPointer@VBSNavmesh@@@@GHAEAUSphere@@AEBUAngleSinCosArc@@PEAUBSFastNavmeshEdgeLocation@@PEAUBSFastNavmeshTriLocation@@PEAUCheckLineOfSightFilter@BSPathing@@@Z",
+        "rva": "0x11bc7f0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function11bc8b0@Pathing@@QEAA_NPEAVBSNavmesh@@GHAEAUSphere@@AEBUAngleSinCosArc@@PEAUBSFastNavmeshEdgeLocation@@PEAUBSFastNavmeshTriLocation@@PEAUCheckLineOfSightFilter@BSPathing@@@Z",
+        "rva": "0x11bc8b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$BSTSmartPointer@VBSNavmesh@@@@QEAA@XZ",
+        "rva": "0x4c00b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

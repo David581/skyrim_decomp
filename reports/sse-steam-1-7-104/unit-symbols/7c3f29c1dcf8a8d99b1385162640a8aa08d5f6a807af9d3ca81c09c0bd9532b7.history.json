@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/7c3f29c1dcf8a8d99b1385162640a8aa08d5f6a807af9d3ca81c09c0bd9532b7.json",
+  "versions": [
+    {
+      "sha256": "7c3f29c1dcf8a8d99b1385162640a8aa08d5f6a807af9d3ca81c09c0bd9532b7",
+      "base": null,
+      "added": [
+        "__real@c0490fdb",
+        "__real@40c90fdb",
+        "__real@40490fdb",
+        "?Function866bb0@@YAMPEAUObject_866bb0@@0AEAI@Z",
+        "?Normalize_866bb0@@YAMAEAUPoint_866bb0@@@Z",
+        "?HeadingOf_866bb0@@YAMAEBUPoint_866bb0@@@Z"
+      ]
+    }
+  ]
+}

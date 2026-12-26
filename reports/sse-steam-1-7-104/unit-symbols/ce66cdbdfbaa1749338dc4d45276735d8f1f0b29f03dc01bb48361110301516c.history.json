@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/ce66cdbdfbaa1749338dc4d45276735d8f1f0b29f03dc01bb48361110301516c.json",
+  "versions": [
+    {
+      "sha256": "ce66cdbdfbaa1749338dc4d45276735d8f1f0b29f03dc01bb48361110301516c",
+      "base": null,
+      "added": [
+        "?_Udefault@?$vector@U?$TextPair13c2660@$0EA@@@V?$allocator@U?$TextPair13c2660@$0EA@@@@std@@@std@@AEAAPEAU?$TextPair13c2660@$0EA@@@PEAU3@_K@Z",
+        "?_Udefault@?$vector@U?$TextPair13c2660@$0EI@@@V?$allocator@U?$TextPair13c2660@$0EI@@@@std@@@std@@AEAAPEAU?$TextPair13c2660@$0EI@@@PEAU3@_K@Z",
+        "memset"
+      ]
+    }
+  ]
+}

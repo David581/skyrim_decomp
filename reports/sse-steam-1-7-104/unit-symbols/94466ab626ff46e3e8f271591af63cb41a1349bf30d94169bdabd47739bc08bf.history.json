@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/94466ab626ff46e3e8f271591af63cb41a1349bf30d94169bdabd47739bc08bf.json",
+  "versions": [
+    {
+      "sha256": "94466ab626ff46e3e8f271591af63cb41a1349bf30d94169bdabd47739bc08bf",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "??$_Emplace_reallocate@AEBUStdElement1287910@@@?$vector@UStdElement1287910@@V?$allocator@UStdElement1287910@@@std@@@std@@QEAAPEAUStdElement1287910@@QEAU2@AEBU2@@Z",
+        "??$_Emplace_reallocate@UStdElement1287910@@@?$vector@UStdElement1287910@@V?$allocator@UStdElement1287910@@@std@@@std@@QEAAPEAUStdElement1287910@@QEAU2@$$QEAU2@@Z",
+        "??0?$vector@UStdElement1288830@@V?$allocator@UStdElement1288830@@@std@@@std@@QEAA@AEBV01@@Z",
+        "??$_Allocate@$0BA@U_Default_allocate_traits@std@@$0A@@std@@YAPEAX_K@Z",
+        "??0StdElement1287910@@QEAA@AEBU0@@Z",
+        "?_Umove_if_noexcept@?$vector@UStdElement1287910@@V?$allocator@UStdElement1287910@@@std@@@std@@AEAAXPEAUStdElement1287910@@00@Z",
+        "?_Umove@?$vector@UStdElement1287910@@V?$allocator@UStdElement1287910@@@std@@@std@@AEAAPEAUStdElement1287910@@PEAU3@00@Z",
+        "?_Change_array@?$vector@UStdElement1287910@@V?$allocator@UStdElement1287910@@@std@@@std@@AEAAXQEAUStdElement1287910@@_K1@Z",
+        "?_Xlength@?$vector@UStdElement1287910@@V?$allocator@UStdElement1287910@@@std@@@std@@CAXXZ",
+        "?_Destroy@?$vector@UStdElement1287910@@V?$allocator@UStdElement1287910@@@std@@@std@@AEAAXPEAUStdElement1287910@@0@Z",
+        "?deallocate@?$allocator@UStdElement1287910@@@std@@QEAAXQEAUStdElement1287910@@_K@Z",
+        "_CxxThrowException",
+        "??$construct@UStdElement1287910@@U1@@?$_Default_allocator_traits@V?$allocator@UStdElement1287910@@@std@@@std@@SAXAEAV?$allocator@UStdElement1287910@@@1@QEAUStdElement1287910@@$$QEAU3@@Z",
+        "?_Xlength@?$vector@UStdElement1288830@@V?$allocator@UStdElement1288830@@@std@@@std@@CAXXZ",
+        "?_Tidy@?$vector@UStdElement1288830@@V?$allocator@UStdElement1288830@@@std@@@std@@AEAAXXZ"
+      ]
+    }
+  ]
+}

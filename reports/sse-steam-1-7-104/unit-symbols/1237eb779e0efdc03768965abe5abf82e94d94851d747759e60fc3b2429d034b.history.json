@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/1237eb779e0efdc03768965abe5abf82e94d94851d747759e60fc3b2429d034b.json",
+  "versions": [
+    {
+      "sha256": "1237eb779e0efdc03768965abe5abf82e94d94851d747759e60fc3b2429d034b",
+      "base": null,
+      "added": [
+        "__imp_GetCurrentThreadId",
+        "__CxxFrameHandler3",
+        "?DoCreateAsyncStream@GlobalLocations@BSResource@@UEAA?AW4ErrorCode@2@PEBDAEAV?$BSTSmartPointer@VAsyncStream@BSResource@@@@AEAPEAVLocation@2@_N@Z",
+        "?DoCreateStream@GlobalLocations@BSResource@@UEAA?AW4ErrorCode@2@PEBDAEAV?$BSTSmartPointer@VStream@BSResource@@@@AEAPEAVLocation@2@_N@Z",
+        "?DoDelete@GlobalLocations@BSResource@@UEAA?AW4ErrorCode@2@PEBD@Z",
+        "?DoGetInfo2@GlobalLocations@BSResource@@UEAA?AW4ErrorCode@2@PEBDAEAUInfo@2@@Z",
+        "?DoGetInfo1@GlobalLocations@BSResource@@UEAA?AW4ErrorCode@2@PEBDAEAUInfo@2@AEAPEAVLocation@2@@Z",
+        "?DoMount@GlobalLocations@BSResource@@UEAA?AW4ErrorCode@2@XZ",
+        "?DoTraversePrefix@GlobalLocations@BSResource@@UEAA?AW4ErrorCode@2@PEBDAEAVLocationTraverser@2@@Z",
+        "?DoUnmount@GlobalLocations@BSResource@@UEAAXXZ",
+        "??0BSSpinLockGuard@@QEAA@AEAVBSSpinLock@@@Z",
+        "??1BSSpinLockGuard@@QEAA@XZ"
+      ]
+    }
+  ]
+}

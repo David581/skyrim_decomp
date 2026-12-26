@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/d3350e948b31ccce48fb3bad3b7b5c3ac98b91b2fc639b0e65b0b8674c616e8e.json",
+  "versions": [
+    {
+      "sha256": "d3350e948b31ccce48fb3bad3b7b5c3ac98b91b2fc639b0e65b0b8674c616e8e",
+      "base": null,
+      "added": [
+        "__real@7f7fffff",
+        "__CxxFrameHandler3",
+        "?Function882270@CombatBehaviorContextCloseMovement@@QEAAXXZ",
+        "?Function8c3d90@CombatBehaviorContextRangedMovement@@QEAAXXZ",
+        "?g_currentThread_tls_0x6a0@@3PEAVCombatBehaviorThread@@EA",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??0CombatTrackTargetAimController@@QEAA@PEAUCombatController@@W4PRIORITY@CombatAimController@@M_N@Z",
+        "??3@YAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

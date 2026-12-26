@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/3c1bc480ed68912654ca1ae9af3ec4c9a8d3820211bed6310cb8b0d1ea533709.json",
+  "versions": [
+    {
+      "sha256": "3c1bc480ed68912654ca1ae9af3ec4c9a8d3820211bed6310cb8b0d1ea533709",
+      "base": null,
+      "added": [
+        "?Update@CombatBehaviorFindAllyAttackLocation_88ead0@@QEAAXXZ",
+        "?g_currentThread_tls_0x6a0@@3PEAVCombatBehaviorThread@@EA",
+        "?Function8d8da0@CombatPathing8d8da0@@QEAAXXZ",
+        "?SetFailed@CombatBehaviorThread@@QEAAX_N@Z",
+        "?Ascend@CombatBehaviorThread@@QEAAXXZ",
+        "?g_clock324430c@@3MA"
+      ]
+    }
+  ]
+}

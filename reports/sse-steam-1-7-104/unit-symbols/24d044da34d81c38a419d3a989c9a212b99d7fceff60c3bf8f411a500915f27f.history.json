@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/24d044da34d81c38a419d3a989c9a212b99d7fceff60c3bf8f411a500915f27f.json",
+  "versions": [
+    {
+      "sha256": "24d044da34d81c38a419d3a989c9a212b99d7fceff60c3bf8f411a500915f27f",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?SetLinkedPlaneRef@ExtraDataList@@QEAAXAEBVObjectRefHandle@@H@Z",
+        "?AddRoomLinkedRoomRef@ExtraDataList@@QEAAXAEBVObjectRefHandle@@@Z",
+        "?AddRoomLinkedPortalRef@ExtraDataList@@QEAAXAEBVObjectRefHandle@@@Z",
+        "?RemoveRoomLinkedPortalRef@ExtraDataList@@QEAAXAEBVObjectRefHandle@@@Z",
+        "?RemoveRoomLinkedRoomRef@ExtraDataList@@QEAAXAEBVObjectRefHandle@@@Z",
+        "?SetRoomLightingTemplate@ExtraDataList@@QEAAXPEAVBGSLightingTemplate@@@Z",
+        "?SetRoomImageSpace@ExtraDataList@@QEAAXPEAVTESImageSpace@@@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?GetByType@ExtraDataListBase@@QEBAPEAVBSExtraData@@W4ExtraDataType@@@Z",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "?SetOcclusionPlaneLinkedRefData@ExtraDataList@@QEAAXPEAUOcclusionPlaneLinkedRefData@@@Z",
+        "??1AutoMemContext@@QEAA@XZ",
+        "?SetRoomLinkedRefData@ExtraDataList@@QEAAXPEAURoomRefData@@@Z",
+        "?Remove@?$BSSimpleList@VObjectRefHandle@@@@QEAAXAEBVObjectRefHandle@@P6AXPEAV1@PEAX@Z2@Z",
+        "?Remove@ExtraDataListBase@@QEAAXPEAVBSExtraData@@_N@Z",
+        "?LockForWrite@BSReadWriteLock@@QEAAXXZ",
+        "?UnlockForWrite@BSReadWriteLock@@QEAAXXZ",
+        "??1BSWriteLockGuard@@QEAA@XZ"
+      ]
+    }
+  ]
+}

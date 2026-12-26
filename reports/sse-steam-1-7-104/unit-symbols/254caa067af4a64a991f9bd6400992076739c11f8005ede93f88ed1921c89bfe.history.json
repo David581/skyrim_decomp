@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/254caa067af4a64a991f9bd6400992076739c11f8005ede93f88ed1921c89bfe.json",
+  "versions": [
+    {
+      "sha256": "254caa067af4a64a991f9bd6400992076739c11f8005ede93f88ed1921c89bfe",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?LoadModel@BGSDebris_25f240@@SAXPEBD@Z",
+        "?Demand@BSModelDB@@SAIPEBDPEAV?$NiPointer@VNiRefObject@@@@PEBUModelArgs_25f240@@@Z",
+        "?UseModel_25f2b0@@YAXPEAVNiRefObject@@@Z",
+        "??1?$NiPointer@VNiRefObject@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?LoadTarget@BGSPackageDataRef453f60@@UEAAXPEAVTESFile44e470@@@Z": {
+      "rva": 4538208,
+      "size": 284
+    },
+    "?GetCurrentSubRecordType@TESFile44e470@@QEAAIXZ": {
+      "rva": 1891344,
+      "size": null
+    },
+    "?SwapBytes@ShortPackageTargetRecord44e470@@QEAAXXZ": {
+      "rva": 4872192,
+      "size": null
+    },
+    "?ReadData@TESFile44e470@@QEAA_NPEAXI@Z": {
+      "rva": 1891600,
+      "size": null
+    },
+    "?SeekNextSubrecord@TESFile44e470@@QEAA_NXZ": {
+      "rva": 1891424,
+      "size": null
+    },
+    "??0PackageTarget44e470@@QEAA@AEBUShortPackageTargetRecord44e470@@@Z": {
+      "rva": 4872496,
+      "size": null
+    },
+    "?SwapBytes@PackageTargetRecord44e470@@QEAAXXZ": {
+      "rva": 4872160,
+      "size": null
+    },
+    "??0PackageTarget44e470@@QEAA@AEBUPackageTargetRecord44e470@@@Z": {
+      "rva": 4872256,
+      "size": null
+    },
+    "??1PackageTarget44e470@@QEAA@XZ": {
+      "rva": 4872736,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?LoadTarget@BGSPackageDataRef453f60@@UEAAXPEAVTESFile44e470@@@Z",
+        "rva": "0x453f60",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetCurrentSubRecordType@TESFile44e470@@QEAAIXZ",
+        "rva": "0x1cdc10",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SwapBytes@ShortPackageTargetRecord44e470@@QEAAXXZ",
+        "rva": "0x4a5800",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ReadData@TESFile44e470@@QEAA_NPEAXI@Z",
+        "rva": "0x1cdd10",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SeekNextSubrecord@TESFile44e470@@QEAA_NXZ",
+        "rva": "0x1cdc60",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0PackageTarget44e470@@QEAA@AEBUShortPackageTargetRecord44e470@@@Z",
+        "rva": "0x4a5930",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SwapBytes@PackageTargetRecord44e470@@QEAAXXZ",
+        "rva": "0x4a57e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0PackageTarget44e470@@QEAA@AEBUPackageTargetRecord44e470@@@Z",
+        "rva": "0x4a5840",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1PackageTarget44e470@@QEAA@XZ",
+        "rva": "0x4a5a20",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

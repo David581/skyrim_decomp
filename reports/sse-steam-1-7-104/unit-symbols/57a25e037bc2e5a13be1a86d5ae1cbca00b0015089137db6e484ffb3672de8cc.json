@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "??0hkgpMesh@@QEAA@XZ": {
+      "rva": 18087664,
+      "size": 192
+    },
+    "??_7hkgpMesh@@6B@": {
+      "rva": 27889648,
+      "size": null
+    },
+    "??0?$hkAabbTree@UhkAabbTreeAabb@hkAabbTreeData@@I@@QEAA@XZ": {
+      "rva": 18026176,
+      "size": null
+    },
+    "?g_meshAllocator@@3PEAXEA": {
+      "rva": 34418480,
+      "size": null
+    },
+    "?clear@hkgpMesh@@QEAAXXZ": {
+      "rva": 18088224,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "??0hkgpMesh@@QEAA@XZ",
+        "rva": "0x113fef0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7hkgpMesh@@6B@",
+        "rva": "0x1a98ff0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0?$hkAabbTree@UhkAabbTreeAabb@hkAabbTreeData@@I@@QEAA@XZ",
+        "rva": "0x1130ec0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_meshAllocator@@3PEAXEA",
+        "rva": "0x20d2f30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?clear@hkgpMesh@@QEAAXXZ",
+        "rva": "0x1140120",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

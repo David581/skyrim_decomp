@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "??0hkReferencedObjectLock@@QEAA@XZ": {
+      "rva": 11152640,
+      "size": 108
+    },
+    "??_7hkReferencedObjectLock@@6B@": {
+      "rva": 26976888,
+      "size": null
+    },
+    "??0hkCriticalSection@@QEAA@H@Z": {
+      "rva": 11180928,
+      "size": null
+    },
+    "?enableChecks@hkMultiThreadCheck@@QEAAIXZ": {
+      "rva": 11179680,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "??0hkReferencedObjectLock@@QEAA@XZ",
+        "rva": "0xaa2d00",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7hkReferencedObjectLock@@6B@",
+        "rva": "0x19ba278",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0hkCriticalSection@@QEAA@H@Z",
+        "rva": "0xaa9b80",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?enableChecks@hkMultiThreadCheck@@QEAAIXZ",
+        "rva": "0xaa96a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

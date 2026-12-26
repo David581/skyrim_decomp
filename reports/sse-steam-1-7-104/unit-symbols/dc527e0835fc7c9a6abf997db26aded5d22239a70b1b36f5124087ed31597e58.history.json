@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/dc527e0835fc7c9a6abf997db26aded5d22239a70b1b36f5124087ed31597e58.json",
+  "versions": [
+    {
+      "sha256": "dc527e0835fc7c9a6abf997db26aded5d22239a70b1b36f5124087ed31597e58",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?GetPathingDoorFromCollision@Pathing@@UEAA_NAEBUhkpCollidable@@AEAV?$BSTSmartPointer@VBSPathingDoor@@@@@Z",
+        "?FindCollidableRef@TESHavokUtilities@@SAPEAVTESObjectREFR@@PEBUhkpCollidable@@@Z",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??0PathingDoor@@QEAA@I@Z",
+        "??3@YAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

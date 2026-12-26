@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/0b01eb5a6211cb04acc23bf25523ff66a51d0d7534575fed7107c51c5ec7726e.json",
+  "versions": [
+    {
+      "sha256": "0b01eb5a6211cb04acc23bf25523ff66a51d0d7534575fed7107c51c5ec7726e",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?CreateImpl@?$ConcreteFormFactory@VBGSHeadPart@@$0M@@@UEAAPEAVTESForm@@XZ",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??0TESForm@@QEAA@XZ",
+        "??_7TESFullName@@6B@",
+        "??0Unk20d030@@QEAA@XZ",
+        "??0TESModelTextureSwap@@QEAA@XZ",
+        "??_7BGSHeadPart@@6BTESForm@@@",
+        "??_7BGSHeadPart@@6BTESFullName@@@",
+        "??_7BGSHeadPart@@6BTESModelTextureSwap@@@",
+        "??0BSTArrayHeapAllocator@@QEAA@XZ",
+        "??0BSTArrayBase@@QEAA@XZ",
+        "??1TESModelTri@@UEAA@XZ",
+        "??0TESModelTri@@QEAA@XZ",
+        "??_L@YAXPEAX_K1P6AX0@Z2@Z",
+        "??3@YAXPEAX_K@Z",
+        "??1TESForm@@UEAA@XZ",
+        "??1TESFullName@@UEAA@XZ",
+        "??1TESModelTextureSwap@@UEAA@XZ",
+        "??1?$BSTArray@PEAVBGSHeadPart@@@@QEAA@XZ",
+        "??_M@YAXPEAX_K1P6AX0@Z@Z",
+        "??1BSFixedString@@QEAA@XZ",
+        "??1BaseFormComponent@@UEAA@XZ",
+        "??1BSTArrayHeapAllocator@@QEAA@XZ"
+      ]
+    }
+  ]
+}

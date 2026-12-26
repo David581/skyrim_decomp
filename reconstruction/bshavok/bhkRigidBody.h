@@ -1,6 +1,7 @@
-// Source exposure: mixed (community headers; CrashLogger PDB names and layout; sibling-build symbol names; the pinned image listing and its RTTI; sibling sources through the included shared headers).
+// Source exposure: mixed (community headers; CrashLogger PDB names and layout; sibling-build symbol names; a sibling body named below, found by the origin check after drafting; the pinned image listing and its RTTI; sibling sources through the included shared headers).
 // Code origin: original, from the pinned image listing and its virtual tables; declarations cut down from the community headers.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_141d70000_1_f4.cpp:24 (similar body: CFilter::GetLayer, CC0-1.0; found by the origin check after drafting, not opened, nothing adapted)
 // bhkRigidBody, bhkRigidBody::SetLinearVelocity, bhkRigidBody::SetAngularVelocity, bhkRigidBody::SetLinearImpulse, bhkRigidBody::SetAngularImpulse: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // bhkRefObject, bhkSerializable, bhkWorldObject, bhkEntity, hkpMotion, hkpRigidBody: EXE_RTTI
 // bhkRigidBody::GetPosition, bhkRigidBody::GetRotation, bhkRigidBody::SetPosition, bhkRigidBody::SetRotation, bhkRigidBody::SetPositionAndRotation, bhkRigidBody::GetCenterOfMassLocal, bhkRigidBody::GetCenterOfMassWorld, bhkRigidBody::GetTransform, bhkRigidBody::GetAabbWorldspace, bhkRigidBody::Unk_30: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
@@ -53,6 +54,7 @@
 #include "../gamebryo/nimain/NiObject.h"
 #include "../leaves/VectorTransforms.h"
 #include "../unmapped/support/NiPointer.h"
+#include "hkAabb.h"
 #include "hkContainerHeapAllocator.h"
 #include "hkArray.h"
 #include "hkVector4.h"
@@ -84,13 +86,6 @@ struct hkTransform : TransformData::Frame
 {
 };
 static_assert(sizeof(hkTransform) == 0x40, "hkTransform size");
-
-struct hkAabb
-{
-    __m128 min;  // 00
-    __m128 max;  // 10
-};
-static_assert(sizeof(hkAabb) == 0x20, "hkAabb size");
 
 class hkpShape : public hkReferencedObject
 {

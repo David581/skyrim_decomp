@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/4231506d93116773f96ed3518fff0e4193ea09eb7cf3f7c76d9a708ae7107cf8.json",
+  "versions": [
+    {
+      "sha256": "4231506d93116773f96ed3518fff0e4193ea09eb7cf3f7c76d9a708ae7107cf8",
+      "base": null,
+      "added": [
+        "??1PlaceObjectd401a0@@UEAA@XZ",
+        "??1PlaceObjectd40290@@UEAA@XZ",
+        "??_7PlaceObjectd401a0@@6B@",
+        "?Release@GRefCountImpl@@QEAAXXZ",
+        "?g_globalHeap@@3PEAVGMemoryHeap@@EA",
+        "??_7MovieTagd401a0@@6B@",
+        "??_7PlaceObjectd40290@@6B@"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/bf9e0bc3555d9852072ad7a5226436ee0c0b0d9560fb55d9032397405bd78602.json",
+  "versions": [
+    {
+      "sha256": "bf9e0bc3555d9852072ad7a5226436ee0c0b0d9560fb55d9032397405bd78602",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?SendRefHandle@SendUIMessage@@SAXAEBVBSFixedString@@W4UI_MESSAGE_TYPE@@AEBV?$RefHandle@VTESObjectREFR@@@@@Z",
+        "?SendForm@SendUIMessage@@SAXAEBVBSFixedString@@W4UI_MESSAGE_TYPE@@PEAVTESForm@@@Z",
+        "?SendLoadingMenu@SendUIMessage@@SAXW4UI_MESSAGE_TYPE@@PEAVBGSLocation@@_N@Z",
+        "?ShowDialogueMenu@SendUIMessage@@SAXPEBD@Z",
+        "?ShowDialogueText@SendUIMessage@@SAXPEBD@Z",
+        "?HideDialogueText@SendUIMessage@@SAXXZ",
+        "?ShowDialogueList@SendUIMessage@@SAX_N@Z",
+        "?SendKinectUserEvent@SendUIMessage@@SAXAEBVBSFixedString@@0@Z",
+        "?SendKinectState@SendUIMessage@@SAXAEBVBSFixedString@@_N@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?g_uiMessageQueue21a05c0@@3PEAVUIMessageQueue@@EA",
+        "?g_interfaceStrings21a05c8@@3PEBVInterfaceStrings@@EB",
+        "?Create@MessageDataFactoryManager@@SAPEAVIUIMessageData@@AEBVBSFixedString@@@Z",
+        "?AddMessage@UIMessageQueue@@QEAAXAEBVBSFixedString@@W4UI_MESSAGE_TYPE@@PEAVIUIMessageData@@@Z",
+        "??1AutoMemContext@@QEAA@XZ",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "?Set@BSString@@QEAA_NPEBDI@Z",
+        "??3@YAXPEAX_K@Z",
+        "?g_subtitleManager21a05b0@@3PEAVSubtitleManager@@EA",
+        "?ShowDialogueSubtitles@SubtitleManager@@QEBA_NXZ",
+        "??4BSFixedString@@QEAAAEAV0@AEBV0@@Z"
+      ]
+    }
+  ]
+}

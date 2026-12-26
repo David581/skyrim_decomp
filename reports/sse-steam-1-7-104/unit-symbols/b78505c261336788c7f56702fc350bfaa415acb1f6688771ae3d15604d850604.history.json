@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/b78505c261336788c7f56702fc350bfaa415acb1f6688771ae3d15604d850604.json",
+  "versions": [
+    {
+      "sha256": "b78505c261336788c7f56702fc350bfaa415acb1f6688771ae3d15604d850604",
+      "base": null,
+      "added": [
+        "?Function131be00@SessionFactory131be00@@SA?AV?$UniquePtr@UConditionalVirtualCall@@@bnet@@AEBV?$shared_ptr@X@std@@PEAXAEBQEAXAEBQEAUDerived131e1c0@@_K4@Z",
+        "?Function131bef0@SessionFactory131be00@@SA?AV?$UniquePtr@UConditionalVirtualCall@@@bnet@@AEBV?$shared_ptr@X@std@@00AEBQEAUDerived131e1c0@@_K2@Z",
+        "?Function131c020@SessionFactory131be00@@SA?AV?$UniquePtr@UConditionalVirtualCall@@@bnet@@AEBV?$shared_ptr@X@std@@0PEAXAEBQEAUDerived131e1c0@@_K3@Z",
+        "?Function131c210@SessionFactory131be00@@SA?AV?$UniquePtr@UConditionalVirtualCall@@@bnet@@AEBV?$shared_ptr@X@std@@00AEBQEAUDerived131e1c0@@_K2@Z",
+        "?Function131c340@SessionFactory131be00@@SA?AV?$UniquePtr@UConditionalVirtualCall@@@bnet@@AEBV?$shared_ptr@X@std@@0AEBQEAXAEBQEAUDerived131e1c0@@_K3@Z",
+        "?Function131c450@SessionFactory131be00@@SA?AV?$UniquePtr@UConditionalVirtualCall@@@bnet@@AEBV?$shared_ptr@UReferent131e620@@@std@@AEBQEAX1AEBQEAUDerived131e620@@PEAX3@Z",
+        "?Function131cbc0@SessionFactory131be00@@SA?AV?$UniquePtr@UConditionalVirtualCall@@@bnet@@AEBV?$shared_ptr@UReferent131ee10@@@std@@AEBQEAX1AEBQEAUDerived131ee10@@PEAX3@Z",
+        "?Function131e2c0@SessionFactory131be00@@SAPEAUJob13c99e0@@AEBV?$shared_ptr@X@std@@0PEAXAEBQEAUDerived131e1c0@@_K3@Z",
+        "?Function131e540@SessionFactory131be00@@SAPEAUJob13c6110@@AEBV?$shared_ptr@X@std@@0AEBQEAXAEBQEAUDerived131e1c0@@_K3@Z",
+        "?unk@Global3356368@@2P6APEAX_K@ZEA",
+        "??0Job13c8ea0@@QEAA@V?$shared_ptr@X@std@@PEAX1PEAUSecondary131e1c0@@_K3@Z",
+        "ConditionalCallAt131d570",
+        "??0Job13c78a0@@QEAA@V?$shared_ptr@X@std@@00PEAUSecondary131e1c0@@_K2@Z",
+        "ConditionalCallAt131d5b0",
+        "??0Job13c99e0@@QEAA@V?$shared_ptr@X@std@@0PEAXPEAUSecondary131e1c0@@_K3@Z",
+        "ConditionalCallAt131d5f0",
+        "??0Job13c6ca0@@QEAA@V?$shared_ptr@X@std@@00PEAUSecondary131e1c0@@_K2@Z",
+        "ConditionalCallAt131d670",
+        "??0Job13c6110@@QEAA@V?$shared_ptr@X@std@@0PEAXPEAUSecondary131e1c0@@_K3@Z",
+        "ConditionalCallAt131d6b0",
+        "?Callee13c8410@@YAPEAXPEAXV?$shared_ptr@UReferent131e620@@@std@@00PEAUSecondary131e620@@00@Z",
+        "ConditionalCallAt131d6f0",
+        "?Callee13b7260@@YAPEAXPEAXV?$shared_ptr@UReferent131ee10@@@std@@00PEAUSecondary131ee10@@00@Z",
+        "ConditionalCallAt131d970"
+      ]
+    }
+  ]
+}

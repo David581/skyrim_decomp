@@ -1,0 +1,112 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "?ReleaseLoaded@BGSLocation_29a270@@QEAAXXZ": {
+      "rva": 2728560,
+      "size": 258
+    },
+    "?g_memoryContext_tls_0x768@@3IA": {
+      "kind": "thread-local",
+      "tls_offset": 1896,
+      "size": null
+    },
+    "?g_objectManager_331f570@@3PEAUObjectManager_29a270@@EA": {
+      "rva": 53605744,
+      "size": null
+    },
+    "?RemoveObject_fc2e10@ObjectManager_29a270@@QEAAXPEAURefObject_29a270@@_N@Z": {
+      "rva": 16526864,
+      "size": null
+    },
+    "?g_locationHandler_219e5b8@@3PEAULocationHandler_29a270@@EA": {
+      "rva": 35251640,
+      "size": null
+    },
+    "?ReleaseArray_2048d0@LocationHandler_29a270@@QEAAXPEAULocationArray_29a270@@PEAUBGSLocation_29a270@@@Z": {
+      "rva": 2115792,
+      "size": null
+    },
+    "?Free@LocationArray_29a270@@QEAAXXZ": {
+      "rva": 13504208,
+      "size": null
+    },
+    "??1AutoMemContext@@QEAA@XZ": {
+      "rva": 1340448,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ReleaseLoaded@BGSLocation_29a270@@QEAAXXZ",
+        "rva": "0x29a270",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_memoryContext_tls_0x768@@3IA",
+        "tls_offset": "0x768",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from a tls: bind hint or the tls_0x<offset> name; the offset is the one the target code adds to the TLS block, the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_objectManager_331f570@@3PEAUObjectManager_29a270@@EA",
+        "rva": "0x331f570",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?RemoveObject_fc2e10@ObjectManager_29a270@@QEAAXPEAURefObject_29a270@@_N@Z",
+        "rva": "0xfc2e10",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_locationHandler_219e5b8@@3PEAULocationHandler_29a270@@EA",
+        "rva": "0x219e5b8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ReleaseArray_2048d0@LocationHandler_29a270@@QEAAXPEAULocationArray_29a270@@PEAUBGSLocation_29a270@@@Z",
+        "rva": "0x2048d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Free@LocationArray_29a270@@QEAAXXZ",
+        "rva": "0xce0ed0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1AutoMemContext@@QEAA@XZ",
+        "rva": "0x147420",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

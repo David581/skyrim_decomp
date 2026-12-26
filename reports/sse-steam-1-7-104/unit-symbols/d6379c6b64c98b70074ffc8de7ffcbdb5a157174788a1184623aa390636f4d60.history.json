@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/d6379c6b64c98b70074ffc8de7ffcbdb5a157174788a1184623aa390636f4d60.json",
+  "versions": [
+    {
+      "sha256": "d6379c6b64c98b70074ffc8de7ffcbdb5a157174788a1184623aa390636f4d60",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "??_GNavmeshMovementPostPhysicsListener@@UEAAPEAXI@Z",
+        "?Clear@SmallArray6bd730@@QEAAX_N@Z",
+        "??1BSTArrayBase@@QEAA@XZ",
+        "??_7hkpWorldPostSimulationListener@@6B@",
+        "??3@YAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

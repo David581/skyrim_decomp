@@ -63,6 +63,22 @@ class RefusedHeaders(unittest.TestCase):
             self.assertIn('<intrin.h>', line)
 
 
+class RefusedSource(unittest.TestCase):
+    def test_compare_names_what_the_submit_screen_refuses(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            write(tmp, 'reconstruction/area/Toy.cpp', '#include <chrono>\n// see ../other/Unit.h\nint value;\n')
+            names = ['reconstruction/area/Missing.h', 'reconstruction/area/Toy.cpp']
+            lines = contrib.refused_source(tmp, names)
+            self.assertTrue(any('Toy.cpp:1: deterministic screen: include-outside-roots' in line for line in lines))
+            self.assertTrue(any('Toy.cpp:2: deterministic screen: path-or-encoded-escape' in line for line in lines))
+            write(tmp, 'reconstruction/area/Toy.cpp', '#include "Shared.hpp"\nint value;\n')
+            self.assertEqual(contrib.refused_headers(tmp, names), [])
+            [line] = contrib.refused_source(tmp, names)
+            self.assertIn('Toy.cpp:1: deterministic screen: include-outside-roots', line)
+            write(tmp, 'reconstruction/area/Toy.cpp', 'int value;\n')
+            self.assertEqual(contrib.refused_source(tmp, names), [])
+
+
 class DraftsAreNotUnits(unittest.TestCase):
     def test_drafts_skip_the_unit_source_lint_but_units_do_not(self):
         with tempfile.TemporaryDirectory() as tmp:

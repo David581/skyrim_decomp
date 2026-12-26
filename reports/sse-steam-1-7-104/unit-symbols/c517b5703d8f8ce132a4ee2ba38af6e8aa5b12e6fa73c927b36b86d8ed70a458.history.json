@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/c517b5703d8f8ce132a4ee2ba38af6e8aa5b12e6fa73c927b36b86d8ed70a458.json",
+  "versions": [
+    {
+      "sha256": "c517b5703d8f8ce132a4ee2ba38af6e8aa5b12e6fa73c927b36b86d8ed70a458",
+      "base": null,
+      "added": [
+        "?UpdateTimeManager@Main_659d10@@SAXXZ",
+        "?g_unk_20b5ba8@@3_NA",
+        "?g_unk_32755f0@@3UGameTimer_659d10@@A",
+        "?g_unk_20b5830@@3_NA",
+        "?g_unk_20b5848@@3IA",
+        "?SetTickLimit_ce3b10@GameTimer_659d10@@QEAAXI@Z",
+        "?g_unk_32303b3@@3_NA",
+        "?SyncClock_ce39d0@@YAXXZ",
+        "?CurrentTicks_ce8430@GameTimer_659d10@@QEAA_JXZ",
+        "?g_unk_32755e0@@3MA",
+        "?Update_ce36b0@GameTimer_659d10@@QEAAX_J@Z",
+        "?g_unk_20b6118@@3MA",
+        "?g_unk_31a5720@@3PEAUGameState_659d10@@EA",
+        "?g_unk_20d1770@@3MA",
+        "?g_unk_323042c@@3HA",
+        "?AdvanceWorld_104ab70@@YAXM_N0@Z",
+        "?g_unk_3230524@@3MA"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,243 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "??$Read@UValue1462a0@@@ChunkReader@@QEAAXAEAUValue1462a0@@@Z": {
+      "rva": 1335968,
+      "size": 43
+    },
+    "??$Read@UValue1462d0@@@ChunkReader@@QEAAXAEAUValue1462d0@@@Z": {
+      "rva": 1336016,
+      "size": 43
+    },
+    "??$Read@UValue146300@@@ChunkReader@@QEAAXAEAUValue146300@@@Z": {
+      "rva": 1336064,
+      "size": 43
+    },
+    "??$Read@UValue14c270@@@ChunkReader@@QEAAXAEAUValue14c270@@@Z": {
+      "rva": 1360496,
+      "size": 49
+    },
+    "??$Read@UValue14c430@@@ChunkReader@@QEAAXAEAUValue14c430@@@Z": {
+      "rva": 1360944,
+      "size": 43
+    },
+    "??$Read@UValue14c460@@@ChunkReader@@QEAAXAEAUValue14c460@@@Z": {
+      "rva": 1360992,
+      "size": 43
+    },
+    "??$Read@UValue14c490@@@ChunkReader@@QEAAXAEAUValue14c490@@@Z": {
+      "rva": 1361040,
+      "size": 43
+    },
+    "??$Read@UValue14c4c0@@@ChunkReader@@QEAAXAEAUValue14c4c0@@@Z": {
+      "rva": 1361088,
+      "size": 43
+    },
+    "??$Read@UValue14c4f0@@@ChunkReader@@QEAAXAEAUValue14c4f0@@@Z": {
+      "rva": 1361136,
+      "size": 43
+    },
+    "??$Read@UValue14c520@@@ChunkReader@@QEAAXAEAUValue14c520@@@Z": {
+      "rva": 1361184,
+      "size": 43
+    },
+    "??$Read@UValue14e5b0@@@ChunkReader@@QEAAXAEAUValue14e5b0@@@Z": {
+      "rva": 1369520,
+      "size": 43
+    },
+    "??$Read@UValue17ab80@@@ChunkReader@@QEAAXAEAUValue17ab80@@@Z": {
+      "rva": 1551232,
+      "size": 49
+    },
+    "?ReadPoint@ChunkReader@@QEAAXAEAVNiPoint3@@@Z": {
+      "rva": 1895536,
+      "size": 73
+    },
+    "??$Read@UValue1e7320@@@ChunkReader@@QEAAXAEAUValue1e7320@@@Z": {
+      "rva": 1995552,
+      "size": 43
+    },
+    "??$Read@UValue1e7350@@@ChunkReader@@QEAAXAEAUValue1e7350@@@Z": {
+      "rva": 1995600,
+      "size": 43
+    },
+    "??$Read@UValue1e7380@@@ChunkReader@@QEAAXAEAUValue1e7380@@@Z": {
+      "rva": 1995648,
+      "size": 43
+    },
+    "??$Read@UValue28db00@@@ChunkReader@@QEAAXAEAUValue28db00@@@Z": {
+      "rva": 2677504,
+      "size": 43
+    },
+    "??$Read@UValue28db30@@@ChunkReader@@QEAAXAEAUValue28db30@@@Z": {
+      "rva": 2677552,
+      "size": 43
+    },
+    "??$Read@UValue3ed4e0@@@ChunkReader@@QEAAXAEAUValue3ed4e0@@@Z": {
+      "rva": 4117728,
+      "size": 43
+    },
+    "??$Read@UValue4a82d0@@@ChunkReader@@QEAAXAEAUValue4a82d0@@@Z": {
+      "rva": 4883152,
+      "size": 43
+    },
+    "??$Read@UValue4a8340@@@ChunkReader@@QEAAXAEAUValue4a8340@@@Z": {
+      "rva": 4883264,
+      "size": 43
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "??$Read@UValue1462a0@@@ChunkReader@@QEAAXAEAUValue1462a0@@@Z",
+        "rva": "0x1462a0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??$Read@UValue1462d0@@@ChunkReader@@QEAAXAEAUValue1462d0@@@Z",
+        "rva": "0x1462d0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??$Read@UValue146300@@@ChunkReader@@QEAAXAEAUValue146300@@@Z",
+        "rva": "0x146300",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??$Read@UValue14c270@@@ChunkReader@@QEAAXAEAUValue14c270@@@Z",
+        "rva": "0x14c270",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??$Read@UValue14c430@@@ChunkReader@@QEAAXAEAUValue14c430@@@Z",
+        "rva": "0x14c430",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??$Read@UValue14c460@@@ChunkReader@@QEAAXAEAUValue14c460@@@Z",
+        "rva": "0x14c460",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??$Read@UValue14c490@@@ChunkReader@@QEAAXAEAUValue14c490@@@Z",
+        "rva": "0x14c490",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??$Read@UValue14c4c0@@@ChunkReader@@QEAAXAEAUValue14c4c0@@@Z",
+        "rva": "0x14c4c0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??$Read@UValue14c4f0@@@ChunkReader@@QEAAXAEAUValue14c4f0@@@Z",
+        "rva": "0x14c4f0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??$Read@UValue14c520@@@ChunkReader@@QEAAXAEAUValue14c520@@@Z",
+        "rva": "0x14c520",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??$Read@UValue14e5b0@@@ChunkReader@@QEAAXAEAUValue14e5b0@@@Z",
+        "rva": "0x14e5b0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??$Read@UValue17ab80@@@ChunkReader@@QEAAXAEAUValue17ab80@@@Z",
+        "rva": "0x17ab80",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ReadPoint@ChunkReader@@QEAAXAEAVNiPoint3@@@Z",
+        "rva": "0x1cec70",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??$Read@UValue1e7320@@@ChunkReader@@QEAAXAEAUValue1e7320@@@Z",
+        "rva": "0x1e7320",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??$Read@UValue1e7350@@@ChunkReader@@QEAAXAEAUValue1e7350@@@Z",
+        "rva": "0x1e7350",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??$Read@UValue1e7380@@@ChunkReader@@QEAAXAEAUValue1e7380@@@Z",
+        "rva": "0x1e7380",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??$Read@UValue28db00@@@ChunkReader@@QEAAXAEAUValue28db00@@@Z",
+        "rva": "0x28db00",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??$Read@UValue28db30@@@ChunkReader@@QEAAXAEAUValue28db30@@@Z",
+        "rva": "0x28db30",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??$Read@UValue3ed4e0@@@ChunkReader@@QEAAXAEAUValue3ed4e0@@@Z",
+        "rva": "0x3ed4e0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??$Read@UValue4a82d0@@@ChunkReader@@QEAAXAEAUValue4a82d0@@@Z",
+        "rva": "0x4a82d0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??$Read@UValue4a8340@@@ChunkReader@@QEAAXAEAUValue4a8340@@@Z",
+        "rva": "0x4a8340",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

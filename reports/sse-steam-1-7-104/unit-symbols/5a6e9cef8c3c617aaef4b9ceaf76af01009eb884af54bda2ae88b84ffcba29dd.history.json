@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/5a6e9cef8c3c617aaef4b9ceaf76af01009eb884af54bda2ae88b84ffcba29dd.json",
+  "versions": [
+    {
+      "sha256": "5a6e9cef8c3c617aaef4b9ceaf76af01009eb884af54bda2ae88b84ffcba29dd",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "??0BGSRagdoll@@QEAA@XZ",
+        "??0TESForm@@QEAA@XZ",
+        "??0TESModel@@QEAA@XZ",
+        "??_7BGSRagdoll@@6BTESForm@@@",
+        "??_7BGSRagdoll@@6BTESModel@@@",
+        "??0BSTArrayHeapAllocator@@QEAA@XZ",
+        "??0BSTArrayBase@@QEAA@XZ",
+        "?InitializeData@BGSRagdoll@@UEAAXXZ",
+        "??1TESForm@@UEAA@XZ",
+        "??1TESModel@@UEAA@XZ",
+        "??1Part39e950@@QEAA@XZ",
+        "??1Part39e790@@QEAA@XZ",
+        "??1Part39e8b0@@QEAA@XZ",
+        "??1Part39e820@@QEAA@XZ",
+        "??1Part39e940@@QEAA@XZ",
+        "??1BSTArrayHeapAllocator@@QEAA@XZ",
+        "??1?$BSTArray@PEAX@@QEAA@XZ"
+      ]
+    }
+  ]
+}

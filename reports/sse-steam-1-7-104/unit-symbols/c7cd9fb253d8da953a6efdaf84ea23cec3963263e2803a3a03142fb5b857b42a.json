@@ -1,0 +1,144 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "__std_terminate": {
+      "rva": 22714318,
+      "size": 6
+    },
+    "??1TrainingMenu@@UEAA@XZ": {
+      "rva": 9983136,
+      "size": 458
+    },
+    "??_7TrainingMenu@@6BIMenu@@@": {
+      "rva": 26743128,
+      "size": null
+    },
+    "??_7TrainingMenu@@6BBSTEventSinkMenuOpenClose@@@": {
+      "rva": 26743208,
+      "size": null
+    },
+    "?kModeName19811c8@@3QBDB": {
+      "rva": 26743240,
+      "size": null
+    },
+    "?PopHUDMode@SendHUDMessage@@YAXPEBD@Z": {
+      "rva": 9654432,
+      "size": null
+    },
+    "?g_eventSourceHolder219e5c0@@3PEAUEventSourceHolder219E5C0@@EA": {
+      "rva": 35251648,
+      "size": null
+    },
+    "?Remove@LockedSource_F068_3cd9e0@p117_3cd9e0@@QEAAXPEAVBSTEventSinkMenuOpenClose@@@Z": {
+      "rva": 3987936,
+      "size": null
+    },
+    "?ObjectRelease@ObjectInterface@GFxValue@@QEAAXPEAV2@PEAX@Z": {
+      "rva": 13592720,
+      "size": null
+    },
+    "??_7BSTEventSinkMenuOpenClose@@6B@": {
+      "rva": 25553928,
+      "size": null
+    },
+    "??1IMenu@@UEAA@XZ": {
+      "rva": 18279808,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__std_terminate",
+        "rva": "0x15a97ce",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1TrainingMenu@@UEAA@XZ",
+        "rva": "0x9854a0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7TrainingMenu@@6BIMenu@@@",
+        "rva": "0x1981158",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7TrainingMenu@@6BBSTEventSinkMenuOpenClose@@@",
+        "rva": "0x19811a8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kModeName19811c8@@3QBDB",
+        "rva": "0x19811c8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?PopHUDMode@SendHUDMessage@@YAXPEBD@Z",
+        "rva": "0x9350a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_eventSourceHolder219e5c0@@3PEAUEventSourceHolder219E5C0@@EA",
+        "rva": "0x219e5c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Remove@LockedSource_F068_3cd9e0@p117_3cd9e0@@QEAAXPEAVBSTEventSinkMenuOpenClose@@@Z",
+        "rva": "0x3cd9e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ObjectRelease@ObjectInterface@GFxValue@@QEAAXPEAV2@PEAX@Z",
+        "rva": "0xcf6890",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7BSTEventSinkMenuOpenClose@@6B@",
+        "rva": "0x185ec08",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1IMenu@@UEAA@XZ",
+        "rva": "0x116ed80",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

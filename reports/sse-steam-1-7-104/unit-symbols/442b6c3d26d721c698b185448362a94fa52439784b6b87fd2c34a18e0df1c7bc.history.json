@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/442b6c3d26d721c698b185448362a94fa52439784b6b87fd2c34a18e0df1c7bc.json",
+  "versions": [
+    {
+      "sha256": "442b6c3d26d721c698b185448362a94fa52439784b6b87fd2c34a18e0df1c7bc",
+      "base": null,
+      "added": [
+        "__imp_GetCurrentThreadId",
+        "__imp_Sleep",
+        "?Decrement@Owner1169a30@@QEAAXXZ",
+        "?g_spinLock333b050@@3VBSSpinLock@@A"
+      ]
+    }
+  ]
+}

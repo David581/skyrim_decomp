@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/070cfe346e3228b394be20e4d8250daf2f5007bc745b509c12c37f3491fe6768.json",
+  "versions": [
+    {
+      "sha256": "070cfe346e3228b394be20e4d8250daf2f5007bc745b509c12c37f3491fe6768",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "??1TESNPC@@UEAA@XZ",
+        "??_7TESNPC@@6BTESNPCForm@@@",
+        "??_7TESNPC@@6BTESNPCFlags@@@",
+        "??_7TESNPC@@6B?$TESNPCPart@$01$0BI@@@@",
+        "??_7TESNPC@@6B?$TESNPCPart@$02$0BA@@@@",
+        "??_7TESNPC@@6B?$TESNPCPart@$03$0CI@@@@",
+        "??_7TESNPC@@6B?$TESNPCPart@$04$0BA@@@@",
+        "??_7TESNPC@@6B?$TESNPCPart@$05$07@@@",
+        "??_7TESNPC@@6B?$TESNPCPart@$06$0BA@@@@",
+        "??_7TESNPC@@6B?$TESNPCPart@$07$0BA@@@@",
+        "??_7TESNPC@@6B?$TESNPCPart@$08$0BI@@@@",
+        "??_7TESNPC@@6B?$TESNPCPart@$09$0BA@@@@",
+        "??_7TESNPC@@6B?$TESNPCPart@$0L@$0BI@@@@",
+        "??_7TESNPC@@6BTESNPCRace@@@",
+        "??_7TESNPC@@6BTESNPCPacks@@@",
+        "??_7TESNPC@@6BTESNPCSink@@@",
+        "?clear@TESNPC@@QEAAXXZ",
+        "?TESNPCRegistry@@3UTESNPCList@@A",
+        "?detach@TESNPCList@@QEAAXPEAX0@Z",
+        "??3@YAXPEAX_K@Z",
+        "?TESNPCManager@@3PEAUTESNPCEventManager@@EA",
+        "?remove@TESNPCEvents@@QEAAXPEAUTESNPCSink@@@Z",
+        "??1TESNPCName@@QEAA@XZ",
+        "??_7TESNPCSink@@6B@",
+        "??1TESNPCPacks@@UEAA@XZ",
+        "??_7TESNPCComponent@@6B@",
+        "??1TESNPCActor@@UEAA@XZ"
+      ]
+    }
+  ]
+}

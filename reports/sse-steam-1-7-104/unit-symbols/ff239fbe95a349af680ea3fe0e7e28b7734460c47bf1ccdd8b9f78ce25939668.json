@@ -1,0 +1,134 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "?CreateVirtualMachine@BSScript@@YA_NAEAV?$BSTSmartPointer1496e70@VIVirtualMachine@BSScript@@@@AEAPEAVIVMSaveLoadInterface@1@AEAPEAVIVMDebugInterface@1@AEAVErrorLogger@1@AEAUIMemoryPagePolicy@1@AEAVIObjectHandlePolicy@1@AEAVObjectBindPolicy@1@AEAVIClientVM@1@AEAVIStackCallbackSaveInterface@1@PEAVIProfilePolicy@1@AEAVISavePatcherInterface@1@@Z": {
+      "rva": 21589616,
+      "size": 441
+    },
+    "?g_memoryContext_tls_0x768@@3IA": {
+      "kind": "thread-local",
+      "tls_offset": 1896,
+      "size": null
+    },
+    "?g_memoryManagerState@@3IA": {
+      "rva": 57257112,
+      "size": null
+    },
+    "?g_memoryManager@@3VMemoryManager@@A": {
+      "rva": 57255952,
+      "size": null
+    },
+    "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z": {
+      "rva": 13494288,
+      "size": null
+    },
+    "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z": {
+      "rva": 13492816,
+      "size": null
+    },
+    "??0VirtualMachine@Internal@BSScript@@QEAA@AEAVErrorLogger@2@AEAUIMemoryPagePolicy@2@AEAVIObjectHandlePolicy@2@AEAVObjectBindPolicy@2@AEAVIClientVM@2@AEAVIStackCallbackSaveInterface@2@PEAVIProfilePolicy@2@AEAVISavePatcherInterface@2@@Z": {
+      "rva": 21690576,
+      "size": null
+    },
+    "?Initialize@VirtualMachine@Internal@BSScript@@QEAA_NXZ": {
+      "rva": 21692864,
+      "size": null
+    },
+    "??1AutoMemContext@@QEAA@XZ": {
+      "rva": 1340448,
+      "size": null
+    },
+    "??3@YAXPEAX_K@Z": {
+      "rva": 22705212,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?CreateVirtualMachine@BSScript@@YA_NAEAV?$BSTSmartPointer1496e70@VIVirtualMachine@BSScript@@@@AEAPEAVIVMSaveLoadInterface@1@AEAPEAVIVMDebugInterface@1@AEAVErrorLogger@1@AEAUIMemoryPagePolicy@1@AEAVIObjectHandlePolicy@1@AEAVObjectBindPolicy@1@AEAVIClientVM@1@AEAVIStackCallbackSaveInterface@1@PEAVIProfilePolicy@1@AEAVISavePatcherInterface@1@@Z",
+        "rva": "0x1496e70",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_memoryContext_tls_0x768@@3IA",
+        "tls_offset": "0x768",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from a tls: bind hint or the tls_0x<offset> name; the offset is the one the target code adds to the TLS block, the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_memoryManagerState@@3IA",
+        "rva": "0x369ac98",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_memoryManager@@3VMemoryManager@@A",
+        "rva": "0x369a810",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "rva": "0xcde810",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "rva": "0xcde250",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0VirtualMachine@Internal@BSScript@@QEAA@AEAVErrorLogger@2@AEAUIMemoryPagePolicy@2@AEAVIObjectHandlePolicy@2@AEAVObjectBindPolicy@2@AEAVIClientVM@2@AEAVIStackCallbackSaveInterface@2@PEAVIProfilePolicy@2@AEAVISavePatcherInterface@2@@Z",
+        "rva": "0x14af8d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Initialize@VirtualMachine@Internal@BSScript@@QEAA_NXZ",
+        "rva": "0x14b01c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1AutoMemContext@@QEAA@XZ",
+        "rva": "0x147420",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??3@YAXPEAX_K@Z",
+        "rva": "0x15a743c",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

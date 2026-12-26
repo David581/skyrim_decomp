@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/1055daa8bd8a2daaf1055a06bf2ccc9ec176243bf286af551ce0205209706806.json",
+  "versions": [
+    {
+      "sha256": "1055daa8bd8a2daaf1055a06bf2ccc9ec176243bf286af551ce0205209706806",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?RegisterIngredientNatives@@YAXAEAV?$BSTSmartPointer@VIVirtualMachine@BSScript@@@@@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "?Data_17e1f98@@3QBDB",
+        "?kIsHostileName_1999858@@3QBDB",
+        "??0NativeFunctionBase_a2ebd0@@QEAA@PEBD0_NI@Z",
+        "??_7?$NativeFunction0_a2ebd0@VIngredientItem@@_N@@6B@",
+        "?Functiona2f0f0@@YA_NPEAVNativeVMa2f0f0@@IPEBUHosta2f0f0@@@Z",
+        "?Data_19a1e58@@3QBDB",
+        "??_7?$NativeFunction1_a2ebd0@VIngredientItem@@XI@@6B@",
+        "?Functiona2f110@@YAXPEAVNativeVMa2f110@@IPEAVNativeTargeta2f110@@I@Z",
+        "?Data_19a1e68@@3QBDB",
+        "??_7?$NativeFunction0_a2ebd0@VIngredientItem@@I@@6B@",
+        "?Functiona2f120@@YAIPEAVVM@@IPEAVIngredientItem@@@Z",
+        "?Data_19a1e78@@3QBDB",
+        "??_7?$NativeFunction0_a2ebd0@VIngredientItem@@X@@6B@",
+        "?Functiona2f100@@YAXPEAVVM@@IPEAVIngredientItem@@@Z",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

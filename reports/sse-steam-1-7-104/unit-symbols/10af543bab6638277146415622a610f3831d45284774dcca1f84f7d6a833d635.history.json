@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/10af543bab6638277146415622a610f3831d45284774dcca1f84f7d6a833d635.json",
+  "versions": [
+    {
+      "sha256": "10af543bab6638277146415622a610f3831d45284774dcca1f84f7d6a833d635",
+      "base": null,
+      "added": [
+        "?OnBufferEnd@BSXAudio2GameSound@@UEAAXPEAX@Z",
+        "?GetSingleton@BSAudioManager@@SAPEAV1@XZ",
+        "?FadeSoundccb9a0@BSAudioManager@@QEAAXIGGI@Z"
+      ]
+    }
+  ]
+}

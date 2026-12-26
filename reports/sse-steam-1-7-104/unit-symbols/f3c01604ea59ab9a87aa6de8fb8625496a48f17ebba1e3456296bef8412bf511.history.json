@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/f3c01604ea59ab9a87aa6de8fb8625496a48f17ebba1e3456296bef8412bf511.json",
+  "versions": [
+    {
+      "sha256": "f3c01604ea59ab9a87aa6de8fb8625496a48f17ebba1e3456296bef8412bf511",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "??_GTESFaction@@UEAAPEAXI@Z",
+        "??_7TESFaction@@6BTESForm@@@",
+        "??_7TESFaction@@6BTESFullName@@@",
+        "??_7TESFaction@@6BTESReactionForm@@@",
+        "??1TESTexture@@UEAA@XZ",
+        "??1BSFixedString@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z",
+        "??1?$BSSimpleList@PEAURANK_DATA@@@@QEAA@XZ",
+        "??1TESCondition@@QEAA@XZ",
+        "?KillTable@?$BSTScatterTableBase@UKey3b6080@@UValue3b6080@@@@QEAAXXZ",
+        "??1TESReactionForm@@UEAA@XZ",
+        "??_7TESFullName@@6B@",
+        "??_7BaseFormComponent@@6B@",
+        "??1TESForm@@UEAA@XZ"
+      ]
+    }
+  ]
+}

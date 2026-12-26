@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/58a017efdbea164bcafafa823b1239f92d36e14f7aa10c5cedd7121cb0391f38.json",
+  "versions": [
+    {
+      "sha256": "58a017efdbea164bcafafa823b1239f92d36e14f7aa10c5cedd7121cb0391f38",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?ProcessEvent@SkyrimVM@@UEAA?AW4BSEventNotifyControl@@PEBUTESCellAttachDetachEvent@@PEAV?$BSTEventSource@UTESCellAttachDetachEvent@@@@@Z",
+        "_Init_thread_epoch",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?attachEvent@?1??ProcessEvent@SkyrimVM@@UEAA?AW4BSEventNotifyControl@@PEBUTESCellAttachDetachEvent@@PEAV?$BSTEventSource@UTESCellAttachDetachEvent@@@@@Z@4VScriptEventName@@A",
+        "?$TSS0@?1??ProcessEvent@SkyrimVM@@UEAA?AW4BSEventNotifyControl@@PEBUTESCellAttachDetachEvent@@PEAV?$BSTEventSource@UTESCellAttachDetachEvent@@@@@Z@4HA",
+        "?detachEvent@?1??ProcessEvent@SkyrimVM@@UEAA?AW4BSEventNotifyControl@@PEBUTESCellAttachDetachEvent@@PEAV?$BSTEventSource@UTESCellAttachDetachEvent@@@@@Z@4VScriptEventName@@A",
+        "?$TSS1@?1??ProcessEvent@SkyrimVM@@UEAA?AW4BSEventNotifyControl@@PEBUTESCellAttachDetachEvent@@PEAV?$BSTEventSource@UTESCellAttachDetachEvent@@@@@Z@4HA",
+        "??_7ZeroFunctionArguments@BSScript@@6B@",
+        "?RelayEvent@SkyrimVM@@QEAAX_KAEBVBSFixedString@@PEAVIFunctionArguments@BSScript@@PEAUISendEventFilter@1@@Z",
+        "??1ZeroFunctionArguments@BSScript@@UEAA@XZ",
+        "?Function9ba4a0@HandlePolicy@SkyrimScript@@QEAAXXZ",
+        "_Init_thread_header",
+        "?g_eventName1991f70@@3QBDB",
+        "??0BSFixedString@@QEAA@PEBD@Z",
+        "??__FdetachEvent@?1??ProcessEvent@SkyrimVM@@UEAA?AW4BSEventNotifyControl@@PEBUTESCellAttachDetachEvent@@PEAV?$BSTEventSource@UTESCellAttachDetachEvent@@@@@Z@YAXXZ",
+        "atexit",
+        "_Init_thread_footer",
+        "?g_eventName1991f60@@3QBDB",
+        "??__FattachEvent@?1??ProcessEvent@SkyrimVM@@UEAA?AW4BSEventNotifyControl@@PEBUTESCellAttachDetachEvent@@PEAV?$BSTEventSource@UTESCellAttachDetachEvent@@@@@Z@YAXXZ",
+        "_Init_thread_abort",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??1BSFixedString@@QEAA@XZ"
+      ]
+    }
+  ]
+}

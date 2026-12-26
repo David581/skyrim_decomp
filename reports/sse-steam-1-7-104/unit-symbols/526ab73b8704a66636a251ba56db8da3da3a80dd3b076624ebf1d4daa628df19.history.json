@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/526ab73b8704a66636a251ba56db8da3da3a80dd3b076624ebf1d4daa628df19.json",
+  "versions": [
+    {
+      "sha256": "526ab73b8704a66636a251ba56db8da3da3a80dd3b076624ebf1d4daa628df19",
+      "base": null,
+      "added": [
+        "__imp_GetCurrentThreadId",
+        "__CxxFrameHandler3",
+        "?SetIntImpl@IAnimationGraphManagerHolder@@QEAA_NAEBVBSFixedString@@AEBH@Z",
+        "?SetFloatImpl@IAnimationGraphManagerHolder@@QEAA_NAEBVBSFixedString@@AEBM@Z",
+        "?Function555950@IAnimationGraphManagerHolder@@QEAA_NAEBVBSFixedString@@AEBVNiQuaternion@@@Z",
+        "?SetBoolImpl@IAnimationGraphManagerHolder@@QEAA_NAEBVBSFixedString@@AEB_N@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "??0BSFixedString@@QEAA@AEBV0@@Z",
+        "??0SpinGuard_6b7b30@@QEAA@AEAVBSSpinLock@@@Z",
+        "?Functionbd31d0@BShkbAnimationGraph@@QEAA_NAEBVBSFixedString@@H@Z",
+        "??1BSFixedString@@QEAA@XZ",
+        "??1GraphManagerPtr_6b7b30@@QEAA@XZ",
+        "??1?$SetVariableFunctor@H@@QEAA@XZ",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??1SpinGuard_6b7b30@@QEAA@XZ",
+        "?Functionbd3100@BShkbAnimationGraph@@QEAA_NAEBVBSFixedString@@M@Z",
+        "??1?$SetVariableFunctor@M@@QEAA@XZ",
+        "?Functionbd32e0@BShkbAnimationGraph@@QEAA_NAEBVBSFixedString@@AEBVNiQuaternion@@@Z",
+        "??1?$SetVariableFunctor@VNiQuaternion@@@@QEAA@XZ",
+        "?Functionbd3040@BShkbAnimationGraph@@QEAA_NAEBVBSFixedString@@_N@Z",
+        "??1?$SetVariableFunctor@_N@@QEAA@XZ"
+      ]
+    }
+  ]
+}

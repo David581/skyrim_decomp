@@ -1,0 +1,287 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "__std_terminate": {
+      "rva": 22714318,
+      "size": 6
+    },
+    "?SendSearchCuratedLists@@YA?AVAsyncOperationProxy@bnet@@HAEBUCuratedListSearchParams@@AEBV?$Callback@V?$UniquePtr@VSearchCuratedListsResponse@Mods@bnet@@@bnet@@VHttpResponseInfo@2@@2@@Z": {
+      "rva": 19817120,
+      "size": 653
+    },
+    "?IsReady_12fce70@@YA_NXZ": {
+      "rva": 19910256,
+      "size": null
+    },
+    "??$FailRequest@V?$Callback@V?$UniquePtr@VSearchCuratedListsResponse@Mods@bnet@@@bnet@@VHttpResponseInfo@2@@bnet@@@@YA?AVAsyncOperationProxy@bnet@@_K$$QEAV?$UniquePtr@V?$Callback@V?$UniquePtr@VSearchCuratedListsResponse@Mods@bnet@@@bnet@@VHttpResponseInfo@2@@bnet@@@1@@Z": {
+      "rva": 19771472,
+      "size": null
+    },
+    "?IsBelowLimit_128f330@FieldQueries@@SA_NH@Z": {
+      "rva": 19460912,
+      "size": null
+    },
+    "gLogChannel_20d5040": {
+      "rva": 34426944,
+      "size": null
+    },
+    "?Function128c360@@YA_NHH@Z": {
+      "rva": 19448672,
+      "size": null
+    },
+    "?Function128c380@@YA_NXZ": {
+      "rva": 19448704,
+      "size": null
+    },
+    "?Function128c340@Owner128c340@@SAIH@Z": {
+      "rva": 19448640,
+      "size": null
+    },
+    "?gText_1ae3af8@@3QBDB": {
+      "rva": 28195576,
+      "size": null
+    },
+    "?Function12d7c70@Obj12d7c70@@SAXIPEBDZZ": {
+      "rva": 19758192,
+      "size": null
+    },
+    "?Function128c1a0@@YA_NHH@Z": {
+      "rva": 19448224,
+      "size": null
+    },
+    "?Function12d7cb0@Obj12d7cb0@@SAXIPEBDZZ": {
+      "rva": 19758256,
+      "size": null
+    },
+    "??0?$FixedList@UBuffer126dff0@@_K$08@@QEAA@AEBU0@@Z": {
+      "rva": 19316320,
+      "size": null
+    },
+    "?CheckPlatforms_12e9ed0@@YA_KU?$FixedList@UBuffer126dff0@@_K$08@@@Z": {
+      "rva": 19832528,
+      "size": null
+    },
+    "?gText_1ae3b10@@3QBDB": {
+      "rva": 28195600,
+      "size": null
+    },
+    "?gGlobalAllocFn@@3P6APEAX_K@ZEA": {
+      "rva": 53830504,
+      "size": null
+    },
+    "??0CuratedListsRequest_1369f40@@QEAA@HAEBUCuratedListSearchParams@@$$QEAV?$UniquePtr@V?$Callback@V?$UniquePtr@VSearchCuratedListsResponse@Mods@bnet@@@bnet@@VHttpResponseInfo@2@@bnet@@@bnet@@@Z": {
+      "rva": 20356928,
+      "size": null
+    },
+    "?DeleteRequest_12d7840@@YAXPEAX@Z": {
+      "rva": 19757120,
+      "size": null
+    },
+    "?GetContext_12fc5f0@@YAPEAUServiceContext@@XZ": {
+      "rva": 19908080,
+      "size": null
+    },
+    "?Submit_13485b0@RequestClient@@QEAA?AVAsyncOperationProxy@bnet@@$$QEAV?$UniquePtr@VServiceRequestBase@@@3@@Z": {
+      "rva": 20219312,
+      "size": null
+    },
+    "??1?$UniquePtr@V?$Callback@V?$UniquePtr@VSearchCuratedListsResponse@Mods@bnet@@@bnet@@VHttpResponseInfo@2@@bnet@@@bnet@@QEAA@XZ": {
+      "rva": 19777600,
+      "size": null
+    },
+    "??1?$UniquePtr@VCuratedListsRequest_1369f40@@@bnet@@QEAA@XZ": {
+      "rva": 19780928,
+      "size": null
+    },
+    "??1?$UniquePtr@VServiceRequestBase@@@bnet@@QEAA@XZ": {
+      "rva": 19778176,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__std_terminate",
+        "rva": "0x15a97ce",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SendSearchCuratedLists@@YA?AVAsyncOperationProxy@bnet@@HAEBUCuratedListSearchParams@@AEBV?$Callback@V?$UniquePtr@VSearchCuratedListsResponse@Mods@bnet@@@bnet@@VHttpResponseInfo@2@@2@@Z",
+        "rva": "0x12e62a0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?IsReady_12fce70@@YA_NXZ",
+        "rva": "0x12fce70",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??$FailRequest@V?$Callback@V?$UniquePtr@VSearchCuratedListsResponse@Mods@bnet@@@bnet@@VHttpResponseInfo@2@@bnet@@@@YA?AVAsyncOperationProxy@bnet@@_K$$QEAV?$UniquePtr@V?$Callback@V?$UniquePtr@VSearchCuratedListsResponse@Mods@bnet@@@bnet@@VHttpResponseInfo@2@@bnet@@@1@@Z",
+        "rva": "0x12db050",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?IsBelowLimit_128f330@FieldQueries@@SA_NH@Z",
+        "rva": "0x128f330",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "gLogChannel_20d5040",
+        "rva": "0x20d5040",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function128c360@@YA_NHH@Z",
+        "rva": "0x128c360",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function128c380@@YA_NXZ",
+        "rva": "0x128c380",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function128c340@Owner128c340@@SAIH@Z",
+        "rva": "0x128c340",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?gText_1ae3af8@@3QBDB",
+        "rva": "0x1ae3af8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function12d7c70@Obj12d7c70@@SAXIPEBDZZ",
+        "rva": "0x12d7c70",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function128c1a0@@YA_NHH@Z",
+        "rva": "0x128c1a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function12d7cb0@Obj12d7cb0@@SAXIPEBDZZ",
+        "rva": "0x12d7cb0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0?$FixedList@UBuffer126dff0@@_K$08@@QEAA@AEBU0@@Z",
+        "rva": "0x126be60",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?CheckPlatforms_12e9ed0@@YA_KU?$FixedList@UBuffer126dff0@@_K$08@@@Z",
+        "rva": "0x12e9ed0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?gText_1ae3b10@@3QBDB",
+        "rva": "0x1ae3b10",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?gGlobalAllocFn@@3P6APEAX_K@ZEA",
+        "rva": "0x3356368",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0CuratedListsRequest_1369f40@@QEAA@HAEBUCuratedListSearchParams@@$$QEAV?$UniquePtr@V?$Callback@V?$UniquePtr@VSearchCuratedListsResponse@Mods@bnet@@@bnet@@VHttpResponseInfo@2@@bnet@@@bnet@@@Z",
+        "rva": "0x1369f40",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?DeleteRequest_12d7840@@YAXPEAX@Z",
+        "rva": "0x12d7840",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetContext_12fc5f0@@YAPEAUServiceContext@@XZ",
+        "rva": "0x12fc5f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Submit_13485b0@RequestClient@@QEAA?AVAsyncOperationProxy@bnet@@$$QEAV?$UniquePtr@VServiceRequestBase@@@3@@Z",
+        "rva": "0x13485b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$UniquePtr@V?$Callback@V?$UniquePtr@VSearchCuratedListsResponse@Mods@bnet@@@bnet@@VHttpResponseInfo@2@@bnet@@@bnet@@QEAA@XZ",
+        "rva": "0x12dc840",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$UniquePtr@VCuratedListsRequest_1369f40@@@bnet@@QEAA@XZ",
+        "rva": "0x12dd540",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$UniquePtr@VServiceRequestBase@@@bnet@@QEAA@XZ",
+        "rva": "0x12dca80",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/f8856c9d388dd0c344ab9fb29c792639e9a1de78c4fd603571ec0279939316e6.json",
+  "versions": [
+    {
+      "sha256": "f8856c9d388dd0c344ab9fb29c792639e9a1de78c4fd603571ec0279939316e6",
+      "base": null,
+      "added": [
+        "__real@3f000000",
+        "__real@3f800000",
+        "?Function9502f0@LockpickingMenu_9502f0@@QEAAXM@Z",
+        "__xmm@7fffffff7fffffff7fffffff7fffffff",
+        "?g_unk_20bafe0@@3MA",
+        "?g_str_1979c40@@3QBDB",
+        "?Helper_9920a0@@YAXPEBD@Z",
+        "?g_unk_20bafc8@@3MA",
+        "?g_unk_327560c@@3MA",
+        "?Function94ffd0@LockpickingMenu_9502f0@@QEAAXM@Z",
+        "?Functioncc96a0@SoundHandle_9502f0@@QEAA_NXZ",
+        "?g_unk_20baf5c@@3IA",
+        "?Helper_cee410@@YAXIM@Z"
+      ]
+    }
+  ]
+}

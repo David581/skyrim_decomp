@@ -1,0 +1,206 @@
+{
+  "build": {
+    "added_flags": [
+      "/showIncludes"
+    ],
+    "claim": "Build facts are self-reported by each compile host (tools/verifier/unit_build.py build record). tools/check.py verifies only that they are present and consistent with the runs and the translation unit.",
+    "cleared_environment": [
+      "CL",
+      "EXTERNAL_INCLUDE",
+      "INCLUDE",
+      "LIB",
+      "LIBPATH",
+      "_CL_"
+    ],
+    "hosts": {
+      "mac-wine": {
+        "command_flags": [
+          "/nologo",
+          "/c",
+          "/O2",
+          "/MD",
+          "/GS-",
+          "/EHsc",
+          "/GR",
+          "/fp:precise",
+          "/Gy",
+          "/showIncludes"
+        ],
+        "object_sha256": "62b94f1cae4e9d2ce70046689768f03d4545f614a5faa5c256b5286330dc0a08",
+        "opened_equals_closure": true,
+        "repository_files_opened": [
+          "reconstruction/bshavok/hkAabb.h",
+          "reconstruction/bshavok/hkpWorld_b5a190.h",
+          "reconstruction/generated/crashlogger_pdb/types/hkpShapeType.h",
+          "reconstruction/unmapped/support/FreeFunction_c830b0.h",
+          "reconstruction/unmapped/support/FreeFunction_c830f0.h",
+          "reconstruction/unmapped/support/hkpSphereTriangleAgent_c83130.h",
+          "reconstruction/unmapped/support/hkpSphereTriangleAgent_c831a0.cpp",
+          "reconstruction/unmapped/support/hkpSphereTriangleAgent_c831a0.h"
+        ]
+      }
+    }
+  },
+  "ci_confirmation": {
+    "base_sha": "97c8f7bdefa739c25e45e516167478ea9e0f0d1e",
+    "build_id": "sse-steam-1-7-104",
+    "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
+    "conclusion": "success",
+    "event": "pull_request",
+    "first_host": {
+      "host_id": "mac-wine",
+      "loader": "wine",
+      "machine": "maintainer-mac",
+      "os": "macos"
+    },
+    "head_sha": "6881ffa871f94681b282541aef6f15cb785b5abe",
+    "host_id": "github-windows-native",
+    "job": "hash",
+    "kind": "pr-check-hash",
+    "layout_sha256": "fcbc4d9cf1c20f98cc2b9c12e64e8cd96adb139fc6b173603c6c7c1d348e0f7a",
+    "loader": "native",
+    "machine": "github-hosted-windows",
+    "map_status": "pass",
+    "normalized_sha256": "6e64ee64c01bb5ed597a94fdef645e3b3200d77ea3305047d5d7ccf890082527",
+    "os": "windows",
+    "recipe_sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838",
+    "result": "hash-match",
+    "run_attempt": 1,
+    "run_id": 51853128558,
+    "rva": "0xc831a0",
+    "schema": 2,
+    "source_sha256": "ebcc8fa70e75447560f51e6e73db0a2819350422bebc499aada3eaaefee0534f",
+    "status": "pass",
+    "symbols": [
+      "?registerAgent2@hkpSphereTriangleAgent@@SAXPEAVhkpCollisionDispatcher_c83130@@@Z"
+    ],
+    "target": {
+      "extraction": "linked-reference-inference",
+      "layout_sha256": "fcbc4d9cf1c20f98cc2b9c12e64e8cd96adb139fc6b173603c6c7c1d348e0f7a",
+      "normalized_sha256": "6e64ee64c01bb5ed597a94fdef645e3b3200d77ea3305047d5d7ccf890082527",
+      "rva": 13119904,
+      "size": 95
+    },
+    "toolset": "MATCH",
+    "unit": "reconstruction/unmapped/support/hkpSphereTriangleAgent_c831a0.cpp",
+    "workflow": ".github/workflows/pr-check.yml"
+  },
+  "drafter_model": "claude-opus-5-6, claude-sonnet-5-6 and claude-haiku-5-5",
+  "function_id": "sse-steam-1-7-104-0xc831a0",
+  "match_record_schema": 2,
+  "notes": [
+    "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
+  ],
+  "recipe": {
+    "path": "reconstruction/recipes/msvc-19.16.27054-o2.json",
+    "sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838"
+  },
+  "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
+  "runs": [
+    {
+      "compared_on": "mac-wine",
+      "compiled_on": "mac-wine",
+      "report": {
+        "acceptance": "not-evaluated",
+        "candidate": {
+          "code_section_sha256": "c1bc54622a2b5b754b2fdaaa2d07c02c292c7251f579a6d97605125ab81f39d9",
+          "code_sections": 1,
+          "object_sha256": "62b94f1cae4e9d2ce70046689768f03d4545f614a5faa5c256b5286330dc0a08"
+        },
+        "comparator": {
+          "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
+          "version": "0.6.1-runtime"
+        },
+        "contract_version": 2,
+        "coverage": {
+          "aliases_declared": [],
+          "code_bytes_by_reference": 16,
+          "code_bytes_exact": 79,
+          "code_bytes_total": 95,
+          "eh": {
+            "bytes": 8,
+            "handlers": {},
+            "int_fields": 0,
+            "ref_fields": 0,
+            "structures": {},
+            "type_names_compared": 0
+          },
+          "funclet_bytes_by_reference": 0,
+          "funclet_bytes_exact": 0,
+          "funclet_bytes_total": 0,
+          "funclet_end_evidence": {},
+          "funclet_ranges": [],
+          "funclet_sections": 0,
+          "relocations_by_type": {
+            "REL32": 4
+          },
+          "self_rva_fields": 0,
+          "unwind": "covered",
+          "unwind_bytes_exact": 8,
+          "unwind_chained_entries": 0,
+          "unwind_entries": 1
+        },
+        "detail": "all contract v2 checks passed",
+        "function": {
+          "build_id": "sse-steam-1-7-104",
+          "rva": 13119904,
+          "size": 95,
+          "symbol": "?registerAgent2@hkpSphereTriangleAgent@@SAXPEAVhkpCollisionDispatcher_c83130@@@Z"
+        },
+        "reason": "all-checks-passed",
+        "recipe": {
+          "compiler_binary_sha256": "5d118b3d66dd574616ea5be3b74d20793a4f37a0fa067cf09c52388a8c492e7e",
+          "compiler_version": "19.16.27054 for x64 (toolset dir 14.16.27023, VS 2017 15.9.85 manifest)",
+          "flags": [
+            "/nologo",
+            "/c",
+            "/O2",
+            "/MD",
+            "/GS-",
+            "/EHsc",
+            "/GR",
+            "/fp:precise",
+            "/Gy"
+          ],
+          "recipe_sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838"
+        },
+        "report_schema": 1,
+        "result": "pass",
+        "source": {
+          "path": "reconstruction/unmapped/support/hkpSphereTriangleAgent_c831a0.cpp",
+          "source_revision": "ebcc8fa70e75447560f51e6e73db0a2819350422bebc499aada3eaaefee0534f"
+        },
+        "symbol_map_sha256": "f4b3235227dc221b5fea2016e0b0577165f35cbf18205547f6a7aa96cf7ad990",
+        "target": {
+          "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
+          "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
+        },
+        "task_id": "sse-steam-1-7-104-0xc831a0"
+      }
+    }
+  ],
+  "source": {
+    "compiled": "reconstruction/unmapped/support/hkpSphereTriangleAgent_c831a0.cpp",
+    "digest": "ebcc8fa70e75447560f51e6e73db0a2819350422bebc499aada3eaaefee0534f",
+    "digest_method": "tu-sha256-v2",
+    "translation_unit": [
+      "reconstruction/bshavok/hkAabb.h",
+      "reconstruction/bshavok/hkpWorld_b5a190.h",
+      "reconstruction/generated/crashlogger_pdb/types/hkpShapeType.h",
+      "reconstruction/unmapped/support/FreeFunction_c830b0.h",
+      "reconstruction/unmapped/support/FreeFunction_c830f0.h",
+      "reconstruction/unmapped/support/hkpSphereTriangleAgent_c83130.h",
+      "reconstruction/unmapped/support/hkpSphereTriangleAgent_c831a0.cpp",
+      "reconstruction/unmapped/support/hkpSphereTriangleAgent_c831a0.h"
+    ]
+  },
+  "submitter": "unwit1",
+  "symbol_map": {
+    "path": "reports/sse-steam-1-7-104/unit-symbols/f4b3235227dc221b5fea2016e0b0577165f35cbf18205547f6a7aa96cf7ad990.json",
+    "sha256": "f4b3235227dc221b5fea2016e0b0577165f35cbf18205547f6a7aa96cf7ad990"
+  },
+  "toolchain_pin": {
+    "path": "tools/verifier/pinned.sha256",
+    "sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf"
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "?Function3c4cc0@TESNPC_3c4cc0@@QEAAXPEAURef_3c4cc0@@AEBUSharedRef_3c4cc0@@I@Z": {
+      "rva": 3951808,
+      "size": 236
+    },
+    "?g_disabled_209c9c0@@3_NA": {
+      "rva": 34195904,
+      "size": null
+    },
+    "?GetInventoryChanges_22b2c0@Ref_3c4cc0@@QEAAPEAUInventory_3c4cc0@@XZ": {
+      "rva": 2273984,
+      "size": null
+    },
+    "?Function1ef880@Form_3c4cc0@@QEAAPEAXXZ": {
+      "rva": 2029696,
+      "size": null
+    },
+    "??_7Visitor_3c4cc0@@6B@": {
+      "rva": 25555800,
+      "size": null
+    },
+    "?AcceptWithType_237410@Inventory_3c4cc0@@QEAAXPEAUItemVisitor_3c4cc0@@I@Z": {
+      "rva": 2323472,
+      "size": null
+    },
+    "??1Shared_3c4cc0@@QEAA@XZ": {
+      "rva": 2194736,
+      "size": null
+    },
+    "??3@YAXPEAX_K@Z": {
+      "rva": 22705212,
+      "size": null
+    },
+    "??1Visitor_3c4cc0@@UEAA@XZ": {
+      "rva": 3978848,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function3c4cc0@TESNPC_3c4cc0@@QEAAXPEAURef_3c4cc0@@AEBUSharedRef_3c4cc0@@I@Z",
+        "rva": "0x3c4cc0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_disabled_209c9c0@@3_NA",
+        "rva": "0x209c9c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetInventoryChanges_22b2c0@Ref_3c4cc0@@QEAAPEAUInventory_3c4cc0@@XZ",
+        "rva": "0x22b2c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function1ef880@Form_3c4cc0@@QEAAPEAXXZ",
+        "rva": "0x1ef880",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7Visitor_3c4cc0@@6B@",
+        "rva": "0x185f358",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AcceptWithType_237410@Inventory_3c4cc0@@QEAAXPEAUItemVisitor_3c4cc0@@I@Z",
+        "rva": "0x237410",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1Shared_3c4cc0@@QEAA@XZ",
+        "rva": "0x217d30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??3@YAXPEAX_K@Z",
+        "rva": "0x15a743c",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1Visitor_3c4cc0@@UEAA@XZ",
+        "rva": "0x3cb660",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

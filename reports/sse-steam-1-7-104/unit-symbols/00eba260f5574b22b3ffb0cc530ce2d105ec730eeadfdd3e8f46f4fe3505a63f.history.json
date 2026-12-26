@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/00eba260f5574b22b3ffb0cc530ce2d105ec730eeadfdd3e8f46f4fe3505a63f.json",
+  "versions": [
+    {
+      "sha256": "00eba260f5574b22b3ffb0cc530ce2d105ec730eeadfdd3e8f46f4fe3505a63f",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?SearchPlayerContent_132d250@@YA_KPEAURequestAgent@@HV?$function@$$A6AXW4BNetResult@BSPlatform@@_KAEBV?$BSTArray@VBSUserContent@BSPlatform@@@@@Z@std@@@Z",
+        "?Function1252f90@Obj1252f90@@QEAA_NXZ",
+        "??0ContentSearchParams@@QEAA@XZ",
+        "?SetDefaults_133d920@@YAXPEAUSearchParams@@@Z",
+        "?Get@?$Optional@_N@bnet@@QEAAAEA_NXZ",
+        "?GetSearchText_12b4f30@@YAPEBDXZ",
+        "?Wrap12f5c70@NullCheckedLogForwarders@@SAXPEAXPEBD@Z",
+        "??_7?$CopyableCallable@UHandler_1af0190@@@?$FunctionImpl@UCopyable@attrib@detail@bnet_std@@$$A6AX$$QEAU?$CallbackParams@V?$UniquePtr@VListContentResponse@Mods@bnet@@@bnet@@VHttpResponseInfo@2@@bnet@@@Z@detail@bnet_std@@6B@",
+        "?Destroy_133b7e0@@YAXPEAVICopyableCallable@?$FunctionImpl@UCopyable@attrib@detail@bnet_std@@$$A6AX$$QEAU?$CallbackParams@V?$UniquePtr@VListContentResponse@Mods@bnet@@@bnet@@VHttpResponseInfo@2@@bnet@@@Z@detail@bnet_std@@@Z",
+        "??_7?$Callback@V?$UniquePtr@VListContentResponse@Mods@bnet@@@bnet@@VHttpResponseInfo@2@@bnet@@6B@",
+        "?SendSearchPlayerContent@@YA?AVAsyncOperationProxy@bnet@@AEBUContentSearchParams@@AEBV?$Callback@V?$UniquePtr@VListContentResponse@Mods@bnet@@@bnet@@VHttpResponseInfo@2@@2@@Z",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??0?$BSAsyncRequest@V?$function@$$A6AXW4BNetResult@BSPlatform@@_KAEBV?$BSTArray@VBSUserContent@BSPlatform@@@@@Z@std@@@BSPlatform@@QEAA@AEBVAsyncOperationProxy@bnet@@$$QEAV?$function@$$A6AXW4BNetResult@BSPlatform@@_KAEBV?$BSTArray@VBSUserContent@BSPlatform@@@@@Z@std@@@Z",
+        "?RegisterRequest@BSPlatform@@YAX_KPEAVBSAsyncRequestBase@1@@Z",
+        "?gRequestName_1ade7d0@@3QBDB",
+        "?NameRequest@BSPlatform@@YAX_KPEBD@Z",
+        "?Clear@AsyncOperationHandle@bnet@@QEAAXXZ",
+        "??1ContentSearchParams@@QEAA@XZ",
+        "??1?$function@$$A6AXW4BNetResult@BSPlatform@@_KAEBV?$BSTArray@VBSUserContent@BSPlatform@@@@@Z@std@@QEAA@XZ",
+        "??1?$Callback@V?$UniquePtr@VListContentResponse@Mods@bnet@@@bnet@@VHttpResponseInfo@2@@bnet@@UEAA@XZ",
+        "??1AsyncOperationProxy@bnet@@QEAA@XZ",
+        "??3?$BSAsyncRequest@V?$function@$$A6AXW4BNetResult@BSPlatform@@_KAEBV?$BSTArray@VBSUserContent@BSPlatform@@@@@Z@std@@@BSPlatform@@SAXPEAX_K@Z",
+        "??1?$HeapBlock@D@@QEAA@XZ"
+      ]
+    }
+  ]
+}

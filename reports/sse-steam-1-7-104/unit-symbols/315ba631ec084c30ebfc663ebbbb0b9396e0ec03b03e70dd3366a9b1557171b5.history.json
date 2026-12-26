@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/315ba631ec084c30ebfc663ebbbb0b9396e0ec03b03e70dd3366a9b1557171b5.json",
+  "versions": [
+    {
+      "sha256": "315ba631ec084c30ebfc663ebbbb0b9396e0ec03b03e70dd3366a9b1557171b5",
+      "base": null,
+      "added": [
+        "?BeginNewGame@MainMenu_959160@@QEAAXXZ",
+        "?Prepare_63bf40@@YAXXZ",
+        "?g_unk_3230521@@3_NA",
+        "?Prepare_65c000@@YAXXZ",
+        "?g_formIDText_20bb2a0@@3PEBDEB",
+        "?g_formIDFormat_197bae8@@3QBDB",
+        "?ScanText_2d6b20@@YAHPEBD0ZZ",
+        "?LookupByID_1e5860@@YAPEAUForm_959160@@I@Z",
+        "?EnsureStarted_3d0cb0@Quest_959160@@QEAA_NAEA_N_N@Z",
+        "?g_player3230778@@3PEAVPlayerCharacter@@EA",
+        "?g_dataHandler219ded8@@3PEAVTESDataHandler@@EA",
+        "?GetFlag_1bfa00@TESDataHandler@@QEAA_N_N@Z",
+        "?g_saveLoadManager_3223e60@@3PEAUSaveLoadManager_959160@@EA",
+        "?Notify_624840@SaveLoadManager_959160@@QEAAXXZ",
+        "?g_unk_3258202@@3_NA",
+        "?GetSystem_1598ef0@@YAPEAUSystem_959160@@XZ",
+        "?IsReady_15993d0@System_959160@@QEAA_NXZ",
+        "?GetDevice_cfac80@@YAPEAUDevice_959160@@XZ",
+        "?g_unk_20b0208@@3_KA",
+        "?Finish_935710@@YAXXZ",
+        "?g_unk_3210eb0@@3PEAUTarget_959160@@EA",
+        "?Run_608070@Target_959160@@QEAAXXZ"
+      ]
+    }
+  ]
+}

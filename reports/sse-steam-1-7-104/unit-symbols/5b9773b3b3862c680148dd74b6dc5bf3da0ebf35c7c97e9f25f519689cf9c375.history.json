@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/5b9773b3b3862c680148dd74b6dc5bf3da0ebf35c7c97e9f25f519689cf9c375.json",
+  "versions": [
+    {
+      "sha256": "5b9773b3b3862c680148dd74b6dc5bf3da0ebf35c7c97e9f25f519689cf9c375",
+      "base": null,
+      "added": [
+        "?Functioncfb6f0@BSInputEventQueue@@QEAAXIPEAXUVector_cfb190@@11111UColor_cfb190@@@Z"
+      ]
+    }
+  ]
+}

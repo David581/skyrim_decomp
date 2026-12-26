@@ -1,0 +1,167 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?Load@?$StoredObjectLoader_79adb0@VStoredObject7acda0@@@@SA_NPEAVLoadStream@@AEAV?$BSTSmartPointer@VStoredObject7acda0@@@@@Z": {
+      "rva": 8048032,
+      "size": 445
+    },
+    "_Init_thread_epoch": {
+      "kind": "thread-local",
+      "tls_offset": 10760,
+      "size": null
+    },
+    "?$TSS0@?1??GetSingleton@?$CreatorRegistry@VStoredObject7acda0@@@@SAAEAV2@XZ@4HA": {
+      "rva": 52757736,
+      "size": null
+    },
+    "??0BSCRC32@@QEAA@I@Z": {
+      "rva": 13510000,
+      "size": null
+    },
+    "?registry@?1??GetSingleton@?$CreatorRegistry@VStoredObject7acda0@@@@SAAEAV2@XZ@4V2@A": {
+      "rva": 52756160,
+      "size": null
+    },
+    "??1StoredObject7acda0@@QEAA@XZ": {
+      "rva": 18707200,
+      "size": null
+    },
+    "??3@YAXPEAX_K@Z": {
+      "rva": 22705212,
+      "size": null
+    },
+    "?Load@StoredObject7acda0@@QEAAXPEAVLoadStream@@@Z": {
+      "rva": 18707520,
+      "size": null
+    },
+    "_Init_thread_header": {
+      "rva": 22707468,
+      "size": null
+    },
+    "memset": {
+      "rva": 22714360,
+      "size": null
+    },
+    "?endOfChain@?$CreatorTable@VStoredObject7acda0@@@@2IA": {
+      "rva": 34308744,
+      "size": null
+    },
+    "??__Fregistry@?1??GetSingleton@?$CreatorRegistry@VStoredObject7acda0@@@@SAAEAV1@XZ@YAXXZ": {
+      "rva": 24764976,
+      "size": null
+    },
+    "atexit": {
+      "rva": 22706480,
+      "size": null
+    },
+    "_Init_thread_footer": {
+      "rva": 22707372,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?Load@?$StoredObjectLoader_79adb0@VStoredObject7acda0@@@@SA_NPEAVLoadStream@@AEAV?$BSTSmartPointer@VStoredObject7acda0@@@@@Z",
+        "rva": "0x7acda0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "_Init_thread_epoch",
+        "tls_offset": "0x2a08",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from a tls: bind hint or the tls_0x<offset> name; the offset is the one the target code adds to the TLS block, the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?$TSS0@?1??GetSingleton@?$CreatorRegistry@VStoredObject7acda0@@@@SAAEAV2@XZ@4HA",
+        "rva": "0x32504e8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0BSCRC32@@QEAA@I@Z",
+        "rva": "0xce2570",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?registry@?1??GetSingleton@?$CreatorRegistry@VStoredObject7acda0@@@@SAAEAV2@XZ@4V2@A",
+        "rva": "0x324fec0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1StoredObject7acda0@@QEAA@XZ",
+        "rva": "0x11d7300",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??3@YAXPEAX_K@Z",
+        "rva": "0x15a743c",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Load@StoredObject7acda0@@QEAAXPEAVLoadStream@@@Z",
+        "rva": "0x11d7440",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "_Init_thread_header",
+        "rva": "0x15a7d0c",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "memset",
+        "rva": "0x15a97f8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?endOfChain@?$CreatorTable@VStoredObject7acda0@@@@2IA",
+        "rva": "0x20b8288",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??__Fregistry@?1??GetSingleton@?$CreatorRegistry@VStoredObject7acda0@@@@SAAEAV1@XZ@YAXXZ",
+        "rva": "0x179e230",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "atexit",
+        "rva": "0x15a7930",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "_Init_thread_footer",
+        "rva": "0x15a7cac",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

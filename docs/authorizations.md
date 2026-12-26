@@ -372,6 +372,29 @@ saying why, for example `// noexcept: the target's exception data has a terminat
 name is labelled `GUESS(low)`. The rule text is `docs/code-rules.md`, R38. Codegen-only `noinline` (#1886) is not
 covered and stays steering. The match floor is unchanged.
 
+### String literals in units (#4950, 2026-12-25)
+
+Maintainer decision by Staff-Member, 2026-12-25, given in chat and recorded here by an agent: the maintainer adopted
+the recommendation of an AI model (an Anthropic Opus model, asked independently) as the answer to
+[#4950](https://github.com/Mudcrab-Team/skyrim_decomp/issues/4950). It is a project rule, not legal advice; another
+maintainer may amend or revoke it.
+
+- A string literal in a unit is a narrow, labelled, tool-checked exception. `extern const char` stays the default
+  wherever the code only uses the address.
+- Allowed: the empty string; text from an accepted open-source library under its recorded notice; short functional
+  text (keys, identifiers, extensions, path parts, format specifiers) whose characters or length the compiled code
+  itself uses.
+- Refused: dialogue, book, quest, UI or other prose; script or shader source; string tables and bulk lists; text used
+  only by address; placeholders; disguised spellings (character or integer constants, `\x` escapes, split strings).
+- Limits for game text: 32 characters each, 8 distinct per function, 128 characters in total. Anything above goes to a
+  maintainer.
+- Each literal carries a fixed comment (`// literal: OBSERVED; length folded`, `; compared inline` and the other forms
+  in the contributor playbook). The author states that the `extern` form was tried and did not match; the reviewer
+  judges the kind of text. `tools/literal_policy.py` checks the comment, the limits and the spellings it can see, on
+  added lines only, in `unitgate.py` and in PR CI.
+- Literals merged earlier are not rewritten in bulk and the history is not purged. An address-only one is converted
+  when its unit is next touched. None of them is precedent.
+
 ## Primary host and internal sampling directive (2026-11-17)
 
 awarebayes directs the internal primary host to be the native Windows PC, with Mac Wine as

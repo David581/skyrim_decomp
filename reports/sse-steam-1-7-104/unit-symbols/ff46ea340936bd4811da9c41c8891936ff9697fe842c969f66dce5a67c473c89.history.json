@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/ff46ea340936bd4811da9c41c8891936ff9697fe842c969f66dce5a67c473c89.json",
+  "versions": [
+    {
+      "sha256": "ff46ea340936bd4811da9c41c8891936ff9697fe842c969f66dce5a67c473c89",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?Function11bc7f0@Pathing@@QEAA_NAEBV?$BSTSmartPointer@VBSNavmesh@@@@GHAEAUSphere@@AEBUAngleSinCosArc@@PEAUBSFastNavmeshEdgeLocation@@PEAUBSFastNavmeshTriLocation@@PEAUCheckLineOfSightFilter@BSPathing@@@Z",
+        "?Function11bc8b0@Pathing@@QEAA_NPEAVBSNavmesh@@GHAEAUSphere@@AEBUAngleSinCosArc@@PEAUBSFastNavmeshEdgeLocation@@PEAUBSFastNavmeshTriLocation@@PEAUCheckLineOfSightFilter@BSPathing@@@Z",
+        "??1?$BSTSmartPointer@VBSNavmesh@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?Function_11f0ec0@@YAXAEAUHolder_11f0ec0@@AEAVStream_11f0ec0@@@Z": {
+      "rva": 18812608,
+      "size": 249
+    },
+    "?Reset@Holder_11f0ec0@@QEAAX_N@Z": {
+      "rva": 18815360,
+      "size": null
+    },
+    "?LoadBase@Stream_11f0ec0@@QEAAXPEAUHolder_11f0ec0@@@Z": {
+      "rva": 18816992,
+      "size": null
+    },
+    "?Destroy@Node_11f0ec0@@QEAAXPEAX@Z": {
+      "rva": 18816976,
+      "size": null
+    },
+    "?g_registry_11f0ec0@@3PEAVRegistry_11f0ec0@@EA": {
+      "rva": 52350040,
+      "size": null
+    },
+    "?Insert@Table_11f0ec0@@QEAAXAEBQEAUObject_11f0ec0@@AEBIAEA_N@Z": {
+      "rva": 18816000,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?Function_11f0ec0@@YAXAEAUHolder_11f0ec0@@AEAVStream_11f0ec0@@@Z",
+        "rva": "0x11f0ec0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Reset@Holder_11f0ec0@@QEAAX_N@Z",
+        "rva": "0x11f1980",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?LoadBase@Stream_11f0ec0@@QEAAXPEAUHolder_11f0ec0@@@Z",
+        "rva": "0x11f1fe0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Destroy@Node_11f0ec0@@QEAAXPEAX@Z",
+        "rva": "0x11f1fd0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_registry_11f0ec0@@3PEAVRegistry_11f0ec0@@EA",
+        "rva": "0x31ecc58",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Insert@Table_11f0ec0@@QEAAXAEBQEAUObject_11f0ec0@@AEBIAEA_N@Z",
+        "rva": "0x11f1c00",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

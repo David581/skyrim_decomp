@@ -1,0 +1,100 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?Functiondc2b50@@YA_NPEAUObject_dc2b50@@PEAUEnvironment_dc2b50@@AEBUString_dc2b50@@PEAUValue_dc2b50@@@Z": {
+      "rva": 14429008,
+      "size": 243
+    },
+    "?g_memberName_dc2b50@@3QBDB": {
+      "rva": 27485600,
+      "size": null
+    },
+    "?CreateConstString@StringManager_dc2b50@@QEAAPEAUStringNode_dc2b50@@PEBD_KI@Z": {
+      "rva": 13671200,
+      "size": null
+    },
+    "?ResolveLowercase@StringNode_dc2b50@@QEAAXXZ": {
+      "rva": 13675040,
+      "size": null
+    },
+    "?Release@StringNode_dc2b50@@QEAAXXZ": {
+      "rva": 13674464,
+      "size": null
+    },
+    "?GetMovieRoot@Environment_dc2b50@@QEAAPEAUMovieRoot_dc2b50@@XZ": {
+      "rva": 13794672,
+      "size": null
+    },
+    "?DropRefs@Value_dc2b50@@QEAAXXZ": {
+      "rva": 13684080,
+      "size": null
+    },
+    "?GetMember@Object_dc2b50@@QEAA_NPEAUEnvironment_dc2b50@@AEBUString_dc2b50@@PEAUValue_dc2b50@@@Z": {
+      "rva": 13707408,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?Functiondc2b50@@YA_NPEAUObject_dc2b50@@PEAUEnvironment_dc2b50@@AEBUString_dc2b50@@PEAUValue_dc2b50@@@Z",
+        "rva": "0xdc2b50",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_memberName_dc2b50@@3QBDB",
+        "rva": "0x1a365a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?CreateConstString@StringManager_dc2b50@@QEAAPEAUStringNode_dc2b50@@PEBD_KI@Z",
+        "rva": "0xd09b20",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ResolveLowercase@StringNode_dc2b50@@QEAAXXZ",
+        "rva": "0xd0aa20",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Release@StringNode_dc2b50@@QEAAXXZ",
+        "rva": "0xd0a7e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetMovieRoot@Environment_dc2b50@@QEAAPEAUMovieRoot_dc2b50@@XZ",
+        "rva": "0xd27d70",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?DropRefs@Value_dc2b50@@QEAAXXZ",
+        "rva": "0xd0cd70",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetMember@Object_dc2b50@@QEAA_NPEAUEnvironment_dc2b50@@AEBUString_dc2b50@@PEAUValue_dc2b50@@@Z",
+        "rva": "0xd12890",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

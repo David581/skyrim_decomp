@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/d8a1ff880958fa3f7b3d99cdfb9bf61270a48679a93882a0bcdc96f0114ae053.json",
+  "versions": [
+    {
+      "sha256": "d8a1ff880958fa3f7b3d99cdfb9bf61270a48679a93882a0bcdc96f0114ae053",
+      "base": null,
+      "added": [
+        "?ResetFocusForCharacter@GFxMovieRoot@@QEAAXPEAVCharacterd50680@@@Z",
+        "?Release@GRefCountNTSImpl@@QEAAXXZ",
+        "?g_globalHeap@@3PEAVGMemoryHeap@@EA",
+        "?TransferKeyboardFocus@GFxMovieRoot@@QEAAXPEAVCharacterd50680@@I@Z"
+      ]
+    }
+  ]
+}

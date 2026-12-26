@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/fa8dedc5adfb9a993669a81569e08116e96e0a5bd84009c099eb924c63450d97.json",
+  "versions": [
+    {
+      "sha256": "fa8dedc5adfb9a993669a81569e08116e96e0a5bd84009c099eb924c63450d97",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?DispatchNativeFunction0@Detail@BSScript@@YA_NAEAVVariable@2@P6AXPEAVIVirtualMachine@2@IPEAVTESTopic@@@ZAEAV42@I0@Z",
+        "_Init_thread_epoch",
+        "?GetObject@Variable@BSScript@@QEAAAEAV?$BSTSmartPointer@VObject@BSScript@@@@XZ",
+        "?g_objectHandlePolicy@@3PEAUIObjectHandlePolicy@BSScript@@EA",
+        "?GetHandle@Object@BSScript@@QEBA_KXZ",
+        "?$TSS0@?1??NoneVariable@BSScript@@YAAEBVVariable@2@XZ@4HA",
+        "?none@?1??NoneVariable@BSScript@@YAAEBVVariable@2@XZ@4V32@A",
+        "??4Variable@BSScript@@QEAAAEAV01@AEBV01@@Z",
+        "?Cleanup@Variable@BSScript@@QEAAXXZ",
+        "_Init_thread_header",
+        "??__Fnone@?1??NoneVariable@BSScript@@YAAEBVVariable@1@XZ@YAXXZ",
+        "atexit",
+        "_Init_thread_footer",
+        "??1Variable@BSScript@@QEAA@XZ"
+      ]
+    }
+  ]
+}

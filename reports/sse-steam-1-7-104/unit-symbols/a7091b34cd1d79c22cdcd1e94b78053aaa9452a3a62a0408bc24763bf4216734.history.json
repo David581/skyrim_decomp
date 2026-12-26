@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/a7091b34cd1d79c22cdcd1e94b78053aaa9452a3a62a0408bc24763bf4216734.json",
+  "versions": [
+    {
+      "sha256": "a7091b34cd1d79c22cdcd1e94b78053aaa9452a3a62a0408bc24763bf4216734",
+      "base": null,
+      "added": [
+        "__imp_TlsGetValue",
+        "?processCollision@hkpBvAgent@@UEAAXAEBUhkpCdBody@@0AEBUhkpProcessCollisionInput@@AEAUhkpProcessCollisionOutput@@@Z",
+        "?linearCast@hkpBvAgent@@UEAAXAEBUhkpCdBody@@0AEBUhkpLinearCastCollisionInput@@AEAVhkpCdPointCollector@@PEAV4@@Z",
+        "?staticLinearCast@hkpBvAgent@@SAXAEBUhkpCdBody@@0AEBUhkpLinearCastCollisionInput@@AEAVhkpCdPointCollector@@PEAV4@@Z",
+        "?getClosestPoints@hkpBvAgent@@UEAAXAEBUhkpCdBody@@0AEBUhkpCollisionInput@@AEAVhkpCdPointCollector@@@Z",
+        "?getPenetrations@hkpBvAgent@@UEAAXAEBUhkpCdBody@@0AEBUhkpCollisionInput@@AEAVhkpCdBodyPairCollector@@@Z",
+        "?g_hkMonitorStreamTlsIndex@@3IA",
+        "?g_timerList1a19cd8@@3QBDB",
+        "?g_timerName1a19ce8@@3QBDB",
+        "??_7hkpFlagCdBodyPairCollector@@6B@",
+        "?g_timerName1a19cf8@@3QBDB",
+        "?g_timerEndList@@3QBDB",
+        "??_7hkpSimpleClosestContactCollector@@6B@"
+      ]
+    }
+  ]
+}

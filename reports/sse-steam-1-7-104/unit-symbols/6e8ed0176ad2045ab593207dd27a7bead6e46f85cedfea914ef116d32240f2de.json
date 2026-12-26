@@ -1,0 +1,101 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "?Slot5@MovementControllerNPC_7967d0@@UEAAXXZ": {
+      "rva": 7956432,
+      "size": 205
+    },
+    "?g_threadMarker_tls_0x768@@3IA": {
+      "kind": "thread-local",
+      "tls_offset": 1896,
+      "size": null
+    },
+    "?g_idle_3242350@@3PEAUIdle_7967d0@@EA": {
+      "rva": 52699984,
+      "size": null
+    },
+    "?PlayIdle_1214580@MovementControllerNPC_7967d0@@QEAA_NPEAUIdle_7967d0@@@Z": {
+      "rva": 18957696,
+      "size": null
+    },
+    "?g_idle_3242348@@3PEAUIdle_7967d0@@EA": {
+      "rva": 52699976,
+      "size": null
+    },
+    "?g_idle_3242358@@3PEAUIdle_7967d0@@EA": {
+      "rva": 52699992,
+      "size": null
+    },
+    "??1MarkerGuard_7967d0@@QEAA@XZ": {
+      "rva": 1340448,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Slot5@MovementControllerNPC_7967d0@@UEAAXXZ",
+        "rva": "0x7967d0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_threadMarker_tls_0x768@@3IA",
+        "tls_offset": "0x768",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from a tls: bind hint or the tls_0x<offset> name; the offset is the one the target code adds to the TLS block, the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_idle_3242350@@3PEAUIdle_7967d0@@EA",
+        "rva": "0x3242350",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?PlayIdle_1214580@MovementControllerNPC_7967d0@@QEAA_NPEAUIdle_7967d0@@@Z",
+        "rva": "0x1214580",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_idle_3242348@@3PEAUIdle_7967d0@@EA",
+        "rva": "0x3242348",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_idle_3242358@@3PEAUIdle_7967d0@@EA",
+        "rva": "0x3242358",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1MarkerGuard_7967d0@@QEAA@XZ",
+        "rva": "0x147420",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

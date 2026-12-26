@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/6067edd77ac883b1f8d3bc5ce4364394b1f813d469aafe3a2051565d52602e14.json",
+  "versions": [
+    {
+      "sha256": "6067edd77ac883b1f8d3bc5ce4364394b1f813d469aafe3a2051565d52602e14",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?sub_1407678C0@CombatCoverSearchDebugData@@QEAAXPEAVCoverSaveBuffer@@@Z",
+        "?SaveGame@CoverSearchDebugBase@@QEAAXPEAVCoverSaveBuffer@@@Z",
+        "?SaveCoverField10@@YAXPEAVCoverSaveBuffer@@PEAX@Z",
+        "??0CoverDebugStream@@QEAA@PEAVCoverSaveBuffer@@@Z",
+        "?SaveCount@CoverSaveBuffer@@QEAAXI@Z",
+        "?SaveDataEndian@CoverSaveBuffer@@QEAAXPEBXIII@Z",
+        "??1CoverDebugStream@@QEAA@XZ"
+      ]
+    }
+  ]
+}

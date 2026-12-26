@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/910cf3be1eb11c1f7340cadda6e09550d3e98cf613446412db971d178d1e0184.json",
+  "versions": [
+    {
+      "sha256": "910cf3be1eb11c1f7340cadda6e09550d3e98cf613446412db971d178d1e0184",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?RequestFiles@AnimationFileManagerSingleton_be77e0@@QEAA_NIAEBV?$BSScrapArray@PEAX@@PEAUCallback_be77e0@@@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "??0FileList_be77e0@@QEAA@AEBV?$BSScrapArray@PEAX@@@Z",
+        "??0AnimationList_be77e0@@QEAA@I@Z",
+        "?Process_bea050@LoadRequest_be77e0@@QEAA_NXZ",
+        "??1AnimationList_be77e0@@QEAA@XZ",
+        "?Free@BSTArrayHeapAllocator@@QEAAXXZ",
+        "??1BSTArrayBase@@QEAA@XZ",
+        "??1BSTArrayHeapAllocator@@QEAA@XZ",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??1LoadRequest_be77e0@@QEAA@XZ",
+        "??1FileList_be77e0@@QEAA@XZ"
+      ]
+    }
+  ]
+}

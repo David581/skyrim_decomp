@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?Write@BSSystemFileStorage_ec3770@@QEAAIIPEBE@Z": {
+      "rva": 15480688,
+      "size": 173
+    },
+    "?Write_ec0600@SystemFile_ec3770@@QEAAIPEBE_KPEA_K@Z": {
+      "rva": 15468032,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?Write@BSSystemFileStorage_ec3770@@QEAAIIPEBE@Z",
+        "rva": "0xec3770",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Write_ec0600@SystemFile_ec3770@@QEAAIPEBE_KPEA_K@Z",
+        "rva": "0xec0600",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

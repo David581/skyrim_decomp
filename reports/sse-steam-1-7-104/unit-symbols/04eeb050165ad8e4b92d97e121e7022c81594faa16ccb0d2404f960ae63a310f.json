@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__ImageBase": {
+      "rva": 0,
+      "size": null
+    },
+    "?Function757dc0@PlayerCharacter@@QEAA_NPEAVInventoryEntryData@@@Z": {
+      "rva": 7699904,
+      "size": 225
+    },
+    "?Function228e90@InventoryEntryData@@QEAA_NXZ": {
+      "rva": 2264720,
+      "size": null
+    },
+    "?Function1647c0@ExtraDataList@@QEAA_NXZ": {
+      "rva": 1460160,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__ImageBase",
+        "rva": "0x0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function757dc0@PlayerCharacter@@QEAA_NPEAVInventoryEntryData@@@Z",
+        "rva": "0x757dc0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function228e90@InventoryEntryData@@QEAA_NXZ",
+        "rva": "0x228e90",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function1647c0@ExtraDataList@@QEAA_NXZ",
+        "rva": "0x1647c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

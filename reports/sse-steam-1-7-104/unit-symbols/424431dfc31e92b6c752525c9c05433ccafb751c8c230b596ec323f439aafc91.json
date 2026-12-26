@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?GetAdjacentTriangle@BSNavmesh_11dfbe0@@QEBA_NAEBUEdgeRef_11dfbe0@@AEAUTriangleRef_11dfbe0@@@Z": {
+      "rva": 18742240,
+      "size": 216
+    },
+    "?g_meshInfoMap_31ecc58@@3PEAUMeshInfoMap_11dfbe0@@EA": {
+      "rva": 52350040,
+      "size": null
+    },
+    "?GetMesh@MeshInfo_11dfbe0@@QEAA_NAEAPEAUBSNavmesh_11dfbe0@@@Z": {
+      "rva": 18786976,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?GetAdjacentTriangle@BSNavmesh_11dfbe0@@QEBA_NAEBUEdgeRef_11dfbe0@@AEAUTriangleRef_11dfbe0@@@Z",
+        "rva": "0x11dfbe0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_meshInfoMap_31ecc58@@3PEAUMeshInfoMap_11dfbe0@@EA",
+        "rva": "0x31ecc58",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetMesh@MeshInfo_11dfbe0@@QEAA_NAEAPEAUBSNavmesh_11dfbe0@@@Z",
+        "rva": "0x11eaaa0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

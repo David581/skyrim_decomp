@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/511cf85b6779fac97c02b1f410ad8de66dbe7f7dc96eacc814e2ec03d20e9526.json",
+  "versions": [
+    {
+      "sha256": "511cf85b6779fac97c02b1f410ad8de66dbe7f7dc96eacc814e2ec03d20e9526",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?Function4d98d0@Pathing@@QEAA_NAEBVBSPathingLocation@@0AEAVTeleportPath@@W4TELEPORT_DOOR_PATH_RESTRICTION@BSPathing@@MPEAVBSPathingLockData@@W4DOOR_LOCK_DISPOSITION@5@@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "??0TeleportDoorSearch@@QEAA@XZ",
+        "?Clear@TeleportPath@@QEAAXXZ",
+        "??_7?$BSTArrayAllocatorFunctor@VBSTArrayHeapAllocator@@@@6B@",
+        "?Functionce0c10@BSTArrayBase@@QEAA_NAEAVIAllocatorFunctor@1@III@Z",
+        "?BuildNodePath@TeleportDoorSearch@@QEAA_NAEBVBSPathingLocation@@0AEAVTeleportPath@@W4TELEPORT_DOOR_PATH_RESTRICTION@BSPathing@@MPEAVBSPathingLockData@@W4DOOR_LOCK_DISPOSITION@5@@Z",
+        "??1TeleportDoorSearch@@UEAA@XZ",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??1?$BSTArrayAllocatorFunctor@VBSTArrayHeapAllocator@@@@UEAA@XZ"
+      ]
+    }
+  ]
+}

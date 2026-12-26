@@ -1,0 +1,232 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__ImageBase": {
+      "rva": 0,
+      "size": null
+    },
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "?Function593c60@Owner5936a0@@QEAA_NV?$shared_ptr@UModListRequestResponse@BNETRequester@@@std@@@Z": {
+      "rva": 5848160,
+      "size": 1021
+    },
+    "??_C@_00CNPNBAHC@@": {
+      "rva": 28672032,
+      "size": null
+    },
+    "??0ContentKey593c60@@QEAA@PEBD@Z": {
+      "rva": 19246128,
+      "size": null
+    },
+    "?Function586cf0@@YAXAEBVBSUserContent@BSPlatform@@@Z": {
+      "rva": 5795056,
+      "size": null
+    },
+    "?Function589170@ContentKey593c60@@QEAAXAEBVBSUserContent@BSPlatform@@@Z": {
+      "rva": 5804400,
+      "size": null
+    },
+    "?Set@BSStringT_5f8e60@@QEAA_NPEBDI@Z": {
+      "rva": 1103632,
+      "size": null
+    },
+    "?g_installedContentSingleton@@3PEAVInstalledContent@@EA": {
+      "rva": 52498096,
+      "size": null
+    },
+    "?Function6081b0@@YA_NPEAXVContentKey593c60@@@Z": {
+      "rva": 6324656,
+      "size": null
+    },
+    "?Function5869a0@@YAPEAUMarketplaceContent593c60@@PEAX@Z": {
+      "rva": 5794208,
+      "size": null
+    },
+    "?g_object21a36f8@@3PEAVObjecta69f30@@EA": {
+      "rva": 35272440,
+      "size": null
+    },
+    "?Functiona68d70@Objecta69f30@@QEAA?AVIdText_97f40@@VContentKey593c60@@@Z": {
+      "rva": 10915184,
+      "size": null
+    },
+    "??0IdText_97f40@@QEAA@AEBV0@@Z": {
+      "rva": 13531840,
+      "size": null
+    },
+    "?Functionce82f0@@YA_NAEBVIdText_97f40@@0@Z": {
+      "rva": 13533936,
+      "size": null
+    },
+    "??1IdText_97f40@@QEAA@XZ": {
+      "rva": 13531920,
+      "size": null
+    },
+    "?Function5890b0@@YAXPEAX_N1@Z": {
+      "rva": 5804208,
+      "size": null
+    },
+    "??1ContentKey593c60@@QEAA@XZ": {
+      "rva": 19246352,
+      "size": null
+    },
+    "??1?$shared_ptr@UModListRequestResponse@BNETRequester@@@std@@QEAA@XZ": {
+      "rva": 5724160,
+      "size": null
+    },
+    "??1BSStringT_5f8e60@@QEAA@XZ": {
+      "rva": 1103520,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__ImageBase",
+        "rva": "0x0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function593c60@Owner5936a0@@QEAA_NV?$shared_ptr@UModListRequestResponse@BNETRequester@@@std@@@Z",
+        "rva": "0x593c60",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_C@_00CNPNBAHC@@",
+        "rva": "0x1b58020",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0ContentKey593c60@@QEAA@PEBD@Z",
+        "rva": "0x125ac30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function586cf0@@YAXAEBVBSUserContent@BSPlatform@@@Z",
+        "rva": "0x586cf0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function589170@ContentKey593c60@@QEAAXAEBVBSUserContent@BSPlatform@@@Z",
+        "rva": "0x589170",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Set@BSStringT_5f8e60@@QEAA_NPEBDI@Z",
+        "rva": "0x10d710",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_installedContentSingleton@@3PEAVInstalledContent@@EA",
+        "rva": "0x3210eb0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function6081b0@@YA_NPEAXVContentKey593c60@@@Z",
+        "rva": "0x6081b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function5869a0@@YAPEAUMarketplaceContent593c60@@PEAX@Z",
+        "rva": "0x5869a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_object21a36f8@@3PEAVObjecta69f30@@EA",
+        "rva": "0x21a36f8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Functiona68d70@Objecta69f30@@QEAA?AVIdText_97f40@@VContentKey593c60@@@Z",
+        "rva": "0xa68d70",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0IdText_97f40@@QEAA@AEBV0@@Z",
+        "rva": "0xce7ac0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Functionce82f0@@YA_NAEBVIdText_97f40@@0@Z",
+        "rva": "0xce82f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1IdText_97f40@@QEAA@XZ",
+        "rva": "0xce7b10",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function5890b0@@YAXPEAX_N1@Z",
+        "rva": "0x5890b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1ContentKey593c60@@QEAA@XZ",
+        "rva": "0x125ad10",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$shared_ptr@UModListRequestResponse@BNETRequester@@@std@@QEAA@XZ",
+        "rva": "0x575800",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1BSStringT_5f8e60@@QEAA@XZ",
+        "rva": "0x10d6a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

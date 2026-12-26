@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/a5c6e62ed6bbc9c5997cf7d5116f3adeff2421505752bd5e9c67fb61dec7e70b.json",
+  "versions": [
+    {
+      "sha256": "a5c6e62ed6bbc9c5997cf7d5116f3adeff2421505752bd5e9c67fb61dec7e70b",
+      "base": null,
+      "added": [
+        "?Function624b40@BGSSaveLoadManager@@QEAAXXZ",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?Function6236e0@BGSSaveLoadManager@@QEAAXPEBUCharacterKey@1@@Z",
+        "?Set@FixedString260@@QEAA_NPEBDI@Z"
+      ]
+    }
+  ]
+}

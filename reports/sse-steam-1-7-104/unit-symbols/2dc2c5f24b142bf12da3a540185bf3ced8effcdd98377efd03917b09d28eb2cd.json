@@ -1,0 +1,122 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?GetRotation@FirstPersonState@@UEAAXAEAVNiQuaternion@@@Z": {
+      "rva": 9392560,
+      "size": 341
+    },
+    "?g_player3230778@@3PEAVPlayerCharacter@@EA": {
+      "rva": 52627320,
+      "size": null
+    },
+    "?g_handleTable@@3PAUHandleEntry@@A": {
+      "rva": 35275392,
+      "size": null
+    },
+    "?Functioneddc30@NiMatrix3@@QEBAXAEAM00@Z": {
+      "rva": 15588400,
+      "size": null
+    },
+    "?GetRotationX@PlayerCharacter@@QEAAMXZ": {
+      "rva": 6893216,
+      "size": null
+    },
+    "?FromEulerAnglesXYZ@NiQuaternion@@QEAAXMMM@Z": {
+      "rva": 15700240,
+      "size": null
+    },
+    "?ToEulerAngles@NiMatrix3@@QEBAXAEAM00@Z": {
+      "rva": 15595520,
+      "size": null
+    },
+    "?FromEulerAnglesZXY@NiMatrix3@@QEAAXMMM@Z": {
+      "rva": 15595776,
+      "size": null
+    },
+    "?FromRotation@NiQuaternion@@QEAAXAEBVNiMatrix3@@@Z": {
+      "rva": 15700560,
+      "size": null
+    },
+    "?g_defaultQuat20cf010@@3VNiQuaternion@@B": {
+      "rva": 34402320,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?GetRotation@FirstPersonState@@UEAAXAEAVNiQuaternion@@@Z",
+        "rva": "0x8f51b0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_player3230778@@3PEAVPlayerCharacter@@EA",
+        "rva": "0x3230778",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_handleTable@@3PAUHandleEntry@@A",
+        "rva": "0x21a4280",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Functioneddc30@NiMatrix3@@QEBAXAEAM00@Z",
+        "rva": "0xeddc30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetRotationX@PlayerCharacter@@QEAAMXZ",
+        "rva": "0x692ea0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?FromEulerAnglesXYZ@NiQuaternion@@QEAAXMMM@Z",
+        "rva": "0xef9110",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ToEulerAngles@NiMatrix3@@QEBAXAEAM00@Z",
+        "rva": "0xedf800",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?FromEulerAnglesZXY@NiMatrix3@@QEAAXMMM@Z",
+        "rva": "0xedf900",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?FromRotation@NiQuaternion@@QEAAXAEBVNiMatrix3@@@Z",
+        "rva": "0xef9250",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_defaultQuat20cf010@@3VNiQuaternion@@B",
+        "rva": "0x20cf010",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

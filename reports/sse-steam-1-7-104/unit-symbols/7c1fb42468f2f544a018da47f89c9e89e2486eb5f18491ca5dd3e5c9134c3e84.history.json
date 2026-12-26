@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/7c1fb42468f2f544a018da47f89c9e89e2486eb5f18491ca5dd3e5c9134c3e84.json",
+  "versions": [
+    {
+      "sha256": "7c1fb42468f2f544a018da47f89c9e89e2486eb5f18491ca5dd3e5c9134c3e84",
+      "base": null,
+      "added": [
+        "__real@3ff0000000000000",
+        "?HasSpell@@YA_NPEAVTESObjectREFR@@PEAVTESForm@@PEAXAEAN@Z",
+        "?HasShout@@YA_NPEAVTESObjectREFR@@PEAVTESForm@@PEAXAEAN@Z",
+        "?Script_tls_0x600@@3_NA",
+        "?Function6d7710@Actor@@QEAA_NPEBVTESForm@@@Z",
+        "?g_31dfb70@@3PEAVConsoleLog@@EA",
+        "?g_text1839950@@3QBDB",
+        "?Function90f1b0@ConsoleLog@@QEAAHPEBDZZ",
+        "?HasShout@Actor@@QEBA_NPEBVTESForm@@@Z",
+        "?g_text1839968@@3QBDB"
+      ]
+    }
+  ]
+}

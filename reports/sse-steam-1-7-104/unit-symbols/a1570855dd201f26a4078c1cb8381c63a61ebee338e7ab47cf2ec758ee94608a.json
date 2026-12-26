@@ -1,0 +1,147 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "__std_terminate": {
+      "rva": 22714318,
+      "size": 6
+    },
+    "?Process@QueuedPlayer_1992e0@@QEAA_NXZ": {
+      "rva": 1676000,
+      "size": 275
+    },
+    "?g_memoryContext_tls_0x768@@3IA": {
+      "kind": "thread-local",
+      "tls_offset": 1896,
+      "size": null
+    },
+    "?QueuedPlayer_1992e0Ref_tls_0x5f8@@3PEAUQueuedPlayer_1992e0Ref@@EA": {
+      "kind": "thread-local",
+      "tls_offset": 1528,
+      "size": null
+    },
+    "?QueuedPlayer_1992e0Node_tls_0x5f0@@3PEAXEA": {
+      "kind": "thread-local",
+      "tls_offset": 1520,
+      "size": null
+    },
+    "?ProcessBase_193770@QueuedPlayer_1992e0@@QEAA_NXZ": {
+      "rva": 1652592,
+      "size": null
+    },
+    "?GetSmartPointer@?$BSPointerHandleManagerInterface@UQueuedPlayer_1992e0Ref@@@@SA_NAEBV?$BSPointerHandle@UQueuedPlayer_1992e0Ref@@@@AEAV?$NiPointer@UQueuedPlayer_1992e0Ref@@@@@Z": {
+      "rva": 1568000,
+      "size": null
+    },
+    "?Attach_198c30@QueuedPlayer_1992e0@@QEAAXXZ": {
+      "rva": 1674288,
+      "size": null
+    },
+    "??1AutoMemContext@@QEAA@XZ": {
+      "rva": 1340448,
+      "size": null
+    },
+    "??1?$BSPointerHandleSmartPointer@V?$BSPointerHandleManagerInterface@UQueuedPlayer_1992e0Ref@@@@@@QEAA@XZ": {
+      "rva": 1553952,
+      "size": null
+    },
+    "??1?$NiPointer@UQueuedPlayer_1992e0Ref@@@@QEAA@XZ": {
+      "rva": 1555616,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__std_terminate",
+        "rva": "0x15a97ce",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Process@QueuedPlayer_1992e0@@QEAA_NXZ",
+        "rva": "0x1992e0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_memoryContext_tls_0x768@@3IA",
+        "tls_offset": "0x768",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from a tls: bind hint or the tls_0x<offset> name; the offset is the one the target code adds to the TLS block, the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?QueuedPlayer_1992e0Ref_tls_0x5f8@@3PEAUQueuedPlayer_1992e0Ref@@EA",
+        "tls_offset": "0x5f8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from a tls: bind hint or the tls_0x<offset> name; the offset is the one the target code adds to the TLS block, the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?QueuedPlayer_1992e0Node_tls_0x5f0@@3PEAXEA",
+        "tls_offset": "0x5f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from a tls: bind hint or the tls_0x<offset> name; the offset is the one the target code adds to the TLS block, the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ProcessBase_193770@QueuedPlayer_1992e0@@QEAA_NXZ",
+        "rva": "0x193770",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetSmartPointer@?$BSPointerHandleManagerInterface@UQueuedPlayer_1992e0Ref@@@@SA_NAEBV?$BSPointerHandle@UQueuedPlayer_1992e0Ref@@@@AEAV?$NiPointer@UQueuedPlayer_1992e0Ref@@@@@Z",
+        "rva": "0x17ed00",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Attach_198c30@QueuedPlayer_1992e0@@QEAAXXZ",
+        "rva": "0x198c30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1AutoMemContext@@QEAA@XZ",
+        "rva": "0x147420",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$BSPointerHandleSmartPointer@V?$BSPointerHandleManagerInterface@UQueuedPlayer_1992e0Ref@@@@@@QEAA@XZ",
+        "rva": "0x17b620",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$NiPointer@UQueuedPlayer_1992e0Ref@@@@QEAA@XZ",
+        "rva": "0x17bca0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/76d31488aecee65818e3c2f72cb73c4f768d417935d9410b12f02994534dbe77.json",
+  "versions": [
+    {
+      "sha256": "76d31488aecee65818e3c2f72cb73c4f768d417935d9410b12f02994534dbe77",
+      "base": null,
+      "added": [
+        "?Register@?$ScriptClassSetup@VGASMovieClipLoaderCtorFunction@@V?$BuiltinPrototype@VMovieClipLoaderObject@@$1?g_functions1a2e300@@3QBUNameFunction@@B@@@@SA?AUFunctionRef@@PEAVGASGlobalContext@@@Z",
+        "?Functiond85bd0@@YAXXZ",
+        "??0GASCFunctionObject@@QEAA@PEAVGASStringContext@@P6AXXZ@Z",
+        "??_7GASMovieClipLoaderCtorFunction@@6BCollectedBase@@@",
+        "??_7GASMovieClipLoaderCtorFunction@@6BGASObjectInterface@@@",
+        "?FindPrototyped27de0@GASGlobalContext@@QEAAPEAVGASObject@@H@Z",
+        "??0GASObject@@QEAA@PEAVGASStringContext@@@Z",
+        "??_7MovieClipLoaderObject@@6BCollectedBase@@@",
+        "??_7MovieClipLoaderObject@@6BGASObjectInterface@@@",
+        "??1GASValue@@QEAA@XZ",
+        "?ReleaseNodecf6c80@CollectedBase@@QEAAXXZ",
+        "??_7?$ScriptPrototype@VMovieClipLoaderObject@@@@6BCollectedBase@@@",
+        "??_7?$ScriptPrototype@VMovieClipLoaderObject@@@@6BGASObjectInterface@@@",
+        "??_7?$ScriptPrototype@VMovieClipLoaderObject@@@@6B@",
+        "?Attachd13210@GASPrototypeBase@@QEAAXPEAVGASObject@@PEAVGASStringContext@@AEBUFunctionRef@@@Z",
+        "??_7?$BuiltinPrototype@VMovieClipLoaderObject@@$1?g_functions1a2e300@@3QBUNameFunction@@B@@6BCollectedBase@@@",
+        "?g_functions1a2e300@@3QBUNameFunction@@B",
+        "??_7?$BuiltinPrototype@VMovieClipLoaderObject@@$1?g_functions1a2e300@@3QBUNameFunction@@B@@6BGASObjectInterface@@@",
+        "??_7?$BuiltinPrototype@VMovieClipLoaderObject@@$1?g_functions1a2e300@@3QBUNameFunction@@B@@6B@",
+        "?AddFunctionsd13360@GASPrototypeBase@@QEAAXPEAVGASObject@@PEAVGASStringContext@@PEBUNameFunction@@AEBUMemberFlags@@@Z",
+        "?Insertd1bc20@PrototypeTable@@AEAAXPEAXAEBUEntry@1@_K@Z",
+        "??0GASValue@@QEAA@AEBUFunctionRef@@@Z"
+      ]
+    }
+  ]
+}

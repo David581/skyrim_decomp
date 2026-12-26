@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?Functioncfd8e0@GString@@QEAAXAEBV1@@Z": {
+      "rva": 13621472,
+      "size": 249
+    },
+    "?g_gstringGlobalHeap@@3PEAVGStringHeap@@EA": {
+      "rva": 52910816,
+      "size": null
+    },
+    "?AllocDataCopy2@GString@@QEAAPEAUGStringData@@PEAVGStringHeap@@_K1PEBD121@Z": {
+      "rva": 13621968,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?Functioncfd8e0@GString@@QEAAXAEBV1@@Z",
+        "rva": "0xcfd8e0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_gstringGlobalHeap@@3PEAVGStringHeap@@EA",
+        "rva": "0x3275ae0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AllocDataCopy2@GString@@QEAAPEAUGStringData@@PEAVGStringHeap@@_K1PEBD121@Z",
+        "rva": "0xcfdad0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

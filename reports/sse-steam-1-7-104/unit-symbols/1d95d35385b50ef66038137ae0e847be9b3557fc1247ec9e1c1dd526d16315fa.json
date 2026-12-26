@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?Preload@BGSExplosion_261490@@UEAAXPEAUPreloadRequest_261490@@IPEAX@Z": {
+      "rva": 2495632,
+      "size": 236
+    },
+    "?Length@ModelName_261490@@QEBAIXZ": {
+      "rva": 15405952,
+      "size": null
+    },
+    "?Function1aa120@FormPart_261490@@QEBAIXZ": {
+      "rva": 1745184,
+      "size": null
+    },
+    "?GetCollection@PreloadRequest_261490@@QEAAAEAPEAUResourceCollection_261490@@XZ": {
+      "rva": 1782048,
+      "size": null
+    },
+    "?Queue@ResourceCollection_261490@@QEAAXPEAVModelPart_261490@@PEBUModelQueueInfo_261490@@@Z": {
+      "rva": 1906576,
+      "size": null
+    },
+    "?g_unk_31df2d8@@3PEAUModelHolder_261490@@EA": {
+      "rva": 52294360,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?Preload@BGSExplosion_261490@@UEAAXPEAUPreloadRequest_261490@@IPEAX@Z",
+        "rva": "0x261490",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Length@ModelName_261490@@QEBAIXZ",
+        "rva": "0xeb1380",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function1aa120@FormPart_261490@@QEBAIXZ",
+        "rva": "0x1aa120",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetCollection@PreloadRequest_261490@@QEAAAEAPEAUResourceCollection_261490@@XZ",
+        "rva": "0x1b3120",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Queue@ResourceCollection_261490@@QEAAXPEAVModelPart_261490@@PEBUModelQueueInfo_261490@@@Z",
+        "rva": "0x1d1790",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_unk_31df2d8@@3PEAUModelHolder_261490@@EA",
+        "rva": "0x31df2d8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

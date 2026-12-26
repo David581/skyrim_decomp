@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/42cee8dd20cd798ee2c6fd8439872a0ceb5a47db63280274fc221b5b79b6da0e.json",
+  "versions": [
+    {
+      "sha256": "42cee8dd20cd798ee2c6fd8439872a0ceb5a47db63280274fc221b5b79b6da0e",
+      "base": null,
+      "added": [
+        "?Function150fe80@@YAXPEAUSlotTable_150fe80@@PEAUSlotItem_150fe80@@II@Z"
+      ]
+    }
+  ]
+}

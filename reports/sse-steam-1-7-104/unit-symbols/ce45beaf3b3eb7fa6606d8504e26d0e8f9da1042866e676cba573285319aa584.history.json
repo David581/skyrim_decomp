@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/ce45beaf3b3eb7fa6606d8504e26d0e8f9da1042866e676cba573285319aa584.json",
+  "versions": [
+    {
+      "sha256": "ce45beaf3b3eb7fa6606d8504e26d0e8f9da1042866e676cba573285319aa584",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?AddToPlayerCrimeList@ExtraDataList@@QEAAXPEAUCrime@@M@Z",
+        "?SetExtraSayTopicInfoOnceADayExtra@ExtraDataList@@QEAAXPEAUSayOnceTopicInfos@@@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?LockForWrite@BSReadWriteLock@@QEAAXXZ",
+        "?GetByType@ExtraDataListBase@@QEBAPEAVBSExtraData@@W4ExtraDataType@@@Z",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??0ExtraPlayerCrimeList@@QEAA@PEAUCrime@@@Z",
+        "?Add@ExtraDataListBase@@QEAAPEAVBSExtraData@@PEAV2@@Z",
+        "?UnlockForWrite@BSReadWriteLock@@QEAAXXZ",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??1BSWriteLockGuard@@QEAA@XZ",
+        "??3BSExtraData@@SAXPEAX_K@Z",
+        "?Remove@ExtraDataListBase@@QEAAXPEAVBSExtraData@@_N@Z",
+        "??0ExtraSayTopicInfoOnceADay@@QEAA@PEAUSayOnceTopicInfos@@@Z"
+      ]
+    }
+  ]
+}

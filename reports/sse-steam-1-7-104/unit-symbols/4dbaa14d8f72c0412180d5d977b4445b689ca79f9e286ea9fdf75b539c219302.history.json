@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/4dbaa14d8f72c0412180d5d977b4445b689ca79f9e286ea9fdf75b539c219302.json",
+  "versions": [
+    {
+      "sha256": "4dbaa14d8f72c0412180d5d977b4445b689ca79f9e286ea9fdf75b539c219302",
+      "base": null,
+      "added": [
+        "?Function75f920@PlayerCharacter_75f920@@QEAAX_N@Z",
+        "?GetChanges_164c20@ExtraList_75f920@@QEAAPEAUChanges_75f920@@XZ",
+        "?g_ref_3230778@@3PEAURef_75f920@@EA",
+        "?Helper_23b240@Changes_75f920@@QEAAXPEAURef_75f920@@PEAX1_N2@Z",
+        "?Helper_2381a0@Changes_75f920@@QEAAXXZ",
+        "?Helper_23b540@Changes_75f920@@QEAAXPEAURef_75f920@@0@Z",
+        "?GetBase_69dcd0@Ref_75f920@@QEBAPEAUBaseObject_75f920@@XZ",
+        "?Helper_23b5c0@Changes_75f920@@QEAAXPEAUBaseObject_75f920@@@Z",
+        "?g_form_31df2b0@@3PEAUForm_75f920@@EA",
+        "?Helper_22c310@Changes_75f920@@QEAAXPEAUForm_75f920@@PEAXH1@Z",
+        "?GetLevel_1dd3b0@ActorData_75f920@@QEBAGXZ",
+        "?Helper_233f90@Changes_75f920@@QEAAXPEAUOutfit_75f920@@G@Z",
+        "?Helper_233fd0@Changes_75f920@@QEAAXPEAUOutfit_75f920@@PEAUPlayerCharacter_75f920@@@Z"
+      ]
+    }
+  ]
+}

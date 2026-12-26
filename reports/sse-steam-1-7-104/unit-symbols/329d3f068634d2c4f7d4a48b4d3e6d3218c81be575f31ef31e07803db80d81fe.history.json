@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/329d3f068634d2c4f7d4a48b4d3e6d3218c81be575f31ef31e07803db80d81fe.json",
+  "versions": [
+    {
+      "sha256": "329d3f068634d2c4f7d4a48b4d3e6d3218c81be575f31ef31e07803db80d81fe",
+      "base": null,
+      "added": [
+        "?Function291bb0@@YA_NHH@Z",
+        "?g_grid_291bb0@@3PEAUGrid_291bb0@@EA",
+        "?g_grid_size_291bb0@@3HA"
+      ]
+    }
+  ]
+}

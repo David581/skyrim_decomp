@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/f840caac7174ec970c71047e75f1d8e011d36d51cfe39f1ff30ef2fa818536d2.json",
+  "versions": [
+    {
+      "sha256": "f840caac7174ec970c71047e75f1d8e011d36d51cfe39f1ff30ef2fa818536d2",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?Function473c90@Owner473c90@@QEAAXPEAVBGSLoadGameBuffer@@PEBX@Z",
+        "?LoadDataEndian@BGSLoadGameBuffer@@QEAAXPEAXII@Z",
+        "?LoadFixedString@BGSLoadGameBuffer@@QEAAXPEAVBSFixedString@@@Z",
+        "?GetLockUnlockFactoryMap@@YAPEAULockUnlockFactoryMap@@XZ",
+        "?HashLockUnlockKey@@YAXPEAIPEBD@Z",
+        "??1BSFixedString@@QEAA@XZ"
+      ]
+    }
+  ]
+}

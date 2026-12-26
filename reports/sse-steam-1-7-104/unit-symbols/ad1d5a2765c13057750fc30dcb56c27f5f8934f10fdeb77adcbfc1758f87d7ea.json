@@ -1,0 +1,89 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__std_terminate": {
+      "rva": 22714318,
+      "size": 6
+    },
+    "local-boo2b5bf-arle75fg-tic4xfse-bbtgta2g-bgdbickl-nqkxpg65-itpa": {
+      "rva": 24715024,
+      "size": 53
+    },
+    "??_7?$ConcreteTempEffectFactory@VModelReferenceEffect@@$08@@6B@": {
+      "rva": 26186256,
+      "size": null
+    },
+    "local-aan2ctr2-gy3swoy7-ygbz36zl-6vsoqi6c-jjwdwuob-tj64cip3-pila": {
+      "rva": 34294120,
+      "size": null
+    },
+    "?UnregisterFactory@ITempEffectFactory@@SAXE@Z": {
+      "rva": 4888512,
+      "size": null
+    },
+    "??_7ITempEffectFactory@@6B@": {
+      "rva": 26044288,
+      "size": null
+    },
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__std_terminate",
+        "rva": "0x15a97ce",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "local-boo2b5bf-arle75fg-tic4xfse-bbtgta2g-bgdbickl-nqkxpg65-itpa",
+        "rva": "0x1791f10",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7?$ConcreteTempEffectFactory@VModelReferenceEffect@@$08@@6B@",
+        "rva": "0x18f9210",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "local-aan2ctr2-gy3swoy7-ygbz36zl-6vsoqi6c-jjwdwuob-tj64cip3-pila",
+        "rva": "0x20b4968",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?UnregisterFactory@ITempEffectFactory@@SAXE@Z",
+        "rva": "0x4a97c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7ITempEffectFactory@@6B@",
+        "rva": "0x18d6780",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

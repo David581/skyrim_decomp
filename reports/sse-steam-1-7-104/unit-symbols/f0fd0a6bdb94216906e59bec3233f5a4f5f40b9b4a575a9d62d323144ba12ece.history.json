@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/f0fd0a6bdb94216906e59bec3233f5a4f5f40b9b4a575a9d62d323144ba12ece.json",
+  "versions": [
+    {
+      "sha256": "f0fd0a6bdb94216906e59bec3233f5a4f5f40b9b4a575a9d62d323144ba12ece",
+      "base": null,
+      "added": [
+        "__GSHandlerCheck_EH",
+        "__std_terminate",
+        "??0AcceptLegalDocumentRequest1425980@@QEAA@PEBDI$$QEAU?$RequestCallback@UReply13b8930@@@@@Z",
+        "__chkstk",
+        "__security_cookie",
+        "?g_path1b13c38@@3QBDB",
+        "??0Url@bnet@@QEAA@PEBD@Z",
+        "?g_fmt1b58908@@3QBDB",
+        "?Format@?$FixedString@$0BA@@@QEAAAEAV1@PEBDZZ",
+        "?Append@Url@bnet@@QEAAXPEBD@Z",
+        "?gGlobalAllocFn@@3P6APEAX_K@ZEA",
+        "?gGlobalFreeFn@@3P6AXPEAX@ZEA",
+        "??0WebRequestBase@@QEAA@IPEAXI_N1@Z",
+        "??_7?$WebRequest@UReply13b8930@@@@6B@",
+        "??0WebRequestResult@@QEAA@XZ",
+        "?Prepare@?$WebRequest@UReply13b8930@@@@QEAAXXZ",
+        "?g_acceptedType@@3QB_WB",
+        "?g_acceptHeader@@3QB_WB",
+        "?SetHeader@WebRequestBase@@QEAAXPEB_WAEBQEB_W@Z",
+        "??_7AcceptLegalDocumentRequest1425980@@6B@",
+        "?SetDefaultHeaders@WebRequestBase@@QEAAXXZ",
+        "?DoNothing13d4070@WebRequestBase@@QEAAXXZ",
+        "?g_jsonContentType@@3QBDB",
+        "?SetContentType@WebRequestBase@@QEAAXPEBD@Z",
+        "?SetSession13d4750@WebRequestBase@@QEAAXPEBD_N@Z",
+        "__security_check_cookie",
+        "??1?$WebRequest@UReply13b8930@@@@UEAA@XZ",
+        "??1Url@bnet@@QEAA@XZ",
+        "??1?$FixedString@$0BA@@@QEAA@XZ",
+        "??1WebRequestBase@@UEAA@XZ",
+        "??1WebRequestResult@@QEAA@XZ",
+        "??1?$RequestCallback@UReply13b8930@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?CanRefBeAlias@TESQuest_3d5680@@SA_NPEAVTESObjectREFR_3d5680@@_N111@Z": {
+      "rva": 4019840,
+      "size": 225
+    },
+    "?IsFormReserved@TESQuest_3d5680@@SA_NI@Z": {
+      "rva": 4020240,
+      "size": null
+    },
+    "?GetRefRespawns@TESObjectREFR_3d5680@@QEBA_NXZ": {
+      "rva": 3094576,
+      "size": null
+    },
+    "?g_calendar21a05d0@@3PEAVCalendar_3d5680@@EA": {
+      "rva": 35259856,
+      "size": null
+    },
+    "?GetHoursPassed@Calendar_3d5680@@QEBAIXZ": {
+      "rva": 6578240,
+      "size": null
+    },
+    "?ShouldReset@Actor_3d5680@@QEBA_NI_N@Z": {
+      "rva": 6950464,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?CanRefBeAlias@TESQuest_3d5680@@SA_NPEAVTESObjectREFR_3d5680@@_N111@Z",
+        "rva": "0x3d5680",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?IsFormReserved@TESQuest_3d5680@@SA_NI@Z",
+        "rva": "0x3d5810",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetRefRespawns@TESObjectREFR_3d5680@@QEBA_NXZ",
+        "rva": "0x2f3830",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_calendar21a05d0@@3PEAVCalendar_3d5680@@EA",
+        "rva": "0x21a05d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetHoursPassed@Calendar_3d5680@@QEBAIXZ",
+        "rva": "0x646040",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ShouldReset@Actor_3d5680@@QEBA_NI_N@Z",
+        "rva": "0x6a0e40",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

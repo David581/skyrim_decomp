@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/f2fbbbaed84febf8e9ec373dc94e617820387f00b2c6fde8f2150c1d7de6ba8a.json",
+  "versions": [
+    {
+      "sha256": "f2fbbbaed84febf8e9ec373dc94e617820387f00b2c6fde8f2150c1d7de6ba8a",
+      "base": null,
+      "added": [
+        "__real@3f800000",
+        "__real@ba83126f",
+        "?Functionfdb830@Ownerfdb830@@SA_NAEBUVector_fdb830@@0AEBUPlane_fdb830@@AEBUPlaneSet_fdb830@@@Z"
+      ]
+    }
+  ]
+}

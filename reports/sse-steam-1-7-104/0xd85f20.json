@@ -1,0 +1,208 @@
+{
+  "build": {
+    "added_flags": [
+      "/showIncludes"
+    ],
+    "claim": "Build facts are self-reported by each compile host (tools/verifier/unit_build.py build record). tools/check.py verifies only that they are present and consistent with the runs and the translation unit.",
+    "cleared_environment": [
+      "CL",
+      "EXTERNAL_INCLUDE",
+      "INCLUDE",
+      "LIB",
+      "LIBPATH",
+      "_CL_"
+    ],
+    "hosts": {
+      "homelab-wine": {
+        "command_flags": [
+          "/nologo",
+          "/c",
+          "/O2",
+          "/MD",
+          "/GS-",
+          "/GR",
+          "/fp:precise",
+          "/Gy",
+          "/I",
+          "reconstruction",
+          "/showIncludes"
+        ],
+        "object_sha256": "714f4d902104e97f4d7a8767ecf66427c931e7e6ae757290dd6c09f41f4b83d6",
+        "opened_equals_closure": true,
+        "repository_files_opened": [
+          "reconstruction/bsscaleform/GMemoryHeap.h",
+          "reconstruction/thirdparty/scaleform/Environmentd85f20.h",
+          "reconstruction/thirdparty/scaleform/GASAsBroadcaster_db8f50.h",
+          "reconstruction/thirdparty/scaleform/GASObject.h",
+          "reconstruction/thirdparty/scaleform/MovieClipLoaderd85f20.cpp",
+          "reconstruction/thirdparty/scaleform/MovieClipLoaderd85f20.h",
+          "reconstruction/thirdparty/scaleform/PagedStackcf69d0.h",
+          "reconstruction/thirdparty/scaleform/Stringd3d990.h"
+        ]
+      }
+    }
+  },
+  "ci_confirmation": {
+    "base_sha": "ae134c4d2932afc2b3db29b30dec8c99ef961511",
+    "build_id": "sse-steam-1-7-104",
+    "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
+    "conclusion": "success",
+    "event": "pull_request",
+    "first_host": {
+      "host_id": "homelab-wine",
+      "loader": "wine",
+      "machine": "homelab-podman",
+      "os": "linux"
+    },
+    "head_sha": "b790f786036123e8f7c2d3d6557b5318b117f238",
+    "host_id": "github-windows-native",
+    "job": "hash",
+    "kind": "pr-check-hash",
+    "layout_sha256": "09350c30220cd5112260f4776f5735ed759312f5370ad3ed204ad20ebbf7377a",
+    "loader": "native",
+    "machine": "github-hosted-windows",
+    "map_status": "pass",
+    "normalized_sha256": "e66316808dcd655af92a0f0f1460095c6a7918d34cf933b785436b85aab01a43",
+    "os": "windows",
+    "recipe_sha256": "f4a76a2103a9753e9b2418aae04e838429c287ed34f2359ec7c69a3d8e1843ea",
+    "result": "hash-match",
+    "run_attempt": 1,
+    "run_id": 51859059396,
+    "rva": "0xd85f20",
+    "schema": 2,
+    "source_sha256": "4f12743f308e46b2ff087d77ea8bb66b9abd97bb1d9f2c151cfc86f472b3ac10",
+    "status": "pass",
+    "symbols": [
+      "?NotifyLoadInit@MovieClipLoaderd85f20@@UEAAXPEAUEnvironmentd85f20@@PEAVCharacterd0bc90@@@Z"
+    ],
+    "target": {
+      "extraction": "linked-reference-inference",
+      "layout_sha256": "09350c30220cd5112260f4776f5735ed759312f5370ad3ed204ad20ebbf7377a",
+      "normalized_sha256": "e66316808dcd655af92a0f0f1460095c6a7918d34cf933b785436b85aab01a43",
+      "rva": 14180128,
+      "size": 233
+    },
+    "toolset": "MATCH",
+    "unit": "reconstruction/thirdparty/scaleform/MovieClipLoaderd85f20.cpp",
+    "workflow": ".github/workflows/pr-check.yml"
+  },
+  "drafter_model": "claude-opus-5-6",
+  "function_id": "sse-steam-1-7-104-0xd85f20",
+  "match_record_schema": 2,
+  "notes": [
+    "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
+  ],
+  "recipe": {
+    "path": "reconstruction/recipes/msvc-19.16.27054-o2-noeh-reconstruction.json",
+    "sha256": "f4a76a2103a9753e9b2418aae04e838429c287ed34f2359ec7c69a3d8e1843ea"
+  },
+  "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
+  "runs": [
+    {
+      "compared_on": "homelab-wine",
+      "compiled_on": "homelab-wine",
+      "report": {
+        "acceptance": "not-evaluated",
+        "candidate": {
+          "code_section_sha256": "be447a82efc035bdd87f087da510452e7038e08f9bf903bd671744b044b078cd",
+          "code_sections": 1,
+          "object_sha256": "714f4d902104e97f4d7a8767ecf66427c931e7e6ae757290dd6c09f41f4b83d6"
+        },
+        "comparator": {
+          "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
+          "version": "0.6.1-runtime"
+        },
+        "contract_version": 2,
+        "coverage": {
+          "aliases_declared": [],
+          "code_bytes_by_reference": 32,
+          "code_bytes_exact": 201,
+          "code_bytes_total": 233,
+          "eh": {
+            "bytes": 20,
+            "handlers": {},
+            "int_fields": 0,
+            "ref_fields": 0,
+            "structures": {},
+            "type_names_compared": 0
+          },
+          "funclet_bytes_by_reference": 0,
+          "funclet_bytes_exact": 0,
+          "funclet_bytes_total": 0,
+          "funclet_end_evidence": {},
+          "funclet_ranges": [],
+          "funclet_sections": 0,
+          "relocations_by_type": {
+            "REL32": 8
+          },
+          "self_rva_fields": 0,
+          "unwind": "covered",
+          "unwind_bytes_exact": 20,
+          "unwind_chained_entries": 0,
+          "unwind_entries": 1
+        },
+        "detail": "all contract v2 checks passed",
+        "function": {
+          "build_id": "sse-steam-1-7-104",
+          "rva": 14180128,
+          "size": 233,
+          "symbol": "?NotifyLoadInit@MovieClipLoaderd85f20@@UEAAXPEAUEnvironmentd85f20@@PEAVCharacterd0bc90@@@Z"
+        },
+        "reason": "all-checks-passed",
+        "recipe": {
+          "compiler_binary_sha256": "5d118b3d66dd574616ea5be3b74d20793a4f37a0fa067cf09c52388a8c492e7e",
+          "compiler_version": "19.16.27054 for x64 (toolset dir 14.16.27023, VS 2017 15.9.85 manifest)",
+          "flags": [
+            "/nologo",
+            "/c",
+            "/O2",
+            "/MD",
+            "/GS-",
+            "/GR",
+            "/fp:precise",
+            "/Gy",
+            "/I",
+            "reconstruction"
+          ],
+          "recipe_sha256": "f4a76a2103a9753e9b2418aae04e838429c287ed34f2359ec7c69a3d8e1843ea"
+        },
+        "report_schema": 1,
+        "result": "pass",
+        "source": {
+          "path": "reconstruction/thirdparty/scaleform/MovieClipLoaderd85f20.cpp",
+          "source_revision": "4f12743f308e46b2ff087d77ea8bb66b9abd97bb1d9f2c151cfc86f472b3ac10"
+        },
+        "symbol_map_sha256": "70897e0c60d0ab25a5bfbf1a5c8afef02fe65063b3bfe994d9b3b7fb4a8a94fd",
+        "target": {
+          "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
+          "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
+        },
+        "task_id": "sse-steam-1-7-104-0xd85f20"
+      }
+    }
+  ],
+  "source": {
+    "compiled": "reconstruction/thirdparty/scaleform/MovieClipLoaderd85f20.cpp",
+    "digest": "4f12743f308e46b2ff087d77ea8bb66b9abd97bb1d9f2c151cfc86f472b3ac10",
+    "digest_method": "tu-sha256-v2",
+    "translation_unit": [
+      "reconstruction/bsscaleform/GMemoryHeap.h",
+      "reconstruction/thirdparty/scaleform/Environmentd85f20.h",
+      "reconstruction/thirdparty/scaleform/GASAsBroadcaster_db8f50.h",
+      "reconstruction/thirdparty/scaleform/GASObject.h",
+      "reconstruction/thirdparty/scaleform/MovieClipLoaderd85f20.cpp",
+      "reconstruction/thirdparty/scaleform/MovieClipLoaderd85f20.h",
+      "reconstruction/thirdparty/scaleform/PagedStackcf69d0.h",
+      "reconstruction/thirdparty/scaleform/Stringd3d990.h"
+    ]
+  },
+  "submitter": "bencorbin91",
+  "symbol_map": {
+    "path": "reports/sse-steam-1-7-104/unit-symbols/70897e0c60d0ab25a5bfbf1a5c8afef02fe65063b3bfe994d9b3b7fb4a8a94fd.json",
+    "sha256": "70897e0c60d0ab25a5bfbf1a5c8afef02fe65063b3bfe994d9b3b7fb4a8a94fd"
+  },
+  "toolchain_pin": {
+    "path": "tools/verifier/pinned.sha256",
+    "sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf"
+  }
+}

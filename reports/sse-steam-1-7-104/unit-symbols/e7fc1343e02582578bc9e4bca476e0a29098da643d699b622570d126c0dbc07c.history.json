@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/e7fc1343e02582578bc9e4bca476e0a29098da643d699b622570d126c0dbc07c.json",
+  "versions": [
+    {
+      "sha256": "e7fc1343e02582578bc9e4bca476e0a29098da643d699b622570d126c0dbc07c",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "??1ModManagerMenu@@UEAA@XZ",
+        "??_7ModManagerMenu@@6BModManagerMenuBase@@@",
+        "??_7ModManagerMenu@@6BModManagerMenuInput@@@",
+        "??_7ModManagerMenu@@6BModManagerMenuHandler@@@",
+        "ModManagerMenuCheckName",
+        "ModManagerMenuInvokeName",
+        "ModManagerMenuSession",
+        "ModManagerMenuState",
+        "?ModManagerMenuUpdate@@YAXPEAX_N@Z",
+        "ModManagerMenuEvents",
+        "?ModManagerMenuRemove@@YAXPEAX0@Z",
+        "ModManagerMenuFlags",
+        "?ModManagerMenuTest@@YA_NPEAXI@Z",
+        "?ModManagerMenuReset@@YAXXZ",
+        "?ModManagerMenuClear@@YAXPEAXI@Z",
+        "ModManagerMenuManager",
+        "?ModManagerMenuResume@@YAXPEAX@Z",
+        "ModManagerMenuSettings",
+        "ModManagerMenuFactory",
+        "?ModManagerMenuMake@@YAPEAXPEAXHHMMMH@Z",
+        "ModManagerMenuContext",
+        "?ModManagerMenuApply@@YAXPEAX0@Z",
+        "??_7ModManagerMenuHandler@@6B@",
+        "??1ModManagerMenuRef@@UEAA@XZ",
+        "??_7ModManagerMenuInput@@6B@",
+        "??1ModManagerMenuBase@@UEAA@XZ"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?_Udefault@?$vector@U?$TextPair13c2660@$0EA@@@V?$allocator@U?$TextPair13c2660@$0EA@@@@std@@@std@@AEAAPEAU?$TextPair13c2660@$0EA@@@PEAU3@_K@Z": {
+      "rva": 20719200,
+      "size": 187
+    },
+    "?_Udefault@?$vector@U?$TextPair13c2660@$0EI@@@V?$allocator@U?$TextPair13c2660@$0EI@@@@std@@@std@@AEAAPEAU?$TextPair13c2660@$0EI@@@PEAU3@_K@Z": {
+      "rva": 21062208,
+      "size": 187
+    },
+    "memset": {
+      "rva": 22714360,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?_Udefault@?$vector@U?$TextPair13c2660@$0EA@@@V?$allocator@U?$TextPair13c2660@$0EA@@@@std@@@std@@AEAAPEAU?$TextPair13c2660@$0EA@@@PEAU3@_K@Z",
+        "rva": "0x13c2660",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?_Udefault@?$vector@U?$TextPair13c2660@$0EI@@@V?$allocator@U?$TextPair13c2660@$0EI@@@@std@@@std@@AEAAPEAU?$TextPair13c2660@$0EI@@@PEAU3@_K@Z",
+        "rva": "0x1416240",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "memset",
+        "rva": "0x15a97f8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

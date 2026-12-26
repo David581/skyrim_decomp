@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/075d9fe97ae7cb912417082559eff055fc2211b94ff0e7f0fd2f3e714952b2c7.json",
+  "versions": [
+    {
+      "sha256": "075d9fe97ae7cb912417082559eff055fc2211b94ff0e7f0fd2f3e714952b2c7",
+      "base": null,
+      "added": [
+        "__real@7f7fffff",
+        "__real@3f800000",
+        "?Function5cf6d0@@YAXPEAVFinder_5cf6d0@@PEAURef_5cf6d0@@PEAPEAU2@PEAM@Z",
+        "?Reach@Actor_5cf6d0@@QEAAMXZ",
+        "?Scale@Actor_5cf6d0@@QEBAMXZ",
+        "?g_defaultRange_5cf6d0@@3MA",
+        "?Distance_5cf6d0@@YAMPEAUSeeker_5cf6d0@@PEAURef_5cf6d0@@PEAXI@Z",
+        "?FindPath@Actor_5cf6d0@@QEAA_NPEAURef_5cf6d0@@AEBUPoint_5cf6d0@@1PEAXMPEAM_N@Z"
+      ]
+    }
+  ]
+}

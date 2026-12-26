@@ -1,0 +1,133 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?ReportCastFailure@ActorMagicCaster_5c0760@@QEAAXH@Z": {
+      "rva": 6031200,
+      "size": 222
+    },
+    "?g_playerCaster_31df300@@3PEAXEA": {
+      "rva": 52294400,
+      "size": null
+    },
+    "?g_player_3230778@@3PEAUPlayer_5c0760@@EA": {
+      "rva": 52627320,
+      "size": null
+    },
+    "?PlayFailureSound_754790@Player_5c0760@@QEAAXH@Z": {
+      "rva": 7686032,
+      "size": null
+    },
+    "?FlashMeter_98dbe0@@YAXH@Z": {
+      "rva": 10017760,
+      "size": null
+    },
+    "?GetCannotCastString_1537e0@@YAPEBDH@Z": {
+      "rva": 1390560,
+      "size": null
+    },
+    "?ShowNotification_991a30@@YAXPEBD0_N@Z": {
+      "rva": 10033712,
+      "size": null
+    },
+    "?PlayCue_987240@@YAXH@Z": {
+      "rva": 9990720,
+      "size": null
+    },
+    "?g_castTypes_20b4850@@3QBUCastTypeEntry_5c0760@@B": {
+      "rva": 34293840,
+      "size": null
+    },
+    "?ClearPendingCast_5c2bf0@ClearTarget_5c0760@@QEAAXH@Z": {
+      "rva": 6040560,
+      "size": null
+    },
+    "?FinishCast_5cd200@ActorMagicCaster_5c0760@@QEAAX_N@Z": {
+      "rva": 6083072,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?ReportCastFailure@ActorMagicCaster_5c0760@@QEAAXH@Z",
+        "rva": "0x5c0760",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_playerCaster_31df300@@3PEAXEA",
+        "rva": "0x31df300",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_player_3230778@@3PEAUPlayer_5c0760@@EA",
+        "rva": "0x3230778",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?PlayFailureSound_754790@Player_5c0760@@QEAAXH@Z",
+        "rva": "0x754790",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?FlashMeter_98dbe0@@YAXH@Z",
+        "rva": "0x98dbe0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetCannotCastString_1537e0@@YAPEBDH@Z",
+        "rva": "0x1537e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ShowNotification_991a30@@YAXPEBD0_N@Z",
+        "rva": "0x991a30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?PlayCue_987240@@YAXH@Z",
+        "rva": "0x987240",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_castTypes_20b4850@@3QBUCastTypeEntry_5c0760@@B",
+        "rva": "0x20b4850",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ClearPendingCast_5c2bf0@ClearTarget_5c0760@@QEAAXH@Z",
+        "rva": "0x5c2bf0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?FinishCast_5cd200@ActorMagicCaster_5c0760@@QEAAX_N@Z",
+        "rva": "0x5cd200",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?RecheckCurrentSpell@ActorMagicCaster_5bf5c0@@QEAAXXZ": {
+      "rva": 6026688,
+      "size": 206
+    },
+    "?ClearCurrentSpell_5cd6b0@ActorMagicCaster_5bf5c0@@QEAAXXZ": {
+      "rva": 6084272,
+      "size": null
+    },
+    "?g_unk_20b4858@@3PAUCastSourceInfo_5bf5c0@@A": {
+      "rva": 34293848,
+      "size": null
+    },
+    "?CanKeepCasting_5c2bf0@@YA_NPEAUActor_5bf5c0@@I@Z": {
+      "rva": 6040560,
+      "size": null
+    },
+    "?InterruptCast@ActorMagicCaster_5bf5c0@@QEAAX_N@Z": {
+      "rva": 6073056,
+      "size": null
+    },
+    "?HandleCastFailure_5c0760@ActorMagicCaster_5bf5c0@@QEAAXI@Z": {
+      "rva": 6031200,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?RecheckCurrentSpell@ActorMagicCaster_5bf5c0@@QEAAXXZ",
+        "rva": "0x5bf5c0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ClearCurrentSpell_5cd6b0@ActorMagicCaster_5bf5c0@@QEAAXXZ",
+        "rva": "0x5cd6b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_unk_20b4858@@3PAUCastSourceInfo_5bf5c0@@A",
+        "rva": "0x20b4858",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?CanKeepCasting_5c2bf0@@YA_NPEAUActor_5bf5c0@@I@Z",
+        "rva": "0x5c2bf0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?InterruptCast@ActorMagicCaster_5bf5c0@@QEAAX_N@Z",
+        "rva": "0x5caae0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?HandleCastFailure_5c0760@ActorMagicCaster_5bf5c0@@QEAAXI@Z",
+        "rva": "0x5c0760",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

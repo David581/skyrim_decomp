@@ -1,0 +1,105 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "?SaveAnimationGraphs@BGSSaveFormBuffer_7dab90@@QEAA_NPEAUGraph_7dab90@@PEAUGraphArray_7dab90@@_N@Z": {
+      "rva": 8235920,
+      "size": 226
+    },
+    "??_7AnimationStreamSaveGame_7dab90@@6B@": {
+      "rva": 25336200,
+      "size": null
+    },
+    "?g_unk_31e0b30@@3PEAUAnimationGraphSaver_7dab90@@EA": {
+      "rva": 52300592,
+      "size": null
+    },
+    "?SaveArray_be7f20@AnimationGraphSaver_7dab90@@QEAAXPEAUGraphArray_7dab90@@PEAVAnimationStream_7dab90@@_N@Z": {
+      "rva": 12484384,
+      "size": null
+    },
+    "?SaveGraph_be7dc0@AnimationGraphSaver_7dab90@@QEAAXPEAUGraph_7dab90@@PEAVAnimationStream_7dab90@@@Z": {
+      "rva": 12484032,
+      "size": null
+    },
+    "??1AnimationStream_7dab90@@UEAA@XZ": {
+      "rva": 8230336,
+      "size": null
+    },
+    "??1AnimationStreamSaveGame_7dab90@@UEAA@XZ": {
+      "rva": 8230336,
+      "size": null
+    }
+  },
+  "folds": [
+    [
+      "??1AnimationStream_7dab90@@UEAA@XZ",
+      "??1AnimationStreamSaveGame_7dab90@@UEAA@XZ"
+    ]
+  ],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SaveAnimationGraphs@BGSSaveFormBuffer_7dab90@@QEAA_NPEAUGraph_7dab90@@PEAUGraphArray_7dab90@@_N@Z",
+        "rva": "0x7dab90",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7AnimationStreamSaveGame_7dab90@@6B@",
+        "rva": "0x1829988",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_unk_31e0b30@@3PEAUAnimationGraphSaver_7dab90@@EA",
+        "rva": "0x31e0b30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SaveArray_be7f20@AnimationGraphSaver_7dab90@@QEAAXPEAUGraphArray_7dab90@@PEAVAnimationStream_7dab90@@_N@Z",
+        "rva": "0xbe7f20",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SaveGraph_be7dc0@AnimationGraphSaver_7dab90@@QEAAXPEAUGraph_7dab90@@PEAVAnimationStream_7dab90@@@Z",
+        "rva": "0xbe7dc0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1AnimationStream_7dab90@@UEAA@XZ",
+        "rva": "0x7d95c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1AnimationStreamSaveGame_7dab90@@UEAA@XZ",
+        "rva": "0x7d95c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

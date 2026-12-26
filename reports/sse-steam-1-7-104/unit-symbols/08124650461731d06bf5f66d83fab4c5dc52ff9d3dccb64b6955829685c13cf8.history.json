@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/08124650461731d06bf5f66d83fab4c5dc52ff9d3dccb64b6955829685c13cf8.json",
+  "versions": [
+    {
+      "sha256": "08124650461731d06bf5f66d83fab4c5dc52ff9d3dccb64b6955829685c13cf8",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "??_GBGSImpactManager@@UEAAPEAXI@Z",
+        "?Free@BSTArrayHeapAllocator@@QEAAXXZ",
+        "??1BSTArrayBase@@QEAA@XZ",
+        "??1BSTArrayHeapAllocator@@QEAA@XZ",
+        "??1?$BSTList@UCollisionSoundHistoryItem@@VBSTListHeapAllocator@@@@QEAA@XZ",
+        "?singleton@?$BSTSingletonSDM@VBGSImpactManager@@UBSTSingletonSDMOpStaticBuffer@@@@2PEAVBGSImpactManager@@EA",
+        "??_7?$BSTEventSink@UBGSCollisionSoundEvent@@@@6B@",
+        "??_7?$BSTEventSink@UBGSCombatImpactEvent@@@@6B@",
+        "??_7?$BSTEventSink@UBGSFootstepEvent@@@@6B@",
+        "??3@YAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

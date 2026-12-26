@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/4fe78bbc079981aa7f24f25f8b6e5567f7ceab4485ef2c756d0174f8b2403e6b.json",
+  "versions": [
+    {
+      "sha256": "4fe78bbc079981aa7f24f25f8b6e5567f7ceab4485ef2c756d0174f8b2403e6b",
+      "base": null,
+      "added": [
+        "?SetSelectiveUpdateFlags@NiParticleMeshes@@UEAAXAEA_N_N0@Z",
+        "?SetSelectiveUpdateFlags@BSGeometry@@UEAAXAEA_N_N0@Z"
+      ]
+    }
+  ]
+}

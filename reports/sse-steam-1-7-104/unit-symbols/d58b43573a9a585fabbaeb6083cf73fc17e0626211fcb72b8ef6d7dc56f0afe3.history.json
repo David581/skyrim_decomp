@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/d58b43573a9a585fabbaeb6083cf73fc17e0626211fcb72b8ef6d7dc56f0afe3.json",
+  "versions": [
+    {
+      "sha256": "d58b43573a9a585fabbaeb6083cf73fc17e0626211fcb72b8ef6d7dc56f0afe3",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__real@3f800000",
+        "__std_terminate",
+        "?SetLightFOV@ExtraDataList@@QEAAXM@Z",
+        "?SetLightFade@ExtraDataList@@QEAAXM@Z",
+        "?SetLightShadowDepthBias@ExtraDataList@@QEAAXM@Z",
+        "?SetLightUnk10@ExtraDataList@@QEAAX_N@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?LockForWrite@BSReadWriteLock@@QEAAXXZ",
+        "?GetByType@ExtraDataListBase@@QEBAPEAVBSExtraData@@W4ExtraDataType@@@Z",
+        "?RemoveByType@ExtraDataListBase@@QEAAXW4ExtraDataType@@@Z",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??_7ExtraLightData@@6B@",
+        "?Add@ExtraDataListBase@@QEAAPEAVBSExtraData@@PEAV2@@Z",
+        "?UnlockForWrite@BSReadWriteLock@@QEAAXXZ",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??1BSWriteLockGuard@@QEAA@XZ"
+      ]
+    }
+  ]
+}

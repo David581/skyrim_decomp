@@ -1,0 +1,189 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__real@3f800000": {
+      "rva": 28687912,
+      "size": null
+    },
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "?GetRenderPasses@BSEffectShaderProperty@@UEAAPEAURenderPassArray@BSShaderProperty@@PEAVBSGeometry@@IPEAVBSShaderAccumulator@@@Z": {
+      "rva": 22191280,
+      "size": 990
+    },
+    "?g_memoryContext_tls_0x768@@3IA": {
+      "kind": "thread-local",
+      "tls_offset": 1896,
+      "size": null
+    },
+    "?g_forcedLODMode20d683b@@3EA": {
+      "rva": 34433083,
+      "size": null
+    },
+    "?SetAlpha@BSEffectShaderProperty@@QEAAXM@Z": {
+      "rva": 21921600,
+      "size": null
+    },
+    "?Clear@RenderPassArray@BSShaderProperty@@QEAAXXZ": {
+      "rva": 21919728,
+      "size": null
+    },
+    "?Function152a2b0@BSEffectShaderProperty@@QEAAIPEAVBSGeometry@@PEAVNiAlphaProperty@@@Z": {
+      "rva": 22192816,
+      "size": null
+    },
+    "?g_effectShader34866e8@@3PEAVBSShader@@EA": {
+      "rva": 55076584,
+      "size": null
+    },
+    "?AppendNew@RenderPassArray@BSShaderProperty@@QEAAPEAUBSRenderPass@@PEAVBSShader@@PEAV2@PEAVBSGeometry@@IEPEAUBSLight@@333@Z": {
+      "rva": 21919968,
+      "size": null
+    },
+    "?g_lightFlag33d4db8@@3_NA": {
+      "rva": 54349240,
+      "size": null
+    },
+    "?CalculateActiveNonShadowCasterLights@@YAIPEAUBSShaderPropertyLightData@@PEAPEAUBSLight@@IPEAHPEAVShadowSceneNode@@PEAVBSShaderProperty@@_NPEA_N5I@Z": {
+      "rva": 22451536,
+      "size": null
+    },
+    "?SetLights@BSRenderPass@@QEAAXEPEAPEAUBSLight@@@Z": {
+      "rva": 22369168,
+      "size": null
+    },
+    "?MakeRenderPass@BSShader@@QEAAPEAUBSRenderPass@@PEAVBSShaderProperty@@PEAVBSGeometry@@IEPEAPEAUBSLight@@@Z": {
+      "rva": 22370336,
+      "size": null
+    },
+    "?SetNext@BSRenderPass@@QEAAXPEAU1@@Z": {
+      "rva": 22369312,
+      "size": null
+    },
+    "??1AutoMemContext@@QEAA@XZ": {
+      "rva": 1340448,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__real@3f800000",
+        "rva": "0x1b5be28",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetRenderPasses@BSEffectShaderProperty@@UEAAPEAURenderPassArray@BSShaderProperty@@PEAVBSGeometry@@IPEAVBSShaderAccumulator@@@Z",
+        "rva": "0x1529cb0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_memoryContext_tls_0x768@@3IA",
+        "tls_offset": "0x768",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from a tls: bind hint or the tls_0x<offset> name; the offset is the one the target code adds to the TLS block, the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_forcedLODMode20d683b@@3EA",
+        "rva": "0x20d683b",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetAlpha@BSEffectShaderProperty@@QEAAXM@Z",
+        "rva": "0x14e7f40",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Clear@RenderPassArray@BSShaderProperty@@QEAAXXZ",
+        "rva": "0x14e77f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function152a2b0@BSEffectShaderProperty@@QEAAIPEAVBSGeometry@@PEAVNiAlphaProperty@@@Z",
+        "rva": "0x152a2b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_effectShader34866e8@@3PEAVBSShader@@EA",
+        "rva": "0x34866e8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AppendNew@RenderPassArray@BSShaderProperty@@QEAAPEAUBSRenderPass@@PEAVBSShader@@PEAV2@PEAVBSGeometry@@IEPEAUBSLight@@333@Z",
+        "rva": "0x14e78e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_lightFlag33d4db8@@3_NA",
+        "rva": "0x33d4db8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?CalculateActiveNonShadowCasterLights@@YAIPEAUBSShaderPropertyLightData@@PEAPEAUBSLight@@IPEAHPEAVShadowSceneNode@@PEAVBSShaderProperty@@_NPEA_N5I@Z",
+        "rva": "0x1569550",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetLights@BSRenderPass@@QEAAXEPEAPEAUBSLight@@@Z",
+        "rva": "0x1555390",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?MakeRenderPass@BSShader@@QEAAPEAUBSRenderPass@@PEAVBSShaderProperty@@PEAVBSGeometry@@IEPEAPEAUBSLight@@@Z",
+        "rva": "0x1555820",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetNext@BSRenderPass@@QEAAXPEAU1@@Z",
+        "rva": "0x1555420",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1AutoMemContext@@QEAA@XZ",
+        "rva": "0x147420",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

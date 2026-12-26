@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/876349e5ce58e46faf617c8acc42fb8c033e1259cd425915f3a5bbc243afe0c8.json",
+  "versions": [
+    {
+      "sha256": "876349e5ce58e46faf617c8acc42fb8c033e1259cd425915f3a5bbc243afe0c8",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?CreateClone@BSDoorHavokController@@UEAAPEAVNiObject@@AEAVNiCloningProcess@@@Z",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??0NiTimeController@@QEAA@XZ",
+        "??_7BSDoorHavokController@@6B@",
+        "?CopyMembers@NiTimeController@@QEAAXPEAV1@AEAVNiCloningProcess@@@Z",
+        "??3@YAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

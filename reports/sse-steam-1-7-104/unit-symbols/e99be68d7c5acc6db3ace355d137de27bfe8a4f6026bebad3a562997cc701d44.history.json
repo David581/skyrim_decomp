@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/e99be68d7c5acc6db3ace355d137de27bfe8a4f6026bebad3a562997cc701d44.json",
+  "versions": [
+    {
+      "sha256": "e99be68d7c5acc6db3ace355d137de27bfe8a4f6026bebad3a562997cc701d44",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?Function2435c0@@YA_NPEAULipReader_2435c0@@AEBUName_2435c0@@I_N2@Z",
+        "?g_empty_1b58020@@3QBDB",
+        "?g_soundFolder_1806250@@3QBDB",
+        "?FormatPath_ecdeb0@@YAPEBDPEADIPEBD1@Z",
+        "?GetLocation_ece4c0@@YAXPEAPEAVLocation_2435c0@@_N@Z",
+        "??0Stream_2435c0@@QEAA@PEBDPEAVLocation_2435c0@@@Z",
+        "?Read_243f50@LipReader_2435c0@@QEAA_NPEAVStream_2435c0@@_NI1@Z",
+        "??1Stream_2435c0@@UEAA@XZ"
+      ]
+    }
+  ]
+}

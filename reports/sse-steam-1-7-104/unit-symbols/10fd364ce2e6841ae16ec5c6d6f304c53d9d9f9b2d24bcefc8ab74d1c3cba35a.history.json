@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/10fd364ce2e6841ae16ec5c6d6f304c53d9d9f9b2d24bcefc8ab74d1c3cba35a.json",
+  "versions": [
+    {
+      "sha256": "10fd364ce2e6841ae16ec5c6d6f304c53d9d9f9b2d24bcefc8ab74d1c3cba35a",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "??_GBSProceduralLightningController_ffe320@@UEAAPEAXI@Z",
+        "??_7BSProceduralLightningController_ffe320@@6B@",
+        "?GetSingleton_ec3870@TaskletManager_ffe320@@SAPEAU1@XZ",
+        "?Finish_ec3aa0@TaskletManager_ffe320@@QEAAXPEAUTaskGroup_ffe320@@_N@Z",
+        "??1?$NiPointer@UInterpolator_ffe320@@@@QEAA@XZ",
+        "??_M@YAXPEAX_K1P6AX0@Z@Z",
+        "?Free@BSTArrayHeapAllocator@@QEAAXXZ",
+        "??1BSTArrayBase@@QEAA@XZ",
+        "??1BSTArrayHeapAllocator@@QEAA@XZ",
+        "??1Bounds_ffe320@@QEAA@XZ",
+        "??1EventSource_ffe320@@QEAA@XZ",
+        "??1Controller_ffe320@@UEAA@XZ",
+        "??3@YAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

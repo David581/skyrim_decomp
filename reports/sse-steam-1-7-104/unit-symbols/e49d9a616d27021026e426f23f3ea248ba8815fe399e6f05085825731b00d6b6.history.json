@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/e49d9a616d27021026e426f23f3ea248ba8815fe399e6f05085825731b00d6b6.json",
+  "versions": [
+    {
+      "sha256": "e49d9a616d27021026e426f23f3ea248ba8815fe399e6f05085825731b00d6b6",
+      "base": null,
+      "added": [
+        "??0hkpStorageExtendedMeshShape@@QEAA@PEBVhkpExtendedMeshShape@@@Z",
+        "??1hkpStorageExtendedMeshShape@@UEAA@XZ",
+        "??0hkpStorageExtendedMeshShape@@QEAA@UhkFinishLoadedObjectFlag@@@Z",
+        "??0hkpExtendedMeshShape@@QEAA@MH@Z",
+        "??_7hkpStorageExtendedMeshShape@@6BhkpShape@@@",
+        "??_7hkpStorageExtendedMeshShape@@6BhkpShapeContainer@@@",
+        "?addTrianglesSubpart@hkpStorageExtendedMeshShape@@QEAAXAEBUTrianglesSubpart@hkpExtendedMeshShape@@@Z",
+        "?addShapesSubpart@hkpStorageExtendedMeshShape@@QEAAXAEBUShapesSubpart@hkpExtendedMeshShape@@@Z",
+        "?s_alloc@hkContainerHeapAllocator@@2UAllocator@1@A",
+        "?recalculateAabbExtents@hkpExtendedMeshShape@@QEAAXXZ",
+        "?removeReference@hkReferencedObject@@QEBAXXZ",
+        "??1ShapesSubpart@hkpExtendedMeshShape@@QEAA@XZ",
+        "?g_class3271810@@3VhkClass@@B",
+        "??1hkpExtendedMeshShape@@UEAA@XZ",
+        "??0hkpExtendedMeshShape@@QEAA@UhkFinishLoadedObjectFlag@@@Z",
+        "??0MeshSubpartStorage@hkpStorageExtendedMeshShape@@QEAA@UhkFinishLoadedObjectFlag@@@Z",
+        "??0ShapeSubpartStorage@hkpStorageExtendedMeshShape@@QEAA@UhkFinishLoadedObjectFlag@@@Z"
+      ]
+    }
+  ]
+}

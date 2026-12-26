@@ -1,0 +1,211 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "??$UnpackArgument@AEAVSpellItem@@@BSScript@@YAAEAVSpellItem@@AEBVStackFrame@0@IIAEAVIVirtualMachine@0@@Z": {
+      "rva": 10541568,
+      "size": 465
+    },
+    "_Init_thread_epoch": {
+      "kind": "thread-local",
+      "tls_offset": 10760,
+      "size": null
+    },
+    "?$TSS0@?1???$UnpackArgument@AEAVSpellItem@@@BSScript@@YAAEAVSpellItem@@AEBVStackFrame@1@IIAEAVIVirtualMachine@1@@Z@4HA": {
+      "rva": 52795864,
+      "size": null
+    },
+    "?GetStackFrameVariable@Stack@BSScript@@QEAAAEAVVariable@2@PEBVStackFrame@2@II@Z": {
+      "rva": 21620832,
+      "size": null
+    },
+    "?fallback@?1???$UnpackObjectReference@VSpellItem@@@BSScript@@YAAEAVSpellItem@@AEAVVariable@1@@Z@4V2@A": {
+      "rva": 52795872,
+      "size": null
+    },
+    "?$TSS0@?1???$UnpackObjectReference@VSpellItem@@@BSScript@@YAAEAVSpellItem@@AEAVVariable@1@@Z@4HA": {
+      "rva": 52796104,
+      "size": null
+    },
+    "?GetObject@Variable@BSScript@@QEAAAEAV?$BSTSmartPointer@VObject@BSScript@@@@XZ": {
+      "rva": 21563264,
+      "size": null
+    },
+    "?g_objectHandlePolicy@@3PEAUIObjectHandlePolicy@BSScript@@EA": {
+      "rva": 54343504,
+      "size": null
+    },
+    "?GetHandle@Object@BSScript@@QEBA_KXZ": {
+      "rva": 21553744,
+      "size": null
+    },
+    "?fallback@?1???$UnpackArgument@AEAVSpellItem@@@BSScript@@YAAEAVSpellItem@@AEBVStackFrame@1@IIAEAVIVirtualMachine@1@@Z@4V2@A": {
+      "rva": 52795632,
+      "size": null
+    },
+    "_Init_thread_header": {
+      "rva": 22707468,
+      "size": null
+    },
+    "??0SpellItem@@QEAA@XZ": {
+      "rva": 1396704,
+      "size": null
+    },
+    "??__Ffallback@?1???$UnpackObjectReference@VSpellItem@@@BSScript@@YAAEAVSpellItem@@AEAVVariable@0@@Z@YAXXZ": {
+      "rva": 24830880,
+      "size": null
+    },
+    "atexit": {
+      "rva": 22706480,
+      "size": null
+    },
+    "_Init_thread_footer": {
+      "rva": 22707372,
+      "size": null
+    },
+    "??__Ffallback@?1???$UnpackArgument@AEAVSpellItem@@@BSScript@@YAAEAVSpellItem@@AEBVStackFrame@0@IIAEAVIVirtualMachine@0@@Z@YAXXZ": {
+      "rva": 24830896,
+      "size": null
+    },
+    "_Init_thread_abort": {
+      "rva": 22707324,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??$UnpackArgument@AEAVSpellItem@@@BSScript@@YAAEAVSpellItem@@AEBVStackFrame@0@IIAEAVIVirtualMachine@0@@Z",
+        "rva": "0xa0da00",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "_Init_thread_epoch",
+        "tls_offset": "0x2a08",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from a tls: bind hint or the tls_0x<offset> name; the offset is the one the target code adds to the TLS block, the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?$TSS0@?1???$UnpackArgument@AEAVSpellItem@@@BSScript@@YAAEAVSpellItem@@AEBVStackFrame@1@IIAEAVIVirtualMachine@1@@Z@4HA",
+        "rva": "0x32599d8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetStackFrameVariable@Stack@BSScript@@QEAAAEAVVariable@2@PEBVStackFrame@2@II@Z",
+        "rva": "0x149e860",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?fallback@?1???$UnpackObjectReference@VSpellItem@@@BSScript@@YAAEAVSpellItem@@AEAVVariable@1@@Z@4V2@A",
+        "rva": "0x32599e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?$TSS0@?1???$UnpackObjectReference@VSpellItem@@@BSScript@@YAAEAVSpellItem@@AEAVVariable@1@@Z@4HA",
+        "rva": "0x3259ac8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetObject@Variable@BSScript@@QEAAAEAV?$BSTSmartPointer@VObject@BSScript@@@@XZ",
+        "rva": "0x1490780",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_objectHandlePolicy@@3PEAUIObjectHandlePolicy@BSScript@@EA",
+        "rva": "0x33d3750",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetHandle@Object@BSScript@@QEBA_KXZ",
+        "rva": "0x148e250",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?fallback@?1???$UnpackArgument@AEAVSpellItem@@@BSScript@@YAAEAVSpellItem@@AEBVStackFrame@1@IIAEAVIVirtualMachine@1@@Z@4V2@A",
+        "rva": "0x32598f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "_Init_thread_header",
+        "rva": "0x15a7d0c",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0SpellItem@@QEAA@XZ",
+        "rva": "0x154fe0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??__Ffallback@?1???$UnpackObjectReference@VSpellItem@@@BSScript@@YAAEAVSpellItem@@AEAVVariable@0@@Z@YAXXZ",
+        "rva": "0x17ae3a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "atexit",
+        "rva": "0x15a7930",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "_Init_thread_footer",
+        "rva": "0x15a7cac",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??__Ffallback@?1???$UnpackArgument@AEAVSpellItem@@@BSScript@@YAAEAVSpellItem@@AEBVStackFrame@0@IIAEAVIVirtualMachine@0@@Z@YAXXZ",
+        "rva": "0x17ae3b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "_Init_thread_abort",
+        "rva": "0x15a7c7c",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

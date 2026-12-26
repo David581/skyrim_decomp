@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/e56d7c82e9b0dbfff5bc0900070d5d48a67057bd0e630e239cf4d8d9a06d1ba1.json",
+  "versions": [
+    {
+      "sha256": "e56d7c82e9b0dbfff5bc0900070d5d48a67057bd0e630e239cf4d8d9a06d1ba1",
+      "base": null,
+      "added": [
+        "__imp_GetCurrentThreadId",
+        "__CxxFrameHandler3",
+        "?Function6ae5c0@Owner6ae5c0@@QEAA_NPEAX@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "??0?$BSAutoLock@VBSSpinLock@@@event_source_send@@QEAA@AEAVBSSpinLock@@@Z",
+        "?Function549320@Obj549320@@QEAAXPEAUDataA549320@@@Z",
+        "?Function3937d0@Value6ae5c0@@QEAAPEAXXZ",
+        "?Function6ae3e0@Owner6ae5c0@@QEAA_NPEAX0@Z",
+        "??1Objeb1100@@QEAA@XZ",
+        "??1Value6ae5c0@@QEAA@XZ",
+        "??1?$NiPointer@VObject6a6cb0@@@@QEAA@XZ",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??1?$BSAutoLock@VBSSpinLock@@@event_source_send@@QEAA@XZ"
+      ]
+    }
+  ]
+}

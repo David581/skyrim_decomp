@@ -1,0 +1,188 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "??0?$FilterPrototype@VDropShadowFilterObject@@$1?g_functions1a39db8@@3QBUNameFunction@@B@@QEAA@PEAVGASStringContext@@PEAVGASObject@@AEBUFunctionRef@@@Z": {
+      "rva": 14542000,
+      "size": 422
+    },
+    "??0GASObject@@QEAA@PEAVGASStringContext@@@Z": {
+      "rva": 13701104,
+      "size": null
+    },
+    "??_7?$FilterObject@$0CG@@@6BCollectedBase@@@": {
+      "rva": 27498920,
+      "size": null
+    },
+    "??_7?$FilterObject@$0CG@@@6BGASObjectInterface@@@": {
+      "rva": 27498992,
+      "size": null
+    },
+    "??0Cxformd6dcf0@@QEAA@XZ": {
+      "rva": 14081264,
+      "size": null
+    },
+    "??1GASValue@@QEAA@XZ": {
+      "rva": 13680176,
+      "size": null
+    },
+    "?ReleaseNodecf6c80@CollectedBase@@QEAAXXZ": {
+      "rva": 13593728,
+      "size": null
+    },
+    "??_7?$ScriptPrototype@VDropShadowFilterObject@@@@6BCollectedBase@@@": {
+      "rva": 27500232,
+      "size": null
+    },
+    "??_7?$ScriptPrototype@VDropShadowFilterObject@@@@6BGASObjectInterface@@@": {
+      "rva": 27500304,
+      "size": null
+    },
+    "??_7?$ScriptPrototype@VDropShadowFilterObject@@@@6B@": {
+      "rva": 27500472,
+      "size": null
+    },
+    "?Attachd13210@GASPrototypeBase@@QEAAXPEAVGASObject@@PEAVGASStringContext@@AEBUFunctionRef@@@Z": {
+      "rva": 13709840,
+      "size": null
+    },
+    "??_7?$FilterPrototype@VDropShadowFilterObject@@$1?g_functions1a39db8@@3QBUNameFunction@@B@@6BCollectedBase@@@": {
+      "rva": 27500480,
+      "size": null
+    },
+    "?g_functions1a39db8@@3QBUNameFunction@@B": {
+      "rva": 27499960,
+      "size": null
+    },
+    "??_7?$FilterPrototype@VDropShadowFilterObject@@$1?g_functions1a39db8@@3QBUNameFunction@@B@@6BGASObjectInterface@@@": {
+      "rva": 27500552,
+      "size": null
+    },
+    "??_7?$FilterPrototype@VDropShadowFilterObject@@$1?g_functions1a39db8@@3QBUNameFunction@@B@@6B@": {
+      "rva": 27500720,
+      "size": null
+    },
+    "?AddFunctionsd13360@GASPrototypeBase@@QEAAXPEAVGASObject@@PEAVGASStringContext@@PEBUNameFunction@@AEBUMemberFlags@@@Z": {
+      "rva": 13710176,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "??0?$FilterPrototype@VDropShadowFilterObject@@$1?g_functions1a39db8@@3QBUNameFunction@@B@@QEAA@PEAVGASStringContext@@PEAVGASObject@@AEBUFunctionRef@@@Z",
+        "rva": "0xdde4b0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0GASObject@@QEAA@PEAVGASStringContext@@@Z",
+        "rva": "0xd10ff0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7?$FilterObject@$0CG@@@6BCollectedBase@@@",
+        "rva": "0x1a399a8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7?$FilterObject@$0CG@@@6BGASObjectInterface@@@",
+        "rva": "0x1a399f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0Cxformd6dcf0@@QEAA@XZ",
+        "rva": "0xd6dcf0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1GASValue@@QEAA@XZ",
+        "rva": "0xd0be30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ReleaseNodecf6c80@CollectedBase@@QEAAXXZ",
+        "rva": "0xcf6c80",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7?$ScriptPrototype@VDropShadowFilterObject@@@@6BCollectedBase@@@",
+        "rva": "0x1a39ec8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7?$ScriptPrototype@VDropShadowFilterObject@@@@6BGASObjectInterface@@@",
+        "rva": "0x1a39f10",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7?$ScriptPrototype@VDropShadowFilterObject@@@@6B@",
+        "rva": "0x1a39fb8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Attachd13210@GASPrototypeBase@@QEAAXPEAVGASObject@@PEAVGASStringContext@@AEBUFunctionRef@@@Z",
+        "rva": "0xd13210",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7?$FilterPrototype@VDropShadowFilterObject@@$1?g_functions1a39db8@@3QBUNameFunction@@B@@6BCollectedBase@@@",
+        "rva": "0x1a39fc0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_functions1a39db8@@3QBUNameFunction@@B",
+        "rva": "0x1a39db8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7?$FilterPrototype@VDropShadowFilterObject@@$1?g_functions1a39db8@@3QBUNameFunction@@B@@6BGASObjectInterface@@@",
+        "rva": "0x1a3a008",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7?$FilterPrototype@VDropShadowFilterObject@@$1?g_functions1a39db8@@3QBUNameFunction@@B@@6B@",
+        "rva": "0x1a3a0b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AddFunctionsd13360@GASPrototypeBase@@QEAAXPEAVGASObject@@PEAVGASStringContext@@PEBUNameFunction@@AEBUMemberFlags@@@Z",
+        "rva": "0xd13360",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

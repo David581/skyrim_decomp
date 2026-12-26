@@ -1,0 +1,123 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "?FinishLoad@BSXAudio2GameSound_cd9510@@QEAAXXZ": {
+      "rva": 13473040,
+      "size": 215
+    },
+    "?g_threadMarker_tls_0x768@@3IA": {
+      "kind": "thread-local",
+      "tls_offset": 1896,
+      "size": null
+    },
+    "?Prepare_cdbd80@Voice_cd9510@@QEAA_NXZ": {
+      "rva": 13483392,
+      "size": null
+    },
+    "?g_unk_20cc908@@3_NA": {
+      "rva": 34392328,
+      "size": null
+    },
+    "?GetClassName_cdb420@BSXAudio2GameSound_cd9510@@QEAAAEBUClassName_cd9510@@XZ": {
+      "rva": 13480992,
+      "size": null
+    },
+    "?g_str_1a21218@@3QBDB": {
+      "rva": 27398680,
+      "size": null
+    },
+    "?Log_1c9850@@YAXIPEBDZZ": {
+      "rva": 1874000,
+      "size": null
+    },
+    "?Finish_cd53d0@BSXAudio2GameSound_cd9510@@QEAAI_N@Z": {
+      "rva": 13456336,
+      "size": null
+    },
+    "??1MarkerGuard_cd9510@@QEAA@XZ": {
+      "rva": 1340448,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?FinishLoad@BSXAudio2GameSound_cd9510@@QEAAXXZ",
+        "rva": "0xcd9510",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_threadMarker_tls_0x768@@3IA",
+        "tls_offset": "0x768",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from a tls: bind hint or the tls_0x<offset> name; the offset is the one the target code adds to the TLS block, the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Prepare_cdbd80@Voice_cd9510@@QEAA_NXZ",
+        "rva": "0xcdbd80",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_unk_20cc908@@3_NA",
+        "rva": "0x20cc908",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetClassName_cdb420@BSXAudio2GameSound_cd9510@@QEAAAEBUClassName_cd9510@@XZ",
+        "rva": "0xcdb420",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_str_1a21218@@3QBDB",
+        "rva": "0x1a21218",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Log_1c9850@@YAXIPEBDZZ",
+        "rva": "0x1c9850",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Finish_cd53d0@BSXAudio2GameSound_cd9510@@QEAAI_N@Z",
+        "rva": "0xcd53d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1MarkerGuard_cd9510@@QEAA@XZ",
+        "rva": "0x147420",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

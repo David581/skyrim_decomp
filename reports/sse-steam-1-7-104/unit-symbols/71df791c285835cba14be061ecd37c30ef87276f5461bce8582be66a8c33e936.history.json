@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/71df791c285835cba14be061ecd37c30ef87276f5461bce8582be66a8c33e936.json",
+  "versions": [
+    {
+      "sha256": "71df791c285835cba14be061ecd37c30ef87276f5461bce8582be66a8c33e936",
+      "base": null,
+      "added": [
+        "?ConvertBundlePreviewPrice_14546b0@@YAXPEAXPEAVBundlePreviewPrice_14546b0@@PEAUJsonFieldExtractors1JsonErrorState@@PEAUJsonFieldExtractors1JsonErrorBuf@@@Z",
+        "Text_1b1a448",
+        "Text_1b0fb60",
+        "?ReadUnsigned_1448b90@@YA_NPEAUJsonFieldExtractors1JsonReader@@PEBDPEA_K_N3@Z",
+        "Text_1b010e0",
+        "Text_1b02000",
+        "Text_1afa840",
+        "Text_1b19364",
+        "?FindText_13e71d0@@YAHPEAXPEBDPEAVJsonText@@@Z",
+        "?DecodeText_1439170@@YAXPEAUJsonFieldExtractors1JsonNode@@PEAX@Z",
+        "Text_1b19730",
+        "?ReadTime_1447fc0@@YA_NPEAUJsonFieldExtractors1JsonReader@@PEBDPEA_J_N3@Z",
+        "Text_1b19740",
+        "Text_1b19700",
+        "?ReadUnsigned_14488d0@@YA_NPEAUJsonFieldExtractors1JsonReader@@PEBDPEA_K_N@Z"
+      ]
+    }
+  ]
+}

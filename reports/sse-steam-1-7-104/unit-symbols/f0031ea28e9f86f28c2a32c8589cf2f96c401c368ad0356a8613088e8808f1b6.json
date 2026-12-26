@@ -1,0 +1,177 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "__std_terminate": {
+      "rva": 22714318,
+      "size": 6
+    },
+    "??1WebSocketJob1462410@@UEAA@XZ": {
+      "rva": 21373968,
+      "size": 350
+    },
+    "??_7WebSocketJob1462410@@6BPrimaryBase130a390@@@": {
+      "rva": 28429728,
+      "size": null
+    },
+    "??_7WebSocketJob1462410@@6BSecondaryBase130a390@@@": {
+      "rva": 28429808,
+      "size": null
+    },
+    "??_7WebSocketJob1462410@@6B@": {
+      "rva": 28429824,
+      "size": null
+    },
+    "?Function1465bf0@@YAXPEAUOuterNode130a840@@@Z": {
+      "rva": 21388272,
+      "size": null
+    },
+    "?Clear@?$OperationHandle1309010@VOperation146c0b0@@@@QEAAXXZ": {
+      "rva": 21414064,
+      "size": null
+    },
+    "??1Buffer1461830@@QEAA@XZ": {
+      "rva": 21370928,
+      "size": null
+    },
+    "??1Lock12ed480@@QEAA@XZ": {
+      "rva": 19846272,
+      "size": null
+    },
+    "??_7SocketListener1462410@@6B@": {
+      "rva": 28428504,
+      "size": null
+    },
+    "??1CallbackList12f9660@@QEAA@XZ": {
+      "rva": 19898144,
+      "size": null
+    },
+    "??_M@YAXPEAX_K1P6AX0@Z@Z": {
+      "rva": 22707804,
+      "size": null
+    },
+    "??_7ChildBuffer130a390@@6B@": {
+      "rva": 28206056,
+      "size": null
+    },
+    "??1CompositeBase130a390@@UEAA@XZ": {
+      "rva": 20456880,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__std_terminate",
+        "rva": "0x15a97ce",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1WebSocketJob1462410@@UEAA@XZ",
+        "rva": "0x1462410",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7WebSocketJob1462410@@6BPrimaryBase130a390@@@",
+        "rva": "0x1b1cda0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7WebSocketJob1462410@@6BSecondaryBase130a390@@@",
+        "rva": "0x1b1cdf0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7WebSocketJob1462410@@6B@",
+        "rva": "0x1b1ce00",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function1465bf0@@YAXPEAUOuterNode130a840@@@Z",
+        "rva": "0x1465bf0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Clear@?$OperationHandle1309010@VOperation146c0b0@@@@QEAAXXZ",
+        "rva": "0x146c0b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1Buffer1461830@@QEAA@XZ",
+        "rva": "0x1461830",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1Lock12ed480@@QEAA@XZ",
+        "rva": "0x12ed480",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7SocketListener1462410@@6B@",
+        "rva": "0x1b1c8d8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1CallbackList12f9660@@QEAA@XZ",
+        "rva": "0x12f9f20",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_M@YAXPEAX_K1P6AX0@Z@Z",
+        "rva": "0x15a7e5c",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7ChildBuffer130a390@@6B@",
+        "rva": "0x1ae63e8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1CompositeBase130a390@@UEAA@XZ",
+        "rva": "0x13825b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/2dc2c5f24b142bf12da3a540185bf3ced8effcdd98377efd03917b09d28eb2cd.json",
+  "versions": [
+    {
+      "sha256": "2dc2c5f24b142bf12da3a540185bf3ced8effcdd98377efd03917b09d28eb2cd",
+      "base": null,
+      "added": [
+        "?GetRotation@FirstPersonState@@UEAAXAEAVNiQuaternion@@@Z",
+        "?g_player3230778@@3PEAVPlayerCharacter@@EA",
+        "?g_handleTable@@3PAUHandleEntry@@A",
+        "?Functioneddc30@NiMatrix3@@QEBAXAEAM00@Z",
+        "?GetRotationX@PlayerCharacter@@QEAAMXZ",
+        "?FromEulerAnglesXYZ@NiQuaternion@@QEAAXMMM@Z",
+        "?ToEulerAngles@NiMatrix3@@QEBAXAEAM00@Z",
+        "?FromEulerAnglesZXY@NiMatrix3@@QEAAXMMM@Z",
+        "?FromRotation@NiQuaternion@@QEAAXAEBVNiMatrix3@@@Z",
+        "?g_defaultQuat20cf010@@3VNiQuaternion@@B"
+      ]
+    }
+  ]
+}

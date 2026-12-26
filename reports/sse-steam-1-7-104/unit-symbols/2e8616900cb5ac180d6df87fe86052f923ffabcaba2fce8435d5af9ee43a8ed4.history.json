@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/2e8616900cb5ac180d6df87fe86052f923ffabcaba2fce8435d5af9ee43a8ed4.json",
+  "versions": [
+    {
+      "sha256": "2e8616900cb5ac180d6df87fe86052f923ffabcaba2fce8435d5af9ee43a8ed4",
+      "base": null,
+      "added": [
+        "??0GASBooleanProto@@QEAA@PEAVGASStringContext@@PEAVGASObject@@AEBVScriptFunctionHandle@@@Z",
+        "??0GASObject@@QEAA@PEAVGASStringContext@@@Z",
+        "??_7GASBooleanObject@@6BGRefCountBaseGC@@@",
+        "??_7GASBooleanObject@@6BGASObjectInterface@@@",
+        "?StoreMember@GASObjectInterface@@QEAAXPEAVGASStringContext@@AEBUGASString@@AEBVGASValue@@AEBVScriptMemberFlags@@@Z",
+        "??1GASValue@@QEAA@XZ",
+        "?OnReleased@GRefCountBaseGC@@QEAAXXZ",
+        "??_7?$GASPrototype@VGASBooleanObject@@@@6BGRefCountBaseGC@@@",
+        "??_7?$GASPrototype@VGASBooleanObject@@@@6BGASObjectInterface@@@",
+        "??_7?$GASPrototype@VGASBooleanObject@@@@6B@",
+        "?Init@GASPrototypeBase@@QEAAXPEAVGASObject@@PEAVGASStringContext@@AEBVScriptFunctionHandle@@@Z",
+        "??_7GASBooleanProto@@6BGRefCountBaseGC@@@",
+        "?functions1a33c10@GASBooleanProto@@2QBUNamedFunction@@B",
+        "??_7GASBooleanProto@@6BGASObjectInterface@@@",
+        "??_7GASBooleanProto@@6B@",
+        "?AddFunctions@GASPrototypeBase@@QEAAXPEAVGASObject@@PEAVGASStringContext@@PEBUNamedFunction@@AEBVScriptMemberFlags@@@Z"
+      ]
+    }
+  ]
+}

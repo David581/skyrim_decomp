@@ -1,0 +1,100 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "__std_terminate": {
+      "rva": 22714318,
+      "size": 6
+    },
+    "?Function4c2410@@YA_NAEBUMeshArray_4c2410@@PEBXAEAUMeshPtr_4c2410@@AEAG@Z": {
+      "rva": 4989968,
+      "size": 245
+    },
+    "?g_meshLock_4c2410@@3VReadWriteLock_4c2410@@A": {
+      "rva": 52350056,
+      "size": null
+    },
+    "?LockForRead@ReadWriteLock_4c2410@@QEAAXXZ": {
+      "rva": 13513296,
+      "size": null
+    },
+    "?FindIndex@MeshInfo_4c2410@@QEBAGPEBX@Z": {
+      "rva": 18755248,
+      "size": null
+    },
+    "?UnlockForRead@ReadWriteLock_4c2410@@QEAAXXZ": {
+      "rva": 13514000,
+      "size": null
+    },
+    "??1ReadLockGuard_4c2410@@QEAA@XZ": {
+      "rva": 1553808,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__std_terminate",
+        "rva": "0x15a97ce",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function4c2410@@YA_NAEBUMeshArray_4c2410@@PEBXAEAUMeshPtr_4c2410@@AEAG@Z",
+        "rva": "0x4c2410",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_meshLock_4c2410@@3VReadWriteLock_4c2410@@A",
+        "rva": "0x31ecc68",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?LockForRead@ReadWriteLock_4c2410@@QEAAXXZ",
+        "rva": "0xce3250",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?FindIndex@MeshInfo_4c2410@@QEBAGPEBX@Z",
+        "rva": "0x11e2eb0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?UnlockForRead@ReadWriteLock_4c2410@@QEAAXXZ",
+        "rva": "0xce3510",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1ReadLockGuard_4c2410@@QEAA@XZ",
+        "rva": "0x17b590",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

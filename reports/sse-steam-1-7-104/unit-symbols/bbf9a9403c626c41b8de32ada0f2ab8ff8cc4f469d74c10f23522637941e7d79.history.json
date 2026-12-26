@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/bbf9a9403c626c41b8de32ada0f2ab8ff8cc4f469d74c10f23522637941e7d79.json",
+  "versions": [
+    {
+      "sha256": "bbf9a9403c626c41b8de32ada0f2ab8ff8cc4f469d74c10f23522637941e7d79",
+      "base": null,
+      "added": [
+        "?CanRefBeAlias@TESQuest_3d5680@@SA_NPEAVTESObjectREFR_3d5680@@_N111@Z",
+        "?IsFormReserved@TESQuest_3d5680@@SA_NI@Z",
+        "?GetRefRespawns@TESObjectREFR_3d5680@@QEBA_NXZ",
+        "?g_calendar21a05d0@@3PEAVCalendar_3d5680@@EA",
+        "?GetHoursPassed@Calendar_3d5680@@QEBAIXZ",
+        "?ShouldReset@Actor_3d5680@@QEBA_NI_N@Z"
+      ]
+    }
+  ]
+}

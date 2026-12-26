@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/424431dfc31e92b6c752525c9c05433ccafb751c8c230b596ec323f439aafc91.json",
+  "versions": [
+    {
+      "sha256": "424431dfc31e92b6c752525c9c05433ccafb751c8c230b596ec323f439aafc91",
+      "base": null,
+      "added": [
+        "?GetAdjacentTriangle@BSNavmesh_11dfbe0@@QEBA_NAEBUEdgeRef_11dfbe0@@AEAUTriangleRef_11dfbe0@@@Z",
+        "?g_meshInfoMap_31ecc58@@3PEAUMeshInfoMap_11dfbe0@@EA",
+        "?GetMesh@MeshInfo_11dfbe0@@QEAA_NAEAPEAUBSNavmesh_11dfbe0@@@Z"
+      ]
+    }
+  ]
+}

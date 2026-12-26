@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/af8a4a2f364efcf53dae66b24d87531289bdd2809ccf6ee58d4375cb61b1e091.json",
+  "versions": [
+    {
+      "sha256": "af8a4a2f364efcf53dae66b24d87531289bdd2809ccf6ee58d4375cb61b1e091",
+      "base": null,
+      "added": [
+        "?Remove@GFxTextHighlights@@QEAAXPEBVGRefCountNTSImpl@@@Z",
+        "?Resize@GFxTextHighlights@@QEAAX_K@Z",
+        "?Release@GRefCountNTSImpl@@QEAAXXZ",
+        "memmove"
+      ]
+    }
+  ]
+}

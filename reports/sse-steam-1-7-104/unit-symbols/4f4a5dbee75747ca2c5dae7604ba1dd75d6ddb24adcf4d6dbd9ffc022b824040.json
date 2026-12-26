@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__real@41a00000": {
+      "rva": 28688012,
+      "size": null
+    },
+    "?GetDisplayMatrix@ObjectInterface_cf59b0@@QEBA_NPEAXPEAUMatrix_cf59b0@@@Z": {
+      "rva": 13588912,
+      "size": 138
+    },
+    "?ResolveCharacter_d37030@@YAPEAUCharacter_cf59b0@@PEAXPEAUMovieRoot_cf59b0@@@Z": {
+      "rva": 13856816,
+      "size": null
+    },
+    "?g_unk_20cce10@@3UMatrix_cf59b0@@B": {
+      "rva": 34393616,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__real@41a00000",
+        "rva": "0x1b5be8c",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetDisplayMatrix@ObjectInterface_cf59b0@@QEBA_NPEAXPEAUMatrix_cf59b0@@@Z",
+        "rva": "0xcf59b0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ResolveCharacter_d37030@@YAPEAUCharacter_cf59b0@@PEAXPEAUMovieRoot_cf59b0@@@Z",
+        "rva": "0xd37030",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_unk_20cce10@@3UMatrix_cf59b0@@B",
+        "rva": "0x20cce10",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

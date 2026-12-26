@@ -1,0 +1,166 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?Function1531820@VolumetricLightingDescriptor_1531820@@QEAAXPEAX@Z": {
+      "rva": 22222880,
+      "size": 404
+    },
+    "?Function1531b30@VolumetricLightingDescriptor@@QEAAXPEAX@Z": {
+      "rva": 22223664,
+      "size": null
+    },
+    "?g_obj33346b8@@3URenderResource@@A": {
+      "rva": 53692088,
+      "size": null
+    },
+    "?g_renderer3331f40@@3URenderMgr3331F40@@A": {
+      "rva": 53681984,
+      "size": null
+    },
+    "?Function100f6e0@RenderMgr3331F40@@QEAAXHPEAX@Z": {
+      "rva": 16840416,
+      "size": null
+    },
+    "?g_obj33346d8@@3URenderResource@@A": {
+      "rva": 53692120,
+      "size": null
+    },
+    "?Function100f8b0@RenderMgr3331F40@@QEAAXHH@Z": {
+      "rva": 16840880,
+      "size": null
+    },
+    "?Function100f850@RenderMgr3331F40@@QEAAXHHH@Z": {
+      "rva": 16840784,
+      "size": null
+    },
+    "?Function100f760@RenderMgr3331F40@@QEAAXHPEAX@Z": {
+      "rva": 16840544,
+      "size": null
+    },
+    "?Function100f7a0@RenderMgr3331F40@@QEAAXHPEAX@Z": {
+      "rva": 16840608,
+      "size": null
+    },
+    "?g_constants3435db0@@3UVolumetricLightingConstants@@A": {
+      "rva": 54746544,
+      "size": null
+    },
+    "?Function1010570@RenderMgr3331F40@@QEAAXPEAXH@Z": {
+      "rva": 16844144,
+      "size": null
+    },
+    "?Function100f720@RenderMgr3331F40@@QEAAXHH@Z": {
+      "rva": 16840480,
+      "size": null
+    },
+    "?Function100f660@RenderMgr3331F40@@QEAAXHH@Z": {
+      "rva": 16840288,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?Function1531820@VolumetricLightingDescriptor_1531820@@QEAAXPEAX@Z",
+        "rva": "0x1531820",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function1531b30@VolumetricLightingDescriptor@@QEAAXPEAX@Z",
+        "rva": "0x1531b30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_obj33346b8@@3URenderResource@@A",
+        "rva": "0x33346b8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_renderer3331f40@@3URenderMgr3331F40@@A",
+        "rva": "0x3331f40",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function100f6e0@RenderMgr3331F40@@QEAAXHPEAX@Z",
+        "rva": "0x100f6e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_obj33346d8@@3URenderResource@@A",
+        "rva": "0x33346d8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function100f8b0@RenderMgr3331F40@@QEAAXHH@Z",
+        "rva": "0x100f8b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function100f850@RenderMgr3331F40@@QEAAXHHH@Z",
+        "rva": "0x100f850",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function100f760@RenderMgr3331F40@@QEAAXHPEAX@Z",
+        "rva": "0x100f760",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function100f7a0@RenderMgr3331F40@@QEAAXHPEAX@Z",
+        "rva": "0x100f7a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_constants3435db0@@3UVolumetricLightingConstants@@A",
+        "rva": "0x3435db0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function1010570@RenderMgr3331F40@@QEAAXPEAXH@Z",
+        "rva": "0x1010570",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function100f720@RenderMgr3331F40@@QEAAXHH@Z",
+        "rva": "0x100f720",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function100f660@RenderMgr3331F40@@QEAAXHH@Z",
+        "rva": "0x100f660",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

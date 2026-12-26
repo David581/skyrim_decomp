@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/2523017b84c4a222f73f017660f08becc5aceb2c519e749b117a5f01faa94b39.json",
+  "versions": [
+    {
+      "sha256": "2523017b84c4a222f73f017660f08becc5aceb2c519e749b117a5f01faa94b39",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Copy@EffectSetting@@UEAAXPEAVTESForm@@@Z",
+        "??_R0?AVEffectSetting@@@8",
+        "??_R0?AVTESForm@@@8",
+        "__RTDynamicCast",
+        "?Copy@TESForm@@UEAAXPEAV1@@Z",
+        "?RemoveAll@?$BSSimpleList@PEAVEffectSetting@@@@QEAAXP6AXPEAV1@PEAX@Z1@Z",
+        "??3@YAXPEAX_K@Z",
+        "?g_memoryManagerState369ac98@@3IA",
+        "?g_memoryManager369a810@@3VMemoryManager@@A",
+        "?EnsureInit@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KI_N@Z",
+        "?Copy@BSFixedString@@QEAAXAEBV1@@Z",
+        "?Copy@TESCondition@@QEAAXAEBV1@PEAX@Z",
+        "?singleton@TESDataHandler@@2PEAV1@EA",
+        "?GetNextID@TESDataHandler@@QEAAIXZ"
+      ]
+    }
+  ]
+}

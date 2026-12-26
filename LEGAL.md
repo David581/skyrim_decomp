@@ -40,6 +40,10 @@ prohibited material itself.
 
 ## Research publication and source reconstruction
 
+A reconstructed unit declares the game's texts as `extern` symbols and does not copy them. The one narrow exception,
+for short functional text the compiled code itself needs and for recorded open-source libraries' own text, is
+`docs/authorizations.md`, "String literals in units".
+
 Original tooling, factual metadata, reviewed explanations and synthetic fixtures are public
 outputs.
 

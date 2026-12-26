@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/756ace4ae249f549cd8c34391d236f46629c744e304986106454b5f6282d2c35.json",
+  "versions": [
+    {
+      "sha256": "756ace4ae249f549cd8c34391d236f46629c744e304986106454b5f6282d2c35",
+      "base": null,
+      "added": [
+        "??0?$BuiltinPrototype@VMovieClipLoaderObject@@$1?g_functions1a2e300@@3QBUNameFunction@@B@@QEAA@PEAVGASStringContext@@PEAVGASObject@@AEBUFunctionRef@@@Z",
+        "??0GASObject@@QEAA@PEAVGASStringContext@@@Z",
+        "??_7MovieClipLoaderObject@@6BCollectedBase@@@",
+        "??_7MovieClipLoaderObject@@6BGASObjectInterface@@@",
+        "??1GASValue@@QEAA@XZ",
+        "?ReleaseNodecf6c80@CollectedBase@@QEAAXXZ",
+        "??_7?$ScriptPrototype@VMovieClipLoaderObject@@@@6BCollectedBase@@@",
+        "??_7?$ScriptPrototype@VMovieClipLoaderObject@@@@6BGASObjectInterface@@@",
+        "??_7?$ScriptPrototype@VMovieClipLoaderObject@@@@6B@",
+        "?Attachd13210@GASPrototypeBase@@QEAAXPEAVGASObject@@PEAVGASStringContext@@AEBUFunctionRef@@@Z",
+        "??_7?$BuiltinPrototype@VMovieClipLoaderObject@@$1?g_functions1a2e300@@3QBUNameFunction@@B@@6BCollectedBase@@@",
+        "?g_functions1a2e300@@3QBUNameFunction@@B",
+        "??_7?$BuiltinPrototype@VMovieClipLoaderObject@@$1?g_functions1a2e300@@3QBUNameFunction@@B@@6BGASObjectInterface@@@",
+        "??_7?$BuiltinPrototype@VMovieClipLoaderObject@@$1?g_functions1a2e300@@3QBUNameFunction@@B@@6B@",
+        "?AddFunctionsd13360@GASPrototypeBase@@QEAAXPEAVGASObject@@PEAVGASStringContext@@PEBUNameFunction@@AEBUMemberFlags@@@Z"
+      ]
+    }
+  ]
+}

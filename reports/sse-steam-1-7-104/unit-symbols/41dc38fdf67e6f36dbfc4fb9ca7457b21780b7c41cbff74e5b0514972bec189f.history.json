@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/41dc38fdf67e6f36dbfc4fb9ca7457b21780b7c41cbff74e5b0514972bec189f.json",
+  "versions": [
+    {
+      "sha256": "41dc38fdf67e6f36dbfc4fb9ca7457b21780b7c41cbff74e5b0514972bec189f",
+      "base": null,
+      "added": [
+        "__imp_Sleep",
+        "??$VisitSorted@V?$Entry@V?$NiPointer@VNiNode@@@@UCArgs@?$EntryDBTraits@UDBTraits@BSModelDB@@V?$EntryDB@UDBTraits@BSModelDB@@@BSResource@@@BSResource@@@BSResource@@$07U?$LoadOnly@UDBTraits@BSModelDB@@@2@@BSResource@@YAXAEAU?$EntryQueueRing@V?$Entry@V?$NiPointer@VNiNode@@@@UCArgs@?$EntryDBTraits@UDBTraits@BSModelDB@@V?$EntryDB@UDBTraits@BSModelDB@@@BSResource@@@BSResource@@@BSResource@@$07@0@AEAU?$LoadOnly@UDBTraits@BSModelDB@@@0@PEAX@Z",
+        "??$VisitSorted@V?$Entry@PEAUFileData@ScaleformFile@@UCArgs@?$EntryDBTraits@UDBTraits@ScaleformFile@@V?$EntryDB@UDBTraits@ScaleformFile@@@BSResource@@@BSResource@@@BSResource@@$07U?$LoadAndCount@UDBTraits@ScaleformFile@@@2@@BSResource@@YAXAEAU?$EntryQueueRing@V?$Entry@PEAUFileData@ScaleformFile@@UCArgs@?$EntryDBTraits@UDBTraits@ScaleformFile@@V?$EntryDB@UDBTraits@ScaleformFile@@@BSResource@@@BSResource@@@BSResource@@$07@0@AEAU?$LoadAndCount@UDBTraits@ScaleformFile@@@0@PEAX@Z",
+        "?LoadEntry@?$EntryLoader@UDBTraits@BSModelDB@@@BSResource@@QEAAXPEAV?$Entry@V?$NiPointer@VNiNode@@@@UCArgs@?$EntryDBTraits@UDBTraits@BSModelDB@@V?$EntryDB@UDBTraits@BSModelDB@@@BSResource@@@BSResource@@@2@@Z",
+        "?LoadEntry@?$EntryLoader@UDBTraits@ScaleformFile@@@BSResource@@QEAAXPEAV?$Entry@PEAUFileData@ScaleformFile@@UCArgs@?$EntryDBTraits@UDBTraits@ScaleformFile@@V?$EntryDB@UDBTraits@ScaleformFile@@@BSResource@@@BSResource@@@2@@Z"
+      ]
+    }
+  ]
+}

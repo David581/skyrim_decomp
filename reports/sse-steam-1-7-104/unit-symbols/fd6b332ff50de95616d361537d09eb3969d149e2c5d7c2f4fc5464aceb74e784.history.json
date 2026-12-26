@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/fd6b332ff50de95616d361537d09eb3969d149e2c5d7c2f4fc5464aceb74e784.json",
+  "versions": [
+    {
+      "sha256": "fd6b332ff50de95616d361537d09eb3969d149e2c5d7c2f4fc5464aceb74e784",
+      "base": null,
+      "added": [
+        "__imp__errno",
+        "__imp__invalid_parameter_noinfo",
+        "?GrowRoot@?$Tree210c60@ULeafEntry210d70@@@@QEAAXAEBUKey210c60@@PEAUNode210c60@@@Z",
+        "?AllocateNode@NodeAllocator210c60@@QEAA_NPEAPEAUNode210c60@@0@Z",
+        "memset"
+      ]
+    }
+  ]
+}

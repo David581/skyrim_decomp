@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/10eaa31be8a4814bc3b6e4e8b05b9985db60e1cd5cd0136824dc2620c581dd1e.json",
+  "versions": [
+    {
+      "sha256": "10eaa31be8a4814bc3b6e4e8b05b9985db60e1cd5cd0136824dc2620c581dd1e",
+      "base": null,
+      "added": [
+        "?Functiond55590@@YAPEAUNode_d55590@@PEAUCursor_d55590@@@Z",
+        "?Release_d42df0@Pool_d55590@@QEAAXPEAUNode_d55590@@@Z"
+      ]
+    }
+  ]
+}

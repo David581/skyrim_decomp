@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/85321afbc810c1dc7bf47f1f50f528115f29fce7c2fef9432847efe24cef91d9.json",
+  "versions": [
+    {
+      "sha256": "85321afbc810c1dc7bf47f1f50f528115f29fce7c2fef9432847efe24cef91d9",
+      "base": null,
+      "added": [
+        "?Function_f81a50@@YAXAEAUTable_f81a50@@AEAUStream_f81a50@@I@Z",
+        "?ReadName@Stream_f81a50@@QEAAXPEAPEAX@Z",
+        "?g_heapState_f81a50@@3IA",
+        "?g_heap_f81a50@@3UHeap_f81a50@@A",
+        "?Init@Heap_f81a50@@QEAAXPEAI@Z",
+        "?Allocate@Heap_f81a50@@QEAAPEAX_KI_N@Z"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,200 @@
+{
+  "build": {
+    "added_flags": [
+      "/showIncludes"
+    ],
+    "claim": "Build facts are self-reported by each compile host (tools/verifier/unit_build.py build record). tools/check.py verifies only that they are present and consistent with the runs and the translation unit.",
+    "cleared_environment": [
+      "CL",
+      "EXTERNAL_INCLUDE",
+      "INCLUDE",
+      "LIB",
+      "LIBPATH",
+      "_CL_"
+    ],
+    "hosts": {
+      "mac-wine": {
+        "command_flags": [
+          "/nologo",
+          "/c",
+          "/O2",
+          "/MD",
+          "/GS-",
+          "/EHsc",
+          "/GR",
+          "/fp:precise",
+          "/Gy",
+          "/showIncludes"
+        ],
+        "object_sha256": "9fc7eb204c6e18e989c03e9d9ee755a1a4e3f379b445dcd442094ba35919eec8",
+        "opened_equals_closure": true,
+        "repository_files_opened": [
+          "reconstruction/bsscript/NativeFunctionBase.h",
+          "reconstruction/skyrim/papyrus/DelayFunctor.h",
+          "reconstruction/skyrim/papyrus/RemoveItemFunctor.cpp",
+          "reconstruction/skyrim/papyrus/RemoveItemFunctor.h",
+          "reconstruction/skyrim_shared/refs/BSPointerHandleLookup.h"
+        ]
+      }
+    }
+  },
+  "ci_confirmation": {
+    "base_sha": "ae134c4d2932afc2b3db29b30dec8c99ef961511",
+    "build_id": "sse-steam-1-7-104",
+    "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
+    "conclusion": "success",
+    "event": "pull_request",
+    "first_host": {
+      "host_id": "mac-wine",
+      "loader": "wine",
+      "machine": "maintainer-mac",
+      "os": "macos"
+    },
+    "head_sha": "aa37c5633218bcc60d81a59dcf6ab7d5a90de1c4",
+    "host_id": "github-windows-native",
+    "job": "hash",
+    "kind": "pr-check-hash",
+    "layout_sha256": "df239f2e9433c2d6a701b4216d27ee1f71418dc74ba906cc31ce69f7515ac12e",
+    "loader": "native",
+    "machine": "github-hosted-windows",
+    "map_status": "pass",
+    "normalized_sha256": "3ad60c0c4bf9f53a2629cadf908e930f72b8dce436d45590b9f68d87336a93ef",
+    "os": "windows",
+    "recipe_sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838",
+    "result": "hash-match",
+    "run_attempt": 1,
+    "run_id": 51858399867,
+    "rva": "0xa41b80",
+    "schema": 2,
+    "source_sha256": "63a337a9a82ccaab3f240b9148d4e9a3109d7544f7e6c7c1b2aa4b5d952edbba",
+    "status": "pass",
+    "symbols": [
+      "?SaveImpl@RemoveItemFunctor@SkyrimScript@@UEBA_NAEAVBSStorage@@@Z"
+    ],
+    "target": {
+      "extraction": "linked-reference-inference",
+      "layout_sha256": "df239f2e9433c2d6a701b4216d27ee1f71418dc74ba906cc31ce69f7515ac12e",
+      "normalized_sha256": "3ad60c0c4bf9f53a2629cadf908e930f72b8dce436d45590b9f68d87336a93ef",
+      "rva": 10754944,
+      "size": 215
+    },
+    "toolset": "MATCH",
+    "unit": "reconstruction/skyrim/papyrus/RemoveItemFunctor.cpp",
+    "workflow": ".github/workflows/pr-check.yml"
+  },
+  "drafter_model": "claude-opus-5-6",
+  "function_id": "sse-steam-1-7-104-0xa41b80",
+  "match_record_schema": 2,
+  "notes": [
+    "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
+  ],
+  "recipe": {
+    "path": "reconstruction/recipes/msvc-19.16.27054-o2.json",
+    "sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838"
+  },
+  "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
+  "runs": [
+    {
+      "compared_on": "mac-wine",
+      "compiled_on": "mac-wine",
+      "report": {
+        "acceptance": "not-evaluated",
+        "candidate": {
+          "code_section_sha256": "66add16d89da7488d496f23255846315f9c15439ecb6e79d095d863f3a787700",
+          "code_sections": 1,
+          "object_sha256": "9fc7eb204c6e18e989c03e9d9ee755a1a4e3f379b445dcd442094ba35919eec8"
+        },
+        "comparator": {
+          "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
+          "version": "0.6.1-runtime"
+        },
+        "contract_version": 2,
+        "coverage": {
+          "aliases_declared": [],
+          "code_bytes_by_reference": 24,
+          "code_bytes_exact": 191,
+          "code_bytes_total": 215,
+          "eh": {
+            "bytes": 12,
+            "handlers": {},
+            "int_fields": 0,
+            "ref_fields": 0,
+            "structures": {},
+            "type_names_compared": 0
+          },
+          "funclet_bytes_by_reference": 0,
+          "funclet_bytes_exact": 0,
+          "funclet_bytes_total": 0,
+          "funclet_end_evidence": {},
+          "funclet_ranges": [],
+          "funclet_sections": 0,
+          "relocations_by_type": {
+            "REL32": 6
+          },
+          "self_rva_fields": 0,
+          "unwind": "covered",
+          "unwind_bytes_exact": 12,
+          "unwind_chained_entries": 0,
+          "unwind_entries": 1
+        },
+        "detail": "all contract v2 checks passed",
+        "function": {
+          "build_id": "sse-steam-1-7-104",
+          "rva": 10754944,
+          "size": 215,
+          "symbol": "?SaveImpl@RemoveItemFunctor@SkyrimScript@@UEBA_NAEAVBSStorage@@@Z"
+        },
+        "reason": "all-checks-passed",
+        "recipe": {
+          "compiler_binary_sha256": "5d118b3d66dd574616ea5be3b74d20793a4f37a0fa067cf09c52388a8c492e7e",
+          "compiler_version": "19.16.27054 for x64 (toolset dir 14.16.27023, VS 2017 15.9.85 manifest)",
+          "flags": [
+            "/nologo",
+            "/c",
+            "/O2",
+            "/MD",
+            "/GS-",
+            "/EHsc",
+            "/GR",
+            "/fp:precise",
+            "/Gy"
+          ],
+          "recipe_sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838"
+        },
+        "report_schema": 1,
+        "result": "pass",
+        "source": {
+          "path": "reconstruction/skyrim/papyrus/RemoveItemFunctor.cpp",
+          "source_revision": "63a337a9a82ccaab3f240b9148d4e9a3109d7544f7e6c7c1b2aa4b5d952edbba"
+        },
+        "symbol_map_sha256": "8ba7c91c543c5de20dec8f60d66fa8b5b34504d5f1cdd1aca532c4a0bac4cfc6",
+        "target": {
+          "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
+          "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
+        },
+        "task_id": "sse-steam-1-7-104-0xa41b80"
+      }
+    }
+  ],
+  "source": {
+    "compiled": "reconstruction/skyrim/papyrus/RemoveItemFunctor.cpp",
+    "digest": "63a337a9a82ccaab3f240b9148d4e9a3109d7544f7e6c7c1b2aa4b5d952edbba",
+    "digest_method": "tu-sha256-v2",
+    "translation_unit": [
+      "reconstruction/bsscript/NativeFunctionBase.h",
+      "reconstruction/skyrim/papyrus/DelayFunctor.h",
+      "reconstruction/skyrim/papyrus/RemoveItemFunctor.cpp",
+      "reconstruction/skyrim/papyrus/RemoveItemFunctor.h",
+      "reconstruction/skyrim_shared/refs/BSPointerHandleLookup.h"
+    ]
+  },
+  "submitter": "bencorbin91",
+  "symbol_map": {
+    "path": "reports/sse-steam-1-7-104/unit-symbols/8ba7c91c543c5de20dec8f60d66fa8b5b34504d5f1cdd1aca532c4a0bac4cfc6.json",
+    "sha256": "8ba7c91c543c5de20dec8f60d66fa8b5b34504d5f1cdd1aca532c4a0bac4cfc6"
+  },
+  "toolchain_pin": {
+    "path": "tools/verifier/pinned.sha256",
+    "sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf"
+  }
+}

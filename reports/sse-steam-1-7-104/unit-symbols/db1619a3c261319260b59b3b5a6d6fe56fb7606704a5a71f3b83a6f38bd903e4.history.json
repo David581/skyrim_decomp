@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/db1619a3c261319260b59b3b5a6d6fe56fb7606704a5a71f3b83a6f38bd903e4.json",
+  "versions": [
+    {
+      "sha256": "db1619a3c261319260b59b3b5a6d6fe56fb7606704a5a71f3b83a6f38bd903e4",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function9bbec0@ObjectBindPolicy9bbec0@@QEAAX_K@Z",
+        "?Function9bbfc0@ObjectBindPolicy9bbec0@@QEAAX_K0@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "??0ScrapArraySize9bbec0@@QEAA@XZ",
+        "?Function148ae90@BindPolicyBase9bbec0@@QEAAX_K_NAEAVScrapScriptArray9bbec0@@@Z",
+        "?Function9bd960@ObjectBindPolicy9bbec0@@QEAAX_KAEAVScrapScriptArray9bbec0@@@Z",
+        "?Function630200@@YAXPEAX@Z",
+        "?Free@BSScrapArrayAllocator@@QEAAXXZ",
+        "??1ScrapArraySize9bbec0@@QEAA@XZ",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??1ScrapScriptArray9bbec0@@QEAA@XZ"
+      ]
+    }
+  ]
+}

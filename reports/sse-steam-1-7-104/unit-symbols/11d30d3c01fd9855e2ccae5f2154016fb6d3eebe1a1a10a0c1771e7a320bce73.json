@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?Function1a8210@TES@@QEAAXXZ": {
+      "rva": 1737232,
+      "size": 147
+    },
+    "?g_dataHandler219ded8@@3PEAVTESDataHandler@@EA": {
+      "rva": 35249880,
+      "size": null
+    },
+    "?Function30db20@TESWorldSpace@@QEAAPEAXXZ": {
+      "rva": 3201824,
+      "size": null
+    },
+    "?g_gridsToLoad2079eb0@@3IA": {
+      "rva": 34053808,
+      "size": null
+    },
+    "?Get@GridCellArray@@QEBAPEAPEAVTESObjectCELL@@II@Z": {
+      "rva": 2257184,
+      "size": null
+    },
+    "?UpdateGrassFade@TESObjectCELL@@QEAAXXZ": {
+      "rva": 2929408,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?Function1a8210@TES@@QEAAXXZ",
+        "rva": "0x1a8210",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_dataHandler219ded8@@3PEAVTESDataHandler@@EA",
+        "rva": "0x219ded8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function30db20@TESWorldSpace@@QEAAPEAXXZ",
+        "rva": "0x30db20",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_gridsToLoad2079eb0@@3IA",
+        "rva": "0x2079eb0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Get@GridCellArray@@QEBAPEAPEAVTESObjectCELL@@II@Z",
+        "rva": "0x227120",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?UpdateGrassFade@TESObjectCELL@@QEAAXXZ",
+        "rva": "0x2cb300",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/6242d8e7d746ee164cff9cdc0829fb6aea2c39e047e6cfda321f831cacf1e12d.json",
+  "versions": [
+    {
+      "sha256": "6242d8e7d746ee164cff9cdc0829fb6aea2c39e047e6cfda321f831cacf1e12d",
+      "base": null,
+      "added": [
+        "?Function493670@@YAXPEAUProcessor_493670@@PEAUItem_493670@@@Z",
+        "?GetRegistry_493670@@YAPEAURegistry_493670@@XZ",
+        "?g_handlerKey_493670@@3QBDB",
+        "?Find@Registry_493670@@QEAAPEAUFactory_493670@@PEBD@Z",
+        "?Bind@Handler_493670@@QEAAXPEAUTarget_493670@@@Z",
+        "?Add@Handler_493670@@QEAAXPEAUItem_493670@@I@Z",
+        "?Discard_493670@@YAXPEAUItem_493670@@@Z"
+      ]
+    }
+  ]
+}

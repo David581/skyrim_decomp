@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/b25f37385e172feee0b697dc9ae654d3489874ad2ef1dfdfd7b38e613bd8c4c5.json",
+  "versions": [
+    {
+      "sha256": "b25f37385e172feee0b697dc9ae654d3489874ad2ef1dfdfd7b38e613bd8c4c5",
+      "base": null,
+      "added": [
+        "?Function238290@InventoryChanges_238290@@QEAAXPEAVActor_238290@@@Z",
+        "?Helper_164740@ExtraList_238290@@QEAA_NAEA_N@Z",
+        "?Helper_38fa30@@YAPEAVSlot_238290@@XZ",
+        "?g_unk_31a42f8@@3PEAVManager_238290@@EA",
+        "?Helper_1648f0@ExtraList_238290@@QEAAFXZ",
+        "?Helper_6dc310@Manager_238290@@QEAAXPEAVActor_238290@@PEAVObject_238290@@PEAUExtraList_238290@@HPEAVSlot_238290@@_N444@Z",
+        "?Helper_1602c0@ExtraList_238290@@QEAAX_N0@Z"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/8c41beda3aed721d77b7dcc01dc5830eddc2e9db0247bbf2c04383cdb1ecf904.json",
+  "versions": [
+    {
+      "sha256": "8c41beda3aed721d77b7dcc01dc5830eddc2e9db0247bbf2c04383cdb1ecf904",
+      "base": null,
+      "added": [
+        "__imp_TlsGetValue",
+        "??0hkTrackerScanSnapshot@@QEAA@XZ",
+        "??_7hkTrackerScanSnapshot@@6B@",
+        "?g_hkMemoryRouterTlsSlot@@3IA",
+        "??0hkFreeList@@QEAA@_K00PEAVhkMemoryAllocator@@1@Z"
+      ]
+    }
+  ]
+}

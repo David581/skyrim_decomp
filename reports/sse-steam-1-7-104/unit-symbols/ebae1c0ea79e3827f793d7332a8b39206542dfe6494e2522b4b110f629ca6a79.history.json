@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/ebae1c0ea79e3827f793d7332a8b39206542dfe6494e2522b4b110f629ca6a79.json",
+  "versions": [
+    {
+      "sha256": "ebae1c0ea79e3827f793d7332a8b39206542dfe6494e2522b4b110f629ca6a79",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function4dab30@Pathing@@QEAA_NAEAVBSPathingLocation@@0@Z",
+        "?Function11b70b0@BSPathingLocation@@QEAA_NXZ",
+        "??0BSTArrayBase@@QEAA@XZ",
+        "??_7?$BSTArrayAllocatorFunctor@VBSScrapArrayAllocator@@@@6B@",
+        "?InitialReserve@BSTArrayBase@@QEAA_NAEAVIAllocatorFunctor@1@II@Z",
+        "??_7IAllocatorFunctor@BSTArrayBase@@6B@",
+        "?Function4df3e0@@YA_NPEBVBSNavmeshInfo@@0AEAV?$BSScrapArray@PEBVBSNavmeshInfo@@@@@Z",
+        "?Deallocate@BSScrapArrayAllocator@@QEAAXXZ",
+        "??1BSTArrayBase@@QEAA@XZ",
+        "??1?$BSScrapArray@PEBVBSNavmeshInfo@@@@QEAA@XZ",
+        "??1?$BSTArrayAllocatorFunctor@VBSScrapArrayAllocator@@@@UEAA@XZ"
+      ]
+    }
+  ]
+}

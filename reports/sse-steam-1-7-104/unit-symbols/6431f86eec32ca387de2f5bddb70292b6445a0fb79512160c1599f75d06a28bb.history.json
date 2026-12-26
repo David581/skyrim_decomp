@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/6431f86eec32ca387de2f5bddb70292b6445a0fb79512160c1599f75d06a28bb.json",
+  "versions": [
+    {
+      "sha256": "6431f86eec32ca387de2f5bddb70292b6445a0fb79512160c1599f75d06a28bb",
+      "base": null,
+      "added": [
+        "?Function3d17c0@TESQuest@@QEAAXPEAV?$BSTArray@PEAVTESQuestTarget@@@@PEBVObjectiveSet3d17c0@@_N@Z",
+        "?Function3d1900@TESQuest@@QEAAXPEAV?$BSScrapArray@PEAVTESQuestTarget@@@@PEBVObjectiveSet3d17c0@@_N@Z",
+        "??0BGSInstancedQuestObjective@@QEAA@PEAVBGSQuestObjective@@I@Z",
+        "?SizeOf64@CRC32Calculator@@SAXAEAI_K@Z",
+        "?Function3dd910@@YAXPEAVBGSQuestObjective@@PEAU?$TargetRequest3d17c0@V?$BSTArray@PEAVTESQuestTarget@@@@@@@Z",
+        "?Function3dd6b0@@YAXPEAVBGSQuestObjective@@PEAU?$TargetRequest3d17c0@V?$BSScrapArray@PEAVTESQuestTarget@@@@@@@Z"
+      ]
+    }
+  ]
+}

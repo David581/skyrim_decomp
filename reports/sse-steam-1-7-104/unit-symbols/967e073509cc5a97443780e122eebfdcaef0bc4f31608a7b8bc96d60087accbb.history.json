@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/967e073509cc5a97443780e122eebfdcaef0bc4f31608a7b8bc96d60087accbb.json",
+  "versions": [
+    {
+      "sha256": "967e073509cc5a97443780e122eebfdcaef0bc4f31608a7b8bc96d60087accbb",
+      "base": null,
+      "added": [
+        "?SetActive@Weather@papyrus@@SAXPEAXIPEAVTESWeather@@_N2@Z",
+        "?GetSingleton@Sky@@SAPEAV1@XZ",
+        "?SetWeather@Sky@@QEAAXPEAVTESWeather@@_N1@Z"
+      ]
+    }
+  ]
+}

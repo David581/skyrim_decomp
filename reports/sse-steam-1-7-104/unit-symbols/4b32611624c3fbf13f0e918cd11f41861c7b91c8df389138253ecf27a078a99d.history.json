@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/4b32611624c3fbf13f0e918cd11f41861c7b91c8df389138253ecf27a078a99d.json",
+  "versions": [
+    {
+      "sha256": "4b32611624c3fbf13f0e918cd11f41861c7b91c8df389138253ecf27a078a99d",
+      "base": null,
+      "added": [
+        "?GetNeighbor@BSNavmesh_11dfb00@@QEAA_NGHPEAPEAUNavmeshRef_11dfb00@@PEAG@Z",
+        "?g_navmeshSource_31ecc58@@3PEAUNavmeshSource_11dfb00@@EA"
+      ]
+    }
+  ]
+}

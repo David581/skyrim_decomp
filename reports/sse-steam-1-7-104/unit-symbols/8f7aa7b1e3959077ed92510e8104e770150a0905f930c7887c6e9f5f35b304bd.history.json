@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/8f7aa7b1e3959077ed92510e8104e770150a0905f930c7887c6e9f5f35b304bd.json",
+  "versions": [
+    {
+      "sha256": "8f7aa7b1e3959077ed92510e8104e770150a0905f930c7887c6e9f5f35b304bd",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function4c2410@@YA_NAEBUMeshArray_4c2410@@PEBXAEAUMeshPtr_4c2410@@AEAG@Z",
+        "?g_meshLock_4c2410@@3VReadWriteLock_4c2410@@A",
+        "?LockForRead@ReadWriteLock_4c2410@@QEAAXXZ",
+        "?FindIndex@MeshInfo_4c2410@@QEBAGPEBX@Z",
+        "?UnlockForRead@ReadWriteLock_4c2410@@QEAAXXZ",
+        "??1ReadLockGuard_4c2410@@QEAA@XZ"
+      ]
+    }
+  ]
+}

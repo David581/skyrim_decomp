@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/fe9ba575ea0bd85aff7cb5a1be511ed2c4023c8f8ae1194428d39e046f71d517.json",
+  "versions": [
+    {
+      "sha256": "fe9ba575ea0bd85aff7cb5a1be511ed2c4023c8f8ae1194428d39e046f71d517",
+      "base": null,
+      "added": [
+        "__real@358637bd",
+        "__real@3f800000",
+        "?SetPlane@NiHalfSpaceBV@@QEAAXAEBVNiPlane@@@Z"
+      ]
+    }
+  ]
+}

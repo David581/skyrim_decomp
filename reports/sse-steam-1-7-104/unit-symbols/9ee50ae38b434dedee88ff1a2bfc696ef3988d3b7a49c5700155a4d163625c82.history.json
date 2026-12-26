@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/9ee50ae38b434dedee88ff1a2bfc696ef3988d3b7a49c5700155a4d163625c82.json",
+  "versions": [
+    {
+      "sha256": "9ee50ae38b434dedee88ff1a2bfc696ef3988d3b7a49c5700155a4d163625c82",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?Create@NiSequence@@SAPEAVNiObject@@XZ",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??0NiObject@@QEAA@XZ",
+        "??_7NiSequence@@6B@",
+        "??_7?$NiTPrimitiveArray@PEAD@@6B@",
+        "??_7?$NiTObjectArray@V?$NiPointer@VNiTransformController@@@@@@6B@",
+        "?SetSize@?$NiTArray@PEAD@@QEAAXI@Z",
+        "?SetSize@?$NiTArray@V?$NiPointer@VNiTransformController@@@@@@QEAAXI@Z",
+        "??3@YAXPEAX_K@Z",
+        "??1NiObject@@UEAA@XZ",
+        "??1?$NiTPrimitiveArray@PEAD@@UEAA@XZ",
+        "??1?$NiTObjectArray@V?$NiPointer@VNiTransformController@@@@@@UEAA@XZ",
+        "??1?$NiPointer@VNiTextKeyExtraData@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

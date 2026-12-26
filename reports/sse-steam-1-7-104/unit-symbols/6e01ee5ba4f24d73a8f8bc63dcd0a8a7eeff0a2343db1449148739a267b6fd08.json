@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__real@3f800000": {
+      "rva": 28687912,
+      "size": null
+    },
+    "?UpdateFlags@MissileProjectile_7f5090@@QEAAXXZ": {
+      "rva": 8343696,
+      "size": 289
+    },
+    "?g_settings_31a5720@@3PEAUSettings_7f5090@@EA": {
+      "rva": 52057888,
+      "size": null
+    },
+    "?Function266500@ProjectileBase_7f5090@@QEAA_NXZ": {
+      "rva": 2516224,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__real@3f800000",
+        "rva": "0x1b5be28",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?UpdateFlags@MissileProjectile_7f5090@@QEAAXXZ",
+        "rva": "0x7f5090",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_settings_31a5720@@3PEAUSettings_7f5090@@EA",
+        "rva": "0x31a5720",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function266500@ProjectileBase_7f5090@@QEAA_NXZ",
+        "rva": "0x266500",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

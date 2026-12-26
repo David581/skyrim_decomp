@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/5f8b78074c4137fdfa6c14fcc0e7e9c85509445fa42bb8d22bc74d7c434958ce.json",
+  "versions": [
+    {
+      "sha256": "5f8b78074c4137fdfa6c14fcc0e7e9c85509445fa42bb8d22bc74d7c434958ce",
+      "base": null,
+      "added": [
+        "__imp_GetCurrentThreadId",
+        "__imp_Sleep",
+        "__CxxFrameHandler3",
+        "?DrawCollectedLodLandscapeGeometry@BSShaderAccumulator@@QEAAXXZ",
+        "?ClearBSShaders@@YAX_N@Z",
+        "?GetThreadRenderContextLock@BSGraphics@@YAPEAUBSSpinLock@@XZ",
+        "?MakeRenderPass@BSShader@@SAPEAUBSRenderPass@@PEAU1@PEAVBSShaderProperty@@PEAVBSGeometry@@IEPEAPEAX@Z",
+        "?SetupAndDrawPass@BSBatchRenderer@@SAXPEAUBSRenderPass@@I_NI@Z",
+        "?ClearRenderPass@BSRenderPass@@SAXPEAU1@@Z",
+        "??3@YAXPEAX_K@Z",
+        "??1RenderLockGuard@@QEAA@XZ"
+      ]
+    }
+  ]
+}

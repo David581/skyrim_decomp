@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?LoadModel@Stars_41aa00@@QEAAXPEBD@Z": {
+      "rva": 4303360,
+      "size": 165
+    },
+    "?g_unk_31e0dc8@@3UStarsModelHandle_41aa00@@A": {
+      "rva": 52301256,
+      "size": null
+    },
+    "?Release_20c650@StarsModelHandle_41aa00@@SAXPEAX@Z": {
+      "rva": 2147920,
+      "size": null
+    },
+    "?RequestModel_fc8e80@@YAXPEBDPEAUStarsModelHandle_41aa00@@PEBUModelArgs_25f240@@I@Z": {
+      "rva": 16551552,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?LoadModel@Stars_41aa00@@QEAAXPEBD@Z",
+        "rva": "0x41aa00",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_unk_31e0dc8@@3UStarsModelHandle_41aa00@@A",
+        "rva": "0x31e0dc8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Release_20c650@StarsModelHandle_41aa00@@SAXPEAX@Z",
+        "rva": "0x20c650",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?RequestModel_fc8e80@@YAXPEBDPEAUStarsModelHandle_41aa00@@PEBUModelArgs_25f240@@I@Z",
+        "rva": "0xfc8e80",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

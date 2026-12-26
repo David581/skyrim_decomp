@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?SaveBinary@PackedStripsData_1085b30@@QEAAXPEAUBinaryStream_1085b30@@@Z": {
+      "rva": 17324848,
+      "size": 398
+    },
+    "?kTriangleSizes_20d2218@@3PAIA": {
+      "rva": 34415128,
+      "size": null
+    },
+    "?kVectorSizes_20d2234@@3PAIA": {
+      "rva": 34415156,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?SaveBinary@PackedStripsData_1085b30@@QEAAXPEAUBinaryStream_1085b30@@@Z",
+        "rva": "0x1085b30",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kTriangleSizes_20d2218@@3PAIA",
+        "rva": "0x20d2218",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kVectorSizes_20d2234@@3PAIA",
+        "rva": "0x20d2234",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

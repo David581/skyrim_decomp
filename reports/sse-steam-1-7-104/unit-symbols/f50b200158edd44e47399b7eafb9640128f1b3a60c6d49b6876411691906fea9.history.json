@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/f50b200158edd44e47399b7eafb9640128f1b3a60c6d49b6876411691906fea9.json",
+  "versions": [
+    {
+      "sha256": "f50b200158edd44e47399b7eafb9640128f1b3a60c6d49b6876411691906fea9",
+      "base": null,
+      "added": [
+        "?Functione88ec0@@YAXPEAXAEBURectSource_e88ec0@@AEBUPoint_e88ec0@@AEBUExtents_e88ec0@@AEAUWidget_e88ec0@@@Z"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/38d17fb541e5a0ff61c28c50a25bf45a33132417a4d4fce80ac71001f424c5b6.json",
+  "versions": [
+    {
+      "sha256": "38d17fb541e5a0ff61c28c50a25bf45a33132417a4d4fce80ac71001f424c5b6",
+      "base": null,
+      "added": [
+        "?Load@?$StoredObjectLoader_79adb0@VStoredObject7acda0@@@@SA_NPEAVLoadStream@@AEAV?$BSTSmartPointer@VStoredObject7acda0@@@@@Z",
+        "_Init_thread_epoch",
+        "?$TSS0@?1??GetSingleton@?$CreatorRegistry@VStoredObject7acda0@@@@SAAEAV2@XZ@4HA",
+        "??0BSCRC32@@QEAA@I@Z",
+        "?registry@?1??GetSingleton@?$CreatorRegistry@VStoredObject7acda0@@@@SAAEAV2@XZ@4V2@A",
+        "??1StoredObject7acda0@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z",
+        "?Load@StoredObject7acda0@@QEAAXPEAVLoadStream@@@Z",
+        "_Init_thread_header",
+        "memset",
+        "?endOfChain@?$CreatorTable@VStoredObject7acda0@@@@2IA",
+        "??__Fregistry@?1??GetSingleton@?$CreatorRegistry@VStoredObject7acda0@@@@SAAEAV1@XZ@YAXXZ",
+        "atexit",
+        "_Init_thread_footer"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/6320178d46ef0a840c703902d8c7180858fddf3f06c5ea5daa8c5dd9ce45c0bb.json",
+  "versions": [
+    {
+      "sha256": "6320178d46ef0a840c703902d8c7180858fddf3f06c5ea5daa8c5dd9ce45c0bb",
+      "base": null,
+      "added": [
+        "?IsChild@Location@papyrus@@SA_NPEAVVM@@IPEAVBGSLocation@@1@Z",
+        "?kText199adf8@@3QBDB"
+      ]
+    }
+  ]
+}

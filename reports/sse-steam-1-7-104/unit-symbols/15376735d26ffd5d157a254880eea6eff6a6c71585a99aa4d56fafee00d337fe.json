@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?Functiond94ad0@RunArrayd94ad0@@QEAAX_J0AEBUFormatd94ad0@@@Z": {
+      "rva": 14240464,
+      "size": 307
+    },
+    "?Functiond91640@EntryArrayd911e0@GFxEditTextCharacter@@QEAA_J_J@Z": {
+      "rva": 14227008,
+      "size": null
+    },
+    "?Functiond9c710@RunArrayd94ad0@@QEAAXAEBURund94ad0@@@Z": {
+      "rva": 14272272,
+      "size": null
+    },
+    "?Release@GRefCountNTSImpl@@QEAAXXZ": {
+      "rva": 13578864,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?Functiond94ad0@RunArrayd94ad0@@QEAAX_J0AEBUFormatd94ad0@@@Z",
+        "rva": "0xd94ad0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Functiond91640@EntryArrayd911e0@GFxEditTextCharacter@@QEAA_J_J@Z",
+        "rva": "0xd91640",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Functiond9c710@RunArrayd94ad0@@QEAAXAEBURund94ad0@@@Z",
+        "rva": "0xd9c710",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Release@GRefCountNTSImpl@@QEAAXXZ",
+        "rva": "0xcf3270",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

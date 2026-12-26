@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/21807607bdcf9e60410cb34d2cc14bbb6ee566701d43122443cdf4a739608f7e.json",
+  "versions": [
+    {
+      "sha256": "21807607bdcf9e60410cb34d2cc14bbb6ee566701d43122443cdf4a739608f7e",
+      "base": null,
+      "added": [
+        "?Function97e820@@YAXPEAXH@Z",
+        "?g_useStatMode_97e820@@3EA",
+        "?g_player_97e820@@3PEAUPlayerState_97e820@@EA",
+        "?LookupStat_97e820@@YAPEAUStatEntry_97e820@@I@Z"
+      ]
+    }
+  ]
+}

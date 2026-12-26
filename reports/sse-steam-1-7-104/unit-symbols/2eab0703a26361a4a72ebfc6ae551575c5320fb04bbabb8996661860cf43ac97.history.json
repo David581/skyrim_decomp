@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/2eab0703a26361a4a72ebfc6ae551575c5320fb04bbabb8996661860cf43ac97.json",
+  "versions": [
+    {
+      "sha256": "2eab0703a26361a4a72ebfc6ae551575c5320fb04bbabb8996661860cf43ac97",
+      "base": null,
+      "added": [
+        "?SelectValue_c55610@@YAXHHPEBUTrack_c55610@@PEAUPose_c55610@@@Z"
+      ]
+    }
+  ]
+}

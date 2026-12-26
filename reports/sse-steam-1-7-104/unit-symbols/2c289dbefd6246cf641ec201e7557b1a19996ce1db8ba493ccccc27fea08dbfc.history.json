@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/2c289dbefd6246cf641ec201e7557b1a19996ce1db8ba493ccccc27fea08dbfc.json",
+  "versions": [
+    {
+      "sha256": "2c289dbefd6246cf641ec201e7557b1a19996ce1db8ba493ccccc27fea08dbfc",
+      "base": null,
+      "added": [
+        "?Function5542a0@IAnimationGraphManagerHolder@@QEAA_NPEBUUnkArg5542a0@@PEAPEAUUnkGraph5542a0@@@Z",
+        "??_C@_00CNPNBAHC@@",
+        "?Functionbcd240@UnkGraph5542a0@@QEAA_NPEBD_N@Z"
+      ]
+    }
+  ]
+}

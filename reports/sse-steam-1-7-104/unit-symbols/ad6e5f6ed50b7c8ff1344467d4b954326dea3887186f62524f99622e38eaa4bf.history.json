@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/ad6e5f6ed50b7c8ff1344467d4b954326dea3887186f62524f99622e38eaa4bf.json",
+  "versions": [
+    {
+      "sha256": "ad6e5f6ed50b7c8ff1344467d4b954326dea3887186f62524f99622e38eaa4bf",
+      "base": null,
+      "added": [
+        "__GSHandlerCheck_EH",
+        "__std_terminate",
+        "?Function146dc10@WebSocketJob146dc10@@QEAA?AVAsyncOperationProxy@@UFrameBytes146dc10@@@Z",
+        "__security_cookie",
+        "?EnterShared12ed490@@YAXPEAUCriticalSection@@@Z",
+        "??_7?$CopyableCallable@UFrameReply146dc10@@@?$FunctionImpl@UCopyable@attrib@detail@bnet_std@@$$A6AX$$QEAU?$CallbackParams@UEmptyReply1302780@bnet@@V?$InlineReplyText@$0CAA@@2@@bnet@@@Z@detail@bnet_std@@6B@",
+        "?Destroy@FrameReply146dc10@@SAXPEAVICopyableCallable@?$FunctionImpl@UCopyable@attrib@detail@bnet_std@@$$A6AX$$QEAU?$CallbackParams@UEmptyReply1302780@bnet@@V?$InlineReplyText@$0CAA@@2@@bnet@@@Z@detail@bnet_std@@@Z",
+        "??_7?$Callback@UEmptyReply1302780@bnet@@V?$InlineReplyText@$0CAA@@2@@bnet@@6B@",
+        "?Function146d930@WebSocketJob146dc10@@QEAA?AVAsyncOperationProxy@@AEBUFrameBytes146dc10@@W4FrameKind146dc10@@AEBQEAXAEBV?$Callback@UEmptyReply1302780@bnet@@V?$InlineReplyText@$0CAA@@2@@bnet@@@Z",
+        "?gGlobalAllocFn@@3P6APEAX_K@ZEA",
+        "?gGlobalFreeFn@@3P6AXPEAX@ZEA",
+        "?LeaveShared12ed4a0@@YAXPEAUCriticalSection@@@Z",
+        "__security_check_cookie",
+        "??1SectionLock146dc10@@QEAA@XZ",
+        "??1?$Callback@UEmptyReply1302780@bnet@@V?$InlineReplyText@$0CAA@@2@@bnet@@UEAA@XZ"
+      ]
+    }
+  ]
+}

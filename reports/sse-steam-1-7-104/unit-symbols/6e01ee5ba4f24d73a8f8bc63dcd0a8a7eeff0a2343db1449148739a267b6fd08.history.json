@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/6e01ee5ba4f24d73a8f8bc63dcd0a8a7eeff0a2343db1449148739a267b6fd08.json",
+  "versions": [
+    {
+      "sha256": "6e01ee5ba4f24d73a8f8bc63dcd0a8a7eeff0a2343db1449148739a267b6fd08",
+      "base": null,
+      "added": [
+        "__real@3f800000",
+        "?UpdateFlags@MissileProjectile_7f5090@@QEAAXXZ",
+        "?g_settings_31a5720@@3PEAUSettings_7f5090@@EA",
+        "?Function266500@ProjectileBase_7f5090@@QEAA_NXZ"
+      ]
+    }
+  ]
+}

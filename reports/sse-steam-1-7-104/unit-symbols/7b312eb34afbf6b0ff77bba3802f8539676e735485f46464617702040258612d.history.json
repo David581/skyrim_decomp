@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/7b312eb34afbf6b0ff77bba3802f8539676e735485f46464617702040258612d.json",
+  "versions": [
+    {
+      "sha256": "7b312eb34afbf6b0ff77bba3802f8539676e735485f46464617702040258612d",
+      "base": null,
+      "added": [
+        "__ImageBase",
+        "__CxxFrameHandler3",
+        "?Function593820@Owner593320@@QEAA_NV?$shared_ptr@UModRequestResponse@BNETRequester@@@std@@@Z",
+        "?Function585a50@ContentArray593320@@QEAAIAEBVBSUserContent@BSPlatform@@@Z",
+        "?Function587640@@YAXIAEBVContentArray593320@@I_N@Z",
+        "?Free@BSTArrayHeapAllocator@@QEAAXXZ",
+        "??1?$shared_ptr@UModRequestResponse@BNETRequester@@@std@@QEAA@XZ"
+      ]
+    }
+  ]
+}

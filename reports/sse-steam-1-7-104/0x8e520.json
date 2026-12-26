@@ -1,0 +1,241 @@
+{
+  "build": {
+    "added_flags": [
+      "/showIncludes"
+    ],
+    "claim": "Build facts are self-reported by each compile host (tools/verifier/unit_build.py build record). tools/check.py verifies only that they are present and consistent with the runs and the translation unit.",
+    "cleared_environment": [
+      "CL",
+      "EXTERNAL_INCLUDE",
+      "INCLUDE",
+      "LIB",
+      "LIBPATH",
+      "_CL_"
+    ],
+    "hosts": {
+      "mac-wine": {
+        "command_flags": [
+          "/nologo",
+          "/c",
+          "/O2",
+          "/MD",
+          "/GS-",
+          "/EHsc",
+          "/GR",
+          "/fp:fast",
+          "/Gy",
+          "/showIncludes"
+        ],
+        "object_sha256": "7a0864bc707083ef0eb00e919bb64e7e34f28f9a61487f0efb0029f52f96d878",
+        "opened_equals_closure": true,
+        "repository_files_opened": [
+          "reconstruction/bscore/AutoMemContext.h",
+          "reconstruction/skyrim_shared/forms/TESGlobal_340b80.h",
+          "reconstruction/skyrim_shared/quest/BGSStoryEventAutoRegister.h",
+          "reconstruction/skyrim_shared/quest/BGSStoryEventManager_36dc90.h",
+          "reconstruction/skyrim_shared/quest/PlayerActivateActorEvent_8e520.cpp",
+          "reconstruction/skyrim_shared/quest/PlayerActivateActorEvent_8e520.h",
+          "reconstruction/skyrim_shared/quest/TESQuest_3d0220.h",
+          "reconstruction/unmapped/support/BGSKillActorEvent_530140.h"
+        ]
+      }
+    }
+  },
+  "ci_confirmation": {
+    "base_sha": "d85af000575ebe5e3dfde8ae42a9fb78abb72426",
+    "build_id": "sse-steam-1-7-104",
+    "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
+    "conclusion": "success",
+    "event": "pull_request",
+    "first_host": {
+      "host_id": "mac-wine",
+      "loader": "wine",
+      "machine": "maintainer-mac",
+      "os": "macos"
+    },
+    "head_sha": "953404769f931eb01b8b74da1720ee76fcba93f6",
+    "host_id": "github-windows-native",
+    "job": "hash",
+    "kind": "pr-check-hash",
+    "layout_sha256": "39526db4fcbf34f60db9ba0dbed9b9a97b5deac68c9f4f266ce03eac1c1ba036",
+    "loader": "native",
+    "machine": "github-hosted-windows",
+    "map_status": "pass",
+    "normalized_sha256": "e24ec2e24caec5c3a3aba827bb719195b659ea485acea6488aaa23a49ee0330f",
+    "os": "windows",
+    "recipe_sha256": "82cadfcb4415b21c1f923d1c9f2f49e7a72cf49fbb5c4765d3fe6f78ad23c4a3",
+    "result": "hash-match",
+    "run_attempt": 1,
+    "run_id": 51760347059,
+    "rva": "0x8e520",
+    "schema": 2,
+    "source_sha256": "ad33f5adb2148b15a765120207d896aca5a1752b1c92d9f83d652f22b5e7a6c3",
+    "status": "pass",
+    "symbols": [
+      "??__ERegisterPlayerActivateActorEvent_8e520@@YAXXZ"
+    ],
+    "target": {
+      "extraction": "linked-reference-inference",
+      "layout_sha256": "39526db4fcbf34f60db9ba0dbed9b9a97b5deac68c9f4f266ce03eac1c1ba036",
+      "normalized_sha256": "e24ec2e24caec5c3a3aba827bb719195b659ea485acea6488aaa23a49ee0330f",
+      "rva": 582944,
+      "size": 330
+    },
+    "toolset": "MATCH",
+    "unit": "reconstruction/skyrim_shared/quest/PlayerActivateActorEvent_8e520.cpp",
+    "workflow": ".github/workflows/pr-check.yml"
+  },
+  "drafter_model": "claude-opus-5-6 and claude-sonnet-5-6",
+  "function_id": "sse-steam-1-7-104-0x8e520",
+  "match_record_schema": 3,
+  "notes": [
+    "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
+  ],
+  "recipe": {
+    "path": "reconstruction/recipes/o2-fpfast.json",
+    "sha256": "82cadfcb4415b21c1f923d1c9f2f49e7a72cf49fbb5c4765d3fe6f78ad23c4a3"
+  },
+  "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
+  "runs": [
+    {
+      "compared_on": "mac-wine",
+      "compiled_on": "mac-wine",
+      "report": {
+        "acceptance": "not-evaluated",
+        "candidate": {
+          "code_section_sha256": "a1a2f0cc00790461fe3bea7bc22b8cefa4ab7ecabd32278cee304e9b42b310db",
+          "code_sections": 4,
+          "object_sha256": "7a0864bc707083ef0eb00e919bb64e7e34f28f9a61487f0efb0029f52f96d878"
+        },
+        "comparator": {
+          "source_sha256": "cf7e68c444f92558792952b6032ed3f9aeb48a6264d881ef2946a025bd1ca643",
+          "version": "0.7.1-internal"
+        },
+        "contract_version": 3,
+        "coverage": {
+          "aliases_declared": [],
+          "code_bytes_by_reference": 96,
+          "code_bytes_exact": 234,
+          "code_bytes_total": 330,
+          "eh": {
+            "bytes": 132,
+            "handlers": {
+              "__CxxFrameHandler3": 1
+            },
+            "int_fields": 14,
+            "ref_fields": 14,
+            "structures": {
+              "funcinfo": 1,
+              "ip_to_state": 5,
+              "unwind_map_entry": 3
+            },
+            "type_names_compared": 0
+          },
+          "funclet_bytes_by_reference": 12,
+          "funclet_bytes_exact": 24,
+          "funclet_bytes_total": 36,
+          "funclet_end_evidence": {
+            "int3-padding": 3
+          },
+          "funclet_ranges": [
+            [
+              23560672,
+              12
+            ],
+            [
+              23560688,
+              12
+            ],
+            [
+              23560704,
+              12
+            ]
+          ],
+          "funclet_sections": 3,
+          "relocations_by_type": {
+            "REL32": 26,
+            "SECREL": 1
+          },
+          "self_rva_fields": 0,
+          "unwind": "covered",
+          "unwind_bytes_exact": 20,
+          "unwind_chained_entries": 0,
+          "unwind_entries": 1
+        },
+        "detail": "all contract v3 checks passed",
+        "function": {
+          "build_id": "sse-steam-1-7-104",
+          "internal_identity": {
+            "entry_offset": 0,
+            "identity_schema": 1,
+            "map_key": "local-orhe6hy5-gvqgndlt-dyzyzlaw-mduxkyfo-p4ltfgxg-s5yl2znm-72la",
+            "object_sha256": "7a0864bc707083ef0eb00e919bb64e7e34f28f9a61487f0efb0029f52f96d878",
+            "section_name": ".text$di",
+            "section_number": 16,
+            "source_digest_method": "tu-sha256-v1",
+            "source_path": "reconstruction/skyrim_shared/quest/PlayerActivateActorEvent_8e520.cpp",
+            "source_revision": "ad33f5adb2148b15a765120207d896aca5a1752b1c92d9f83d652f22b5e7a6c3",
+            "storage_class": 3,
+            "symbol_type": 32
+          },
+          "rva": 582944,
+          "size": 330,
+          "symbol": "??__ERegisterPlayerActivateActorEvent_8e520@@YAXXZ"
+        },
+        "reason": "all-checks-passed",
+        "recipe": {
+          "compiler_binary_sha256": "5d118b3d66dd574616ea5be3b74d20793a4f37a0fa067cf09c52388a8c492e7e",
+          "compiler_version": "19.16.27054 for x64 (toolset dir 14.16.27023, VS 2017 15.9.85 manifest)",
+          "flags": [
+            "/nologo",
+            "/c",
+            "/O2",
+            "/MD",
+            "/GS-",
+            "/EHsc",
+            "/GR",
+            "/fp:fast",
+            "/Gy"
+          ],
+          "recipe_sha256": "82cadfcb4415b21c1f923d1c9f2f49e7a72cf49fbb5c4765d3fe6f78ad23c4a3"
+        },
+        "report_schema": 2,
+        "result": "pass",
+        "source": {
+          "path": "reconstruction/skyrim_shared/quest/PlayerActivateActorEvent_8e520.cpp",
+          "source_revision": "ad33f5adb2148b15a765120207d896aca5a1752b1c92d9f83d652f22b5e7a6c3"
+        },
+        "symbol_map_sha256": "d567c3475b710370fdc13a274a05062b3605718ab502dbc0d4ac60686ae3bb1b",
+        "target": {
+          "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
+          "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
+        },
+        "task_id": "sse-steam-1-7-104-0x8e520"
+      }
+    }
+  ],
+  "source": {
+    "compiled": "reconstruction/skyrim_shared/quest/PlayerActivateActorEvent_8e520.cpp",
+    "digest": "ad33f5adb2148b15a765120207d896aca5a1752b1c92d9f83d652f22b5e7a6c3",
+    "digest_method": "tu-sha256-v2",
+    "translation_unit": [
+      "reconstruction/bscore/AutoMemContext.h",
+      "reconstruction/skyrim_shared/forms/TESGlobal_340b80.h",
+      "reconstruction/skyrim_shared/quest/BGSStoryEventAutoRegister.h",
+      "reconstruction/skyrim_shared/quest/BGSStoryEventManager_36dc90.h",
+      "reconstruction/skyrim_shared/quest/PlayerActivateActorEvent_8e520.cpp",
+      "reconstruction/skyrim_shared/quest/PlayerActivateActorEvent_8e520.h",
+      "reconstruction/skyrim_shared/quest/TESQuest_3d0220.h",
+      "reconstruction/unmapped/support/BGSKillActorEvent_530140.h"
+    ]
+  },
+  "submitter": "schmuck176",
+  "symbol_map": {
+    "path": "reports/sse-steam-1-7-104/unit-symbols/d567c3475b710370fdc13a274a05062b3605718ab502dbc0d4ac60686ae3bb1b.json",
+    "sha256": "d567c3475b710370fdc13a274a05062b3605718ab502dbc0d4ac60686ae3bb1b"
+  },
+  "toolchain_pin": {
+    "path": "tools/verifier/pinned.sha256",
+    "sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf"
+  }
+}

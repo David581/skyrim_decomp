@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__imp_Sleep": {
+      "rva": 24937544,
+      "size": null
+    },
+    "?Function1176eb0@Owner1176eb0@@QEAAXPEAUResourceEntry246c20@@@Z": {
+      "rva": 18312880,
+      "size": 581
+    },
+    "?Push@Obj1177120@@SAXPEAUQueue1177120@@PEAVNode1177120@@I@Z": {
+      "rva": 18313504,
+      "size": null
+    },
+    "?LoadEntry_1176d30@Owner1176eb0@@QEAAIPEAUResourceEntry246c20@@PEBDAEBUEntry1176010@@I@Z": {
+      "rva": 18312496,
+      "size": null
+    },
+    "?Function1176010@@YAXPEAUPool1176010@@PEAUEntry1176010@@@Z": {
+      "rva": 18309136,
+      "size": null
+    },
+    "Drop1176010": {
+      "rva": 15405312,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__imp_Sleep",
+        "rva": "0x17c8448",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function1176eb0@Owner1176eb0@@QEAAXPEAUResourceEntry246c20@@@Z",
+        "rva": "0x1176eb0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Push@Obj1177120@@SAXPEAUQueue1177120@@PEAVNode1177120@@I@Z",
+        "rva": "0x1177120",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?LoadEntry_1176d30@Owner1176eb0@@QEAAIPEAUResourceEntry246c20@@PEBDAEBUEntry1176010@@I@Z",
+        "rva": "0x1176d30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function1176010@@YAXPEAUPool1176010@@PEAUEntry1176010@@@Z",
+        "rva": "0x1176010",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "Drop1176010",
+        "rva": "0xeb1100",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

@@ -2,16 +2,19 @@
 // Source exposure: mixed (CrashLogger PDB names; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing.
 // TESObjectLAND, TESObjectLAND::AllocateLoadedData: CRASHLOGGER_PDB(59818@2026.10.24)
-// TESObjectLANDLoadTag, TESObjectLANDLoadReplace, TESObjectLANDLoadReplaced, TESObjectLANDLoadScope, TESObjectLANDLoadScope::TESObjectLANDLoadScope, TESObjectLANDLoadScope::~TESObjectLANDLoadScope, saved, TESObjectLANDLoadWorld, TESObjectLANDLoadCell, TESObjectLANDLoadData, TESObjectLANDLoadVector, TESObjectLANDLoadNew, TESObjectLANDLoadRelease, TESObjectLANDLoadCoordinates, TESObjectLANDLoadHeight, TESObjectLANDLoadDefaultHeight, unknown00, flags, unknown41, world, x, y, z, heights, weights, colors, normals, unknown4860, textures, unknown4970, cell, unknown38, loaded: GUESS(low)
+// TESObjectLANDLoadTag, TESObjectLANDLoadReplace, TESObjectLANDLoadReplaced, TESObjectLANDLoadScope, TESObjectLANDLoadScope::TESObjectLANDLoadScope, TESObjectLANDLoadScope::~TESObjectLANDLoadScope, saved, TESObjectLANDLoadWorld, TESObjectLANDLoadCell, TESObjectLANDLoadData, TESObjectLANDLoadVector, TESObjectLANDLoadNew, TESObjectLANDLoadRelease, TESObjectLANDLoadCoordinates, TESObjectLANDLoadHeight, TESObjectLANDLoadDefaultHeight, unknown00, flags, unknown41, world, x, y, z, heights, weights, colors, normals, unknown4860, textures, unknown4970, cell, unknown38, loaded, scope, height, quadrant, vertex: GUESS(low)
 #pragma once
 
 extern __declspec(thread) unsigned TESObjectLANDLoadTag;
 extern __declspec(thread) bool TESObjectLANDLoadReplace;
 extern __declspec(thread) bool TESObjectLANDLoadReplaced;
 
+// Tags allocations for the duration of the load.
 struct TESObjectLANDLoadScope
 {
+    // Saves the tag and sets the new one.
     inline TESObjectLANDLoadScope() : saved(TESObjectLANDLoadTag) { TESObjectLANDLoadTag = 108; }
+    // Restores the saved tag.
     inline ~TESObjectLANDLoadScope() { TESObjectLANDLoadTag = saved; }
 
     unsigned saved;

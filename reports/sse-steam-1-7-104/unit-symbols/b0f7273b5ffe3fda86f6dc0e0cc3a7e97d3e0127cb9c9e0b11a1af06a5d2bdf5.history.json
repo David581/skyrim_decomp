@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/b0f7273b5ffe3fda86f6dc0e0cc3a7e97d3e0127cb9c9e0b11a1af06a5d2bdf5.json",
+  "versions": [
+    {
+      "sha256": "b0f7273b5ffe3fda86f6dc0e0cc3a7e97d3e0127cb9c9e0b11a1af06a5d2bdf5",
+      "base": null,
+      "added": [
+        "?SetProto@GASObject_cf8630@@QEAAXPEAUGASStringContext_cf8630@@PEAUGCObject_cf8630@@@Z",
+        "??1GASValue_cf8630@@QEAA@XZ",
+        "?Release_cf6c80@GCObject_cf8630@@QEAAXXZ"
+      ]
+    }
+  ]
+}

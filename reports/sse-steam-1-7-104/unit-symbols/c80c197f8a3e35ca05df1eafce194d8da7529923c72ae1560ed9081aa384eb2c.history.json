@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/c80c197f8a3e35ca05df1eafce194d8da7529923c72ae1560ed9081aa384eb2c.json",
+  "versions": [
+    {
+      "sha256": "c80c197f8a3e35ca05df1eafce194d8da7529923c72ae1560ed9081aa384eb2c",
+      "base": null,
+      "added": [
+        "?SetUp@TESCustomPackageData_49f640@@QEAAXPEAUPackageRef_49f640@@AEBVPackageTargetItem_49f640@@@Z",
+        "?g_targetItemType_31e91d8@@3VPackageItemType_49f640@@A",
+        "?Create_4508f0@PackageItemType_49f640@@QEAAPEAVPackageItem_49f640@@XZ",
+        "?Reset_4a5bd0@PackageTarget_49f640@@QEAAXH@Z",
+        "?GetHandle_2f60c0@PackageRef_49f640@@QEAA?AURefHandle_49f640@@XZ",
+        "?SetHandle_4a5c90@PackageTarget_49f640@@QEAAXAEBURefHandle_49f640@@@Z",
+        "?g_flagItemType_31e91a0@@3VPackageItemType_49f640@@A",
+        "?Clear_44c300@PackageItemList_49f640@@QEAAXXZ",
+        "?Add_44bf20@PackageItemList_49f640@@QEAAXPEAVPackageItem_49f640@@E@Z"
+      ]
+    }
+  ]
+}

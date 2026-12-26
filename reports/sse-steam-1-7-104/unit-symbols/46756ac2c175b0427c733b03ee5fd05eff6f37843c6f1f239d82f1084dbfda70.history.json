@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/46756ac2c175b0427c733b03ee5fd05eff6f37843c6f1f239d82f1084dbfda70.json",
+  "versions": [
+    {
+      "sha256": "46756ac2c175b0427c733b03ee5fd05eff6f37843c6f1f239d82f1084dbfda70",
+      "base": null,
+      "added": [
+        "?Function623930@BGSSaveLoadManager@@QEAAXPEAV?$BSTArray@PEAVBGSSaveLoadFileEntry@@@@@Z",
+        "??1BGSSaveLoadFileEntry@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z",
+        "?Free@BSTArrayHeapAllocator@@QEAAXXZ"
+      ]
+    }
+  ]
+}

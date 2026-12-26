@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/fbea9548e376be27aa63c8bf518a020814089c25cb4de7d26fdc86544d33421b.json",
+  "versions": [
+    {
+      "sha256": "fbea9548e376be27aa63c8bf518a020814089c25cb4de7d26fdc86544d33421b",
+      "base": null,
+      "added": [
+        "?Functionfe3870@Ownerfe3870@@QEAAXIPEAVStreamfe3870@@I_N@Z",
+        "?Write@BSIOStreamTraits@@QEAA_KPEBXI@Z"
+      ]
+    }
+  ]
+}

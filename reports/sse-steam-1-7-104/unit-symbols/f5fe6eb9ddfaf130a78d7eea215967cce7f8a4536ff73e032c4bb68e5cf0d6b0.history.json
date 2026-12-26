@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/f5fe6eb9ddfaf130a78d7eea215967cce7f8a4536ff73e032c4bb68e5cf0d6b0.json",
+  "versions": [
+    {
+      "sha256": "f5fe6eb9ddfaf130a78d7eea215967cce7f8a4536ff73e032c4bb68e5cf0d6b0",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?CompileAndRun_Impl@Script@@QEAAXPEAVScriptCompiler@@W4COMPILER_NAME@@PEAVTESObjectREFR@@@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?Script_tls_0x600@@3_NA",
+        "?Compile@ScriptCompiler@@QEAA_NPEAVScript@@PEAVTESObjectREFR@@W4COMPILER_NAME@@_N@Z",
+        "?Run@Script@@QEAAXPEAVTESObjectREFR@@PEAVScriptLocals@@PEAX_N@Z",
+        "??1AutoMemContext@@QEAA@XZ"
+      ]
+    }
+  ]
+}

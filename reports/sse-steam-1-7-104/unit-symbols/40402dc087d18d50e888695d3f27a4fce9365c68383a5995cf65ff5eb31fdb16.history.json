@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/40402dc087d18d50e888695d3f27a4fce9365c68383a5995cf65ff5eb31fdb16.json",
+  "versions": [
+    {
+      "sha256": "40402dc087d18d50e888695d3f27a4fce9365c68383a5995cf65ff5eb31fdb16",
+      "base": null,
+      "added": [
+        "?LoadGame@DialoguePackage@@QEAAXPEAVBGSLoadGameBuffer@@@Z",
+        "?LoadGame@TESPackage@@QEAAXPEAVBGSLoadGameBuffer@@@Z",
+        "?Function442b40@@YA_NPEAVBGSLoadGameBuffer@@PEAI@Z",
+        "?ReadFormID@BGSLoadGameBuffer@@QEAA_NAEAI@Z",
+        "?LookupByID@TESForm@@SAPEAV1@I@Z",
+        "??_R0?AVTESObjectREFR@@@8",
+        "??_R0?AVTESForm@@@8",
+        "__RTDynamicCast",
+        "?kNullHandle@@3IA",
+        "?CreateRefHandle7b9070@@YAXPEAURefHandle7b9070@@PEAVTESObjectREFR@@@Z",
+        "?LoadDataEndian@BGSLoadGameBuffer@@QEAAXPEAXII@Z"
+      ]
+    }
+  ]
+}

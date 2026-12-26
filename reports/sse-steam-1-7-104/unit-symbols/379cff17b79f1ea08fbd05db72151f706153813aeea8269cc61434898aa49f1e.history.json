@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/379cff17b79f1ea08fbd05db72151f706153813aeea8269cc61434898aa49f1e.json",
+  "versions": [
+    {
+      "sha256": "379cff17b79f1ea08fbd05db72151f706153813aeea8269cc61434898aa49f1e",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "??4InlineText1328600@@QEAAAEAV0@$$QEAV0@@Z",
+        "?g_allocator3356368@@3UAllocator3356368@@A",
+        "?text1acd350@InlineTextShared@@2QBDB",
+        "?Wrap1300da0@GuardedLogEmitters2@@SAXPEAX_NPEBD@Z",
+        "?Copy@CheckedCopy132aeb0@@SAHPEAX_KPEBX1@Z",
+        "?Reserve1268070@InlineTextShared@@SAXPEAX_K0@Z",
+        "gLogChannel_20d5024",
+        "?Function128c360@@YA_NHH@Z",
+        "?Function128c380@@YA_NXZ",
+        "?Function128c340@Owner128c340@@SAIH@Z",
+        "Text_1acd328",
+        "Text_1acd380",
+        "?Function12586a0@Obj12586a0@@SAXIPEBDZZ",
+        "?Function128c1a0@@YA_NHH@Z",
+        "?Function12586e0@Obj12586e0@@SAXIPEBDZZ"
+      ]
+    }
+  ]
+}

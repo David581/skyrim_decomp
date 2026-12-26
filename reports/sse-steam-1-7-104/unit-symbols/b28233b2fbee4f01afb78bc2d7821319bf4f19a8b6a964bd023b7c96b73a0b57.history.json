@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/b28233b2fbee4f01afb78bc2d7821319bf4f19a8b6a964bd023b7c96b73a0b57.json",
+  "versions": [
+    {
+      "sha256": "b28233b2fbee4f01afb78bc2d7821319bf4f19a8b6a964bd023b7c96b73a0b57",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "??1Journal_QuestsTab@@UEAA@XZ",
+        "??_7Journal_QuestsTab@@6B@",
+        "?CleanupQuests@Journal_QuestsTab@@QEAAXXZ",
+        "?ObjectRelease@GFxObjectInterface@@QEAAXPEAVGFxValue@@PEAX@Z",
+        "??_7JournalTabBase@@6B@",
+        "??_7JournalRefCountBase@@6B@",
+        "??1JournalRefCountCore@@UEAA@XZ"
+      ]
+    }
+  ]
+}

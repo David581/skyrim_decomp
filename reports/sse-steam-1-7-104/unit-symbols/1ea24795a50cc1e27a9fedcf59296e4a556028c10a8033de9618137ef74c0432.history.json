@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/1ea24795a50cc1e27a9fedcf59296e4a556028c10a8033de9618137ef74c0432.json",
+  "versions": [
+    {
+      "sha256": "1ea24795a50cc1e27a9fedcf59296e4a556028c10a8033de9618137ef74c0432",
+      "base": null,
+      "added": [
+        "??0hkbRealVariableSequencedData@@QEAA@AEBV0@@Z",
+        "??_7hkbRealVariableSequencedData@@6B@",
+        "?s_alloc@hkContainerHeapAllocator@@2UAllocator@1@A",
+        "?_reserve@hkArrayUtil@@SAXAEAVhkMemoryAllocator@@PEAXHH@Z"
+      ]
+    }
+  ]
+}

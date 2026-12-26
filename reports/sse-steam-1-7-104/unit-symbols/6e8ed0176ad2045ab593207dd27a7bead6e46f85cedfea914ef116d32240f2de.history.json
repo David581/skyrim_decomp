@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/6e8ed0176ad2045ab593207dd27a7bead6e46f85cedfea914ef116d32240f2de.json",
+  "versions": [
+    {
+      "sha256": "6e8ed0176ad2045ab593207dd27a7bead6e46f85cedfea914ef116d32240f2de",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?Slot5@MovementControllerNPC_7967d0@@UEAAXXZ",
+        "?g_threadMarker_tls_0x768@@3IA",
+        "?g_idle_3242350@@3PEAUIdle_7967d0@@EA",
+        "?PlayIdle_1214580@MovementControllerNPC_7967d0@@QEAA_NPEAUIdle_7967d0@@@Z",
+        "?g_idle_3242348@@3PEAUIdle_7967d0@@EA",
+        "?g_idle_3242358@@3PEAUIdle_7967d0@@EA",
+        "??1MarkerGuard_7967d0@@QEAA@XZ"
+      ]
+    }
+  ]
+}

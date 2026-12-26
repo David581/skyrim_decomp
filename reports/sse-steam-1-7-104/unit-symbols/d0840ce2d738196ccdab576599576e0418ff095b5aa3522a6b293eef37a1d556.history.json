@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/d0840ce2d738196ccdab576599576e0418ff095b5aa3522a6b293eef37a1d556.json",
+  "versions": [
+    {
+      "sha256": "d0840ce2d738196ccdab576599576e0418ff095b5aa3522a6b293eef37a1d556",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?Refresh@NavMesh_4b9990@@QEAA_NXZ",
+        "?g_unk_369ac98@@3IA",
+        "?g_unk_369a810@@3UHeap_4b9990@@A",
+        "?EnsureInit@Heap_4b9990@@QEAAXPEAI@Z",
+        "?Allocate@Heap_4b9990@@QEAAPEAX_KI_N@Z",
+        "??0LinkSet_4b9990@@QEAA@XZ",
+        "?Update_4c2bd0@LinkSet_4b9990@@QEAAXPEAUNavMesh_4b9990@@@Z",
+        "?Build_4c3350@LinkSet_4b9990@@QEAAXPEAUNavMesh_4b9990@@@Z",
+        "?g_unk_32303b8@@3PEAXEA",
+        "?GetRegistry_1a9290@@YAPEAURegistry_4b9990@@PEAX@Z",
+        "?Add_4c5630@Registry_4b9990@@QEAAXPEAULinkSet_4b9990@@@Z",
+        "??3@YAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

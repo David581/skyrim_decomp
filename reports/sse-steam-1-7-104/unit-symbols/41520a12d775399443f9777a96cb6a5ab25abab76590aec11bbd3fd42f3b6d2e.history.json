@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/41520a12d775399443f9777a96cb6a5ab25abab76590aec11bbd3fd42f3b6d2e.json",
+  "versions": [
+    {
+      "sha256": "41520a12d775399443f9777a96cb6a5ab25abab76590aec11bbd3fd42f3b6d2e",
+      "base": null,
+      "added": [
+        "?ConvertBundlePreviewBundleItem_1454310@@YAXPEAXPEAVBundlePreviewBundleItem_1454310@@PEAUJsonFieldExtractors1JsonErrorState@@PEAUJsonFieldExtractors1JsonErrorBuf@@@Z",
+        "Text_1b1a3f8",
+        "Text_1b1a350",
+        "?ReadBool_1447b10@@YA_NPEAUJsonFieldExtractors1JsonReader@@PEBDPEA_N_N3@Z",
+        "Text_1b0fb60",
+        "?ReadUnsigned_1448b90@@YA_NPEAUJsonFieldExtractors1JsonReader@@PEBDPEA_K_N3@Z",
+        "Text_1afa898",
+        "?Wrap14066f0@JsonFieldExtractors1@@SA_NPEAUJsonFieldExtractors1JsonReader@@PEBDPEAX_N3@Z",
+        "?ConvertBundlePreviewPrice_14546b0@@YAXPEAXPEAVBundlePreviewPrice_14546b0@@PEAUJsonFieldExtractors1JsonErrorState@@PEAUJsonFieldExtractors1JsonErrorBuf@@@Z",
+        "Text_1b1a358",
+        "?ReadPrice_144e550@@YA_NPEAUJsonFieldExtractors1JsonReader@@PEBDP6AXPEAXPEAVBundlePreviewPrice_14546b0@@PEAUJsonFieldExtractors1JsonErrorState@@PEAUJsonFieldExtractors1JsonErrorBuf@@@Z3@Z",
+        "Text_1b1a370",
+        "?ConvertBundlePreviewBundleItemFulfillment_14544c0@@YAXPEAXPEAVBundlePreviewBundleItemFulfillment_14544c0@@PEAUJsonFieldExtractors1JsonErrorState@@PEAUJsonFieldExtractors1JsonErrorBuf@@@Z",
+        "Text_1b1a418",
+        "?ReadFulfillments_144d3d0@@YA_NPEAUJsonFieldExtractors1JsonReader@@PEBDP6AXPEAXPEAVBundlePreviewBundleItemFulfillment_14544c0@@PEAUJsonFieldExtractors1JsonErrorState@@PEAUJsonFieldExtractors1JsonErrorBuf@@@ZPEAV?$InlineList@VBundlePreviewBundleItemFulfillment_14544c0@@$07@@_N8@Z",
+        "Text_1b1a430"
+      ]
+    }
+  ]
+}

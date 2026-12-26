@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/412382ee31c8140874d47c11668d6c3485cdab9c763334e51bcd502663ac9ebc.json",
+  "versions": [
+    {
+      "sha256": "412382ee31c8140874d47c11668d6c3485cdab9c763334e51bcd502663ac9ebc",
+      "base": null,
+      "added": [
+        "??0GASMovieClipProto@@QEAA@PEAVGASStringContext@@PEAVGASObject@@AEBUFunctionRef@@@Z",
+        "??0GASObject@@QEAA@PEAVGASStringContext@@@Z",
+        "??_7GASMovieClipObject@@6BCollectedBase@@@",
+        "??_7GASMovieClipObject@@6BGASObjectInterface@@@",
+        "?Set__proto__@GASMovieClipObject@@UEAAXPEAVGASStringContext@@PEAVGASObject@@@Z",
+        "??_7?$ScriptPrototype@VGASMovieClipObject@@@@6BCollectedBase@@@",
+        "??_7?$ScriptPrototype@VGASMovieClipObject@@@@6BGASObjectInterface@@@",
+        "??_7?$ScriptPrototype@VGASMovieClipObject@@@@6B@",
+        "?Attachd13210@GASPrototypeBase@@QEAAXPEAVGASObject@@PEAVGASStringContext@@AEBUFunctionRef@@@Z",
+        "??_7GASMovieClipProto@@6BCollectedBase@@@",
+        "?g_functions1a2b450@@3QBUNameFunction@@B",
+        "??_7GASMovieClipProto@@6BGASObjectInterface@@@",
+        "??_7GASMovieClipProto@@6B@",
+        "?AddFunctionsd13360@GASPrototypeBase@@QEAAXPEAVGASObject@@PEAVGASStringContext@@PEBUNameFunction@@AEBUMemberFlags@@@Z",
+        "?Functiond66250@GASMovieClipObject@@QEAAXPEAVGASStringContext@@AEBUGASString@@AEBVGASValue@@@Z",
+        "?SetMember0A@GASObject@@UEAA_NPEAVGASStringContext@@AEBUGASString@@AEBVGASValue@@AEBUMemberFlags@@@Z",
+        "??1GASValue@@QEAA@XZ",
+        "?g_string1842800@@3QBDB",
+        "?StringBased09b20@GASStringManager@@QEAAPEAUGASStringNode@@PEBD_KI@Z",
+        "?ReleaseNode@GASStringNode@@QEAAXXZ",
+        "?g_text1a29820@@3QBDB",
+        "?g_text1a297c8@@3QBDB",
+        "?g_text1a29798@@3QBDB",
+        "?g_text1a29810@@3QBDB"
+      ]
+    }
+  ]
+}

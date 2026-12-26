@@ -1,0 +1,251 @@
+{
+  "build": {
+    "added_flags": [
+      "/showIncludes"
+    ],
+    "claim": "Build facts are self-reported by each compile host (tools/verifier/unit_build.py build record). tools/check.py verifies only that they are present and consistent with the runs and the translation unit.",
+    "cleared_environment": [
+      "CL",
+      "EXTERNAL_INCLUDE",
+      "INCLUDE",
+      "LIB",
+      "LIBPATH",
+      "_CL_"
+    ],
+    "hosts": {
+      "local-native": {
+        "command_flags": [
+          "/nologo",
+          "/c",
+          "/O2",
+          "/MD",
+          "/GS-",
+          "/EHsc",
+          "/GR",
+          "/fp:precise",
+          "/Gy",
+          "/showIncludes"
+        ],
+        "object_sha256": "da414120ba6cb2a94a180c26fe9de00f68ba8375eedd910cd1b5e5a7f26cf24a",
+        "opened_equals_closure": true,
+        "repository_files_opened": [
+          "reconstruction/bscore/MemoryManager.h",
+          "reconstruction/generated/crashlogger_pdb/types/BSTArray_RE__CombatBehaviorThread_9313f61b.h",
+          "reconstruction/generated/crashlogger_pdb/types/BSTScatterTableHeapAllocator_24_8_48f7e594.h",
+          "reconstruction/generated/crashlogger_pdb/types/BSTScatterTableStandardParent.h",
+          "reconstruction/generated/crashlogger_pdb/types/BSTScatterTable_RE__BSCRC32_RE__detail__BSFixedString_char_std__equal_to_RE__detail__BS_a40baccc.h",
+          "reconstruction/generated/crashlogger_pdb/types/CombatBehaviorController.h",
+          "reconstruction/skyrim/ai/combat/CombatActorRef.h",
+          "reconstruction/skyrim/ai/combat/CombatBehaviorContextShout_8d0c40.cpp",
+          "reconstruction/skyrim/ai/combat/CombatBehaviorContextShout_8d0c40.h",
+          "reconstruction/skyrim/ai/combat/CombatBehaviorThread.h",
+          "reconstruction/skyrim/ai/combat/CombatProjectileAimController_80c230.h",
+          "reconstruction/skyrim_shared/dialogue/TESShout_387e20.h"
+        ]
+      }
+    }
+  },
+  "ci_confirmation": {
+    "base_sha": "a6cc50fc263ebb1c8a2ab71e2f2388fa1d7d16ba",
+    "build_id": "sse-steam-1-7-104",
+    "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
+    "conclusion": "success",
+    "event": "pull_request",
+    "first_host": {
+      "host_id": "local-native",
+      "loader": "native",
+      "machine": "operator-workstation",
+      "os": "windows"
+    },
+    "head_sha": "39b744d82a975336c5e73509ceeccd689d0857a8",
+    "host_id": "github-windows-native",
+    "job": "hash",
+    "kind": "pr-check-hash",
+    "layout_sha256": "968777d10eb41f675eca160c39913e2026993cb0c6e4b997d6646f7114a09b29",
+    "loader": "native",
+    "machine": "github-hosted-windows",
+    "map_status": "pass",
+    "normalized_sha256": "0f518ba0f2e084ba3ed7639180e5822f110e4eecc45879b2fcf8cdb62c76cd1d",
+    "os": "windows",
+    "recipe_sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838",
+    "result": "hash-match",
+    "run_attempt": 1,
+    "run_id": 51876253529,
+    "rva": "0x8d0c40",
+    "schema": 2,
+    "source_sha256": "73ff7e9dd69074110e29b24a0c2f74f54d4b0c0bf8412e44bfc18c4b82d436dc",
+    "status": "pass",
+    "symbols": [
+      "?Function8d0c40@CombatBehaviorContextShout@@QEAA_NXZ"
+    ],
+    "target": {
+      "extraction": "linked-reference-inference",
+      "layout_sha256": "968777d10eb41f675eca160c39913e2026993cb0c6e4b997d6646f7114a09b29",
+      "normalized_sha256": "0f518ba0f2e084ba3ed7639180e5822f110e4eecc45879b2fcf8cdb62c76cd1d",
+      "rva": 9243712,
+      "size": 395
+    },
+    "toolset": "MATCH",
+    "unit": "reconstruction/skyrim/ai/combat/CombatBehaviorContextShout_8d0c40.cpp",
+    "workflow": ".github/workflows/pr-check.yml"
+  },
+  "drafter_model": "claude-opus-5-6",
+  "function_id": "sse-steam-1-7-104-0x8d0c40",
+  "match_record_schema": 2,
+  "notes": [
+    "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
+  ],
+  "recipe": {
+    "path": "reconstruction/recipes/msvc-19.16.27054-o2.json",
+    "sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838"
+  },
+  "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
+  "runs": [
+    {
+      "compared_on": "local-native",
+      "compiled_on": "local-native",
+      "report": {
+        "acceptance": "not-evaluated",
+        "candidate": {
+          "code_section_sha256": "7d7f75161aff661d3478c28c62bac21e2024631942a1c757ff9f835bc7408ec5",
+          "code_sections": 5,
+          "object_sha256": "da414120ba6cb2a94a180c26fe9de00f68ba8375eedd910cd1b5e5a7f26cf24a"
+        },
+        "comparator": {
+          "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
+          "version": "0.6.1-runtime"
+        },
+        "contract_version": 2,
+        "coverage": {
+          "aliases_declared": [],
+          "code_bytes_by_reference": 32,
+          "code_bytes_exact": 363,
+          "code_bytes_total": 395,
+          "eh": {
+            "bytes": 176,
+            "handlers": {
+              "__CxxFrameHandler3": 1
+            },
+            "int_fields": 19,
+            "ref_fields": 19,
+            "structures": {
+              "funcinfo": 1,
+              "ip_to_state": 7,
+              "unwind_map_entry": 6
+            },
+            "type_names_compared": 0
+          },
+          "funclet_bytes_by_reference": 16,
+          "funclet_bytes_exact": 32,
+          "funclet_bytes_total": 48,
+          "funclet_end_evidence": {
+            "compared-code": 3,
+            "funclet-entry": 1
+          },
+          "funclet_ranges": [
+            [
+              23813332,
+              12
+            ],
+            [
+              23813344,
+              12
+            ],
+            [
+              23813356,
+              12
+            ],
+            [
+              23813368,
+              12
+            ]
+          ],
+          "funclet_sections": 4,
+          "relocations_by_type": {
+            "REL32": 11,
+            "SECREL": 1
+          },
+          "runtime_actions": [
+            {
+              "iat_rva": 24939104,
+              "import": "__std_terminate",
+              "module": "vcruntime140.dll",
+              "rva": 22714318,
+              "size": 6,
+              "symbol": "__std_terminate"
+            }
+          ],
+          "self_rva_fields": 0,
+          "unwind": "covered",
+          "unwind_bytes_exact": 24,
+          "unwind_chained_entries": 0,
+          "unwind_entries": 1
+        },
+        "detail": "all contract v2 checks passed",
+        "function": {
+          "build_id": "sse-steam-1-7-104",
+          "rva": 9243712,
+          "size": 395,
+          "symbol": "?Function8d0c40@CombatBehaviorContextShout@@QEAA_NXZ"
+        },
+        "reason": "all-checks-passed",
+        "recipe": {
+          "compiler_binary_sha256": "5d118b3d66dd574616ea5be3b74d20793a4f37a0fa067cf09c52388a8c492e7e",
+          "compiler_version": "19.16.27054 for x64 (toolset dir 14.16.27023, VS 2017 15.9.85 manifest)",
+          "flags": [
+            "/nologo",
+            "/c",
+            "/O2",
+            "/MD",
+            "/GS-",
+            "/EHsc",
+            "/GR",
+            "/fp:precise",
+            "/Gy"
+          ],
+          "recipe_sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838"
+        },
+        "report_schema": 1,
+        "result": "pass",
+        "source": {
+          "path": "reconstruction/skyrim/ai/combat/CombatBehaviorContextShout_8d0c40.cpp",
+          "source_revision": "73ff7e9dd69074110e29b24a0c2f74f54d4b0c0bf8412e44bfc18c4b82d436dc"
+        },
+        "symbol_map_sha256": "5762e331cdac4af35554008f100434b4cf689ff7e74ff7dd75db462ce880bd33",
+        "target": {
+          "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
+          "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
+        },
+        "task_id": "sse-steam-1-7-104-0x8d0c40"
+      }
+    }
+  ],
+  "source": {
+    "compiled": "reconstruction/skyrim/ai/combat/CombatBehaviorContextShout_8d0c40.cpp",
+    "digest": "73ff7e9dd69074110e29b24a0c2f74f54d4b0c0bf8412e44bfc18c4b82d436dc",
+    "digest_method": "tu-sha256-v2",
+    "translation_unit": [
+      "reconstruction/bscore/MemoryManager.h",
+      "reconstruction/generated/crashlogger_pdb/types/BSTArray_RE__CombatBehaviorThread_9313f61b.h",
+      "reconstruction/generated/crashlogger_pdb/types/BSTScatterTableHeapAllocator_24_8_48f7e594.h",
+      "reconstruction/generated/crashlogger_pdb/types/BSTScatterTableStandardParent.h",
+      "reconstruction/generated/crashlogger_pdb/types/BSTScatterTable_RE__BSCRC32_RE__detail__BSFixedString_char_std__equal_to_RE__detail__BS_a40baccc.h",
+      "reconstruction/generated/crashlogger_pdb/types/CombatBehaviorController.h",
+      "reconstruction/skyrim/ai/combat/CombatActorRef.h",
+      "reconstruction/skyrim/ai/combat/CombatBehaviorContextShout_8d0c40.cpp",
+      "reconstruction/skyrim/ai/combat/CombatBehaviorContextShout_8d0c40.h",
+      "reconstruction/skyrim/ai/combat/CombatBehaviorThread.h",
+      "reconstruction/skyrim/ai/combat/CombatProjectileAimController_80c230.h",
+      "reconstruction/skyrim_shared/dialogue/TESShout_387e20.h"
+    ]
+  },
+  "submitter": "computergiraffics",
+  "symbol_map": {
+    "path": "reports/sse-steam-1-7-104/unit-symbols/5762e331cdac4af35554008f100434b4cf689ff7e74ff7dd75db462ce880bd33.json",
+    "sha256": "5762e331cdac4af35554008f100434b4cf689ff7e74ff7dd75db462ce880bd33"
+  },
+  "toolchain_pin": {
+    "path": "tools/verifier/pinned.sha256",
+    "sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf"
+  }
+}

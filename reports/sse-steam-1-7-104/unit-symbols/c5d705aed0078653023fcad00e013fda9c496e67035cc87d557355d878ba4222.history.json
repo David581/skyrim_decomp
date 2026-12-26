@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/c5d705aed0078653023fcad00e013fda9c496e67035cc87d557355d878ba4222.json",
+  "versions": [
+    {
+      "sha256": "c5d705aed0078653023fcad00e013fda9c496e67035cc87d557355d878ba4222",
+      "base": null,
+      "added": [
+        "__GSHandlerCheck_EH",
+        "__std_terminate",
+        "?AssignWide@NarrowText146c3c0@@QEAAXPEB_W_K@Z",
+        "__security_cookie",
+        "?Append@WideSource146c3c0@@QEAAXPEB_W_K@Z",
+        "?Function128f120@@YA_KPEAX_KPEBD1@Z",
+        "gLogChannel_20d5024",
+        "?Function128c360@@YA_NHH@Z",
+        "?Function128c380@@YA_NXZ",
+        "?Function128c340@Owner128c340@@SAIH@Z",
+        "?g_format1b0d4b0@@3QBDB",
+        "?Function12586a0@Obj12586a0@@SAXIPEBDZZ",
+        "?Function128c1a0@@YA_NHH@Z",
+        "?Function12586e0@Obj12586e0@@SAXIPEBDZZ",
+        "?gGlobalAllocFn@@3P6APEAX_K@ZEA",
+        "?gGlobalFreeFn@@3P6AXPEAX@ZEA",
+        "?Reserve1268070@InlineTextShared@@SAXPEAX_K0@Z",
+        "?Copy@CheckedCopy146e6c0@@SAHPEAX_KPEBX1@Z",
+        "memset",
+        "?g_format1b0d4f8@@3QBDB",
+        "__security_check_cookie",
+        "??1WideSource146c3c0@@QEAA@XZ",
+        "??1WideBlock146c3c0@@QEAA@XZ"
+      ]
+    }
+  ]
+}

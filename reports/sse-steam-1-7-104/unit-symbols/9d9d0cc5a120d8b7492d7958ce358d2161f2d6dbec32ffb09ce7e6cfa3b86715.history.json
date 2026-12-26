@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/9d9d0cc5a120d8b7492d7958ce358d2161f2d6dbec32ffb09ce7e6cfa3b86715.json",
+  "versions": [
+    {
+      "sha256": "9d9d0cc5a120d8b7492d7958ce358d2161f2d6dbec32ffb09ce7e6cfa3b86715",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?FinishLoad@BSXAudio2GameSound_cd9510@@QEAAXXZ",
+        "?g_threadMarker_tls_0x768@@3IA",
+        "?Prepare_cdbd80@Voice_cd9510@@QEAA_NXZ",
+        "?g_unk_20cc908@@3_NA",
+        "?GetClassName_cdb420@BSXAudio2GameSound_cd9510@@QEAAAEBUClassName_cd9510@@XZ",
+        "?g_str_1a21218@@3QBDB",
+        "?Log_1c9850@@YAXIPEBDZZ",
+        "?Finish_cd53d0@BSXAudio2GameSound_cd9510@@QEAAI_N@Z",
+        "??1MarkerGuard_cd9510@@QEAA@XZ"
+      ]
+    }
+  ]
+}

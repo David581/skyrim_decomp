@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/67d037a1c0c3e6d20e266a7ae9392297d4066c756a434c46dc96be0872b79096.json",
+  "versions": [
+    {
+      "sha256": "67d037a1c0c3e6d20e266a7ae9392297d4066c756a434c46dc96be0872b79096",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "??1TESReactionForm@@UEAA@XZ",
+        "??_7TESReactionForm@@6B@",
+        "?FreeReactionList@TESReactionForm@@QEAAXXZ",
+        "??1?$BSSimpleList@PEAUGROUP_REACTION@@@@QEAA@XZ",
+        "??_7BaseFormComponent@@6B@"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/413d461608baebd4eee1f5b663ee11b9ef464c21a08df10120e32b787e69f9ed.json",
+  "versions": [
+    {
+      "sha256": "413d461608baebd4eee1f5b663ee11b9ef464c21a08df10120e32b787e69f9ed",
+      "base": null,
+      "added": [
+        "__GSHandlerCheck_EH",
+        "__std_terminate",
+        "?MakeSocketJob147f2e0@@YAPEAVSocketJob147f2e0@@PEAVSession147f2e0@@PEAUSecurityFunctions147f2e0@@PEAUCredentials147f2e0@@PEAUSecurityContext147f2e0@@AEBQEBDAEBQEAX5@Z",
+        "__security_cookie",
+        "?g_allocator3356368@@3UAllocator3356368@@A",
+        "??_7?$CopyableCallable@UHostReply147f2e0@@@?$FunctionImpl@UCopyable@attrib@detail@bnet_std@@$$A6AX$$QEAU?$CallbackParams@Uvoid_t@bnet_std@@V?$InlineReplyText@$0CAA@@bnet@@@bnet@@@Z@detail@bnet_std@@6B@",
+        "?DestroyCallable1486c10@@YAXPEAVICopyableCallable@?$FunctionImpl@UCopyable@attrib@detail@bnet_std@@$$A6AX$$QEAU?$CallbackParams@Uvoid_t@bnet_std@@V?$InlineReplyText@$0CAA@@bnet@@@bnet@@@Z@detail@bnet_std@@@Z",
+        "??_7?$Callback@Uvoid_t@bnet_std@@V?$InlineReplyText@$0CAA@@bnet@@@bnet@@6B@",
+        "??_7QueueJob147f2e0@@6B@",
+        "?Clone@?$Callback@Uvoid_t@bnet_std@@V?$InlineReplyText@$0CAA@@bnet@@@bnet@@UEBA?AV?$UniquePtr@V?$Callback@Uvoid_t@bnet_std@@V?$InlineReplyText@$0CAA@@bnet@@@bnet@@@2@XZ",
+        "??0JobLock147f2e0@@QEAA@XZ",
+        "??_7SocketStep147f2e0@@6B@",
+        "??0JobNode147f2e0@@QEAA@XZ",
+        "??_7SocketJob147f2e0@@6BSocketStep147f2e0@@@",
+        "??_7SocketJob147f2e0@@6BJobNode147f2e0@@@",
+        "?AcquireSRWLockShared@@YAXPEAULock13052c0@@@Z",
+        "?ReleaseSRWLockShared@@YAXPEAULock13052c0@@@Z",
+        "?gGlobalAllocFn@@3P6APEAX_K@ZEA",
+        "?gGlobalFreeFn@@3P6AXPEAX@ZEA",
+        "__security_check_cookie",
+        "??1?$Callback@Uvoid_t@bnet_std@@V?$InlineReplyText@$0CAA@@bnet@@@bnet@@UEAA@XZ",
+        "??1SocketStep147f2e0@@UEAA@XZ",
+        "??1JobNode147f2e0@@UEAA@XZ",
+        "??1ByteQueue147f2e0@@QEAA@XZ",
+        "??1Attached147f2e0@@QEAA@XZ",
+        "??1JobBase147f2e0@@UEAA@XZ",
+        "??1?$UniquePtr@V?$Callback@Uvoid_t@bnet_std@@V?$InlineReplyText@$0CAA@@bnet@@@bnet@@@bnet@@QEAA@XZ"
+      ]
+    }
+  ]
+}

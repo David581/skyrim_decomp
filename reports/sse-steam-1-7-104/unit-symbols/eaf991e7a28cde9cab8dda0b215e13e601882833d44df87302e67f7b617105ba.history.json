@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/eaf991e7a28cde9cab8dda0b215e13e601882833d44df87302e67f7b617105ba.json",
+  "versions": [
+    {
+      "sha256": "eaf991e7a28cde9cab8dda0b215e13e601882833d44df87302e67f7b617105ba",
+      "base": null,
+      "added": [
+        "__xmm@7fffffff7fffffff7fffffff7fffffff",
+        "__real@3f800000",
+        "__real@3f000000",
+        "?WorldPtToScreenPt3@NiCamera@@QEBA_NAEBUNiPoint3@@AEAM11M@Z"
+      ]
+    }
+  ]
+}

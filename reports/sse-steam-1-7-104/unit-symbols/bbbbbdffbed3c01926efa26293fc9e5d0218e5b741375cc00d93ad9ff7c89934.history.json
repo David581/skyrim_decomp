@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/bbbbbdffbed3c01926efa26293fc9e5d0218e5b741375cc00d93ad9ff7c89934.json",
+  "versions": [
+    {
+      "sha256": "bbbbbdffbed3c01926efa26293fc9e5d0218e5b741375cc00d93ad9ff7c89934",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?SaveGame@BGSProcedureWanderExecState@@UEAAXPEAVBGSSaveGameBuffer@@PEAX@Z",
+        "?SaveDataEndian@BGSSaveGameBuffer@@QEAAXPEBXIII@Z",
+        "?Function639b90@@YAXPEAVBGSSaveGameBuffer@@PEBDI@Z",
+        "??0PathingStreamSaveGame@@QEAA@PEAVBGSSaveGameBuffer@@@Z",
+        "??1PathingStreamSaveGame@@QEAA@XZ",
+        "??1?$BSTSmartPointer@VPathObject@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

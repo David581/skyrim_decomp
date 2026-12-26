@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/9edd738c6a1af21ee7a786d767d8e433956c47c7a0cfa6ae6e084eb8708a3eac.json",
+  "versions": [
+    {
+      "sha256": "9edd738c6a1af21ee7a786d767d8e433956c47c7a0cfa6ae6e084eb8708a3eac",
+      "base": null,
+      "added": [
+        "__real@428bfb85",
+        "__real@358637bd",
+        "__real@3f800000",
+        "__real@3c6a161e",
+        "?KnockExplosion@AIProcess@@QEAAXPEAVActor@@AEBVNiPoint3@@M@Z",
+        "?ShouldUseTaskQueue@TaskQueueInterface@@SA_NXZ",
+        "?singleton@TaskQueueInterface@@2PEAV1@EA",
+        "?QueueActorKnockExplosion@TaskQueueInterface@@QEAAXPEAVActor@@MMMM@Z",
+        "?Function687a40@Actor@@QEAA_NXZ",
+        "?ClearMuzzleFlashes@AIProcess@@QEAAXXZ",
+        "?GetCharController@Actor@@QEAAPEAVbhkCharacterController@@XZ",
+        "?g_setting20aae90@@3VSetting@@A",
+        "?g_setting20aaef0@@3VSetting@@A",
+        "?g_setting20aaf08@@3VSetting@@A",
+        "?Function1065f50@bhkCharacterController@@QEAAXAEBVNiPoint3@@M@Z",
+        "?StopInteractingQuick@Actor@@QEAAX_N@Z",
+        "?UpdateTimeBits@AIProcess@@QEAAXXZ",
+        "?singleton@PlayerCharacter@@2PEAV1@EA",
+        "?Get3D2@TESObjectREFR@@QEBAPEAVNiAVObject@@XZ",
+        "?GetCollisionFilterInfo@Actor@@QEAA?AUCollisionFilterInfo@@XZ",
+        "?Function105e8f0@bhkRagdollPenetrationUtil@@QEAAXPEAVNiAVObject@@G@Z",
+        "?Function6c7cb0@Actor@@QEAAXH@Z",
+        "?Function6b7c40@IAnimationGraphManagerHolder@@QEAAXAEA_N@Z",
+        "?SetCollisionLayer@NiAVObject@@QEAAXW4COL_LAYER@@@Z",
+        "?GetbhkWorld@TESObjectCELL@@QEBAPEAVbhkWorld@@XZ",
+        "?Function6b7e60@IAnimationGraphManagerHolder@@QEAAXAEAURagdollWorldArgs@@@Z",
+        "?Function6b7d50@IAnimationGraphManagerHolder@@QEAAXAEA_N@Z",
+        "?Function734b90@IAnimationGraphManagerHolder@@QEAAXAEA_N@Z",
+        "?GetSingleton@FixedStrings@@SAPEAV1@XZ",
+        "?SetGraphVariableInt@IAnimationGraphManagerHolder@@QEAA_NAEBVBSFixedString@@H@Z",
+        "?Function7360d0@Actor@@QEAAXXZ",
+        "?SetMotionType@NiAVObject@@SA_NPEAV1@W4MotionType@@_N22@Z",
+        "?UpdateObjectUpwards@NiAVObject@@QEAAXAEAVNiUpdateData@@@Z",
+        "?AddExplosionImpulse@TESHavokUtilities@@YAXPEAVNiAVObject@@AEBVhkVector4@@M_N@Z",
+        "?Function6a03b0@Actor@@QEAA_NXZ",
+        "?Function6f6470@AIProcess@@QEAAHXZ",
+        "?Function69fc00@Actor@@QEAAXMPEBX@Z"
+      ]
+    }
+  ]
+}

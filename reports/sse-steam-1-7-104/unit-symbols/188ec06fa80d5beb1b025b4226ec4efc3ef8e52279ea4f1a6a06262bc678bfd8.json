@@ -1,0 +1,261 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__real@3f800000": {
+      "rva": 28687912,
+      "size": null
+    },
+    "__imp_TlsGetValue": {
+      "rva": 24937496,
+      "size": null
+    },
+    "__real@3ba3d70a": {
+      "rva": 27801840,
+      "size": null
+    },
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "?Unk_2E@bhkTriSampledHeightFieldBvTreeShape@@UEAAXPEAUbhkCinfo@@@Z": {
+      "rva": 17381360,
+      "size": 476
+    },
+    "?g_memoryContext_tls_0x768@@3IA": {
+      "kind": "thread-local",
+      "tls_offset": 1896,
+      "size": null
+    },
+    "??0hkpSampledHeightFieldShape@@QEAA@AEBUHeightFieldSettings@@I@Z": {
+      "rva": 11824336,
+      "size": null
+    },
+    "??_7hkBSHeightFieldShape@@6B@": {
+      "rva": 27813312,
+      "size": null
+    },
+    "?g_hkMemoryRouterTlsSlot@@3IA": {
+      "rva": 52799556,
+      "size": null
+    },
+    "??0hkpCompressedSampledHeightFieldShape@@QEAA@PEBVhkpSampledHeightFieldShape@@@Z": {
+      "rva": 11830416,
+      "size": null
+    },
+    "??0hkpTriSampledHeightFieldCollection@@QEAA@PEBVhkpSampledHeightFieldShape@@M@Z": {
+      "rva": 11838384,
+      "size": null
+    },
+    "??0hkpTriSampledHeightFieldBvTreeShape@@QEAA@PEBVhkpTriSampledHeightFieldCollection@@_N@Z": {
+      "rva": 11835680,
+      "size": null
+    },
+    "?Functionb37940@@YAXPEAVhkpShapeCollection@@PEAVhkpShape@@PEAX_N3@Z": {
+      "rva": 11761984,
+      "size": null
+    },
+    "?removeReference@hkpCompressedSampledHeightFieldShape@@QEAAXXZ": {
+      "rva": 11151216,
+      "size": null
+    },
+    "?removeReference@hkpTriSampledHeightFieldBvTreeShape@@QEAAXXZ": {
+      "rva": 11151216,
+      "size": null
+    },
+    "?removeReference@hkpTriSampledHeightFieldCollection@@QEAAXXZ": {
+      "rva": 11151216,
+      "size": null
+    },
+    "??1hkpSampledHeightFieldShape@@UEAA@XZ": {
+      "rva": 11824624,
+      "size": null
+    },
+    "??1AutoMemContext@@QEAA@XZ": {
+      "rva": 1340448,
+      "size": null
+    },
+    "??1hkBSHeightFieldShape@@UEAA@XZ": {
+      "rva": 17382368,
+      "size": null
+    },
+    "??3hkpCompressedSampledHeightFieldShape@@SAXPEAX_K@Z": {
+      "rva": 17382384,
+      "size": null
+    },
+    "??3hkpTriSampledHeightFieldCollection@@SAXPEAX_K@Z": {
+      "rva": 17382576,
+      "size": null
+    },
+    "??3hkpTriSampledHeightFieldBvTreeShape@@SAXPEAX_K@Z": {
+      "rva": 17382480,
+      "size": null
+    }
+  },
+  "folds": [
+    [
+      "?removeReference@hkpCompressedSampledHeightFieldShape@@QEAAXXZ",
+      "?removeReference@hkpTriSampledHeightFieldBvTreeShape@@QEAAXXZ",
+      "?removeReference@hkpTriSampledHeightFieldCollection@@QEAAXXZ"
+    ]
+  ],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__real@3f800000",
+        "rva": "0x1b5be28",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__imp_TlsGetValue",
+        "rva": "0x17c8418",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__real@3ba3d70a",
+        "rva": "0x1a838f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Unk_2E@bhkTriSampledHeightFieldBvTreeShape@@UEAAXPEAUbhkCinfo@@@Z",
+        "rva": "0x10937f0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_memoryContext_tls_0x768@@3IA",
+        "tls_offset": "0x768",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from a tls: bind hint or the tls_0x<offset> name; the offset is the one the target code adds to the TLS block, the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0hkpSampledHeightFieldShape@@QEAA@AEBUHeightFieldSettings@@I@Z",
+        "rva": "0xb46cd0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7hkBSHeightFieldShape@@6B@",
+        "rva": "0x1a865c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_hkMemoryRouterTlsSlot@@3IA",
+        "rva": "0x325a844",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0hkpCompressedSampledHeightFieldShape@@QEAA@PEBVhkpSampledHeightFieldShape@@@Z",
+        "rva": "0xb48490",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0hkpTriSampledHeightFieldCollection@@QEAA@PEBVhkpSampledHeightFieldShape@@M@Z",
+        "rva": "0xb4a3b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0hkpTriSampledHeightFieldBvTreeShape@@QEAA@PEBVhkpTriSampledHeightFieldCollection@@_N@Z",
+        "rva": "0xb49920",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Functionb37940@@YAXPEAVhkpShapeCollection@@PEAVhkpShape@@PEAX_N3@Z",
+        "rva": "0xb37940",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?removeReference@hkpCompressedSampledHeightFieldShape@@QEAAXXZ",
+        "rva": "0xaa2770",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?removeReference@hkpTriSampledHeightFieldBvTreeShape@@QEAAXXZ",
+        "rva": "0xaa2770",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?removeReference@hkpTriSampledHeightFieldCollection@@QEAAXXZ",
+        "rva": "0xaa2770",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1hkpSampledHeightFieldShape@@UEAA@XZ",
+        "rva": "0xb46df0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1AutoMemContext@@QEAA@XZ",
+        "rva": "0x147420",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1hkBSHeightFieldShape@@UEAA@XZ",
+        "rva": "0x1093be0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??3hkpCompressedSampledHeightFieldShape@@SAXPEAX_K@Z",
+        "rva": "0x1093bf0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??3hkpTriSampledHeightFieldCollection@@SAXPEAX_K@Z",
+        "rva": "0x1093cb0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??3hkpTriSampledHeightFieldBvTreeShape@@SAXPEAX_K@Z",
+        "rva": "0x1093c50",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

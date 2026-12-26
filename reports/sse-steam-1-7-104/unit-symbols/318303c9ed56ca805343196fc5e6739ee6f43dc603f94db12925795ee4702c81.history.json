@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/318303c9ed56ca805343196fc5e6739ee6f43dc603f94db12925795ee4702c81.json",
+  "versions": [
+    {
+      "sha256": "318303c9ed56ca805343196fc5e6739ee6f43dc603f94db12925795ee4702c81",
+      "base": null,
+      "added": [
+        "__imp_EnterCriticalSection",
+        "__imp_LeaveCriticalSection",
+        "?FindEntry@GFxMovieDataDef_d80830@@QEAA_NPEBXPEAX_N@Z",
+        "?Find_d82a30@EntryTable_d80830@@QEAA_NPEBXPEAX_N@Z"
+      ]
+    }
+  ]
+}

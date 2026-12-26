@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/3ab24a25b574720f06f9782f86fd544ced9e204c3eff6b10360fdc16f8627f4c.json",
+  "versions": [
+    {
+      "sha256": "3ab24a25b574720f06f9782f86fd544ced9e204c3eff6b10360fdc16f8627f4c",
+      "base": null,
+      "added": [
+        "?Function12b4270@@YAPEAUResult_12b4270@@PEAU1@PEBUKey_12b4270@@@Z",
+        "?g_table_12b4270@@3QBUTableEntry_12b4270@@B"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/7567952ba58e6ef75b540b37da49f504b9ff67089ba968d8452f2458f6d4f563.json",
+  "versions": [
+    {
+      "sha256": "7567952ba58e6ef75b540b37da49f504b9ff67089ba968d8452f2458f6d4f563",
+      "base": null,
+      "added": [
+        "?VisitSpells@Actor@@QEAAXAEAVSpellVisitor@@@Z",
+        "?g_player31df300@@3PEAVActor@@EA",
+        "?GetLeveledSpells@AIProcess@@QEAAPEAUBSSimpleList_6d7560@@PEAVActor@@_N@Z"
+      ]
+    }
+  ]
+}

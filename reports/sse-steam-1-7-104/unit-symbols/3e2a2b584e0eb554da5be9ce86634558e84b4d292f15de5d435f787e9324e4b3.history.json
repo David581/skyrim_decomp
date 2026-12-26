@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/3e2a2b584e0eb554da5be9ce86634558e84b4d292f15de5d435f787e9324e4b3.json",
+  "versions": [
+    {
+      "sha256": "3e2a2b584e0eb554da5be9ce86634558e84b4d292f15de5d435f787e9324e4b3",
+      "base": null,
+      "added": [
+        "??0GASAmpMarkerProto@@QEAA@PEAVGASStringContext@@PEAVGASObject@@AEBVScriptFunctionHandle@@@Z",
+        "??0GASObject@@QEAA@PEAVGASStringContext@@@Z",
+        "??_7GASAmpMarkerObject@@6BGRefCountBaseGC@@@",
+        "??_7GASAmpMarkerObject@@6BGASObjectInterface@@@",
+        "?StoreMember@GASObjectInterface@@QEAAXPEAVGASStringContext@@AEBUGASString@@AEBVGASValue@@AEBVScriptMemberFlags@@@Z",
+        "??1GASValue@@QEAA@XZ",
+        "?OnReleased@GRefCountBaseGC@@QEAAXXZ",
+        "??_7?$GASPrototype@VGASAmpMarkerObject@@@@6BGRefCountBaseGC@@@",
+        "??_7?$GASPrototype@VGASAmpMarkerObject@@@@6BGASObjectInterface@@@",
+        "??_7?$GASPrototype@VGASAmpMarkerObject@@@@6B@",
+        "?Init@GASPrototypeBase@@QEAAXPEAVGASObject@@PEAVGASStringContext@@AEBVScriptFunctionHandle@@@Z",
+        "??_7GASAmpMarkerProto@@6BGRefCountBaseGC@@@",
+        "??_7GASAmpMarkerProto@@6BGASObjectInterface@@@",
+        "??_7GASAmpMarkerProto@@6B@"
+      ]
+    }
+  ]
+}

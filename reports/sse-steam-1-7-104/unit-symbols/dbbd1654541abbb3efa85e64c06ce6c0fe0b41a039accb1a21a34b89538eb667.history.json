@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/dbbd1654541abbb3efa85e64c06ce6c0fe0b41a039accb1a21a34b89538eb667.json",
+  "versions": [
+    {
+      "sha256": "dbbd1654541abbb3efa85e64c06ce6c0fe0b41a039accb1a21a34b89538eb667",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?IsWaterBoundary@NavMesh_11c6ff0@@QEAA_NPEAXHPEBUNavmeshTriangle_11c6ff0@@@Z",
+        "?FindNeighbour_11df950@NavMesh_11c6ff0@@QEAA_NPEAXHPEAV?$BSTSmartPointer@UNavmeshMesh_11c6ff0@@@@PEAG@Z",
+        "??1?$BSTSmartPointer@UNavmeshMesh_11c6ff0@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

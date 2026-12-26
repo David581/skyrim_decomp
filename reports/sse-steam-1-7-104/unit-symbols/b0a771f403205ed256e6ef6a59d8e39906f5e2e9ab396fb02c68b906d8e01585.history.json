@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/b0a771f403205ed256e6ef6a59d8e39906f5e2e9ab396fb02c68b906d8e01585.json",
+  "versions": [
+    {
+      "sha256": "b0a771f403205ed256e6ef6a59d8e39906f5e2e9ab396fb02c68b906d8e01585",
+      "base": null,
+      "added": [
+        "?getCallStackSize@hkStackTracer_CallTree@@QEBAHH@Z"
+      ]
+    }
+  ]
+}

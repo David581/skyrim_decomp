@@ -1,0 +1,89 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__imp_GetCurrentThreadId": {
+      "rva": 24937536,
+      "size": null
+    },
+    "?AddNavMeshes_2bcdf0@TESObjectCELL_2bcdf0@@QEAA_NAEBUNavMeshPtr_2bcdf0@@0@Z": {
+      "rva": 2870768,
+      "size": 247
+    },
+    "?Lock@BSSpinLock@@QEAAXI@Z": {
+      "rva": 1789312,
+      "size": null
+    },
+    "?GetFile_1e5ae0@NavMesh_2bcdf0@@QEAAPEAUCellFile_2bcdf0@@H@Z": {
+      "rva": 1989344,
+      "size": null
+    },
+    "?IsMaster_1ce3e0@CellFile_2bcdf0@@QEAA_NXZ": {
+      "rva": 1893344,
+      "size": null
+    },
+    "?Add_2d3f60@NavMeshArray_2bcdf0@@QEAAXUNavMeshPtr_2bcdf0@@_N@Z": {
+      "rva": 2965344,
+      "size": null
+    },
+    "?Add_4c1e80@NavMeshArray_2bcdf0@@QEAAXUNavMeshPtr_2bcdf0@@@Z": {
+      "rva": 4988544,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__imp_GetCurrentThreadId",
+        "rva": "0x17c8440",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AddNavMeshes_2bcdf0@TESObjectCELL_2bcdf0@@QEAA_NAEBUNavMeshPtr_2bcdf0@@0@Z",
+        "rva": "0x2bcdf0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Lock@BSSpinLock@@QEAAXI@Z",
+        "rva": "0x1b4d80",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetFile_1e5ae0@NavMesh_2bcdf0@@QEAAPEAUCellFile_2bcdf0@@H@Z",
+        "rva": "0x1e5ae0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?IsMaster_1ce3e0@CellFile_2bcdf0@@QEAA_NXZ",
+        "rva": "0x1ce3e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Add_2d3f60@NavMeshArray_2bcdf0@@QEAAXUNavMeshPtr_2bcdf0@@_N@Z",
+        "rva": "0x2d3f60",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Add_4c1e80@NavMeshArray_2bcdf0@@QEAAXUNavMeshPtr_2bcdf0@@@Z",
+        "rva": "0x4c1e80",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

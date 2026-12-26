@@ -1,0 +1,233 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "local-n6xuiyzo-kanoeuna-crj4olm7-ecq63kpm-5wnrbwnc-oybkhohs-6aba": {
+      "rva": 1005136,
+      "size": 259
+    },
+    "_Init_thread_epoch": {
+      "kind": "thread-local",
+      "tls_offset": 10760,
+      "size": null
+    },
+    "?QClassType@ClassTypeLeaf12340c0@@SAAEBVBSFixedString@@XZ": {
+      "rva": 19087552,
+      "size": null
+    },
+    "??_7?$AutoRegisterFactory@U?$BSTDerivedCreator@VMovementStateFollowPath@@VMovementAgent@@@@V?$BSTCreateFactoryManager@VBSFixedString@@VMovementAgent@@$0CA@@@@@6B@": {
+      "rva": 28089464,
+      "size": null
+    },
+    "local-5o4q4dwu-dtnneiy4-kzxc7ivp-woau3prc-v46kmik7-xceoztwc-5cuq": {
+      "rva": 53809584,
+      "size": null
+    },
+    "?$TSS0@?1???$GetFactoryManager@V?$BSTCreateFactoryManager@VBSFixedString@@VMovementAgent@@$0CA@@@@@YAAEAV?$BSTCreateFactoryManager@VBSFixedString@@VMovementAgent@@$0CA@@@XZ@4HA": {
+      "rva": 52754232,
+      "size": null
+    },
+    "?instance@?1???$GetFactoryManager@V?$BSTCreateFactoryManager@VBSFixedString@@VMovementAgent@@$0CA@@@@@YAAEAV?$BSTCreateFactoryManager@VBSFixedString@@VMovementAgent@@$0CA@@@XZ@4V1@A": {
+      "rva": 52753424,
+      "size": null
+    },
+    "?SetAtImpl@?$CreatorTable_a46f0@VBSFixedString@@U?$IBSTCreator@VMovementAgent@@@@$0CA@@@QEAA_NAEBVBSFixedString@@AEBQEAU?$IBSTCreator@VMovementAgent@@@@AEAUNoOpPreviousValueFunctor@@@Z": {
+      "rva": 8009056,
+      "size": null
+    },
+    "??_7?$AutoRegisterMovementAgentCreator@VMovementStateFollowPath@@@@6B@": {
+      "rva": 28089528,
+      "size": null
+    },
+    "?Function1220170@MovementAgent@@SAX_NPEAX@Z": {
+      "rva": 19005808,
+      "size": null
+    },
+    "local-2lhfllvf-e4v5hrqh-mt3yhwkp-tgw3elcn-lfx2qcbq-cmt2i5z2-uuqq": {
+      "rva": 24869072,
+      "size": null
+    },
+    "atexit": {
+      "rva": 22706480,
+      "size": null
+    },
+    "_Init_thread_header": {
+      "rva": 22707468,
+      "size": null
+    },
+    "memset": {
+      "rva": 22714360,
+      "size": null
+    },
+    "?sentinel@?$CreatorTable_a46f0@VBSFixedString@@U?$IBSTCreator@VMovementAgent@@@@$0CA@@@2IA": {
+      "rva": 34308276,
+      "size": null
+    },
+    "??__Finstance@?1???$GetFactoryManager@V?$BSTCreateFactoryManager@VBSFixedString@@VMovementAgent@@$0CA@@@@@YAAEAV?$BSTCreateFactoryManager@VBSFixedString@@VMovementAgent@@$0CA@@@XZ@YAXXZ": {
+      "rva": 24762960,
+      "size": null
+    },
+    "_Init_thread_footer": {
+      "rva": 22707372,
+      "size": null
+    },
+    "??1?$AutoRegisterCreator@VMovementStateFollowPath@@V?$BSTCreateFactoryManager@VBSFixedString@@VMovementAgent@@$0CA@@@@@UEAA@XZ": {
+      "rva": 19090000,
+      "size": null
+    },
+    "??1?$BSTDerivedCreator@VMovementStateFollowPath@@VMovementAgent@@@@UEAA@XZ": {
+      "rva": 19090016,
+      "size": null
+    },
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "local-n6xuiyzo-kanoeuna-crj4olm7-ecq63kpm-5wnrbwnc-oybkhohs-6aba",
+        "rva": "0xf5650",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "_Init_thread_epoch",
+        "tls_offset": "0x2a08",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from a tls: bind hint or the tls_0x<offset> name; the offset is the one the target code adds to the TLS block, the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?QClassType@ClassTypeLeaf12340c0@@SAAEBVBSFixedString@@XZ",
+        "rva": "0x12340c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7?$AutoRegisterFactory@U?$BSTDerivedCreator@VMovementStateFollowPath@@VMovementAgent@@@@V?$BSTCreateFactoryManager@VBSFixedString@@VMovementAgent@@$0CA@@@@@6B@",
+        "rva": "0x1ac9c78",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "local-5o4q4dwu-dtnneiy4-kzxc7ivp-woau3prc-v46kmik7-xceoztwc-5cuq",
+        "rva": "0x33511b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?$TSS0@?1???$GetFactoryManager@V?$BSTCreateFactoryManager@VBSFixedString@@VMovementAgent@@$0CA@@@@@YAAEAV?$BSTCreateFactoryManager@VBSFixedString@@VMovementAgent@@$0CA@@@XZ@4HA",
+        "rva": "0x324f738",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?instance@?1???$GetFactoryManager@V?$BSTCreateFactoryManager@VBSFixedString@@VMovementAgent@@$0CA@@@@@YAAEAV?$BSTCreateFactoryManager@VBSFixedString@@VMovementAgent@@$0CA@@@XZ@4V1@A",
+        "rva": "0x324f410",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetAtImpl@?$CreatorTable_a46f0@VBSFixedString@@U?$IBSTCreator@VMovementAgent@@@@$0CA@@@QEAA_NAEBVBSFixedString@@AEBQEAU?$IBSTCreator@VMovementAgent@@@@AEAUNoOpPreviousValueFunctor@@@Z",
+        "rva": "0x7a3560",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7?$AutoRegisterMovementAgentCreator@VMovementStateFollowPath@@@@6B@",
+        "rva": "0x1ac9cb8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function1220170@MovementAgent@@SAX_NPEAX@Z",
+        "rva": "0x1220170",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "local-2lhfllvf-e4v5hrqh-mt3yhwkp-tgw3elcn-lfx2qcbq-cmt2i5z2-uuqq",
+        "rva": "0x17b78d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "atexit",
+        "rva": "0x15a7930",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "_Init_thread_header",
+        "rva": "0x15a7d0c",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "memset",
+        "rva": "0x15a97f8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?sentinel@?$CreatorTable_a46f0@VBSFixedString@@U?$IBSTCreator@VMovementAgent@@@@$0CA@@@2IA",
+        "rva": "0x20b80b4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??__Finstance@?1???$GetFactoryManager@V?$BSTCreateFactoryManager@VBSFixedString@@VMovementAgent@@$0CA@@@@@YAAEAV?$BSTCreateFactoryManager@VBSFixedString@@VMovementAgent@@$0CA@@@XZ@YAXXZ",
+        "rva": "0x179da50",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "_Init_thread_footer",
+        "rva": "0x15a7cac",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$AutoRegisterCreator@VMovementStateFollowPath@@V?$BSTCreateFactoryManager@VBSFixedString@@VMovementAgent@@$0CA@@@@@UEAA@XZ",
+        "rva": "0x1234a50",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$BSTDerivedCreator@VMovementStateFollowPath@@VMovementAgent@@@@UEAA@XZ",
+        "rva": "0x1234a60",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

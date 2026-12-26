@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "?RefreshPlayerProcess@RaceSexMenu_96bd90@@QEAAXXZ": {
+      "rva": 9878928,
+      "size": 172
+    },
+    "?g_player_3230778@@3PEAUPlayer_96bcf0@@EA": {
+      "rva": 52627320,
+      "size": null
+    },
+    "?GetActorBase_69dcd0@Player_96bcf0@@QEAAPEAVActorBase_96bcf0@@XZ": {
+      "rva": 6937808,
+      "size": null
+    },
+    "?SetLevel_724600@Process_96bcf0@@QEAAXI@Z": {
+      "rva": 7489024,
+      "size": null
+    },
+    "?Update3DModel_6f6720@Process_96bcf0@@QEAAXPEAUPlayer_96bcf0@@@Z": {
+      "rva": 7300896,
+      "size": null
+    },
+    "?VisitGraph_972150@@YAIPEAUGraphPointer_96bcf0@@@Z": {
+      "rva": 9904464,
+      "size": null
+    },
+    "?VisitGraphs_9723f0@AnimationGraphManager_96bcf0@@QEAAXP6AIPEAUGraphPointer_96bcf0@@@Z@Z": {
+      "rva": 9905136,
+      "size": null
+    },
+    "??1?$BSTSmartPointer@VAnimationGraphManager_96bcf0@@@@QEAA@XZ": {
+      "rva": 1555504,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?RefreshPlayerProcess@RaceSexMenu_96bd90@@QEAAXXZ",
+        "rva": "0x96bd90",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_player_3230778@@3PEAUPlayer_96bcf0@@EA",
+        "rva": "0x3230778",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetActorBase_69dcd0@Player_96bcf0@@QEAAPEAVActorBase_96bcf0@@XZ",
+        "rva": "0x69dcd0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetLevel_724600@Process_96bcf0@@QEAAXI@Z",
+        "rva": "0x724600",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Update3DModel_6f6720@Process_96bcf0@@QEAAXPEAUPlayer_96bcf0@@@Z",
+        "rva": "0x6f6720",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?VisitGraph_972150@@YAIPEAUGraphPointer_96bcf0@@@Z",
+        "rva": "0x972150",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?VisitGraphs_9723f0@AnimationGraphManager_96bcf0@@QEAAXP6AIPEAUGraphPointer_96bcf0@@@Z@Z",
+        "rva": "0x9723f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$BSTSmartPointer@VAnimationGraphManager_96bcf0@@@@QEAA@XZ",
+        "rva": "0x17bc30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

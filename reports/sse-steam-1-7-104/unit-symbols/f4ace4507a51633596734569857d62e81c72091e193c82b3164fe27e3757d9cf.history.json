@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/f4ace4507a51633596734569857d62e81c72091e193c82b3164fe27e3757d9cf.json",
+  "versions": [
+    {
+      "sha256": "f4ace4507a51633596734569857d62e81c72091e193c82b3164fe27e3757d9cf",
+      "base": null,
+      "added": [
+        "?HasQuestItem@InventoryChanges@@QEAA_NXZ",
+        "?IsQuestItem@ExtraDataList@@QEBA_NXZ"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/bb2e9e34139c0fedba30f9b63351ed83d3ac733933fdb998ae90a92482559897.json",
+  "versions": [
+    {
+      "sha256": "bb2e9e34139c0fedba30f9b63351ed83d3ac733933fdb998ae90a92482559897",
+      "base": null,
+      "added": [
+        "??$Read@UValue1462a0@@@ChunkReader@@QEAAXAEAUValue1462a0@@@Z",
+        "??$Read@UValue1462d0@@@ChunkReader@@QEAAXAEAUValue1462d0@@@Z",
+        "??$Read@UValue146300@@@ChunkReader@@QEAAXAEAUValue146300@@@Z",
+        "??$Read@UValue14c270@@@ChunkReader@@QEAAXAEAUValue14c270@@@Z",
+        "??$Read@UValue14c430@@@ChunkReader@@QEAAXAEAUValue14c430@@@Z",
+        "??$Read@UValue14c460@@@ChunkReader@@QEAAXAEAUValue14c460@@@Z",
+        "??$Read@UValue14c490@@@ChunkReader@@QEAAXAEAUValue14c490@@@Z",
+        "??$Read@UValue14c4c0@@@ChunkReader@@QEAAXAEAUValue14c4c0@@@Z",
+        "??$Read@UValue14c4f0@@@ChunkReader@@QEAAXAEAUValue14c4f0@@@Z",
+        "??$Read@UValue14c520@@@ChunkReader@@QEAAXAEAUValue14c520@@@Z",
+        "??$Read@UValue14e5b0@@@ChunkReader@@QEAAXAEAUValue14e5b0@@@Z",
+        "??$Read@UValue17ab80@@@ChunkReader@@QEAAXAEAUValue17ab80@@@Z",
+        "?ReadPoint@ChunkReader@@QEAAXAEAVNiPoint3@@@Z",
+        "??$Read@UValue1e7320@@@ChunkReader@@QEAAXAEAUValue1e7320@@@Z",
+        "??$Read@UValue1e7350@@@ChunkReader@@QEAAXAEAUValue1e7350@@@Z",
+        "??$Read@UValue1e7380@@@ChunkReader@@QEAAXAEAUValue1e7380@@@Z",
+        "??$Read@UValue28db00@@@ChunkReader@@QEAAXAEAUValue28db00@@@Z",
+        "??$Read@UValue28db30@@@ChunkReader@@QEAAXAEAUValue28db30@@@Z",
+        "??$Read@UValue3ed4e0@@@ChunkReader@@QEAAXAEAUValue3ed4e0@@@Z",
+        "??$Read@UValue4a82d0@@@ChunkReader@@QEAAXAEAUValue4a82d0@@@Z",
+        "??$Read@UValue4a8340@@@ChunkReader@@QEAAXAEAUValue4a8340@@@Z"
+      ]
+    }
+  ]
+}

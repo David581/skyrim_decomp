@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/182bf9223e96accbb8841f7ba1273a0c495baeacfb59c8e5f615894606e4eb31.json",
+  "versions": [
+    {
+      "sha256": "182bf9223e96accbb8841f7ba1273a0c495baeacfb59c8e5f615894606e4eb31",
+      "base": null,
+      "added": [
+        "?CanPayCrimeGold@Faction@papyrus@@SA_NPEAXIPEAVTESFaction@@@Z",
+        "?g_player3230778@@3PEAVPlayerCharacter@@EA",
+        "?GetGoldAmount@PlayerCharacter@@QEAAHXZ"
+      ]
+    }
+  ]
+}

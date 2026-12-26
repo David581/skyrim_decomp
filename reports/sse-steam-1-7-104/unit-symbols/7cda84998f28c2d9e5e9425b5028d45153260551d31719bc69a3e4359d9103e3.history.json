@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/7cda84998f28c2d9e5e9425b5028d45153260551d31719bc69a3e4359d9103e3.json",
+  "versions": [
+    {
+      "sha256": "7cda84998f28c2d9e5e9425b5028d45153260551d31719bc69a3e4359d9103e3",
+      "base": null,
+      "added": [
+        "?RemoveAnimation@AnimationFileManagerSingleton@@QEAAXPEAULoadedAnimation_be8c20@@@Z",
+        "?Release_bebc80@@YAXPEAULoadedAnimation_be8c20@@@Z",
+        "?Remove_beab90@AnimationQueue_be8c20@@QEAA_NAEBQEAULoadedAnimation_be8c20@@@Z"
+      ]
+    }
+  ]
+}

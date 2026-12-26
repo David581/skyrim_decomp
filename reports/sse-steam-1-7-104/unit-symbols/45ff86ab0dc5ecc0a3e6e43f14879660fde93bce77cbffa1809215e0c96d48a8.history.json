@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/45ff86ab0dc5ecc0a3e6e43f14879660fde93bce77cbffa1809215e0c96d48a8.json",
+  "versions": [
+    {
+      "sha256": "45ff86ab0dc5ecc0a3e6e43f14879660fde93bce77cbffa1809215e0c96d48a8",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function638900@@YAXPEAUHolder_638900@@@Z",
+        "?gHeapState_638900@@3IA",
+        "?gHeap_638900@@3UHeap_638900@@A",
+        "?InitHeap_638900@@YAXPEAUHeap_638900@@PEAI@Z",
+        "?HeapFree_638900@@YAXPEAUHeap_638900@@PEAX_N@Z",
+        "??1Table_638900@@QEAA@XZ",
+        "??_M@YAXPEAX_K1P6AX0@Z@Z"
+      ]
+    }
+  ]
+}

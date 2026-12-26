@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "__std_terminate": {
+      "rva": 22714318,
+      "size": 6
+    },
+    "??1Journal_QuestsTab@@UEAA@XZ": {
+      "rva": 10097840,
+      "size": 138
+    },
+    "??_7Journal_QuestsTab@@6B@": {
+      "rva": 26771224,
+      "size": null
+    },
+    "?CleanupQuests@Journal_QuestsTab@@QEAAXXZ": {
+      "rva": 10068608,
+      "size": null
+    },
+    "?ObjectRelease@GFxObjectInterface@@QEAAXPEAVGFxValue@@PEAX@Z": {
+      "rva": 13592720,
+      "size": null
+    },
+    "??_7JournalTabBase@@6B@": {
+      "rva": 26771184,
+      "size": null
+    },
+    "??_7JournalRefCountBase@@6B@": {
+      "rva": 26687568,
+      "size": null
+    },
+    "??1JournalRefCountCore@@UEAA@XZ": {
+      "rva": 13578496,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__std_terminate",
+        "rva": "0x15a97ce",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1Journal_QuestsTab@@UEAA@XZ",
+        "rva": "0x9a14b0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7Journal_QuestsTab@@6B@",
+        "rva": "0x1987f18",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?CleanupQuests@Journal_QuestsTab@@QEAAXXZ",
+        "rva": "0x99a280",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ObjectRelease@GFxObjectInterface@@QEAAXPEAVGFxValue@@PEAX@Z",
+        "rva": "0xcf6890",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7JournalTabBase@@6B@",
+        "rva": "0x1987ef0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7JournalRefCountBase@@6B@",
+        "rva": "0x1973850",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1JournalRefCountCore@@UEAA@XZ",
+        "rva": "0xcf3100",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

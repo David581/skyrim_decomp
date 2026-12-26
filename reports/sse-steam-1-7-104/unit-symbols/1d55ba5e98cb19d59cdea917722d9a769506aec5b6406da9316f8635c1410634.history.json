@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/1d55ba5e98cb19d59cdea917722d9a769506aec5b6406da9316f8635c1410634.json",
+  "versions": [
+    {
+      "sha256": "1d55ba5e98cb19d59cdea917722d9a769506aec5b6406da9316f8635c1410634",
+      "base": null,
+      "added": [
+        "__ImageBase",
+        "__CxxFrameHandler3",
+        "?Function593c60@Owner5936a0@@QEAA_NV?$shared_ptr@UModListRequestResponse@BNETRequester@@@std@@@Z",
+        "??_C@_00CNPNBAHC@@",
+        "??0ContentKey593c60@@QEAA@PEBD@Z",
+        "?Function586cf0@@YAXAEBVBSUserContent@BSPlatform@@@Z",
+        "?Function589170@ContentKey593c60@@QEAAXAEBVBSUserContent@BSPlatform@@@Z",
+        "?Set@BSStringT_5f8e60@@QEAA_NPEBDI@Z",
+        "?g_installedContentSingleton@@3PEAVInstalledContent@@EA",
+        "?Function6081b0@@YA_NPEAXVContentKey593c60@@@Z",
+        "?Function5869a0@@YAPEAUMarketplaceContent593c60@@PEAX@Z",
+        "?g_object21a36f8@@3PEAVObjecta69f30@@EA",
+        "?Functiona68d70@Objecta69f30@@QEAA?AVIdText_97f40@@VContentKey593c60@@@Z",
+        "??0IdText_97f40@@QEAA@AEBV0@@Z",
+        "?Functionce82f0@@YA_NAEBVIdText_97f40@@0@Z",
+        "??1IdText_97f40@@QEAA@XZ",
+        "?Function5890b0@@YAXPEAX_N1@Z",
+        "??1ContentKey593c60@@QEAA@XZ",
+        "??1?$shared_ptr@UModListRequestResponse@BNETRequester@@@std@@QEAA@XZ",
+        "??1BSStringT_5f8e60@@QEAA@XZ"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/14eb03f6eab860505ed83f8b7e04d7696c18cc7a18b079401f95971a8bb5c639.json",
+  "versions": [
+    {
+      "sha256": "14eb03f6eab860505ed83f8b7e04d7696c18cc7a18b079401f95971a8bb5c639",
+      "base": null,
+      "added": [
+        "__ImageBase",
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function593320@Owner593320@@QEAA_NV?$shared_ptr@UModListRequestResponse@BNETRequester@@@std@@@Z",
+        "?Function594070@Owner593320@@QEAA_NV?$shared_ptr@UModListRequestResponse@BNETRequester@@@std@@@Z",
+        "?Function587640@@YAXIAEBVContentArray593320@@I_N@Z",
+        "??1?$shared_ptr@UModListRequestResponse@BNETRequester@@@std@@QEAA@XZ",
+        "??0BSTArrayHeapAllocator_ce0cb0@@QEAA@XZ",
+        "??0ArrayCount593320@@QEAA@XZ",
+        "??_7AllocatorFunctor593320@@6B@",
+        "??_7IAllocatorFunctor593320@@6B@",
+        "??_C@_00CNPNBAHC@@",
+        "?g_text18f1f08@@3QBDB",
+        "StrCompare15a990c",
+        "?AddUninitialized@ArrayCount593320@@QEAAIAEBVIAllocatorFunctor593320@@II@Z",
+        "??0BSUserContent@BSPlatform@@QEAA@AEBV01@@Z",
+        "?Free@BSTArrayHeapAllocator@@QEAAXXZ",
+        "??1ArrayCount593320@@QEAA@XZ",
+        "??1BSTArrayHeapAllocator@@QEAA@XZ",
+        "??1ContentArray593320@@QEAA@XZ",
+        "??1BSTArrayHeapAllocator_ce0cb0@@QEAA@XZ",
+        "??1AllocatorFunctor593320@@UEAA@XZ"
+      ]
+    }
+  ]
+}

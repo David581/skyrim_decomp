@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/c7cd9fb253d8da953a6efdaf84ea23cec3963263e2803a3a03142fb5b857b42a.json",
+  "versions": [
+    {
+      "sha256": "c7cd9fb253d8da953a6efdaf84ea23cec3963263e2803a3a03142fb5b857b42a",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "??1TrainingMenu@@UEAA@XZ",
+        "??_7TrainingMenu@@6BIMenu@@@",
+        "??_7TrainingMenu@@6BBSTEventSinkMenuOpenClose@@@",
+        "?kModeName19811c8@@3QBDB",
+        "?PopHUDMode@SendHUDMessage@@YAXPEBD@Z",
+        "?g_eventSourceHolder219e5c0@@3PEAUEventSourceHolder219E5C0@@EA",
+        "?Remove@LockedSource_F068_3cd9e0@p117_3cd9e0@@QEAAXPEAVBSTEventSinkMenuOpenClose@@@Z",
+        "?ObjectRelease@ObjectInterface@GFxValue@@QEAAXPEAV2@PEAX@Z",
+        "??_7BSTEventSinkMenuOpenClose@@6B@",
+        "??1IMenu@@UEAA@XZ"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/46b868b27320f2a50d60fc1affea782fac8f73e282111d5d31db235b54fe0082.json",
+  "versions": [
+    {
+      "sha256": "46b868b27320f2a50d60fc1affea782fac8f73e282111d5d31db235b54fe0082",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function38b850@BGSBodyPartData_38b850@@QEAA_NXZ",
+        "?Length@BGSBodyPartData_38b850String@@QEBAIXZ",
+        "?g_str_1853840@@3QBDB",
+        "?FormatString_118990@@YAHPEAD_KPEBDZZ",
+        "?LoadModel_fc92c0@@YAXPEBDAEAVBGSBodyPartData_38b850NodePointer@@AEBUBGSBodyPartData_38b850LoadArgs@@@Z",
+        "?SetModelRoot@BGSBodyPartData_38b850@@QEAAXPEAVBGSBodyPartData_38b850Node@@@Z",
+        "??1BGSBodyPartData_38b850NodePointer@@QEAA@XZ"
+      ]
+    }
+  ]
+}

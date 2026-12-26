@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/5bf57c6e6bd40783936ccd7b64976e5d1c8713003c8f525cac25985c1d73f0d8.json",
+  "versions": [
+    {
+      "sha256": "5bf57c6e6bd40783936ccd7b64976e5d1c8713003c8f525cac25985c1d73f0d8",
+      "base": null,
+      "added": [
+        "??0GASColorTransformProto@@QEAA@PEAVGASStringContext@@PEAVGASObject@@AEBUFunctionRef@@@Z",
+        "??0GASObject@@QEAA@PEAVGASStringContext@@@Z",
+        "??_7ColorTransformObjectda4830@@6BCollectedBase@@@",
+        "??_7ColorTransformObjectda4830@@6BGASObjectInterface@@@",
+        "??0Cxformd6dcf0@@QEAA@XZ",
+        "?Set__proto__@GASObjectInterface@@UEAAXPEAVGASStringContext@@PEAVGASObject@@@Z",
+        "??_7?$ScriptPrototype@VColorTransformObjectda4830@@@@6BCollectedBase@@@",
+        "??_7?$ScriptPrototype@VColorTransformObjectda4830@@@@6BGASObjectInterface@@@",
+        "??_7?$ScriptPrototype@VColorTransformObjectda4830@@@@6B@",
+        "?Attachd13210@GASPrototypeBase@@QEAAXPEAVGASObject@@PEAVGASStringContext@@AEBUFunctionRef@@@Z",
+        "??_7GASColorTransformProto@@6BCollectedBase@@@",
+        "?g_functions1a31240@@3QBUNameFunction@@B",
+        "??_7GASColorTransformProto@@6BGASObjectInterface@@@",
+        "??_7GASColorTransformProto@@6B@",
+        "?AddFunctionsd13360@GASPrototypeBase@@QEAAXPEAVGASObject@@PEAVGASStringContext@@PEBUNameFunction@@AEBUMemberFlags@@@Z",
+        "?g_text1a31680@@3QBDB",
+        "?StringBased09b20@GASStringManager@@QEAAPEAUGASStringNode@@PEBD_KI@Z",
+        "?SetMember0A@GASObject@@UEAA_NPEAVGASStringContext@@AEBUGASString@@AEBVGASValue@@AEBUMemberFlags@@@Z",
+        "?ReleaseNode@GASStringNode@@QEAAXXZ",
+        "??1GASValue@@QEAA@XZ",
+        "?g_text1a31690@@3QBDB",
+        "?g_text1a316a0@@3QBDB",
+        "?g_text1a316b0@@3QBDB",
+        "?g_text1a316c0@@3QBDB",
+        "?g_text1a316d0@@3QBDB",
+        "?g_text1a316e0@@3QBDB",
+        "?g_text1a316f0@@3QBDB",
+        "?g_text1a316fc@@3QBDB"
+      ]
+    }
+  ]
+}

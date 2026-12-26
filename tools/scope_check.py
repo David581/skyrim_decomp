@@ -14,7 +14,7 @@ TOOLS = Path(__file__).resolve().parent
 OUTSIDE_RECONSTRUCTION = re.compile(
     r'docs/cookbook-notes/[0-9a-f]{3,8}-[a-z0-9][a-z0-9-]*\.md|'
     r'data/giveups/[a-z0-9][a-z0-9-]*/[0-9a-f]{3,8}\.json')
-CHECKS = ('leakgrep', 'cookbook_notes', 'header_check', 'duplicate_rva', 'prereview')
+CHECKS = ('leakgrep', 'cookbook_notes', 'header_check', 'duplicate_rva', 'literal_policy', 'prereview')
 
 
 def results(repo, base, head):

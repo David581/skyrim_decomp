@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?SetActive@Weather@papyrus@@SAXPEAXIPEAVTESWeather@@_N2@Z": {
+      "rva": 10894736,
+      "size": 53
+    },
+    "?GetSingleton@Sky@@SAPEAV1@XZ": {
+      "rva": 1867008,
+      "size": null
+    },
+    "?SetWeather@Sky@@QEAAXPEAVTESWeather@@_N1@Z": {
+      "rva": 4281408,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?SetActive@Weather@papyrus@@SAXPEAXIPEAVTESWeather@@_N2@Z",
+        "rva": "0xa63d90",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetSingleton@Sky@@SAPEAV1@XZ",
+        "rva": "0x1c7d00",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetWeather@Sky@@QEAAXPEAVTESWeather@@_N1@Z",
+        "rva": "0x415440",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

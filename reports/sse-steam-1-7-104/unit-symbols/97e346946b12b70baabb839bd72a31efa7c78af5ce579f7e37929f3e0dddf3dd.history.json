@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/97e346946b12b70baabb839bd72a31efa7c78af5ce579f7e37929f3e0dddf3dd.json",
+  "versions": [
+    {
+      "sha256": "97e346946b12b70baabb839bd72a31efa7c78af5ce579f7e37929f3e0dddf3dd",
+      "base": null,
+      "added": [
+        "?Map@?$StreamWindowecbf70@VBSResourceNiBinaryStream@@@@QEAA?AW4ErrorCode@BSResource@@PEAPEAEPEAI_K@Z"
+      ]
+    }
+  ]
+}

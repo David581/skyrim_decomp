@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/a07db4075c97866e86109feb41ef14f3f6eb9d1d1c2ac431a1249fe083181da7.json",
+  "versions": [
+    {
+      "sha256": "a07db4075c97866e86109feb41ef14f3f6eb9d1d1c2ac431a1249fe083181da7",
+      "base": null,
+      "added": [
+        "?Function13e74e0@@YAXPEBDDAEAV?$FixedVector@UTextPiece13e74e0@@$09@@@Z",
+        "StrLen_128eb90",
+        "??$_Emplace_reallocate@AEBUTextPiece13e74e0@@@?$vector@UTextPiece13e74e0@@V?$allocator@UTextPiece13e74e0@@@std@@@std@@QEAAPEAUTextPiece13e74e0@@QEAU2@AEBU2@@Z",
+        "gLogChannel_20d5024",
+        "LogFilter_128c360",
+        "LogConsoleEn_128c380",
+        "LogVerbosity_128c340",
+        "?g_capacityExceeded_1acf9a0@@3QBDB",
+        "?g_fixedVectorWarning_1acf9f0@@3QBDB",
+        "LogConsole_12586a0",
+        "LogSinkEn_128c1a0",
+        "LogSink_12586e0",
+        "?_Reallocate_exactly@?$vector@UTextPiece13e74e0@@V?$allocator@UTextPiece13e74e0@@@std@@@std@@AEAAX_K@Z",
+        "?push_back@?$FixedVector@UTextPiece13e74e0@@$09@@QEAAXAEBUTextPiece13e74e0@@@Z",
+        "?_Xlength@?$vector@UTextPiece13e74e0@@V?$allocator@UTextPiece13e74e0@@@std@@@std@@CAXXZ"
+      ]
+    }
+  ]
+}

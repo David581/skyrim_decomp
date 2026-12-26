@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/5ec493abe44759b60745feeb11ca8a8e44c7c44fa8b91c4f11ddefb3569e6688.json",
+  "versions": [
+    {
+      "sha256": "5ec493abe44759b60745feeb11ca8a8e44c7c44fa8b91c4f11ddefb3569e6688",
+      "base": null,
+      "added": [
+        "?Function1536e0@BGSEquipSlot@@QEBA?AW4EquipSource@1@XZ",
+        "?GetDefaultObject@BGSDefaultObjectManager@@SAPEAVTESForm@@I@Z"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/27c992d788510bbf072cae15d8817180c143f875041432fae1f4d6361b4c89f9.json",
+  "versions": [
+    {
+      "sha256": "27c992d788510bbf072cae15d8817180c143f875041432fae1f4d6361b4c89f9",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?InstallMod@GameFunctions_37fbf0@@SA_NPEBUSCRIPT_PARAMETER@@PEAVScriptData@@PEAVTESObjectREFR@@2PEAVScript@@PEAVScriptLocals@@AEANAEAI@Z",
+        "?UninstallMod@GameFunctions_37fbf0@@SA_NPEBUSCRIPT_PARAMETER@@PEAVScriptData@@PEAVTESObjectREFR@@2PEAVScript@@PEAVScriptLocals@@AEANAEAI@Z",
+        "?ParseParameters@Script@@SA_NPEBUSCRIPT_PARAMETER@@PEAVScriptData@@AEAIPEAVTESObjectREFR@@3PEAV1@PEAVScriptLocals@@ZZ",
+        "?g_text20b4760@@3PEBDEB",
+        "?Op15999d0@StaticSingleton@@SAPEAUSingle_15999d0@@XZ",
+        "?g_format1843298@@3QBDB",
+        "?Format@FixedString260@@QEAAXPEBDZZ",
+        "?g_emptyText1b58020@@3QBDB",
+        "?Function5b3840@@YA_NPEBD@Z",
+        "?Function5b1b00@@YAXXZ",
+        "?Function5b4af0@@YAX_N@Z",
+        "??1FixedString260@@QEAA@XZ",
+        "?Function5b3e10@@YA_NPEBD@Z"
+      ]
+    }
+  ]
+}

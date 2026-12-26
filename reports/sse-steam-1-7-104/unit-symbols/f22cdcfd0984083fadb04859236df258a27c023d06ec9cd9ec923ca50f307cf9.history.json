@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/f22cdcfd0984083fadb04859236df258a27c023d06ec9cd9ec923ca50f307cf9.json",
+  "versions": [
+    {
+      "sha256": "f22cdcfd0984083fadb04859236df258a27c023d06ec9cd9ec923ca50f307cf9",
+      "base": null,
+      "added": [
+        "?ConvertInternalAuthResult_142fb20@@YAXPEAXPEAVInternalAuthResult_142fb20@@PEAUJsonFieldExtractors1JsonErrorState@@PEAUJsonFieldExtractors1JsonErrorBuf@@@Z",
+        "Text_1b14cd0",
+        "Text_1b06fb0",
+        "?ReadText_142cd50@@YA_NPEAUJsonFieldExtractors1JsonReader@@PEBDPEAX_N3@Z",
+        "Text_1b06fd8",
+        "?Wrap13ee540@JsonFieldExtractors1@@SA_NPEAUJsonFieldExtractors1JsonReader@@PEBDPEAX_N3@Z",
+        "Text_1aed6d4",
+        "Text_1b04038",
+        "?Wrap13ee900@JsonFieldExtractors1@@SA_NPEAUJsonFieldExtractors1JsonReader@@PEBDPEAX_N3@Z",
+        "Text_1b14cf0",
+        "?ReadDuration_1448790@@YA_NPEAUJsonFieldExtractors1JsonReader@@PEBDPEA_J_N@Z",
+        "Text_1b14d00",
+        "?ParseSessionType_142fe40@@YA?AUParsedValue142c980@@PEBD@Z",
+        "Text_1b14d10",
+        "?ParseField142c980@@YA_NPEAUJsonFieldExtractors1JsonReader@@PEBDP6A?AUParsedValue142c980@@1@ZPEAI_N@Z",
+        "?ConvertExternalAccountInfo_142ef70@@YAXPEAXPEAVExternalAccountInfo_142ef70@@PEAUJsonFieldExtractors1JsonErrorState@@PEAUJsonFieldExtractors1JsonErrorBuf@@@Z",
+        "Text_1b03810",
+        "?ReadExternalAccount_142c680@@YA_NPEAUJsonFieldExtractors1JsonReader@@PEBDP6AXPEAXPEAVExternalAccountInfo_142ef70@@PEAUJsonFieldExtractors1JsonErrorState@@PEAUJsonFieldExtractors1JsonErrorBuf@@@Z3@Z",
+        "?ReadSiteAddress_14302d0@@YAXPEAX0PEAUJsonFieldExtractors1JsonErrorState@@PEAUJsonFieldExtractors1JsonErrorBuf@@@Z",
+        "Text_1b06fc0",
+        "?FindText_13e71d0@@YAHPEAXPEBDPEAVJsonText@@@Z",
+        "?DecodeText_13bf730@@YAXPEAUJsonFieldExtractors1JsonNode@@PEAX@Z"
+      ]
+    }
+  ]
+}

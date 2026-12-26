@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "??0hkpRagdollLimitsData@@QEAA@XZ": {
+      "rva": 12023216,
+      "size": 309
+    },
+    "??_7hkpRagdollLimitsData@@6B@": {
+      "rva": 27212344,
+      "size": null
+    },
+    "?setConeLimitStabilization@hkpRagdollLimitsData@@QEAAX_N@Z": {
+      "rva": 12024608,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "??0hkpRagdollLimitsData@@QEAA@XZ",
+        "rva": "0xb775b0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7hkpRagdollLimitsData@@6B@",
+        "rva": "0x19f3a38",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?setConeLimitStabilization@hkpRagdollLimitsData@@QEAAX_N@Z",
+        "rva": "0xb77b20",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

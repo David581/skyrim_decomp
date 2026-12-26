@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/529c48507980dce81d6defe47fa7dd61109b30e245278baf22fddcd96d3ae6d4.json",
+  "versions": [
+    {
+      "sha256": "529c48507980dce81d6defe47fa7dd61109b30e245278baf22fddcd96d3ae6d4",
+      "base": null,
+      "added": [
+        "__xmm@80000000800000008000000080000000",
+        "?Play@BGSCameraShot@@QEAAXPEAVTESObjectREFR@@H@Z",
+        "?HasValue@BSFixedString@@QEBAHXZ",
+        "?RequestModel2@@YAHPEBDPEAPEAUModelEntry@@AEBUModelLoadArgs@@@Z",
+        "?g_rttiShotRoot331c690@@3VNiRTTI@@B",
+        "?g_animationTime3252a48@@3MA",
+        "?SetControllerFloatFieldRecursive@BSFadeNode@@SAXPEAVNiNode@@M@Z",
+        "?UpdateObjectUpwards@NiAVObject@@QEAAXAEAUNiUpdateData@@@Z",
+        "?g_rttiShotController331ebe8@@3VNiRTTI@@B",
+        "?GetController@NiObjectNET@@QEBAPEAVNiTimeController@@PEBVNiRTTI@@@Z",
+        "?g_rttiKeyedInterpolator331ebf8@@3VNiRTTI@@B",
+        "?g_rttiSplineInterpolator331ec08@@3VNiRTTI@@B",
+        "?DynamicCast@NiObject@@SAPEAV1@PEBVNiRTTI@@PEAV1@@Z",
+        "?kNullHandle@@3IA",
+        "?CreateRefHandle@@YAXAEAUObjectRefHandle@@PEAVTESObjectREFR@@@Z",
+        "?g_shotActive31df560@@3_NA",
+        "?g_defaultShotDuration207bea8@@3MA",
+        "?g_shotDuration31df56c@@3MA",
+        "?g_pointZero331c458@@3VNiPoint3@@B",
+        "?g_vats31a5720@@3PEAVVATS@@EA",
+        "?g_shotEndPoint31df590@@3VNiPoint3@@A",
+        "?g_shotStartPoint31df580@@3VNiPoint3@@A",
+        "?g_shotUnk31df564@@3MA",
+        "?g_shotUnk31df568@@3MA",
+        "?GetCurrentCommand@VATS@@QEAAPEAVVATSCommand@@XZ",
+        "?g_shotSoundPlaying31df561@@3_NA",
+        "?GetSingleton@BSAudioManager@@SAPEAV1@XZ",
+        "?kShotEnterSound182d5c0@@3QBDB",
+        "?GetSoundHandleByName@BSAudioManager@@QEAAXPEAUBSSoundHandle@@PEBDI@Z",
+        "?Play@BSSoundHandle@@QEAA_NXZ",
+        "?kShotExitSound182d5d0@@3QBDB"
+      ]
+    }
+  ]
+}

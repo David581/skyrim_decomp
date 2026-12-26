@@ -1,0 +1,284 @@
+{
+  "build": {
+    "added_flags": [
+      "/showIncludes"
+    ],
+    "claim": "Build facts are self-reported by each compile host (tools/verifier/unit_build.py build record). tools/check.py verifies only that they are present and consistent with the runs and the translation unit.",
+    "cleared_environment": [
+      "CL",
+      "EXTERNAL_INCLUDE",
+      "INCLUDE",
+      "LIB",
+      "LIBPATH",
+      "_CL_"
+    ],
+    "hosts": {
+      "mac-wine": {
+        "command_flags": [
+          "/nologo",
+          "/c",
+          "/O2",
+          "/MD",
+          "/GS-",
+          "/EHsc",
+          "/GR",
+          "/fp:precise",
+          "/Gy",
+          "/Ireconstruction",
+          "/showIncludes"
+        ],
+        "object_sha256": "83f1feb93350822a7da6a30570a32353e6274a7d1d4e7dd9cdbca5c29e7b4379",
+        "opened_equals_closure": true,
+        "repository_files_opened": [
+          "reconstruction/bscore/BSFixedString.h",
+          "reconstruction/bscore/MemoryManager.h",
+          "reconstruction/skyrim_shared/forms/BGSRagdoll_39d8d0.cpp",
+          "reconstruction/skyrim_shared/forms/BGSRagdoll_39d8d0.h",
+          "reconstruction/skyrim_shared/forms/ConcreteFormFactory.h",
+          "reconstruction/skyrim_shared/forms/IFormFactory.h",
+          "reconstruction/skyrim_shared/forms/TESForm_2636c0.h"
+        ]
+      }
+    }
+  },
+  "ci_confirmation": {
+    "base_sha": "a5b8667da7ea81b319dca843c2c5a7d0d7f476fb",
+    "build_id": "sse-steam-1-7-104",
+    "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
+    "conclusion": "success",
+    "event": "pull_request",
+    "first_host": {
+      "host_id": "mac-wine",
+      "loader": "wine",
+      "machine": "maintainer-mac",
+      "os": "macos"
+    },
+    "head_sha": "2e2aed98af670d7ddceec9ef04674ec8d22b2a35",
+    "host_id": "github-windows-native",
+    "job": "hash",
+    "kind": "pr-check-hash",
+    "layout_sha256": "4b424cbf8c22cb0c87272097de8a558a4f277c8ea7d9a16675b8169655b7bdd6",
+    "loader": "native",
+    "machine": "github-hosted-windows",
+    "map_status": "pass",
+    "normalized_sha256": "8a86dc893f53406944f04b7baab47d951caecb3c789af724259edec61cf6f8f3",
+    "os": "windows",
+    "recipe_sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc",
+    "result": "hash-match",
+    "run_attempt": 1,
+    "run_id": 51865812828,
+    "rva": "0x39d8d0",
+    "schema": 2,
+    "source_sha256": "b7efa2deb404916776ab4f58c5afeeffa3b6135b27193178ccde1cc9ea7d016a",
+    "status": "pass",
+    "symbols": [
+      "??0BGSRagdoll@@QEAA@XZ"
+    ],
+    "target": {
+      "extraction": "linked-reference-inference",
+      "layout_sha256": "4b424cbf8c22cb0c87272097de8a558a4f277c8ea7d9a16675b8169655b7bdd6",
+      "normalized_sha256": "8a86dc893f53406944f04b7baab47d951caecb3c789af724259edec61cf6f8f3",
+      "rva": 3791056,
+      "size": 531
+    },
+    "toolset": "MATCH",
+    "unit": "reconstruction/skyrim_shared/forms/BGSRagdoll_39d8d0.cpp",
+    "workflow": ".github/workflows/pr-check.yml"
+  },
+  "drafter_model": "claude-opus-5-6",
+  "function_id": "sse-steam-1-7-104-0x39d8d0",
+  "match_record_schema": 2,
+  "notes": [
+    "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
+  ],
+  "recipe": {
+    "path": "reconstruction/recipes/msvc-19.16.27054-o2-root-includes.json",
+    "sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc"
+  },
+  "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
+  "runs": [
+    {
+      "compared_on": "mac-wine",
+      "compiled_on": "mac-wine",
+      "report": {
+        "acceptance": "not-evaluated",
+        "candidate": {
+          "code_section_sha256": "7fb9387c84b717444a7571f5d349ad5119936dd888f87730522d149dc70689d7",
+          "code_sections": 18,
+          "object_sha256": "83f1feb93350822a7da6a30570a32353e6274a7d1d4e7dd9cdbca5c29e7b4379"
+        },
+        "comparator": {
+          "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
+          "version": "0.6.1-runtime"
+        },
+        "contract_version": 2,
+        "coverage": {
+          "aliases_declared": [],
+          "code_bytes_by_reference": 76,
+          "code_bytes_exact": 455,
+          "code_bytes_total": 531,
+          "eh": {
+            "bytes": 336,
+            "handlers": {
+              "__CxxFrameHandler3": 1
+            },
+            "int_fields": 40,
+            "ref_fields": 40,
+            "structures": {
+              "funcinfo": 1,
+              "ip_to_state": 17,
+              "unwind_map_entry": 17
+            },
+            "type_names_compared": 0
+          },
+          "funclet_bytes_by_reference": 68,
+          "funclet_bytes_exact": 184,
+          "funclet_bytes_total": 252,
+          "funclet_end_evidence": {
+            "compared-code": 16,
+            "funclet-entry": 1
+          },
+          "funclet_ranges": [
+            [
+              23372128,
+              12
+            ],
+            [
+              23372140,
+              16
+            ],
+            [
+              23372156,
+              12
+            ],
+            [
+              23372168,
+              16
+            ],
+            [
+              23372184,
+              12
+            ],
+            [
+              23372196,
+              16
+            ],
+            [
+              23372212,
+              12
+            ],
+            [
+              23372224,
+              19
+            ],
+            [
+              23372243,
+              12
+            ],
+            [
+              23372255,
+              16
+            ],
+            [
+              23372271,
+              12
+            ],
+            [
+              23372283,
+              19
+            ],
+            [
+              23372302,
+              12
+            ],
+            [
+              23372314,
+              16
+            ],
+            [
+              23372330,
+              12
+            ],
+            [
+              23372342,
+              19
+            ],
+            [
+              23372361,
+              19
+            ]
+          ],
+          "funclet_sections": 17,
+          "relocations_by_type": {
+            "REL32": 36
+          },
+          "self_rva_fields": 0,
+          "unwind": "covered",
+          "unwind_bytes_exact": 16,
+          "unwind_chained_entries": 0,
+          "unwind_entries": 1
+        },
+        "detail": "all contract v2 checks passed",
+        "function": {
+          "build_id": "sse-steam-1-7-104",
+          "rva": 3791056,
+          "size": 531,
+          "symbol": "??0BGSRagdoll@@QEAA@XZ"
+        },
+        "reason": "all-checks-passed",
+        "recipe": {
+          "compiler_binary_sha256": "5d118b3d66dd574616ea5be3b74d20793a4f37a0fa067cf09c52388a8c492e7e",
+          "compiler_version": "19.16.27054 for x64 (toolset dir 14.16.27023, VS 2017 15.9.85 manifest)",
+          "flags": [
+            "/nologo",
+            "/c",
+            "/O2",
+            "/MD",
+            "/GS-",
+            "/EHsc",
+            "/GR",
+            "/fp:precise",
+            "/Gy",
+            "/Ireconstruction"
+          ],
+          "recipe_sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc"
+        },
+        "report_schema": 1,
+        "result": "pass",
+        "source": {
+          "path": "reconstruction/skyrim_shared/forms/BGSRagdoll_39d8d0.cpp",
+          "source_revision": "b7efa2deb404916776ab4f58c5afeeffa3b6135b27193178ccde1cc9ea7d016a"
+        },
+        "symbol_map_sha256": "5a6e9cef8c3c617aaef4b9ceaf76af01009eb884af54bda2ae88b84ffcba29dd",
+        "target": {
+          "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
+          "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
+        },
+        "task_id": "sse-steam-1-7-104-0x39d8d0"
+      }
+    }
+  ],
+  "source": {
+    "compiled": "reconstruction/skyrim_shared/forms/BGSRagdoll_39d8d0.cpp",
+    "digest": "b7efa2deb404916776ab4f58c5afeeffa3b6135b27193178ccde1cc9ea7d016a",
+    "digest_method": "tu-sha256-v2",
+    "translation_unit": [
+      "reconstruction/bscore/BSFixedString.h",
+      "reconstruction/bscore/MemoryManager.h",
+      "reconstruction/skyrim_shared/forms/BGSRagdoll_39d8d0.cpp",
+      "reconstruction/skyrim_shared/forms/BGSRagdoll_39d8d0.h",
+      "reconstruction/skyrim_shared/forms/ConcreteFormFactory.h",
+      "reconstruction/skyrim_shared/forms/IFormFactory.h",
+      "reconstruction/skyrim_shared/forms/TESForm_2636c0.h"
+    ]
+  },
+  "submitter": "computergiraffics",
+  "symbol_map": {
+    "path": "reports/sse-steam-1-7-104/unit-symbols/5a6e9cef8c3c617aaef4b9ceaf76af01009eb884af54bda2ae88b84ffcba29dd.json",
+    "sha256": "5a6e9cef8c3c617aaef4b9ceaf76af01009eb884af54bda2ae88b84ffcba29dd"
+  },
+  "toolchain_pin": {
+    "path": "tools/verifier/pinned.sha256",
+    "sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf"
+  }
+}

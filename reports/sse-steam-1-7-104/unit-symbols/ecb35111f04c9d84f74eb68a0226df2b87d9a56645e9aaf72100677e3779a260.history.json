@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/ecb35111f04c9d84f74eb68a0226df2b87d9a56645e9aaf72100677e3779a260.json",
+  "versions": [
+    {
+      "sha256": "ecb35111f04c9d84f74eb68a0226df2b87d9a56645e9aaf72100677e3779a260",
+      "base": null,
+      "added": [
+        "?RemoveCurrent@SpanCursor@GFxEditTextCharacter@@QEAAXXZ",
+        "?Resize@SpanArray@GFxEditTextCharacter@@QEAAX_K@Z",
+        "memmove"
+      ]
+    }
+  ]
+}

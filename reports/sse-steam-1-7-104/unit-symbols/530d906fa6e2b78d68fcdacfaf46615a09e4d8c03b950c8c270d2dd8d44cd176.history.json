@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/530d906fa6e2b78d68fcdacfaf46615a09e4d8c03b950c8c270d2dd8d44cd176.json",
+  "versions": [
+    {
+      "sha256": "530d906fa6e2b78d68fcdacfaf46615a09e4d8c03b950c8c270d2dd8d44cd176",
+      "base": null,
+      "added": [
+        "__imp_WSACreateEvent",
+        "__GSHandlerCheck_EH",
+        "__std_terminate",
+        "?MakeSocketConnect1479180@@YAPEAVSocketConnect1479180@@PEA_KAEBQEB_WAEBGAEBQEAXAEBUConnectReply1479180@@@Z",
+        "__security_cookie",
+        "?g_allocator3356368@@3UAllocator3356368@@A",
+        "??_7?$CopyableCallable@UConnectReply1479180@@@?$FunctionImpl@UCopyable@attrib@detail@bnet_std@@$$A6AX$$QEAU?$CallbackParams@Uvoid_t@bnet_std@@V?$InlineReplyText@$0CAA@@bnet@@@bnet@@@Z@detail@bnet_std@@6B@",
+        "?DestroyCallable147b740@@YAXPEAVICopyableCallable@?$FunctionImpl@UCopyable@attrib@detail@bnet_std@@$$A6AX$$QEAU?$CallbackParams@Uvoid_t@bnet_std@@V?$InlineReplyText@$0CAA@@bnet@@@bnet@@@Z@detail@bnet_std@@@Z",
+        "??_7?$Callback@Uvoid_t@bnet_std@@V?$InlineReplyText@$0CAA@@bnet@@@bnet@@6B@",
+        "??_7SocketOperation1479180@@6B@",
+        "??0SocketNode1479180@@QEAA@XZ",
+        "??_7SocketConnect1479180@@6BSocketOperation1479180@@@",
+        "??_7SocketConnect1479180@@6BSocketNode1479180@@@",
+        "gLogChannel_20d5024",
+        "?Function128c360@@YA_NHH@Z",
+        "?Function128c380@@YA_NXZ",
+        "?Function128c340@Owner128c340@@SAIH@Z",
+        "Text_1acd328",
+        "Text_1acd380",
+        "?Function12586a0@Obj12586a0@@SAXIPEBDZZ",
+        "?Function128c1a0@@YA_NHH@Z",
+        "?Function12586e0@Obj12586e0@@SAXIPEBDZZ",
+        "?CountWideCharacters_128ebf0@RecordUpdates@@SA_KPEB_W@Z",
+        "?Append@?$InlineText_12dc0e0@$0EA@@@QEAAXPEB_W_K@Z",
+        "?CloseSocketEvent147a540@@YAXPEAX@Z",
+        "?gGlobalAllocFn@@3P6APEAX_K@ZEA",
+        "?gGlobalFreeFn@@3P6AXPEAX@ZEA",
+        "__security_check_cookie",
+        "??1?$Callback@Uvoid_t@bnet_std@@V?$InlineReplyText@$0CAA@@bnet@@@bnet@@UEAA@XZ",
+        "??1SocketOperation1479180@@UEAA@XZ",
+        "??1SocketNode1479180@@UEAA@XZ",
+        "??1?$InlineText_12dc0e0@$0EA@@@QEAA@XZ",
+        "??1?$unique_ptr@XP6AXPEAX@Z@std@@QEAA@XZ",
+        "??1?$HeapBlock@_W@@QEAA@XZ"
+      ]
+    }
+  ]
+}

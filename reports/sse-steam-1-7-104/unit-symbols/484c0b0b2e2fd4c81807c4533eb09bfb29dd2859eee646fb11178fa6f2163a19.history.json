@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/484c0b0b2e2fd4c81807c4533eb09bfb29dd2859eee646fb11178fa6f2163a19.json",
+  "versions": [
+    {
+      "sha256": "484c0b0b2e2fd4c81807c4533eb09bfb29dd2859eee646fb11178fa6f2163a19",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?AddLatent@AnimCallbackMgr9af0d0@@QEAA_NAEBUAnimEvent9af0d0@@PEAVVirtualMachine9af0d0@@I@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "??0HeapStorage9af0d0@@QEAA@XZ",
+        "??0ArrayCount9af0d0@@QEAA@XZ",
+        "??_7?$AllocatorFunctor9af0d0@VHeapStorage9af0d0@@@@6B@",
+        "?AddUninitialized@ArrayCount9af0d0@@QEAAIAEBVIAllocatorFunctor@1@II@Z",
+        "??_7IAllocatorFunctor@ArrayCount9af0d0@@6B@",
+        "??0BSFixedString@@QEAA@AEBV0@@Z",
+        "?AddLatent@AnimCallbackMgr9af0d0@@QEAA_NAEBVEventArray9af0d0@@PEAVVirtualMachine9af0d0@@I@Z",
+        "??1BSFixedString@@QEAA@XZ",
+        "?Free@HeapStorage9af0d0@@QEAAXXZ",
+        "??1ArrayCount9af0d0@@QEAA@XZ",
+        "??1HeapStorage9af0d0@@QEAA@XZ",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??1EventArray9af0d0@@QEAA@XZ",
+        "??1?$AllocatorFunctor9af0d0@VHeapStorage9af0d0@@@@UEAA@XZ"
+      ]
+    }
+  ]
+}

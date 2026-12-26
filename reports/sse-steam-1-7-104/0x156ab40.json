@@ -1,0 +1,194 @@
+{
+  "build": {
+    "added_flags": [
+      "/showIncludes"
+    ],
+    "claim": "Build facts are self-reported by each compile host (tools/verifier/unit_build.py build record). tools/check.py verifies only that they are present and consistent with the runs and the translation unit.",
+    "cleared_environment": [
+      "CL",
+      "EXTERNAL_INCLUDE",
+      "INCLUDE",
+      "LIB",
+      "LIBPATH",
+      "_CL_"
+    ],
+    "hosts": {
+      "mac-wine": {
+        "command_flags": [
+          "/nologo",
+          "/c",
+          "/O2",
+          "/MD",
+          "/GS-",
+          "/EHsc",
+          "/GR",
+          "/fp:precise",
+          "/Gy",
+          "/showIncludes"
+        ],
+        "object_sha256": "f756b4a991acc56a1be9f5436d13891ff07ebf5fe43b8be6fee03cef948f0940",
+        "opened_equals_closure": true,
+        "repository_files_opened": [
+          "reconstruction/bssystem/NiMemStream_156ab40.cpp",
+          "reconstruction/bssystem/NiMemStream_156ab40.h"
+        ]
+      }
+    }
+  },
+  "ci_confirmation": {
+    "base_sha": "72ab24a0dde4ec7bc7c8024835b539adf221caa1",
+    "build_id": "sse-steam-1-7-104",
+    "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
+    "conclusion": "success",
+    "event": "pull_request",
+    "first_host": {
+      "host_id": "mac-wine",
+      "loader": "wine",
+      "machine": "maintainer-mac",
+      "os": "macos"
+    },
+    "head_sha": "4c3936ba112f256627715c2672ac0287e392a936",
+    "host_id": "github-windows-native",
+    "job": "hash",
+    "kind": "pr-check-hash",
+    "layout_sha256": "b9892e682c5b39ad2e22dbd6d4ba0ffe1cdb35dac5aa1195ef0a03c9e424a0ee",
+    "loader": "native",
+    "machine": "github-hosted-windows",
+    "map_status": "pass",
+    "normalized_sha256": "2085e16603b04297648e0d3b363cbe367acb228fb97c4016238a2d6903981f2e",
+    "os": "windows",
+    "recipe_sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838",
+    "result": "hash-match",
+    "run_attempt": 2,
+    "run_id": 51866526286,
+    "rva": "0x156ab40",
+    "schema": 2,
+    "source_sha256": "50cf13363fb832653ec1636b86a2f0e1514476ef98a194f9e249b31cb32890f7",
+    "status": "pass",
+    "symbols": [
+      "?MemWrite@NiMemStream@@QEAAIPEBXI@Z"
+    ],
+    "target": {
+      "extraction": "linked-reference-inference",
+      "layout_sha256": "b9892e682c5b39ad2e22dbd6d4ba0ffe1cdb35dac5aa1195ef0a03c9e424a0ee",
+      "normalized_sha256": "2085e16603b04297648e0d3b363cbe367acb228fb97c4016238a2d6903981f2e",
+      "rva": 22457152,
+      "size": 200
+    },
+    "toolset": "MATCH",
+    "unit": "reconstruction/bssystem/NiMemStream_156ab40.cpp",
+    "workflow": ".github/workflows/pr-check.yml"
+  },
+  "drafter_model": "llama.cpp/Swift-Qwen4-35B-A3B NVFP4",
+  "function_id": "sse-steam-1-7-104-0x156ab40",
+  "match_record_schema": 2,
+  "notes": [
+    "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
+  ],
+  "recipe": {
+    "path": "reconstruction/recipes/msvc-19.16.27054-o2.json",
+    "sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838"
+  },
+  "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
+  "runs": [
+    {
+      "compared_on": "mac-wine",
+      "compiled_on": "mac-wine",
+      "report": {
+        "acceptance": "not-evaluated",
+        "candidate": {
+          "code_section_sha256": "b441a0f7b839b8ce699490e2f1f9704df085403c0ef8f8e17b7617ef673c6500",
+          "code_sections": 1,
+          "object_sha256": "f756b4a991acc56a1be9f5436d13891ff07ebf5fe43b8be6fee03cef948f0940"
+        },
+        "comparator": {
+          "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
+          "version": "0.6.1-runtime"
+        },
+        "contract_version": 2,
+        "coverage": {
+          "aliases_declared": [],
+          "code_bytes_by_reference": 16,
+          "code_bytes_exact": 184,
+          "code_bytes_total": 200,
+          "eh": {
+            "bytes": 88,
+            "handlers": {},
+            "int_fields": 0,
+            "ref_fields": 12,
+            "structures": {},
+            "type_names_compared": 0
+          },
+          "funclet_bytes_by_reference": 0,
+          "funclet_bytes_exact": 0,
+          "funclet_bytes_total": 0,
+          "funclet_end_evidence": {},
+          "funclet_ranges": [],
+          "funclet_sections": 0,
+          "relocations_by_type": {
+            "REL32": 4
+          },
+          "self_rva_fields": 0,
+          "unwind": "covered",
+          "unwind_bytes_exact": 40,
+          "unwind_chained_entries": 4,
+          "unwind_entries": 5
+        },
+        "detail": "all contract v2 checks passed",
+        "function": {
+          "build_id": "sse-steam-1-7-104",
+          "rva": 22457152,
+          "size": 200,
+          "symbol": "?MemWrite@NiMemStream@@QEAAIPEBXI@Z"
+        },
+        "reason": "all-checks-passed",
+        "recipe": {
+          "compiler_binary_sha256": "5d118b3d66dd574616ea5be3b74d20793a4f37a0fa067cf09c52388a8c492e7e",
+          "compiler_version": "19.16.27054 for x64 (toolset dir 14.16.27023, VS 2017 15.9.85 manifest)",
+          "flags": [
+            "/nologo",
+            "/c",
+            "/O2",
+            "/MD",
+            "/GS-",
+            "/EHsc",
+            "/GR",
+            "/fp:precise",
+            "/Gy"
+          ],
+          "recipe_sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838"
+        },
+        "report_schema": 1,
+        "result": "pass",
+        "source": {
+          "path": "reconstruction/bssystem/NiMemStream_156ab40.cpp",
+          "source_revision": "50cf13363fb832653ec1636b86a2f0e1514476ef98a194f9e249b31cb32890f7"
+        },
+        "symbol_map_sha256": "a42e9163c4c42e78cd01915e6189e7a95c707e8752ae1ff56cd8863f1983d60b",
+        "target": {
+          "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
+          "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
+        },
+        "task_id": "sse-steam-1-7-104-0x156ab40"
+      }
+    }
+  ],
+  "source": {
+    "compiled": "reconstruction/bssystem/NiMemStream_156ab40.cpp",
+    "digest": "50cf13363fb832653ec1636b86a2f0e1514476ef98a194f9e249b31cb32890f7",
+    "digest_method": "tu-sha256-v2",
+    "translation_unit": [
+      "reconstruction/bssystem/NiMemStream_156ab40.cpp",
+      "reconstruction/bssystem/NiMemStream_156ab40.h"
+    ]
+  },
+  "submitter": "hondasasimo",
+  "symbol_map": {
+    "path": "reports/sse-steam-1-7-104/unit-symbols/a42e9163c4c42e78cd01915e6189e7a95c707e8752ae1ff56cd8863f1983d60b.json",
+    "sha256": "a42e9163c4c42e78cd01915e6189e7a95c707e8752ae1ff56cd8863f1983d60b"
+  },
+  "toolchain_pin": {
+    "path": "tools/verifier/pinned.sha256",
+    "sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf"
+  }
+}

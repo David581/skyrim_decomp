@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/3cad2255efd5ccf0631b1feeab1ee46236e4fa212cc4f55630e02bfabb93deaa.json",
+  "versions": [
+    {
+      "sha256": "3cad2255efd5ccf0631b1feeab1ee46236e4fa212cc4f55630e02bfabb93deaa",
+      "base": null,
+      "added": [
+        "?Function44eb40@Owner44eb40@@QEAAXAEAVTESFile@@@Z",
+        "?GetCurrentSubRecordType@TESFile@@QEAAIXZ",
+        "?ReadData@TESFile@@QEAA_NPEAXI@Z",
+        "?SeekNextSubrecord@TESFile@@QEAA_NXZ"
+      ]
+    }
+  ]
+}

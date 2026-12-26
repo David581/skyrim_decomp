@@ -1,0 +1,167 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "__std_terminate": {
+      "rva": 22714318,
+      "size": 6
+    },
+    "?LinkObject@NiSequence@@QEAAXAEAVUnlockee5390@@@Z": {
+      "rva": 16281280,
+      "size": 459
+    },
+    "_Init_thread_epoch": {
+      "kind": "thread-local",
+      "tls_offset": 10760,
+      "size": null
+    },
+    "?Invoke@Leafedc7a0@@QEAAXXZ": {
+      "rva": 15583136,
+      "size": null
+    },
+    "?Functionee5390@Unlockee5390@@QEAAPEAXXZ": {
+      "rva": 15618960,
+      "size": null
+    },
+    "?resize@NiMeshArrayFa1710@@QEAAXI@Z": {
+      "rva": 16285632,
+      "size": null
+    },
+    "?$TSS0@?1??set@NiMeshArrayFa1710@@QEAAXIAEBUNiMeshRefFa1710@@@Z@4HA": {
+      "rva": 53604200,
+      "size": null
+    },
+    "?empty@?1??set@NiMeshArrayFa1710@@QEAAXIAEBUNiMeshRefFa1710@@@Z@4U3@B": {
+      "rva": 53604192,
+      "size": null
+    },
+    "_Init_thread_header": {
+      "rva": 22707468,
+      "size": null
+    },
+    "??__Fempty@?1??set@NiMeshArrayFa1710@@QEAAXIAEBUNiMeshRefFa1710@@@Z@YAXXZ": {
+      "rva": 24846560,
+      "size": null
+    },
+    "atexit": {
+      "rva": 22706480,
+      "size": null
+    },
+    "_Init_thread_footer": {
+      "rva": 22707372,
+      "size": null
+    },
+    "??1NiMeshRefFa1710@@QEAA@XZ": {
+      "rva": 16197776,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__std_terminate",
+        "rva": "0x15a97ce",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?LinkObject@NiSequence@@QEAAXAEAVUnlockee5390@@@Z",
+        "rva": "0xf86ec0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "_Init_thread_epoch",
+        "tls_offset": "0x2a08",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from a tls: bind hint or the tls_0x<offset> name; the offset is the one the target code adds to the TLS block, the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Invoke@Leafedc7a0@@QEAAXXZ",
+        "rva": "0xedc7a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Functionee5390@Unlockee5390@@QEAAPEAXXZ",
+        "rva": "0xee5390",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?resize@NiMeshArrayFa1710@@QEAAXI@Z",
+        "rva": "0xf87fc0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?$TSS0@?1??set@NiMeshArrayFa1710@@QEAAXIAEBUNiMeshRefFa1710@@@Z@4HA",
+        "rva": "0x331ef68",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?empty@?1??set@NiMeshArrayFa1710@@QEAAXIAEBUNiMeshRefFa1710@@@Z@4U3@B",
+        "rva": "0x331ef60",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "_Init_thread_header",
+        "rva": "0x15a7d0c",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??__Fempty@?1??set@NiMeshArrayFa1710@@QEAAXIAEBUNiMeshRefFa1710@@@Z@YAXXZ",
+        "rva": "0x17b20e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "atexit",
+        "rva": "0x15a7930",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "_Init_thread_footer",
+        "rva": "0x15a7cac",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1NiMeshRefFa1710@@QEAA@XZ",
+        "rva": "0xf72890",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

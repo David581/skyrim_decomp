@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/80b9e2b4b69dc33de2b1f6618626811bd5c3f3feb9541825549f142034aa9a49.json",
+  "versions": [
+    {
+      "sha256": "80b9e2b4b69dc33de2b1f6618626811bd5c3f3feb9541825549f142034aa9a49",
+      "base": null,
+      "added": [
+        "__imp_GetCurrentThreadId",
+        "__imp_Sleep",
+        "__CxxFrameHandler3",
+        "?FreeFunction_cdc470@@YAXPEAUBuffercdc470@@@Z",
+        "?FreeFunction_cdc630@@YAPEAUBuffercdc470@@XZ",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?g_lock3273b40@@3VBSSpinLock@@A",
+        "?g_freeBuffers20cc970@@3V?$BSTArray@PEAUBuffercdc470@@V?$BSTSmallArrayHeapAllocator@$0CA@@@@@A",
+        "??3@YAXPEAX_K@Z",
+        "??_7?$BSTArrayAllocatorFunctor@V?$BSTSmallArrayHeapAllocator@$0CA@@@@@6B@",
+        "?AddUninitialized@BSTArrayBase@@QEAAIAEBVIAllocatorFunctor@1@II@Z",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??1BSSpinLockGuard@@QEAA@XZ",
+        "??1?$BSTArrayAllocatorFunctor@V?$BSTSmallArrayHeapAllocator@$0CA@@@@@UEAA@XZ",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z"
+      ]
+    }
+  ]
+}

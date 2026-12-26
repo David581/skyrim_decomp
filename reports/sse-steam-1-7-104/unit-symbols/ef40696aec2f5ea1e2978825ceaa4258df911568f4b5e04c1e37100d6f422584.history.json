@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/ef40696aec2f5ea1e2978825ceaa4258df911568f4b5e04c1e37100d6f422584.json",
+  "versions": [
+    {
+      "sha256": "ef40696aec2f5ea1e2978825ceaa4258df911568f4b5e04c1e37100d6f422584",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?ActivateLightScheme@UI3DSceneManager_98ad10@@QEAAXH@Z",
+        "?PrepareLightScheme_98be80@UI3DSceneManager_98ad10@@QEAAXH@Z",
+        "?g_unk_331c458@@3UOffset_98ad10@@A",
+        "??_7?$BSTArrayAllocatorFunctor@VBSTArrayHeapAllocator@@@@6B@",
+        "?AddUninitialized@BSTArrayBase@@QEAAIAEBVIAllocatorFunctor@1@II@Z",
+        "??1?$BSTArrayAllocatorFunctor@VBSTArrayHeapAllocator@@@@UEAA@XZ"
+      ]
+    }
+  ]
+}

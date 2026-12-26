@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/19f8aa12ff5b03a92494c412dd76dc71bf83b8e7d4fd5846419e2ab44e97162f.json",
+  "versions": [
+    {
+      "sha256": "19f8aa12ff5b03a92494c412dd76dc71bf83b8e7d4fd5846419e2ab44e97162f",
+      "base": null,
+      "added": [
+        "__GSHandlerCheck_EH",
+        "__std_terminate",
+        "?Read@IsAccountLinkedRequest_13be770@@UEAA?AV?$ObjectOwner@VBaseCallback@bnet@@@@AEAVServiceReply@@@Z",
+        "__security_cookie",
+        "?Function13b8d30@ReplyRequestBase@@QEAAXAEAVServiceReply@@@Z",
+        "?Function13401a0@@YA_KHH_K@Z",
+        "?Function13e0e90@Obj13e0e90@@QEBA_NXZ",
+        "Text_1b07668",
+        "?CountCharacters_128eb90@RecordUpdates@@SA_KPEBD@Z",
+        "?Append@?$ServiceText@$0EA@$00@@QEAAXPEBD_K@Z",
+        "?Function1430b50@@YAPEAXH@Z",
+        "?Wrap1270950@NullCheckedLogForwarders@@SAXPEAXPEBD@Z",
+        "Text_1b07688",
+        "?HttpResponse_GetData@@YAPEAXPEAUHttpResponse13e05f0@@@Z",
+        "?FindText_13e71d0@@YAHPEAXPEBDPEAVJsonText@@@Z",
+        "?gGlobalAllocFn@@3P6APEAX_K@ZEA",
+        "?gGlobalFreeFn@@3P6AXPEAX@ZEA",
+        "__security_check_cookie",
+        "??1?$ServiceText@$0EA@$00@@QEAA@XZ",
+        "??1?$vector@DV?$StdAllocator@D@impl@bnet@@@std@@QEAA@XZ"
+      ]
+    }
+  ]
+}

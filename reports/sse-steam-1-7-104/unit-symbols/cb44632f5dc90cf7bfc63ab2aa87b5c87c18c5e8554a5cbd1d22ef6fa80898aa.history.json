@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/cb44632f5dc90cf7bfc63ab2aa87b5c87c18c5e8554a5cbd1d22ef6fa80898aa.json",
+  "versions": [
+    {
+      "sha256": "cb44632f5dc90cf7bfc63ab2aa87b5c87c18c5e8554a5cbd1d22ef6fa80898aa",
+      "base": null,
+      "added": [
+        "?Read@BSSystemFileStorage_ec35c0@@QEAA?AW4Result_ec35c0@@IPEAE@Z",
+        "?Functionec0590@File_ec35c0@@QEAAIPEAE_KPEA_K@Z"
+      ]
+    }
+  ]
+}

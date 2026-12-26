@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?Functionaeca80@@YAXIIIIGHPEAUEntry_aeca80@@@Z": {
+      "rva": 11455104,
+      "size": 160
+    },
+    "?g_default_aeca80@@3QBUEntry_aeca80@@B": {
+      "rva": 34350384,
+      "size": null
+    },
+    "?CopyEntries_aeca80@@YAXPEAUEntry_aeca80@@PEBU1@H@Z": {
+      "rva": 11165552,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?Functionaeca80@@YAXIIIIGHPEAUEntry_aeca80@@@Z",
+        "rva": "0xaeca80",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_default_aeca80@@3QBUEntry_aeca80@@B",
+        "rva": "0x20c2530",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?CopyEntries_aeca80@@YAXPEAUEntry_aeca80@@PEBU1@H@Z",
+        "rva": "0xaa5f70",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

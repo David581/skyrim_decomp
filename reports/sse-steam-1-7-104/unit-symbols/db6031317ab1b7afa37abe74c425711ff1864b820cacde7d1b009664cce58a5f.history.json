@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/db6031317ab1b7afa37abe74c425711ff1864b820cacde7d1b009664cce58a5f.json",
+  "versions": [
+    {
+      "sha256": "db6031317ab1b7afa37abe74c425711ff1864b820cacde7d1b009664cce58a5f",
+      "base": null,
+      "added": [
+        "__imp_SetEvent",
+        "__CxxFrameHandler3",
+        "?Functionfc2c50@@YA_NPEAVIOManager_fc2c50@@PEAVIOTask_fc2c50@@@Z",
+        "??1IOTaskPtr_fc2c50@@QEAA@XZ"
+      ]
+    }
+  ]
+}

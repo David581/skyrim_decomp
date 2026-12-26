@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/9a4d33eca5e5820fba3290e2614f3511846bd9bb9997c2ab6e3568e457ae0ad2.json",
+  "versions": [
+    {
+      "sha256": "9a4d33eca5e5820fba3290e2614f3511846bd9bb9997c2ab6e3568e457ae0ad2",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?Functionf7bd60@@YAPEAVNiBSplineTransformInterpolator@@XZ",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??0NiBSplineInterpolatorBasef7a600@@QEAA@PEAX0@Z",
+        "??_7NiBSplineTransformInterpolator@@6B@",
+        "?kInvalidPoint3@@3UNiPoint3@@A",
+        "?kInvalidQuaternion@@3UNiQuaternion@@A",
+        "?kInvalidFloat@@3MB",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

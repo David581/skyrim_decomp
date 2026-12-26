@@ -1,0 +1,122 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?Tell@?$ImeStatusWindowCall@$0BG@$1?kImeEvent1a389b8@@3QBDB@@SAXPEAVGASEnvironment@@@Z": {
+      "rva": 14490608,
+      "size": 400
+    },
+    "?Tell@?$ImeStatusWindowCall@$0BF@$1?kImeEvent1a389a0@@3QBDB@@SAXPEAVGASEnvironment@@@Z": {
+      "rva": 14491584,
+      "size": 400
+    },
+    "?kSystemName1a291f4@@3QBDB": {
+      "rva": 27431412,
+      "size": null
+    },
+    "?StringBased09b20@GASStringManager@@QEAAPEAUGASStringNode@@PEBD_KI@Z": {
+      "rva": 13671200,
+      "size": null
+    },
+    "?ObjectFromd0e3b0@GASValue@@QEBAPEAVGASObject@@PEAVGASEnvironment@@@Z": {
+      "rva": 13689776,
+      "size": null
+    },
+    "?kImeEvent1a389b8@@3QBDB": {
+      "rva": 27494840,
+      "size": null
+    },
+    "?BroadcastMessage@GASAsBroadcaster@@SA_NPEAVGASEnvironment@@PEAVGASObjectInterface@@AEBUGASString@@II@Z": {
+      "rva": 14389072,
+      "size": null
+    },
+    "?ReleaseNode@GASStringNode@@QEAAXXZ": {
+      "rva": 13674464,
+      "size": null
+    },
+    "??1GASValue@@QEAA@XZ": {
+      "rva": 13680176,
+      "size": null
+    },
+    "?kImeEvent1a389a0@@3QBDB": {
+      "rva": 27494816,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?Tell@?$ImeStatusWindowCall@$0BG@$1?kImeEvent1a389b8@@3QBDB@@SAXPEAVGASEnvironment@@@Z",
+        "rva": "0xdd1bf0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Tell@?$ImeStatusWindowCall@$0BF@$1?kImeEvent1a389a0@@3QBDB@@SAXPEAVGASEnvironment@@@Z",
+        "rva": "0xdd1fc0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kSystemName1a291f4@@3QBDB",
+        "rva": "0x1a291f4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?StringBased09b20@GASStringManager@@QEAAPEAUGASStringNode@@PEBD_KI@Z",
+        "rva": "0xd09b20",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ObjectFromd0e3b0@GASValue@@QEBAPEAVGASObject@@PEAVGASEnvironment@@@Z",
+        "rva": "0xd0e3b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kImeEvent1a389b8@@3QBDB",
+        "rva": "0x1a389b8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?BroadcastMessage@GASAsBroadcaster@@SA_NPEAVGASEnvironment@@PEAVGASObjectInterface@@AEBUGASString@@II@Z",
+        "rva": "0xdb8f50",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ReleaseNode@GASStringNode@@QEAAXXZ",
+        "rva": "0xd0a7e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1GASValue@@QEAA@XZ",
+        "rva": "0xd0be30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kImeEvent1a389a0@@3QBDB",
+        "rva": "0x1a389a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "?Functionec2210@@YA_KPEBUFileList_ec2210@@@Z": {
+      "rva": 15475216,
+      "size": 245
+    },
+    "?Length@Name_ec2210@@QEBAIXZ": {
+      "rva": 15405952,
+      "size": null
+    },
+    "??0SystemFile_ec2210@@QEAA@PEBDII_N_K@Z": {
+      "rva": 15465840,
+      "size": null
+    },
+    "?ReadSize@SystemFile_ec2210@@QEAAIPEA_K@Z": {
+      "rva": 15468304,
+      "size": null
+    },
+    "??1SystemFile_ec2210@@QEAA@XZ": {
+      "rva": 15465920,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Functionec2210@@YA_KPEBUFileList_ec2210@@@Z",
+        "rva": "0xec2210",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Length@Name_ec2210@@QEBAIXZ",
+        "rva": "0xeb1380",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0SystemFile_ec2210@@QEAA@PEBDII_N_K@Z",
+        "rva": "0xebfd70",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ReadSize@SystemFile_ec2210@@QEAAIPEA_K@Z",
+        "rva": "0xec0710",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1SystemFile_ec2210@@QEAA@XZ",
+        "rva": "0xebfdc0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

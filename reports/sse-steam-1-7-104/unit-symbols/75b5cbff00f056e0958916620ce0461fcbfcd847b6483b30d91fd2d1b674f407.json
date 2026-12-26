@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "??0hkpConvexVerticesShape@@QEAA@AEBUhkStridedVertices@@AEBV?$hkArray@UhkVector4@@@@M@Z": {
+      "rva": 12822640,
+      "size": 296
+    },
+    "??_7hkpConvexVerticesShape@@6B@": {
+      "rva": 27336472,
+      "size": null
+    },
+    "?s_alloc@hkContainerHeapAllocator@@2UAllocator@1@A": {
+      "rva": 34328072,
+      "size": null
+    },
+    "?setVertices@hkpConvexVerticesShape@@QEAAXPEBMHH@Z": {
+      "rva": 12827024,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "??0hkpConvexVerticesShape@@QEAA@AEBUhkStridedVertices@@AEBV?$hkArray@UhkVector4@@@@M@Z",
+        "rva": "0xc3a870",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7hkpConvexVerticesShape@@6B@",
+        "rva": "0x1a11f18",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?s_alloc@hkContainerHeapAllocator@@2UAllocator@1@A",
+        "rva": "0x20bce08",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?setVertices@hkpConvexVerticesShape@@QEAAXPEBMHH@Z",
+        "rva": "0xc3b990",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

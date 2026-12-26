@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/d5a05ad8920ad1149932b82e3bc64d33194d32493d3d79bce616275eb709363b.json",
+  "versions": [
+    {
+      "sha256": "d5a05ad8920ad1149932b82e3bc64d33194d32493d3d79bce616275eb709363b",
+      "base": null,
+      "added": [
+        "?Slot0C@BGSProcedureTravel@@UEAAXPEAUTravelContext@@@Z",
+        "?Function45c380@Unk45c380@@QEAAPEAUTravelParameter@@IPEAX@Z",
+        "?Function6af250@Character@@QEAAHXZ",
+        "?Function4899c0@BGSProcedureTravelExecState@@QEAAXPEAUTravelContext@@_N@Z",
+        "?Function4893d0@BGSProcedureTravelExecState@@QEAAXPEAUTravelContext@@_N@Z",
+        "?Function488980@BGSProcedureTravelExecState@@QEAAXPEAUTravelContext@@_N@Z"
+      ]
+    }
+  ]
+}

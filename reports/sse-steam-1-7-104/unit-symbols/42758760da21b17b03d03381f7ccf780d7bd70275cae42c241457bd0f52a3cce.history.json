@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/42758760da21b17b03d03381f7ccf780d7bd70275cae42c241457bd0f52a3cce.json",
+  "versions": [
+    {
+      "sha256": "42758760da21b17b03d03381f7ccf780d7bd70275cae42c241457bd0f52a3cce",
+      "base": null,
+      "added": [
+        "?Function6ddf80@@YAXPEAUContext_6ddf80@@PEAUTarget_6ddf80@@PEAUItem_6ddf80@@PEAUData_6ddf80@@@Z",
+        "?ApplyFlagged_6ddf80@@YAXPEAUTarget_6ddf80@@PEAUItem_6ddf80@@PEAUData_6ddf80@@@Z",
+        "?ApplyDefault_6ddf80@@YAXPEAUTarget_6ddf80@@PEAUItem_6ddf80@@PEAUData_6ddf80@@@Z",
+        "?GetTagA_6ddf80@@YAPEAUTag_6ddf80@@XZ",
+        "?HasTag_6ddf80@@YA_NPEAUExtra_6ddf80@@PEAUTag_6ddf80@@@Z",
+        "?GetTagB_6ddf80@@YAPEAUTag_6ddf80@@XZ",
+        "?Notify_6ddf80@@YAXPEAUTarget_6ddf80@@IPEAUItem_6ddf80@@@Z",
+        "?Finish_6ddf80@@YAXPEAUTarget_6ddf80@@PEAUItem_6ddf80@@@Z"
+      ]
+    }
+  ]
+}
