@@ -22,6 +22,8 @@ namespace OAPIPELINE {
 static const float kInt16Scale = 1.0f / 32768.0f;
 
 // The names of the channels follow the usual order of the audio library.
+// guess: __restrict, because the samples and the levels never overlap.
+// guess: the flag addsToDestination is widened to the size of a pointer once, before the loops, which only test it.
 
 // Mixes 5.1 channels down to stereo.
 void MatrixMixFromInt165Point1ToStereoSafe(const MatrixMixParameters* a_parameters)

@@ -12,6 +12,7 @@
 
 namespace OAPIPELINE {
 
+// guess: packed to 4 bytes, because the 8-byte counts from 24 on are not aligned to 8.
 #pragma pack(push, 4)
 // What a mixing function works on. Every output channel has one level per input channel, output by output.
 struct MatrixMixParameters {
@@ -21,10 +22,10 @@ struct MatrixMixParameters {
     const float* levelSteps;    // 18, added to the levels after every frame; NULL for constant levels
     unsigned int unk20;         // 20
     std::size_t sampleCount;    // 24, over all input channels
-    std::size_t inputChannels;  // 2C
-    std::size_t outputChannels; // 34
+    std::size_t unk2C;          // 2C
+    std::size_t unk34;          // 34
     int addsToDestination;      // 3C, 0 to overwrite the destination
-    int isScalarMatrix;         // 40
+    int unk40;                  // 40
 };
 #pragma pack(pop)
 typedef char CheckMatrixMixCount[offsetof(MatrixMixParameters, sampleCount) == 0x24 ? 1 : -1];

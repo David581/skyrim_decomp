@@ -4,8 +4,9 @@
 // CXAPOBase, QueryInterface, AddRef, Release, GetRegistrationProperties, IsInputFormatSupported, IsOutputFormatSupported, Initialize, Reset, LockForProcess, UnlockForProcess, Process, CalcInputFrames, CalcOutputFrames, ValidateFormatDefault, registrationProperties, fnMatrixMixFunction, matrixCoefficients, srcFormatType, isScalarMatrix, isLocked, referenceCount: COMMUNITY(powerof3/CommonLibSSE@654e55f, GPL-3.0)
 // CXAPOParametersBase, CXAPOBase::CXAPOBase, XAPO_REGISTRATION_PROPERTIES, tWAVEFORMATEX: CRASHLOGGER_PDB(59818@2026.10.24)
 // IXAPOParameters, SetParameters, GetParameters, BeginProcess, EndProcess, kSourceFormatNone, PublishPending: GUESS(medium)
+// XAPO_LOCKFORPROCESS_BUFFER_PARAMETERS, XAPO_PROCESS_BUFFER_PARAMETERS, a_parameters, a_size and the other parameter names of the virtual functions: GUESS(medium)
 // parameterBlocks, currentBlock, pendingBlock, currentIndex, blockSize, hasNewBlock, isProducer, a_parameterBlocks, a_blockSize, a_isProducer: GUESS(medium)
-// The merged CXAPOParametersBase_19d0.h has a partial view of this class, seen from its second base, and needs C++11.
+// The merged CXAPOParametersBase_19d0.h has another, partial view of a class of this name and needs C++11, which this compiler does not know.
 #pragma once
 
 #include <cstddef>
@@ -68,9 +69,10 @@ public:
 // This compiler is C++03, so the layout is checked with an array type instead of static_assert.
 typedef char CheckCXAPOBaseSize[sizeof(CXAPOBase) == 0x30 ? 1 : -1];
 
+// guess: an interface has no table of its own to store.
 class __declspec(novtable) IXAPOParameters;
 
-// The interface through which a game thread hands over the parameters of an effect.
+// guess: the interface through which the parameters of an effect are set and read.
 class IXAPOParameters
 {
 public:
@@ -84,7 +86,7 @@ public:
 // guess: it too leaves storing the tables to the class derived from it.
 class __declspec(novtable) CXAPOParametersBase;
 
-// An effect with parameters. It keeps three blocks of them, so that one thread can write while another one reads.
+// An effect with parameters. guess: it keeps three blocks of them, so that one thread can write while another one reads.
 class CXAPOParametersBase : public CXAPOBase, public IXAPOParameters
 {
 public:
@@ -95,12 +97,12 @@ public:
     void EndProcess();              // compared: 0x1050
 
     unsigned char* parameterBlocks;        // 38, three blocks one after another
-    unsigned char* currentBlock;           // 40, all ones while it is being replaced
+    unsigned char* currentBlock;           // 40, all ones between BeginProcess and EndProcess of a producer
     unsigned char* pendingBlock;           // 48
     unsigned int currentIndex;             // 50
     unsigned int blockSize;                // 54
     int hasNewBlock;                       // 58
-    int isProducer;                        // 5C, the effect itself writes the parameters
+    int isProducer;                        // 5C, guess: the effect itself writes the parameters
 
 private:
     // Makes the pending block the current one.

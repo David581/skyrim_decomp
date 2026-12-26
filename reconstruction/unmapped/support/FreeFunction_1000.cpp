@@ -7,7 +7,7 @@
 // 0x1000 SwapValues
 #include "FreeFunction_1000.h"
 
-// The sort of the library exchanges its keys and values this way too.
+// Each value ends up in the place of the other.
 void SwapValues(unsigned int* a_first, unsigned int* a_second)
 {
     const unsigned int first = *a_first;

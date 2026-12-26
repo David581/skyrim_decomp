@@ -8,7 +8,7 @@
 
 namespace XAPOBaseWaveHlpNameSpace {
 
-// Writes a short description: the sample rate in kHz, the sample format and the channels. XMA1 has a header of its own.
+// Writes a short description: the sample rate in kHz, the sample format and the channels. XMA1 gets only its name.
 void PrintWaveFormatDetails(const tWAVEFORMATEX* a_format, char* a_text, std::size_t a_size)
 {
     const unsigned short tag = TagFromWaveFormat(a_format);

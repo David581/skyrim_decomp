@@ -27,7 +27,7 @@ CXAPOParametersBase::CXAPOParametersBase(const XAPO_REGISTRATION_PROPERTIES* a_r
 {
 }
 
-// The reader finds the block through currentBlock, so that is written last.
+// Makes the address of the pending block public, after its content.
 inline void CXAPOParametersBase::PublishPending()
 {
     __faststorefence();  // memory barrier: the content of the block must be visible before its address
@@ -44,11 +44,12 @@ void CXAPOParametersBase::EndProcess()
     }
 }
 
-// Returns the block to use during processing: one to write for a producer, otherwise the newest one to read.
+// Returns the block to use during processing. A producer gets the one that was current; for any other effect a pending
+// block becomes the current one, and the third block is returned.
 unsigned char* CXAPOParametersBase::BeginProcess()
 {
     if (isProducer) {
-        // atomic exchange: the readers see that the block is being replaced
+        // atomic exchange; guess: all ones tells other threads that the block is being replaced
         pendingBlock = static_cast<unsigned char*>(_InterlockedExchangePointer(
             reinterpret_cast<void**>(&currentBlock), reinterpret_cast<void*>(-1)));
         return pendingBlock;

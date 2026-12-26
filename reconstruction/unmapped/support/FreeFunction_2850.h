@@ -2,7 +2,7 @@
 // Code origin: original; written from the listing and the community PDB names.
 // SPDX-License-Identifier: CC0-1.0
 // XAPOBaseWaveHlpNameSpace, PrintWaveFormatDetails, TagFromWaveFormat, StringCbPrintfA, tWAVEFORMATEX and its members: CRASHLOGGER_PDB(59818@2026.10.24)
-// FormatTag and its enumerators, the data names, a_text, a_size: GUESS(medium); the texts are named for what they say
+// FormatTag and its enumerators, the data names, a_format, a_dest, a_text, a_size: GUESS(medium); the texts are named for what they say
 #pragma once
 
 #include <cstddef>
