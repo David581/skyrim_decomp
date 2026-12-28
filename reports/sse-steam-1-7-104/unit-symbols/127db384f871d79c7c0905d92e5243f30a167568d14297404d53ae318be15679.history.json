@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/127db384f871d79c7c0905d92e5243f30a167568d14297404d53ae318be15679.json",
+  "versions": [
+    {
+      "sha256": "127db384f871d79c7c0905d92e5243f30a167568d14297404d53ae318be15679",
+      "base": null,
+      "added": [
+        "?RotateVectorsByQuatsBatchca6640@@YAXPEAUSimdVec4ca6640@@PEBUSimdQuatca6640@@PEBU1@H@Z",
+        "?kNegQuarter@@3T__m128@@B"
+      ]
+    }
+  ]
+}

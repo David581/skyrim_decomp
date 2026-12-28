@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/c0684060bfaa14277af1352e6acb9b9bc4032507999af12a9f37f7bc2aa96b09.json",
+  "versions": [
+    {
+      "sha256": "c0684060bfaa14277af1352e6acb9b9bc4032507999af12a9f37f7bc2aa96b09",
+      "base": null,
+      "added": [
+        "?InvTransformPointsBatchca6de0@@YAXPEAUSimdVec4ca6de0@@PEBUQsTransformca6de0@@PEBU1@H@Z",
+        "?kNegQuarter@@3T__m128@@B",
+        "?g_signMask1864da0@@3T__m128@@B"
+      ]
+    }
+  ]
+}

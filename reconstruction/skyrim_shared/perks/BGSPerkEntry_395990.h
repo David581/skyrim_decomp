@@ -39,11 +39,15 @@ public:
 
     struct Header
     {
-        Header() : rank(0), priority(0) {}
-
         std::uint8_t rank;      // 0
         std::uint8_t priority;  // 1
     };
+
+    BGSPerkEntry()
+    {
+        header.rank = 0;
+        header.priority = 0;
+    }
 
     static BGSPerkEntry* CreatePerkEntryOfType(std::uint32_t a_type, BGSPerk* a_perk);
 

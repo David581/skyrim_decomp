@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/53c838569d437b916bf774c98d3d473515674b5c60acfef4cc6a0a7ef200a595.json",
+  "versions": [
+    {
+      "sha256": "53c838569d437b916bf774c98d3d473515674b5c60acfef4cc6a0a7ef200a595",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?Load@BGSNote@@UEAA_NPEAVTESFile@@@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?GetFormType@TESFile@@QEAAIXZ",
+        "?PrepareLoad@TESForm@@QEAA_NAEAVTESFile@@@Z",
+        "?GetCurrentSubRecordType@TESFile@@QEAAHXZ",
+        "??0AutoScrapBuffer@@QEAA@_KI@Z",
+        "?ReadData@TESFile@@QEAA_NPEAXI@Z",
+        "??1AutoScrapBuffer@@QEAA@XZ",
+        "?LoadScriptData@TESForm@@QEAAXPEAVTESFile@@@Z",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??0NotePicture@@QEAA@XZ",
+        "??0NoteText@@QEAA@XZ",
+        "?LoadFullNameChunk@TESFullName@@SAXPEAV1@PEAVTESFile@@@Z",
+        "?IsTextureChunk@NotePicture@@SA_NH@Z",
+        "?ReadTextureData@TESTexture@@SAXPEAV1@PEAVTESFile@@@Z",
+        "?LoadDescriptionChunk@TESDescription@@SAXPEAV1@PEAVTESFile@@@Z",
+        "?LoadSubrecord@TESModel@@SAXPEAV1@PEAVTESFile@@@Z",
+        "__chkstk",
+        "??4BSFixedString@@QEAAAEAV0@PEBD@Z",
+        "?SeekNextSubrecord@TESFile@@QEAA_NXZ",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

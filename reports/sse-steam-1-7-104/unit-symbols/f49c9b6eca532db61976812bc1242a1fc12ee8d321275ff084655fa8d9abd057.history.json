@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/f49c9b6eca532db61976812bc1242a1fc12ee8d321275ff084655fa8d9abd057.json",
+  "versions": [
+    {
+      "sha256": "f49c9b6eca532db61976812bc1242a1fc12ee8d321275ff084655fa8d9abd057",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?Load@EffectSetting@@UEAA_NPEAVTESFile@@@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?GetFormType@TESFile@@QEAAIXZ",
+        "?PrepareLoad@TESForm@@QEAA_NAEAVTESFile@@@Z",
+        "?GetCurrentSubRecordType@TESFile@@QEAAHXZ",
+        "?Instance@ThreadScrapHeap@@SAAEAV1@XZ",
+        "?GetScrapHeap@ThreadScrapHeap@@QEAAPEAVScrapHeap@@I@Z",
+        "?Allocate@ScrapHeap@@QEAAPEAX_K0@Z",
+        "??0ChunkReader@@QEAA@PEAVTESFile@@@Z",
+        "??1ChunkReader@@QEAA@XZ",
+        "??_7?$BSTArrayAllocatorFunctor@VBSTArrayHeapAllocator@@@@6B@",
+        "??_7IAllocatorFunctor@BSTArrayBase@@6B@",
+        "?AddUninitialized@BSTArrayBase@@QEAAIAEBVIAllocatorFunctor@1@II@Z",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?GetThreadScrapHeap@@YAPEAVScrapHeap@@PEAVMemoryManager@@I@Z",
+        "?Deallocate@ScrapHeap@@QEAAXPEAX@Z",
+        "?LoadScriptData@TESForm@@QEAAXPEAVTESFile@@@Z",
+        "?ReadData@TESFile@@QEAA_NPEAXI@Z",
+        "memset",
+        "?Load@EffectSettingData@EffectSetting@@QEAAXPEAVTESFile@@@Z",
+        "?SetFlagBit6@EffectSetting@@QEAAX_N@Z",
+        "?LoadConditions@TESCondition@@QEAAXPEAVTESFile@@@Z",
+        "??0AutoScrapBuffer@@QEAA@_KI@Z",
+        "??1AutoScrapBuffer@@QEAA@XZ",
+        "?SeekNextSubrecord@TESFile@@QEAA_NXZ",
+        "?LoadKeywords@BGSKeywordForm@@QEAAXPEAVTESFile@@@Z",
+        "?LoadLocalizedString@BGSLocalizedString@@QEAAXPEAVTESFile@@@Z",
+        "?LoadFullNameChunk@TESFullName@@SAXPEAV1@PEAVTESFile@@@Z",
+        "?AddCompileIndexTo@@YAXAEAIPEAVTESFile@@@Z",
+        "?LookupFormByID@@YAPEAVTESForm@@I@Z",
+        "??_R0?AVEffectSetting@@@8",
+        "??_R0?AVTESForm@@@8",
+        "__RTDynamicCast",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??1?$BSTArrayAllocatorFunctor@VBSTArrayHeapAllocator@@@@UEAA@XZ"
+      ]
+    }
+  ]
+}

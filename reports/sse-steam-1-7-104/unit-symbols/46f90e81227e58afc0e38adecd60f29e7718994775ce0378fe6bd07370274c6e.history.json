@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/46f90e81227e58afc0e38adecd60f29e7718994775ce0378fe6bd07370274c6e.json",
+  "versions": [
+    {
+      "sha256": "46f90e81227e58afc0e38adecd60f29e7718994775ce0378fe6bd07370274c6e",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Load@BGSPerk@@UEAA_NPEAVTESFile@@@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?GetFormType@TESFile@@QEAAIXZ",
+        "?PrepareLoad@TESForm@@QEAA_NAEAVTESFile@@@Z",
+        "?SetInitialized@TESForm@@QEAAX_N@Z",
+        "?GetCurrentSubRecordType@TESFile@@QEAAHXZ",
+        "??_7BGSEntryPointPerkEntry@@6B@",
+        "??_7BGSAbilityPerkEntry@@6B@",
+        "??_7BGSQuestPerkEntry@@6B@",
+        "??0AutoScrapBuffer@@QEAA@_KI@Z",
+        "?ReadData@TESFile@@QEAA_NPEAXI@Z",
+        "??1AutoScrapBuffer@@QEAA@XZ",
+        "?LoadScriptData@TESForm@@QEAAXPEAVTESFile@@@Z",
+        "?LoadDescriptionChunk@TESDescription@@SAXPEAV1@PEAVTESFile@@@Z",
+        "?LoadConditions@TESCondition@@QEAAXPEAVTESFile@@@Z",
+        "?ReadTextureData@TESTexture@@SAXPEAV1@PEAVTESFile@@@Z",
+        "?LoadFullNameChunk@TESFullName@@SAXPEAV1@PEAVTESFile@@@Z",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "?ComparePerkEntries@@YAHPEBVBGSPerkEntry@@0@Z",
+        "??_7?$BSTArrayAllocatorFunctor@VBSTArrayHeapAllocator@@@array_reserve@@6B@",
+        "?InsertSlotce0ab0@BSTArrayBase@@QEAA_NAEBUIAllocatorFunctor@array_reserve@@PEAXIII@Z",
+        "??_7IAllocatorFunctor@array_reserve@@6B@",
+        "?SeekNextSubrecord@TESFile@@QEAA_NXZ",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??1?$BSTArrayAllocatorFunctor@VBSTArrayHeapAllocator@@@array_reserve@@UEAA@XZ"
+      ]
+    }
+  ]
+}

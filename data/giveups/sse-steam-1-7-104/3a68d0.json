@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x3a68d0",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "about twenty forms of the loop, its end and the flag that keeps it going",
+        "the results of the phase and action loaders kept in the flag",
+        "a case that does nothing or only sets the flag again: this gives the same code, but nothing explains what the case is for"
+      ],
+      "still_differs": "the draft has one case of the switch less, so the search for the case is ordered differently, and the tests of the flag before a phase or an action is loaded are left out",
+      "suspected_cause": "A subrecord that this build reads past, whose letters and purpose are not known, has a case of its own that works on the flag.",
+      "best_similarity": 57.0,
+      "similarity_basis": "aligned matching bytes (unverified)",
+      "model": "claude-code",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/3a68d0.cpp"
+      }
+    }
+  ]
+}

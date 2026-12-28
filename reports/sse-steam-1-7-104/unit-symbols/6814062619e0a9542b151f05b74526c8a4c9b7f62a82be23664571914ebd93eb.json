@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?InvRotateVectorsByQuatsBatchca68c0@@YAXPEAUSimdVec4ca68c0@@PEBUSimdQuatca68c0@@PEBU1@H@Z": {
+      "rva": 13265088,
+      "size": 631
+    },
+    "?kNegQuarter@@3T__m128@@B": {
+      "rva": 27375232,
+      "size": null
+    },
+    "?g_signMask1864da0@@3T__m128@@B": {
+      "rva": 25578912,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?InvRotateVectorsByQuatsBatchca68c0@@YAXPEAUSimdVec4ca68c0@@PEBUSimdQuatca68c0@@PEBU1@H@Z",
+        "rva": "0xca68c0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kNegQuarter@@3T__m128@@B",
+        "rva": "0x1a1b680",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_signMask1864da0@@3T__m128@@B",
+        "rva": "0x1864da0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x390280",
+  "records": [
+    {
+      "category": "other",
+      "tried": [
+        "about fifteen spellings of the extra parts case",
+        "ten random case orders"
+      ],
+      "still_differs": "the case that adds an extra part keeps one more local number than the draft does",
+      "suspected_cause": "The list insert probably keeps one more local value, such as a size or an index.",
+      "best_similarity": 73.4,
+      "similarity_basis": "aligned matching bytes (unverified)",
+      "model": "claude-code",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/390280.cpp"
+      }
+    }
+  ]
+}

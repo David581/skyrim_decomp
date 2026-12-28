@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x3f1550",
+  "records": [
+    {
+      "category": "other",
+      "tried": [
+        "about thirty forms of the function that adds a linked info, with and without helpers that find, make or store the list",
+        "two variables for the same list: this gives the same code, but nothing explains the second one"
+      ],
+      "still_differs": "where the list of linked infos is kept while it is stored in the map; everything else is the same",
+      "suspected_cause": "A helper that stores a list in the map, or one that finds it, probably takes the list in another way.",
+      "best_similarity": 95.9,
+      "similarity_basis": "aligned matching bytes (unverified)",
+      "model": "claude-code",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/3f1550.cpp"
+      }
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/b688498e44dc2200654f2899d42d392592580f8e329de2e66ec762080ba8f562.json",
+  "versions": [
+    {
+      "sha256": "b688498e44dc2200654f2899d42d392592580f8e329de2e66ec762080ba8f562",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?Load@BGSExplosion@@UEAA_NPEAVTESFile@@@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?GetFormType@TESFile@@QEAAIXZ",
+        "?PrepareLoad@TESForm@@QEAA_NAEAVTESFile@@@Z",
+        "?SetInitialized@TESForm@@QEAAX_N@Z",
+        "?GetCurrentSubRecordType@TESFile@@QEAAHXZ",
+        "??0AutoScrapBuffer@@QEAA@_KI@Z",
+        "?ReadData@TESFile@@QEAA_NPEAXI@Z",
+        "??1AutoScrapBuffer@@QEAA@XZ",
+        "?LoadScriptData@TESForm@@QEAAXPEAVTESFile@@@Z",
+        "?Read@BGSExplosionDataVersion29@@QEAAXPEAVTESFile@@@Z",
+        "?Read@BGSExplosionDataVersion30@@QEAAXPEAVTESFile@@@Z",
+        "?Read@BGSExplosionData@@QEAAXPEAVTESFile@@@Z",
+        "?LoadFullNameChunk@TESFullName@@SAXPEAV1@PEAVTESFile@@@Z",
+        "?LoadSubrecord@TESModel@@SAXPEAV1@PEAVTESFile@@@Z",
+        "?SeekNextSubrecord@TESFile@@QEAA_NXZ",
+        "??1AutoMemContext@@QEAA@XZ"
+      ]
+    }
+  ]
+}

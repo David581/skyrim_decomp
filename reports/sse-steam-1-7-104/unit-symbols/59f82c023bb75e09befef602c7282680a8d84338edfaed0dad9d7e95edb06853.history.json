@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/59f82c023bb75e09befef602c7282680a8d84338edfaed0dad9d7e95edb06853.json",
+  "versions": [
+    {
+      "sha256": "59f82c023bb75e09befef602c7282680a8d84338edfaed0dad9d7e95edb06853",
+      "base": null,
+      "added": [
+        "__real@428c0000",
+        "__real@457a0000",
+        "__CxxFrameHandler3",
+        "?Load@BGSSoundOutput@@UEAA_NPEAVTESFile@@@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "??_7DynamicAttenuationCharacteristics@BGSSoundOutput@@6B@",
+        "?GetFormType@TESFile@@QEAAIXZ",
+        "?PrepareLoad@TESForm@@QEAA_NAEAVTESFile@@@Z",
+        "?GetCurrentSubRecordType@TESFile@@QEAAHXZ",
+        "??0AutoScrapBuffer@@QEAA@_KI@Z",
+        "?ReadData@TESFile@@QEAA_NPEAXI@Z",
+        "??1AutoScrapBuffer@@QEAA@XZ",
+        "?LoadScriptData@TESForm@@QEAAXPEAVTESFile@@@Z",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??0ChunkReader@@QEAA@PEAVTESFile@@@Z",
+        "??1ChunkReader@@QEAA@XZ",
+        "??0SpeakerArrays@BGSSoundOutput@@QEAA@XZ",
+        "?Function10c240@@YAXPEAX_KPEBX1@Z",
+        "?SeekNextSubrecord@TESFile@@QEAA_NXZ",
+        "??1DynamicAttenuationCharacteristics@BGSSoundOutput@@UEAA@XZ",
+        "??1AutoMemContext@@QEAA@XZ"
+      ]
+    }
+  ]
+}

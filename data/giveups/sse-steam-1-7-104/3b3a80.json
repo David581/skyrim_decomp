@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x3b3a80",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "every place of the reactions case in the switch and eight random case orders",
+        "ten spellings of the context switch class",
+        "the reactions case as an inlined function, as a member and with other scopes",
+        "other reader, list and allocation helpers"
+      ],
+      "still_differs": "a detail of how the memory context is reached in the case that reads a reaction; everything else is the same",
+      "suspected_cause": "Something in how the case is written decides the order of the two parts; it was not found.",
+      "best_similarity": 99.6,
+      "similarity_basis": "aligned matching bytes (unverified)",
+      "model": "claude-code",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/3b3a80.cpp"
+      }
+    }
+  ]
+}
