@@ -1,9 +1,11 @@
-// Source exposure: mixed (the pinned image listing; community declarations and merged stand-ins through the included headers).
+// Source exposure: mixed (the pinned image listing; community declarations, sibling sources, CrashLogger PDB names, run-time type information and merged stand-ins through the included headers).
 // Code origin: original reconstruction from the pinned image listing; the member names follow the merged AnimationFileManagerSingleton headers.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // AnimationFileManagerSingleton, IAnimationClipLoaderSingleton, lockA, lockB, currentAnimation, queuedAnimations, loadedAnimations, unk80, unk88, a_context: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // AnimationFileManagerSingleton: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); a view with the interface base only, like the merged AnimationFileManagerSingleton_be93f0.h; the four bytes at 08 belong to the singleton base the merged AnimationFileManagerSingleton_be7170.h declares
 // Functionbe7410, Functionbe9b10, AnimationLoad_be7410, LoadPointer_be7410, QueuedLoad_be7410, LoadQueue_be7410, LoadSource_be7410, LockGuard_be7410, Push, GetCount, get, object, priority, load, loads, held, unk00, unk08, unk10, count, unk1C, unk08, unk20, unk38, unk50, g_largeLoadSetting20c5d08, kAnimationMemory: GUESS(low)
+// Functionbe7dc0, next, Find, QBuffer, a_index, kNotFound, found, i, a_stream: GUESS(low)
+// IAnimationStreamWrite: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); declared only
 // a_file, a_source, a_priority, a_owner, a_allowLarge, a_large, a_object, a_other, a_lock, a_load: GUESS(low)
 // Setting, SettingT, INISettingCollection, data, u, Recordbebc80, Functionbebc80, refCount, MemoryManager, Instance, Allocate, AutoMemContext, BSSpinLock, Lock, Unlock: from the included headers, labelled there
 #pragma once
@@ -17,6 +19,8 @@
 #include "bscore/MemoryManager.h"
 #include "bsmain/SettingT.h"
 #include "unmapped/support/FreeFunction_bebc80.h"
+
+class IAnimationStreamWrite;
 
 // The interface through which the behaviour graphs ask for animation clips; its other slots are not declared.
 class IAnimationClipLoaderSingleton
@@ -89,6 +93,22 @@ public:
         return *this;
     }
 
+    // Refers to the load of a_other instead, and gives the earlier reference back.
+    LoadPointer_be7410& operator=(const LoadPointer_be7410& a_other)
+    {
+        if (object != a_other.object) {
+            Recordbebc80* const next = a_other.object;
+            if (next) {
+                // Holders on other threads share this count.
+                _InterlockedIncrement(&next->refCount);
+            }
+            Recordbebc80* const old = object;
+            object = next;
+            Functionbebc80(old);
+        }
+        return *this;
+    }
+
     Recordbebc80* get() const { return object; }
 
 private:
@@ -113,6 +133,24 @@ public:
     QueuedLoad_be7410* loads;     // 00
     std::uint32_t      capacity;  // 08
     std::uint32_t      unk0C;     // 0C
+    // The array of the waiting loads.
+    QueuedLoad_be7410* QBuffer() const { return loads; }
+    const QueuedLoad_be7410& operator[](std::uint32_t a_index) const { return QBuffer()[a_index]; }
+
+    // The place of a_load in the queue, or kNotFound.
+    std::uint32_t Find(const Recordbebc80* const& a_load) const
+    {
+        std::uint32_t found = kNotFound;
+        for (std::uint32_t i = 0; i < count && found == kNotFound; ++i) {
+            if ((*this)[i].load.get() == a_load) {
+                found = i;
+            }
+        }
+        return found;
+    }
+
+    static constexpr std::uint32_t kNotFound = 0xFFFFFFFF;
+
     std::uint32_t      count;     // 10
     std::uint32_t      unk14;     // 14
 };
@@ -150,6 +188,9 @@ public:
     // guess: makes a load for a_file and queues it with a_priority; returns the load, or null when there is nothing to load.
     Recordbebc80* Functionbe7410(std::uint32_t a_file, LoadSource_be7410* a_source, std::uint32_t a_priority, void* a_owner, void* a_context, bool a_allowLarge);  // compared: 0xbe7410
 
+    // guess: writes a_load to a_stream when it is the one being made or still waits; otherwise writes an empty group.
+    bool Functionbe7dc0(Recordbebc80* a_load, IAnimationStreamWrite& a_stream);  // compared: 0xbe7dc0
+
     std::uint32_t    unk08;     // 08
     BSSpinLock       lockA;     // 0C
     BSSpinLock       lockB;     // 14
@@ -158,7 +199,7 @@ public:
     std::uint8_t     unk38[0x18];  // 38, the queued animations
     std::uint8_t     unk50[0x18];  // 50, the loaded animations
     LoadQueue_be7410 loads;     // 68
-    void*            unk80;     // 80
+    Recordbebc80*    unk80;     // 80
     std::uint8_t     unk88[0x18];  // 88
 };
 static_assert(offsetof(AnimationFileManagerSingleton, lockA) == 0xC, "lockA offset");

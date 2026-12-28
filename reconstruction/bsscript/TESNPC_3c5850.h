@@ -4,6 +4,7 @@
 // TESNPC: EXE_RTTI
 // TESNPC::headParts, TESNPC::numHeadParts, BGSHeadPart: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // MemoryManager, MemoryManager::EnsureInit, MemoryManager::Deallocate: CRASHLOGGER_PDB(59818@2026.10.24)
+// TESNPC::Function3bfa30, TESNPC::Function3c5960, a_headPart, a_source, a_count, a_list, a_listCount: GUESS(low)
 // TESNPC::Function3c5850, TESNPC::unk000, g_memoryManager369a810, g_memoryManagerState369ac98, GetMemoryManager, FreeHeapBlock, list, count: GUESS(low)
 #pragma once
 
@@ -43,6 +44,12 @@ class TESNPC
 public:
     // Frees the head part list and zeroes the part count; with no list the count is left as it was.
     void Function3c5850();
+
+    // guess: takes a_headPart out of the list.
+    void Function3bfa30(BGSHeadPart* a_headPart);  // compared: 0x3bfa30
+
+    // guess: makes a new list of a_count parts from a_source and gives back the list and its count.
+    void Function3c5960(BGSHeadPart* const* a_source, std::uint32_t a_count, BGSHeadPart**& a_list, std::uint32_t& a_listCount);  // callee at 0x3c5960
 
     // 000
     std::uint8_t unk000[0x238];

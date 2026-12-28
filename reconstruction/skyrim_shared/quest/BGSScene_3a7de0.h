@@ -1,4 +1,4 @@
-// Source exposure: mixed (the pinned image listing; the public Fallout 4 sibling decompilation; sibling sources; community headers; CrashLogger PDB names; the image's run-time type information; the sources of the included headers).
+// Source exposure: mixed (the pinned image listing; the public Fallout 4 sibling decompilation; sibling sources; sibling symbol map names through an included header; community headers; CrashLogger PDB names; the image's run-time type information; the sources of the included headers).
 // Code origin: adapted from the cited sibling class; offsets come from the pinned image listing.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140580000_d_f4.cpp:447
@@ -16,6 +16,8 @@
 // a_ref, a_action, a_actionDone, kNoProgression, kPause, kEnd, kBitsPerAction, kCombat, kDialogue, kObserveCombat: GUESS(low); guess: the meanings follow the bit order of BGSScene::BehaviourFlag in CharmedBaryon/CommonLibSSE-NG@b93280e
 // TESForm, TESCondition, BSTArray, Find: declared and labelled in the included headers
 // BGSScene::conditions: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// BGSScene::GetParentQuest: GUESS(low)
+// BGSScene::Function3a7630, a_bit: GUESS(low); as in the merged skyrim_shared/quest/BGSScene.h
 #pragma once
 
 #include <cstddef>
@@ -54,6 +56,8 @@ public:
     std::uint32_t Function3a9f60(const TESObjectREFR* a_ref) const;  // callee at 0x3a9f60
     void          RestartAllCurrentPhaseActions();                   // callee at 0x3a9420
     void          SetSceneActive(bool a_flag);                       // callee at 0x3a8060
+    TESQuest*     GetParentQuest() const { return parentQuest; }
+    bool          Function3a7630(const TESObjectREFR* a_ref, std::uint32_t a_bit);  // callee at 0x3a7630
     void          Function3a8540();                                  // compared: 0x3a8540
 
     // The value Function3a9f60 returns when no actor alias of the scene holds the reference.
