@@ -21,6 +21,22 @@
         "kind": "draft",
         "ref": "drafts/sse-steam-1-7-104/3e6670.cpp"
       }
+    },
+    {
+      "category": "register-schedule",
+      "tried": [
+        "about 30 spellings of the lookup and removal, with the index tested in different forms"
+      ],
+      "still_differs": "the order of two instructions before the search loop",
+      "suspected_cause": "unknown",
+      "similarity_basis": "differing lines of a local normalised diff",
+      "best_distance": 4.0,
+      "model": "claude-opus-5-6",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }

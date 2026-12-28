@@ -21,6 +21,22 @@
         "kind": "draft",
         "ref": "drafts/sse-steam-1-7-104/bcc2c0.cpp"
       }
+    },
+    {
+      "category": "register-schedule",
+      "tried": [
+        "about 60 forms: minimum and maximum by value, by reference and written out, the bone transform inline and as members"
+      ],
+      "still_differs": "this, the output pointer and the root node sit in other registers",
+      "suspected_cause": "unknown",
+      "similarity_basis": "differing lines of a local normalised diff",
+      "best_distance": 79.0,
+      "model": "claude-opus-5-6",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }

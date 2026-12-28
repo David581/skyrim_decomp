@@ -21,6 +21,22 @@
         "kind": "draft",
         "ref": "drafts/sse-steam-1-7-104/3efe80.cpp"
       }
+    },
+    {
+      "category": "register-schedule",
+      "tried": [
+        "loop by index and by range, the entry as a reference, five constructor forms of the new object"
+      ],
+      "still_differs": "the position of one vtable store",
+      "suspected_cause": "unknown",
+      "similarity_basis": "differing lines of a local normalised diff",
+      "best_distance": 4.0,
+      "model": "claude-opus-5-6",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }

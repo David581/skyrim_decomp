@@ -22,6 +22,22 @@
         "kind": "draft",
         "ref": "drafts/sse-steam-1-7-104/446550.cpp"
       }
+    },
+    {
+      "category": "register-schedule",
+      "tried": [
+        "table lookup as a test, a find and an iterator; result variable against early return; children by index"
+      ],
+      "still_differs": "the index is kept in another register",
+      "suspected_cause": "unknown",
+      "similarity_basis": "differing lines of a local normalised diff",
+      "best_distance": 10.0,
+      "model": "claude-opus-5-6",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }
