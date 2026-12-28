@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x7543b0",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "array begin and end helpers",
+        "inline expressions",
+        "for-ever loop"
+      ],
+      "still_differs": "the target tests the array at the loop top with one more saved register and unrotated loops",
+      "suspected_cause": "loop and iterator helper shape of the original not recovered",
+      "best_similarity": 14.86,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

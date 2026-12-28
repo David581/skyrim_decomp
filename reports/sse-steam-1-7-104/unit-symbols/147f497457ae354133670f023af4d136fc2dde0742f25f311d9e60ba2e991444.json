@@ -1,0 +1,100 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?AddEventHandler@GFxASCharacter_d35d60@@QEAAXAEBUEventKey_d35d60@@AEBUGASValue_d35d60@@@Z": {
+      "rva": 13862624,
+      "size": 516
+    },
+    "?FindIndex_d30130@EventHandlerHash_d35d60@@QEBA_JAEBUEventKey_d35d60@@@Z": {
+      "rva": 13828400,
+      "size": null
+    },
+    "?pGlobalHeap@GMemory@@2PEAVGMemoryHeap@@EA": {
+      "rva": 52910816,
+      "size": null
+    },
+    "?Resize@EventHandlerList_d35d60@@QEAAXPEBX_K@Z": {
+      "rva": 13856656,
+      "size": null
+    },
+    "?CopyFrom@GASValue_d35d60@@QEAAXAEBU1@@Z": {
+      "rva": 13678336,
+      "size": null
+    },
+    "??4EventHandlerList_d35d60@@QEAAAEAU0@AEBU0@@Z": {
+      "rva": 13831008,
+      "size": null
+    },
+    "?Add@EventHandlerHash_d35d60@@QEAAXPEAXAEBUEventHandlerRef_d35d60@@_K@Z": {
+      "rva": 13827968,
+      "size": null
+    },
+    "??1EventHandlerList_d35d60@@QEAA@XZ": {
+      "rva": 13829648,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?AddEventHandler@GFxASCharacter_d35d60@@QEAAXAEBUEventKey_d35d60@@AEBUGASValue_d35d60@@@Z",
+        "rva": "0xd386e0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?FindIndex_d30130@EventHandlerHash_d35d60@@QEBA_JAEBUEventKey_d35d60@@@Z",
+        "rva": "0xd30130",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?pGlobalHeap@GMemory@@2PEAVGMemoryHeap@@EA",
+        "rva": "0x3275ae0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Resize@EventHandlerList_d35d60@@QEAAXPEBX_K@Z",
+        "rva": "0xd36f90",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?CopyFrom@GASValue_d35d60@@QEAAXAEBU1@@Z",
+        "rva": "0xd0b700",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??4EventHandlerList_d35d60@@QEAAAEAU0@AEBU0@@Z",
+        "rva": "0xd30b60",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Add@EventHandlerHash_d35d60@@QEAAXPEAXAEBUEventHandlerRef_d35d60@@_K@Z",
+        "rva": "0xd2ff80",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1EventHandlerList_d35d60@@QEAA@XZ",
+        "rva": "0xd30610",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

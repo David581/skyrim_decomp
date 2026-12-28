@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/fdbe35a10f8812d6553257fe33a22189c35769dbf311c80c3b2f7c223848a3a3.json",
+  "versions": [
+    {
+      "sha256": "fdbe35a10f8812d6553257fe33a22189c35769dbf311c80c3b2f7c223848a3a3",
+      "base": null,
+      "added": [
+        "?Function2db5e0@TESObjectCELL@@QEAAPEAVBSFadeNode@@PEAVTESObjectREFR@@_N@Z",
+        "?GetNiNode@TESObjectREFR@@QEAAPEAVNiAVObject@@XZ",
+        "?g_objectFadeSpan207ba40@@3MA",
+        "?g_gridsToLoad2079eb0@@3IA",
+        "?Function224ae0@BSFadeNode@@QEAAXM_N@Z",
+        "?g_stippleFade20d6cd0@@3_NA",
+        "?Function2e49c0@TESObjectREFR@@QEBA_NXZ",
+        "?g_flag219e5f6@@3_NA",
+        "?gBGSSaveLoadGame@@3PEAVBGSSaveLoadGame@@EA",
+        "?g_tes32303b8@@3PEAVTES@@EA",
+        "?GetSkyCell@TESWorldSpace@@QEAAPEAVTESObjectCELL@@XZ",
+        "?g_worldSceneGraph3230740@@3PEAVSceneGraph@@EA",
+        "?UpdateFade14e6a30@@YAXPEAVBSFadeNode@@PEAVNiCamera@@_N@Z"
+      ]
+    }
+  ]
+}

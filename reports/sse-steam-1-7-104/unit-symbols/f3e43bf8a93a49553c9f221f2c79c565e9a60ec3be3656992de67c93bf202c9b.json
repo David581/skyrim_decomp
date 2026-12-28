@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "local-mxoai4ga-idsiyidi-ak3qfwfr-pn7dcpik-spns2ikq-3adscedv-yw6q": {
+      "rva": 24843632,
+      "size": 15
+    },
+    "??_7KeyInterface_d068f0@@6B@": {
+      "rva": 27450328,
+      "size": null
+    },
+    "?g_movieKeyInterface20cdd90@@3UKeyInterface_d068f0@@A": {
+      "rva": 34397584,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "local-mxoai4ga-idsiyidi-ak3qfwfr-pn7dcpik-spns2ikq-3adscedv-yw6q",
+        "rva": "0x17b1570",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7KeyInterface_d068f0@@6B@",
+        "rva": "0x1a2dbd8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_movieKeyInterface20cdd90@@3UKeyInterface_d068f0@@A",
+        "rva": "0x20cdd90",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

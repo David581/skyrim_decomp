@@ -1,0 +1,155 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?Function2db5e0@TESObjectCELL@@QEAAPEAVBSFadeNode@@PEAVTESObjectREFR@@_N@Z": {
+      "rva": 2995680,
+      "size": 435
+    },
+    "?GetNiNode@TESObjectREFR@@QEAAPEAVNiAVObject@@XZ": {
+      "rva": 3063008,
+      "size": null
+    },
+    "?g_objectFadeSpan207ba40@@3MA": {
+      "rva": 34060864,
+      "size": null
+    },
+    "?g_gridsToLoad2079eb0@@3IA": {
+      "rva": 34053808,
+      "size": null
+    },
+    "?Function224ae0@BSFadeNode@@QEAAXM_N@Z": {
+      "rva": 2247392,
+      "size": null
+    },
+    "?g_stippleFade20d6cd0@@3_NA": {
+      "rva": 34434256,
+      "size": null
+    },
+    "?Function2e49c0@TESObjectREFR@@QEBA_NXZ": {
+      "rva": 3033536,
+      "size": null
+    },
+    "?g_flag219e5f6@@3_NA": {
+      "rva": 35251702,
+      "size": null
+    },
+    "?gBGSSaveLoadGame@@3PEAVBGSSaveLoadGame@@EA": {
+      "rva": 52575768,
+      "size": null
+    },
+    "?g_tes32303b8@@3PEAVTES@@EA": {
+      "rva": 52626360,
+      "size": null
+    },
+    "?GetSkyCell@TESWorldSpace@@QEAAPEAVTESObjectCELL@@XZ": {
+      "rva": 3216960,
+      "size": null
+    },
+    "?g_worldSceneGraph3230740@@3PEAVSceneGraph@@EA": {
+      "rva": 52627264,
+      "size": null
+    },
+    "?UpdateFade14e6a30@@YAXPEAVBSFadeNode@@PEAVNiCamera@@_N@Z": {
+      "rva": 21916208,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?Function2db5e0@TESObjectCELL@@QEAAPEAVBSFadeNode@@PEAVTESObjectREFR@@_N@Z",
+        "rva": "0x2db5e0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetNiNode@TESObjectREFR@@QEAAPEAVNiAVObject@@XZ",
+        "rva": "0x2ebce0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_objectFadeSpan207ba40@@3MA",
+        "rva": "0x207ba40",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_gridsToLoad2079eb0@@3IA",
+        "rva": "0x2079eb0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function224ae0@BSFadeNode@@QEAAXM_N@Z",
+        "rva": "0x224ae0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_stippleFade20d6cd0@@3_NA",
+        "rva": "0x20d6cd0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function2e49c0@TESObjectREFR@@QEBA_NXZ",
+        "rva": "0x2e49c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_flag219e5f6@@3_NA",
+        "rva": "0x219e5f6",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?gBGSSaveLoadGame@@3PEAVBGSSaveLoadGame@@EA",
+        "rva": "0x3223e18",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_tes32303b8@@3PEAVTES@@EA",
+        "rva": "0x32303b8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetSkyCell@TESWorldSpace@@QEAAPEAVTESObjectCELL@@XZ",
+        "rva": "0x311640",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_worldSceneGraph3230740@@3PEAVSceneGraph@@EA",
+        "rva": "0x3230740",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?UpdateFade14e6a30@@YAXPEAVBSFadeNode@@PEAVNiCamera@@_N@Z",
+        "rva": "0x14e6a30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

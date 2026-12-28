@@ -1,4 +1,4 @@
-// Source exposure: mixed (community headers; the image's run-time type information; the pinned image listing; the sources of the included headers).
+// Source exposure: mixed (community headers; the image's run-time type information; the pinned image listing; the sources of the included headers, CrashLogger PDB names and sibling sources among them).
 // Code origin: declarations after the community headers and the sources labelled below, checked against the pinned image listing
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Adapted bodies: BGSDefaultObjectManager::GetObject and BGSDefaultObjectManager::IsObjectInitialized, from CharmedBaryon/CommonLibSSE-NG@b93280e include/RE/B/BGSDefaultObjectManager.h:1028 (MIT)
@@ -6,6 +6,7 @@
 // DEFAULT_OBJECT, DEFAULT_OBJECT::kEveryActorAbility, DEFAULT_OBJECT::kActionRightAttack, DEFAULT_OBJECT::kActionRightRelease, DEFAULT_OBJECT::kActionSprintStart, DEFAULT_OBJECT::kActionSprintStop, DEFAULT_OBJECT::kKeywordSpecialFurniture, BGSDefaultObjectManager::GetSingleton, BGSDefaultObjectManager::IsObjectInitialized, BGSDefaultObjectManager::GetObject, BGSDefaultObjectManager::objects, BGSDefaultObjectManager::objectInit, a_idx: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // BGSDefaultObjectManager: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT) EXE_RTTI
 // BGSDefaultObjectManager::GetDefaultObject: COMMUNITY(meh321/AddressLibraryDatabase@0379cb6, permission)
+// kActionIdle: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 #pragma once
 
 #include <cstddef>
@@ -25,6 +26,7 @@ enum DEFAULT_OBJECT : std::uint32_t
     kEveryActorAbility = 24,
     kActionRightAttack = 49,
     kActionRightRelease = 51,
+    kActionIdle = 64,
     kActionSprintStart = 65,
     kActionSprintStop = 66,
     kKeywordSpecialFurniture = 179,

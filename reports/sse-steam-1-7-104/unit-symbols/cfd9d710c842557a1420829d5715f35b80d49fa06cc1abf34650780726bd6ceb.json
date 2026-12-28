@@ -1,0 +1,155 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?Function66fe00@Character@@QEAAXXZ": {
+      "rva": 6749696,
+      "size": 366
+    },
+    "?GetEquippedRightHand@ActorProcess@@QEAAPEAVTESForm@@XZ": {
+      "rva": 7255216,
+      "size": null
+    },
+    "?GetEquippedLeftHand@ActorProcess@@QEAAPEAVTESForm@@XZ": {
+      "rva": 7255200,
+      "size": null
+    },
+    "?Function728500@ActorProcess@@QEAAXAEBUWeaponEvent@1@@Z": {
+      "rva": 7505152,
+      "size": null
+    },
+    "?g_playerCamera31a5478@@3PEAVPlayerCamera@@EA": {
+      "rva": 52057208,
+      "size": null
+    },
+    "?g_invalidHandle219e55c@@3IB": {
+      "rva": 35251548,
+      "size": null
+    },
+    "?CreateRefHandleId@@YAAEAV?$BSPointerHandle@VActor@@@@AEAV1@PEAVActor@@@Z": {
+      "rva": 1565872,
+      "size": null
+    },
+    "?IsOnMount@Actor@@QEBA_NXZ": {
+      "rva": 2644528,
+      "size": null
+    },
+    "?UpdateThirdPerson@PlayerCamera@@QEAAX_N@Z": {
+      "rva": 9418144,
+      "size": null
+    },
+    "?g_actor31df300@@3PEAVActor@@EA": {
+      "rva": 52294400,
+      "size": null
+    },
+    "?g_player3230778@@3PEAVPlayerCharacter@@EA": {
+      "rva": 52627320,
+      "size": null
+    },
+    "?g_hudMode191c180@@3QBDB": {
+      "rva": 26329472,
+      "size": null
+    },
+    "?PopHUDMode@SendHUDMessage@@YAXPEBD@Z": {
+      "rva": 9654432,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?Function66fe00@Character@@QEAAXXZ",
+        "rva": "0x66fe00",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetEquippedRightHand@ActorProcess@@QEAAPEAVTESForm@@XZ",
+        "rva": "0x6eb4b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetEquippedLeftHand@ActorProcess@@QEAAPEAVTESForm@@XZ",
+        "rva": "0x6eb4a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function728500@ActorProcess@@QEAAXAEBUWeaponEvent@1@@Z",
+        "rva": "0x728500",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_playerCamera31a5478@@3PEAVPlayerCamera@@EA",
+        "rva": "0x31a5478",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_invalidHandle219e55c@@3IB",
+        "rva": "0x219e55c",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?CreateRefHandleId@@YAAEAV?$BSPointerHandle@VActor@@@@AEAV1@PEAVActor@@@Z",
+        "rva": "0x17e4b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?IsOnMount@Actor@@QEBA_NXZ",
+        "rva": "0x285a30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?UpdateThirdPerson@PlayerCamera@@QEAAX_N@Z",
+        "rva": "0x8fb5a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_actor31df300@@3PEAVActor@@EA",
+        "rva": "0x31df300",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_player3230778@@3PEAVPlayerCharacter@@EA",
+        "rva": "0x3230778",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_hudMode191c180@@3QBDB",
+        "rva": "0x191c180",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?PopHUDMode@SendHUDMessage@@YAXPEBD@Z",
+        "rva": "0x9350a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

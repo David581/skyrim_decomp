@@ -12,6 +12,8 @@
 // ActorProcess, ActorProcess::Update3DModel_Impl, ActorProcess::GetHeadNode: CRASHLOGGER_PDB(59818@2026.10.24)
 // ActorProcess::ForceDetectionUpdate, ActorProcess::GetActorKnowledge, ActorProcess::SetFarGeometry, ActorProcess::fLastUpdateHour: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
 // ActorProcess::GetKnowledgeArray: COMMUNITY(meh321/AddressLibraryDatabase@0379cb6, permission)
+// ActorProcess::GetEquippedLeftHand, ActorProcess::GetEquippedRightHand: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// ActorProcess::Function728500, WeaponEvent, kind, leftHand, a_event: GUESS(low)
 #pragma once
 
 #include <cstddef>
@@ -20,6 +22,7 @@
 #include "../../skyrim_shared/refs/BSPointerHandle_4792c0.h"
 
 class ActorKnowledge;
+class TESForm;
 class BSReadWriteLock;
 class NiAVObject;
 struct HighProcessData;
@@ -62,6 +65,15 @@ enum class RESET_3D_FLAGS : std::uint32_t
 class ActorProcess
 {
 public:
+    // Something that happened to the weapon of a hand.
+    struct WeaponEvent
+    {
+        WeaponEvent(std::uint32_t a_kind, bool a_leftHand) : kind(a_kind), leftHand(a_leftHand) {}
+
+        std::uint32_t kind;      // 00
+        bool          leftHand;  // 04
+    };
+
     void Function721a90();                                                                                         // compared: 0x721a90
 
     const NiPoint3&  Function6f6420(const TESObjectREFR* a_refr) const;  // callee at 0x6f6420; guess: the point the actor swims at
@@ -78,6 +90,10 @@ public:
     void             Set3DUpdateFlag(RESET_3D_FLAGS a_flags);            // callee at 0x724600
     NiAVObject*      GetHeadNode() const;                                // callee at 0x727440
     NiAVObject*      Function727460() const;                             // callee at 0x727460; guess: the torso node
+
+    TESForm*         GetEquippedLeftHand();                              // callee at 0x6eb4a0
+    TESForm*         GetEquippedRightHand();                             // callee at 0x6eb4b0
+    void             Function728500(const WeaponEvent& a_event);         // callee at 0x728500
 
     // Whether the actor is handled in full detail.
     bool IsHigh() const { return processLevel == static_cast<std::uint8_t>(PROCESS_TYPE::kHigh); }

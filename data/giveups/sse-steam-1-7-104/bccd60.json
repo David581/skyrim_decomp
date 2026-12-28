@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xbccd60",
+  "records": [
+    {
+      "category": "eh-frame",
+      "tried": [
+        "plain function",
+        "noexcept member",
+        "counter widths"
+      ],
+      "still_differs": "with noexcept the prologue matches but extra padding follows each call",
+      "suspected_cause": "an unwind frame without call-site padding, no cookbook spelling found",
+      "best_similarity": 55.92,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

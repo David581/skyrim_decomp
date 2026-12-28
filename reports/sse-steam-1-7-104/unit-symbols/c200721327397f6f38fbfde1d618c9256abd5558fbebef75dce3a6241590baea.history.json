@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/c200721327397f6f38fbfde1d618c9256abd5558fbebef75dce3a6241590baea.json",
+  "versions": [
+    {
+      "sha256": "c200721327397f6f38fbfde1d618c9256abd5558fbebef75dce3a6241590baea",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function9542f0@MagicMenu@@QEAAXXZ",
+        "??_7MagicMenuAddSpellVisitor@@6B@",
+        "?g_player3230778@@3PEAVPlayerCharacter@@EA",
+        "?Clear@ItemList@@QEAAXXZ",
+        "?VisitSpells@Actor@@QEAAXAEAVForEachSpellVisitor@1@@Z",
+        "?CreateRefHandle@TESObjectREFR@@QEAA?AV?$BSPointerHandle@VTESObjectREFR@@@@XZ",
+        "?AddItem@ItemList@@QEAAPEAUItem@1@PEAVTESForm@@AEBV?$BSPointerHandle@VTESObjectREFR@@@@@Z",
+        "??0ActiveEffectCollector9542f0@@QEAA@PEAVItemList@@PEAVItemCard@@@Z",
+        "?VisitEffects@MagicTarget@@QEAAXAEAVForEachActiveEffectVisitor@1@@Z",
+        "?Finish@ActiveEffectCollector9542f0@@QEAAXXZ",
+        "?RemoveElements@ObjectInterface@GFxValue@@QEAA_NPEAXIH@Z",
+        "?Partition@ItemArray@ItemList@@QEAAIAEBUCompare@12@II@Z",
+        "?SortRange@ItemArray@ItemList@@QEAAXAEBUCompare@12@II@Z",
+        "?PushBack@ObjectInterface@GFxValue@@QEAA_NPEAXAEBV2@@Z",
+        "??_7?$FxResponseArgs@$0A@@@6B@",
+        "??1GFxValue@@QEAA@XZ",
+        "??0GFxValue@@QEAA@XZ",
+        "??_L@YAXPEAX_K1P6AX0@Z2@Z",
+        "?kListMethodName196f638@@3QBDB",
+        "?Invoke@FxDelegate@@YAXPEAVGFxMovieView@@PEBDAEAVFxResponseArgsBase@@@Z",
+        "??_M@YAXPEAX_K1P6AX0@Z@Z",
+        "??1?$EffectTable9542f0@$00@@QEAA@XZ",
+        "??1?$EffectTable9542f0@$0A@@@QEAA@XZ",
+        "??1BSString@@QEAA@XZ",
+        "??1MagicMenuAddSpellVisitor@@UEAA@XZ",
+        "??1ActiveEffectCollector9542f0@@UEAA@XZ",
+        "??1?$FxResponseArgs@$0A@@@UEAA@XZ",
+        "??1FxResponseArgsBase@@UEAA@XZ"
+      ]
+    }
+  ]
+}

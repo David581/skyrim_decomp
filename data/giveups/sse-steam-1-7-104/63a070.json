@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x63a070",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "if-else and ternary step",
+        "compare order",
+        "declaration order",
+        "do-while"
+      ],
+      "still_differs": "four values sit in different saved registers; the code shape otherwise matches",
+      "suspected_cause": "register allocation tied to the order or scope of the two nested allocation-context guards",
+      "best_similarity": 39.64,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

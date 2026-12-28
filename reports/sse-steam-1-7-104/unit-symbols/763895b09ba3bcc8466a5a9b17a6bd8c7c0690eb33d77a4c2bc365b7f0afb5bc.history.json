@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/763895b09ba3bcc8466a5a9b17a6bd8c7c0690eb33d77a4c2bc365b7f0afb5bc.json",
+  "versions": [
+    {
+      "sha256": "763895b09ba3bcc8466a5a9b17a6bd8c7c0690eb33d77a4c2bc365b7f0afb5bc",
+      "base": null,
+      "added": [
+        "__imp_GetCurrentThreadId",
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function2c06a0@TESObjectCELL@@QEAAXXZ",
+        "?Lock@BSSpinLock@@QEAAXI@Z",
+        "?GetLoadedHandleList@TESObjectCELL@@QEBAPEAULoadedHandleNode@@XZ",
+        "?g_handleTable@@3PAUHandleEntry@@A",
+        "?Function2f56e0@TESObjectREFR@@QEAAXXZ",
+        "??1BSSpinLockGuard@@QEAA@XZ",
+        "??1?$NiPointer@VTESObjectREFR@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

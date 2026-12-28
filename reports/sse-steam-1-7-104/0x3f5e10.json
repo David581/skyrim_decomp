@@ -27,7 +27,7 @@
           "/Ireconstruction",
           "/showIncludes"
         ],
-        "object_sha256": "8b68c5b2e127bd59cefb264b2df6a039375475c605430a1a7673117af79ff1a4",
+        "object_sha256": "74fc125b812675c2d054f94c9133fa0f6901b4290936d1da9246b780680509eb",
         "opened_equals_closure": true,
         "repository_files_opened": [
           "reconstruction/bscore/BSCriticalSection_cea7e0.h",
@@ -60,7 +60,7 @@
     }
   },
   "ci_confirmation": {
-    "base_sha": "a8616cea1aaadcabd8ed200690711c4963fce238",
+    "base_sha": "b4e6b760e830fd657c8774f4cdf00a5ac564183d",
     "build_id": "sse-steam-1-7-104",
     "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
     "conclusion": "success",
@@ -71,7 +71,7 @@
       "machine": "homelab-podman",
       "os": "linux"
     },
-    "head_sha": "74f8d722402881abe5f5cba5eb4a8cb8160929e3",
+    "head_sha": "828123b04160946cb2ff9587b31dece4bc3fa4a5",
     "host_id": "github-windows-native",
     "job": "hash",
     "kind": "pr-check-hash",
@@ -84,10 +84,10 @@
     "recipe_sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc",
     "result": "hash-match",
     "run_attempt": 1,
-    "run_id": 52317928811,
+    "run_id": 52357633880,
     "rva": "0x3f5e10",
     "schema": 2,
-    "source_sha256": "338326e5e7c2afad4552330791d84aae27c3141b552178b5c07b5febc9386e43",
+    "source_sha256": "329cf44eb38a8b07d5b19f2f40de12f9370ce8e170ce9e5725a13dfae62c965f",
     "status": "pass",
     "symbols": [
       "?ContactPointAddedCallback@BGSAcousticSpaceListener@@UEAA_NAEAUhkpRootCdPoint@@@Z"
@@ -123,7 +123,7 @@
         "candidate": {
           "code_section_sha256": "502890f1b18047036db96cb0695d81b0551cc402e1e81e1b66efea8ac1bfdbf6",
           "code_sections": 2,
-          "object_sha256": "8b68c5b2e127bd59cefb264b2df6a039375475c605430a1a7673117af79ff1a4"
+          "object_sha256": "74fc125b812675c2d054f94c9133fa0f6901b4290936d1da9246b780680509eb"
         },
         "comparator": {
           "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
@@ -210,7 +210,7 @@
         "result": "pass",
         "source": {
           "path": "reconstruction/skyrim_shared/audio/BGSAcousticSpaceListener_3f5e10.cpp",
-          "source_revision": "338326e5e7c2afad4552330791d84aae27c3141b552178b5c07b5febc9386e43"
+          "source_revision": "329cf44eb38a8b07d5b19f2f40de12f9370ce8e170ce9e5725a13dfae62c965f"
         },
         "symbol_map_sha256": "1396d1ded578a2a3052d419ed03ad057e6c691db6b053292d7af9bc67144a67f",
         "target": {
@@ -223,7 +223,7 @@
   ],
   "source": {
     "compiled": "reconstruction/skyrim_shared/audio/BGSAcousticSpaceListener_3f5e10.cpp",
-    "digest": "338326e5e7c2afad4552330791d84aae27c3141b552178b5c07b5febc9386e43",
+    "digest": "329cf44eb38a8b07d5b19f2f40de12f9370ce8e170ce9e5725a13dfae62c965f",
     "digest_method": "tu-sha256-v2",
     "translation_unit": [
       "reconstruction/bscore/BSCriticalSection_cea7e0.h",

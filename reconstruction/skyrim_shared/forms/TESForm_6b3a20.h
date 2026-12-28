@@ -11,7 +11,9 @@
 // TESForm::LoadGame, TESForm::GetFormID: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
 // TESForm::Copy: SIBLING(momusdigital/fnv_decomp@2b07cb3e, CC0-1.0)
 // TESForm::Activate, TESForm::GetEnchantment: CRASHLOGGER_PDB(59818@2026.10.24)
+// TESSpellList::HasShout, TESSpellList::GetShout, a_index: GUESS(low)
 // TESForm::unk*, TESBoundObject::unk*, TESObjectDOOR::IsSliding, SpellData::unk*, a_extraList: GUESS(low)
+// FormType::Weapon, FormType::Tree: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 #pragma once
 
 #include <cstddef>
@@ -41,6 +43,8 @@ enum class FormType : std::uint8_t
     Spell = 22,
     Armor = 26,
     Door = 29,
+    Tree = 38,
+    Weapon = 41,
     ActorCharacter = 62,
     Shout = 119
 };
@@ -237,6 +241,9 @@ public:
         std::uint32_t unk24;         // 24
     };
     static_assert(sizeof(SpellData) == 0x28, "SpellData size");
+
+    bool      HasShout(std::uint32_t a_index) const { return actorEffects && a_index < actorEffects->numShouts; }
+    TESShout* GetShout(std::uint32_t a_index) const { return actorEffects->shouts[a_index]; }
 
     SpellData* actorEffects;  // 08
 };

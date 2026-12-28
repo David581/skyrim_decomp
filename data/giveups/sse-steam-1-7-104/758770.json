@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x758770",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "compare directions",
+        "branch order",
+        "operand orders of the multiplies",
+        "named scale local"
+      ],
+      "still_differs": "the draft merges the two final float tails that the target keeps apart",
+      "suspected_cause": "float operand scheduling and tail merging",
+      "best_similarity": 78.25,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

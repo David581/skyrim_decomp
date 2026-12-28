@@ -1,4 +1,4 @@
-// Source exposure: mixed (community headers; sibling sources; CrashLogger PDB names; the image's run-time type information; the pinned image listing; the sources of the included headers).
+// Source exposure: mixed (community headers; sibling sources; CrashLogger PDB names; the image's run-time type information; the pinned image listing; the sources of the included headers, names of the 2013 symbol map among them).
 // Code origin: declarations after the community headers and the sources labelled below, checked against the pinned image listing and its class tables
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Adapted bodies: the constructors of MagicTarget and AITimeStamp, after the declarations above f4blk_140d60000_e_f4_mbstarray.cpp:318 (CC0-1.0); Actor::GetProcessLevel, after f4blk_140d70000_4_o2.cpp:1139 (CC0-1.0); Actor::WantsBlocking, after the wantBlocking read in f4blk_140f40000_8_f2.cpp:513 (CC0-1.0)
@@ -23,9 +23,14 @@
 // MagicTarget::Slot*, kNeverTimeStamp, Modifiers::permanent, Modifiers::temporary, Modifiers::damage, Actor::SlotA*, Actor::SlotAA*, Actor::SlotAB*, Actor::SlotAC*, Actor::SlotAD*, Actor::SlotAE*, Actor::SlotAF*, Actor::SlotB*, Actor::SlotBA*, Actor::SlotBB*, Actor::SlotBC*, Actor::SlotBD*, Actor::SlotBE*, Actor::SlotBF*, Actor::SlotC*, Actor::SlotCA*, Actor::SlotCB*, Actor::SlotCC*, Actor::SlotCD*, Actor::SlotCE*, Actor::SlotCF*, Actor::SlotD*, Actor::SlotDA*, Actor::SlotDB*, Actor::SlotDC*, Actor::SlotDD*, Actor::SlotDE*, Actor::SlotDF*, Actor::SlotE*, Actor::SlotEA*, Actor::SlotEB*, Actor::SlotEC*, Actor::SlotED*, Actor::SlotEE*, Actor::SlotEF*, Actor::SlotF*, Actor::SlotFA*, Actor::SlotFB*, Actor::SlotFC*, Actor::SlotFD*, Actor::SlotFE*, Actor::SlotFF*, Actor::Slot*, Actor::Function69bc90, Actor::Function6a4840, Actor::Function3ccaa0, Actor::Function674890, Actor::Function679d50, Actor::GetEyeHeight685b30, Actor::Function687450, Actor::Function69ff80, Actor::IsEscortingPlayer, Actor::Function6abb90, Actor::Function6af250, Actor::Function6d3890, Actor::GetEyeLocationZ, Actor::unk*, a_changedItem, a_playLine, a_showHit, a_clearOtherActors, a_wornObject, a_number, a_extra, a_left, abReset, abRace, a_fromEyes, a_hours, a_always: GUESS(low)
 // Actor::RemoveWornItem: SIBLING(momusdigital/fnv_decomp@2b07cb3e, CC0-1.0)
 // Actor::GetShieldObjectSlot, Actor::IsRunning, Actor::GetHeight, Actor::GetActorMover, Actor::HasCastableSpell: CRASHLOGGER_PDB(59818@2026.10.24)
+// MagicTarget::VisitEffects, MagicTarget::ForEachActiveEffectVisitor, Actor::VisitSpells, Actor::ForEachSpellVisitor, a_visitor: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // Actor::GetWarmthRating: CRASHLOGGER_PDB(59818@2026.10.24)
 // Actor::GetGoldAmount, Actor::GetActorValueModifier, a_modifier, a_value: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // Actor::Function6c9f00, Actor::Function742970, a_inventoryWeight, a_carryWeight: GUESS(low)
+// Actor::IsOnMount, FormType::Weapon: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// Character::Function66fe00, Actor::GetRightHandWeapon, Actor::GetLeftHandWeapon, object, a_weapon, a_arg2, a_leftHand: GUESS(low)
+// Actor::Function6a8490, MovementMessageResult, a_message: GUESS(low); as in the merged Actor_6c4e20.h
+// MovementMessagePlayIdle: EXE_RTTI
 #pragma once
 
 #include <cstddef>
@@ -46,6 +51,7 @@ class BSTransformDeltaEvent;
 class CombatController;
 class MagicItem;
 class MovementControllerNPC;
+class MovementMessagePlayIdle;
 class PlayerCharacter;
 class SpellItem;
 class TESFaction;
@@ -54,17 +60,21 @@ class TESPackage;
 class TESRace;
 class bhkCharacterMoveFinishEvent;
 enum ACTOR_LOS_LOCATION : std::int32_t;
+enum class MovementMessageResult : std::uint32_t;
 
 // What magic can act on.
 class MagicTarget
 {
 public:
     struct SpellDispelData;
+    class ForEachActiveEffectVisitor;
 
     // Starts without effects to end.
     MagicTarget() : postUpdateDispelList(nullptr), flags(0) {}
 
     virtual ~MagicTarget();  // 00
+
+    void VisitEffects(ForEachActiveEffectVisitor& a_visitor);  // callee at 0x5d2ed0
     virtual void Slot01();  // 01
     virtual void Slot02();  // 02
     virtual void Slot03();  // 03
@@ -132,6 +142,8 @@ class Actor :
     public IPostAnimationChannelUpdateFunctor          // 0E0
 {
 public:
+    class ForEachSpellVisitor;
+
     explicit Actor(bool abAddToProcessList);  // compared: 0x670c60
     ~Actor() override;                        // 00
     virtual void SlotA2();  // A2
@@ -152,7 +164,7 @@ public:
     virtual void SlotB1();  // B1
     virtual void SlotB2();  // B2
     virtual void SlotB3();  // B3
-    virtual void SlotB4();  // B4
+    virtual void SlotB4(TESForm* a_weapon, std::uint32_t a_arg2, bool a_leftHand);  // B4
     virtual void SlotB5();  // B5
     virtual void SlotB6();  // B6
     virtual void SlotB7();  // B7
@@ -275,8 +287,10 @@ public:
     NiPoint3 CalculateLOSLocation(ACTOR_LOS_LOCATION aeLocation) const;       // compared: 0x6a30c0
     void     Function6a4840();                                                // compared: 0x6a4840; guess: plays the action of a fly action request
     bool     ComputePathLookAtPoint(float afMinDistance, float afMaxDistance, float afLookAhead, NiPoint3& arPoint) const;  // compared: 0x6a7360
+    MovementMessageResult Function6a8490(const MovementMessagePlayIdle& a_message);  // compared: 0x6a8490
     bool     RemoveWornItem(TESBoundObject* a_wornObject, std::int32_t a_number, ExtraDataList* a_extra, bool a_left);  // compared: 0x6b3a20
     void     CastPermanentMagic(bool abReset, bool abActorBase, bool abRace, bool abEvery);  // compared: 0x6d6020
+    void     VisitSpells(ForEachSpellVisitor& a_visitor);                     // callee at 0x6d7560
     void     DoReset3D(bool a_updateWeight);                                  // compared: 0x739a40
 
     std::int32_t GetShieldObjectSlot();                               // callee at 0x2e5ba0; the biped slot that holds the shield, or none
@@ -301,12 +315,26 @@ public:
     bool         IsBlocking() const;                                  // callee at 0x6aef60
     std::int32_t Function6af250();                                    // callee at 0x6af250; guess: a state query, 0 when nothing is under way
     void         ConstructorInitialize(bool abAddToProcessList);      // callee at 0x6af650
+    bool         IsOnMount() const;                                   // callee at 0x285a30
     float        GetActorValueModifier(ACTOR_VALUE_MODIFIER a_modifier, ActorValue a_value) const;  // callee at 0x6c5440
     float        Function6c9f00();                                    // callee at 0x6c9f00; presumably the damage resistance
     // guess: hands out the mount when the actor is on one; ten merged headers call it GetMount, which is the name of 0x6d32c0.
     bool         Function6d3890(NiPointer<Actor>& a_outMount);        // callee at 0x6d3890
     bool         HasCastableSpell(MagicSystem::CastingSource a_source);  // callee at 0x6d6d00; HasSelectedSpell in the merged unit of that address
     void         Function742970(float& a_inventoryWeight, float& a_carryWeight);  // callee at 0x742970
+
+    // The weapon in the right hand.
+    TESForm* GetRightHandWeapon() const
+    {
+        TESForm* const object = currentProcess ? currentProcess->GetEquippedRightHand() : nullptr;
+        return object && object->formType == FormType::Weapon ? object : nullptr;
+    }
+    // The weapon in the left hand.
+    TESForm* GetLeftHandWeapon() const
+    {
+        TESForm* const object = currentProcess ? currentProcess->GetEquippedLeftHand() : nullptr;
+        return object && object->formType == FormType::Weapon ? object : nullptr;
+    }
 
     // The process level, or none without a process.
     PROCESS_TYPE GetProcessLevel() const
@@ -399,4 +427,6 @@ static_assert(offsetof(Actor, unk290) == 0x290, "Actor::unk290 offset");
 
 class Character : public Actor
 {
+public:
+    void Function66fe00();  // compared: 0x66fe00
 };

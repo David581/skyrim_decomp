@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/7ccdd1b1667216f96e65ea58bf3ddadeba0f6be73360b6b3bd2f8f4753828acd.json",
+  "versions": [
+    {
+      "sha256": "7ccdd1b1667216f96e65ea58bf3ddadeba0f6be73360b6b3bd2f8f4753828acd",
+      "base": null,
+      "added": [
+        "??0GASFunctionCtorFunction@@QEAA@PEAUGASStringContext_d16170@@@Z",
+        "??0GASObject_d16170@@QEAA@PEAUGASStringContext_d16170@@@Z",
+        "??_7GASCFunctionObject_d16170@@6BGASRefBase_d16170@@@",
+        "??_7GASCFunctionObject_d16170@@6BGASObjectInterface_d16170@@@",
+        "?FunctionCtorCallback_d16170@@YAXXZ",
+        "?FindProto@GASGlobalContext_d16170@@QEAAPEAVGASObject_d16170@@H@Z",
+        "?SetProto@GASObjectInterface_d16170@@UEAAXPEAUGASStringContext_d16170@@PEAVGASObject_d16170@@@Z",
+        "??_7GASFunctionCtorFunction@@6BGASRefBase_d16170@@@",
+        "??_7GASFunctionCtorFunction@@6BGASObjectInterface_d16170@@@"
+      ]
+    }
+  ]
+}

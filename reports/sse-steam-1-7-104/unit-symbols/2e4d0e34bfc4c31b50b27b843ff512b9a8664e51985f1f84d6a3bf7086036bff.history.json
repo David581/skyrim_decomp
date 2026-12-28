@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/2e4d0e34bfc4c31b50b27b843ff512b9a8664e51985f1f84d6a3bf7086036bff.json",
+  "versions": [
+    {
+      "sha256": "2e4d0e34bfc4c31b50b27b843ff512b9a8664e51985f1f84d6a3bf7086036bff",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?Function553160@IAnimationGraphManagerHolder@@QEAA_NAEAVIAnimationStreamRead@@@Z",
+        "?Restore@BSAnimationGraphManager@@QEAAXPEAVIAnimationStreamRead@@@Z",
+        "??0BSAnimationGraphManager@@QEAA@XZ",
+        "??1BSAnimationGraphManager@@UEAA@XZ",
+        "??1?$BSTSmartPointer@VBSAnimationGraphManager@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

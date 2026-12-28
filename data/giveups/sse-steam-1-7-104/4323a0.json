@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x4323a0",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "root-includes recipe with constructor and deleting-destructor hash line",
+        "fast-float recipe",
+        "field read into a local"
+      ],
+      "still_differs": "the final zero test is aligned and branches without the unordered check",
+      "suspected_cause": "the zero test sits in an inlined base-class helper of another shape",
+      "best_similarity": 89.23,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

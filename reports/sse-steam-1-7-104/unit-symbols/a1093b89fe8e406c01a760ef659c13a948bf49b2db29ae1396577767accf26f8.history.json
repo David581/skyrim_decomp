@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/a1093b89fe8e406c01a760ef659c13a948bf49b2db29ae1396577767accf26f8.json",
+  "versions": [
+    {
+      "sha256": "a1093b89fe8e406c01a760ef659c13a948bf49b2db29ae1396577767accf26f8",
+      "base": null,
+      "added": [
+        "?Function421550@@YAHH@Z",
+        "?g_baseSetting_421550@@3VSetting@@A",
+        "?g_stepSetting_421550@@3VSetting@@A"
+      ]
+    }
+  ]
+}

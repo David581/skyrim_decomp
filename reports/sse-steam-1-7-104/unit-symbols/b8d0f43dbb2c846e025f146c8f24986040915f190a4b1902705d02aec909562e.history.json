@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/b8d0f43dbb2c846e025f146c8f24986040915f190a4b1902705d02aec909562e.json",
+  "versions": [
+    {
+      "sha256": "b8d0f43dbb2c846e025f146c8f24986040915f190a4b1902705d02aec909562e",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?Function6a8490@Actor@@QEAA?AW4MovementMessageResult@@AEBVMovementMessagePlayIdle@@@Z",
+        "?GetSingleton@BGSDefaultObjectManager@@SAPEAV1@XZ",
+        "??0ActionInput@@QEAA@W4ACTIONPRIORITY@0@PEAVTESObjectREFR@@PEAVBGSAction@@1@Z",
+        "??0ActionOutput@@QEAA@XZ",
+        "??_7TESActionData@@6B@",
+        "?Copy@BSFixedString@@QEAAXAEBV1@@Z",
+        "?Process@BGSActionData@@UEAA_NXZ",
+        "?g_playIdleName3350a38@@3VBSFixedString@@B",
+        "?g_selectIdleName3350a30@@3VBSFixedString@@B",
+        "??_7BGSActionData@@6B@",
+        "??1BSFixedString@@QEAA@XZ",
+        "??1ActionInput@@UEAA@XZ",
+        "??1TESActionData@@UEAA@XZ"
+      ]
+    }
+  ]
+}

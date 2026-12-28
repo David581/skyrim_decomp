@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // GArrayDataBase::ResizeNoConstruct, GArrayData::Resize: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); the bodies that PageArraycf69d0::ResizeNoConstruct and PageArraycf69d0::Resize follow
 // ConstructArray, PopBack, Back, GetSize, a_entries, a_count, SetEmpty, a_value, a_pointer: GUESS(low)
-// PagedStackcf69d0, LeavePage, EnterPage, Push, Pop, TopIndex, current, pageStart, pageEnd, previousTop, pages, freePages: GUESS(low) STANDIN; a stack that lives in pages of a fixed size
+// PagedStackcf69d0, LeavePage, EnterPage, Push, Pop, PopItems, TopIndex, current, pageStart, pageEnd, previousTop, pages, freePages: GUESS(low) STANDIN; a stack that lives in pages of a fixed size
 // Page, items, nextFree, kPageItems: GUESS(low) STANDIN
 // PageArraycf69d0, Reserve, ResizeNoConstruct, a_heapAddr, a_newSize, a_newCapacity, data, size, capacity: GUESS(low) STANDIN; its Reserve is compared as Arraycf7020::Reserve for pages of values and as Arrayd173e0::Reserve for pages of pointers
 // GASValuecf69d0, SetUndefined, SetString, ToString, ToStringImpl, kUndefined, kBoolean, kString, kFirstReferenceType, type, unk01, boolean, string, unk10: GUESS(low) STANDIN; a partial view of GASValue
@@ -158,6 +158,14 @@ struct PagedStackcf69d0
         --current;
         if (current < pageStart) {
             LeavePage();
+        }
+    }
+
+    // Destroys a number of items from the top.
+    void PopItems(std::uint32_t a_count)
+    {
+        for (; a_count != 0; --a_count) {
+            Pop();
         }
     }
 

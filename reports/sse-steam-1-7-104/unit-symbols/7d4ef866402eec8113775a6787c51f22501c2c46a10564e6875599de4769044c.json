@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?Function7f4c80@ArrowProjectile@@QEAAXPEAVbhkRigidBody@@@Z": {
+      "rva": 8342656,
+      "size": 172
+    },
+    "?GetCollisionObject@NiAVObject@@QEBAPEAVbhkCollisionObject@@XZ": {
+      "rva": 4217424,
+      "size": null
+    },
+    "?GetRigidBody@bhkCollisionObject@@QEAAPEAVbhkRigidBody@@XZ": {
+      "rva": 3121552,
+      "size": null
+    },
+    "?GetCollidableRW@bhkRigidBody@@QEAAPEAUhkpLinkedCollidable@@XZ": {
+      "rva": 17070880,
+      "size": null
+    },
+    "?UpdateCollisionFilter@bhkRigidBody@@QEAAXXZ": {
+      "rva": 17071008,
+      "size": null
+    },
+    "?GetbhkWorld@TESObjectCELL@@QEAAPEAVbhkWorld@@XZ": {
+      "rva": 2877872,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?Function7f4c80@ArrowProjectile@@QEAAXPEAVbhkRigidBody@@@Z",
+        "rva": "0x7f4c80",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetCollisionObject@NiAVObject@@QEBAPEAVbhkCollisionObject@@XZ",
+        "rva": "0x405a50",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetRigidBody@bhkCollisionObject@@QEAAPEAVbhkRigidBody@@XZ",
+        "rva": "0x2fa190",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetCollidableRW@bhkRigidBody@@QEAAPEAUhkpLinkedCollidable@@XZ",
+        "rva": "0x1047b20",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?UpdateCollisionFilter@bhkRigidBody@@QEAAXXZ",
+        "rva": "0x1047ba0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetbhkWorld@TESObjectCELL@@QEAAPEAVbhkWorld@@XZ",
+        "rva": "0x2be9b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/7d4ef866402eec8113775a6787c51f22501c2c46a10564e6875599de4769044c.json",
+  "versions": [
+    {
+      "sha256": "7d4ef866402eec8113775a6787c51f22501c2c46a10564e6875599de4769044c",
+      "base": null,
+      "added": [
+        "?Function7f4c80@ArrowProjectile@@QEAAXPEAVbhkRigidBody@@@Z",
+        "?GetCollisionObject@NiAVObject@@QEBAPEAVbhkCollisionObject@@XZ",
+        "?GetRigidBody@bhkCollisionObject@@QEAAPEAVbhkRigidBody@@XZ",
+        "?GetCollidableRW@bhkRigidBody@@QEAAPEAUhkpLinkedCollidable@@XZ",
+        "?UpdateCollisionFilter@bhkRigidBody@@QEAAXXZ",
+        "?GetbhkWorld@TESObjectCELL@@QEAAPEAVbhkWorld@@XZ"
+      ]
+    }
+  ]
+}

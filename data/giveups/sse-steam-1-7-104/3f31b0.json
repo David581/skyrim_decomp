@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x3f31b0",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "while, for-ever and while-true loops",
+        "key as local, parameter address and temporary"
+      ],
+      "still_differs": "the target tests the list-empty call at the loop top and jumps back; the draft duplicates the call",
+      "suspected_cause": "the empty test is another out-of-line member or the map lookup sits in an inlined helper",
+      "best_similarity": 75.7,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

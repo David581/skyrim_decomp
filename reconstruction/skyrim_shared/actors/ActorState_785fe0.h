@@ -9,6 +9,8 @@
 // ActorState::ActorState1, ActorState::ActorState2: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // ActorState::DoGetMoveModeBits: CRASHLOGGER_PDB(59818@2026.10.24)
 // ACTOR_VALUE_MODIFIER::kPermanent, ActorValueOwner::RestoreActorValue, a_modifier, a_value: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// WEAPON_STATE::kWantToSheathe: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// ActorState2::SetWeaponState, a_state, a_arg1: GUESS(low)
 #pragma once
 
 #include <cstdint>
@@ -54,7 +56,8 @@ enum class SIT_SLEEP_STATE : std::uint32_t;
 
 enum class WEAPON_STATE : std::uint32_t
 {
-    kDrawn = 3
+    kDrawn = 3,
+    kWantToSheathe = 4
 };
 
 // The actor values of an object.
@@ -128,6 +131,8 @@ public:
 
     struct ActorState2
     {
+        void SetWeaponState(WEAPON_STATE a_state) { weaponState = a_state; }
+
         std::uint32_t talkingToPlayer : 1;  // 0:00
         std::uint32_t forceRun : 1;         // 0:01
         std::uint32_t forceSneak : 1;       // 0:02
@@ -149,7 +154,7 @@ public:
     ActorState();            // callee at 0x6e1460
     ~ActorState() override;  // 00
     virtual void Slot14();  // 14
-    virtual void Slot15();  // 15
+    virtual void Slot15(std::uint32_t a_arg1);  // 15
 
     bool              DoGetMoveModeBits(std::uint16_t a_bits) const;  // callee at 0x6e1530
     ATTACK_STATE_ENUM GetAttackState() const { return actorState1.meleeAttackState; }

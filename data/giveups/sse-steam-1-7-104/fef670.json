@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xfef670",
+  "records": [
+    {
+      "category": "inline-set",
+      "tried": [
+        "named smart pointer local",
+        "raw pointer with explicit counting",
+        "temporary passed to the setter"
+      ],
+      "still_differs": "the target releases the held child without a reload or null test",
+      "suspected_cause": "the target does not treat the smart pointer as escaped when its address is passed on",
+      "best_similarity": 71.65,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

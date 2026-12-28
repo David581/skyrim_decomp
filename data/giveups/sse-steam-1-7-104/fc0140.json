@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xfc0140",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "both locals declared first",
+        "swapped declaration order",
+        "named clone pointer"
+      ],
+      "still_differs": "the two looked-up pointers swap saved registers, which shifts the tail stores",
+      "suspected_cause": "register allocation of two pointer out-values around the clone-map lookups; near-twin of the merged NiPSysGravityModifier_f9d470 clone family",
+      "best_similarity": 87.86,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

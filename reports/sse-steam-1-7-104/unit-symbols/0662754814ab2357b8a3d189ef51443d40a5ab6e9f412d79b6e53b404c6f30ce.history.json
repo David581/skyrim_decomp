@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/0662754814ab2357b8a3d189ef51443d40a5ab6e9f412d79b6e53b404c6f30ce.json",
+  "versions": [
+    {
+      "sha256": "0662754814ab2357b8a3d189ef51443d40a5ab6e9f412d79b6e53b404c6f30ce",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?FinishCast@MagicCaster@@QEAAXXZ",
+        "?g_projectileManager21a36d0@@3PEAVManager@Projectile@@EA",
+        "??0LaunchData@Projectile@@QEAA@XZ",
+        "?GetAVEffect@MagicItem@@QEBAPEAVEffectSetting@@XZ",
+        "?Function14b6a0@EffectSetting@@QEBAPEAVBGSProjectile@@_N@Z",
+        "?g_invalidHandle219e55c@@3IB",
+        "??RProjectileMatcher@@QEBA_NAEBV?$BSPointerHandle@VProjectile_804430@@@@AEBVLaunchData@Projectile@@@Z",
+        "?GetSmartPointer@?$HandleManager5d0510_804430@VProjectile_804430@@@@SA_NAEBV?$BSPointerHandle@VProjectile_804430@@@@AEAV?$NiPointer@VProjectile_804430@@@@@Z",
+        "?Kill@Projectile_804430@@QEAAXXZ",
+        "??1LaunchData@Projectile@@UEAA@XZ",
+        "??1?$NiPointer@VProjectile_804430@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

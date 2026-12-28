@@ -1,9 +1,10 @@
-// Source exposure: mixed (the pinned image listing; through skyrim_shared/refs/BSPointerHandleLookup.h, CommonLibSSE-NG declarations and sibling source citations).
+// Source exposure: mixed (the pinned image listing; through skyrim_shared/refs/BSPointerHandleLookup.h, CommonLibSSE-NG declarations and sibling source citations; CrashLogger PDB names).
 // Code origin: original reconstruction from the pinned image listing; handle smart pointer from the included header.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Function804430, FormBase_804430, Ref_804430, Projectile_804430, HandleManager5d0510_804430, HandleArray_804430, Query_804430, Equal_804430: GUESS(low) STANDIN
 // GetSmartPointer, Data, value_type, form40, shooterHandle128, kind168, data, capacity, unk0C, count, form20, shooter28, kind78, unk00, unk08, unk30, unk48, unk12C, T, a_array, a_query, a_startIndex, a_equal, a_index, a_handle, a_out: GUESS(low)
 // BSHandleRefObject, NiPointer, BSPointerHandle, BSPointerHandleManagerInterface, BSPointerHandleSmartPointer: declared and labelled in the included header
+// Projectile_804430::Kill: CRASHLOGGER_PDB(59818@2026.10.24); as in the merged skyrim_shared/refs/Projectile_7f9d70.h
 #pragma once
 
 #include <cstddef>
@@ -28,6 +29,8 @@ static_assert(sizeof(Ref_804430) == 0x30, "Ref_804430 size");
 class Projectile_804430 : public FormBase_804430, public BSHandleRefObject
 {
 public:
+    void Kill();  // callee at 0x7f9d70
+
     std::uint8_t                unk30[0x10];       // 30
     void*                       form40;            // 40
     std::uint8_t                unk48[0xE0];       // 48

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x748650",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "bit-field and byte flag tests",
+        "ternary helper",
+        "explicit if-else store",
+        "separate world local"
+      ],
+      "still_differs": "the target computes the interior flag, branches on it and still selects on it; the draft folds that away",
+      "suspected_cause": "a different inline accessor shape for the cell or world fallback; the merged PlayerCharacter_7544e0 calls it",
+      "best_similarity": 76.57,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "__std_terminate": {
+      "rva": 22714318,
+      "size": 6
+    },
+    "?FinishCast@MagicCaster@@QEAAXXZ": {
+      "rva": 6084272,
+      "size": 575
+    },
+    "?g_projectileManager21a36d0@@3PEAVManager@Projectile@@EA": {
+      "rva": 35272400,
+      "size": null
+    },
+    "??0LaunchData@Projectile@@QEAA@XZ": {
+      "rva": 6094896,
+      "size": null
+    },
+    "?GetAVEffect@MagicItem@@QEBAPEAVEffectSetting@@XZ": {
+      "rva": 1378976,
+      "size": null
+    },
+    "?Function14b6a0@EffectSetting@@QEBAPEAVBGSProjectile@@_N@Z": {
+      "rva": 1357472,
+      "size": null
+    },
+    "?g_invalidHandle219e55c@@3IB": {
+      "rva": 35251548,
+      "size": null
+    },
+    "??RProjectileMatcher@@QEBA_NAEBV?$BSPointerHandle@VProjectile_804430@@@@AEBVLaunchData@Projectile@@@Z": {
+      "rva": 8352192,
+      "size": null
+    },
+    "?GetSmartPointer@?$HandleManager5d0510_804430@VProjectile_804430@@@@SA_NAEBV?$BSPointerHandle@VProjectile_804430@@@@AEAV?$NiPointer@VProjectile_804430@@@@@Z": {
+      "rva": 6096144,
+      "size": null
+    },
+    "?Kill@Projectile_804430@@QEAAXXZ": {
+      "rva": 8363376,
+      "size": null
+    },
+    "??1LaunchData@Projectile@@UEAA@XZ": {
+      "rva": 8352160,
+      "size": null
+    },
+    "??1?$NiPointer@VProjectile_804430@@@@QEAA@XZ": {
+      "rva": 2679616,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__std_terminate",
+        "rva": "0x15a97ce",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?FinishCast@MagicCaster@@QEAAXXZ",
+        "rva": "0x5cd6b0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_projectileManager21a36d0@@3PEAVManager@Projectile@@EA",
+        "rva": "0x21a36d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0LaunchData@Projectile@@QEAA@XZ",
+        "rva": "0x5d0030",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetAVEffect@MagicItem@@QEBAPEAVEffectSetting@@XZ",
+        "rva": "0x150aa0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function14b6a0@EffectSetting@@QEBAPEAVBGSProjectile@@_N@Z",
+        "rva": "0x14b6a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_invalidHandle219e55c@@3IB",
+        "rva": "0x219e55c",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??RProjectileMatcher@@QEBA_NAEBV?$BSPointerHandle@VProjectile_804430@@@@AEBVLaunchData@Projectile@@@Z",
+        "rva": "0x7f71c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetSmartPointer@?$HandleManager5d0510_804430@VProjectile_804430@@@@SA_NAEBV?$BSPointerHandle@VProjectile_804430@@@@AEAV?$NiPointer@VProjectile_804430@@@@@Z",
+        "rva": "0x5d0510",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Kill@Projectile_804430@@QEAAXXZ",
+        "rva": "0x7f9d70",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1LaunchData@Projectile@@UEAA@XZ",
+        "rva": "0x7f71a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$NiPointer@VProjectile_804430@@@@QEAA@XZ",
+        "rva": "0x28e340",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

@@ -1,0 +1,342 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "__std_terminate": {
+      "rva": 22714318,
+      "size": 6
+    },
+    "?Function9542f0@MagicMenu@@QEAAXXZ": {
+      "rva": 9782000,
+      "size": 589
+    },
+    "??_7MagicMenuAddSpellVisitor@@6B@": {
+      "rva": 26716400,
+      "size": null
+    },
+    "?g_player3230778@@3PEAVPlayerCharacter@@EA": {
+      "rva": 52627320,
+      "size": null
+    },
+    "?Clear@ItemList@@QEAAXXZ": {
+      "rva": 9791872,
+      "size": null
+    },
+    "?VisitSpells@Actor@@QEAAXAEAVForEachSpellVisitor@1@@Z": {
+      "rva": 7173472,
+      "size": null
+    },
+    "?CreateRefHandle@TESObjectREFR@@QEAA?AV?$BSPointerHandle@VTESObjectREFR@@@@XZ": {
+      "rva": 3104960,
+      "size": null
+    },
+    "?AddItem@ItemList@@QEAAPEAUItem@1@PEAVTESForm@@AEBV?$BSPointerHandle@VTESObjectREFR@@@@@Z": {
+      "rva": 9791472,
+      "size": null
+    },
+    "??0ActiveEffectCollector9542f0@@QEAA@PEAVItemList@@PEAVItemCard@@@Z": {
+      "rva": 9786816,
+      "size": null
+    },
+    "?VisitEffects@MagicTarget@@QEAAXAEAVForEachActiveEffectVisitor@1@@Z": {
+      "rva": 6106832,
+      "size": null
+    },
+    "?Finish@ActiveEffectCollector9542f0@@QEAAXXZ": {
+      "rva": 9795360,
+      "size": null
+    },
+    "?RemoveElements@ObjectInterface@GFxValue@@QEAA_NPEAXIH@Z": {
+      "rva": 13594432,
+      "size": null
+    },
+    "?Partition@ItemArray@ItemList@@QEAAIAEBUCompare@12@II@Z": {
+      "rva": 9783840,
+      "size": null
+    },
+    "?SortRange@ItemArray@ItemList@@QEAAXAEBUCompare@12@II@Z": {
+      "rva": 9784192,
+      "size": null
+    },
+    "?PushBack@ObjectInterface@GFxValue@@QEAA_NPEAXAEBV2@@Z": {
+      "rva": 13593264,
+      "size": null
+    },
+    "??_7?$FxResponseArgs@$0A@@@6B@": {
+      "rva": 26670432,
+      "size": null
+    },
+    "??1GFxValue@@QEAA@XZ": {
+      "rva": 5724512,
+      "size": null
+    },
+    "??0GFxValue@@QEAA@XZ": {
+      "rva": 5723472,
+      "size": null
+    },
+    "??_L@YAXPEAX_K1P6AX0@Z2@Z": {
+      "rva": 22708164,
+      "size": null
+    },
+    "?kListMethodName196f638@@3QBDB": {
+      "rva": 26670648,
+      "size": null
+    },
+    "?Invoke@FxDelegate@@YAXPEAVGFxMovieView@@PEBDAEAVFxResponseArgsBase@@@Z": {
+      "rva": 18328016,
+      "size": null
+    },
+    "??_M@YAXPEAX_K1P6AX0@Z@Z": {
+      "rva": 22707804,
+      "size": null
+    },
+    "??1?$EffectTable9542f0@$00@@QEAA@XZ": {
+      "rva": 9787600,
+      "size": null
+    },
+    "??1?$EffectTable9542f0@$0A@@@QEAA@XZ": {
+      "rva": 9787792,
+      "size": null
+    },
+    "??1BSString@@QEAA@XZ": {
+      "rva": 1103520,
+      "size": null
+    },
+    "??1MagicMenuAddSpellVisitor@@UEAA@XZ": {
+      "rva": 9788384,
+      "size": null
+    },
+    "??1ActiveEffectCollector9542f0@@UEAA@XZ": {
+      "rva": 9788320,
+      "size": null
+    },
+    "??1?$FxResponseArgs@$0A@@@UEAA@XZ": {
+      "rva": 9454720,
+      "size": null
+    },
+    "??1FxResponseArgsBase@@UEAA@XZ": {
+      "rva": 9455216,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__std_terminate",
+        "rva": "0x15a97ce",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function9542f0@MagicMenu@@QEAAXXZ",
+        "rva": "0x9542f0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7MagicMenuAddSpellVisitor@@6B@",
+        "rva": "0x197a8f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_player3230778@@3PEAVPlayerCharacter@@EA",
+        "rva": "0x3230778",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Clear@ItemList@@QEAAXXZ",
+        "rva": "0x956980",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?VisitSpells@Actor@@QEAAXAEAVForEachSpellVisitor@1@@Z",
+        "rva": "0x6d7560",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?CreateRefHandle@TESObjectREFR@@QEAA?AV?$BSPointerHandle@VTESObjectREFR@@@@XZ",
+        "rva": "0x2f60c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AddItem@ItemList@@QEAAPEAUItem@1@PEAVTESForm@@AEBV?$BSPointerHandle@VTESObjectREFR@@@@@Z",
+        "rva": "0x9567f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0ActiveEffectCollector9542f0@@QEAA@PEAVItemList@@PEAVItemCard@@@Z",
+        "rva": "0x9555c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?VisitEffects@MagicTarget@@QEAAXAEAVForEachActiveEffectVisitor@1@@Z",
+        "rva": "0x5d2ed0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Finish@ActiveEffectCollector9542f0@@QEAAXXZ",
+        "rva": "0x957720",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?RemoveElements@ObjectInterface@GFxValue@@QEAA_NPEAXIH@Z",
+        "rva": "0xcf6f40",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Partition@ItemArray@ItemList@@QEAAIAEBUCompare@12@II@Z",
+        "rva": "0x954a20",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SortRange@ItemArray@ItemList@@QEAAXAEBUCompare@12@II@Z",
+        "rva": "0x954b80",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?PushBack@ObjectInterface@GFxValue@@QEAA_NPEAXAEBV2@@Z",
+        "rva": "0xcf6ab0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7?$FxResponseArgs@$0A@@@6B@",
+        "rva": "0x196f560",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1GFxValue@@QEAA@XZ",
+        "rva": "0x575960",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0GFxValue@@QEAA@XZ",
+        "rva": "0x575550",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_L@YAXPEAX_K1P6AX0@Z2@Z",
+        "rva": "0x15a7fc4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kListMethodName196f638@@3QBDB",
+        "rva": "0x196f638",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Invoke@FxDelegate@@YAXPEAVGFxMovieView@@PEBDAEAVFxResponseArgsBase@@@Z",
+        "rva": "0x117a9d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_M@YAXPEAX_K1P6AX0@Z@Z",
+        "rva": "0x15a7e5c",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$EffectTable9542f0@$00@@QEAA@XZ",
+        "rva": "0x9558d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$EffectTable9542f0@$0A@@@QEAA@XZ",
+        "rva": "0x955990",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1BSString@@QEAA@XZ",
+        "rva": "0x10d6a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1MagicMenuAddSpellVisitor@@UEAA@XZ",
+        "rva": "0x955be0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1ActiveEffectCollector9542f0@@UEAA@XZ",
+        "rva": "0x955ba0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$FxResponseArgs@$0A@@@UEAA@XZ",
+        "rva": "0x904480",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1FxResponseArgsBase@@UEAA@XZ",
+        "rva": "0x904670",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

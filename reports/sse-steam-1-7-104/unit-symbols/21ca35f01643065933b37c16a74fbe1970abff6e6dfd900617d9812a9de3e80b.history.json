@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/21ca35f01643065933b37c16a74fbe1970abff6e6dfd900617d9812a9de3e80b.json",
+  "versions": [
+    {
+      "sha256": "21ca35f01643065933b37c16a74fbe1970abff6e6dfd900617d9812a9de3e80b",
+      "base": null,
+      "added": [
+        "?Invoke@ObjectInterface_cf6160@@QEAA_NPEAXPEAUGFxValued00200@@PEBDPEBU2@I_N@Z",
+        "?ResolveCharacter@ObjectInterface_cf6160@@SAPEAVCharactercf6160@@PEAXPEAVGFxMovieRoot_d00200@@@Z",
+        "?FindOrCreate@StringManagerd09b20@@QEAAPEAUStringNoded0a7e0@@PEBD_KI@Z",
+        "?ReleaseNode@StringNoded0a7e0@@QEAAXXZ",
+        "?ToScriptValue@GFxMovieRoot_d00200@@QEAAXPEBUGFxValued00200@@PEAVGASValuecf69d0@@@Z",
+        "?EnterPage@?$PagedStackcf69d0@VGASValuecf69d0@@@@QEAAXXZ",
+        "??0GASValuecf69d0@@QEAA@AEBV0@@Z",
+        "?CallFunction@@YA_NAEBVGASValuecf69d0@@PEAV1@PEAVScriptObjectcf6160@@PEAUEnvironmentd85f20@@HHPEBD@Z",
+        "??1GASValuecf69d0@@QEAA@XZ",
+        "?LeavePage@?$PagedStackcf69d0@VGASValuecf69d0@@@@QEAAXXZ",
+        "?FromScriptValue@GFxMovieRoot_d00200@@QEAAXPEAUEnvironmentd85f20@@AEBVGASValuecf69d0@@PEAUGFxValued00200@@@Z"
+      ]
+    }
+  ]
+}

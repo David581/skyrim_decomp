@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/cfd9d710c842557a1420829d5715f35b80d49fa06cc1abf34650780726bd6ceb.json",
+  "versions": [
+    {
+      "sha256": "cfd9d710c842557a1420829d5715f35b80d49fa06cc1abf34650780726bd6ceb",
+      "base": null,
+      "added": [
+        "?Function66fe00@Character@@QEAAXXZ",
+        "?GetEquippedRightHand@ActorProcess@@QEAAPEAVTESForm@@XZ",
+        "?GetEquippedLeftHand@ActorProcess@@QEAAPEAVTESForm@@XZ",
+        "?Function728500@ActorProcess@@QEAAXAEBUWeaponEvent@1@@Z",
+        "?g_playerCamera31a5478@@3PEAVPlayerCamera@@EA",
+        "?g_invalidHandle219e55c@@3IB",
+        "?CreateRefHandleId@@YAAEAV?$BSPointerHandle@VActor@@@@AEAV1@PEAVActor@@@Z",
+        "?IsOnMount@Actor@@QEBA_NXZ",
+        "?UpdateThirdPerson@PlayerCamera@@QEAAX_N@Z",
+        "?g_actor31df300@@3PEAVActor@@EA",
+        "?g_player3230778@@3PEAVPlayerCharacter@@EA",
+        "?g_hudMode191c180@@3QBDB",
+        "?PopHUDMode@SendHUDMessage@@YAXPEBD@Z"
+      ]
+    }
+  ]
+}

@@ -13,7 +13,7 @@
       "_CL_"
     ],
     "hosts": {
-      "mac-wine": {
+      "homelab-wine": {
         "command_flags": [
           "/nologo",
           "/c",
@@ -26,7 +26,7 @@
           "/Gy",
           "/showIncludes"
         ],
-        "object_sha256": "1caa6bedfc18948f3cf04a0ff32179eca0b9e7de8a1c29c76c2c764d27e3becf",
+        "object_sha256": "8733500609b9adc4d76a9d2c29b34a0caade87a1fbb84927a0e0f285d998c352",
         "opened_equals_closure": true,
         "repository_files_opened": [
           "reconstruction/skyrim/magic/MagicCaster_5cd990.cpp",
@@ -36,18 +36,18 @@
     }
   },
   "ci_confirmation": {
-    "base_sha": "e4392a7c7d89b57ed6703fde9b7a1143d745d51b",
+    "base_sha": "b4e6b760e830fd657c8774f4cdf00a5ac564183d",
     "build_id": "sse-steam-1-7-104",
     "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
     "conclusion": "success",
     "event": "pull_request",
     "first_host": {
-      "host_id": "mac-wine",
+      "host_id": "homelab-wine",
       "loader": "wine",
-      "machine": "maintainer-mac",
-      "os": "macos"
+      "machine": "homelab-podman",
+      "os": "linux"
     },
-    "head_sha": "9b37e5a3644dbef78536789e424b05c802a173b9",
+    "head_sha": "828123b04160946cb2ff9587b31dece4bc3fa4a5",
     "host_id": "github-windows-native",
     "job": "hash",
     "kind": "pr-check-hash",
@@ -60,10 +60,10 @@
     "recipe_sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838",
     "result": "hash-match",
     "run_attempt": 1,
-    "run_id": 52197495019,
+    "run_id": 52357633880,
     "rva": "0x5cd990",
     "schema": 2,
-    "source_sha256": "b4faee527f430376202fdd8f818af170f9558b0826428a7b7c1776b81da5b8f9",
+    "source_sha256": "174a638121fcc9aea5af8400fb0074c6474a8fcef0c56b4d2d8a6cefe8c1991d",
     "status": "pass",
     "symbols": [
       "?PrepareSound@MagicCaster@@UEAAXW4SoundID@MagicSystem@@PEAVMagicItem@@@Z"
@@ -92,14 +92,14 @@
   "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
   "runs": [
     {
-      "compared_on": "mac-wine",
-      "compiled_on": "mac-wine",
+      "compared_on": "homelab-wine",
+      "compiled_on": "homelab-wine",
       "report": {
         "acceptance": "not-evaluated",
         "candidate": {
           "code_section_sha256": "3f57bbbe028afb6b8e74ced4e77e372faa32bcd44815361b7beeb199ff03a0d4",
           "code_sections": 1,
-          "object_sha256": "1caa6bedfc18948f3cf04a0ff32179eca0b9e7de8a1c29c76c2c764d27e3becf"
+          "object_sha256": "8733500609b9adc4d76a9d2c29b34a0caade87a1fbb84927a0e0f285d998c352"
         },
         "comparator": {
           "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
@@ -162,7 +162,7 @@
         "result": "pass",
         "source": {
           "path": "reconstruction/skyrim/magic/MagicCaster_5cd990.cpp",
-          "source_revision": "b4faee527f430376202fdd8f818af170f9558b0826428a7b7c1776b81da5b8f9"
+          "source_revision": "174a638121fcc9aea5af8400fb0074c6474a8fcef0c56b4d2d8a6cefe8c1991d"
         },
         "symbol_map_sha256": "5bd14fc48f4a3937aa04aa34e34b67433069ba6528ea0675da4a132743e08011",
         "target": {
@@ -175,7 +175,7 @@
   ],
   "source": {
     "compiled": "reconstruction/skyrim/magic/MagicCaster_5cd990.cpp",
-    "digest": "b4faee527f430376202fdd8f818af170f9558b0826428a7b7c1776b81da5b8f9",
+    "digest": "174a638121fcc9aea5af8400fb0074c6474a8fcef0c56b4d2d8a6cefe8c1991d",
     "digest_method": "tu-sha256-v2",
     "translation_unit": [
       "reconstruction/skyrim/magic/MagicCaster_5cd990.cpp",

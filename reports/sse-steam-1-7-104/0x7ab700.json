@@ -27,7 +27,7 @@
           "/Ireconstruction",
           "/showIncludes"
         ],
-        "object_sha256": "f09aba566c7fe627d2c9999adb3732748ae4870298b14a86884cfbfeafad5f9e",
+        "object_sha256": "294197cd9379b92ca8b1944da666dd34689b00215d0cf7b7d37c408152b6fb54",
         "opened_equals_closure": true,
         "repository_files_opened": [
           "reconstruction/bscore/BSCriticalSection_cea7e0.h",
@@ -56,7 +56,7 @@
     }
   },
   "ci_confirmation": {
-    "base_sha": "a8616cea1aaadcabd8ed200690711c4963fce238",
+    "base_sha": "b4e6b760e830fd657c8774f4cdf00a5ac564183d",
     "build_id": "sse-steam-1-7-104",
     "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
     "conclusion": "success",
@@ -67,7 +67,7 @@
       "machine": "homelab-podman",
       "os": "linux"
     },
-    "head_sha": "74f8d722402881abe5f5cba5eb4a8cb8160929e3",
+    "head_sha": "828123b04160946cb2ff9587b31dece4bc3fa4a5",
     "host_id": "github-windows-native",
     "job": "hash",
     "kind": "pr-check-hash",
@@ -80,10 +80,10 @@
     "recipe_sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc",
     "result": "hash-match",
     "run_attempt": 1,
-    "run_id": 52317928811,
+    "run_id": 52357633880,
     "rva": "0x7ab700",
     "schema": 2,
-    "source_sha256": "16f704bc13c968ccd5cb828a0004719398646c09e3816e6343a452959ee170db",
+    "source_sha256": "6fbb9063db92b2843e0d3df2bb9c6127a523ac33b5862ef596d4a2cdd0fbe78f",
     "status": "pass",
     "symbols": [
       "?Update@MovementTweenerAgentNodeFollower@@UEAAXAEBUMovementHandlerOutputDataSmallDelta@@AEAUMovementTweenerAgentOutputData@@@Z"
@@ -119,7 +119,7 @@
         "candidate": {
           "code_section_sha256": "71ad46c80a5f6227af61fa469d8a8daf02477137de49cbc4fbefef7435594541",
           "code_sections": 4,
-          "object_sha256": "f09aba566c7fe627d2c9999adb3732748ae4870298b14a86884cfbfeafad5f9e"
+          "object_sha256": "294197cd9379b92ca8b1944da666dd34689b00215d0cf7b7d37c408152b6fb54"
         },
         "comparator": {
           "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
@@ -215,7 +215,7 @@
         "result": "pass",
         "source": {
           "path": "reconstruction/skyrim/ai/movement/MovementTweenerAgentNodeFollower_7ab700.cpp",
-          "source_revision": "16f704bc13c968ccd5cb828a0004719398646c09e3816e6343a452959ee170db"
+          "source_revision": "6fbb9063db92b2843e0d3df2bb9c6127a523ac33b5862ef596d4a2cdd0fbe78f"
         },
         "symbol_map_sha256": "b796d7b09070c2d2366c466105b32157a32e93d6a3e57fcf8724fbec2e274b39",
         "target": {
@@ -228,7 +228,7 @@
   ],
   "source": {
     "compiled": "reconstruction/skyrim/ai/movement/MovementTweenerAgentNodeFollower_7ab700.cpp",
-    "digest": "16f704bc13c968ccd5cb828a0004719398646c09e3816e6343a452959ee170db",
+    "digest": "6fbb9063db92b2843e0d3df2bb9c6127a523ac33b5862ef596d4a2cdd0fbe78f",
     "digest_method": "tu-sha256-v2",
     "translation_unit": [
       "reconstruction/bscore/BSCriticalSection_cea7e0.h",

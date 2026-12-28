@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x2394c0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "found flag declared before and after the first fetch",
+        "for loop",
+        "previous-match flag",
+        "early return"
+      ],
+      "still_differs": "the entry pointer and the found flag swap two saved registers; size and other code match",
+      "suspected_cause": "register allocation wall; needs the root-includes recipe",
+      "best_similarity": 88.24,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

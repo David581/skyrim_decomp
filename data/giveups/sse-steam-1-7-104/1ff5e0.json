@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x1ff5e0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "index-based removal helper",
+        "declaration order",
+        "min forms of the limit update"
+      ],
+      "still_differs": "one loop variable takes another register and the limit update is selected the other way; everything else is present",
+      "suspected_cause": "register assignment only; the Fallout 4 sibling body UpdateDecalNodeA fits the logic",
+      "best_similarity": 85.93,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

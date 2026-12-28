@@ -18,6 +18,9 @@
 // TESObjectREFR::SetCurrentScene, a_scene: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // TESObjectREFR::GetCurrentScene: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // TESObjectREFR::GetWorldSpace, TESObjectREFR::GetTeleportData: COMMUNITY(meh321/AddressLibraryDatabase@0379cb6, permission)
+// TESObjectREFR::GetFullLODRef: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// TESObjectREFR::GetNiNode: CRASHLOGGER_PDB(59818@2026.10.24)
+// TESObjectREFR::Function2e49c0: GUESS(low); as in the merged TESObjectREFR.cpp
 #pragma once
 
 #include <cstddef>
@@ -114,7 +117,7 @@ public:
     virtual void Slot40();  // 40
     virtual void Slot41();  // 41
     virtual void Slot42();  // 42
-    virtual void Slot43();  // 43
+    virtual bool GetFullLODRef() const;  // 43
     virtual void Slot44();  // 44
     virtual void Slot45();  // 45
     virtual void Slot46();  // 46
@@ -225,6 +228,8 @@ public:
     void              MoveRefToNewSpace(TESObjectCELL* a_newCell, TESWorldSpace* a_newSpace);  // callee at 0x2f1e50
     TESWorldSpace*    GetWorldSpace() const;                                                   // callee at 0x2f3e00
     float             GetWaterHeight() const;                                                  // callee at 0x2f5860
+    NiAVObject*       GetNiNode();                                                             // callee at 0x2ebce0
+    bool              Function2e49c0() const;                                                  // callee at 0x2e49c0; guess: whether it or its object is seen from afar
     ObjectRefHandle   CreateRefHandle();                                                       // callee at 0x2f60c0
     DoorTeleportData* GetTeleportData() const;                                                 // callee at 0x301090
     REFR_LOCK*        GetMyLock() const;                                                       // callee at 0x301410
