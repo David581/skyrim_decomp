@@ -1,4 +1,4 @@
-// Source exposure: mixed (community declarations; CrashLogger PDB names; sibling sources through bscore/BSTArray_301750.h; the pinned image listing; run-time type information).
+// Source exposure: mixed (community declarations; CrashLogger PDB names; sibling sources through bscore/BSTArray_301750.h; the pinned image listing; run-time type information; names of the 2013 symbol map in included headers).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // BGSEquipSlot, BGSEquipSlot::parentSlots, BGSEquipSlot::flags, kUseAllParents, TESObjectWEAP, flags2, InventoryEntryData, InventoryEntryData::GetWornExtraDataList: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); partial views
@@ -48,7 +48,7 @@ public:
     ExtraDataList* GetWornExtraDataList(bool a_leftHand) const;  // callee at 0x228e10
 };
 
-// Walks over the equipped objects.
+// Walks over the equipped objects. A class of its own, because comparing two of the array's iterators copies the second one.
 class EquippedIterator
 {
 public:

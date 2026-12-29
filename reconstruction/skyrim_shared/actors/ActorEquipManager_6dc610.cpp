@@ -1,4 +1,4 @@
-// Source exposure: mixed (community declarations; CrashLogger PDB names; sibling sources through bscore/BSTArray_301750.h; the pinned image listing; run-time type information).
+// Source exposure: mixed (community declarations; CrashLogger PDB names; sibling sources through bscore/BSTArray_301750.h; the pinned image listing; run-time type information; names of the 2013 symbol map in included headers).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Recipe: reconstruction/recipes/msvc-19.16.27054-o2-root-includes.json
@@ -87,7 +87,7 @@ void ActorEquipManager::Function6dc610(Actor* a_actor, TESForm* a_weapon, BSTArr
                 if (!IsSpellOrScrollForm(object) && place->object->formType != FormType::Light) {
                     if (object && !IsBound(object)) {
                         InventoryChanges* const   changes = a_actor->GetInventoryChanges();
-                        InventoryEntryData* const worn = changes->Function234120(object, true, false);
+                        InventoryEntryData* const worn = changes->Function234120(object, true, 0);
                         if (worn) {
                             Function6dde60(a_displaced, object, worn->GetWornExtraDataList(false), nullptr);
                         }

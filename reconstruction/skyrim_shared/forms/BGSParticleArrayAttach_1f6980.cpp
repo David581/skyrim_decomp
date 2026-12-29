@@ -11,7 +11,8 @@
 
 #include <cstring>
 
-// Appends a string. A call in the original, too; every call of it here is in code that the caller rules out.
+// Appends a string. Only declared, after the call the cited sibling Split has in these places; every call of it here is in code
+// that the caller rules out, so this image shows no address for it.
 template <class Allocator>
 std::uint32_t AddString(BSTArray<BSFixedString, Allocator>& a_strings, BSFixedString&& a_string);
 

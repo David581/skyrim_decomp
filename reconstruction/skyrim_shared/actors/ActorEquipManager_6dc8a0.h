@@ -5,7 +5,7 @@
 // ActorEquipManager, ActorEquipManager::EquipSpell: CRASHLOGGER_PDB(59818@2026.10.24) COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); the callee at 0x6dcd30 and its parameters as CommonLibSSE-NG declares them (RE/A/ActorEquipManager.h); the merged unit skyrim_shared/actors/Owner6dcd30.h calls the owner Owner6dcd30 and the function Function6dcd30 with a non-const slot
 // ActorEquipManager::EquipObject, a_actor, a_object, a_extraData, a_count, a_slot, a_queueEquip, a_forceEquip, a_playSounds, a_applyNow, ExtraDataList: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // AIProcess::EquippedObject, AIProcess::EquippedObject::object, ::slot, FormType::Light, FormType::Weapon: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// TESForm::Function1d7470, AIProcess::Function6eb000, InventoryChanges::Function234120, ActorEquipManager::Function6dc610, DisplacedObject and its members, a_equipped, a_item, a_arg2, a_arg3, a_weapon, a_displaced: GUESS(low)
+// TESForm::Function1d7470, AIProcess::Function6eb000, InventoryChanges::Function234120, ActorEquipManager::Function6dc610, DisplacedObject and its members, a_equipped, a_item, a_unused, a_refFormID, a_weapon, a_displaced: GUESS(low)
 // BSTArray, BSScrapArray: from bscore/BSTArray_301750.h, labelled there
 // a_subject, changes, visitor, leftHand, rightHand: GUESS(low)
 // UnequipAllVisitor, InventoryChanges::IItemChangeVisitor: EXE_RTTI; the visitor the function builds sits in an unnamed namespace in the image; class names as the image's type descriptors give them
@@ -98,7 +98,7 @@ public:
     };
 
     void VisitWornItems(IItemChangeVisitor& a_visitor);  // callee at 0x237300
-    InventoryEntryData* Function234120(TESForm* a_item, bool a_arg2, bool a_arg3);  // callee at 0x234120
+    InventoryEntryData* Function234120(TESForm* a_item, bool a_unused, std::uint32_t a_refFormID);  // callee at 0x234120; the last one is zero for any owner
 };
 
 class TESObjectREFR : public TESForm

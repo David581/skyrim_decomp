@@ -3,9 +3,9 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // MapMenu, MapInputHandler, MapMoveHandler, MapLookHandler, MapZoomHandler, IMapCameraCallbacks: EXE_RTTI; MapMenu is a partial view, most members after the three input handlers are unnamed ranges
 // RUNTIME_DATA::moveHandler, RUNTIME_DATA::lookHandler, RUNTIME_DATA::zoomHandler, MapLookHandler::unk18, MenuOpenCloseEvent, IMapCameraCallbacks::Unk_00, IMapCameraCallbacks::Unk_01: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// MapMenu::controlsReady, MapMenu::sub_1408E4360, MapMenu::sub_1408E7530: CRASHLOGGER_PDB(59818@2026.10.24)
-// MapCamera: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); a partial view
-// localMapShown, camera, MapCamera::Function996a00, MapCamera::Function996a20, MapMenu::Function99dac0, MapMenu::Function99e640, a_showLocalMap, unk58, unk3045D, unk30530, unk30585, unk30586: GUESS(low); the first two as in the merged skyrim/interface/MapMenu_99ec70.h
+// MapMenu::camera, MapCamera::unk60, MapMenu::controlsReady, MapMenu::sub_1408E4360, MapMenu::sub_1408E7530: CRASHLOGGER_PDB(59818@2026.10.24)
+// MapCamera, MapCamera::unk64, MapCamera::unk68: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); a partial view with the members of the merged skyrim/interface/MapMenu_99ec70.h
+// localMapShown, MapCamera::unk00, MapCamera::unk28, MapCamera::unk30, MapCamera::Function996a00, MapCamera::Function996a20, MapMenu::Function99dac0, MapMenu::Function99e640, a_showLocalMap, unk58, unk3045D, unk30530, unk30585, unk30586: GUESS(low); localMapShown as in the merged skyrim/interface/MapMenu_99ec70.h
 // a_enable, a_handlerMask, kHandlerCount, handlers, handler, context, unk10, unk19: GUESS(low)
 // IMenu, kUsesCursor: from skyrim/interface/IMenu_99bbf0.h; MenuControls, MenuEventHandler, kMenuMemoryContext: from skyrim/interface/MenuControls_99bbf0.h; InterfaceStrings, UIMessageQueue, UI_MESSAGE_TYPE: from skyrim/interface/UIMessageQueue.h; BSTSmartPointer: from bscore/BSTSmartPointer_8f9eb0.h; AutoMemContext: from bscore/AutoMemContext.h; labelled there
 #pragma once
@@ -62,7 +62,12 @@ public:
     bool Function996a00() const;  // callee at 0x996a00
     void Function996a20();        // callee at 0x996a20; guess: starts the move back to the player
 
-    std::uint8_t unk00[0x90];  // 00
+    std::uint64_t unk00[5];  // 00
+    std::uint64_t unk28;     // 28
+    std::uint64_t unk30[6];  // 30
+    std::uint32_t unk60;     // 60
+    std::uint32_t unk64;     // 64
+    std::uint64_t unk68[5];  // 68
 };
 static_assert(sizeof(MapCamera) == 0x90, "MapCamera size");
 

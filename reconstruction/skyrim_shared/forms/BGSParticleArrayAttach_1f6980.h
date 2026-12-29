@@ -39,7 +39,7 @@ public:
     const char* text;  // 08
 };
 
-extern NameSetting1f6980       g_excludeListSetting2079180;  // sParticleArrayAttachExcludeList
+extern NameSetting1f6980       g_excludeListSetting2079180;  // the setting with the names of the nodes to leave out
 extern BSTArray<BSFixedString> g_excludedNodes21a3d88;       // the names of the nodes that get no particle array
 extern const char              g_comma17fca00[];             // the separator
 extern const char              g_emptyText[];                // only in code that this caller rules out
