@@ -8,7 +8,8 @@
 // BGSEquipSlot::ContainsSlot, IsSpellOrScrollForm: GUESS(low); the names of the merged units of these callees
 // EquippedIterator and its members, UsesBothHands, IsBound, TestBit, ExtraDataList::Function15a520, a_source, a_worn, a_leftHand, Function6dde60, copy, count, guard, g_actor31df300, unk20, a_other, a_flags, a_bit, a_place, a_form, a_list, a_rhs, a_size, unk00, process, usesBothHands, equipped, place, object, worn, changes, index, entry: GUESS(low)
 // ExtraDataList: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); a partial view
-// ExtraDataList::IsWorn, a_ignoreLeft, a_onlyLeft: GUESS(low); as in the merged unmapped/support/FreeFunction_6dde60.h
+// ExtraDataList::IsWorn: CRASHLOGGER_PDB(59818@2026.10.24)
+// a_ignoreLeft, a_onlyLeft: GUESS(low); as in the merged unmapped/support/FreeFunction_6dde60.h
 // BSReadWriteLock, BSReadLockGuard: from bscore/BSReadWriteLock.h, labelled there
 // ActorEquipManager and the classes it uses: from ActorEquipManager_6dc8a0.h, labelled there
 #pragma once

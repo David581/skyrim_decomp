@@ -2,7 +2,7 @@
 // Code origin: original reconstruction from the pinned image listing; the inlined MapMenu::sub_1408E4360 is the merged one.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Recipe: reconstruction/recipes/msvc-19.16.27054-o2-root-includes.json
-// 0x99ee30 MapMenu::sub_1408E7530
+// 0x99ee30 MapMenu_99ee30::sub_1408E7530
 // Adapted bodies: MapMenu::sub_1408E4360, from the merged MapMenu_99bbf0.cpp
 #include "MapMenu_99ee30.h"
 
@@ -46,7 +46,7 @@ inline void MapMenu::sub_1408E4360(bool a_enable, std::uint32_t a_handlerMask)
 
 // Closes the map: starts the camera's way back, notes which map was open, hides the cursor and takes the input
 // handlers out. From the world map the screen fades; from the local map the menu goes away at once.
-void MapMenu::sub_1408E7530()
+void MapMenu_99ee30::sub_1408E7530()
 {
     if (camera.Function996a00()) {
         const char* const sound = g_interfaceStrings21a05c8->uiMenuCancel.value;
