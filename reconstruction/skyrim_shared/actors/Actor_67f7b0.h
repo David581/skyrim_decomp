@@ -8,18 +8,18 @@
 // AIProcess::GetCharacterController: CRASHLOGGER_PDB(59818@2026.10.24); without the old-build address suffix
 // TESForm, TESObjectREFR, Actor, PlayerCharacter, TESPackage, ActorPackage, AIProcess, ExtraDataList, bhkCharacterController, Calendar, TESDataHandler: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); partial views, only what this function uses is declared
 // PackageTarget, TESObjectCELL, BGSScene: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); declared only
-// GetCurrentScene, IsDead, IsInCombat, commandTimer, InitiateGetUpPackage, StopCombat, a_notEssential, a_immediate, a_resetAI, a_actor, a_value, a_callback, a_arg1: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); virtual functions and parameter names of CommonLibSSE-NG
+// GetCurrentScene, IsDead, InitiateGetUpPackage, StopCombat, a_notEssential, a_immediate, a_resetAI, a_actor, a_value, a_callback, a_arg1: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); virtual functions and parameter names of CommonLibSSE-NG
 // formFlags, formID, formType, parentCell, extraList, sitSleepState, boolBits, boolFlags, currentProcess, combatController, currentPackage, package, processLevel, packTarg, bhkCharacterController::flags: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // FormType, ActorCharacter, SIT_SLEEP_STATE, kNormal, kIsSitting, kIsSleeping: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // kEvpBuffered, kResetAI: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); flags of RE/A/Actor.h
-// CheckforNewPackage, RemoveFollower, CreateFollownoEscort: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); names through the merged units of the same callees
+// CheckforNewPackage, RemoveFollower: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); names through the merged units of the same callees
 // angle, location: SIBLING(momusdigital/f3_decomp@f5bac1b5, CC0-1.0)
-// ProcessGreet, ChangePackage, ClearCurrentDataforProcess, AsActor, GetActorHandle, GetTarget, IsFollower, SetTargetActivated, SetCurrentActionComplete, SetPackageDoneOnce, SetNumberItemsActivate, ClearCurrentPackage, UnlocksDoorsAtEnd, IsDoingFavor, lastCheckHour48: GUESS(low); names after the merged units of the same callees and member
-// SetInCommandState6f50f0, ResolveHandle75adf0, Function75ae60, Function687cd0, Function67f5b0, Function687080, Function7517d0, Function7246a0, Function6f6470, Function6f64b0, Function6f2230, Function1ba6c0, Function6e6530: GUESS(low); placeholder names as in the merged units
+// ChangePackage, ClearCurrentDataforProcess, AsActor, GetActorHandle, GetTarget, IsFollower, SetTargetActivated, SetCurrentActionComplete, SetPackageDoneOnce, SetNumberItemsActivate, ClearCurrentPackage, UnlocksDoorsAtEnd, IsDoingFavor, lastCheckHour48: GUESS(low); names after the merged units of the same callees and member
+// Function67f5b0, Function687080, Function7517d0, Function7246a0, Function6f6470, Function6f64b0, Function6f2230, Function1ba6c0, Function6e6530: GUESS(low); placeholder names as in the merged units
 // ActorHandle, ObjectRefHandle, ObjectRefHandlePtr, ReferenceCallback, GetProcessLevel, IsGettingOffMount, GetFurnitureIndex, SetFurniture, GetProcessPackage, kUnk11, kGettingOffMountBit, writerThread, lock: GUESS(low); roles inferred from use
 // g_actor31df300, g_player3230778, g_dataHandler219ded8, g_calendar21a05d0, g_invalidHandle219e55c: GUESS(low); globals as in the merged units
 // Slot01 through SlotE4, unk*: GUESS(low); undeclared virtual functions and unknown ranges
-// a_start, a_keepSeat, a_type, a_subtype, a_target, a_topic, a_arg6, a_arg7, a_arg8, a_arg9, a_inCommandState, a_newPackage, a_force, a_done, a_activated, a_complete, a_count, a_state, a_furniture, a_markerIndex, a_follower, a_cell, a_position, a_radius, a_otherPosition, a_otherRadius, a_context, a_buffered, a_reference: GUESS(low); parameter names
+// a_newPackage, a_force, a_done, a_activated, a_complete, a_count, a_state, a_furniture, a_markerIndex, a_follower, a_cell, a_position, a_radius, a_otherPosition, a_otherRadius, a_context, a_buffered, a_reference: GUESS(low); parameter names
 #pragma once
 
 #include <cstddef>
@@ -185,10 +185,6 @@ public:
     void                    SetTargetActivated(bool a_activated);              // callee at 0x6ea920
     void                    SetPackageDoneOnce(bool a_done);                   // callee at 0x6eaad0
     void                    Function6f2230(void* a_value);                     // callee at 0x6f2230
-    void                    CreateFollownoEscort(Actor* a_actor, bool a_keepSeat, bool a_force);  // callee at 0x6f3370
-    // Makes the actor say a line of the given kind.
-    bool                    ProcessGreet(Actor* a_actor, std::uint32_t a_type, std::uint32_t a_subtype, TESObjectREFR* a_target, void* a_topic, bool a_arg6, bool a_arg7, bool a_arg8, bool a_arg9);  // callee at 0x6f45c0
-    void                    SetInCommandState6f50f0(bool a_inCommandState);    // callee at 0x6f50f0
     bool                    IsDoingFavor() const;                              // callee at 0x6f5120
     std::int32_t            Function6f6470() const;                            // callee at 0x6f6470
     void                    Function6f64b0(std::int32_t a_markerIndex, void* a_value);  // callee at 0x6f64b0
@@ -404,7 +400,7 @@ public:
     virtual void SlotE0();  // E0
     virtual void SlotE1();  // E1
     virtual void SlotE2();  // E2
-    virtual bool IsInCombat() const;  // E3
+    virtual void SlotE3();  // E3
     virtual void SlotE4();  // E4
     virtual void StopCombat();  // E5
 
@@ -417,9 +413,6 @@ public:
     TESPackage* Function67f5b0() const;       // callee at 0x67f5b0; the package to go back to
     void        Function687080(bool a_arg1);  // callee at 0x687080; ends the current package
     ActorHandle GetActorHandle();             // callee at 0x687400
-
-    // Starts or ends the state in which the player gives this actor orders.
-    void Function687cd0(bool a_start);  // compared: 0x687cd0
 
     SIT_SLEEP_STATE GetSitSleepState() const { return static_cast<SIT_SLEEP_STATE>(sitSleepState); }
 
@@ -491,14 +484,8 @@ inline Actor* TESObjectREFR::AsActor()
 class PlayerCharacter : public Actor
 {
 public:
-    bool   Function7517d0() const;          // callee at 0x7517d0
-    Actor* ResolveHandle75adf0();           // callee at 0x75adf0; the actor that takes orders
-    void   Function75ae60(Actor* a_actor);  // callee at 0x75ae60; sets that actor
-
-    std::uint64_t unk208[0x11C];  // 208
-    float         commandTimer;   // AE8
+    bool Function7517d0() const;  // callee at 0x7517d0
 };
-static_assert(offsetof(PlayerCharacter, commandTimer) == 0xAE8, "commandTimer offset");
 
 // The game's date and time.
 class Calendar
