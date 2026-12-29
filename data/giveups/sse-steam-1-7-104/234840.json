@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x234840",
+  "records": [
+    {
+      "category": "eh-frame",
+      "tried": [
+        "returns in the switch cases",
+        "an inline append",
+        "an inline helper that sets the keys",
+        "locals for the sum of the counts"
+      ],
+      "still_differs": "same size; the target keeps clean-up steps without an action between the array and the first append",
+      "suspected_cause": "an object with an empty destructor between the array and the first append",
+      "best_similarity": 99.29,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

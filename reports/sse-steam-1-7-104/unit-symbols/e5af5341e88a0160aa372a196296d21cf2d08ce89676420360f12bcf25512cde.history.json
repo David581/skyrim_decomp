@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/e5af5341e88a0160aa372a196296d21cf2d08ce89676420360f12bcf25512cde.json",
+  "versions": [
+    {
+      "sha256": "e5af5341e88a0160aa372a196296d21cf2d08ce89676420360f12bcf25512cde",
+      "base": null,
+      "added": [
+        "__real@2f800000",
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?UpdateAction@BGSSceneActionDialogue@@UEAAXPEAVBGSScene@@@Z",
+        "_Init_thread_epoch",
+        "?g_secondsSinceLastFrame3275608@@3MA",
+        "?CreateRefHandleByAliasID@TESQuest@@QEAA?AV?$BSPointerHandle@VTESObjectREFR@@@@I@Z",
+        "?GetSmartPointer@?$BSPointerHandleManagerInterface@VTESObjectREFR@@@@SA_NAEBV?$BSPointerHandle@VTESObjectREFR@@@@AEAV?$NiPointer@VTESObjectREFR@@@@@Z",
+        "?IsTalking@Actor@@QEBA_NXZ",
+        "?g_player3230778@@3PEAVPlayerCharacter@@EA",
+        "?SetScriptHeadtrackTarget@ActorProcess@@QEAAXPEAVTESObjectREFR@@@Z",
+        "?g_playerHandle3230774@@3V?$BSPointerHandle@VActor@@@@B",
+        "?g_nullHandle219e55c@@3IB",
+        "?CreateRefHandle17e4b0@@YAXPEAIPEAVTESObjectREFR@@@Z",
+        "?Function6fe7c0@ActorProcess@@QEAAX_N@Z",
+        "?Function2e0990@TESObjectREFR@@QEAAXPEAVTESTopic@@@Z",
+        "?$TSS0@?1??Float@BSRandom@@YAMMM@Z@4HA",
+        "?generator@?1??Float@BSRandom@@YAMMM@Z@4VRandomGenerator@@A",
+        "?GetRandomNumber@RandomGenerator@@QEAAII@Z",
+        "_Init_thread_header",
+        "??0RandomGenerator@@QEAA@XZ",
+        "??__Fgenerator@?1??Float@BSRandom@@YAMMM@Z@YAXXZ",
+        "atexit",
+        "_Init_thread_footer",
+        "??1?$BSPointerHandleSmartPointer@V?$BSPointerHandleManagerInterface@VTESObjectREFR@@@@@@QEAA@XZ",
+        "??1?$NiPointer@VTESObjectREFR@@@@QEAA@XZ",
+        "_Init_thread_abort"
+      ]
+    }
+  ]
+}

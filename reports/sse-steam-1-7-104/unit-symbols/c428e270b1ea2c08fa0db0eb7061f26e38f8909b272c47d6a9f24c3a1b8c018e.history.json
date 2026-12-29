@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/c428e270b1ea2c08fa0db0eb7061f26e38f8909b272c47d6a9f24c3a1b8c018e.json",
+  "versions": [
+    {
+      "sha256": "c428e270b1ea2c08fa0db0eb7061f26e38f8909b272c47d6a9f24c3a1b8c018e",
+      "base": null,
+      "added": [
+        "__real@3e800000",
+        "__real@41c00000",
+        "__CxxFrameHandler3",
+        "?Function741a10@PlayerCharacter@@QEAA_NPEAVNiAVObject@@@Z",
+        "??0NiPick@@QEAA@II@Z",
+        "?g_player3230778@@3PEAVPlayerCharacter@@EA",
+        "?GetHeight@Actor@@QEBAMXZ",
+        "?PickObjects@NiPick@@QEAA_NAEBVNiPoint3@@0_N@Z",
+        "?g_rttiBillboardNode331d828@@3VNiRTTI@@B",
+        "?Functionf1fb50@NiPick@@QEAAXI@Z",
+        "?Function675310@Actor@@QEBAPEAVbhkCharacterController@@XZ",
+        "?Function10663f0@@YA_NPEAVbhkCharacterController@@@Z",
+        "??1NiPick@@QEAA@XZ"
+      ]
+    }
+  ]
+}

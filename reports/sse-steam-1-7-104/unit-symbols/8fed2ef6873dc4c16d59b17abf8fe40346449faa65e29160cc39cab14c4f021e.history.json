@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/8fed2ef6873dc4c16d59b17abf8fe40346449faa65e29160cc39cab14c4f021e.json",
+  "versions": [
+    {
+      "sha256": "8fed2ef6873dc4c16d59b17abf8fe40346449faa65e29160cc39cab14c4f021e",
+      "base": null,
+      "added": [
+        "__real@3f800000",
+        "__real@43000000",
+        "?Function3123c0@TESWorldSpace@@QEAA_NAEBUNiPoint3@@MAEAM@Z",
+        "__xmm@7fffffff7fffffff7fffffff7fffffff",
+        "?Function1b4b50@TESWorldSpace@@QEAAPEAVTESObjectCELL@@HH@Z",
+        "?GetMaxHeightAt2c02b0@TESObjectCELL@@QEAA_NAEBUNiPoint2@@AEAM@Z",
+        "?g_cellLength18215d4@@3MB",
+        "?g_halfCellLength18215d8@@3MB",
+        "fmodf",
+        "?g_maxHeightBias207bdc0@@3HA"
+      ]
+    }
+  ]
+}
