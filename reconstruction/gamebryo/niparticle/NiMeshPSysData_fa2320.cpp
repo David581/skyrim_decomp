@@ -13,7 +13,7 @@ void NiMeshPSysData::Functionfa2320(std::uint32_t a_index, NiAVObject* a_mesh)
         MeshPool* const pool = meshPools.pools[a_index];
         if (pool) {
             for (std::uint32_t i = 0; i < pool->maxSize; ++i) {
-                const NiPointer<NiAVObject> mesh(static_cast<NiAVObject*>(a_mesh->Clone()));
+                const NiPointer<NiAVObject> mesh(a_mesh->Clone());
                 pool->SetAt(i, mesh);
             }
         }
