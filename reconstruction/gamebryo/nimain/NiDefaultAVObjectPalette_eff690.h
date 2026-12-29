@@ -1,4 +1,4 @@
-// Source exposure: mixed (CommonLibSSE-NG declarations; GPL-3.0 powerof3/CommonLibSSE declarations; the pinned image listing; the Fallout 4 sibling decompilation).
+// Source exposure: mixed (CommonLibSSE-NG declarations; GPL-3.0 powerof3/CommonLibSSE declarations; the pinned image listing; the Fallout 4 sibling decompilation; run-time type information in included headers).
 // Code origin: adapted from the Fallout 4 decompilation, with types, offsets and calls from the pinned image listing.
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_141bb0000_f_f4.cpp:249
 // SPDX-License-Identifier: GPL-3.0-or-later (powerof3/CommonLibSSE declarations; full text: licenses/CommonLibSSE-GPL-3.0.txt)
@@ -6,6 +6,8 @@
 // NiDefaultAVObjectPalette, NiAVObjectPalette, GetAVObject, SetAVObject: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
 // PaletteEntry, PaletteStorage, PaletteTable, PaletteMap, RoundUpCapacity, table, entries, capacity, freeCount, lastFree, sentinel, kDefaultCapacity, g_paletteSentinel20cf08c, key, object, next, unk00, unk18: GUESS(low)
 // scene, ResetAndFillFromScenegraph, SetScene, paletteMap: COMMUNITY(powerof3/CommonLibSSE@654e55f, GPL-3.0)
+// CreateObject: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
+// CreateStreamObject: GUESS(low); as in the merged pair gamebryo/nimain/NiFloatExtraData_f10fb0.cpp
 // CopyMembers: GUESS(low); an unnamed function in the Fallout 4 decompilation
 #pragma once
 
@@ -127,6 +129,10 @@ public:
             NiDefaultAVObjectPalette::ResetAndFillFromScenegraph();
         }
     }
+
+    // The two factories have the same body.
+    static NiObject* CreateObject();        // compared: 0xefff80
+    static NiObject* CreateStreamObject();  // compared: 0xf00380
 
     NiObject* CreateClone(NiCloningProcess& a_cloning) override;  // compared: 0xeff690
     NiAVObject* GetAVObject(BSFixedString& a_name) override;  // 25

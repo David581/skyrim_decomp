@@ -12,8 +12,8 @@
 // BSString::Set, BSString::text, BSString::capacity, IUIMessageData::unk08, IUIMessageData::unk0A, InterfaceStrings::unk00, InterfaceStrings::unk18, InterfaceStrings::unk50, InterfaceStrings::unk188, InterfaceStrings::unk88, InterfaceStrings::unkA8, InterfaceStrings::unkC0, InterfaceStrings::unkD8, InterfaceStrings::unkF0, InterfaceStrings::unk168, InterfaceStrings::unk178, InterfaceStrings::unk1C8, MessageDataFactoryManager::Create, MenuManager::unk000, g_menuManager219e5c0, g_uiMessageQueue21a05c0, g_interfaceStrings21a05c8, kMessageMemoryContext: GUESS(low)
 // a_text, a_size, a_length, a_name, a_menuName, a_type, a_data: GUESS(low)
 // BSFixedString: from bscore/BSFixedString.h, labelled there
-// MenuManager::modal: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// MenuManager::Function116b270, MenuManager::unk168: GUESS(low)
+// MenuManager::closingAllMenus, InterfaceStrings::mapMenu, InterfaceStrings::uiMenuCancel, MenuManager::modal: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// InterfaceStrings::unk118, MenuManager::unk17D, MenuManager::Function116b270, MenuManager::unk168: GUESS(low)
 #pragma once
 
 #include <cstddef>
@@ -88,7 +88,9 @@ public:
     BSFixedString topMenu;              // D0
     std::uint8_t  unkD8[0x10];          // D8
     BSFixedString loadingMenu;          // E8
-    std::uint8_t  unkF0[0x78];          // F0
+    std::uint8_t  unkF0[0x20];          // F0
+    BSFixedString mapMenu;              // 110
+    std::uint8_t  unk118[0x50];         // 118
     BSFixedString unk168;               // 168
     BSFixedString trainingMenu;         // 170
     std::uint8_t  unk178[0x08];         // 178
@@ -96,7 +98,8 @@ public:
     std::uint8_t  unk188[0x30];         // 188
     BSFixedString consoleNativeUIMenu;  // 1B8
     BSFixedString kinectMenu;           // 1C0
-    std::uint8_t  unk1C8[0x40];         // 1C8
+    std::uint8_t  unk1C8[0x38];         // 1C8
+    BSFixedString uiMenuCancel;         // 200
     BSFixedString showText;             // 208
     BSFixedString hideText;             // 210
     BSFixedString showList;             // 218
@@ -137,6 +140,8 @@ public:
     std::uint32_t numItemMenus;   // 164
     std::uint8_t  unk168[0x14];   // 168
     bool          modal;          // 17C
+    std::uint8_t  unk17D[0x44];   // 17D
+    bool          closingAllMenus;  // 1C1
 };
 static_assert(offsetof(MenuManager, numItemMenus) == 0x164, "MenuManager::numItemMenus offset");
 

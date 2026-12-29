@@ -1,9 +1,10 @@
-// Source exposure: mixed (community declarations; CrashLogger PDB names; the pinned image listing).
+// Source exposure: mixed (community declarations; CrashLogger PDB names; the pinned image listing; sibling sources in included headers).
 // Code origin: adapted: the FindEntry inline body is this project's own InventoryChanges_23bcd0.h one; the rest is original reconstruction from the pinned image listing
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// InventoryChanges, InventoryChanges::entryList, InventoryEntryData, InventoryEntryData::object, InventoryEntryData::extraLists, InventoryEntryData::countDelta, ExtraDataList, TESBoundObject, EnchantmentItem, BSSimpleList, BSSimpleList::item, BSSimpleList::next: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// InventoryChanges, InventoryChanges::entryList, InventoryChanges::owner, TESObjectREFR, BSSimpleList::empty, InventoryEntryData, InventoryEntryData::object, InventoryEntryData::extraLists, InventoryEntryData::countDelta, ExtraDataList, TESBoundObject, EnchantmentItem, BSSimpleList, BSSimpleList::item, BSSimpleList::next: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // InventoryChanges::EnchantObject, ExtraDataList::GetCount, ExtraDataList::SetCount, ExtraDataList::SetEnchantment, MemoryManager, MemoryManager::Allocate, MemoryManager::EnsureInit: CRASHLOGGER_PDB(59818@2026.10.24)
-// g_memoryManager369a810, g_heapGuard369ac98, HeapObject, ExtraDataList::Function159ec0, InventoryEntryData::Function228290, unk00, unk14, a_object, a_extra, a_enchantment, a_charge, a_removeOnUnequip, a_unk01, a_source, a_count, a_size, a_alignment, a_alignmentRequired, a_guard, a_item, a_unused, a_refFormID, searching, node, entry, extraNode, extra, ref: GUESS(low)
+// InventoryChanges::Check2343b0: GUESS(low); the name the merged skyrim_shared/refs/TESObjectREFR_2e8440.h gives this callee
+// a_formID, g_memoryManager369a810, g_heapGuard369ac98, HeapObject, ExtraDataList::Function159ec0, InventoryEntryData::Function228290, unk00, unk14, a_object, a_extra, a_enchantment, a_charge, a_removeOnUnequip, a_unk01, a_source, a_count, a_size, a_alignment, a_alignmentRequired, a_guard, a_item, a_unused, a_refFormID, searching, node, entry, extraNode, extra, ref: GUESS(low)
 // SimpleListNode_234120, ExtraDataList_234120, Ref_234120, GetRefHandle: from unmapped/support/FreeFunction_234120.h, labelled there
 // InventoryChanges::FindEntry: from this project's own reconstruction/skyrim_shared/inventory/InventoryChanges_23bcd0.h
 // Adapted bodies: InventoryChanges::FindEntry, from this project's own reconstruction/skyrim_shared/inventory/InventoryChanges_23bcd0.h
@@ -15,6 +16,7 @@
 #include "../../unmapped/support/FreeFunction_234120.h"
 
 class EnchantmentItem;
+class TESObjectREFR;
 class TESBoundObject;
 
 class MemoryManager
@@ -70,6 +72,9 @@ public:
         next(nullptr)
     {
     }
+
+    // True for a head node that holds nothing.
+    bool empty() const { return !next && !item; }
 
     T             item;  // 00
     BSSimpleList* next;  // 08
@@ -130,6 +135,10 @@ public:
     // Puts the enchantment on one item of the object, splitting it off a stack if need be.
     ExtraDataList* EnchantObject(TESBoundObject* a_object, ExtraDataList* a_extra, EnchantmentItem* a_enchantment, std::uint16_t a_charge);  // compared: 0x23f0c0
 
+    // Whether the inventory has the object with this form ID, or a reference with it.
+    bool Check2343b0(std::uint32_t a_formID);  // compared: 0x2343b0
+
     BSSimpleList<InventoryEntryData*>* entryList;  // 00
+    TESObjectREFR*                     owner;      // 08
 };
 static_assert(offsetof(InventoryChanges, entryList) == 0x00, "InventoryChanges::entryList offset");

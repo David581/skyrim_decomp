@@ -1,8 +1,12 @@
-// Source exposure: mixed (the executable's run-time type information; community declarations; CrashLogger PDB names; the pinned image listing).
+// Source exposure: mixed (the executable's run-time type information; community declarations; CrashLogger PDB names; the pinned image listing; names of the 2013 symbol map and sibling sources in included headers).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // ActorEquipManager::UpdateEquippedMagic: CRASHLOGGER_PDB(59818@2026.10.24); CrashLogger places it on PlayerCharacter, but the object it runs on is the one it passes to the equip-spell callee at 0x6dcd30, which CrashLogger places on ActorEquipManager
 // ActorEquipManager, ActorEquipManager::EquipSpell: CRASHLOGGER_PDB(59818@2026.10.24) COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); the callee at 0x6dcd30 and its parameters as CommonLibSSE-NG declares them (RE/A/ActorEquipManager.h); the merged unit skyrim_shared/actors/Owner6dcd30.h calls the owner Owner6dcd30 and the function Function6dcd30 with a non-const slot
+// ActorEquipManager::EquipObject, a_actor, a_object, a_extraData, a_count, a_slot, a_queueEquip, a_forceEquip, a_playSounds, a_applyNow, ExtraDataList: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// AIProcess::EquippedObject, AIProcess::EquippedObject::object, ::slot, FormType::Light, FormType::Weapon: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// TESForm::Function1d7470, AIProcess::Function6eb000, InventoryChanges::Function234120, ActorEquipManager::Function6dc610, DisplacedObject and its members, a_equipped, a_item, a_arg2, a_arg3, a_weapon, a_displaced: GUESS(low)
+// BSTArray, BSScrapArray: from bscore/BSTArray_301750.h, labelled there
 // a_subject, changes, visitor, leftHand, rightHand: GUESS(low)
 // UnequipAllVisitor, InventoryChanges::IItemChangeVisitor: EXE_RTTI; the visitor the function builds sits in an unnamed namespace in the image; class names as the image's type descriptors give them
 // UnequipAllVisitor::subject, a_owner: GUESS(low); the actor the visitor keeps
@@ -19,7 +23,10 @@
 #include <cstddef>
 #include <cstdint>
 
+#include "../../bscore/BSTArray_301750.h"
+
 class BGSEquipSlot;
+class ExtraDataList;
 class InventoryEntryData;
 
 enum class FormType : std::uint8_t
@@ -29,11 +36,13 @@ enum class FormType : std::uint8_t
     Activator = 0x18,
     Container = 0x1C,
     Door = 0x1D,
+    Light = 0x1F,
     Static = 0x22,
     StaticCollection = 0x23,
     Tree = 0x26,
     Flora = 0x27,
     Furniture = 0x28,
+    Weapon = 0x29,
     LeveledNPC = 0x2C,
     ActorCharacter = 0x3E
 };
@@ -44,6 +53,8 @@ public:
     std::uint8_t unk00[0x1A];  // 00
     FormType     formType;     // 1A
     std::uint8_t unk1B[0x5];   // 1B
+
+    BGSEquipSlot* Function1d7470();  // callee at 0x1d7470; guess: the slot the form goes into
 };
 static_assert(offsetof(TESForm, formType) == 0x1A, "TESForm::formType offset");
 
@@ -63,6 +74,16 @@ class AIProcess
 public:
     TESForm* GetEquippedLeftHand();   // callee at 0x6eb4a0
     TESForm* GetEquippedRightHand();  // callee at 0x6eb4b0
+
+    // A form and the slot that holds it.
+    struct EquippedObject
+    {
+        TESForm*      object;  // 00
+        BGSEquipSlot* slot;    // 08
+    };
+
+    // guess: lists what the actor has in a slot.
+    void Function6eb000(const BGSEquipSlot* a_slot, BSScrapArray<EquippedObject>& a_equipped);  // callee at 0x6eb000
 };
 
 class InventoryChanges
@@ -77,6 +98,7 @@ public:
     };
 
     void VisitWornItems(IItemChangeVisitor& a_visitor);  // callee at 0x237300
+    InventoryEntryData* Function234120(TESForm* a_item, bool a_arg2, bool a_arg3);  // callee at 0x234120
 };
 
 class TESObjectREFR : public TESForm
@@ -116,9 +138,23 @@ public:
 };
 static_assert(sizeof(UnequipAllVisitor) == 0x10, "UnequipAllVisitor size");
 
+// Something that lost its place when another object was equipped.
+struct DisplacedObject
+{
+    TESForm*       object;     // 00
+    ExtraDataList* extraData;  // 08
+    BGSEquipSlot*  slot;       // 10
+};
+static_assert(sizeof(DisplacedObject) == 0x18, "DisplacedObject size");
+
 class ActorEquipManager
 {
 public:
     void EquipSpell(Actor* a_actor, SpellItem* a_spell, const BGSEquipSlot* a_slot);  // callee at 0x6dcd30
     void UpdateEquippedMagic(Actor* a_subject);
+    // callee at 0x6dc310
+    void EquipObject(Actor* a_actor, TESForm* a_object, ExtraDataList* a_extraData, std::uint32_t a_count, const BGSEquipSlot* a_slot,
+                     bool a_queueEquip, bool a_forceEquip, bool a_playSounds, bool a_applyNow);
+    // Equips a weapon and lists what it takes the place of.
+    void Function6dc610(Actor* a_actor, TESForm* a_weapon, BSTArray<DisplacedObject>& a_displaced, const BGSEquipSlot* a_slot);  // compared: 0x6dc610
 };
