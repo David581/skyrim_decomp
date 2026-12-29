@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/5d9968739293e0b7e93c1426198bfbe1245a4f394c8f7b040f4ef30f8a81b8e1.json",
+  "versions": [
+    {
+      "sha256": "5d9968739293e0b7e93c1426198bfbe1245a4f394c8f7b040f4ef30f8a81b8e1",
+      "base": null,
+      "added": [
+        "__imp_mbstowcs_s",
+        "__imp_WideCharToMultiByte",
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?TranslateEntry6061f0@@YA_NPEAVObj606460@@PEBDAEAVBSString@@@Z",
+        "?g_scaleformManager369b060@@3PEAVBSScaleformManager@@EA",
+        "?g_wideText32147b0@@3PA_WA",
+        "?Seteb1d20@BSFixedStringW@@QEAAXPEB_WI@Z",
+        "?Function11706c0@BSScaleformManager@@QEAA_NAEBVBSFixedStringW@@AEAV2@@Z",
+        "?Geteb1be0@BSFixedStringW@@QEBAPEB_WXZ",
+        "?g_translatedText321c7b0@@3PADA",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "?Function10c1d0@@YAHPEAX_KPEBX1@Z",
+        "?Function10c240@@YAXPEAX_KPEBX1@Z",
+        "?Deallocate@MemoryManager@@QEAAXPEAX_N@Z",
+        "?Set@BSString@@QEAA_NPEBDI@Z",
+        "??1BSFixedStringW@@QEAA@XZ"
+      ]
+    }
+  ]
+}

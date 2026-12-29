@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/d74e44c9c613ee7b53d0f0a99c9fe4472cf8c59d3562f15f03d1b3f7b8e8d5d1.json",
+  "versions": [
+    {
+      "sha256": "d74e44c9c613ee7b53d0f0a99c9fe4472cf8c59d3562f15f03d1b3f7b8e8d5d1",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?GetFullNameFormIDForAlias@BGSQuestInstanceText@@SAIPEBVBGSBaseAlias@@PEBVTESQuest@@@Z",
+        "?g_refAliasTypeName31e0290@@3VBSFixedString@@B",
+        "?CreateRefHandleByAliasID@TESQuest@@QEBAAEAV?$BSPointerHandle@VTESObjectREFR@@@@AEAV2@I@Z",
+        "?GetSmartPointer@?$HandleManager17ebe0@VTESObjectREFR@@@@SA_NAEBV?$BSPointerHandle@VTESObjectREFR@@@@AEAV?$NiPointer@VTESObjectREFR@@@@@Z",
+        "?IsLeveled@Actor@@QEAA_NXZ",
+        "?GetLeveledNPC@ExtraDataList@@QEAAPEAVTESNPC@@XZ",
+        "?GetTemplateUseFlag@TESActorBaseData@@QEAA_NH@Z",
+        "?Function1696a0@ExtraDataList@@QEAAPEAVTESNPC@@XZ",
+        "?GetBaseTemplateForm@TESActorBaseData@@QEBAPEAVTESForm@@XZ",
+        "?FindAliasData@TESQuest@@QEBAPEAVBGSLocation@@I@Z",
+        "??1?$BSPointerHandleSmartPointer@V?$HandleManager17ebe0@VTESObjectREFR@@@@@@QEAA@XZ",
+        "??1?$NiPointer@VTESObjectREFR@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x344770",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "another order of the addition in the delay loop",
+        "a signed count",
+        "a plain else around the variable test",
+        "an inline helper for the reference list"
+      ],
+      "still_differs": "the structure agrees; the target keeps the memory context at hand and writes zeros as constants",
+      "suspected_cause": "which value the compiler keeps over the loops",
+      "best_similarity": 22.81,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

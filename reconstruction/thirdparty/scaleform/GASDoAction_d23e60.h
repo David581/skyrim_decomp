@@ -3,8 +3,8 @@
 // Code origin: original reconstruction from the pinned image listing
 // GASActionBufferData, buffer, size, GASDoAction::data, GASDoAction, Execute1, Execute2, GASDoInitAction: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // GASActionBuffer: CRASHLOGGER_PDB(59818@2026.10.24)
-// IsEmpty, GASActionBuffer::data, strings, name, kInitPriority: GUESS(low)
-// The constructor of GASActionBuffer is a callee here; its own body is not claimed.
+// IsEmpty, GASActionBuffer::data, strings, kInitPriority, unk38: GUESS(low)
+// GASStringTable, extra: GUESS(low) STANDIN; the names in the merged GASActionBuffer_d1d250.h, whose string class cannot be copied
 #pragma once
 
 #include "GFxSprite_d5df40.h"
@@ -23,15 +23,24 @@ public:
 };
 static_assert(sizeof(GASActionBufferData) == 0x28, "GASActionBufferData size");
 
+// A list of strings with one more string after it.
+struct GASStringTable : public GArrayData<GASString>
+{
+    // An empty list; the string after it is given.
+    explicit GASStringTable(const GASString& a_extra) : extra(a_extra) {}
+
+    GASString extra;  // 18
+};
+static_assert(sizeof(GASStringTable) == 0x20, "GASStringTable size");
+
 // A script together with the strings that it names.
 class GASActionBuffer : public GRefCountNTSImpl
 {
 public:
-    GASActionBuffer(GASStringContext* a_context, GASActionBufferData* a_data);  // callee at 0xd1c1c0
+    GASActionBuffer(GASStringContext* a_context, GASActionBufferData* a_data);  // compared: 0xd1c1c0
 
     GPtr<GASActionBufferData> data;     // 10
-    GArrayData<GASString>     strings;  // 18
-    GASString                 name;     // 30
+    GASStringTable            strings;  // 18
     std::int32_t              unk38;    // 38
 };
 static_assert(sizeof(GASActionBuffer) == 0x40, "GASActionBuffer size");

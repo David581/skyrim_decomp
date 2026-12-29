@@ -7,6 +7,7 @@
 #include "MessageBoxMenu_991e00.h"
 
 // Script callback: plays the sound the only argument names.
+// The helper is called only when exactly one argument is present.
 void MessageBoxMenu::PlayMenuSound(const FxDelegateArgs& a_params)
 {
     if (a_params.argCount == 1) {

@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?InitLoadedIdles@TESIdleManager@@QEAAXXZ": {
+      "rva": 3900960,
+      "size": 346
+    },
+    "?MoveItems@BSTArrayBase@@QEAAXPEAXIIII@Z": {
+      "rva": 13502848,
+      "size": null
+    },
+    "?InitParents@TESIdleForm@@QEAA_NXZ": {
+      "rva": 3896208,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?InitLoadedIdles@TESIdleManager@@QEAAXXZ",
+        "rva": "0x3b8620",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?MoveItems@BSTArrayBase@@QEAAXPEAXIIII@Z",
+        "rva": "0xce0980",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?InitParents@TESIdleForm@@QEAA_NXZ",
+        "rva": "0x3b7390",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

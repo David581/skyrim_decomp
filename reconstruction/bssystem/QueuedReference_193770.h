@@ -6,7 +6,7 @@
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_1400e0000_1_f4.cpp:1321
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_1400e0000_5_f4.cpp:1086
 // QueuedModel, QueuedReference, TESModelDB, TESQueuedHandles, BSModelDB::QueuedHandles: CRASHLOGGER_PDB(59818@2026.10.24) EXE_RTTI
-// GetRefHandle, BackgroundClone, DoRequestHandles, CreateAnimationGraph, PopulateProjectToLoadArray, QueueModels, UseDistant3D: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
+// GetRefHandle, DoAttach3D, BackgroundClone, DoRequestHandles, CreateAnimationGraph, PopulateProjectToLoadArray, QueueModels, UseDistant3D: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
 // hRef, spCloned3D, uiModelHandleIndex, aspHolder, arRef, apObject: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
 // ProjectToLoadA: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); as in the merged QueuedReference_194880.h
 // BSStaticStringT: from bscore/BSStaticStringT_2fc9e0.h, labelled there
@@ -72,6 +72,8 @@ public:
     virtual void Unk17();              // 17
     virtual bool BackgroundClone();    // 18, compared: 0x193770
     virtual void Unk19();              // 19
+
+    void DoAttach3D();  // compared: 0x193d60
 
 protected:
     // The handle of the queued reference, handed out as a copy.

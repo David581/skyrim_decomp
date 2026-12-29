@@ -1,0 +1,212 @@
+{
+  "build": {
+    "added_flags": [
+      "/showIncludes"
+    ],
+    "claim": "Build facts are self-reported by each compile host (tools/verifier/unit_build.py build record). tools/check.py verifies only that they are present and consistent with the runs and the translation unit.",
+    "cleared_environment": [
+      "CL",
+      "EXTERNAL_INCLUDE",
+      "INCLUDE",
+      "LIB",
+      "LIBPATH",
+      "_CL_"
+    ],
+    "hosts": {
+      "mac-wine": {
+        "command_flags": [
+          "/nologo",
+          "/c",
+          "/O2",
+          "/MD",
+          "/GS-",
+          "/GR",
+          "/fp:precise",
+          "/Gy",
+          "/showIncludes"
+        ],
+        "object_sha256": "08e0da335035de2602856bd47625df3d54b948f6ef693fd9f64e8b4c529b455e",
+        "opened_equals_closure": true,
+        "repository_files_opened": [
+          "reconstruction/thirdparty/scaleform/Cxform_d6ea60.h",
+          "reconstruction/thirdparty/scaleform/GASDoAction_d23e60.cpp",
+          "reconstruction/thirdparty/scaleform/GASDoAction_d23e60.h",
+          "reconstruction/thirdparty/scaleform/GASStringNode_d0aa20.h",
+          "reconstruction/thirdparty/scaleform/GASValue.h",
+          "reconstruction/thirdparty/scaleform/GFxCharacter.h",
+          "reconstruction/thirdparty/scaleform/GFxResource_d06e70.h",
+          "reconstruction/thirdparty/scaleform/GFxSprite_d5df40.h",
+          "reconstruction/thirdparty/scaleform/GMatrix2D_d034f0.h",
+          "reconstruction/thirdparty/scaleform/GRefCountImplCore.h",
+          "reconstruction/thirdparty/scaleform/GString_cff530.h",
+          "reconstruction/thirdparty/scaleform/MovieActionQueue_d45490.h"
+        ]
+      }
+    }
+  },
+  "ci_confirmation": {
+    "base_sha": "33b0664b4c0e59841291bd744a10f9a3c1c35ab4",
+    "build_id": "sse-steam-1-7-104",
+    "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
+    "conclusion": "success",
+    "event": "pull_request",
+    "first_host": {
+      "host_id": "mac-wine",
+      "loader": "wine",
+      "machine": "maintainer-mac",
+      "os": "macos"
+    },
+    "head_sha": "a7a0248331cd15b9c64862ea826abaab9b36a791",
+    "host_id": "github-windows-native",
+    "job": "hash",
+    "kind": "pr-check-hash",
+    "layout_sha256": "0a63bda6d95b652633e62bff93d8f0ebb3ed465389267a9775ce6a4555a3be6a",
+    "loader": "native",
+    "machine": "github-hosted-windows",
+    "map_status": "pass",
+    "normalized_sha256": "62238cd04153474945e4f7414f5dd84504f20f073790ddb7fbf23c3f490c204c",
+    "os": "windows",
+    "recipe_sha256": "2d2e80cb1fbe24617771a680f7cc57ee8bc35e8e5f3ba4aa4028efbec0de121e",
+    "result": "hash-match",
+    "run_attempt": 1,
+    "run_id": 52575017774,
+    "rva": "0xd1c1c0",
+    "schema": 2,
+    "source_sha256": "60d6ea2b3817c586b53d87dc703ecf049b75803116b8079e516d93a9a10dcf03",
+    "status": "pass",
+    "symbols": [
+      "??0GASActionBuffer@@QEAA@PEAVGASStringContext@@PEAVGASActionBufferData@@@Z"
+    ],
+    "target": {
+      "extraction": "linked-reference-inference",
+      "layout_sha256": "0a63bda6d95b652633e62bff93d8f0ebb3ed465389267a9775ce6a4555a3be6a",
+      "normalized_sha256": "62238cd04153474945e4f7414f5dd84504f20f073790ddb7fbf23c3f490c204c",
+      "rva": 13746624,
+      "size": 122
+    },
+    "toolset": "MATCH",
+    "unit": "reconstruction/thirdparty/scaleform/GASDoAction_d23e60.cpp",
+    "workflow": ".github/workflows/pr-check.yml"
+  },
+  "drafter_model": "Claude Code",
+  "function_id": "sse-steam-1-7-104-0xd1c1c0",
+  "match_record_schema": 2,
+  "notes": [
+    "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
+  ],
+  "recipe": {
+    "path": "reconstruction/recipes/msvc-19.16.27054-o2-noeh.json",
+    "sha256": "2d2e80cb1fbe24617771a680f7cc57ee8bc35e8e5f3ba4aa4028efbec0de121e"
+  },
+  "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
+  "runs": [
+    {
+      "compared_on": "mac-wine",
+      "compiled_on": "mac-wine",
+      "report": {
+        "acceptance": "not-evaluated",
+        "candidate": {
+          "code_section_sha256": "e4a714b340d0aec3e3328516c6e439172735706786d8f809d91ecf35be232019",
+          "code_sections": 1,
+          "object_sha256": "08e0da335035de2602856bd47625df3d54b948f6ef693fd9f64e8b4c529b455e"
+        },
+        "comparator": {
+          "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
+          "version": "0.6.1-runtime"
+        },
+        "contract_version": 2,
+        "coverage": {
+          "aliases_declared": [],
+          "code_bytes_by_reference": 12,
+          "code_bytes_exact": 110,
+          "code_bytes_total": 122,
+          "eh": {
+            "bytes": 16,
+            "handlers": {},
+            "int_fields": 0,
+            "ref_fields": 0,
+            "structures": {},
+            "type_names_compared": 0
+          },
+          "funclet_bytes_by_reference": 0,
+          "funclet_bytes_exact": 0,
+          "funclet_bytes_total": 0,
+          "funclet_end_evidence": {},
+          "funclet_ranges": [],
+          "funclet_sections": 0,
+          "relocations_by_type": {
+            "REL32": 3
+          },
+          "self_rva_fields": 0,
+          "unwind": "covered",
+          "unwind_bytes_exact": 16,
+          "unwind_chained_entries": 0,
+          "unwind_entries": 1
+        },
+        "detail": "all contract v2 checks passed",
+        "function": {
+          "build_id": "sse-steam-1-7-104",
+          "rva": 13746624,
+          "size": 122,
+          "symbol": "??0GASActionBuffer@@QEAA@PEAVGASStringContext@@PEAVGASActionBufferData@@@Z"
+        },
+        "reason": "all-checks-passed",
+        "recipe": {
+          "compiler_binary_sha256": "5d118b3d66dd574616ea5be3b74d20793a4f37a0fa067cf09c52388a8c492e7e",
+          "compiler_version": "19.16.27054 for x64 (toolset dir 14.16.27023, VS 2017 15.9.85 manifest)",
+          "flags": [
+            "/nologo",
+            "/c",
+            "/O2",
+            "/MD",
+            "/GS-",
+            "/GR",
+            "/fp:precise",
+            "/Gy"
+          ],
+          "recipe_sha256": "2d2e80cb1fbe24617771a680f7cc57ee8bc35e8e5f3ba4aa4028efbec0de121e"
+        },
+        "report_schema": 1,
+        "result": "pass",
+        "source": {
+          "path": "reconstruction/thirdparty/scaleform/GASDoAction_d23e60.cpp",
+          "source_revision": "60d6ea2b3817c586b53d87dc703ecf049b75803116b8079e516d93a9a10dcf03"
+        },
+        "symbol_map_sha256": "18fb2d66b9a60d84b70fa90a52b45c7169b2ed87da70cffb5bb919cd5e8e2ff8",
+        "target": {
+          "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
+          "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
+        },
+        "task_id": "sse-steam-1-7-104-0xd1c1c0"
+      }
+    }
+  ],
+  "source": {
+    "compiled": "reconstruction/thirdparty/scaleform/GASDoAction_d23e60.cpp",
+    "digest": "60d6ea2b3817c586b53d87dc703ecf049b75803116b8079e516d93a9a10dcf03",
+    "digest_method": "tu-sha256-v2",
+    "translation_unit": [
+      "reconstruction/thirdparty/scaleform/Cxform_d6ea60.h",
+      "reconstruction/thirdparty/scaleform/GASDoAction_d23e60.cpp",
+      "reconstruction/thirdparty/scaleform/GASDoAction_d23e60.h",
+      "reconstruction/thirdparty/scaleform/GASStringNode_d0aa20.h",
+      "reconstruction/thirdparty/scaleform/GASValue.h",
+      "reconstruction/thirdparty/scaleform/GFxCharacter.h",
+      "reconstruction/thirdparty/scaleform/GFxResource_d06e70.h",
+      "reconstruction/thirdparty/scaleform/GFxSprite_d5df40.h",
+      "reconstruction/thirdparty/scaleform/GMatrix2D_d034f0.h",
+      "reconstruction/thirdparty/scaleform/GRefCountImplCore.h",
+      "reconstruction/thirdparty/scaleform/GString_cff530.h",
+      "reconstruction/thirdparty/scaleform/MovieActionQueue_d45490.h"
+    ]
+  },
+  "submitter": "dunwich",
+  "symbol_map": {
+    "path": "reports/sse-steam-1-7-104/unit-symbols/18fb2d66b9a60d84b70fa90a52b45c7169b2ed87da70cffb5bb919cd5e8e2ff8.json",
+    "sha256": "18fb2d66b9a60d84b70fa90a52b45c7169b2ed87da70cffb5bb919cd5e8e2ff8"
+  },
+  "toolchain_pin": {
+    "path": "tools/verifier/pinned.sha256",
+    "sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf"
+  }
+}

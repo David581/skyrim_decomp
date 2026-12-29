@@ -92,7 +92,7 @@ struct TaskletManager_ffe320
 
 struct BSProceduralLightningController_ffe320 : Controller_ffe320
 {
-    ~BSProceduralLightningController_ffe320() override;  // compared: 0xffe320 (scalar deleting destructor)
+    ~BSProceduralLightningController_ffe320() override;  // compared: 0xffcd80, and 0xffe320 (scalar deleting destructor)
 
     EventSource_ffe320                  events;            // 48
     NiPointer<DynamicShape_ffe320>      geometry;          // A0

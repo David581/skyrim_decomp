@@ -1,6 +1,7 @@
-// Source exposure: mixed (the pinned image listing; the CommonLibSSE-NG names of the lock and string classes).
+// Source exposure: mixed (FO4 sibling; the pinned image listing; the CommonLibSSE-NG names of the lock and string classes).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_142572100.cpp:33 resembles BSCriticalSection::~BSCriticalSection (not opened while drafting; nothing was adapted from it; CC0-1.0)
 // BSCriticalSection, CRITICAL_SECTION, debugInfo, lockCount, recursionCount, owningThread, lockSemaphore, spinCount, BSString: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); only what the destructor needs
 // DeleteCriticalSection: the Windows import, declared here with the names used
 // Manager5f3ca0, Singleton5f3ca0, liveInstance, unk00, unk08, unk18, unk40, unk50, unk78, text, BSString::unk00: GUESS(low); the global is the one the merged Global32049c0.h names

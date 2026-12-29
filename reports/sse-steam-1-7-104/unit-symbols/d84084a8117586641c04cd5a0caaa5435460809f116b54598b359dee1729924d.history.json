@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/d84084a8117586641c04cd5a0caaa5435460809f116b54598b359dee1729924d.json",
+  "versions": [
+    {
+      "sha256": "d84084a8117586641c04cd5a0caaa5435460809f116b54598b359dee1729924d",
+      "base": null,
+      "added": [
+        "__real@358637bd",
+        "__real@3f800000",
+        "__real@3f3504f3",
+        "__real@bf800000",
+        "__real@40490fdb",
+        "__real@bfc90fdb",
+        "__CxxFrameHandler3",
+        "??0GrenadeProjectile@@QEAA@AEBVLaunchData@@@Z",
+        "??0Projectile@@QEAA@AEBVLaunchData@@@Z",
+        "??_7GrenadeProjectile@@6BTESForm@@@",
+        "??_7GrenadeProjectile@@6BBSHandleRefObject@@@",
+        "??_7GrenadeProjectile@@6B?$BSTEventSink@UBSAnimationGraphEvent@@@@@",
+        "??_7GrenadeProjectile@@6BIAnimationGraphManagerHolder@@@",
+        "?Function7fe200@Projectile@@QEBAPEAVMagicCaster@@XZ",
+        "?g_zeroPoint331c458@@3VNiPoint3@@B",
+        "__xmm@7fffffff7fffffff7fffffff7fffffff",
+        "?g_unitZ20ced68@@3VNiPoint3@@B",
+        "?GetSourcePositionForMagicProjectile@ActorMagicCaster@@QEAAXPEAVNiPoint3@@PEAVNiAVObject@@@Z",
+        "?ToEulerAnglesZXY@NiMatrix3@@QEBA_NAEAM00@Z",
+        "?GetPolarAngle@NiPoint3@@QEBAMXZ",
+        "?SetRotation@TESObjectREFR@@QEAAXAEBVNiPoint3@@@Z",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??0BSTArrayHeapAllocator@@QEAA@XZ",
+        "??0BSTArrayBase@@QEAA@XZ",
+        "??1Projectile@@UEAA@XZ",
+        "??3@YAXPEAX_K@Z",
+        "??1?$BSTArray@IVBSTArrayHeapAllocator@@@@QEAA@XZ",
+        "??1BSTArrayHeapAllocator@@QEAA@XZ"
+      ]
+    }
+  ]
+}

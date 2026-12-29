@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xf81680",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "local vertex copies with field comparisons",
+        "direct field comparisons through cached vertex pointers",
+        "direct element inequality with community point operators",
+        "direct and negated equality operator bodies",
+        "cached target counts and bounded target access",
+        "const references to the compared vertex elements"
+      ],
+      "still_differs": "the vertex count, outer index and vertex pointers use a different register assignment, and the component comparisons are scheduled in a different order",
+      "suspected_cause": "the original helper likely uses a different local comparison form that changes live ranges and floating-point scheduling",
+      "best_similarity": 68.77,
+      "similarity_basis": "public draft aligned matching bytes 174 of 253",
+      "model": "mistral-5-0-flash",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft-history",
+        "ref": "drafts/sse-steam-1-7-104/f81680.cpp"
+      }
+    },
+    {
+      "category": "control-flow",
+      "tried": [
+        "a plain indexed loop after self-review removed unreachable bounds tests"
+      ],
+      "still_differs": "the plain indexed loop is shorter than the target and omits its additional target-access checks; the component comparison schedule also differs",
+      "suspected_cause": "the target likely uses a reusable bounded target accessor rather than plain indexing",
+      "best_similarity": 17.0,
+      "similarity_basis": "public draft aligned matching bytes 43 of 253",
+      "model": "mistral-5-0-flash",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/f81680.cpp"
+      }
+    }
+  ]
+}

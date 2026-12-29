@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/796a16dd8f4bbd055a442b6b02ef467c4084af52a5d428c9990c6446766a89f2.json",
+  "versions": [
+    {
+      "sha256": "796a16dd8f4bbd055a442b6b02ef467c4084af52a5d428c9990c6446766a89f2",
+      "base": null,
+      "added": [
+        "__real@3c23d70a",
+        "__real@7effffee",
+        "?FindClosestShapeKey@@YAIAEBUProbeContext@@PEBUhkpShape_c7b2b0@@AEBT__m128@@@Z",
+        "??0ProbeSphere@@QEAA@M@Z",
+        "?g_probeIdentity@@3UProbeTransform@@B",
+        "??_7ProbeCollector@@6B@",
+        "??0hkpCollisionFilter@@QEAA@XZ",
+        "??_7NullCollisionFilterb35b10@@6BhkReferencedObjectInlineView@@@",
+        "??_7NullCollisionFilterb35b10@@6BCollidableFilterLayout@ResearchLayouts@@@",
+        "??_7NullCollisionFilterb35b10@@6BShapeCollectionFilterLayout@ResearchLayouts@@@",
+        "??_7NullCollisionFilterb35b10@@6BRayShapeCollectionFilterLayout@ResearchLayouts@@@",
+        "??_7NullCollisionFilterb35b10@@6BRayCollidableFilterLayout@ResearchLayouts@@@",
+        "??1hkpCollisionFilter@@UEAA@XZ"
+      ]
+    }
+  ]
+}

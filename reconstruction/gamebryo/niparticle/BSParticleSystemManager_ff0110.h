@@ -1,4 +1,4 @@
-// Source exposure: mixed (the pinned image listing; sibling sources; community declarations; CrashLogger PDB names; the image's run-time type information; the sources of the included shared headers).
+// Source exposure: mixed (the pinned image listing; sibling sources; community declarations; CrashLogger PDB names; the image's run-time type information; the sources of the included shared headers; names of the 2013 symbol map in included headers).
 // Code origin: adapted from the cited sibling body; layout, order and calls corrected to the pinned image listing.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_141cd6540.cpp:231
@@ -7,11 +7,11 @@
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_141d7cfa0.cpp:59 resembles BSNonReentrantSpinLock::Lock (not opened while drafting; nothing was adapted from it; CC0-1.0)
 // Similar community bodies at powerof3/CommonLibSSE@654e55f: BSNonReentrantSpinLock::Lock (src/RE/B/BSAtomic.cpp:12), BSNonReentrantSpinLock::Unlock (src/RE/B/BSAtomic.cpp:20) (found after drafting; not opened while drafting; nothing was adapted from them; GPL-3.0)
 // BSParticleSystemManager: EXE_RTTI
-// QueueMPS, QueuedMPS: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
+// QueueMPS, QueuedMPS, FlushAddQueue: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
 // emitters, handle, valueNode, particleCap, index, alwaysLoaded, addQueue: GUESS(low); reworded from the members of the cited sibling type
 // BSResource::RHandleType, BSNonReentrantSpinLock, BSNonReentrantSpinLock::Lock, BSNonReentrantSpinLock::Unlock: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
 // From the included headers, labelled there: NiRefObject, NiPointer (gamebryo/nimain/NiPointer.h); BSTArray (bscore/BSTArray_3c39c0.h); NiAVObject, NiNode, BSValueNode (gamebryo/nimain/NiAVObject_fd90b0.h); BSAutoLock (bscore/BSAutoLock_4cb340.h)
-// RHandleType::entry, lock, ModelEntry, ModelHandle, kEmitterRoom, g_addQueueLock332e318, unk140, a_handle, a_alwaysLoaded, a_index, a_particleCap, a_valueNode, a_rhs, a_size, a_milliseconds: GUESS(low)
+// RemoveQueued, RHandleType::entry, lock, ModelEntry, ModelHandle, kEmitterRoom, g_addQueueLock332e318, unk140, a_handle, a_alwaysLoaded, a_index, a_particleCap, a_valueNode, a_rhs, a_size, a_milliseconds: GUESS(low)
 // Sleep: OBSERVED; Windows import
 #pragma once
 
@@ -69,6 +69,9 @@ public:
     long lock;  // 00
 };
 
+template <>
+BSTArray<NiPointer<NiAVObject>>::~BSTArray();  // callee at 0x222980
+
 class BSParticleSystemManager : public NiNode
 {
 public:
@@ -86,16 +89,22 @@ public:
         {
         }
 
-        BSTArray<NiAVObject*>  emitters;      // 00
-        ModelHandle            handle;        // 18
-        NiPointer<BSValueNode> valueNode;     // 20
-        std::uint32_t          particleCap;   // 28
-        std::uint32_t          index;         // 2C
-        bool                   alwaysLoaded;  // 30
+        BSTArray<NiPointer<NiAVObject>> emitters;      // 00
+        ModelHandle                     handle;        // 18
+        NiPointer<BSValueNode>          valueNode;     // 20
+        std::uint32_t                   particleCap;   // 28
+        std::uint32_t                   index;         // 2C
+        bool                            alwaysLoaded;  // 30
     };
     static_assert(sizeof(QueuedMPS) == 0x38, "the allocation size");
 
     void QueueMPS(ModelHandle& a_handle, bool a_alwaysLoaded, std::uint32_t a_index, std::uint32_t a_particleCap, BSValueNode* a_valueNode);
+
+    // Creates the queued systems whose models are loaded.
+    void FlushAddQueue();  // compared: 0xfefda0
+
+    // Takes one system out of the queue; the last one gets its place.
+    void RemoveQueued(std::uint32_t a_index);
 
     BSTArray<QueuedMPS*> addQueue;  // 128
     void*                unk140;    // 140

@@ -28,7 +28,7 @@
           "reconstruction",
           "/showIncludes"
         ],
-        "object_sha256": "70c7657858a1ecadb8e293ef1433b16f4c80c575f929c004e2d5053ef8cafc62",
+        "object_sha256": "e8ef06e6a16fd103228616213beb99d382e0c638c374f20d1a47dba69100ff6e",
         "opened_equals_closure": true,
         "repository_files_opened": [
           "reconstruction/bscore/MemoryManager.h",
@@ -41,7 +41,7 @@
     }
   },
   "ci_confirmation": {
-    "base_sha": "1ee18be5ed712551ebce257bba0e884319e7e57c",
+    "base_sha": "638ba013f574641cc4739f3698b21143a014bb67",
     "build_id": "sse-steam-1-7-104",
     "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
     "conclusion": "success",
@@ -52,7 +52,7 @@
       "machine": "homelab-podman",
       "os": "linux"
     },
-    "head_sha": "c26fff22c0350d9a47c2f75229dcb2a3d4e81358",
+    "head_sha": "a8f42630ab79253707b239c37e167470620f2a46",
     "host_id": "github-windows-native",
     "job": "hash",
     "kind": "pr-check-hash",
@@ -65,10 +65,10 @@
     "recipe_sha256": "1698d9007b615136ca0b49cc9429352698c68e3ff6b29a322f01b867d3d843d2",
     "result": "hash-match",
     "run_attempt": 1,
-    "run_id": 52377546742,
+    "run_id": 52599000703,
     "rva": "0xee6a20",
     "schema": 2,
-    "source_sha256": "79d7051a916f63a47ba2bec7aee1d24edf8b01cf3c972d308e549c11c5190f65",
+    "source_sha256": "6c6060f05a5be826252186de05fafc44837f404fadaeb035db3ffbdbbafc1456",
     "status": "pass",
     "symbols": [
       "?LoadTopLevelObjects@NiStream@@UEAAXXZ"
@@ -104,7 +104,7 @@
         "candidate": {
           "code_section_sha256": "de07fea0058e732a42eaf406bf89ac214d9e40cc72b89a86d3397c34f496cc6e",
           "code_sections": 2,
-          "object_sha256": "70c7657858a1ecadb8e293ef1433b16f4c80c575f929c004e2d5053ef8cafc62"
+          "object_sha256": "e8ef06e6a16fd103228616213beb99d382e0c638c374f20d1a47dba69100ff6e"
         },
         "comparator": {
           "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
@@ -192,7 +192,7 @@
         "result": "pass",
         "source": {
           "path": "reconstruction/bssystem/NiStream_ee6a20.cpp",
-          "source_revision": "79d7051a916f63a47ba2bec7aee1d24edf8b01cf3c972d308e549c11c5190f65"
+          "source_revision": "6c6060f05a5be826252186de05fafc44837f404fadaeb035db3ffbdbbafc1456"
         },
         "symbol_map_sha256": "01080079c3f374a394d1b69c470f537773ed7d40f3528487eab9c24ba67811b1",
         "target": {
@@ -205,7 +205,7 @@
   ],
   "source": {
     "compiled": "reconstruction/bssystem/NiStream_ee6a20.cpp",
-    "digest": "79d7051a916f63a47ba2bec7aee1d24edf8b01cf3c972d308e549c11c5190f65",
+    "digest": "6c6060f05a5be826252186de05fafc44837f404fadaeb035db3ffbdbbafc1456",
     "digest_method": "tu-sha256-v2",
     "translation_unit": [
       "reconstruction/bscore/MemoryManager.h",

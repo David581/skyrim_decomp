@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x127b70",
+  "records": [
+    {
+      "category": "other",
+      "tried": [
+        "free, member, static and virtual functions with a map lookup and insert"
+      ],
+      "still_differs": "only the stack places of two saved registers and one temporary",
+      "suspected_cause": "the caller's home space is used for a saved register and a temporary, which the compiler places elsewhere here",
+      "best_similarity": 91.0,
+      "similarity_basis": "matching instruction lines, local scratch check",
+      "model": "claude-code",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

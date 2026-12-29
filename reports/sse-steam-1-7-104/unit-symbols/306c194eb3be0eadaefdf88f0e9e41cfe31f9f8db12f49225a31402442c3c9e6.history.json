@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/306c194eb3be0eadaefdf88f0e9e41cfe31f9f8db12f49225a31402442c3c9e6.json",
+  "versions": [
+    {
+      "sha256": "306c194eb3be0eadaefdf88f0e9e41cfe31f9f8db12f49225a31402442c3c9e6",
+      "base": null,
+      "added": [
+        "__imp___stdio_common_vsprintf",
+        "__CxxFrameHandler3",
+        "?VPrint@ConsoleLog@@QEAAXPEBDPEAD@Z",
+        "_Init_thread_epoch",
+        "?g_emptyText1b58020@@3QBDB",
+        "?g_interfaceStrings21a05c8@@3PEAVInterfaceStrings@@EA",
+        "?$TSS0@?1??GetSingleton@MessageDataFactoryManager@@SAAEAV2@XZ@4HA",
+        "?HashKey_ce25f0@@YAXPEAIPEBX@Z",
+        "?s_singleton@?1??GetSingleton@MessageDataFactoryManager@@SAAEAV2@XZ@4V2@A",
+        "?g_uiMessageQueue21a05c0@@3PEAVUIMessageQueue@@EA",
+        "?Copy@BSFixedString@@QEAAXAEBV1@@Z",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "?$TSS0@?1??GetEmptyMenuName@@YAAEBVBSFixedString@@XZ@4HA",
+        "?s_empty@?1??GetEmptyMenuName@@YAAEBVBSFixedString@@XZ@4V2@B",
+        "??0BSFixedString@@QEAA@AEBV0@@Z",
+        "??1BSFixedString@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z",
+        "__local_stdio_printf_options",
+        "?Set@?$BSStringT@D$0?0VDynamicMemoryManagementPol@@@@QEAA_NPEBDI@Z",
+        "??Y?$BSStringT@D$0?0VDynamicMemoryManagementPol@@@@QEAAAEAV0@PEBD@Z",
+        "?g_newline1b580c4@@3QBDB",
+        "_Init_thread_header",
+        "??0BSFixedString@@QEAA@PEBD@Z",
+        "??__Fs_empty@?1??GetEmptyMenuName@@YAAEBVBSFixedString@@XZ@YAXXZ",
+        "atexit",
+        "_Init_thread_footer",
+        "memset",
+        "?Sentinel_207e584@@3PAPEAXA",
+        "??__Fs_singleton@?1??GetSingleton@MessageDataFactoryManager@@SAAEAV1@XZ@YAXXZ",
+        "??1MemoryContextScope@@QEAA@XZ",
+        "_Init_thread_abort",
+        "?t_memoryContext@@3IA"
+      ]
+    }
+  ]
+}

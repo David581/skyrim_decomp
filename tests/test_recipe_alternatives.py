@@ -81,6 +81,17 @@ class Registry(unittest.TestCase):
                 self.assertIn('/EHsc', base['flags'])
                 self.assertEqual(recipe_flag_problem(recipe['flags']), None)
 
+    def test_the_od_ob1_noeh_recipes_are_the_o2_noeh_ones_without_the_optimizer(self):
+        for variant in alts.VARIANTS:
+            with self.subTest(variant=variant):
+                base = json.loads((ROOT / f'reconstruction/recipes/msvc-19.00.23918-o2-noeh{variant}.json').read_text())
+                recipe = json.loads(
+                    (ROOT / f'reconstruction/recipes/msvc-19.00.23918-od-ob1-noeh{variant}.json').read_text())
+                at = base['flags'].index('/O2')
+                flags = base['flags'][:at] + ['/Od', '/Ob1', '/GF'] + base['flags'][at + 1:]
+                self.assertEqual(recipe, dict(base, flags=flags))
+                self.assertEqual(recipe_flag_problem(recipe['flags']), None)
+
     def test_alternatives_are_approved_for_the_ci_hash_job(self):
         manifest = json.loads((ROOT / 'data/target-hashes/sse-steam-1-7-104.json').read_text())
         for entry in alts.load(ROOT)['alternatives'].values():

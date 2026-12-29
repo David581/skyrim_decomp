@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/06060da65115162d323df9d8f29513affd7e91b0dd2246fd309c92bc5bdf9c87.json",
+  "versions": [
+    {
+      "sha256": "06060da65115162d323df9d8f29513affd7e91b0dd2246fd309c92bc5bdf9c87",
+      "base": null,
+      "added": [
+        "?WriteNode_e609b0@@YAXPEBUNode_e609b0@@PEAUStream_e602a0@@I@Z",
+        "?WriteSub_e602a0@@YAXPEAUStream_e602a0@@PEBUSubItem_e602a0@@@Z"
+      ]
+    }
+  ]
+}

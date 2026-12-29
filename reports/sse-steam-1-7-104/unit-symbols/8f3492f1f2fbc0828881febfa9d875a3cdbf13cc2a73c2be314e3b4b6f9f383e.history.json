@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/8f3492f1f2fbc0828881febfa9d875a3cdbf13cc2a73c2be314e3b4b6f9f383e.json",
+  "versions": [
+    {
+      "sha256": "8f3492f1f2fbc0828881febfa9d875a3cdbf13cc2a73c2be314e3b4b6f9f383e",
+      "base": null,
+      "added": [
+        "?CheckMemoryLevel@MemoryLevelManager@@QEAAX_N@Z",
+        "?BeginMemoryFree@MemoryLevelManager@@QEBAXAEAUMEM_FREE_DATA@1@_N1@Z",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?g_mainThreadMemoryProblemPassSignal@@3IA",
+        "?g_ioManager@@3PEAVIOManager@@EA",
+        "?Functionfc7090@IOManager@@QEAAXXZ",
+        "?g_renderer@@3VRenderer@@A",
+        "?Function1009cf0@Renderer@@QEAAXXZ"
+      ]
+    }
+  ]
+}

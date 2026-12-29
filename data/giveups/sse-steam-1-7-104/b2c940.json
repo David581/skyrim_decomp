@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xb2c940",
+  "records": [
+    {
+      "category": "layout-unknown",
+      "tried": [
+        "one draft and a few forms of the lookup"
+      ],
+      "still_differs": "the frame layout",
+      "suspected_cause": "the lookup returns its flag in another way",
+      "best_similarity": 66.0,
+      "similarity_basis": "share of equal instructions in a local variant checker",
+      "model": "claude-code",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

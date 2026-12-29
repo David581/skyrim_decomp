@@ -7,4 +7,5 @@
 #include "BSRagdollContactListenerModifierInterface_7dc970.h"
 
 // Has nothing of its own to release; the singleton base forgets the object's address.
+// The destructor body itself is empty.
 BSRagdollContactListenerModifierInterface::~BSRagdollContactListenerModifierInterface() {}

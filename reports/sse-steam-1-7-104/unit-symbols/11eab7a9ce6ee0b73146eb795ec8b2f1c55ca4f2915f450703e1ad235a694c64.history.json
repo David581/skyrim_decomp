@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/11eab7a9ce6ee0b73146eb795ec8b2f1c55ca4f2915f450703e1ad235a694c64.json",
+  "versions": [
+    {
+      "sha256": "11eab7a9ce6ee0b73146eb795ec8b2f1c55ca4f2915f450703e1ad235a694c64",
+      "base": null,
+      "added": [
+        "__imp_Sleep",
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?FlushAddQueue@BSParticleSystemManager@@QEAAXXZ",
+        "?g_addQueueLock332e318@@3VBSNonReentrantSpinLock@@A",
+        "?CullChildMarkers@@YAXPEAVNiAVObject@@AEAUCullChildMarkersFunctor@@@Z",
+        "?ReserveAssociatedObject@BSValueNode@@QEAAXPEAVNiObject@@@Z",
+        "?AddEmitterObj@BSMasterParticleSystem@@QEAAXPEAVNiAVObject@@@Z",
+        "?unk@Global219dee8@@2PEAXEA",
+        "?Push@EntryQueues@@QEAAXPEAVModelEntry@@I@Z",
+        "??1?$BSTArray@V?$NiPointer@VNiAVObject@@@@VBSTArrayHeapAllocator@@@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z",
+        "?MoveItems@BSTArrayBase@@QEAAXPEAXIIII@Z",
+        "??1?$BSAutoLock@VBSNonReentrantSpinLock@@@@QEAA@XZ",
+        "??1SceneHold@@QEAA@XZ"
+      ]
+    }
+  ]
+}

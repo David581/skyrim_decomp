@@ -21,3 +21,4 @@ Declare the function that the base destructor calls `noexcept`. If that function
 need a clean-up state inside the base destructor, and the compiler then does not put the body in place. Look at the
 function's own exception data for the reason: a member that must be destroyed after the call, but no state for it,
 means that the callee was known not to throw. Write that reason beside the `noexcept`.
+A missing state alone is not enough: meet the conditions under R38 in [the code rules](../code-rules.md).

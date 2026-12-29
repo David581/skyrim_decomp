@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/c6008d61f7b56e307b53db63cc0f80dc0ad853022fec06bb9c67a60074a159c9.json",
+  "versions": [
+    {
+      "sha256": "c6008d61f7b56e307b53db63cc0f80dc0ad853022fec06bb9c67a60074a159c9",
+      "base": null,
+      "added": [
+        "__imp_strcat_s",
+        "__ImageBase",
+        "?FormatLightingTechnique@@YAXIPEADI@Z",
+        "?kText_1b474b0@@3QBDB",
+        "?Function118990@Unlock118990@@SAHPEAD_KPEBDZZ",
+        "?kText_1b474c4@@3QBDB",
+        "?kText_1b474c8@@3QBDB",
+        "?kText_1b474cc@@3QBDB",
+        "?kText_1b474d0@@3QBDB",
+        "?kText_1b474d4@@3QBDB",
+        "?kText_1b474d8@@3QBDB",
+        "?kText_1b474dc@@3QBDB",
+        "?kText_1b474e4@@3QBDB",
+        "?kText_1b474e8@@3QBDB",
+        "?kText_1b474ec@@3QBDB",
+        "?kText_1b474f4@@3QBDB",
+        "?kText_1b474fc@@3QBDB",
+        "?kText_1b47504@@3QBDB",
+        "?kText_1b4750c@@3QBDB",
+        "?kText_1b47518@@3QBDB",
+        "?kText_1b47528@@3QBDB",
+        "?kText_1b47534@@3QBDB",
+        "?kText_1b47538@@3QBDB",
+        "?kText_1b47540@@3QBDB",
+        "?kText_1b47548@@3QBDB",
+        "?kText_1b47558@@3QBDB",
+        "?kText_1b47560@@3QBDB",
+        "?kText_18a8d20@@3QBDB",
+        "?kText_1b47570@@3QBDB",
+        "?kText_1b4757c@@3QBDB",
+        "?kText_1b47588@@3QBDB",
+        "?kText_1b47598@@3QBDB",
+        "?kText_1b475a0@@3QBDB",
+        "?kText_1b475b0@@3QBDB",
+        "?kText_18191f0@@3QBDB",
+        "?kText_1b475c4@@3QBDB",
+        "?kText_1b475d0@@3QBDB",
+        "?kText_1b475e0@@3QBDB",
+        "?kText_1853138@@3QBDB",
+        "?kText_1b58894@@3QBDB"
+      ]
+    }
+  ]
+}

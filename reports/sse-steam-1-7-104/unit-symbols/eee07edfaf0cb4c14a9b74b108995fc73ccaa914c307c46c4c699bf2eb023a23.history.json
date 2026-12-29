@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/eee07edfaf0cb4c14a9b74b108995fc73ccaa914c307c46c4c699bf2eb023a23.json",
+  "versions": [
+    {
+      "sha256": "eee07edfaf0cb4c14a9b74b108995fc73ccaa914c307c46c4c699bf2eb023a23",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function12632e0@@YAPEAUTextRecord12632e0@@PEAXAEBU1@@Z",
+        "?Append@InlineText12718b0@@QEAAXPEBD_K@Z",
+        "?Append@InlineText12716a0@@QEAAXPEBD_K@Z",
+        "??1?$RecordText1263460@VInlineText12718b0@@@@QEAA@XZ",
+        "??1TextStorage1263460@@QEAA@XZ"
+      ]
+    }
+  ]
+}

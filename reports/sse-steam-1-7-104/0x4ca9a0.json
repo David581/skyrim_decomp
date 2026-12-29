@@ -1,0 +1,232 @@
+{
+  "build": {
+    "added_flags": [
+      "/showIncludes"
+    ],
+    "claim": "Build facts are self-reported by each compile host (tools/verifier/unit_build.py build record). tools/check.py verifies only that they are present and consistent with the runs and the translation unit.",
+    "cleared_environment": [
+      "CL",
+      "EXTERNAL_INCLUDE",
+      "INCLUDE",
+      "LIB",
+      "LIBPATH",
+      "_CL_"
+    ],
+    "hosts": {
+      "mac-wine": {
+        "command_flags": [
+          "/nologo",
+          "/c",
+          "/O2",
+          "/MD",
+          "/GS-",
+          "/EHsc",
+          "/GR",
+          "/fp:precise",
+          "/Gy",
+          "/Ireconstruction",
+          "/showIncludes"
+        ],
+        "object_sha256": "b84109455fde82afa01fe47e0e68043ee564a2a7b890e054b02a7f525188d624",
+        "opened_equals_closure": true,
+        "repository_files_opened": [
+          "reconstruction/bscore/AutoMemContext.h",
+          "reconstruction/bscore/BSAutoLock_4cb340.h",
+          "reconstruction/bscore/BSSpinLock.h",
+          "reconstruction/bscore/BSTArray_3aa130.h",
+          "reconstruction/bscore/BSTEventSink.h",
+          "reconstruction/skyrim_shared/pathfinding/NavMeshObstacleManager_4ca890.cpp",
+          "reconstruction/skyrim_shared/pathfinding/NavMeshObstacleManager_4ca890.h",
+          "reconstruction/skyrim_shared/world/SpinLock6437f0.h"
+        ]
+      }
+    }
+  },
+  "ci_confirmation": {
+    "base_sha": "d1eee68eb63e27b0fcb13e895022aa604a024052",
+    "build_id": "sse-steam-1-7-104",
+    "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
+    "conclusion": "success",
+    "event": "pull_request",
+    "first_host": {
+      "host_id": "mac-wine",
+      "loader": "wine",
+      "machine": "maintainer-mac",
+      "os": "macos"
+    },
+    "head_sha": "3f3a6f7563f8ec333bd21202a29946367deedf3e",
+    "host_id": "github-windows-native",
+    "job": "hash",
+    "kind": "pr-check-hash",
+    "layout_sha256": "4164509eacd62a753503d70d2ba673045cb732601cce2e8d811daba43afe0003",
+    "loader": "native",
+    "machine": "github-hosted-windows",
+    "map_status": "pass",
+    "normalized_sha256": "0fec3733f80ee6617e510550ac2b7decd1a0384e4a6d97e507293e178da3f6d3",
+    "os": "windows",
+    "recipe_sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc",
+    "result": "hash-match",
+    "run_attempt": 1,
+    "run_id": 52597902450,
+    "rva": "0x4ca9a0",
+    "schema": 2,
+    "source_sha256": "d70bb637f8f87c0913401271a07792c8d1a8da77c6695a63d5272e156c070f68",
+    "status": "pass",
+    "symbols": [
+      "?Function4ca9a0@NavMeshObstacleManager@@QEAAXPEAVbhkRigidBody@@@Z"
+    ],
+    "target": {
+      "extraction": "linked-reference-inference",
+      "layout_sha256": "4164509eacd62a753503d70d2ba673045cb732601cce2e8d811daba43afe0003",
+      "normalized_sha256": "0fec3733f80ee6617e510550ac2b7decd1a0384e4a6d97e507293e178da3f6d3",
+      "rva": 5024160,
+      "size": 261
+    },
+    "toolset": "MATCH",
+    "unit": "reconstruction/skyrim_shared/pathfinding/NavMeshObstacleManager_4ca890.cpp",
+    "workflow": ".github/workflows/pr-check.yml"
+  },
+  "drafter_model": "claude-opus-5-6",
+  "function_id": "sse-steam-1-7-104-0x4ca9a0",
+  "match_record_schema": 2,
+  "notes": [
+    "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
+  ],
+  "recipe": {
+    "path": "reconstruction/recipes/msvc-19.16.27054-o2-root-includes.json",
+    "sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc"
+  },
+  "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
+  "runs": [
+    {
+      "compared_on": "mac-wine",
+      "compiled_on": "mac-wine",
+      "report": {
+        "acceptance": "not-evaluated",
+        "candidate": {
+          "code_section_sha256": "73dbd9828fadadf193ebb9e9e23589b7a9baf87c1ecc4a337daf4b6a5eda02ac",
+          "code_sections": 4,
+          "object_sha256": "b84109455fde82afa01fe47e0e68043ee564a2a7b890e054b02a7f525188d624"
+        },
+        "comparator": {
+          "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
+          "version": "0.6.1-runtime"
+        },
+        "contract_version": 2,
+        "coverage": {
+          "aliases_declared": [],
+          "code_bytes_by_reference": 48,
+          "code_bytes_exact": 213,
+          "code_bytes_total": 261,
+          "eh": {
+            "bytes": 96,
+            "handlers": {
+              "__CxxFrameHandler3": 1
+            },
+            "int_fields": 10,
+            "ref_fields": 10,
+            "structures": {
+              "funcinfo": 1,
+              "ip_to_state": 1,
+              "unwind_map_entry": 3
+            },
+            "type_names_compared": 0
+          },
+          "funclet_bytes_by_reference": 12,
+          "funclet_bytes_exact": 24,
+          "funclet_bytes_total": 36,
+          "funclet_end_evidence": {
+            "compared-code": 2,
+            "funclet-entry": 1
+          },
+          "funclet_ranges": [
+            [
+              23534871,
+              12
+            ],
+            [
+              23534883,
+              12
+            ],
+            [
+              23534895,
+              12
+            ]
+          ],
+          "funclet_sections": 3,
+          "relocations_by_type": {
+            "REL32": 13,
+            "REL32_1": 1,
+            "SECREL": 1
+          },
+          "self_rva_fields": 0,
+          "unwind": "covered",
+          "unwind_bytes_exact": 16,
+          "unwind_chained_entries": 0,
+          "unwind_entries": 1
+        },
+        "detail": "all contract v2 checks passed",
+        "function": {
+          "build_id": "sse-steam-1-7-104",
+          "rva": 5024160,
+          "size": 261,
+          "symbol": "?Function4ca9a0@NavMeshObstacleManager@@QEAAXPEAVbhkRigidBody@@@Z"
+        },
+        "reason": "all-checks-passed",
+        "recipe": {
+          "compiler_binary_sha256": "5d118b3d66dd574616ea5be3b74d20793a4f37a0fa067cf09c52388a8c492e7e",
+          "compiler_version": "19.16.27054 for x64 (toolset dir 14.16.27023, VS 2017 15.9.85 manifest)",
+          "flags": [
+            "/nologo",
+            "/c",
+            "/O2",
+            "/MD",
+            "/GS-",
+            "/EHsc",
+            "/GR",
+            "/fp:precise",
+            "/Gy",
+            "/Ireconstruction"
+          ],
+          "recipe_sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc"
+        },
+        "report_schema": 1,
+        "result": "pass",
+        "source": {
+          "path": "reconstruction/skyrim_shared/pathfinding/NavMeshObstacleManager_4ca890.cpp",
+          "source_revision": "d70bb637f8f87c0913401271a07792c8d1a8da77c6695a63d5272e156c070f68"
+        },
+        "symbol_map_sha256": "f0303c3773be42d9093e4a87919e9d958b2ae8a8fe2efeba6bea8730416a7870",
+        "target": {
+          "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
+          "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
+        },
+        "task_id": "sse-steam-1-7-104-0x4ca9a0"
+      }
+    }
+  ],
+  "source": {
+    "compiled": "reconstruction/skyrim_shared/pathfinding/NavMeshObstacleManager_4ca890.cpp",
+    "digest": "d70bb637f8f87c0913401271a07792c8d1a8da77c6695a63d5272e156c070f68",
+    "digest_method": "tu-sha256-v2",
+    "translation_unit": [
+      "reconstruction/bscore/AutoMemContext.h",
+      "reconstruction/bscore/BSAutoLock_4cb340.h",
+      "reconstruction/bscore/BSSpinLock.h",
+      "reconstruction/bscore/BSTArray_3aa130.h",
+      "reconstruction/bscore/BSTEventSink.h",
+      "reconstruction/skyrim_shared/pathfinding/NavMeshObstacleManager_4ca890.cpp",
+      "reconstruction/skyrim_shared/pathfinding/NavMeshObstacleManager_4ca890.h",
+      "reconstruction/skyrim_shared/world/SpinLock6437f0.h"
+    ]
+  },
+  "submitter": "computergiraffics",
+  "symbol_map": {
+    "path": "reports/sse-steam-1-7-104/unit-symbols/f0303c3773be42d9093e4a87919e9d958b2ae8a8fe2efeba6bea8730416a7870.json",
+    "sha256": "f0303c3773be42d9093e4a87919e9d958b2ae8a8fe2efeba6bea8730416a7870"
+  },
+  "toolchain_pin": {
+    "path": "tools/verifier/pinned.sha256",
+    "sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf"
+  }
+}

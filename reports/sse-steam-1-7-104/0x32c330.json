@@ -1,0 +1,232 @@
+{
+  "build": {
+    "added_flags": [
+      "/showIncludes"
+    ],
+    "claim": "Build facts are self-reported by each compile host (tools/verifier/unit_build.py build record). tools/check.py verifies only that they are present and consistent with the runs and the translation unit.",
+    "cleared_environment": [
+      "CL",
+      "EXTERNAL_INCLUDE",
+      "INCLUDE",
+      "LIB",
+      "LIBPATH",
+      "_CL_"
+    ],
+    "hosts": {
+      "homelab-wine": {
+        "command_flags": [
+          "/nologo",
+          "/c",
+          "/O2",
+          "/MD",
+          "/GS-",
+          "/EHsc",
+          "/GR",
+          "/fp:precise",
+          "/Gy",
+          "/Ireconstruction",
+          "/showIncludes"
+        ],
+        "object_sha256": "fba02cd57d197793273c74852b2fca27201fb3b00180bff9340ea03a2a0c6bbf",
+        "opened_equals_closure": true,
+        "repository_files_opened": [
+          "reconstruction/bscore/BSFixedString.h",
+          "reconstruction/bscore/BSTArray_3c39c0.h",
+          "reconstruction/bscore/Unlockce4400.h",
+          "reconstruction/declarations/BaseFormComponent.h",
+          "reconstruction/skyrim_shared/audio/BGSStandardSoundDef_32c330.cpp",
+          "reconstruction/skyrim_shared/audio/BGSStandardSoundDef_32c330.h",
+          "reconstruction/skyrim_shared/forms/TESForm_3f2180.h",
+          "reconstruction/unmapped/support/FreeFunction_1b53a0.h"
+        ]
+      }
+    }
+  },
+  "ci_confirmation": {
+    "base_sha": "638ba013f574641cc4739f3698b21143a014bb67",
+    "build_id": "sse-steam-1-7-104",
+    "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
+    "conclusion": "success",
+    "event": "pull_request",
+    "first_host": {
+      "host_id": "homelab-wine",
+      "loader": "wine",
+      "machine": "homelab-podman",
+      "os": "linux"
+    },
+    "head_sha": "a8f42630ab79253707b239c37e167470620f2a46",
+    "host_id": "github-windows-native",
+    "job": "hash",
+    "kind": "pr-check-hash",
+    "layout_sha256": "d17b7adef843a415b6dc2eebcce14bf7ed0b08cbcb15cbb71e5b0db161bf0b1a",
+    "loader": "native",
+    "machine": "github-hosted-windows",
+    "map_status": "pass",
+    "normalized_sha256": "93ec043324aecf220dc7f778aec68faee6b9a78de0344b931464d960dfdfe752",
+    "os": "windows",
+    "recipe_sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc",
+    "result": "hash-match",
+    "run_attempt": 1,
+    "run_id": 52599000703,
+    "rva": "0x32c330",
+    "schema": 2,
+    "source_sha256": "d58cbc867802eb35066be611081605dfa4835ce71a5f94b240adf073fe5c55b6",
+    "status": "pass",
+    "symbols": [
+      "?DoResolve@BGSStandardSoundDef@@UEBA_NAEAUResolution@BSISoundDescriptor@@@Z"
+    ],
+    "target": {
+      "extraction": "linked-reference-inference",
+      "layout_sha256": "d17b7adef843a415b6dc2eebcce14bf7ed0b08cbcb15cbb71e5b0db161bf0b1a",
+      "normalized_sha256": "93ec043324aecf220dc7f778aec68faee6b9a78de0344b931464d960dfdfe752",
+      "rva": 3326768,
+      "size": 747
+    },
+    "toolset": "MATCH",
+    "unit": "reconstruction/skyrim_shared/audio/BGSStandardSoundDef_32c330.cpp",
+    "workflow": ".github/workflows/pr-check.yml"
+  },
+  "drafter_model": "claude-sonnet-5-6 and claude-opus-5-6",
+  "function_id": "sse-steam-1-7-104-0x32c330",
+  "match_record_schema": 2,
+  "notes": [
+    "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
+  ],
+  "recipe": {
+    "path": "reconstruction/recipes/msvc-19.16.27054-o2-root-includes.json",
+    "sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc"
+  },
+  "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
+  "runs": [
+    {
+      "compared_on": "homelab-wine",
+      "compiled_on": "homelab-wine",
+      "report": {
+        "acceptance": "not-evaluated",
+        "candidate": {
+          "code_section_sha256": "ada00c2ee11cfe80dfee32286c371b77b66625c3f3ab12e6215ba188f14bbc91",
+          "code_sections": 4,
+          "object_sha256": "fba02cd57d197793273c74852b2fca27201fb3b00180bff9340ea03a2a0c6bbf"
+        },
+        "comparator": {
+          "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
+          "version": "0.6.1-runtime"
+        },
+        "contract_version": 2,
+        "coverage": {
+          "aliases_declared": [],
+          "code_bytes_by_reference": 104,
+          "code_bytes_exact": 643,
+          "code_bytes_total": 747,
+          "eh": {
+            "bytes": 152,
+            "handlers": {
+              "__CxxFrameHandler3": 1
+            },
+            "int_fields": 15,
+            "ref_fields": 15,
+            "structures": {
+              "funcinfo": 1,
+              "ip_to_state": 6,
+              "unwind_map_entry": 3
+            },
+            "type_names_compared": 0
+          },
+          "funclet_bytes_by_reference": 16,
+          "funclet_bytes_exact": 20,
+          "funclet_bytes_total": 36,
+          "funclet_end_evidence": {
+            "compared-code": 2,
+            "int3-padding": 1
+          },
+          "funclet_ranges": [
+            [
+              23359396,
+              12
+            ],
+            [
+              23359408,
+              12
+            ],
+            [
+              23359420,
+              12
+            ]
+          ],
+          "funclet_sections": 3,
+          "relocations_by_type": {
+            "REL32": 28,
+            "REL32_1": 1,
+            "SECREL": 1
+          },
+          "self_rva_fields": 0,
+          "unwind": "covered",
+          "unwind_bytes_exact": 32,
+          "unwind_chained_entries": 0,
+          "unwind_entries": 1
+        },
+        "detail": "all contract v2 checks passed",
+        "function": {
+          "build_id": "sse-steam-1-7-104",
+          "rva": 3326768,
+          "size": 747,
+          "symbol": "?DoResolve@BGSStandardSoundDef@@UEBA_NAEAUResolution@BSISoundDescriptor@@@Z"
+        },
+        "reason": "all-checks-passed",
+        "recipe": {
+          "compiler_binary_sha256": "5d118b3d66dd574616ea5be3b74d20793a4f37a0fa067cf09c52388a8c492e7e",
+          "compiler_version": "19.16.27054 for x64 (toolset dir 14.16.27023, VS 2017 15.9.85 manifest)",
+          "flags": [
+            "/nologo",
+            "/c",
+            "/O2",
+            "/MD",
+            "/GS-",
+            "/EHsc",
+            "/GR",
+            "/fp:precise",
+            "/Gy",
+            "/Ireconstruction"
+          ],
+          "recipe_sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc"
+        },
+        "report_schema": 1,
+        "result": "pass",
+        "source": {
+          "path": "reconstruction/skyrim_shared/audio/BGSStandardSoundDef_32c330.cpp",
+          "source_revision": "d58cbc867802eb35066be611081605dfa4835ce71a5f94b240adf073fe5c55b6"
+        },
+        "symbol_map_sha256": "16953602ad8bf3db071d37b9ebcef06471cf6a19d479d6a34866208fc28379dd",
+        "target": {
+          "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
+          "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
+        },
+        "task_id": "sse-steam-1-7-104-0x32c330"
+      }
+    }
+  ],
+  "source": {
+    "compiled": "reconstruction/skyrim_shared/audio/BGSStandardSoundDef_32c330.cpp",
+    "digest": "d58cbc867802eb35066be611081605dfa4835ce71a5f94b240adf073fe5c55b6",
+    "digest_method": "tu-sha256-v2",
+    "translation_unit": [
+      "reconstruction/bscore/BSFixedString.h",
+      "reconstruction/bscore/BSTArray_3c39c0.h",
+      "reconstruction/bscore/Unlockce4400.h",
+      "reconstruction/declarations/BaseFormComponent.h",
+      "reconstruction/skyrim_shared/audio/BGSStandardSoundDef_32c330.cpp",
+      "reconstruction/skyrim_shared/audio/BGSStandardSoundDef_32c330.h",
+      "reconstruction/skyrim_shared/forms/TESForm_3f2180.h",
+      "reconstruction/unmapped/support/FreeFunction_1b53a0.h"
+    ]
+  },
+  "submitter": "fullclogdestroyer",
+  "symbol_map": {
+    "path": "reports/sse-steam-1-7-104/unit-symbols/16953602ad8bf3db071d37b9ebcef06471cf6a19d479d6a34866208fc28379dd.json",
+    "sha256": "16953602ad8bf3db071d37b9ebcef06471cf6a19d479d6a34866208fc28379dd"
+  },
+  "toolchain_pin": {
+    "path": "tools/verifier/pinned.sha256",
+    "sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf"
+  }
+}

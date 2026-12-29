@@ -1,4 +1,4 @@
-// Source exposure: mixed (community headers; the public New Vegas and Fallout 4 sibling decompilations; the pinned image listing).
+// Source exposure: mixed (community headers; CrashLogger PDB names; the public New Vegas and Fallout 4 sibling decompilations; the pinned image listing; run-time type information).
 // Code origin: written from the pinned image listing with the cited sibling body at hand; the image also hands the item priorities to the blend interpolators here.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Recipe: reconstruction/recipes/msvc-19.16.27054-o2-root-includes.json

@@ -27,7 +27,7 @@
           "/Ireconstruction",
           "/showIncludes"
         ],
-        "object_sha256": "8606fc7f24fde1062896390d050c202899f8eee1f5702c80603a6d9a11ebc268",
+        "object_sha256": "c49455cbdf042627ba967d6d4c1905729a25054e281d21ce2ed2ce00a8545614",
         "opened_equals_closure": true,
         "repository_files_opened": [
           "reconstruction/bscore/AutoMemContext.h",
@@ -44,7 +44,7 @@
     }
   },
   "ci_confirmation": {
-    "base_sha": "16f3f22b1148568abcbc77490170cf8d2d88aa75",
+    "base_sha": "d7df7ed8588540f0d400b8573ae39ade0c69cfb5",
     "build_id": "sse-steam-1-7-104",
     "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
     "conclusion": "success",
@@ -55,7 +55,7 @@
       "machine": "maintainer-mac",
       "os": "macos"
     },
-    "head_sha": "927f361347866d8fcef929b00751b23ee637b72a",
+    "head_sha": "603dc64884a984681aaf4f80682038a764ee3ee6",
     "host_id": "github-windows-native",
     "job": "hash",
     "kind": "pr-check-hash",
@@ -68,10 +68,10 @@
     "recipe_sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc",
     "result": "hash-match",
     "run_attempt": 1,
-    "run_id": 52572263482,
+    "run_id": 52586022037,
     "rva": "0x11b9d40",
     "schema": 2,
-    "source_sha256": "efac5f3f152e644575866b8706b2b301db33db0be9bcab306b12bbc57c10c1ab",
+    "source_sha256": "8672de328caa7dcd414fd1301765a43cd869cc632a03c0e38e8abe8316653f4b",
     "status": "pass",
     "symbols": [
       "?Function11b9d40@Pathing@@QEAA_NAEBV?$BSTSmartPointer@VBSNavmesh@@@@AEBUNiPoint3@@MMMAEAV?$BSScrapArray@UBSFastNavmeshEdgeLocation@@@@@Z"
@@ -107,7 +107,7 @@
         "candidate": {
           "code_section_sha256": "d8755f3e4d83968782ba4cf24da01fe534be5fa64c9a0ae766fcf15bd6326a6e",
           "code_sections": 8,
-          "object_sha256": "8606fc7f24fde1062896390d050c202899f8eee1f5702c80603a6d9a11ebc268"
+          "object_sha256": "c49455cbdf042627ba967d6d4c1905729a25054e281d21ce2ed2ce00a8545614"
         },
         "comparator": {
           "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
@@ -220,7 +220,7 @@
         "result": "pass",
         "source": {
           "path": "reconstruction/skyrim_shared/pathfinding/Pathing_11b9d40.cpp",
-          "source_revision": "efac5f3f152e644575866b8706b2b301db33db0be9bcab306b12bbc57c10c1ab"
+          "source_revision": "8672de328caa7dcd414fd1301765a43cd869cc632a03c0e38e8abe8316653f4b"
         },
         "symbol_map_sha256": "613f97fe354d4fe3ca14aadd65e5dc4807f9f9b2f92e7dc1c179c78363344c6d",
         "target": {
@@ -233,7 +233,7 @@
   ],
   "source": {
     "compiled": "reconstruction/skyrim_shared/pathfinding/Pathing_11b9d40.cpp",
-    "digest": "efac5f3f152e644575866b8706b2b301db33db0be9bcab306b12bbc57c10c1ab",
+    "digest": "8672de328caa7dcd414fd1301765a43cd869cc632a03c0e38e8abe8316653f4b",
     "digest_method": "tu-sha256-v2",
     "translation_unit": [
       "reconstruction/bscore/AutoMemContext.h",

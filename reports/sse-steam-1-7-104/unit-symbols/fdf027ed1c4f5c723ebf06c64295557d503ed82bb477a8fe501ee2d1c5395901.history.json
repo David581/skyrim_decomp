@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/fdf027ed1c4f5c723ebf06c64295557d503ed82bb477a8fe501ee2d1c5395901.json",
+  "versions": [
+    {
+      "sha256": "fdf027ed1c4f5c723ebf06c64295557d503ed82bb477a8fe501ee2d1c5395901",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Update@CombatAreaStandard@@UEAAXXZ",
+        "?GetSmartPointer@?$BSPointerHandleManagerInterface@VActor@@@@SA_NAEBV?$BSPointerHandle@VActor@@@@AEAV?$NiPointer@VActor@@@@@Z",
+        "?Function6af250@Actor@@QEAAHXZ",
+        "?IsFleeing@CombatController@@QEBA_NXZ",
+        "?g_clock324430c@@3MA",
+        "?g_one1b5be28@@3MB",
+        "?Function6a32c0@Actor@@QEAAMAEBUNiPoint3@@@Z",
+        "?g_angle19216d4@@3MB",
+        "?fUnk20a41d8@@3V?$SettingT@VGameSettingCollection@@@@A",
+        "?fUnk20a41f0@@3V?$SettingT@VGameSettingCollection@@@@A",
+        "?MapRangeClamped@CombatAIFormulas@@SAMMMMMM@Z",
+        "?GetDistanceBetweenBounds@TESObjectREFR@@QEAAMPEAV1@@Z",
+        "?CalculateDistanceSquared@CombatUtilities@@SAMPEBVTESObjectREFR@@0@Z",
+        "?GetReferencePositionInSpace@TESObjectREFR@@SAAEAUReferencePositionInSpace@@AEBV1@AEAU2@@Z",
+        "?fUnk20a41c0@@3V?$SettingT@VGameSettingCollection@@@@A",
+        "?fUnk20a4190@@3V?$SettingT@VGameSettingCollection@@@@A",
+        "?fUnk20a4178@@3V?$SettingT@VGameSettingCollection@@@@A",
+        "?LockForRead@BSReadWriteLock@@QEAAXXZ",
+        "?HasExtraData_Unsafe@ExtraDataList@@QEBA_NI@Z",
+        "?UnlockForRead@BSReadWriteLock@@QEAAXXZ",
+        "?fUnk20a41a8@@3V?$SettingT@VGameSettingCollection@@@@A",
+        "??1CombatActorLock@@QEAA@XZ",
+        "??1?$NiPointer@VActor@@@@QEAA@XZ",
+        "??1BSReadLockGuard@@QEAA@XZ"
+      ]
+    }
+  ]
+}

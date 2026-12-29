@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x856190",
+  "records": [
+    {
+      "category": "layout-unknown",
+      "tried": [
+        "the merged SetValue and a stand-in for the door"
+      ],
+      "still_differs": "the stack slots of two temporaries",
+      "suspected_cause": "the blackboard insertion has another form",
+      "best_similarity": 69.0,
+      "similarity_basis": "share of equal instructions in a local variant checker",
+      "model": "claude-code",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

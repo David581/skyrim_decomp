@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x410900",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "a switch with a temporary load buffer",
+        "a cached data pointer",
+        "an allocation of the argument size"
+      ],
+      "still_differs": "the target looks the memory context up once before the switch",
+      "suspected_cause": "the scope of the memory context",
+      "best_similarity": 24.56,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

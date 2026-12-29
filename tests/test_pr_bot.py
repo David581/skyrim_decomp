@@ -1478,6 +1478,29 @@ class CompanionProcessTests(unittest.TestCase):
         self.assertIn('record could not be written', body)
         self.assertIn('bot or host issue', body)
 
+    def test_a_listed_rename_is_held_to_its_exact_symbol_when_the_old_unit_is_deleted(self):
+        # Issue #6334: the PR deletes the old unit, so the function it names is neither a companion nor stale.
+        rva = 0xa6e040
+        old, new = pr_bot.RENAMED_SYMBOLS[rva]
+        review = json.dumps({'leak': 'no', 'functions': {hex(rva): {'verdict': 'approve', 'ground': 'none'}}})
+        for symbol, body, blocked in [(new, 'Moves 0xa6e040', None), (new, 'Moves the sort', 'rerecord'),
+                                      (new.replace('GetFile', 'GetName'), 'Moves 0xa6e040', 'rerecord')]:
+            with self.subTest(symbol=symbol, body=body), tempfile.TemporaryDirectory() as work:
+                bot = FakeBot(Path(work), h1={rva: 'pass'}, h2={rva: 'pass'}, review=review)
+                asked = []
+
+                def changes(_records, rvas):
+                    asked.append(list(rvas))
+                    return [(rva, old, symbol)], {}
+                with mock.patch.object(bot, 'units', return_value={'reconstruction/a/B.cpp': [rva]}), \
+                        mock.patch.object(bot, 'companion_symbol_changes', side_effect=changes), \
+                        mock.patch.object(bot, 'pr_body_text', return_value=body), \
+                        mock.patch.object(bot, 'land_with_records', return_value=True) as land:
+                    out = bot.process(PR)
+                self.assertEqual(asked, [[rva]])
+                self.assertEqual((out['blocked'], out['merge']), (blocked, blocked is None))
+                self.assertEqual(land.called, blocked is None)
+
     def test_a_new_function_whose_record_cannot_be_written_still_lets_the_rest_merge(self):
         bot = FakeBot(self.work)
         bot.stale = [0x10]
@@ -3243,6 +3266,13 @@ class MappingLaneTests(unittest.TestCase):
         self.assertIn('// noexcept:', brief)
         self.assertIn('GUESS(low)', brief)
         self.assertIn('noinline or forced inlining', brief)
+        # The reviewer and the self-review judge a declaration-only noexcept and a count helper by the same rulings.
+        for text in (pr_bot.runbook_checklist(ROOT), brief):
+            self.assertIn('later call must have the exception-table entry', ' '.join(text.split()))
+            self.assertIn('takes only the pointer and reads the count itself', ' '.join(text.split()))
+            self.assertIn('getter that only returns the address of a member', ' '.join(text.split()))
+        self.assertIn('a comment that says the original declared it is blocking', ' '.join(brief.split()))
+        self.assertIn('under the conditions of checklist item 1', pr_bot.PREAMBLE)
 
     def test_review_answers_are_parsed_strictly(self):
         self.assertEqual(pr_bot.parse_mapping_review(MappingBot.APPROVE), ('no', 'approve', ['ok']))

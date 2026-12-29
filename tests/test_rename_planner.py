@@ -4,6 +4,7 @@ import sys
 import tempfile
 import unittest
 from pathlib import Path
+from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'tools'))
 import progress_io  # noqa: E402
@@ -161,6 +162,36 @@ class Fixture(unittest.TestCase):
         (self.root / 'reconstruction/area/Other.cpp').write_text('void f(Widget* w) { w->Function1000(1); }\n')
         rows, _ = self.plan()
         self.assertEqual(rows['0x1000']['reason'], 'referenced-elsewhere')
+
+    def test_batch_uses_one_worktree_index_including_generated_and_untracked_files(self):
+        self.add(0x1000, 'Widget::Function1000', 'Widget::Spin', **self.widget_unit())
+        self.add(0x1010, 'Widget::Function1010', 'Widget::Count', unit='area/Other',
+                 cpp='// 0x1010 Widget::Function1010\nvoid Widget::Function1010() {}\n')
+        generated = self.root / rp.CRASHLOGGER / 'Other.h'
+        generated.write_text('// 0x1000 Widget::Function1000extra\n' + ' ' * 6500 + 'Function1010();\n')
+        outside = self.root / 'reconstruction/area/New.cpp'
+        outside.write_text('Function10000(); _Function1000(); éFunction1000();\n')
+        with patch.object(rp, 'reference_files', side_effect=AssertionError('full scan per candidate')):
+            rows, ctx = self.plan()
+        self.assertEqual(rows['0x1000']['verdict'], 'rename')
+        self.assertEqual(rows['0x1010']['reason'], 'referenced-elsewhere')
+        for token in ('Function1000', 'Function1010', 'Function10000'):
+            self.assertEqual(ctx['references'][token], set(rp.reference_files(token, self.root)))
+        outside.write_text('// Function1000\n')
+        rows, _ = self.plan()
+        self.assertEqual(rows['0x1000']['reason'], 'referenced-elsewhere')
+
+    def test_batch_refuses_links_instead_of_skipping_possible_references(self):
+        base = self.root / 'reconstruction'
+        for name, target in [('link.h', self.map), ('link', self.root / 'data')]:
+            link = base / name
+            try:
+                link.symlink_to(target, target_is_directory=target.is_dir())
+            except OSError:
+                self.skipTest('symlink unavailable')
+            with self.assertRaises(ValueError):
+                rp.source_index(self.root)
+            link.unlink()
 
     def test_collision_with_an_existing_member_blocks_a_rename(self):
         unit = self.widget_unit()

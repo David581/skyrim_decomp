@@ -26,11 +26,12 @@
           "/Gy",
           "/showIncludes"
         ],
-        "object_sha256": "7c2a1af601646648f81ab1beb9b1118dc354f506adc9be51912b29466896bbb8",
+        "object_sha256": "c2fdeb3f57a19c1fcaf0e7432389fa6c06ff6a7009f4a3832dea2b38fde226ee",
         "opened_equals_closure": true,
         "repository_files_opened": [
           "reconstruction/skyrim/ai/Capsule_56c160.cpp",
           "reconstruction/skyrim/ai/Capsule_56c160.h",
+          "reconstruction/skyrim/ai/Sphere_56b320.h",
           "reconstruction/skyrim/ai/Sphere_56ba40.h",
           "reconstruction/skyrim/ai/SweptShape_56b580.h"
         ]
@@ -38,7 +39,7 @@
     }
   },
   "ci_confirmation": {
-    "base_sha": "928e6f525ccf96122a148fdf25bb8c79c5da3979",
+    "base_sha": "d1eee68eb63e27b0fcb13e895022aa604a024052",
     "build_id": "sse-steam-1-7-104",
     "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
     "conclusion": "success",
@@ -49,7 +50,7 @@
       "machine": "maintainer-mac",
       "os": "macos"
     },
-    "head_sha": "b5ba20d0250c5d5975a07dec2235bdc1e04cdc97",
+    "head_sha": "3f3a6f7563f8ec333bd21202a29946367deedf3e",
     "host_id": "github-windows-native",
     "job": "hash",
     "kind": "pr-check-hash",
@@ -62,10 +63,10 @@
     "recipe_sha256": "82cadfcb4415b21c1f923d1c9f2f49e7a72cf49fbb5c4765d3fe6f78ad23c4a3",
     "result": "hash-match",
     "run_attempt": 1,
-    "run_id": 52394969033,
+    "run_id": 52597902450,
     "rva": "0x56d290",
     "schema": 2,
-    "source_sha256": "17111dc6a196b6c6a2a369711c8361e742d87a5ab43f96efea449ec2a91e6448",
+    "source_sha256": "86d8704e1b3000e176cf0787eb19db000b30e7361077078c07604484033cc77b",
     "status": "pass",
     "symbols": [
       "??$CheckIntersection@VCone@CombatMathUtilities@@V12@@CombatMathUtilities@@YA_NAEBVCone@0@0@Z"
@@ -101,7 +102,7 @@
         "candidate": {
           "code_section_sha256": "4d9a7ab781390f51399058a1a62009f93ee97a89f43969abce4547894042c617",
           "code_sections": 4,
-          "object_sha256": "7c2a1af601646648f81ab1beb9b1118dc354f506adc9be51912b29466896bbb8"
+          "object_sha256": "c2fdeb3f57a19c1fcaf0e7432389fa6c06ff6a7009f4a3832dea2b38fde226ee"
         },
         "comparator": {
           "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
@@ -195,7 +196,7 @@
         "result": "pass",
         "source": {
           "path": "reconstruction/skyrim/ai/Capsule_56c160.cpp",
-          "source_revision": "17111dc6a196b6c6a2a369711c8361e742d87a5ab43f96efea449ec2a91e6448"
+          "source_revision": "86d8704e1b3000e176cf0787eb19db000b30e7361077078c07604484033cc77b"
         },
         "symbol_map_sha256": "f1ba04b624000ed5fb8c3847d13e494e3e29e07adb399f5c94a00370161a4095",
         "target": {
@@ -208,11 +209,12 @@
   ],
   "source": {
     "compiled": "reconstruction/skyrim/ai/Capsule_56c160.cpp",
-    "digest": "17111dc6a196b6c6a2a369711c8361e742d87a5ab43f96efea449ec2a91e6448",
+    "digest": "86d8704e1b3000e176cf0787eb19db000b30e7361077078c07604484033cc77b",
     "digest_method": "tu-sha256-v2",
     "translation_unit": [
       "reconstruction/skyrim/ai/Capsule_56c160.cpp",
       "reconstruction/skyrim/ai/Capsule_56c160.h",
+      "reconstruction/skyrim/ai/Sphere_56b320.h",
       "reconstruction/skyrim/ai/Sphere_56ba40.h",
       "reconstruction/skyrim/ai/SweptShape_56b580.h"
     ]

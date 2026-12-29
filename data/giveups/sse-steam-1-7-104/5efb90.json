@@ -20,6 +20,22 @@
       "best_code": {
         "kind": "none"
       }
+    },
+    {
+      "category": "register-schedule",
+      "tried": [
+        "append by value and by reference, run of one, wrapper elements, buffer getter, topic from a getter, helper functions, order of the null tests"
+      ],
+      "still_differs": "the target stores the topic on the stack before the append and tests the selected line without threading the null case",
+      "suspected_cause": "another inlined helper around the append to the topic history",
+      "similarity_basis": "differing lines of a local normalised diff",
+      "best_distance": 17.0,
+      "model": "claude-opus-5-6",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }

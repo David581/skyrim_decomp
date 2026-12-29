@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/396ad85135f20d59bc1af708421f2ca00fe60d15d7cab68fa846652347bcbde9.json",
+  "versions": [
+    {
+      "sha256": "396ad85135f20d59bc1af708421f2ca00fe60d15d7cab68fa846652347bcbde9",
+      "base": null,
+      "added": [
+        "__real@3f800000",
+        "?SetExpressionOverride@BSFaceGenAnimationData@@QEAAXHM@Z",
+        "?Function4246c0@BSFaceGenAnimationData@@QEAAXPEBM@Z"
+      ]
+    }
+  ]
+}

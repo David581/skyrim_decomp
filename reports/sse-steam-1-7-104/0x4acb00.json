@@ -1,0 +1,234 @@
+{
+  "build": {
+    "added_flags": [
+      "/showIncludes"
+    ],
+    "claim": "Build facts are self-reported by each compile host (tools/verifier/unit_build.py build record). tools/check.py verifies only that they are present and consistent with the runs and the translation unit.",
+    "cleared_environment": [
+      "CL",
+      "EXTERNAL_INCLUDE",
+      "INCLUDE",
+      "LIB",
+      "LIBPATH",
+      "_CL_"
+    ],
+    "hosts": {
+      "mac-wine": {
+        "command_flags": [
+          "/nologo",
+          "/c",
+          "/O2",
+          "/MD",
+          "/GS-",
+          "/EHsc",
+          "/GR",
+          "/fp:precise",
+          "/Gy",
+          "/Ireconstruction",
+          "/showIncludes"
+        ],
+        "object_sha256": "64df2bfe13b805625955c8b8467ef515502480d43055a3b2322e87cce2db3b4d",
+        "opened_equals_closure": true,
+        "repository_files_opened": [
+          "reconstruction/bscore/AutoMemContext.h",
+          "reconstruction/bscore/BSTArray_ce0980.h",
+          "reconstruction/bscore/BSTSmartPointer_4adbf0.h",
+          "reconstruction/bsmain/Setting_24ebc0.h",
+          "reconstruction/gamebryo/nimain/NiObject_eeae90.h",
+          "reconstruction/gamebryo/nimain/NiPoint3_331c458.h",
+          "reconstruction/gamebryo/nimain/NiPointer_3bfd30.h",
+          "reconstruction/skyrim_shared/tempeffects/BSTempEffectGeometryDecal_4ab410.h",
+          "reconstruction/skyrim_shared/tempeffects/BSTempEffectGeometryDecal_4acb00.cpp",
+          "reconstruction/skyrim_shared/tempeffects/BSTempEffectGeometryDecal_4acb00.h",
+          "reconstruction/skyrim_shared/tempeffects/BSTempEffect_4b76f0.h"
+        ]
+      }
+    }
+  },
+  "ci_confirmation": {
+    "base_sha": "86f4c20465e91fdcb7331d135009e5591b2dcd25",
+    "build_id": "sse-steam-1-7-104",
+    "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
+    "conclusion": "success",
+    "event": "pull_request",
+    "first_host": {
+      "host_id": "mac-wine",
+      "loader": "wine",
+      "machine": "maintainer-mac",
+      "os": "macos"
+    },
+    "head_sha": "6776bbe08b5fca90c8b0b54e0572b51802a1f7a7",
+    "host_id": "github-windows-native",
+    "job": "hash",
+    "kind": "pr-check-hash",
+    "layout_sha256": "84cf9b11a73dc5f23339b60671cde96cfcf1dda797b66945ba7429d7a809d88f",
+    "loader": "native",
+    "machine": "github-hosted-windows",
+    "map_status": "pass",
+    "normalized_sha256": "524dcf388fdf0a1bd2e844b4f8a5868b5fcbcf4c7c20aa000ae08f85cc4afacc",
+    "os": "windows",
+    "recipe_sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc",
+    "result": "hash-match",
+    "run_attempt": 1,
+    "run_id": 52597302151,
+    "rva": "0x4acb00",
+    "schema": 2,
+    "source_sha256": "41e117d24254dd08c57b053a72408f34b3368ca40e168d4a6a74f52b86bd7e06",
+    "status": "pass",
+    "symbols": [
+      "?Initialize@BSTempEffectGeometryDecal@@UEAAXXZ"
+    ],
+    "target": {
+      "extraction": "linked-reference-inference",
+      "layout_sha256": "84cf9b11a73dc5f23339b60671cde96cfcf1dda797b66945ba7429d7a809d88f",
+      "normalized_sha256": "524dcf388fdf0a1bd2e844b4f8a5868b5fcbcf4c7c20aa000ae08f85cc4afacc",
+      "rva": 4901632,
+      "size": 269
+    },
+    "toolset": "MATCH",
+    "unit": "reconstruction/skyrim_shared/tempeffects/BSTempEffectGeometryDecal_4acb00.cpp",
+    "workflow": ".github/workflows/pr-check.yml"
+  },
+  "drafter_model": "claude-opus-5-6",
+  "function_id": "sse-steam-1-7-104-0x4acb00",
+  "match_record_schema": 2,
+  "notes": [
+    "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
+  ],
+  "recipe": {
+    "path": "reconstruction/recipes/msvc-19.16.27054-o2-root-includes.json",
+    "sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc"
+  },
+  "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
+  "runs": [
+    {
+      "compared_on": "mac-wine",
+      "compiled_on": "mac-wine",
+      "report": {
+        "acceptance": "not-evaluated",
+        "candidate": {
+          "code_section_sha256": "e7ceecf10de1fbc5a8eadafd4e369e97ec9b9b88713f13ca99577fad74c34ac1",
+          "code_sections": 3,
+          "object_sha256": "64df2bfe13b805625955c8b8467ef515502480d43055a3b2322e87cce2db3b4d"
+        },
+        "comparator": {
+          "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
+          "version": "0.6.1-runtime"
+        },
+        "contract_version": 2,
+        "coverage": {
+          "aliases_declared": [],
+          "code_bytes_by_reference": 28,
+          "code_bytes_exact": 241,
+          "code_bytes_total": 269,
+          "eh": {
+            "bytes": 120,
+            "handlers": {
+              "__CxxFrameHandler3": 1
+            },
+            "int_fields": 12,
+            "ref_fields": 12,
+            "structures": {
+              "funcinfo": 1,
+              "ip_to_state": 4,
+              "unwind_map_entry": 2
+            },
+            "type_names_compared": 0
+          },
+          "funclet_bytes_by_reference": 8,
+          "funclet_bytes_exact": 33,
+          "funclet_bytes_total": 41,
+          "funclet_end_evidence": {
+            "pdata-end": 1,
+            "pdata-start": 1
+          },
+          "funclet_ranges": [
+            [
+              23527608,
+              12
+            ],
+            [
+              23527620,
+              29
+            ]
+          ],
+          "funclet_sections": 2,
+          "relocations_by_type": {
+            "REL32": 7,
+            "REL32_1": 1,
+            "SECREL": 1
+          },
+          "self_rva_fields": 0,
+          "unwind": "covered",
+          "unwind_bytes_exact": 24,
+          "unwind_chained_entries": 0,
+          "unwind_entries": 2
+        },
+        "detail": "all contract v2 checks passed",
+        "function": {
+          "build_id": "sse-steam-1-7-104",
+          "rva": 4901632,
+          "size": 269,
+          "symbol": "?Initialize@BSTempEffectGeometryDecal@@UEAAXXZ"
+        },
+        "reason": "all-checks-passed",
+        "recipe": {
+          "compiler_binary_sha256": "5d118b3d66dd574616ea5be3b74d20793a4f37a0fa067cf09c52388a8c492e7e",
+          "compiler_version": "19.16.27054 for x64 (toolset dir 14.16.27023, VS 2017 15.9.85 manifest)",
+          "flags": [
+            "/nologo",
+            "/c",
+            "/O2",
+            "/MD",
+            "/GS-",
+            "/EHsc",
+            "/GR",
+            "/fp:precise",
+            "/Gy",
+            "/Ireconstruction"
+          ],
+          "recipe_sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc"
+        },
+        "report_schema": 1,
+        "result": "pass",
+        "source": {
+          "path": "reconstruction/skyrim_shared/tempeffects/BSTempEffectGeometryDecal_4acb00.cpp",
+          "source_revision": "41e117d24254dd08c57b053a72408f34b3368ca40e168d4a6a74f52b86bd7e06"
+        },
+        "symbol_map_sha256": "f59fa098cd64342c68dd5ed07d1240d6a470b742a1f81d74ae37c9fa68dc8f1b",
+        "target": {
+          "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
+          "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
+        },
+        "task_id": "sse-steam-1-7-104-0x4acb00"
+      }
+    }
+  ],
+  "source": {
+    "compiled": "reconstruction/skyrim_shared/tempeffects/BSTempEffectGeometryDecal_4acb00.cpp",
+    "digest": "41e117d24254dd08c57b053a72408f34b3368ca40e168d4a6a74f52b86bd7e06",
+    "digest_method": "tu-sha256-v2",
+    "translation_unit": [
+      "reconstruction/bscore/AutoMemContext.h",
+      "reconstruction/bscore/BSTArray_ce0980.h",
+      "reconstruction/bscore/BSTSmartPointer_4adbf0.h",
+      "reconstruction/bsmain/Setting_24ebc0.h",
+      "reconstruction/gamebryo/nimain/NiObject_eeae90.h",
+      "reconstruction/gamebryo/nimain/NiPoint3_331c458.h",
+      "reconstruction/gamebryo/nimain/NiPointer_3bfd30.h",
+      "reconstruction/skyrim_shared/tempeffects/BSTempEffectGeometryDecal_4ab410.h",
+      "reconstruction/skyrim_shared/tempeffects/BSTempEffectGeometryDecal_4acb00.cpp",
+      "reconstruction/skyrim_shared/tempeffects/BSTempEffectGeometryDecal_4acb00.h",
+      "reconstruction/skyrim_shared/tempeffects/BSTempEffect_4b76f0.h"
+    ]
+  },
+  "submitter": "bastard07",
+  "symbol_map": {
+    "path": "reports/sse-steam-1-7-104/unit-symbols/f59fa098cd64342c68dd5ed07d1240d6a470b742a1f81d74ae37c9fa68dc8f1b.json",
+    "sha256": "f59fa098cd64342c68dd5ed07d1240d6a470b742a1f81d74ae37c9fa68dc8f1b"
+  },
+  "toolchain_pin": {
+    "path": "tools/verifier/pinned.sha256",
+    "sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf"
+  }
+}

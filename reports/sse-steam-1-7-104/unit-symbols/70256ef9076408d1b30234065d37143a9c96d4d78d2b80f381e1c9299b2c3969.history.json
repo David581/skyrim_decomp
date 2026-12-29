@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/70256ef9076408d1b30234065d37143a9c96d4d78d2b80f381e1c9299b2c3969.json",
+  "versions": [
+    {
+      "sha256": "70256ef9076408d1b30234065d37143a9c96d4d78d2b80f381e1c9299b2c3969",
+      "base": null,
+      "added": [
+        "?Add@ActionArray@BSCurrent@@QEAAPEAUAction@2@AEBT__m128@@000W4TYPE@32@@Z",
+        "?gObjfcc5a0EntrySizes@@3PAIA",
+        "?gVectorZero@@3T__m128@@B"
+      ]
+    }
+  ]
+}

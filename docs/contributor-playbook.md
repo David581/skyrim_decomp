@@ -240,7 +240,8 @@ explaining it away in a comment.
 
 - `noinline`, `__assume`, `volatile`, intrinsics or `#pragma` used only because they change the
   bytes (R38). A `noexcept` helper is allowed only with a `// noexcept:` comment that names the
-  terminate state in the target's exception data.
+  terminate state in the target's exception data. `noexcept` on a function you only declare has its own
+  conditions ([code rules](code-rules.md), below the R38 row).
 - A constructor or helper that exists only to change code generation (one taking its owner to reach
   a member). Try defaulted special members (`= default`) first.
 - A loop that null-tests its own iterator (R41, refused at intake), or a one-element byte array
@@ -271,7 +272,8 @@ explaining it away in a comment.
     enumerator value, not a code of the game's data; a default-object slot number the code looks up at run time is an
     enumerator value.
   - Alone on the line above the literal, one of: `// literal: OBSERVED; length folded`,
-    `; compared inline`, `; copied inline`, `; empty string`, or `// literal: LIBRARY` (the unit's
+    `; compared inline`, `; copied inline`, `; empty string`, `; comparison selected by length` (only an argument
+    of a `strcmp` call that the compiler makes because it knows the length, #6888), or `// literal: LIBRARY` (the unit's
     `.h` or `.cpp` has a `COMMUNITY` label of a library with a licence notice, `LIBRARY_NOTICES` in
     `tools/lint_reconstruction.py`; a names-only source such as CommonLibSSE does not count).
   - Literals merged before the rule are not precedent; turn an address-only one into an `extern` when you next

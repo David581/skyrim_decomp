@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x1a7980",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "a visible handle look-up",
+        "static and member helpers that send",
+        "events by value",
+        "events built by the caller",
+        "the scrap array declared first"
+      ],
+      "still_differs": "same size; one saved register and the event records stand in other places",
+      "suspected_cause": "stack placement",
+      "best_similarity": 82.19,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

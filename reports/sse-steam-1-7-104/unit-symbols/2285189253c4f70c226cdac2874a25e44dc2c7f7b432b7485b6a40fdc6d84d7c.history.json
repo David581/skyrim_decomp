@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/2285189253c4f70c226cdac2874a25e44dc2c7f7b432b7485b6a40fdc6d84d7c.json",
+  "versions": [
+    {
+      "sha256": "2285189253c4f70c226cdac2874a25e44dc2c7f7b432b7485b6a40fdc6d84d7c",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "??$CopyTo@VBSTArrayHeapAllocator@@@?$BSTArray@UAvoidanceData@IMovementAvoidanceManager@@VBSScrapArrayAllocator@@@@QEBA_NAEAV?$BSTArray@UAvoidanceData@IMovementAvoidanceManager@@VBSTArrayHeapAllocator@@@@@Z",
+        "?Allocate@BSTArrayHeapAllocator@@QEAA_NII@Z",
+        "?Reallocate@BSTArrayHeapAllocator@@QEAA_NIIIII@Z",
+        "?ConstructItems@?$BSTArray@UAvoidanceData@IMovementAvoidanceManager@@VBSTArrayHeapAllocator@@@@QEAAXII@Z",
+        "??_7?$BSTArrayAllocatorFunctor@VBSTArrayHeapAllocator@@@@6B@",
+        "?SetAllocSize@BSTArrayBase@@QEAA_NAEBVIAllocatorFunctor@1@III@Z",
+        "??_7IAllocatorFunctor@BSTArrayBase@@6B@",
+        "?AddUninitialized@BSTArrayBase@@QEAAIAEBVIAllocatorFunctor@1@II@Z",
+        "?ConstructItems@?$BSTArray@UAvoidanceData@IMovementAvoidanceManager@@VBSTArrayHeapAllocator@@@@QEAAXIIAEBUAvoidanceData@IMovementAvoidanceManager@@@Z",
+        "??1?$BSTArrayAllocatorFunctor@VBSTArrayHeapAllocator@@@@UEAA@XZ"
+      ]
+    }
+  ]
+}

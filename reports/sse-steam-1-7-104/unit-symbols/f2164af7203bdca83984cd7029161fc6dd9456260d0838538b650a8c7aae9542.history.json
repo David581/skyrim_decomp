@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/f2164af7203bdca83984cd7029161fc6dd9456260d0838538b650a8c7aae9542.json",
+  "versions": [
+    {
+      "sha256": "f2164af7203bdca83984cd7029161fc6dd9456260d0838538b650a8c7aae9542",
+      "base": null,
+      "added": [
+        "__GSHandlerCheck",
+        "?QuickSortSliced_e98d50@@YAXAEAUIndexArray_e98d50@@_K1AEBUCompareKeys_e98d50@@@Z",
+        "__security_cookie",
+        "__security_check_cookie"
+      ]
+    }
+  ]
+}

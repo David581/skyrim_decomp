@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x21dae0",
+  "records": [
+    {
+      "category": "other",
+      "tried": [
+        "the test in an inline helper, free and as a member",
+        "the inverted condition",
+        "a flag that every branch sets once",
+        "helpers for the slot and for the model"
+      ],
+      "still_differs": "it matches only with a store of false into a flag that is false already; with the test in an inline helper all code agrees and only the start of the first clean-up range differs",
+      "suspected_cause": "a helper around the test",
+      "best_similarity": 66.74,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

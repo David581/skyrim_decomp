@@ -4,6 +4,8 @@
 // Recipe: reconstruction/recipes/msvc-19.16.27054-o2-root-includes.json
 // 0x5c28e0 ActorMagicCaster::~ActorMagicCaster
 // CI hash: 0x5c28e0 ??_GActorMagicCaster@@UEAAPEAXI@Z
+// 0x5bf230 ActorMagicCaster::~ActorMagicCaster
+// CI hash: 0x5bf230 ??1ActorMagicCaster@@UEAA@XZ
 // Adapted bodies: none
 #include "ActorMagicCaster_5c28e0.h"
 

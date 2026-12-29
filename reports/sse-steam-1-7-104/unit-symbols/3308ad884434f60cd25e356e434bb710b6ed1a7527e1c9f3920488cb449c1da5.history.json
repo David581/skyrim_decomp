@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/3308ad884434f60cd25e356e434bb710b6ed1a7527e1c9f3920488cb449c1da5.json",
+  "versions": [
+    {
+      "sha256": "3308ad884434f60cd25e356e434bb710b6ed1a7527e1c9f3920488cb449c1da5",
+      "base": null,
+      "added": [
+        "?GetHeightRuleText@@YA_NHAEAVBSStringT@@@Z",
+        "__ImageBase",
+        "?g_aboveAtLeast180a2f8@@3QBDB",
+        "?Set@BSStringT@@QEAA_NPEBDI@Z",
+        "?g_aboveAtMost180a310@@3QBDB",
+        "?g_belowAtLeast180a320@@3QBDB",
+        "?g_belowAtMost180a338@@3QBDB",
+        "?g_eitherAtLeast180a348@@3QBDB",
+        "?g_eitherAtMost180a360@@3QBDB",
+        "?g_eitherAtMostAbove180a378@@3QBDB",
+        "?g_eitherAtMostBelow180a390@@3QBDB",
+        "?g_emptyText1b58020@@3QBDB"
+      ]
+    }
+  ]
+}

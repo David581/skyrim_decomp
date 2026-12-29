@@ -7,4 +7,5 @@
 #include "BSDirectAtModifierInterface_7db5c0.h"
 
 // Has nothing of its own to release; the singleton base forgets the object's address.
+// The destructor body itself is empty.
 BSDirectAtModifierInterface::~BSDirectAtModifierInterface() {}

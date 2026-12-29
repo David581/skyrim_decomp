@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x229a20",
+  "records": [
+    {
+      "category": "inline-set",
+      "tried": [
+        "the plain form",
+        "the comparison the other way round",
+        "a search flag",
+        "a helper for the second record",
+        "a helper for the whole store"
+      ],
+      "still_differs": "the target calls the class allocator there; here it is taken in",
+      "suspected_cause": "a helper structure that uses up the inline budget",
+      "best_similarity": 83.2,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

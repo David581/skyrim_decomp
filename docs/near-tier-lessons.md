@@ -424,6 +424,7 @@ Symptom: a cast handle released by a raw function-pointer virtual call gives a f
 store and eager vector-register saves the target does not have. Fix: `noexcept` on every callee the target
 treats as nonthrowing and `delete p` through a virtual destructor. This is rule 67 in reverse: the same
 lever removes a state.
+Limit: a callee that is only declared takes `noexcept` only under the conditions under R38 in [the code rules](code-rules.md).
 Evidence: 0xbb8930 +3.3 (Opus).
 
 <a id="lesson-29"></a>

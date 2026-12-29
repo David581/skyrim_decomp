@@ -64,6 +64,16 @@ class PrBotRerecordChecks(unittest.TestCase):
         self.assertEqual(len(probs), 1)
         self.assertEqual(probs[0]['kind'], 'non-mangling-change')
 
+    def test_a_listed_rename_is_allowed_for_its_own_function_only_and_has_to_be_named(self):
+        old, new = pr_bot.RENAMED_SYMBOLS[0xa6e040]
+        body = 'Renames 0xa6e040, 0xa6de20 and 0x100'
+        self.assertEqual(pr_bot.symbol_rerecord_problems([(0xa6e040, old, new)], body), [])
+        for change, text, kind in [((0xa6e040, old, new), '', 'unnamed-rerecord'),
+                                   ((0xa6e040, old, new.replace('GetFile', 'GetName')), body, 'non-mangling-change'),
+                                   ((0xa6de20, old, new), body, 'non-mangling-change'),
+                                   ((0x100, old, new), body, 'non-mangling-change')]:
+            self.assertEqual([p['kind'] for p in pr_bot.symbol_rerecord_problems([change], text)], [kind])
+
     def test_return_type_correction_needs_naming_and_a_plain_type(self):
         void, flag, pointer = '?f@@YAXXZ', '?f@@YA_NXZ', '?f@@YAPEAXXZ'
         self.assertEqual(pr_bot.symbol_rerecord_problems([(0x100, void, flag)], 'Corrects 0x100'), [])

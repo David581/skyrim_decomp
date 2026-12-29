@@ -359,6 +359,18 @@ that have been quiet for 3 hours or have lacked a `tools/` change for 12. It dro
 days, and deletes `/update` comments that are more than a day old; a bot's own comment names the last command it took
 and what came of it. `SR_BOT_BOARD=0` keeps a bot off the board. `python3 tools/bot_status.py check` prints the same report.
 
+The same hourly check names a bot that has finished no PR for two hours while other PRs have been waiting
+for it. It lists the PRs in progress at the last check-in, if any. This is a notice only. A long review can
+trigger it even when the bot is working normally.
+
+The clock runs while the poller sees work deferred by a busy slot, a claim limit or a fault hold. A PR
+waiting only for a retry, its author or another bot does not start it. A merge, a new rejection, a final
+answer to the author or a handoff to a maintainer resets it. A branch repair or a retry does not.
+An empty queue or more than ten minutes between observations starts the clock over. So does a look with
+nothing held back by a slot, claim limit or fault hold, even while PRs still wait for a retry, so a bot whose
+waiting PRs are all backing off is usually not named. A short restart can
+keep the interval but needs a fresh listing. The check ignores observations older than 30 minutes.
+
 When the poll loop starts no new turn, or a status update does not finish, for about 10 minutes beyond any wait the
 loop meant to make, a watchdog thread writes two stack snapshots of all threads to the bot's log, a minute apart, and
 posts one line on the board issue; it stops and restarts nothing.

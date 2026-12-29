@@ -2,7 +2,7 @@
 // Code origin: original reconstruction from the pinned image listing.
 // SPDX-License-Identifier: CC0-1.0
 // BSResource::ID, BSResource::ID::ID: CRASHLOGGER_PDB(59818@2026.10.24)
-// ResourceIDTable, GetIDs, ids, table, unk00, a_path, g_resourcePath17f7018, g_resourcePath1a6b038, g_resourcePath1a6b040, g_resourcePath1b58020: GUESS(low); the owner of the function is not identified
+// ResourceIDTable, GetIDs, ids, table, file, extension, directory, a_path, g_resourcePath17f7018, g_resourcePath1a6b038, g_resourcePath1a6b040, g_resourcePath1b58020: GUESS(low); the owner of the function is not identified
 #pragma once
 
 #include <cstdint>
@@ -19,7 +19,9 @@ namespace BSResource
     {
         ID(const char* a_path);  // callee at 0xed3e80
 
-        std::uint32_t unk00[3];  // 00
+        std::uint32_t file;       // 00
+        std::uint32_t extension;  // 04
+        std::uint32_t directory;  // 08
     };
     static_assert(sizeof(ID) == 0xC, "ID size");
 }

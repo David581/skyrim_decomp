@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__imp_CreateSemaphoreA": {
+      "rva": 24937064,
+      "size": null
+    },
+    "__imp_InitializeCriticalSection": {
+      "rva": 24937056,
+      "size": null
+    },
+    "??0TaskletGroupData_ec5a70@@QEAA@XZ": {
+      "rva": 15489648,
+      "size": 82
+    },
+    "??_7TaskletGroupData_ec5a70@@6B@": {
+      "rva": 27537792,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__imp_CreateSemaphoreA",
+        "rva": "0x17c8268",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__imp_InitializeCriticalSection",
+        "rva": "0x17c8260",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0TaskletGroupData_ec5a70@@QEAA@XZ",
+        "rva": "0xec5a70",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7TaskletGroupData_ec5a70@@6B@",
+        "rva": "0x1a43180",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

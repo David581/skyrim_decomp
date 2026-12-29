@@ -20,6 +20,23 @@
         "kind": "draft",
         "ref": "drafts/sse-steam-1-7-104/3f1550.cpp"
       }
+    },
+    {
+      "category": "other",
+      "tried": [
+        "Value-initialize the legacy record and separate list lookup or registration from appending a non-null link."
+      ],
+      "still_differs": "The function reached the target size but failed the exception metadata check. Two source-level differences stood out. Value initialization cleared the legacy record before the short-read path. Registration left a reload of the linked list pointer where the target keeps the new list available for append.",
+      "suspected_cause": "Equal size hid changes in both directions. Isolate the short-read policy before testing how the map receives a list pointer.",
+      "best_similarity": 86.62,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6.3-astra",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "note",
+        "ref": "docs/cookbook-notes/3f1550-legacy-info-and-link-list.md"
+      }
     }
   ]
 }

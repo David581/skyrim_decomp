@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/e3f6ad9daf1f333da02da13a7610405cc8a2fed62e966f9f46aa7349dba69592.json",
+  "versions": [
+    {
+      "sha256": "e3f6ad9daf1f333da02da13a7610405cc8a2fed62e966f9f46aa7349dba69592",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?DoAttach3D@QueuedReference@@QEAAXXZ",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?GetSmartPointer@?$BSPointerHandleManagerInterface@VTESObjectREFR@@@@SA_NAEBV?$BSPointerHandle@VTESObjectREFR@@@@AEAV?$NiPointer@VTESObjectREFR@@@@@Z",
+        "?g_tes32303b8@@3PEAVTES@@EA",
+        "?Function1a2200@TES@@QEBA_NPEBVTESObjectCELL@@_N@Z",
+        "?g_modelLoader219e5e8@@3PEAVModelLoader@@EA",
+        "?g_bsxFlagsName3327878@@3VBSFixedString@@A",
+        "?GetExtraDataByName@NiAVObject@@QEBAPEAVNiExtraData@@AEBVBSFixedString@@@Z",
+        "?Function197aa0@@YAXPEAXPEAVNiAVObject@@@Z",
+        "?Function290e50@TESObjectREFR@@QEBA_NXZ",
+        "?Function291110@TESObjectREFR@@SA_NPEAV1@@Z",
+        "?AttachModel@TES@@QEAAXPEAVTESObjectREFR@@PEAVTESObjectCELL@@PEAVQueuedReference@@_NPEAVNiAVObject@@@Z",
+        "?DecrementQueuedRefs@TESObjectCELL@@QEAAXXZ",
+        "?Function2e6600@TESObjectREFR@@QEBA_NXZ",
+        "?DecrementCriticalQueuedRefs@TESObjectCELL@@QEAAXXZ",
+        "?GetVisibleDistant@TESObjectREFR@@QEBA_NXZ",
+        "?DecQueuedDistantRefCount@TESObjectCELL@@QEAAXPEAVTESObjectREFR@@@Z",
+        "?GetWorldSpace@TES@@QEBAPEAVTESWorldSpace@@XZ",
+        "?Function2c5ca0@TESObjectCELL@@QEAAXPEAVTESObjectREFR@@@Z",
+        "?Function303590@TESObjectREFR@@QEAAXXZ",
+        "?Function3037b0@TESObjectREFR@@QEAAXXZ",
+        "?Function290f90@BGSLargeRefData@@QEAAXPEAVTESObjectREFR@@@Z",
+        "?Function196cc0@ModelLoader@@QEAAXPEAX@Z",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??1?$BSPointerHandleSmartPointer@V?$BSPointerHandleManagerInterface@VTESObjectREFR@@@@@@QEAA@XZ",
+        "??1?$NiPointer@VTESObjectREFR@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

@@ -25,6 +25,23 @@
         "kind": "local",
         "ref": ".local/giveups/sse-steam-1-7-104/381250/1"
       }
+    },
+    {
+      "category": "control-flow",
+      "tried": [
+        "Split base and derived holder lifetimes. Search each option with an extent including the terminator and a count of matched characters."
+      ],
+      "still_differs": "The command handler was shorter than the target. Splitting handle resolution and iteration ownership gave the binder two distinct cleanup candidates. That does not prove that the exception states match. The option search still differed, and one inferred call binding conflicted with the proposed callee name.",
+      "suspected_cause": "Test cleanup ownership separately from the option search. Check call bindings before attributing the remaining difference to iteration order.",
+      "best_similarity": 60.2,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6.3-astra",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "note",
+        "ref": "docs/cookbook-notes/381250-command-holder-lifetimes.md"
+      }
     }
   ]
 }

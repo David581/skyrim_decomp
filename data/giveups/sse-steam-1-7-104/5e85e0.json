@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x5e85e0",
+  "records": [
+    {
+      "category": "other",
+      "tried": [
+        "the table with one and with two bases, with and without its own placement delete, a helper that makes it, small wrapper types for the values"
+      ],
+      "still_differs": "only the slot where one register is saved",
+      "suspected_cause": "a temporary that the drafts do not have; the exception data shows a second base or a member at offset 8 of the table that is built at the end",
+      "best_similarity": 97.0,
+      "similarity_basis": "share of equal instructions in a local variant checker",
+      "model": "claude-code",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

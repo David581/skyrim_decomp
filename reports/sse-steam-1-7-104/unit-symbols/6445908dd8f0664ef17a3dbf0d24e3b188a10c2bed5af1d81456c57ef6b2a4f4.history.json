@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/6445908dd8f0664ef17a3dbf0d24e3b188a10c2bed5af1d81456c57ef6b2a4f4.json",
+  "versions": [
+    {
+      "sha256": "6445908dd8f0664ef17a3dbf0d24e3b188a10c2bed5af1d81456c57ef6b2a4f4",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?TravelingToNextRef@BGSProcedurePatrol@@QEBAXAEAVBGSProcessContext@@_N@Z",
+        "?Function7bc520@PatrolActorPackageData@@QEBA?AV?$BSPointerHandle@VTESObjectREFR@@@@XZ",
+        "?GetSmartPointer@?$BSPointerHandleManagerInterface@VTESObjectREFR@@@@SA_NAEAV?$BSPointerHandle@VTESObjectREFR@@@@AEAV?$NiPointer@VTESObjectREFR@@@@@Z",
+        "?GetParam@ParameterArray@@QEBAPEBVBGSPackageDataBool@@IPEBVBGSPackageDataList@@@Z",
+        "?SetNextReferenceForPatrol@PatrolActorPackageData@@QEAA_N_N0@Z",
+        "?StartTravelToRef@BGSProcedurePatrol@@QEBAXAEAVBGSProcessContext@@_N1@Z",
+        "?SetNodeSucceeded@BGSProcessContext@@QEAAXXZ",
+        "?GetPathingRequest6a5bc0@Actor@@QEAA_NAEAV?$BSTSmartPointer@VPathingRequest@@@@@Z",
+        "?g_pathing31df208@@3PEAVPathing@@EA",
+        "?MakePathingLocation@Pathing@@QEAA?AVBSPathingLocation@@PEBVTESObjectREFR@@@Z",
+        "?g_patrolArrivalPadding20a0f70@@3MA",
+        "?Function47c4a0@BGSProcedurePatrolExecState@@QEBAMXZ",
+        "?Function11b81a0@BSPathingLocation@@QEBA_NAEBV1@M@Z",
+        "??1BSPathingLocation@@QEAA@XZ",
+        "?Function47c560@TESObjectREFR@@QEAAMXZ",
+        "?Get45adc0@ExecStateFactories@@SAPEAV1@XZ",
+        "?g_execStateKind31ec9d0@@3QEBXEB",
+        "?Find45d070@ExecStateFactories@@QEAAPEAVExecStateFactory@@AEBQEBX@Z",
+        "?Function48d880@BGSProcedureUseIdleMarkerExecState@@QEAAXV?$BSPointerHandle@VTESObjectREFR@@@@_N@Z",
+        "?StartMoving@BGSProcedureUseIdleMarkerExecState@@QEAAXAEAVBGSProcessContext@@@Z",
+        "?Function6f1280@ActorProcess@@QEAAXE@Z",
+        "??4?$BSTSmartPointer@VPathingRequest@@@@QEAAAEAV0@PEAVPathingRequest@@@Z",
+        "?Release@ExecStateFactories@@SAXPEAVIProcedureTreeExecState@@@Z",
+        "?Function47a480@BGSProcedurePatrol@@QEBAXAEAVBGSProcessContext@@@Z",
+        "??1?$BSPointerHandleSmartPointer@V?$BSPointerHandleManagerInterface@VTESObjectREFR@@@@@@QEAA@XZ",
+        "??1?$BSTSmartPointer@VPathingRequest@@@@QEAA@XZ",
+        "??1?$NiPointer@VTESObjectREFR@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

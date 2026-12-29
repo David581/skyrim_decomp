@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/cf5f678743e4e06ca40164f53cbf0535c01bb331948445dc94c70bc994561f41.json",
+  "versions": [
+    {
+      "sha256": "cf5f678743e4e06ca40164f53cbf0535c01bb331948445dc94c70bc994561f41",
+      "base": null,
+      "added": [
+        "?Activate@RagdollBodies@@QEAAXXZ",
+        "?Deactivate@RagdollBodies@@QEAAXXZ",
+        "?SetMotorsEnabled@@YAXPEAVhkpRagdollConstraintData_bf0a30@@PEAUhkpConstraintInstance_bf0a30@@UhkBool@@@Z",
+        "?g_identityRotation325a850@@3URotation_bf0a30@@B",
+        "?SetTargetRotation@@YAXPEAVhkpRagdollConstraintData_bf0a30@@AEBURotation_bf0a30@@@Z",
+        "?SetMotorEnabled@@YAXPEAVhkpLimitedHingeConstraintData_bf0a30@@PEAUhkpConstraintInstance_bf0a30@@UhkBool@@@Z"
+      ]
+    }
+  ]
+}

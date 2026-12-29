@@ -1,0 +1,298 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "__std_terminate": {
+      "rva": 22714318,
+      "size": 6
+    },
+    "?Update@CombatAreaStandard@@UEAAXXZ": {
+      "rva": 8450672,
+      "size": 776
+    },
+    "?GetSmartPointer@?$BSPointerHandleManagerInterface@VActor@@@@SA_NAEBV?$BSPointerHandle@VActor@@@@AEAV?$NiPointer@VActor@@@@@Z": {
+      "rva": 2520768,
+      "size": null
+    },
+    "?Function6af250@Actor@@QEAAHXZ": {
+      "rva": 7008848,
+      "size": null
+    },
+    "?IsFleeing@CombatController@@QEBA_NXZ": {
+      "rva": 5640960,
+      "size": null
+    },
+    "?g_clock324430c@@3MA": {
+      "rva": 52708108,
+      "size": null
+    },
+    "?g_one1b5be28@@3MB": {
+      "rva": 28687912,
+      "size": null
+    },
+    "?Function6a32c0@Actor@@QEAAMAEBUNiPoint3@@@Z": {
+      "rva": 6959808,
+      "size": null
+    },
+    "?g_angle19216d4@@3MB": {
+      "rva": 26351316,
+      "size": null
+    },
+    "?fUnk20a41d8@@3V?$SettingT@VGameSettingCollection@@@@A": {
+      "rva": 34226648,
+      "size": null
+    },
+    "?fUnk20a41f0@@3V?$SettingT@VGameSettingCollection@@@@A": {
+      "rva": 34226672,
+      "size": null
+    },
+    "?MapRangeClamped@CombatAIFormulas@@SAMMMMMM@Z": {
+      "rva": 9378704,
+      "size": null
+    },
+    "?GetDistanceBetweenBounds@TESObjectREFR@@QEAAMPEAV1@@Z": {
+      "rva": 8808864,
+      "size": null
+    },
+    "?CalculateDistanceSquared@CombatUtilities@@SAMPEBVTESObjectREFR@@0@Z": {
+      "rva": 8824624,
+      "size": null
+    },
+    "?GetReferencePositionInSpace@TESObjectREFR@@SAAEAUReferencePositionInSpace@@AEBV1@AEAU2@@Z": {
+      "rva": 3083120,
+      "size": null
+    },
+    "?fUnk20a41c0@@3V?$SettingT@VGameSettingCollection@@@@A": {
+      "rva": 34226624,
+      "size": null
+    },
+    "?fUnk20a4190@@3V?$SettingT@VGameSettingCollection@@@@A": {
+      "rva": 34226576,
+      "size": null
+    },
+    "?fUnk20a4178@@3V?$SettingT@VGameSettingCollection@@@@A": {
+      "rva": 34226552,
+      "size": null
+    },
+    "?LockForRead@BSReadWriteLock@@QEAAXXZ": {
+      "rva": 13513296,
+      "size": null
+    },
+    "?HasExtraData_Unsafe@ExtraDataList@@QEBA_NI@Z": {
+      "rva": 1405920,
+      "size": null
+    },
+    "?UnlockForRead@BSReadWriteLock@@QEAAXXZ": {
+      "rva": 13514000,
+      "size": null
+    },
+    "?fUnk20a41a8@@3V?$SettingT@VGameSettingCollection@@@@A": {
+      "rva": 34226600,
+      "size": null
+    },
+    "??1CombatActorLock@@QEAA@XZ": {
+      "rva": 5631056,
+      "size": null
+    },
+    "??1?$NiPointer@VActor@@@@QEAA@XZ": {
+      "rva": 1633056,
+      "size": null
+    },
+    "??1BSReadLockGuard@@QEAA@XZ": {
+      "rva": 1553808,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__std_terminate",
+        "rva": "0x15a97ce",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Update@CombatAreaStandard@@UEAAXXZ",
+        "rva": "0x80f270",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetSmartPointer@?$BSPointerHandleManagerInterface@VActor@@@@SA_NAEBV?$BSPointerHandle@VActor@@@@AEAV?$NiPointer@VActor@@@@@Z",
+        "rva": "0x2676c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function6af250@Actor@@QEAAHXZ",
+        "rva": "0x6af250",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?IsFleeing@CombatController@@QEBA_NXZ",
+        "rva": "0x561300",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_clock324430c@@3MA",
+        "rva": "0x324430c",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_one1b5be28@@3MB",
+        "rva": "0x1b5be28",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function6a32c0@Actor@@QEAAMAEBUNiPoint3@@@Z",
+        "rva": "0x6a32c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_angle19216d4@@3MB",
+        "rva": "0x19216d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?fUnk20a41d8@@3V?$SettingT@VGameSettingCollection@@@@A",
+        "rva": "0x20a41d8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?fUnk20a41f0@@3V?$SettingT@VGameSettingCollection@@@@A",
+        "rva": "0x20a41f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?MapRangeClamped@CombatAIFormulas@@SAMMMMMM@Z",
+        "rva": "0x8f1b90",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetDistanceBetweenBounds@TESObjectREFR@@QEAAMPEAV1@@Z",
+        "rva": "0x8669a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?CalculateDistanceSquared@CombatUtilities@@SAMPEBVTESObjectREFR@@0@Z",
+        "rva": "0x86a730",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetReferencePositionInSpace@TESObjectREFR@@SAAEAUReferencePositionInSpace@@AEBV1@AEAU2@@Z",
+        "rva": "0x2f0b70",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?fUnk20a41c0@@3V?$SettingT@VGameSettingCollection@@@@A",
+        "rva": "0x20a41c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?fUnk20a4190@@3V?$SettingT@VGameSettingCollection@@@@A",
+        "rva": "0x20a4190",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?fUnk20a4178@@3V?$SettingT@VGameSettingCollection@@@@A",
+        "rva": "0x20a4178",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?LockForRead@BSReadWriteLock@@QEAAXXZ",
+        "rva": "0xce3250",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?HasExtraData_Unsafe@ExtraDataList@@QEBA_NI@Z",
+        "rva": "0x1573e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?UnlockForRead@BSReadWriteLock@@QEAAXXZ",
+        "rva": "0xce3510",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?fUnk20a41a8@@3V?$SettingT@VGameSettingCollection@@@@A",
+        "rva": "0x20a41a8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1CombatActorLock@@QEAA@XZ",
+        "rva": "0x55ec50",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$NiPointer@VActor@@@@QEAA@XZ",
+        "rva": "0x18eb20",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1BSReadLockGuard@@QEAA@XZ",
+        "rva": "0x17b590",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

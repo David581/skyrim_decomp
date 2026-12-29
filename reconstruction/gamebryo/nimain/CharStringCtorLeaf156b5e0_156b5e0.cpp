@@ -4,21 +4,16 @@
 // CI hash: 0x156b5e0 ??0CharStringCtorLeaf156b5e0@@QEAA@D@Z
 #include "CharStringCtorLeaf156b5e0_156b5e0.h"
 
+// Makes a text of one character in a new buffer that has one reference.
 CharStringCtorLeaf156b5e0::CharStringCtorLeaf156b5e0(char value)
 {
-    auto* storage = static_cast<std::size_t*>(AllocateCharStringStorage156b5e0(32));
-    storage[0] = 32;
-    storage[1] = 1;
-    storage[2] = 0;
-    char* text = reinterpret_cast<char*>(storage + 3);
+    BufferHeader* header = static_cast<BufferHeader*>(AllocateCharStringStorage156b5e0(kSmallestBuffer));
+    header->bufferSize = kSmallestBuffer;
+    header->refCount = 1;
+    header->length = 0;
+    char* const text = reinterpret_cast<char*>(header + 1);
     data = text;
     text[0] = value;
-    text[1] = '\0';
-    if (data) {
-        std::size_t length = static_cast<std::size_t>(-1);
-        do {
-            ++length;
-        } while (data[length] != '\0');
-        reinterpret_cast<std::size_t*>(data)[-1] = length;
-    }
+    text[1] = 0;
+    CalcLength();
 }

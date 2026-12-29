@@ -8,6 +8,7 @@
 #include "BGSPrimitiveSphere_212cf0.h"
 
 // Makes a sphere primitive of the given radius on the engine heap, under memory tag 0x1F.
+// Slot01 stores the value record before the radius is set.
 BGSPrimitiveSphere_212cf0* BGSPrimitiveSphere_212cf0::Create(float a_radius, const Value212cf0& a_value)
 {
     SphereMemTagScope          memTag(0x1Fu);

@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/cd49e1244aa3aa18712793358c7fac2871863eb50f99c6647b2f0ea5ceb80b5e.json",
+  "versions": [
+    {
+      "sha256": "cd49e1244aa3aa18712793358c7fac2871863eb50f99c6647b2f0ea5ceb80b5e",
+      "base": null,
+      "added": [
+        "__ImageBase",
+        "?GetDestructibleForm@TESBoundObject@@SAPEAVBGSDestructibleObjectForm@@PEAV1@@Z"
+      ]
+    }
+  ]
+}

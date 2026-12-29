@@ -8,6 +8,7 @@
 #include "Unk24a230_24a230.h"
 
 // Adds to the statistic of this name and returns its new value, or -1 when there is none or none are counted.
+// The search stops at the first matching name.
 std::int32_t Unk24a230::AddToStat(std::int32_t a_amount) const
 {
     std::int32_t result = -1;

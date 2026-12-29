@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/76b3103559fa8561ef127d982c34eae0ee712de339d46e32a74b4dec3755c74b.json",
+  "versions": [
+    {
+      "sha256": "76b3103559fa8561ef127d982c34eae0ee712de339d46e32a74b4dec3755c74b",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "??1?$HavokScrapArray@UHavokPtr2d1050@@@@QEAA@XZ",
+        "?RemoveReference@hkReferencedObject@@QEAAXXZ",
+        "?FreeStorage@@YAXAEAVBSScrapArrayAllocator@@@Z",
+        "??1BSTArrayBase@@QEAA@XZ"
+      ]
+    }
+  ]
+}

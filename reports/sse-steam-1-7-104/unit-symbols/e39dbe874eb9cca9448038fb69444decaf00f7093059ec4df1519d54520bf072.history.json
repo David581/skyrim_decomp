@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/e39dbe874eb9cca9448038fb69444decaf00f7093059ec4df1519d54520bf072.json",
+  "versions": [
+    {
+      "sha256": "e39dbe874eb9cca9448038fb69444decaf00f7093059ec4df1519d54520bf072",
+      "base": null,
+      "added": [
+        "__real@3f800000",
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?UpdateAurora@Sky@@QEAAXXZ",
+        "?HasValue@BSFixedString@@QEBAHXZ",
+        "?SetBaseColorAlphaRecurse@BSEffectShaderProperty@@SAXPEAVNiAVObject@@M@Z",
+        "?RequestModel@@YAXPEBDAEAUModelHandle@@AEBUArgsType@DBTraits@BSModelDB@@I@Z",
+        "?SetFlagRecurse@BSShaderProperty@@SAXPEAVNiAVObject@@W4EShaderPropertyFlag8@1@_N2@Z",
+        "?Callee20c650@@YAXPEAX@Z",
+        "??1?$NiPointer@VNiNode@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xc01de0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Bisected the quantization interval with vector truncation and compared three recipes."
+      ],
+      "still_differs": "Constant reuse and register allocation differ across the search.",
+      "suspected_cause": "The scale and threshold expression types remain uncertain.",
+      "best_similarity": 19.33,
+      "similarity_basis": "29 of 150 aligned bytes",
+      "model": "gpt-6.3-astra",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    },
+    {
+      "category": "other",
+      "tried": [
+        "several source forms in a local checker"
+      ],
+      "still_differs": "about a quarter of the instructions",
+      "suspected_cause": "unknown; the cause was not narrowed down",
+      "best_similarity": 77.0,
+      "similarity_basis": "share of equal instructions in a local variant checker",
+      "model": "claude-code",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

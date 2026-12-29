@@ -1,0 +1,258 @@
+{
+  "build": {
+    "added_flags": [
+      "/showIncludes"
+    ],
+    "claim": "Build facts are self-reported by each compile host (tools/verifier/unit_build.py build record). tools/check.py verifies only that they are present and consistent with the runs and the translation unit.",
+    "cleared_environment": [
+      "CL",
+      "EXTERNAL_INCLUDE",
+      "INCLUDE",
+      "LIB",
+      "LIBPATH",
+      "_CL_"
+    ],
+    "hosts": {
+      "mac-wine": {
+        "command_flags": [
+          "/nologo",
+          "/c",
+          "/O2",
+          "/MD",
+          "/GS-",
+          "/EHsc",
+          "/GR",
+          "/fp:precise",
+          "/Gy",
+          "/Ireconstruction",
+          "/showIncludes"
+        ],
+        "object_sha256": "c8ebbf05294ec33b161ee0990c23af6afd2a5ccaac8d177cc4c4357a44ce8f4f",
+        "opened_equals_closure": true,
+        "repository_files_opened": [
+          "reconstruction/bscore/BSFixedString.h",
+          "reconstruction/bscore/BSIntrusiveRefCounted.h",
+          "reconstruction/bscore/BSSpinLock.h",
+          "reconstruction/bscore/BSSpinLockGuard_199fa0.h",
+          "reconstruction/bscore/BSTArray_3c39c0.h",
+          "reconstruction/bscore/BSTSmartPointer_739a40.h",
+          "reconstruction/declarations/BSTEventSink.h",
+          "reconstruction/gamebryo/nianimation/BSAnimationGraphManager_bc0680.cpp",
+          "reconstruction/gamebryo/nianimation/BSAnimationGraphManager_bc0680.h"
+        ]
+      }
+    }
+  },
+  "ci_confirmation": {
+    "base_sha": "f67d0c70a10b95ffcf3d468bf2813257019a3da1",
+    "build_id": "sse-steam-1-7-104",
+    "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
+    "conclusion": "success",
+    "event": "pull_request",
+    "first_host": {
+      "host_id": "mac-wine",
+      "loader": "wine",
+      "machine": "maintainer-mac",
+      "os": "macos"
+    },
+    "head_sha": "526713fa266523c3d76c7f5c51df1262a1b46f6c",
+    "host_id": "github-windows-native",
+    "job": "hash",
+    "kind": "pr-check-hash",
+    "layout_sha256": "820bb0e56b277491acb0ccc470d2b1970d38ecc133b6678fd2a89f9e016151e8",
+    "loader": "native",
+    "machine": "github-hosted-windows",
+    "map_status": "pass",
+    "normalized_sha256": "0e6910b670c3b65a1c1b3e3cce10c81323dfc016fbed5879e4a41d7cd24511df",
+    "os": "windows",
+    "recipe_sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc",
+    "result": "hash-match",
+    "run_attempt": 1,
+    "run_id": 52597623329,
+    "rva": "0xbc0680",
+    "schema": 2,
+    "source_sha256": "57d6553469bd2103ef3d6af3e4e36cfdc455ce58eb4a6557dd1e0f845d1fffea",
+    "status": "pass",
+    "symbols": [
+      "?Update@BSAnimationGraphManager@@QEAAXAEBUBSAnimationUpdateData@@@Z"
+    ],
+    "target": {
+      "extraction": "linked-reference-inference",
+      "layout_sha256": "820bb0e56b277491acb0ccc470d2b1970d38ecc133b6678fd2a89f9e016151e8",
+      "normalized_sha256": "0e6910b670c3b65a1c1b3e3cce10c81323dfc016fbed5879e4a41d7cd24511df",
+      "rva": 12322432,
+      "size": 947
+    },
+    "toolset": "MATCH",
+    "unit": "reconstruction/gamebryo/nianimation/BSAnimationGraphManager_bc0680.cpp",
+    "workflow": ".github/workflows/pr-check.yml"
+  },
+  "drafter_model": "claude-sonnet-5-6 and claude-opus-5-6",
+  "function_id": "sse-steam-1-7-104-0xbc0680",
+  "match_record_schema": 2,
+  "notes": [
+    "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
+  ],
+  "recipe": {
+    "path": "reconstruction/recipes/msvc-19.16.27054-o2-root-includes.json",
+    "sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc"
+  },
+  "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
+  "runs": [
+    {
+      "compared_on": "mac-wine",
+      "compiled_on": "mac-wine",
+      "report": {
+        "acceptance": "not-evaluated",
+        "candidate": {
+          "code_section_sha256": "3dae709c1ef7813953657ba58759e74a573ef4db8af7bf78842af3382345cc45",
+          "code_sections": 8,
+          "object_sha256": "c8ebbf05294ec33b161ee0990c23af6afd2a5ccaac8d177cc4c4357a44ce8f4f"
+        },
+        "comparator": {
+          "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
+          "version": "0.6.1-runtime"
+        },
+        "contract_version": 2,
+        "coverage": {
+          "aliases_declared": [],
+          "code_bytes_by_reference": 84,
+          "code_bytes_exact": 863,
+          "code_bytes_total": 947,
+          "eh": {
+            "bytes": 200,
+            "handlers": {
+              "__CxxFrameHandler3": 1
+            },
+            "int_fields": 22,
+            "ref_fields": 22,
+            "structures": {
+              "funcinfo": 1,
+              "ip_to_state": 8,
+              "unwind_map_entry": 8
+            },
+            "type_names_compared": 0
+          },
+          "funclet_bytes_by_reference": 28,
+          "funclet_bytes_exact": 60,
+          "funclet_bytes_total": 88,
+          "funclet_end_evidence": {
+            "compared-code": 6,
+            "funclet-entry": 1
+          },
+          "funclet_ranges": [
+            [
+              23979428,
+              12
+            ],
+            [
+              23979440,
+              16
+            ],
+            [
+              23979456,
+              12
+            ],
+            [
+              23979468,
+              12
+            ],
+            [
+              23979480,
+              12
+            ],
+            [
+              23979492,
+              12
+            ],
+            [
+              23979504,
+              12
+            ]
+          ],
+          "funclet_sections": 7,
+          "relocations_by_type": {
+            "REL32": 28
+          },
+          "runtime_actions": [
+            {
+              "iat_rva": 24939104,
+              "import": "__std_terminate",
+              "module": "vcruntime140.dll",
+              "rva": 22714318,
+              "size": 6,
+              "symbol": "__std_terminate"
+            }
+          ],
+          "self_rva_fields": 0,
+          "unwind": "covered",
+          "unwind_bytes_exact": 24,
+          "unwind_chained_entries": 0,
+          "unwind_entries": 1
+        },
+        "detail": "all contract v2 checks passed",
+        "function": {
+          "build_id": "sse-steam-1-7-104",
+          "rva": 12322432,
+          "size": 947,
+          "symbol": "?Update@BSAnimationGraphManager@@QEAAXAEBUBSAnimationUpdateData@@@Z"
+        },
+        "reason": "all-checks-passed",
+        "recipe": {
+          "compiler_binary_sha256": "5d118b3d66dd574616ea5be3b74d20793a4f37a0fa067cf09c52388a8c492e7e",
+          "compiler_version": "19.16.27054 for x64 (toolset dir 14.16.27023, VS 2017 15.9.85 manifest)",
+          "flags": [
+            "/nologo",
+            "/c",
+            "/O2",
+            "/MD",
+            "/GS-",
+            "/EHsc",
+            "/GR",
+            "/fp:precise",
+            "/Gy",
+            "/Ireconstruction"
+          ],
+          "recipe_sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc"
+        },
+        "report_schema": 1,
+        "result": "pass",
+        "source": {
+          "path": "reconstruction/gamebryo/nianimation/BSAnimationGraphManager_bc0680.cpp",
+          "source_revision": "57d6553469bd2103ef3d6af3e4e36cfdc455ce58eb4a6557dd1e0f845d1fffea"
+        },
+        "symbol_map_sha256": "e570eceb4392181e132d5b33d1dfcabe95a092f27ec93a95a37c5f5520726fb2",
+        "target": {
+          "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
+          "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
+        },
+        "task_id": "sse-steam-1-7-104-0xbc0680"
+      }
+    }
+  ],
+  "source": {
+    "compiled": "reconstruction/gamebryo/nianimation/BSAnimationGraphManager_bc0680.cpp",
+    "digest": "57d6553469bd2103ef3d6af3e4e36cfdc455ce58eb4a6557dd1e0f845d1fffea",
+    "digest_method": "tu-sha256-v2",
+    "translation_unit": [
+      "reconstruction/bscore/BSFixedString.h",
+      "reconstruction/bscore/BSIntrusiveRefCounted.h",
+      "reconstruction/bscore/BSSpinLock.h",
+      "reconstruction/bscore/BSSpinLockGuard_199fa0.h",
+      "reconstruction/bscore/BSTArray_3c39c0.h",
+      "reconstruction/bscore/BSTSmartPointer_739a40.h",
+      "reconstruction/declarations/BSTEventSink.h",
+      "reconstruction/gamebryo/nianimation/BSAnimationGraphManager_bc0680.cpp",
+      "reconstruction/gamebryo/nianimation/BSAnimationGraphManager_bc0680.h"
+    ]
+  },
+  "submitter": "fullclogdestroyer",
+  "symbol_map": {
+    "path": "reports/sse-steam-1-7-104/unit-symbols/e570eceb4392181e132d5b33d1dfcabe95a092f27ec93a95a37c5f5520726fb2.json",
+    "sha256": "e570eceb4392181e132d5b33d1dfcabe95a092f27ec93a95a37c5f5520726fb2"
+  },
+  "toolchain_pin": {
+    "path": "tools/verifier/pinned.sha256",
+    "sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf"
+  }
+}

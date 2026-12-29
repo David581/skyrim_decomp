@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "??1BSRagdollContactListenerModifierInterface@@UEAA@XZ": {
+      "rva": 8243568,
+      "size": 26
+    },
+    "??_7BSRagdollContactListenerModifierInterface@@6B@": {
+      "rva": 26459928,
+      "size": null
+    },
+    "?instance@?$BSTSingletonSDM@VBSRagdollContactListenerModifierInterface@@@@2PEAVBSRagdollContactListenerModifierInterface@@EA": {
+      "rva": 35259864,
+      "size": null
+    },
+    "??1BSIRagdollContactListenerModifierSingleton@@MEAA@XZ": {
+      "rva": 12262576,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "??1BSRagdollContactListenerModifierInterface@@UEAA@XZ",
+        "rva": "0x7dc970",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7BSRagdollContactListenerModifierInterface@@6B@",
+        "rva": "0x193bf18",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?instance@?$BSTSingletonSDM@VBSRagdollContactListenerModifierInterface@@@@2PEAVBSRagdollContactListenerModifierInterface@@EA",
+        "rva": "0x21a05d8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1BSIRagdollContactListenerModifierSingleton@@MEAA@XZ",
+        "rva": "0xbb1cb0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

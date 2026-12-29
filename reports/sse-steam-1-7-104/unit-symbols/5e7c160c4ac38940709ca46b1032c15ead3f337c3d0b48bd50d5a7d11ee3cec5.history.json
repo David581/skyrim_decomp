@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/5e7c160c4ac38940709ca46b1032c15ead3f337c3d0b48bd50d5a7d11ee3cec5.json",
+  "versions": [
+    {
+      "sha256": "5e7c160c4ac38940709ca46b1032c15ead3f337c3d0b48bd50d5a7d11ee3cec5",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Call@BSScript__Internal__NativeFunctionStub@@QEAA_KPEAPEAUCallStack_14acd70@@PEAUErrorLogger_14acd70@@@Z",
+        "_Init_thread_epoch",
+        "?g_stubFormat_14acd70@@3QBDB",
+        "FormatText_14acd70",
+        "?PostError_14acd70@ErrorLogger_14acd70@@QEAAXPEBDI@Z",
+        "?$TSS0@?1??Call@BSScript__Internal__NativeFunctionStub@@QEAA_KPEAPEAUCallStack_14acd70@@PEAUErrorLogger_14acd70@@@Z@4HA",
+        "?s_emptyReturn@?1??Call@BSScript__Internal__NativeFunctionStub@@QEAA_KPEAPEAUCallStack_14acd70@@PEAUErrorLogger_14acd70@@@Z@4UVariable_14acd70@@A",
+        "??4Variable_14acd70@@QEAAAEAU0@AEBU0@@Z",
+        "_Init_thread_header",
+        "??__Fs_emptyReturn@?1??Call@BSScript__Internal__NativeFunctionStub@@QEAA_KPEAPEAUCallStack_14acd70@@PEAUErrorLogger_14acd70@@@Z@YAXXZ",
+        "atexit",
+        "_Init_thread_footer",
+        "??1AllocTagGuard_14acd70@@QEAA@XZ",
+        "?g_tlsMemTag_14acd70@@3IA"
+      ]
+    }
+  ]
+}

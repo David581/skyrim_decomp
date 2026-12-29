@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // The counted pointer and the arrays with their constructors and growth step. bscore/BSTArray.h and bscore/BSTSmartPointer.h
 // leave those out and have many users, so a file includes either them or this one.
-// Adapted bodies: BSIntrusiveRefCounted::IncRef and DecRef, with the atomic_ref they use (SKSE/Impl/PCH.h there), the BSTSmartPointer constructors, get, operator-> and operator bool, and BSTArrayBase::size and empty, BSTArray::capacity, data, begin, end, operator[] and back and BSTSmallArray::front follow CharmedBaryon/CommonLibSSE-NG@b93280e include/RE/B/BSIntrusiveRefCounted.h, BSTSmartPointer.h and BSTArray.h (MIT); the BSTSmartPointer destructor has the body of the one in bscore/BSTSmartPointer.h; clear has the body of BSTArray::clear in bscore/BSTArray_78be20.h, which is solved there at 0x78be20, and the BSScrapArray destructor calls it; ForEach follows OwnedPointerArray_2f7390::ForEach in bscore/OwnedPointerArray_2f7390.h; BSTSmartPointer::operator= follows NiPointer::operator= in bscore/BSPointerHandleManagerInterface.h; Add follows bscore/BSTArray_3aa130.h, which adapted it from fo4-private@1b765c70 src/BSCore/BSTArray.h:332 (author-permission), here with constructor arguments taken by reference; BSScrapArray's sized constructor follows skyrim_shared/actors/Character_3b9a20.h; ReserveMore follows gamebryo/nimain/BSFurnitureMarkerArray29bc20_29bc20.cpp, and Reserve makes the same call without the test
+// Adapted bodies: BSIntrusiveRefCounted::IncRef and DecRef, with the atomic_ref they use (SKSE/Impl/PCH.h there), the BSTSmartPointer constructors, get, operator-> and operator bool, and BSTArrayBase::size and empty, BSTArray::capacity, data, begin, end, operator[] and back and BSTSmallArray::front follow CharmedBaryon/CommonLibSSE-NG@b93280e include/RE/B/BSIntrusiveRefCounted.h, BSTSmartPointer.h and BSTArray.h (MIT); the BSTSmartPointer destructor has the body of the one in bscore/BSTSmartPointer.h; clear has the body of BSTArray::clear in bscore/BSTArray_78be20.h, which is solved there at 0x78be20, and the BSScrapArray destructor calls it; ForEach follows OwnedPointerArray_2f7390::ForEach in bscore/OwnedPointerArray_2f7390.h; BSTSmartPointer::operator= follows NiPointer::operator= in bscore/BSPointerHandleManagerInterface.h; Add follows bscore/BSTArray_3aa130.h, which adapted it from fo4-private@1b765c70 src/BSCore/BSTArray.h:332 (author-permission), here with constructor arguments taken by reference; Insert follows skyrim/ai/combat/CombatInventory_824bb0.h; BSScrapArray's sized constructor follows skyrim_shared/actors/Character_3b9a20.h; ReserveMore follows gamebryo/nimain/BSFurnitureMarkerArray29bc20_29bc20.cpp, and Reserve makes the same call without the test
 // Sibling source: fo4-private@1b765c70 src/BSCore/BSTArray.h:332 (BSTArray::Add, by way of the solved unit bscore/BSTArray_3aa130.h; the file itself was not used)
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_14124b860.cpp:63 resembles BSTSmartPointer::BSTSmartPointer (not opened while drafting; nothing was adapted from it; CC0-1.0)
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140d80000_9_o2.cpp:154 resembles BSTSmartPointer::~BSTSmartPointer (not opened while drafting; nothing was adapted from it; CC0-1.0)
@@ -24,6 +24,7 @@
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140030000_d_f4.cpp:248 resembles BSScrapArray::data (found by the origin check; not opened for this file; CC0-1.0)
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_14019a8e0.cpp:44 resembles BSScrapArray::operator[] (found by the origin check; not opened for this file; CC0-1.0)
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_1424ce600.cpp:33 resembles BSScrapArray::Add (found by the origin check; not opened for this file; CC0-1.0)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140b20000_c_f4_mbstarrayheap-bstarray.cpp:206 (BSTArray::Insert; by way of skyrim/ai/combat/CombatInventory_824bb0.h; CC0-1.0)
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_1424e0000_c_f4.cpp:125 resembles BSTSmallArray::operator[] (found by the origin check; not opened for this file; CC0-1.0)
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_140956f10.cpp:65 resembles BSTSmallArray::back (not opened while drafting; nothing was adapted from it; CC0-1.0)
 // BSIntrusiveRefCounted, _refCount, IncRef, DecRef, BSTSmartPointer, _ptr, get, operator->, operator[], a_rhs, a_pos: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
@@ -38,6 +39,8 @@
 // BSTArrayAllocatorFunctor: EXE_RTTI
 // BSTArrayBase::InitialReserve, BSScrapArrayAllocator::Deallocate: CRASHLOGGER_PDB(59818@2026.10.24)
 // Add, AddUninitialized: SIBLING(fo4-private@1b765c70, author-permission); by way of bscore/BSTArray_3aa130.h. The solved unit bscore/BSTArrayAppendBase.h has 0xce0a20 under the guessed name AppendIndex, with a functor that is not const
+// BSTArrayBase::InsertUninitialized, Insert: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); as in the merged skyrim/ai/combat/CombatInventory_824bb0.h
+// a_data, inserted: GUESS(low)
 // BSTArrayHeapAllocator::Free: GUESS(low); as in bscore/BSTArray.h. The merged unit skyrim_shared/forms/BGSTypedKeywordValueArray_ce0ed0.h defines the function as Clear of a keyword array
 // BSTSmartPointer::operator=, Functionce0c10, ForEach, Visitor, a_visitor, a_deallocate, Reserve, ReserveMore, Resize, GetData, kNoRoom, storage, a_storage, _target, a_target, functor, a_functor, a_capacity, a_wanted, a_room, a_items, a_item: GUESS(low)
 #pragma once
@@ -218,6 +221,8 @@ public:
 
     bool InitialReserve(IAllocatorFunctor& a_functor, std::uint32_t a_room, std::uint32_t a_elemSize);  // callee at 0xce09f0
     std::uint32_t AddUninitialized(const IAllocatorFunctor& a_functor, std::uint32_t a_capacity, std::uint32_t a_elemSize);  // callee at 0xce0a20
+    // Opens a gap for one element in front of a_pos and grows the storage when it is full; false when there is no memory.
+    bool InsertUninitialized(const IAllocatorFunctor& a_functor, void* a_data, std::uint32_t a_capacity, std::uint32_t a_pos, std::uint32_t a_elemSize);  // callee at 0xce0ab0
     // Gives the array room for a number of elements, never less than it holds; false when there is no memory. The
     // solved unit unmapped/support/FreeFunction_ce0c10.h calls it Reserve_ce0c10.
     bool Functionce0c10(IAllocatorFunctor& a_functor, std::uint32_t a_capacity, std::uint32_t a_wanted, std::uint32_t a_elemSize);  // callee at 0xce0c10
@@ -363,6 +368,16 @@ public:
             new (data() + index) T(a_item);
         }
         return index;
+    }
+
+    // Puts a copy of an element in front of the one at a_pos; false when there is no memory.
+    bool Insert(std::uint32_t a_pos, const T& a_item)
+    {
+        const bool inserted = InsertUninitialized(BSTArrayAllocatorFunctor<BSScrapArrayAllocator>(this), _data, _capacity, a_pos, sizeof(T));
+        if (inserted) {
+            new (data() + a_pos) T(a_item);
+        }
+        return inserted;
     }
 
     // Destroys the elements in order and empties the array; the storage goes back only when asked for.

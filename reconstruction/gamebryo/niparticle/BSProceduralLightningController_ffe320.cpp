@@ -4,6 +4,8 @@
 // Recipe: reconstruction/recipes/msvc-19.16.27054-o2-root-includes.json
 // 0xffe320 BSProceduralLightningController_ffe320::dtor_deleting
 // CI hash: 0xffe320 ??_GBSProceduralLightningController_ffe320@@UEAAPEAXI@Z
+// 0xffcd80 BSProceduralLightningController_ffe320::~BSProceduralLightningController_ffe320
+// CI hash: 0xffcd80 ??1BSProceduralLightningController_ffe320@@UEAA@XZ
 // Adapted bodies: none.
 #include "BSProceduralLightningController_ffe320.h"
 

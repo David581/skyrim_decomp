@@ -24,6 +24,23 @@
         "kind": "draft",
         "ref": "drafts/sse-steam-1-7-104/92cda0.cpp"
       }
+    },
+    {
+      "category": "control-flow",
+      "tried": [
+        "Test zero pressure first, then negate ordered comparisons for the gamepad hold threshold and release duration."
+      ],
+      "still_differs": "Separate press and release predicates still shared the hold duration across the two device tests. The gamepad path also produced a separate boolean result before deciding whether to use the slot.",
+      "suspected_cause": "The helper boundary did not separate the two duration reads. Check the gamepad predicate independently of the release path.",
+      "best_similarity": 66.18,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6.3-astra",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "note",
+        "ref": "docs/cookbook-notes/92cda0-favorite-hold-check.md"
+      }
     }
   ]
 }

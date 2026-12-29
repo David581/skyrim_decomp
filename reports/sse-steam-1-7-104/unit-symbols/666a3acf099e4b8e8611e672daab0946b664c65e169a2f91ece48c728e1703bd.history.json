@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/666a3acf099e4b8e8611e672daab0946b664c65e169a2f91ece48c728e1703bd.json",
+  "versions": [
+    {
+      "sha256": "666a3acf099e4b8e8611e672daab0946b664c65e169a2f91ece48c728e1703bd",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "??0TESShout@@QEAA@XZ",
+        "??0TESForm@@QEAA@XZ",
+        "??_7TESFullName@@6B@",
+        "??0BSFixedString@@QEAA@XZ",
+        "??0BGSMenuDisplayObject@@QEAA@XZ",
+        "??0BGSEquipType@@QEAA@XZ",
+        "??0TESDescription@@QEAA@XZ",
+        "??_7TESShout@@6BTESForm@@@",
+        "??_7TESShout@@6BTESFullName@@@",
+        "??_7TESShout@@6BBGSMenuDisplayObject@@@",
+        "??_7TESShout@@6BBGSEquipType@@@",
+        "??_7TESShout@@6BTESDescription@@@",
+        "??1TESForm@@UEAA@XZ",
+        "??1TESFullName@@UEAA@XZ",
+        "??1BGSMenuDisplayObject@@UEAA@XZ",
+        "??1BGSEquipType@@UEAA@XZ",
+        "??1BaseFormComponent@@UEAA@XZ"
+      ]
+    }
+  ]
+}

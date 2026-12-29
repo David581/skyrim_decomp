@@ -38,6 +38,7 @@
 // BSTArray::Add, BSTArrayBase::AddUninitialized: SIBLING(fo4-private@1b765c70, author-permission)
 // BSTArray::Resize, BSTArray::Clear: GUESS(low); as in the merged bscore/BSTArray_4f3df0.h and bscore/BSTArray.h
 // BSTArray::IndexOf, start, aPos, a_p, a_other, BSTArrayBase::Reserve, BSTArray::ReserveAdditional, BSTArray::RemoveAll, BSTArray::DestroyItems, BSTArrayHeapAllocator::Grow, BSTArrayHeapAllocator::Free, BSTSmallArrayHeapAllocator::Free, pAllocator, kNotFound, N, InlineBytes, Arg0, Arg1, Arg2, F, parameters and locals not named above, unk04, unk0C, unk14: GUESS(low)
+// AddFrom, a_object: GUESS(low)
 #pragma once
 
 #include <cstddef>
@@ -268,6 +269,10 @@ public:
     template <class Arg0, class Arg1, class Arg2>
     std::uint32_t Add(Arg0 a_first, Arg1 a_second, Arg2 a_third);  // callee at 0x18d300
 
+    // Appends an element built from a pointer.
+    template <class Arg>
+    std::uint32_t AddFrom(Arg* a_object);  // callee at 0x201ba0
+
     // Exchanges the contents of two arrays.
     void Swap(BSTArray& other)
     {
@@ -315,6 +320,7 @@ public:
         const std::uint32_t index = IndexOf(aPos);
         const std::uint32_t tail = _size - index - a_count;
         const std::uint32_t moved = tail < a_count ? tail : a_count;
+        DestroyItems(data() + index, a_count);
         MoveItems(this->_data, index, _size - moved, moved, sizeof(T));
         _size -= a_count;
         return QItemPtr(index);

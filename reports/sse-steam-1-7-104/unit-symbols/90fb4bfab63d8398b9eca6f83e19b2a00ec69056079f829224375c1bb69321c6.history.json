@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/90fb4bfab63d8398b9eca6f83e19b2a00ec69056079f829224375c1bb69321c6.json",
+  "versions": [
+    {
+      "sha256": "90fb4bfab63d8398b9eca6f83e19b2a00ec69056079f829224375c1bb69321c6",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "??1ActiveEffect@@UEAA@XZ",
+        "??_7ActiveEffect@@6B@",
+        "?StopHitEffects@ActiveEffect@@QEAAXXZ",
+        "?IsPlaying@BSSoundHandle_5bccd0@@QEAA_NXZ",
+        "?Stop@BSSoundHandle_5bccd0@@QEAAXXZ",
+        "?Release@BSSoundHandle_5bccd0@@QEAAXXZ",
+        "?IsTemporaryFormID@MagicItem_5bccd0@@QEBA_NXZ",
+        "?g_saveLoadGame3223e18@@3PEAVSaveLoadView_5bccd0@@EA",
+        "?g_createdObjectManager219e588@@3PEAXEA",
+        "?Function63f650@@YAXPEAXPEAVMagicItem_5bccd0@@@Z",
+        "??1ActiveEffectReferenceEffectController_5bccd0@@UEAA@XZ"
+      ]
+    }
+  ]
+}

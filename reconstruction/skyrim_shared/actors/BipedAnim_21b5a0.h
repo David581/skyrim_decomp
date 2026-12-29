@@ -9,6 +9,8 @@
 // kHandToHandMelee: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); RE/B/BipedObjects.h
 // a_useShieldSlot, a_object, kNoSlot, reference, slot, scene, self, player, unk04, unk2774: GUESS(low)
 // TESObjectREFR, PlayerCharacter, ReferencePtr: from skyrim_shared/refs/TESObjectREFR_69ff80.h; ShadowSceneNode: from bsshader/ShadowSceneNode_7f8e30.h; BSTSmartPointer, BSIntrusiveRefCounted: from bscore/BSTSmartPointer_8f9eb0.h; labelled there
+// BIPOBJECT::Reset, BIPOBJECT::operator=, BipedAnim::Function218730, a_rhs, a_race, a_armor, a_arg4: GUESS(low); Reset as in the merged BIPOBJECT_2178d0.cpp
+// TESObjectARMO: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); only named
 #pragma once
 
 #include <cstddef>
@@ -20,10 +22,15 @@
 
 class BGSTextureSet;
 class TESObjectARMA;
+class TESObjectARMO;
 class WeaponAnimationGraphManagerHolder;
 
+// What an actor wears in one place of its body.
 struct BIPOBJECT
 {
+    BIPOBJECT& operator=(const BIPOBJECT& a_rhs);  // callee at 0x217a50
+    void       Reset();                            // callee at 0x2178d0
+
     TESForm*                           item;           // 00
     TESObjectARMA*                     addon;          // 08
     TESModel*                          part;           // 10
@@ -50,6 +57,7 @@ class BipedAnim : public BSIntrusiveRefCounted
 public:
     void RemoveBipedTorch(bool a_useShieldSlot);                       // compared: 0x21b5a0
     void RefreshPart(BIPOBJECT& a_object, bool rebuild, void* owner);  // callee at 0x218000
+    void Function218730(const TESRace* a_race, TESObjectARMO* a_armor, std::uint32_t a_arg4);  // compared: 0x218730
 
     std::uint32_t   unk04;                             // 0004
     NiNode*         root;                              // 0008

@@ -27,6 +27,23 @@
         "kind": "draft",
         "ref": "drafts/sse-steam-1-7-104/d62f20.cpp"
       }
+    },
+    {
+      "category": "control-flow",
+      "tried": [
+        "Hold the scripted character base, convert the held pointer to the script interface, and obtain the stack position from the sprite's typed value stack."
+      ],
+      "still_differs": "The interface conversion retained its null case, but the final release lost its guard. The two checks need separate attention even though the same sprite supplies the environment and the counted reference.",
+      "suspected_cause": "The environment access may let the compiler infer that the held character is present. A nullable interface conversion alone did not preserve the release guard.",
+      "best_similarity": 35.21,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6.3-astra",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "note",
+        "ref": "docs/cookbook-notes/d62f20-sprite-environment-lifetime.md"
+      }
     }
   ]
 }

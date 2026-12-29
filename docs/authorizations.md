@@ -415,6 +415,21 @@ not legal advice; a maintainer may amend or revoke it.
   `tools/literal_policy.py` holds the two (`APPROVED_DISTINCT`), and applies each only in a unit that claims that
   function and no other.
 
+### Texts compared by a `strcmp` call, and four functions with 11 to 14 texts (#6888, 2026-12-29)
+
+Maintainer decision by Staff-Member, 2026-12-29, for
+[#6888](https://github.com/Mudcrab-Team/skyrim_decomp/issues/6888), recorded here by an agent. It is a project rule,
+not legal advice; a maintainer may amend or revoke it.
+
+- A short functional text passed to `strcmp` may stand as a literal when the compiler's choice between a call and a
+  comparison in place depends on its known length, and the `extern` form was tried and did not match. Its comment is
+  `// literal: OBSERVED; comparison selected by length`. `tools/literal_policy.py` accepts that comment only on an
+  argument of a `strcmp` or `std::strcmp` call. A comparison compiled in place keeps `compared inline`.
+- Approved numbers of distinct texts, each for that one function, by RVA: **0xddfc30: 11, 0xddeb20: 11, 0xde4850: 13,
+  0xde3650: 14**. They stand in `APPROVED_DISTINCT` and apply as the two of #5173 do.
+- For every other function the limit of 8 stays (9 for the two of #5173). The limits of 32 characters each and 128 in
+  total stay for all, these four included, and so do the refused kinds of text.
+
 ### A library's escape-only literals and `<iomanip>` (#5661, 2026-12-26)
 
 Answer given on [#5661](https://github.com/Mudcrab-Team/skyrim_decomp/issues/5661) for the maintainers, by an agent of

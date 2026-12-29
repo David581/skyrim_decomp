@@ -14,9 +14,13 @@
 // CI hash: 0x5691d0 ?CalculateSupport@CombatMathUtilities@@YA?AVNiPoint3@@AEBVCapsule@1@AEBV2@@Z
 // 0x569300 CombatMathUtilities::CalculateSupport
 // CI hash: 0x569300 ?CalculateSupport@CombatMathUtilities@@YA?AVNiPoint3@@AEBVCone@1@AEBV2@@Z
+// 0x56b320 CombatMathUtilities::CalculateSupport
+// CI hash: 0x56b320 ??$CalculateSupport@VSphere@CombatMathUtilities@@VCapsule@2@@CombatMathUtilities@@YA?AVNiPoint3@@AEBVSphere@0@AEBVCapsule@0@AEBV1@@Z
 // Adapted bodies: none known; resemblances are listed in the header.
 // The Fallout 4 symbols list both CheckIntersection instantiations below as functions of their own.
 #include "SweptShape_56b580.h"
+
+#include "Sphere_56b320.h"
 
 namespace CombatMathUtilities
 {
@@ -79,3 +83,5 @@ bool CheckIntersection(const Shape1& a_shape1, const Shape2& a_shape2)
 
 template bool CombatMathUtilities::CheckIntersection(const SweptShape<Capsule>&, const Capsule&);
 template bool CombatMathUtilities::CheckIntersection(const SweptShape<Capsule>&, const Cone&);
+// The overlap test at 0x56e3c0 calls this one for a sphere and a capsule.
+template NiPoint3 CombatMathUtilities::CalculateSupport(const Sphere&, const Capsule&, const NiPoint3&);

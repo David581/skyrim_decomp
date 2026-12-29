@@ -113,7 +113,7 @@ class ActorMagicCaster :
     public BSTEventSink<BSAnimationGraphEvent>  // 60
 {
 public:
-    ~ActorMagicCaster() override;
+    ~ActorMagicCaster() override;  // compared: 0x5bf230, and 0x5c28e0 (scalar deleting destructor)
 
     void Function5c0a40(bool a_arg);  // callee at 0x5c0a40
 

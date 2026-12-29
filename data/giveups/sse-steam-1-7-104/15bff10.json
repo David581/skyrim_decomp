@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x15bff10",
+  "records": [
+    {
+      "category": "inline-set",
+      "tried": [
+        "a standard map with external, static, class and unnamed namespace forms"
+      ],
+      "still_differs": "one more instruction that passes the object",
+      "suspected_cause": "the original builds the tree erase without its unused object argument, as whole program optimization does",
+      "best_similarity": 99.0,
+      "similarity_basis": "matching instruction lines, local scratch check",
+      "model": "claude-code",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

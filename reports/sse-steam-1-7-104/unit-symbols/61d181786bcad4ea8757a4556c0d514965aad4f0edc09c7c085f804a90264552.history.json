@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/61d181786bcad4ea8757a4556c0d514965aad4f0edc09c7c085f804a90264552.json",
+  "versions": [
+    {
+      "sha256": "61d181786bcad4ea8757a4556c0d514965aad4f0edc09c7c085f804a90264552",
+      "base": null,
+      "added": [
+        "??0NiTriShapeData@@QEAA@GU?$TPtrAllocation@VNiPoint3@@@NiGeometryData@@U?$TPtrAllocation@UNiColorA@@@2@U?$TPtrAllocation@VNiPoint2@@@2@IPEAG@Z",
+        "??0NiTriShapeData@@QEAA@GU?$TPtrAllocation@VNiPoint3@@@NiGeometryData@@U?$TPtrAllocation@VNiPoint2@@@2@IPEAG@Z",
+        "??0NiTriShapeData@@QEAA@GU?$TPtrAllocation@VNiPoint3@@@NiGeometryData@@0U?$TPtrAllocation@UNiColorA@@@2@IIPEAG@Z",
+        "??0NiTriShapeData@@QEAA@GU?$TPtrAllocation@VNiPoint3@@@NiGeometryData@@U?$TPtrAllocation@UNiColorA@@@2@IPEAG@Z",
+        "??0NiTriBasedGeomData@@QEAA@GU?$TPtrAllocation@VNiPoint3@@@NiGeometryData@@0U?$TPtrAllocation@UNiColorA@@@2@U?$TPtrAllocation@VNiPoint2@@@2@GIG@Z",
+        "??_7NiTriShapeData@@6B@"
+      ]
+    }
+  ]
+}

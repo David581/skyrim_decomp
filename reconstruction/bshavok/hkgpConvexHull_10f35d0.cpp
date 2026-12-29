@@ -5,7 +5,9 @@
 // Recipe reason: Havok is built with the older compiler and without exceptions; the image has no cleanup data for the stream object.
 // 0x10f35d0 hkgpConvexHull::Function10f35d0
 // 0x10f4350 hkgpConvexHull::Function10f4350
-// Adapted bodies: the error report in each function follows hkgpConvexHull::Function10f34f0, from reconstruction/bshavok/hkgpConvexHull_10f34f0.cpp of open pull request 4148 (commit 45c50e6b17, same contributor, MIT); the vector assignment in the header follows hkVector4_b8b0d0 of bshavok/Ownerb8b0d0_b8b3d0.h of open pull request 4172 (commit 718529bc42, same contributor, MIT).
+// 0x10f51a0 hkgpConvexHull::Function10f51a0
+// CI hash: 0x10f51a0 ?Function10f51a0@hkgpConvexHull@@QEBAXAEAU?$hkArray@UVector10f35d0@@@@@Z
+// Adapted bodies: the error report in 0x10f35d0 and 0x10f4350 follows hkgpConvexHull::Function10f34f0, from reconstruction/bshavok/hkgpConvexHull_10f34f0.cpp of open pull request 4148 (commit 45c50e6b17, same contributor, MIT); the vector assignment in the header follows hkVector4_b8b0d0 of bshavok/Ownerb8b0d0_b8b3d0.h of open pull request 4172 (commit 718529bc42, same contributor, MIT).
 // kMessageError, kUnset1C6Id, kUnset1C6Line, kUnset1C4Id, kUnset1C4Line, kBufferSize, buffer, stream, checked: GUESS(low)
 #include "hkgpConvexHull_10f35d0.h"
 
@@ -48,4 +50,14 @@ void hkgpConvexHull::Function10f4350(Matrix10f35d0& a_matrix, Vector10f35d0& a_v
     }
     a_matrix = impl->unk130;
     a_vector = impl->unk170;
+}
+
+// Adds a copy of every vector of the hull to the end of an array.
+void hkgpConvexHull::Function10f51a0(hkArray<Vector10f35d0>& a_vectors) const
+{
+    Vector10f35d0*     target = ExpandBy10f51a0(a_vectors, Function10f34f0());
+    const std::int32_t count = Function10f34f0();
+    for (std::int32_t i = 0; i < count; ++i) {
+        *target++ = Function10f35d0(i);
+    }
 }

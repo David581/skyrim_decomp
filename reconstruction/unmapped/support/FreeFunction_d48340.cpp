@@ -2,6 +2,7 @@
 // Source exposure: binary-analysis (the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing.
 // 0xd48340 Functiond48340
+// CI hash: 0xd48340 ?Functiond48340@@YAGPEBUObjd48340@@@Z
 // Adapted bodies: none.
 #include "FreeFunction_d48340.h"
 
@@ -18,6 +19,7 @@ namespace
 }
 
 // Reads a big-endian 16-bit value from offset 0x09 (when header08 >= 0) or 0x11 (when header08 < 0).
+// Returns the selected big-endian value.
 std::uint16_t Functiond48340(const Objd48340* a_obj)
 {
     // NOTE: original function does not check a_obj for null.

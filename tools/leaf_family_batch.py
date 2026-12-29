@@ -8,6 +8,7 @@ from pathlib import Path
 import tempfile
 
 import contrib
+import duplicate_rva
 import pdb_types
 from pecoff import PeImage, Reject, SCN_MEM_EXECUTE
 import progress_io
@@ -129,6 +130,14 @@ def drop_held(members, held):
     return kept
 
 
+def drop_marked(members, marked):
+    """`members` without RVAs already marked in reconstruction units; prints how many were left out."""
+    kept = [m for m in members if m.rva not in marked]
+    if len(kept) < len(members):
+        print(f'left out {len(members) - len(kept)} members already marked in reconstruction units', flush=True)
+    return kept
+
+
 def run(description, discover, emit, *, split=None):
     parser = argparse.ArgumentParser(description=description, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument('--exe', required=True, type=Path)
@@ -159,6 +168,7 @@ def run(description, discover, emit, *, split=None):
         wanted = {int(word, 16) for word in args.only.read_text().split()}
         members = [m for m in members if m.rva in wanted]
     members = drop_held(members, held_by_others())
+    members = drop_marked(members, duplicate_rva.marked(ROOT))
     print('Candidates:', dict(Counter(m.family for m in members)), flush=True)
     if out is None:
         return 0

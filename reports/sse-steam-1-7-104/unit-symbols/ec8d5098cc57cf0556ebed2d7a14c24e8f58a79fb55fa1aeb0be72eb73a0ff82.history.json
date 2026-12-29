@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/ec8d5098cc57cf0556ebed2d7a14c24e8f58a79fb55fa1aeb0be72eb73a0ff82.json",
+  "versions": [
+    {
+      "sha256": "ec8d5098cc57cf0556ebed2d7a14c24e8f58a79fb55fa1aeb0be72eb73a0ff82",
+      "base": null,
+      "added": [
+        "__real@3f800000",
+        "__CxxFrameHandler3",
+        "??0Projectile@@QEAA@AEBVLaunchData@@@Z",
+        "??0TESObjectREFR@@QEAA@XZ",
+        "??_7Projectile@@6BTESForm@@@",
+        "??_7Projectile@@6BBSHandleRefObject@@@",
+        "??_7Projectile@@6B?$BSTEventSink@UBSAnimationGraphEvent@@@@@",
+        "??_7Projectile@@6BIAnimationGraphManagerHolder@@@",
+        "?g_zeroPoint331c458@@3VNiPoint3@@B",
+        "?SetPosition@TESObjectREFR@@QEAAXAEBVNiPoint3@@@Z",
+        "?SetRotationZ@TESObjectREFR@@QEAAXM@Z",
+        "?SetRotationX@TESObjectREFR@@QEAAXM@Z",
+        "?SetRotationY@TESObjectREFR@@QEAAXM@Z",
+        "?GetAVEffect@MagicItem@@QEAAPEAVEffectSetting@@XZ",
+        "?g_nullHandle@@3UObjectRefHandle@@B",
+        "?CreateRefHandle17e640@@YA?AUObjectRefHandle@@PEAVTESObjectREFR@@@Z",
+        "?SetObjectReference@TESObjectREFR@@QEAAXPEAVTESBoundObject@@@Z",
+        "?GetCurrentWeapon@AIProcess@@QEAAPEAVInventoryEntryData@@_N@Z",
+        "?GetTemper@InventoryEntryData@@QEAAMXZ",
+        "?Function41e9b0@@YAMPEAVActorValueOwner@@PEAVTESObjectWEAP@@PEBXMM_N@Z",
+        "?g_default207b170@@3EA",
+        "?MakeIdentity@NiTransform@@QEAAXXZ",
+        "?g_actor31df300@@3PEAVActor@@EA",
+        "?SetInitialized@TESForm@@QEAAX_N@Z",
+        "??1TESObjectREFR@@UEAA@XZ",
+        "??1?$BSSimpleList@PEAUImpactData@@@@QEAA@XZ",
+        "??1PhantomPointer@@QEAA@XZ",
+        "??1?$NiPointer@VLightObject@@@@QEAA@XZ",
+        "??1?$NiPointer@VNiRefObject@@@@QEAA@XZ",
+        "??1?$BSTSmartPointer@VActorCause@@@@QEAA@XZ",
+        "??1QueuedFilePointer@@QEAA@XZ",
+        "??1ModelHandle@@QEAA@XZ",
+        "??1ModelPointer@@QEAA@XZ"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "__std_terminate": {
+      "rva": 22714318,
+      "size": 6
+    },
+    "??1ActiveEffect@@UEAA@XZ": {
+      "rva": 6016208,
+      "size": 196
+    },
+    "??_7ActiveEffect@@6B@": {
+      "rva": 26172312,
+      "size": null
+    },
+    "?StopHitEffects@ActiveEffect@@QEAAXXZ": {
+      "rva": 6007856,
+      "size": null
+    },
+    "?IsPlaying@BSSoundHandle_5bccd0@@QEAA_NXZ": {
+      "rva": 13408048,
+      "size": null
+    },
+    "?Stop@BSSoundHandle_5bccd0@@QEAAXXZ": {
+      "rva": 13407904,
+      "size": null
+    },
+    "?Release@BSSoundHandle_5bccd0@@QEAAXXZ": {
+      "rva": 13409744,
+      "size": null
+    },
+    "?IsTemporaryFormID@MagicItem_5bccd0@@QEBA_NXZ": {
+      "rva": 1990672,
+      "size": null
+    },
+    "?g_saveLoadGame3223e18@@3PEAVSaveLoadView_5bccd0@@EA": {
+      "rva": 52575768,
+      "size": null
+    },
+    "?g_createdObjectManager219e588@@3PEAXEA": {
+      "rva": 35251592,
+      "size": null
+    },
+    "?Function63f650@@YAXPEAXPEAVMagicItem_5bccd0@@@Z": {
+      "rva": 6551120,
+      "size": null
+    },
+    "??1ActiveEffectReferenceEffectController_5bccd0@@UEAA@XZ": {
+      "rva": 6145600,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__std_terminate",
+        "rva": "0x15a97ce",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1ActiveEffect@@UEAA@XZ",
+        "rva": "0x5bccd0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7ActiveEffect@@6B@",
+        "rva": "0x18f5b98",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?StopHitEffects@ActiveEffect@@QEAAXXZ",
+        "rva": "0x5bac30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?IsPlaying@BSSoundHandle_5bccd0@@QEAA_NXZ",
+        "rva": "0xcc9730",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Stop@BSSoundHandle_5bccd0@@QEAAXXZ",
+        "rva": "0xcc96a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Release@BSSoundHandle_5bccd0@@QEAAXXZ",
+        "rva": "0xcc9dd0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?IsTemporaryFormID@MagicItem_5bccd0@@QEBA_NXZ",
+        "rva": "0x1e6010",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_saveLoadGame3223e18@@3PEAVSaveLoadView_5bccd0@@EA",
+        "rva": "0x3223e18",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_createdObjectManager219e588@@3PEAXEA",
+        "rva": "0x219e588",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function63f650@@YAXPEAXPEAVMagicItem_5bccd0@@@Z",
+        "rva": "0x63f650",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1ActiveEffectReferenceEffectController_5bccd0@@UEAA@XZ",
+        "rva": "0x5dc640",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

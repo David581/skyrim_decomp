@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/d8dfe3a5de4c5901c8f91a2641331d2e23d0659f12891f9c4a097380700083e4.json",
+  "versions": [
+    {
+      "sha256": "d8dfe3a5de4c5901c8f91a2641331d2e23d0659f12891f9c4a097380700083e4",
+      "base": null,
+      "added": [
+        "?PlayMenuSound@MessageBoxMenu@@SAXAEBVFxDelegateArgs@@@Z",
+        "?Helper9920a0@@YAXPEBD@Z"
+      ]
+    }
+  ]
+}

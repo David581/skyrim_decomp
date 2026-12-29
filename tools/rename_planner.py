@@ -65,6 +65,7 @@ SCHEMA_VERSION = 1
 MAP_ADDRESS = re.compile(r'^ ([0-9a-fA-F]{4}:[0-9a-fA-F]{8})\s+(\S+)\s+[0-9a-fA-F]{8,16}( f)?( i)?\s+(\S+)\s*$')
 PLAIN_NAME = re.compile(r'[A-Za-z_]\w*')
 HEX_PLACEHOLDER = re.compile(r'Function[0-9a-f]+')
+PLACEHOLDER_WORD = re.compile(r'\b' + HEX_PLACEHOLDER.pattern + r'\b')
 HEADER_LINE = re.compile(r'//[ \t]*0x([0-9a-fA-F]+)[ \t]+([A-Za-z_~][\w:~<>,]*)(\([^)]*\))?[ \t]*((?:const)?)[ \t]*$')
 INDEX_ROW = re.compile(r'^\| `([^`]+)` \| `(.*?)` \((\w+)\) \| `[^`]+` / `0x([0-9a-f]+)` / (\d+)')
 LABEL_LINE = re.compile(r'^//[ \t]*(.+?):[ \t]+((?:GUESS|COMMUNITY|CRASHLOGGER_PDB|SYMBOLS|SIBLING|EXE_RTTI|STANDIN|OBSERVED)\b.*)$')
@@ -216,7 +217,7 @@ def final_scope(name):
 
 
 def reference_files(token, root=ROOT):
-    """Files under reconstruction/ that mention an identifier as a whole word."""
+    """Slow single-token reference scan for checking the batch index."""
     rx = re.compile(r'\b' + re.escape(token) + r'\b')
     out = []
     for path in glob.glob(str(Path(root) / 'reconstruction' / '**' / '*'), recursive=True):
@@ -313,7 +314,7 @@ def classify(entry, ctx):
     if not HEX_PLACEHOLDER.fullmatch(src_member):
         return ambiguous('source-name-differs')
     own = {f'reconstruction/{unit[0]}{s}' for s in ('.cpp', '.h')}
-    elsewhere = set(reference_files(src_member, ctx['root'])) - own
+    elsewhere = ctx['references'].get(src_member, set()) - own
     if elsewhere:
         return ambiguous('referenced-elsewhere')
     if any(re.search(r'\b' + re.escape(cl_member) + r'\b', t or '') for t in texts.values()):
@@ -324,20 +325,38 @@ def classify(entry, ctx):
     return row
 
 
-def unit_claims(root=ROOT):
-    """{rva: {unit stems}} from the compact header lines of every unit file outside the generated folder."""
+def source_index(root=ROOT):
+    """Collect claims and placeholder references together, including edits absent from Git.
+
+    Only Function<hex> members reach the reference check. Count whole words even in
+    comments, strings and generated headers. Generated headers cannot claim an RVA.
+    """
     claims = collections.defaultdict(set)
+    references = collections.defaultdict(set)
     base = Path(root) / 'reconstruction'
-    for path in list(base.rglob('*.cpp')) + list(base.rglob('*.h')):
-        if 'generated' in path.relative_to(base).parts:
-            continue
-        with open(path, encoding='utf-8-sig', errors='replace') as handle:
-            head = handle.read(6000)
-        for line in leading_lines(head):
-            m = HEADER_LINE.match(line.rstrip())
-            if m:
-                claims[int(m.group(1), 16)].add(path.relative_to(base).with_suffix('').as_posix())
-    return claims
+
+    def sources(folder):
+        if folder.is_symlink():
+            raise ValueError('cannot index a symlinked reconstruction directory')
+        with os.scandir(folder) as entries:
+            for entry in entries:
+                if entry.is_dir():
+                    yield from sources(Path(entry.path))
+                elif entry.name.endswith(('.cpp', '.h')):
+                    if not entry.is_file(follow_symlinks=False):
+                        raise ValueError('cannot index a nonregular reconstruction source')
+                    yield Path(entry.path)
+
+    for path in sources(base):
+        rel = path.relative_to(base)
+        text = path.read_text(encoding='utf-8-sig', errors='replace')
+        for token in set(PLACEHOLDER_WORD.findall(text)):
+            references[token].add('reconstruction/' + rel.as_posix())
+        if 'generated' not in rel.parts:
+            for line in leading_lines(text[:6000]):
+                if m := HEADER_LINE.match(line.rstrip()):
+                    claims[int(m.group(1), 16)].add(rel.with_suffix('').as_posix())
+    return claims, references
 
 
 def build_context(root=ROOT, map_path=None, progress_path=None):
@@ -348,9 +367,10 @@ def build_context(root=ROOT, map_path=None, progress_path=None):
         by_name[name].append(rva)
     inventory_names = collections.Counter(f['name'] for f in progress['functions'] if f['name_origin'] != 'GUESS')
     members, source = read_map(map_path) if map_path else ({}, None)
+    claims, references = source_index(root)
     return {'root': Path(root), 'names': names, 'protos': protos, 'bounds': bounds, 'by_name': by_name,
             'inventory_names': inventory_names, 'map_members': members, 'map_source': source,
-            'units': index_units(root), 'progress': progress, 'claims': unit_claims(root)}
+            'units': index_units(root), 'progress': progress, 'claims': claims, 'references': references}
 
 
 def plan(ctx):

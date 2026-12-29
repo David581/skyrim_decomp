@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?Execute1@GASDoAction@@UEAAXPEAVGFxSprite@@@Z": {
+      "rva": 13778528,
+      "size": 160
+    },
+    "?Execute1@GASDoInitAction@@UEAAXPEAVGFxSprite@@@Z": {
+      "rva": 13778688,
+      "size": 160
+    },
+    "?Execute2@GASDoAction@@UEAAXPEAVGFxSprite@@H@Z": {
+      "rva": 13778912,
+      "size": 170
+    },
+    "??0GASActionBuffer@@QEAA@PEAVGASStringContext@@PEAVGASActionBufferData@@@Z": {
+      "rva": 13746624,
+      "size": 122
+    },
+    "?QueueScript@GFxSprite@@QEAAXPEAVGRefCountNTSImpl@@H@Z": {
+      "rva": 14006560,
+      "size": null
+    },
+    "?Release@GRefCountNTSImpl@@QEAAXXZ": {
+      "rva": 13578864,
+      "size": null
+    },
+    "??_7GRefCountImplCore@@6B@": {
+      "rva": 26145680,
+      "size": null
+    },
+    "??_7GASActionBuffer@@6B@": {
+      "rva": 27430064,
+      "size": null
+    },
+    "?AddRef@GRefCountImpl@@QEAAXXZ": {
+      "rva": 13578720,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?Execute1@GASDoAction@@UEAAXPEAVGFxSprite@@@Z",
+        "rva": "0xd23e60",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Execute1@GASDoInitAction@@UEAAXPEAVGFxSprite@@@Z",
+        "rva": "0xd23f00",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Execute2@GASDoAction@@UEAAXPEAVGFxSprite@@H@Z",
+        "rva": "0xd23fe0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0GASActionBuffer@@QEAA@PEAVGASStringContext@@PEAVGASActionBufferData@@@Z",
+        "rva": "0xd1c1c0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?QueueScript@GFxSprite@@QEAAXPEAVGRefCountNTSImpl@@H@Z",
+        "rva": "0xd5b920",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Release@GRefCountNTSImpl@@QEAAXXZ",
+        "rva": "0xcf3270",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7GRefCountImplCore@@6B@",
+        "rva": "0x18ef390",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7GASActionBuffer@@6B@",
+        "rva": "0x1a28cb0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AddRef@GRefCountImpl@@QEAAXXZ",
+        "rva": "0xcf31e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

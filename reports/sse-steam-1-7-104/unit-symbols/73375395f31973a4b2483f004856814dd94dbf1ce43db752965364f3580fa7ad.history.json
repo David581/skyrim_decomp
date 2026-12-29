@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/73375395f31973a4b2483f004856814dd94dbf1ce43db752965364f3580fa7ad.json",
+  "versions": [
+    {
+      "sha256": "73375395f31973a4b2483f004856814dd94dbf1ce43db752965364f3580fa7ad",
+      "base": null,
+      "added": [
+        "??1BSPassByTargetTriggerModifierInterface@@UEAA@XZ",
+        "??_7BSPassByTargetTriggerModifierInterface@@6B@",
+        "?instance@?$BSTSingletonSDM@VBSPassByTargetTriggerModifierInterface@@@@2PEAVBSPassByTargetTriggerModifierInterface@@EA",
+        "??1BSIPassByTargetTriggerModifierSingleton@@MEAA@XZ"
+      ]
+    }
+  ]
+}

@@ -9,7 +9,7 @@ import tempfile
 import threading
 import time
 import unittest
-from unittest.mock import patch
+from unittest.mock import Mock, patch
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'tools'))
@@ -105,6 +105,39 @@ class BoardCase(unittest.TestCase):
 
 
 class WorkTests(BoardCase):
+    def test_only_a_continuously_observed_backlog_carries_across_a_short_restart(self):
+        board = self.board()
+        for seconds in range(0, 7201, 300):
+            self.hub.now = T0 + seconds
+            board.backlog.observe(True, [2])
+        board.end('restarting')
+        new = self.board()
+        self.assertIsNone(new.backlog.report())
+        new.backlog.observe(True, [4])
+        self.assertEqual(new.backlog.report()['active'], [4])
+        self.hub.now += bot_status.POLL_GAP + 1
+        self.assertIsNone(new.backlog.report())
+        new.backlog.observe(True, [4])
+        self.assertIsNone(new.backlog.report())
+        new.backlog.observe(False, [4])
+        self.assertIsNone(new.backlog.checkpoint())
+        self.assertIsNone(bot_status.Backlog(time.time, ['bad', 4]).checkpoint())
+
+    def test_a_changing_queue_keeps_the_heartbeat_and_draining_clears_the_report(self):
+        board = self.board()
+        for seconds in range(0, 7201, 300):
+            self.hub.now = T0 + seconds
+            board.backlog.observe(True, [1])
+        board.tick()
+        first = self.status()
+        self.assertEqual(bot_status.parse(first)['backlog']['active'], [1])
+        self.hub.now += 120
+        board.backlog.observe(True, [2])
+        board.tick()
+        self.assertEqual(self.status(), first)
+        board.tick(draining=True)
+        self.assertNotIn('backlog', bot_status.parse(self.status()))
+
     def test_the_last_hour_is_posted_once_an_hour_without_host_paths(self):
         board, asked = self.board(watcher=Watcher()), []
         board.summary = lambda: asked.append(1) or [f'Steps finished: {len(asked)}', f'at {self.work}/x -->']
@@ -648,6 +681,83 @@ class LoopBoard:
 class LoopTests(PoolTests):
     """The poll loop with a board. Only the tests below run: the inherited ones belong to their own module."""
 
+    def test_the_board_sees_work_waiting_for_a_slot_but_not_drafts_peers_or_backoff(self):
+        for kind in ('slot', 'limit', 'draft', 'other', 'retry', 'large'):
+            with self.subTest(kind=kind):
+                board, release = LoopBoard(), threading.Event()
+                board.backlog = bot_status.Backlog(time.time)
+                prs = self.prs(1, 2)
+                bot = self.pool_bot(lambda *a: prs, lambda *a: release.wait(5))
+                bot.maintainers = {'peer'}
+                prs[1]['isDraft'] = kind == 'draft'
+                if kind == 'other':
+                    prs[1]['assignees'] = [{'login': 'peer'}]
+                if kind == 'large':
+                    bot.config['max_pr_files'] = '10'
+                    prs[1]['changedFiles'] = 99
+                state = pr_bot.State(bot.work / 'state', 2, 'b' * 40)
+                state.replace({'failure': dict(next=2 ** 40, since=time.time(), waiting=True)}
+                              if kind == 'retry' else {})
+                pr_bot.poll(bot, 0, workers=1, at_once=1 if kind == 'limit' else None,
+                            rounds=1, board=board, sleep=lambda _: release.set())
+                self.assertEqual(board.backlog.active, [1])
+                self.assertEqual(bool(board.backlog.checkpoint()), kind in ('slot', 'limit'))
+
+    def test_the_board_sees_work_held_by_a_claim_limit_or_a_fault(self):
+        for kind in ('claim', 'fault'):
+            with self.subTest(kind=kind):
+                board, release = LoopBoard(), threading.Event()
+                board.backlog = bot_status.Backlog(time.time)
+                prs = self.prs(1, 2)
+                bot = self.pool_bot(lambda *a: prs, lambda *a: release.wait(5))
+                if kind == 'claim':
+                    def take(number, **over):
+                        if number == 2:
+                            raise pr_bot.pr_claims.ClaimLimit('at the cap')
+                    bot.pr_claims = Mock(cap=None, take=take)
+                # PR 99 stands for a faulted PR that waits for its next try.
+                with patch.object(pr_bot, 'fault_holders', return_value={99} if kind == 'fault' else set()):
+                    pr_bot.poll(bot, 0, workers=2, at_once=2 if kind == 'fault' else None,
+                                rounds=1, board=board, sleep=lambda _: release.set())
+                self.assertIsNotNone(board.backlog.checkpoint())
+
+    def test_work_waiting_skips_a_large_pr_until_its_wait_ends_unless_claimed(self):
+        bot = Mock(login='me', maintainers={'peer'}, config={'max_pr_files': '10'})
+        large = dict(number=1, changedFiles=99)
+        now = 10 * pr_bot.LARGE_PR_WAIT
+        for waits, pr, state in (
+                (False, large, {}),
+                (False, large, dict(too_large_since=now - 1)),
+                (True, large, dict(too_large_since=now - pr_bot.LARGE_PR_WAIT)),
+                (True, dict(large, assignees=[{'login': 'me'}]), {})):
+            self.assertEqual(pr_bot.work_waiting(bot, [(pr, state)], now), waits, (pr, state))
+
+    def test_only_a_final_answer_on_any_slot_resets_the_backlog(self):
+        bot = self.pool_bot(lambda *a: [], lambda *a: None)
+        bot.backlog = bot_status.Backlog(time.time)
+        slot = bot.for_slot(1)
+        state = pr_bot.State(self.work, 1, 'a' * 40)
+        for finished, values in [
+                (True, dict(merged=True)), (True, dict(summary=dict(blocked='tooling'))),
+                (True, dict(decision=dict(verdicts={'1': 'fail:review'}))),
+                (True, dict(decision=dict(blocked='notes'))),
+                (True, dict(decision=dict(blocked='scan'))),
+                (True, dict(summary=dict(blocked='conflict'), conflict_merge_error=False)),
+                (False, dict(summary=dict(blocked='conflict'), conflict_merge_error=True)),
+                (False, dict(summary=dict(autofix=True), decision=dict(blocked='scope'))),
+                (False, dict(summary=dict(main_merged=True), decision=dict(blocked='scope'))),
+                (False, dict(decision=dict(verdicts={'1': 'fail:record'})))]:
+            bot.backlog.observe(True, [1])
+            state.replace(values)
+            slot.mark_done(state)
+            self.assertEqual(bot.backlog.checkpoint() is None, finished, values)
+        for dry, finished in ((True, False), (False, True), (False, False)):  # replaying the same rejection
+            bot.backlog.observe(True, [1])
+            slot.dry_run = dry
+            with patch.object(slot, '_process', side_effect=pr_bot.Rejected('lint', 'fix this')), self.assertRaises(pr_bot.Rejected):
+                slot.process(self.prs(1)[0])
+            self.assertEqual(bot.backlog.checkpoint() is None, finished)
+
     def drain(self, board, landing=False, elapsed=bot_status.HURRIED_DRAIN + 1, timeout=40000):
         release, first = threading.Event(), threading.Event()
         self.addCleanup(release.set)
@@ -761,6 +871,41 @@ class OutsideCheckTests(BoardCase):
 
     def warnings(self):
         return [r['body'] for r in self.hub.rows if bot_status.WARNING_MARK.search(r['body'])]
+
+    def test_the_hourly_check_reports_only_fresh_observations_of_two_hours(self):
+        board = self.board(running=NEW)
+        row = board.row(False)
+        delay = dict(since=int(T0) - 7200, sampled=int(T0), active=[42])
+        post = self.hub.say('boss', bot_status.render(dict(row, backlog=delay), T0))
+        self.assertIn('alpha', self.check())
+        for change in (dict(since=int(T0) - 7199), dict(sampled=int(T0) + 60),
+                       dict(active=['#1']), dict(active=[True]), dict(active=[0]), dict(active=None),
+                       dict(since='2 hours'), dict(sampled=False)):
+            post['body'] = bot_status.render(dict(row, backlog={**delay, **change}), T0)
+            self.assertEqual(self.check(), {})
+        post['body'] = bot_status.render(dict(row, backlog=delay), T0)
+        self.hub.now += 3600
+        self.assertEqual(self.check(), {})
+
+    def test_a_bot_polling_without_finishing_while_work_waits_is_named_until_it_recovers(self):
+        board = self.board(running=NEW)
+        other = self.board(running=NEW, name='beta', work=self.work / 'b')  # same login
+        other.tick()
+        for seconds in [*range(0, 7200, 300), 7199, 7200]:
+            self.hub.now = T0 + seconds
+            board.backlog.observe(True, [41, 12])
+            board.tick()
+            if seconds < 7200:
+                self.assertEqual(self.check(), {})
+        self.assertEqual(set(self.check(post=True)), {'alpha'})
+        self.assertIn('#12, #41', self.warnings()[0])
+        first = self.hub.next
+        self.check(post=True)
+        self.assertEqual(self.hub.next, first)
+        board.backlog.finished()
+        board.tick()
+        self.assertEqual(self.check(post=True), {})
+        self.assertNotIn('#41', self.warnings()[0])
 
     def test_quiet_and_outdated_bots_are_named_and_a_new_one_gets_a_new_comment(self):
         self.board(running=NEW, watcher=Watcher(NEW)).tick()

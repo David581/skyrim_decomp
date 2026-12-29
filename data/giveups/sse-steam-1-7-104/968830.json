@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x968830",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "the conditions written out",
+        "helpers with ifs and with and",
+        "a helper that takes the owner",
+        "five spellings of the loop"
+      ],
+      "still_differs": "same size; the count and the item of two loops are exchanged",
+      "suspected_cause": "something outside the loops",
+      "best_similarity": 94.09,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

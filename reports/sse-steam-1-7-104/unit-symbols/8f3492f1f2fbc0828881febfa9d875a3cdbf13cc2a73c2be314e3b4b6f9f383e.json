@@ -1,0 +1,122 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?CheckMemoryLevel@MemoryLevelManager@@QEAAX_N@Z": {
+      "rva": 6703440,
+      "size": 94
+    },
+    "?BeginMemoryFree@MemoryLevelManager@@QEBAXAEAUMEM_FREE_DATA@1@_N1@Z": {
+      "rva": 6704512,
+      "size": 115
+    },
+    "?g_memoryManagerState@@3IA": {
+      "rva": 57257112,
+      "size": null
+    },
+    "?g_memoryManager@@3VMemoryManager@@A": {
+      "rva": 57255952,
+      "size": null
+    },
+    "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z": {
+      "rva": 13494288,
+      "size": null
+    },
+    "?g_mainThreadMemoryProblemPassSignal@@3IA": {
+      "rva": 57257076,
+      "size": null
+    },
+    "?g_ioManager@@3PEAVIOManager@@EA": {
+      "rva": 53605744,
+      "size": null
+    },
+    "?Functionfc7090@IOManager@@QEAAXXZ": {
+      "rva": 16543888,
+      "size": null
+    },
+    "?g_renderer@@3VRenderer@@A": {
+      "rva": 53681984,
+      "size": null
+    },
+    "?Function1009cf0@Renderer@@QEAAXXZ": {
+      "rva": 16817392,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?CheckMemoryLevel@MemoryLevelManager@@QEAAX_N@Z",
+        "rva": "0x664950",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?BeginMemoryFree@MemoryLevelManager@@QEBAXAEAUMEM_FREE_DATA@1@_N1@Z",
+        "rva": "0x664d80",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_memoryManagerState@@3IA",
+        "rva": "0x369ac98",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_memoryManager@@3VMemoryManager@@A",
+        "rva": "0x369a810",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "rva": "0xcde810",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_mainThreadMemoryProblemPassSignal@@3IA",
+        "rva": "0x369ac74",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_ioManager@@3PEAVIOManager@@EA",
+        "rva": "0x331f570",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Functionfc7090@IOManager@@QEAAXXZ",
+        "rva": "0xfc7090",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_renderer@@3VRenderer@@A",
+        "rva": "0x3331f40",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function1009cf0@Renderer@@QEAAXXZ",
+        "rva": "0x1009cf0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

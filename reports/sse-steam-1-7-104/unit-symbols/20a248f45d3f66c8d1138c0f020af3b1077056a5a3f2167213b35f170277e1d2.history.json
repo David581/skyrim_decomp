@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/20a248f45d3f66c8d1138c0f020af3b1077056a5a3f2167213b35f170277e1d2.json",
+  "versions": [
+    {
+      "sha256": "20a248f45d3f66c8d1138c0f020af3b1077056a5a3f2167213b35f170277e1d2",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function218730@BipedAnim@@QEAAXPEBVTESRace@@PEAVTESObjectARMO@@I@Z",
+        "?GetSmartPointer@?$HandleManager17ebe0@VTESObjectREFR@@@@SA_NAEBV?$BSPointerHandle@VTESObjectREFR@@@@AEAV?$NiPointer@VTESObjectREFR@@@@@Z",
+        "??4BIPOBJECT@@QEAAAEAU0@AEBU0@@Z",
+        "?Reset@BIPOBJECT@@QEAAXXZ",
+        "?Function27eae0@TESObjectARMO@@QEAAXPEBVTESRace@@PEAV?$BSTSmartPointer@VBipedAnim@@@@I@Z",
+        "?Release@?$BSTSmartPointerIntrusiveRefCount@VBipedAnim@@@@SAXPEAVBipedAnim@@@Z",
+        "??1?$BSPointerHandleSmartPointer@V?$HandleManager17ebe0@VTESObjectREFR@@@@@@QEAA@XZ",
+        "??1?$BSTSmartPointer@VBipedAnim@@@@QEAA@XZ",
+        "??1?$NiPointer@VTESObjectREFR@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

@@ -41,6 +41,31 @@ class Comment(unittest.TestCase):
         self.assertEqual(check(function(note, 'g("");')), [])
         self.assertIn('empty string', check(function(note, 'g("zzq");'))[0])
 
+    def test_comparison_selected_by_length(self):
+        note = '// literal: OBSERVED; comparison selected by length'
+        for call in ('if (strcmp(p, "zzqqzzqq") == 0) return;', 'if (!std::strcmp("zzqqzzqq", h(p))) return;',
+                     'return g(a > strcmp(p, "zzqqzzqq"));', 'return ::strcmp(p, "zzqqzzqq");',
+                     'return a ? ::std::strcmp(p, "zzqqzzqq") : 0;', '::strcmp(p, "zzqqzzqq");'):
+            self.assertEqual(check(function(note, call)), [], call)
+        self.assertEqual(check(function('if (std::strcmp(p,', note, '    "zzqqzzqq") == 0) return;')), [])
+        self.assertEqual(check('static_assert(sizeof(int) == 4, "made up");\n'
+                               + function(note, 'strcmp(p, "zzqqzzqq");')), [])
+        for call in ('g("zzqqzzqq");', 'strcmp(p, g("zzqqzzqq"));', 'g(strcmp(p, q), "zzqqzzqq");',
+                     'q->strcmp(p, "zzqqzzqq");', 'q.strcmp(p, "zzqqzzqq");', 'Made::strcmp(p, "zzqqzzqq");',
+                     'Made::std::strcmp(p, "zzqqzzqq");', 'Made<int>::strcmp(p, "zzqqzzqq");',
+                     'Made::std::strcmp(p, "zzqqzzqq");', 'return Made::strcmp(p, "zzqqzzqq");', 'strncmp(p, "zzqqzzqq", 8);',
+                     'const char* q = "zzqqzzqq";'):
+            found = check(function(note, call))
+            self.assertEqual(len(found), 1, call)
+            self.assertIn('no argument of a `strcmp`', found[0])
+            self.assertNotIn('zzqq', found[0])
+        # The usual limits hold, and no near spelling of the comment counts.
+        self.assertIn('over 32', check(function(note, f'strcmp(p, "{"a" * 33}");'))[0])
+        self.assertIn('more than 8 distinct', check(function(*[f'{note}\nstrcmp(p, "k{i}");' for i in range(9)]))[0])
+        for near in ('comparison by length', 'comparison selected by lengths', 'selected by length'):
+            found = check(function(f'// literal: OBSERVED; {near}', 'strcmp(p, "zzqqzzqq");'))
+            self.assertIn('without a `// literal:` comment', found[0], near)
+
     def test_not_literals(self):
         self.assertEqual(check('#include "a.h"\nextern "C" void g();\n// "zzq"\n/* "zzq" */\n'
                                'static_assert(sizeof(int) == 4,\n              "made up message");\n'), [])
@@ -77,6 +102,33 @@ class Limits(unittest.TestCase):
         self.assertEqual(check('\ufeff' + unit(9, '9cfa60')), [])
         # The marker block stands in the .cpp; the literals may be in its header.
         self.assertEqual(lp.check_text('u.h', unit(9), partner='// 0x9cfa60 Made::Up\n'), [])
+
+    def test_approved_functions_with_more_than_nine(self):
+        def unit(count, *rvas, size=2):
+            texts = [f'{NOTE}\ng("{chr(97 + i) * size}");' for i in range(count)]
+            return ''.join(f'// 0x{r} Made::Up\n' for r in rvas) + function(*texts)
+        self.assertEqual(lp.APPROVED_DISTINCT, {0x3803a0: 9, 0x9cfa60: 9, 0xddfc30: 11, 0xddeb20: 11,
+                                                0xde4850: 13, 0xde3650: 14})
+        for rva, most in (('ddfc30', 11), ('ddeb20', 11), ('de4850', 13), ('de3650', 14)):
+            self.assertEqual(check(unit(most, rva)), [], rva)
+            self.assertIn(f'more than {most} distinct', check(unit(most + 1, rva))[0])
+            # A second function in the unit ends the exception; the character limits stay.
+            self.assertIn('more than 8 distinct', check(unit(9, rva, '1234'))[0])
+            self.assertIn('over 128', check(unit(most, rva, size=12))[0])
+            self.assertIn('over 32', check(unit(1, rva, size=33))[0])
+        self.assertIn('more than 8 distinct', check(unit(9, 'ddfc40'))[0])
+
+    def test_one_function_of_the_unit_has_the_higher_number(self):
+        def calls(count):
+            return function(*[f'{NOTE}\ng("k{i}");' for i in range(count)])
+        marker = '// 0xde3650 Made::Up\n'
+        self.assertEqual(check(marker + calls(14) + calls(8)), [])
+        found = check(marker + calls(14) + calls(9))
+        self.assertEqual(len(found), 1, found)
+        self.assertIn('a second function with more than 8', found[0])
+        # The other function may stand in the unit's other file.
+        self.assertIn('a second function', lp.check_text('u.h', calls(9), partner=marker + calls(14))[0])
+        self.assertEqual(lp.check_text('u.h', calls(8), partner=marker + calls(14)), [])
 
     def test_total(self):
         calls = [f'{NOTE}\ng("{c * 30}");' for c in 'abcde']

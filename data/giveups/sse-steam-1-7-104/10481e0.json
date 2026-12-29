@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x10481e0",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "index, pointer and early-exit loops over the merged property array"
+      ],
+      "still_differs": "the size is kept in a register and the object in another one",
+      "suspected_cause": "the property search reads the array size on every turn",
+      "best_similarity": 57.0,
+      "similarity_basis": "matching instruction lines, local scratch check",
+      "model": "claude-code",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

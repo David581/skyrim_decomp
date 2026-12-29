@@ -1,0 +1,206 @@
+{
+  "build": {
+    "added_flags": [
+      "/showIncludes"
+    ],
+    "claim": "Build facts are self-reported by each compile host (tools/verifier/unit_build.py build record). tools/check.py verifies only that they are present and consistent with the runs and the translation unit.",
+    "cleared_environment": [
+      "CL",
+      "EXTERNAL_INCLUDE",
+      "INCLUDE",
+      "LIB",
+      "LIBPATH",
+      "_CL_"
+    ],
+    "hosts": {
+      "mac-wine": {
+        "command_flags": [
+          "/nologo",
+          "/c",
+          "/O2",
+          "/MD",
+          "/GS-",
+          "/EHsc",
+          "/GR",
+          "/fp:fast",
+          "/Gy",
+          "/Ireconstruction",
+          "/showIncludes"
+        ],
+        "object_sha256": "5c577980ca8cfd54f84dad2b9202fc1054fc2ae1ec0f472d0c074a11b298f449",
+        "opened_equals_closure": true,
+        "repository_files_opened": [
+          "reconstruction/bscore/BSFixedString.h",
+          "reconstruction/gamebryo/nianimation/NiBlendAccumTransformInterpolator_f6b230.cpp",
+          "reconstruction/gamebryo/nianimation/NiBlendAccumTransformInterpolator_f6b230.h",
+          "reconstruction/gamebryo/nimain/NiAVObject_fd90b0.h",
+          "reconstruction/gamebryo/nimain/NiMatrix3_ede280.h",
+          "reconstruction/gamebryo/nimain/NiPoint3_7fe600.h",
+          "reconstruction/gamebryo/nimain/NiPointer.h"
+        ]
+      }
+    }
+  },
+  "ci_confirmation": {
+    "base_sha": "86f4c20465e91fdcb7331d135009e5591b2dcd25",
+    "build_id": "sse-steam-1-7-104",
+    "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
+    "conclusion": "success",
+    "event": "pull_request",
+    "first_host": {
+      "host_id": "mac-wine",
+      "loader": "wine",
+      "machine": "maintainer-mac",
+      "os": "macos"
+    },
+    "head_sha": "6776bbe08b5fca90c8b0b54e0572b51802a1f7a7",
+    "host_id": "github-windows-native",
+    "job": "hash",
+    "kind": "pr-check-hash",
+    "layout_sha256": "6d51ce2e89ea9dca56d97973f43b91576ad162cbf6f2d1798c2f33bbd3af1935",
+    "loader": "native",
+    "machine": "github-hosted-windows",
+    "map_status": "pass",
+    "normalized_sha256": "33aa46f764fbc7973154851ddc96a52a759d002ee12e410f740ad9c105be6034",
+    "os": "windows",
+    "recipe_sha256": "a6df3f3f1af44ec7ba9c6e181357718ee3fa4577d33abb58c3176ae33fd52d2c",
+    "result": "hash-match",
+    "run_attempt": 1,
+    "run_id": 52597302151,
+    "rva": "0xf6b230",
+    "schema": 2,
+    "source_sha256": "556c6061091766041d23cfb2007778ca17463c9cf7d40488abd1443062e1a5e3",
+    "status": "pass",
+    "symbols": [
+      "?AddInterpInfo@NiBlendAccumTransformInterpolator@@UEAAEPEAVNiInterpolator@@MCM@Z"
+    ],
+    "target": {
+      "extraction": "linked-reference-inference",
+      "layout_sha256": "6d51ce2e89ea9dca56d97973f43b91576ad162cbf6f2d1798c2f33bbd3af1935",
+      "normalized_sha256": "33aa46f764fbc7973154851ddc96a52a759d002ee12e410f740ad9c105be6034",
+      "rva": 16167472,
+      "size": 417
+    },
+    "toolset": "MATCH",
+    "unit": "reconstruction/gamebryo/nianimation/NiBlendAccumTransformInterpolator_f6b230.cpp",
+    "workflow": ".github/workflows/pr-check.yml"
+  },
+  "drafter_model": "claude-opus-5-6",
+  "function_id": "sse-steam-1-7-104-0xf6b230",
+  "match_record_schema": 2,
+  "notes": [
+    "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
+  ],
+  "recipe": {
+    "path": "reconstruction/recipes/o2-fpfast-root-includes.json",
+    "sha256": "a6df3f3f1af44ec7ba9c6e181357718ee3fa4577d33abb58c3176ae33fd52d2c"
+  },
+  "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
+  "runs": [
+    {
+      "compared_on": "mac-wine",
+      "compiled_on": "mac-wine",
+      "report": {
+        "acceptance": "not-evaluated",
+        "candidate": {
+          "code_section_sha256": "9010c04219dd9be1ac5954361bc9c0620bba7bc9898663c2b8fd7e289cd90ab7",
+          "code_sections": 1,
+          "object_sha256": "5c577980ca8cfd54f84dad2b9202fc1054fc2ae1ec0f472d0c074a11b298f449"
+        },
+        "comparator": {
+          "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
+          "version": "0.6.1-runtime"
+        },
+        "contract_version": 2,
+        "coverage": {
+          "aliases_declared": [],
+          "code_bytes_by_reference": 40,
+          "code_bytes_exact": 377,
+          "code_bytes_total": 417,
+          "eh": {
+            "bytes": 52,
+            "handlers": {},
+            "int_fields": 0,
+            "ref_fields": 6,
+            "structures": {},
+            "type_names_compared": 0
+          },
+          "funclet_bytes_by_reference": 0,
+          "funclet_bytes_exact": 0,
+          "funclet_bytes_total": 0,
+          "funclet_end_evidence": {},
+          "funclet_ranges": [],
+          "funclet_sections": 0,
+          "relocations_by_type": {
+            "REL32": 10
+          },
+          "self_rva_fields": 0,
+          "unwind": "covered",
+          "unwind_bytes_exact": 28,
+          "unwind_chained_entries": 2,
+          "unwind_entries": 3
+        },
+        "detail": "all contract v2 checks passed",
+        "function": {
+          "build_id": "sse-steam-1-7-104",
+          "rva": 16167472,
+          "size": 417,
+          "symbol": "?AddInterpInfo@NiBlendAccumTransformInterpolator@@UEAAEPEAVNiInterpolator@@MCM@Z"
+        },
+        "reason": "all-checks-passed",
+        "recipe": {
+          "compiler_binary_sha256": "5d118b3d66dd574616ea5be3b74d20793a4f37a0fa067cf09c52388a8c492e7e",
+          "compiler_version": "19.16.27054 for x64 (toolset dir 14.16.27023, VS 2017 15.9.85 manifest)",
+          "flags": [
+            "/nologo",
+            "/c",
+            "/O2",
+            "/MD",
+            "/GS-",
+            "/EHsc",
+            "/GR",
+            "/fp:fast",
+            "/Gy",
+            "/Ireconstruction"
+          ],
+          "recipe_sha256": "a6df3f3f1af44ec7ba9c6e181357718ee3fa4577d33abb58c3176ae33fd52d2c"
+        },
+        "report_schema": 1,
+        "result": "pass",
+        "source": {
+          "path": "reconstruction/gamebryo/nianimation/NiBlendAccumTransformInterpolator_f6b230.cpp",
+          "source_revision": "556c6061091766041d23cfb2007778ca17463c9cf7d40488abd1443062e1a5e3"
+        },
+        "symbol_map_sha256": "c82b393e0c118efa3933ec6430e3dc3eff69d979d7063c5a5f8d466ca7a5c33e",
+        "target": {
+          "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
+          "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
+        },
+        "task_id": "sse-steam-1-7-104-0xf6b230"
+      }
+    }
+  ],
+  "source": {
+    "compiled": "reconstruction/gamebryo/nianimation/NiBlendAccumTransformInterpolator_f6b230.cpp",
+    "digest": "556c6061091766041d23cfb2007778ca17463c9cf7d40488abd1443062e1a5e3",
+    "digest_method": "tu-sha256-v2",
+    "translation_unit": [
+      "reconstruction/bscore/BSFixedString.h",
+      "reconstruction/gamebryo/nianimation/NiBlendAccumTransformInterpolator_f6b230.cpp",
+      "reconstruction/gamebryo/nianimation/NiBlendAccumTransformInterpolator_f6b230.h",
+      "reconstruction/gamebryo/nimain/NiAVObject_fd90b0.h",
+      "reconstruction/gamebryo/nimain/NiMatrix3_ede280.h",
+      "reconstruction/gamebryo/nimain/NiPoint3_7fe600.h",
+      "reconstruction/gamebryo/nimain/NiPointer.h"
+    ]
+  },
+  "submitter": "bastard07",
+  "symbol_map": {
+    "path": "reports/sse-steam-1-7-104/unit-symbols/c82b393e0c118efa3933ec6430e3dc3eff69d979d7063c5a5f8d466ca7a5c33e.json",
+    "sha256": "c82b393e0c118efa3933ec6430e3dc3eff69d979d7063c5a5f8d466ca7a5c33e"
+  },
+  "toolchain_pin": {
+    "path": "tools/verifier/pinned.sha256",
+    "sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf"
+  }
+}

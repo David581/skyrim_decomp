@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/e3019cddadbfdff24c1ec06e7b9700d7d99e57123c0b322a6af59be905195912.json",
+  "versions": [
+    {
+      "sha256": "e3019cddadbfdff24c1ec06e7b9700d7d99e57123c0b322a6af59be905195912",
+      "base": null,
+      "added": [
+        "?Instance@ThreadScrapHeap@@SAAEAV1@XZ",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z"
+      ]
+    }
+  ]
+}

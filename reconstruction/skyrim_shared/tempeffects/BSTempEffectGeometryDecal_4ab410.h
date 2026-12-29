@@ -1,4 +1,4 @@
-// Source exposure: mixed (community declarations; the executable's run-time type information; sibling sources; CrashLogger PDB names; the pinned image listing).
+// Source exposure: mixed (community declarations; the executable's run-time type information; sibling sources; CrashLogger PDB names; the pinned image listing; names of the 2013 symbol map in included headers).
 // Code origin: shared declarations of the units that include this file; names as labelled below
 // Sibling source: momusdigital/fnv_decomp@2b07cb3e src/fallout_shared/bgsdecalmanager.cpp:1425 (BGSDecalManager::UpdateDecalEmitters)
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
@@ -7,12 +7,12 @@
 // Adapted bodies: BGSDecalEmitter::~BGSDecalEmitter from the cited sibling (CC0-1.0)
 // BSTempEffectSimpleDecal, BSTempEffectGeometryDecal, BSTempEffectParticle: EXE_RTTI
 // effect3D, permanent, unk40, unk44, unk55, attachedGeometry, attachedGeometryParent, queuedDecal, BSTempEffectSimpleDecal::Initialize, BSTempEffectGeometryDecal::Initialize: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// BGSDecalManager, decalCountCurrentFrame, skinDecalCountCurrentFrame, decalCount, skinDecalCount, decals, decalEmitters, BGSDecalEmitter, unk04, impactData, particleEmitter, BGSImpactData: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); partial views; the community header has NiPointer<BSTempEffect> as the element type of decals, the class used here derives from it, and the emitters are plain pointers here because the image deletes them directly
+// BGSDecalManager, decalCountCurrentFrame, skinDecalCountCurrentFrame, decalCount, skinDecalCount, decals, decalEmitters, decalNodes, unk60, BGSDecalNode, BSTempEffectSimpleDecal::unk30, BGSDecalEmitter, unk04, impactData, particleEmitter, BGSImpactData: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); partial views; the community header has NiPointer<BSTempEffect> as the element type of decals, the class used here derives from it, and the emitters are plain pointers here because the image deletes them directly
 // BSTempEffectSimpleDecal::state, QueuedTempEffect: CRASHLOGGER_PDB(59818@2026.10.24)
 // DecalCleanupOwner::BGSDecalManager_UpdateDecalEmitters (BGSDecalManager::UpdateDecalEmitters here): SIBLING(momusdigital/fnv_decomp@2b07cb3e, CC0-1.0)
 // UpdateSimpleDecals, FinalizeGeometry: SIBLING(momusdigital/fnv_decomp@2b07cb3e, CC0-1.0)
 // BGSDecalEmitter::Update: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
-// Function4ab410, unk* fields not named above: GUESS(low)
+// Function4ab410, Function4b3b70, Function2003a0, unk* fields not named above: GUESS(low)
 #pragma once
 
 #include <cstddef>
@@ -24,6 +24,7 @@
 #include "BSTempEffect_4b76f0.h"
 
 class QueuedTempEffect;
+class BGSDecalNode;
 class BGSImpactData;
 
 // Partial view: its members after unk55 are left out.
@@ -33,11 +34,12 @@ public:
     ~BSTempEffectSimpleDecal() override;  // 00
     void Initialize() override;           // 25
 
-    void FinalizeGeometry();  // callee at 0x4b1ec0
+    void         FinalizeGeometry();  // callee at 0x4b1ec0
+    std::int32_t Function4b3b70();    // callee at 0x4b3b70; asks for the result of the occlusion query
 
-    std::uint64_t         unk30;      // 30
+    bool                  unk30;      // 30; the decal waits for an occlusion query first
     std::uint64_t         unk38;      // 38
-    std::uint32_t         unk40;      // 40
+    std::uint32_t         unk40;      // 40; what the query counted
     std::uint32_t         unk44;      // 44
     NiPointer<BSGeometry> effect3D;   // 48
     std::uint32_t         state;      // 50
@@ -85,10 +87,11 @@ public:
 };
 static_assert(sizeof(BGSDecalEmitter) == 0x18, "BGSDecalEmitter size");
 
-// Partial view: the members after the emitters are left out.
+// Partial view: the members after unk60 are left out.
 class BGSDecalManager
 {
 public:
+    void Function2003a0();       // 0x2003a0
     void UpdateSimpleDecals();   // 0x1ffdf0
     void UpdateDecalEmitters();  // 0x2005e0
 
@@ -100,6 +103,9 @@ public:
     bool                                         unk14;                       // 14
     BSTArray<NiPointer<BSTempEffectSimpleDecal>> decals;                      // 18
     BSTArray<BGSDecalEmitter*>                   decalEmitters;               // 30
+    BSTArray<NiPointer<BGSDecalNode>>            decalNodes;                  // 48
+    BSTArray<NiPointer<BSTempEffectSimpleDecal>> unk60;                       // 60
 };
 static_assert(offsetof(BGSDecalManager, decals) == 0x18, "BGSDecalManager::decals offset");
+static_assert(offsetof(BGSDecalManager, unk60) == 0x60, "BGSDecalManager::unk60 offset");
 static_assert(offsetof(BGSDecalManager, decalEmitters) == 0x30, "BGSDecalManager::decalEmitters offset");

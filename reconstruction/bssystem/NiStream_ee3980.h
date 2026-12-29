@@ -82,6 +82,7 @@
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_141bb0000_f_f4.cpp:54; NiTNewInterface::Deallocate resembles it (found by the origin check after drafting; the body was not opened while drafting; nothing was adapted from it)
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_141c00000_e_o2.cpp:986; NiObject::IsKindOf resembles it (found by the origin check after drafting; the body was not opened while drafting; nothing was adapted from it)
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_1424e0000_c_f4.cpp:125; BSTSmallArray::operator[] resembles it (found by the origin check after drafting; the body was not opened while drafting; nothing was adapted from it)
+// NiObject::NiObject: CRASHLOGGER_PDB(59818@2026.10.24)
 #pragma once
 
 #include <cstddef>
@@ -305,6 +306,7 @@ class NiObject : public NiRefObject
 {
 public:
     ~NiObject() override;
+    NiObject();  // callee at 0xedcbc0
     virtual const NiRTTI* GetRTTI() const;                         // 02
     virtual NiNode* AsNode();                                      // 03
     virtual NiSwitchNode* AsSwitchNode();                          // 04

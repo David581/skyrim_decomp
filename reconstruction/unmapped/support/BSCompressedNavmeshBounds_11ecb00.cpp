@@ -1,17 +1,18 @@
-// Source exposure: mixed (CrashLogger layouts; pinned-image observations).
+// Source exposure: mixed (CrashLogger names; community declarations and the public Fallout 4 sibling decompilation through the included and named headers; pinned-image observations).
 // Code origin: original reconstruction from pinned-image observations.
-// SPDX-License-Identifier: CC0-1.0
-// BSCompressedNavmeshBounds: CRASHLOGGER_PDB(59818@2026.10.24)
+// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
+// Recipe: reconstruction/recipes/msvc-19.16.27054-o2-noeh-reconstruction.json
 // 0x11ecb00 BSCompressedNavmeshBounds::BSCompressedNavmeshBounds
 // CI hash: 0x11ecb00 ??0BSCompressedNavmeshBounds@@QEAA@XZ
 #include "BSCompressedNavmeshBounds_11ecb00.h"
 
-// Initializes compressed navmesh bounds to the zero point and cleared metadata.
+// Starts with both corners at the origin and without triangles or vertices.
 BSCompressedNavmeshBounds::BSCompressedNavmeshBounds()
-    : minBound(gZeroPoint3)
-    , maxBound(gZeroPoint3)
-    , unk18(0)
-    , unk20(0)
-    , unk28(0)
+    : BoundingBoxMin(g_zeroPoint331c458)
+    , BoundingBoxMax(g_zeroPoint331c458)
+    , pTriangles(nullptr)
+    , pVertices(nullptr)
+    , uiNumTriangles(0)
+    , uiNumVertices(0)
 {
 }

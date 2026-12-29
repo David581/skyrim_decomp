@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "??1BSPassByTargetTriggerModifierInterface@@UEAA@XZ": {
+      "rva": 8239744,
+      "size": 26
+    },
+    "??_7BSPassByTargetTriggerModifierInterface@@6B@": {
+      "rva": 26459000,
+      "size": null
+    },
+    "?instance@?$BSTSingletonSDM@VBSPassByTargetTriggerModifierInterface@@@@2PEAVBSPassByTargetTriggerModifierInterface@@EA": {
+      "rva": 52766344,
+      "size": null
+    },
+    "??1BSIPassByTargetTriggerModifierSingleton@@MEAA@XZ": {
+      "rva": 12262400,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "??1BSPassByTargetTriggerModifierInterface@@UEAA@XZ",
+        "rva": "0x7dba80",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7BSPassByTargetTriggerModifierInterface@@6B@",
+        "rva": "0x193bb78",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?instance@?$BSTSingletonSDM@VBSPassByTargetTriggerModifierInterface@@@@2PEAVBSPassByTargetTriggerModifierInterface@@EA",
+        "rva": "0x3252688",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1BSIPassByTargetTriggerModifierSingleton@@MEAA@XZ",
+        "rva": "0xbb1c00",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

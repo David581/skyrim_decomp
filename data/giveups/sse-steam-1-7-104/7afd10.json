@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x7afd10",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "a struct for the graph",
+        "count and points as members of their own",
+        "a fill with a 64-bit count"
+      ],
+      "still_differs": "the target takes the pointer twice and keeps the count as an offset from the object",
+      "suspected_cause": "the layout of the graph data",
+      "best_similarity": 31.61,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

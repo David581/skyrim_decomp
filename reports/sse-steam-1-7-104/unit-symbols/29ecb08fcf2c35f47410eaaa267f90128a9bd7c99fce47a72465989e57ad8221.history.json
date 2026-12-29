@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/29ecb08fcf2c35f47410eaaa267f90128a9bd7c99fce47a72465989e57ad8221.json",
+  "versions": [
+    {
+      "sha256": "29ecb08fcf2c35f47410eaaa267f90128a9bd7c99fce47a72465989e57ad8221",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function41d570@Character@@QEAAMPEAVActor@@@Z",
+        "?LockForRead@BSReadWriteLock@@QEAAXXZ",
+        "?GetFollowerExtra@ExtraDataList@@QEAAPEAVExtraFollower@@XZ",
+        "??0BSTArrayBase@@QEAA@XZ",
+        "??_7?$BSTArrayAllocatorFunctor@VBSScrapArrayAllocator@@@@6B@",
+        "?InitialReserve@BSTArrayBase@@QEAA_NAEAVIAllocatorFunctor@1@II@Z",
+        "??_7IAllocatorFunctor@BSTArrayBase@@6B@",
+        "?GetSmartPointer@?$BSPointerHandleManagerInterface@VActor@@@@SA_NAEBV?$BSPointerHandle@VActor@@@@AEAV?$NiPointer@VActor@@@@@Z",
+        "?GetBoundRadius@Actor@@QEBAMXZ",
+        "?Allocate@BSScrapArrayAllocator@@QEAA_NII@Z",
+        "?Reallocate@BSScrapArrayAllocator@@QEAA_NIIIII@Z",
+        "?Function41e000@@YAXAEAV?$BSScrapArray@UFollowerPosition@@@@AEBUAfter41e000@@II@Z",
+        "?fFollowSpaceBetweenFollowers@@3V?$SettingT@VGameSettingCollection@@@@A",
+        "?Deallocate@BSScrapArrayAllocator@@QEAAXXZ",
+        "??1BSTArrayBase@@QEAA@XZ",
+        "?UnlockForRead@BSReadWriteLock@@QEAAXXZ",
+        "??1BSReadLockGuard@@QEAA@XZ",
+        "??1?$BSScrapArray@UFollowerPosition@@@@QEAA@XZ",
+        "??1?$BSPointerHandleSmartPointer@V?$BSPointerHandleManagerInterface@VActor@@@@@@QEAA@XZ",
+        "??1?$BSTArrayAllocatorFunctor@VBSScrapArrayAllocator@@@@UEAA@XZ",
+        "??1?$NiPointer@VActor@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

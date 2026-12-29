@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/6928acaa19b6d2a24e94cd5d9399ebe6b0357f8379d9faa704b687b8aafdc889.json",
+  "versions": [
+    {
+      "sha256": "6928acaa19b6d2a24e94cd5d9399ebe6b0357f8379d9faa704b687b8aafdc889",
+      "base": null,
+      "added": [
+        "__imp_EnterCriticalSection",
+        "__imp_LeaveCriticalSection",
+        "__CxxFrameHandler3",
+        "?BufAlloc@bhkThreadMemorySource@@UEAAPEAXAEAH@Z",
+        "?Allocate10e3660@bhkThreadMemorySource@@AEAAPEAX_KAEAH@Z",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "?HandleFailedAllocation_cdde40@@YAIPEAVMemoryManager@@PEAVIMemoryHeap@@IPEA_N@Z",
+        "?GetBlockSize_cddb50@@YA_KPEAVMemoryManager@@PEAX_N@Z",
+        "??1?$BSAutoLock@VBSCriticalSection@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

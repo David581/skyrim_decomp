@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/3362a846bb93c76a8695a629763a075c788d3efb44be07f14b96d20c02f9fc57.json",
+  "versions": [
+    {
+      "sha256": "3362a846bb93c76a8695a629763a075c788d3efb44be07f14b96d20c02f9fc57",
+      "base": null,
+      "added": [
+        "__imp_Sleep",
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function2003a0@BGSDecalManager@@QEAAXXZ",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?g_decalLock21a3df0@@3VBSNonReentrantSpinLock@@A",
+        "?g_renderer3331f40@@3VRenderer@BSGraphics@@A",
+        "?Renderer_Lock@@YAXPEAVRenderer@BSGraphics@@@Z",
+        "?g_maxDecalsPerFrame2079210@@3HA",
+        "?FinalizeGeometry@BSTempEffectSimpleDecal@@QEAAXXZ",
+        "?MoveItems@BSTArrayBase@@QEAAXPEAXIIII@Z",
+        "?Function4b3b70@BSTempEffectSimpleDecal@@QEAAHXZ",
+        "??$AddFrom@VBSTempEffectSimpleDecal@@@?$BSTArray@V?$NiPointer@VBSTempEffectSimpleDecal@@@@VBSTArrayHeapAllocator@@@@QEAAIPEAVBSTempEffectSimpleDecal@@@Z",
+        "?Renderer_Unlock@@YAXPEAVRenderer@BSGraphics@@@Z",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??1BSNonReentrantSpinLockGuard@@QEAA@XZ"
+      ]
+    }
+  ]
+}

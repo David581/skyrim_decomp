@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/4b831126995fefef4c91f18cb2540ec78b3b480afd371c136f75cc5234d8d0ff.json",
+  "versions": [
+    {
+      "sha256": "4b831126995fefef4c91f18cb2540ec78b3b480afd371c136f75cc5234d8d0ff",
+      "base": null,
+      "added": [
+        "__real@3f000000",
+        "__CxxFrameHandler3",
+        "?Function6e6050@@YAXPEAX@Z",
+        "?g_threadBit_tls_0x688@@3IA",
+        "?Functionec1dd0@@YAXII@Z",
+        "?g_lastThreadBit20b6ec0@@3JA",
+        "?g_threadMask3244170@@3IA",
+        "?g_main6e6050@@3PEAVMain@@EA",
+        "?Function65a3c0@Main@@QEAAXXZ",
+        "?ChangeThreadBit@@YAX_N@Z",
+        "?g_21a36e0@@3PEAVSkyrimVM@@EA",
+        "?DrainPostRenderQueue@SkyrimVM@@QEAAXM@Z",
+        "?GetJobListByIndex@@YAPEAVJobList@@H@Z",
+        "??0JobScope@@QEAA@PEAVJobList@@@Z",
+        "??1JobScope@@QEAA@XZ",
+        "?Submit@JobList@@QEAAXPEAV1@_N@Z",
+        "?Finish@JobList@@QEAAXXZ",
+        "?CallClear@JobList@@QEAAXXZ",
+        "?Functionec1d30@@YAXI@Z",
+        "??1ThreadBitScope@@QEAA@XZ",
+        "??1?$BSTSmartPointer@VIVirtualMachine@BSScript@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

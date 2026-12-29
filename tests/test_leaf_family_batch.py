@@ -39,6 +39,14 @@ class FakeGitHub:
         return self.login
 
 
+class DropMarked(unittest.TestCase):
+    def test_marked_members_are_left_out(self):
+        members = [Member(0x1000, 'A'), Member(0x2000, 'A'), Member(0x3000, 'B')]
+        marked = {0x2000: ['reconstruction/existing.cpp'], 0x9000: ['reconstruction/other.cpp']}
+        self.assertEqual(batch.drop_marked(members, marked), [members[0], members[2]])
+        self.assertEqual(batch.drop_marked(members, {}), members)
+
+
 class DropHeld(unittest.TestCase):
     def test_held_members_are_left_out(self):
         members = [Member(0x1000, 'A'), Member(0x2000, 'A'), Member(0x3000, 'B')]
@@ -82,6 +90,32 @@ class DropHeld(unittest.TestCase):
                 self.assertEqual(batch.run('test', lambda *a: members, None), 0)
         self.assertIn('left out 1 members', out.getvalue())
         self.assertIn("Candidates: {'Mine': 1, 'Free': 1}", out.getvalue())
+
+    def test_run_leaves_out_members_already_marked_in_reconstruction(self):
+        members = [Member(0x1000, 'Other'), Member(0x2000, 'Mine'),
+                   Member(0x3000, 'Marked'), Member(0x4000, 'Free')]
+        out = io.StringIO()
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / 'builds').mkdir()
+            (root / 'reconstruction').mkdir()
+            (root / 'reconstruction/existing.cpp').write_text('// 0x3000 Existing::Function\n')
+            image = root / 'image'
+            image.write_bytes(b'synthetic')
+            (root / 'builds/target.json').write_text(json.dumps(
+                {'status': 'pinned', 'build_id': 'synthetic-build',
+                 'image_sha256': hashlib.sha256(b'synthetic').hexdigest()}))
+            with patch.object(batch, 'ROOT', root), patch.object(batch, 'PeImage'), \
+                    patch.object(batch, 'boundaries'), \
+                    patch.object(batch.progress_io, 'load', return_value={'functions': []}), \
+                    patch.object(batch.importlib.util, 'find_spec'), \
+                    patch.object(batch.contrib, 'Ctx', return_value=FakeGitHub('me')), \
+                    patch.object(sys, 'argv', ['generate', '--exe', str(image)]), contextlib.redirect_stdout(out):
+                self.assertEqual(batch.run('test', lambda *a: members, None), 0)
+        self.assertIn('left out 1 members another contributor holds', out.getvalue())
+        self.assertIn('left out 1 members already marked in reconstruction units', out.getvalue())
+        self.assertIn("Candidates: {'Mine': 1, 'Free': 1}", out.getvalue())
+        self.assertNotIn('Marked', out.getvalue())
 
 
 if __name__ == '__main__':

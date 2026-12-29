@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/69ec7cd29b86da1d0249010e017b304f0641bbe2301aaee5e4f8266d3321c010.json",
+  "versions": [
+    {
+      "sha256": "69ec7cd29b86da1d0249010e017b304f0641bbe2301aaee5e4f8266d3321c010",
+      "base": null,
+      "added": [
+        "__imp__errno",
+        "__imp__invalid_parameter_noinfo",
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function94b0d0@LevelUpMenu@@QEAAXW4ActorValue@@@Z",
+        "?g_confirmText20af0b0@@3PEBDEB",
+        "?GetActorValueName@ActorValueList@@SAPEBDH@Z",
+        "sprintf_s",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "memmove",
+        "?Function10c240@@YAXPEAX_KPEBX1@Z",
+        "??0BSTArrayHeapAllocator@@QEAA@XZ",
+        "??0BSTArrayBase@@QEAA@XZ",
+        "??_7?$BSTArrayAllocatorFunctor@VBSTArrayHeapAllocator@@@@6B@",
+        "?InitialReserve@BSTArrayBase@@QEAA_NAEAVIAllocatorFunctor@1@II@Z",
+        "??_7IAllocatorFunctor@BSTArrayBase@@6B@",
+        "?g_okText20abc78@@3PEBDEB",
+        "?AddUninitialized@BSTArrayBase@@QEAAIAEBVIAllocatorFunctor@1@II@Z",
+        "?Set@?$BSStringT@D$0?0VDynamicMemoryManagementPol@@@@QEAA_NPEBDI@Z",
+        "?g_cancelText20abcc0@@3PEBDEB",
+        "??_7ConfirmLevelUpAttributeCallback@@6B@",
+        "?MessageBoxMenu_Create@@YAXAEBV?$BSStringT@D$0?0VDynamicMemoryManagementPol@@@@AEBV?$BSTSmartPointer@VIMessageBoxCallback@@UBSTSmartPointerIntrusiveRefCount@@@@IIIPEBV?$BSTArray@VText94b0d0@@VBSTArrayHeapAllocator@@@@@Z",
+        "??1Text94b0d0@@QEAA@XZ",
+        "?Deallocate@BSTArrayHeapAllocator@@QEAAXXZ",
+        "??1BSTArrayBase@@QEAA@XZ",
+        "??1BSTArrayHeapAllocator@@QEAA@XZ",
+        "?Deallocate@MemoryManager@@QEAAXPEAX_N@Z",
+        "??1ButtonTexts94b0d0@@QEAA@XZ",
+        "??1?$BSTSmartPointer@VIMessageBoxCallback@@UBSTSmartPointerIntrusiveRefCount@@@@QEAA@XZ",
+        "??1?$BSTArrayAllocatorFunctor@VBSTArrayHeapAllocator@@@@UEAA@XZ"
+      ]
+    }
+  ]
+}

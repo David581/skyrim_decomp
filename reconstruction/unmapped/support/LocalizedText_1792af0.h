@@ -3,6 +3,7 @@
 // SPDX-License-Identifier: CC0-1.0
 // LocalizedText_1792af0, unk00, unk28, unk50, unk78, unk88, g_localizedTexts3211bb0, a_file, a_title: GUESS(low)
 // a_key0, a_key1, a_key2, a_key3, a_key4, a_key5, a_key6, a_key7, a_key8: GUESS(low)
+// KnownText_93eb0, FileSize, TitleSize: from LocalizedText_1792af0_93eb0.h, labelled there
 #pragma once
 
 #include <cstddef>
@@ -20,6 +21,11 @@ public:
     LocalizedText_1792af0(const char* a_file, const char* a_title, const char* a_key0, const char* a_key1, const char* a_key2,
         const char* a_key3, const char* a_key4, const char* a_key5, const char* a_key6, const char* a_key7,
         const char* a_key8);   // compared: 0x604de0
+    // The same for a file name and a title of known length, with the same three keys read; defined in LocalizedText_1792af0_93eb0.h.
+    template <std::size_t FileSize, std::size_t TitleSize>
+    LocalizedText_1792af0(const KnownText_93eb0<FileSize>& a_file, const KnownText_93eb0<TitleSize>& a_title, const char* a_key0,
+        const char* a_key1, const char* a_key2, const char* a_key3, const char* a_key4, const char* a_key5,
+        const char* a_key6, const char* a_key7, const char* a_key8);
     ~LocalizedText_1792af0();  // callee at 0x6050d0, not compared here
 
     TextTarget_125ac30 unk00;  // 00

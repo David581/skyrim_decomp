@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/821d940ad7725ae28b81b7f72e0f40e6112c14a1cb23da69d3bc47b6da86a06a.json",
+  "versions": [
+    {
+      "sha256": "821d940ad7725ae28b81b7f72e0f40e6112c14a1cb23da69d3bc47b6da86a06a",
+      "base": null,
+      "added": [
+        "__imp_strcpy_s",
+        "__imp_strtok_s",
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?SplitText159cce0@@YAXPEBD0AEAVTextList159cce0@@_N@Z",
+        "??0AutoScrapBuffer@@QEAA@_KI@Z",
+        "??1Text159cce0@@QEAA@XZ",
+        "?Deallocate@BSScrapArrayAllocator@@QEAAXXZ",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??_C@_00CNPNBAHC@@",
+        "?Function10c1d0@@YAHPEAX_KPEBX1@Z",
+        "?Function10c240@@YAXPEAX_KPEBX1@Z",
+        "?Add@TextList159cce0@@QEAAI$$QEAVText159cce0@@@Z",
+        "?Deallocate@MemoryManager@@QEAAXPEAX_N@Z",
+        "??_7?$BSTArrayAllocatorFunctor@VBSScrapArrayAllocator@@@@6B@",
+        "?Set@?$BSStringT@D$0?0VDynamicMemoryManagementPol@@@@QEAA_NPEBDI@Z",
+        "?AddUninitialized@BSTArrayBase@@QEAAIAEBVIAllocatorFunctor@1@II@Z",
+        "??_7IAllocatorFunctor@BSTArrayBase@@6B@",
+        "strchr",
+        "??1AutoScrapBuffer@@QEAA@XZ",
+        "??1?$BSTArrayAllocatorFunctor@VBSScrapArrayAllocator@@@@UEAA@XZ"
+      ]
+    }
+  ]
+}

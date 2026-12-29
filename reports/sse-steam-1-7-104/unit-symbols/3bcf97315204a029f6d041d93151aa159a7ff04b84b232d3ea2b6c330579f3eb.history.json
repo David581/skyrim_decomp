@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/3bcf97315204a029f6d041d93151aa159a7ff04b84b232d3ea2b6c330579f3eb.json",
+  "versions": [
+    {
+      "sha256": "3bcf97315204a029f6d041d93151aa159a7ff04b84b232d3ea2b6c330579f3eb",
+      "base": null,
+      "added": [
+        "__imp_DeleteCriticalSection",
+        "??1Manager5f3ca0@@QEAA@XZ",
+        "??1BSString@@QEAA@XZ",
+        "?liveInstance@Singleton5f3ca0@@2PEAVManager5f3ca0@@EA"
+      ]
+    }
+  ]
+}

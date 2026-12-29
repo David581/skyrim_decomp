@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x5eee10",
+  "records": [
+    {
+      "category": "other",
+      "tried": [
+        "the context filled field by field",
+        "a constructor of the context",
+        "an aggregate",
+        "a copy constructor of the smart pointer that counts first"
+      ],
+      "still_differs": "same size with the last form; one field is cleared after the reference is counted and not before",
+      "suspected_cause": "the smart pointer in the context; a form with a pointer class of its own matches and is not offered",
+      "best_similarity": 97.78,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x2e9b20",
+  "records": [
+    {
+      "category": "inline-set",
+      "tried": [
+        "several transform helpers",
+        "a helper for each kind of shape"
+      ],
+      "still_differs": "16 bytes too long; two equal parts are not joined and two values swap their stack places",
+      "suspected_cause": "the copy of the transform",
+      "best_similarity": 52.62,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

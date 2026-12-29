@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x15e4f90",
+  "records": [
+    {
+      "category": "inline-set",
+      "tried": [
+        "direct and virtual calls"
+      ],
+      "still_differs": "the inlined copy behind the compare",
+      "suspected_cause": "the virtual call is guarded by a compare with a known table",
+      "model": "claude-code",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

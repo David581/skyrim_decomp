@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/35b6211de5d9a830f1f31fd63dcfd1eda3f40e7c790810745bc4c23f2741cde9.json",
+  "versions": [
+    {
+      "sha256": "35b6211de5d9a830f1f31fd63dcfd1eda3f40e7c790810745bc4c23f2741cde9",
+      "base": null,
+      "added": [
+        "??1BSRagdollContactListenerModifierInterface@@UEAA@XZ",
+        "??_7BSRagdollContactListenerModifierInterface@@6B@",
+        "?instance@?$BSTSingletonSDM@VBSRagdollContactListenerModifierInterface@@@@2PEAVBSRagdollContactListenerModifierInterface@@EA",
+        "??1BSIRagdollContactListenerModifierSingleton@@MEAA@XZ"
+      ]
+    }
+  ]
+}

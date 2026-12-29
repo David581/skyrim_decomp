@@ -23,8 +23,11 @@
 // 0xd66970 GFxSprite::Functiond66970
 // 0xd66a20 GFxSprite::Functiond66a20
 // 0xd66b00 GFxSprite::Functiond66b00
+// 0xd61eb0 GFxSprite::GetRelativeTarget
+// 0xd64fa0 GFxSprite::ReplaceChildCharacter
 // Adapted bodies: none
 #include "GFxSprite.h"
+#include "../../bsscaleform/GMemoryHeap_3275ae0.h"
 
 #include <cstring>
 
@@ -56,15 +59,27 @@ void Functiond652c0(GFxSprite* a_sprite, GFxDisplayObject* a_display, GFxReplace
 void Functiond659a0(GFxSprite* a_sprite, int a_zero);
 void Functiond3a740(void* a_children);
 void Functiond36330(GFxSprite* a_sprite);
-void Functiond3aec0(void* a_children, int a_zero);
 void Functiond36b00(GFxChild* a_child, GFxMovieRoot* a_movie);
 void Functiond310b0(GFxChild* a_child, GFxMovieRoot* a_movie);
-void Functiond5dff0(GFxSprite* a_sprite, int a_zero);
+void Functiond3aec0(void* a_children, int a_zero);
 void Functiond3bd30(void* a_children);
 void Functiond66070(GFxSprite* a_sprite, void* a_zero);
 void Functiond599d0(GFxSprite* a_sprite, GFxMovieRoot* a_movie);
 void Functione08350(void* a_value, GFxChild* a_child);
 void Functiond65440(GFxArray* a_array, void* a_data, std::uint64_t a_capacity);
+
+GFxSprite* Functiond3ab60(void* a_displayList, void* a_stringContext, const GASString* a_name);
+std::uint32_t Functiond35710(void* a_sprite);
+void Functiond0aa20(GFxStringNode* a_node);
+std::int32_t Functiond4c9c0(const char* a_text, char** a_end, bool a_caseSensitive);
+void* Functiond48630(GFxMovieRoot* a_movie, std::int32_t a_level);
+std::uint64_t Functiond3ada0(void* a_displayList, std::int32_t a_depth);
+void Functiond3b6c0(void* a_displayList, std::uint64_t a_index, void* a_character);
+void Functiond31c00(void* a_character, const void* a_other);
+void Functiond361d0(void* a_character, const void* a_other);
+void Functiond46b60(GFxMovieRoot* a_movie);
+ItemValue* Functiond301c0(ItemValue* a_out, const void* a_list);
+void Functiond36ed0(void* a_list, std::uint64_t a_count);
 
 
 std::uint32_t GFxSprite::Functiond5d550(std::uint8_t b)
@@ -537,4 +552,101 @@ bool GFxSprite::GASObjectInterface_Func10(GASObjectInterface* a_self, void* a_ar
         return false;
     }
     return (reinterpret_cast<GFxSprite*>(reinterpret_cast<std::uint8_t*>(a_self) - 0x98))->movieClip318->objectInterface.Slot0A(a_arg2, a_arg3, a_arg4, a_arg5);
+}
+
+
+// Resolves a relative or built-in target name from this sprite's prototype and display list.
+void* GFxSprite::GetRelativeTarget(const GASString& a_name, bool a_allowLevel)
+{
+    GFxSprite* self = this;
+    const std::uint32_t version = Functiond35710(self);
+    const bool version7 = version > 6;
+    if (TestBit(a_name.node00->field14, 31)) {
+        if (version7) {
+            if (self->environment.stringContext.globalContext->builtins[49].node00 == a_name.node00
+                || self->environment.stringContext.globalContext->builtins[61].node00 == a_name.node00) {
+                return self;
+            }
+            if (self->environment.stringContext.globalContext->builtins[50].node00 == a_name.node00
+                || self->environment.stringContext.globalContext->builtins[65].node00 == a_name.node00) {
+                return self->aux30;
+            }
+            if (self->environment.stringContext.globalContext->builtins[64].node00 == a_name.node00) {
+                return self->Slot1A(0);
+            }
+        } else {
+            if (a_name.node00->lowercase == nullptr) {
+                Functiond0aa20(a_name.node00);
+            }
+            if (self->environment.stringContext.globalContext->builtins[49].node00 == a_name.node00
+                || self->environment.stringContext.globalContext->builtins[61].node00->lowercase == a_name.node00->lowercase) {
+                return self;
+            }
+            if (self->environment.stringContext.globalContext->builtins[50].node00 == a_name.node00
+                || self->environment.stringContext.globalContext->builtins[65].node00->lowercase == a_name.node00->lowercase) {
+                return self->aux30;
+            }
+            if (self->environment.stringContext.globalContext->builtins[64].node00->lowercase == a_name.node00->lowercase) {
+                return self->Slot1A(0);
+            }
+        }
+    }
+    const char* text = a_name.node00->chars;
+    if (text[0] == '_' && a_allowLevel) {
+        char* end = nullptr;
+        const std::int32_t level = Functiond4c9c0(text, &end, version7);
+        if (level != -1 && *end == 0) {
+            return Functiond48630(self->movie, level);
+        }
+    }
+    return Functiond3ab60(&children, &self->environment.stringContext, &a_name);
+}
+
+// Swaps a character in the display list and hands the old child's state and item list to the replacement.
+bool GFxSprite::ReplaceChildCharacter(GFxSprite* a_old, GFxSprite* a_new)
+{
+    if (Functiond3ada0(&children, a_old->depth) == static_cast<std::uint64_t>(-1)) {
+        return false;
+    }
+    Functiond31c00(a_new, a_old);
+    if (a_new->objectInterface.GetObjectType() == 2) {
+        if (a_old->objectInterface.GetObjectType() == 2) {
+            GFxSprite* oldOwner = reinterpret_cast<GFxSprite*>(Functiond14810(&a_old->objectInterface));
+            const std::uint8_t oldFlags = oldOwner->flags348;
+            GFxSprite* newOwner = reinterpret_cast<GFxSprite*>(Functiond14810(&a_new->objectInterface));
+            std::uint32_t flags = newOwner->flags348;
+            std::uint32_t& newFlags = flags;
+            if (oldFlags & 0x20) {
+                newFlags |= 0x20u;
+            } else {
+                newFlags &= 0xFFFFFFDFu;
+            }
+            newOwner->flags348 = static_cast<std::uint8_t>(flags);
+            oldOwner = reinterpret_cast<GFxSprite*>(Functiond14810(&a_old->objectInterface));
+            if (oldOwner->itemList != nullptr) {
+                if (oldOwner->itemList->trimmable != 0) {
+                    ItemValue copy;
+                    Functiond301c0(&copy, oldOwner->itemList);
+                    Functiond36ed0(&copy, copy.count - 1);
+                    ItemValue value;
+                    a_new->Slot0C(Functiond301c0(&value, &copy));
+                    g_globalHeap3275ae0->Free(copy.data);
+                } else {
+                    ItemValue value;
+                    a_new->Slot0C(Functiond301c0(&value, oldOwner->itemList));
+                }
+            }
+        }
+    }
+    a_old->Slot23();
+    a_old->flags96 |= 0x100u;
+    Functiond46b60(Slot15());
+    Functiond361d0(a_new, a_old);
+    const std::uint64_t index = Functiond3ada0(&children, a_old->depth);
+    if (index == static_cast<std::uint64_t>(-1)) {
+        return false;
+    }
+    Functiond3b6c0(&children, index, a_new);
+    movie->flags25E0 |= 0x400u;
+    return true;
 }

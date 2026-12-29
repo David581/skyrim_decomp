@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/82ee9f2fb09ba42b5298944300d862cb73d574a1aac5c72e24a2b4ce1b8544a7.json",
+  "versions": [
+    {
+      "sha256": "82ee9f2fb09ba42b5298944300d862cb73d574a1aac5c72e24a2b4ce1b8544a7",
+      "base": null,
+      "added": [
+        "??0NiTriStripsData@@QEAA@GU?$TPtrAllocation@VNiPoint3@@@NiGeometryData@@U?$TPtrAllocation@VNiPoint2@@@2@GGPEAG2@Z",
+        "??0NiTriStripsData@@QEAA@GU?$TPtrAllocation@VNiPoint3@@@NiGeometryData@@GGPEAG1@Z",
+        "??0NiTriBasedGeomData@@QEAA@GU?$TPtrAllocation@VNiPoint3@@@NiGeometryData@@0U?$TPtrAllocation@UNiColorA@@@2@U?$TPtrAllocation@VNiPoint2@@@2@GIG@Z",
+        "??_7NiTriStripsData@@6B@"
+      ]
+    }
+  ]
+}

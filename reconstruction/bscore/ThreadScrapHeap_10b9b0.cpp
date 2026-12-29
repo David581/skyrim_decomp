@@ -9,6 +9,7 @@
 #include "ThreadScrapHeap_10b9b0.h"
 
 // Returns the memory manager, and sets it up first when that has not been done.
+// Instance initializes the memory manager once and then returns it.
 ThreadScrapHeap& ThreadScrapHeap::Instance()
 {
     if (g_memoryManagerState != kReady) {

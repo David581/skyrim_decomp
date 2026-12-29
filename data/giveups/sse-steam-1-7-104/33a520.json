@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x33a520",
+  "records": [
+    {
+      "category": "other",
+      "tried": [
+        "several forms of the result variable and of the console call"
+      ],
+      "still_differs": "one stack slot",
+      "suspected_cause": "a temporary that the drafts do not have",
+      "best_similarity": 93.0,
+      "similarity_basis": "share of equal instructions in a local variant checker",
+      "model": "claude-code",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

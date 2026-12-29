@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xc74e60",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "about 30 forms of the loop and of the reads"
+      ],
+      "still_differs": "the order of two instructions",
+      "suspected_cause": "unknown; the order in which two values are read",
+      "best_similarity": 96.0,
+      "similarity_basis": "share of equal instructions in a local variant checker",
+      "model": "claude-code",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

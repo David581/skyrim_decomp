@@ -8,6 +8,7 @@
 #include "BSNavmeshReferenceObstacleArray_4d38a0.h"
 
 // emission helper, not compared: defined so the compiler emits the table and with it the deleting destructor.
+// The deleting destructor is emitted for the class's vftable alongside this constructor.
 BSNavmeshReferenceObstacleArray::BSNavmeshReferenceObstacleArray()
 {
 }

@@ -2,9 +2,10 @@
 // Code origin: the merged template of Sphere_56ba40.h, instantiated for one more pair of shapes.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Cone, CombatMathUtilities, CalculateSupport: SYMBOLS(fo4-pdb); from skyrim/ai/Sphere_56ba40.h
-// Sphere: GUESS(low) STANDIN; from the same header, where NiPoint3 comes from too
+// Sphere: GUESS(low) STANDIN; from the included Sphere_56b320.h, as NiPoint3 is
 #pragma once
 
+#include "Sphere_56b320.h"
 #include "Sphere_56ba40.h"
 
 namespace CombatMathUtilities

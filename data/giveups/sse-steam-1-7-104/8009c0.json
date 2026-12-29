@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x8009c0",
+  "records": [
+    {
+      "category": "inline-set",
+      "tried": [
+        "one draft with the merged layout of the class"
+      ],
+      "still_differs": "the target writes temporaries of the vector conversion that nobody reads",
+      "suspected_cause": "the form of the vector helpers",
+      "best_similarity": 21.74,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

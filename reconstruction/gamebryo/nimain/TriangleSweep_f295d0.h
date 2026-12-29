@@ -1,7 +1,7 @@
 // Source exposure: mixed (names and declarations from the sibling momusdigital/f4_decomp@ac7151ed; merged units of this project; the pinned image listing).
 // Code origin: adapted from the sibling momusdigital/f4_decomp@ac7151ed; the adapted bodies are named in the .cpp.
 // SPDX-License-Identifier: CC0-1.0
-// TriangleSweep, firstVertices, firstVelocity, secondVertices, secondVelocity, displacement, relativeVelocity, firstEdge, otherFirstEdge, firstNormal, edgeProjection, secondEdge, otherSecondEdge, secondNormal, secondSideAxis, otherSecondSideAxes: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
+// TriangleSweep, firstVertices, firstVelocity, secondVertices, secondVelocity, displacement, relativeVelocity, firstEdge, otherFirstEdge, firstNormal, firstSideAxis, edgeProjection, secondEdge, otherSecondEdge, secondNormal, secondSideAxis, otherSecondSideAxes: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
 // secondNormalSquared, faceDelta, faceOtherDelta, facePlane, faceOrigin, faceSpeed, secondOrigin, otherSecondOrigins, secondSpeed, otherSecondSpeeds, thirdEdgeDelta, fourthEdgeDelta, otherSecondEdgeDeltas: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
 // contact, stationaryProjection, movingProjection, stationaryOrder, movingOrder, duration, contactTime, point, side, stationary, fixedOrder, moving, order: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
 // firstNormalSquared, firstOrigin, otherFirstOrigins, firstSpeed, otherFirstSpeeds, firstEdgeDelta, secondEdgeDelta, otherFirstEdgeDeltas: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
@@ -11,7 +11,7 @@
 // SortProjections: GUESS(low); chosen here, some after similar names of the sibling
 // NiMemcpy: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); with apDest, apSrc and auiBytes as in the merged gamebryo/nianimation/NiBezPosKey_f8e860.h
 // g_number20cf200: GUESS(low); as in the merged unmapped/support/FreeFunction_f2bf40.h
-// ContactAxis, kSecondNormal, kFirstNormalCrossThirdEdge, kSecondNormalCrossEdge, kSecondNormalCrossOtherEdge, TestInterval, speed, sorted, TestSecondTriangleNormalCrossEdge1, FindFaceContactPoint, corner, otherCorner, unk058, unk104, unk134: GUESS(low); names chosen here
+// ContactAxis, kSecondNormal, kFirstNormalCrossEdge, kFirstNormalCrossThirdEdge, kSecondNormalCrossEdge, kSecondNormalCrossOtherEdge, TestInterval, speed, sorted, TestSecondTriangleNormalCrossEdge1, FindFaceContactPoint, corner, otherCorner, unk058, unk110, unk134: GUESS(low); names chosen here
 // NiPoint3: from gamebryo/nimain/NiPoint3_f23b90.h, labelled there
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_141c40000_e_f4.cpp:166 resembles NiMemcpy (found by the origin check after drafting; not opened while drafting; nothing was adapted from it; CC0-1.0)
 // Sibling source: momusdigital/fnv_decomp@2b07cb3e src/gamebryo2.2/corelibs/niconsolerenderer/console/nid3dshaderprogramcreatorasm_console.cpp:26 resembles NiMemcpy (found by the origin check after drafting; not opened while drafting; nothing was adapted from it; CC0-1.0)
@@ -28,6 +28,7 @@
 enum ContactAxis : std::uint32_t
 {
     kSecondNormal = 0x2,
+    kFirstNormalCrossEdge = 0x800,
     kFirstNormalCrossThirdEdge = 0x2000,
     kSecondNormalCrossEdge = 0x4000,
     kSecondNormalCrossOtherEdge = 0x8000
@@ -87,7 +88,8 @@ struct TriangleSweep
     NiPoint3        firstEdge;                 // 0E0
     NiPoint3        otherFirstEdge;            // 0EC
     NiPoint3        firstNormal;               // 0F8
-    float           unk104[9];                 // 104
+    NiPoint3        firstSideAxis;             // 104
+    float           unk110[6];                 // 110
     float           firstNormalSquared;        // 128
     float           edgeProjection[2];         // 12C
     float           unk134[3];                 // 134

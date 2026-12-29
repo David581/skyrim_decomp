@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xc02bd0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Shortened a swept motion by a time fraction and varied rotation evaluation order over six attempts."
+      ],
+      "still_differs": "The rotation update still differs.",
+      "suspected_cause": "Quaternion temporary lifetimes and the ordering of the vector operations are uncertain.",
+      "best_similarity": 73.91,
+      "similarity_basis": "357 of 483 aligned bytes",
+      "model": "gpt-6.3-astra",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

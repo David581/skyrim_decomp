@@ -2,7 +2,7 @@
 // Code origin: written from the pinned image listing; see Adapted bodies.
 // Adapted bodies: RefPtr222980::~RefPtr222980, treated as adapted: shaped like NiPointer::~NiPointer (CharmedBaryon/CommonLibSSE-NG@b93280e include/RE/N/NiSmartPointer.h:75, MIT).
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// RefObject222980, RefPtr222980, Allocator222980, ArrayBase222980, Array222980, DeleteThis, DecRefCount, Deallocate, refCount, reserved, ptr, data, capacity, unk0C, size: GUESS(low)
+// RefObject222980, RefPtr222980, Allocator222980, ArrayBase222980, Array222980, DeleteThis, DecRefCount, Reset, object, a_index, elements, Deallocate, refCount, reserved, ptr, data, capacity, unk0C, size: GUESS(low)
 #pragma once
 
 #include <cstddef>
@@ -38,6 +38,16 @@ struct RefPtr222980
             ptr->DecRefCount();
         }
     }
+
+    // Gives the object back and forgets it first.
+    void Reset()
+    {
+        RefObject222980* object = ptr;
+        if (object) {
+            ptr = nullptr;
+            object->DecRefCount();
+        }
+    }
 };
 static_assert(sizeof(RefPtr222980) == 0x8, "RefPtr222980 size");
 
@@ -63,6 +73,12 @@ static_assert(sizeof(ArrayBase222980) == 0x4, "ArrayBase222980 size");
 struct Array222980 : Allocator222980
 {
     ~Array222980();
+
+    RefPtr222980& operator[](std::uint32_t a_index)
+    {
+        RefPtr222980* elements = data;
+        return elements[a_index];
+    }
 
     ArrayBase222980 base;  // 0x10
 };

@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/0fcc2738c35089771eb6d2ad3668e9aa729b397bd196e069d1788dd4bf1d47ee.json",
+  "versions": [
+    {
+      "sha256": "0fcc2738c35089771eb6d2ad3668e9aa729b397bd196e069d1788dd4bf1d47ee",
+      "base": null,
+      "added": [
+        "__xmm@7f7fffff7f7fffff7f7fffff00000000",
+        "__real@40490fdb",
+        "__real@c0490fdb",
+        "__real@40c90fdb",
+        "__xmm@7fffffff7fffffff7fffffff7fffffff",
+        "__real@3c8efa35",
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?UpdateSmallDelta@MovementHandlerAgentSprintActionTrigger@@UEAAXAEAUMovementHandlerAgentUpdateDataSmallDelta@@@Z",
+        "?fSprintAccelerationMult@@3V?$SettingT@VINISettingCollection@@@@A",
+        "?fSprintAngleToPathThreshold@@3V?$SettingT@VINISettingCollection@@@@A",
+        "?fSprintDistToPathThresholdRadiusMult@@3V?$SettingT@VINISettingCollection@@@@A",
+        "?GetSmartPointer@?$BSPointerHandleManagerInterface@VActor@@@@SA_NAEAV?$BSPointerHandle@VActor@@@@AEAV?$NiPointer@VActor@@@@@Z",
+        "?TriggerSprintAction7a61e0@MovementHandlerAgentSprintActionTrigger@@QEAAX_N@Z",
+        "?GetMovementTypeData@Actor@@QEAA_NIAEAUTypeData@Movement@@@Z",
+        "?g_sprintPathInterfaceKey3350950@@3UMovementInterfaceKey@@B",
+        "?g_zeroPoint331c458@@3VNiPoint3@@B",
+        "?GetPolarAngle@NiPoint3@@QEBAMXZ",
+        "fmodf",
+        "?IsRunning@Actor@@QEBA_NXZ",
+        "??1BSFixedString@@QEAA@XZ",
+        "??1?$BSPointerHandleSmartPointer@V?$BSPointerHandleManagerInterface@VActor@@@@@@QEAA@XZ",
+        "??1TypeData@Movement@@QEAA@XZ",
+        "??1?$NiPointer@VActor@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

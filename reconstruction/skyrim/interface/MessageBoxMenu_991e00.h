@@ -2,6 +2,7 @@
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_004e0000_o2.cpp:49422 resembles TestBit (found by the origin check; not opened while drafting; nothing was adapted from it; CC0-1.0)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_140d95240.cpp:1117 resembles TestBit (not opened while drafting; nothing was adapted from it; CC0-1.0)
 // MessageBoxMenu::PlayMenuSound: GUESS(low); the name the merged header skyrim/interface/Console_909ad0.h declares 0x991e00 under; several menus register the same function
 // MessageBoxMenu, FxDelegateArgs, GFxValue, GFxValue::GetString, GFxValue::ValueUnion: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); only the members the compared code uses are declared
 // FxDelegateArgs::args, FxDelegateArgs::argCount, FxDelegateArgs::unk00, GFxValue::unk00, GFxValue::type, GFxValue::value, GFxValue::kManagedBit, ValueUnion::text, ValueUnion::managedText, a_params, TestBit, a_flags, a_bit: GUESS(low)

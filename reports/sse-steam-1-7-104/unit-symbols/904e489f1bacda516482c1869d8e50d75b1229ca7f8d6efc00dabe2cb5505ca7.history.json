@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/904e489f1bacda516482c1869d8e50d75b1229ca7f8d6efc00dabe2cb5505ca7.json",
+  "versions": [
+    {
+      "sha256": "904e489f1bacda516482c1869d8e50d75b1229ca7f8d6efc00dabe2cb5505ca7",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?Call@CreditsMenu@@UEAAXAEAUParams@GFxFunctionHandler@@@Z",
+        "_Init_thread_epoch",
+        "?g_interfaceStrings21a05c8@@3PEAVInterfaceStrings@@EA",
+        "?g_uiMessageQueue21a05c0@@3PEAVUIMessageQueue@@EA",
+        "??4BSFixedString@@QEAAAEAV0@AEBV0@@Z",
+        "?Function95ab50@MainMenu@@SAXXZ",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "?$TSS0@?1??GetEmptyString17eed0@@YAAEBVBSFixedString@@XZ@4HA",
+        "?emptyString@?1??GetEmptyString17eed0@@YAAEBVBSFixedString@@XZ@4V2@A",
+        "??0BSFixedString@@QEAA@AEBV0@@Z",
+        "??1BSFixedString@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z",
+        "?g_creditsSpeed20af270@@3V?$SettingT@VINISettingCollection@@@@A",
+        "?ObjectRelease@ObjectInterface@GFxValue@@QEAAXPEAV2@PEAX@Z",
+        "?g_language20779e8@@3V?$SettingT@VINISettingCollection@@@@A",
+        "?GetSingleton@FixedStrings@@SAPEAV1@XZ",
+        "??8BSFixedString129b610@@QEBA_NPEBD@Z",
+        "?g_creditsFile20bab28@@3V?$SettingT@VINISettingCollection@@@@A",
+        "?Function929a80@CreditsMenu@@QEAAXPEAVGFxValue@@0PEBD@Z",
+        "?g_creditsFilePlru20bab40@@3V?$SettingT@VINISettingCollection@@@@A",
+        "?Function929910@CreditsMenu@@QEAAXPEAVGFxValue@@PEBD@Z",
+        "_Init_thread_header",
+        "?g_emptyText1b58020@@3QBDB",
+        "??0BSFixedString@@QEAA@PEBD@Z",
+        "??__FemptyString@?1??GetEmptyString17eed0@@YAAEBVBSFixedString@@XZ@YAXXZ",
+        "atexit",
+        "_Init_thread_footer",
+        "_Init_thread_abort"
+      ]
+    }
+  ]
+}

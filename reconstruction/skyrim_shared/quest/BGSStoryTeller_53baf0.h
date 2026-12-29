@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // BGSStoryTeller, BGSStoryTeller::BeginStartUpQuest: CRASHLOGGER_PDB(59818@2026.10.24) STANDIN
 // BGSStoryTeller::ProcessEvent, BSEventNotifyControl, a_event, a_quest, TESQuestStageItemDoneEvent, BSTEventSource, a_eventSource, BGSStoryTeller::startUpQuestsInitialized, BGSStoryTeller::questStageWaitMap: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// BGSStoryTeller::Function53baf0, BGSStoryTeller::Function53bcf0, BGSStoryTeller::EnqueueStoryEvent, BGSStoryTeller::Function539830, BGSStoryTeller::Function53c0c0, a_questID, a_stage, a_item: GUESS(low)
+// BGSStoryTeller::Function53baf0, BGSStoryTeller::Function53bcf0, BGSStoryTeller::EnqueueStoryEvent, BGSStoryTeller::Function539830, BGSStoryTeller::Function53c0c0, BGSStoryTeller::Function53bfc0, a_branchKind, a_target, a_questID, a_stage, a_item: GUESS(low)
 // BGSStoryTeller::queuedStartQuests, BGSStoryTeller::runningQuests, BGSStoryTeller::queuedStopQuests, BGSStoryTeller::infoClearQuests, BGSStoryTeller::helloTopicQuests, BGSStoryTeller::greetingTopicQuests: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); the first two hold whole story events here, not quest pointers
 // QuestStageWaitMap53baf0, Function53c880, capacity, freeCount, freeIndex, sentinel, entries, kStoryMemoryContext, g_storyTeller, g_storyManager, a_freeStorage, a_storyEvent, unk*: GUESS(low) STANDIN
 // BGSStoryEvent: declared in BGSStoryEvent_532790.h
@@ -59,6 +59,9 @@ public:
     void Function53baf0();  // compared: 0x53baf0
     // Starts the quests that are marked to start by themselves.
     void Function53bcf0();  // compared: 0x53bcf0
+
+    // Collects the dialogue branches of one kind from the quests that wait in infoClearQuests.
+    void Function53bfc0(std::uint32_t a_branchKind, void* a_target);  // compared: 0x53bfc0
 
     void EnqueueStoryEvent(const BGSStoryEvent* a_storyEvent);  // callee at 0x53a2a0
     bool Function539830(const TESQuest* a_quest) const;    // callee at 0x539830

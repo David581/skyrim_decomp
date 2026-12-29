@@ -4,7 +4,9 @@
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_1404812d0.cpp:134 resembles BSSimpleList::AddHead (CC0-1.0, comparison only, nothing adapted in this revision).
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_140e605f0.cpp:162 resembles BSSimpleList::RemoveHead (CC0-1.0, comparison only, nothing adapted in this revision).
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// Adapted bodies: BSSimpleList::~BSSimpleList (after fo4-private@1b765c70 src/BSCore/BSSimpleList.h:66), BSSimpleList::IsEmpty, BSSimpleList::IsInList, BSSimpleList::RemoveHead, BSSimpleList::Remove from skyrim_shared/world/TESRegionDataList_251000.h (pull request 4172 at 718529bc42, same contributor, MIT); the BSSimpleList constructor, BSSimpleList::operator new and BSSimpleList::AddHead (after fo4-private@1b765c70 src/BSCore/BSSimpleList.h:112) from skyrim_shared/world/CellReferenceTable_2ceac0.h (pull request 4603 at b1d25081d4, same contributor, MIT)
+// Adapted bodies: BSSimpleList::~BSSimpleList (after fo4-private@1b765c70 src/BSCore/BSSimpleList.h:66), BSSimpleList::IsEmpty, BSSimpleList::IsInList, BSSimpleList::RemoveHead, BSSimpleList::Remove from skyrim_shared/world/TESRegionDataList_251000.h (pull request 4172 at 718529bc42, same contributor, MIT); the BSSimpleList constructor, BSSimpleList::operator new and BSSimpleList::AddHead (after fo4-private@1b765c70 src/BSCore/BSSimpleList.h:112) from skyrim_shared/world/CellReferenceTable_2ceac0.h (pull request 4603 at b1d25081d4, same contributor, MIT); BSSimpleList::AddTail from the merged bscore/BSSimpleList.h
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_14048f420.cpp:54 resembles BSSimpleList::AddTail (CC0-1.0, comparison only, nothing adapted in this revision).
+// Sibling source: momusdigital/fnv_decomp@2b07cb3e src/bscore/bssimplelist.cpp:39 has the same steps as BSSimpleList::AddTail (CC0-1.0)
 // Sibling source: fo4-private@1b765c70 src/BSCore/BSSimpleList.h:66 (BSSimpleList::~BSSimpleList, through the first unit named above)
 // Sibling source: fo4-private@1b765c70 src/BSCore/BSSimpleList.h:112 (BSSimpleList::AddHead, through the second unit named above)
 // TESDataHandler, TESFile: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); only the members the compared code uses are declared. Declared again because the list in the merged skyrim/controls/TESDataHandler_1be710.h has no functions, and skyrim/controls/TESDataHandler_1c3680.h, which has the full layout, cannot take another member function
@@ -14,6 +16,9 @@
 // NiTListItem::next, NiTListItem::element, element, NiTList::head, NiTList::tail: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // NiTListItem::previous, NiTList::count, NiTList::GetNext, NiTList::RemoveAll, a_position, position, removed: GUESS(low)
 // TESDataHandler::SortESMsByMasters, TESFile::ResolveMasters, TESFile::IsESM: CRASHLOGGER_PDB(59818@2026.10.24); the last two declared as in the merged headers skyrim/controls/TESDataHandler_1be710.h and skyrim_shared/forms/TESFile_1cb700.h
+// TESDataHandler::MoveFileInList: CRASHLOGGER_PDB(59818@2026.10.24)
+// AddTail: SIBLING(momusdigital/fnv_decomp@2b07cb3e, CC0-1.0)
+// last, a_file, a_after: GUESS(low); a_after follows the name after in the Fallout 4 text of MoveFileInList (momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140110000_6_o2.cpp:250, CC0-1.0)
 // TESFile::GetEntry: GUESS(low); the name the merged unit unmapped/support/Obj1cbc90.h gives the callee: entry 0 is the object itself, entry n the one numbered n - 1 of its array
 // TESFile::Function1cbd00: GUESS(low); the placeholder of the merged unit skyrim/magic/Owner1cbd00.h, presumably the number of masters
 // BSSimpleList, m_item, m_pkNext, RemoveAll, AddHead: STANDIN SIBLING(fo4-private@1b765c70, author-permission); declared again because no merged definition can take out an item by its value and put one in front
@@ -90,6 +95,22 @@ public:
                 m_item = a_item;
             } else {
                 m_item = a_item;
+            }
+        }
+    }
+
+    // Puts an item behind the last node, or into the last node while that is empty. Does nothing for an empty item.
+    void AddTail(const T& a_item)
+    {
+        if (a_item) {
+            BSSimpleList* last = this;
+            while (last->m_pkNext) {
+                last = last->m_pkNext;
+            }
+            if (last->m_item) {
+                last->m_pkNext = new BSSimpleList(a_item);
+            } else {
+                last->m_item = a_item;
             }
         }
     }
@@ -208,6 +229,7 @@ class TESDataHandler
 public:
     void Function1b6850();     // compared in TESDataHandler_1b6850.cpp
     void SortESMsByMasters();  // compared: 0x1be500
+    void MoveFileInList(TESFile* a_file, TESFile* a_after);  // compared in TESDataHandler_1be770.cpp
 
     bool BuildLoadOrder(bool a_keepChecked);  // compared: 0x1bfa80
 

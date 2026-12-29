@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xcc7f80",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "several loop forms"
+      ],
+      "still_differs": "block order in the loop",
+      "suspected_cause": "a loop of another shape",
+      "best_similarity": 84.0,
+      "similarity_basis": "matching instruction lines, local scratch check",
+      "model": "claude-code",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

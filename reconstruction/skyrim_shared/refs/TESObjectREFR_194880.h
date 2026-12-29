@@ -15,6 +15,7 @@
 // SetCurrentSceneActionComplete: CRASHLOGGER_PDB(59818@2026.10.24); the merged unit skyrim_shared/actors/SceneActor.cpp calls the function UpdateScene, on a view of its own
 // SaveHavokData, apSaveGameBuffer, Get3D, GetRadius, apActorC, abIgnoreReservations, BGSHavokSaveData: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
 // GatherHavokSaveData, SaveHavokDataForCollisionObject: SIBLING(momusdigital/fnv_decomp@2b07cb3e, CC0-1.0); prefixed with the class name there
+// FreeMultiBound: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
 // SetPositionBase: GUESS(low); the name of the merged unit PlayerCharacter_7dd840
 // Function2ffa60: GUESS(low); the name of the merged unit skyrim_shared/refs/TESObjectREFR_2ffa60.cpp
 // ObjectRefHandlePtr, RefPtr17ebe0: GUESS(low); the names of the merged refs/BSPointerHandleSmartPointer.h and skyrim/ai/ActorProcess_720580.h
@@ -189,6 +190,7 @@ public:
     float           GetScale() const;                                                        // callee at 0x2e6f30
     float           GetRadius() const;                                                       // callee at 0x2ffd70
     bool            Function2ffa60() const;                                                  // callee at 0x2ffa60
+    void FreeMultiBound();  // callee at 0x301bc0
     void            GatherHavokSaveData(BGSHavokSaveData* a_saveData);                       // callee at 0x2e1700
     void            SetPositionBase(const NiPoint3& a_pos);                                  // callee at 0x2f0ef0
     void            MoveRefToNewSpace(TESObjectCELL* a_newCell, TESWorldSpace* a_newSpace);  // callee at 0x2f1e50

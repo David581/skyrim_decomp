@@ -8,6 +8,7 @@
 #include "Manager5f3ca0_5f3ca0.h"
 
 // The members and the singleton base do all the work.
+// Nothing is released explicitly here.
 Manager5f3ca0::~Manager5f3ca0()
 {
 }

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xc870e0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "sphere and box forms with and without helpers"
+      ],
+      "still_differs": "which operand is folded from memory",
+      "suspected_cause": "a vector kept in a register while the masks stay in memory",
+      "best_similarity": 72.0,
+      "similarity_basis": "matching instruction lines, local scratch check",
+      "model": "claude-code",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

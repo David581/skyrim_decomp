@@ -10,6 +10,8 @@
 // Sibling source: momusdigital/fnv_decomp@2b07cb3e src/fallout_shared/tes_ob1_variant.cpp:3574
 // Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_00780000_o2.cpp:25926 resembles NiObject::IsKindOf (not opened while drafting; nothing was adapted from it; CC0-1.0)
 // NiObject, NiObject::GetRTTI, NiObject::AsNode, NiObject::AsBhkBlendCollisionObject, NiObjectNET, NiObjectNET::name, NiObjectNET::controllers, NiObjectNET::extra, NiObjectNET::extraDataSize, NiAVObject, NiAVObject::GetObjectByName, NiAVObject::parent, NiAVObject::parentIndex, NiAVObject::collisionObject, NiAVObject::local, NiAVObject::world, NiAVObject::previousWorld, NiAVObject::worldBound, NiAVObject::flags, NiAVObject::userData, NiAVObject::fadeAmount, NiAVObject::lastUpdatedFrameCounter: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); partial view
+// NiNode::AttachChild, a_child, a_firstAvail: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// BSValueNode::ReserveAssociatedObject: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
 // NiNode, NiNode::DetachChildAt1, NiNode::children, NiCollisionObject, NiCollisionObject::Unk_25, NiCollisionObject::sceneObject, NiExtraData, NiRTTI, NiRTTI::name, NiRTTI::baseRTTI, BSNiNode, BSValueNode, BSValueNode::flags, BSValueNode::value, BSValueNode::associatedObject, a_name, a_idx, a_childOut: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); partial view
 // NiTArray, NiTArray::_data, NiTArray::_capacity, NiTArray::_freeIdx, NiTArray::_size, NiTArray::_growthSize, NiTObjectArray: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // NiObject::IsKindOf, NiTArray::Compact, NiTArray::UpdateSize, NiNode::CompactChildArray: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
@@ -17,7 +19,7 @@
 // NiAVObject::MarkCollisionObjectsSyncOnUpdateRecursive, NiAVObject::FindCollisionObjectRecursive, NiAVObject::UpdateObjectUpwards: CRASHLOGGER_PDB(59818@2026.10.24)
 // NiObjectNET::maxSize, NiAVObject::GetCollisionObject, bhkCollisionObject: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // NiAVObject::GetBoneFromName: COMMUNITY(meh321/AddressLibraryDatabase@0379cb6, permission); as in the merged gamebryo/nimain/NiAVObject.h
-// NiObject::Slot04 to NiObject::Slot24, NiAVObject::Slot25 to NiAVObject::Slot34, NiNode::kNoParentIndex, NiNode::Slot35 to NiNode::Slot3D, NiCollisionObject::Slot26 to NiCollisionObject::Slot29, NiAVObject::SetCollisionObject, a_collision, a_target, a_index, NiObjectNET::unk2C, NiAVObject::unk3C, NiTArray::GetArrayCount, NiTArray::GetEffectiveCount, a_type, a_sync, a_forced, a_root: GUESS(low)
+// NiObject::Slot04 to NiObject::Slot24, NiAVObject::Slot25 to NiAVObject::Slot34, NiNode::kNoParentIndex, NiNode::Slot36 to NiNode::Slot3D, NiCollisionObject::Slot26 to NiCollisionObject::Slot29, NiAVObject::SetCollisionObject, a_collision, a_target, a_index, NiObjectNET::unk2C, NiAVObject::unk3C, NiTArray::GetArrayCount, NiTArray::GetEffectiveCount, a_type, a_sync, a_forced, a_root: GUESS(low)
 // NiRefObject, NiPointer: from gamebryo/nimain/NiPointer.h; BSFixedString: from bscore/BSFixedString.h; NiPoint3, NiTransform, NiBound: from gamebryo/nimain/NiPoint3_7fe600.h; labelled there
 // NiAVObject::unk108, a_object, a_flag, a_data: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // NiTimeController, bhkBlendCollisionObject, bhkNiCollisionObject, BSMasterParticleSystem: EXE_RTTI; used through pointers only
@@ -203,7 +205,8 @@ public:
     static constexpr std::uint32_t kNoParentIndex = 0xFFFFFFFF;  // the index of an object without a parent
 
     ~NiNode() override;  // 00
-    virtual void Slot35(); virtual void Slot36(); virtual void Slot37(); virtual void Slot38();
+    virtual void AttachChild(NiAVObject* a_child, bool a_firstAvail);  // 35
+    virtual void Slot36(); virtual void Slot37(); virtual void Slot38();
     virtual void DetachChildAt1(std::uint32_t a_idx, NiPointer<NiAVObject>& a_childOut);  // 39
     virtual void Slot3A(); virtual void Slot3B(); virtual void Slot3C(); virtual void Slot3D();
 
@@ -242,6 +245,8 @@ class BSValueNode : public BSNiNode
 {
 public:
     ~BSValueNode() override;  // 00
+
+    void ReserveAssociatedObject(NiObject* a_object);  // callee at 0xfd3690
 
     std::uint8_t                      flags;             // 128
     std::uint32_t                     value;             // 12C

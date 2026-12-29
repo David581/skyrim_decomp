@@ -78,7 +78,7 @@ Numbers are stable identifiers; new rules take the next free number.
 | R35 | free / checked | One statement per line, braces on every block, no state change hidden in an expression. |
 | R36 | free | Label the original's quirks (`// BUG:`, `// NOTE: original ...`); never fix them silently. |
 | R37 | checked | `#if` only for builds the original had. No parked alternatives. |
-| R38 | match | No codegen steering: no `#pragma optimize`, `intrinsic` or `function`, no `_ReadWriteBarrier`, no `__declspec(noinline)` without a `// noinline: <evidence>` comment. A `noexcept` helper backed by a terminate state is not steering (below). |
+| R38 | match | No codegen steering: no `#pragma optimize`, `intrinsic` or `function`, no `_ReadWriteBarrier`, no `__declspec(noinline)` without a `// noinline: <evidence>` comment. A `noexcept` helper backed by a terminate state, or a declaration-only `noexcept` backed by exception data and a callee that cannot throw, is not steering (below). |
 | R39 | match | No decompiler leftovers: no `undefined`, `undefined1/2/4/8`, `CONCAT`, `SUB`, `ZEXT`, `SEXT`, `CARRY`, `SBORROW`, and no Ghidra placeholder names (`param_N`, `iVar`, `local_<hex>`, `in_<reg>`, `extraout_`, `unaff_`). |
 | R40 | match | Clean comments: no model, tool or pipeline name, checkpoint id, host path or e-mail address in a comment. Label lines stay legitimate. |
 | R41 | match | No null test of a loop's own iterator: a pointer stepped through a range is never null. The test belongs to an inline helper (placement new, or one that destroys one element). |
@@ -91,9 +91,32 @@ when source had a `noexcept` boundary around a call that may throw, so a unit ma
 small inline `noexcept` helper. The helper carries a `// noexcept: <evidence>` comment on the same or
 the previous line (for example `// noexcept: the target's exception data has a terminate state
 covering this call`), and its name is labelled `GUESS(low)`: the state proves a boundary existed, not
-where it was or what it was called. Nothing else extends from this: an attribute that changes only
+where it was or what it was called.
+
+`noexcept` on a function that a unit only declares and calls is evidence too, not steering, when all of this
+holds (#6891): a cleanup is live at the call; a later call must have the exception-table entry; and nothing in
+the callee's own code can throw. A skipped entry alone is not enough, and it may not be used for a code-only
+difference. Its `// noexcept:` comment gives that evidence and says that the callee cannot throw, never that
+the original declared it `noexcept`.
+
+Nothing else extends from these two cases: an attribute that changes only
 code bytes, such as `noinline` with no own body at its own RVA, is still steering
 ([matching-cookbook rule 27](matching-cookbook.md#rule-27)).
+
+A function whose match needs a dead test, branch, read or statement is set aside until the end (#5164); a
+`// BUG:` or `// NOTE: original ...` comment does not change that. R41's element helpers are unchanged. Rulings on
+single forms (#5827):
+
+- A second, unused request with no effect of its own, and an unused local object that nothing fills and whose
+  construction and destruction do nothing when it is empty: set aside.
+- A self-test whose comparisons the release build dropped: plain calls with one `// NOTE: original ...` where each
+  call does something observable, never an invented assertion macro. If the calls only compute answers that nobody
+  uses, set aside.
+- A shared null-tolerant count helper is allowed, also where the callers pass a member. It takes only the pointer
+  and reads the count itself (for example `return a ? a->size : 0;`, with overloads for the other array classes).
+  A helper that is also given the count is refused: the caller reads the size before the null test, so the test
+  can never matter. The test written directly on a member is still refused.
+- A null test on a getter that only returns the address of a member is that test on a member: refused.
 
 Human idioms of the code's era are not fakes: `*dst++ = *src++`, `while (--n)`, one `goto fail`
 cleanup label, a long `switch`, `x = y = 0` for related state, a bug the original shipped (R36).

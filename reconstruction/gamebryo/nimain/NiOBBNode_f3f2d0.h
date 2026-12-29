@@ -3,10 +3,12 @@
 // SPDX-License-Identifier: CC0-1.0
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_141c00000_3_o2.cpp:314
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_141c00000_5_o2.cpp:234
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_141c00000_4_f2.cpp:219
 // Sibling source: momusdigital/fnv_decomp@2b07cb3e src/gamebryo2.2/corelibs/nicollision/niobbnode.cpp:28
 // Adapted bodies: HasChildren of momusdigital/fnv_decomp@2b07cb3e (CC0-1.0).
 // NiOBBNode, NiOBBLeaf, HasChildren: SIBLING(momusdigital/fnv_decomp@2b07cb3e, CC0-1.0)
 // TestCollision, FindCollisions, FindIntersections: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
+// Split, centroids, first, last, triangles, leftEnd, rightBegin, split: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
 // m_box, m_pLeft, m_pRight, m_uiChangeStamp: SIBLING(momusdigital/fnv_decomp@2b07cb3e, CC0-1.0)
 // IsLeaf, UpdateBox, TestChild: GUESS(low) STANDIN
 #pragma once
@@ -27,6 +29,10 @@ public:
         std::int32_t a_stamp1, void* a_results);  // 03
     virtual int FindIntersections(const NiPoint3& a_origin, const NiPoint3& a_direction, void* a_pick, void* a_results,
         NiAVObject* a_object, std::int32_t a_stamp);  // 04
+
+    // Sorts the triangles first to last into two groups, by the side of the box's center on which their centroids lie.
+    void Split(const NiPoint3* centroids, std::int32_t first, std::int32_t last, const std::int32_t* triangles,
+        std::int32_t& leftEnd, std::int32_t& rightBegin, std::int32_t* split) const;  // compared: 0xf40160
 
     bool HasChildren() const { return m_pLeft || m_pRight; }
 

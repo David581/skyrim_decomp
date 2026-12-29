@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/aa0e402e66c8e0f5edc147008dee79b262b2e5f4e6930a023954a05ef76f23b3.json",
+  "versions": [
+    {
+      "sha256": "aa0e402e66c8e0f5edc147008dee79b262b2e5f4e6930a023954a05ef76f23b3",
+      "base": null,
+      "added": [
+        "__imp_GetCurrentThreadId",
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function1a1500@TES@@QEAAXM@Z",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?GetThreadScrapHeap@MemoryManager@@QEAAPEAVScrapHeap@@I@Z",
+        "?Functioncdfe00@ScrapHeap@@QEAAXXZ",
+        "?Functionfd8dd0@@YAXMM@Z",
+        "?Function105dac0@@YAXMM@Z",
+        "?g_updateTime219e5f0@@3MA",
+        "?g_object21a05d8@@3PEAVObject21a05d8@@EA",
+        "?Function7dc990@Object21a05d8@@QEAAXXZ",
+        "?g_lock219f1e8@@3VBSSpinLock@@A",
+        "?Lock@BSSpinLock@@QEAAXI@Z",
+        "?Function2b9750@TESObjectCELL@@QEAAXM@Z",
+        "?g_jobList219e7e0@@3V?$unique_ptr@VJobList@@U?$default_delete@VJobList@@@std@@@std@@A",
+        "??0JobScope@@QEAA@PEAVJobList@@@Z",
+        "?Function2b9b90@TESObjectCELL@@QEAAXPEAVJobList@@@Z",
+        "??1JobScope@@QEAA@XZ",
+        "?GetSkyCell@TESWorldSpace@@QEAAPEAVTESObjectCELL@@XZ",
+        "?g_jobList219e7d8@@3V?$unique_ptr@VJobList@@U?$default_delete@VJobList@@@std@@@std@@A",
+        "?Function2b79a0@@YAXPEAX@Z",
+        "?QueueJob@JobList@@QEAAXP6AXPEAX@Z0PEBD@Z",
+        "?Functionebb120@JobList@@QEAAXI@Z",
+        "?Function2b9d60@TESObjectCELL@@QEAAXPEAVJobList@@0@Z",
+        "?Function2b7ba0@@YAXPEAX@Z",
+        "?Function227750@GridCellArray@@QEAAXMPEAVJobList@@@Z",
+        "?Submit@JobList@@QEAAXPEAV1@_N@Z",
+        "?Reset@JobList@@QEAAXXZ",
+        "?Function2b9d90@TESObjectCELL@@QEAAXXZ",
+        "?Function2ba000@TESObjectCELL@@QEAAXM@Z",
+        "?g_secondsSinceLastFrame3275608@@3MA",
+        "?Function5250f0@@YAXM@Z",
+        "?g_object21a05b8@@3PEAVObject21a05b8@@EA",
+        "?Function3fc0f0@Object21a05b8@@QEAAXXZ",
+        "?Functioncdfe10@ScrapHeap@@QEAAXXZ",
+        "??1ScrapHeapUse_1b2d50@@QEAA@XZ",
+        "??1UpdateLock1b2d00@@QEAA@XZ"
+      ]
+    }
+  ]
+}

@@ -5,7 +5,9 @@
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_141940000_2_o2.cpp:644
 // Adapted bodies: hkXmlStreamParser_cc14e0::parseBlock, from src/f4staging/f4blk_141940000_2_o2.cpp (0x141942aa0) of momusdigital/f4_decomp@ac7151ed, CC0-1.0.
 // 0xcc14e0 hkXmlStreamParser_cc14e0::parseBlock
+// 0xcc1600 hkXmlStreamParser_cc14e0::Functioncc1600
 // CI hash: 0xcc14e0 ?parseBlock@hkXmlStreamParser_cc14e0@@QEAA?AW4Token@1@XZ
+// CI hash: 0xcc1600 ?Functioncc1600@hkXmlStreamParser_cc14e0@@QEAA?AW4Token@1@XZ
 // Labels: hkXmlStreamParser_cc14e0.h.
 #include "hkXmlStreamParser_cc14e0.h"
 
@@ -45,5 +47,30 @@ hkXmlStreamParser_cc14e0::Token hkXmlStreamParser_cc14e0::parseBlock()
         }
         AddRange();
         tok = m_lex.Functioncc7a10();
+    }
+}
+
+// Reads a name and its attributes up to the closing mark. Anything else is an error.
+hkXmlStreamParser_cc14e0::Token hkXmlStreamParser_cc14e0::Functioncc1600()
+{
+    if (m_lex.Functioncc7a10() != TOKEN_IDENT) {
+        return TOKEN_ERROR;
+    }
+    AddRange();
+    while (true) {
+        switch (m_lex.Functioncc7a10()) {
+        case TOKEN_DECLARATION_END:
+            extractAttributes();
+            return TOKEN_DECLARATION;
+        case TOKEN_IDENT:
+            AddRange();
+            if (m_lex.Functioncc7a10() != TOKEN_EQ || m_lex.Functioncc7a10() != TOKEN_STR) {
+                return TOKEN_ERROR;
+            }
+            AddRange();
+            break;
+        default:
+            return TOKEN_ERROR;
+        }
     }
 }

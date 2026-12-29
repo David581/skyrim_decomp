@@ -2,7 +2,7 @@
 // Code origin: adapted; the element from the cited sibling, the array from the included header.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140f20000_6_o2.cpp:128 (the copy of this array)
-// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140f20000_4_f5.cpp:14 (the element and its priority)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140f20000_4_f5.cpp:14 (the element)
 // Adapted bodies: BSTArray::CopyTo and BSTArray::SetSize, instantiated from bscore/BSTArray_ce0a20.h and credited there
 // Recipe: reconstruction/recipes/msvc-19.16.27054-o2-root-includes.json
 // 0x794390 BSTArray<IMovementAvoidanceManager::AvoidanceData,BSScrapArrayAllocator>::CopyTo<BSTArrayHeapAllocator>

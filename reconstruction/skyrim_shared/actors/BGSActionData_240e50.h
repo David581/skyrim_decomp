@@ -1,6 +1,7 @@
-// Source exposure: mixed (community headers; CrashLogger PDB names; the pinned image listing).
+// Source exposure: mixed (FO4 sibling; community headers; CrashLogger PDB names; the pinned image listing).
 // Code origin: adapted from the merged 0x78da40 (reconstruction/unmapped/support/TESActionData_78da40.h), the same function of a derived class; field names follow bsscript/ConsoleFunctions_376450.h; checked against the pinned image listing.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140010000_4_f4.cpp:317 resembles BGSActionData::operator new (not opened while drafting; nothing was adapted from it; CC0-1.0)
 // BGSActionData, BGSActionData::Clone, BGSActionData::Process, ActionInput, ActionOutput, source, target, action, animEvent, targetAnimEvent, result, sequence, animObjIdle, sequenceIndex, flags, TESObjectREFR, BGSAction: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // ActionInput::ActionInput: CRASHLOGGER_PDB(59818@2026.10.24)
 // ActionInput::Slot01 to ActionInput::Slot03, SetSource, SetTarget, CopyInput, CopyOutput, SetSequence, unk20, unk24, unk14, unk2C, unk5C, a_unk20, a_source, a_action, a_target, a_input, a_output, a_sequence, a_index, a_size: GUESS(low)

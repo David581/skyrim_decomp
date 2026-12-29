@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x2e3270",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "literal floats",
+        "std::max",
+        "a toggle helper with both argument orders",
+        "another form of the look-up of the scene object"
+      ],
+      "still_differs": "the target keeps the address of the extra data over the branches",
+      "suspected_cause": "a reference to the extra data list",
+      "best_similarity": 78.28,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

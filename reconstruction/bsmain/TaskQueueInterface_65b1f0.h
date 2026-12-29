@@ -2,10 +2,16 @@
 // Code origin: declarations; one declaration for the units that share these systems. Only 0x667130 uses data members.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_1400e0000_1_f4.cpp:785
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_1400e0000_2_f4.cpp:223
 // TaskQueueInterface, ProcessLists: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); partial views, only the queues of TaskQueueInterface are declared
 // TES: STANDIN CRASHLOGGER_PDB(59818@2026.10.24); partial view, the bases and members are left out
 // CanAttach3D, apRef: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
 // TES::Function1a2050, a_point, Function6683b0, Function6686c0, a_queued: GUESS(low); as in the merged unit skyrim_shared/actors/Character_67c0d0.h
+// a_cell: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// Function1a2200, a_flag: GUESS(low); the name of the merged unit bsmain/TES.cpp, whose argument is a stand-in for the cell
+// TES::GetWorldSpace: GUESS(low); the name of the merged unit bsmain/TES.cpp
+// AttachModel, apCell, apQueued, abA, apB: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); from the second cited file; the merged bsmain/TES.h declares it as Function1a5d30
+// NiAVObject, QueuedReference, TESObjectCELL: forward-declared only
 // Function669410, a_object, a_argument: GUESS(low); as in the merged unit bscore/TaskQueueInterface_667b50.h
 // Function784ad0: GUESS(low); as in the merged unit bsscript/ConsoleFunctions_379f60.h
 // g_taskQueue3242650, g_tes32303b8, g_processLists219e570: GUESS(low); the names of many merged units
@@ -17,6 +23,9 @@
 
 class BSTempEffect;
 class Character;
+class NiAVObject;
+class QueuedReference;
+class TESObjectCELL;
 class TESObjectREFR;
 class TESPackage;
 class TESWorldSpace;
@@ -47,6 +56,15 @@ class TES
 public:
     bool CanAttach3D(TESObjectREFR* apRef) const;     // callee at 0x1a5c50
     bool Function1a2050(const NiPoint3* a_point);  // callee at 0x1a2050
+
+    // Whether a cell is loaded. guess: with the flag set, a cell that is only buffered does not count.
+    bool Function1a2200(const TESObjectCELL* a_cell, bool a_flag) const;  // callee at 0x1a2200
+
+    // The worldspace that is loaded.
+    TESWorldSpace* GetWorldSpace() const;  // callee at 0x1a2610
+
+    // Attaches the model of a reference to its cell.
+    void AttachModel(TESObjectREFR* apRef, TESObjectCELL* apCell, QueuedReference* apQueued, bool abA, NiAVObject* apB);  // callee at 0x1a5d30
 };
 
 // The lists of running actors and effects.

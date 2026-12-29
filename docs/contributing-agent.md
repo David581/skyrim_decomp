@@ -94,7 +94,9 @@ corrected between plain types (`void`, `bool`, integers, floats), for example `v
 missing trailing parameters added after the existing ones (plain types, pointers or references), which
 do not change the function's bytes (unused, or only passed on), when a caller in your PR passes them. The
 function must still byte-match. A name change, a changed, removed or reordered parameter and a pointer or class return change
-stay blocked.
+stay blocked. Two renames are the only exception ([#6334](https://github.com/Mudcrab-Team/skyrim_decomp/issues/6334)),
+each to exactly this symbol: `0xa6de20` to `??4FileSortRecord@@QEAAAEAU0@AEBU0@@Z` and `0xa6e040` to
+`?GetFile@FileSortRecord@@QEBAPEBDXZ`. They too are named in the PR description and compared on both hosts.
 If the unit has a `// CI hash:` line naming the old symbol, update it, or the second host cannot bind the
 function. Keep the corrected definition out of any file that also adds a new function: the bot's autofix
 restores accepted definitions in such a file to main's copy.
@@ -179,7 +181,9 @@ headers by reconstruction path, like their 19.16 twins), plus the same shapes as
 (`/fp:fast`) and `-o2-fpfast-noeh*`. Each is its 19.16 twin with only the compiler changed. `-o2-gs-c*` compiles a
 unit as C, for library code only (`docs/code-rules.md`, "Compiler and dialect"). `msvc-19.16.27054-o2-gs-noeh*` is
 `-o2-gs*` without `/EHsc`, for a function with a stack cookie check and no exception states; no retry tries it, so the
-unit names it on its `Recipe:` line. A different flag set needs its own recipe file and manifest entry.
+unit names it on its `Recipe:` line. `msvc-19.00.23918-od-ob1-noeh*` is `-o2-noeh*` with `/Od /Ob1 /GF` in place of `/O2`,
+for the Havok functions that were built without the optimizer but with their inline helpers expanded; a unit names it the
+same way. A different flag set needs its own recipe file and manifest entry.
 
 Visual Studio 2015 Update 1 (`cl` 19.00.23506) is admitted for two kinds of code (`docs/authorizations.md`):
 

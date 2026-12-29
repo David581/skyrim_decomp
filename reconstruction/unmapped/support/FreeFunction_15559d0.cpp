@@ -7,6 +7,7 @@
 #include "FreeFunction_15559d0.h"
 
 // Tells whether the lock of the render context that the running thread uses is held.
+// It reads the lock count of the thread's current render context.
 bool IsThreadRenderContextLocked()
 {
     return reinterpret_cast<RenderContext*>(g_threadRenderContexts)[g_renderContextIndex].lock.lockCount != 0;

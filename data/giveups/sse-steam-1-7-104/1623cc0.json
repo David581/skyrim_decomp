@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x1623cc0",
+  "records": [
+    {
+      "category": "inline-set",
+      "tried": [
+        "a text width helper in several forms",
+        "rectangle temporaries and named rectangles"
+      ],
+      "still_differs": "the target measures a text, drops the result and keeps two result slots; here they are one",
+      "suspected_cause": "the form of the measuring helper",
+      "best_similarity": 77.52,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

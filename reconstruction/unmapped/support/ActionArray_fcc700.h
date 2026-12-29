@@ -1,9 +1,10 @@
 // Source exposure: mixed (Fallout 4 sibling source; CrashLogger PDB names; community headers; merged units; compared function from the pinned image).
-// Code origin: adapted from the Fallout 4 decompilation; offsets, sizes and the parameters were checked against the pinned image listing.
+// Code origin: unwit1's declarations and adaptations at 5456e3ebe3 (#6457), checked against the public Fallout 4 source.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// Adapted bodies: BSCurrent::ActionArray::Add, BSCurrent::Action::Action, BSCurrent::Velocities::Velocities, from the counterparts in momusdigital/f4_decomp@ac7151ed (CC0-1.0).
-// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_141ca0000_9_o2.cpp:590
-// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_141ca0000_8_o2.cpp:1581 (similar body: Action::Action; not opened while drafting)
+// Adapted bodies: BSCurrent::Velocities::Velocities and BSCurrent::Action::Action from the inline constructors beside ActionArray::Add in momusdigital/f4_decomp@ac7151ed (CC0-1.0).
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_141ca0000_9_o2.cpp:555 (Velocities::Velocities)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_141ca0000_9_o2.cpp:566 (Action::Action)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_141ca0000_8_o2.cpp:1579 (similar out-of-line Action::Action, consulted for this provenance correction only)
 // ActionArray, ActionArray::bufferSize, ActionArray::effectiveSize, ActionArray::count: CRASHLOGGER_PDB(59818@2026.10.24)
 // BSCurrent, BSCurrent::Velocities, BSCurrent::Action, BSCurrent::Action::TYPE, kDefault, kSphere, kCapsule, kPlane, ActionArray::Add, linear, angular: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
 // ActionArray::buffer: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)

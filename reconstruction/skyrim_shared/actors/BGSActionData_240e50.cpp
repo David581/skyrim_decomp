@@ -8,6 +8,7 @@
 #include "BGSActionData_240e50.h"
 
 // Makes a copy on the engine heap that shares the references, the first event and the sequence; the flags start empty.
+// CopyInput and CopyOutput copy both sides of the action data.
 BGSActionData* BGSActionData::Clone() const
 {
     BGSActionData* copy = new BGSActionData(0, nullptr, nullptr, nullptr);

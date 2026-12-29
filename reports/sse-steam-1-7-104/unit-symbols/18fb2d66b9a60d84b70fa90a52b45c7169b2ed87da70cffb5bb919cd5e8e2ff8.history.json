@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/18fb2d66b9a60d84b70fa90a52b45c7169b2ed87da70cffb5bb919cd5e8e2ff8.json",
+  "versions": [
+    {
+      "sha256": "18fb2d66b9a60d84b70fa90a52b45c7169b2ed87da70cffb5bb919cd5e8e2ff8",
+      "base": null,
+      "added": [
+        "?Execute1@GASDoAction@@UEAAXPEAVGFxSprite@@@Z",
+        "?Execute1@GASDoInitAction@@UEAAXPEAVGFxSprite@@@Z",
+        "?Execute2@GASDoAction@@UEAAXPEAVGFxSprite@@H@Z",
+        "??0GASActionBuffer@@QEAA@PEAVGASStringContext@@PEAVGASActionBufferData@@@Z",
+        "?QueueScript@GFxSprite@@QEAAXPEAVGRefCountNTSImpl@@H@Z",
+        "?Release@GRefCountNTSImpl@@QEAAXXZ",
+        "??_7GRefCountImplCore@@6B@",
+        "??_7GASActionBuffer@@6B@",
+        "?AddRef@GRefCountImpl@@QEAAXXZ"
+      ]
+    }
+  ]
+}

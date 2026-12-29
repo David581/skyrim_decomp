@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/66d2589667063c71424714ff55b51ef06ad2897696bd186524cc79b197bc05f1.json",
+  "versions": [
+    {
+      "sha256": "66d2589667063c71424714ff55b51ef06ad2897696bd186524cc79b197bc05f1",
+      "base": null,
+      "added": [
+        "?InitLoadedIdles@TESIdleManager@@QEAAXXZ",
+        "?MoveItems@BSTArrayBase@@QEAAXPEAXIIII@Z",
+        "?InitParents@TESIdleForm@@QEAA_NXZ"
+      ]
+    }
+  ]
+}

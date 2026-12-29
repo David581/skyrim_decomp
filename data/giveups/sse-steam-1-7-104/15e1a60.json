@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x15e1a60",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "several forms with the merged list types"
+      ],
+      "still_differs": "block order and registers",
+      "suspected_cause": "unknown",
+      "best_similarity": 70.0,
+      "similarity_basis": "matching instruction lines, local scratch check",
+      "model": "claude-code",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

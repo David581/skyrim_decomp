@@ -39,7 +39,7 @@ public:
     // volatile: other threads change the state with interlocked operations, as in the merged unit unmapped/support/Handle19adc0.h
     volatile std::uint32_t state;      // 0C
     std::uint64_t          unk10[3];  // 10
-    const NiAVObject*      data;       // 28
+    NiAVObject*            data;       // 28
 };
 static_assert(offsetof(ModelEntry, state) == 0x0C, "ModelEntry::state offset");
 static_assert(offsetof(ModelEntry, data) == 0x28, "ModelEntry::data offset");

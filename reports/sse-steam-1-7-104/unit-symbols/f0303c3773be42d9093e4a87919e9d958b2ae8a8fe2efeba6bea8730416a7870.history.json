@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/f0303c3773be42d9093e4a87919e9d958b2ae8a8fe2efeba6bea8730416a7870.json",
+  "versions": [
+    {
+      "sha256": "f0303c3773be42d9093e4a87919e9d958b2ae8a8fe2efeba6bea8730416a7870",
+      "base": null,
+      "added": [
+        "__imp_GetCurrentThreadId",
+        "__CxxFrameHandler3",
+        "?AddObstacleToUpdateList@NavMeshObstacleManager@@QEAAXPEAVbhkRigidBody@@@Z",
+        "?Function4ca9a0@NavMeshObstacleManager@@QEAAXPEAVbhkRigidBody@@@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?g_lock31ecc88@@3VSpinLock6437f0@@A",
+        "?Lock@SpinLock6437f0@@QEAAXI@Z",
+        "??_7?$BSTArrayAllocatorFunctor@VBSTArrayHeapAllocator@@@@6B@",
+        "?AddUninitialized@BSTArrayBase@@QEAAIAEBVIAllocatorFunctor@1@II@Z",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??1?$BSAutoLock@VSpinLock6437f0@@@@QEAA@XZ",
+        "??1?$BSTArrayAllocatorFunctor@VBSTArrayHeapAllocator@@@@UEAA@XZ",
+        "?g_obstacleUpdateLock31ecc90@@3VSpinLock6437f0@@A"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/95106637ff4debb04b0cb51c59b0180dc9dd22ce89066fc97017d134f0afbb36.json",
+  "versions": [
+    {
+      "sha256": "95106637ff4debb04b0cb51c59b0180dc9dd22ce89066fc97017d134f0afbb36",
+      "base": null,
+      "added": [
+        "?IsThreadRenderContextLocked@@YA_NXZ",
+        "?g_threadRenderContexts@@3PAUBSSpinLock@@A",
+        "?g_renderContextIndex@@3IA"
+      ]
+    }
+  ]
+}

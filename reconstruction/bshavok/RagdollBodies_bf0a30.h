@@ -1,64 +1,95 @@
 // Source exposure: mixed (the pinned image listing; CommonLibSSE-NG declarations).
-// Code origin: original reconstruction from the pinned image listing.
+// Code origin: original reconstruction from the pinned image listing; the kinds of constraint and the motor switches are those of the merged bshavok/hkpConstraintInstance_bac890.h, the members of RagdollBodies those of hkaRagdollInstance in bshavok/BShkbAnimationGraph_bd4f20.h.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// hkVector4: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// Constraint, unk00, body, RigidBody, Unk01, Unk02, Unk03, Unk04, Unk05, Unk06, Unk07, Unk08, Unk09, Unk0A, GetMotionType, unk08, unkCC, g_zeroVector, SetKeyframed, SetVelocity, SetDynamic, BoneMap, numBones, RagdollBodies, Activate, Deactivate, constraints, unk28, boneToBody, unk38, bones, GetConstraint: GUESS(low); offsets and sizes are from the listing
+// hkBool: from hkBool.h, labelled there
+// hkpConstraintInstance_bf0a30, hkpConstraintData_bf0a30, hkpLimitedHingeConstraintData_bf0a30, hkpRagdollConstraintData_bf0a30, hkaSkeleton_bf0a30: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); views of the classes without the suffix, with the members used here
+// ConstraintType, kLimitedHinge, kRagdoll, GetType, data, constraints, skeleton: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// RagdollBodies: GUESS(low) STANDIN; its members lie where hkaRagdollInstance has them
+// unk00, Slot01, Slot02, Slot03, Slot04, Slot05, Slot06, Slot07, Slot08, Slot09, Slot0A, unk08, unk28, unk38, targetAngle, Rotation_bf0a30, g_identityRotation325a850, SetMotorEnabled, SetMotorsEnabled, SetTargetRotation, a_data, a_instance, a_enabled, a_rotation, a_bone, numBones, Activate, Deactivate, boneToConstraint, GetConstraint: GUESS(low)
 #pragma once
 
 #include <cstddef>
 #include <cstdint>
 
-struct Constraint
-{
-    std::uint8_t unk00[0x18];  // 00
-    class RigidBody* body;     // 18
-};
-class RigidBody
+#include "hkBool.h"
+
+// What a constraint is made of; its kind decides the class.
+class hkpConstraintData_bf0a30
 {
 public:
-    virtual ~RigidBody();
-    virtual void Unk01();
-    virtual void Unk02();
-    virtual void Unk03();
-    virtual void Unk04();
-    virtual void Unk05();
-    virtual void Unk06();
-    virtual void Unk07();
-    virtual void Unk08();
-    virtual void Unk09();
-    virtual void Unk0A();
-    virtual std::int32_t GetMotionType();  // 0B
+    enum ConstraintType
+    {
+        kLimitedHinge = 2,
+        kRagdoll = 7
+    };
 
-    std::uint8_t unk08[0xC4];  // 08
-    std::int32_t unkCC;        // CC
+    virtual ~hkpConstraintData_bf0a30();   // 00
+    virtual void         Slot01();         // 01
+    virtual void         Slot02();         // 02
+    virtual void         Slot03();         // 03
+    virtual void         Slot04();         // 04
+    virtual void         Slot05();         // 05
+    virtual void         Slot06();         // 06
+    virtual void         Slot07();         // 07
+    virtual void         Slot08();         // 08
+    virtual void         Slot09();         // 09
+    virtual void         Slot0A();         // 0A
+    virtual std::int32_t GetType() const;  // 0B
 };
-struct hkVector4;
-extern const hkVector4 g_zeroVector;
-void SetKeyframed(RigidBody* a_body, Constraint* a_constraint, bool a_enable);  // callee at 0xb65880
-void SetVelocity(RigidBody* a_body, const hkVector4& a_velocity);               // callee at 0xb657a0
-void SetDynamic(RigidBody* a_body, Constraint* a_constraint, bool a_enable);    // callee at 0xb64c60
-struct BoneMap
+
+class hkpLimitedHingeConstraintData_bf0a30 : public hkpConstraintData_bf0a30
+{
+public:
+    std::uint8_t unk08[0xC4];  // 08
+    float        targetAngle;  // CC, guess: the angle the motor turns to
+};
+static_assert(offsetof(hkpLimitedHingeConstraintData_bf0a30, targetAngle) == 0xCC, "target angle offset");
+
+class hkpRagdollConstraintData_bf0a30 : public hkpConstraintData_bf0a30
+{
+};
+
+struct hkpConstraintInstance_bf0a30
+{
+    std::uint8_t              unk00[0x18];  // 00
+    hkpConstraintData_bf0a30* data;         // 18
+};
+static_assert(offsetof(hkpConstraintInstance_bf0a30, data) == 0x18, "constraint data offset");
+
+struct Rotation_bf0a30;
+extern const Rotation_bf0a30 g_identityRotation325a850;  // data at 0x325a850, the start of g_identityTransform of CinfoTransform.h
+
+// Switch the motors of the two kinds of constraint. The merged hkpConstraintInstance_bac890.h declares the second
+// argument as the runtime; the callers here pass the constraint itself.
+void SetMotorEnabled(hkpLimitedHingeConstraintData_bf0a30* a_data, hkpConstraintInstance_bf0a30* a_instance, hkBool a_enabled);  // callee at 0xb64c60
+void SetMotorsEnabled(hkpRagdollConstraintData_bf0a30* a_data, hkpConstraintInstance_bf0a30* a_instance, hkBool a_enabled);      // callee at 0xb65880
+
+// guess: sets the rotation that the motors of a ragdoll constraint turn to
+void SetTargetRotation(hkpRagdollConstraintData_bf0a30* a_data, const Rotation_bf0a30& a_rotation);  // callee at 0xb657a0
+
+struct hkaSkeleton_bf0a30
 {
     std::uint8_t unk00[0x30];  // 00
     std::int32_t numBones;     // 30
 };
+
 class RagdollBodies
 {
 public:
-    void Activate();
-    void Deactivate();
+    void Activate();    // compared: 0xbf0a30
+    void Deactivate();  // compared: 0xbf0b00
 
-    std::uint8_t  unk00[0x20];  // 00
-    Constraint**  constraints;  // 20
-    std::uint64_t unk28;        // 28
-    std::int32_t* boneToBody;   // 30
-    std::uint64_t unk38;        // 38
-    BoneMap*      bones;        // 40
+    std::uint8_t                   unk00[0x20];       // 00
+    hkpConstraintInstance_bf0a30** constraints;       // 20
+    std::uint64_t                  unk28;             // 28
+    std::int32_t*                  boneToConstraint;  // 30, one more than the index of the bone's constraint
+    std::uint64_t                  unk38;             // 38
+    hkaSkeleton_bf0a30*            skeleton;          // 40
 
     // The constraint of a bone, or none.
-    Constraint* GetConstraint(std::int64_t a_bone) const
+    hkpConstraintInstance_bf0a30* GetConstraint(std::int64_t a_bone) const
     {
-        const std::int32_t index = boneToBody[a_bone] - 1;
+        const std::int32_t index = boneToConstraint[a_bone] - 1;
         return index >= 0 ? constraints[index] : nullptr;
     }
 };

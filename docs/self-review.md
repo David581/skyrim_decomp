@@ -57,7 +57,9 @@ If you cannot identify your model, say so instead of inventing an ID.
 A string literal is an exception (docs/authorizations.md, #4950); `extern const char` stays the default. Allowed:
 the empty string; an accepted open-source library's own text (`// literal: LIBRARY`); short functional text (keys,
 identifiers, extensions, path parts, format specifiers) whose characters or length the compiled code itself uses, after
-the `extern` form was tried and did not match (`// literal: OBSERVED; <reason>`). Under String literals count as
+the `extern` form was tried and did not match (`// literal: OBSERVED; <reason>`). The reason `comparison selected by
+length` is for a short text passed to a `strcmp` call the compiler makes because it knows the length (#6888); such a
+text is not "used only by address". Under String literals count as
 blocking any added literal that is prose (dialogue, book, quest, UI or other), script or shader source, part of a
 table or bulk list, used only by address, a placeholder or spelled another way, and any whose comment's reason the
 function does not show. A `static_assert` message, an `#include` path and the `"C"` of `extern "C"` are not
@@ -74,7 +76,10 @@ and function RVAs where relevant. Check for placeholder or copied target literal
 justified solely by a byte match (e.g. noinline or forced inlining), missing or conflicting
 SIBLING/SYMBOLS/CRASHLOGGER_PDB labels and original-vs-adapted headers. An inline noexcept helper with a
 `// noexcept:` comment citing a terminate state in the target's exception data and a GUESS(low)
-helper name is evidence-backed, not byte-only (docs/code-rules.md, R38); do not count it. Check any target-instruction
+helper name is evidence-backed, not byte-only (docs/code-rules.md, R38); do not count it. Nor count `noexcept` on a
+function that is only declared (#6891) when its `// noexcept:` comment shows that a cleanup is live at the call, that a
+later call must have the exception-table entry and that nothing in the callee's own code can throw. A skipped entry alone,
+a code-only difference, or a comment that says the original declared it is blocking. Check any target-instruction
 descriptions, game-derived names in drafts and unsupported claims against the allowed sources.
 A `// Update 1:` line says why a unit is Havok code and how the usual compiler, 19.00.23918, differed. Count it as blocking
 when either statement is false, unsupported or names only a register difference (docs/authorizations.md).
@@ -122,6 +127,10 @@ function: open every type the function touches and look for a field it reads or 
 for a branch, test or statement that can never matter. A type whose only data member is an array passes only where the
 function uses nothing but its size and its destructor; constructing it, copying it, indexing it or calling another
 method on it needs the real members. A function that breaks the rule is blocking.
+The null test in a shared count helper that takes only the pointer and reads the count itself is allowed, also where the
+callers pass a member. One that is also given the count, or the test written directly on a member, is blocking (#5827).
+So is a null test on a getter that only returns the address of a member. Code on main with no record, or that passed
+review by a miss, is not precedent. Recorded functions that have the getter form are not reopened.
 
 {plausible}
 

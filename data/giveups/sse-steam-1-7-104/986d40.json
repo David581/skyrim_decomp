@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x986d40",
+  "records": [
+    {
+      "category": "inline-set",
+      "tried": [
+        "a loop helper",
+        "a replace member",
+        "a definition outside the class",
+        "the free helpers of the merged 0x962a90"
+      ],
+      "still_differs": "the text length stays a call here, which moves everything after it",
+      "suspected_cause": "the inline sizes of the movie value class",
+      "best_similarity": 26.04,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

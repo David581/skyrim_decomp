@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/1b018ba54ab9243bd3915b7d1d852d1fce271cd727e0399a5d16a55c5acb4efe.json",
+  "versions": [
+    {
+      "sha256": "1b018ba54ab9243bd3915b7d1d852d1fce271cd727e0399a5d16a55c5acb4efe",
+      "base": null,
+      "added": [
+        "?Function616ce0@BGSSaveLoadGame_616ce0@@QEAA_NPEAVTESForm@@UBGSChangeFlags@@_N@Z",
+        "?gFlags_tls_0x670@@3IA",
+        "?g_dataHandler219ded8@@3PEAVTESDataHandler@@EA",
+        "?IsTemporaryFormID@TESDataHandler@@QEAA_NI@Z",
+        "?IsPersistent@TESObjectREFR@@QEBA_NXZ",
+        "?AddChangeFlags@BGSSaveLoadChangesMap@@QEAAXIUBGSChangeFlags@@@Z"
+      ]
+    }
+  ]
+}

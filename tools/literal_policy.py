@@ -22,10 +22,12 @@ from lint_reconstruction import COMMUNITY_LABEL, LIBRARY_NOTICES  # noqa: E402
 from rva_headers import claimed_rvas  # noqa: E402
 
 MAX_LENGTH, MAX_DISTINCT, MAX_TOTAL = 32, 8, 128
-# Distinct texts for single functions (docs/authorizations.md, #5173), by RVA. It holds only in a unit that claims that
-# function and no other (rva_headers, as the bot reads claims); the other limits stay.
-APPROVED_DISTINCT = {0x3803a0: 9, 0x9cfa60: 9}
-REASONS = ('length folded', 'compared inline', 'copied inline', 'empty string')
+# Distinct texts for single functions (docs/authorizations.md, #5173 and #6888), by RVA. It holds only in a unit that
+# claims that function and no other (rva_headers, as the bot reads claims); the other limits stay.
+APPROVED_DISTINCT = {0x3803a0: 9, 0x9cfa60: 9,
+                     0xddfc30: 11, 0xddeb20: 11, 0xde4850: 13, 0xde3650: 14}
+BY_LENGTH = 'comparison selected by length'  # only for an argument of a strcmp call (#6888)
+REASONS = ('length folded', 'compared inline', 'copied inline', 'empty string', BY_LENGTH)
 FORMS = tuple(f'// literal: OBSERVED; {r}' for r in REASONS) + ('// literal: LIBRARY',)
 FORM = re.compile(r'//\s*literal: (?:OBSERVED; (?:' + '|'.join(REASONS) + r')|(LIBRARY))(?![\w-])')
 TOKEN = re.compile(r'''(?P<comment>//[^\n]*|/\*.*?(?:\*/|\Z))
@@ -56,9 +58,29 @@ def printable(digits):
     return all(0x20 <= b < 0x7f for b in bytes.fromhex(digits))
 
 
+def calls_strcmp(code):
+    """Whether the tokens before a `(` end in `strcmp`, `std::strcmp` or either after a leading `::`, not a member
+    or another scope's function."""
+    if code[-1:] != ['strcmp']:
+        return False
+    before = code[:-4] if code[-4:-1] == ['std', ':', ':'] else code[:-1]
+    if before[-2:] == [':', ':']:  # the global scope, unless a name or a template's `>` stands before it
+        left = before[-3] if len(before) > 2 else ''
+        return left in ('return', 'else') or not (left == '>' or re.fullmatch(r'\w+', left))
+    return before[-1:] != ['.'] and before[-2:] != ['-', '>']
+
+
+def functions_over(text):
+    """How many functions of `text` hold more than MAX_DISTINCT distinct literals."""
+    functions = {}
+    for _line, spelling, function, _compared in scan(text)[0]:
+        functions.setdefault(function, set()).add(spelling)
+    return sum(len(texts) > MAX_DISTINCT for texts in functions.values())
+
+
 def scan(text):
-    """(strings, problems, comments): the literals of `text` as (line, spelling, function), disguises as
-    (line, message), and the comments by line as (text, alone on its line)."""
+    """(strings, problems, comments): the literals of `text` as (line, spelling, function, argument of strcmp),
+    disguises as (line, message), and the comments by line as (text, alone on its line)."""
     strings, problems, comments = [], [], {}
     braces = []        # the function each open brace belongs to, None for a namespace, class and the like
     header = []        # code since the last ; { or }
@@ -67,6 +89,7 @@ def scan(text):
     exempt = 0         # parenthesis depth inside static_assert(...)
     parens = []        # open parentheses at each brace, to tell a list element from a call argument
     depth = 0
+    calls = []         # for each open parenthesis, whether it opens the arguments of strcmp
     previous = ''
     for m in TOKEN.finditer(text):
         kind, value = m.lastgroup, m.group()
@@ -93,7 +116,7 @@ def scan(text):
                 problems.append((line, f'split string: a {length_of(value)} character piece follows another literal'))
             if disguised_escape(value):
                 problems.append((line, f'numeric escape in a literal of {length_of(value)} characters'))
-            strings.append((line, value, function))
+            strings.append((line, value, function, bool(calls) and calls[-1]))
         elif kind in ('char', 'word'):
             # A lone record tag ('ABCD', 0x44434241) is an ordinary constant; text spelled this way comes in runs that
             # are stored or listed. An escape such as '\\0' is no text.
@@ -125,6 +148,10 @@ def scan(text):
                 if len(found) >= least:
                     problems.extend((n, f'braced list of {len(found)} {what}') for n in sorted(set(found)))
         depth += {'(': 1, ')': -1}.get(value, 0)
+        if value == '(' and not exempt:  # the exempt branch above takes the `)` of a static_assert
+            calls.append(calls_strcmp(header[-7:]))
+        elif value == ')' and calls:
+            calls.pop()
         header = [] if value in (';', '{', '}') else header + [value]
         previous = value if kind != 'string' else '"'
     for found, least, what in ((stores, 3, 'character constants stored one by one'),
@@ -157,7 +184,9 @@ def check_text(path, text, added=None, partner=''):
     claimed = claimed_rvas([text, partner])
     most = APPROVED_DISTINCT.get(min(claimed), MAX_DISTINCT) if len(claimed) == 1 else MAX_DISTINCT
     counted = {}
-    for line, spelling, function in strings:
+    # The higher number is for one function of the unit, in this file or its partner.
+    over = functions_over(partner) if most > MAX_DISTINCT else 0
+    for line, spelling, function, compared in strings:
         if not new(line):
             continue
         size = length_of(spelling)
@@ -175,11 +204,19 @@ def check_text(path, text, added=None, partner=''):
             continue
         if form.group().endswith('empty string') and size:
             out.append((line, f'`empty string` comment on a literal of {size} characters'))
+        if form.group().endswith(BY_LENGTH) and not compared:
+            out.append((line, f'`{BY_LENGTH}` comment on a literal of {size} characters that is no argument of a '
+                              '`strcmp` or `std::strcmp` call'))
         if size > MAX_LENGTH:
             out.append((line, f'literal of {size} characters, over {MAX_LENGTH}: needs a maintainer'))
         texts = counted.setdefault(function, {})
         if spelling not in texts:
             texts[spelling] = size
+            if len(texts) == MAX_DISTINCT + 1 and most > MAX_DISTINCT:
+                over += 1
+                if over > 1:
+                    out.append((line, f'a second function with more than {MAX_DISTINCT} distinct literals in a unit '
+                                      'approved for one: needs a maintainer'))
             if len(texts) == most + 1:
                 out.append((line, f'more than {most} distinct literals in one function: needs a maintainer'))
             total = sum(texts.values())

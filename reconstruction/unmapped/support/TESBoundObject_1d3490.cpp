@@ -9,6 +9,7 @@
 
 // CrashLogger lists a smaller size: it leaves out the table of the switch, which the compared size includes.
 // Returns the destructible component of an object, or null when its form type has none.
+// The form-type switch covers every component-bearing type.
 BGSDestructibleObjectForm* TESBoundObject::GetDestructibleForm(TESBoundObject* a_object)
 {
     BGSDestructibleObjectForm* result = nullptr;

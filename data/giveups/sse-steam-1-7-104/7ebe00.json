@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x7ebe00",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "plain scaling",
+        "the operands in another order",
+        "helpers that store one component",
+        "a helper for the distance"
+      ],
+      "still_differs": "flow and frame agree; the components stand in other float registers",
+      "suspected_cause": "the shape of the accessor for physics vectors",
+      "best_similarity": 86.75,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

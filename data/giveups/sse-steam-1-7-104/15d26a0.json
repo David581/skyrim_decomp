@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x15d26a0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "nine forms with two string classes"
+      ],
+      "still_differs": "the empty text is loaded once instead of three times, and other saved registers",
+      "suspected_cause": "the text of the copied string is kept in a register",
+      "best_similarity": 53.0,
+      "similarity_basis": "matching instruction lines, local scratch check",
+      "model": "claude-code",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

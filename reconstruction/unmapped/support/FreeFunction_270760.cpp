@@ -8,6 +8,7 @@
 #include "FreeFunction_270760.h"
 
 // Writes the display text of a height rule and returns whether the text could be set.
+// Rules 0 through 7 select the eight rule texts; any other rule uses the empty text.
 bool GetHeightRuleText(std::int32_t a_rule, BSString& a_text)
 {
     switch (a_rule) {

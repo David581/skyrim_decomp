@@ -11,7 +11,9 @@
 // hkError: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); a partial form of the declaration in bshavok/bhkRigidBody.h, which brings the whole rigid body family with it
 // hkError::Message, g_hkError, a_message, a_id, a_description, a_file, a_line: GUESS(low); as in bshavok/bhkRigidBody.h
 // g_text1a97698, g_text1a976b0, g_text1a97700, g_text1a97790, g_text1a977b0: GUESS(low)
+// hkgpConvexHull::Function10f34f0, hkgpConvexHull::Function10f51a0, ReserveFor10f51a0, ExpandBy10f51a0, a_vectors, a_array, a_size, a_count: GUESS(low); 0x10f34f0 is compared in bshavok/hkgpConvexHull_10f34f0.cpp
 // hkReferencedObject: from bshavok/hkReferencedObject.h, labelled there
+// hkArray, hkArrayUtil, hkContainerHeapAllocator: from the bshavok headers of those names, labelled there
 #pragma once
 
 #include <cstddef>
@@ -19,6 +21,9 @@
 
 #include <intrin.h>
 
+#include "hkArray.h"
+#include "hkArrayUtil.h"
+#include "hkContainerHeapAllocator.h"
 #include "hkReferencedObject.h"
 
 // A text stream; only what the functions call is declared.
@@ -81,6 +86,27 @@ struct Matrix10f35d0
 };
 static_assert(sizeof(Matrix10f35d0) == 0x40, "Matrix10f35d0 size");
 
+// Makes room for a number of elements; an array that grows gets at least twice the room it had.
+template <class T>
+inline void ReserveFor10f51a0(hkArray<T>& a_array, std::int32_t a_size)
+{
+    const std::int32_t capacity = a_array._capacityAndFlags & hkArrayUtil::kCapacityMask;
+    if (capacity < a_size) {
+        const std::int32_t doubled = 2 * capacity;
+        hkArrayUtil::_reserve(hkContainerHeapAllocator::getAllocator(), &a_array, a_size < doubled ? doubled : a_size, sizeof(T));
+    }
+}
+
+// Adds elements at the end, without giving them a value, and returns the first of them.
+template <class T>
+inline T* ExpandBy10f51a0(hkArray<T>& a_array, std::int32_t a_count)
+{
+    const std::int32_t oldSize = a_array._size;
+    ReserveFor10f51a0(a_array, a_array._size + a_count);
+    a_array._size += a_count;
+    return a_array._data + oldSize;
+}
+
 // The working data of the hull; only the members the functions read are named.
 struct hkgpConvexHullImpl
 {
@@ -105,8 +131,10 @@ static_assert(offsetof(hkgpConvexHullImpl, unk1C6) == 0x1C6, "hkgpConvexHullImpl
 class hkgpConvexHull : public hkReferencedObject
 {
 public:
+    std::int32_t Function10f34f0() const;                                        // callee at 0x10f34f0, the number of vectors
     const Vector10f35d0& Function10f35d0(std::int32_t a_index) const;           // compared: 0x10f35d0
     void Function10f4350(Matrix10f35d0& a_matrix, Vector10f35d0& a_vector) const;  // compared: 0x10f4350
+    void Function10f51a0(hkArray<Vector10f35d0>& a_vectors) const;                 // compared: 0x10f51a0
 
     hkgpConvexHullImpl* impl;  // 10
 };

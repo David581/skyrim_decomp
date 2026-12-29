@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/7a7088cb3e7293ddf8d32bf48a195c8f8f40de4052e61e34b01888e6af3d6ed5.json",
+  "versions": [
+    {
+      "sha256": "7a7088cb3e7293ddf8d32bf48a195c8f8f40de4052e61e34b01888e6af3d6ed5",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?ClearData@TESTopicInfo@@UEAAXXZ",
+        "?Function3ee750@TESTopic@@QEAAXPEAVTESTopicInfo@@@Z",
+        "?ClearAllConditions@TESCondition4a6d90@@QEAAXXZ",
+        "?Function3f3710@TESTopicInfo@@QEAAXXZ",
+        "?Function3f4a40@TESTopicInfo@@QEBAPEAV?$BSSimpleList@PEAVTESTopicInfo@@@@XZ",
+        "?IsEmpty@?$BSSimpleList@PEAVTESTopicInfo@@@@QEBA_NXZ",
+        "?HashKeyce25f0@@YAXAEAIPEBX@Z",
+        "?g_infoLists209df38@@3V?$BSTHashMap@PEBVTESTopicInfo@@PEAV?$BSSimpleList@PEAVTESTopicInfo@@@@@@A",
+        "??3@YAXPEAX_K@Z",
+        "??_G?$BSSimpleList@PEAVTESTopicInfo@@@@QEAAPEAXI@Z",
+        "?EraseInfoList@@YA_NAEAV?$BSTHashMap@PEBVTESTopicInfo@@PEAV?$BSSimpleList@PEAVTESTopicInfo@@@@@@AEBQEBVTESTopicInfo@@@Z",
+        "?g_infoLinks209dfe0@@3V?$BSTHashMap@PEBVTESTopicInfo@@PEAV1@@@A",
+        "?EraseInfoLink@@YA_NAEAV?$BSTHashMap@PEBVTESTopicInfo@@PEAV1@@@AEBQEBVTESTopicInfo@@@Z",
+        "?g_responseInfo31e0a30@@3PEBVTESTopicInfo@@EB"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xa76bb0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "two forms of the text compare and five removal helpers"
+      ],
+      "still_differs": "the two saved registers, or the load of the empty text",
+      "suspected_cause": "two saved registers are swapped",
+      "best_similarity": 96.0,
+      "similarity_basis": "matching instruction lines, local scratch check",
+      "model": "claude-code",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

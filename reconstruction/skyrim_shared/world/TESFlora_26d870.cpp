@@ -7,6 +7,7 @@
 #include "TESFlora_26d870.h"
 
 // Does its own cleanup, then hands over to TESObjectACTI and TESProduceForm.
+// The base destructors run after ClearData.
 TESFlora::~TESFlora()
 {
     ClearData();

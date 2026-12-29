@@ -8,7 +8,7 @@
 // AIProcess::GetCharacterController: CRASHLOGGER_PDB(59818@2026.10.24); without the old-build address suffix
 // TESForm, TESObjectREFR, Actor, PlayerCharacter, TESPackage, ActorPackage, AIProcess, ExtraDataList, bhkCharacterController, Calendar, TESDataHandler: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); partial views, only what this function uses is declared
 // PackageTarget, TESObjectCELL, BGSScene: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); declared only
-// GetCurrentScene, IsDead, InitiateGetUpPackage, StopCombat, a_notEssential, a_immediate, a_resetAI, a_actor, a_value, a_callback, a_arg1: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); virtual functions and parameter names of CommonLibSSE-NG
+// GetCurrentScene, IsDead, InitiateGetUpPackage, IsInCombat, StopCombat, a_notEssential, a_immediate, a_resetAI, a_actor, a_value, a_callback, a_arg1: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); virtual functions and parameter names of CommonLibSSE-NG
 // formFlags, formID, formType, parentCell, extraList, sitSleepState, boolBits, boolFlags, currentProcess, combatController, currentPackage, package, processLevel, packTarg, bhkCharacterController::flags: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // FormType, ActorCharacter, SIT_SLEEP_STATE, kNormal, kIsSitting, kIsSleeping: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // kEvpBuffered, kResetAI: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); flags of RE/A/Actor.h
@@ -400,7 +400,7 @@ public:
     virtual void SlotE0();  // E0
     virtual void SlotE1();  // E1
     virtual void SlotE2();  // E2
-    virtual void SlotE3();  // E3
+    virtual bool IsInCombat() const;  // E3
     virtual void SlotE4();  // E4
     virtual void StopCombat();  // E5
 

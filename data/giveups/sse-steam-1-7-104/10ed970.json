@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x10ed970",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "several loop and helper forms"
+      ],
+      "still_differs": "registers of the loop",
+      "suspected_cause": "unknown",
+      "best_similarity": 86.0,
+      "similarity_basis": "matching instruction lines, local scratch check",
+      "model": "claude-code",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

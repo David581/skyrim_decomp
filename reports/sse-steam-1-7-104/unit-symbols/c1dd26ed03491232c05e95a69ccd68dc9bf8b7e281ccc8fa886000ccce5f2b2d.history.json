@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/c1dd26ed03491232c05e95a69ccd68dc9bf8b7e281ccc8fa886000ccce5f2b2d.json",
+  "versions": [
+    {
+      "sha256": "c1dd26ed03491232c05e95a69ccd68dc9bf8b7e281ccc8fa886000ccce5f2b2d",
+      "base": null,
+      "added": [
+        "__imp_SetEvent",
+        "__imp_CloseHandle",
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "??_GBGSSaveLoadManager@@UEAAPEAXI@Z",
+        "??3@YAXPEAX_K@Z",
+        "??1BGSSaveLoadManager@@UEAA@XZ",
+        "??_7BGSSaveLoadManager@@6B?$BSTEventSink@UBSSaveDataEvent@@@@@",
+        "??_7BGSSaveLoadManager@@6B?$BSTEventSink@UNameChangedEvent@RaceSexMenuEvent@@@@@",
+        "??_7BGSSaveLoadManager@@6B?$BSTEventSink@UBSSystemEvent@@@@@",
+        "?Functionce4190@BSThread@@QEAAXXZ",
+        "?StopNameEvents967680@@YAXPEAV?$BSTEventSink@UNameChangedEvent@RaceSexMenuEvent@@@@@Z",
+        "?GetProcessUtility1598ef0@@YAPEAUSystemEventSource@@XZ",
+        "?RemoveListener1b5f10@@YAXPEAV?$BSTEventSource@UBSSystemEvent@@@@PEAV?$BSTEventSink@UBSSystemEvent@@@@@Z",
+        "?GetSaveDataUtility159a8d0@@YAPEAUSaveDataEventSource@@XZ",
+        "?RemoveListener6309a0@@YAXPEAV?$BSTEventSource@UBSSaveDataEvent@@@@PEAV?$BSTEventSink@UBSSaveDataEvent@@@@@Z",
+        "?Function623930@BGSSaveLoadManager@@QEAAXPEAV?$BSTArray@PEAVBGSSaveLoadFileEntry@@@@@Z",
+        "??1BGSSaveLoadFileEntry@@QEAA@XZ",
+        "??_7?$BSTMessageQueue@V?$BSTSmartPointer@VRequest@saveload@bgs@@@@@@6B@",
+        "??1BSThread@@UEAA@XZ",
+        "??1BSTArray_1c6510@@QEAA@XZ",
+        "?Free@BSTArrayHeapAllocator@@QEAAXXZ",
+        "??1BSTArrayBase@@QEAA@XZ",
+        "??1BSTArrayHeapAllocator@@QEAA@XZ",
+        "??1LoadedEntries62bb20@@QEAA@XZ",
+        "??1SaveTable62c000@@QEAA@XZ",
+        "?VisitName62f270@@YAXPEAU?$TableSlot62ae20@UItem62ae20@@@@PEAUItem62ae20@@@Z",
+        "?Clear@?$CallbackTable62ae20@UItem62ae20@@@@QEAAXP6AXPEAU?$TableSlot62ae20@UItem62ae20@@@@PEAUItem62ae20@@@Z_N@Z",
+        "??_7?$BSTEventSink@UBSSystemEvent@@@@6B@",
+        "??1?$BSTEventSource@UBGSSaveLoadManagerEvent@@@@QEAA@XZ",
+        "??_7?$BSTEventSink@UNameChangedEvent@RaceSexMenuEvent@@@@6B@",
+        "??_7?$BSTEventSink@UBSSaveDataEvent@@@@6B@"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x15d5300",
+  "records": [
+    {
+      "category": "other",
+      "tried": [
+        "the call as a member and as a free function"
+      ],
+      "still_differs": "the setup of the object argument before one call",
+      "suspected_cause": "link-time removal of an unused argument",
+      "best_similarity": 99.0,
+      "similarity_basis": "share of equal instructions in a local variant checker",
+      "model": "claude-code",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

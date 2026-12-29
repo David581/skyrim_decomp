@@ -1,8 +1,9 @@
-// Source exposure: mixed (the listing of the pinned image and its run-time type information; a member name from the sibling decompilation).
+// Source exposure: mixed (the pinned image listing and its run-time type information, a sibling member name, and CommonLibSSE-NG declarations and CrashLogger PDB names through the headers).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below.
 // SPDX-License-Identifier: CC0-1.0
 // CombatPathingGoalPolicyFindAttackLocation: EXE_RTTI
 // GetClassType: SIBLING(fo4-private@1b765c70, author-permission)
+// LoadGame: GUESS(low); inferred from the policy loader declared in CombatPathingGoalPolicyFindAttackLocation_8906f0.h
 // SaveGame, GetHeuristic, IsGoal, GetGoalPosition, center, radius, unk*: GUESS(low)
 #pragma once
 
@@ -22,11 +23,13 @@ public:
         a_buffer->SaveValue(radius);
     }
 
+    void LoadGame(BGSLoadGameBuffer* a_buffer);  // callee at 0x88f140
+
     // How far outside the circle a location is.
     float GetHeuristic(const BSFastNavmeshTriLocation& a_location) const
     {
-        const float distance = (a_location.position - center).SqrLength();
-        return distance > radius * radius ? sqrtf(distance) - radius : 0.0f;
+        const float distanceSquared = (a_location.position - center).SqrLength();
+        return distanceSquared > radius * radius ? sqrtf(distanceSquared) - radius : 0.0f;
     }
 
     GoalTest IsGoal(const BSFastNavmeshTriLocation& a_location, CombatNavmeshSearch* a_search);

@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/c3d3ab3e3d3e2cde251fac763a2b900856f0af5ae8d75a4d6d486a6595d6a6bb.json",
+  "versions": [
+    {
+      "sha256": "c3d3ab3e3d3e2cde251fac763a2b900856f0af5ae8d75a4d6d486a6595d6a6bb",
+      "base": null,
+      "added": [
+        "?Clear@Arrayd452f0@@QEAAXXZ",
+        "?pGlobalHeap@GMemory@@2PEAVGMemoryHeap@@EA",
+        "?Reserve@?$GArrayDataBase@UElementd452f0@@V?$GAllocatorGH@UElementd452f0@@$0BEG@@@UGArrayDefaultPolicy@@@@QEAAXPEBX_K@Z"
+      ]
+    }
+  ]
+}

@@ -1,4 +1,4 @@
-// Source exposure: mixed
+// Source exposure: mixed (the pinned image listing; community headers; sibling sources; CrashLogger PDB names).
 // Origin: independently decoded target, anonymous sibling and public declarations.
 // SpellItem::IgnoreLOS, SpellItem::GetNoAbsorb, SpellItem::GetNoDualCastModifications: SIBLING(fo4-private@1b765c70, author-permission); adapted to target observations.
 // Sibling source: fo4-private@1b765c70 src/Shared/Magic/SpellItem.cpp:214

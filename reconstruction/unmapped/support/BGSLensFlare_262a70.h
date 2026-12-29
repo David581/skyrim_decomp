@@ -1,6 +1,7 @@
-// Source exposure: mixed (CrashLogger PDB names and layout; compared function from the pinned image).
+// Source exposure: mixed (FO4 sibling; CrashLogger PDB names and layout; compared function from the pinned image).
 // Code origin: original reconstruction from the pinned image listing.
 // SPDX-License-Identifier: CC0-1.0
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_1402e0000_f_o2.cpp:662 resembles BGSLensFlare::~BGSLensFlare (not opened while drafting; nothing was adapted from it; CC0-1.0)
 // BGSLensFlare, BGSLensFlare::ctor, TESForm, BSLensFlareRenderData, fadeDistRadiusScale, colorInfluence, sprites: CRASHLOGGER_PDB(59818@2026.10.24); PDB labels 0x262a70 as ctor, though the function is the non-deleting destructor ~BGSLensFlare
 // SpriteRefObject, refCount, unk0C, DeleteThis, DecRefCount, SpritePtr, object, SpriteArray, data, capacity, unk0C, size, unk14, FreeStorage, Clear, unk08: GUESS(low)
 #pragma once

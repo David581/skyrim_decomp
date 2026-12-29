@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x92a5a0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "a method that adds an argument with a text local",
+        "direct indexing with the count",
+        "several ways to read the string",
+        "an add that checks the limit"
+      ],
+      "still_differs": "the count is stored before the string is read here, after it in the target",
+      "suspected_cause": "the class of the call arguments",
+      "best_similarity": 94.49,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

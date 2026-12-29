@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xf82aa0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "a pointer and a reference to the target",
+        "a setter by reference and by value",
+        "the object kept in a local",
+        "a block copy"
+      ],
+      "still_differs": "same size; one load of the copied matrix comes before the stores in the target",
+      "suspected_cause": "the copy of the matrix class",
+      "best_similarity": 98.94,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

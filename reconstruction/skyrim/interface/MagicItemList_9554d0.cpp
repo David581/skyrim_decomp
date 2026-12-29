@@ -3,6 +3,7 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Recipe: reconstruction/recipes/msvc-19.16.27054-o2-root-includes.json
 // 0x9554d0 MagicItemList::MagicItemList
+// CI hash: 0x9554d0 ??0MagicItemList@@QEAA@AEBV?$GPtr@VGFxMovieView@@@@AEBVGFxValue@@@Z
 // 0x955ab0 MagicItemList::~MagicItemList
 // 0x956c10 MagicItemList::Function956c10
 // Adapted bodies: all three, after the unit skyrim/interface/ItemList_904150.cpp; Function956c10 there follows ItemList::GetSelectedItem (CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/I/ItemList.cpp:7, MIT)

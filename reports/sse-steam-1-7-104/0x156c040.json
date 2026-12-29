@@ -27,7 +27,7 @@
           "/Ireconstruction",
           "/showIncludes"
         ],
-        "object_sha256": "5228b26ee0a4c890977997932b04f733aa8639b9802daeb7a2d9b60657d703c1",
+        "object_sha256": "553a997056b8a28e560892a74402f06eb9ee7a04258237672d6595be0b353e90",
         "opened_equals_closure": true,
         "repository_files_opened": [
           "reconstruction/bscore/AllocationInterface.h",
@@ -45,7 +45,7 @@
     }
   },
   "ci_confirmation": {
-    "base_sha": "cc2fb9b470598530bf1a0521e4ea04fdfedf2842",
+    "base_sha": "dcdae38e6b4650d265411c893de891661c2149da",
     "build_id": "sse-steam-1-7-104",
     "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
     "conclusion": "success",
@@ -56,7 +56,7 @@
       "machine": "maintainer-mac",
       "os": "macos"
     },
-    "head_sha": "811dcc3a9b4dadd478a0140472fe2bfd808ee862",
+    "head_sha": "bc06afbe7af4bab11af5bf6142dfc63b25f32d8d",
     "host_id": "github-windows-native",
     "job": "hash",
     "kind": "pr-check-hash",
@@ -69,10 +69,10 @@
     "recipe_sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc",
     "result": "hash-match",
     "run_attempt": 1,
-    "run_id": 52482086756,
+    "run_id": 52595224173,
     "rva": "0x156c040",
     "schema": 2,
-    "source_sha256": "37008408843e8356e71e5f64e9583f094383e5e515b5a94ddb015297285e5bc0",
+    "source_sha256": "4853a8e42fff066cd55aecebf043ad8ca5e128534f6fdfef6705d5e31ab0690e",
     "status": "pass",
     "symbols": [
       "?Left@NiString@@QEBA?AV1@I@Z"
@@ -108,7 +108,7 @@
         "candidate": {
           "code_section_sha256": "26535071b7ba18dd0e42313e53d7c08717da7e700aa4a7552ca64f5457e6246a",
           "code_sections": 1,
-          "object_sha256": "5228b26ee0a4c890977997932b04f733aa8639b9802daeb7a2d9b60657d703c1"
+          "object_sha256": "553a997056b8a28e560892a74402f06eb9ee7a04258237672d6595be0b353e90"
         },
         "comparator": {
           "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
@@ -188,7 +188,7 @@
         "result": "pass",
         "source": {
           "path": "reconstruction/gamebryo/nimain/NiString_156c040.cpp",
-          "source_revision": "37008408843e8356e71e5f64e9583f094383e5e515b5a94ddb015297285e5bc0"
+          "source_revision": "4853a8e42fff066cd55aecebf043ad8ca5e128534f6fdfef6705d5e31ab0690e"
         },
         "symbol_map_sha256": "727dd8e84780c4cc2b26041bb8487fae1db7a2f056fcb3b4b0f5322a714f2a9f",
         "target": {
@@ -201,7 +201,7 @@
   ],
   "source": {
     "compiled": "reconstruction/gamebryo/nimain/NiString_156c040.cpp",
-    "digest": "37008408843e8356e71e5f64e9583f094383e5e515b5a94ddb015297285e5bc0",
+    "digest": "4853a8e42fff066cd55aecebf043ad8ca5e128534f6fdfef6705d5e31ab0690e",
     "digest_method": "tu-sha256-v2",
     "translation_unit": [
       "reconstruction/bscore/AllocationInterface.h",

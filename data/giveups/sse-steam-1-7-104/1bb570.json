@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x1bb570",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "three accessors for the number of files",
+        "the merged array type",
+        "another loop condition"
+      ],
+      "still_differs": "the target reads the number again and keeps a test of the index",
+      "suspected_cause": "the accessor of the file list",
+      "best_similarity": 55.27,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

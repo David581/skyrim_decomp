@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/1ab363f59c3019fe805da47abd301d3ff725d3276ba472ce8d51d7957e09aebb.json",
+  "versions": [
+    {
+      "sha256": "1ab363f59c3019fe805da47abd301d3ff725d3276ba472ce8d51d7957e09aebb",
+      "base": null,
+      "added": [
+        "?Reset@MovementArbiter1230e70@@UEAAXXZ",
+        "?ResetShape1218ca0@@YAXPEAX@Z",
+        "?ReadActorTransform_11d66f0@@YAXPEBXPEAUTransform1230f20@@@Z"
+      ]
+    }
+  ]
+}

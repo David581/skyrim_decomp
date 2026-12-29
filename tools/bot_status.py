@@ -12,7 +12,7 @@ bot answers in its own comment, after the restart, with the revision it then run
 
 The posts come from the poll loop (tools/pr_bot.py), so a hung or stopped bot goes quiet. It cannot read `/update`
 either. `python3 tools/bot_status.py check --post` runs hourly on GitHub (.github/workflows/bot-status.yml), not on
-a bot host, and says on the same issue which bots are quiet or behind. It also deletes `/update` comments that are a
+a bot host, and names bots that are quiet, behind or finishing nothing while work waits. It also deletes `/update` comments that are a
 day old, so the board does not fill up with them.
 """
 import argparse
@@ -38,6 +38,8 @@ POST_EVERY = 900  # seconds between posts that only say "still here"
 # Seconds a restart waits for running PRs. Another wait set by the operator holds until somebody asks with /update.
 HURRIED_DRAIN = 3600
 QUIET_AFTER = 3 * 3600  # a bot that has not posted for this long is reported
+NO_FINISH_AFTER = 2 * 3600  # while other PRs wait for this bot
+POLL_GAP = 600  # a longer gap in queue observations breaks the run
 BEHIND_AFTER = 12 * 3600  # so is one that lacks a tools/ change that has been on main for this long
 RETIRED_AFTER = 7 * 86400  # a bot quiet for this long is taken for retired and no longer reported
 IDLE = 'No PR work'  # the first line of a summary with nothing in it
@@ -241,6 +243,56 @@ def author(comment):
     return (comment.get('user') or {}).get('login') or ''
 
 
+class Backlog:
+    """The poll thread observes the queue. Any worker finishing a PR breaks the streak."""
+
+    def __init__(self, clock, previous=None):
+        self.lock, self.clock = threading.Lock(), clock
+        self.since, self.sampled, self.active = None, None, None
+        # A short restart can keep the interval, but needs a fresh listing and fresh PR numbers.
+        if (isinstance(previous, list) and len(previous) == 2 and all(type(t) is int for t in previous)
+                and 0 <= previous[0] <= previous[1]):
+            self.since, self.sampled = previous
+
+    def finished(self):
+        with self.lock:
+            self.since = None
+
+    def observe(self, waiting, active):
+        with self.lock:
+            now = int(self.clock())
+            if not waiting:
+                self.since = None
+            elif self.since is None or not 0 <= now - self.sampled <= POLL_GAP:
+                self.since = now
+            self.sampled, self.active = now, sorted(active)
+
+    def checkpoint(self):
+        with self.lock:
+            return [self.since, self.sampled] if self.since is not None else None
+
+    def report(self):
+        with self.lock:
+            if (self.active is not None and self.since is not None and self.sampled - self.since >= NO_FINISH_AFTER
+                    and 0 <= self.clock() - self.sampled <= POLL_GAP):
+                return dict(since=self.since, sampled=self.sampled, active=self.active)
+        return None
+
+
+def delay_notice(row, now):
+    """Use only the sampled interval, never let an old board comment age into a warning."""
+    data = row.get('backlog')
+    if not isinstance(data, dict):
+        return None
+    since, sampled, active = data.get('since'), data.get('sampled'), data.get('active')
+    if not (type(since) is int and type(sampled) is int and 0 <= since <= sampled - NO_FINISH_AFTER
+            and 0 <= now - sampled <= 2 * POST_EVERY and isinstance(active, list)
+            and all(type(n) is int and 0 < n <= 2147483647 for n in active)):
+        return None
+    current = 'working on ' + ', '.join(f'#{n}' for n in active) if active else 'no PR in progress'
+    return f'finished no PR for at least {NO_FINISH_AFTER // 3600} hours while work waited ({current})'
+
+
 class Board:
     """One bot's side of the board. `tick` runs on its own thread; the poll loop reads `hurry` and `restart`.
 
@@ -269,6 +321,7 @@ class Board:
         if self.saved.get('issue') != issue:  # the board moved: its comment and commands are on the new issue
             self.saved = {'id': self.saved['id'], 'issue': issue}
         self.name = name if is_name(name) else f'bot-{self.saved["id"]}'
+        self.backlog = Backlog(clock, self.saved.get('backlog'))
         kept = self.saved.get('work'), self.saved.get('work_at')  # the summary the process before this one left
         if isinstance(kept[0], list) and all(isinstance(line, str) for line in kept[0]) and isinstance(kept[1], str):
             self.work = dict(work=kept[0], work_at=kept[1])
@@ -311,7 +364,7 @@ class Board:
 
     def note_alive(self):
         """Keep the time on disk, so that the next process can say when this one was cut off."""
-        changes = dict(ended=None) if self.first_save else {}
+        changes = dict(ended=None, backlog=None) if self.first_save else {}
         self.save(alive=int(self.clock()), **changes)
         self.first_save = False
 
@@ -323,7 +376,7 @@ class Board:
             except Exception as exc:  # noqa: BLE001 - it still ended on purpose, and the next process should say so
                 self.log(f'board: {censor(f"{type(exc).__name__}: {exc}", self.roots)}', file=sys.stderr, flush=True)
                 why = 'for a reason that could not be shown'
-            self.save(ended=f'ended {utc(self.clock())}: {why}')
+            self.save(ended=f'ended {utc(self.clock())}: {why}', backlog=self.backlog.checkpoint())
             self.first_save = False  # a check-in still under way must not remove it
         except Exception as exc:  # noqa: BLE001 - the board is an extra; the bot is on its way out
             self.log(f'board: {censor(f"{type(exc).__name__}: {exc}", self.roots)}', file=sys.stderr, flush=True)
@@ -479,9 +532,12 @@ class Board:
     def post(self, draining):
         row = self.row(draining)
         now = self.clock()
-        if row == self.posted_key and now - self.posted < POST_EVERY:
+        # Post on onset and recovery. Changing poll times and PR numbers wait for the usual heartbeat.
+        backlog = None if draining else self.backlog.report()
+        key = row, bool(backlog)
+        if key == self.posted_key and now - self.posted < POST_EVERY:
             return
-        payload = {'body': render(row, now)}
+        payload = {'body': render(dict(row, backlog=backlog) if backlog else row, now)}
         comment = self.saved.get('comment') or self.find_comment()
         if comment:
             try:
@@ -492,7 +548,7 @@ class Board:
             comment = self.api('POST', f'issues/{self.issue}/comments', payload)['id']
         if comment != self.saved.get('comment'):
             self.save(comment=comment)
-        self.posted, self.posted_key = now, row
+        self.posted, self.posted_key = now, key
 
     def say_stalled(self, part, since):
         """The public line of the stall watchdog (bot_stall.py), from its thread: it needs no poll loop and no tick."""
@@ -550,9 +606,15 @@ def problems(rows, contains, now):
             continue
         if quiet > QUIET_AFTER:
             found.append((row['id'], row['name'], login, f'has not checked in for {quiet / 3600:.0f} hours'))
-        elif row['running'] and contains(row['running']) is False:
-            found.append((row['id'], row['name'], login, f'runs {link(row["running"])}, which lacks a bot change that '
-                          f'has been on `main` for over {BEHIND_AFTER // 3600} hours'))
+            continue
+        reasons = []
+        if row['running'] and contains(row['running']) is False:
+            reasons.append(f'runs {link(row["running"])}, which lacks a bot change that '
+                           f'has been on `main` for over {BEHIND_AFTER // 3600} hours')
+        if delay := delay_notice(row, now):
+            reasons.append(delay)
+        if reasons:
+            found.append((row['id'], row['name'], login, ' and '.join(reasons)))
     return found
 
 
@@ -586,7 +648,7 @@ def drop_old_commands(api, comments, now):
 
 
 def check(api, issue, now, post=False, out=print):
-    """Report quiet and outdated bots. A newly affected bot gets a new comment, so watchers of the issue are told.
+    """Report quiet, outdated and stalled bots. A newly affected bot gets a new comment, so watchers are told.
     With `post`, old `/update` comments are deleted too."""
     comments = board_comments(api, issue)
     until = datetime.datetime.fromtimestamp(now - BEHIND_AFTER, datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')

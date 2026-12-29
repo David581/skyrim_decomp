@@ -1,0 +1,202 @@
+{
+  "build": {
+    "added_flags": [
+      "/showIncludes"
+    ],
+    "claim": "Build facts are self-reported by each compile host (tools/verifier/unit_build.py build record). tools/check.py verifies only that they are present and consistent with the runs and the translation unit.",
+    "cleared_environment": [
+      "CL",
+      "EXTERNAL_INCLUDE",
+      "INCLUDE",
+      "LIB",
+      "LIBPATH",
+      "_CL_"
+    ],
+    "hosts": {
+      "mac-wine": {
+        "command_flags": [
+          "/nologo",
+          "/c",
+          "/O2",
+          "/MD",
+          "/GS-",
+          "/EHsc",
+          "/GR",
+          "/fp:precise",
+          "/Gy",
+          "/showIncludes"
+        ],
+        "object_sha256": "c0cc08bb487a9b2baf17f52711fdfe96766ffa7930ab83a9f61aa563244a81c1",
+        "opened_equals_closure": true,
+        "repository_files_opened": [
+          "reconstruction/skyrim_shared/world/TESRegionList_2550a0.cpp",
+          "reconstruction/skyrim_shared/world/TESRegionList_2550a0.h"
+        ]
+      }
+    }
+  },
+  "ci_confirmation": {
+    "base_sha": "5d5e3d03b29c31d7304e7a9c67ba5cb5f497c3f3",
+    "build_id": "sse-steam-1-7-104",
+    "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
+    "conclusion": "success",
+    "event": "pull_request",
+    "first_host": {
+      "host_id": "mac-wine",
+      "loader": "wine",
+      "machine": "maintainer-mac",
+      "os": "macos"
+    },
+    "head_sha": "63c8a4b1c434df0b30dd0bb6094356958c795dbd",
+    "host_id": "github-windows-native",
+    "job": "hash",
+    "kind": "pr-check-hash",
+    "layout_sha256": "43bfa2892538ac7ff9c2e909904af41fd348e32a675ac4e10c9ef59cd049a50a",
+    "loader": "native",
+    "machine": "github-hosted-windows",
+    "map_status": "pass",
+    "normalized_sha256": "7920df6e412d7210bd007308383c540d856ea45591c4bdd86f217f4999c68a49",
+    "os": "windows",
+    "recipe_sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838",
+    "result": "hash-match",
+    "run_attempt": 1,
+    "run_id": 52572687843,
+    "rva": "0x2550a0",
+    "schema": 2,
+    "source_sha256": "b55d9cd143c1eef8206d52aab32c85c99c75b6936f7a9ff221be2255ef7fd8c6",
+    "status": "pass",
+    "symbols": [
+      "??0TESRegionList@@QEAA@_N@Z"
+    ],
+    "target": {
+      "extraction": "linked-reference-inference",
+      "layout_sha256": "43bfa2892538ac7ff9c2e909904af41fd348e32a675ac4e10c9ef59cd049a50a",
+      "normalized_sha256": "7920df6e412d7210bd007308383c540d856ea45591c4bdd86f217f4999c68a49",
+      "rva": 2445472,
+      "size": 162
+    },
+    "toolset": "MATCH",
+    "unit": "reconstruction/skyrim_shared/world/TESRegionList_2550a0.cpp",
+    "workflow": ".github/workflows/pr-check.yml"
+  },
+  "drafter_model": "deepseek-v4.1-flash",
+  "function_id": "sse-steam-1-7-104-0x2550a0",
+  "match_record_schema": 2,
+  "matchers": [
+    {
+      "handle": "jiro3000"
+    },
+    {
+      "handle": "sresende-ux"
+    }
+  ],
+  "notes": [
+    "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
+  ],
+  "recipe": {
+    "path": "reconstruction/recipes/msvc-19.16.27054-o2.json",
+    "sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838"
+  },
+  "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
+  "runs": [
+    {
+      "compared_on": "mac-wine",
+      "compiled_on": "mac-wine",
+      "report": {
+        "acceptance": "not-evaluated",
+        "candidate": {
+          "code_section_sha256": "a7bd649eb5283f49a68e2da29cde74fe19c72ecec5abba6b149c3e3181ab7e6e",
+          "code_sections": 1,
+          "object_sha256": "c0cc08bb487a9b2baf17f52711fdfe96766ffa7930ab83a9f61aa563244a81c1"
+        },
+        "comparator": {
+          "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
+          "version": "0.6.1-runtime"
+        },
+        "contract_version": 2,
+        "coverage": {
+          "aliases_declared": [],
+          "code_bytes_by_reference": 20,
+          "code_bytes_exact": 142,
+          "code_bytes_total": 162,
+          "eh": {
+            "bytes": 52,
+            "handlers": {},
+            "int_fields": 0,
+            "ref_fields": 6,
+            "structures": {},
+            "type_names_compared": 0
+          },
+          "funclet_bytes_by_reference": 0,
+          "funclet_bytes_exact": 0,
+          "funclet_bytes_total": 0,
+          "funclet_end_evidence": {},
+          "funclet_ranges": [],
+          "funclet_sections": 0,
+          "relocations_by_type": {
+            "REL32": 5
+          },
+          "self_rva_fields": 0,
+          "unwind": "covered",
+          "unwind_bytes_exact": 28,
+          "unwind_chained_entries": 2,
+          "unwind_entries": 3
+        },
+        "detail": "all contract v2 checks passed",
+        "function": {
+          "build_id": "sse-steam-1-7-104",
+          "rva": 2445472,
+          "size": 162,
+          "symbol": "??0TESRegionList@@QEAA@_N@Z"
+        },
+        "reason": "all-checks-passed",
+        "recipe": {
+          "compiler_binary_sha256": "5d118b3d66dd574616ea5be3b74d20793a4f37a0fa067cf09c52388a8c492e7e",
+          "compiler_version": "19.16.27054 for x64 (toolset dir 14.16.27023, VS 2017 15.9.85 manifest)",
+          "flags": [
+            "/nologo",
+            "/c",
+            "/O2",
+            "/MD",
+            "/GS-",
+            "/EHsc",
+            "/GR",
+            "/fp:precise",
+            "/Gy"
+          ],
+          "recipe_sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838"
+        },
+        "report_schema": 1,
+        "result": "pass",
+        "source": {
+          "path": "reconstruction/skyrim_shared/world/TESRegionList_2550a0.cpp",
+          "source_revision": "b55d9cd143c1eef8206d52aab32c85c99c75b6936f7a9ff221be2255ef7fd8c6"
+        },
+        "symbol_map_sha256": "ba72367225073a9a3bb25912d10007ecf61d140566e85c5201dbc2b1a0bd6d7e",
+        "target": {
+          "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
+          "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
+        },
+        "task_id": "sse-steam-1-7-104-0x2550a0"
+      }
+    }
+  ],
+  "source": {
+    "compiled": "reconstruction/skyrim_shared/world/TESRegionList_2550a0.cpp",
+    "digest": "b55d9cd143c1eef8206d52aab32c85c99c75b6936f7a9ff221be2255ef7fd8c6",
+    "digest_method": "tu-sha256-v2",
+    "translation_unit": [
+      "reconstruction/skyrim_shared/world/TESRegionList_2550a0.cpp",
+      "reconstruction/skyrim_shared/world/TESRegionList_2550a0.h"
+    ]
+  },
+  "submitter": "jiro3000",
+  "symbol_map": {
+    "path": "reports/sse-steam-1-7-104/unit-symbols/ba72367225073a9a3bb25912d10007ecf61d140566e85c5201dbc2b1a0bd6d7e.json",
+    "sha256": "ba72367225073a9a3bb25912d10007ecf61d140566e85c5201dbc2b1a0bd6d7e"
+  },
+  "toolchain_pin": {
+    "path": "tools/verifier/pinned.sha256",
+    "sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf"
+  }
+}

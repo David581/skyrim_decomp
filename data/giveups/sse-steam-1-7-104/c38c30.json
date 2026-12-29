@@ -18,6 +18,22 @@
       "best_code": {
         "kind": "none"
       }
+    },
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Used a box fallback, integrated around the box center, varied center translation and tested 113 variants."
+      ],
+      "still_differs": "Center translation still differs near the tensor calculation.",
+      "suspected_cause": "The lifetime of the saved center and the tensor output are uncertain.",
+      "best_similarity": 94.2,
+      "similarity_basis": "520 of 552 aligned bytes",
+      "model": "gpt-6.3-astra",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }

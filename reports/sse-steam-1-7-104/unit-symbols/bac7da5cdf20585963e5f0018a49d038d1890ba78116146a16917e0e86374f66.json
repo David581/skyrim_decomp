@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?Functiona1e5a0@Obja1e5a0@@QEAAXPEAX_KM@Z": {
+      "rva": 10610080,
+      "size": 58
+    },
+    "?Calleecd48e0@@YAXPEAULocala1e5a0@@_K@Z": {
+      "rva": 13453536,
+      "size": null
+    },
+    "?Calleecd4ac0@@YAXPEAULocala1e5a0@@M@Z": {
+      "rva": 13454016,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?Functiona1e5a0@Obja1e5a0@@QEAAXPEAX_KM@Z",
+        "rva": "0xa1e5a0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Calleecd48e0@@YAXPEAULocala1e5a0@@_K@Z",
+        "rva": "0xcd48e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Calleecd4ac0@@YAXPEAULocala1e5a0@@M@Z",
+        "rva": "0xcd4ac0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

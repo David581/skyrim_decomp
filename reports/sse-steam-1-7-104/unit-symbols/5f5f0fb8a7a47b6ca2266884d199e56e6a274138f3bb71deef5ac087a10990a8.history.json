@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/5f5f0fb8a7a47b6ca2266884d199e56e6a274138f3bb71deef5ac087a10990a8.json",
+  "versions": [
+    {
+      "sha256": "5f5f0fb8a7a47b6ca2266884d199e56e6a274138f3bb71deef5ac087a10990a8",
+      "base": null,
+      "added": [
+        "__real@420c0000",
+        "__real@7f7fffff",
+        "__real@3c8efa35",
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?StartTravelToRefLow@BGSProcedurePatrol@@QEBAXAEAVBGSProcessContext@@_N@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?Function7bc520@PatrolActorPackageData@@QEBA?AV?$BSPointerHandle@VTESObjectREFR@@@@XZ",
+        "?GetSmartPointer@?$BSPointerHandleManagerInterface@VTESObjectREFR@@@@SA_NAEAV?$BSPointerHandle@VTESObjectREFR@@@@AEAV?$NiPointer@VTESObjectREFR@@@@@Z",
+        "?SetNodeFailed@BGSProcessContext@@QEAAXXZ",
+        "?SetTarget@ActorProcess@@QEAAXPEAVActor@@V?$BSPointerHandle@VTESObjectREFR@@@@@Z",
+        "?GetSmartPointer@?$BSPointerHandleManagerInterface@VTESObjectREFR@@@@SA_NAEBV?$BSPointerHandle@VTESObjectREFR@@@@AEAV?$NiPointer@VTESObjectREFR@@@@@Z",
+        "?g_player3230778@@3PEAVPlayerCharacter@@EA",
+        "?IsSleepingorResting@PlayerCharacter@@QEBA_NXZ",
+        "?MountOrDismountHorse@BGSProcedureBase@@SA_NAEAVBGSProcessContext@@_N@Z",
+        "??2BSPathingRequest@@SAPEAX_K@Z",
+        "??0PathingRequestFly@@QEAA@XZ",
+        "?CreateRefHandle_2f60c0@TESObjectREFR@@QEAA?AV?$BSPointerHandle@VTESObjectREFR@@@@XZ",
+        "??0PathingRequest@@QEAA@XZ",
+        "??4?$BSTSmartPointer@VPathingRequest@@@@QEAAAEAV0@PEAVPathingRequest@@@Z",
+        "?GetWorldSpace@TESObjectREFR@@QEBAPEAVTESWorldSpace@@XZ",
+        "?BuildRequest@Actor@@QEAAXAEBV?$BSTSmartPointer@VBSPathingRequest@@@@AEBVNiPoint3@@PEAVTESObjectCELL@@PEAVTESWorldSpace@@MPEAVBSPathingAvoidNodeArray@@@Z",
+        "?GetFlightRadius@Actor@@QEBAMXZ",
+        "?fIdleMarkerAngleTolerance@@3V?$SettingT@VGameSettingCollection@@@@A",
+        "?g_form31df270@@3PEAVTESBoundObject@@EA",
+        "?fHeadingMarkerAngleTolerance@@3V?$SettingT@VGameSettingCollection@@@@A",
+        "?SetPathfindingGoal@Actor@@QEAA_NAEBV?$BSTSmartPointer@VBSPathingRequest@@@@@Z",
+        "??1?$BSPointerHandleSmartPointer@V?$BSPointerHandleManagerInterface@VTESObjectREFR@@@@@@QEAA@XZ",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z",
+        "??1?$BSTSmartPointer@VPathingRequestFly@@@@QEAA@XZ",
+        "??1?$BSTSmartPointer@VBSPathingRequest@@@@QEAA@XZ",
+        "??1?$NiPointer@VTESObjectREFR@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

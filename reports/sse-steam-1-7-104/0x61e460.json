@@ -26,7 +26,7 @@
           "/Gy",
           "/showIncludes"
         ],
-        "object_sha256": "ae6a8e16d43e7dfb0dc4fbe9e20d1f80aa1195d808d8cea6db0a893e90ed29e4",
+        "object_sha256": "36d4bf9bfc5292f1821d735dd1d409a9796362c0fab84e0ea4337068758248a3",
         "opened_equals_closure": true,
         "repository_files_opened": [
           "reconstruction/bsmain/TaskQueueInterface_65b1f0.h",
@@ -43,7 +43,7 @@
     }
   },
   "ci_confirmation": {
-    "base_sha": "0841851f61f23cd447e9657b84c323aee1151ce7",
+    "base_sha": "d7df7ed8588540f0d400b8573ae39ade0c69cfb5",
     "build_id": "sse-steam-1-7-104",
     "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
     "conclusion": "success",
@@ -54,7 +54,7 @@
       "machine": "maintainer-mac",
       "os": "macos"
     },
-    "head_sha": "b5237dba5e02b20b297c653da7002e52cc59b6ce",
+    "head_sha": "603dc64884a984681aaf4f80682038a764ee3ee6",
     "host_id": "github-windows-native",
     "job": "hash",
     "kind": "pr-check-hash",
@@ -67,10 +67,10 @@
     "recipe_sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838",
     "result": "hash-match",
     "run_attempt": 1,
-    "run_id": 52539325303,
+    "run_id": 52586022037,
     "rva": "0x61e460",
     "schema": 2,
-    "source_sha256": "36b87d210082ca5b3efc408cde7338945e2f75c0537a286119800b41ffc92c52",
+    "source_sha256": "53af4720b6a45ae4c5cb6e484d3a8d4358a64aa295e17d959674f151b906730e",
     "status": "pass",
     "symbols": [
       "?LoadEffects@BGSSaveLoadGlobalData@@SAXPEAVBGSLoadGameBuffer@@@Z"
@@ -106,7 +106,7 @@
         "candidate": {
           "code_section_sha256": "4d95c8a5522a2d20090cb6d3233eb3ed320547ed735a050367f2b02396a10a3d",
           "code_sections": 1,
-          "object_sha256": "ae6a8e16d43e7dfb0dc4fbe9e20d1f80aa1195d808d8cea6db0a893e90ed29e4"
+          "object_sha256": "36d4bf9bfc5292f1821d735dd1d409a9796362c0fab84e0ea4337068758248a3"
         },
         "comparator": {
           "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
@@ -169,7 +169,7 @@
         "result": "pass",
         "source": {
           "path": "reconstruction/skyrim_shared/saveload/BGSSaveLoadGlobalData_61e460.cpp",
-          "source_revision": "36b87d210082ca5b3efc408cde7338945e2f75c0537a286119800b41ffc92c52"
+          "source_revision": "53af4720b6a45ae4c5cb6e484d3a8d4358a64aa295e17d959674f151b906730e"
         },
         "symbol_map_sha256": "10e3ddb1abce7b4b961b3891dbab931981e4eec23dcdc634c19e311d5cc69415",
         "target": {
@@ -182,7 +182,7 @@
   ],
   "source": {
     "compiled": "reconstruction/skyrim_shared/saveload/BGSSaveLoadGlobalData_61e460.cpp",
-    "digest": "36b87d210082ca5b3efc408cde7338945e2f75c0537a286119800b41ffc92c52",
+    "digest": "53af4720b6a45ae4c5cb6e484d3a8d4358a64aa295e17d959674f151b906730e",
     "digest_method": "tu-sha256-v2",
     "translation_unit": [
       "reconstruction/bsmain/TaskQueueInterface_65b1f0.h",

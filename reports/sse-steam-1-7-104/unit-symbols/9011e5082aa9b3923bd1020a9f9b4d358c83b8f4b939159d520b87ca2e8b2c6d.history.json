@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/9011e5082aa9b3923bd1020a9f9b4d358c83b8f4b939159d520b87ca2e8b2c6d.json",
+  "versions": [
+    {
+      "sha256": "9011e5082aa9b3923bd1020a9f9b4d358c83b8f4b939159d520b87ca2e8b2c6d",
+      "base": null,
+      "added": [
+        "__real@45800000",
+        "__real@40800000",
+        "__real@3f800000",
+        "__real@7f7fffff",
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?TravelingToNextRefLow@BGSProcedurePatrol@@QEBAMAEAVBGSProcessContext@@_NM@Z",
+        "?Function7bc520@PatrolActorPackageData@@QEBA?AV?$BSPointerHandle@VTESObjectREFR@@@@XZ",
+        "?GetSmartPointer@?$BSPointerHandleManagerInterface@VTESObjectREFR@@@@SA_NAEAV?$BSPointerHandle@VTESObjectREFR@@@@AEAV?$NiPointer@VTESObjectREFR@@@@@Z",
+        "?SetNodeFailed@BGSProcessContext@@QEAAXXZ",
+        "?g_player3230778@@3PEAVPlayerCharacter@@EA",
+        "?IsSleepingorResting@PlayerCharacter@@QEBA_NXZ",
+        "?GetCurrentPackage@ActorProcess@@QEAAPEAVActorPackage@@XZ",
+        "?GetDistanceBetweenSquared@TESObjectREFR@@QEBAMPEBV1@_N1@Z",
+        "?Function47c4a0@BGSProcedurePatrolExecState@@QEBAMXZ",
+        "?ComputeSpeedIndex@ActorProcess@@QEAAIPEAVActor@@MMM_N1@Z",
+        "?SetMovementSpeed@ActorProcess@@QEAAXPEAVActor@@I_N@Z",
+        "?ExistInSameSpace@TESObjectREFR_Util@@SA_NPEBVTESObjectREFR@@0_N@Z",
+        "?Function685d70@Actor@@QEAAMXZ",
+        "?DidPathingFail@Actor@@QEBA_NXZ",
+        "?StartTravelToRefLow@BGSProcedurePatrol@@QEBAXAEAVBGSProcessContext@@_N@Z",
+        "?Function687400@Actor@@QEAA?AV?$BSPointerHandle@VActor@@@@XZ",
+        "??0PathingLockData@@QEAA@AEBV?$BSPointerHandle@VActor@@@@_N@Z",
+        "?g_pathing31df208@@3PEAVPathing@@EA",
+        "?MakePathingLocation@Pathing@@QEAA?AVBSPathingLocation@@PEBVActor@@@Z",
+        "?MakePathingLocation@Pathing@@QEAA?AVBSPathingLocation@@PEBVTESObjectREFR@@@Z",
+        "?ComputeTeleportDoorPathLength@Pathing@@QEAAMAEBVBSPathingLocation@@0MPEAVBSPathingLockData@@W4DOOR_LOCK_DISPOSITION@@@Z",
+        "??1BSPathingLocation@@QEAA@XZ",
+        "??1PathingLockData@@UEAA@XZ",
+        "?StopMovement@Actor@@QEAAXXZ",
+        "?MoveToRef6846b0@TESObjectREFR@@QEAAXPEAV1@_N11@Z",
+        "?IsPathingComplete@Actor@@QEBA_NXZ",
+        "??1?$BSPointerHandleSmartPointer@V?$BSPointerHandleManagerInterface@VTESObjectREFR@@@@@@QEAA@XZ",
+        "??1?$NiPointer@VTESObjectREFR@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

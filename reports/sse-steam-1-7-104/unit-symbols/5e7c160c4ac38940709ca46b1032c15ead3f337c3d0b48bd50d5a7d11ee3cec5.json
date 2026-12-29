@@ -1,0 +1,190 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "__std_terminate": {
+      "rva": 22714318,
+      "size": 6
+    },
+    "?Call@BSScript__Internal__NativeFunctionStub@@QEAA_KPEAPEAUCallStack_14acd70@@PEAUErrorLogger_14acd70@@@Z": {
+      "rva": 21679472,
+      "size": 256
+    },
+    "_Init_thread_epoch": {
+      "kind": "thread-local",
+      "tls_offset": 10760,
+      "size": null
+    },
+    "?g_stubFormat_14acd70@@3QBDB": {
+      "rva": 28473840,
+      "size": null
+    },
+    "FormatText_14acd70": {
+      "rva": 1149328,
+      "size": null
+    },
+    "?PostError_14acd70@ErrorLogger_14acd70@@QEAAXPEBDI@Z": {
+      "rva": 21601680,
+      "size": null
+    },
+    "?$TSS0@?1??Call@BSScript__Internal__NativeFunctionStub@@QEAA_KPEAPEAUCallStack_14acd70@@PEAUErrorLogger_14acd70@@@Z@4HA": {
+      "rva": 52793712,
+      "size": null
+    },
+    "?s_emptyReturn@?1??Call@BSScript__Internal__NativeFunctionStub@@QEAA_KPEAPEAUCallStack_14acd70@@PEAUErrorLogger_14acd70@@@Z@4UVariable_14acd70@@A": {
+      "rva": 52793696,
+      "size": null
+    },
+    "??4Variable_14acd70@@QEAAAEAU0@AEBU0@@Z": {
+      "rva": 21568256,
+      "size": null
+    },
+    "_Init_thread_header": {
+      "rva": 22707468,
+      "size": null
+    },
+    "??__Fs_emptyReturn@?1??Call@BSScript__Internal__NativeFunctionStub@@QEAA_KPEAPEAUCallStack_14acd70@@PEAUErrorLogger_14acd70@@@Z@YAXXZ": {
+      "rva": 24828352,
+      "size": null
+    },
+    "atexit": {
+      "rva": 22706480,
+      "size": null
+    },
+    "_Init_thread_footer": {
+      "rva": 22707372,
+      "size": null
+    },
+    "??1AllocTagGuard_14acd70@@QEAA@XZ": {
+      "rva": 1340448,
+      "size": null
+    },
+    "?g_tlsMemTag_14acd70@@3IA": {
+      "kind": "thread-local",
+      "tls_offset": 1896,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__std_terminate",
+        "rva": "0x15a97ce",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Call@BSScript__Internal__NativeFunctionStub@@QEAA_KPEAPEAUCallStack_14acd70@@PEAUErrorLogger_14acd70@@@Z",
+        "rva": "0x14acd70",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "_Init_thread_epoch",
+        "tls_offset": "0x2a08",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from a tls: bind hint or the tls_0x<offset> name; the offset is the one the target code adds to the TLS block, the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_stubFormat_14acd70@@3QBDB",
+        "rva": "0x1b279f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "FormatText_14acd70",
+        "rva": "0x118990",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?PostError_14acd70@ErrorLogger_14acd70@@QEAAXPEBDI@Z",
+        "rva": "0x1499d90",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?$TSS0@?1??Call@BSScript__Internal__NativeFunctionStub@@QEAA_KPEAPEAUCallStack_14acd70@@PEAUErrorLogger_14acd70@@@Z@4HA",
+        "rva": "0x3259170",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?s_emptyReturn@?1??Call@BSScript__Internal__NativeFunctionStub@@QEAA_KPEAPEAUCallStack_14acd70@@PEAUErrorLogger_14acd70@@@Z@4UVariable_14acd70@@A",
+        "rva": "0x3259160",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??4Variable_14acd70@@QEAAAEAU0@AEBU0@@Z",
+        "rva": "0x1491b00",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "_Init_thread_header",
+        "rva": "0x15a7d0c",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??__Fs_emptyReturn@?1??Call@BSScript__Internal__NativeFunctionStub@@QEAA_KPEAPEAUCallStack_14acd70@@PEAUErrorLogger_14acd70@@@Z@YAXXZ",
+        "rva": "0x17ad9c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "atexit",
+        "rva": "0x15a7930",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "_Init_thread_footer",
+        "rva": "0x15a7cac",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1AllocTagGuard_14acd70@@QEAA@XZ",
+        "rva": "0x147420",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_tlsMemTag_14acd70@@3IA",
+        "tls_offset": "0x768",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from a tls: bind hint or the tls_0x<offset> name; the offset is the one the target code adds to the TLS block, the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?Activate@RagdollBodies@@QEAAXXZ": {
+      "rva": 12519984,
+      "size": 191
+    },
+    "?Deactivate@RagdollBodies@@QEAAXXZ": {
+      "rva": 12520192,
+      "size": 169
+    },
+    "?SetMotorsEnabled@@YAXPEAVhkpRagdollConstraintData_bf0a30@@PEAUhkpConstraintInstance_bf0a30@@UhkBool@@@Z": {
+      "rva": 11950208,
+      "size": null
+    },
+    "?g_identityRotation325a850@@3URotation_bf0a30@@B": {
+      "rva": 52799568,
+      "size": null
+    },
+    "?SetTargetRotation@@YAXPEAVhkpRagdollConstraintData_bf0a30@@AEBURotation_bf0a30@@@Z": {
+      "rva": 11949984,
+      "size": null
+    },
+    "?SetMotorEnabled@@YAXPEAVhkpLimitedHingeConstraintData_bf0a30@@PEAUhkpConstraintInstance_bf0a30@@UhkBool@@@Z": {
+      "rva": 11947104,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?Activate@RagdollBodies@@QEAAXXZ",
+        "rva": "0xbf0a30",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Deactivate@RagdollBodies@@QEAAXXZ",
+        "rva": "0xbf0b00",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetMotorsEnabled@@YAXPEAVhkpRagdollConstraintData_bf0a30@@PEAUhkpConstraintInstance_bf0a30@@UhkBool@@@Z",
+        "rva": "0xb65880",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_identityRotation325a850@@3URotation_bf0a30@@B",
+        "rva": "0x325a850",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetTargetRotation@@YAXPEAVhkpRagdollConstraintData_bf0a30@@AEBURotation_bf0a30@@@Z",
+        "rva": "0xb657a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetMotorEnabled@@YAXPEAVhkpLimitedHingeConstraintData_bf0a30@@PEAUhkpConstraintInstance_bf0a30@@UhkBool@@@Z",
+        "rva": "0xb64c60",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

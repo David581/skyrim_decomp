@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x878440",
+  "records": [
+    {
+      "category": "inline-set",
+      "tried": [
+        "a local stack class and several ways to build the temporaries"
+      ],
+      "still_differs": "the temporary copies and the state variable",
+      "suspected_cause": "the getter and the copy have another form",
+      "best_similarity": 54.0,
+      "similarity_basis": "share of equal instructions in a local variant checker",
+      "model": "claude-code",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

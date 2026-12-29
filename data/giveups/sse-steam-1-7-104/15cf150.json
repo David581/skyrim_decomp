@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x15cf150",
+  "records": [
+    {
+      "category": "inline-set",
+      "tried": [
+        "the merged string types"
+      ],
+      "still_differs": "the inlined string steps",
+      "suspected_cause": "another set of inlined string helpers",
+      "best_similarity": 66.0,
+      "similarity_basis": "matching instruction lines, local scratch check",
+      "model": "claude-code",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

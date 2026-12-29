@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/ebf0ffb154a17d9216c280b5917b4e00c3720d988bdef8c1e9e74172b188e7b7.json",
+  "versions": [
+    {
+      "sha256": "ebf0ffb154a17d9216c280b5917b4e00c3720d988bdef8c1e9e74172b188e7b7",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?FindGoal@CombatTargetLocationSearch@@QEAA_NAEBUBSFastNavmeshTriLocation@@PEBVCombatNavmeshSearch@@@Z",
+        "??0BSTArrayBase@@QEAA@XZ",
+        "??_7?$BSTArrayAllocatorFunctor@VBSScrapArrayAllocator@@@@6B@",
+        "?InitialReserve@BSTArrayBase@@QEAA_NAEAVIAllocatorFunctor@1@II@Z",
+        "??_7IAllocatorFunctor@BSTArrayBase@@6B@",
+        "?InsertUninitialized@BSTArrayBase@@QEAA_NAEBVIAllocatorFunctor@1@PEAXIII@Z",
+        "?ReserveGoalLocation@CombatTargetLocationSearch@@QEAA_NI@Z",
+        "?Deallocate@BSScrapArrayAllocator@@QEAAXXZ",
+        "??1BSTArrayBase@@QEAA@XZ",
+        "??1?$BSScrapArray@U?$BSTTuple@MI@@@@QEAA@XZ",
+        "??1?$BSTArrayAllocatorFunctor@VBSScrapArrayAllocator@@@@UEAA@XZ"
+      ]
+    }
+  ]
+}

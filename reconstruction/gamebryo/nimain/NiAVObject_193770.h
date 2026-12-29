@@ -12,6 +12,8 @@
 // a_child, a_childOut, NiAVObject::parent, NiAVObject::parentIndex, NiAVObject::local, NiAVObject::world, NiAVObject::flags, NiAVObject::Flag, kHidden, NiAVObject::unk10A, a_data, NiUpdateData, NiUpdateData::time, NiUpdateData::flags, NiNode::children, NiTArray::~NiTArray, NiTArray::_data, NiTArray::_capacity, NiTArray::_freeIdx, NiTArray::_size, NiTArray::_growthSize: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // NiAVObject::UpdateObjectUpwards: CRASHLOGGER_PDB(59818@2026.10.24); CommonLibSSE-NG calls it Update
 // NiObject::CreateDeepCopy, NiObject::Clone: CRASHLOGGER_PDB(59818@2026.10.24); as in the merged NiObject_edca40.h and NiAVObject_edc850.h
+// NiAVObject::GetExtraDataByName: CRASHLOGGER_PDB(59818@2026.10.24); as in the merged NiObject_eeae90.h
+// NiExtraData: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); forward-declared only
 // a_out: GUESS(low)
 // NiAVObject::UpdateCollisionObject, a_update: GUESS(low); the name the merged units give this callee
 // flags02Bit0to1, flags02Bit2, flags02Bit3, flags02Bit5, flags02Bit4, flags02High: GUESS(low); the flags02 byte of the CrashLogger type, split into its bits
@@ -50,6 +52,7 @@ class NiAlphaProperty;
 class NiCloningProcess;
 class NiControllerManager;
 class NiCullingProcess;
+class NiExtraData;
 class NiGeometry;
 class NiNode;
 class NiObject;
@@ -236,6 +239,9 @@ public:
     void UpdateCollisionObject(bool a_update);  // callee at 0x106b550
     void UpdateObjectUpwards(NiUpdateData& a_data);  // callee at 0xee0930
     static bool SetMotionType(NiAVObject* top, MotionType motionType, bool includeChildren, bool force, bool activate);  // callee at 0x104cb90
+
+    // The extra data of this name; null when the object has none.
+    NiExtraData* GetExtraDataByName(const BSFixedString& a_name) const;  // callee at 0xeeae90
 
     NiNode*       parent;        // 30
     std::uint32_t parentIndex;   // 38

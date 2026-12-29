@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x69d730",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "if and else in both orders",
+        "a switch in both orders",
+        "a conditional expression",
+        "one shared test of the reporter after both branches",
+        "the fallback faction set first"
+      ],
+      "still_differs": "the target places the branch for a person behind the end of the function",
+      "suspected_cause": "an inline helper for the owner lookup",
+      "best_similarity": 47.6,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

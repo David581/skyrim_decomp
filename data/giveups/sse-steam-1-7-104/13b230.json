@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x13b230",
+  "records": [
+    {
+      "category": "inline-set",
+      "tried": [
+        "std::string and std::vector forms"
+      ],
+      "still_differs": "the depth of inlining",
+      "suspected_cause": "standard library calls inlined to another depth",
+      "best_similarity": 40.0,
+      "similarity_basis": "matching instruction lines, local scratch check",
+      "model": "claude-code",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

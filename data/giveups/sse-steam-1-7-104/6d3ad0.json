@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x6d3ad0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "a raw out parameter wrapped later, a smart pointer result, several flag tests"
+      ],
+      "still_differs": "the copy of the handle, one stored pointer and the flag test",
+      "suspected_cause": "the form of the handle lookup",
+      "best_similarity": 77.0,
+      "similarity_basis": "share of equal instructions in a local variant checker",
+      "model": "claude-code",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

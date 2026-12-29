@@ -42,6 +42,23 @@
       "best_code": {
         "kind": "none"
       }
+    },
+    {
+      "category": "control-flow",
+      "tried": [
+        "Guard conversion first, narrow a signed intermediate with a conditional or an explicit fallback, and carry a null item through the bounds check."
+      ],
+      "still_differs": "The public draft only updates the selected item for a valid index. The target clears the item on an out-of-range index. Keep this distinct from the negative selection fallback, which uses index zero. Guarding the conversion first preserved the item update but introduced a branch.",
+      "suspected_cause": "Conversion order changes the shape of the fallback. Preserve the unconditional item update when testing the index calculation.",
+      "best_similarity": 84.4,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6.3-astra",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "note",
+        "ref": "docs/cookbook-notes/92cc30-favorite-index-fallback.md"
+      }
     }
   ]
 }

@@ -1,0 +1,189 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__imp_Sleep": {
+      "rva": 24937544,
+      "size": null
+    },
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "__std_terminate": {
+      "rva": 22714318,
+      "size": 6
+    },
+    "?Function2003a0@BGSDecalManager@@QEAAXXZ": {
+      "rva": 2098080,
+      "size": 568
+    },
+    "?g_memoryContext_tls_0x768@@3IA": {
+      "kind": "thread-local",
+      "tls_offset": 1896,
+      "size": null
+    },
+    "?g_decalLock21a3df0@@3VBSNonReentrantSpinLock@@A": {
+      "rva": 35274224,
+      "size": null
+    },
+    "?g_renderer3331f40@@3VRenderer@BSGraphics@@A": {
+      "rva": 53681984,
+      "size": null
+    },
+    "?Renderer_Lock@@YAXPEAVRenderer@BSGraphics@@@Z": {
+      "rva": 16817392,
+      "size": null
+    },
+    "?g_maxDecalsPerFrame2079210@@3HA": {
+      "rva": 34050576,
+      "size": null
+    },
+    "?FinalizeGeometry@BSTempEffectSimpleDecal@@QEAAXXZ": {
+      "rva": 4923072,
+      "size": null
+    },
+    "?MoveItems@BSTArrayBase@@QEAAXPEAXIIII@Z": {
+      "rva": 13502848,
+      "size": null
+    },
+    "?Function4b3b70@BSTempEffectSimpleDecal@@QEAAHXZ": {
+      "rva": 4930416,
+      "size": null
+    },
+    "??$AddFrom@VBSTempEffectSimpleDecal@@@?$BSTArray@V?$NiPointer@VBSTempEffectSimpleDecal@@@@VBSTArrayHeapAllocator@@@@QEAAIPEAVBSTempEffectSimpleDecal@@@Z": {
+      "rva": 2104224,
+      "size": null
+    },
+    "?Renderer_Unlock@@YAXPEAVRenderer@BSGraphics@@@Z": {
+      "rva": 16817424,
+      "size": null
+    },
+    "??1AutoMemContext@@QEAA@XZ": {
+      "rva": 1340448,
+      "size": null
+    },
+    "??1BSNonReentrantSpinLockGuard@@QEAA@XZ": {
+      "rva": 1860112,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__imp_Sleep",
+        "rva": "0x17c8448",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__std_terminate",
+        "rva": "0x15a97ce",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function2003a0@BGSDecalManager@@QEAAXXZ",
+        "rva": "0x2003a0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_memoryContext_tls_0x768@@3IA",
+        "tls_offset": "0x768",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from a tls: bind hint or the tls_0x<offset> name; the offset is the one the target code adds to the TLS block, the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_decalLock21a3df0@@3VBSNonReentrantSpinLock@@A",
+        "rva": "0x21a3df0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_renderer3331f40@@3VRenderer@BSGraphics@@A",
+        "rva": "0x3331f40",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Renderer_Lock@@YAXPEAVRenderer@BSGraphics@@@Z",
+        "rva": "0x1009cf0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_maxDecalsPerFrame2079210@@3HA",
+        "rva": "0x2079210",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?FinalizeGeometry@BSTempEffectSimpleDecal@@QEAAXXZ",
+        "rva": "0x4b1ec0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?MoveItems@BSTArrayBase@@QEAAXPEAXIIII@Z",
+        "rva": "0xce0980",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function4b3b70@BSTempEffectSimpleDecal@@QEAAHXZ",
+        "rva": "0x4b3b70",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??$AddFrom@VBSTempEffectSimpleDecal@@@?$BSTArray@V?$NiPointer@VBSTempEffectSimpleDecal@@@@VBSTArrayHeapAllocator@@@@QEAAIPEAVBSTempEffectSimpleDecal@@@Z",
+        "rva": "0x201ba0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Renderer_Unlock@@YAXPEAVRenderer@BSGraphics@@@Z",
+        "rva": "0x1009d10",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1AutoMemContext@@QEAA@XZ",
+        "rva": "0x147420",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1BSNonReentrantSpinLockGuard@@QEAA@XZ",
+        "rva": "0x1c6210",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

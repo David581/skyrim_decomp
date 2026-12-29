@@ -1,10 +1,13 @@
-// Source exposure: mixed (community declarations and the pinned image listing).
+// Source exposure: mixed (community declarations; the pinned image listing; f3 and f4 sibling source citations).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
+// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_004e0000_o2.cpp:49422 resembles TestBit (not opened while drafting; nothing was adapted from it; CC0-1.0)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_140d95240.cpp:1117 resembles TestBit (not opened while drafting; nothing was adapted from it; CC0-1.0)
 // GFxSprite: EXE_RTTI
 // GFxSprite::OnGettingKeyboardFocus, GFxSprite::OnLosingKeyboardFocus: CRASHLOGGER_PDB(59818@2026.10.24)
-// GFxSprite::Functiond5d550, GFxSprite::Functiond5d6d0, GFxSprite::Functiond5de50, GFxSprite::Functiond5f910, GFxSprite::Functiond5f9b0, GFxSprite::Functiond60f20, GFxSprite::Functiond623e0, GFxSprite::Functiond62e30, GFxSprite::Functiond63c50, GFxSprite::Functiond64690, GFxSprite::Functiond64780, GFxSprite::Functiond64890, GFxSprite::Functiond66180, GFxSprite::Functiond66970, GFxSprite::Functiond66a20, GFxSprite::Functiond66b00, GFxArray::Functiond656a0, GFxSprite::Functiond62d50, GFxMovieRoot, GFxSpriteDef, GFxLayerEntry, GFxFontSize, GFxAux, LogContext, GFxMovieClipData, GFxRefCounted, GFxAllocator, GFxChild, GFxAuxObj, GFxReplacementObject, GFxArray, GFxDisplayObject, GFxObjectContainer, GFxStringNode, GFxLocalRef, GFxLocalFrame, GFxQueryObject, GFxDisplayFactory, GFxFactoryResult, GFxEventState, GFxMovieClipObject, GFxSource, GASEvent, GASValue, GASObject, Functiond09c80, gLogGotoLabelErrorFmt: GUESS(low)
+// GFxSprite::Functiond5d550, GFxSprite::Functiond5d6d0, GFxSprite::Functiond5de50, GFxSprite::Functiond5f910, GFxSprite::Functiond5f9b0, GFxSprite::Functiond60f20, GFxSprite::Functiond623e0, GFxSprite::Functiond62e30, GFxSprite::Functiond63c50, GFxSprite::Functiond64690, GFxSprite::Functiond64780, GFxSprite::Functiond64890, GFxSprite::Functiond66180, GFxSprite::Functiond66970, GFxSprite::Functiond66a20, GFxSprite::Functiond66b00, GFxArray::Functiond656a0, GFxSprite::Functiond62d50, GFxMovieRoot, GFxSpriteDef, GFxLayerEntry, GFxFontSize, GFxAux, LogContext, GFxMovieClipData, GFxRefCounted, GFxAllocator, GFxChild, GFxAuxObj, GFxReplacementObject, GFxArray, GFxDisplayObject, GFxObjectContainer, GFxStringNode, GFxLocalRef, GFxLocalFrame, GFxQueryObject, GFxDisplayFactory, GFxFactoryResult, GFxEventState, GFxMovieClipObject, GFxSource, GASEvent, GASValue, GASObject, GASGlobalContext::builtins, TestBit, ItemList, ItemValue, Functiond09c80, gLogGotoLabelErrorFmt: GUESS(low)
 // GFxSprite::Functiond62c30: GUESS(low); community placeholder name, x64 index carries shape signatures only
+// GFxSprite::GetRelativeTarget, GFxSprite::ReplaceChildCharacter: CRASHLOGGER_PDB(59818@2026.10.24)
 // GFxSprite::GASObjectInterface_Func10: CRASHLOGGER_PDB(59818@2026.10.24)
 // GASObjectInterface, GASEnvironment, GASStringContext, GASGlobalContext, GASString: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // GRefCountImplCore::_refCount: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
@@ -12,6 +15,12 @@
 
 #include <cstddef>
 #include <cstdint>
+
+// Reports whether a bit of a flag word is set, taking the word by value.
+inline bool TestBit(std::uint32_t a_flags, std::uint32_t a_bit)
+{
+    return ((a_flags >> a_bit) & 1u) != 0;
+}
 
 extern const std::uint8_t Vtable_d5b570[];
 extern const std::uint8_t Vtable_cf3620[];
@@ -91,7 +100,8 @@ static_assert(offsetof(GASObject, objectInterface) == 0x20, "GASObject interface
 class GFxStringNode
 {
 public:
-    std::uint8_t  gap00[0x10];
+    const char*    chars;      // 00
+    GFxStringNode* lowercase;  // 08
     std::uint32_t count10;
     std::uint32_t field14;
     std::uint32_t field18;
@@ -275,6 +285,24 @@ struct GFxFontSize
     std::uint8_t  flag28;
 };
 
+struct ItemList
+{
+    std::uint64_t data;       // 00
+    std::uint64_t count;      // 08
+    std::uint64_t capacity;   // 10
+    std::uint8_t  unk18;      // 18
+    std::uint8_t  trimmable;  // 19
+};
+static_assert(offsetof(ItemList, trimmable) == 0x19, "ItemList trimmable offset");
+
+struct ItemValue
+{
+    void*         data;      // 00
+    std::uint64_t count;     // 08
+    std::uint64_t capacity;  // 10
+};
+static_assert(sizeof(ItemValue) == 0x18, "ItemValue size");
+
 class GFxMovieRoot
 {
 public:
@@ -373,11 +401,13 @@ public:
 class GASGlobalContext
 {
 public:
-    std::uint8_t  unk000[0x410];
+    std::uint8_t  unk000[0x10];
+    GASString     builtins[128];
     GASString     string410;
     std::uint8_t  unk418[0xE0];
     GFxSource*    source4F8;
 };
+static_assert(offsetof(GASGlobalContext, builtins) == 0x10, "GASGlobalContext builtins offset");
 static_assert(offsetof(GASGlobalContext, string410) == 0x410, "GASGlobalContext string410 offset");
 static_assert(offsetof(GASGlobalContext, source4F8) == 0x4F8, "GASGlobalContext source4F8 offset");
 
@@ -477,7 +507,7 @@ public:
     virtual void Slot09();
     virtual void Slot0A();
     virtual void Slot0B();
-    virtual void Slot0C();
+    virtual void Slot0C(void* value);
     virtual void Slot0D();
     virtual void Slot0E();
     virtual void Slot0F();
@@ -491,7 +521,7 @@ public:
     virtual void Slot17();
     virtual void Slot18();
     virtual void Slot19();
-    virtual void Slot1A();
+    virtual void* Slot1A(int a_level);
     virtual GASEnvironment* Slot1B();
     virtual void Slot1C();
     virtual void Slot1D();
@@ -552,7 +582,9 @@ public:
     volatile std::uint32_t   refCount; // volatile: GRefCountImplCore::_refCount is volatile in CommonLibSSE-NG (label above)
     std::uint32_t            unk0C;
     void*                    unk10;
-    std::uint8_t             unk18[0x18];
+    std::uint8_t             unk18[0x0C];
+    std::int32_t             depth;
+    std::uint8_t             unk28[8];
     GFxAux*                  aux30;
     std::uint8_t             unk38[0x5E];
     std::uint16_t            flags96;
@@ -565,7 +597,9 @@ public:
     std::uint32_t            flagsE8;
     std::uint8_t             unk0EC[5];
     std::uint8_t             unk0F1;
-    std::uint8_t             unk0F2[0x1E];
+    std::uint8_t             unk0F2[6];
+    ItemList*                itemList;
+    std::uint8_t             unk100[0x10];
     GFxSpriteDef*            spriteDef;
     GFxMovieRoot*            movie;
     std::uint64_t            unk120;
@@ -609,6 +643,9 @@ public:
     static bool   GASObjectInterface_Func10(GASObjectInterface* a_self, void* a_arg2, void* a_arg3, void* a_arg4, void* a_arg5);
     void          OnGettingKeyboardFocus(std::uint32_t key);
     bool          OnLosingKeyboardFocus(void* event, std::uint32_t key);
+
+    void* GetRelativeTarget(const GASString& a_name, bool a_allowLevel);
+    bool  ReplaceChildCharacter(GFxSprite* a_old, GFxSprite* a_new);
 };
 
 static_assert(offsetof(GFxSprite, flags96) == 0x96, "GFxSprite flags96 offset");

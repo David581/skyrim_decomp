@@ -7,4 +7,5 @@
 #include "BSPassByTargetTriggerModifierInterface_7dba80.h"
 
 // Has nothing of its own to release; the singleton base forgets the object's address.
+// The destructor body itself is empty.
 BSPassByTargetTriggerModifierInterface::~BSPassByTargetTriggerModifierInterface() {}

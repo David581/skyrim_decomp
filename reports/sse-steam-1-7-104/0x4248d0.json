@@ -1,0 +1,200 @@
+{
+  "build": {
+    "added_flags": [
+      "/showIncludes"
+    ],
+    "claim": "Build facts are self-reported by each compile host (tools/verifier/unit_build.py build record). tools/check.py verifies only that they are present and consistent with the runs and the translation unit.",
+    "cleared_environment": [
+      "CL",
+      "EXTERNAL_INCLUDE",
+      "INCLUDE",
+      "LIB",
+      "LIBPATH",
+      "_CL_"
+    ],
+    "hosts": {
+      "homelab-wine": {
+        "command_flags": [
+          "/nologo",
+          "/c",
+          "/O2",
+          "/MD",
+          "/GS-",
+          "/EHsc",
+          "/GR",
+          "/fp:fast",
+          "/Gy",
+          "/Ireconstruction",
+          "/showIncludes"
+        ],
+        "object_sha256": "6471180a23dae38ecaef57980353d9558336329b3eb1b19cd29e3a861ef5f518",
+        "opened_equals_closure": true,
+        "repository_files_opened": [
+          "reconstruction/declarations/NiObject.h",
+          "reconstruction/declarations/NiRefObject.h",
+          "reconstruction/unmapped/support/BSFaceGenAnimationData_4248d0.cpp",
+          "reconstruction/unmapped/support/BSFaceGenAnimationData_4248d0.h"
+        ]
+      }
+    }
+  },
+  "ci_confirmation": {
+    "base_sha": "1ebeb5b5ef54dea8d5aea89112ea649826711b99",
+    "build_id": "sse-steam-1-7-104",
+    "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
+    "conclusion": "success",
+    "event": "pull_request",
+    "first_host": {
+      "host_id": "homelab-wine",
+      "loader": "wine",
+      "machine": "homelab-podman",
+      "os": "linux"
+    },
+    "head_sha": "05ad03666e40f7f42447b4b18130c06c33287470",
+    "host_id": "github-windows-native",
+    "job": "hash",
+    "kind": "pr-check-hash",
+    "layout_sha256": "e36fb1e7c8ad324f206cf783d2242103a77cd0ed719265c9a1cef4d0f575ea4a",
+    "loader": "native",
+    "machine": "github-hosted-windows",
+    "map_status": "pass",
+    "normalized_sha256": "bce5a79abbeb18fb7e887e7b5eef35e62a26009d5e5fbd91effa16a16802635c",
+    "os": "windows",
+    "recipe_sha256": "a6df3f3f1af44ec7ba9c6e181357718ee3fa4577d33abb58c3176ae33fd52d2c",
+    "result": "hash-match",
+    "run_attempt": 1,
+    "run_id": 52576401265,
+    "rva": "0x4248d0",
+    "schema": 2,
+    "source_sha256": "9d9dfc8b08fd4ad4825ae0c342d62db5513060b0baa82ac4cee16db972ac4fc1",
+    "status": "pass",
+    "symbols": [
+      "?SetExpressionOverride@BSFaceGenAnimationData@@QEAAXHM@Z"
+    ],
+    "target": {
+      "extraction": "linked-reference-inference",
+      "layout_sha256": "e36fb1e7c8ad324f206cf783d2242103a77cd0ed719265c9a1cef4d0f575ea4a",
+      "normalized_sha256": "bce5a79abbeb18fb7e887e7b5eef35e62a26009d5e5fbd91effa16a16802635c",
+      "rva": 4344016,
+      "size": 108
+    },
+    "toolset": "MATCH",
+    "unit": "reconstruction/unmapped/support/BSFaceGenAnimationData_4248d0.cpp",
+    "workflow": ".github/workflows/pr-check.yml"
+  },
+  "drafter_model": "gemini-neon",
+  "function_id": "sse-steam-1-7-104-0x4248d0",
+  "match_record_schema": 2,
+  "notes": [
+    "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
+  ],
+  "recipe": {
+    "path": "reconstruction/recipes/o2-fpfast-root-includes.json",
+    "sha256": "a6df3f3f1af44ec7ba9c6e181357718ee3fa4577d33abb58c3176ae33fd52d2c"
+  },
+  "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
+  "runs": [
+    {
+      "compared_on": "homelab-wine",
+      "compiled_on": "homelab-wine",
+      "report": {
+        "acceptance": "not-evaluated",
+        "candidate": {
+          "code_section_sha256": "6d560e90252f0c3cec76084a9dbf55a0e8cbb1f7f0ba88258f94e95e4f685489",
+          "code_sections": 1,
+          "object_sha256": "6471180a23dae38ecaef57980353d9558336329b3eb1b19cd29e3a861ef5f518"
+        },
+        "comparator": {
+          "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
+          "version": "0.6.1-runtime"
+        },
+        "contract_version": 2,
+        "coverage": {
+          "aliases_declared": [],
+          "code_bytes_by_reference": 8,
+          "code_bytes_exact": 100,
+          "code_bytes_total": 108,
+          "eh": {
+            "bytes": 8,
+            "handlers": {},
+            "int_fields": 0,
+            "ref_fields": 0,
+            "structures": {},
+            "type_names_compared": 0
+          },
+          "funclet_bytes_by_reference": 0,
+          "funclet_bytes_exact": 0,
+          "funclet_bytes_total": 0,
+          "funclet_end_evidence": {},
+          "funclet_ranges": [],
+          "funclet_sections": 0,
+          "relocations_by_type": {
+            "REL32": 2
+          },
+          "self_rva_fields": 0,
+          "unwind": "covered",
+          "unwind_bytes_exact": 8,
+          "unwind_chained_entries": 0,
+          "unwind_entries": 1
+        },
+        "detail": "all contract v2 checks passed",
+        "function": {
+          "build_id": "sse-steam-1-7-104",
+          "rva": 4344016,
+          "size": 108,
+          "symbol": "?SetExpressionOverride@BSFaceGenAnimationData@@QEAAXHM@Z"
+        },
+        "reason": "all-checks-passed",
+        "recipe": {
+          "compiler_binary_sha256": "5d118b3d66dd574616ea5be3b74d20793a4f37a0fa067cf09c52388a8c492e7e",
+          "compiler_version": "19.16.27054 for x64 (toolset dir 14.16.27023, VS 2017 15.9.85 manifest)",
+          "flags": [
+            "/nologo",
+            "/c",
+            "/O2",
+            "/MD",
+            "/GS-",
+            "/EHsc",
+            "/GR",
+            "/fp:fast",
+            "/Gy",
+            "/Ireconstruction"
+          ],
+          "recipe_sha256": "a6df3f3f1af44ec7ba9c6e181357718ee3fa4577d33abb58c3176ae33fd52d2c"
+        },
+        "report_schema": 1,
+        "result": "pass",
+        "source": {
+          "path": "reconstruction/unmapped/support/BSFaceGenAnimationData_4248d0.cpp",
+          "source_revision": "9d9dfc8b08fd4ad4825ae0c342d62db5513060b0baa82ac4cee16db972ac4fc1"
+        },
+        "symbol_map_sha256": "396ad85135f20d59bc1af708421f2ca00fe60d15d7cab68fa846652347bcbde9",
+        "target": {
+          "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
+          "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
+        },
+        "task_id": "sse-steam-1-7-104-0x4248d0"
+      }
+    }
+  ],
+  "source": {
+    "compiled": "reconstruction/unmapped/support/BSFaceGenAnimationData_4248d0.cpp",
+    "digest": "9d9dfc8b08fd4ad4825ae0c342d62db5513060b0baa82ac4cee16db972ac4fc1",
+    "digest_method": "tu-sha256-v2",
+    "translation_unit": [
+      "reconstruction/declarations/NiObject.h",
+      "reconstruction/declarations/NiRefObject.h",
+      "reconstruction/unmapped/support/BSFaceGenAnimationData_4248d0.cpp",
+      "reconstruction/unmapped/support/BSFaceGenAnimationData_4248d0.h"
+    ]
+  },
+  "submitter": "kobabyte",
+  "symbol_map": {
+    "path": "reports/sse-steam-1-7-104/unit-symbols/396ad85135f20d59bc1af708421f2ca00fe60d15d7cab68fa846652347bcbde9.json",
+    "sha256": "396ad85135f20d59bc1af708421f2ca00fe60d15d7cab68fa846652347bcbde9"
+  },
+  "toolchain_pin": {
+    "path": "tools/verifier/pinned.sha256",
+    "sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf"
+  }
+}

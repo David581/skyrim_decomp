@@ -11,6 +11,7 @@
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_140480260.cpp:362
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140140000_3_o2.cpp:66
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_1403b0000_9_f4.cpp:1171
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_1400e0000_2_f4.cpp:223
 // The base list is that of the image's run-time type information.
 // TESObjectREFR, OBJ_REFR, objectReference, angle, location, LOADED_REF_DATA, currentWaterType, relevantWaterHeight, cachedRadius, LOADED_REF_DATA::flags, TESObjectREFR::data, parentCell, loadedData, extraList, refScale, modelState, preDestroyed, TESWaterForm, BSAnimationGraphEvent, MagicCaster, MagicSystem, CastingSource, kLeftHand, kRightHand, kOther: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); partial views
 // GetEditorLocation2, a_outPos, a_outRot, a_outWorldOrCell, a_fallback, AddObjectToContainer, a_object, a_extraList, a_count, a_fromRefr, GetMagicCaster, a_source, InitHavok, Load3D, a_backgroundLoading, ShouldBackgroundClone, Get3D1, a_firstPerson, Get3D2, SetObjectReference, GetLinearVelocity, a_velocity, GetSaveParentCell: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); a_fallback is a cell there, but the function at 0x2dfa60 tests its form type, so it is declared as any form
@@ -32,6 +33,9 @@
 // BGSRefAlias, InventoryChanges, NiAVObject, TESContainer, TESObjectCELL, TESWorldSpace: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); forward-declared only
 // GetCurrentLocation, BGSLocation, IsTemporary, kTemporaryBit: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); the bit is the record flag kTemporary there
 // Function2e7310, Function290e50: GUESS(low)
+// IsDisabled, HasChildRefs: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
+// UsesDistant3D: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); as in the merged TESObjectREFR_2f3e70.h
+// Function291110, Function2e6600, Function303590, Function3037b0: GUESS(low); the names of the merged units that hold these functions
 // Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_00540000_o2.cpp:42464 resembles TESObjectREFR::IsTemporary (not opened while drafting; nothing was adapted from it; CC0-1.0)
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_140e31650.cpp:181 resembles TESObjectREFR::IsTemporary (not opened while drafting; nothing was adapted from it; CC0-1.0)
 // formFlags: from skyrim_shared/forms/TESForm_180a90.h, labelled there
@@ -271,6 +275,9 @@ public:
     TESContainer*  GetContainer() const;
     TESWorldSpace* GetWorldSpace() const;
     bool           IsDeleted() const;
+    bool           IsDisabled() const;
+    bool           HasChildRefs() const;
+    bool           UsesDistant3D() const;
     bool           HasSearchableBase() const;
     void           EndSequence(NiControllerSequence* apSequence);
     bool           Function2fd880(const NiAVObject* a_root, BSStaticStringT<260>& a_sink) const;
@@ -281,6 +288,10 @@ public:
 
     bool              CanBeMoved();                                      // callee at 0x2e73a0
     bool              Function290e50() const;                            // callee at 0x290e50
+    static bool       Function291110(TESObjectREFR* a_ref);              // callee at 0x291110
+    bool              Function2e6600() const;                            // callee at 0x2e6600; tells whether the reference is anything but an actor
+    void              Function303590();                                  // callee at 0x303590
+    void              Function3037b0();                                  // callee at 0x3037b0
     const char*       Function2eeb70() const;                            // callee at 0x2eeb70; guess: the path of the base form's model
     void              Function2e6870(BGSRefAlias* a_alias);              // the function at 0x2e6870
     BGSLocation*      GetCurrentLocation() const;                        // callee at 0x2f3b70

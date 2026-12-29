@@ -1,0 +1,144 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?SetSize@?$BSTArray@UEntry17e420@@VBSTArrayHeapAllocator@@@@QEAA_NI@Z": {
+      "rva": 1572624,
+      "size": 183
+    },
+    "?SetSize@?$BSTArray@UCachedValueData@@VBSTArrayHeapAllocator@@@@QEAA_NI@Z": {
+      "rva": 7573696,
+      "size": 183
+    },
+    "?SetSize@?$BSTArray@UElem_76a6e0@@V?$BSTSmallArrayHeapAllocator@$0CA@@@@@QEAA_NI@Z": {
+      "rva": 7810576,
+      "size": 215
+    },
+    "?SetSize@?$BSTArray@UElement822ee0@@VBSTArrayHeapAllocator@@@@QEAA_NI@Z": {
+      "rva": 8531680,
+      "size": 187
+    },
+    "?Allocate@BSTArrayHeapAllocator@@QEAA_NII@Z": {
+      "rva": 13503696,
+      "size": null
+    },
+    "?Reallocate@BSTArrayHeapAllocator@@QEAA_NIIIII@Z": {
+      "rva": 13503824,
+      "size": null
+    },
+    "?ConstructItems@?$BSTArray@UEntry17e420@@VBSTArrayHeapAllocator@@@@QEAAXII@Z": {
+      "rva": 1565728,
+      "size": null
+    },
+    "?ConstructItems@?$BSTArray@UCachedValueData@@VBSTArrayHeapAllocator@@@@QEAAXII@Z": {
+      "rva": 7573632,
+      "size": null
+    },
+    "?AllocateBlock@BSTSmallArrayHeapAllocatorBase@@QEAA_NIII@Z": {
+      "rva": 13510336,
+      "size": null
+    },
+    "?ReallocateBlock@BSTSmallArrayHeapAllocatorBase@@QEAA_NIIIIII@Z": {
+      "rva": 13510528,
+      "size": null
+    },
+    "?ConstructItems@?$BSTArray@UElem_76a6e0@@V?$BSTSmallArrayHeapAllocator@$0CA@@@@@QEAAXII@Z": {
+      "rva": 7775968,
+      "size": null
+    },
+    "?ConstructItems@?$BSTArray@UElement822ee0@@VBSTArrayHeapAllocator@@@@QEAAXII@Z": {
+      "rva": 8531168,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?SetSize@?$BSTArray@UEntry17e420@@VBSTArrayHeapAllocator@@@@QEAA_NI@Z",
+        "rva": "0x17ff10",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetSize@?$BSTArray@UCachedValueData@@VBSTArrayHeapAllocator@@@@QEAA_NI@Z",
+        "rva": "0x7390c0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetSize@?$BSTArray@UElem_76a6e0@@V?$BSTSmallArrayHeapAllocator@$0CA@@@@@QEAA_NI@Z",
+        "rva": "0x772e10",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetSize@?$BSTArray@UElement822ee0@@VBSTArrayHeapAllocator@@@@QEAA_NI@Z",
+        "rva": "0x822ee0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Allocate@BSTArrayHeapAllocator@@QEAA_NII@Z",
+        "rva": "0xce0cd0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Reallocate@BSTArrayHeapAllocator@@QEAA_NIIIII@Z",
+        "rva": "0xce0d50",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ConstructItems@?$BSTArray@UEntry17e420@@VBSTArrayHeapAllocator@@@@QEAAXII@Z",
+        "rva": "0x17e420",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ConstructItems@?$BSTArray@UCachedValueData@@VBSTArrayHeapAllocator@@@@QEAAXII@Z",
+        "rva": "0x739080",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AllocateBlock@BSTSmallArrayHeapAllocatorBase@@QEAA_NIII@Z",
+        "rva": "0xce26c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ReallocateBlock@BSTSmallArrayHeapAllocatorBase@@QEAA_NIIIIII@Z",
+        "rva": "0xce2780",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ConstructItems@?$BSTArray@UElem_76a6e0@@V?$BSTSmallArrayHeapAllocator@$0CA@@@@@QEAAXII@Z",
+        "rva": "0x76a6e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ConstructItems@?$BSTArray@UElement822ee0@@VBSTArrayHeapAllocator@@@@QEAAXII@Z",
+        "rva": "0x822ce0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

@@ -3,6 +3,7 @@
 // Original reconstruction for 0x2550a0 from the pinned image listing.
 // Recipe: reconstruction/recipes/msvc-19.16.27054-o2.json
 // 0x2550a0 TESRegionList::TESRegionList
+// CI hash: 0x2550a0 ??0TESRegionList@@QEAA@_N@Z
 #include "TESRegionList_2550a0.h"
 
 // Initializes the region list and clears cached entries when the first owning list is created.

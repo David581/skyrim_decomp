@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/ba72367225073a9a3bb25912d10007ecf61d140566e85c5201dbc2b1a0bd6d7e.json",
+  "versions": [
+    {
+      "sha256": "ba72367225073a9a3bb25912d10007ecf61d140566e85c5201dbc2b1a0bd6d7e",
+      "base": null,
+      "added": [
+        "??0TESRegionList@@QEAA@_N@Z",
+        "??_7TESRegionList@@6B@",
+        "?g_regionListCount@@3IA",
+        "?g_regionCache@@3PAURegionCachePair@@A"
+      ]
+    }
+  ]
+}

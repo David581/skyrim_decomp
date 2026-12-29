@@ -24,6 +24,7 @@ inline std::uint32_t& MainThreadMemoryProblemPassSignal()
 }
 
 // Records whether the pass signal was raised and clears it.
+// The idle flag does not affect the check.
 void MemoryLevelManager::CheckMemoryLevel(bool /*abInIdle*/)
 {
     CloseToLow = MainThreadMemoryProblemPassSignal() > 0;

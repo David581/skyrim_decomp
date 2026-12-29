@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/eb2bdbfc5684804a3826dad41004f8a51c85287bfcf1f7f30ef36d73b32fd6fc.json",
+  "versions": [
+    {
+      "sha256": "eb2bdbfc5684804a3826dad41004f8a51c85287bfcf1f7f30ef36d73b32fd6fc",
+      "base": null,
+      "added": [
+        "__xmm@00000004000000020000000100000003",
+        "__GSHandlerCheck",
+        "?AcceptChainVertex@@YA_NAEAUChainShape@@I@Z",
+        "__security_cookie",
+        "__security_check_cookie"
+      ]
+    }
+  ]
+}

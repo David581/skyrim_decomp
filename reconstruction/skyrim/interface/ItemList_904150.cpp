@@ -3,6 +3,7 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Recipe: reconstruction/recipes/msvc-19.16.27054-o2-root-includes.json
 // 0x904150 ItemList::ItemList
+// CI hash: 0x904150 ??0ItemList@@QEAA@AEBV?$GPtr@VGFxMovieView@@@@AEBVGFxValue@@@Z
 // 0x904560 ItemList::~ItemList
 // 0x905290 ItemList::GetSelectedItem
 // Adapted bodies: ItemList::GetSelectedItem, after ItemList::GetSelectedItem (CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/I/ItemList.cpp:7, MIT)

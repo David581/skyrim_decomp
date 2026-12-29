@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "??0TESRegionList@@QEAA@_N@Z": {
+      "rva": 2445472,
+      "size": 162
+    },
+    "??_7TESRegionList@@6B@": {
+      "rva": 25207224,
+      "size": null
+    },
+    "?g_regionListCount@@3IA": {
+      "rva": 52057104,
+      "size": null
+    },
+    "?g_regionCache@@3PAURegionCachePair@@A": {
+      "rva": 52056976,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "??0TESRegionList@@QEAA@_N@Z",
+        "rva": "0x2550a0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7TESRegionList@@6B@",
+        "rva": "0x180a1b8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_regionListCount@@3IA",
+        "rva": "0x31a5410",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_regionCache@@3PAURegionCachePair@@A",
+        "rva": "0x31a5390",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x7e8cf0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "the read lock as a guard",
+        "an array of 128 entries in place",
+        "the scale read into a local"
+      ],
+      "still_differs": "45 bytes too long; control flow, lock and loop agree",
+      "suspected_cause": "the types of the query",
+      "best_similarity": 61.73,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

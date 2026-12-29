@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xcd7090",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "success joined with and",
+        "the device index declared earlier",
+        "a helper for the number of devices"
+      ],
+      "still_differs": "the target keeps a zero from the device count on",
+      "suspected_cause": "the shape of the look-up loop",
+      "best_similarity": 70.66,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

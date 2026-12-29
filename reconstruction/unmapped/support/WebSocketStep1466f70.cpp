@@ -4,8 +4,12 @@
 // Recipe: reconstruction/recipes/msvc-19.16.27054-o2-reconstruction.json
 // 0x1466f70 WebSocketStep1466f70::IsReady
 // CI hash: 0x1466f70 ?IsReady@WebSocketStep1466f70@@UEAA_NAEB_K@Z
+// 0x1465510 Connection1466f70::ConsumeFrame
+// CI hash: 0x1465510 ?ConsumeFrame@Connection1466f70@@QEAAXAEBUFrame1465510@@@Z
 // Adapted bodies: none.
 #include "WebSocketStep1466f70.h"
+
+#include <cstring>
 
 namespace
 {
@@ -19,6 +23,30 @@ constexpr std::uint8_t kLength64 = 0x7F;
 inline const std::uint8_t* GetData(const InlineVector127af60<std::uint8_t, 0x1000>& a_buffer)
 {
     return a_buffer.heap.empty() ? a_buffer.items : a_buffer.heap.data();
+}
+
+// The same for bytes that are about to change: the heap block takes the place of the items once it holds any.
+inline std::uint8_t* GetData(InlineVector127af60<std::uint8_t, 0x1000>& a_buffer)
+{
+    return !a_buffer.heap.empty() ? a_buffer.heap.data() : a_buffer.items;
+}
+
+// Moves the bytes of a range, which may overlap the target.
+inline void MoveRange(std::uint8_t* a_target, const std::uint8_t* a_first, const std::uint8_t* a_last)
+{
+    const std::size_t size = a_last - a_first;
+    if (size > 0) {
+        std::memmove(a_target, a_first, size);
+    }
+}
+
+// Drops all bytes and keeps the memory.
+inline void Clear(InlineVector127af60<std::uint8_t, 0x1000>& a_buffer)
+{
+    if (!a_buffer.heap.empty()) {
+        a_buffer.heap.clear();
+    }
+    a_buffer.count = 0;
 }
 
 // Returns the size of a frame with its header, or zero while the header is not complete.
@@ -60,4 +88,27 @@ bool WebSocketStep1466f70::IsReady(const std::size_t& a_available)
         }
     }
     return false;
+}
+
+// Logs the size of the frame first.
+void Connection1466f70::ConsumeFrame(const Frame1465510& a_frame)
+{
+    constexpr int kLevel = 0;
+    if (!LogFilter_128c360(gLogChannel_20d5020, kLevel)) {
+        if (LogConsoleEn_128c380() && LogVerbosity_128c340(gLogChannel_20d5020) <= kLevel) {
+            Obj12f8170::Function12f8170(kLevel, g_consumeFormat1b1d6b8, a_frame.size);
+        }
+        if (LogSinkEn_128c1a0(kLevel, gLogChannel_20d5020)) {
+            Obj12f81e0::Function12f81e0(kLevel, g_consumeFormat1b1d6b8, a_frame.size);
+        }
+    }
+    const std::size_t rest = received.count - a_frame.size;
+    if (rest != 0) {
+        std::uint8_t* const first = GetData(received) + a_frame.size;
+        MoveRange(GetData(received), first, first + rest);
+        received.Resize(rest);
+    } else {
+        Clear(received);
+    }
+    remaining = rest;
 }

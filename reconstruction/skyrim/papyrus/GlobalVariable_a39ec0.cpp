@@ -7,6 +7,7 @@
 #include "GlobalVariable_a39ec0.h"
 
 // Stores a new value; for a constant it reports a script error instead.
+// Only non-constant globals accept the assigned value.
 void papyrus::GlobalVariable::SetValue(VM* a_vm, std::uint32_t a_stackID, TESGlobal* a_self, float a_value)
 {
     if (!TestBit(a_self->formFlags, TESGlobal::kConstantBit)) {

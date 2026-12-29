@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/e7aa799fb5932cea6b4e5f75cf4efa1e415f6d2044489a39d8886eb43860e342.json",
+  "versions": [
+    {
+      "sha256": "e7aa799fb5932cea6b4e5f75cf4efa1e415f6d2044489a39d8886eb43860e342",
+      "base": null,
+      "added": [
+        "?SetSize@?$BSTArray@UEntry17e420@@VBSTArrayHeapAllocator@@@@QEAA_NI@Z",
+        "?SetSize@?$BSTArray@UCachedValueData@@VBSTArrayHeapAllocator@@@@QEAA_NI@Z",
+        "?SetSize@?$BSTArray@UElem_76a6e0@@V?$BSTSmallArrayHeapAllocator@$0CA@@@@@QEAA_NI@Z",
+        "?SetSize@?$BSTArray@UElement822ee0@@VBSTArrayHeapAllocator@@@@QEAA_NI@Z",
+        "?Allocate@BSTArrayHeapAllocator@@QEAA_NII@Z",
+        "?Reallocate@BSTArrayHeapAllocator@@QEAA_NIIIII@Z",
+        "?ConstructItems@?$BSTArray@UEntry17e420@@VBSTArrayHeapAllocator@@@@QEAAXII@Z",
+        "?ConstructItems@?$BSTArray@UCachedValueData@@VBSTArrayHeapAllocator@@@@QEAAXII@Z",
+        "?AllocateBlock@BSTSmallArrayHeapAllocatorBase@@QEAA_NIII@Z",
+        "?ReallocateBlock@BSTSmallArrayHeapAllocatorBase@@QEAA_NIIIIII@Z",
+        "?ConstructItems@?$BSTArray@UElem_76a6e0@@V?$BSTSmallArrayHeapAllocator@$0CA@@@@@QEAAXII@Z",
+        "?ConstructItems@?$BSTArray@UElement822ee0@@VBSTArrayHeapAllocator@@@@QEAAXII@Z"
+      ]
+    }
+  ]
+}

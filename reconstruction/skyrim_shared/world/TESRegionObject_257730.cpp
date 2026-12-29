@@ -10,6 +10,7 @@
 #include "TESRegionObject_257730.h"
 
 // Reads an object from the older plugin data, where one height and its type stand for the two limits.
+// The form lookup uses the current region source's file when one is active.
 TESRegionObject::TESRegionObject(TESRegionObject* a_parent, const OldRegionObjectFileData* a_data)
 {
     if (TESDataHandler::singleton_219ded8 && TESDataHandler::singleton_219ded8->regionSource &&
