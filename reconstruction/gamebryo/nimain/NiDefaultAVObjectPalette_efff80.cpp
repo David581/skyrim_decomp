@@ -1,0 +1,15 @@
+// Source exposure: mixed (CommonLibSSE-NG declarations; GPL-3.0 powerof3/CommonLibSSE declarations; the pinned image listing; the Fallout 4 sibling decompilation).
+// Code origin: original reconstruction from the pinned image listing.
+// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
+// Recipe: reconstruction/recipes/msvc-19.16.27054-o2-root-includes.json
+// 0xefff80 NiDefaultAVObjectPalette::CreateObject
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_141bc0000_0_o2.cpp:165 resembles CreateObject (found by the origin check after the draft; nothing was adapted from it; CC0-1.0)
+// Adapted bodies: none
+#include "NiDefaultAVObjectPalette_efff80.h"
+
+// Makes an empty palette.
+NiObject* NiDefaultAVObjectPalette::CreateObject()
+{
+    AutoMemContext context(0x3D);
+    return new NiDefaultAVObjectPalette;
+}
