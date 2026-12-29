@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xd0c220",
+  "records": [
+    {
+      "category": "inline-set",
+      "tried": [
+        "about thirty ways to write the value change and the temporary references with the merged types"
+      ],
+      "still_differs": "two calls of the destructor of the function reference that the target has in place",
+      "suspected_cause": "the compiler puts the destructor of a function reference in place twice; from the merged base header it stays a call",
+      "best_similarity": 46.0,
+      "similarity_basis": "share of equal instructions in a local variant checker",
+      "model": "claude-code",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

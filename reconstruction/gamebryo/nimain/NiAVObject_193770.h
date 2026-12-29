@@ -20,6 +20,9 @@
 // AsSwitchNode, AsFadeNode, AsMultiBoundNode, AsGeometry, AsTriStrips, AsTriShape, AsSegmentedTriShape, AsSubIndexTriShape, AsDynamicTriShape, AsNiGeometry, AsNiTriBasedGeom, AsNiTriShape, AsParticlesGeom, AsLinesGeom, AsBhkNiCollisionObject, AsBhkBlendCollisionObject, AsBhkAttachmentCollisionObject, AsBhkRigidBody, AsBhkLimitedHingeConstraint, PostLinkObject, StreamCanSkip, GetStreamableRTTI, GetBlockAllocationSize, GetGroup, SetGroup, AsNiControllerManager: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // a_arg2, a_cloning, a_firstAvail, a_flag, a_func, a_group, a_idx, a_name, a_needsUpdate, a_object, a_parent, a_process, a_property, a_rigid, a_selectiveUpdate, a_selectiveUpdateTransforms, a_stream: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // bhkAttachmentCollisionObject, bhkBlendCollisionObject, bhkLimitedHingeConstraint, bhkNiCollisionObject, bhkRigidBody, BSDynamicTriShape, BSFadeNode, BSFixedString, BSGeometry, BSLines, BSMultiBoundNode, BSSegmentedTriShape, BSSubIndexTriShape, BSTriShape, NiAlphaProperty, NiCloningProcess, NiControllerManager, NiCullingProcess, NiGeometry, NiObjectGroup, NiParticles, NiRTTI, NiStream, NiSwitchNode, NiTriBasedGeom, NiTriShape, NiTriStrips, PerformOpFunc: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); forward-declared only
+// SetMotionType, MotionType, kDynamic: CRASHLOGGER_PDB(59818@2026.10.24)
+// top, motionType, includeChildren, force, activate: GUESS(low); the parameter names of the merged NiAVObject_104cb90.h
+// NiUpdateData::kDirty: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 #pragma once
 
 #include <cstddef>
@@ -116,6 +119,8 @@ static_assert(sizeof(NiTObjectArray<void*>) == 0x18, "NiTObjectArray size");
 // The time and the switches of one update of the scene.
 struct NiUpdateData
 {
+    static constexpr std::uint32_t kDirty = 1u << 0;
+
     float         time;   // 00
     std::uint32_t flags;  // 04
 };
@@ -188,6 +193,12 @@ public:
 };
 static_assert(sizeof(NiObjectNET) == 0x30, "NiObjectNET size");
 
+// How the physics moves a body; only the value that a unit uses is listed.
+enum class MotionType : std::uint32_t
+{
+    kDynamic = 1
+};
+
 // Partial view of an object in the scene.
 class NiAVObject : public NiObjectNET
 {
@@ -224,6 +235,7 @@ public:
 
     void UpdateCollisionObject(bool a_update);  // callee at 0x106b550
     void UpdateObjectUpwards(NiUpdateData& a_data);  // callee at 0xee0930
+    static bool SetMotionType(NiAVObject* top, MotionType motionType, bool includeChildren, bool force, bool activate);  // callee at 0x104cb90
 
     NiNode*       parent;        // 30
     std::uint32_t parentIndex;   // 38

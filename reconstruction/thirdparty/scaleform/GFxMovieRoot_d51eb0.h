@@ -1,12 +1,14 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// Source exposure: mixed (CrashLogger PDB names; community declarations via bsscaleform/GMemoryHeap.h, thirdparty/scaleform/GRefCountNTSImpl.h, thirdparty/scaleform/GRefCountImpl.h, thirdparty/scaleform/GASObject.h and thirdparty/scaleform/GASObject_d116d0.h; the pinned image listing).
+// Source exposure: mixed (the public Fallout 4 sibling decompilation; CrashLogger PDB names; community declarations via bsscaleform/GMemoryHeap.h, thirdparty/scaleform/GRefCountNTSImpl.h, thirdparty/scaleform/GRefCountImpl.h, thirdparty/scaleform/GASObject.h and thirdparty/scaleform/GASObject_d116d0.h; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; placeholder names.
 // GMemoryHeap, GMemoryHeap::Free, g_globalHeap: declared and labelled in the included bsscaleform/GMemoryHeap.h
 // GRefCountNTSImpl, GRefCountNTSImpl::Release, GRefCountImplCore, _refCount: declared and labelled in the included thirdparty/scaleform/GRefCountNTSImpl.h
 // GRefCountImpl, GRefCountImpl::Release: declared and labelled in the included thirdparty/scaleform/GRefCountImpl.h
 // GASObjectInterface: declared and labelled in the included thirdparty/scaleform/GASObject.h
 // SetKeyboardFocusTo, TransferKeyboardFocus, levels, levelCount, timeline, focusGroups, focusGroupCount, controllerGroups, flags, lastFocused, modalClip, lastFocusKeyCode, focusRectShown: CRASHLOGGER_PDB(59818@2026.10.24)
-// GFxMovieRoot_d51eb0, GFxMovieRoot_d51eb0Handle, GFxMovieRoot_d51eb0Character, GFxMovieRoot_d51eb0WeakProxy, GFxMovieRoot_d51eb0WeakRef, GFxMovieRoot_d51eb0Ref, GFxMovieRoot_d51eb0TabArray, GFxMovieRoot_d51eb0FocusGroup, GFxMovieRoot_d51eb0FocusHandler, GFxMovieRoot_d51eb0FocusHandlerRef, GFxMovieRoot_d51eb0Level, GFxMovieRoot_d51eb0StateBag, GFxMovieRoot_d51eb0Environment, GFxMovieRoot_d51eb0Sprite, GFxMovieRoot_d4b2e0Target, GFxMovieRoot_d4b2e0Value, T, Get, Release, AddRef, GetWeakProxy_cf31f0, IsFocusPassThrough, GetObjectType, OnFocus, GainFocus, LoseFocus, ResolveFocus_dd4cc0, GetStateAddRef, GetEnvironment, OnFocusChanged_dc40f0, MoveFocus, CallMethodFormatted, kTextFieldType, kFocusHandlerState, kFocusByScript, Slot00, Slot01, Slot02, Slot03, Slot04, Slot05, Slot06, Slot07, Slot08, Slot09, Slot0A, Slot0B, Slot0C, Slot0D, Slot0E, Slot0F, Slot10, Slot11, Slot12, Slot13, Slot14, Slot15, Slot16, Slot17, Slot18, Slot19, Slot1A, Slot1B, Slot1C, Slot1D, Slot1E, Slot1F, Slot20, Slot21, Slot22, Slot23, Slot24, Slot25, Slot26, Slot27, Slot28, Slot29, Slot2A, Slot2B, Slot2D, Slot2E, Slot2F, Slot30, Slot31, Slot32, Slot33, Slot34, Slot35, Slot36, Slot37, Slot38, Slot39, refCount, unk04, character, proxy, parent, unk10, unk38, object, data, size, capacity, heap, unk01, tabables, unk3A, unk4D, stateBag, unk08, unk18, unk50, unk60, level, movie, a_ptr, a_adopted, a_object, a_other, a_event, a_controller, a_method, a_root, a_current, a_requested, a_unused, a_type, a_character, a_previous, a_next, a_name, a_target, a_result, a_format, a_arguments, current, group, GFxMovieRoot_d4b2e0Character, GFxMovieRoot_d4b2e0ObjectRef, ResolveCharacter_d37030, CallFormatted_d26aa0, type, handle, method, self, environment, a_handle, a_this, a_environment, previous, level0, i: GUESS(low) STANDIN
+// GFxMovieRoot_d51eb0, GFxMovieRoot_d51eb0Handle, GFxMovieRoot_d51eb0Character, GFxMovieRoot_d51eb0WeakProxy, GFxMovieRoot_d51eb0WeakRef, GFxMovieRoot_d51eb0Ref, GFxMovieRoot_d51eb0TabArray, GFxMovieRoot_d51eb0FocusGroup, GFxMovieRoot_d51eb0FocusHandler, GFxMovieRoot_d51eb0FocusHandlerRef, GFxMovieRoot_d51eb0Level, GFxMovieRoot_d51eb0StateBag, GFxMovieRoot_d51eb0Environment, GFxMovieRoot_d51eb0Sprite, GFxMovieRoot_d4b2e0Target, GFxMovieRoot_d4b2e0Value, T, Get, Release, AddRef, GetWeakProxy_cf31f0, IsFocusPassThrough, GetObjectType, OnFocus, GainFocus, LoseFocus, ResolveFocus_dd4cc0, GetStateAddRef, GetEnvironment, OnFocusChanged_dc40f0, MoveFocus, CallMethodFormatted, kTextFieldType, kFocusHandlerState, kFocusByScript, Slot00, Slot01, Slot02, Slot03, Slot04, Slot05, Slot06, Slot07, Slot08, Slot09, Slot0A, Slot0B, Slot0C, Slot0D, Slot0E, Slot0F, Slot10, Slot11, Slot12, Slot13, Slot14, Slot15, Slot16, Slot17, Slot18, Slot19, Slot1A, Slot1B, Slot1C, Slot1D, Slot1E, Slot1F, Slot20, Slot21, Slot22, Slot23, Slot24, Slot25, Slot26, Slot27, Slot28, Slot29, Slot2A, Slot2B, Slot2D, Slot2E, Slot2F, Slot30, Slot31, Slot32, Slot33, Slot34, Slot35, Slot36, Slot37, Slot38, refCount, unk04, character, proxy, parent, unk10, unk38, object, data, size, capacity, heap, unk01, tabables, unk3A, unk4D, stateBag, unk08, unk18, unk50, unk60, level, movie, a_ptr, a_adopted, a_object, a_other, a_event, a_controller, a_method, a_root, a_current, a_requested, a_unused, a_type, a_character, a_previous, a_next, a_name, a_target, a_result, a_format, a_arguments, current, group, GFxMovieRoot_d4b2e0Character, GFxMovieRoot_d4b2e0ObjectRef, ResolveCharacter_d37030, CallFormatted_d26aa0, type, handle, method, self, environment, a_handle, a_this, a_environment, previous, level0, i: GUESS(low) STANDIN
+// FillTabableArray, FillTabableParams: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
+// a_params: GUESS(low)
 #pragma once
 
 #include <cstddef>
@@ -103,6 +105,9 @@ struct GFxMovieRoot_d51eb0WeakRef
     GFxMovieRoot_d51eb0WeakProxy* proxy;  // 00
 };
 
+struct FillTabableParams;
+struct GFxMovieRoot_d51eb0Environment;
+
 // A display character as the focus code sees it; slot 00 is the destructor of its counted base.
 class GFxMovieRoot_d51eb0Character : public GRefCountNTSImpl
 {
@@ -137,7 +142,7 @@ public:
     virtual void Slot19();  // 19
     virtual void Slot1A();  // 1A
     virtual void Slot1B();  // 1B
-    virtual void Slot1C();  // 1C
+    virtual GFxMovieRoot_d51eb0Environment* GetEnvironment();  // 1C
     virtual void Slot1D();  // 1D
     virtual void Slot1E();  // 1E
     virtual void Slot1F();  // 1F
@@ -166,7 +171,7 @@ public:
     virtual void Slot36();  // 36
     virtual void Slot37();  // 37
     virtual void Slot38();  // 38
-    virtual void Slot39();  // 39
+    virtual void FillTabableArray(FillTabableParams* a_params);  // 39, puts the object and its children in a tab order
     virtual void OnFocus(int a_event, GFxMovieRoot_d51eb0Character* a_other, std::uint32_t a_controller, int a_method);  // 3A
     virtual void GainFocus(std::uint32_t a_controller);  // 3B
     virtual bool LoseFocus(GFxMovieRoot_d51eb0Character* a_next, std::uint32_t a_controller, int a_method);  // 3C
@@ -266,38 +271,8 @@ struct GFxMovieRoot_d51eb0Environment
 };
 
 // A level's sprite: only the slot that gives its environment is modelled.
-class GFxMovieRoot_d51eb0Sprite
+class GFxMovieRoot_d51eb0Sprite : public GFxMovieRoot_d51eb0Character
 {
-public:
-    virtual void Slot00();  // 00
-    virtual void Slot01();  // 01
-    virtual void Slot02();  // 02
-    virtual void Slot03();  // 03
-    virtual void Slot04();  // 04
-    virtual void Slot05();  // 05
-    virtual void Slot06();  // 06
-    virtual void Slot07();  // 07
-    virtual void Slot08();  // 08
-    virtual void Slot09();  // 09
-    virtual void Slot0A();  // 0A
-    virtual void Slot0B();  // 0B
-    virtual void Slot0C();  // 0C
-    virtual void Slot0D();  // 0D
-    virtual void Slot0E();  // 0E
-    virtual void Slot0F();  // 0F
-    virtual void Slot10();  // 10
-    virtual void Slot11();  // 11
-    virtual void Slot12();  // 12
-    virtual void Slot13();  // 13
-    virtual void Slot14();  // 14
-    virtual void Slot15();  // 15
-    virtual void Slot16();  // 16
-    virtual void Slot17();  // 17
-    virtual void Slot18();  // 18
-    virtual void Slot19();  // 19
-    virtual void Slot1A();  // 1A
-    virtual void Slot1B();  // 1B
-    virtual GFxMovieRoot_d51eb0Environment* GetEnvironment();  // 1C
 };
 
 // One loaded level of the movie.

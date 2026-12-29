@@ -20,6 +20,23 @@
       "best_code": {
         "kind": "none"
       }
+    },
+    {
+      "category": "register-schedule",
+      "tried": [
+        "array reserve with local allocation info and element keep and clean loop",
+        "no-exception recipe with a bitfield managed check"
+      ],
+      "still_differs": "the allocation-info stack slot is eight bytes lower and the managed check is four bytes shorter",
+      "suspected_cause": "the compiler chose a byte bit test and a different home slot than the target shift check and slot",
+      "best_similarity": 86.99,
+      "similarity_basis": "aligned matching bytes 214 of 246",
+      "model": "deepseek-v4.1-flash",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }

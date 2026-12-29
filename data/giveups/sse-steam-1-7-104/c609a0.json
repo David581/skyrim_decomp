@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xc609a0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Name interning, forward and reverse search, cached count, a lookup helper and in-place normalization."
+      ],
+      "still_differs": "Register assignments and scheduling still differ during member lookup.",
+      "suspected_cause": "The search helper and local variable lifetimes are uncertain.",
+      "best_similarity": 69.57,
+      "similarity_basis": "128 of 184 aligned bytes",
+      "model": "gpt-6.3-astra",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

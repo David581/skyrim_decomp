@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xac6b80",
+  "records": [
+    {
+      "category": "other",
+      "tried": [
+        "two source forms in a local checker"
+      ],
+      "still_differs": "where one register is saved, and one member is loaded through another register",
+      "suspected_cause": "unknown",
+      "best_similarity": 91.0,
+      "similarity_basis": "share of equal instructions in a local variant checker",
+      "model": "claude-code",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

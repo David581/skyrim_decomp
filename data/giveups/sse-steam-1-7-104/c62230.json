@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xc62230",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "Entry references and values, different index widths and copy expressions."
+      ],
+      "still_differs": "The search and array shift loops differ.",
+      "suspected_cause": "The original iteration and copy idioms are uncertain.",
+      "best_similarity": 40.22,
+      "similarity_basis": "72 of 179 aligned bytes",
+      "model": "gpt-6.3-astra",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

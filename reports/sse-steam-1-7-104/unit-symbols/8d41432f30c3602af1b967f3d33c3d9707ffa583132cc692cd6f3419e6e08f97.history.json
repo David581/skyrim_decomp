@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/8d41432f30c3602af1b967f3d33c3d9707ffa583132cc692cd6f3419e6e08f97.json",
+  "versions": [
+    {
+      "sha256": "8d41432f30c3602af1b967f3d33c3d9707ffa583132cc692cd6f3419e6e08f97",
+      "base": null,
+      "added": [
+        "?CollideCapsuleTriangle@FreeFunction_c85ad0@@YAXAEBVhkpCdBody@@0AEBUCollisionInput_c85ad0@@PEAXI2@Z",
+        "?CapsuleTriangle_c94b90@@YAXPEBUhkVector4@@M0MPEAXMI11@Z"
+      ]
+    }
+  ]
+}

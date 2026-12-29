@@ -1,5 +1,6 @@
 // Source exposure: mixed (community headers; CrashLogger PDB names; the FNV and FO4 siblings; merged units; the pinned image listing).
 // Code origin: reconstructed from the pinned image listing with adapted bodies as listed under Adapted bodies; names as labelled below
+// SPDX-License-Identifier: GPL-3.0-or-later (powerof3/CommonLibSSE declarations; full text: licenses/CommonLibSSE-GPL-3.0.txt)
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // TESForm, TESBoundObject, TESAmmo, TESObjectREFR, OBJ_REFR, Actor, PlayerCharacter, TESObjectCELL, NiAVObject, AIProcess, InventoryEntryData, ExtraDataList, ActorEquipManager: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT) STANDIN; partial views, only what the code uses is declared
 // BSTSmartPointer, BipedAnim, NiNode, BGSEquipSlot, BGSLocation: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); declared only
@@ -20,7 +21,7 @@
 // Setting: from skyrim_shared/forms/Setting_692eb0.h; BSHandleRefObject, NiPointer, BSPointerHandle, ObjectRefHandle, BSPointerHandleManagerInterface, BSPointerHandleSmartPointer, ObjectRefHandlePtr, CreateRefHandle, g_invalidHandle219e55c: from skyrim_shared/refs/BSPointerHandle_4792c0.h; labelled there
 // ObjectRefManager, AsBoundObject, MakeHandle, handle, kWeaponKind, a_kind, a_reference, a_eitherHand, a_leftHand, a_update, a_entry, a_quiver, a_out, a_ref, a_block, a_size: GUESS(low)
 // g_player3230778, g_actorEquipManager31a42f8, g_noOwnershipValueSetting20a8568: GUESS(low); player and equip manager as in the merged units that use the same data
-// FormType::Light, OBJ_REFR::angle, OBJ_REFR::location, NiUpdateData, NiTransform, rotate, translate, scale, NiBound, center, radius, NiAVObject::local, NiAVObject::worldBound, NiAVObject::Update, TESObjectREFR::GetBiped1, TESObjectREFR::GetOwner, TESObjectREFR::SetOwner, TESObjectREFR::SetPosition, TESObjectREFR::GetCurrentLocation, TESObjectREFR::GetWeightInContainer, Actor::GetActorBase, PlayerCharacter::DropObject, PlayerCharacter::droppedRefList, PlayerCharacter::queuedWeaponAttachs, rightHandWeapon, leftHandWeapon, BSSimpleList, BSSimpleList::item, BSSimpleList::next, NiUpdateData::time, NiUpdateData::flags, a_firstPerson, a_pos, a_data: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// FormType::Light, OBJ_REFR::angle, OBJ_REFR::location, NiUpdateData, NiTransform, rotate, translate, scale, NiBound, center, radius, NiAVObject::local, NiAVObject::worldBound, NiAVObject::Update, TESObjectREFR::GetBiped1, TESObjectREFR::GetOwner, TESObjectREFR::SetPosition, TESObjectREFR::GetCurrentLocation, TESObjectREFR::GetWeightInContainer, Actor::GetActorBase, PlayerCharacter::DropObject, PlayerCharacter::droppedRefList, PlayerCharacter::queuedWeaponAttachs, rightHandWeapon, leftHandWeapon, BSSimpleList, BSSimpleList::item, BSSimpleList::next, NiUpdateData::time, NiUpdateData::flags, a_firstPerson, a_pos, a_data: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // PlayerCharacter::AddPlayerRemoveItemEvent, a_type: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
 // QueuedWeapon, NiAVObject::Function104ccb0, NiAVObject::Function104cd50, TESObjectREFR::Function2e3b30, TESObjectREFR::Function1e6230, a_top, a_setting, a_includeChildren, a_force, a_set: GUESS(low)
 // NiPoint3: from gamebryo/nimain/NiPoint3_f274e0.h; MemoryManager: from bscore/MemoryManager.h; labelled there
@@ -28,6 +29,7 @@
 // Adapted bodies: MakeHandle, from the merged skyrim/ai/Actor_68b0e0.h
 // Partial declarations for this unit: other units of these classes still keep their own (open R1 work).
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140f00000_6_o2.cpp:134 resembles BSSimpleList::operatornew (found by the similarity check after the draft; nothing was adapted from it; CC0-1.0)
+// TESObjectREFR::SetOwner: COMMUNITY(powerof3/CommonLibSSE@654e55f, GPL-3.0)
 #pragma once
 
 #include <cstddef>

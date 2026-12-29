@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/d953d359b786694dc67b6aa55e33ebb99cb933f96a893df73ec112d126c7fd04.json",
+  "versions": [
+    {
+      "sha256": "d953d359b786694dc67b6aa55e33ebb99cb933f96a893df73ec112d126c7fd04",
+      "base": null,
+      "added": [
+        "__ImageBase",
+        "?SetBaseActorValue@ActorBase3b0240@@UEAAXHM@Z",
+        "?SetHealthOffset@TESActorBaseData@@QEAAXF@Z",
+        "?SetStaminaOffset@TESActorBaseData@@QEAAXF@Z",
+        "?SetMagickaOffset@TESActorBaseData@@QEAAXF@Z",
+        "?SetAggressionLevel@TESAIForm@@QEAAXE_N@Z",
+        "?SetConfidenceLevel@TESAIForm@@QEAAXE_N@Z",
+        "?SetEnergyLevel@TESAIForm@@QEAAXE_N@Z",
+        "?SetMoralityLevel@TESAIForm@@QEAAXE_N@Z",
+        "?SetMoodLevel@TESAIForm@@QEAAXE@Z",
+        "?SetSpeedMult@TESActorBaseData@@QEAAXG@Z"
+      ]
+    }
+  ]
+}

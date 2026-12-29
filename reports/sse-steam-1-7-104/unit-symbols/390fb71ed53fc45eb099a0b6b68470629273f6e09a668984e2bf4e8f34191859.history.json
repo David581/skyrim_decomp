@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/390fb71ed53fc45eb099a0b6b68470629273f6e09a668984e2bf4e8f34191859.json",
+  "versions": [
+    {
+      "sha256": "390fb71ed53fc45eb099a0b6b68470629273f6e09a668984e2bf4e8f34191859",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function2f0380@TESObjectREFR@@QEAAXXZ",
+        "?GetPrimitive@ExtraDataList@@QEBAPEAVBGSPrimitive@@XZ",
+        "?GetMultibound@ExtraDataList@@QEBAPEAVBSMultiBound@@XZ",
+        "?SetMultiBound@ExtraDataList@@QEAAXPEAVBSMultiBound@@@Z",
+        "?SetEulerAnglesXYZ@NiMatrix3@@QEAAXMMM@Z",
+        "??2BSMultiBound@@SAPEAX_K@Z",
+        "??0BSMultiBound@@QEAA@XZ",
+        "?GetOcclusionShape@ExtraDataList@@QEBAPEAVBSOcclusionShape@@XZ",
+        "??1?$NiPointer@VBSMultiBound@@@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

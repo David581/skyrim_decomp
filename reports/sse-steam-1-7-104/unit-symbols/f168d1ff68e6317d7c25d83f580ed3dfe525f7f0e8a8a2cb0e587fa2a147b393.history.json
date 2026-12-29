@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/f168d1ff68e6317d7c25d83f580ed3dfe525f7f0e8a8a2cb0e587fa2a147b393.json",
+  "versions": [
+    {
+      "sha256": "f168d1ff68e6317d7c25d83f580ed3dfe525f7f0e8a8a2cb0e587fa2a147b393",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?UpdateAction@BGSSceneActionDialogue@@UEAAXPEAVBGSScene@@@Z",
+        "?CreateRefHandleByAliasID@TESQuest@@QEAA?AV?$BSPointerHandle@VTESObjectREFR@@@@I@Z",
+        "?GetSmartPointer@?$BSPointerHandleManagerInterface@VTESObjectREFR@@@@SA_NAEBV?$BSPointerHandle@VTESObjectREFR@@@@AEAV?$NiPointer@VTESObjectREFR@@@@@Z",
+        "?GetHeadtrackTarget@ActorProcess@@QEBA?AV?$BSPointerHandle@VTESObjectREFR@@@@H@Z",
+        "?g_nullHandle219e55c@@3IB",
+        "?Function6acdc0@Actor@@QEAA_NPEAVTESObjectREFR@@_N@Z",
+        "?CalculateIsFacingActor@Actor@@QEBA_NPEAVTESObjectREFR@@@Z",
+        "?Function6a02f0@Actor@@QEAAX_N@Z",
+        "?IsTalking@Actor@@QEBA_NXZ",
+        "?g_modelLoader219e5e8@@3PEAVModelLoader@@EA",
+        "?IsReferenceQueued@ModelLoader@@QEAA_NPEAVTESObjectREFR@@@Z",
+        "?GetMatchingInfo@TESTopic@@QEAAPEAVTESTopicInfo@@PEAVActor@@PEAVTESObjectREFR@@@Z",
+        "?ProcessGreet@ActorProcess@@QEAA_NPEAVActor@@PEAVTESTopic@@PEAVTESTopicInfo@@_N333@Z",
+        "?IsGreetingPlayer@ActorProcess@@QEBA_NXZ",
+        "??1?$BSPointerHandleSmartPointer@V?$BSPointerHandleManagerInterface@VTESObjectREFR@@@@@@QEAA@XZ",
+        "??1?$NiPointer@VTESObjectREFR@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

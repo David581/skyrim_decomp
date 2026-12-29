@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x7600f0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "a bit field, shifts and an enumeration",
+        "values handed to inline helpers",
+        "separate branches"
+      ],
+      "still_differs": "1 byte long; the control flow is complete",
+      "suspected_cause": "how the state is declared in the actor",
+      "best_similarity": 47.69,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

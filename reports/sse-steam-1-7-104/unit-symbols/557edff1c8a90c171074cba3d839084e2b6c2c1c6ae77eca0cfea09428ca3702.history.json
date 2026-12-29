@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/557edff1c8a90c171074cba3d839084e2b6c2c1c6ae77eca0cfea09428ca3702.json",
+  "versions": [
+    {
+      "sha256": "557edff1c8a90c171074cba3d839084e2b6c2c1c6ae77eca0cfea09428ca3702",
+      "base": null,
+      "added": [
+        "__real@3f800000",
+        "?SetMotionType@bhkBlendCollisionObject@@QEAAXW4BodyMotionType@@PEAVbhkWorldObject@@_N@Z",
+        "?NiRTTI_bhkRigidBody@@3UNiRTTILink@@B",
+        "?IsMovingMotion105a590@@YA_NAEBW4BodyMotionType@@@Z",
+        "?GetRigidBody@bhkCollisionObject@@QEBAPEAVbhkRigidBody@@XZ",
+        "?setActivated@bhkRigidBody@@QEAAX_N@Z",
+        "?SetMotion_10586b0@bhkRigidBody@@QEAA_NW4BodyMotionType@@@Z",
+        "?UpdateWorldTransform@bhkBlendCollisionObject@@QEAAXXZ"
+      ]
+    }
+  ]
+}

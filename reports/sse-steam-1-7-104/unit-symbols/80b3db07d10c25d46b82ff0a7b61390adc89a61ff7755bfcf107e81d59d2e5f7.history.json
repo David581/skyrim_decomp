@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/80b3db07d10c25d46b82ff0a7b61390adc89a61ff7755bfcf107e81d59d2e5f7.json",
+  "versions": [
+    {
+      "sha256": "80b3db07d10c25d46b82ff0a7b61390adc89a61ff7755bfcf107e81d59d2e5f7",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "??_GImageSpaceEffectOption@@UEAAPEAXI@Z",
+        "??_7OptionData@@6B@",
+        "?FreeBuffer@@YAXPEAX@Z",
+        "??1ImageSpaceEffect@@UEAA@XZ",
+        "??3@YAXPEAX_K@Z",
+        "??1ImageSpaceEffectOption@@UEAA@XZ"
+      ]
+    }
+  ]
+}

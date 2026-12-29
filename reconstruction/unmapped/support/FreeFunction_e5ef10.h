@@ -3,6 +3,7 @@
 // SPDX-License-Identifier: CC0-1.0
 // Functione5ef10: GUESS(low)
 // Functione621d0: GUESS(low)
+// ReadU64: GUESS(low)
 #pragma once
 
 #include <cstdint>
@@ -24,6 +25,14 @@ struct StreamReader_e5ef10 {
     inline std::uint32_t ReadU32()
     {
         std::uint32_t value = 0;
+        ReadBytes(&value, sizeof(value));
+        return value;
+    }
+
+    // Reads a 64-bit unsigned value from the stream.
+    inline std::uint64_t ReadU64()
+    {
+        std::uint64_t value = 0;
         ReadBytes(&value, sizeof(value));
         return value;
     }

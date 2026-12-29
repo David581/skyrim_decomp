@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/10919143b61b47c87d4ebd3485e63c0863847aeeb4dec4139b518e7bd2ed7938.json",
+  "versions": [
+    {
+      "sha256": "10919143b61b47c87d4ebd3485e63c0863847aeeb4dec4139b518e7bd2ed7938",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Build@PathBuilderClosePointPath@@QEAA_NAEBV?$BSTSmartPointer@VPathingRequestClosePoint@@@@AEBV?$BSTSmartPointer@VBSPathingSolution@@@@@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?Function11b7580@BSPathingLocation@@QEAA_NXZ",
+        "?GetNavMeshAndTriangle@BSPathingLocation@@QEBA_NAEAV?$BSTSmartPointer@VBSNavmesh@@@@AEAG@Z",
+        "??0NavMeshSearchClosePoint@@QEAA@XZ",
+        "??0BSTArrayBase@@QEAA@XZ",
+        "??_7?$BSTArrayAllocatorFunctor@VBSScrapArrayAllocator@@@@6B@",
+        "?InitialReserve@BSTArrayBase@@QEAA_NAEAVIAllocatorFunctor@1@II@Z",
+        "??_7IAllocatorFunctor@BSTArrayBase@@6B@",
+        "?Function4e7920@NavMeshSearchClosePoint@@QEAA_NAEBV?$BSTSmartPointer@VPathingRequestClosePoint@@@@AEBUBSFastNavmeshTriLocation@@AEAV?$PathStepArray@UBSFastNavmeshTriLocation@@@@AEAV?$PathStepArray@UBSFastNavmeshEdgeHandle@@@@@Z",
+        "?GetRandomPointInTriangle@@YAXAEBUNiPoint3@@00AEAU1@@Z",
+        "??0BSPathingLocation@@QEAA@AEBUBSFastNavmeshTriLocation@@@Z",
+        "??4BSPathingLocation@@QEAAAEAV0@AEBV0@@Z",
+        "??1BSPathingLocation@@QEAA@XZ",
+        "?Function4f3a10@@YAHPEAVBSPathingSolution@@AEBVBSPathingLocation@@@Z",
+        "?SetLoadedVirtualNodeIndices_11d7bc0@@YAXPEAVBSPathingSolution@@II@Z",
+        "?niPointZero@@3UNiPoint3@@B",
+        "?Function4f9830@@YAHPEAVBSPathingSolution@@AEBVBSPathingLocation@@AEBUNiPoint3@@@Z",
+        "?Deallocate@BSScrapArrayAllocator@@QEAAXXZ",
+        "??1BSTArrayBase@@QEAA@XZ",
+        "??1NavMeshSearchClosePoint@@UEAA@XZ",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??1?$BSTSmartPointer@VBSNavmesh@@@@QEAA@XZ",
+        "??1?$PathStepArray@UBSFastNavmeshTriLocation@@@@QEAA@XZ",
+        "??1?$PathStepArray@UBSFastNavmeshEdgeHandle@@@@QEAA@XZ",
+        "??1?$BSTArrayAllocatorFunctor@VBSScrapArrayAllocator@@@@UEAA@XZ"
+      ]
+    }
+  ]
+}

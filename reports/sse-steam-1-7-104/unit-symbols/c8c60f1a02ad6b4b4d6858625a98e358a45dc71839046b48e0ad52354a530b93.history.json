@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/c8c60f1a02ad6b4b4d6858625a98e358a45dc71839046b48e0ad52354a530b93.json",
+  "versions": [
+    {
+      "sha256": "c8c60f1a02ad6b4b4d6858625a98e358a45dc71839046b48e0ad52354a530b93",
+      "base": null,
+      "added": [
+        "??0TESUseWeaponPackageData@@QEAA@UWeaponBurstRecord@@@Z",
+        "??_7TESUseWeaponPackageData@@6B@"
+      ]
+    }
+  ]
+}

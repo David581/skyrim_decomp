@@ -37,6 +37,22 @@
         "kind": "draft",
         "ref": "drafts/sse-steam-1-7-104/b43c10.cpp"
       }
+    },
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Adapted the existing project draft, varied the extrusion load and tried a bounded permutation run."
+      ],
+      "still_differs": "The extrusion dot product still differs in operand order or adds a later reload.",
+      "suspected_cause": "The original vector access form or operand lifetimes may differ.",
+      "best_similarity": 97.45,
+      "similarity_basis": "229 of 235 aligned bytes",
+      "model": "gpt-6.3-astra",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }

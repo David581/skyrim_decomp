@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/679736ddf9301d32bc36d734f41a6898b5b57af216e5ef93b380b6192cb1f1fe.json",
+  "versions": [
+    {
+      "sha256": "679736ddf9301d32bc36d734f41a6898b5b57af216e5ef93b380b6192cb1f1fe",
+      "base": null,
+      "added": [
+        "??RInventoryEventFilterSaveFunctor@SkyrimVM@@QEAA?AW4ForEachResult@BSContainer@@_KAEBV?$BSTSmartPointer@VInventoryEventFilter@SkyrimVM@@@@@Z",
+        "?Reserve@BSStorage@@QEAA?AW4ErrorCode@BSStorageDefs@@I@Z",
+        "??$WriteValue@I@BSStorage@@QEAA?AW4ErrorCode@BSStorageDefs@@I@Z",
+        "??$ForEach@VWriteFormIDToSaveFunctor@@@FormIDSet@@QEBAXAEAVWriteFormIDToSaveFunctor@@@Z"
+      ]
+    }
+  ]
+}

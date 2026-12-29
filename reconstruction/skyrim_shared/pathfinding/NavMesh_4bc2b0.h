@@ -34,6 +34,8 @@
 // unk00C, unk0A, unk0C, unk24, unk7: GUESS(low); unknown members, named by their offsets
 // DecRefCount::count: GUESS(low); as in the merged gamebryo/nimain/NiPointer.h
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140090000_0_f4.cpp:626 resembles NiRefObject::DecRefCount (not opened while drafting; nothing was adapted from it; CC0-1.0)
+// DeleteExtraEdgeInfo, FixPortalsFromNavMeshDeletion, NavMeshInfo, apNavmeshInfo: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); the merged BSNavmesh_11df120.h calls the first Function11df120
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140730000_f_o2.cpp:266
 #pragma once
 
 #include <cstddef>
@@ -71,6 +73,7 @@ public:
     std::uint32_t unk0C;      // 0C
 };
 
+class NavMeshInfo;
 class bhkRigidBody;
 struct FindTriangleForLocationFilter;
 struct NavMeshCuts_4d5d20;
@@ -302,6 +305,9 @@ public:
     bool AddClosedDoor(const BSTSmartPointer<BSPathingDoor>& a_door, const ObstacleDataPointer& a_obstacle);  // callee at 0x11e68e0
     bool RemoveClosedDoor(std::uint32_t a_doorID);                                                            // callee at 0x11e6bc0
 
+    // Removes an entry of the extra information and renumbers the edges that refer to it.
+    void DeleteExtraEdgeInfo(std::uint16_t a_index);  // callee at 0x11df120
+
     std::uint32_t                                                          unk00C;                 // 00C
     HeapArray<BSNavmeshVertex>                                             vertices;               // 010
     HeapArray<BSNavmeshTriangle>                                           triangles;              // 028
@@ -339,5 +345,8 @@ public:
 
     void CopyNavMeshDataTo(BSTSmartPointer<NavMesh>& a_copy) const;  // compared: 0x4bc2b0
     void Function4bc1c0(BSTSmartPointer<NavMesh>& a_copy) const;     // compared: 0x4bc1c0
+
+    // Takes a mesh that goes away out of the links of all others.
+    static void FixPortalsFromNavMeshDeletion(NavMeshInfo* apNavmeshInfo);  // compared: 0x4bb920
 };
 static_assert(sizeof(NavMesh) == 0x140, "NavMesh size");

@@ -1,9 +1,12 @@
-// Source exposure: mixed (the pinned image listing; community headers; the executable's run-time type information).
+// Source exposure: mixed (the pinned image listing; the public Fallout 4 sibling decompilation; community headers; the executable's run-time type information).
 // Code origin: drafted from the pinned image listing, except the bodies named under Adapted bodies
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Adapted bodies: bhkSerializable::operator new, from the merged bshavok/bhkRigidBody.h
 // A Fallout 4 counterpart exists in momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140fa0000_7_o2.cpp; it was not opened and nothing was taken from it.
 // GetCollisionShape, impactResult, environmentTimer, coneAngleTangent, initialCollisionSphereRadius, origin, collisionShape: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); 8 bytes further on in this build
+// UpdateImpl, a_delta: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// CheckEnvironment: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); the call at the same place of ConeProjectile::UpdateImpl
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140fa0000_7_f4.cpp:439
 // ConeProjectile: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); partial view
 // unk*: GUESS(low)
 // bhkShape, bhkSphereShape, MemoryManager, NiPoint3, NiPointer, Projectile: from the included headers, labelled there
@@ -19,7 +22,10 @@
 class ConeProjectile : public Projectile
 {
 public:
+    void UpdateImpl(float a_delta) override;  // AB, compared: 0x7e18f0
     bhkShape* GetCollisionShape() override;  // BC, compared: 0x7e1e60
+
+    void CheckEnvironment(float a_delta);  // callee at 0x7e2e50
 
     std::int32_t              impactResult;                  // 1E0
     float                     environmentTimer;              // 1E4

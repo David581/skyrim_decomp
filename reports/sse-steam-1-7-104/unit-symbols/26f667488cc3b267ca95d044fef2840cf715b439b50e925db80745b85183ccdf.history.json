@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/26f667488cc3b267ca95d044fef2840cf715b439b50e925db80745b85183ccdf.json",
+  "versions": [
+    {
+      "sha256": "26f667488cc3b267ca95d044fef2840cf715b439b50e925db80745b85183ccdf",
+      "base": null,
+      "added": [
+        "__real@4008000000000000",
+        "__real@3ff0000000000000",
+        "__real@4000000000000000",
+        "?GetMember@ScriptObjectDc0430@@QEAA_NPEAUEnvDc0430@@AEBUNameDc0430@@PEAUValueDc0430@@@Z",
+        "?SetFunction@ValueDc0430@@QEAAXAEBUFunctionDc0430@@@Z",
+        "?DropRefs@ValueDc0430@@QEAAXXZ",
+        "?g_keyADc0430@@3QBDB",
+        "?CompareDc0430@@YAHPEBD0@Z",
+        "?CallbackDc0820@@YAXAEBUCallDc0430@@@Z",
+        "??0ValueDc0430@@QEAA@PEAUContextDc0430@@P6AXAEBUCallDc0430@@@Z@Z",
+        "??4ValueDc0430@@QEAAXAEBU0@@Z",
+        "??1ValueDc0430@@QEAA@XZ",
+        "?g_keyBDc0430@@3QBDB",
+        "?CallbackDc06b0@@YAXAEBUCallDc0430@@@Z",
+        "?g_keyCDc0430@@3QBDB",
+        "?CallbackDc0370@@YAXAEBUCallDc0430@@@Z",
+        "?SetNumber@ValueDc0430@@QEAAXN@Z",
+        "?GetBaseMemberDc0430@@YA_NPEAVGASObject@@PEAUEnvDc0430@@AEBUNameDc0430@@PEAUValueDc0430@@@Z"
+      ]
+    }
+  ]
+}

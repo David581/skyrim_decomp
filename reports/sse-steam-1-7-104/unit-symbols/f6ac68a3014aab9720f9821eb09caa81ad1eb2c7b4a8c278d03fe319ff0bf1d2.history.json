@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/f6ac68a3014aab9720f9821eb09caa81ad1eb2c7b4a8c278d03fe319ff0bf1d2.json",
+  "versions": [
+    {
+      "sha256": "f6ac68a3014aab9720f9821eb09caa81ad1eb2c7b4a8c278d03fe319ff0bf1d2",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?FixPortalsFromNavMeshDeletion@NavMesh@@SAXPEAVNavMeshInfo@@@Z",
+        "??0BSTArrayHeapAllocator@@QEAA@XZ",
+        "??0BSTArrayBase@@QEAA@XZ",
+        "?g_tes32303b8@@3PEAVTES@@EA",
+        "?GetNavMeshInfoMap@TES@@QEAAPEAVNavMeshInfoMap@@XZ",
+        "?g_navmeshInfoMap31ecc58@@3PEAVBSNavmeshInfoMap@@EA",
+        "?g_pathing31df208@@3PEAVPathing@@EA",
+        "?Function4db7d0@Pathing@@QEAAPEAVTESForm@@I@Z",
+        "??_R0?AVNavMesh@@@8",
+        "??_R0?AVTESForm@@@8",
+        "__RTDynamicCast",
+        "?DeleteExtraEdgeInfo@BSNavmesh@@QEAAXG@Z",
+        "?RemoveAdjacentMeshByIndex@BSNavmeshInfo@@QEAAXG@Z",
+        "?FreeStorage@@YAXAEAVBSTArrayHeapAllocator@@@Z",
+        "??1BSTArrayBase@@QEAA@XZ",
+        "??1BSTArrayHeapAllocator@@QEAA@XZ",
+        "??1?$OwningArray5b6ed0@PEAVBSNavmeshInfo@@VBSTArrayHeapAllocator@@@@QEAA@XZ",
+        "??1?$NavmeshPtr@VNavMesh@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

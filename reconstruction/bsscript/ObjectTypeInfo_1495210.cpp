@@ -15,16 +15,6 @@ namespace BSScript
     // Returns the first function of that name: a static one when that is asked for, otherwise one that belongs to the given state; null when there is none.
     IFunction* ObjectTypeInfo::FindUnlinkedFunction(bool a_static, const BSFixedString& a_state, const BSFixedString& a_name) const
     {
-        IFunction* result = nullptr;
-        const UnlinkedFunctionNode* node = static_cast<const UnlinkedFunctionNode*>(data);
-        while (node && !result) {
-            IFunction* f = node->func;
-            if (f->GetName().value == a_name.value && (a_static ? f->GetIsStatic() : (!f->GetIsStatic() && f->GetStateName().value == a_state.value))) {
-                result = f;
-            } else {
-                node = node->next;
-            }
-        }
-        return result;
+        return SearchUnlinkedFunctions(*this, a_static, &a_state, a_name);
     }
 }

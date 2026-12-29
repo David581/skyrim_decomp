@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/d2e080d78147da29c680a309221c99a59bf99d3c6c2ca00fde3722f00f63a338.json",
+  "versions": [
+    {
+      "sha256": "d2e080d78147da29c680a309221c99a59bf99d3c6c2ca00fde3722f00f63a338",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?VisitBranchNode@BGSStoryManagerQuestFinder@@UEAA?AW4VisitControl@BGSStoryManagerTreeVisitor@@AEAVBGSStoryManagerBranchNode@@@Z",
+        "_Init_thread_epoch",
+        "?gPlayerCharacter@@3PEAVPlayerCharacter@@EA",
+        "??0ConditionCheckParams@@QEAA@PEAVTESObjectREFR@@0PEAVTESForm@@@Z",
+        "?IsTrue@TESCondition@@QEBA_NAEAUConditionCheckParams@@@Z",
+        "?g_storyManager@@3PEAVBGSStoryManager@@EA",
+        "?AddLogEntry@BGSStoryManager@@QEAAXW4LOG_ENTRY_TYPE@1@PEBVBGSStoryEvent@@PEAVBGSStoryManagerTreeForm@@PEAVBGSStoryManagerNodeBase@@_NMM@Z",
+        "?$TSS0@?1??GetGenerator@BSRandom@@YAAEAVRandom_409b80@@XZ@4HA",
+        "?generator@?1??GetGenerator@BSRandom@@YAAEAVRandom_409b80@@XZ@4V3@A",
+        "?Next@Random_409b80@@QEAAII@Z",
+        "_Init_thread_header",
+        "??0Random_409b80@@QEAA@XZ",
+        "??__Fgenerator@?1??GetGenerator@BSRandom@@YAAEAVRandom_409b80@@XZ@YAXXZ",
+        "atexit",
+        "_Init_thread_footer",
+        "_Init_thread_abort"
+      ]
+    }
+  ]
+}

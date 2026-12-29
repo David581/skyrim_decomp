@@ -1,12 +1,13 @@
 // Source exposure: mixed (CrashLogger PDB names; FO3 and FO4 sibling resemblances named below; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // GFxDrawTextImpl: STANDIN CRASHLOGGER_PDB(59818@2026.10.24)
-// GFxDrawTextImpl::dtor, GFxDrawTextImpl::GetAlignment, GFxDrawTextImpl::SetAlignment, GFxDrawTextImpl::SetRendererFloat, GFxDrawTextImpl::SetRendererString: CRASHLOGGER_PDB(59818@2026.10.24)
+// GFxDrawTextImpl::dtor, GFxDrawTextImpl::GetAlignment, GFxDrawTextImpl::SetAlignment, GFxDrawTextImpl::SetRendererFloat, GFxDrawTextImpl::SetRendererString, GFxDrawTextImpl::SetColor, GFxDrawTextImpl::SetFont, GFxDrawTextImpl::SetFontSize, GFxDrawTextImpl::SetFontStyle, GFxDrawTextImpl::SetUnderline: CRASHLOGGER_PDB(59818@2026.10.24)
 // GRefCountImplCore, GRefCountImplCore::~GRefCountImplCore, GRefCountNTSImpl, GRefCountNTSImpl::Release: CRASHLOGGER_PDB(59818@2026.10.24)
 // Scaleform::Render::Text::ParagraphFormat, Scaleform::Render::Text::ParagraphFormat::FreeTabStops, Scaleform::Render::Text::TextFormat: CRASHLOGGER_PDB(59818@2026.10.24)
-// Scaleform::Render::Text::DocView, Scaleform::Render::Text::DocView::SetParagraphFormat: CRASHLOGGER_PDB(59818@2026.10.24)
+// Scaleform::Render::Text::DocView, Scaleform::Render::Text::DocView::SetParagraphFormat, Scaleform::Render::Text::DocView::SetTextFormat: CRASHLOGGER_PDB(59818@2026.10.24)
 // Scaleform::Render::Text::StyledText, MemoryHeap, g_globalHeap, GFxDrawTextBase, RefPtr, RendererParams, RendererParamsPtr: GUESS(low)
 // Slot00, Slot01, Slot02, Slot03, Slot04, Slot05, Slot06, Slot07, Slot08, Slot09, Slot0B, Alloc, Free, SetPtr, GetTextAndParagraphFormat, SetDefaultParagraphFormat, UpdateDefaultParagraphFormat, Merge, refCount, tabStops, blockIndent, indent, leading, leftMargin, rightMargin, presentMask, defaultParagraphFormat, styledText, unk00, unk08, unk20, unk40, unk70, manager, docView, cachedData, heap, userData, ptr: GUESS(low)
+// StyledText::SetDefaultTextFormat, StyledText::defaultTextFormat, DocView::UpdateDefaultTextFormat, format, startPos, endPos, color, fontName, fontSize, fontStyle, underline: GUESS(low)
 // DocView::GetTextWidth, DocView::GetTextHeight, DocView::SetText, DocView::SetHtml, HtmlImageArray, html, condenseWhite, images, styleSheet, textFormat, paraFormat, text, size: GUESS(low)
 // Adapted bodies: none
 // Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_00420000_o2.cpp:20098 resembles RefPtr::~RefPtr (not opened while drafting; nothing was adapted from it; CC0-1.0)
@@ -132,19 +133,23 @@ static_assert(offsetof(ParagraphFormat, rightMargin) == 0x18, "rightMargin sits 
 static_assert(offsetof(ParagraphFormat, presentMask) == 0x1A, "presentMask sits at 0x1A");
 static_assert(sizeof(ParagraphFormat) == 0x20, "ParagraphFormat has size 0x20");
 
+class TextFormat;
+
 class StyledText
 {
 public:
     void GetTextAndParagraphFormat(void* textFormat, ParagraphFormat* paraFormat, std::size_t startPos, std::size_t endPos);
     void SetDefaultParagraphFormat(const ParagraphFormat& format);
+    void SetDefaultTextFormat(const TextFormat& format);  // callee at 0xe45180
 
     std::uint8_t     unk00[0x30];
     ParagraphFormat* defaultParagraphFormat;
+    TextFormat*      defaultTextFormat;  // 38
 };
 static_assert(offsetof(StyledText, defaultParagraphFormat) == 0x30, "defaultParagraphFormat sits at 0x30");
+static_assert(offsetof(StyledText, defaultTextFormat) == 0x38, "defaultTextFormat sits at 0x38");
 
 class HtmlImageArray;
-class TextFormat;
 
 class DocView : public GRefCountNTSImpl
 {
@@ -156,6 +161,10 @@ public:
         const ParagraphFormat* defFmt = styledText->defaultParagraphFormat;
         styledText->SetDefaultParagraphFormat(defFmt->Merge(format));
     }
+
+    void SetTextFormat(const TextFormat& format, std::size_t startPos, std::size_t endPos);  // callee at 0xe50030
+    // Gives new text the parts that the format sets; defined where TextFormat is complete.
+    void UpdateDefaultTextFormat(const TextFormat& format);
 
     float GetTextWidth();   // callee at 0xe4dea0, in twips
     float GetTextHeight();  // callee at 0xe4de60, in twips
@@ -191,6 +200,13 @@ public:
     void          SetAlignment(std::uint32_t alignment);
     void          SetRendererFloat(float value);
     void          SetRendererString(const char* value);
+
+    // Each of these changes one part of the look of the characters from startPos up to endPos, and of new text.
+    void SetColor(const std::uint32_t& color, std::size_t startPos, std::size_t endPos);       // compared: 0x1183670
+    void SetFont(const char* fontName, std::size_t startPos, std::size_t endPos);              // compared: 0x1183cf0
+    void SetFontSize(float fontSize, std::size_t startPos, std::size_t endPos);                // compared: 0x1183ea0
+    void SetFontStyle(std::uint32_t fontStyle, std::size_t startPos, std::size_t endPos);      // compared: 0x1184070
+    void SetUnderline(bool underline, std::size_t startPos, std::size_t endPos);               // compared: 0x1184bd0
 
     RefPtr<GRefCountNTSImpl>                  manager;
     RefPtr<Scaleform::Render::Text::DocView>  docView;

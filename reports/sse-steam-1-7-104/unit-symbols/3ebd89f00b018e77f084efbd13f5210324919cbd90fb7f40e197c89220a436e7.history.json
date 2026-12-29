@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/3ebd89f00b018e77f084efbd13f5210324919cbd90fb7f40e197c89220a436e7.json",
+  "versions": [
+    {
+      "sha256": "3ebd89f00b018e77f084efbd13f5210324919cbd90fb7f40e197c89220a436e7",
+      "base": null,
+      "added": [
+        "__real@3f800000",
+        "__real@ff7fffff",
+        "__imp__stricmp",
+        "?SetSequencePosition@TESObjectREFR@@QEAA_NPEAVNiControllerManager@@PEBDM@Z",
+        "?tlsOverrideRef_tls_0x5f8@@3PEBVTESObjectREFR@@EB",
+        "?tlsOverrideNode_tls_0x5f0@@3PEAVNiAVObject@@EA",
+        "?Activate@NiControllerSequence@@QEAA_NE_NMMPEAV1@0@Z",
+        "?UpdateCollisionObject@NiAVObject@@QEAAX_N@Z",
+        "?UpdateObjectUpwards@NiAVObject@@QEAAXAEAUNiUpdateData@@@Z",
+        "?g_animGroups209a6c0@@3QBUAnimGroup209a6c0@@B",
+        "?GetbhkWorld@TESObjectCELL@@QEBAPEAVbhkWorld@@XZ",
+        "?RunCollisionCommandC@@YA_NPEAVNiAVObject@@_N11@Z",
+        "?IsTaskPoolRequired@@YA_NXZ",
+        "?g_taskQueue3242650@@3PEAVTaskQueueInterface@@EA",
+        "?Function6684c0@TaskQueueInterface@@QEAAXPEAVNiAVObject@@IE@Z",
+        "?SetMotionType@NiAVObject@@SA_NPEAV1@W4MotionType@@_N22@Z"
+      ]
+    }
+  ]
+}

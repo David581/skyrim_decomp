@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/793fbf9d1d942954d3043a72920ce154d4d6682246b0c609e1c077bc747c9087.json",
+  "versions": [
+    {
+      "sha256": "793fbf9d1d942954d3043a72920ce154d4d6682246b0c609e1c077bc747c9087",
+      "base": null,
+      "added": [
+        "__real@49800000",
+        "__real@35800000",
+        "__real@42c80000",
+        "__real@44800000",
+        "__real@3a800000",
+        "?FormatMemoryUse@FreeFunction_215ae0@@YAXMAEAVBSString@@_N@Z",
+        "?g_fixedBudget2079d68@@3IA",
+        "?g_tes32303b8@@3PEAVTES@@EA",
+        "?g_budget2079d20@@3IA",
+        "?GetWorldSpace@TES@@QEBAPEAVTESWorldSpace@@XZ",
+        "?GetParentForData@TESWorldSpace@@QEBAPEAV1@I@Z",
+        "?g_worldShare2079d50@@3IA",
+        "?g_tamrielShare2079d38@@3IA",
+        "?g_megabyteFormat1802348@@3QBDB",
+        "?g_kilobyteFormat1802368@@3QBDB",
+        "?g_byteFormat1802388@@3QBDB",
+        "?Format@BSString@@QEAAHPEBDZZ"
+      ]
+    }
+  ]
+}

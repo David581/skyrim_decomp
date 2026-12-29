@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x427dc0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "192 source forms in a local checker"
+      ],
+      "still_differs": "how a flag argument is set, and where one early exit ends",
+      "suspected_cause": "unknown",
+      "best_similarity": 94.0,
+      "similarity_basis": "share of equal instructions in a local variant checker",
+      "model": "claude-code",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

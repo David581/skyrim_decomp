@@ -10,6 +10,8 @@
 // StringData::Release, String::GetData: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); adapted bodies
 // StringData::Users, StringData::Users::number, StringData::Users::LeavesNone, StringData::RemoveUser, String::GetText, String::GetLength, kHeapTypeMask, String::pointer, heap: GUESS(low)
 // kBlack, FontHandle, HtmlImageArray, TextParams, TextSize, DrawTextState, the members of these and of TextFormat: GUESS(low) STANDIN
+// TextFormat::Merge, SetFontList, SetBold, SetItalic, SetUnderline, SetColor, SetFontSize, kColorPresent, kFontSizePresent, kTwipsPerFontUnit, kFontSizeLimit, kLargestFontSize, a_names, a_length, a_bold, a_italic, a_underline, a_color: GUESS(low)
+// DocView::UpdateDefaultTextFormat, format, defFmt: GUESS(low); follows DocView::UpdateDefaultParagraphFormat in GFxDrawTextImpl_1181c50.h
 // GetTextSize, GetHtmlTextSize, CheckFontStates, MakeView, ApplyParams, state, unk00, kTwipsPerPixel, kGutter, PixelsToTwips, TwipsToPixels, GetUtf8Length_d05b60, GetWideLength_cfc570: GUESS(low)
 // a_heap, a_height, a_html, a_images, a_manager, a_number, a_other, a_paragraphFormat, a_params, a_pixels, a_size, a_text, a_textFormat, a_twips, a_view, a_width, alignment, bits, capacity, color, data, defaultParams, fontHandle, fontList, fontName, fontSize, fontStyle, formatFlags, height, image, images, indent, leading, leftMargin, letterSpacing, multiline, paragraphFormat, params, plain, presentMask, rightMargin, textFormat, underline, unk000, url, verticalAlignment, view, width, wordWrap: GUESS(low)
 // Adapted bodies: StringData::Release and String::GetData from CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/G/GString.cpp:24 and :272 (MIT).
@@ -121,6 +123,14 @@ class TextFormat
 public:
     static constexpr std::uint32_t kBlack = 0xFF000000;
 
+    // Bits of presentMask.
+    static constexpr std::uint16_t kColorPresent = 0x1;
+    static constexpr std::uint16_t kFontSizePresent = 0x8;
+
+    static constexpr float         kTwipsPerFontUnit = 20.0f;
+    static constexpr double        kFontSizeLimit = 3276.8;       // sizes from here on are stored as the largest one
+    static constexpr std::uint16_t kLargestFontSize = 0xFFFF;
+
     // Black text with no other part set.
     explicit TextFormat(MemoryHeap* a_heap)
         : refCount(1)
@@ -136,6 +146,31 @@ public:
     {
     }
 
+    // The parts that either format sets; where both set one, the other format's is taken.
+    TextFormat Merge(const TextFormat& a_other) const;  // callee at 0xdffb60
+
+    void SetFontList(const char* a_names, std::size_t a_length = static_cast<std::size_t>(-1));  // callee at 0xe005f0
+    void SetBold(bool a_bold);            // callee at 0xe00240
+    void SetItalic(bool a_italic);        // callee at 0xe00740
+    void SetUnderline(bool a_underline);  // callee at 0xe00970
+
+    void SetColor(std::uint32_t a_color)
+    {
+        color = a_color;
+        presentMask |= kColorPresent;
+    }
+
+    // Takes a size in pixels.
+    void SetFontSize(float a_size)
+    {
+        if (a_size < kFontSizeLimit) {
+            fontSize = static_cast<std::uint16_t>(static_cast<std::int32_t>(a_size * kTwipsPerFontUnit));
+        } else {
+            fontSize = kLargestFontSize;
+        }
+        presentMask |= kFontSizePresent;
+    }
+
     std::uint32_t            refCount;       // 00
     StringDH                 fontList;       // 08
     StringDH                 url;            // 18
@@ -149,6 +184,12 @@ public:
 };
 static_assert(offsetof(TextFormat, presentMask) == 0x42, "TextFormat::presentMask sits at 0x42");
 static_assert(sizeof(TextFormat) == 0x48, "TextFormat has size 0x48");
+
+inline void DocView::UpdateDefaultTextFormat(const TextFormat& format)
+{
+    const TextFormat* defFmt = styledText->defaultTextFormat;
+    styledText->SetDefaultTextFormat(defFmt->Merge(format));
+}
 
 // The images that an HTML text names.
 class HtmlImageArray

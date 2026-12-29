@@ -3,6 +3,7 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Scaleform::GFx::Text::EditorKit: STANDIN CRASHLOGGER_PDB(59818@2026.10.24); partial view, the name accepted units use for the class of the object that 0xe48c00 creates here
 // EditorKit::Caret, EditorKit::Selection, view, unk28, caret, selection, Set, Clear, position, color, start, end, a_view, a_position, a_color: GUESS(low)
+// InsertCharacter, SetCaretPosition, IsReadOnly, IgnoresKeys, IsOverwriteMode, a_character, a_select: GUESS(low); InsertCharacter and two of the flags are named as in GFxEditTextCharacter_d95000.h
 // clipboard, keyMap, flags: GUESS(low); the names in GFxEditTextCharacter_d90620.h
 // unk50, unk58, unk60, unk68, unk6C, unk70, unk74, activeTextColor, activeBackgroundColor, inactiveTextColor, inactiveBackgroundColor: GUESS(low)
 // GRefCountImpl: declared in GRefCountImpl.h
@@ -54,6 +55,18 @@ public:
 
     explicit EditorKit(Render::Text::DocView* a_view);
     ~EditorKit() override;
+
+    bool InsertCharacter(std::uint32_t a_character);                // compared: 0xe522a0
+    void SetCaretPosition(std::uint64_t a_position, bool a_select);  // callee at 0xe536d0
+
+    // Whether the text can not be changed.
+    bool IsReadOnly() const { return flags & 1; }
+
+    // Whether the keys are left to somebody else.
+    bool IgnoresKeys() const { return (flags >> 5) & 1; }
+
+    // Whether typing replaces the character behind the caret.
+    bool IsOverwriteMode() const { return (flags >> 7) & 1; }
 
     GPtr<Render::Text::DocView> view;                     // 10
     GPtr<GRefCountImpl>         clipboard;                // 18

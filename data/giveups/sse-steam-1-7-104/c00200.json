@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xc00200",
+  "records": [
+    {
+      "category": "other",
+      "tried": [
+        "four source forms in a local checker"
+      ],
+      "still_differs": "two 16-bit indices are widened at the start and kept in other registers",
+      "suspected_cause": "unknown",
+      "best_similarity": 91.0,
+      "similarity_basis": "share of equal instructions in a local variant checker",
+      "model": "claude-code",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

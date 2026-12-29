@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/c7a676757ab8c383e17fc7459e6e7119ca130d6f92f2671eaf2b13917b27b62a.json",
+  "versions": [
+    {
+      "sha256": "c7a676757ab8c383e17fc7459e6e7119ca130d6f92f2671eaf2b13917b27b62a",
+      "base": null,
+      "added": [
+        "?CreateMovieImpl@GFxLoaderImpl@@QEAAPEAVGFxMovieDef@@PEBDI_K@Z",
+        "?g_globalHeap@@3PEAVGMemoryHeap@@EA",
+        "??0GFxLoadStates@@QEAA@PEAVGFxLoaderImpl@@PEAVGFxStateBag@@PEAVGFxMovieDefBindStates@@@Z",
+        "??0GString@@QEAA@PEBD@Z",
+        "??0GString@@QEAA@XZ",
+        "?CreateMovieFromLocation@@YAPEAVGFxMovieDef@@PEAVGFxLoadStates@@AEBUGFxFileLocation@@IPEAX_K@Z",
+        "?Release@GRefCountImpl@@QEAAXXZ"
+      ]
+    }
+  ]
+}

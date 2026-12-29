@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: CC0-1.0
 // Recipe: reconstruction/recipes/msvc-19.16.27054-o2-root-includes.json
 // 0x746e00 PlayerCharacter::DropObject
-// Adapted bodies: PlayerCharacter::DropObject, PlayerCharacter::AddPlayerRemoveItemEvent.
+// Adapted bodies: PlayerCharacter::DropObject.
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_140e9eca0.cpp:956 (PlayerCharacter::DropObject; CC0-1.0)
 #include "PlayerCharacter_746e00.h"
 

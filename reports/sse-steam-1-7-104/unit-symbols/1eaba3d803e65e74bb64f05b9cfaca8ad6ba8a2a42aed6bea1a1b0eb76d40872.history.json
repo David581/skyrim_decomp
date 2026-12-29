@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/1eaba3d803e65e74bb64f05b9cfaca8ad6ba8a2a42aed6bea1a1b0eb76d40872.json",
+  "versions": [
+    {
+      "sha256": "1eaba3d803e65e74bb64f05b9cfaca8ad6ba8a2a42aed6bea1a1b0eb76d40872",
+      "base": null,
+      "added": [
+        "__imp_GetCurrentThreadId",
+        "__CxxFrameHandler3",
+        "?LoadSavedState@SkyrimVM@@QEAA_NAEAVBSStorage@@PEA_N@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?gLoadingScriptState@@3QBDB",
+        "?Log@ScriptLogger@@QEAAXPEBDI@Z",
+        "?Clear@ObjectBindPolicy@@QEAAXXZ",
+        "??_7SaveFileHandleReaderWriter@SkyrimScript@@6B@",
+        "?gUnsupportedScriptVersion@@3QBDB",
+        "sprintf_s",
+        "?LoadQueuedCallbacks@SkyrimVM@@AEAA_NAEAVSaveFileHandleReaderWriter@SkyrimScript@@AEAVBSStorage@@@Z",
+        "?LoadPersistentScriptNames@SkyrimVM@@QEAA_NAEAVBSStorage@@AEA_N@Z",
+        "?Lock@BSSpinLock@@QEAAXI@Z",
+        "?LoadDeferredQueue@SkyrimVM@@AEAA_NAEAVBSStorage@@GPEAX@Z",
+        "?LoadQueuedLOSChecks@SkyrimVM@@AEAA_NAEAVSaveFileHandleReaderWriter@SkyrimScript@@AEAVBSStorage@@@Z",
+        "?SetAtImpl@HandleSet@@AEAA_NAEB_K0AEAUNoOpPreviousValueFunctor@1@@Z",
+        "?LoadInventoryEventFilters@SkyrimVM@@AEAA_NAEAVSaveFileHandleReaderWriter@SkyrimScript@@AEAVBSStorage@@@Z",
+        "?BeginReadingRegistrations@@YA_NAEAVBSStorage@@@Z",
+        "?gFragmentStateReader@@3PEAVFragmentStateReader@@EA",
+        "?Load@FragmentStateReader@@QEAA_NAEAVSaveFileHandleReaderWriter@SkyrimScript@@AEAVBSStorage@@AEA_N@Z",
+        "?gFirstRegistrationReader@@3PEAV?$RegistrationReader@$0A@@@EA",
+        "?Load@?$RegistrationReader@$0A@@@QEAA_NAEAVBSStorage@@@Z",
+        "?gSecondRegistrationReader@@3PEAV?$RegistrationReader@$00@@EA",
+        "?Load@?$RegistrationReader@$00@@QEAA_NAEAVBSStorage@@@Z",
+        "?gThirdRegistrationReader@@3PEAV?$RegistrationReader@$01@@EA",
+        "?Load@?$RegistrationReader@$01@@QEAA_NAEAVBSStorage@@@Z",
+        "?gInvalidScriptSave@@3QBDB",
+        "??1IHandleReaderWriter@BSScript@@UEAA@XZ",
+        "??1SaveFileHandleReaderWriter@SkyrimScript@@UEAA@XZ",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??1BSSpinLockGuard@@QEAA@XZ"
+      ]
+    }
+  ]
+}

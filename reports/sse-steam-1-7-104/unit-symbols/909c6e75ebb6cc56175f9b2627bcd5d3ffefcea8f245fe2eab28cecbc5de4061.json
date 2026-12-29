@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?Functiond38130@GFxASCharacter@@QEAAXAEBVGASString@@@Z": {
+      "rva": 13861168,
+      "size": 473
+    },
+    "?ReleaseNode@GASStringNode@@QEAAXXZ": {
+      "rva": 13674464,
+      "size": null
+    },
+    "??0GString@@QEAA@XZ": {
+      "rva": 13617616,
+      "size": null
+    },
+    "?GetAbsolutePath@GFxASCharacter@@QEAAXPEAVGString@@@Z": {
+      "rva": 13841408,
+      "size": null
+    },
+    "?g_nameSeparator17f5da0@@3QBDB": {
+      "rva": 25124256,
+      "size": null
+    },
+    "?AppendString@GString@@QEAAXPEBD_J@Z": {
+      "rva": 13622576,
+      "size": null
+    },
+    "?CreateStringNode@GASStringManager@@QEAAPEAUGASStringNode@@PEBD_K@Z": {
+      "rva": 13672752,
+      "size": null
+    },
+    "?g_globalHeap@@3PEAVGMemoryHeap@@EA": {
+      "rva": 52910816,
+      "size": null
+    },
+    "??0GFxCharacterHandle@@QEAA@AEBVGASString@@PEAVGFxASCharacter@@1@Z": {
+      "rva": 13829232,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?Functiond38130@GFxASCharacter@@QEAAXAEBVGASString@@@Z",
+        "rva": "0xd38130",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ReleaseNode@GASStringNode@@QEAAXXZ",
+        "rva": "0xd0a7e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0GString@@QEAA@XZ",
+        "rva": "0xcfc9d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetAbsolutePath@GFxASCharacter@@QEAAXPEAVGString@@@Z",
+        "rva": "0xd33400",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_nameSeparator17f5da0@@3QBDB",
+        "rva": "0x17f5da0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AppendString@GString@@QEAAXPEBD_J@Z",
+        "rva": "0xcfdd30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?CreateStringNode@GASStringManager@@QEAAPEAUGASStringNode@@PEBD_K@Z",
+        "rva": "0xd0a130",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_globalHeap@@3PEAVGMemoryHeap@@EA",
+        "rva": "0x3275ae0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0GFxCharacterHandle@@QEAA@AEBVGASString@@PEAVGFxASCharacter@@1@Z",
+        "rva": "0xd30470",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

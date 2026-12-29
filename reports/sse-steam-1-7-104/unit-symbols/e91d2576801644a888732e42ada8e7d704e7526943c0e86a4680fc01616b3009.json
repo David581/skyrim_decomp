@@ -1,0 +1,188 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "??0GFxLoaderImpl@@QEAA@PEAV0@@Z": {
+      "rva": 14627888,
+      "size": 537
+    },
+    "??_7GFxLoaderImpl@@6BGRefCountImpl@@@": {
+      "rva": 27508280,
+      "size": null
+    },
+    "??_7GRefCountImplCore@@6B@": {
+      "rva": 26145680,
+      "size": null
+    },
+    "??_7GFxLoaderImpl@@6BGFxStateBag@@@": {
+      "rva": 27508288,
+      "size": null
+    },
+    "??_7GFxLoaderImpl@@6B?$GFxLogBase@VGFxLoaderImpl@@@@@": {
+      "rva": 27508328,
+      "size": null
+    },
+    "?AddRef@GRefCountImpl@@QEAAHXZ": {
+      "rva": 13578720,
+      "size": null
+    },
+    "??0GLock@@QEAA@I@Z": {
+      "rva": 14084880,
+      "size": null
+    },
+    "?g_scaleformHeap3275ae0@@3PEAVScaleformHeape43af0@@EA": {
+      "rva": 52910816,
+      "size": null
+    },
+    "??_7GFxStateBagImpl@@6BGRefCountImpl@@@": {
+      "rva": 27437680,
+      "size": null
+    },
+    "??_7GFxStateBagImpl@@6BGFxStateBag@@@": {
+      "rva": 27437688,
+      "size": null
+    },
+    "??_7GFxStateBagImpl@@6B?$GFxLogBase@VGFxStateBagImpl@@@@@": {
+      "rva": 27437728,
+      "size": null
+    },
+    "?Release@GRefCountImpl@@QEAAXXZ": {
+      "rva": 13578832,
+      "size": null
+    },
+    "?CopyStatesFrom@GFxStateBagImpl@@QEAAXPEAV1@@Z": {
+      "rva": 14631776,
+      "size": null
+    },
+    "??_7GFxLog@@6BGFxState@@@": {
+      "rva": 27896400,
+      "size": null
+    },
+    "??_7GFxLog@@6B?$GFxLogBase@VGFxLog@@@@@": {
+      "rva": 27896424,
+      "size": null
+    },
+    "??0GFxFontCacheManager@@QEAA@_N0@Z": {
+      "rva": 15128784,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "??0GFxLoaderImpl@@QEAA@PEAV0@@Z",
+        "rva": "0xdf3430",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7GFxLoaderImpl@@6BGRefCountImpl@@@",
+        "rva": "0x1a3be38",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7GRefCountImplCore@@6B@",
+        "rva": "0x18ef390",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7GFxLoaderImpl@@6BGFxStateBag@@@",
+        "rva": "0x1a3be40",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7GFxLoaderImpl@@6B?$GFxLogBase@VGFxLoaderImpl@@@@@",
+        "rva": "0x1a3be68",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AddRef@GRefCountImpl@@QEAAHXZ",
+        "rva": "0xcf31e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0GLock@@QEAA@I@Z",
+        "rva": "0xd6eb10",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_scaleformHeap3275ae0@@3PEAVScaleformHeape43af0@@EA",
+        "rva": "0x3275ae0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7GFxStateBagImpl@@6BGRefCountImpl@@@",
+        "rva": "0x1a2aa70",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7GFxStateBagImpl@@6BGFxStateBag@@@",
+        "rva": "0x1a2aa78",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7GFxStateBagImpl@@6B?$GFxLogBase@VGFxStateBagImpl@@@@@",
+        "rva": "0x1a2aaa0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Release@GRefCountImpl@@QEAAXXZ",
+        "rva": "0xcf3250",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?CopyStatesFrom@GFxStateBagImpl@@QEAAXPEAV1@@Z",
+        "rva": "0xdf4360",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7GFxLog@@6BGFxState@@@",
+        "rva": "0x1a9aa50",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7GFxLog@@6B?$GFxLogBase@VGFxLog@@@@@",
+        "rva": "0x1a9aa68",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0GFxFontCacheManager@@QEAA@_N0@Z",
+        "rva": "0xe6d8d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

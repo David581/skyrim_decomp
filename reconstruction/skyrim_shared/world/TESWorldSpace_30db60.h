@@ -5,6 +5,7 @@
 // TESWorldSpace: EXE_RTTI
 // IsSmallWorld, DisallowsFastTravel, Function30dc30, HasNoLODWater, HasNoLandscape: GUESS(low)
 // HasNoGrass, DisallowsWaiting, Function30dc50: GUESS(low)
+// GetFormID: GUESS(low)
 // GetParentForData, GetParentWorld: GUESS(low)
 // GetMusicType, GetCellCount, GetPortalGraph, Function310800, GetPersistentCell: GUESS(low)
 // Function310d70: GUESS(low)
@@ -45,16 +46,19 @@ public:
     TESObjectCELL* GetPersistentCell() const;
     void Function310d70();
     bool HasMaxHeightData() const;
+    // The ID of the form.
+    std::uint32_t GetFormID() const { return formID; }
 
 private:
     // kSkyCellIndex: STANDIN GUESS(low)
     static constexpr std::uint32_t kSkyCellIndex = 6;
 
-    // TESForm::formFlags, cellMap, persistentCell, flags, parentUseFlags: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+    // TESForm::formFlags, formID, cellMap, persistentCell, flags, parentUseFlags: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
     // portalGraph, parentWorld, musicType, maxHeightData: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
     std::uint8_t padding00[0x10];
     std::uint32_t formFlags;
-    std::uint8_t padding14[0x44];
+    std::uint32_t formID;
+    std::uint8_t padding18[0x40];
     CellMap cellMap;
     TESObjectCELL* persistentCell;
     std::uint8_t padding90[0x10];

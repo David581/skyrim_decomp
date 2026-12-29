@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?Load@InventoryEventFilter@SkyrimVM@@QEAA_NAEAVBSStorage@@@Z": {
+      "rva": 10388400,
+      "size": 344
+    },
+    "?ReadFormIDFromSaveNoRemap@GameScript@@YA_NAEBVBSStorage@@AEAI@Z": {
+      "rva": 10287616,
+      "size": null
+    },
+    "?Insert@FormIDTable@@QEAAPEAIAEBI0AEA_N@Z": {
+      "rva": 2736304,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?Load@InventoryEventFilter@SkyrimVM@@QEAA_NAEAVBSStorage@@@Z",
+        "rva": "0x9e83b0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ReadFormIDFromSaveNoRemap@GameScript@@YA_NAEBVBSStorage@@AEAI@Z",
+        "rva": "0x9cfa00",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Insert@FormIDTable@@QEAAPEAIAEBI0AEA_N@Z",
+        "rva": "0x29c0b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

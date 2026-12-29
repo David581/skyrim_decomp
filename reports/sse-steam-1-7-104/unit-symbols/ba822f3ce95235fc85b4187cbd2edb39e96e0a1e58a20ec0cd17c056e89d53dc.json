@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "??0GMemoryHeap_cf8e00@@QEAA@XZ": {
+      "rva": 13602304,
+      "size": 168
+    },
+    "??_7GMemoryHeap_cf8e00@@6B@": {
+      "rva": 27408640,
+      "size": null
+    },
+    "??0Lockd6eb10@@QEAA@I@Z": {
+      "rva": 14084880,
+      "size": null
+    },
+    "memset": {
+      "rva": 22714360,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "??0GMemoryHeap_cf8e00@@QEAA@XZ",
+        "rva": "0xcf8e00",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7GMemoryHeap_cf8e00@@6B@",
+        "rva": "0x1a23900",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0Lockd6eb10@@QEAA@I@Z",
+        "rva": "0xd6eb10",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "memset",
+        "rva": "0x15a97f8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

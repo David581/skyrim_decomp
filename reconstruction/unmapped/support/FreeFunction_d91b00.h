@@ -1,11 +1,16 @@
 // Source exposure: mixed (community headers; compared functions from the pinned image).
 // Code origin: original reconstruction from the pinned image listing.
-// SPDX-License-Identifier: CC0-1.0
+// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
+// StringData_d91b00, size, refCount: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); GString::DataDesc there
+// Release, GetData of the string: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); adapted bodies, the same as in thirdparty/scaleform/GFxDrawTextManager_1181d70.h
+// Users, number, a_number, LeavesNone, RemoveUser, taggedData, kHeapTypeMask, Resource_d91b00, ResourceHandle_d91b00, kPointer, type, bindIndex, resource, font20, Free, g_globalHeap: GUESS(low)
 // Functiond91b00, Heap_d91b00, String_d91b00, RectF_d91b00, ResourceId_d91b00, ResourceBase_d91b00, CharacterDefBase_d91b00, EditTextDef_d91b00, Logger_d91b00, LoadData_d91b00, LoadProcess_d91b00, TagInfo_d91b00, g_logFmt_d91b00, ReadU16_d91b00, LogTag_d91b00, ReadEditText_d91b00, AddResource_d91b00, ReleaseResource_d91b00: GUESS(low)
+// Adapted bodies: StringData_d91b00::Release and String_d91b00::GetData from CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/G/GString.cpp:24 and :272 (MIT).
 #pragma once
 
 #include <cstddef>
 #include <cstdint>
+#include <intrin.h>
 
 // Scaleform heap allocator providing slot 10 (+0x50) Alloc.
 struct Heap_d91b00 {
@@ -20,13 +25,53 @@ struct Heap_d91b00 {
     virtual void Vfn40();
     virtual void Vfn48();
     virtual void* Alloc(std::size_t size, const void* debugInfo);  // 0x50
+    virtual void Vfn58();
+    virtual void Free(void* block);  // 0x60
+};
+
+extern Heap_d91b00* g_globalHeap;  // global: 0x3275ae0
+
+// The block with the characters of a string, which equal strings share.
+struct StringData_d91b00 {
+    // How many strings used the block before one of them was taken away.
+    class Users {
+    public:
+        explicit Users(long a_number) : number(a_number) {}
+
+        // Tells whether no string is left.
+        bool LeavesNone() const { return number - 1 == 0; }
+
+    private:
+        long number;
+    };
+
+    // Takes one string away. Strings on several threads can share one block.
+    Users RemoveUser() { return Users(_InterlockedExchangeAdd(&refCount, -1)); }
+
+    // Takes one string away; the last one frees the block.
+    void Release()
+    {
+        if (RemoveUser().LeavesNone()) {
+            g_globalHeap->Free(this);
+        }
+    }
+
+    std::size_t size;  // 0x00
+    // volatile: the number changes through interlocked operations only
+    volatile long refCount;  // 0x08
 };
 
 // Eight-byte Scaleform string constructed via 0xcfd1b0.
 struct String_d91b00 {
-    String_d91b00();  // callee: 0xcfd1b0
+    static constexpr std::uintptr_t kHeapTypeMask = 3;
 
-    void* data;  // 0x00
+    String_d91b00();  // callee: 0xcfd1b0
+    ~String_d91b00() { GetData()->Release(); }
+
+    // The shared block without the two low bits, which name the heap of the string.
+    StringData_d91b00* GetData() const { return reinterpret_cast<StringData_d91b00*>(taggedData & ~kHeapTypeMask); }
+
+    std::uintptr_t taggedData;  // 0x00
 };
 static_assert(sizeof(String_d91b00) == 0x08, "String_d91b00 size");
 
@@ -53,12 +98,14 @@ static_assert(sizeof(RectF_d91b00) == 0x10, "RectF_d91b00 size");
 class ResourceBase_d91b00 {
 public:
     ResourceBase_d91b00() : refCount(1), lib10(nullptr) {}
-    virtual ~ResourceBase_d91b00();  // 0x00
+    virtual ~ResourceBase_d91b00() {}  // 0x00
 
     static void* operator new(std::size_t size, Heap_d91b00* heap)
     {
         return heap->Alloc(size, nullptr);
     }
+    static void operator delete(void* object) { g_globalHeap->Free(object); }
+    static void operator delete(void* object, Heap_d91b00* heap) { heap->Free(object); }
 
     // volatile: reference count is updated via atomic operations across threads.
     volatile std::int32_t refCount;  // 0x08
@@ -85,12 +132,34 @@ public:
 };
 static_assert(sizeof(CharacterDefBase_d91b00) == 0x20, "CharacterDefBase_d91b00 size");
 
+// A resource with a count of its own; only its release is used here.
+class Resource_d91b00 {
+public:
+    void Release();  // callee: 0xd07fb0
+};
+
+// Names the font of a text: either the resource itself, which is counted, or a place in a table of the movie.
+struct ResourceHandle_d91b00 {
+    static constexpr std::uint32_t kPointer = 0;
+
+    ResourceHandle_d91b00() : type(kPointer), resource(nullptr) {}
+    ~ResourceHandle_d91b00()
+    {
+        if (type == kPointer && resource) {
+            resource->Release();
+        }
+    }
+
+    std::uint32_t type;         // 0x00
+    std::uint32_t bindIndex;    // 0x04
+    Resource_d91b00* resource;  // 0x08
+};
+
 // 0x78-byte Scaleform edit-text definition with vtable 0x1a2f288.
 class EditTextDef_d91b00 : public CharacterDefBase_d91b00 {
 public:
     EditTextDef_d91b00()
-        : unk20(0),
-          unk28(0),
+        : font20(),
           unk30(0),
           textRect34(),
           scale44(1.0f),
@@ -111,11 +180,9 @@ public:
         textRect34.Clear();
     }
 
-    ~EditTextDef_d91b00() override;  // 0x00
+    ~EditTextDef_d91b00() override;  // 0x00, compared: 0xd8e9e0, as the deleting destructor
 
-    std::uint32_t unk20;  // 0x20
-    std::uint32_t unk24;  // 0x24
-    std::uint64_t unk28;  // 0x28
+    ResourceHandle_d91b00 font20;  // 0x20
     std::uint32_t unk30;  // 0x30
     RectF_d91b00 textRect34;  // 0x34
     float scale44;  // 0x44

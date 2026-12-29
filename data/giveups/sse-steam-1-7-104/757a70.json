@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x757a70",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Best local comparator score 379/809 across four scored attempts",
+        "Tested the fpfast recipe variant and a by-value bit-test helper; both improved distinct mismatch classes but did not close the function"
+      ],
+      "still_differs": "Candidate is 817 bytes against 809, with register renaming and reference-target classes dominating the remaining alignment residue",
+      "suspected_cause": "EH-heavy control flow and incomplete expression or type information leave register allocation unstable",
+      "best_similarity": 46.85,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "mistral-5-0-flash",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

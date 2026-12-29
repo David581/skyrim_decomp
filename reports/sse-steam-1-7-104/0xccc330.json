@@ -27,22 +27,25 @@
           "/Ireconstruction",
           "/showIncludes"
         ],
-        "object_sha256": "94c7952fe2e20494f7f6617a0f0575a53763448b39433da9971c38784d1ff87a",
+        "object_sha256": "3609add7d0391f90d624cd83c8475566fab66de6af5250dba329ab0340c7116d",
         "opened_equals_closure": true,
         "repository_files_opened": [
           "reconstruction/bsaudio/BSAudioManager_ccb540.cpp",
           "reconstruction/bsaudio/BSAudioManager_ccb540.h",
           "reconstruction/bscore/AutoMemContext.h",
+          "reconstruction/bscore/BSFixedString.h",
           "reconstruction/bscore/BSSpinLock.h",
-          "reconstruction/bscore/BSSpinLockGuard_199fa0.h",
+          "reconstruction/bscore/BSSpinLockGuard_ccc3d0.h",
+          "reconstruction/bscore/MemoryManager.h",
           "reconstruction/gamebryo/nimain/NiPointer.h",
-          "reconstruction/gamebryo/nimain/NiQuatTransform.h"
+          "reconstruction/gamebryo/nimain/NiQuatTransform.h",
+          "reconstruction/skyrim_shared/world/SpinLock6437f0.h"
         ]
       }
     }
   },
   "ci_confirmation": {
-    "base_sha": "ab2db409d157b3399a4bd07fb646859e0f54c28d",
+    "base_sha": "c65b8c5e4fe6d83166f005c9cbf8d915cf7d9ea9",
     "build_id": "sse-steam-1-7-104",
     "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
     "conclusion": "success",
@@ -53,7 +56,7 @@
       "machine": "homelab-podman",
       "os": "linux"
     },
-    "head_sha": "a480add8054826ec81ebb114b5b0efcf79408801",
+    "head_sha": "cfadc5b3ccbf822f43d56e4538ada6b98b6cf653",
     "host_id": "github-windows-native",
     "job": "hash",
     "kind": "pr-check-hash",
@@ -66,10 +69,10 @@
     "recipe_sha256": "a6df3f3f1af44ec7ba9c6e181357718ee3fa4577d33abb58c3176ae33fd52d2c",
     "result": "hash-match",
     "run_attempt": 1,
-    "run_id": 52444419501,
+    "run_id": 52479790455,
     "rva": "0xccc330",
     "schema": 2,
-    "source_sha256": "ea54a1b4dd93dad585fc03f75894194538fe63ffae74899020299e6d37de8c60",
+    "source_sha256": "4f2f4360210df2f319545bcd4618c12c82428eb95c6398419722f7231ecde5a3",
     "status": "pass",
     "symbols": [
       "?Functionccc330@BSAudioManager@@QEAAXIMM@Z"
@@ -105,7 +108,7 @@
         "candidate": {
           "code_section_sha256": "418c42bceceeaecba0d3fa1d8b53b54ca8cdbea83d67b6c16cef5d119d56fdc4",
           "code_sections": 2,
-          "object_sha256": "94c7952fe2e20494f7f6617a0f0575a53763448b39433da9971c38784d1ff87a"
+          "object_sha256": "3609add7d0391f90d624cd83c8475566fab66de6af5250dba329ab0340c7116d"
         },
         "comparator": {
           "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
@@ -192,7 +195,7 @@
         "result": "pass",
         "source": {
           "path": "reconstruction/bsaudio/BSAudioManager_ccb540.cpp",
-          "source_revision": "ea54a1b4dd93dad585fc03f75894194538fe63ffae74899020299e6d37de8c60"
+          "source_revision": "4f2f4360210df2f319545bcd4618c12c82428eb95c6398419722f7231ecde5a3"
         },
         "symbol_map_sha256": "1488c68c50266e6509e34f67a2f419c2a0b23a6f8ea4a78138e31aadd3cb5754",
         "target": {
@@ -205,16 +208,19 @@
   ],
   "source": {
     "compiled": "reconstruction/bsaudio/BSAudioManager_ccb540.cpp",
-    "digest": "ea54a1b4dd93dad585fc03f75894194538fe63ffae74899020299e6d37de8c60",
+    "digest": "4f2f4360210df2f319545bcd4618c12c82428eb95c6398419722f7231ecde5a3",
     "digest_method": "tu-sha256-v2",
     "translation_unit": [
       "reconstruction/bsaudio/BSAudioManager_ccb540.cpp",
       "reconstruction/bsaudio/BSAudioManager_ccb540.h",
       "reconstruction/bscore/AutoMemContext.h",
+      "reconstruction/bscore/BSFixedString.h",
       "reconstruction/bscore/BSSpinLock.h",
-      "reconstruction/bscore/BSSpinLockGuard_199fa0.h",
+      "reconstruction/bscore/BSSpinLockGuard_ccc3d0.h",
+      "reconstruction/bscore/MemoryManager.h",
       "reconstruction/gamebryo/nimain/NiPointer.h",
-      "reconstruction/gamebryo/nimain/NiQuatTransform.h"
+      "reconstruction/gamebryo/nimain/NiQuatTransform.h",
+      "reconstruction/skyrim_shared/world/SpinLock6437f0.h"
     ]
   },
   "submitter": "camerongbell",

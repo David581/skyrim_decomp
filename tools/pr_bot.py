@@ -1048,11 +1048,7 @@ def tooling_lane(files):
 
 
 TOOLING_LABEL = 'tooling'
-TOOLING_COMMENT = ('This is a tooling PR: it changes no file under reconstruction/, so it is not a function PR and '
-                   'the function pipeline does not apply to it. Nothing is wrong with it. The bot does not merge it; '
-                   'the maintainer agent reviews it and merges it if it is safe. Checks that only apply to '
-                   'function PRs (scope, hash) do not count against it. A PR that mixes tooling with '
-                   'reconstruction/ files has to be split in two.')
+TOOLING_COMMENT = pr_claims.TOOLING_COMMENT
 SCOPE_COMMENT = ('This PR changes files outside reconstruction/, docs/cookbook-notes/, data/giveups/ and drafts/. '
                  'Move tooling and other out-of-scope files into a separate PR; '
                  'a PR with no reconstruction/ files at all is reviewed as tooling.')
@@ -2668,7 +2664,7 @@ def wants_batching(functions, sizes):
     return sum(sizes[r] for r in functions) < BATCH_BYTES
 
 
-BOT_STATE_RE = re.compile(r'\n?<!-- pr-state ([a-zA-Z0-9_.,=:/ -]+) -->')
+BOT_STATE_RE = pr_claims.BOT_STATE_RE
 STICKY_HEAD_RE = re.compile(r'\A\s*<!-- pr-bot(?: sha=[0-9a-f]{7,40})? -->\s*\nBot status for head ([0-9a-f]{7,40}) ')
 STICKY_HEADER_RE = re.compile(
     r'\A\s*<!-- pr-bot(?: sha=[0-9a-f]{7,40})? -->\s*\n'
@@ -3044,7 +3040,9 @@ def outcome_body(sha, decision, leak_codes=()):
         lines.append('Note, not a block: origin similarity to an admitted sibling body, correctly labelled, in '
                      + ', '.join(decision['origin_permitted']) + '.')
     done = [r for r, v in decision['verdicts'].items() if v == 'matched']
-    if done:
+    if done and decision.get('merge') is False:  # a held head: its matched functions are accepted on main already
+        lines.append('Nothing was merged. Matched: ' + ', '.join(f'0x{r:x}' for r in sorted(done)) + '.')
+    elif done:
         lines.append('Merged and recorded: ' + ', '.join(f'0x{r:x}' for r in sorted(done)) + '.')
         if len(done) >= BIG_PR_FUNCTIONS:
             lines.append(BIG_PR_THANKS)
@@ -8573,6 +8571,10 @@ class Bot:
         removed = state.once('removed', lambda: self.removed_accepted(units, files, everything))
         decision = decide(everything, host1, host2, verdict, leak=leak, companions=extra, stale=stale,
                           leak_evidence=evidence_kinds, refused=set(refused))
+        # With no review run, only untouched accepted functions can be `matched`. Recording those again must not
+        # merge a PR whose own functions failed; there is no review file to land it with either.
+        if not passed and any(v.startswith('fail:') for v in decision['verdicts'].values()):
+            decision['merge'] = False
         if author_must_merge and all(r in behind for r, v in decision['verdicts'].items() if v == 'fail:precheck'):
             decision['author_must_merge'] = True
         self.offer_small_fix(pr, state, decision, check_units, {

@@ -1,0 +1,216 @@
+{
+  "build": {
+    "added_flags": [
+      "/showIncludes"
+    ],
+    "claim": "Build facts are self-reported by each compile host (tools/verifier/unit_build.py build record). tools/check.py verifies only that they are present and consistent with the runs and the translation unit.",
+    "cleared_environment": [
+      "CL",
+      "EXTERNAL_INCLUDE",
+      "INCLUDE",
+      "LIB",
+      "LIBPATH",
+      "_CL_"
+    ],
+    "hosts": {
+      "mac-wine": {
+        "command_flags": [
+          "/nologo",
+          "/c",
+          "/O2",
+          "/MD",
+          "/GS-",
+          "/EHsc",
+          "/GR",
+          "/fp:precise",
+          "/Gy",
+          "/Ireconstruction",
+          "/showIncludes"
+        ],
+        "object_sha256": "f3dd9a2f63d8a8ac3eb533a5c404e76491265162f82247022576e79871731fad",
+        "opened_equals_closure": true,
+        "repository_files_opened": [
+          "reconstruction/bscore/BSFixedString.h",
+          "reconstruction/bscore/BSReadWriteLock.h",
+          "reconstruction/bscore/BSSimpleList_183090.h",
+          "reconstruction/bscore/MemoryManager.h",
+          "reconstruction/skyrim_shared/actors/ActorEquipManager_6dc980.h",
+          "reconstruction/skyrim_shared/extradata/ExtraDataList_2ff700.h",
+          "reconstruction/skyrim_shared/forms/BGSDefaultObjectManager_6812a0.h",
+          "reconstruction/skyrim_shared/forms/TESBoundObject_262530.h",
+          "reconstruction/skyrim_shared/forms/TESForm_2e1810.h",
+          "reconstruction/skyrim_shared/inventory/InventoryEntryData_22ad60.h",
+          "reconstruction/unmapped/support/FreeFunction_941290.cpp",
+          "reconstruction/unmapped/support/FreeFunction_941290.h"
+        ]
+      }
+    }
+  },
+  "ci_confirmation": {
+    "base_sha": "408a5ad407c26eb40ceebc8c331a7156ac7d1c90",
+    "build_id": "sse-steam-1-7-104",
+    "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
+    "conclusion": "success",
+    "event": "pull_request",
+    "first_host": {
+      "host_id": "mac-wine",
+      "loader": "wine",
+      "machine": "maintainer-mac",
+      "os": "macos"
+    },
+    "head_sha": "cd0ed32f9df41e1d007b48a593fd2ed1ca9a37ef",
+    "host_id": "github-windows-native",
+    "job": "hash",
+    "kind": "pr-check-hash",
+    "layout_sha256": "249a71aca3b6ea063f879dd1cee106ad9d9c8202461eb3f90b1281a2f3ebca6f",
+    "loader": "native",
+    "machine": "github-hosted-windows",
+    "map_status": "pass",
+    "normalized_sha256": "77765d29bbd44fcf4d85864ae98c19982b348ed6d3bb8fcc99aa03de168ef242",
+    "os": "windows",
+    "recipe_sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc",
+    "result": "hash-match",
+    "run_attempt": 1,
+    "run_id": 52477037878,
+    "rva": "0x941290",
+    "schema": 2,
+    "source_sha256": "cd6f1606c1062ef66057351b034bb75288b687674dda2a7f0247bf6769e73b3b",
+    "status": "pass",
+    "symbols": [
+      "?Function941290@@YAPEAVExtraDataList@@PEAVInventoryEntryData@@H_N@Z"
+    ],
+    "target": {
+      "extraction": "linked-reference-inference",
+      "layout_sha256": "249a71aca3b6ea063f879dd1cee106ad9d9c8202461eb3f90b1281a2f3ebca6f",
+      "normalized_sha256": "77765d29bbd44fcf4d85864ae98c19982b348ed6d3bb8fcc99aa03de168ef242",
+      "rva": 9704080,
+      "size": 292
+    },
+    "toolset": "MATCH",
+    "unit": "reconstruction/unmapped/support/FreeFunction_941290.cpp",
+    "workflow": ".github/workflows/pr-check.yml"
+  },
+  "drafter_model": "Claude Code",
+  "function_id": "sse-steam-1-7-104-0x941290",
+  "match_record_schema": 2,
+  "notes": [
+    "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
+  ],
+  "recipe": {
+    "path": "reconstruction/recipes/msvc-19.16.27054-o2-root-includes.json",
+    "sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc"
+  },
+  "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
+  "runs": [
+    {
+      "compared_on": "mac-wine",
+      "compiled_on": "mac-wine",
+      "report": {
+        "acceptance": "not-evaluated",
+        "candidate": {
+          "code_section_sha256": "61bac3794ea22af735e2746514a775fdfd255bb559565c8432b07aaf537837ba",
+          "code_sections": 1,
+          "object_sha256": "f3dd9a2f63d8a8ac3eb533a5c404e76491265162f82247022576e79871731fad"
+        },
+        "comparator": {
+          "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
+          "version": "0.6.1-runtime"
+        },
+        "contract_version": 2,
+        "coverage": {
+          "aliases_declared": [],
+          "code_bytes_by_reference": 24,
+          "code_bytes_exact": 268,
+          "code_bytes_total": 292,
+          "eh": {
+            "bytes": 116,
+            "handlers": {},
+            "int_fields": 0,
+            "ref_fields": 15,
+            "structures": {},
+            "type_names_compared": 0
+          },
+          "funclet_bytes_by_reference": 0,
+          "funclet_bytes_exact": 0,
+          "funclet_bytes_total": 0,
+          "funclet_end_evidence": {},
+          "funclet_ranges": [],
+          "funclet_sections": 0,
+          "relocations_by_type": {
+            "REL32": 6
+          },
+          "self_rva_fields": 0,
+          "unwind": "covered",
+          "unwind_bytes_exact": 56,
+          "unwind_chained_entries": 5,
+          "unwind_entries": 6
+        },
+        "detail": "all contract v2 checks passed",
+        "function": {
+          "build_id": "sse-steam-1-7-104",
+          "rva": 9704080,
+          "size": 292,
+          "symbol": "?Function941290@@YAPEAVExtraDataList@@PEAVInventoryEntryData@@H_N@Z"
+        },
+        "reason": "all-checks-passed",
+        "recipe": {
+          "compiler_binary_sha256": "5d118b3d66dd574616ea5be3b74d20793a4f37a0fa067cf09c52388a8c492e7e",
+          "compiler_version": "19.16.27054 for x64 (toolset dir 14.16.27023, VS 2017 15.9.85 manifest)",
+          "flags": [
+            "/nologo",
+            "/c",
+            "/O2",
+            "/MD",
+            "/GS-",
+            "/EHsc",
+            "/GR",
+            "/fp:precise",
+            "/Gy",
+            "/Ireconstruction"
+          ],
+          "recipe_sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc"
+        },
+        "report_schema": 1,
+        "result": "pass",
+        "source": {
+          "path": "reconstruction/unmapped/support/FreeFunction_941290.cpp",
+          "source_revision": "cd6f1606c1062ef66057351b034bb75288b687674dda2a7f0247bf6769e73b3b"
+        },
+        "symbol_map_sha256": "30211da096c9cd4a3c918888c2ddf7ae88ed315bb66d0ffdb9acb30b2524ee1c",
+        "target": {
+          "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
+          "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
+        },
+        "task_id": "sse-steam-1-7-104-0x941290"
+      }
+    }
+  ],
+  "source": {
+    "compiled": "reconstruction/unmapped/support/FreeFunction_941290.cpp",
+    "digest": "cd6f1606c1062ef66057351b034bb75288b687674dda2a7f0247bf6769e73b3b",
+    "digest_method": "tu-sha256-v2",
+    "translation_unit": [
+      "reconstruction/bscore/BSFixedString.h",
+      "reconstruction/bscore/BSReadWriteLock.h",
+      "reconstruction/bscore/BSSimpleList_183090.h",
+      "reconstruction/bscore/MemoryManager.h",
+      "reconstruction/skyrim_shared/actors/ActorEquipManager_6dc980.h",
+      "reconstruction/skyrim_shared/extradata/ExtraDataList_2ff700.h",
+      "reconstruction/skyrim_shared/forms/BGSDefaultObjectManager_6812a0.h",
+      "reconstruction/skyrim_shared/forms/TESBoundObject_262530.h",
+      "reconstruction/skyrim_shared/forms/TESForm_2e1810.h",
+      "reconstruction/skyrim_shared/inventory/InventoryEntryData_22ad60.h",
+      "reconstruction/unmapped/support/FreeFunction_941290.cpp",
+      "reconstruction/unmapped/support/FreeFunction_941290.h"
+    ]
+  },
+  "submitter": "dunwich",
+  "symbol_map": {
+    "path": "reports/sse-steam-1-7-104/unit-symbols/30211da096c9cd4a3c918888c2ddf7ae88ed315bb66d0ffdb9acb30b2524ee1c.json",
+    "sha256": "30211da096c9cd4a3c918888c2ddf7ae88ed315bb66d0ffdb9acb30b2524ee1c"
+  },
+  "toolchain_pin": {
+    "path": "tools/verifier/pinned.sha256",
+    "sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf"
+  }
+}

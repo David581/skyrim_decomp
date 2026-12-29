@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/95735ed836f0486f77c9cc24019c00ddfc506b9cb3baa0687d5bcae89ae5e01f.json",
+  "versions": [
+    {
+      "sha256": "95735ed836f0486f77c9cc24019c00ddfc506b9cb3baa0687d5bcae89ae5e01f",
+      "base": null,
+      "added": [
+        "__real@42c80000",
+        "?Function946fe0@@YAMPEAVInventoryEntryData@@_N@Z",
+        "?GetEnchantment@TESForm@@QEAAPEAVEnchantmentItem@@PEAVExtraDataList@@@Z",
+        "?GetMaxCharge@TESForm@@QEAAGPEAVExtraDataList@@@Z",
+        "?IsWorn@InventoryEntryData@@QEBA_NXZ",
+        "?GetWornExtraDataList@InventoryEntryData@@QEBAPEAVExtraDataList@@_N@Z",
+        "?GetCostActorValue@MagicItem@@QEAAHH@Z",
+        "?g_player3230778@@3PEAVPlayerCharacter@@EA",
+        "?GetItemCharge@InventoryEntryData@@QEBAMXZ"
+      ]
+    }
+  ]
+}

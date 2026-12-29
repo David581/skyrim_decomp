@@ -14,12 +14,14 @@
 extern const NiColorA gDefaultValue;
 extern const float gInvalidTime;
 
+// Forwards the manager mode, capacity and weight threshold to the base class.
 NiBlendColorInterpolator::NiBlendColorInterpolator(bool managerControlled, std::uint8_t capacity, float weightThreshold) :
     NiBlendInterpolator(managerControlled, capacity, weightThreshold), value(gDefaultValue), valid(false)
 {
 
 }
 
+// Constructs the interpolator with the base class's default settings.
 NiBlendColorInterpolator::NiBlendColorInterpolator() :
     value(gDefaultValue), valid(false)
 {

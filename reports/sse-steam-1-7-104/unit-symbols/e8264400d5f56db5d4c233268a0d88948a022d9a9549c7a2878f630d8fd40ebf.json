@@ -1,0 +1,387 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__real@3f800000": {
+      "rva": 28687912,
+      "size": null
+    },
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "?InitializeGraphVariables@PlayerCharacter@@UEAA_NAEBV?$BSTSmartPointer@VBShkbAnimationGraph@@@@@Z": {
+      "rva": 7737712,
+      "size": 697
+    },
+    "_Init_thread_epoch": {
+      "kind": "thread-local",
+      "tls_offset": 10760,
+      "size": null
+    },
+    "?$TSS0@?1??InitializeGraphVariables@PlayerCharacter@@UEAA_NAEBV?$BSTSmartPointer@VBShkbAnimationGraph@@@@@Z@4HA": {
+      "rva": 52712128,
+      "size": null
+    },
+    "?InitializeGraphVariables@Actor@@UEAA_NAEBV?$BSTSmartPointer@VBShkbAnimationGraph@@@@@Z": {
+      "rva": 7013184,
+      "size": null
+    },
+    "?GetSingleton@FixedStrings@@SAPEAV1@XZ": {
+      "rva": 1393904,
+      "size": null
+    },
+    "?SetGraphVariableBool@BShkbAnimationGraph@@QEAA_NAEBVBSFixedString@@_N@Z": {
+      "rva": 12398656,
+      "size": null
+    },
+    "?SetGraphVariableInt@BShkbAnimationGraph@@QEAA_NAEBVBSFixedString@@H@Z": {
+      "rva": 12399056,
+      "size": null
+    },
+    "?firstPersonProject@?1??InitializeGraphVariables@PlayerCharacter@@UEAA_NAEBV?$BSTSmartPointer@VBShkbAnimationGraph@@@@@Z@4VBSFixedString@@A": {
+      "rva": 52712120,
+      "size": null
+    },
+    "?SetGraphVariableFloat@BShkbAnimationGraph@@QEAA_NAEBVBSFixedString@@M@Z": {
+      "rva": 12398848,
+      "size": null
+    },
+    "?$TSS1@?4??InitializeGraphVariables@PlayerCharacter@@UEAA_NAEBV?$BSTSmartPointer@VBShkbAnimationGraph@@@@@Z@4HA": {
+      "rva": 52712144,
+      "size": null
+    },
+    "?$TSS2@?4??InitializeGraphVariables@PlayerCharacter@@UEAA_NAEBV?$BSTSmartPointer@VBShkbAnimationGraph@@@@@Z@4HA": {
+      "rva": 52712160,
+      "size": null
+    },
+    "?$TSS3@?4??InitializeGraphVariables@PlayerCharacter@@UEAA_NAEBV?$BSTSmartPointer@VBShkbAnimationGraph@@@@@Z@4HA": {
+      "rva": 52712176,
+      "size": null
+    },
+    "?g_powerAttackStartTime@@3VSetting@@A": {
+      "rva": 34304720,
+      "size": null
+    },
+    "?powerAttackStartTimeName@?4??InitializeGraphVariables@PlayerCharacter@@UEAA_NAEBV?$BSTSmartPointer@VBShkbAnimationGraph@@@@@Z@4VBSFixedStringCI@@A": {
+      "rva": 52712136,
+      "size": null
+    },
+    "?g_attackIntroLength@@3VSetting@@A": {
+      "rva": 34304744,
+      "size": null
+    },
+    "?attackIntroLengthName@?4??InitializeGraphVariables@PlayerCharacter@@UEAA_NAEBV?$BSTSmartPointer@VBShkbAnimationGraph@@@@@Z@4VBSFixedStringCI@@A": {
+      "rva": 52712152,
+      "size": null
+    },
+    "?g_attackComboStartFraction@@3VSetting@@A": {
+      "rva": 34304768,
+      "size": null
+    },
+    "?attackComboStartFractionName@?4??InitializeGraphVariables@PlayerCharacter@@UEAA_NAEBV?$BSTSmartPointer@VBShkbAnimationGraph@@@@@Z@4VBSFixedStringCI@@A": {
+      "rva": 52712168,
+      "size": null
+    },
+    "_Init_thread_header": {
+      "rva": 22707468,
+      "size": null
+    },
+    "?kAttackComboStartFractionName@@3QBDB": {
+      "rva": 26387944,
+      "size": null
+    },
+    "??0BSFixedString@@QEAA@PEBD@Z": {
+      "rva": 15404944,
+      "size": null
+    },
+    "??__FattackComboStartFractionName@?4??InitializeGraphVariables@PlayerCharacter@@UEAA_NAEBV?$BSTSmartPointer@VBShkbAnimationGraph@@@@@Z@YAXXZ": {
+      "rva": 24751296,
+      "size": null
+    },
+    "atexit": {
+      "rva": 22706480,
+      "size": null
+    },
+    "_Init_thread_footer": {
+      "rva": 22707372,
+      "size": null
+    },
+    "?kFirstPersonProject@@3QBDB": {
+      "rva": 26387880,
+      "size": null
+    },
+    "??__FfirstPersonProject@?1??InitializeGraphVariables@PlayerCharacter@@UEAA_NAEBV?$BSTSmartPointer@VBShkbAnimationGraph@@@@@Z@YAXXZ": {
+      "rva": 24758096,
+      "size": null
+    },
+    "?kPowerAttackStartTimeName@@3QBDB": {
+      "rva": 26387896,
+      "size": null
+    },
+    "??__FpowerAttackStartTimeName@?4??InitializeGraphVariables@PlayerCharacter@@UEAA_NAEBV?$BSTSmartPointer@VBShkbAnimationGraph@@@@@Z@YAXXZ": {
+      "rva": 24751328,
+      "size": null
+    },
+    "?kAttackIntroLengthName@@3QBDB": {
+      "rva": 26387920,
+      "size": null
+    },
+    "??__FattackIntroLengthName@?4??InitializeGraphVariables@PlayerCharacter@@UEAA_NAEBV?$BSTSmartPointer@VBShkbAnimationGraph@@@@@Z@YAXXZ": {
+      "rva": 24751312,
+      "size": null
+    },
+    "_Init_thread_abort": {
+      "rva": 22707324,
+      "size": null
+    },
+    "??1BSFixedString@@QEAA@XZ": {
+      "rva": 15405312,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__real@3f800000",
+        "rva": "0x1b5be28",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?InitializeGraphVariables@PlayerCharacter@@UEAA_NAEBV?$BSTSmartPointer@VBShkbAnimationGraph@@@@@Z",
+        "rva": "0x761170",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "_Init_thread_epoch",
+        "tls_offset": "0x2a08",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from a tls: bind hint or the tls_0x<offset> name; the offset is the one the target code adds to the TLS block, the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?$TSS0@?1??InitializeGraphVariables@PlayerCharacter@@UEAA_NAEBV?$BSTSmartPointer@VBShkbAnimationGraph@@@@@Z@4HA",
+        "rva": "0x32452c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?InitializeGraphVariables@Actor@@UEAA_NAEBV?$BSTSmartPointer@VBShkbAnimationGraph@@@@@Z",
+        "rva": "0x6b0340",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetSingleton@FixedStrings@@SAPEAV1@XZ",
+        "rva": "0x1544f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetGraphVariableBool@BShkbAnimationGraph@@QEAA_NAEBVBSFixedString@@_N@Z",
+        "rva": "0xbd3040",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetGraphVariableInt@BShkbAnimationGraph@@QEAA_NAEBVBSFixedString@@H@Z",
+        "rva": "0xbd31d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?firstPersonProject@?1??InitializeGraphVariables@PlayerCharacter@@UEAA_NAEBV?$BSTSmartPointer@VBShkbAnimationGraph@@@@@Z@4VBSFixedString@@A",
+        "rva": "0x32452b8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetGraphVariableFloat@BShkbAnimationGraph@@QEAA_NAEBVBSFixedString@@M@Z",
+        "rva": "0xbd3100",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?$TSS1@?4??InitializeGraphVariables@PlayerCharacter@@UEAA_NAEBV?$BSTSmartPointer@VBShkbAnimationGraph@@@@@Z@4HA",
+        "rva": "0x32452d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?$TSS2@?4??InitializeGraphVariables@PlayerCharacter@@UEAA_NAEBV?$BSTSmartPointer@VBShkbAnimationGraph@@@@@Z@4HA",
+        "rva": "0x32452e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?$TSS3@?4??InitializeGraphVariables@PlayerCharacter@@UEAA_NAEBV?$BSTSmartPointer@VBShkbAnimationGraph@@@@@Z@4HA",
+        "rva": "0x32452f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_powerAttackStartTime@@3VSetting@@A",
+        "rva": "0x20b72d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?powerAttackStartTimeName@?4??InitializeGraphVariables@PlayerCharacter@@UEAA_NAEBV?$BSTSmartPointer@VBShkbAnimationGraph@@@@@Z@4VBSFixedStringCI@@A",
+        "rva": "0x32452c8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_attackIntroLength@@3VSetting@@A",
+        "rva": "0x20b72e8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?attackIntroLengthName@?4??InitializeGraphVariables@PlayerCharacter@@UEAA_NAEBV?$BSTSmartPointer@VBShkbAnimationGraph@@@@@Z@4VBSFixedStringCI@@A",
+        "rva": "0x32452d8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_attackComboStartFraction@@3VSetting@@A",
+        "rva": "0x20b7300",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?attackComboStartFractionName@?4??InitializeGraphVariables@PlayerCharacter@@UEAA_NAEBV?$BSTSmartPointer@VBShkbAnimationGraph@@@@@Z@4VBSFixedStringCI@@A",
+        "rva": "0x32452e8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "_Init_thread_header",
+        "rva": "0x15a7d0c",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kAttackComboStartFractionName@@3QBDB",
+        "rva": "0x192a5e8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0BSFixedString@@QEAA@PEBD@Z",
+        "rva": "0xeb0f90",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??__FattackComboStartFractionName@?4??InitializeGraphVariables@PlayerCharacter@@UEAA_NAEBV?$BSTSmartPointer@VBShkbAnimationGraph@@@@@Z@YAXXZ",
+        "rva": "0x179acc0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "atexit",
+        "rva": "0x15a7930",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "_Init_thread_footer",
+        "rva": "0x15a7cac",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kFirstPersonProject@@3QBDB",
+        "rva": "0x192a5a8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??__FfirstPersonProject@?1??InitializeGraphVariables@PlayerCharacter@@UEAA_NAEBV?$BSTSmartPointer@VBShkbAnimationGraph@@@@@Z@YAXXZ",
+        "rva": "0x179c750",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kPowerAttackStartTimeName@@3QBDB",
+        "rva": "0x192a5b8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??__FpowerAttackStartTimeName@?4??InitializeGraphVariables@PlayerCharacter@@UEAA_NAEBV?$BSTSmartPointer@VBShkbAnimationGraph@@@@@Z@YAXXZ",
+        "rva": "0x179ace0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kAttackIntroLengthName@@3QBDB",
+        "rva": "0x192a5d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??__FattackIntroLengthName@?4??InitializeGraphVariables@PlayerCharacter@@UEAA_NAEBV?$BSTSmartPointer@VBShkbAnimationGraph@@@@@Z@YAXXZ",
+        "rva": "0x179acd0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "_Init_thread_abort",
+        "rva": "0x15a7c7c",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1BSFixedString@@QEAA@XZ",
+        "rva": "0xeb1100",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

@@ -4,13 +4,21 @@
 // TESFile, FORM_1c9b20, WIN32_FIND_DATAA_1c9b20, FILETIME_1c9b20: CRASHLOGGER_PDB(59818@2026.10.24); the members of TESFile and of these types too; the last three have a suffix here
 // CloseTES: SYMBOLS(tesv-2013-map); as in the merged TESFile_1cac40.h
 // FileList_1c9b20, OpenInternal, ReadHeader, FileHeader_1c9b20, kDefaultCacheSize, kFileVersion, kFirstFormID, kNoIndex, item, next: GUESS(low)
-// TESFile::unk018, TESFile::unk020, TESFile::unk028, TESFile::unk029, TESFile::unk2E8, TESFile::unk2EA: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); the same members at the same offsets there
+// TESFile::unk018, TESFile::unk028, TESFile::unk029, TESFile::unk2E8, TESFile::unk2EA: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); the same members at the same offsets there
+// TESFile::unk020: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); 64 bits wide there, two 32-bit halves here
+// g_threadSafeFiles: GUESS(low); the name of the merged TESFile_1cd5f0.h
+// Function1d0ea0, unk024, a_file, a_parent, a_fileName: GUESS(low)
 #pragma once
 
 #include <cstddef>
 #include <cstdint>
 
 #include "bscore/BSString_10d710.h"
+
+bool Function1d0ea0(const char* a_fileName);  // callee at 0x1d0ea0
+
+// Whether plugin files are read through their memory copies.
+extern bool g_threadSafeFiles;  // data at 0x2077fe8
 
 class BSFile;
 class TESBitArrayFile;
@@ -84,16 +92,18 @@ public:
     static constexpr float         kFileVersion = 1.71f;
 
     TESFile(const char* a_directory, const char* a_fileName, std::uint32_t a_cacheSize, std::uint32_t a_mode, void* a_unk5);  // compared: 0x1c9b20
+    TESFile(const TESFile* a_file, std::uint32_t a_cacheSize);  // compared: 0x1cf970
 
     bool         OpenInternal(const char* a_directory, const char* a_fileName, std::uint32_t a_mode, bool a_lock);  // callee at 0x1ca490
-    std::int32_t ReadHeader(void* a_unk1);  // callee at 0x1caf90; 0 when it went well
+    std::int32_t ReadHeader(const TESFile* a_parent);  // callee at 0x1caf90; 0 when it went well
     bool         CloseTES(bool a_force);    // callee at 0x1cac40
 
     std::uint32_t                      lastError;                        // 000
     TESFile*                           threadSafeParent;                 // 008
     void*                              threadSafeFileMap;                // 010
     std::uint64_t                      unk018;                           // 018
-    std::uint64_t                      unk020;                           // 020
+    std::uint32_t                      unk020;                           // 020
+    std::uint32_t                      unk024;                           // 024
     std::uint8_t                       unk028;                           // 028
     bool                               unk029;                           // 029
     BSFile*                            lockedFile;                       // 030

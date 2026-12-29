@@ -4,7 +4,7 @@
 // Sibling source: momusdigital/fnv_decomp@2b07cb3e src/fallout_shared/inventorychanges.cpp:414
 // CountAndPruneEntries: SIBLING(momusdigital/fnv_decomp@2b07cb3e, CC0-1.0)
 // GetWornExtraDataList: CRASHLOGGER_PDB(59818@2026.10.24)
-// Function228e80, a_leftHand, unk14: GUESS(low); the callee returns countDelta
+// Function228e80, GetFirstExtraDataList, a_leftHand, unk14: GUESS(low); the callee returns countDelta
 // InventoryEntryData, InventoryEntryData::object, extraLists, countDelta: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // TESBoundObject: EXE_RTTI
 // BSReadWriteLock, BSSimpleList, ExtraDataList: from the included headers, labelled there
@@ -26,6 +26,9 @@ public:
 
     ExtraDataList* GetWornExtraDataList(bool a_leftHand) const;  // callee at 0x228e10
     std::int32_t   Function228e80();                             // callee at 0x228e80
+
+    // The extra data of the first stack, null when no stack has any.
+    ExtraDataList* GetFirstExtraDataList() const { return extraLists ? extraLists->GetItemValue() : nullptr; }
 
     TESBoundObject*               object;      // 00
     BSSimpleList<ExtraDataList*>* extraLists;  // 08

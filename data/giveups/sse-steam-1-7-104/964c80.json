@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x964c80",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "the clock set through a local, a chain, a helper and read back",
+        "the camera position by constructor, by field, with named settings and by reference",
+        "other compiler settings"
+      ],
+      "still_differs": "same size, 14 bytes; the restart of the clock and the first two fields of the camera position",
+      "suspected_cause": "clearing the flag first gives the register of the clock but not the order",
+      "best_similarity": 78.9,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/dad0866433b922a079086e481aec66feff8c46dea998179177135267f7eb354e.json",
+  "versions": [
+    {
+      "sha256": "dad0866433b922a079086e481aec66feff8c46dea998179177135267f7eb354e",
+      "base": null,
+      "added": [
+        "__real@3f000000",
+        "?MoveToOffset@hkgpMeshView@@QEBAMMAEBUhkVector4@@AEAU2@H@Z",
+        "?g_zeroVector19ba670@@3UhkVector4@@B",
+        "__xmm@80000000800000008000000080000000",
+        "?GetClosestPoint@hkgpMeshView@@QEBAMAEBUhkVector4@@AEAU2@PEA_N@Z"
+      ]
+    }
+  ]
+}

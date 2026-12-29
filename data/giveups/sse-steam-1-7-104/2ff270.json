@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x2ff270",
+  "records": [
+    {
+      "category": "eh-frame",
+      "tried": [
+        "early returns in several places",
+        "inline helpers for the test of the reservation and of the user",
+        "one return in the helper",
+        "a positive test first"
+      ],
+      "still_differs": "all bytes are equal; the exception table has one state more, inside the lock and after the user pointer",
+      "suspected_cause": "an early exit from an inner block that the instructions no longer show",
+      "best_similarity": 100.0,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

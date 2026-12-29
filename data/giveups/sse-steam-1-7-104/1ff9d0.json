@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x1ff9d0",
+  "records": [
+    {
+      "category": "other",
+      "tried": [
+        "the merged begin and end functions",
+        "a choice between two iterators",
+        "a helper for the removal"
+      ],
+      "still_differs": "the target remembers whether a temporary iterator was made; the rest has the same shape",
+      "suspected_cause": "an iterator class whose begin makes the temporary in one branch only",
+      "best_similarity": 69.03,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

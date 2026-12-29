@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/76f4c3466a8f98a4228c57d82fd37318dc14806879e014f84a235947e8a7e92b.json",
+  "versions": [
+    {
+      "sha256": "76f4c3466a8f98a4228c57d82fd37318dc14806879e014f84a235947e8a7e92b",
+      "base": null,
+      "added": [
+        "?InitFocusKeyInfo@GFxMovieRoot@@QEAAXPEAUProcessFocusKeyInfo@@AEBUKeyEntry@@_NPEAUGFxMovieRoot_d47b50FocusGroup@@@Z",
+        "?ClearTabOrder@GFxMovieRoot_d47b50FocusGroup@@QEAAXXZ",
+        "?ResolveCharacter_d37030@@YAPEAVGFxMovieRoot_d51eb0Character@@PEAUGFxMovieRoot_d51eb0Handle@@PEAVGFxMovieRoot@@@Z",
+        "?Release@GRefCountNTSImpl@@QEAAXXZ",
+        "?g_tabIndexLess32765e7@@3UTabIndexSortFunctor@@B",
+        "??$QuickSortSliced@UGFxMovieRoot_d51eb0TabArray@@UTabIndexSortFunctor@@@@YAXAEAUGFxMovieRoot_d51eb0TabArray@@_K1UTabIndexSortFunctor@@@Z",
+        "?g_readingOrderLess32765e8@@3UReadingOrderSortFunctor@@B",
+        "??$QuickSortSliced@UGFxMovieRoot_d51eb0TabArray@@UReadingOrderSortFunctor@@@@YAXAEAUGFxMovieRoot_d51eb0TabArray@@_K1UReadingOrderSortFunctor@@@Z",
+        "?g_globalHeap@@3PEAVGMemoryHeap@@EA"
+      ]
+    }
+  ]
+}

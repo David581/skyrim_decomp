@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/f0b83d62fa4e0db0aa5faa042db511eeeb09b8fc23e01d8bce6b6369f887159f.json",
+  "versions": [
+    {
+      "sha256": "f0b83d62fa4e0db0aa5faa042db511eeeb09b8fc23e01d8bce6b6369f887159f",
+      "base": null,
+      "added": [
+        "?Functionde2560@@YAXAEBVGASFnCall@@@Z",
+        "??0GASBitmapFilterObject@@QEAA@PEAVGASEnvironment@@II@Z",
+        "??_7GASBlurFilterObject@@6BGASRefCountBase@@@",
+        "??_7GASBlurFilterObject@@6BGASObjectInterface@@@",
+        "?SetAsObject_d0d6d0@GASValue@@QEAAXPEAVGASObject@@@Z",
+        "?Arg@GASFnCall@@QEBAAEAVGASValue@@I@Z",
+        "?ToNumber_d0e090@GASValue@@QEBANPEAVGASEnvironment@@@Z",
+        "?g_blurXName_1a29b68@@3QBDB",
+        "?CreateConstNode_d09b20@GASStringManager@@QEAAPEAUGASStringNode@@PEBD_KI@Z",
+        "?ReleaseNode@GASStringNode@@QEAAXXZ",
+        "??1GASValue@@QEAA@XZ",
+        "?g_blurYName_1a29b70@@3QBDB",
+        "?g_qualityName_1842938@@3QBDB",
+        "?ReleaseInternal_cf6c80@GASRefCountBase@@QEAAXXZ"
+      ]
+    }
+  ]
+}

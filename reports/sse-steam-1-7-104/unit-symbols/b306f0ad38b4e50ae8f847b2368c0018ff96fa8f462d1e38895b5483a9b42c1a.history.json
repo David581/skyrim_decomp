@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/b306f0ad38b4e50ae8f847b2368c0018ff96fa8f462d1e38895b5483a9b42c1a.json",
+  "versions": [
+    {
+      "sha256": "b306f0ad38b4e50ae8f847b2368c0018ff96fa8f462d1e38895b5483a9b42c1a",
+      "base": null,
+      "added": [
+        "__std_terminate",
+        "??0EntryMap_127610@@QEAA@XZ",
+        "?_Buyheadnode@?$_Tree_comp_alloc@V?$_Tmap_traits@_KPEAUEntry_127650@@U?$less@_K@std@@V?$allocator@U?$pair@$$CB_KPEAUEntry_127650@@@std@@@3@$0A@@std@@@std@@QEAAPEAU?$_Tree_node@U?$pair@$$CB_KPEAUEntry_127650@@@std@@PEAX@2@XZ",
+        "?g_currentEntry127610@@3PEAUEntry_127650@@EA"
+      ]
+    }
+  ]
+}

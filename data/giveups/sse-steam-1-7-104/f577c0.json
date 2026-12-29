@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xf577c0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "the result split and combined",
+        "search helpers",
+        "chains of tests"
+      ],
+      "still_differs": "42 bytes short; follows the New Vegas sibling StoreTargets",
+      "suspected_cause": "the cast of the old geometry is repeated on each path in the target",
+      "best_similarity": 53.04,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

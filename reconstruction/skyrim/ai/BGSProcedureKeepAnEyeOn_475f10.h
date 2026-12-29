@@ -26,6 +26,7 @@
 // Actor, ActorCharacter, FormType, formType, IsDisabled, TESBoundObject, TESObjectREFR: from bsscript/Actor_6c5220.h, labelled there
 // AIWorldLocationContext, IAIWorldLocation, IAIWorldLocationHandle, PackageLocation, RefrPointer: from skyrim/ai/TESPackage_49c240.h, labelled there
 // a_actor, kTargetParam, item, end, actor, items, target, watcher: GUESS(low)
+// BGSProcessContext::GetActor: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
 #pragma once
 
 #include <cstddef>
@@ -167,6 +168,9 @@ public:
 class BGSProcessContext
 {
 public:
+    // The actor the procedure runs for.
+    Actor* GetActor() const { return rParams.pActor; }
+
     BGSProcessParams&        rParams;                   // 00
     IProcedureTreeExecState& rExecState;                // 08
     bool                     bNodeDone;                 // 10

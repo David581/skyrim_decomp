@@ -1,0 +1,133 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__ImageBase": {
+      "rva": 0,
+      "size": null
+    },
+    "?SetBaseActorValue@ActorBase3b0240@@UEAAXHM@Z": {
+      "rva": 3867200,
+      "size": 255
+    },
+    "?SetHealthOffset@TESActorBaseData@@QEAAXF@Z": {
+      "rva": 1955056,
+      "size": null
+    },
+    "?SetStaminaOffset@TESActorBaseData@@QEAAXF@Z": {
+      "rva": 1955024,
+      "size": null
+    },
+    "?SetMagickaOffset@TESActorBaseData@@QEAAXF@Z": {
+      "rva": 1954992,
+      "size": null
+    },
+    "?SetAggressionLevel@TESAIForm@@QEAAXE_N@Z": {
+      "rva": 1960304,
+      "size": null
+    },
+    "?SetConfidenceLevel@TESAIForm@@QEAAXE_N@Z": {
+      "rva": 1960672,
+      "size": null
+    },
+    "?SetEnergyLevel@TESAIForm@@QEAAXE_N@Z": {
+      "rva": 1960752,
+      "size": null
+    },
+    "?SetMoralityLevel@TESAIForm@@QEAAXE_N@Z": {
+      "rva": 1960816,
+      "size": null
+    },
+    "?SetMoodLevel@TESAIForm@@QEAAXE@Z": {
+      "rva": 1960896,
+      "size": null
+    },
+    "?SetSpeedMult@TESActorBaseData@@QEAAXG@Z": {
+      "rva": 1956192,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__ImageBase",
+        "rva": "0x0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetBaseActorValue@ActorBase3b0240@@UEAAXHM@Z",
+        "rva": "0x3b0240",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetHealthOffset@TESActorBaseData@@QEAAXF@Z",
+        "rva": "0x1dd4f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetStaminaOffset@TESActorBaseData@@QEAAXF@Z",
+        "rva": "0x1dd4d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetMagickaOffset@TESActorBaseData@@QEAAXF@Z",
+        "rva": "0x1dd4b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetAggressionLevel@TESAIForm@@QEAAXE_N@Z",
+        "rva": "0x1de970",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetConfidenceLevel@TESAIForm@@QEAAXE_N@Z",
+        "rva": "0x1deae0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetEnergyLevel@TESAIForm@@QEAAXE_N@Z",
+        "rva": "0x1deb30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetMoralityLevel@TESAIForm@@QEAAXE_N@Z",
+        "rva": "0x1deb70",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetMoodLevel@TESAIForm@@QEAAXE@Z",
+        "rva": "0x1debc0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetSpeedMult@TESActorBaseData@@QEAAXG@Z",
+        "rva": "0x1dd960",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

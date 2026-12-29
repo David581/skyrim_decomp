@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/1f328dc543078e55c5c1fcefc14bf2e667bc1fb06d681423de136b5abeeed09b.json",
+  "versions": [
+    {
+      "sha256": "1f328dc543078e55c5c1fcefc14bf2e667bc1fb06d681423de136b5abeeed09b",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?DeleteTriangle@NavMesh@@QEAAXG@Z",
+        "?UpdateLinksToTriangle@@YAXAEBV?$BSTSmartPointer@VNavMesh@@UBSTSmartPointerIntrusiveRefCount@@@@G@Z",
+        "?MoveItems@BSTArrayBase@@QEAAXPEAXIIII@Z",
+        "?RemoveDoorPortal@NavMesh@@QEAAXG@Z",
+        "?GetDoorHandle@PathingDoor@@QEAA?AV?$BSPointerHandle@VTESObjectREFR@@@@XZ",
+        "?GetSmartPointer@?$BSPointerHandleManagerInterface@VTESObjectREFR@@@@SA_NAEBV?$BSPointerHandle@VTESObjectREFR@@@@AEAV?$NiPointer@VTESObjectREFR@@@@@Z",
+        "?Function16fc10@ExtraDataList@@QEAAPEAVExtraNavMeshPortal@@XZ",
+        "??1?$BSPointerHandleSmartPointer@V?$BSPointerHandleManagerInterface@VTESObjectREFR@@@@@@QEAA@XZ",
+        "??1?$BSTSmartPointer@VNavMesh@@UBSTSmartPointerIntrusiveRefCount@@@@QEAA@XZ",
+        "??1?$NiPointer@VTESObjectREFR@@@@QEAA@XZ",
+        "?GetNavmeshInfo@BSNavmesh@@QEBAPEAVBSNavmeshInfo@@XZ",
+        "??0BSTArrayHeapAllocator@@QEAA@XZ",
+        "??0BSTArrayBase@@QEAA@XZ",
+        "?g_tes@@3PEAVTES@@EA",
+        "?GetNavMeshInfoMap@TES@@QEAAPEAVNavMeshInfoMap@@XZ",
+        "bsNavmeshInfoMapInstance",
+        "?RemoveEdgeExtraInfo@BSNavmesh@@QEAAXG@Z",
+        "?Free@BSTArrayHeapAllocator@@QEAAXXZ",
+        "??1BSTArrayBase@@QEAA@XZ",
+        "??1BSTArrayHeapAllocator@@QEAA@XZ",
+        "??1?$BSTArray@PEAVBSNavmeshInfo@@VBSTArrayHeapAllocator@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

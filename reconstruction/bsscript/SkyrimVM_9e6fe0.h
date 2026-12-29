@@ -1,50 +1,22 @@
-// Source exposure: mixed (pinned image listing and CrashLogger PDB names/layout).
+// Source exposure: mixed (the pinned image listing; CrashLogger PDB names; bsscript/SkyrimVM_9e5840.h, labelled there).
 // Code origin: original reconstruction from the pinned image listing.
-// Adapted bodies: none
-// SkyrimVM, impl: CRASHLOGGER_PDB(59818@2026.10.24)
-// LoadWait, LoadStorage, WaitQueue, WaitCall, ScriptVM, FormatDiagnostic: GUESS(low); and other names
+// Adapted bodies: none.
+// LoadWait: from bsscript/SkyrimVM_9e5840.h, labelled there
+// BSStorage, BSStorageDefs, ErrorCode, kNone, ReadValue: from bscore/BSStorage.h, labelled there
+// SkyrimVM, SkyrimVM::impl: CRASHLOGGER_PDB(59818@2026.10.24)
+// g_waitLimitWarning, g_waitUnderflowWarning, FormatDiagnostic, WaitQueue, WaitCall, ScriptVM, Destroy, Slot01, Slot02, Post, Push, ScriptVM::refCount, deadline, stackID, vm, object, a_flags, a_message, a_level, a_deadline, a_stackID, a_vm, a_call, a_storage, a_now, a_limit, a_queue, a_buffer, a_size, a_format, unk00: GUESS(low)
 #pragma once
 
 #include <cstddef>
 #include <cstdint>
 #include <intrin.h>
 
-#include "../bscore/BSStorageWord.h"
-
-class LoadStorage
-{
-public:
-    virtual void Slot00();
-    virtual void Slot01();
-    virtual void Slot02();
-    virtual void Slot03();
-    virtual int Read(std::size_t a_size, void* a_destination) const;
-
-    // Reads one value and converts it to the destination byte order in place.
-    template <class Word>
-    int ReadWord(Word& a_value) const
-    {
-        Word encoded;
-        const int error = Read(sizeof(encoded), &encoded);
-        if (error == 0) {
-            a_value = encoded;
-            if (swapBytes) {
-                BSStorageWord::SwapBytes(a_value);
-            }
-        }
-        return error;
-    }
-
-    bool ReadFormID(std::uint32_t& a_value);
-
-    char unk08[4];  // 08
-    bool swapBytes; // 0C
-};
+#include "SkyrimVM_9e5840.h"
 
 class ScriptVM
 {
 public:
-    // noexcept: non-throwing operation matching the target signature
+    // noexcept: this slot is the destructor, and a destructor does not throw.
     virtual void Destroy(std::uint32_t a_flags) noexcept;
     virtual void Slot01();
     virtual void Slot02();
@@ -64,6 +36,7 @@ struct WaitCall
         }
     }
 
+    // Lets the machine go; the last holder destroys it.
     ~WaitCall()
     {
         if (auto* object = vm) {
@@ -85,15 +58,6 @@ public:
     void Push(const WaitCall& a_call);
 
     char unk00[0x18];  // 00
-};
-
-class SkyrimVM
-{
-public:
-    bool LoadWait(const LoadStorage& a_storage, std::uint32_t a_now, std::uint32_t a_limit, WaitQueue& a_queue);
-
-    char unk000[0x210];  // 000
-    ScriptVM* impl;      // 210
 };
 
 int FormatDiagnostic(char* a_buffer, std::size_t a_size, const char* a_format, ...);

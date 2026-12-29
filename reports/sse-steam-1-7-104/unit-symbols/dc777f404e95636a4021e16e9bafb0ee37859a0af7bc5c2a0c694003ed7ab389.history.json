@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/dc777f404e95636a4021e16e9bafb0ee37859a0af7bc5c2a0c694003ed7ab389.json",
+  "versions": [
+    {
+      "sha256": "dc777f404e95636a4021e16e9bafb0ee37859a0af7bc5c2a0c694003ed7ab389",
+      "base": null,
+      "added": [
+        "?SetSurface@bhkCharacterController@@QEAAXAEBUhkpRootCdPoint_3ffbe0@@@Z",
+        "?g_zeroVector19ba670@@3UhkVector4@@B",
+        "?GetShape1051b10@@YAPEAVBhkShape@@PEBUhkpCollidable@@@Z",
+        "?HasMaterial10542b0@@YA_NI@Z"
+      ]
+    }
+  ]
+}

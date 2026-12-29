@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/e608dd6da41c76e634f57b1c2ed3ce134e267471473adfecf9243e314acc62cd.json",
+  "versions": [
+    {
+      "sha256": "e608dd6da41c76e634f57b1c2ed3ce134e267471473adfecf9243e314acc62cd",
+      "base": null,
+      "added": [
+        "?RestoreLockedTranslations@FreeFunction_bf21d0@@YAXAEBVhkaSkeleton@@PEAUhkQsTransform@@@Z",
+        "?g_negHalf19ba520@@3T__m128@@B"
+      ]
+    }
+  ]
+}

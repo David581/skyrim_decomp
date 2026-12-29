@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/76c86aac6192399ada9e340ddf5bb5907587b3109d2a0ec65e097b2c85dc9198.json",
+  "versions": [
+    {
+      "sha256": "76c86aac6192399ada9e340ddf5bb5907587b3109d2a0ec65e097b2c85dc9198",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "??0JobRunner999120@@QEAA@AEBIIIPEBD@Z",
+        "??0BGSLocalizedString@@QEAA@XZ",
+        "?SetString@BGSLocalizedString@@QEAAXPEBD@Z",
+        "?GetSmartPointer@?$BSPointerHandleManagerInterface@VTESObjectREFR@@@@SA_NAEAV?$BSPointerHandle@VTESObjectREFR@@@@AEAV?$NiPointer@VTESObjectREFR@@@@@Z",
+        "?GetTeleportData@TESObjectREFR@@QEAAPEAVDoorTeleportData@@XZ",
+        "?GetTeleportName@ExtraDataList@@QEBAAEBVBSFixedString@@XZ",
+        "?Copy@BSFixedString@@QEAAXAEBV1@@Z",
+        "?GetLength@BGSLocalizedString@@QEBAIXZ",
+        "?GetName191910@DoorTeleportData@@QEBAAEBVBSFixedString@@XZ",
+        "??1BGSLocalizedString@@QEAA@XZ",
+        "??1?$BSPointerHandleSmartPointer@V?$BSPointerHandleManagerInterface@VTESObjectREFR@@@@@@QEAA@XZ",
+        "??1?$NiPointer@VTESObjectREFR@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

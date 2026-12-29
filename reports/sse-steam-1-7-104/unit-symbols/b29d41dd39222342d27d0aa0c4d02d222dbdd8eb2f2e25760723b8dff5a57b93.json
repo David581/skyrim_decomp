@@ -1,0 +1,100 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "??0Paragraph_e3b590@@QEAA@AEBV0@PEAVTextAllocator_e3b590@@@Z": {
+      "rva": 14922640,
+      "size": 501
+    },
+    "memcpy": {
+      "rva": 22714348,
+      "size": null
+    },
+    "?Functione44ee0@FormatArray_e3b590@Paragraph_e3b590@@SAXPEAU12@PEAX_K@Z": {
+      "rva": 14962400,
+      "size": null
+    },
+    "?AllocateParagraphFormat@TextAllocator_e3b590@@QEAAPEAVParagraphFormat_e3b590@@AEBV2@@Z": {
+      "rva": 14672080,
+      "size": null
+    },
+    "??1ParagraphFormat_e3b590@@QEAA@XZ": {
+      "rva": 14674672,
+      "size": null
+    },
+    "?g_globalHeap@@3PEAVGMemoryHeap@@EA": {
+      "rva": 52910816,
+      "size": null
+    },
+    "?AllocateTextFormat@TextAllocator_e3b590@@QEAAPEAVTextFormat_e3b590@@AEBV2@@Z": {
+      "rva": 14672528,
+      "size": null
+    },
+    "??1TextFormat_e3b590@@QEAA@XZ": {
+      "rva": 13894576,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "??0Paragraph_e3b590@@QEAA@AEBV0@PEAVTextAllocator_e3b590@@@Z",
+        "rva": "0xe3b390",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "memcpy",
+        "rva": "0x15a97ec",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Functione44ee0@FormatArray_e3b590@Paragraph_e3b590@@SAXPEAU12@PEAX_K@Z",
+        "rva": "0xe44ee0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AllocateParagraphFormat@TextAllocator_e3b590@@QEAAPEAVParagraphFormat_e3b590@@AEBV2@@Z",
+        "rva": "0xdfe0d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1ParagraphFormat_e3b590@@QEAA@XZ",
+        "rva": "0xdfeaf0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_globalHeap@@3PEAVGMemoryHeap@@EA",
+        "rva": "0x3275ae0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AllocateTextFormat@TextAllocator_e3b590@@QEAAPEAVTextFormat_e3b590@@AEBV2@@Z",
+        "rva": "0xdfe290",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1TextFormat_e3b590@@QEAA@XZ",
+        "rva": "0xd403b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

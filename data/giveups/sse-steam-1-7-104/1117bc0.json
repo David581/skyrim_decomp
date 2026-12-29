@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x1117bc0",
+  "records": [
+    {
+      "category": "inline-set",
+      "tried": [
+        "An inline storage constructor and separate resize helpers."
+      ],
+      "still_differs": "Array resizing still compiles as an out-of-line call.",
+      "suspected_cause": "The original container helper or construction boundary is uncertain.",
+      "best_similarity": 13.53,
+      "similarity_basis": "23 of 170 aligned bytes",
+      "model": "gpt-6.3-astra",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

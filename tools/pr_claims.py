@@ -18,6 +18,12 @@ import repo_slug
 IDLE_LIMIT = timedelta(hours=6)
 STICKY = '<!-- pr-bot -->'
 STICKY_MARKER = re.compile(r'\A\s*<!-- pr-bot(?: sha=([0-9a-f]{7,40}))? -->')
+BOT_STATE_RE = re.compile(r'\n?<!-- pr-state ([a-zA-Z0-9_.,=:/ -]+) -->')
+TOOLING_COMMENT = ('This is a tooling PR: it changes no file under reconstruction/, so it is not a function PR and '
+                   'the function pipeline does not apply to it. Nothing is wrong with it. The bot does not merge it; '
+                   'the maintainer agent reviews it and merges it if it is safe. Checks that only apply to '
+                   'function PRs (scope, hash) do not count against it. A PR that mixes tooling with '
+                   'reconstruction/ files has to be split in two.')
 LAPSED_COMMENT = 'Claim lapsed after 24 hours without activity, per the PR claims policy.'
 ACTIVITY = re.compile(r'\n<!-- pr-claim activity=[0-9]+ -->')
 STEP = re.compile(r'\n\n<!-- pr-step -->[^\n]*')  # what the bot is doing right now; gone once it has a result

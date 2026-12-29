@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xea5710",
+  "records": [
+    {
+      "category": "other",
+      "tried": [
+        "the installed 2015 and 2017 compilers with and without exception handling"
+      ],
+      "still_differs": "the instructions that depend on the compiler release",
+      "suspected_cause": "another release of the 2015 compiler",
+      "best_similarity": 84.0,
+      "similarity_basis": "share of equal instructions in a local variant checker",
+      "model": "claude-code",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

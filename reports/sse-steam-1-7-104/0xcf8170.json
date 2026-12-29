@@ -1,0 +1,210 @@
+{
+  "build": {
+    "added_flags": [
+      "/showIncludes"
+    ],
+    "claim": "Build facts are self-reported by each compile host (tools/verifier/unit_build.py build record). tools/check.py verifies only that they are present and consistent with the runs and the translation unit.",
+    "cleared_environment": [
+      "CL",
+      "EXTERNAL_INCLUDE",
+      "INCLUDE",
+      "LIB",
+      "LIBPATH",
+      "_CL_"
+    ],
+    "hosts": {
+      "mac-wine": {
+        "command_flags": [
+          "/nologo",
+          "/c",
+          "/O2",
+          "/MD",
+          "/GS",
+          "/GR",
+          "/fp:precise",
+          "/Gy",
+          "/Ireconstruction",
+          "/showIncludes"
+        ],
+        "object_sha256": "de58e8769ad83abebc8da40d36f930a1ecba4b5f00b36296c6ef18a479dfefc6",
+        "opened_equals_closure": true,
+        "repository_files_opened": [
+          "reconstruction/thirdparty/scaleform/DisplayObjectBase_d33ab0.h",
+          "reconstruction/thirdparty/scaleform/GFxSprite_d658f0.h",
+          "reconstruction/thirdparty/scaleform/GFxValue_9911b0.h",
+          "reconstruction/thirdparty/scaleform/GMatrix3Dd012c0.h",
+          "reconstruction/thirdparty/scaleform/GRefCountNTSImpl.h",
+          "reconstruction/thirdparty/scaleform/ObjectInterface_cf7f70.h",
+          "reconstruction/thirdparty/scaleform/ObjectInterface_cf8170.cpp",
+          "reconstruction/thirdparty/scaleform/ObjectInterface_cf8170.h"
+        ]
+      }
+    }
+  },
+  "ci_confirmation": {
+    "base_sha": "b59ce8f7717312a619adcb2fdab27c2c03c3d3a3",
+    "build_id": "sse-steam-1-7-104",
+    "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
+    "conclusion": "success",
+    "event": "pull_request",
+    "first_host": {
+      "host_id": "mac-wine",
+      "loader": "wine",
+      "machine": "maintainer-mac",
+      "os": "macos"
+    },
+    "head_sha": "cb7d86fc008151b8c63272fd1f03815aabd91cd2",
+    "host_id": "github-windows-native",
+    "job": "hash",
+    "kind": "pr-check-hash",
+    "layout_sha256": "3b030f2ca6f31743d00b04e024e0c38d7a430fe7cb598bb2e35c614fd6ea3856",
+    "loader": "native",
+    "machine": "github-hosted-windows",
+    "map_status": "pass",
+    "normalized_sha256": "4f7917179d0e8ca39d890f180ae96778b28695adeb8a731695ce9e7be9f26778",
+    "os": "windows",
+    "recipe_sha256": "98594e13776dcafe8b60c273365242f8a71331f08f296997779777524e601c1c",
+    "result": "hash-match",
+    "run_attempt": 1,
+    "run_id": 52487810949,
+    "rva": "0xcf8170",
+    "schema": 2,
+    "source_sha256": "2b8c5259d0db03ceb02e4f0fc73af213428ff9de7ce721ffe7a02d4403635f97",
+    "status": "pass",
+    "symbols": [
+      "?SetMatrix3D@ObjectInterface_cf8170@@QEAA_NPEAXAEBVGMatrix3D_d33ab0@@@Z"
+    ],
+    "target": {
+      "extraction": "linked-reference-inference",
+      "layout_sha256": "3b030f2ca6f31743d00b04e024e0c38d7a430fe7cb598bb2e35c614fd6ea3856",
+      "normalized_sha256": "4f7917179d0e8ca39d890f180ae96778b28695adeb8a731695ce9e7be9f26778",
+      "rva": 13599088,
+      "size": 469
+    },
+    "toolset": "MATCH",
+    "unit": "reconstruction/thirdparty/scaleform/ObjectInterface_cf8170.cpp",
+    "workflow": ".github/workflows/pr-check.yml"
+  },
+  "drafter_model": "claude-sonnet-5-6 and claude-opus-5-6",
+  "function_id": "sse-steam-1-7-104-0xcf8170",
+  "match_record_schema": 2,
+  "notes": [
+    "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
+  ],
+  "recipe": {
+    "path": "reconstruction/recipes/msvc-19.16.27054-o2-gs-noeh-root-includes.json",
+    "sha256": "98594e13776dcafe8b60c273365242f8a71331f08f296997779777524e601c1c"
+  },
+  "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
+  "runs": [
+    {
+      "compared_on": "mac-wine",
+      "compiled_on": "mac-wine",
+      "report": {
+        "acceptance": "not-evaluated",
+        "candidate": {
+          "code_section_sha256": "741c951633f78c3d6c703f1620fea0621d5235676518ab3394cea0192fb1c75c",
+          "code_sections": 1,
+          "object_sha256": "de58e8769ad83abebc8da40d36f930a1ecba4b5f00b36296c6ef18a479dfefc6"
+        },
+        "comparator": {
+          "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
+          "version": "0.6.1-runtime"
+        },
+        "contract_version": 2,
+        "coverage": {
+          "aliases_declared": [],
+          "code_bytes_by_reference": 60,
+          "code_bytes_exact": 409,
+          "code_bytes_total": 469,
+          "eh": {
+            "bytes": 72,
+            "handlers": {
+              "__GSHandlerCheck": 1
+            },
+            "int_fields": 1,
+            "ref_fields": 7,
+            "structures": {
+              "gs_data": 1
+            },
+            "type_names_compared": 0
+          },
+          "funclet_bytes_by_reference": 0,
+          "funclet_bytes_exact": 0,
+          "funclet_bytes_total": 0,
+          "funclet_end_evidence": {},
+          "funclet_ranges": [],
+          "funclet_sections": 0,
+          "relocations_by_type": {
+            "REL32": 15
+          },
+          "self_rva_fields": 0,
+          "unwind": "covered",
+          "unwind_bytes_exact": 40,
+          "unwind_chained_entries": 2,
+          "unwind_entries": 3
+        },
+        "detail": "all contract v2 checks passed",
+        "function": {
+          "build_id": "sse-steam-1-7-104",
+          "rva": 13599088,
+          "size": 469,
+          "symbol": "?SetMatrix3D@ObjectInterface_cf8170@@QEAA_NPEAXAEBVGMatrix3D_d33ab0@@@Z"
+        },
+        "reason": "all-checks-passed",
+        "recipe": {
+          "compiler_binary_sha256": "5d118b3d66dd574616ea5be3b74d20793a4f37a0fa067cf09c52388a8c492e7e",
+          "compiler_version": "19.16.27054 for x64 (toolset dir 14.16.27023, VS 2017 15.9.85 manifest)",
+          "flags": [
+            "/nologo",
+            "/c",
+            "/O2",
+            "/MD",
+            "/GS",
+            "/GR",
+            "/fp:precise",
+            "/Gy",
+            "/Ireconstruction"
+          ],
+          "recipe_sha256": "98594e13776dcafe8b60c273365242f8a71331f08f296997779777524e601c1c"
+        },
+        "report_schema": 1,
+        "result": "pass",
+        "source": {
+          "path": "reconstruction/thirdparty/scaleform/ObjectInterface_cf8170.cpp",
+          "source_revision": "2b8c5259d0db03ceb02e4f0fc73af213428ff9de7ce721ffe7a02d4403635f97"
+        },
+        "symbol_map_sha256": "2b517e4cad723fe8fee188a30909f0cf85bfe2e14512281b1ef48992221f0f0c",
+        "target": {
+          "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
+          "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
+        },
+        "task_id": "sse-steam-1-7-104-0xcf8170"
+      }
+    }
+  ],
+  "source": {
+    "compiled": "reconstruction/thirdparty/scaleform/ObjectInterface_cf8170.cpp",
+    "digest": "2b8c5259d0db03ceb02e4f0fc73af213428ff9de7ce721ffe7a02d4403635f97",
+    "digest_method": "tu-sha256-v2",
+    "translation_unit": [
+      "reconstruction/thirdparty/scaleform/DisplayObjectBase_d33ab0.h",
+      "reconstruction/thirdparty/scaleform/GFxSprite_d658f0.h",
+      "reconstruction/thirdparty/scaleform/GFxValue_9911b0.h",
+      "reconstruction/thirdparty/scaleform/GMatrix3Dd012c0.h",
+      "reconstruction/thirdparty/scaleform/GRefCountNTSImpl.h",
+      "reconstruction/thirdparty/scaleform/ObjectInterface_cf7f70.h",
+      "reconstruction/thirdparty/scaleform/ObjectInterface_cf8170.cpp",
+      "reconstruction/thirdparty/scaleform/ObjectInterface_cf8170.h"
+    ]
+  },
+  "submitter": "fullclogdestroyer",
+  "symbol_map": {
+    "path": "reports/sse-steam-1-7-104/unit-symbols/2b517e4cad723fe8fee188a30909f0cf85bfe2e14512281b1ef48992221f0f0c.json",
+    "sha256": "2b517e4cad723fe8fee188a30909f0cf85bfe2e14512281b1ef48992221f0f0c"
+  },
+  "toolchain_pin": {
+    "path": "tools/verifier/pinned.sha256",
+    "sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf"
+  }
+}

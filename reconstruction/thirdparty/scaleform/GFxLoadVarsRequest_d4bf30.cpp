@@ -1,5 +1,5 @@
 // Source exposure: mixed (community headers and CrashLogger PDB names through the included headers; the pinned image listing; locations in the Fallout 4 sibling named in the included GString_cff530.h, not opened while drafting).
-// SPDX-License-Identifier: CC0-1.0
+// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Code origin: original reconstruction from the pinned image listing; names as labelled in the headers
 // 0xd4bf30 GFxLoadVarsRequest::Finish
 // CI hash: 0xd4bf30 ?Finish@GFxLoadVarsRequest@@QEAA_NXZ

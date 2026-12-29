@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/1cb8b1881cfa33bca5cc02f4cd1af231f5f4ec29f4bc004e0926cc74aaf1e350.json",
+  "versions": [
+    {
+      "sha256": "1cb8b1881cfa33bca5cc02f4cd1af231f5f4ec29f4bc004e0926cc74aaf1e350",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?RemoveFromRef@BGSRefAlias@@QEBAXAEBV?$BSPointerHandle@VTESObjectREFR@@@@@Z",
+        "?GetSmartPointer@?$BSPointerHandleManagerInterface@VTESObjectREFR@@@@SA_NAEBV?$BSPointerHandle@VTESObjectREFR@@@@AEAV?$NiPointer@VTESObjectREFR@@@@@Z",
+        "?EvaluatePackage@Actor@@QEAAX_N0@Z",
+        "?SizeOf64@CRC32Calculator@@SAXAEAI_K@Z",
+        "?g_aliasFactions209a410@@3V?$BSTHashMap4b6800@PEBVBGSRefAlias@@PEAV?$BSTArray@PEAVTESFaction@@VBSTArrayHeapAllocator@@@@@@A",
+        "?Function69d450@Actor@@QEAAXPEAVTESFaction@@C@Z",
+        "?g_aliasSpells209a3e0@@3V?$BSTHashMap4b6800@PEBVBGSRefAlias@@PEAV?$BSTArray@PEAVSpellItem@@VBSTArrayHeapAllocator@@@@@@A",
+        "?RemoveSpell@Actor@@QEAA_NPEAVSpellItem@@@Z",
+        "?g_aliasDisplayNames209a4a0@@3V?$BSTHashMap4b6800@PEBVBGSRefAlias@@PEAVBGSMessage@@@@A",
+        "?DropTextDisplayFrom@ExtraDataList@@QEAAXPEAVBGSMessage@@PEAVTESQuest@@@Z",
+        "?Function2e6870@TESObjectREFR@@QEAAXPEAVBGSRefAlias@@@Z",
+        "??1MemoryContextScope@@QEAA@XZ",
+        "??1?$BSPointerHandleSmartPointer@V?$BSPointerHandleManagerInterface@VTESObjectREFR@@@@@@QEAA@XZ",
+        "??1?$NiPointer@VTESObjectREFR@@@@QEAA@XZ",
+        "?t_memoryContext@@3IA"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/b21739d82a43e9c0b492d1f4dd92be69038057718f6f46c8e993fe4ad57f2167.json",
+  "versions": [
+    {
+      "sha256": "b21739d82a43e9c0b492d1f4dd92be69038057718f6f46c8e993fe4ad57f2167",
+      "base": null,
+      "added": [
+        "__imp_GetCurrentThreadId",
+        "__imp_Sleep",
+        "__CxxFrameHandler3",
+        "??0bhkCharProxyController@@QEAA@AEBUbhkCharProxyControllerCinfo@@@Z",
+        "??_7hkpCharacterProxyListener@@6B@",
+        "??0bhkCharacterController@@QEAA@XZ",
+        "??_7bhkCharProxyController@@6BhkpCharacterProxyListener@@@",
+        "??_7bhkCharProxyController@@6BbhkCharacterController@@@",
+        "??0bhkRefObject@@QEAA@XZ",
+        "??_7bhkCharacterProxy@@6B@",
+        "??0bhkCharacterPointCollector@@QEAA@PEBV0@@Z",
+        "?g_proxyCount_3339990@@3HA",
+        "?Init@bhkCharProxyController@@QEAAXAEBUbhkCharProxyControllerCinfo@@@Z",
+        "?g_proxyControllerLock_3338748@@3UBSSpinLock@@A",
+        "??_7?$BSTArrayAllocatorFunctor@U?$BSTSmallArrayHeapAllocator@$0KA@@@@@6B@",
+        "?g_proxyControllers_20d2430@@3V?$BSTArray@PEAVbhkCharProxyController@@U?$BSTSmallArrayHeapAllocator@$0KA@@@@@A",
+        "?AddUninitialized@BSTArrayBase@@QEAAIAEBVIAllocatorFunctor@1@II@Z",
+        "??1hkpCharacterProxyListener@@UEAA@XZ",
+        "??1bhkCharacterController@@UEAA@XZ",
+        "??1bhkCharacterProxy@@UEAA@XZ",
+        "??1NiPointerBase@@QEAA@XZ",
+        "??1BSAutoLock@@QEAA@XZ",
+        "??1bhkSerializable@@UEAA@XZ",
+        "??1?$BSTArrayAllocatorFunctor@U?$BSTSmallArrayHeapAllocator@$0KA@@@@@UEAA@XZ"
+      ]
+    }
+  ]
+}

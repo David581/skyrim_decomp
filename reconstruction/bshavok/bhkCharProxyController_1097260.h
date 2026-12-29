@@ -17,6 +17,7 @@
 // BSTAlignedHeapArrayAllocator, startPosition, point, data, MoveFinishEventSource, moveFinishEvents, StepInfo, BoundBox, SurfaceInfo, CharacterContext, supportedState, surfaceNormal, table, name: GUESS(low)
 // bhkCharProxyControllerCinfo, g_proxyControllerLock_3338748, g_proxyControllers_20d2430, g_proxyCount_3339990, Allocate, Reallocate, Deallocate, Add, allocator, lock, a_first, the unk members, GetData, a_info: GUESS(low)
 // size, owningThread, lockCount: GUESS(low); CommonLib gives the members a leading underscore
+// bhkCharacterController::SetSurface, a_point: GUESS(low)
 #pragma once
 
 #include <cstddef>
@@ -288,6 +289,8 @@ class alignas(16) bhkCharacterController
 {
 public:
     bhkCharacterController();           // callee at 0x1063880
+    // Remembers what the character touches; the first contact counts.
+    void SetSurface(const hkpRootCdPoint_3ffbe0& a_point);  // compared: 0x1067d50
     virtual ~bhkCharacterController();  // 00, callee at 0x1063c10
 
     // Tells its listeners when a move is done.

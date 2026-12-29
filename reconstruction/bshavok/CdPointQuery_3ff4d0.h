@@ -9,6 +9,7 @@
 // hkArray, NiPointer, NiRefObject: from bshavok/hkArray.h and gamebryo/nimain/NiPointer.h, labelled there
 // kNotOwned, Clear, kNoLimit, RootCdPoint_3ff4d0: GUESS(low) STANDIN
 // CdPointQuery_3ff4d0, collector, unk00, unk0C, part, unk228, unk22C: GUESS(low) STANDIN
+// CdPointQuery_3ff4d0::operator new, CdPointQuery_3ff4d0::operator delete, Allocate3ffc60, a_size, a_group, a_bytes, a_block: GUESS(low)
 #pragma once
 
 #include <cstddef>
@@ -79,10 +80,19 @@ public:
 static_assert(offsetof(hkpAllCdPointCollector, hits) == 0x10, "hits offset");
 static_assert(sizeof(hkpAllCdPointCollector) == 0x220, "hkpAllCdPointCollector size");
 
+// The merged unit unmapped/wrappers/MemoryAllocDynamic.cpp has this function: it asks the process heap for memory.
+void* Allocate3ffc60(std::size_t a_bytes);  // callee at 0x3ffc60
+
 class CdPointQuery_3ff4d0
 {
 public:
     CdPointQuery_3ff4d0();
+
+    // Also makes the part. guess: of the given size and in the given collision group.
+    CdPointQuery_3ff4d0(float a_size, std::uint32_t a_group);  // callee at 0x3ff530
+
+    static void* operator new(std::size_t a_bytes) { return Allocate3ffc60(a_bytes); }
+    static void  operator delete(void* a_block);  // callee at 0x3ffcb0
 
     hkpAllCdPointCollector collector;  // 000
     NiPointer<NiRefObject> part;       // 220

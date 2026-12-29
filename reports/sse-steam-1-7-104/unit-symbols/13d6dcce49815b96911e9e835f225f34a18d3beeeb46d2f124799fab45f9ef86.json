@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?Function15743c0@@YAXPEAUCurve1574230@@AEBUScratchPoints15743c0@@I@Z": {
+      "rva": 22496192,
+      "size": 382
+    },
+    "?CopyTo@ScratchPoints15743c0@@QEBA_NAEAU?$Array1574230@UPoint1574230@@@@@Z": {
+      "rva": 22498160,
+      "size": null
+    },
+    "?Resize@?$Array1574230@USample1574230@@@@QEAA_NI@Z": {
+      "rva": 22498576,
+      "size": null
+    },
+    "?Evaluate@Curve1574230@@QEBA?AUPoint1574230@@M@Z": {
+      "rva": 22496656,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?Function15743c0@@YAXPEAUCurve1574230@@AEBUScratchPoints15743c0@@I@Z",
+        "rva": "0x15743c0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?CopyTo@ScratchPoints15743c0@@QEBA_NAEAU?$Array1574230@UPoint1574230@@@@@Z",
+        "rva": "0x1574b70",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Resize@?$Array1574230@USample1574230@@@@QEAA_NI@Z",
+        "rva": "0x1574d10",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Evaluate@Curve1574230@@QEBA?AUPoint1574230@@M@Z",
+        "rva": "0x1574590",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

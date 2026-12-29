@@ -1,21 +1,21 @@
-// Source exposure: mixed (pinned image listing; CrashLogger PDB and community declarations; CrashLogger PDB names).
-// Code origin: original reconstruction from the pinned image listing.
+// Source exposure: mixed (the pinned image listing; CrashLogger PDB names; community declarations; through the included header, the other sources named there).
+// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
+// Code origin: original reconstruction from the pinned image listing; names of CommonLibSSE-NG where the labels say so.
+// Adapted bodies: none.
+// Recipe: reconstruction/recipes/msvc-19.16.27054-o2-reconstruction.json
 // 0x9e5710 SkyrimVM::SaveInventoryEventFilters
-// Adapted bodies: none
+// CI hash: 0x9e5710 ?SaveInventoryEventFilters@SkyrimVM@@QEAA_NPEAVSaveFileHandleReaderWriter@SkyrimScript@@PEAVBSStorage@@@Z
+// guard, saved, state: GUESS(low)
 #include "SkyrimVM_9e5710.h"
 
-// Saves the inventory event filter map under its lock: the number of filters, then each entry.
-bool SkyrimVM::SaveInventoryEventFilters(SavePatcher* a_patcher, BSStorage* a_storage)
+// Saves the inventory event filters under their lock: the number, then each entry.
+bool SkyrimVM::SaveInventoryEventFilters(SkyrimScript::SaveFileHandleReaderWriter* a_handles, BSStorage* a_storage)
 {
     BSSpinLockGuard guard(InventoryEventFilterMapLock);
-    auto& filters = InventoryEventFilterMap;
-    std::uint32_t count = InventoryEventFilterMap.capacity - InventoryEventFilterMap.freeCount;
-    int error;
-    a_storage->WriteCount(count, error);
-    bool saved = error == 0;
-    if (error == 0) {
-        SaveState state{ true, a_storage, a_patcher };
-        filters.SaveEntries(state);
+    bool saved = a_storage->WriteValue(InventoryEventFilterMap.Size()) == BSStorageDefs::ErrorCode::kNone;
+    if (saved) {
+        SaveHandleState state{ true, a_storage, a_handles };
+        InventoryEventFilterMap.SaveEntries(state);
         saved = state.saved;
     }
     return saved;

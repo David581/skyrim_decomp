@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/2652d460d414218c4a8b28ffb6f083efb663ac85f8797152a43345fe929b0d13.json",
+  "versions": [
+    {
+      "sha256": "2652d460d414218c4a8b28ffb6f083efb663ac85f8797152a43345fe929b0d13",
+      "base": null,
+      "added": [
+        "?UpdateMatrices@Movie_d54a70@@QEAAXXZ",
+        "?SetIdentity@Matrix_d54a70@@QEAAXXZ",
+        "?AddRef@GRefCountImpl@@QEAAXXZ",
+        "?Release@GRefCountImpl@@QEAAXXZ"
+      ]
+    }
+  ]
+}

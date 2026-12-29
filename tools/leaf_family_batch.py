@@ -97,6 +97,38 @@ def compare_members(ctx, root, manifest, image, tasks, build):
     return counts
 
 
+def held_by_others():
+    """RVAs other contributors hold (live claims and open pull requests), or None when GitHub cannot be read
+    or the login is unknown (the listing could not tell your own claims from others').
+
+    The same listing `./sr next` and `./sr claim` read; a generator must not write a unit for them (AGENTS.md).
+    """
+    try:
+        import claims
+        github = contrib.Ctx(interactive=False, as_json=True).github()
+        items = github.open_items()
+        me = github.user()
+        if me:
+            return claims.held_by_others(items, me)
+        print('warning: GitHub login unknown (run gh auth login or set SR_GITHUB_USER), so your claims cannot be '
+              'told from others\'; members other contributors hold are not left out', flush=True)
+        return None
+    except Exception as exc:  # noqa: BLE001 - offline or unreadable: say so and keep every member
+        print(f'warning: could not read the claim listing ({type(exc).__name__}: {exc}); '
+              'members other contributors hold are not left out', flush=True)
+        return None
+
+
+def drop_held(members, held):
+    """`members` without those whose RVA another contributor holds; prints how many were left out."""
+    if not held:
+        return members
+    kept = [m for m in members if m.rva not in held]
+    if len(kept) < len(members):
+        print(f'left out {len(members) - len(kept)} members another contributor holds', flush=True)
+    return kept
+
+
 def run(description, discover, emit, *, split=None):
     parser = argparse.ArgumentParser(description=description, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument('--exe', required=True, type=Path)
@@ -126,6 +158,7 @@ def run(description, discover, emit, *, split=None):
     if args.only:
         wanted = {int(word, 16) for word in args.only.read_text().split()}
         members = [m for m in members if m.rva in wanted]
+    members = drop_held(members, held_by_others())
     print('Candidates:', dict(Counter(m.family for m in members)), flush=True)
     if out is None:
         return 0

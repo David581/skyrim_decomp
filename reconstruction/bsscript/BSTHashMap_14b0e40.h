@@ -219,6 +219,9 @@ public:
         return *this;
     }
 
+    // The same as reset below, as a function of its own.
+    BSTSmartPointer& operator=(T* a_object);  // callee at 0x1496460 for IFunction
+
     // Shares another object first, then lets go of the old one.
     void reset(T* a_object = nullptr)
     {

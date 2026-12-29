@@ -1,69 +1,22 @@
-// Source exposure: mixed (pinned image listing and community declarations; 2013 map names; sibling symbol-file names).
-// Code origin: original reconstruction; declaration views and names as labelled.
+// Source exposure: mixed (the pinned image listing; community declarations; names from the 2013 linker map; sibling symbol-file names; similar sibling bodies named below; bscore/BSStorage.h and bsscript/SkyrimVMGlobals.h, labelled there).
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// BSStorage, BSStorage::Write, BSStorage::swapBytes: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// WriteBuffer, start, capacity, cursor, buffer, buffered, ReserveWrite: GUESS(low)
-// BSTArray::ForEach, Begin, End: SYMBOLS(tesv-2013-map); BSStorage::Write<T> by value
-// ConstIterator, current: GUESS(low)
+// Code origin: original reconstruction from the pinned image listing; names of CommonLibSSE-NG where the labels say so.
+// Adapted bodies: none.
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140120000_0_o2.cpp:327 resembles ConstIterator::operator* (CC0-1.0); nothing was adapted from it
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140250000_5_f4_mbstarrayheap-bstarray.cpp:179 resembles ConstIterator::operator++ (CC0-1.0); nothing was adapted from it
+// BSStorage, BSStorageDefs, ErrorCode, kNone, WriteValue: from bscore/BSStorage.h, labelled there
+// g_waitOffsetWarning: from bsscript/SkyrimVMGlobals.h, labelled there
 // WaitCall, timeToSendEvent, stackID: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// WaitSave, WaitQueue, WriteSave, entries, size, ok, storage, clock, maxOffset, log, WaitLog, Log, FormatWarning, g_waitOffsetWarning: GUESS(low)
-// VisitResult: GUESS(low)
+// Begin, End: SYMBOLS(tesv-2013-map)
+// WaitQueue, WriteSave, WaitSave, WaitLog, Slot00, Slot01, Slot02, Log, FormatWarning, VisitResult, Stop, Continue, ConstIterator, current, entries, size, ok, storage, clock, maxOffset, log, offset, warning, a_call, a_save, a_text, a_severity, a_buffer, a_size, a_format, a_current, a_other, unknown08: GUESS(low)
 #pragma once
 
-
-#include "SkyrimVMGlobals.h"
+#include <cmath>
 #include <cstddef>
 #include <cstdint>
-#include <cmath>
-#include <cstring>
 
-#include "../bscore/BSStorageWord.h"
-
-struct WriteBuffer
-{
-    std::uint8_t* start;       // 00
-    std::size_t capacity;      // 08
-    std::uint8_t* cursor;      // 10
-};
-
-class BSStorage
-{
-public:
-    virtual ~BSStorage();  // 00
-    virtual void Slot01() = 0;
-    virtual void Slot02() = 0;
-    virtual void Slot03() = 0;
-    virtual void Slot04() = 0;
-    virtual int Write(std::size_t a_size, const void* a_bytes) = 0;  // 05
-
-    int ReserveWrite(std::size_t a_size);
-
-    // Writes one value in the destination's byte order, buffered when a buffer is attached.
-    template <class T>
-    int Write(T a_value)
-    {
-        int status;
-        if (swapBytes) {
-            BSStorageWord::SwapBytes(a_value);
-        }
-        if (buffered && buffer) {
-            status = ReserveWrite(sizeof(a_value));
-            if (status == 0) {
-                auto* activeBuffer = buffer;
-                std::memcpy(activeBuffer->cursor, &a_value, sizeof(a_value));
-                activeBuffer->cursor += sizeof(a_value);
-            }
-        } else {
-            status = Write(sizeof(a_value), &a_value);
-        }
-        return status;
-    }
-
-    std::uint8_t unknown08[4];  // 08
-    bool swapBytes;        // 0C
-    WriteBuffer* buffer;   // 10
-    bool buffered;         // 18
-};
+#include "bscore/BSStorage.h"
+#include "bsscript/SkyrimVMGlobals.h"
 
 struct WaitCall
 {
@@ -87,6 +40,7 @@ int FormatWarning(char* a_buffer, std::size_t a_size, const char* a_format, ...)
 
 struct WaitSave
 {
+    // Writes one wait call as its offset from the clock and its stack id; a failed write ends the walk.
     VisitResult operator()(const WaitCall& a_call)
     {
         if (ok) {
@@ -97,8 +51,8 @@ struct WaitSave
                 log->Log(warning, 1);
                 offset = 1000;
             }
-            ok = storage->Write(offset) == 0;
-            ok = ok && storage->Write(a_call.stackID) == 0;
+            ok = storage->WriteValue(offset) == BSStorageDefs::ErrorCode::kNone;
+            ok = ok && storage->WriteValue(a_call.stackID) == BSStorageDefs::ErrorCode::kNone;
         }
         return ok ? VisitResult::Continue : VisitResult::Stop;
     }
@@ -113,7 +67,7 @@ struct WaitSave
 class WaitQueue
 {
 public:
-    VisitResult WriteSave(WaitSave& a_save) const;
+    VisitResult WriteSave(WaitSave& a_save) const;  // compared: 0x9ea950
 
 private:
     class ConstIterator
@@ -121,7 +75,9 @@ private:
     public:
         explicit ConstIterator(const WaitCall* a_current) : current(a_current) {}
 
+        // The entry it stands on.
         const WaitCall& operator*() const { return *current; }
+        // Goes on to the next entry.
         ConstIterator& operator++()
         {
             ++current;
@@ -133,7 +89,9 @@ private:
         const WaitCall* current;  // 00
     };
 
+    // Stands on the first entry.
     ConstIterator Begin() const { return ConstIterator(size != 0 ? entries : nullptr); }
+    // Stands behind the last entry.
     ConstIterator End() const { return ConstIterator(size != 0 ? entries + size : nullptr); }
 
     WaitCall* entries;     // 00

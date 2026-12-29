@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xfefda0",
+  "records": [
+    {
+      "category": "eh-frame",
+      "tried": [
+        "several smart pointer headers for the model",
+        "a free helper for the removal",
+        "nested tests and early continues",
+        "a declared-only array destructor"
+      ],
+      "still_differs": "same size; a constant and the model pointer use other registers and the map returns to the state of the lock once less",
+      "suspected_cause": "another lock guard class or a helper for each entry",
+      "best_similarity": 67.41,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

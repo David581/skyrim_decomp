@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xaa7430",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Inline and factored inverse quaternion rotation, reciprocal refinement and two compilers."
+      ],
+      "still_differs": "Scale load reuse and vector operation scheduling differ.",
+      "suspected_cause": "The vector helper boundaries and scale access form are uncertain.",
+      "best_similarity": 50.63,
+      "similarity_basis": "80 of 158 aligned bytes",
+      "model": "gpt-6.3-astra",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

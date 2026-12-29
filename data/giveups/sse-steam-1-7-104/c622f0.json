@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xc622f0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "A separate lookup, alternate copy expression and another compiler recipe."
+      ],
+      "still_differs": "The loop and register assignments differ.",
+      "suspected_cause": "The lookup may have a different inlining boundary.",
+      "best_similarity": 34.81,
+      "similarity_basis": "102 of 293 aligned bytes",
+      "model": "gpt-6.3-astra",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

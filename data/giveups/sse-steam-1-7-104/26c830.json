@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x26c830",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "many shapes of the key interpolation",
+        "compound operators",
+        "the key search as a loop and as a helper"
+      ],
+      "still_differs": "13 bytes long in the plain form",
+      "suspected_cause": "the colour type; the merged one of the animation headers is not tried",
+      "best_similarity": 75.94,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

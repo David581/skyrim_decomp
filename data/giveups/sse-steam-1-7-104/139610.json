@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x139610",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "std::vector of Element13c6e0, with and without extern template of the range destroyers"
+      ],
+      "still_differs": "the call of the function at 0x13c6e0 instead of its body",
+      "suspected_cause": "the library's range destroyer stays a call in the original, for a reason not found",
+      "best_similarity": 100.0,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-code",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

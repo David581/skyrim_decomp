@@ -26,9 +26,10 @@
           "/Gy",
           "/showIncludes"
         ],
-        "object_sha256": "d7c10ada7515366378a80b13cd0bbc5471ed272c58517920735668ab422ae497",
+        "object_sha256": "454e74310a7e52eafe0fb19c375a113e23acf548b2e2bd0bfd82971c350afbb4",
         "opened_equals_closure": true,
         "repository_files_opened": [
+          "reconstruction/bscore/ByteOrder.h",
           "reconstruction/gamebryo/nimain/BSDismemberSkinInstance.cpp",
           "reconstruction/gamebryo/nimain/BSDismemberSkinInstance.h"
         ]
@@ -36,7 +37,7 @@
     }
   },
   "ci_confirmation": {
-    "base_sha": "22ed52f15b86f49958b7824580f9218c8cb40067",
+    "base_sha": "00a3a3e15b9258a6317ebb753a57d53806e23253",
     "build_id": "sse-steam-1-7-104",
     "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
     "conclusion": "success",
@@ -47,7 +48,7 @@
       "machine": "maintainer-mac",
       "os": "macos"
     },
-    "head_sha": "ef825e7a467c1e4ef078f09092fc308e8a4d1ad5",
+    "head_sha": "e144b7bfd344ae6bd9ce1c6b53544bb85b48bc48",
     "host_id": "github-windows-native",
     "job": "hash",
     "kind": "pr-check-hash",
@@ -60,10 +61,10 @@
     "recipe_sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838",
     "result": "hash-match",
     "run_attempt": 1,
-    "run_id": 52414268425,
+    "run_id": 52478889801,
     "rva": "0xef6ca0",
     "schema": 2,
-    "source_sha256": "4e5cae5dc7a642c29b778c7e33fe11c90cc809dfaeba6c5d9719fddcf75a909a",
+    "source_sha256": "55c3971ab630d5b65811258af303066e9679df8d08e383475b848f33cf97fd39",
     "status": "pass",
     "symbols": [
       "?ReadComponents@@YAXAEAVNiStream@@PEAXIPEAII@Z"
@@ -99,7 +100,7 @@
         "candidate": {
           "code_section_sha256": "395d74d1ebd49793ef0999a73113c944824c3bd82e767145de9265f1182d17c2",
           "code_sections": 1,
-          "object_sha256": "d7c10ada7515366378a80b13cd0bbc5471ed272c58517920735668ab422ae497"
+          "object_sha256": "454e74310a7e52eafe0fb19c375a113e23acf548b2e2bd0bfd82971c350afbb4"
         },
         "comparator": {
           "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
@@ -160,9 +161,9 @@
         "result": "pass",
         "source": {
           "path": "reconstruction/gamebryo/nimain/BSDismemberSkinInstance.cpp",
-          "source_revision": "4e5cae5dc7a642c29b778c7e33fe11c90cc809dfaeba6c5d9719fddcf75a909a"
+          "source_revision": "55c3971ab630d5b65811258af303066e9679df8d08e383475b848f33cf97fd39"
         },
-        "symbol_map_sha256": "aa8f9644411f05e26fbcf299857c337d0ee24cd26eba8a1d39df96e6d9436ab8",
+        "symbol_map_sha256": "6fe9ed832e0acc6e190be167cac54ae2e9c79ff4c7b134c6a591948b817548f8",
         "target": {
           "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
           "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
@@ -173,17 +174,18 @@
   ],
   "source": {
     "compiled": "reconstruction/gamebryo/nimain/BSDismemberSkinInstance.cpp",
-    "digest": "4e5cae5dc7a642c29b778c7e33fe11c90cc809dfaeba6c5d9719fddcf75a909a",
+    "digest": "55c3971ab630d5b65811258af303066e9679df8d08e383475b848f33cf97fd39",
     "digest_method": "tu-sha256-v2",
     "translation_unit": [
+      "reconstruction/bscore/ByteOrder.h",
       "reconstruction/gamebryo/nimain/BSDismemberSkinInstance.cpp",
       "reconstruction/gamebryo/nimain/BSDismemberSkinInstance.h"
     ]
   },
   "submitter": "unwit1",
   "symbol_map": {
-    "path": "reports/sse-steam-1-7-104/unit-symbols/aa8f9644411f05e26fbcf299857c337d0ee24cd26eba8a1d39df96e6d9436ab8.json",
-    "sha256": "aa8f9644411f05e26fbcf299857c337d0ee24cd26eba8a1d39df96e6d9436ab8"
+    "path": "reports/sse-steam-1-7-104/unit-symbols/6fe9ed832e0acc6e190be167cac54ae2e9c79ff4c7b134c6a591948b817548f8.json",
+    "sha256": "6fe9ed832e0acc6e190be167cac54ae2e9c79ff4c7b134c6a591948b817548f8"
   },
   "toolchain_pin": {
     "path": "tools/verifier/pinned.sha256",

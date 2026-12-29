@@ -130,6 +130,31 @@ class SummaryTests(unittest.TestCase):
         quoted = comment(body='> ' + sticky(HEAD[:8], '- 0x1000: x'))
         self.assertFalse(summary(comments=[quoted])['issue_comments'][0]['intake_bot'])
 
+    def test_tooling_notice_keeps_function_checks_visible_as_history(self):
+        import pr_bot
+        body = sticky(HEAD[:8], pr_bot.TOOLING_COMMENT + f'\n<!-- pr-state head={HEAD} kind=tooling -->')
+        checks = [dict(name=name, conclusion='failure', completed_at=NEW) for name in ('scope', 'hash')]
+        row = summary(comments=[comment(body=body)], checks=checks)
+        self.assertFalse(row['needs_action'])
+        self.assertEqual([c['name'] for c in row['failing_checks']], ['scope', 'hash'])
+        self.assertFalse(feedback.parse_sticky(body)['what_needs_changing'])
+        checks.append(dict(name='check', conclusion='failure', completed_at=NEW))
+        row = summary(comments=[comment(body=body), comment()], checks=checks, threads=[thread()])
+        self.assertEqual(row['action_count'], 3)
+        self.assertEqual([c['needs_action'] for c in row['failing_checks']], [False, False, True])
+
+    def test_tooling_exemption_requires_current_maintainer_notice(self):
+        import pr_bot
+        current = sticky(HEAD[:8], pr_bot.TOOLING_COMMENT)
+        check = dict(name='scope', conclusion='failure', completed_at=NEW)
+        outsider = comment('other-bot', body=current, association='NONE')
+        outsider['user']['type'] = 'Bot'
+        for notice in [comment(body=sticky(OLD[:8], pr_bot.TOOLING_COMMENT)), outsider,
+                       comment(body=sticky(HEAD[:8], pr_bot.SCOPE_COMMENT))]:
+            self.assertTrue(summary(comments=[notice], checks=[check])['failing_checks'][0]['needs_action'])
+        extra = current + '\n\nPlease update the test.'
+        self.assertTrue(summary(comments=[comment(body=extra)])['needs_action'])
+
     def test_parse_sticky_fields(self):
         body = sticky(HEAD[:8], 'Not accepted yet:\n- 0x1000: the review did not approve it\n  - Note A.\n'
                                 '- 0x2000: did not byte-match', batch=True)

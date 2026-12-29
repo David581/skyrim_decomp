@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/5100dc4449d3224e1519dc81ff3888bdf5df2e9f382b6e1fd3cf265110dee5d2.json",
+  "versions": [
+    {
+      "sha256": "5100dc4449d3224e1519dc81ff3888bdf5df2e9f382b6e1fd3cf265110dee5d2",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__imp__errno",
+        "__imp__invalid_parameter_noinfo",
+        "??0TESFile@@QEAA@PEBD0IIPEAX@Z",
+        "memset",
+        "?OpenInternal@TESFile@@QEAA_NPEBD0I_N@Z",
+        "?CloseTES@TESFile@@QEAA_N_N@Z",
+        "??1?$FileList_1c9b20@UOpenGroup_1c9b20@@@@QEAA@XZ",
+        "??1?$FileList_1c9b20@D@@QEAA@XZ",
+        "??1?$FileList_1c9b20@UMasterData_1c9b20@@@@QEAA@XZ",
+        "??1BSString@@QEAA@XZ",
+        "??0TESFile@@QEAA@PEBV0@I@Z",
+        "?ReadHeader@TESFile@@QEAAHPEBV1@@Z",
+        "?g_threadSafeFiles@@3_NA",
+        "?Function1d0ea0@@YA_NPEBD@Z"
+      ]
+    }
+  ]
+}

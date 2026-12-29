@@ -12,6 +12,7 @@
 BSAudio& BSAudioManager::QPlatformInstance() { return *platformInstance; }
 
 // Audio requires both the platform and manager instances.
+// Reports whether both singletons have been created.
 bool BSAudioManager::QInitialized()
 {
     return platformInstance != nullptr && audioManagerInstance != nullptr;

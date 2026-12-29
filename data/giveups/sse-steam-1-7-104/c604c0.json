@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xc604c0",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "Signed and unsigned tags, separate object types and another compiler recipe."
+      ],
+      "still_differs": "The grouped switch cases compile to a different branch structure.",
+      "suspected_cause": "The source tag type or case grouping is uncertain.",
+      "best_similarity": 28.22,
+      "similarity_basis": "92 of 326 aligned bytes",
+      "model": "gpt-6.3-astra",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

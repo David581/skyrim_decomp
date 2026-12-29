@@ -9,10 +9,15 @@
 // kProcedurePatrolParamTypes: EXE_RTTI
 // BGSProcedurePatrol::ProcessLow, StartTravelToRefLow, TravelingToNextRefLow, AtRefLow, QHasPatrolPoints, PatrolStage, kInit, kStartTravel, kTraveling, kAtReference: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
 // fStandardPatrolPointRadius, pPatrolData, eState: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
-// BGSPackageDataBool, GetValue, uiFlags: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); as the merged skyrim/ai/BGSProcedureFollow_46ee20.h has them
+// BGSPackageDataBool, GetValue, uiFlags: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); the flags are 64 bits wide as in the merged skyrim/ai/BGSProcedureSandbox_47dc00.h
 // PatrolActorPackageData::Function7bc520, unk0C to unk38, unk18, kValueBit, a_rideHorse, a_elapsed: GUESS(low)
 // IPackageData, BGSProcessContext, BGSProcedureBase, BGSProcedureTyped, IProcedureTreeExecState, ParameterArray: from BGSProcedureKeepAnEyeOn_475f10.h; Actor, TESObjectREFR, TESObjectCELL: from bsscript/Actor_6c5220.h; AIProcess, PlayerCharacter: from bsscript/Actor_6ad970.h; labelled there
 // GetBoolParam: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_1406a0000_9_o2.cpp:595 resembles BGSPackageDataBool::GetValue (found by the similarity check after the draft; nothing was adapted from it; CC0-1.0)
+// BGSProcedurePatrol::InitActorAnimPose, BGSProcedurePatrolExecState::pSitSleepState, BGSProcedurePatrolExecState::furniture, BGSProcedurePatrolExecState::bStartFlight, pTarget, InitSit, InitSleep: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
+// BGSProcedureSitSleepExecState: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0) STANDIN; partial view, the merged skyrim/ai/BGSProcedureSitSleepExecState_486bb0.h lacks the two functions
+// PatrolFurniture, ExecStateFactory, ExecStateFactory::Create, ExecStateFactories, ExecStateFactories::Release, Get45adc0, Find45d070, g_execStateKind31ec960, a_state: GUESS(low)
+// a_kind, a_target, unk00, unk18, unk48, Slot00: GUESS(low)
 #pragma once
 
 #include <cstddef>
@@ -31,11 +36,11 @@ class BGSNamedPackageData : public Base
 class BGSPackageDataBool : public BGSNamedPackageData<IPackageData>
 {
 public:
-    bool GetValue() const { return ((uiFlags >> kValueBit) & 1) != 0; }
+    bool GetValue() const { return (uiFlags >> kValueBit) & 1; }
 
     static constexpr std::uint8_t kValueBit = 1;
 
-    std::uint8_t uiFlags;  // 08
+    std::uint64_t uiFlags;  // 08
 };
 static_assert(offsetof(BGSPackageDataBool, uiFlags) == 0x08, "BGSPackageDataBool value offset");
 
@@ -78,14 +83,56 @@ class BGSTypedItem : public Base
 {
 };
 
+// The furniture part of the patrol's state.
+struct PatrolFurniture
+{
+    void*          unk00[3];  // 00
+    PackageTarget* pTarget;   // 18
+};
+
+// The nested state that sits an actor down or lays it down.
+class BGSProcedureSitSleepExecState : public IProcedureTreeExecState
+{
+public:
+    void InitSit(PatrolFurniture* a_target);    // callee at 0x486810
+    void InitSleep(PatrolFurniture* a_target);  // callee at 0x4868c0
+};
+
+class ExecStateFactory
+{
+public:
+    virtual void                           Slot00();  // 00
+    virtual BGSProcedureSitSleepExecState* Create();  // 01
+};
+
+// Every factory, looked up by the kind of state it makes.
+class ExecStateFactories
+{
+public:
+    // Ends a state; the merged unit names the function ObjectTable::Release.
+    static void Release(IProcedureTreeExecState* a_state);  // callee at 0x45ab50
+
+    static ExecStateFactories* Get45adc0();                            // callee at 0x45adc0
+    ExecStateFactory*          Find45d070(const void* const& a_kind);  // callee at 0x45d070
+};
+
+extern const void* const g_execStateKind31ec960;  // data at 0x31ec960
+
 // What a running patrol remembers between steps (partial view).
 class BGSProcedurePatrolExecState : public BGSTypedItem<BGSProcedurePatrolExecState, IProcedureTreeExecState>
 {
 public:
     float                   fStandardPatrolPointRadius;  // 08
     PatrolActorPackageData* pPatrolData;                 // 10
+    std::uint64_t           unk18;                       // 18
+    BGSProcedureSitSleepExecState* pSitSleepState;       // 20
+    PatrolFurniture         furniture;                   // 28
+    std::uint8_t            unk48[0xA];                  // 48
+    bool                    bStartFlight;                // 52
 };
 static_assert(offsetof(BGSProcedurePatrolExecState, pPatrolData) == 0x10, "BGSProcedurePatrolExecState::pPatrolData offset");
+static_assert(offsetof(BGSProcedurePatrolExecState, pSitSleepState) == 0x20, "BGSProcedurePatrolExecState::pSitSleepState offset");
+static_assert(offsetof(BGSProcedurePatrolExecState, bStartFlight) == 0x52, "BGSProcedurePatrolExecState::bStartFlight offset");
 
 extern const BGSProcedureParamInfo kProcedurePatrolParamTypes[];
 
@@ -93,6 +140,7 @@ extern const BGSProcedureParamInfo kProcedurePatrolParamTypes[];
 class BGSProcedurePatrol : public BGSProcedureTyped<BGSProcedureBase, kProcedurePatrolParamTypes>
 {
 public:
+    void  InitActorAnimPose(BGSProcessContext& a_context) const;                                          // compared: 0x479550
     void  ProcessLow(BGSProcessContext& a_context) const;                                                 // compared: 0x47ac50
     void  StartTravelToRefLow(BGSProcessContext& a_context, bool a_rideHorse) const;                      // callee at 0x47ae70
     float TravelingToNextRefLow(BGSProcessContext& a_context, bool a_rideHorse, float a_elapsed) const;  // callee at 0x47b250

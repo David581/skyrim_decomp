@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/ec40838c53fa3b96676f70ac31dd77c9f73d4970602f2b8ecb8f1088447d1a26.json",
+  "versions": [
+    {
+      "sha256": "ec40838c53fa3b96676f70ac31dd77c9f73d4970602f2b8ecb8f1088447d1a26",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?Function7999d0@@YAXAEAULoadArbiter@@AEAVBSPathingStreamRead@@@Z",
+        "_Init_thread_epoch",
+        "?GetTypeFromSaveType@MovementArbiter@@SA_NEAEAVBSFixedString@@@Z",
+        "?FindArbiterByName@MovementControllerAI_1215420@@QEAA_NAEBVBSFixedString@@AEAUArbiterPointer_1215690@@@Z",
+        "?$TSS0@?1???$GetFactoryManager@V?$BSTCreateFactoryManager@VBSFixedString@@VMovementArbiter@@$0CA@@@@@YAAEAV?$BSTCreateFactoryManager@VBSFixedString@@VMovementArbiter@@$0CA@@@XZ@4HA",
+        "?SizeOf64@CRC32Calculator@@SAXAEAI_K@Z",
+        "?instance@?1???$GetFactoryManager@V?$BSTCreateFactoryManager@VBSFixedString@@VMovementArbiter@@$0CA@@@@@YAAEAV?$BSTCreateFactoryManager@VBSFixedString@@VMovementArbiter@@$0CA@@@XZ@4V1@A",
+        "??1BSFixedString@@QEAA@XZ",
+        "_Init_thread_header",
+        "memset",
+        "?sentinel@?$CreatorTable_a46f0@VBSFixedString@@U?$IBSTCreator@VMovementArbiter@@@@$0CA@@@2IA",
+        "??__Finstance@?1???$GetFactoryManager@V?$BSTCreateFactoryManager@VBSFixedString@@VMovementArbiter@@$0CA@@@@@YAAEAV?$BSTCreateFactoryManager@VBSFixedString@@VMovementArbiter@@$0CA@@@XZ@YAXXZ",
+        "atexit",
+        "_Init_thread_footer",
+        "??1ArbiterPointer_1215690@@QEAA@XZ"
+      ]
+    }
+  ]
+}

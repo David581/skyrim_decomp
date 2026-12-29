@@ -10,12 +10,12 @@
   "review_date": "2026-12-29",
   "review_kind": "full",
   "review_record_schema": 3,
-  "review_sha256": "b567f73b479426c9e537b48cf107cd8925d3e683f1ef22a34a0ab57f7543cf76",
-  "review_task_id": "pr-bot-6768-f82c9514",
-  "reviewer_model": "gemini-4-neon-high",
+  "review_sha256": "03d2e8f5651381f5188c4ba80a66ebacfd7c96425ed55bc5541c831b04e04a32",
+  "review_task_id": "pr-bot-6714-246ff2ed",
+  "reviewer_model": "gpt-6.1-terra",
   "rva": 8104656,
   "size": 164,
-  "source_digest": "a42b21368fecf595e544c44a526171cad8b43bf7c47a4a3d270a20457015767d",
+  "source_digest": "77ecce2c348db38d89fab825143ba763d69de1be4ff2469b98ed033dff4a0d43",
   "source_digest_method": "tu-sha256-v2",
   "verdict": "approve"
 }

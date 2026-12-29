@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x7ec3f0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "point operators, temporaries, member and value forms of the reflected velocity, with and without fast math"
+      ],
+      "still_differs": "order of one store and one load around the negated y part of the velocity",
+      "suspected_cause": "how the reflected vector is built and copied back",
+      "similarity_basis": "differing lines of a local normalised diff",
+      "best_distance": 4.0,
+      "model": "claude-opus-5-6",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

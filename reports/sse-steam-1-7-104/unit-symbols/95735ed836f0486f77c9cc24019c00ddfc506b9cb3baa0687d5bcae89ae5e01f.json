@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__real@42c80000": {
+      "rva": 28688148,
+      "size": null
+    },
+    "?Function946fe0@@YAMPEAVInventoryEntryData@@_N@Z": {
+      "rva": 9727968,
+      "size": 295
+    },
+    "?GetEnchantment@TESForm@@QEAAPEAVEnchantmentItem@@PEAVExtraDataList@@@Z": {
+      "rva": 1974224,
+      "size": null
+    },
+    "?GetMaxCharge@TESForm@@QEAAGPEAVExtraDataList@@@Z": {
+      "rva": 1974336,
+      "size": null
+    },
+    "?IsWorn@InventoryEntryData@@QEBA_NXZ": {
+      "rva": 2264368,
+      "size": null
+    },
+    "?GetWornExtraDataList@InventoryEntryData@@QEBAPEAVExtraDataList@@_N@Z": {
+      "rva": 2264592,
+      "size": null
+    },
+    "?GetCostActorValue@MagicItem@@QEAAHH@Z": {
+      "rva": 6115776,
+      "size": null
+    },
+    "?g_player3230778@@3PEAVPlayerCharacter@@EA": {
+      "rva": 52627320,
+      "size": null
+    },
+    "?GetItemCharge@InventoryEntryData@@QEBAMXZ": {
+      "rva": 2263136,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__real@42c80000",
+        "rva": "0x1b5bf14",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function946fe0@@YAMPEAVInventoryEntryData@@_N@Z",
+        "rva": "0x946fe0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetEnchantment@TESForm@@QEAAPEAVEnchantmentItem@@PEAVExtraDataList@@@Z",
+        "rva": "0x1e1fd0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetMaxCharge@TESForm@@QEAAGPEAVExtraDataList@@@Z",
+        "rva": "0x1e2040",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?IsWorn@InventoryEntryData@@QEBA_NXZ",
+        "rva": "0x228d30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetWornExtraDataList@InventoryEntryData@@QEBAPEAVExtraDataList@@_N@Z",
+        "rva": "0x228e10",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetCostActorValue@MagicItem@@QEAAHH@Z",
+        "rva": "0x5d51c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_player3230778@@3PEAVPlayerCharacter@@EA",
+        "rva": "0x3230778",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetItemCharge@InventoryEntryData@@QEBAMXZ",
+        "rva": "0x228860",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x5fd110",
+  "records": [
+    {
+      "category": "other",
+      "tried": [
+        "class operator delete, a noexcept destructor, unique_ptr and shared_ptr, other groupings of the members"
+      ],
+      "still_differs": "how the last object is deleted",
+      "suspected_cause": "the image calls the scalar deleting destructor with flag 1, the draft puts it in place",
+      "best_similarity": 97.8,
+      "similarity_basis": "share of equal instructions in a local variant checker",
+      "model": "claude-code",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

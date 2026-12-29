@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/2b517e4cad723fe8fee188a30909f0cf85bfe2e14512281b1ef48992221f0f0c.json",
+  "versions": [
+    {
+      "sha256": "2b517e4cad723fe8fee188a30909f0cf85bfe2e14512281b1ef48992221f0f0c",
+      "base": null,
+      "added": [
+        "__xmm@40590000000000004059000000000000",
+        "__real@4066800000000000",
+        "__real@400921fb54442d18",
+        "__GSHandlerCheck",
+        "?SetMatrix3D@ObjectInterface_cf8170@@QEAA_NPEAXAEBVGMatrix3D_d33ab0@@@Z",
+        "__security_cookie",
+        "?ResolveCharacter@ObjectInterface_cf8170@@SAPEAVDisplayObjectBase@@PEAXPEAVGFxMovieRoot@@@Z",
+        "?IsValid@GMatrix3Dd012c0@@QEBA_NXZ",
+        "?EnsureMatrix3D@DisplayObjectBase@@QEAAXPEAPEAVGMatrix3Dd012c0@@@Z",
+        "?SetIdentity@GMatrix2D@@QEAAXXZ",
+        "?GetGeomData@DisplayObjectBase@@QEBAAEAUGeometryRecord@@AEAU2@@Z",
+        "sqrtf",
+        "?GetEulerAngles@GMatrix3D_d33ab0@@QEBAXPEAM00@Z",
+        "?StoreGeometry@DisplayObjectBase@@QEAAXAEBUGeometryRecord@@@Z",
+        "__security_check_cookie"
+      ]
+    }
+  ]
+}

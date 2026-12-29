@@ -4,7 +4,8 @@
 // BSStorage: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT) EXE_RTTI
 // BSStorage::~BSStorage: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // BSStorage::GetSize, BSStorage::GetPosition, BSStorage::Seek, BSStorage::Read, BSStorage::Write, BSStorageDefs, BSStorageDefs::ErrorCode: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// a_offset, a_seekMode, a_numBytes, a_bytes: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); the offset has 32 bits here, because the function at 0x9ceeb0 widens it with its sign
+// a_seekMode, a_bytes: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// a_offset, a_numBytes: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT) OBSERVED; NG declares both as std::size_t, here the offset of Seek is declared as std::int32_t and the count of Read as std::uint32_t
 // SeekMode: CRASHLOGGER_PDB(59818@2026.10.24)
 // kNone: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // BSStorage::unk08, BSStorage::unk0D: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
@@ -47,7 +48,7 @@ public:
     virtual std::size_t GetSize() const = 0;                                                             // 01
     virtual std::size_t GetPosition() const = 0;                                                         // 02
     virtual BSStorageDefs::ErrorCode Seek(std::int32_t a_offset, SeekMode a_seekMode) const = 0;         // 03
-    virtual BSStorageDefs::ErrorCode Read(std::size_t a_numBytes, std::uint8_t* a_bytes) const = 0;      // 04
+    virtual BSStorageDefs::ErrorCode Read(std::uint32_t a_numBytes, std::uint8_t* a_bytes) const = 0;    // 04
     virtual BSStorageDefs::ErrorCode Write(std::size_t a_numBytes, const std::uint8_t* a_bytes) = 0;     // 05
 
     // guess: makes room in the buffer.

@@ -11,7 +11,7 @@
 // BSSimpleList, BSSimpleList::~BSSimpleList, item, next: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); there the two members are those of a node type
 // GetItem, GetNext, IsEmpty, Remove, RemoveHead: SIBLING(momusdigital/fnv_decomp@2b07cb3e, CC0-1.0)
 // RemoveAll, DeallocateFunction, apNode, apArgument, apDeallocateFn, apArg: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); the header include/BSSimpleList.h there
-// a_item, current, previous, moved, rest: GUESS(low)
+// a_item, GetItemValue, current, previous, moved, rest: GUESS(low)
 // node: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 #pragma once
 
@@ -43,6 +43,7 @@ public:
 
     T&                  GetItem() { return item; }
     const T&            GetItem() const { return item; }
+    T                   GetItemValue() const { return item; }  // for lists of pointers: a copy, which stays good when the list changes
     BSSimpleList*       GetNext() { return next; }
     const BSSimpleList* GetNext() const { return next; }
 

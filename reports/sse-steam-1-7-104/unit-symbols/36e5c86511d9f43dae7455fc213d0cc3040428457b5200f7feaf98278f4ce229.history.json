@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/36e5c86511d9f43dae7455fc213d0cc3040428457b5200f7feaf98278f4ce229.json",
+  "versions": [
+    {
+      "sha256": "36e5c86511d9f43dae7455fc213d0cc3040428457b5200f7feaf98278f4ce229",
+      "base": null,
+      "added": [
+        "__imp_GetCurrentThreadId",
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?FadeSoundccb9a0@BSAudioManager@@QEAAXIGGI@Z",
+        "?Lock@SpinLock6437f0@@QEAAXI@Z",
+        "??1?$NiPointer@VNiAVObject@@@@QEAA@XZ",
+        "??1AudioLock_ccb9a0@@QEAA@XZ",
+        "?g_audioLock3273958@@3VSpinLock6437f0@@A",
+        "?NewMessage@BSAudioManager@@QEAAPEAVBSSoundMessage@@PEBV2@@Z",
+        "?AddTail@SoundMessageList@@QEAAXPEAVBSSoundMessage@@@Z"
+      ]
+    }
+  ]
+}

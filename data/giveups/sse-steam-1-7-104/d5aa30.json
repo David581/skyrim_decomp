@@ -18,6 +18,22 @@
       "best_code": {
         "kind": "none"
       }
+    },
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Shared table destructor instantiation, a concrete destructor, indexed entry access and a local table pointer."
+      ],
+      "still_differs": "The best version agrees in length but still differs in register assignments around the entry loop.",
+      "suspected_cause": "The table accessor or entry lifetime may differ.",
+      "best_similarity": 68.59,
+      "similarity_basis": "107 of 156 aligned bytes",
+      "model": "gpt-6.3-astra",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }

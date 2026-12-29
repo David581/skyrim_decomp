@@ -60,6 +60,7 @@
 // ActorState::Function11d6ac0: GUESS(low); the name in the merged skyrim_shared/actors/ActorState_11d6ac0.h
 // AIProcess::GetTarget, AIProcess::SetMovementSpeed, AIProcess::Function721780, AIProcess::Function723430, AIProcess::Function7235e0, FilterInfo690be0, FilterInfo690be0::value, FilterInfo690be0::GetGroup, FilterInfo690be0::kGroupShift, Actor::Function6a5bc0, Actor::Function6af250, Actor::Function6b5f30, Actor::Function6cba10, Actor::Function6d3720, Character::Function6754b0, Character::Function6c7e50, PlayerCharacter::Function7517d0, PlayerCharacter::Function755640: GUESS(low); the callees as other merged units name them
 // ExtraDataList::Function165790, ExtraDataList::Function165910, ExtraDataList::Function167c20, ExtraDataList::Function1680a0, ExtraDataList::Function1692e0, TESBoundObject::Function19ce40, TESObjectREFR::Function2e4920, TESObjectREFR::Function2e4d50, TESObjectREFR::Function345aa0, TESObjectREFR::Function345c50, TESObjectREFR::GetEnableStateChildren, TESObjectREFR::AsActor, TESForm::kPersistentBit, TESForm::kDisabledBit, TESObjectREFR::kRadiusOverrideBit, ActorState::IsSittingDownOrUp: GUESS(low)
+// SetMarker74cc30, a_position, a_location: GUESS(low); as in the merged skyrim_shared/actors/PlayerCharacter_74cc30.h
 // SlotNN, HolderSlotNN, unkNN, ObjectRefHandlePtr, ActorRefPtr, ObjectRefHandlePtr17ebe0, g_actor31df300, g_player3230778, a_flagOn, a_reference, a_parent, a_functor, a_follower, a_level, a_extra, a_delete, a_bit, a_unattended, a_ignoreOwnership, a_horse, a_queueValue, a_part, a_wanted, a_entry, a_fromLeftHand, a_victim, a_hitSpell, a_perkUser, a_weaponForm, a_speedIdx, a_flag, a_done, a_newPackage, a_value, a_response: GUESS(low)
 // TESObjectREFR::RemoveAddonNodes::a_node: GUESS(low)
 // TESObjectREFR::GetScale2e6f30, TESObjectREFR::lock90: GUESS(low); the second is the name in the merged skyrim_shared/refs/TESObjectREFR_17fcd0.h
@@ -816,6 +817,7 @@ public:
     bool IsSleepingorResting() const;    // callee at 0x741350
     bool Function7517d0() const;         // callee at 0x7517d0
     void Function755640(bool a_wanted);  // callee at 0x755640
+    void SetMarker74cc30(const NiPoint3& a_position, TESForm* a_location);  // callee at 0x74cc30
 };
 
 // guess: the player as an actor, or a stand-in body of the player.

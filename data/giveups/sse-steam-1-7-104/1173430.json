@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x1173430",
+  "records": [
+    {
+      "category": "other",
+      "tried": [
+        "interlocked decrement through a union",
+        "plain counter with a reload of the pointer before the delete"
+      ],
+      "still_differs": "the original tests the reloaded pointer for null once more before the delete call",
+      "suspected_cause": "the count and the pointer are read through an inline smart pointer helper whose exact shape is not known",
+      "best_similarity": 0.97,
+      "similarity_basis": "aligned instructions of a scratch compile",
+      "model": "claude-code",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

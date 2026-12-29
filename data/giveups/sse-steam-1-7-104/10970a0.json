@@ -20,6 +20,22 @@
         "kind": "local",
         "ref": ".local/giveups/sse-steam-1-7-104/10970a0/1"
       }
+    },
+    {
+      "category": "other",
+      "tried": [
+        "several source forms in a local checker"
+      ],
+      "still_differs": "about a fifth of the instructions; the cause was not narrowed down",
+      "suspected_cause": "unknown",
+      "best_similarity": 79.0,
+      "similarity_basis": "share of equal instructions in a local variant checker",
+      "model": "claude-code",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }

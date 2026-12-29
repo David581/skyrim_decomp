@@ -3,6 +3,7 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // GridTransformDed7a0, MatrixDed7a0, RectDed7a0, grid, bounds, shape, view, scale, valid, scratch, inverse, regions, storage, left, top, right, bottom, Set, a_left, a_top, a_right, a_bottom, a_grid, a_shape, a_view, a_scale, a_bounds, a_other: GUESS(low) STANDIN
 // GRefCountImplCore, GMatrix2D: from the included project headers, labelled there
+// MatrixDed7a0::Append: GUESS(low); as in thirdparty/scaleform/GMatrix2D_d034f0.h
 #pragma once
 
 #include "../../thirdparty/scaleform/GASGlobalContext_d1c340.h"
@@ -10,6 +11,10 @@
 
 struct RectDed7a0
 {
+    RectDed7a0() = default;
+    // A rectangle from its four coordinates, as the merged GRectF of bsscaleform/GFxMovieView_907130.h has it.
+    RectDed7a0(float a_left, float a_top, float a_right, float a_bottom) : left(a_left), top(a_top), right(a_right), bottom(a_bottom) {}
+
     // Assign the rectangle from its four coordinates.
     void Set(float a_left, float a_top, float a_right, float a_bottom)
     {
@@ -27,6 +32,10 @@ class MatrixDed7a0 : public GMatrix2D
 public:
     // A new transform leaves the point unchanged.
     MatrixDed7a0() { SetIdentity(); }
+
+    MatrixDed7a0(const MatrixDed7a0& a_other) { *this = a_other; }
+    // Applies another transform.
+    MatrixDed7a0& Append(const MatrixDed7a0& a_other);  // callee at 0xd034f0
 
     // Copy the two rows in order.
     MatrixDed7a0& operator=(const MatrixDed7a0& a_other)

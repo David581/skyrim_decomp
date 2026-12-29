@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/5e7252da1b5a2d464888c37bf2d5e89ba09a9993265ac864e7f392063f2bb3f2.json",
+  "versions": [
+    {
+      "sha256": "5e7252da1b5a2d464888c37bf2d5e89ba09a9993265ac864e7f392063f2bb3f2",
+      "base": null,
+      "added": [
+        "?Remove@BlockTracker_abd440@@QEAA?AURemovalResult_abd440@@PEBX@Z",
+        "?FindBlock_abce30@@YAPEBUAllocation@@PEBUBlockTracker_abd440@@PEBX@Z"
+      ]
+    }
+  ]
+}

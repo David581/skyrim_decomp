@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xb8c9b0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Nested size calculation, single exit, local heap reference and a bounded permutation run."
+      ],
+      "still_differs": "Register selection at a virtual call differs.",
+      "suspected_cause": "The heap access or temporary lifetime is uncertain.",
+      "best_similarity": 95.03,
+      "similarity_basis": "153 of 161 aligned bytes",
+      "model": "gpt-6.3-astra",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

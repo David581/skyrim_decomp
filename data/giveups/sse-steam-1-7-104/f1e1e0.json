@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xf1e1e0",
+  "records": [
+    {
+      "category": "other",
+      "tried": [
+        "a sum in the loop, references and locals, and helpers that take the next segment or its count"
+      ],
+      "still_differs": "the order in which the two counts and the address of the segment are taken, and the registers that follow from it",
+      "suspected_cause": "an inline helper of the segment or the shape whose form is not known",
+      "best_similarity": 74.0,
+      "similarity_basis": "share of equal instructions, with the natural form of the source",
+      "model": "claude-code",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

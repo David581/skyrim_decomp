@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xc58460",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Explicit box expansion, swapped corner operands, storing before scaling, separate sum and extent locals and 113 source permutations."
+      ],
+      "still_differs": "The registers used to combine the final corners differ.",
+      "suspected_cause": "The corner sum and difference may have different source lifetimes.",
+      "best_similarity": 96.04,
+      "similarity_basis": "267 of 278 aligned bytes",
+      "model": "gpt-6.3-astra",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

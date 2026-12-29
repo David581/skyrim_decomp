@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/f0294d0b750bdeca1e1b2f7ea6ca494c941e5c62f5682f5a90732ce847522337.json",
+  "versions": [
+    {
+      "sha256": "f0294d0b750bdeca1e1b2f7ea6ca494c941e5c62f5682f5a90732ce847522337",
+      "base": null,
+      "added": [
+        "??0EditorKit@Text@GFx@Scaleform@@QEAA@PEAVDocView@1Render@3@@Z",
+        "??_7GRefCountImplCore@@6B@",
+        "??_7EditorKit@Text@GFx@Scaleform@@6B@",
+        "?InsertCharacter@EditorKit@Text@GFx@Scaleform@@QEAA_NI@Z",
+        "?Edit@DocView@Text@Render@Scaleform@@QEAA_KW4EditCommand@1234@PEBX@Z",
+        "?SetCaretPosition@EditorKit@Text@GFx@Scaleform@@QEAAX_K_N@Z"
+      ]
+    }
+  ]
+}

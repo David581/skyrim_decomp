@@ -1,40 +1,15 @@
-// Source exposure: binary-analysis (the pinned image listing).
+// Source exposure: mixed (the pinned image listing; similar sibling bodies named below; bscore/BSStorage.h, labelled there).
 // Code origin: original reconstruction from the pinned image listing.
-// VMStorage, Slot01, Slot02, Slot03, Read, Write, WriteCount, Reserve, ReadFormID, swapEndian, buffered, Buffer, buffer, cursor: GUESS(low)
-// StackCallbackArchive, LoadCallbacks, LoadCallback, StackCallback, refCount, CallbackPtr, callback, CallbackReceiver, Add: GUESS(low)
+// Adapted bodies: none.
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_141450000_a_f4.cpp:111 resembles CallbackPtr::~CallbackPtr (CC0-1.0); nothing was adapted from it
+// BSStorage, BSStorageDefs, ErrorCode, kNone, ReadValue: from bscore/BSStorage.h, labelled there
+// StackCallbackArchive, LoadCallbacks, LoadCallback, StackCallback, refCount, CallbackPtr, callback, released, CallbackReceiver, Add, a_storage, a_version, a_receiver, a_callback: GUESS(low)
 #pragma once
 
 #include <cstdint>
 #include <intrin.h>
 
-#include "../bscore/BSStorageWord.h"
-
-class VMStorage
-{
-public:
-    virtual ~VMStorage();
-    virtual void Slot01() = 0;
-    virtual void Slot02() = 0;
-    virtual void Slot03() = 0;
-    virtual int Read(std::uint32_t a_size, void* a_data) = 0;
-    virtual int Write(std::uint32_t a_size, const void* a_data) = 0;
-
-    int Reserve(std::uint32_t a_bytes);
-    int WriteCount(std::uint32_t a_count);
-    bool ReadFormID(std::uint32_t& a_id);
-
-    struct Buffer
-    {
-        std::uint8_t unk00[0x10];
-        std::uint8_t* cursor;  // 10
-    };
-
-    std::uint8_t unk08[4];
-    bool swapEndian;               // 0C
-    std::uint8_t unk0D[3];
-    Buffer* buffer;                // 10
-    bool buffered;                 // 18
-};
+#include "bscore/BSStorage.h"
 
 class StackCallback
 {
@@ -47,6 +22,7 @@ class CallbackPtr
 {
 public:
     CallbackPtr() = default;
+    // Lets the callback go; the last holder frees it.
     ~CallbackPtr()
     {
         auto* released = callback;
@@ -67,10 +43,10 @@ public:
     virtual void Add(const CallbackPtr& a_callback) = 0;
 };
 
-bool LoadCallback(VMStorage& a_storage, std::uint32_t a_version, CallbackPtr& a_callback);
+bool LoadCallback(BSStorage& a_storage, std::uint32_t a_version, CallbackPtr& a_callback);  // external: 0x9b2780
 
 class StackCallbackArchive
 {
 public:
-    bool LoadCallbacks(VMStorage& a_storage, std::uint16_t a_version, CallbackReceiver& a_receiver);
+    bool LoadCallbacks(BSStorage& a_storage, std::uint16_t a_version, CallbackReceiver& a_receiver);  // compared: 0x9e7d00
 };

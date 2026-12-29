@@ -3,7 +3,8 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // BSScript::IStore, IStore::Open, IStore::Close, IStore::GetRelPath, IStore::HasOpenFile, IStore::FileIsGood, IStore::Unk_0B, a_fileName: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // SkyrimScript::Store, Store::GetSize, Store::GetPosition, Store::Seek, Store::Read, Store::unk20, Store::stream: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// a_offset, a_seekMode, a_numBytes, a_bytes: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// a_seekMode, a_bytes: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// a_offset, a_numBytes: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT) OBSERVED; NG declares both as std::size_t, here the offset of Seek is declared as std::int32_t and the count of Read as std::uint32_t, as in the merged bscore/BSStorage.h
 // PDB note: the CrashLogger name of 0x9ceeb0 is SkyrimScript::Store::SetFilePointer; the community name of the slot is kept.
 #pragma once
 
@@ -44,7 +45,7 @@ namespace SkyrimScript
         std::size_t GetSize() const override;                                                           // 01
         std::size_t GetPosition() const override;                                                       // 02
         BSStorageDefs::ErrorCode Seek(std::int32_t a_offset, SeekMode a_seekMode) const override;       // 03, compared: 0x9ceeb0
-        BSStorageDefs::ErrorCode Read(std::size_t a_numBytes, std::uint8_t* a_bytes) const override;    // 04
+        BSStorageDefs::ErrorCode Read(std::uint32_t a_numBytes, std::uint8_t* a_bytes) const override;  // 04
         bool Open(const char* a_fileName) override;                                                     // 06
         void Close() override;                                                                          // 07
         const BSFixedString& GetRelPath() override;                                                     // 08

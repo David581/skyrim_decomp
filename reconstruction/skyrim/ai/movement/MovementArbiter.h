@@ -1,4 +1,4 @@
-// Source exposure: mixed (CrashLogger PDB layout; the image's run-time type information; the pinned image listing; community declarations and sibling symbol-file names through the included header; CrashLogger PDB names).
+// Source exposure: mixed (the Fallout 4 sibling; CrashLogger PDB layout; the image's run-time type information; the pinned image listing; community declarations and sibling symbol-file names through the included header; CrashLogger PDB names).
 // Code origin: original; the allocation path follows reconstruction/skyrim/ai/IProcedure.h
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // MovementArbiter, movementState, IMovementState: CRASHLOGGER_PDB(59818@2026.10.24) STANDIN; a partial view
@@ -6,6 +6,8 @@
 // BSPathingStreamWrite, BSPathingStreamRead: EXE_RTTI
 // refCount: CRASHLOGGER_PDB(59818@2026.10.24); the layout's BSIntrusiveRefCounted part
 // unk0C, a_size, a_controller, a_data, a_stream, a_agent: GUESS(low); the types behind the void pointers are unknown
+// MovementArbiter::GetTypeFromSaveType: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
+// a_saveType, a_type: GUESS(low)
 #pragma once
 
 #include "../../../bscore/MemoryManager.h"
@@ -13,6 +15,7 @@
 #include <cstddef>
 #include <cstdint>
 
+class BSFixedString;
 class BSPathingStreamRead;
 class BSPathingStreamWrite;
 class IMovementState;
@@ -26,6 +29,9 @@ public:
     {
         return MemoryManager::Instance().Allocate(a_size, 0, false);
     }
+
+    // Turns the number a save stores for a kind of arbiter into the name of the kind.
+    static bool GetTypeFromSaveType(std::uint8_t a_saveType, BSFixedString& a_type);  // callee at 0x12209b0
 
     virtual ~MovementArbiter();                                                // 00
     virtual std::uint32_t GetPipelineStage();                                  // 01

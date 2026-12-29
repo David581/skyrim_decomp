@@ -1,7 +1,7 @@
 // Source exposure: binary-analysis (the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing.
 // SPDX-License-Identifier: CC0-1.0
-// ContentInfo15bda90, ContentInfo15bda90::Function15bda90, Pictures15bda90, Contents15bda90, Texts15bda90, State15bda90, Functionce80e0, Function10db70, title, summary, description, unk060, unk080, unk090, unk0A8, unk0B0, unk0B8, unk0C0, unk0C8, unk0D0, unk0D4, unk0D5, unk0D6, unk0D7, unk0D8, unk0D9, unk0DA, unk0DB, unk0DC, unk0DD, unk0DE, unk0DF, unk0E0, unk0E1, unk0E2, unk0E3, unk0E4, unk0E5, unk0E6, unk0E7, unk0E8, unk0E9, unk100, unk108, pictures, unk128, texts, moreTexts, number, text, length, entries, capacity, size, unk0C, unk14, a_release: GUESS(low) STANDIN
+// ContentInfo15bda90, ContentInfo15bda90::Function15bda90, Pictures15bda90, Contents15bda90, Texts15bda90, State15bda90, Functionce80e0, Function10db70, title, summary, description, unk060, unk080, unk090, unk0A8, unk0B0, unk0B8, unk0C0, unk0C8, unk0CC, unk0D0, unk0D4, unk0D5, unk0D6, unk0D7, unk0D8, unk0D9, unk0DA, unk0DB, unk0DC, unk0DD, unk0DE, unk0DF, unk0E0, unk0E1, unk0E2, unk0E3, unk0E4, unk0E5, unk0E6, unk0E7, unk0E8, unk0E9, unk100, unk108, pictures, unk128, texts, moreTexts, number, text, length, entries, capacity, size, unk0C, unk14, a_release: GUESS(low) STANDIN
 #pragma once
 #include <cstddef>
 #include <cstdint>
@@ -49,7 +49,8 @@ public:
     std::uint64_t                unk0B0;        // 0B0
     std::uint64_t                unk0B8;        // 0B8
     std::uint64_t                unk0C0;        // 0C0
-    std::uint64_t                unk0C8;        // 0C8
+    std::uint32_t                unk0C8;        // 0C8
+    std::uint32_t                unk0CC;        // 0CC
     std::uint32_t                unk0D0;        // 0D0
     bool                         unk0D4;        // 0D4
     bool                         unk0D5;        // 0D5

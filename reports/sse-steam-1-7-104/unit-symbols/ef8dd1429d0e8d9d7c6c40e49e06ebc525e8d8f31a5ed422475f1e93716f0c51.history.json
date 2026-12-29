@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/ef8dd1429d0e8d9d7c6c40e49e06ebc525e8d8f31a5ed422475f1e93716f0c51.json",
+  "versions": [
+    {
+      "sha256": "ef8dd1429d0e8d9d7c6c40e49e06ebc525e8d8f31a5ed422475f1e93716f0c51",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?Slot01@?$AutoRegisterPathBuilderFactory@VPathingRequestClosePoint@@VPathBuilderClosePointPath@@@@UEAA_NAEBV?$PathingPointer@VBSPathingRequest@@@@V?$PathingPointer@VBSPathingSolution@@@@@Z",
+        "?StaticType@PathingRequestClosePoint@@SAIXZ",
+        "??1BSPathingSolution@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z",
+        "??1?$PathingPointer@VBSPathingSolution@@@@QEAA@XZ",
+        "??1?$PathingPointer@VPathingRequestClosePoint@@@@QEAA@XZ",
+        "?Build@PathBuilderClosePointPath@@QEAA_NAEBV?$BSTSmartPointer@VPathingRequestClosePoint@@@@AEBV?$BSTSmartPointer@VBSPathingSolution@@@@@Z"
+      ]
+    }
+  ]
+}

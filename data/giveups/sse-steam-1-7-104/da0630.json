@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xda0630",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "the structure of the twin at 0xdab070, other orders of the locals and helper functions"
+      ],
+      "still_differs": "two register roles, and the place of a release and its jump",
+      "suspected_cause": "unknown; the order in which two values come into use",
+      "best_similarity": 88.0,
+      "similarity_basis": "share of equal instructions in a local variant checker",
+      "model": "claude-code",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

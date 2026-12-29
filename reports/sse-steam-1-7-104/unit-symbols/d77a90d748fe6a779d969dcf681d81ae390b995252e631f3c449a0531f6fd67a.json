@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "??$ForEachImpl@VInventoryEventFilterSaveFunctor@SkyrimVM@@@BSTScatterTableBase@@QEBA?AW4ForEachResult@BSContainer@@AEAVInventoryEventFilterSaveFunctor@SkyrimVM@@@Z": {
+      "rva": 10399344,
+      "size": 755
+    },
+    "?Reserve@BSStorage@@QEAA?AW4ErrorCode@BSStorageDefs@@I@Z": {
+      "rva": 3140608,
+      "size": null
+    },
+    "??$ForEach@VWriteFormIDToSaveFunctor@@@FormIDSet@@QEBAXAEAVWriteFormIDToSaveFunctor@@@Z": {
+      "rva": 10398544,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "??$ForEachImpl@VInventoryEventFilterSaveFunctor@SkyrimVM@@@BSTScatterTableBase@@QEBA?AW4ForEachResult@BSContainer@@AEAVInventoryEventFilterSaveFunctor@SkyrimVM@@@Z",
+        "rva": "0x9eae70",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Reserve@BSStorage@@QEAA?AW4ErrorCode@BSStorageDefs@@I@Z",
+        "rva": "0x2fec00",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??$ForEach@VWriteFormIDToSaveFunctor@@@FormIDSet@@QEBAXAEAVWriteFormIDToSaveFunctor@@@Z",
+        "rva": "0x9eab50",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

@@ -1,0 +1,232 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "?Resolve@TESQuestStageItem@@QEAAX_N@Z": {
+      "rva": 4071264,
+      "size": 568
+    },
+    "?g_player3230778@@3PEAVPlayerCharacter@@EA": {
+      "rva": 52627320,
+      "size": null
+    },
+    "??0ConditionCheckParams@@QEAA@PEAVTESObjectREFR@@0PEAVTESForm@@@Z": {
+      "rva": 4875872,
+      "size": null
+    },
+    "?IsTrue@TESCondition3e1aa0@@QEBA_NAEAUConditionCheckParams@@@Z": {
+      "rva": 4877936,
+      "size": null
+    },
+    "?CompleteQuest@TESQuest@@QEAAX_N@Z": {
+      "rva": 3999280,
+      "size": null
+    },
+    "?Function74b6a0@PlayerCharacter@@QEAAXPEAVTESQuest@@@Z": {
+      "rva": 7648928,
+      "size": null
+    },
+    "?SetFailed@TESQuest@@QEAAX_N@Z": {
+      "rva": 3998672,
+      "size": null
+    },
+    "?AddQuestStageItem@PlayerCharacter@@QEAA_NPEAVTESQuestStageItem@@@Z": {
+      "rva": 7645008,
+      "size": null
+    },
+    "?ForwardToCurrent3d8bd0@TESQuest@@QEAAXGE@Z": {
+      "rva": 4033488,
+      "size": null
+    },
+    "?g_memoryManagerState@@3IA": {
+      "rva": 57257112,
+      "size": null
+    },
+    "?g_memoryManager@@3VMemoryManager@@A": {
+      "rva": 57255952,
+      "size": null
+    },
+    "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z": {
+      "rva": 13494288,
+      "size": null
+    },
+    "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z": {
+      "rva": 13492816,
+      "size": null
+    },
+    "??_7StageItemFinishedCallback@?A0xca0b1090@@6B@": {
+      "rva": 25562336,
+      "size": null
+    },
+    "?GetScriptEventSourceHolder@@YAPEAVScriptEventSourceHolder@@XZ": {
+      "rva": 1943792,
+      "size": null
+    },
+    "?SendEvent@?$BSTEventSource@UTESQuestStageEvent@@@@QEAAXPEBUTESQuestStageEvent@@@Z": {
+      "rva": 4072672,
+      "size": null
+    },
+    "?SendEvent@?$BSTEventSource@UTESQuestStageItemDoneEvent@@@@QEAAXPEBUTESQuestStageItemDoneEvent@@@Z": {
+      "rva": 4073248,
+      "size": null
+    },
+    "??1?$BSTSmartPointer@VIEventCallback@REFREventCallbacks@@UBSTSmartPointerIntrusiveRefCount@@@@QEAA@XZ": {
+      "rva": 3843104,
+      "size": null
+    },
+    "??1TESQuestStageEvent@@QEAA@XZ": {
+      "rva": 4072112,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Resolve@TESQuestStageItem@@QEAAX_N@Z",
+        "rva": "0x3e1f60",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_player3230778@@3PEAVPlayerCharacter@@EA",
+        "rva": "0x3230778",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0ConditionCheckParams@@QEAA@PEAVTESObjectREFR@@0PEAVTESForm@@@Z",
+        "rva": "0x4a6660",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?IsTrue@TESCondition3e1aa0@@QEBA_NAEAUConditionCheckParams@@@Z",
+        "rva": "0x4a6e70",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?CompleteQuest@TESQuest@@QEAAX_N@Z",
+        "rva": "0x3d0630",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function74b6a0@PlayerCharacter@@QEAAXPEAVTESQuest@@@Z",
+        "rva": "0x74b6a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetFailed@TESQuest@@QEAAX_N@Z",
+        "rva": "0x3d03d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AddQuestStageItem@PlayerCharacter@@QEAA_NPEAVTESQuestStageItem@@@Z",
+        "rva": "0x74a750",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ForwardToCurrent3d8bd0@TESQuest@@QEAAXGE@Z",
+        "rva": "0x3d8bd0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_memoryManagerState@@3IA",
+        "rva": "0x369ac98",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_memoryManager@@3VMemoryManager@@A",
+        "rva": "0x369a810",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "rva": "0xcde810",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "rva": "0xcde250",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7StageItemFinishedCallback@?A0xca0b1090@@6B@",
+        "rva": "0x1860ce0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetScriptEventSourceHolder@@YAPEAVScriptEventSourceHolder@@XZ",
+        "rva": "0x1da8f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SendEvent@?$BSTEventSource@UTESQuestStageEvent@@@@QEAAXPEBUTESQuestStageEvent@@@Z",
+        "rva": "0x3e24e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SendEvent@?$BSTEventSource@UTESQuestStageItemDoneEvent@@@@QEAAXPEBUTESQuestStageItemDoneEvent@@@Z",
+        "rva": "0x3e2720",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$BSTSmartPointer@VIEventCallback@REFREventCallbacks@@UBSTSmartPointerIntrusiveRefCount@@@@QEAA@XZ",
+        "rva": "0x3aa420",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1TESQuestStageEvent@@QEAA@XZ",
+        "rva": "0x3e22b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

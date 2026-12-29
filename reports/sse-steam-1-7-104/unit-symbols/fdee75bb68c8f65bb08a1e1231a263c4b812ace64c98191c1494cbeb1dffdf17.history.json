@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/fdee75bb68c8f65bb08a1e1231a263c4b812ace64c98191c1494cbeb1dffdf17.json",
+  "versions": [
+    {
+      "sha256": "fdee75bb68c8f65bb08a1e1231a263c4b812ace64c98191c1494cbeb1dffdf17",
+      "base": null,
+      "added": [
+        "__imp_EnterCriticalSection",
+        "__imp_LeaveCriticalSection",
+        "?GetResourceHandle@LoadTaskData@MovieDataDef@GFx@Scaleform@@QEBA_NPEAVResourceHandle@34@VResourceId@34@@Z",
+        "?AddRef@Resource@GFx@Scaleform@@QEAAXXZ",
+        "?Release@Resource@GFx@Scaleform@@QEAAXXZ"
+      ]
+    }
+  ]
+}

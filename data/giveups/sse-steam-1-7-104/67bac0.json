@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x67bac0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Tested by-value flag helpers and repeated mount process reads",
+        "Tested named scale locals and two-stage move options initialization",
+        "Tested cached target coordinates and direction unitization forms",
+        "Tested constructor and aggregate forms for the move options",
+        "Tested controller caching and tail virtual call arrangements",
+        "Published the best direct candidate at the register-schedule wall"
+      ],
+      "still_differs": "Register allocation and scheduling remain different in the mount and controller paths",
+      "suspected_cause": "Local live ranges and call setup choose different scratch registers",
+      "best_distance": 10.75,
+      "model": "mistral-5-0-flash",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/67bac0.cpp"
+      }
+    }
+  ]
+}

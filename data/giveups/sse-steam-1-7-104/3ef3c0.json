@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x3ef3c0",
+  "records": [
+    {
+      "category": "eh-frame",
+      "tried": [
+        "flag getters",
+        "several shapes of the last returns",
+        "eight forms of adding to the two lists",
+        "other orders of the lists"
+      ],
+      "still_differs": "same size and number of unwind states",
+      "suspected_cause": "how the scrap array reserves its room when it is made",
+      "best_similarity": 80.72,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

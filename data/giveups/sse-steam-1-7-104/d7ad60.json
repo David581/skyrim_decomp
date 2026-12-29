@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xd7ad60",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Split bucket traversal into a helper and tried a named key, a comparator, equality and a bounded permutation run."
+      ],
+      "still_differs": "The lookup still differs in register selection.",
+      "suspected_cause": "The original key and comparison helper boundaries are uncertain.",
+      "best_similarity": 97.6,
+      "similarity_basis": "244 of 250 aligned bytes",
+      "model": "gpt-6.3-astra",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

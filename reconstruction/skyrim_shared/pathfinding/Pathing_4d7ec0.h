@@ -29,6 +29,7 @@
 // Function4d7ec0, a_request: GUESS(low); as in the merged Pathing.h, which names the request after another function
 // Function11b7580, Function4e7920, GetRandomPointInTriangle, GetTriangleVertices, HasLocationFlag2, a_room, functor, kLocationFlag2, kNoTriangle, kPathingMemContext: GUESS(low)
 // mesh, position, iEdgeIndex, areaCenter, areaRadius: GUESS(low)
+// SetGoalLocation, a_location, a_source, a_other: GUESS(low)
 // Key4e5b10, Value4e5b10, AStarNodePage, firstPage, lastLink, lastPage, freePages, writePos, readPos, count, kBucketCount, maxFitness, buckets, nodeHeap, nodeMap, searchQueue, bestNodeSoFar, lastSearchedNode, startNode, connectedNodes, isRunningInTasklet: GUESS(low); as in the merged Pathing_4d98d0.h
 // a_start, a_trianglesOut, a_edgesOut, a_triangle, a_first, a_second, a_third, a_result, a_node, a_nodes: GUESS(low)
 // request, startTriangle, searchRadius, isRestricted: GUESS(low); set by the search at 0x4e7920
@@ -127,6 +128,8 @@ public:
 };
 
 // A place in the world and, once worked out, the navmesh triangle it lies on.
+struct BSFastNavmeshTriLocation;
+
 class BSPathingLocation
 {
 public:
@@ -134,6 +137,10 @@ public:
     static constexpr std::uint32_t kLocationFlag2 = 1 << 1;
 
     ~BSPathingLocation();  // callee at 0x11b6ab0
+    // A place on a triangle of a navmesh.
+    BSPathingLocation(const BSFastNavmeshTriLocation& a_source);  // callee at 0x11b66b0
+    // Takes over another location.
+    BSPathingLocation& operator=(const BSPathingLocation& a_other);  // callee at 0x11b6ae0
 
     // guess: moves the location to the closest navmesh triangle, with the default filter; false when there is none.
     bool Function11b7580();  // callee at 0x11b7580
@@ -278,6 +285,14 @@ public:
     virtual void Read(BSPathingStreamRead* a_stream);      // 04
     virtual void CheckValid();                             // 05
     virtual void PrintDebugText(IDebugText* a_debugText);  // 06
+
+    // Changes where the path leads; the client data byte of the goal stays.
+    void SetGoalLocation(const BSPathingLocation& a_location)
+    {
+        const std::uint8_t clientData = goal.location.clientData;
+        goal.location = a_location;
+        goal.location.clientData = clientData;
+    }
 
     BSPathingStart                       start;                             // 010
     BSPathingGoal                        goal;                              // 048

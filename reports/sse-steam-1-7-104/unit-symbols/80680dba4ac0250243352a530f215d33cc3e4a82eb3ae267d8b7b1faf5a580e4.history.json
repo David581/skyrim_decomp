@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/80680dba4ac0250243352a530f215d33cc3e4a82eb3ae267d8b7b1faf5a580e4.json",
+  "versions": [
+    {
+      "sha256": "80680dba4ac0250243352a530f215d33cc3e4a82eb3ae267d8b7b1faf5a580e4",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?SaveHandles9cf350@@YA_NPEAVBSStorage@@AEBUStackHandleArray9cf350@@@Z",
+        "?Reserve@BSStorage@@QEAAH_K@Z",
+        "?g_21a36e0@@3PEAVSkyrimVM@@EA",
+        "??1?$BSTSmartPointer@VIVirtualMachine@BSScript@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

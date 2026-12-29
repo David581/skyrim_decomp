@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/e8264400d5f56db5d4c233268a0d88948a022d9a9549c7a2878f630d8fd40ebf.json",
+  "versions": [
+    {
+      "sha256": "e8264400d5f56db5d4c233268a0d88948a022d9a9549c7a2878f630d8fd40ebf",
+      "base": null,
+      "added": [
+        "__real@3f800000",
+        "__CxxFrameHandler3",
+        "?InitializeGraphVariables@PlayerCharacter@@UEAA_NAEBV?$BSTSmartPointer@VBShkbAnimationGraph@@@@@Z",
+        "_Init_thread_epoch",
+        "?$TSS0@?1??InitializeGraphVariables@PlayerCharacter@@UEAA_NAEBV?$BSTSmartPointer@VBShkbAnimationGraph@@@@@Z@4HA",
+        "?InitializeGraphVariables@Actor@@UEAA_NAEBV?$BSTSmartPointer@VBShkbAnimationGraph@@@@@Z",
+        "?GetSingleton@FixedStrings@@SAPEAV1@XZ",
+        "?SetGraphVariableBool@BShkbAnimationGraph@@QEAA_NAEBVBSFixedString@@_N@Z",
+        "?SetGraphVariableInt@BShkbAnimationGraph@@QEAA_NAEBVBSFixedString@@H@Z",
+        "?firstPersonProject@?1??InitializeGraphVariables@PlayerCharacter@@UEAA_NAEBV?$BSTSmartPointer@VBShkbAnimationGraph@@@@@Z@4VBSFixedString@@A",
+        "?SetGraphVariableFloat@BShkbAnimationGraph@@QEAA_NAEBVBSFixedString@@M@Z",
+        "?$TSS1@?4??InitializeGraphVariables@PlayerCharacter@@UEAA_NAEBV?$BSTSmartPointer@VBShkbAnimationGraph@@@@@Z@4HA",
+        "?$TSS2@?4??InitializeGraphVariables@PlayerCharacter@@UEAA_NAEBV?$BSTSmartPointer@VBShkbAnimationGraph@@@@@Z@4HA",
+        "?$TSS3@?4??InitializeGraphVariables@PlayerCharacter@@UEAA_NAEBV?$BSTSmartPointer@VBShkbAnimationGraph@@@@@Z@4HA",
+        "?g_powerAttackStartTime@@3VSetting@@A",
+        "?powerAttackStartTimeName@?4??InitializeGraphVariables@PlayerCharacter@@UEAA_NAEBV?$BSTSmartPointer@VBShkbAnimationGraph@@@@@Z@4VBSFixedStringCI@@A",
+        "?g_attackIntroLength@@3VSetting@@A",
+        "?attackIntroLengthName@?4??InitializeGraphVariables@PlayerCharacter@@UEAA_NAEBV?$BSTSmartPointer@VBShkbAnimationGraph@@@@@Z@4VBSFixedStringCI@@A",
+        "?g_attackComboStartFraction@@3VSetting@@A",
+        "?attackComboStartFractionName@?4??InitializeGraphVariables@PlayerCharacter@@UEAA_NAEBV?$BSTSmartPointer@VBShkbAnimationGraph@@@@@Z@4VBSFixedStringCI@@A",
+        "_Init_thread_header",
+        "?kAttackComboStartFractionName@@3QBDB",
+        "??0BSFixedString@@QEAA@PEBD@Z",
+        "??__FattackComboStartFractionName@?4??InitializeGraphVariables@PlayerCharacter@@UEAA_NAEBV?$BSTSmartPointer@VBShkbAnimationGraph@@@@@Z@YAXXZ",
+        "atexit",
+        "_Init_thread_footer",
+        "?kFirstPersonProject@@3QBDB",
+        "??__FfirstPersonProject@?1??InitializeGraphVariables@PlayerCharacter@@UEAA_NAEBV?$BSTSmartPointer@VBShkbAnimationGraph@@@@@Z@YAXXZ",
+        "?kPowerAttackStartTimeName@@3QBDB",
+        "??__FpowerAttackStartTimeName@?4??InitializeGraphVariables@PlayerCharacter@@UEAA_NAEBV?$BSTSmartPointer@VBShkbAnimationGraph@@@@@Z@YAXXZ",
+        "?kAttackIntroLengthName@@3QBDB",
+        "??__FattackIntroLengthName@?4??InitializeGraphVariables@PlayerCharacter@@UEAA_NAEBV?$BSTSmartPointer@VBShkbAnimationGraph@@@@@Z@YAXXZ",
+        "_Init_thread_abort",
+        "??1BSFixedString@@QEAA@XZ"
+      ]
+    }
+  ]
+}

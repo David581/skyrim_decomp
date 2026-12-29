@@ -3,6 +3,7 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // NiMatrix3, NiMatrix3::entry, NiMatrix3::operator*, a_rhs, result: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // NiMatrix3::TransposedProduct: GUESS(low)
+// NiMatrix3::SetEulerAnglesXYZ: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 #pragma once
 
 // A row-major 3x3 matrix.
@@ -10,6 +11,7 @@
 struct NiMatrix3
 {
     NiMatrix3 operator*(const NiMatrix3& a_rhs) const;  // compared: 0x1d6580
+    void SetEulerAnglesXYZ(float a_x, float a_y, float a_z);  // the function at 0xede280
     NiMatrix3 TransposedProduct(const NiMatrix3& a_rhs) const;  // compared: 0xedebf0
 
     float entry[3][3];  // 00

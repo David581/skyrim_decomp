@@ -42,6 +42,21 @@ def git_repo_with_history(root):
     return old, new
 
 
+def run_git_for_repo(bot, repo):
+    """Forward real git commands targeting the synthetic `repo` (cat-file/merge-base) while
+    keeping FakeBot's stub for all other calls (such as `git clone` of the real repo root)."""
+    fake_run = bot.run
+    target = str(repo)
+
+    def run(argv, **kw):
+        args = [str(a) for a in argv]
+        if len(args) >= 3 and args[0] == 'git' and args[1] == '-C' and args[2] == target:
+            return subprocess.run(args, capture_output=True)
+        return fake_run(argv, **kw)
+
+    bot.run = run
+
+
 class StickyMetaHelpersTests(unittest.TestCase):
     def test_state_footer_round_trips_and_survives_truncation(self):
         meta = dict(head=HEAD, kind='settled', retry='1', code='a' * 40, blocked='scan', policy='p1')
@@ -98,15 +113,8 @@ class WriteStickyPeerTests(unittest.TestCase):
         old_body = pr_bot.sticky_body(HEAD, 'still failing', meta=dict(head=HEAD, kind='settled', retry='1', code=old))
         new_body = pr_bot.sticky_body(HEAD, 'still failing', meta=dict(head=HEAD, kind='settled', retry='1', code=new))
         bot.comments = [dict(id=10, node_id='n10', login=PEER_LOGIN, body=old_body)]
-        # Use real git for cat-file/merge-base, keep FakeBot for gh calls.
-        fake_run = bot.run
-
-        def run(argv, **kw):
-            if str(argv[0]) == 'git':
-                return subprocess.run([str(a) for a in argv], capture_output=True)
-            return fake_run(argv, **kw)
-
-        bot.run = run
+        # Use real git for cat-file/merge-base against the synthetic repo only.
+        run_git_for_repo(bot, repo)
         bot.say(7, new_body)
         self.assertEqual(len(bot.seen('gh', 'pr', 'comment')), 1)
         self.assertTrue(bot.comments[0].get('minimized'))
@@ -131,14 +139,7 @@ class PeerAdoptionAndPollTests(unittest.TestCase):
         bot.pr_claims = claims
         bot.close_done_claims = lambda: ([], [])
         bot.sweep_probes = lambda: []
-        fake_run = bot.run
-
-        def run(argv, **kw):
-            if str(argv[0]) == 'git':
-                return subprocess.run([str(a) for a in argv], capture_output=True)
-            return fake_run(argv, **kw)
-
-        bot.run = run
+        run_git_for_repo(bot, self.repo)
         return bot
 
     def poll_once(self, bot, pr_row):
@@ -282,6 +283,11 @@ class PeerAdoptionAndPollTests(unittest.TestCase):
         bot = self.make_bot(OUR_LOGIN, self.new, [dict(id=1, node_id='n1', login=PEER_LOGIN, body=tooling)])
         bot.dry_run = True
         self.assertFalse(bot.adopt_peer_sticky(self.pr_row(1), pr_bot.State(bot.work / 'dry', 1, HEAD)))
+
+    def test_poll_once_never_clones_real_repository_root(self):
+        bot = self.make_bot(OUR_LOGIN, self.new, [])
+        self.poll_once(bot, self.pr_row(1))
+        self.assertFalse((bot.work / 'tree-maint' / '.git').exists())
 
 
 if __name__ == '__main__':

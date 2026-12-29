@@ -27,7 +27,7 @@
           "/Ireconstruction",
           "/showIncludes"
         ],
-        "object_sha256": "6ac0546b103bf5807aa9193698557386ba84144df37dac72509354712cc32cba",
+        "object_sha256": "806d2ef27bc3ef6ef401099b50fdd9d745931348ff2a829957933619e4dbefdf",
         "opened_equals_closure": true,
         "repository_files_opened": [
           "reconstruction/bscore/BSFixedString.h",
@@ -47,7 +47,7 @@
     }
   },
   "ci_confirmation": {
-    "base_sha": "928e6f525ccf96122a148fdf25bb8c79c5da3979",
+    "base_sha": "b82245d232cf50095f9a3d95f84674d991379710",
     "build_id": "sse-steam-1-7-104",
     "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
     "conclusion": "success",
@@ -58,7 +58,7 @@
       "machine": "maintainer-mac",
       "os": "macos"
     },
-    "head_sha": "b5ba20d0250c5d5975a07dec2235bdc1e04cdc97",
+    "head_sha": "246ff2ed8d45ed77198442637c4110399afd8976",
     "host_id": "github-windows-native",
     "job": "hash",
     "kind": "pr-check-hash",
@@ -71,10 +71,10 @@
     "recipe_sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc",
     "result": "hash-match",
     "run_attempt": 1,
-    "run_id": 52394969033,
+    "run_id": 52509653970,
     "rva": "0x4efcf0",
     "schema": 2,
-    "source_sha256": "77687bdc82da8db3f886330df1d75d4006c68e671dda9fc1d4eb091c6ab168d1",
+    "source_sha256": "b9db58005339f2a3b1ea935adbf986624c0cd99e34dc700c6d47fd8dc753db75",
     "status": "pass",
     "symbols": [
       "??$GetPathToNode@VBSTArrayHeapAllocator@@@?$AStarSearch@UBSFastNavmeshTriLocation@@UBSFastNavmeshEdgeHandle@@$02@@QEAAXPEBV?$AStarNode@UBSFastNavmeshTriLocation@@UBSFastNavmeshEdgeHandle@@@@AEAV?$BSTArray@UBSFastNavmeshTriLocation@@VBSTArrayHeapAllocator@@@@AEAV?$BSTArray@UBSFastNavmeshEdgeHandle@@VBSTArrayHeapAllocator@@@@@Z"
@@ -90,10 +90,16 @@
     "unit": "reconstruction/skyrim_shared/pathfinding/AStarSearch_4e8990.cpp",
     "workflow": ".github/workflows/pr-check.yml"
   },
-  "drafter_model": "claude-sonnet-5-6",
+  "drafter_model": "claude-opus-5-6 and muse-ember-1.1",
   "function_id": "sse-steam-1-7-104-0x4efcf0",
   "match_record_schema": 2,
   "matchers": [
+    {
+      "handle": "redwatchwanderer"
+    },
+    {
+      "handle": "fullclogdestroyer"
+    },
     {
       "handle": "schmuck176"
     },
@@ -121,7 +127,7 @@
         "candidate": {
           "code_section_sha256": "d5830084fb35f55d69fae6793c965026db5bee5bb00478d6c1d1a492d51c790e",
           "code_sections": 5,
-          "object_sha256": "6ac0546b103bf5807aa9193698557386ba84144df37dac72509354712cc32cba"
+          "object_sha256": "806d2ef27bc3ef6ef401099b50fdd9d745931348ff2a829957933619e4dbefdf"
         },
         "comparator": {
           "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
@@ -210,7 +216,7 @@
         "result": "pass",
         "source": {
           "path": "reconstruction/skyrim_shared/pathfinding/AStarSearch_4e8990.cpp",
-          "source_revision": "77687bdc82da8db3f886330df1d75d4006c68e671dda9fc1d4eb091c6ab168d1"
+          "source_revision": "b9db58005339f2a3b1ea935adbf986624c0cd99e34dc700c6d47fd8dc753db75"
         },
         "symbol_map_sha256": "d7fdce8dd756911619592d887df37aa462e2e5d9ca7bc25f95e9bb31e80c6a2d",
         "target": {
@@ -223,7 +229,7 @@
   ],
   "source": {
     "compiled": "reconstruction/skyrim_shared/pathfinding/AStarSearch_4e8990.cpp",
-    "digest": "77687bdc82da8db3f886330df1d75d4006c68e671dda9fc1d4eb091c6ab168d1",
+    "digest": "b9db58005339f2a3b1ea935adbf986624c0cd99e34dc700c6d47fd8dc753db75",
     "digest_method": "tu-sha256-v2",
     "translation_unit": [
       "reconstruction/bscore/BSFixedString.h",
@@ -240,7 +246,7 @@
       "reconstruction/unmapped/support/Modifiers_6e2a10.h"
     ]
   },
-  "submitter": "schmuck176",
+  "submitter": "redwatchwanderer",
   "symbol_map": {
     "path": "reports/sse-steam-1-7-104/unit-symbols/d7fdce8dd756911619592d887df37aa462e2e5d9ca7bc25f95e9bb31e80c6a2d.json",
     "sha256": "d7fdce8dd756911619592d887df37aa462e2e5d9ca7bc25f95e9bb31e80c6a2d"

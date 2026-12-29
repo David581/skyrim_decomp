@@ -1,0 +1,155 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__GSHandlerCheck_EH": {
+      "rva": 22710608,
+      "size": null
+    },
+    "__std_terminate": {
+      "rva": 22714318,
+      "size": 6
+    },
+    "??$_Sort_unchecked@PEAUEntry1418f10@@UCompare1418f10@@@std@@YAXPEAUEntry1418f10@@0_JUCompare1418f10@@@Z": {
+      "rva": 21079760,
+      "size": 912
+    },
+    "__security_cookie": {
+      "rva": 34448520,
+      "size": null
+    },
+    "??$_Partition_by_median_guess_unchecked@PEAUEntry1418f10@@UCompare1418f10@@@std@@YA?AU?$pair@PEAUEntry1418f10@@PEAU1@@0@PEAUEntry1418f10@@0UCompare1418f10@@@Z": {
+      "rva": 21076544,
+      "size": null
+    },
+    "??$_Insertion_sort_unchecked@PEAUEntry1418f10@@UCompare1418f10@@@std@@YAPEAUEntry1418f10@@PEAU1@QEAU1@UCompare1418f10@@@Z": {
+      "rva": 21074160,
+      "size": null
+    },
+    "__security_check_cookie": {
+      "rva": 22710752,
+      "size": null
+    },
+    "??0?$InlineText130c6e0@$0CH@UText1270740@@@@QEAA@$$QEAV0@@Z": {
+      "rva": 19973856,
+      "size": null
+    },
+    "??0?$InlineText130c6e0@$0DP@UText1270a00@@@@QEAA@$$QEAV0@@Z": {
+      "rva": 20431984,
+      "size": null
+    },
+    "??$_Pop_heap_hole_by_index@PEAUEntry1418f10@@U1@UCompare1418f10@@@std@@YAXPEAUEntry1418f10@@_J1$$QEAU1@UCompare1418f10@@@Z": {
+      "rva": 21078496,
+      "size": null
+    },
+    "?g_allocator3356368@@3UAllocator3356368@@A": {
+      "rva": 53830504,
+      "size": null
+    },
+    "??4Entry1418f10@@QEAAAEAU0@$$QEAU0@@Z": {
+      "rva": 21081984,
+      "size": null
+    },
+    "??1Entry1418f10@@QEAA@XZ": {
+      "rva": 21081856,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__GSHandlerCheck_EH",
+        "rva": "0x15a8950",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__std_terminate",
+        "rva": "0x15a97ce",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??$_Sort_unchecked@PEAUEntry1418f10@@UCompare1418f10@@@std@@YAXPEAUEntry1418f10@@0_JUCompare1418f10@@@Z",
+        "rva": "0x141a6d0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__security_cookie",
+        "rva": "0x20da488",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??$_Partition_by_median_guess_unchecked@PEAUEntry1418f10@@UCompare1418f10@@@std@@YA?AU?$pair@PEAUEntry1418f10@@PEAU1@@0@PEAUEntry1418f10@@0UCompare1418f10@@@Z",
+        "rva": "0x1419a40",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??$_Insertion_sort_unchecked@PEAUEntry1418f10@@UCompare1418f10@@@std@@YAPEAUEntry1418f10@@PEAU1@QEAU1@UCompare1418f10@@@Z",
+        "rva": "0x14190f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__security_check_cookie",
+        "rva": "0x15a89e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0?$InlineText130c6e0@$0CH@UText1270740@@@@QEAA@$$QEAV0@@Z",
+        "rva": "0x130c6e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0?$InlineText130c6e0@$0DP@UText1270a00@@@@QEAA@$$QEAV0@@Z",
+        "rva": "0x137c470",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??$_Pop_heap_hole_by_index@PEAUEntry1418f10@@U1@UCompare1418f10@@@std@@YAXPEAUEntry1418f10@@_J1$$QEAU1@UCompare1418f10@@@Z",
+        "rva": "0x141a1e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_allocator3356368@@3UAllocator3356368@@A",
+        "rva": "0x3356368",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??4Entry1418f10@@QEAAAEAU0@$$QEAU0@@Z",
+        "rva": "0x141af80",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1Entry1418f10@@QEAA@XZ",
+        "rva": "0x141af00",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

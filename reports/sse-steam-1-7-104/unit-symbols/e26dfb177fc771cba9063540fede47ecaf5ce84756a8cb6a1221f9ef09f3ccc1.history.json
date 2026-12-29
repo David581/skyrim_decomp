@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/e26dfb177fc771cba9063540fede47ecaf5ce84756a8cb6a1221f9ef09f3ccc1.json",
+  "versions": [
+    {
+      "sha256": "e26dfb177fc771cba9063540fede47ecaf5ce84756a8cb6a1221f9ef09f3ccc1",
+      "base": null,
+      "added": [
+        "__GSHandlerCheck_EH",
+        "__std_terminate",
+        "??$_Sort_unchecked@PEAUEntry1418f10@@UCompare1418f10@@@std@@YAXPEAUEntry1418f10@@0_JUCompare1418f10@@@Z",
+        "__security_cookie",
+        "??$_Partition_by_median_guess_unchecked@PEAUEntry1418f10@@UCompare1418f10@@@std@@YA?AU?$pair@PEAUEntry1418f10@@PEAU1@@0@PEAUEntry1418f10@@0UCompare1418f10@@@Z",
+        "??$_Insertion_sort_unchecked@PEAUEntry1418f10@@UCompare1418f10@@@std@@YAPEAUEntry1418f10@@PEAU1@QEAU1@UCompare1418f10@@@Z",
+        "__security_check_cookie",
+        "??0?$InlineText130c6e0@$0CH@UText1270740@@@@QEAA@$$QEAV0@@Z",
+        "??0?$InlineText130c6e0@$0DP@UText1270a00@@@@QEAA@$$QEAV0@@Z",
+        "??$_Pop_heap_hole_by_index@PEAUEntry1418f10@@U1@UCompare1418f10@@@std@@YAXPEAUEntry1418f10@@_J1$$QEAU1@UCompare1418f10@@@Z",
+        "?g_allocator3356368@@3UAllocator3356368@@A",
+        "??4Entry1418f10@@QEAAAEAU0@$$QEAU0@@Z",
+        "??1Entry1418f10@@QEAA@XZ"
+      ]
+    }
+  ]
+}

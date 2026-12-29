@@ -19,6 +19,22 @@
       "best_code": {
         "kind": "none"
       }
+    },
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Boolean geometry validation using the existing material accessor, scale variants and a bounded permutation run."
+      ],
+      "still_differs": "The material color calculation still differs in register selection.",
+      "suspected_cause": "The order of scaling or color comparison may differ.",
+      "best_similarity": 90.95,
+      "similarity_basis": "362 of 398 aligned bytes",
+      "model": "gpt-6.3-astra",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }

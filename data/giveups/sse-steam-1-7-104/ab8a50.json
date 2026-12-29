@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xab8a50",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Pointer map and allocation range lookup, helper extraction, grouped tests and a wrapped result."
+      ],
+      "still_differs": "Length agrees with a named slot and early header calculation, but register assignment and unwind differ.",
+      "suspected_cause": "Helper inlining or pointer lifetimes may differ.",
+      "best_similarity": 41.05,
+      "similarity_basis": "78 of 190 aligned bytes",
+      "model": "gpt-6.3-astra",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

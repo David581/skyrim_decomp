@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x38db70",
+  "records": [
+    {
+      "category": "inline-set",
+      "tried": [
+        "send helpers as a function and as a member",
+        "the event as an aggregate and with a constructor"
+      ],
+      "still_differs": "each pointer is stored twice in the target",
+      "suspected_cause": "the constructor of the event",
+      "best_similarity": 31.27,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

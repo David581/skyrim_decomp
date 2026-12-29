@@ -11,6 +11,8 @@
 // BSFixedString::Copy: CRASHLOGGER_PDB(59818@2026.10.24)
 // NiObject, NiAVObject, NiCloningProcess and NiPointer: from the included shared headers, labelled there
 // Functionf59170, a_group, a_source, cloning, a_dest, a_name, a_slots, a_growBy, animGroup, unk34, unk5C, unk7C: GUESS(low)
+// NiControllerSequence::Activate, NiControllerSequence::kInactive, a_easeInTime, a_partnerSequence: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// a_priority, a_startOver, a_weight: GUESS(low); the parameters of NiControllerSequence::Activate, other names in the community header
 #pragma once
 
 #include <cstddef>
@@ -41,9 +43,14 @@ public:
     struct InterpArrayItem;
     struct IDTag;
 
+    static constexpr std::uint32_t kInactive = 0;  // the value of state while the sequence does not play
+
     NiControllerSequence(const BSFixedString& a_name, std::uint32_t a_slots, std::uint32_t a_growBy);  // callee at 0xf55200
     ~NiControllerSequence() override;  // 00
     virtual bool Deactivate(float a_easeOutTime, bool a_transition);  // 25
+
+    bool Activate(std::uint8_t a_priority, bool a_startOver, float a_weight, float a_easeInTime,
+                  NiControllerSequence* a_partnerSequence, bool a_transition);  // callee at 0xf57d50
 
     void Functionf59170(NiControllerSequence* a_dest, NiCloningProcess& a_cloning);  // callee at 0xf59170, declared only; guess: copies the members
 

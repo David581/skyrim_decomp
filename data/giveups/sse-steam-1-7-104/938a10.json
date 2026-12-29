@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x938a10",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "local copies of the player, comparisons in both orders, helper functions of the player and of the handle, a const and a plain global"
+      ],
+      "still_differs": "the order of the two loads and of the copy of the handle",
+      "suspected_cause": "the image loads the player before the empty handle; the draft does it the other way round",
+      "best_similarity": 86.0,
+      "similarity_basis": "share of equal instructions in a local variant checker",
+      "model": "claude-code",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

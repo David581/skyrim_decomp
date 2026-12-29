@@ -1,91 +1,39 @@
-// Source exposure: mixed (community declarations; CrashLogger PDB names through the included headers; the pinned image listing).
+// Source exposure: mixed (thirdparty/scaleform/GASFnCall_d0c840.h and FilterArrayd30970_d30970.h, labelled there; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; no Scaleform SDK source was used; names as labelled below.
-// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// GASObject, GASObjectInterface, GASEnvironment, GRefCountBaseGC, Unk_00, Unk_01, refCount, __proto__: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// GRenderer, BlurFilterParams, mode, blurX, blurY, passes, offset, color, color2, strength, cxform, GPoint, GPointF, x, y, GColor, colorData: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// GASBitmapFilterObject, a_environment, a_unk68, a_mode, unk08, unk18, unk38, unk68, unk6C, params: GUESS(low) STANDIN; the constructors of the filter objects that scripts make call it with a mode of their own
-// Cxformd6dcf0: declared in unmapped/support/Cxformd6dcf0.h, labelled there
-// GASObject, GASObjectInterface and GRefCountBaseGC are partial views: other members and virtual functions are left out.
-// The shared GASPrototype_db89d0.h is not used: its GASObject has the constructor that takes a string context, and the filters need the one that takes an environment.
+// SPDX-License-Identifier: CC0-1.0
+// GASEnvironment, GASObject: from thirdparty/scaleform/GASFnCall_d0c840.h, labelled there
+// GFxPlaceObjectUnpackedData, GRenderer and their members: from thirdparty/scaleform/FilterArrayd30970_d30970.h, labelled there
+// GASBitmapFilterObject, a_environment, a_filterType, a_mode, filter: GUESS(low) STANDIN; the constructors of the filter objects that scripts make call it with a mode of their own
+// g_blurXName_1a29b68, g_blurYName_1a29b70, g_strengthName_1a3a218, g_knockoutName_1a3a208, g_qualityName_1842938: GUESS(low); named after the script properties whose names they hold
+// SetColorKeepAlpha, ToAlpha, SetInner, a_color, a_rgb, a_opacity, a_inner, alpha: GUESS(low)
+// Options, kKnockout, kHideObject, SetKnockout, SetHideObject, a_knockout, a_hideObject: GUESS(low); named after the filter modes that go with them
 #pragma once
 
 #include <cstddef>
 #include <cstdint>
 
-#include "../../unmapped/support/Cxformd6dcf0.h"
+#include "FilterArrayd30970_d30970.h"
+#include "GASFnCall_d0c840.h"
 
-class GASEnvironment;
+extern const char g_blurXName_1a29b68[];     // 0x1a29b68, the script name of the width of the blur
+extern const char g_blurYName_1a29b70[];     // 0x1a29b70, the script name of the height of the blur
+extern const char g_strengthName_1a3a218[];  // 0x1a3a218, the script name of the strength
+extern const char g_knockoutName_1a3a208[];  // 0x1a3a208, the script name of the knockout option
+extern const char g_qualityName_1842938[];   // 0x1842938, the script name of the number of passes
 
-template <class T>
-struct GPoint
+// Gives a color new red, green and blue values.
+inline void SetColorKeepAlpha(GColor& a_color, std::uint32_t a_rgb)
 {
-    GPoint() : x(0), y(0) {}
+    const std::uint8_t alpha = a_color.colorData.channels.alpha;
+    a_color.colorData.raw = a_rgb;
+    a_color.colorData.channels.alpha = alpha;
+}
 
-    T x;  // 00
-    T y;  // 04
-};
-
-using GPointF = GPoint<float>;
-
-struct GColor
+// Turns an opacity from zero to one into the alpha value of a color.
+inline std::uint8_t ToAlpha(float a_opacity)
 {
-    // Leaves the color unset.
-    GColor() {}
-
-    std::uint32_t colorData;  // 00
-};
-
-class GRenderer
-{
-public:
-    // How a filter blurs the picture behind or in front of it.
-    struct BlurFilterParams
-    {
-        BlurFilterParams() : mode(0), blurX(5.0F), blurY(5.0F), passes(1), strength(1.0F) {}
-
-        std::uint32_t mode;      // 00
-        float         blurX;     // 04
-        float         blurY;     // 08
-        std::uint32_t passes;    // 0C
-        GPointF       offset;    // 10
-        GColor        color;     // 18
-        GColor        color2;    // 1C
-        float         strength;  // 20
-        Cxformd6dcf0  cxform;    // 24
-    };
-    static_assert(sizeof(BlurFilterParams) == 0x44, "BlurFilterParams size");
-};
-
-// The counted base of the script objects.
-class GRefCountBaseGC
-{
-public:
-    virtual void Unk_00();       // 00
-    virtual void Unk_01();       // 01
-    virtual ~GRefCountBaseGC();  // 02
-
-    void*         unk08;     // 08
-    std::uint32_t refCount;  // 10
-    std::uint64_t unk18;     // 18
-};
-
-class GASObjectInterface
-{
-public:
-    virtual ~GASObjectInterface();  // 00
-
-    std::uint64_t unk08;      // 08
-    void*         __proto__;  // 10
-};
-
-class GASObject : public GRefCountBaseGC, public GASObjectInterface
-{
-public:
-    explicit GASObject(GASEnvironment* a_environment);  // callee at 0xd10f50
-
-    std::uint64_t unk38[6];  // 38
-};
-static_assert(sizeof(GASObject) == 0x68, "GASObject size");
+    return static_cast<std::uint8_t>(a_opacity * 255.0F);
+}
 
 // The script object that the objects of the filter classes (blur, glow, drop shadow and so on) share.
 // The merged constructors unmapped/support/FreeFunction_de1d90.h and FreeFunction_de5090.h call this one through
@@ -95,12 +43,51 @@ static_assert(sizeof(GASObject) == 0x68, "GASObject size");
 class GASBitmapFilterObject : public GASObject
 {
 public:
-    GASBitmapFilterObject(GASEnvironment* a_environment, std::uint32_t a_unk68, std::uint32_t a_mode);  // compared: 0xddd540
+    // Options in the first byte of the record, above the kind of the filter.
+    enum Options : std::uint8_t
+    {
+        kKnockout = 0x20,
+        kHideObject = 0x40
+    };
+
+    GASBitmapFilterObject(GASEnvironment* a_environment, std::uint32_t a_filterType, std::uint32_t a_mode);  // compared: 0xddd540
     ~GASBitmapFilterObject() override;
 
-    std::uint8_t                unk68;   // 68; the low byte of what the constructor is given
-    std::uint32_t               unk6C;   // 6C
-    GRenderer::BlurFilterParams params;  // 70
+    // Sets whether the effect lies inside the area of the object.
+    void SetInner(bool a_inner)
+    {
+        if (a_inner) {
+            filter.blurFilterParams.mode |= GRenderer::Filter_Inner;
+        } else {
+            filter.blurFilterParams.mode &= ~GRenderer::Filter_Inner;
+        }
+    }
+
+    // Sets whether the effect leaves out the area of the object.
+    void SetKnockout(bool a_knockout)
+    {
+        if (a_knockout) {
+            filter.filterType |= kKnockout;
+            filter.blurFilterParams.mode |= GRenderer::Filter_Knockout;
+        } else {
+            filter.filterType &= ~kKnockout;
+            filter.blurFilterParams.mode &= ~GRenderer::Filter_Knockout;
+        }
+    }
+
+    // Sets whether only the effect is drawn, without the object.
+    void SetHideObject(bool a_hideObject)
+    {
+        if (a_hideObject) {
+            filter.filterType |= kHideObject;
+            filter.blurFilterParams.mode |= GRenderer::Filter_HideObject;
+        } else {
+            filter.filterType &= ~kHideObject;
+            filter.blurFilterParams.mode &= ~GRenderer::Filter_HideObject;
+        }
+    }
+
+    GFxPlaceObjectUnpackedData::Filter filter;  // 68
 };
-static_assert(offsetof(GASBitmapFilterObject, params) == 0x70, "GASBitmapFilterObject::params offset");
-static_assert(sizeof(GASBitmapFilterObject) == 0xB8, "GASBitmapFilterObject size");
+static_assert(offsetof(GASBitmapFilterObject, filter) == 0x68, "GASBitmapFilterObject::filter offset");
+static_assert(sizeof(GASBitmapFilterObject) == 0x108, "GASBitmapFilterObject size");

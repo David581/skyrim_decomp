@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "?Read@LooseFileSBTraits@BSResource@@SA?AW4ErrorCode@2@PEA_KPEAUBSSystemFile_ed5730@@PEAX_K0@Z": {
+      "rva": 15559776,
+      "size": 311
+    },
+    "??_7BSSystemFileAsyncFunctor_ed5730@@6B@": {
+      "rva": 27536496,
+      "size": null
+    },
+    "??_7AsyncFunctor@LooseFileSBTraits@BSResource@@6B@": {
+      "rva": 27546240,
+      "size": null
+    },
+    "?ReadAsync@BSSystemFile_ed5730@@QEBAIPEAX_K1AEAVBSSystemFileAsyncFunctor_ed5730@@@Z": {
+      "rva": 15468432,
+      "size": null
+    },
+    "?Wait@BSSystemFileAsyncFunctor_ed5730@@QEAA_N_N@Z": {
+      "rva": 15469008,
+      "size": null
+    },
+    "??1BSSystemFileAsyncFunctor_ed5730@@UEAA@XZ": {
+      "rva": 15466272,
+      "size": null
+    },
+    "?Read@BSSystemFile_ed5730@@QEBAIPEAX_KPEA_K@Z": {
+      "rva": 15467920,
+      "size": null
+    },
+    "??1AsyncFunctor@LooseFileSBTraits@BSResource@@UEAA@XZ": {
+      "rva": 15553760,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Read@LooseFileSBTraits@BSResource@@SA?AW4ErrorCode@2@PEA_KPEAUBSSystemFile_ed5730@@PEAX_K0@Z",
+        "rva": "0xed6c60",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7BSSystemFileAsyncFunctor_ed5730@@6B@",
+        "rva": "0x1a42c70",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7AsyncFunctor@LooseFileSBTraits@BSResource@@6B@",
+        "rva": "0x1a45280",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ReadAsync@BSSystemFile_ed5730@@QEBAIPEAX_K1AEAVBSSystemFileAsyncFunctor_ed5730@@@Z",
+        "rva": "0xec0790",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Wait@BSSystemFileAsyncFunctor_ed5730@@QEAA_N_N@Z",
+        "rva": "0xec09d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1BSSystemFileAsyncFunctor_ed5730@@UEAA@XZ",
+        "rva": "0xebff20",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Read@BSSystemFile_ed5730@@QEBAIPEAX_KPEA_K@Z",
+        "rva": "0xec0590",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1AsyncFunctor@LooseFileSBTraits@BSResource@@UEAA@XZ",
+        "rva": "0xed54e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/814eaeb8a7028415e1f36671bccdd266ed13d6798a062b5c7ec495434836eade.json",
+  "versions": [
+    {
+      "sha256": "814eaeb8a7028415e1f36671bccdd266ed13d6798a062b5c7ec495434836eade",
+      "base": null,
+      "added": [
+        "?DoSeek@CompressedArchiveStream_ec7b20@BSResource@@UEBA?AW4ErrorCode@2@_KW4SeekMode@@AEA_K@Z",
+        "?ReadPrimary@CompressedArchiveStream_ec7b20@BSResource@@QEBA?AW4ErrorCode@2@PEAX_KAEA_K@Z",
+        "?ReadFallback@CompressedArchiveStream_ec7b20@BSResource@@QEBA?AW4ErrorCode@2@PEAX_KAEA_K@Z"
+      ]
+    }
+  ]
+}

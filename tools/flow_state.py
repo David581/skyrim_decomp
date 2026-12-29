@@ -6,6 +6,7 @@ import json
 import os
 from pathlib import Path
 import tempfile
+import time
 
 
 _HELD = ContextVar('flow_state_locks', default={})
@@ -50,6 +51,17 @@ def state_lock(directory):
             fcntl.flock(handle, fcntl.LOCK_UN)
 
 
+def retry_shared(action):
+    """Run action again while Windows refuses it because another process has the file open."""
+    for attempt in range(50):
+        try:
+            return action()
+        except PermissionError:
+            if attempt == 49:
+                raise
+            time.sleep(min(.02 * (attempt + 1), .2))
+
+
 def atomic_write(path, blob):
     path = Path(path)
     path.parent.mkdir(parents=True, exist_ok=True)
@@ -59,7 +71,7 @@ def atomic_write(path, blob):
             handle.write(blob)
             handle.flush()
             os.fsync(handle.fileno())
-        os.replace(temporary, path)
+        retry_shared(lambda: os.replace(temporary, path))
     finally:
         Path(temporary).unlink(missing_ok=True)
 

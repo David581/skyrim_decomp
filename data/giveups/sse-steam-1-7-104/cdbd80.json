@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xcdbd80",
+  "records": [
+    {
+      "category": "other",
+      "tried": [
+        "the And intrinsic with and without its result",
+        "a compare-exchange loop with one read and with a read each time"
+      ],
+      "still_differs": "the target prepares the cache line before the loop; other registers in the first part",
+      "suspected_cause": "an inline function of the stream that is not declared yet",
+      "best_similarity": 77.36,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

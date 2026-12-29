@@ -2,6 +2,7 @@
 // Code origin: adapted the project's wide scanner for secure input with an explicit locale.
 // SPDX-License-Identifier: CC0-1.0
 // __stdio_common_vswscanf: CRASHLOGGER_PDB(59818@2026.10.24); imported scanner
+// The same conflicting CrashLogger name covers both scanners. The call to __stdio_common_vswscanf suggests wide input.
 // Recipe: reconstruction/recipes/o2-os-noeh.json
 // 0x15ab81c ScanWideTextSecureLocale
 // Adapted bodies: Function15ab7d0, Function15ac364 (FreeFunction_15ab7d0.cpp and FreeFunction_15ac364.cpp, 133d7b5b77, CC0-1.0).

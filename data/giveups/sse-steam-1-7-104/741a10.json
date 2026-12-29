@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x741a10",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Tested shared pick helpers, explicit probe blocks and contiguous origin storage",
+        "Tested component-local and declaration-order variants",
+        "Published the best direct candidate for the next attempt"
+      ],
+      "still_differs": "Register allocation and scheduling remain different in the published direct candidate",
+      "suspected_cause": "Declaration order and aggregate initialization leave floating-point register allocation unstable",
+      "best_distance": 9.0,
+      "model": "mistral-5-0-flash",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/741a10.cpp"
+      }
+    }
+  ]
+}

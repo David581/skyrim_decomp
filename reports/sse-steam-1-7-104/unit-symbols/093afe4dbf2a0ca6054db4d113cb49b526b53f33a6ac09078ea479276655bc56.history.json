@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/093afe4dbf2a0ca6054db4d113cb49b526b53f33a6ac09078ea479276655bc56.json",
+  "versions": [
+    {
+      "sha256": "093afe4dbf2a0ca6054db4d113cb49b526b53f33a6ac09078ea479276655bc56",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?InitActorAnimPose@BGSProcedurePatrol@@QEBAXAEAVBGSProcessContext@@@Z",
+        "?QHasPatrolPoints@PatrolActorPackageData@@QEBA_NXZ",
+        "?GetParam@ParameterArray@@QEBAPEBVIPackageData@@IPEBVBGSPackageDataList@@@Z",
+        "?CanUseMount@Actor@@QEAA_NXZ",
+        "?FindHorsetoRideOnLoad@Actor@@QEAAXXZ",
+        "?Function7bc520@PatrolActorPackageData@@QEBA?AV?$BSPointerHandle@VTESObjectREFR@@@@XZ",
+        "?GetSmartPointer@?$BSPointerHandleManagerInterface@VTESObjectREFR@@@@SA_NAEBV?$BSPointerHandle@VTESObjectREFR@@@@AEAV?$NiPointer@VTESObjectREFR@@@@@Z",
+        "?Function673b40@Actor@@QEAA_NXZ",
+        "?GetOccupiedFurniture@AIProcess@@QEBA?AV?$BSPointerHandle@VTESObjectREFR@@@@XZ",
+        "?g_handleTable@@3PAUHandleEntry@@A",
+        "?IsFurniture@TESObjectREFR@@QEAA_NXZ",
+        "?IsPathing@Actor@@QEAA_NXZ",
+        "?SetFirstFreeMarkerUsed@TESObjectREFR@@QEAAHPEAVActor@@_N@Z",
+        "?Release@ExecStateFactories@@SAXPEAVIProcedureTreeExecState@@@Z",
+        "?Get45adc0@ExecStateFactories@@SAPEAV1@XZ",
+        "?g_execStateKind31ec960@@3QEBXEB",
+        "?Find45d070@ExecStateFactories@@QEAAPEAVExecStateFactory@@AEBQEBX@Z",
+        "?SetTargType@PackageTarget@@QEAAXI@Z",
+        "?SetTargReference@PackageTarget@@QEAAXPEAVTESObjectREFR@@@Z",
+        "?CanSleep@TESFurniture@@QEBA_NXZ",
+        "?InitSleep@BGSProcedureSitSleepExecState@@QEAAXPEAUPatrolFurniture@@@Z",
+        "?InitSit@BGSProcedureSitSleepExecState@@QEAAXPEAUPatrolFurniture@@@Z",
+        "?PutActorInChairBedQuick@Actor@@QEAAXPEAVTESObjectREFR@@H@Z",
+        "?StartFlight@Actor@@QEAAXW4FLY_STATE@@@Z",
+        "??1?$BSPointerHandleSmartPointer@V?$BSPointerHandleManagerInterface@VTESObjectREFR@@@@@@QEAA@XZ",
+        "??1?$NiPointer@VTESObjectREFR@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

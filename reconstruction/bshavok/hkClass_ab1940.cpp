@@ -4,6 +4,7 @@
 // hkClass: GUESS(low) STANDIN; owner inferred from nearby named functions and body shape
 // Functionab1940: GUESS(low); provisional member name
 // 0xab1940 hkClass::Functionab1940
+// 0xab1ba0 hkClass::Functionab1ba0
 // CI hash: 0xab1cc0 ?Functionab1cc0@hkClass@@QEAAXI@Z
 // CI hash: 0xab1940 ?Functionab1940@hkClass@@QEAAPEAUMemberab1940@@PEBD@Z
 // CI hash: 0xab1ba0 ?Functionab1ba0@hkClass@@QEAAPEAUMemberab1ba0@@PEBD@Z
@@ -19,7 +20,6 @@ Memberab1940* hkClass::Functionab1940(const char* name)
     return nullptr;
 }
 
-// 0xab1ba0 hkClass::Functionab1ba0
 // Guess: Find a reflected member by its name.
 Memberab1ba0* hkClass::Functionab1ba0(const char* name)
 {

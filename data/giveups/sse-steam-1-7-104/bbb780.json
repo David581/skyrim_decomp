@@ -18,6 +18,23 @@
       "best_code": {
         "kind": "none"
       }
+    },
+    {
+      "category": "other",
+      "tried": [
+        "member-wise copy with full class layout and no-EH 19.16 recipe",
+        "initializer-list copy with aligned vector and reference-count copy helpers"
+      ],
+      "still_differs": "Four 16-byte vector copies use unaligned moves while the target uses aligned moves",
+      "suspected_cause": "MSVC 19.16 lowers these vector copies to unaligned moves under the available recipes; the target uses aligned moves",
+      "best_similarity": 89.94,
+      "similarity_basis": "aligned matching bytes 161 of 179",
+      "model": "deepseek-v4.1-flash",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }

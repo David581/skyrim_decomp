@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/b0d975d2fbf27d8d7300db99fcd4c5107ba37daa799a6ada3f346e7edf4eb288.json",
+  "versions": [
+    {
+      "sha256": "b0d975d2fbf27d8d7300db99fcd4c5107ba37daa799a6ada3f346e7edf4eb288",
+      "base": null,
+      "added": [
+        "?ExpandFacet_cc6130@@YAHAEBUSearchSettings_cc6130@@AEAUFacetSearch@@AEAUSearchFacet@@AEBUhkVector4@@AEAW4ExpansionResult_cc6130@@@Z",
+        "?ClipDistancecc64a0@@YA?AW4ClipResultcc64a0@@AEBUPlanecc64a0@@AEBUhkVector4@@AEAM2@Z",
+        "?VisitFacet@@YAHAEAUFacetSearch@@PEAUSearchFacet@@AEBUhkVector4@@AEAHAEAPEAUSearchEdge@@@Z",
+        "?BuildFan_cc8500@@YAHAEAUFacetSearch@@HPEAUSearchEdge@@AEBUhkVector4@@@Z"
+      ]
+    }
+  ]
+}

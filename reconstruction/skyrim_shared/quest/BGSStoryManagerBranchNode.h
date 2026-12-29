@@ -1,5 +1,5 @@
 // Code origin: original declarations with the labelled community layouts and member names.
-// Source exposure: mixed (binary-analysis of the pinned image, community-headers).
+// Source exposure: mixed (binary-analysis of the pinned image, community-headers, the Fallout 4 sibling).
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // BGSStoryManagerBranchNode, ::QChildCount, ::GetChild, ::InitItemImpl, ::children: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // BGSStoryManagerBranchNode::SetFormFlag: GUESS(low); a non-virtual TESForm helper at 0x1e60b0 taking this and a bool, called at the end of InitItemImpl; declared here because TESForm.h has no such member (header-gap TESForm)
@@ -11,6 +11,12 @@
 // BGSStoryManagerTreeForm::AcceptVisitor: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT) OBSERVED; slot 3E, only the slot matters here
 // TESCondition, TESCondition::head: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); one pointer, sized from the 0x48 class size
 // BSTArray, BSTArray::data, ::capacity, ::size: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); layout (data, capacity, size) read from the listing, NG wraps it in an allocator
+// VisitControl::kStop, VisitControl::kSkip, VisitControl::kContinue: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_1407f0000_2_o2.cpp:334
+// Community source: BSTArray::operator[] resembles CharmedBaryon/CommonLibSSE-NG@b93280e include/RE/B/BSTArray.h:469 (found by the origin check after drafting; not opened while drafting; nothing was adapted from it; MIT)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_14058c080.cpp:53 resembles BSTArray::operator[] (found by the origin check after drafting; not opened while drafting; nothing was adapted from it; CC0-1.0)
+// BSTArray::GetData, a_params: GUESS(low)
+// BSTArray::operator[], TESCondition::IsTrue, ConditionCheckParams, a_index: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 #pragma once
 
 #include <cstdint>
@@ -20,6 +26,9 @@
 template <class T>
 class BSTArray {
 public:
+    T* GetData() const { return data; }
+    T& operator[](std::uint32_t a_index) const { return GetData()[a_index]; }
+
     T*            data;      // 00
     std::uint32_t capacity;  // 08
     std::uint32_t pad0C;     // 0C
@@ -33,11 +42,15 @@ class BGSStoryManagerQuestNode;
 class BGSStoryManagerTreeForm;
 class PeriodicUpdateTimer;
 class TESQuest;
+struct ConditionCheckParams;
 
 // Visitor dispatch and fields: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 class BGSStoryManagerTreeVisitor {
 public:
     enum class VisitControl : std::int32_t {
+        kStop = 0,
+        kSkip = 1,
+        kContinue = 2
     };
 
     virtual ~BGSStoryManagerTreeVisitor();
@@ -56,6 +69,8 @@ static_assert(sizeof(BGSStoryManagerTreeVisitor) == 0x40, "story visitor size");
 
 class TESCondition {
 public:
+    bool IsTrue(ConditionCheckParams& a_params) const;  // callee at 0x4a6e70
+
     void* head;  // 00
 };
 

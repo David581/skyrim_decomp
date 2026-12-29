@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x2ddd00",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "three forms of the reverting test",
+        "a helper for the collision part"
+      ],
+      "still_differs": "one byte short; the flag is read into another register",
+      "suspected_cause": "register allocation",
+      "best_similarity": 92.44,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x10f5070",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "helpers that reserve and extend the array, with the count by value and by reference, capacity read first, and the loops spelled as for and while"
+      ],
+      "still_differs": "the place of the load of the added count",
+      "suspected_cause": "the order in which the count of the new points and the capacity mask are worked out",
+      "best_similarity": 99.0,
+      "similarity_basis": "share of equal instructions in a local variant checker",
+      "model": "claude-code",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

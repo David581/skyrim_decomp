@@ -1,8 +1,10 @@
 // Source exposure: mixed (community headers; the pinned image listing).
-// Code origin: original; reconstructed from the pinned image listing only.
-// SPDX-License-Identifier: CC0-1.0
+// Code origin: original reconstruction from the pinned image listing; names as labelled below
+// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // bhkShape, bhkShape::GetMaterialID, materialID: CRASHLOGGER_PDB(59818@2026.10.24)
 // BhkShape, Function1082f40, unknown08, Slot0 to Slot54: GUESS(low)
+// BhkShape::referencedObject: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// BhkShape::unknown18, unknown24, unknown28: GUESS(low)
 #pragma once
 
 #include <cstddef>
@@ -67,8 +69,12 @@ public:
     virtual void Slot53();
     virtual std::uint32_t Slot54(std::int32_t a_index);
 
-    std::uint8_t unknown08[0x18];
-    std::uint32_t materialID;
+    std::uint64_t unknown08;         // 08
+    const void*   referencedObject;  // 10, the Havok shape
+    std::uint64_t unknown18;         // 18
+    std::uint32_t materialID;        // 20
+    std::uint32_t unknown24;         // 24
+    bool          unknown28;         // 28
 };
 static_assert(offsetof(BhkShape, materialID) == 0x20, "materialID offset");
 

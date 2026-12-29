@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/b46df1f66c2eb281c97a8e0e50208bcfe5cdd87a3b3ab37ecedca41ba22a28ae.json",
+  "versions": [
+    {
+      "sha256": "b46df1f66c2eb281c97a8e0e50208bcfe5cdd87a3b3ab37ecedca41ba22a28ae",
+      "base": null,
+      "added": [
+        "?Detach@ResourceItem1187640@@QEAAXXZ",
+        "?ReleaseBuffers@ResourceItem1187640@@QEAAXXZ",
+        "?SetState@ResourceItem1187640@@QEAAXI@Z"
+      ]
+    }
+  ]
+}

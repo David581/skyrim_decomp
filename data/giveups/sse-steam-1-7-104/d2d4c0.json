@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xd2d4c0",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "Iterator construction, a conditional expression and a separate assignment helper."
+      ],
+      "still_differs": "Branch layout and call setup still differ.",
+      "suspected_cause": "The iterator and assignment helper boundaries are uncertain.",
+      "best_similarity": 55.7,
+      "similarity_basis": "132 of 237 aligned bytes",
+      "model": "gpt-6.3-astra",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

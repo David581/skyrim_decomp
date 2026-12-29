@@ -4,9 +4,11 @@
 // Recipe: reconstruction/recipes/msvc-19.16.27054-o2-root-includes.json
 // 0x73ab10 ArmorRatingVisitor::`scalar deleting destructor'
 // CI hash: 0x73ab10 ??_GArmorRatingVisitor@@UEAAPEAXI@Z
+// 0x73aa20 ArmorRatingVisitor::~ArmorRatingVisitor
+// CI hash: 0x73aa20 ??1ArmorRatingVisitor@@UEAA@XZ
 // Adapted bodies: none
 // Emission helper, not compared (docs/declaration-kit.md): constructing the class makes the compiler emit its
-// vftable and the deleting destructor beside it.
+// vftable and both destructors (the deleting one at 0x73ab10 and the non-deleting one at 0x73aa20) beside it.
 #include "ArmorRatingVisitor_73ab10.h"
 
 ArmorRatingVisitor::ArmorRatingVisitor()

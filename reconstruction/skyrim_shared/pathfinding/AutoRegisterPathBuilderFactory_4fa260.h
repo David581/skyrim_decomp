@@ -1,15 +1,16 @@
-// Source exposure: mixed (the pinned image listing and its run-time type information; CrashLogger PDB names; GPL-3.0 CommonLibSSE fork declarations; through BSTSmartPointer.h, CommonLibSSE-NG declarations).
+// Source exposure: mixed (the pinned image listing and its run-time type information; CrashLogger PDB names; GPL-3.0 CommonLibSSE fork declarations; through BSTSmartPointer.h, CommonLibSSE-NG declarations; through PathBuilderClosePointPath_4f9980.h, the sources named there).
 // Code origin: original; the bodies are written from the pinned image listing
 // SPDX-License-Identifier: GPL-3.0-or-later (powerof3/CommonLibSSE declarations; full text: licenses/CommonLibSSE-GPL-3.0.txt)
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // IPathBuilderFactoryBase, AutoRegisterPathBuilderFactory: EXE_RTTI STANDIN; the merged AutoRegisterPathBuilderFactory.h, which many units include, gives slot 01 no parameters and derives the builder from the factory base, while the image's records make the builder a second base
-// BSPathingRequest, PathingRequest, PathingRequestStopMoving, PathingRequestRotate, PathingRequestClosePoint, PathingRequestFlee, PathingRequestLOS, PathBuilderFlee, PathBuilderFlee::PathBuilderFleePath, PathBuilderLOS, PathBuilderLOS::PathBuilderLOSPath, PathBuilderClosePointPath, PathBuilderStopMovingPath, PathBuilderRotatePath, PathBuilderPathingRequest, IPathBuilder, BSPathBuilder: EXE_RTTI STANDIN; only what the factories use is declared
+// BSPathingRequest, PathingRequest, PathingRequestStopMoving, PathingRequestRotate, PathingRequestClosePoint, PathingRequestFlee, PathingRequestLOS, PathBuilderFlee, PathBuilderFlee::PathBuilderFleePath, PathBuilderLOS, PathBuilderLOS::PathBuilderLOSPath, PathBuilderStopMovingPath, PathBuilderRotatePath, PathBuilderPathingRequest, IPathBuilder, BSPathBuilder: EXE_RTTI STANDIN; only what the factories use is declared
 // BSPathingRequest::GetType, BSPathingRequest::start: COMMUNITY(powerof3/CommonLibSSE@654e55f7979c1733033d5dbef176e43827bac944, GPL-3.0)
 // BSPathingSolution, BSPathingSolution::virtualPathingNodes, BSPathingSolution::firstLoadedVirtualNodeIndex, BSPathingSolution::lastLoadedVirtualNodeIndex, BSPathingSolution::currentPathingNodes, BSPathingSolution::bIncompletePath, BSPathingSolution::bRequestGoalUnused, BSVirtualPathingNode, BSPathingNode, BSPathingSolution::SetLoadedVirtualNodeIndices, BSPathBuilder::Build, BSPathBuilder::request, BSPathBuilder::solution, BSPathBuilder::threadScrap, BSPathBuilder::flag20, BSPathBuilder::~BSPathBuilder: CRASHLOGGER_PDB(59818@2026.10.24)
 // BSTSmallArrayHeapAllocator, BSTSmallArrayHeapAllocator::capacity, BSTSmallArrayHeapAllocator::heap, BSTSmallArrayHeapAllocator::local: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // ScrapHeap: CRASHLOGGER_PDB(59818@2026.10.24)
 // PathingPointer, PathingPointer::PathingPointer, BSPathingRequest::StaticType, BSPathingRequest::~BSPathingRequest, PathingRequest::StaticType, PathingRequestStopMoving::StaticType, PathingRequestRotate::StaticType, PathingRequestClosePoint::StaticType, PathingRequestFlee::StaticType, PathingRequestLOS::StaticType, BSPathingSolution::~BSPathingSolution, BSPathingSolution::Function4f3a10, BSPathingSolution::Function4f9830, BSTSmallArrayHeapAllocator::kStoredInline, BSTSmallArrayHeapAllocator::unk04, IPathBuilderFactoryBase::~IPathBuilderFactoryBase, IPathBuilderFactoryBase::Slot01, AutoRegisterPathBuilderFactory::Slot01, Request, Builder: GUESS(low)
-// PathBuilderFlee::PathBuilderFleePath::Build, PathBuilderLOS::PathBuilderLOSPath::Build, PathBuilderClosePointPath::Build, BuildStandingPath4f9e90, PathBuilderStopMovingPath::Build, PathBuilderRotatePath::Build, PathBuilderPathingRequest::Build, IPathBuilder::~IPathBuilder: GUESS(low); the builders' Build is named after BSPathBuilder::Build
+// PathBuilderFlee::PathBuilderFleePath::Build, PathBuilderLOS::PathBuilderLOSPath::Build, BuildStandingPath4f9e90, PathBuilderStopMovingPath::Build, PathBuilderRotatePath::Build, PathBuilderPathingRequest::Build, IPathBuilder::~IPathBuilder: GUESS(low); the builders' Build is named after BSPathBuilder::Build
+// PathBuilderClosePointPath: from skyrim_shared/pathfinding/PathBuilderClosePointPath_4f9980.h, labelled there
 #pragma once
 
 #include <cstddef>
@@ -19,6 +20,7 @@
 #include "../../bscore/BSTArray_73c7e0.h"
 #include "../../bscore/BSTSmartPointer.h"
 #include "BSPathingStart.h"
+#include "PathBuilderClosePointPath_4f9980.h"
 
 class BSPathingNode;
 class BSVirtualPathingNode;
@@ -197,13 +199,6 @@ public:
 
 // This builder and the ones below belong to unnamed namespaces in the image's records; they are declared at file scope
 // here so that the units have a name to give for the function they hold.
-
-// Unlike the other builders, this one is called on the object.
-class PathBuilderClosePointPath
-{
-public:
-    bool Build(const PathingPointer<PathingRequestClosePoint>& a_request, const PathingPointer<BSPathingSolution>& a_solution);  // callee at 0x4f9980
-};
 
 // Builds a path that ends where it starts. The functions of the stop and rotate factories are equal up to the request
 // type, and the records place both builders in the same unnamed namespace, so they are taken to share this helper.

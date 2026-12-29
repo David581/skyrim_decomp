@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x882fb0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "helpers for the lookup of the context",
+        "value and reference forms of the arguments",
+        "about ten forms of the blackboard lookup"
+      ],
+      "still_differs": "7 bytes short; the position is not written to its place when the key is found",
+      "suspected_cause": "the lookup of the blackboard value; the function belongs to two combat behavior nodes, not to CombatPath",
+      "best_similarity": 86.32,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

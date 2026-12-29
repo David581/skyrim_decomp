@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xc5f440",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "An explicit receiver, a member method and a standalone lookup."
+      ],
+      "still_differs": "The final call and register assignments differ.",
+      "suspected_cause": "The lookup or its call boundary may be expressed differently.",
+      "best_similarity": 68.25,
+      "similarity_basis": "86 of 126 aligned bytes",
+      "model": "gpt-6.3-astra",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

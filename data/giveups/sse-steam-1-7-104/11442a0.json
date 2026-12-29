@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x11442a0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Shared mesh declaration and several ways of forming the vector mask."
+      ],
+      "still_differs": "Vector mask evaluation and scheduling differ.",
+      "suspected_cause": "The vector expression and temporary lifetimes are uncertain.",
+      "best_similarity": 39.45,
+      "similarity_basis": "43 of 109 aligned bytes",
+      "model": "gpt-6.3-astra",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x13dc3e0",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "Direct traversal, standard find, early returns and a prefix length helper."
+      ],
+      "still_differs": "The loop exit and temporary register choices differ.",
+      "suspected_cause": "The original search helper and temporary lifetime are uncertain.",
+      "best_similarity": 31.28,
+      "similarity_basis": "56 of 179 aligned bytes",
+      "model": "gpt-6.3-astra",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

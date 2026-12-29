@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/b4feb83b88719f5b87f3721b6d098a494821766543d086134ef39af604b2490a.json",
+  "versions": [
+    {
+      "sha256": "b4feb83b88719f5b87f3721b6d098a494821766543d086134ef39af604b2490a",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?GetType@ExtraReservedMarkers@@UEBAIXZ",
+        "__std_terminate",
+        "?Function1824d0@ExtraReservedMarkers@@QEAA?AUBSPointerHandle@@I@Z",
+        "?LockForWrite@BSReadWriteLock@@QEAAXXZ",
+        "?g_currentTime324430c@@3MA",
+        "?g_handleTable@@3PAUHandleEntry@@A",
+        "?RemoveElements@BSTArrayBase@@QEAAXPEAXIIII@Z",
+        "?UnlockForWrite@BSReadWriteLock@@QEAAXXZ",
+        "??1BSWriteLockGuard@@QEAA@XZ"
+      ]
+    }
+  ]
+}

@@ -7,12 +7,15 @@
 // Adapted body: StateTable::FindIndexCore, FindIndex and Get follow CharmedBaryon/CommonLibSSE-NG@b93280e include/RE/G/GHashSetBase.h (MIT), for one element type and checked against the pinned image listing.
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_142120000_b_f4.cpp:338 resembles Locker::Locker (not opened while drafting; nothing was adapted from it; CC0-1.0)
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_142120000_b_f4.cpp:339 resembles Locker::~Locker (not opened while drafting; nothing was adapted from it; CC0-1.0)
+// GFxLogBase::IsVerboseActionErrors, GLock::GLock, GLock::~GLock: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// GFxStateBagImpl::CopyStatesFrom, a_spinCount, a_other, a_delegate: GUESS(low)
 #pragma once
 
 #include <cstddef>
 #include <cstdint>
 
 #include "GFxStateBag_d48ba0.h"
+#include "GPtr_df3430.h"
 
 // The Win32 critical section.
 struct CriticalSection
@@ -42,6 +45,9 @@ public:
         GLock* lock;  // 00
     };
 
+    explicit GLock(std::uint32_t a_spinCount = 0);  // callee at 0xd6eb10
+    ~GLock();
+
     CriticalSection cs;  // 00
 };
 
@@ -64,6 +70,9 @@ public:
         std::uint64_t sizeMask;    // 08
         // the entries follow the header, sizeMask + 1 of them
     };
+
+    // Starts without states.
+    StateTable() : table(nullptr) {}
 
     Entry& E(std::int64_t a_index) const { return reinterpret_cast<Entry*>(table + 1)[a_index]; }
 
@@ -116,22 +125,27 @@ template <class T>
 class GFxLogBase : public GFxLogConstants
 {
 public:
-    virtual ~GFxLogBase();
+    virtual ~GFxLogBase();                       // 00
+    virtual bool IsVerboseActionErrors() const;  // 01, whether script errors are written out in full
 };
 
 // The state bag of a loader, a movie definition or a movie; what it does not hold it asks its delegate for.
 class GFxStateBagImpl : public GRefCountImpl, public GFxStateBag, public GFxLogBase<GFxStateBagImpl>
 {
 public:
+    // Starts without states.
+    explicit GFxStateBagImpl(GFxStateBagImpl* a_delegate = nullptr) { delegate = a_delegate; }
     ~GFxStateBagImpl() override;
+
+    void CopyStatesFrom(GFxStateBagImpl* a_other);  // callee at 0xdf4360
 
     GFxStateBag* GetStateBagImpl() const override;                              // 00
     void SetState(GFxState::StateType a_stateType, GFxState* a_state) override;  // 02
     GFxState* GetStateAddRef(GFxState::StateType a_stateType) const override;    // 03, compared: 0xd48a80
     void GetStatesAddRef(GFxState** a_stateList, const GFxState::StateType* a_stateTypes, std::uint32_t a_count) const override;  // 04, compared: 0xd48bf0
 
-    GFxStateBagImpl* delegate;  // 28
-    StateTable states;          // 30
-    mutable GLock stateLock;    // 38
+    GPtr<GFxStateBagImpl> delegate;   // 28
+    StateTable            states;     // 30
+    mutable GLock         stateLock;  // 38
 };
 static_assert(sizeof(GFxStateBagImpl) == 0x60, "GFxStateBagImpl size");

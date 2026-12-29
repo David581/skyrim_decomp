@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xc580f0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Separate projection terms, explicit vector temporaries and differently grouped sums."
+      ],
+      "still_differs": "The projected bounds calculation and unwind information differ.",
+      "suspected_cause": "The expression order and temporary lifetimes remain uncertain.",
+      "best_similarity": 19.87,
+      "similarity_basis": "31 of 156 aligned bytes",
+      "model": "gpt-6.3-astra",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

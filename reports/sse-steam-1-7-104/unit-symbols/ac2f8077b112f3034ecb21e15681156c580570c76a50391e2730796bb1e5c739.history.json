@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/ac2f8077b112f3034ecb21e15681156c580570c76a50391e2730796bb1e5c739.json",
+  "versions": [
+    {
+      "sha256": "ac2f8077b112f3034ecb21e15681156c580570c76a50391e2730796bb1e5c739",
+      "base": null,
+      "added": [
+        "?BuildPaths@Morph_e7abc0@@QEAAXPEAUMesh_e7abc0@@MPEAUMorphContext_e7abc0@@PEAUMorphGrid_e7abc0@@@Z",
+        "?Reset@MorphPath_e7abc0@@QEAAXXZ",
+        "?SetTolerance@MorphPath_e7abc0@@QEAAXM@Z",
+        "?SetBounds@Mesh_e7abc0@@QEAAXAEBUHitBounds@@M@Z",
+        "?Update@HitTransform@@QEAAXXZ",
+        "?Transform@HitTransform@@QEAA?AUHitBounds@@AEBU2@@Z",
+        "?Emit@MorphShape_e7abc0@@QEAAXPEAUMesh_e7abc0@@PEAUMorphPath_e7abc0@@PEAUMorphContext_e7abc0@@PEAUMorphGrid_e7abc0@@@Z",
+        "?Functione784b0@@YAXPEBUGridE784b0@@PEAX@Z",
+        "?Finish@MorphGrid_e7abc0@@QEAAXXZ",
+        "?AddGrid@Mesh_e7abc0@@QEAAXAEBUGridItems_e7abc0@@@Z"
+      ]
+    }
+  ]
+}

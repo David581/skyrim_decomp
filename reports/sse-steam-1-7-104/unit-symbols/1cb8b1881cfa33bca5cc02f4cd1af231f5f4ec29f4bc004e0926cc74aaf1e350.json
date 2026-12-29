@@ -1,0 +1,200 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "__std_terminate": {
+      "rva": 22714318,
+      "size": 6
+    },
+    "?RemoveFromRef@BGSRefAlias@@QEBAXAEBV?$BSPointerHandle@VTESObjectREFR@@@@@Z": {
+      "rva": 3801616,
+      "size": 625
+    },
+    "?GetSmartPointer@?$BSPointerHandleManagerInterface@VTESObjectREFR@@@@SA_NAEBV?$BSPointerHandle@VTESObjectREFR@@@@AEAV?$NiPointer@VTESObjectREFR@@@@@Z": {
+      "rva": 1567712,
+      "size": null
+    },
+    "?EvaluatePackage@Actor@@QEAAX_N0@Z": {
+      "rva": 6813616,
+      "size": null
+    },
+    "?SizeOf64@CRC32Calculator@@SAXAEAI_K@Z": {
+      "rva": 13510128,
+      "size": null
+    },
+    "?g_aliasFactions209a410@@3V?$BSTHashMap4b6800@PEBVBGSRefAlias@@PEAV?$BSTArray@PEAVTESFaction@@VBSTArrayHeapAllocator@@@@@@A": {
+      "rva": 34186248,
+      "size": null
+    },
+    "?Function69d450@Actor@@QEAAXPEAVTESFaction@@C@Z": {
+      "rva": 6935632,
+      "size": null
+    },
+    "?g_aliasSpells209a3e0@@3V?$BSTHashMap4b6800@PEBVBGSRefAlias@@PEAV?$BSTArray@PEAVSpellItem@@VBSTArrayHeapAllocator@@@@@@A": {
+      "rva": 34186200,
+      "size": null
+    },
+    "?RemoveSpell@Actor@@QEAA_NPEAVSpellItem@@@Z": {
+      "rva": 7159664,
+      "size": null
+    },
+    "?g_aliasDisplayNames209a4a0@@3V?$BSTHashMap4b6800@PEBVBGSRefAlias@@PEAVBGSMessage@@@@A": {
+      "rva": 34186392,
+      "size": null
+    },
+    "?DropTextDisplayFrom@ExtraDataList@@QEAAXPEAVBGSMessage@@PEAVTESQuest@@@Z": {
+      "rva": 1454352,
+      "size": null
+    },
+    "?Function2e6870@TESObjectREFR@@QEAAXPEAVBGSRefAlias@@@Z": {
+      "rva": 3041392,
+      "size": null
+    },
+    "??1MemoryContextScope@@QEAA@XZ": {
+      "rva": 1340448,
+      "size": null
+    },
+    "??1?$BSPointerHandleSmartPointer@V?$BSPointerHandleManagerInterface@VTESObjectREFR@@@@@@QEAA@XZ": {
+      "rva": 1553952,
+      "size": null
+    },
+    "??1?$NiPointer@VTESObjectREFR@@@@QEAA@XZ": {
+      "rva": 1555616,
+      "size": null
+    },
+    "?t_memoryContext@@3IA": {
+      "kind": "thread-local",
+      "tls_offset": 1896,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__std_terminate",
+        "rva": "0x15a97ce",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?RemoveFromRef@BGSRefAlias@@QEBAXAEBV?$BSPointerHandle@VTESObjectREFR@@@@@Z",
+        "rva": "0x3a0210",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetSmartPointer@?$BSPointerHandleManagerInterface@VTESObjectREFR@@@@SA_NAEBV?$BSPointerHandle@VTESObjectREFR@@@@AEAV?$NiPointer@VTESObjectREFR@@@@@Z",
+        "rva": "0x17ebe0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?EvaluatePackage@Actor@@QEAAX_N0@Z",
+        "rva": "0x67f7b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SizeOf64@CRC32Calculator@@SAXAEAI_K@Z",
+        "rva": "0xce25f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_aliasFactions209a410@@3V?$BSTHashMap4b6800@PEBVBGSRefAlias@@PEAV?$BSTArray@PEAVTESFaction@@VBSTArrayHeapAllocator@@@@@@A",
+        "rva": "0x209a408",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function69d450@Actor@@QEAAXPEAVTESFaction@@C@Z",
+        "rva": "0x69d450",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_aliasSpells209a3e0@@3V?$BSTHashMap4b6800@PEBVBGSRefAlias@@PEAV?$BSTArray@PEAVSpellItem@@VBSTArrayHeapAllocator@@@@@@A",
+        "rva": "0x209a3d8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?RemoveSpell@Actor@@QEAA_NPEAVSpellItem@@@Z",
+        "rva": "0x6d3f70",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_aliasDisplayNames209a4a0@@3V?$BSTHashMap4b6800@PEBVBGSRefAlias@@PEAVBGSMessage@@@@A",
+        "rva": "0x209a498",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?DropTextDisplayFrom@ExtraDataList@@QEAAXPEAVBGSMessage@@PEAVTESQuest@@@Z",
+        "rva": "0x163110",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function2e6870@TESObjectREFR@@QEAAXPEAVBGSRefAlias@@@Z",
+        "rva": "0x2e6870",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1MemoryContextScope@@QEAA@XZ",
+        "rva": "0x147420",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$BSPointerHandleSmartPointer@V?$BSPointerHandleManagerInterface@VTESObjectREFR@@@@@@QEAA@XZ",
+        "rva": "0x17b620",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$NiPointer@VTESObjectREFR@@@@QEAA@XZ",
+        "rva": "0x17bca0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?t_memoryContext@@3IA",
+        "tls_offset": "0x768",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from a tls: bind hint or the tls_0x<offset> name; the offset is the one the target code adds to the TLS block, the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

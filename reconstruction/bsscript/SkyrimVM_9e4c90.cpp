@@ -1,80 +1,75 @@
-// Source exposure: mixed (pinned image listing; CrashLogger PDB and community declarations; CrashLogger PDB names).
-// Code origin: original reconstruction from the pinned image listing.
+// Source exposure: mixed (the pinned image listing; CrashLogger PDB names; community declarations; names from the 2013 linker map; through the included header, the other sources named there).
+// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
+// Code origin: original reconstruction from the pinned image listing; names of CommonLibSSE-NG where the labels say so.
+// Adapted bodies: none.
+// Recipe: reconstruction/recipes/msvc-19.16.27054-o2-reconstruction.json
 // 0x9e4c90 SkyrimVM::SaveScheduledEvents
-// Adapted bodies: none
+// CI hash: 0x9e4c90 ?SaveScheduledEvents@SkyrimVM@@QEAA_NPEAVSaveFileHandleReaderWriter@SkyrimScript@@PEAVBSStorage@@@Z
+// kMillisecondsPerDay, entry, end, now, menuNow, gameNow, guard, saved, state: GUESS(low)
 #include "SkyrimVM_9e4c90.h"
 
-// Saves the queued wait calls (real, menu-mode and game time) and the queued update events, each list as a
-// count followed by its entries relative to the current time of its clock.
-bool SkyrimVM::SaveScheduledEvents(SaveFileHandleReaderWriter* a_handles, BSStorage* a_storage)
+namespace
 {
-    const auto now = GetCurrentVMTime();
-    const auto menuNow = GetCurrentVMMenuModeTime();
-    const auto gameNow = GetCurrentVMGameTime();
     constexpr std::uint32_t kMillisecondsPerDay = 86400000;
+}
 
+// Saves the entries until one of them fails.
+// inline: only the compared SaveScheduledEvents uses it, and contains it.
+inline void UpdateQueue::SaveEntries(SaveUpdateState& a_state) const
+{
+    if (count != 0) {
+        UpdateDataEvent* const* entry = entries;
+        UpdateDataEvent* const* const end = entries + count;
+        while (entry != end && a_state.SaveEntry(*entry) == BSContainer::ForEachResult::kContinue) {
+            ++entry;
+        }
+    }
+}
+
+// Saves the waiting calls of the three clocks under their lock, then the scheduled updates of two clocks under theirs.
+bool SkyrimVM::SaveScheduledEvents(SkyrimScript::SaveFileHandleReaderWriter* a_handles, BSStorage* a_storage)
+{
+    const std::uint32_t now = GetCurrentVMTime();
+    const std::uint32_t menuNow = GetCurrentVMMenuModeTime();
+    const std::uint32_t gameNow = GetCurrentVMGameTime();
     bool saved;
     {
         BSSpinLockGuard guard(queuedWaitEventLock);
-
-        std::uint32_t count = queuedWaitCalls.count;
-        int error;
-        a_storage->WriteCount(count, error);
-        saved = error == 0;
-        if (error == 0) {
+        saved = a_storage->WriteValue(queuedWaitCalls.count) == BSStorageDefs::ErrorCode::kNone;
+        if (saved) {
             SaveWaitState state{ a_storage, now, kMillisecondsPerDay, impl };
             queuedWaitCalls.SaveEntries(state);
             saved = state.saved;
         }
-
-        if (saved && a_storage->WriteUnsigned(queuedWaitMenuModeCalls.count) == 0) {
-            SaveWaitState menuState{ a_storage, menuNow, kMillisecondsPerDay, impl };
-            queuedWaitMenuModeCalls.SaveEntries(menuState);
-            if (menuState.saved && a_storage->WriteUnsigned(queuedWaitGameCalls.count) == 0) {
-                SaveWaitState gameState{ a_storage, gameNow, 0, impl };
-                queuedWaitGameCalls.SaveEntries(gameState);
-                saved = gameState.saved;
-            } else {
-                saved = false;
-            }
-        } else {
-            saved = false;
+        saved = saved && a_storage->WriteValue(queuedWaitMenuModeCalls.count) == BSStorageDefs::ErrorCode::kNone;
+        if (saved) {
+            SaveWaitState state{ a_storage, menuNow, kMillisecondsPerDay, impl };
+            queuedWaitMenuModeCalls.SaveEntries(state);
+            saved = state.saved;
+        }
+        saved = saved && a_storage->WriteValue(queuedWaitGameCalls.count) == BSStorageDefs::ErrorCode::kNone;
+        if (saved) {
+            SaveWaitState state{ a_storage, gameNow, 0, impl };
+            queuedWaitGameCalls.SaveEntries(state);
+            saved = state.saved;
         }
     }
-
     if (saved) {
-        bool updatesSaved;
         BSSpinLockGuard guard(queuedOnUpdateEventLock);
-        const int error = a_storage->WriteUnsigned(queuedOnUpdateEvents.count);
-        updatesSaved = error == 0;
-        if (error == 0) {
+        saved = a_storage->WriteValue(queuedOnUpdateEvents.count) == BSStorageDefs::ErrorCode::kNone;
+        if (saved) {
             SaveUpdateState state{ a_storage, now, kMillisecondsPerDay, a_handles, impl };
-            if (queuedOnUpdateEvents.count != 0) {
-                auto* entry = queuedOnUpdateEvents.entries;
-                auto* const end = entry + queuedOnUpdateEvents.count;
-                while (entry != end && state.SaveEntry(*entry) == 1) {
-                    ++entry;
-                }
-            }
-            updatesSaved = state.saved;
+            queuedOnUpdateEvents.SaveEntries(state);
+            saved = state.saved;
         }
-
-        if (updatesSaved) {
-            const int error = a_storage->WriteUnsigned(queuedOnUpdateGameEvents.count);
-            updatesSaved = error == 0;
-            if (error == 0) {
+        if (saved) {
+            saved = a_storage->WriteValue(queuedOnUpdateGameEvents.count) == BSStorageDefs::ErrorCode::kNone;
+            if (saved) {
                 SaveUpdateState state{ a_storage, gameNow, 0, a_handles, impl };
-                if (queuedOnUpdateGameEvents.count != 0) {
-                    auto* entry = queuedOnUpdateGameEvents.entries;
-                    auto* const end = entry + queuedOnUpdateGameEvents.count;
-                    while (entry != end && state.SaveEntry(*entry) == 1) {
-                        ++entry;
-                    }
-                }
-                updatesSaved = state.saved;
+                queuedOnUpdateGameEvents.SaveEntries(state);
+                saved = state.saved;
             }
         }
-        saved = updatesSaved;
     }
     return saved;
 }

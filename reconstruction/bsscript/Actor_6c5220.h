@@ -1,4 +1,4 @@
-// Source exposure: mixed (the pinned image listing; run-time type information; community headers; CrashLogger PDB names; sibling sources; meh321's address library).
+// Source exposure: mixed (the 2013 symbol map names; the pinned image listing; run-time type information; community headers; CrashLogger PDB names; sibling sources; meh321's address library).
 // Code origin: declarations follow the community headers, merged units and the cited siblings; offsets and slots come from the pinned image listings and class tables
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Other units that need a form, a reference or an actor include this header, so that each class is declared once.
@@ -95,6 +95,15 @@
 // BSTSingletonImplicit::QInstance: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
 // Character::Function6a6dd0, Character::Function6ae740, a_speeds: GUESS(low); the number is an address
 // Movement::MaxSpeeds: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); declared only
+// ExtraDataList::GetPrimitive, ExtraDataList::GetMultibound: CRASHLOGGER_PDB(59818@2026.10.24)
+// ExtraDataList::SetMultiBound: SYMBOLS(tesv-2013-map); as in skyrim_shared/extradata/ExtraDataList_16a8a0.h
+// ExtraDataList::DropTextDisplayFrom: GUESS(low); the name of the merged skyrim_shared/extradata/ExtraDataList_163110.h
+// TESObjectREFR::IsFurniture, TESObjectREFR::SetFirstFreeMarkerUsed, Actor::CanUseMount, Actor::FindHorsetoRideOnLoad, Actor::PutActorInChairBedQuick: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
+// Actor::EvaluatePackage, Actor::IsPathing: CRASHLOGGER_PDB(59818@2026.10.24)
+// Actor::RemoveSpell, BGSMessage, SpellItem, BGSRefAlias: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// ExtraDataList::GetOcclusionShape, TESObjectREFR::Function2f0380, TESObjectREFR::Function2e6870, TESObjectREFR::MakeRotation, Actor::Function69d450, Actor::Function673b40: GUESS(low)
+// Actor::SetAvoidanceDisabled, Actor::CreateActorMover: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); declared only
+// Actor::GetHandle: GUESS(low); declared only
 #pragma once
 
 #include <cmath>
@@ -147,6 +156,13 @@ class TESBoundObject;
 class TESFaction;
 class TESFile;
 class TESModelTextureSwap;
+class BGSMessage;
+class BGSRefAlias;
+class TESQuest;
+class BGSPrimitive;
+class BSMultiBound;
+class BSOcclusionShape;
+struct NiMatrix3;
 class TESObjectCELL;
 class TESObjectREFR;
 class TESPackage;
@@ -644,6 +660,12 @@ static_assert(sizeof(BaseExtraList) == 0x18, "BaseExtraList size");
 class ExtraDataList
 {
 public:
+    BGSPrimitive*     GetPrimitive() const;                  // callee at 0x16d850
+    BSMultiBound*     GetMultibound() const;                 // callee at 0x16a870
+    void              SetMultiBound(BSMultiBound* a_bound);  // callee at 0x16a8a0
+    BSOcclusionShape* GetOcclusionShape() const;             // callee at 0x16aa20
+    void              DropTextDisplayFrom(BGSMessage* message, TESQuest* quest);  // callee at 0x163110
+
     ~ExtraDataList();  // callee at 0x157470
 
     void AddLargeRefOwnerCell(TESObjectCELL* a_cell, std::uint32_t a_value);  // compared: 0x1631a0
@@ -721,6 +743,10 @@ public:
     virtual void Slot9F(); virtual void SlotA0(); virtual void SlotA1();
 
     void Function2efc00(bool a_leftHand);  // compared: 0x2efc00
+    void Function2f0380();  // compared: 0x2f0380
+    bool IsFurniture();  // callee at 0x2ffa40
+    void Function2e6870(BGSRefAlias* a_alias);  // callee at 0x2e6870
+    std::int32_t SetFirstFreeMarkerUsed(Actor* a_actor, bool a_flag);  // callee at 0x2ff890
     void AttachAmmo(TESAmmo* a_ammo);  // compared: 0x2efe20
     bool SaveAnimation(BGSSaveFormBuffer* a_buffer);  // compared: 0x2fc3e0
     bool Function3b94e0(const TESIdleForm& a_idle, NiPoint3& a_endPoint, NiPoint3& a_endRotation, float& a_endTime, NiPoint3& a_startVelocity,
@@ -744,7 +770,8 @@ public:
     // This reference as an actor, nothing when it is something else.
     Actor* AsActor();
 
-    // The next three have their bodies beside the classes they need.
+    // The next four have their bodies beside the classes they need.
+    void            MakeRotation(NiMatrix3& a_out);  // an actor only turns around the upright axis; in refs/TESObjectREFR_2f0380.h
     NiAVObject*     GetCurrent3D() const;         // the 3D the running thread works on, else the loaded one; in refs/TESObjectREFR_2efe20.h
     ObjectRefHandle GetLinkedDoorHandle();        // the door this one leads to, or no reference; in pathfinding/PathingDoor_4e1950.h
     bool            GetMinUseDoor() const;        // a door that is meant to be used as little as possible; in pathfinding/PathingLockData_4e26d0.h
@@ -892,7 +919,9 @@ class Actor :
     public IPostAnimationChannelUpdateFunctor          // E0
 {
 public:
-    virtual void SlotA2(); virtual void SlotA3(); virtual void SlotA4(); virtual void SlotA5(); virtual void SlotA6();
+    ActorHandle GetHandle();  // callee at 0x687400
+
+    virtual void SlotA2(); virtual void SlotA3(); virtual void SlotA4(); virtual void SetAvoidanceDisabled(bool a_set); virtual void SlotA6();
     virtual void SlotA7(); virtual void SlotA8(); virtual void SlotA9(); virtual void SlotAA(); virtual void SlotAB();
     virtual void SlotAC(); virtual void SlotAD(); virtual void SlotAE(); virtual void SlotAF(); virtual void SlotB0();
     virtual void SlotB1(); virtual void SlotB2(); virtual void SlotB3(); virtual void SlotB4(); virtual void SlotB5();
@@ -928,9 +957,17 @@ public:
     virtual void InitValues();  // 118
     virtual void Slot119(); virtual void Slot11A(); virtual void Slot11B(); virtual void Slot11C(); virtual void Slot11D();
     virtual void Slot11E(); virtual void Slot11F(); virtual void Slot120(); virtual void Slot121(); virtual void Slot122();
-    virtual void Slot123(); virtual void Slot124(); virtual void Slot125(); virtual void Slot126();
+    virtual void Slot123(); virtual void CreateActorMover(); virtual void Slot125(); virtual void Slot126();
     virtual float CheckClampDamageModifier(ActorValue a_av, float a_delta);  // 127
 
+    void EvaluatePackage(bool a_immediate, bool a_resetAI);          // callee at 0x67f7b0
+    void Function69d450(TESFaction* a_faction, std::int8_t a_rank);  // callee at 0x69d450
+    bool RemoveSpell(SpellItem* a_spell);                            // callee at 0x6d3f70
+    bool CanUseMount();            // callee at 0x6acc10
+    void FindHorsetoRideOnLoad();  // callee at 0x6abc90
+    bool Function673b40();         // callee at 0x673b40; CanFly is another function
+    bool IsPathing();              // callee at 0x6a6980
+    void PutActorInChairBedQuick(TESObjectREFR* a_ref, std::int32_t a_marker);  // callee at 0x678b10
     void SwitchRace(TESRace* a_race, bool a_player);  // compared: 0x6ad970
     void Repath();  // compared: 0x6b6a90
     void Function6b6cb0();  // compared: 0x6b6cb0

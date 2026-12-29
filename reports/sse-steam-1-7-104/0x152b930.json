@@ -1,0 +1,233 @@
+{
+  "build": {
+    "added_flags": [
+      "/showIncludes"
+    ],
+    "claim": "Build facts are self-reported by each compile host (tools/verifier/unit_build.py build record). tools/check.py verifies only that they are present and consistent with the runs and the translation unit.",
+    "cleared_environment": [
+      "CL",
+      "EXTERNAL_INCLUDE",
+      "INCLUDE",
+      "LIB",
+      "LIBPATH",
+      "_CL_"
+    ],
+    "hosts": {
+      "mac-wine": {
+        "command_flags": [
+          "/nologo",
+          "/c",
+          "/O2",
+          "/MD",
+          "/GS-",
+          "/EHsc",
+          "/GR",
+          "/fp:precise",
+          "/Gy",
+          "/Ireconstruction",
+          "/showIncludes"
+        ],
+        "object_sha256": "23b98ace5935092a4427a7bd6384983b256bfbe2dcd1668a746b0e14fa0cb85f",
+        "opened_equals_closure": true,
+        "repository_files_opened": [
+          "reconstruction/bscore/AutoMemContext.h",
+          "reconstruction/gamebryo/nimain/BSCullingProcess_152b740.h",
+          "reconstruction/gamebryo/nimain/CullDescriptor_152b930.cpp",
+          "reconstruction/gamebryo/nimain/CullDescriptor_152b930.h",
+          "reconstruction/generated/crashlogger_pdb/types/ActivePlane.h",
+          "reconstruction/generated/crashlogger_pdb/types/BSCPCullingType.h",
+          "reconstruction/generated/crashlogger_pdb/types/BSTArray_RE__NiPointer_RE__NiAVObject_f418c101.h",
+          "reconstruction/generated/crashlogger_pdb/types/BSTArray_void_9eb8914c_e1846db0.h",
+          "reconstruction/generated/crashlogger_pdb/types/NiFrustum.h",
+          "reconstruction/generated/crashlogger_pdb/types/NiFrustumPlanes.h",
+          "reconstruction/generated/crashlogger_pdb/types/NiPlane.h",
+          "reconstruction/generated/crashlogger_pdb/types/NiPoint3.h",
+          "reconstruction/generated/crashlogger_pdb/types/NiPoint3_a7124070.h"
+        ]
+      }
+    }
+  },
+  "ci_confirmation": {
+    "base_sha": "408a5ad407c26eb40ceebc8c331a7156ac7d1c90",
+    "build_id": "sse-steam-1-7-104",
+    "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
+    "conclusion": "success",
+    "event": "pull_request",
+    "first_host": {
+      "host_id": "mac-wine",
+      "loader": "wine",
+      "machine": "maintainer-mac",
+      "os": "macos"
+    },
+    "head_sha": "cd0ed32f9df41e1d007b48a593fd2ed1ca9a37ef",
+    "host_id": "github-windows-native",
+    "job": "hash",
+    "kind": "pr-check-hash",
+    "layout_sha256": "394c4a84ca26d909fe45641a13289d51cad35930e05f89f5eaa880e22bd9dca4",
+    "loader": "native",
+    "machine": "github-hosted-windows",
+    "map_status": "pass",
+    "normalized_sha256": "f6d96adfa7ce8dfc02b34923412f537e2a3efdcc870097e713cd94da2d917c5a",
+    "os": "windows",
+    "recipe_sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc",
+    "result": "hash-match",
+    "run_attempt": 1,
+    "run_id": 52477037878,
+    "rva": "0x152b930",
+    "schema": 2,
+    "source_sha256": "4551cfab866e6b5232fecfb3fabd6214e05a1ed9c5bd6a5ac72209b7a5bf9627",
+    "status": "pass",
+    "symbols": [
+      "?SetupDeferredAppend@CullDescriptor@@QEAAXHH@Z"
+    ],
+    "target": {
+      "extraction": "linked-reference-inference",
+      "layout_sha256": "394c4a84ca26d909fe45641a13289d51cad35930e05f89f5eaa880e22bd9dca4",
+      "normalized_sha256": "f6d96adfa7ce8dfc02b34923412f537e2a3efdcc870097e713cd94da2d917c5a",
+      "rva": 22198576,
+      "size": 298
+    },
+    "toolset": "MATCH",
+    "unit": "reconstruction/gamebryo/nimain/CullDescriptor_152b930.cpp",
+    "workflow": ".github/workflows/pr-check.yml"
+  },
+  "drafter_model": "Claude Code",
+  "function_id": "sse-steam-1-7-104-0x152b930",
+  "match_record_schema": 2,
+  "notes": [
+    "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
+  ],
+  "recipe": {
+    "path": "reconstruction/recipes/msvc-19.16.27054-o2-root-includes.json",
+    "sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc"
+  },
+  "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
+  "runs": [
+    {
+      "compared_on": "mac-wine",
+      "compiled_on": "mac-wine",
+      "report": {
+        "acceptance": "not-evaluated",
+        "candidate": {
+          "code_section_sha256": "aa3d5f6f67ae56f8ebd8f108e3abe3570346a16e6207ff9386a613601d16689e",
+          "code_sections": 2,
+          "object_sha256": "23b98ace5935092a4427a7bd6384983b256bfbe2dcd1668a746b0e14fa0cb85f"
+        },
+        "comparator": {
+          "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
+          "version": "0.6.1-runtime"
+        },
+        "contract_version": 2,
+        "coverage": {
+          "aliases_declared": [],
+          "code_bytes_by_reference": 52,
+          "code_bytes_exact": 246,
+          "code_bytes_total": 298,
+          "eh": {
+            "bytes": 92,
+            "handlers": {
+              "__CxxFrameHandler3": 1
+            },
+            "int_fields": 9,
+            "ref_fields": 9,
+            "structures": {
+              "funcinfo": 1,
+              "ip_to_state": 2,
+              "unwind_map_entry": 1
+            },
+            "type_names_compared": 0
+          },
+          "funclet_bytes_by_reference": 4,
+          "funclet_bytes_exact": 8,
+          "funclet_bytes_total": 12,
+          "funclet_end_evidence": {
+            "funclet-entry": 1
+          },
+          "funclet_ranges": [
+            [
+              24318180,
+              12
+            ]
+          ],
+          "funclet_sections": 1,
+          "relocations_by_type": {
+            "ADDR32NB": 2,
+            "REL32": 11,
+            "SECREL": 1
+          },
+          "self_rva_fields": 0,
+          "unwind": "covered",
+          "unwind_bytes_exact": 20,
+          "unwind_chained_entries": 0,
+          "unwind_entries": 1
+        },
+        "detail": "all contract v2 checks passed",
+        "function": {
+          "build_id": "sse-steam-1-7-104",
+          "rva": 22198576,
+          "size": 298,
+          "symbol": "?SetupDeferredAppend@CullDescriptor@@QEAAXHH@Z"
+        },
+        "reason": "all-checks-passed",
+        "recipe": {
+          "compiler_binary_sha256": "5d118b3d66dd574616ea5be3b74d20793a4f37a0fa067cf09c52388a8c492e7e",
+          "compiler_version": "19.16.27054 for x64 (toolset dir 14.16.27023, VS 2017 15.9.85 manifest)",
+          "flags": [
+            "/nologo",
+            "/c",
+            "/O2",
+            "/MD",
+            "/GS-",
+            "/EHsc",
+            "/GR",
+            "/fp:precise",
+            "/Gy",
+            "/Ireconstruction"
+          ],
+          "recipe_sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc"
+        },
+        "report_schema": 1,
+        "result": "pass",
+        "source": {
+          "path": "reconstruction/gamebryo/nimain/CullDescriptor_152b930.cpp",
+          "source_revision": "4551cfab866e6b5232fecfb3fabd6214e05a1ed9c5bd6a5ac72209b7a5bf9627"
+        },
+        "symbol_map_sha256": "955ff1c319e42c91fef996c96cbcff2108129c93e60b1803cbf11671c78a8292",
+        "target": {
+          "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
+          "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
+        },
+        "task_id": "sse-steam-1-7-104-0x152b930"
+      }
+    }
+  ],
+  "source": {
+    "compiled": "reconstruction/gamebryo/nimain/CullDescriptor_152b930.cpp",
+    "digest": "4551cfab866e6b5232fecfb3fabd6214e05a1ed9c5bd6a5ac72209b7a5bf9627",
+    "digest_method": "tu-sha256-v2",
+    "translation_unit": [
+      "reconstruction/bscore/AutoMemContext.h",
+      "reconstruction/gamebryo/nimain/BSCullingProcess_152b740.h",
+      "reconstruction/gamebryo/nimain/CullDescriptor_152b930.cpp",
+      "reconstruction/gamebryo/nimain/CullDescriptor_152b930.h",
+      "reconstruction/generated/crashlogger_pdb/types/ActivePlane.h",
+      "reconstruction/generated/crashlogger_pdb/types/BSCPCullingType.h",
+      "reconstruction/generated/crashlogger_pdb/types/BSTArray_RE__NiPointer_RE__NiAVObject_f418c101.h",
+      "reconstruction/generated/crashlogger_pdb/types/BSTArray_void_9eb8914c_e1846db0.h",
+      "reconstruction/generated/crashlogger_pdb/types/NiFrustum.h",
+      "reconstruction/generated/crashlogger_pdb/types/NiFrustumPlanes.h",
+      "reconstruction/generated/crashlogger_pdb/types/NiPlane.h",
+      "reconstruction/generated/crashlogger_pdb/types/NiPoint3.h",
+      "reconstruction/generated/crashlogger_pdb/types/NiPoint3_a7124070.h"
+    ]
+  },
+  "submitter": "dunwich",
+  "symbol_map": {
+    "path": "reports/sse-steam-1-7-104/unit-symbols/955ff1c319e42c91fef996c96cbcff2108129c93e60b1803cbf11671c78a8292.json",
+    "sha256": "955ff1c319e42c91fef996c96cbcff2108129c93e60b1803cbf11671c78a8292"
+  },
+  "toolchain_pin": {
+    "path": "tools/verifier/pinned.sha256",
+    "sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf"
+  }
+}

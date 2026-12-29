@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/3181b92c5cb16dc29e879795e5fc605fe57ec81c9f868fd8530e06796fec2e81.json",
+  "versions": [
+    {
+      "sha256": "3181b92c5cb16dc29e879795e5fc605fe57ec81c9f868fd8530e06796fec2e81",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?Read@LooseFileSBTraits@BSResource@@SA?AW4ErrorCode@2@PEA_KPEAUBSSystemFile_ed5730@@PEAX_K0@Z",
+        "??_7BSSystemFileAsyncFunctor_ed5730@@6B@",
+        "??_7AsyncFunctor@LooseFileSBTraits@BSResource@@6B@",
+        "?ReadAsync@BSSystemFile_ed5730@@QEBAIPEAX_K1AEAVBSSystemFileAsyncFunctor_ed5730@@@Z",
+        "?Wait@BSSystemFileAsyncFunctor_ed5730@@QEAA_N_N@Z",
+        "??1BSSystemFileAsyncFunctor_ed5730@@UEAA@XZ",
+        "?Read@BSSystemFile_ed5730@@QEBAIPEAX_KPEA_K@Z",
+        "??1AsyncFunctor@LooseFileSBTraits@BSResource@@UEAA@XZ"
+      ]
+    }
+  ]
+}

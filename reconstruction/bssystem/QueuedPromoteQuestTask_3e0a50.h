@@ -46,6 +46,8 @@
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140250000_5_f4_mbstarrayheap-bstarray.cpp:188 resembles BSTArray::end (not opened while drafting; nothing was adapted from it; CC0-1.0)
 // kEnabled, kKeepInstance: GUESS(low); after QuestFlag in CommonLibSSE-NG
 // TESCondition::head: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// CompleteQuest: CRASHLOGGER_PDB(59818@2026.10.24); as in the merged skyrim_shared/quest/TESQuest_3d8590.h
+// SetFailed, ForwardToCurrent3d8bd0, a_complete, a_failed, a_stage: GUESS(low); as in the merged TESQuest_3d8590.h, TESQuest_3d03d0.h and TESQuest_3d8bd0.h, a_stage and a_item are a_value and a_flag there
 #pragma once
 
 #include <cstddef>
@@ -307,6 +309,10 @@ public:
     void            Function3d44b0();                                   // callee at 0x3d44b0
     ObjectRefHandle CreateRefHandleByAliasID(std::uint32_t a_aliasID);  // callee at 0x3d8590
     void            Function3da3d0();                                   // callee at 0x3da3d0
+    void            CompleteQuest(bool a_complete);                     // callee at 0x3d0630
+    void            SetFailed(bool a_failed);                           // callee at 0x3d03d0
+    // callee at 0x3d8bd0; the merged TESQuest_3d8bd0 takes the second value as a bool
+    void            ForwardToCurrent3d8bd0(std::uint16_t a_stage, std::uint8_t a_item);
 
     bool GetKeepInstance() const { return (data.flags & kKeepInstance) != 0; }
 

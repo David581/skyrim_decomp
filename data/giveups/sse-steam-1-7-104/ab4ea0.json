@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xab4ea0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Paired pointer and index loops, post-increments and a result wrapper with two compiler versions."
+      ],
+      "still_differs": "The loop keeps two advancing pointers instead of deriving one from the other.",
+      "suspected_cause": "The pointer relationship or element types are uncertain.",
+      "best_similarity": 64.12,
+      "similarity_basis": "84 of 131 aligned bytes",
+      "model": "gpt-6.3-astra",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

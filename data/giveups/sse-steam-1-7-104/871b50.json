@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x871b50",
+  "records": [
+    {
+      "category": "other",
+      "tried": [
+        "helpers that take the array by pointer or by reference and read the size through it, and a test written at the call"
+      ],
+      "still_differs": "where the size is read from, and two register roles",
+      "suspected_cause": "a macro or a template that names the member itself where it tests and reads the array",
+      "best_similarity": 81.0,
+      "similarity_basis": "share of equal instructions, with the natural form of the source",
+      "model": "claude-code",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xd61d30",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "Child bounds assignment, direct initialization and a separate emptiness check."
+      ],
+      "still_differs": "The emptiness check branches differently.",
+      "suspected_cause": "The original bounds predicate may combine different conditions.",
+      "best_similarity": 56.9,
+      "similarity_basis": "202 of 355 aligned bytes",
+      "model": "gpt-6.3-astra",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

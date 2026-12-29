@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x51d070",
+  "records": [
+    {
+      "category": "other",
+      "tried": [
+        "destructor with and without a visible body, class operator delete, noexcept helper; the rest matches with TESFile::ReadData and ByteOrder::Swap"
+      ],
+      "still_differs": "the call of the deleting destructor 0x51d1a0",
+      "suspected_cause": "the deleting destructor of WordBuffer51d1a0 is called with flag 1; the compiler puts it in place",
+      "best_similarity": 97.0,
+      "similarity_basis": "share of equal instructions in a local variant checker",
+      "model": "claude-code",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

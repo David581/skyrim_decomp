@@ -3,6 +3,7 @@
 // NiCullingProcess, BSCullingProcess, BSParabolicCullingProcess, BSGeometryListCullingProcess, CullDescriptor and their virtual functions: CRASHLOGGER_PDB(59818@2026.10.24)
 // DispatchCullAndAccumulate, SetupCullingProcess, SubmitCullResults, SubmitCollectedGeometry, AccumulateGeometry, ClearCollectedGeometry, FlushAlphaGroupQueue: CRASHLOGGER_PDB(59818@2026.10.24)
 // The other data members of the five types, and the classes that are only named here: CRASHLOGGER_PDB(59818@2026.10.24); lightData is typed after the parameter it is passed to
+// SetupDeferredAppend: CRASHLOGGER_PDB(59818@2026.10.24); CullJob_SetupDeferredAppend there
 // CullMode, kCullScene, kCullObjectList, kCullGeometryList, CullPass, kPassScene, kPassGeometryList, kCullingMemoryContext, ObjectArray, RunCullingProcess, unk54, parameter names: GUESS(low)
 // from bscore/AutoMemContext.h: AutoMemContext and g_memoryContext_tls_0x768, labelled there
 #pragma once
@@ -180,6 +181,7 @@ static_assert(sizeof(BSGeometryListCullingProcess) == 0x30200, "BSGeometryListCu
 struct CullDescriptor
 {
     void DispatchCullAndAccumulate(std::int32_t a_mode, std::int32_t a_pass);  // compared: 0x152b740
+    void SetupDeferredAppend(std::int32_t a_mode, std::int32_t a_pass);        // compared: 0x152b930
 
     BSShaderAccumulator*          accumulator;          // 00
     BSShaderAccumulator*          unk08;                // 08
@@ -212,15 +214,15 @@ BSCullingProcess* SetupCullingProcess(std::int32_t a_pass, CullDescriptor* a_des
 
 // Culls the source the mode selects with the given process.
 inline void RunCullingProcess(BSCullingProcess* a_process, std::int32_t a_mode, NiCamera* a_camera, NiAVObject* a_scene,
-    ObjectArray* a_objects, bool a_checkHidden, BSGeometryListCullingProcess* a_geometryList)
+    ObjectArray* a_objects, bool a_checkHidden, BSGeometryListCullingProcess* a_geometryList, bool a_useJobs = false)
 {
     if (a_mode == kCullScene) {
         if (a_camera && a_scene) {
             a_process->Process2(a_camera, a_scene, nullptr);
         }
     } else if (a_mode == kCullObjectList) {
-        a_process->SubmitCullResults(a_objects, a_camera, a_checkHidden, false);
+        a_process->SubmitCullResults(a_objects, a_camera, a_checkHidden, a_useJobs);
     } else if (a_mode == kCullGeometryList) {
-        a_geometryList->SubmitCollectedGeometry(a_process, false);
+        a_geometryList->SubmitCollectedGeometry(a_process, a_useJobs);
     }
 }

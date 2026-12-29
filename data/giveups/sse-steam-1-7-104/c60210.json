@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xc60210",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Two spellings of a tuple copy and dictionary assignment."
+      ],
+      "still_differs": "Values preserved across a helper call differ.",
+      "suspected_cause": "The original compiler may have had more information about the helper.",
+      "best_similarity": 55.71,
+      "similarity_basis": "78 of 140 aligned bytes",
+      "model": "gpt-6.3-astra",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

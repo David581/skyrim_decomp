@@ -20,6 +20,22 @@
         "kind": "draft",
         "ref": "drafts/sse-steam-1-7-104/b3a430.cpp"
       }
+    },
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Adapted the existing project draft with a scoped timer, negated end-distance test, early key index, direct distance outputs and a bounded permutation run."
+      ],
+      "still_differs": "Unwind and length agree but the projection operand order still differs.",
+      "suspected_cause": "The original vector product helper may order its operands differently.",
+      "best_similarity": 98.37,
+      "similarity_basis": "362 of 368 aligned bytes",
+      "model": "gpt-6.3-astra",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }

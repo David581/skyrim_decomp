@@ -18,6 +18,23 @@
       "best_code": {
         "kind": "none"
       }
+    },
+    {
+      "category": "register-schedule",
+      "tried": [
+        "data settings pointer and global wind vector, scale and height as locals, sqrtf declaration: 272/259 B (26 aligned matching bytes)",
+        "float speed and angle locals, height before the helper call, individual zero stores, std::sqrt, float helper signature: 256/259 B (58 aligned matching bytes)"
+      ],
+      "still_differs": "the candidate keeps calling an external square-root helper instead of the inline square root, reorders the prologue stores, and assigns the speed and height to different floating-point registers",
+      "suspected_cause": "compiler inlines the square root only in the original translation unit, and the floating-point register schedule depends on the exact local order",
+      "best_similarity": 22.39,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "deepseek-v4.1-flash",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }

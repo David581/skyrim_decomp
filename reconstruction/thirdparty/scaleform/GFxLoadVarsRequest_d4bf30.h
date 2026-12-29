@@ -1,6 +1,8 @@
 // Source exposure: mixed (community headers and CrashLogger PDB names through the included headers; the pinned image listing).
-// SPDX-License-Identifier: CC0-1.0
+// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Code origin: original reconstruction from the pinned image listing
+// GFxTask, Execute, OnAbandon, a_started, thisTaskId, currentState, loadStates: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); as in the merged GFxLoaderTask_df3b80.h, whose string and counted classes differ from the ones used here
+// parentPath, fileName: GUESS(low)
 // GFxLoadVarsTask, kDone, GetData, text, fileSize, state, succeeded, target, isCanceled, Finish, SetVariables, root, entry, task: GUESS(low)
 // level: GUESS(low)
 // GFxLoadVarsEntry, GFxLoadVarsRequest: STANDIN GUESS(low)
@@ -8,10 +10,28 @@
 
 #include "MovieActionQueue_d45490.h"
 
-// Reads a file with the variables of a script.
-class GFxLoadVarsTask : public GRefCountImpl
+// A piece of work for the task manager.
+class GFxTask : public GRefCountImplCore
 {
 public:
+    // Nothing of its own to release.
+    ~GFxTask() override {}                   // 00
+    virtual void Execute() = 0;              // 01
+    virtual void OnAbandon(bool a_started);  // 02
+
+    std::uint32_t thisTaskId;    // 10
+    std::uint32_t currentState;  // 14
+};
+static_assert(sizeof(GFxTask) == 0x18, "GFxTask size");
+
+// Reads a file with the variables of a script.
+class GFxLoadVarsTask : public GFxTask
+{
+public:
+    GFxLoadVarsTask();
+    ~GFxLoadVarsTask() override = default;  // 00, compared: 0xd40ff0, as the deleting destructor
+    void Execute() override;                // 01, callee at 0xd46f90
+
     static constexpr std::int32_t kDone = 1;
 
     // The text of the file, once it is there.
@@ -26,7 +46,10 @@ public:
         return true;
     }
 
-    void*        unk10[4];  // 10
+    GPtr<GRefCountImpl> loadStates;  // 18
+    GString             parentPath;  // 20
+    GString             fileName;    // 28
+
     GString      text;      // 30
     std::int32_t fileSize;  // 38
     // volatile: the thread that reads the file changes it
@@ -34,6 +57,7 @@ public:
     bool                  succeeded;  // 40
 };
 static_assert(offsetof(GFxLoadVarsTask, succeeded) == 0x40, "GFxLoadVarsTask::succeeded offset");
+static_assert(sizeof(GFxLoadVarsTask) == 0x48, "GFxLoadVarsTask size");
 
 // What the script asked for.
 struct GFxLoadVarsEntry

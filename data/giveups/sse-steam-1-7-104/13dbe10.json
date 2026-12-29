@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x13dbe10",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Pointer and count results, early returns, a named result, output reference and a bounded permutation run."
+      ],
+      "still_differs": "Final writes and register restoration are scheduled differently.",
+      "suspected_cause": "The result lifetime or output parameter convention may differ.",
+      "best_similarity": 91.62,
+      "similarity_basis": "164 of 179 aligned bytes",
+      "model": "gpt-6.3-astra",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

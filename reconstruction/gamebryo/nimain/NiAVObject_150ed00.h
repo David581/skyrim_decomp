@@ -18,6 +18,7 @@
 // NiAVObject::Update is UpdateObjectUpwards in the merged NiAVObject.h, the CrashLogger name
 // hkpRigidBody: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); that GetRigidBodyAtIndex gives one is read from the pinned image listing: it returns what a holder object keeps at 0x10, and Projectile::FinishLoadGame counts a use of it as one of a Havok object. The merged BSFadeNode_223e90.h writes bhkRigidBody, the holder
 // CollisionVisitorData, VisitCallback, a_visitorData: GUESS(low); the names of the merged unit gamebryo/nimain/NiAVObject_104d720.h
+// RecalculateWorldTransform: CRASHLOGGER_PDB(59818@2026.10.24)
 // a_size, a_index: GUESS(low)
 // BSFixedString, MemoryManager, NiBound, NiObject, NiTObjectArray, NiTransform: from the included headers, labelled there
 // NiAVObject::GetBoneFromName: COMMUNITY(meh321/AddressLibraryDatabase@0379cb6, permission)
@@ -97,6 +98,7 @@ public:
     bool HasFlag(Flag a_flag) const { return (flags & a_flag) != 0; }
 
     void Update(NiUpdateData& a_data);  // callee at 0xee0930
+    void RecalculateWorldTransform();   // callee at 0xeec1a0
 
     // The part of a_root's tree that has the name, or null.
     static NiAVObject* GetBoneFromName(NiAVObject* a_root, const BSFixedString& a_name, bool a_flag);  // callee at 0xfddac0

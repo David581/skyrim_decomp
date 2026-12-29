@@ -21,6 +21,7 @@ void ContentInfo15bda90::Function15bda90()
     unk0D6 = false;
     unk0B8 = 0;
     unk0C8 = 0;
+    unk0CC = 0;
     unk0D0 = 0;
     unk0A8 = 0;
     unk090.Functionce80e0();

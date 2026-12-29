@@ -4,6 +4,7 @@
 // TESForm, BSHandleRefObject, BSTEventSink, BShkbAnimationGraph, IAnimationGraphManagerHolder, TESObjectREFR, TESNPC, Actor, BGSDefaultObjectManager, BGSKeyword: EXE_RTTI STANDIN; partial views, the bases of Actor after the first one, the bases of TESNPC and the singleton base of the object manager are left out
 // BSFixedString: from bscore/BSFixedString.h; BSFixedStringCI: from unmapped/support/FreeFunction_549640.h; BSTSmartPointer: from bscore/BSTSmartPointer_8f9eb0.h; labelled there
 // BShkbAnimationGraph::SetGraphVariableBool, SetGraphVariableFloat, SetGraphVariableInt: CRASHLOGGER_PDB(59818@2026.10.24); as in the merged gamebryo/nianimation/BShkbAnimationGraph_bd2ff0.h
+// projectName: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // BSTEventSink::ProcessEvent, BSTEventSource, BSEventNotifyControl, a_event, a_eventSource, a_variableName, a_in: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // TESObjectREFR::HasKeywordHelper, TESObjectREFR::GetScale, TESObjectREFR::data, OBJ_REFR, OBJ_REFR::objectReference, Actor::currentProcess, a_keyword: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); members at the offsets of the listing
 // TESForm::sourceFiles, TESForm::formFlags, TESForm::formID, TESForm::inGameFormFlags, TESForm::formType: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
@@ -54,7 +55,11 @@ public:
     bool SetGraphVariableBool(const BSFixedString& a_variableName, bool a_in);         // callee at 0xbd3040
     bool SetGraphVariableFloat(const BSFixedString& a_variableName, float a_in);       // callee at 0xbd3100
     bool SetGraphVariableInt(const BSFixedString& a_variableName, std::int32_t a_in);  // callee at 0xbd31d0
+
+    std::uint8_t  unk000[0x1F0];  // 000
+    BSFixedString projectName;    // 1F0
 };
+static_assert(offsetof(BShkbAnimationGraph, projectName) == 0x1F0, "BShkbAnimationGraph::projectName offset");
 
 // The shared table of animation and node names, created on first use. Partial view.
 class FixedStrings

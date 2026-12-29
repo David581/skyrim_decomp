@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xe43710",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Bitmap lookup with a narrower page index and a wider character helper."
+      ],
+      "still_differs": "Register selection and result conversion differ.",
+      "suspected_cause": "The original character or return type is uncertain.",
+      "best_similarity": 72.06,
+      "similarity_basis": "49 of 68 aligned bytes",
+      "model": "gpt-6.3-astra",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

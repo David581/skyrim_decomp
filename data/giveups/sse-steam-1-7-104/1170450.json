@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x1170450",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "the check of the text as one helper with a guard of its own",
+        "helpers for the next character and for the current byte",
+        "the byte test and the character test as helpers",
+        "other places for the declarations"
+      ],
+      "still_differs": "with a helper for the check only the stack place of one text pointer differs; the pointer belongs to the function itself, and then the null test in the loop stands in the source",
+      "suspected_cause": "a macro of the original that expands to a loop with that test",
+      "best_similarity": 95.13,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

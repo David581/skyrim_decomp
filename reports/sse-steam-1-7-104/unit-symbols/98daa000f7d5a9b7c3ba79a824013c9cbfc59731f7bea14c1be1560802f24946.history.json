@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/98daa000f7d5a9b7c3ba79a824013c9cbfc59731f7bea14c1be1560802f24946.json",
+  "versions": [
+    {
+      "sha256": "98daa000f7d5a9b7c3ba79a824013c9cbfc59731f7bea14c1be1560802f24946",
+      "base": null,
+      "added": [
+        "?LoadGame@ScriptedMusicState@TESAudio@@QEAAXPEAVBGSLoadGameBuffer@@@Z",
+        "?LoadVariableSizedValue@BGSLoadGameBuffer@@QEAAIXZ",
+        "?AllocateBlock@BSTSmallArrayHeapAllocatorBase@@QEAA_NIII@Z",
+        "?ReallocateBlock@BSTSmallArrayHeapAllocatorBase@@QEAA_NIIIIII@Z",
+        "?ReadFormID@BGSLoadGameBuffer@@QEAA_NAEAI@Z",
+        "?LookupByID@TESForm@@SAPEAV1@I@Z",
+        "??_R0?AVBGSMusicType@@@8",
+        "??_R0?AVTESForm@@@8",
+        "__RTDynamicCast",
+        "?g_musicEventSink31a57a0@@3PEAV?$BSTEventSink@UBSMusicEvent@@@@EA",
+        "?MoveItems@BSTArrayBase@@QEAAXPEAXIIII@Z"
+      ]
+    }
+  ]
+}

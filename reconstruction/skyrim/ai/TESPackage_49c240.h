@@ -27,6 +27,8 @@
 // RefrPointer, a_packageOwner, a_refInsideTrigger: GUESS(low)
 // TESForm, TESObjectCELL, TESObjectREFR, Actor, BSPointerHandleSmartPointer, BSPointerHandleManagerInterface: declared and labelled in the included headers
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_1406d0000_2_f4.cpp:352 (PackageTarget, TESPackage)
+// PackageTarget::SetTargType, PackageTarget::SetTargReference: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
+// a_reference: GUESS(low)
 #pragma once
 
 #include "../../bsmain/Setting450e00.h"
@@ -115,10 +117,15 @@ struct WeaponData : TESPackageData
     void*         value;  // 10
 };
 
+class TESObjectREFR;
+
 // What a package is after.
 class PackageTarget
 {
 public:
+    void SetTargType(std::uint32_t a_type);              // callee at 0x4a5bd0
+    void SetTargReference(TESObjectREFR* a_reference);  // callee at 0x4a5c40
+
     std::int8_t   targType;  // 00
     std::uint8_t  unk01;     // 01
     std::uint16_t unk02;     // 02

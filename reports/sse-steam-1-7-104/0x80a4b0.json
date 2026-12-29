@@ -28,7 +28,7 @@
           "reconstruction",
           "/showIncludes"
         ],
-        "object_sha256": "c5e7e18ae92421e6ca1c713ee1f88403e2badcdfb6e83d3d1608c4db2d21f096",
+        "object_sha256": "1b25b7b8f223f225b34b93e8f1279634f45aaa913e2830fa7b466487e00e2bbb",
         "opened_equals_closure": true,
         "repository_files_opened": [
           "reconstruction/bscore/AutoMemContext.h",
@@ -54,7 +54,7 @@
     }
   },
   "ci_confirmation": {
-    "base_sha": "928e6f525ccf96122a148fdf25bb8c79c5da3979",
+    "base_sha": "b82245d232cf50095f9a3d95f84674d991379710",
     "build_id": "sse-steam-1-7-104",
     "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
     "conclusion": "success",
@@ -65,7 +65,7 @@
       "machine": "maintainer-mac",
       "os": "macos"
     },
-    "head_sha": "b5ba20d0250c5d5975a07dec2235bdc1e04cdc97",
+    "head_sha": "246ff2ed8d45ed77198442637c4110399afd8976",
     "host_id": "github-windows-native",
     "job": "hash",
     "kind": "pr-check-hash",
@@ -78,10 +78,10 @@
     "recipe_sha256": "1698d9007b615136ca0b49cc9429352698c68e3ff6b29a322f01b867d3d843d2",
     "result": "hash-match",
     "run_attempt": 1,
-    "run_id": 52394969033,
+    "run_id": 52509653970,
     "rva": "0x80a4b0",
     "schema": 2,
-    "source_sha256": "f936765359a74cdce74a86f8171d0ea443544bd79396520d4547e318584e0402",
+    "source_sha256": "fd946d31187205aa1e32b6bb752011f6d2d27d082a2a2d8d46fa2a3a623b5446",
     "status": "pass",
     "symbols": [
       "?Function80a4b0@CombatAimController@@QEBA_NXZ"
@@ -117,7 +117,7 @@
         "candidate": {
           "code_section_sha256": "b43079d58e8ac20c7430bf6b9224bc06dc66a62763a8a08da801c8263e2878fc",
           "code_sections": 5,
-          "object_sha256": "c5e7e18ae92421e6ca1c713ee1f88403e2badcdfb6e83d3d1608c4db2d21f096"
+          "object_sha256": "1b25b7b8f223f225b34b93e8f1279634f45aaa913e2830fa7b466487e00e2bbb"
         },
         "comparator": {
           "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
@@ -218,7 +218,7 @@
         "result": "pass",
         "source": {
           "path": "reconstruction/skyrim/ai/combat/CombatAimController_80a4b0.cpp",
-          "source_revision": "f936765359a74cdce74a86f8171d0ea443544bd79396520d4547e318584e0402"
+          "source_revision": "fd946d31187205aa1e32b6bb752011f6d2d27d082a2a2d8d46fa2a3a623b5446"
         },
         "symbol_map_sha256": "6b8df2fee46b6ad3241532219db10d803849e11311b7a60c0f092e7b7c9fd426",
         "target": {
@@ -231,7 +231,7 @@
   ],
   "source": {
     "compiled": "reconstruction/skyrim/ai/combat/CombatAimController_80a4b0.cpp",
-    "digest": "f936765359a74cdce74a86f8171d0ea443544bd79396520d4547e318584e0402",
+    "digest": "fd946d31187205aa1e32b6bb752011f6d2d27d082a2a2d8d46fa2a3a623b5446",
     "digest_method": "tu-sha256-v2",
     "translation_unit": [
       "reconstruction/bscore/AutoMemContext.h",

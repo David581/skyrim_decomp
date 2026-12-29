@@ -2570,6 +2570,19 @@ class SmallFixTests(Replay):
         verdicts = self.w.state(self.bot, 7).get('decision')['verdicts']
         self.assertEqual({int(r): v for r, v in verdicts.items()}, {0x1000: 'matched', 0x2000: 'fail:precheck'})
 
+    def test_an_unreviewed_head_does_not_merge_on_its_untouched_accepted_functions_alone(self):
+        self.bot.affected_accepted = lambda units, files, functions: ({}, [0x1000])
+        self.bot.unchanged_accepted = lambda base, files, units, credit_beyond=None: {0x1000} - set(credit_beyond or ())
+        self.refuse_until_fixed()
+        self.assertIsInstance(self.run_pr()[0], pr_bot.SmallFixOffered)
+        self.bot.decline_small_fix(7, self.old)
+        result, said = self.run_pr()
+        self.assertEqual((self.asked, self.merged(7)), ([], False), (result, said))
+        self.assertEqual(result['verdicts'], {'0x1000': 'matched', '0x2000': 'fail:precheck'}, said)
+        comment = self.w.github.comments[7][-1]['body']
+        self.assertIn('Nothing was merged. Matched: 0x1000.', comment)
+        self.assertNotIn('Merged and recorded', comment)
+
     def test_a_review_rejection_is_offered_after_land_for_a_precheck_refusal(self):
         self.refuse_until_fixed()
         self.reject = {0x1000}

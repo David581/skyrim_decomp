@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x1eb580",
+  "records": [
+    {
+      "category": "callee-missing",
+      "tried": [
+        "the callee declared only",
+        "a header body",
+        "both functions in one file"
+      ],
+      "still_differs": "14 bytes too long when the callee is only declared; it matches with the body in sight, and that body is not accepted",
+      "suspected_cause": "the test before the loop of the callee, see its record",
+      "best_similarity": 100.0,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

@@ -4,13 +4,13 @@
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140b50000_1_o2.cpp:27 resembles GFxValue::IsManagedValue (CC0-1.0, comparison only, nothing adapted in this revision).
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_141260000_7_f4.cpp:61 resembles GFxValue::IsDisplayObject (CC0-1.0, comparison only, nothing adapted in this revision).
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140b40000_a_o2.cpp:754 resembles GFxValue::GetMember (CC0-1.0, comparison only, nothing adapted in this revision).
-// Adapted bodies: CharmedBaryon/CommonLibSSE-NG@b93280e: GFxValue::GFxValue (src/RE/G/GFxValue.cpp:476, :485, :494 and :525, MIT), GFxValue::operator= (include/RE/G/GFxValue.h:318, MIT), GFxValue::SetMember, GFxValue::PushBack and GFxValue::ReleaseManagedValue (src/RE/G/GFxValue.cpp:824, :902 and :1008, MIT), GFxValue::IsObject, GFxValue::IsArray, GFxValue::GetMember and GFxValue::SetArraySize (src/RE/G/GFxValue.cpp:692, :704, :818 and :884, MIT), GFxValue::GetString, GFxValue::Invoke, GFxValue::GetArraySize, GFxValue::GetElement and GFxValue::SetElement (src/RE/G/GFxValue.cpp:735, :829, :877, :889 and :895, MIT); all through SmithingMenu_9270f0.h of pull request 4603 at b1d25081d4 (same contributor, MIT); the copy assignment follows skyrim/interface/FreeFunction_991670.h of pull request 4577 at 5a0fb00bf7 (same contributor, MIT)
+// Adapted bodies: CharmedBaryon/CommonLibSSE-NG@b93280e: GFxValue::GFxValue (src/RE/G/GFxValue.cpp:476, :485, :494 and :525, MIT), GFxValue::operator= (include/RE/G/GFxValue.h:318, MIT), GFxValue::SetMember, GFxValue::PushBack and GFxValue::ReleaseManagedValue (src/RE/G/GFxValue.cpp:824, :902 and :1008, MIT), GFxValue::IsObject, GFxValue::IsArray, GFxValue::GetMember and GFxValue::SetArraySize (src/RE/G/GFxValue.cpp:692, :704, :818 and :884, MIT), GFxValue::GetString, GFxValue::Invoke, GFxValue::GetArraySize, GFxValue::GetElement and GFxValue::SetElement (src/RE/G/GFxValue.cpp:735, :829, :877, :889 and :895, MIT), GFxValue::IsUndefined, GFxValue::SetNull and GFxValue::ClearElements (src/RE/G/GFxValue.cpp:661, :752 and :918, MIT); all through SmithingMenu_9270f0.h of pull request 4603 at b1d25081d4 (same contributor, MIT); the copy assignment follows skyrim/interface/FreeFunction_991670.h of pull request 4577 at 5a0fb00bf7 (same contributor, MIT)
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // GFxValue, GFxValue::ObjectInterface, GFxValue::ValueUnion: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); only the members the compared code uses are declared
 // GFxValue::GFxValue, GFxValue::~GFxValue, IsManagedValue, IsDisplayObject, ReleaseManagedValue, _objectInterface, _type, _value, number, boolean, string, obj, T: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// kUndefined, kBoolean, kNumber, kString, kObject, kArray, kDisplayObject, kTypeMask, a_val, a_obj, a_data, a_name, a_value, a_isDObj, a_result, a_args, a_numArgs, a_size, a_idx, a_count, a_rhs: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// kUndefined, kNull, kBoolean, kNumber, kString, kObject, kArray, kDisplayObject, kTypeMask, a_val, a_obj, a_data, a_name, a_value, a_isDObj, a_result, a_args, a_numArgs, a_size, a_idx, a_count, a_rhs: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // ObjectInterface::ObjectAddRef, ObjectInterface::ObjectRelease, ObjectInterface::GetMember, ObjectInterface::SetMember, ObjectInterface::Invoke, ObjectInterface::SetArraySize, ObjectInterface::GetElement, ObjectInterface::SetElement, ObjectInterface::PushBack, ObjectInterface::RemoveElements: CRASHLOGGER_PDB(59818@2026.10.24)
-// ObjectInterface::GetArraySize, GFxValue::GetArraySize, GFxValue::GetElement, GFxValue::SetElement, GFxValue::GetString, GFxValue::Invoke, GFxValue::GetMember, GFxValue::SetMember, GFxValue::SetArraySize, GFxValue::PushBack, IsArray, IsObject: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// ObjectInterface::GetArraySize, GFxValue::GetArraySize, GFxValue::GetElement, GFxValue::SetElement, GFxValue::GetString, GFxValue::Invoke, GFxValue::GetMember, GFxValue::SetMember, GFxValue::SetArraySize, GFxValue::PushBack, GFxValue::ClearElements, GFxValue::SetNull, IsUndefined, IsArray, IsObject: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // kManagedBitIndex, GFxValue::unk0C, a_characters, a_truth, a_number: GUESS(low)
 #pragma once
 
@@ -40,6 +40,7 @@ public:
     };
 
     static constexpr std::uint32_t kUndefined = 0x00;
+    static constexpr std::uint32_t kNull = 0x01;
     static constexpr std::uint32_t kBoolean = 0x02;
     static constexpr std::uint32_t kNumber = 0x03;
     static constexpr std::uint32_t kString = 0x04;
@@ -148,6 +149,9 @@ public:
     // Whether the value stands for an object on the stage.
     bool IsDisplayObject() const { return (_type & kTypeMask) == kDisplayObject; }
 
+    // Whether nothing was stored in the value.
+    bool IsUndefined() const { return (_type & kTypeMask) == kUndefined; }
+
     // Whether the value is a script array.
     bool IsArray() const { return (_type & kTypeMask) == kArray; }
 
@@ -192,6 +196,16 @@ public:
 
     // Appends an element to the script array that this value refers to.
     bool PushBack(const GFxValue& a_val) { return _objectInterface->PushBack(_value.obj, a_val); }
+
+    // Removes all elements of the script array that this value refers to.
+    bool ClearElements() { return _objectInterface->RemoveElements(_value.obj, 0, -1); }
+
+    // Becomes the null value.
+    void SetNull()
+    {
+        ReleaseManagedValue();
+        _type = kNull;
+    }
 
     // Gives back a held reference; a value without one is left alone.
     void ReleaseManagedValue()

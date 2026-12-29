@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x75a390",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "Best local comparator score 641/670 with all references bound",
+        "Compiled honest while, for, do-while, break, goto and condition forms; all rotated alike",
+        "Two bounded permuter attempts ended without improvement after 97 and 273 candidates"
+      ],
+      "still_differs": "Candidate duplicates the wait test and adds alignment; target keeps one top test and an unconditional jump back",
+      "suspected_cause": "A real condition or declaration needed for the unrotated loop is still missing; artificial invariant flags would be codegen steering",
+      "best_similarity": 95.67,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "mistral-5-0-flash",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

@@ -196,6 +196,7 @@ def summarize(pr, me, head, committed, threads, reviews, comments, checks, statu
     requested = [dict(comment(r), state=r['state'], commit=r.get('commit_id'), needs_action=True)
                  for r in latest.values() if r['state'] == 'CHANGES_REQUESTED']
     issue_comments = []
+    tooling = False
     for row in comments:
         if author(row).casefold() == me.casefold():
             continue
@@ -209,13 +210,17 @@ def summarize(pr, me, head, committed, threads, reviews, comments, checks, statu
         action = item['new_since_reply']
         if bot:
             action = action and same_head(sticky['head'], head) and bool(sticky['what_needs_changing'])
+            if maintainer and same_head(sticky['head'], head) and sticky['tooling']:
+                tooling = True
         issue_comments.append(dict(item, intake_bot=bot, needs_action=action))
     failures = []
     for check in checks:
         if check.get('conclusion') in FAILED_CHECKS and not superseded(check, checks):
             when = check.get('completed_at') or check.get('started_at')
+            # Function-only checks still appear in history on a tooling PR.
+            exempt = tooling and check['name'] in ('scope', 'hash')
             failures.append(dict(name=check['name'], state=check['conclusion'], url=check.get('html_url'),
-                                 needs_action=True, **flags(when)))
+                                 needs_action=not exempt, **flags(when)))
     # The combined status endpoint returns the latest status for each legacy context.
     for status in statuses:
         if status['state'] in ('failure', 'error'):
@@ -286,16 +291,19 @@ def parse_sticky(body):
     batch = bool(BATCH_REQUEST.search(rest))
     text = pr_claims.STEP.sub('', pr_claims.ACTIVITY.sub('', BATCH_REQUEST.sub('', rest)))
     text = text.removesuffix(pr_claims.LAPSED_COMMENT).strip()
+    visible = pr_claims.BOT_STATE_RE.sub('', text).strip()
+    tooling = visible.startswith(pr_claims.TOOLING_COMMENT)
+    request = visible.removeprefix(pr_claims.TOOLING_COMMENT).strip() if tooling else text
     needs = []
-    for line in text.splitlines():
+    for line in request.splitlines():
         if line.startswith('- '):
             needs.append(line[2:].strip())
         elif line.lstrip().startswith('- ') and needs:
             # A nested bullet is a reviewer note on the function above it.
             needs[-1] += ' (' + line.lstrip()[2:].strip() + ')'
-    if not needs and text and not any(phrase in text for phrase in NO_ACTION) and not text.startswith('Merged and recorded'):
-        needs = [' '.join(text.split())]
-    return dict(head=short, text=text, what_needs_changing=needs, batch=batch)
+    if not needs and request and not any(p in request for p in NO_ACTION) and not request.startswith('Merged and recorded'):
+        needs = [' '.join(request.split())]
+    return dict(head=short, text=text, what_needs_changing=needs, batch=batch, tooling=tooling)
 
 
 def collect_outcome(github, number):

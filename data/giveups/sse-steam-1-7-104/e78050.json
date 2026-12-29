@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xe78050",
+  "records": [
+    {
+      "category": "other",
+      "tried": [
+        "natural class hierarchy with inline base and shape constructors",
+        "explicit array zeroing and explicit base constructors",
+        "two source shapes compared locally"
+      ],
+      "still_differs": "candidate is 355 bytes against 363; only one base table store appears where the target has two, plus code shape differences",
+      "suspected_cause": "base-class table stores were coalesced or omitted by the inlined constructor chain",
+      "best_similarity": 57.02,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "deepseek-v4.1-flash",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

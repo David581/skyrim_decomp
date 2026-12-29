@@ -33,6 +33,18 @@ int Widget::Get() const {{ return value; }}
 """
 
 
+class CliTests(unittest.TestCase):
+    def test_help_does_not_lint_or_hide_a_file(self):
+        for option in ('-h', '--help'):
+            with self.subTest(option=option), mock.patch.object(lint, 'lint_tree', return_value=['bad file']) as check:
+                with mock.patch('builtins.print') as output:
+                    self.assertEqual(lint.main([option]), 0)
+                    check.assert_not_called()
+                    self.assertIn('usage:', str(output.call_args_list))
+                    self.assertEqual(lint.main([option, 'bad.cpp']), 1)
+                    check.assert_called_once_with(ROOT, [option, 'bad.cpp'], (), ())
+
+
 class LintTests(unittest.TestCase):
     def setUp(self):
         self.root = Path(tempfile.mkdtemp())

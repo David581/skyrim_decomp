@@ -9,6 +9,8 @@
 // GMatrix3Dd012c0: from thirdparty/scaleform/GMatrix3Dd012c0.h, labelled there
 // matrix, matrix3D, geomData: from thirdparty/scaleform/ObjectInterface_cf5210.h, labelled there
 // GMatrix3D_d33ab0, GetZScale, GetZTranslation, CopyGeometry, a_to, a_from, a_geometry, unk00, unk78: GUESS(low)
+// DisplayObjectBase::EnsureMatrix3D: CRASHLOGGER_PDB(59818@2026.10.24)
+// DisplayObjectBase::StoreGeometry, DisplayObjectBase::SetDisplayMatrix3D, a_slot, a_matrix: GUESS(low)
 #pragma once
 
 #include <cmath>
@@ -52,6 +54,16 @@ inline void CopyGeometry(GeometryRecord& a_to, const GeometryRecord& a_from)
 class DisplayObjectBase
 {
 public:
+    void EnsureMatrix3D(GMatrix3Dd012c0** a_slot);         // the function at 0xd31e50
+    void StoreGeometry(const GeometryRecord& a_geometry);  // the function at 0xd375c0
+
+    // Makes a_matrix the object's own 3D matrix, creating that on first use.
+    void SetDisplayMatrix3D(const GMatrix3D_d33ab0 a_matrix)
+    {
+        EnsureMatrix3D(nullptr);
+        *matrix3D = a_matrix;
+    }
+
     // Fills in position, scale and rotation as scripts see them, and returns a_geometry. The merged callers declare
     // the function on the class for scripted characters and without the result, which they do not use.
     GeometryRecord& GetGeomData(GeometryRecord& a_geometry) const;  // compared: 0xd33ab0

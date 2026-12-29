@@ -6,7 +6,7 @@
 // SetReferencedObject, AdjustRefCount, referencedObject, GetWorld1, GetWorld2, MoveToWorld, RemoveFromCurrentWorld, bhkWorld, hkpWorld, ahkpWorld, hkpConvexShape, hkpConvexShape::radius, a_object, a_increment, a_world, a_stream, Unk_2B, Unk_31: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // GetRadius, hkConvexShapeCinfo, fDefaultRadiusSC: SYMBOLS(tesv-2013-map); as in the merged unit bshavok/bhkCharacterController.h
 // bhkCinfo, bhkSphereShapeCinfo, bhkSphereShapeCinfo::radius, bhkSerializable::cinfo, objectCount, BuildShapeWrapper, a_wrapper, a_cinfo, a_created, Unk_2C, Unk_2D, Unk_2E, Unk_2F, Unk_30: GUESS(low); the names of the merged units bshavok/bhkBoxShape_2f7b70.h and bshavok/bhkRigidBody.h
-// kHavokScale, havokRadius, convex, a_radius, a_arg2, a_free, a_size, unk*: GUESS(low)
+// SetRadius, kHavokScale, havokRadius, convex, a_radius, a_arg2, a_free, a_size, unk*: GUESS(low)
 // hkReferencedObject, MemoryManager, NiObject: from the included headers, labelled there
 #pragma once
 
@@ -152,6 +152,15 @@ public:
     {
         const hkpConvexShape* const convex = static_cast<const hkpConvexShape*>(referencedObject);
         return convex ? convex->radius : hkConvexShapeCinfo::fDefaultRadiusSC;
+    }
+
+    // Sets the radius of the Havok shape, if there is one, from a length in game units.
+    void SetRadius(float a_radius)
+    {
+        hkpConvexShape* const convex = static_cast<hkpConvexShape*>(referencedObject);
+        if (convex) {
+            convex->radius = a_radius * kHavokScale;
+        }
     }
 
     static std::uint32_t objectCount;

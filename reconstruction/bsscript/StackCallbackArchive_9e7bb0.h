@@ -1,67 +1,17 @@
-// Source exposure: mixed (pinned image listing; 2013 map names; sibling symbol-file names; CommonLibSSE-NG lock release).
-// Code origin: The compared method was reconstructed from the pinned image listing; the callback-list release follows the reference below.
+// Source exposure: mixed (the pinned image listing; community declarations and lock release; names from the 2013 linker map; sibling symbol-file names; bscore/BSStorage.h, labelled there).
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
+// Code origin: original reconstruction from the pinned image listing; the release of the list follows the community code named below.
+// Adapted bodies: CallbackList::Unlock is similar to BSSpinLock::Unlock in CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/B/BSAtomic.cpp (MIT).
+// BSStorage, BSStorageDefs, ErrorCode, kNone, WriteValue: from bscore/BSStorage.h, labelled there
+// BSContainer, ForEachResult, ForEach, ForEachCounter: SYMBOLS(tesv-2013-map)
+// StackCallbackArchive, SaveCallbacks, StackCallback, Slot01, Slot02, Slot03, Save, CallbackNode, CallbackList, TryLock, Lock, locked, callback, next, head, acquired, node, SaveCallbacksFunctor, storage, success, count, kStop, kContinue, Functor, a_functor, a_storage, a_callback, a_callbacks, unknown00, unknown0C: GUESS(low)
 // CallbackList::Unlock: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// Adapted bodies: CallbackList::Unlock's release is similar to BSSpinLock::Unlock in CommonLibSSE-NG@b93280e src/RE/B/BSAtomic.cpp (MIT).
-// BSContainer::ForEachResult, ForEach, ForEachCounter: SYMBOLS(tesv-2013-map); BSStorage::Write<T>
-// VMStorage, Slot01, Slot02, Slot03, Read, Write, Reserve, ReadFormID, swapEndian, buffered, Buffer, buffer, cursor, destination: GUESS(low)
-// StackCallbackArchive, SaveCallbacks, StackCallback, Save, CallbackNode, CallbackList, TryLock, Lock, Unlock, locked, callback, next, head: GUESS(low)
-// SaveCallbacksFunctor, storage, success, count, kStop, kContinue: GUESS(low); unknown fields
 #pragma once
 
-#include <cstddef>
 #include <cstdint>
-#include <cstring>
 #include <intrin.h>
 
-#include "../bscore/BSStorageWord.h"
-
-class VMStorage
-{
-public:
-    virtual ~VMStorage();
-    virtual void Slot01() = 0;
-    virtual void Slot02() = 0;
-    virtual void Slot03() = 0;
-    virtual int Read(std::uint32_t a_size, void* a_data) = 0;
-    virtual int Write(std::size_t a_size, const void* a_data) = 0;
-
-    // Writes one value in the destination's byte order, buffered when a buffer is attached.
-    template <class T>
-    int Write(T a_value)
-    {
-        int status;
-        if (swapEndian) {
-            BSStorageWord::SwapBytes(a_value);
-        }
-        if (buffered && buffer) {
-            status = Reserve(sizeof(a_value));
-            if (status == 0) {
-                auto* destination = buffer;
-                std::memcpy(destination->cursor, &a_value, sizeof(a_value));
-                destination->cursor += sizeof(a_value);
-            }
-        } else {
-            status = Write(sizeof(a_value), &a_value);
-        }
-        return status;
-    }
-
-    int Reserve(std::size_t a_bytes);
-    bool ReadFormID(std::uint32_t& a_id);
-
-    struct Buffer
-    {
-        std::uint8_t unknown00[0x10];
-        std::uint8_t* cursor;  // 10
-    };
-
-    std::uint8_t unknown08[4];
-    bool swapEndian;               // 0C
-    std::uint8_t unknown0D[3];
-    Buffer* buffer;                // 10
-    bool buffered;                 // 18
-};
+#include "bscore/BSStorage.h"
 
 class StackCallback
 {
@@ -70,7 +20,7 @@ public:
     virtual void Slot01() = 0;
     virtual void Slot02() = 0;
     virtual void Slot03() = 0;
-    virtual bool Save(VMStorage& a_storage) = 0;
+    virtual bool Save(BSStorage& a_storage) = 0;
 };
 
 struct CallbackNode
@@ -81,17 +31,17 @@ struct CallbackNode
 
 namespace BSContainer
 {
-    enum ForEachResult
+    enum class ForEachResult : unsigned int
     {
-        kStop = 0,
-        kContinue = 1
+        kStop,
+        kContinue
     };
 }
 
 class CallbackList
 {
 public:
-    void Lock() const noexcept
+    void Lock() const
     {
         bool acquired;
         do {
@@ -99,11 +49,13 @@ public:
         } while (!acquired);
         _mm_mfence();  // Order list reads after taking the lock.
     }
-    bool TryLock() const noexcept
+    // Takes the list if it is free.
+    bool TryLock() const
     {
         return _InterlockedCompareExchange(&locked, 1, 0) == 0;  // Take the free lock atomically.
     }
-    void Unlock() const noexcept
+    // Frees the list.
+    void Unlock() const
     {
         _mm_mfence();  // Publish list reads before releasing.
         _InterlockedCompareExchange(&locked, 0, 1);  // Release the held lock atomically.
@@ -115,7 +67,7 @@ public:
     {
         Lock();
         for (auto* node = head; node; node = node->next) {
-            if (a_functor(node->callback) == BSContainer::kStop) {
+            if (a_functor(node->callback) == BSContainer::ForEachResult::kStop) {
                 break;
             }
         }
@@ -131,12 +83,14 @@ public:
 // Counts the queued callbacks.
 struct ForEachCounter
 {
+    // Starts at none.
     ForEachCounter() : count(0) {}
 
+    // Counts one callback and goes on.
     BSContainer::ForEachResult operator()(StackCallback* const&)
     {
         ++count;
-        return BSContainer::kContinue;
+        return BSContainer::ForEachResult::kContinue;
     }
 
     std::uint32_t count;
@@ -145,20 +99,22 @@ struct ForEachCounter
 // Saves each queued callback while every save so far succeeded; stops at the first failure.
 struct SaveCallbacksFunctor
 {
-    explicit SaveCallbacksFunctor(VMStorage& a_storage) : storage(a_storage), success(true) {}
+    // Starts without a failure.
+    explicit SaveCallbacksFunctor(BSStorage& a_storage) : storage(a_storage), success(true) {}
 
+    // Saves one callback; a failure ends the walk.
     BSContainer::ForEachResult operator()(StackCallback* const& a_callback)
     {
         success = success && a_callback->Save(storage);
-        return success ? BSContainer::kContinue : BSContainer::kStop;
+        return success ? BSContainer::ForEachResult::kContinue : BSContainer::ForEachResult::kStop;
     }
 
-    VMStorage& storage;
+    BSStorage& storage;
     bool success;
 };
 
 class StackCallbackArchive
 {
 public:
-    bool SaveCallbacks(VMStorage& a_storage, CallbackList& a_callbacks);
+    bool SaveCallbacks(BSStorage& a_storage, CallbackList& a_callbacks);  // compared: 0x9e7bb0
 };

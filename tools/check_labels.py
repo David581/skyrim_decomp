@@ -420,6 +420,16 @@ class Checker:
         self.indexes = {}
         self.reported = set()
 
+    def community_index(self, repo):
+        if repo not in self.indexes:
+            path = self.checkouts[repo]
+            # DirectXTex keeps its public headers alongside the implementation.
+            if repo == 'microsoft/DirectXTex':
+                self.indexes[repo] = Index(path, dirs=('include', 'src', 'DirectXTex'))
+            else:
+                self.indexes[repo] = Index(path)
+        return self.indexes[repo]
+
     def sibling_index(self, repo):
         path = self.siblings.get(repo)
         if path is None or not path.is_dir():
@@ -489,9 +499,7 @@ class Checker:
                                 f'{rev}; names were checked against the checkout as it is')
         if sibling:
             return self.sibling_index(repo)
-        if repo not in self.indexes:
-            self.indexes[repo] = Index(path)
-        return self.indexes[repo]
+        return self.community_index(repo)
 
     def check_file(self, path):
         rel = path.relative_to(self.root).as_posix() if path.is_relative_to(self.root) else str(path)
@@ -537,7 +545,7 @@ class Checker:
                         found = None
                         for repo, checkout in self.checkouts.items():
                             if checkout.is_dir():
-                                index = self.indexes.get(repo) or self.indexes.setdefault(repo, Index(checkout))
+                                index = self.community_index(repo)
                                 if index.has(name, hint) == 'scope':
                                     found = repo
                                     break

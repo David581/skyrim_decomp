@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x835d50",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "about nine forms of the timer read",
+        "a getter by value and by reference"
+      ],
+      "still_differs": "by value the frame is right but two floats are copied; by reference the frame is wrong",
+      "suspected_cause": "the type under which the timer is read",
+      "best_similarity": 33.33,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

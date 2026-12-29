@@ -1467,6 +1467,12 @@ def lint_tree(root=ROOT, names=None, skeleton_ok=(), compact=(), jobs=1):
 
 
 def main(argv):
+    if len(argv) == 1 and argv[0] in ('-h', '--help'):
+        print('usage: lint_reconstruction.py [--skeleton-ok] [--compact] [FILE ...]\n'
+              'Check repository-relative paths, or all of reconstruction/ when no files are named.\n'
+              '  --skeleton-ok  Allow skeleton placeholders in the named files.\n'
+              '  --compact      Enforce the header budget on the named files.')
+        return 0
     skeleton_ok = '--skeleton-ok' in argv
     compact = '--compact' in argv
     names = [a for a in argv if a not in ('--skeleton-ok', '--compact')]

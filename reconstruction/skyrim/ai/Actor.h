@@ -133,6 +133,12 @@
 // CombatController::operator new: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
 // kNormalPriority: GUESS(low); the value of DETECTION_PRIORITY::kNormal in CommonLibSSE-NG; that it is meant here is a guess
 // Actor, Actor::Update, Actor::UpdateNoAI, Actor::UpdateNonRenderSafe, Actor::RemoveCrimeGoldValue, Actor::CalculateCachedOwnerIsInCombatantFaction, Actor::GetCombatGroup, Actor::IsInCombat, Actor::StopCombat, Actor::MovetoLow, Actor::IsInFaction, Actor::GetHandle, Actor::IsInRagdollState, Actor::IsOnMount, Actor::GetMount, Actor::IsAlarmed, Actor::IsPlayerTeammate, Actor::IsGuard, Actor::kProcessMe, Actor::kInTempChangeList, Actor::kPlayerTeammate, Actor::kGuard, Actor::boolBits, Actor::currentProcess, Actor::dialogueItemTarget, Actor::currentCombatTarget, Actor::combatController, Actor::boolFlags: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT) STANDIN; only what the compared code uses is declared
+// Actor::IsTalking: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); as in the merged skyrim/ai/AIProcess_6f4820.h
+// Actor::Function687f30, Actor::Function674970: GUESS(low); named by address, purpose unknown
+// Actor::kCanSpeak: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// Actor::CanSpeak: GUESS(low); named after the bit
+// ExtraDataList::GetTeleportName: from skyrim_shared/extradata/ExtraDataList_164ee0.cpp, labelled there
+// DoorTeleportData::GetName191910: GUESS(low); the merged FreeFunction_191910.h declares it as a free function on the handle
 // Actor::unk0D0, Actor::unk0EC, Actor::unk108, Actor::unk168, Actor::Unk0A2 to Actor::Unk0F8: GUESS(low); purpose unknown
 // Actor::Function687400, Actor::Function687590, Actor::Function7dd0f0, Actor::Function67eba0, Actor::Function691aa0, Actor::Function694720, Actor::Function6a51b0, Actor::Function69fea0, Actor::Function6790a0, Actor::Function687080, Actor::Function86b3d0, Actor::Function6c8d50, Actor::Function6746d0, Actor::Function6990f0, Actor::Function6af630, Actor::Function6a0ee0, Actor::Function690df0, Actor::Function6af250, Actor::Function6a15c0: GUESS(low); named by address or slot, purpose unknown
 // Actor::CreateRefHandleId: CRASHLOGGER_PDB(59818@2026.10.24); CrashLogger names a free function
@@ -168,6 +174,7 @@
 class ActorMover;
 class RefrInteraction;
 class NiAVObject;
+class BSFixedString;
 class TESFaction;
 class TESObjectCELL;
 class BGSDialogueBranch;
@@ -254,20 +261,20 @@ class BSFadeNode;
 class NiAVObject : public NiRefObject
 {
 public:
-    virtual void        Unk02();       // 02
-    virtual void        Unk03();       // 03
-    virtual void        Unk04();       // 04
+    virtual void        Unk02();  // 02
+    virtual void        Unk03();  // 03
+    virtual void        Unk04();  // 04
     virtual BSFadeNode* AsFadeNode();  // 05
 
     bool IsUnk20() const { return (flags & kUnk20) != 0; }
 
     static constexpr std::uint32_t kUnk20 = 1 << 20;
 
-    void*         unk10[4];   // 10
-    NiNode*       parent;     // 30
+    void*         unk10[4];  // 10
+    NiNode*       parent;  // 30
     void*         unk38[23];  // 38
-    std::uint32_t unk0F0;     // 0F0
-    std::uint32_t flags;      // 0F4
+    std::uint32_t unk0F0;  // 0F0
+    std::uint32_t flags;  // 0F4
 };
 static_assert(offsetof(NiAVObject, parent) == 0x30, "NiAVObject::parent offset");
 static_assert(offsetof(NiAVObject, flags) == 0xF4, "NiAVObject::flags offset");
@@ -332,7 +339,7 @@ public:
     }
 
     std::uint32_t owningThread;  // 00
-    long          lockCount;     // 04
+    long          lockCount;  // 04
 };
 static_assert(sizeof(BSSpinLock) == 0x8, "BSSpinLock size");
 
@@ -497,11 +504,11 @@ public:
     virtual void Unk039();  // 039
     virtual void Unk03A();  // 03A
 
-    void*         sourceFiles;      // 08
-    std::uint32_t formFlags;        // 10
-    std::uint32_t formID;           // 14
+    void*         sourceFiles;  // 08
+    std::uint32_t formFlags;  // 10
+    std::uint32_t formID;  // 14
     std::uint16_t inGameFormFlags;  // 18
-    FormType      formType;         // 1A
+    FormType      formType;  // 1A
 };
 static_assert(offsetof(TESForm, formType) == 0x1A, "TESForm::formType offset");
 static_assert(sizeof(TESForm) == 0x20, "TESForm size");
@@ -547,9 +554,9 @@ public:
     static constexpr std::uint32_t kFlag16 = 1 << 16;
 
     std::uint32_t          packFlags;  // 20
-    PACKAGE_PROCEDURE_TYPE packType;   // 24
-    void*                  unk28[3];   // 28
-    PackageTarget*         packTarg;   // 40
+    PACKAGE_PROCEDURE_TYPE packType;  // 24
+    void*                  unk28[3];  // 28
+    PackageTarget*         packTarg;  // 40
 };
 
 class TESActorBaseData
@@ -565,7 +572,7 @@ public:
 class TESNPC : public TESForm
 {
 public:
-    void*            unk20[2];   // 20
+    void*            unk20[2];  // 20
     TESActorBaseData actorData;  // 30
 };
 
@@ -576,6 +583,7 @@ class ExtraDataList
 {
 public:
     TESPackage* GetPackage() const;  // callee at 0x164cc0
+    const BSFixedString& GetTeleportName() const;  // callee at 0x164ee0
     void        Function162d80(ActorHandle a_actor);  // callee at 0x162d80
     BSSimpleList<Crime*>* GetPlayerCrimeList() const;  // callee at 0x164df0
     ExtraFollower* GetFollowerExtra();  // callee at 0x162d00
@@ -601,7 +609,7 @@ public:
     static constexpr std::uint32_t kInteraction = 0xA9;
 
     void*                   unk00[3];  // 00
-    mutable BSReadWriteLock lock;      // 18
+    mutable BSReadWriteLock lock;  // 18
 };
 static_assert(sizeof(ExtraDataList) == 0x20, "ExtraDataList size");
 
@@ -609,11 +617,11 @@ static_assert(sizeof(ExtraDataList) == 0x20, "ExtraDataList size");
 class TESFullName
 {
 public:
-    virtual ~TESFullName();                  // 00
-    virtual void        Unk01();             // 01
-    virtual void        Unk02();             // 02
-    virtual void        Unk03();             // 03
-    virtual void        Unk04();             // 04
+    virtual ~TESFullName();  // 00
+    virtual void        Unk01();  // 01
+    virtual void        Unk02();  // 02
+    virtual void        Unk03();  // 03
+    virtual void        Unk04();  // 04
     virtual const char* GetFullName() const;  // 05
 
     const char* fullName;  // 08
@@ -624,6 +632,7 @@ class DoorTeleportData
 {
 public:
     const NiPoint3& Function191880() const;  // callee at 0x191880, the place of arrival
+    const BSFixedString& GetName191910() const;  // callee at 0x191910, the name of the place of arrival
 
     ObjectRefHandle linkedDoor;  // 00
 };
@@ -746,16 +755,16 @@ public:
     DoorTeleportData* GetTeleportData();  // callee at 0x301090
     float DistanceSquaredTo(const NiPoint3& a_point) const;  // callee at 0x2f40e0
 
-    TESObjectREFR* loadingRef;       // 30
-    void*          unk38;            // 38
+    TESObjectREFR* loadingRef;  // 30
+    void*          unk38;  // 38
     TESForm*       objectReference;  // 40
-    NiPoint3       angle;            // 48
-    NiPoint3       location;         // 54
-    TESObjectCELL* parentCell;       // 60
-    void*          loadedData;       // 68
-    ExtraDataList  extraList;        // 70
-    BSSpinLock     lock;             // 90
-    void*          unk98;            // 98
+    NiPoint3       angle;  // 48
+    NiPoint3       location;  // 54
+    TESObjectCELL* parentCell;  // 60
+    void*          loadedData;  // 68
+    ExtraDataList  extraList;  // 70
+    BSSpinLock     lock;  // 90
+    void*          unk98;  // 98
 };
 static_assert(offsetof(TESObjectREFR, objectReference) == 0x40, "TESObjectREFR::objectReference offset");
 static_assert(sizeof(TESObjectREFR) == 0xA0, "TESObjectREFR size");
@@ -769,7 +778,7 @@ public:
     virtual ~MagicTarget();  // 00
 
     SpellDispelData* postUpdateDispelList;  // 08
-    std::uint8_t     flags;                 // 10
+    std::uint8_t     flags;  // 10
 };
 static_assert(sizeof(MagicTarget) == 0x18, "MagicTarget size");
 
@@ -784,10 +793,10 @@ enum class ActorValue : std::int32_t
 class ActorValueOwner
 {
 public:
-    virtual ~ActorValueOwner();                         // 00
+    virtual ~ActorValueOwner();  // 00
     virtual float GetActorValue(ActorValue a_akValue);  // 01
-    virtual float GetPermanentActorValue(ActorValue a_akValue);          // 02
-    virtual float GetBaseActorValue(ActorValue a_akValue);               // 03
+    virtual float GetPermanentActorValue(ActorValue a_akValue);  // 02
+    virtual float GetBaseActorValue(ActorValue a_akValue);  // 03
     virtual void  SetBaseActorValue(ActorValue a_akValue, float a_value);  // 04
     virtual void  ModBaseActorValue(ActorValue a_akValue, float a_value);  // 05
 };
@@ -827,9 +836,9 @@ struct CachedValues
     static constexpr std::uint32_t kInCombatantFaction = 1 << 3;
     static constexpr std::uint32_t kOwnerIsInCombatantFaction = 1 << 27;
 
-    std::uint32_t unk00[10];      // 00
+    std::uint32_t unk00[10];  // 00
     std::uint32_t booleanValues;  // 28
-    std::uint32_t flags;          // 2C
+    std::uint32_t flags;  // 2C
 };
 
 // The package an actor follows.
@@ -837,8 +846,8 @@ class ActorPackage
 {
 public:
     mutable BSSpinLock packageLock;  // 00
-    TESPackage*        package;      // 08
-    void*              unk10[4];     // 10
+    TESPackage*        package;  // 08
+    void*              unk10[4];  // 10
 };
 static_assert(sizeof(ActorPackage) == 0x30, "ActorPackage size");
 
@@ -885,8 +894,8 @@ public:
     void SetCrimeReaction(Crime* a_crime);  // callee at 0x701320
     void SetSkippedLastUpdate(bool a_skipped);  // callee at 0x7025e0
 
-    bool            IsGreetingPlayer() const;                  // callee at 0x6f5250
-    void            SetGreetingPlayer(bool a_set);             // callee at 0x6f5270
+    bool            IsGreetingPlayer() const;  // callee at 0x6f5250
+    void            SetGreetingPlayer(bool a_set);  // callee at 0x6f5270
 
     // Lets the actor say a line of the given kind to the target; callee at 0x6f45c0.
     bool ProcessGreet(Actor* a_actor, DIALOGUE_TYPE a_type, DIALOGUE_SUBTYPE a_subtype, TESObjectREFR* a_target, BGSDialogueBranch* a_branch,
@@ -895,11 +904,11 @@ public:
     // Whether three tenths of an hour of real time went by since the last turn; a clock that was set back counts too.
     bool IsDueForUpdate(float a_hour) const;
 
-    void*         unk00[3];           // 00
-    ActorPackage  currentPackage;     // 18
+    void*         unk00[3];  // 00
+    ActorPackage  currentPackage;  // 18
     float         hourLastProcessed;  // 48
-    float         unk4C;              // 4C
-    CachedValues* cachedValues;       // 50
+    float         unk4C;  // 4C
+    CachedValues* cachedValues;  // 50
 };
 static_assert(offsetof(AIProcess, cachedValues) == 0x50, "AIProcess::cachedValues offset");
 static_assert(offsetof(AIProcess, currentPackage) == 0x18, "AIProcess::currentPackage offset");
@@ -912,7 +921,7 @@ public:
     struct Entry
     {
         NiPointer<T> value;  // 00
-        Entry*       next;   // 08
+        Entry*       next;  // 08
     };
 
     class Iterator
@@ -944,7 +953,7 @@ public:
         bool operator!=(const Iterator& a_other) const { return entry != a_other.entry; }
 
         Entry* entry;  // 00
-        Entry* end;    // 08
+        Entry* end;  // 08
     };
 
     Iterator Begin()
@@ -980,11 +989,11 @@ public:
         return result;
     }
 
-    std::uint32_t unk00;     // 00
+    std::uint32_t unk00;  // 00
     std::uint32_t capacity;  // 04
     std::uint32_t unk08[6];  // 08
-    Entry*        entries;   // 20
-    void*         unk28;     // 28
+    Entry*        entries;  // 20
+    void*         unk28;  // 28
 };
 
 // Calls a function for the places of a cell's table that hold an object.
@@ -1025,14 +1034,14 @@ public:
 
     static constexpr std::uint32_t kUnk13 = 1 << 13;
 
-    void*                       unk020[4];   // 020
-    std::uint16_t               cellFlags;   // 040
-    std::uint16_t               unk042;      // 042
-    std::int8_t                 cellState;   // 044
-    void*                       unk048[9];   // 048
+    void*                       unk020[4];  // 020
+    std::uint16_t               cellFlags;  // 040
+    std::uint16_t               unk042;  // 042
+    std::int8_t                 cellState;  // 044
+    void*                       unk048[9];  // 048
     BSTObjectSet<TESObjectREFR> references;  // 090
     void*                       unk0C0[12];  // 0C0
-    BSSpinLock                  spinLock;    // 120
+    BSSpinLock                  spinLock;  // 120
 };
 
 // What a fighting actor remembers of the fight.
@@ -1040,7 +1049,7 @@ class CombatState
 {
 public:
     std::uint32_t unk00[7];  // 00
-    float         unk1C;     // 1C
+    float         unk1C;  // 1C
 };
 
 // The part of an actor that fights.
@@ -1054,7 +1063,7 @@ public:
     void Function5610b0(TESObjectREFR* a_target);  // callee at 0x5610b0
 
     CombatGroup* combatGroup;  // 00
-    CombatState* state;        // 08
+    CombatState* state;  // 08
     std::uint8_t unk10[0xD0];  // 10
 };
 static_assert(sizeof(CombatController) == 0xE0, "CombatController size");
@@ -1173,35 +1182,35 @@ public:
     }
     static ActorHandle CreateRefHandleId(Actor* a_actor);  // callee at 0x17e4b0
 
-    bool                          IsInRagdollState();                                     // callee at 0x687c20
-    void                          Function687590();                                       // callee at 0x687590
-    void                          Function7dd0f0();                                       // callee at 0x7dd0f0
-    ActorMover*                   GetActorMover();                                 // callee at 0x6a5540
+    bool                          IsInRagdollState();  // callee at 0x687c20
+    void                          Function687590();  // callee at 0x687590
+    void                          Function7dd0f0();  // callee at 0x7dd0f0
+    ActorMover*                   GetActorMover();  // callee at 0x6a5540
     bool                          Function67eba0(TESForm* a_object, bool a_arg2, bool a_arg3, bool a_arg4, bool a_arg5);  // callee at 0x67eba0
-    bool                          Function691aa0();                                       // callee at 0x691aa0
-    void                          Function694720(TESObjectREFR* a_target);                // callee at 0x694720
-    const BSTSmartPointer<MovementControllerNPC>& Function6a51b0() const;                                // callee at 0x6a51b0
-    ObjectRefHandle               GetCurrentPackageTarget();                              // callee at 0x67f580
-    ObjectRefHandle               GetCurrentTarget();                                     // callee at 0x67f470
+    bool                          Function691aa0();  // callee at 0x691aa0
+    void                          Function694720(TESObjectREFR* a_target);  // callee at 0x694720
+    const BSTSmartPointer<MovementControllerNPC>& Function6a51b0() const;  // callee at 0x6a51b0
+    ObjectRefHandle               GetCurrentPackageTarget();  // callee at 0x67f580
+    ObjectRefHandle               GetCurrentTarget();  // callee at 0x67f470
     void Function67f510(TESObjectREFR* a_target);  // callee at 0x67f510
     TESPackage* Function67f680();  // callee at 0x67f680
     bool IsInDialogue();  // callee at 0x6a15e0
-    void                          Function69fea0(Actor* a_target, float a_radius);        // callee at 0x69fea0
-    void                          StopMovement();                                       // callee at 0x6a61f0
-    void                          StopMoving(float a_delta);                            // callee at 0x6a6050
-    std::int32_t                  Function6790a0();                                       // callee at 0x6790a0
-    void                          Function687080(bool a_arg);                             // callee at 0x687080
+    void                          Function69fea0(Actor* a_target, float a_radius);  // callee at 0x69fea0
+    void                          StopMovement();  // callee at 0x6a61f0
+    void                          StopMoving(float a_delta);  // callee at 0x6a6050
+    std::int32_t                  Function6790a0();  // callee at 0x6790a0
+    void                          Function687080(bool a_arg);  // callee at 0x687080
     std::int32_t                  GetDetectionCalculatedValue(Actor* a_target, std::int32_t a_priority);  // callee at 0x6a2520
     bool                          Function86b3d0(TESObjectREFR* a_target, float a_distance);  // callee at 0x86b3d0
-    bool                          IsOnMount() const;                                      // callee at 0x285a30
-    bool                          GetMount(NiPointer<Actor>& a_outMount);                 // compared: 0x6d3890
-    bool                          Function6d32c0(NiPointer<Actor>& a_outActor);           // compared: 0x6d32c0
-    bool                          Function6c8d50();                                       // compared: 0x6c8d50
-    bool                          CanSkipActorUpdate();                                   // callee at 0x675840
-    void                          Process(float a_delta);                                 // callee at 0x679d50
-    void                          RestoreHealth(float a_amount);                          // callee at 0x6c45b0
-    void                          RestoreStamina(float a_amount);                         // callee at 0x6c4620
-    void                          RestoreMagicka(float a_amount);                         // callee at 0x6c4730
+    bool                          IsOnMount() const;  // callee at 0x285a30
+    bool                          GetMount(NiPointer<Actor>& a_outMount);  // compared: 0x6d3890
+    bool                          Function6d32c0(NiPointer<Actor>& a_outActor);  // compared: 0x6d32c0
+    bool                          Function6c8d50();  // compared: 0x6c8d50
+    bool                          CanSkipActorUpdate();  // callee at 0x675840
+    void                          Process(float a_delta);  // callee at 0x679d50
+    void                          RestoreHealth(float a_amount);  // callee at 0x6c45b0
+    void                          RestoreStamina(float a_amount);  // callee at 0x6c4620
+    void                          RestoreMagicka(float a_amount);  // callee at 0x6c4730
 
     // Asks for the kept answer first.
     bool IsOwnerInCombatantFaction() const
@@ -1226,6 +1235,9 @@ public:
     std::int32_t GetCurrentProcessType() const;  // callee at 0x675520
     TESPackage* Function6a15c0();  // callee at 0x6a15c0
     bool IsAlarmed() const;  // callee at 0x681d60
+    bool IsTalking() const;  // callee at 0x6754b0
+    bool Function687f30() const;  // callee at 0x687f30
+    bool Function674970(std::uint32_t a_flag);  // callee at 0x674970
 
     void SetInTempChangeList(bool a_set)
     {
@@ -1240,6 +1252,7 @@ public:
     bool IsProcessMe() const { return (boolBits & kProcessMe) != 0; }
     bool IsPlayerTeammate() const { return (boolBits & kPlayerTeammate) != 0; }
     bool IsUnconscious() const { return (actorState1 & kLifeStateMask) == kLifeStateUnconscious; }
+    bool CanSpeak() const { return (boolFlags & kCanSpeak) != 0; }
     bool IsUnk1() const { return (boolFlags & kUnk1) != 0; }
     bool IsUnk20() const { return (boolBits & kUnk20) != 0; }
     bool IsSittingOrSleeping() const { return (actorState1 & kSitSleepMask) != 0; }
@@ -1252,22 +1265,23 @@ public:
     static constexpr std::uint32_t kPlayerTeammate = 1 << 26;
     static constexpr std::uint32_t kGuard = 1 << 30;
 
+    static constexpr std::uint32_t kCanSpeak = 1 << 13;
     static constexpr std::uint32_t kUnk1 = 1 << 1;
     static constexpr std::uint32_t kUnk20 = 1 << 20;
     static constexpr std::uint32_t kSitSleepMask = 0xF << 14;
     static constexpr std::uint32_t kLifeStateMask = 0xF << 21;
     static constexpr std::uint32_t kLifeStateUnconscious = 3 << 21;
 
-    std::uint32_t   unk0D0[6];            // 0D0
-    std::uint32_t   boolBits;             // 0E8
-    std::uint32_t   unk0EC[3];            // 0EC
-    AIProcess*      currentProcess;       // 0F8
-    ObjectRefHandle dialogueItemTarget;   // 100
+    std::uint32_t   unk0D0[6];  // 0D0
+    std::uint32_t   boolBits;  // 0E8
+    std::uint32_t   unk0EC[3];  // 0EC
+    AIProcess*      currentProcess;  // 0F8
+    ObjectRefHandle dialogueItemTarget;  // 100
     ActorHandle     currentCombatTarget;  // 104
-    std::uint32_t   unk108[22];           // 108
-    CombatController* combatController;   // 160
-    std::uint32_t   unk168[39];           // 168
-    std::uint32_t   boolFlags;            // 204
+    std::uint32_t   unk108[22];  // 108
+    CombatController* combatController;  // 160
+    std::uint32_t   unk168[39];  // 168
+    std::uint32_t   boolFlags;  // 204
 };
 static_assert(offsetof(Actor, boolBits) == 0xE8, "Actor::boolBits offset");
 static_assert(offsetof(Actor, currentProcess) == 0xF8, "Actor::currentProcess offset");
@@ -1296,20 +1310,20 @@ public:
         return combatGroup;
     }
 
-    std::uint32_t    unk208[502];       // 208
-    CombatGroup*     combatGroup;       // 9E0
-    ActorHandleArray unk9E8;            // 9E8
-    TESForm*         advanceObject;     // A00
-    std::uint32_t    unkA08[60];        // A08
-    ActorValue       advanceSkill;      // AF8
-    std::uint32_t    advanceAction;     // AFC
-    std::uint32_t    unkB00[6];         // B00
-    void*            pursuer;           // B18
-    std::uint32_t    unkB20[50];        // B20
-    std::uint8_t     unkBE8[3];         // BE8
-    std::uint8_t     unkBEB0 : 6;       // BEB
-    std::uint8_t     isPursued : 1;     // BEB (bit 6)
-    std::uint8_t     unkBEB7 : 1;       // BEB (bit 7)
+    std::uint32_t    unk208[502];  // 208
+    CombatGroup*     combatGroup;  // 9E0
+    ActorHandleArray unk9E8;  // 9E8
+    TESForm*         advanceObject;  // A00
+    std::uint32_t    unkA08[60];  // A08
+    ActorValue       advanceSkill;  // AF8
+    std::uint32_t    advanceAction;  // AFC
+    std::uint32_t    unkB00[6];  // B00
+    void*            pursuer;  // B18
+    std::uint32_t    unkB20[50];  // B20
+    std::uint8_t     unkBE8[3];  // BE8
+    std::uint8_t     unkBEB0 : 6;  // BEB
+    std::uint8_t     isPursued : 1;  // BEB (bit 6)
+    std::uint8_t     unkBEB7 : 1;  // BEB (bit 7)
 };
 
 static_assert(offsetof(PlayerCharacter, combatGroup) == 0x9E0, "PlayerCharacter::combatGroup offset");

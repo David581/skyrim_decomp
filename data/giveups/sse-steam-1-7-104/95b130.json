@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x95b130",
+  "records": [
+    {
+      "category": "inline-set",
+      "tried": [
+        "empty extra cases"
+      ],
+      "still_differs": "the assignment is a call here; the choice compiles to compares instead of a table",
+      "suspected_cause": "the assignment operator of the script value and the missing cases",
+      "best_similarity": 17.63,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

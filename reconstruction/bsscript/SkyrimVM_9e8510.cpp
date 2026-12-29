@@ -1,51 +1,37 @@
-// Source exposure: mixed (pinned image listing; CrashLogger PDB names).
-// Code origin: original reconstruction from the pinned image listing.
-// 0x9e8510 InventoryFilterSaveVisitor::Visit
-// Adapted bodies: none
+// Source exposure: mixed (the pinned image listing; CrashLogger PDB names; community declarations; names from the 2013 linker map; through the included header, the other sources named there).
+// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
+// Code origin: original reconstruction from the pinned image listing; names of CommonLibSSE-NG where the labels say so.
+// Adapted bodies: none.
+// Recipe: reconstruction/recipes/msvc-19.16.27054-o2-reconstruction.json
+// 0x9e8510 SkyrimVM::InventoryEventFilterSaveFunctor::operator()
+// CI hash: 0x9e8510 ??RInventoryEventFilterSaveFunctor@SkyrimVM@@QEAA?AW4ForEachResult@BSContainer@@_KAEBV?$BSTSmartPointer@VInventoryEventFilter@SkyrimVM@@@@@Z
+// writer: GUESS(low)
 #include "SkyrimVM_9e8510.h"
 
-#include <cstring>
-
-// Writes one count word in the storage byte order, through the buffer when one is attached.
-static inline bool WriteWord(VMStorage& a_storage, std::uint32_t& a_value)
+// Writes how many items and how many lists the filter has, then the form ids of both.
+// inline: the compared operator() contains it; the separate copy, at 0x9e82e0, is compared in its own unit.
+inline bool SkyrimVM::InventoryEventFilter::Save(BSStorage& a_storage) const
 {
-    if (a_storage.swapEndian) {
-        BSStorageWord::SwapBytes(a_value);
-    }
-    if (a_storage.buffered && a_storage.buffer) {
-        if (a_storage.Reserve(sizeof(a_value)) != 0) {
-            return false;
-        }
-        auto* buffer = a_storage.buffer;
-        std::memcpy(buffer->cursor, &a_value, sizeof(a_value));
-        buffer->cursor += sizeof(a_value);
-        return true;
-    }
-    return a_storage.Write(sizeof(a_value), &a_value) == 0;
-}
-
-// Writes both set sizes, then every form ID of both sets.
-inline bool SkyrimVM::InventoryEventFilter::SaveFilter(VMStorage& a_storage)
-{
-    auto itemCount = items.Size();
-    if (!WriteWord(a_storage, itemCount) || a_storage.WriteCount(lists.Size()) != 0) {
+    if (a_storage.WriteValue(items.QSize()) != BSStorageDefs::ErrorCode::kNone ||
+        a_storage.WriteValue(lists.QSize()) != BSStorageDefs::ErrorCode::kNone) {
         return false;
     }
-    FilterWriter writer{a_storage, true};
+
+    WriteFormIDToSaveFunctor writer(a_storage);
     items.ForEach(writer);
     lists.ForEach(writer);
-    return writer.success;
+    return writer.QSuccess();
 }
 
-// Writes one handle and its inventory filter, or two empty counts when the handle has no filter.
-std::uint32_t InventoryFilterSaveVisitor::Visit(const std::uint64_t& a_handle, SkyrimVM::InventoryEventFilter* const& a_filter)
+// Writes one handle and its filter, or two empty counts when the handle has no filter.
+BSContainer::ForEachResult SkyrimVM::InventoryEventFilterSaveFunctor::operator()(VMHandle a_handle, const BSTSmartPointer<InventoryEventFilter>& a_filter)
 {
-    success = success && header->SaveHandle(*storage, a_handle);
+    success = success && handles.WriteHandle(storage, a_handle);
     if (a_filter) {
-        success = success && a_filter->SaveFilter(*storage);
+        success = success && a_filter->Save(storage);
     } else {
-        success = success && storage->WriteCount(0) == 0;
-        success = success && storage->WriteCount(0) == 0;
+        success = success && storage.WriteValue(std::uint32_t{ 0 }) == BSStorageDefs::ErrorCode::kNone;
+        success = success && storage.WriteValue(std::uint32_t{ 0 }) == BSStorageDefs::ErrorCode::kNone;
     }
-    return success;
+    return success ? BSContainer::ForEachResult::kContinue : BSContainer::ForEachResult::kStop;
 }

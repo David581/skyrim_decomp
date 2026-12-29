@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xc6f700",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Separate empty and unequal tests, advancing before pop, a stack reference and an inline accessor."
+      ],
+      "still_differs": "The stack count is read earlier than expected.",
+      "suspected_cause": "The compiler may treat the stack and input as having different lifetimes.",
+      "best_similarity": 79.44,
+      "similarity_basis": "85 of 107 aligned bytes",
+      "model": "gpt-6.3-astra",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

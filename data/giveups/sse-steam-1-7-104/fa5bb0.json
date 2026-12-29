@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xfa5bb0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "a copy constructor for the matrix that copies it as a block",
+        "the translation and scale as one part"
+      ],
+      "still_differs": "the frame is larger; the result does not share the place of the inverted copy",
+      "suspected_cause": "the return of the inverted transform",
+      "best_similarity": 32.97,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

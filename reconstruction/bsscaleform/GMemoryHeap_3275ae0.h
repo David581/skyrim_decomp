@@ -4,9 +4,18 @@
 // GMemoryHeap, CreateArena, DestroyArena, ArenaIsEmpty, CreateHeap, SetLimitHandler, SetLimit, AddRef, Release, Alloc, Realloc, Free, a_size, a_align, a_ptr: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); the slots up to the last one the units call, most signatures left out. The merged bsscaleform/GMemoryHeap.h declares slot 0A without its parameters, so its view cannot be used for the units that allocate
 // GMemoryHeap::Slot09: GUESS(low); the one-argument Alloc of the community header, renamed so that the two do not overload
 // g_globalHeap3275ae0: GUESS(low); the name most merged units give the heap that GMemoryHeap.h calls g_globalHeap
+// GMemoryHeap::AllocAutoHeap: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// GMemoryHeap::Slot0D, GAllocInfo, statId, a_owner, a_info: GUESS(low); as in thirdparty/scaleform/GFxEditTextCharacter_d93fc0.h
 #pragma once
 
 #include <cstddef>
+#include <cstdint>
+
+// What an allocation is counted under.
+struct GAllocInfo
+{
+    std::uint32_t statId;  // 00
+};
 
 // Partial view: the slots are in the community order.
 class GMemoryHeap
@@ -25,5 +34,8 @@ public:
     virtual void* Alloc(std::size_t a_size, std::size_t a_align);  // 0A
     virtual void  Realloc();                                       // 0B
     virtual void  Free(void* a_ptr);                               // 0C
+    virtual void* Slot0D(const void* a_owner, std::size_t a_size, std::size_t a_align, const GAllocInfo* a_info);  // 0D
+    // Takes memory from the heap that a_owner lies in.
+    virtual void* AllocAutoHeap(const void* a_owner, std::size_t a_size, const GAllocInfo* a_info);                // 0E
 };
 extern GMemoryHeap* g_globalHeap3275ae0;  // rva: 0x3275ae0

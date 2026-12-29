@@ -5,15 +5,18 @@
 // filterType, angle, distance, blurFilterParams, colorMatrix, mode, blurX, blurY, passes, offset, color, color2, strength, cxform, x, y, colorData, channels, raw, blue, green, red, alpha: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // GArrayDataBase::Reserve, GArrayDataBase::ResizeNoConstruct, GArrayDataBase::GetCapacity, GArrayDataBase::data, GArrayDataBase::size, GArrayData::Resize, GArrayDefaultPolicy::capacity, UPInt: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); the NG names, used here for the same members of FilterStorage_d30970 and FilterArrayd7c720
 // a_heapAddr, a_newCapacity, a_newSize, oldSize, ConstructArray, a_count: GUESS(low); as in the NG bodies named on the Adapted bodies line
+// GRenderer::FilterModes, kShadow, kHighlight, Filter_Knockout, Filter_Inner, Filter_HideObject: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); partial view
 // GFxPlaceObjectUnpackedData::FilterType, kDropShadow, kBlur, kGlow, kBevel, kAdjustColor: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // FilterStorage_d30970, FilterArrayd30970, FilterArrayd7c720: STANDIN GUESS(low); two copies of one array class of which the second holds the resize inline
 // GFxPlaceObjectUnpackedData::Filter::operator=, GPoint::GPoint, GPoint::operator=, GPoint::SetPoint, GRenderer::BlurFilterParams::BlurFilterParams, GFxPlaceObjectUnpackedData::Filter::Filter, Resized36ed0, unk01, unk06, a_other, a_x, a_y, a_first, i: GUESS(low)
+// GFxPlaceObjectUnpackedData::Filter::GetOffset, radians, length, result: GUESS(low)
 // Cxformd6dcf0: from unmapped/support/Cxformd6dcf0.h, labelled there
 // Adapted bodies: ResizeNoConstruct and Resize from CharmedBaryon/CommonLibSSE-NG@b93280e include/RE/G/GArrayDataBase.h:82 and include/RE/G/GArrayData.h:38 (MIT); Filter::operator=, GPoint::operator= and SetPoint from thirdparty/scaleform/GFxPlaceObjectUnpackedData_dde680 of the open pull request 4082 (commit 94f73a4b0a, same contributor, MIT).
 #pragma once
 
 #include "../../unmapped/support/Cxformd6dcf0.h"
 
+#include <cmath>
 #include <cstddef>
 #include <cstdint>
 #include <new>
@@ -79,6 +82,16 @@ static_assert(sizeof(GColor) == 0x4, "GColor size");
 class GRenderer
 {
 public:
+    // What a filter draws and how. A plain enumeration, because one filter has several of these at once.
+    enum FilterModes : std::uint32_t
+    {
+        kShadow = 1 << 1,
+        kHighlight = 1 << 2,
+        Filter_Knockout = 1 << 8,
+        Filter_Inner = 1 << 9,
+        Filter_HideObject = 1 << 10
+    };
+
     // The settings of a blur, glow or shadow filter.
     struct BlurFilterParams
     {
@@ -130,6 +143,16 @@ struct GFxPlaceObjectUnpackedData
                 colorMatrix[i] = a_other.colorMatrix[i];
             }
             return *this;
+        }
+
+        // How far the effect is moved, in pixels. The distance is kept in twentieths of a pixel, the angle in tenths of a degree.
+        GPointF GetOffset() const
+        {
+            const float radians = static_cast<float>(static_cast<std::int16_t>(angle)) * 3.1415927F / 1800.0F;
+            const float length = static_cast<float>(static_cast<std::int16_t>(distance));
+            GPointF     result;
+            result.SetPoint(cosf(radians) * length * 0.05F, sinf(radians) * length * 0.05F);
+            return result;
         }
 
         std::uint8_t                filterType;        // 00

@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/73894dcb18a3da26ba8aeef585c0579e3afbc66fd8f6e0c9c18662b555c1aae9.json",
+  "versions": [
+    {
+      "sha256": "73894dcb18a3da26ba8aeef585c0579e3afbc66fd8f6e0c9c18662b555c1aae9",
+      "base": null,
+      "added": [
+        "__real@3e2aaaab",
+        "__real@3f800000",
+        "__real@3f000000",
+        "?FillColorBlend@Sky@@QEAAXPEAUSkyColorData@@PEAVTESWeather@@MPEAH2@Z",
+        "?GetBeginSunriseColors@Sky@@QEAAMXZ",
+        "?g_sunriseEnd31e0d98@@3MA",
+        "?g_sunsetBegin31e0d9c@@3MA",
+        "?GetEndSunsetColors@Sky@@QEAAMXZ"
+      ]
+    }
+  ]
+}

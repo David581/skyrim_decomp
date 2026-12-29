@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/aed1e7fa627ac2013738bbee47be9423da3a4b0ff0bf59c8774b1476c9958712.json",
+  "versions": [
+    {
+      "sha256": "aed1e7fa627ac2013738bbee47be9423da3a4b0ff0bf59c8774b1476c9958712",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Unk_04@MovementControllerAI@@UEAAXAEBVBSFixedString@@@Z",
+        "?LockForWrite@BSReadWriteLock@@QEAAXXZ",
+        "??1BSFixedString@@QEAA@XZ",
+        "?MoveItems@BSTArrayBase@@QEAAXPEAXIIII@Z",
+        "?UnlockForWrite@BSReadWriteLock@@QEAAXXZ",
+        "??1BSWriteLockGuard@@QEAA@XZ"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x2398b0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "forms of the search helper",
+        "other spellings of the sum",
+        "one shared result variable"
+      ],
+      "still_differs": "3 bytes short; the entry sits in another register and the sum reads its parts in the other order",
+      "suspected_cause": "the search helper",
+      "best_similarity": 85.3,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

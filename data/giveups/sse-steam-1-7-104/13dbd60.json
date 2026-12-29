@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x13dbd60",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Segment views by value and reference, aggregate construction, a shared slice temporary and early returns."
+      ],
+      "still_differs": "Frame layout and saved register choices differ.",
+      "suspected_cause": "The slice construction and return conventions are uncertain.",
+      "best_similarity": 67.84,
+      "similarity_basis": "116 of 171 aligned bytes",
+      "model": "gpt-6.3-astra",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

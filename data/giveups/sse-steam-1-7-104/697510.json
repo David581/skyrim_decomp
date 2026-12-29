@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x697510",
+  "records": [
+    {
+      "category": "layout-unknown",
+      "tried": [
+        "Generated the split-unit skeleton and checked facts, callers, CrashLogger layouts and related accepted units"
+      ],
+      "still_differs": "No comparator candidate: required offsets and call signatures span incomplete or conflicting partial declarations",
+      "suspected_cause": "The shared player hierarchy and effect and spawn declarations are incomplete or inconsistent",
+      "model": "mistral-5-0-flash",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

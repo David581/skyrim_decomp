@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xc83ad0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "the loop as a helper with 32-bit and 64-bit counters, the transform by copy and by reference, several forms of the returned number"
+      ],
+      "still_differs": "the pointers of the loop and the zero of the returned number",
+      "suspected_cause": "the image counts the vertices down with one pointer and a 64-bit counter",
+      "best_similarity": 75.0,
+      "similarity_basis": "share of equal instructions in a local variant checker",
+      "model": "claude-code",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

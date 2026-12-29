@@ -121,6 +121,21 @@ enum class FormType : std::uint8_t {{
         self.assertEqual(len(findings), 1)
         self.assertIn('Widget::flags1 is labelled COMMUNITY(Example/Lib)', findings[0])
 
+    def test_directxtex_source_directory_for_community_and_guess_labels(self):
+        lib = Path(self.checkouts['Example/Lib'])
+        (lib / 'DirectXTex').mkdir()
+        (lib / 'DirectXTex/Texture.h').write_text('struct Texture { int layers; };\n')
+        (lib / 'Samples').mkdir()
+        (lib / 'Samples/Example.h').write_text('struct DemoOnly {};\n')
+        checkout = {'microsoft/DirectXTex': lib}
+        label = f'COMMUNITY(microsoft/DirectXTex@{self.rev}, MIT)'
+        self.assertEqual(self.run_on(f'// Texture::layers, Widget::IsReady: {label}\n', checkouts=checkout), [])
+        findings = self.run_on(f'// Texture::layers: GUESS(low)\n// DemoOnly: {label}\n', checkouts=checkout)
+        self.assertEqual(len(findings), 2)
+        self.assertIn('Texture::layers is labelled GUESS', findings[0])
+        self.assertIn('DemoOnly is labelled COMMUNITY', findings[1])
+        self.assertEqual(len(self.run_on(f'// Texture::layers: {self.label()}\n')), 1)
+
     def test_unqualified_name_checked_in_the_class_around_it(self):
         header = f'''class Widget {{
 public:

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xcc6610",
+  "records": [
+    {
+      "category": "inline-set",
+      "tried": [
+        "Member and static resize helpers, split construction and destruction, and a lambda."
+      ],
+      "still_differs": "The array resize remains out of line without forced inlining.",
+      "suspected_cause": "The original array helper boundaries or specialization are uncertain.",
+      "best_similarity": 9.77,
+      "similarity_basis": "26 of 266 aligned bytes",
+      "model": "gpt-6.3-astra",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

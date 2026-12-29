@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xfacbf0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "a helper for the space of the particles",
+        "a named negated translation",
+        "three orders of the locals"
+      ],
+      "still_differs": "the structure lines up with the Fallout 4 sibling",
+      "suspected_cause": "the vector copy of the transform",
+      "best_similarity": 26.12,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

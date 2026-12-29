@@ -1,0 +1,89 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "?LoadWait@SkyrimVM@@QEAA_NAEAVBSStorage@@IIAEAVWaitQueue@@@Z": {
+      "rva": 10383328,
+      "size": 455
+    },
+    "?g_waitLimitWarning@@3QBDB": {
+      "rva": 26814080,
+      "size": null
+    },
+    "?FormatDiagnostic@@YAHPEAD_KPEBDZZ": {
+      "rva": 1149328,
+      "size": null
+    },
+    "?g_waitUnderflowWarning@@3QBDB": {
+      "rva": 26814192,
+      "size": null
+    },
+    "?Push@WaitQueue@@QEAAXAEBUWaitCall@@@Z": {
+      "rva": 10427440,
+      "size": null
+    },
+    "??1WaitCall@@QEAA@XZ": {
+      "rva": 10410304,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?LoadWait@SkyrimVM@@QEAA_NAEAVBSStorage@@IIAEAVWaitQueue@@@Z",
+        "rva": "0x9e6fe0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_waitLimitWarning@@3QBDB",
+        "rva": "0x1992680",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?FormatDiagnostic@@YAHPEAD_KPEBDZZ",
+        "rva": "0x118990",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_waitUnderflowWarning@@3QBDB",
+        "rva": "0x19926f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Push@WaitQueue@@QEAAXAEBUWaitCall@@@Z",
+        "rva": "0x9f1c30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1WaitCall@@QEAA@XZ",
+        "rva": "0x9ed940",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}
