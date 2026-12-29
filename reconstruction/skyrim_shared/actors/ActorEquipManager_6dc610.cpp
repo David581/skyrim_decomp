@@ -35,7 +35,7 @@ inline bool IsBound(const TESForm* a_form)
 
 // Not compared: the merged 0x6dde60 (unmapped/support/FreeFunction_6dde60.cpp), visible here because the original inlines
 // it. The first call below passes no extra data, which leaves out the copying part; the second one stays a call.
-// Lists an item, with a copy of its extra data when only one of several is worn.
+// Lists an item. A worn item that has other extra data besides goes in with a copy of it, without the mark.
 inline void Function6dde60(BSTArray<DisplacedObject>& a_list, TESForm* a_object, ExtraDataList* a_extraData, BGSEquipSlot* a_slot)
 {
     if (!a_object) {
@@ -47,12 +47,12 @@ inline void Function6dde60(BSTArray<DisplacedObject>& a_list, TESForm* a_object,
         std::uint32_t count;
         {
             BSReadLockGuard guard(a_extraData->lock);
-            count = a_extraData->GetCount();
+            count = a_extraData->GetCountOfExtraDataEntries();
         }
         if (count > 1) {
             copy = new ExtraDataList();
             copy->Function15a520(a_extraData);
-            copy->Function1600d0(false, false);
+            copy->SetWorn(false, false);
         }
     }
 

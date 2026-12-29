@@ -65,7 +65,7 @@ void MapMenu::sub_1408E7530()
         controlsReady = false;
         sub_1408E4360(false, kAllHandlers);
         if (!g_menuManager219e5c0->closingAllMenus) {
-            Function98dd00(true, true, g_mapFadeTime20bc378 * kFadeShare, true, 0.0f);
+            Function98dd00(true, true, g_mapFadeTimeSetting20bc370.data.f * kFadeShare, true, 0.0f);
         }
         if (g_localMapWasShown3258c10) {
             Function9a0020(false);

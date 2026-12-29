@@ -1,12 +1,14 @@
 // Source exposure: mixed (community declarations; CrashLogger PDB names; sibling sources through bscore/BSTArray_301750.h; the pinned image listing; run-time type information; names of the 2013 symbol map in included headers).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// BGSEquipSlot, BGSEquipSlot::parentSlots, BGSEquipSlot::flags, kUseAllParents, TESObjectWEAP, flags2, InventoryEntryData, InventoryEntryData::GetWornExtraDataList: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); partial views
+// BGSEquipSlot, BGSEquipSlot::parentSlots, BGSEquipSlot::flags, kUseAllParents, TESObjectWEAP, flags2, InventoryEntryData: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); partial views
+// InventoryEntryData::GetWornExtraDataList, ExtraDataList::SetWorn: CRASHLOGGER_PDB(59818@2026.10.24)
+// ExtraDataList::GetCountOfExtraDataEntries: CRASHLOGGER_PDB(59818@2026.10.24); without the address suffix
 // kBoundWeaponBit: GUESS(low); the bit number of the community flag kBoundWeapon
 // BGSEquipSlot::ContainsSlot, IsSpellOrScrollForm: GUESS(low); the names of the merged units of these callees
-// EquippedIterator and its members, UsesBothHands, IsBound, TestBit, ExtraDataList::Function15a520, ExtraDataList::Function1600d0, a_source, a_arg1, a_arg2, Function6dde60, copy, count, guard, g_actor31df300, unk20, a_other, a_flags, a_bit, a_place, a_form, a_list, a_rhs, a_size, unk00, process, usesBothHands, equipped, place, object, worn, changes, index, entry: GUESS(low)
+// EquippedIterator and its members, UsesBothHands, IsBound, TestBit, ExtraDataList::Function15a520, a_source, a_worn, a_leftHand, Function6dde60, copy, count, guard, g_actor31df300, unk20, a_other, a_flags, a_bit, a_place, a_form, a_list, a_rhs, a_size, unk00, process, usesBothHands, equipped, place, object, worn, changes, index, entry: GUESS(low)
 // ExtraDataList: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); a partial view
-// ExtraDataList::IsWorn, ExtraDataList::GetCount, a_ignoreLeft, a_onlyLeft: GUESS(low); as in the merged unmapped/support/FreeFunction_6dde60.h
+// ExtraDataList::IsWorn, a_ignoreLeft, a_onlyLeft: GUESS(low); as in the merged unmapped/support/FreeFunction_6dde60.h
 // BSReadWriteLock, BSReadLockGuard: from bscore/BSReadWriteLock.h, labelled there
 // ActorEquipManager and the classes it uses: from ActorEquipManager_6dc8a0.h, labelled there
 #pragma once
@@ -48,7 +50,7 @@ public:
     ExtraDataList* GetWornExtraDataList(bool a_leftHand) const;  // callee at 0x228e10
 };
 
-// Walks over the equipped objects. A class of its own, because comparing two of the array's iterators copies the second one.
+// A place in the list of the equipped objects.
 class EquippedIterator
 {
 public:
@@ -77,9 +79,9 @@ public:
     ExtraDataList();  // callee at 0x157420
 
     bool          IsWorn(bool a_ignoreLeft, bool a_onlyLeft) const;  // callee at 0x164630
-    std::uint32_t GetCount() const;                                  // callee at 0x1573b0
+    std::uint32_t GetCountOfExtraDataEntries() const;                // callee at 0x1573b0
     void          Function15a520(ExtraDataList* a_source);           // callee at 0x15a520; copies the other list
-    void          Function1600d0(bool a_arg1, bool a_arg2);          // callee at 0x1600d0; guess: takes out the marks of a worn item
+    void          SetWorn(bool a_worn, bool a_leftHand);             // callee at 0x1600d0
 
     std::uint8_t    unk00[0x18];  // 00
     BSReadWriteLock lock;         // 18
