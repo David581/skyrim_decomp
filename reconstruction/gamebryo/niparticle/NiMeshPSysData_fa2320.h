@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // NiMeshPSysData: STANDIN EXE_RTTI; declared again because the pools of gamebryo/niparticle/NiMeshPSysData_fa3800.h are arrays without the function that stores one element
 // MeshPool, MeshPoolList, pools, Functionfa2320, unk00: GUESS(low) STANDIN; as in the merged gamebryo/niparticle/NiMeshPSysData_fa3800.h
-// a_index, a_mesh, pool, mesh, i, NiMeshPSysData::data, NiMeshPSysData::size: GUESS(low)
+// a_index, a_mesh, pool, mesh, i, meshPools, pools, size, maxSize, filledSize, growBy: GUESS(low)
 // NiTArrayfa3e90, NiPointer, NiAVObject: from the included headers, labelled there
 #pragma once
 
