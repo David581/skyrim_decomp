@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__real@3f800000": {
+      "rva": 28687912,
+      "size": null
+    },
+    "?Apply@MenuTransformBlend_9781d0@@QEAAXM@Z": {
+      "rva": 9929168,
+      "size": 400
+    },
+    "?g_counterValue3275610@@3IA": {
+      "rva": 52909584,
+      "size": null
+    },
+    "?Functionef8b30@NiQuaternion_9781d0@@QEAAXMAEBU1@0@Z": {
+      "rva": 15698736,
+      "size": null
+    },
+    "?ToRotation@NiQuaternion_9781d0@@QEBAXAEAVNiMatrix3@@@Z": {
+      "rva": 3128816,
+      "size": null
+    },
+    "?UpdateObjectUpwards@Node@MenuTransformBlend_9781d0@@QEAAXAEAUNiUpdateData_9781d0@@@Z": {
+      "rva": 15599920,
+      "size": null
+    },
+    "?g_stopSound197f688@@3QBDB": {
+      "rva": 26736264,
+      "size": null
+    },
+    "?PlayMenuSound@@YAXPEBD@Z": {
+      "rva": 10035360,
+      "size": null
+    },
+    "?g_glowSound1980460@@3QBDB": {
+      "rva": 26739808,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__real@3f800000",
+        "rva": "0x1b5be28",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Apply@MenuTransformBlend_9781d0@@QEAAXM@Z",
+        "rva": "0x9781d0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_counterValue3275610@@3IA",
+        "rva": "0x3275610",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Functionef8b30@NiQuaternion_9781d0@@QEAAXMAEBU1@0@Z",
+        "rva": "0xef8b30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ToRotation@NiQuaternion_9781d0@@QEBAXAEAVNiMatrix3@@@Z",
+        "rva": "0x2fbdf0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?UpdateObjectUpwards@Node@MenuTransformBlend_9781d0@@QEAAXAEAUNiUpdateData_9781d0@@@Z",
+        "rva": "0xee0930",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_stopSound197f688@@3QBDB",
+        "rva": "0x197f688",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?PlayMenuSound@@YAXPEBD@Z",
+        "rva": "0x9920a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_glowSound1980460@@3QBDB",
+        "rva": "0x1980460",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

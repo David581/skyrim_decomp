@@ -2,6 +2,7 @@
 // Code origin: original reconstruction from the pinned image listing; the parts are views on the classes of the merged Obj603ce0.h and FreeFunction_ce7ac0.h.
 // SPDX-License-Identifier: CC0-1.0
 // IdTextPair, IdTextPair::key, IdTextPair::value, IdText_97f40, IdText_97f40::id, IdText_97f40::text, a_key, a_value, a_id: GUESS(low)
+// IdText_97f40::Functionce80e0: GUESS(low); this class is the owner that the merged unmapped/support/Objce80e0.h calls not identified: a number and, behind it, a text
 // Adapted bodies: none.
 #pragma once
 
@@ -15,6 +16,9 @@ public:
     explicit IdText_97f40(unsigned a_id);        // callee at 0xce7930, declared only
     IdText_97f40(const IdText_97f40& a_source);  // callee at 0xce7ac0, declared only
     ~IdText_97f40();                             // callee at 0xce7b10, declared only
+
+    // Takes the number back to 0xFFFFFFFF and writes the text anew.
+    void Functionce80e0();  // callee at 0xce80e0, declared only
 
     unsigned      id;    // 00
     String_ce7ac0 text;  // 08

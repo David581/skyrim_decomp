@@ -1,0 +1,408 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__real@43000000": {
+      "rva": 25300532,
+      "size": null
+    },
+    "__real@3c8efa35": {
+      "rva": 25240008,
+      "size": null
+    },
+    "__real@40800000": {
+      "rva": 28687976,
+      "size": null
+    },
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "?ProcessObserveCombat@AIProcess@@AEAAXPEAVActor@@@Z": {
+      "rva": 7294224,
+      "size": 985
+    },
+    "?GetPackageThatIsRunning@AIProcess@@QEAAPEAVTESPackage@@XZ": {
+      "rva": 7248512,
+      "size": null
+    },
+    "?IsComplete@SpectatorPackage@@QEBA_NXZ": {
+      "rva": 8129616,
+      "size": null
+    },
+    "?fAISpectatorShutdownDistance@@3VSetting@@A": {
+      "rva": 34208288,
+      "size": null
+    },
+    "?GetEventCenter@SpectatorPackage@@QEBA?AVNiPoint3@@XZ": {
+      "rva": 8134400,
+      "size": null
+    },
+    "?GetDistanceSqFromPoint@TESObjectREFR@@QEBAMAEBVNiPoint3@@@Z": {
+      "rva": 3096800,
+      "size": null
+    },
+    "?Update@SpectatorPackage@@QEAAXPEAVActor@@@Z": {
+      "rva": 8129648,
+      "size": null
+    },
+    "?IsPathing@Actor@@QEBA_NXZ": {
+      "rva": 6973824,
+      "size": null
+    },
+    "?LookAtCombatants@SpectatorPackage@@QEAAXPEAVActor@@_N@Z": {
+      "rva": 8131632,
+      "size": null
+    },
+    "?MakeCombatComment@SpectatorPackage@@QEAAXPEAVActor@@_N@Z": {
+      "rva": 8131072,
+      "size": null
+    },
+    "?g_counterValue3275610@@3IA": {
+      "rva": 52909584,
+      "size": null
+    },
+    "?Function69c160@Actor@@QEAA_NXZ": {
+      "rva": 6930784,
+      "size": null
+    },
+    "?Function69fa40@Actor@@QEAA_N_N@Z": {
+      "rva": 6945344,
+      "size": null
+    },
+    "?GetEventRadius@SpectatorPackage@@QEBAMXZ": {
+      "rva": 8134448,
+      "size": null
+    },
+    "?DoSetMoveMode@ActorState@@QEAA_NG@Z": {
+      "rva": 7214224,
+      "size": null
+    },
+    "??2PathingRequest@@SAPEAX_K@Z": {
+      "rva": 1096176,
+      "size": null
+    },
+    "??0PathingRequestFlee@@QEAA@XZ": {
+      "rva": 5197440,
+      "size": null
+    },
+    "?g_pathing31df208@@3PEAVPathing@@EA": {
+      "rva": 52294152,
+      "size": null
+    },
+    "?MakePathingLocation@Pathing@@QEAA?AVBSPathingLocation@@PEBVActor@@@Z": {
+      "rva": 5075360,
+      "size": null
+    },
+    "??4BSPathingLocation@@QEAAAEAV0@AEBV0@@Z": {
+      "rva": 18574048,
+      "size": null
+    },
+    "??1BSPathingLocation@@QEAA@XZ": {
+      "rva": 18574000,
+      "size": null
+    },
+    "?CreateAvoidNodeArray@SpectatorPackage@@QEBAPEAVBSPathingAvoidNodeArray@@XZ": {
+      "rva": 8133280,
+      "size": null
+    },
+    "??1BSPathingAvoidNodeArray@@QEAA@XZ": {
+      "rva": 4640608,
+      "size": null
+    },
+    "??3@YAXPEAX_K@Z": {
+      "rva": 22705212,
+      "size": null
+    },
+    "?fDefaultAngleTolerance@@3VSetting@@A": {
+      "rva": 34213520,
+      "size": null
+    },
+    "?SetPointToFace@BSPathingGoal@@QEAAXAEBVNiPoint3@@M_N@Z": {
+      "rva": 18658352,
+      "size": null
+    },
+    "?MakeMovementParametersRun@Actor@@QEAAXAEAV?$BSTSmartPointer@VIMovementParameters@@@@@Z": {
+      "rva": 6973264,
+      "size": null
+    },
+    "?ClearIndexList@BSPathingRequest@@QEAAXXZ": {
+      "rva": 18661040,
+      "size": null
+    },
+    "?SetPathfindingGoal@Actor@@QEAA_NAEBV?$BSTSmartPointer@VPathingRequestFlee@@@@@Z": {
+      "rva": 6970112,
+      "size": null
+    },
+    "?EndInterruptPackage@Actor@@QEAAX_N@Z": {
+      "rva": 6844544,
+      "size": null
+    },
+    "??1?$BSTSmartPointer@VPathingRequestFlee@@@@QEAA@XZ": {
+      "rva": 4640784,
+      "size": null
+    },
+    "??1?$BSTSmartPointer@VIMovementParameters@@@@QEAA@XZ": {
+      "rva": 4640736,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__real@43000000",
+        "rva": "0x1820e34",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__real@3c8efa35",
+        "rva": "0x18121c8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__real@40800000",
+        "rva": "0x1b5be68",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ProcessObserveCombat@AIProcess@@AEAAXPEAVActor@@@Z",
+        "rva": "0x6f4d10",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetPackageThatIsRunning@AIProcess@@QEAAPEAVTESPackage@@XZ",
+        "rva": "0x6e9a80",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?IsComplete@SpectatorPackage@@QEBA_NXZ",
+        "rva": "0x7c0c50",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?fAISpectatorShutdownDistance@@3VSetting@@A",
+        "rva": "0x209fa20",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetEventCenter@SpectatorPackage@@QEBA?AVNiPoint3@@XZ",
+        "rva": "0x7c1f00",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetDistanceSqFromPoint@TESObjectREFR@@QEBAMAEBVNiPoint3@@@Z",
+        "rva": "0x2f40e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Update@SpectatorPackage@@QEAAXPEAVActor@@@Z",
+        "rva": "0x7c0c70",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?IsPathing@Actor@@QEBA_NXZ",
+        "rva": "0x6a6980",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?LookAtCombatants@SpectatorPackage@@QEAAXPEAVActor@@_N@Z",
+        "rva": "0x7c1430",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?MakeCombatComment@SpectatorPackage@@QEAAXPEAVActor@@_N@Z",
+        "rva": "0x7c1200",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_counterValue3275610@@3IA",
+        "rva": "0x3275610",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function69c160@Actor@@QEAA_NXZ",
+        "rva": "0x69c160",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function69fa40@Actor@@QEAA_N_N@Z",
+        "rva": "0x69fa40",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetEventRadius@SpectatorPackage@@QEBAMXZ",
+        "rva": "0x7c1f30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?DoSetMoveMode@ActorState@@QEAA_NG@Z",
+        "rva": "0x6e1490",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??2PathingRequest@@SAPEAX_K@Z",
+        "rva": "0x10b9f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0PathingRequestFlee@@QEAA@XZ",
+        "rva": "0x4f4e80",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_pathing31df208@@3PEAVPathing@@EA",
+        "rva": "0x31df208",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?MakePathingLocation@Pathing@@QEAA?AVBSPathingLocation@@PEBVActor@@@Z",
+        "rva": "0x4d71a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??4BSPathingLocation@@QEAAAEAV0@AEBV0@@Z",
+        "rva": "0x11b6ae0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1BSPathingLocation@@QEAA@XZ",
+        "rva": "0x11b6ab0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?CreateAvoidNodeArray@SpectatorPackage@@QEBAPEAVBSPathingAvoidNodeArray@@XZ",
+        "rva": "0x7c1aa0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1BSPathingAvoidNodeArray@@QEAA@XZ",
+        "rva": "0x46cf60",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??3@YAXPEAX_K@Z",
+        "rva": "0x15a743c",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?fDefaultAngleTolerance@@3VSetting@@A",
+        "rva": "0x20a0e90",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetPointToFace@BSPathingGoal@@QEAAXAEBVNiPoint3@@M_N@Z",
+        "rva": "0x11cb430",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?MakeMovementParametersRun@Actor@@QEAAXAEAV?$BSTSmartPointer@VIMovementParameters@@@@@Z",
+        "rva": "0x6a6750",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ClearIndexList@BSPathingRequest@@QEAAXXZ",
+        "rva": "0x11cbeb0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetPathfindingGoal@Actor@@QEAA_NAEBV?$BSTSmartPointer@VPathingRequestFlee@@@@@Z",
+        "rva": "0x6a5b00",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?EndInterruptPackage@Actor@@QEAAX_N@Z",
+        "rva": "0x687080",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$BSTSmartPointer@VPathingRequestFlee@@@@QEAA@XZ",
+        "rva": "0x46d010",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$BSTSmartPointer@VIMovementParameters@@@@QEAA@XZ",
+        "rva": "0x46cfe0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

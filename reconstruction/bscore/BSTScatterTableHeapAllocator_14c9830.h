@@ -1,24 +1,20 @@
-// Source exposure: mixed (sibling game-code names and body; compared function from the pinned image).
-// Code origin: original reconstruction from the pinned image listing; names and prototypes as labelled below
-// SPDX-License-Identifier: CC0-1.0
+// Source exposure: mixed (sibling game-code names and body; community headers; compared function from the pinned image).
+// Code origin: adapted from the sibling bodies listed below; names and prototypes as labelled below
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_1400872f0.cpp:10 resembles operator new (found by the origin check after the unit was written; CC0-1.0)
+// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Sibling source: fo4-private@1b765c70 src/BSCore/BSTScatterTable.h:145
 // Sibling source: fo4-private@1b765c70 src/BSCore/MemoryManager.h:5
-// MemoryManager, Instance, Allocate, BSTScatterTableHeapAllocator, BSTScatterTableEntry, BSTScatterTableDefaultKVStorage, Key, Value, pNext: SIBLING(fo4-private@1b765c70, author-permission) STANDIN; declarations
-// NiAVObject, BSISoundOutputModel, UpdateInitState, storage: GUESS(low)
+// MemoryManager and its members: from bscore/MemoryManager.h, labelled there
+// Allocate, BSTScatterTableHeapAllocator, BSTScatterTableEntry, BSTScatterTableDefaultKVStorage, Key, Value, pNext: SIBLING(fo4-private@1b765c70, author-permission) STANDIN; declarations
+// NiAVObject, BSISoundOutputModel: GUESS(low)
 #pragma once
+
+#include <cstddef>
+
+#include "MemoryManager.h"
 
 class NiAVObject;
 class BSISoundOutputModel;
-
-class MemoryManager
-{
-public:
-    static MemoryManager& Instance();
-    static void UpdateInitState(void* storage, unsigned int* fence);
-    void* Allocate(unsigned long long uiSize, int alignment, bool aligned);
-
-    unsigned char storage[1160];
-};
 
 template <class K, class V>
 struct BSTScatterTableDefaultKVStorage
@@ -39,20 +35,13 @@ struct BSTScatterTableHeapAllocator
     T* Allocate(unsigned int auiCount) const;
 };
 
-inline MemoryManager& MemoryManager::Instance()
-{
-    static char cbuffer[sizeof(MemoryManager)];
-    static unsigned int uiinitFence;
-    if (uiinitFence != 2)
-        UpdateInitState(cbuffer, &uiinitFence);
-    return *reinterpret_cast<MemoryManager*>(cbuffer);
-}
-
-inline void* operator new(unsigned long long uiSize)
+// Every plain new of the engine goes to the process heap.
+inline void* operator new(std::size_t uiSize)
 {
     return MemoryManager::Instance().Allocate(uiSize, 0, false);
 }
 
+// Gets room for auiCount entries; the entries are not constructed.
 template <class T>
 inline T* BSTScatterTableHeapAllocator<T>::Allocate(unsigned int auiCount) const
 {

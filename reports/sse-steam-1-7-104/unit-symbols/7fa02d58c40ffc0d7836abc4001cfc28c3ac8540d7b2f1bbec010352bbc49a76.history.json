@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/7fa02d58c40ffc0d7836abc4001cfc28c3ac8540d7b2f1bbec010352bbc49a76.json",
+  "versions": [
+    {
+      "sha256": "7fa02d58c40ffc0d7836abc4001cfc28c3ac8540d7b2f1bbec010352bbc49a76",
+      "base": null,
+      "added": [
+        "__imp__strlwr_s",
+        "__imp__invalid_parameter_noinfo_noreturn",
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function60a220@ContentFiles_60a220@@QEAAIAEBV?$BSTArray@PEBDVBSTArrayHeapAllocator@@@@@Z",
+        "??_C@_06LPLKECMN@Data?1?1@",
+        "memmove",
+        "?Set@BSString@@QEAA_NPEBDI@Z",
+        "??_C@_00CNPNBAHC@@",
+        "??$?HDU?$char_traits@D@std@@V?$allocator@D@1@@std@@YA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@0@AEBV10@PEBD@Z",
+        "?Function60a920@ContentFiles_60a220@@QEAAIPEBD@Z",
+        "??3@YAXPEAX_K@Z",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Deallocate@MemoryManager@@QEAAXPEAX_N@Z",
+        "??1?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAA@XZ",
+        "??1BSString@@QEAA@XZ"
+      ]
+    }
+  ]
+}

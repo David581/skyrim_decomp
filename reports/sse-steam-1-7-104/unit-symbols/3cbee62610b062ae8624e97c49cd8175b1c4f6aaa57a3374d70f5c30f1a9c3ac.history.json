@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/3cbee62610b062ae8624e97c49cd8175b1c4f6aaa57a3374d70f5c30f1a9c3ac.json",
+  "versions": [
+    {
+      "sha256": "3cbee62610b062ae8624e97c49cd8175b1c4f6aaa57a3374d70f5c30f1a9c3ac",
+      "base": null,
+      "added": [
+        "?QBlockInStore@Ownercea520@@QEBA_NPEBX@Z"
+      ]
+    }
+  ]
+}

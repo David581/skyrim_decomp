@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xad0020",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Reversed the transition accessor guard, used a reference and split out active test and context helpers."
+      ],
+      "still_differs": "Register assignment differs across the transition lookup.",
+      "suspected_cause": "The lifetime of the context and the form of the transition accessor may affect allocation.",
+      "best_similarity": 73.25,
+      "similarity_basis": "282 of 385 aligned bytes",
+      "model": "gpt-6.3-astra",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

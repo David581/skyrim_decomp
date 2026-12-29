@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/8de82a92ff05d9e05cab0fab08f747053aaeb75fa9c5aa1f627ce609093b3c1d.json",
+  "versions": [
+    {
+      "sha256": "8de82a92ff05d9e05cab0fab08f747053aaeb75fa9c5aa1f627ce609093b3c1d",
+      "base": null,
+      "added": [
+        "__real@412ff80000000000",
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function9126e0@ContainerMenu@@QEAAXXZ",
+        "??_7FxResponseArgsList@@6B@",
+        "?PushBack@?$GArray@VGFxValue@@@@QEAAXAEBVGFxValue@@@Z",
+        "?ObjectRelease@ObjectInterface@GFxValue@@QEAAXPEAV2@PEAX@Z",
+        "?g_handle3256180@@3V?$BSPointerHandle@VTESObjectREFR@@@@A",
+        "?GetSmartPointer@?$HandleManager17ebe0@VTESObjectREFR@@@@SA_NAEBV?$BSPointerHandle@VTESObjectREFR@@@@AEAV?$NiPointer@VTESObjectREFR@@@@@Z",
+        "?GetDisplayFullName@TESObjectREFR@@QEAAPEBDXZ",
+        "?g_setting20ba9d0@@3VSetting@@A",
+        "?g_containerMode32560b8@@3IA",
+        "?Function9404e0@@YAXPEAVFxResponseArgsList@@PEBD_N@Z",
+        "?g_emptyText1b58020@@3QBDB",
+        "?g_player3230778@@3PEAVPlayerCharacter@@EA",
+        "?GetReferenceName@TESObjectREFR@@QEBAPEBDXZ",
+        "?g_methodName196f5b8@@3QBDB",
+        "?Invoke@FxDelegate@@SAXPEAVGFxMovieView@@PEBDAEAVFxResponseArgsBase@@@Z",
+        "??$DestructItems@VGFxValue@@@@YAXPEAVGFxValue@@_K@Z",
+        "?g_globalHeap@@3PEAVGMemoryHeap@@EA",
+        "??1FxResponseArgsList@@UEAA@XZ",
+        "??1?$BSPointerHandleSmartPointer@V?$HandleManager17ebe0@VTESObjectREFR@@@@@@QEAA@XZ",
+        "??1GFxValue@@QEAA@XZ",
+        "??1FxResponseArgsBase@@UEAA@XZ",
+        "??1?$GArray@VGFxValue@@@@QEAA@XZ",
+        "??1?$NiPointer@VTESObjectREFR@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

@@ -27,7 +27,7 @@
           "/Ireconstruction",
           "/showIncludes"
         ],
-        "object_sha256": "df5a88dfe98550a83a6f5850338edf28266648adeb50a691a92768af4cb11e4d",
+        "object_sha256": "06b79c50dfdd80079c29e0b2d15fc75b743c570713656a9cc72d3182798ef2c5",
         "opened_equals_closure": true,
         "repository_files_opened": [
           "reconstruction/bscore/AutoMemContext.h",
@@ -59,7 +59,7 @@
     }
   },
   "ci_confirmation": {
-    "base_sha": "60f40b1e068ca815e4c301731f447888c7e0e25a",
+    "base_sha": "631d620d4207cb92e4fdc25df6c8550a141df340",
     "build_id": "sse-steam-1-7-104",
     "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
     "conclusion": "success",
@@ -70,7 +70,7 @@
       "machine": "maintainer-mac",
       "os": "macos"
     },
-    "head_sha": "9237e2303e56b033db04640a86023d92a0423cac",
+    "head_sha": "3e74a8a74d23f0fb4496dda075a610621eb38f69",
     "host_id": "github-windows-native",
     "job": "hash",
     "kind": "pr-check-hash",
@@ -83,10 +83,10 @@
     "recipe_sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc",
     "result": "hash-match",
     "run_attempt": 1,
-    "run_id": 52514919164,
+    "run_id": 52579869062,
     "rva": "0x9718d0",
     "schema": 2,
-    "source_sha256": "e0e5578bb2c08580dda4c31560a4b1b4b02bd05846cd992e28358dc65fac8c68",
+    "source_sha256": "9905be1d2efe1e55e60da160e4d55a813a3e467c92d9e6c3fbbcfd416b7a8f67",
     "status": "pass",
     "symbols": [
       "?ChangeName@RaceSexMenu@@QEAAXPEBD@Z"
@@ -122,7 +122,7 @@
         "candidate": {
           "code_section_sha256": "e710b9f79b3c289d28e4de49591fe13e9cb7cbc9701f1ad73c11080fd5732c68",
           "code_sections": 7,
-          "object_sha256": "df5a88dfe98550a83a6f5850338edf28266648adeb50a691a92768af4cb11e4d"
+          "object_sha256": "06b79c50dfdd80079c29e0b2d15fc75b743c570713656a9cc72d3182798ef2c5"
         },
         "comparator": {
           "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
@@ -231,7 +231,7 @@
         "result": "pass",
         "source": {
           "path": "reconstruction/skyrim/interface/RaceSexMenu_9718d0.cpp",
-          "source_revision": "e0e5578bb2c08580dda4c31560a4b1b4b02bd05846cd992e28358dc65fac8c68"
+          "source_revision": "9905be1d2efe1e55e60da160e4d55a813a3e467c92d9e6c3fbbcfd416b7a8f67"
         },
         "symbol_map_sha256": "794108a0b91b573fc17ff46b03f9cf10d7d3a5aaaab5b8d823aa54c3fbb3edc3",
         "target": {
@@ -244,7 +244,7 @@
   ],
   "source": {
     "compiled": "reconstruction/skyrim/interface/RaceSexMenu_9718d0.cpp",
-    "digest": "e0e5578bb2c08580dda4c31560a4b1b4b02bd05846cd992e28358dc65fac8c68",
+    "digest": "9905be1d2efe1e55e60da160e4d55a813a3e467c92d9e6c3fbbcfd416b7a8f67",
     "digest_method": "tu-sha256-v2",
     "translation_unit": [
       "reconstruction/bscore/AutoMemContext.h",

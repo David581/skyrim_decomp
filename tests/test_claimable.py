@@ -8,6 +8,7 @@ import sys
 import tempfile
 import time
 import unittest
+from unittest.mock import patch
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'tools'))
@@ -85,6 +86,36 @@ class ClaimableTests(Fixture):
         self.assertEqual([f['rva'] for f in functions], [0x100, 0x200])
         with self.assertRaises(contrib.Stop):
             contrib.claim_selection(ctx, argparse.Namespace(rva=['0x999'], lists=[], classes=[], ranges=[]), self.data)
+
+    def test_claim_explains_why_a_published_function_is_unavailable(self):
+        table = self.repo / 'table.jsonl'
+        ctx = contrib.Ctx(repo=self.repo, interactive=False, env={'SR_FUNCTION_TABLE': str(table)})
+        args = argparse.Namespace(rva=['0x100', '0x200'], lists=[], classes=[], ranges=[])
+        for rows, reason in [
+                ([], 'has no entry'),
+                ([dict(rva=0x200, kind='eh-funclet', size=20)], 'ineligible function kind'),
+                ([dict(rva=0x200, kind='ordinary', size=21)], 'different size')]:
+            with self.subTest(reason=reason):
+                table.write_text(''.join(json.dumps(row) + '\n' for row in rows))
+                with self.assertRaisesRegex(contrib.Stop, '0x200 has a published target hash.*' + reason):
+                    contrib.claim_selection(ctx, args, self.data)
+        args.rva = ['0x999']
+        with self.assertRaisesRegex(contrib.Stop, '0x999 is not in data/progress'):
+            contrib.claim_selection(ctx, args, self.data)
+
+    def test_start_and_lessons_keep_their_hints_when_a_table_entry_is_missing(self):
+        table = self.repo / 'table.jsonl'
+        table.write_text('')
+        ctx = contrib.Ctx(repo=self.repo, interactive=False, env={'SR_FUNCTION_TABLE': str(table)})
+        with patch.object(contrib, 'inventory', return_value=self.data), \
+                patch.object(contrib, 'target_manifest', return_value={'build_id': BUILD}):
+            with self.assertRaisesRegex(contrib.Stop, 'local function table has no entry') as start:
+                contrib.start(ctx, argparse.Namespace(rva=['0x200'], compare_only=True))
+            self.assertEqual(start.exception.next_action, f'{ctx.cli} next')
+            with self.assertRaisesRegex(contrib.Stop, 'local function table has no entry') as lessons:
+                contrib.cmd_lessons(ctx, argparse.Namespace(rva='0x200', task=None))
+            self.assertIn('--task', lessons.exception.next_action)
+        self.assertIsNone(contrib.resolve_function(ctx, self.data, 0x200))
 
     def scattered_claim_seconds(self, count):
         """CPU seconds to select, overlap-check and split a claim of every 13th of `count` scattered functions."""

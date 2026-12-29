@@ -1,0 +1,177 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__ImageBase": {
+      "rva": 0,
+      "size": null
+    },
+    "?Function100ffe0@Renderer@BSGraphics@@QEAAPEAUPixelShader@2@PEAVBSIStream@@PEAVBSShader@@@Z": {
+      "rva": 16842720,
+      "size": 558
+    },
+    "?Read@BSIOStreamTraits@@QEAA_KPEAXI@Z": {
+      "rva": 16663968,
+      "size": null
+    },
+    "?g_memoryManagerState@@3IA": {
+      "rva": 57257112,
+      "size": null
+    },
+    "?g_memoryManager@@3VMemoryManager@@A": {
+      "rva": 57255952,
+      "size": null
+    },
+    "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z": {
+      "rva": 13494288,
+      "size": null
+    },
+    "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z": {
+      "rva": 13492816,
+      "size": null
+    },
+    "?GetThreadScrapHeap@@YAPEAVScrapHeap@@PEAVMemoryManager@@I@Z": {
+      "rva": 13490144,
+      "size": null
+    },
+    "?Allocate@ScrapHeap@@QEAAPEAX_K0@Z": {
+      "rva": 13497952,
+      "size": null
+    },
+    "?g_spareConstants3334ff0@@3PAEA": {
+      "rva": 53694448,
+      "size": null
+    },
+    "?g_constantBuffers3331c80@@3PAPEAUID3D11Buffer@@A": {
+      "rva": 53681280,
+      "size": null
+    },
+    "?g_constantBuffers3331d20@@3PAPEAUID3D11Buffer@@A": {
+      "rva": 53681440,
+      "size": null
+    },
+    "?g_constantBuffers3331dc0@@3PAPEAUID3D11Buffer@@A": {
+      "rva": 53681600,
+      "size": null
+    },
+    "?g_device@BSGraphics@@3PEAUID3D11Device@@EA": {
+      "rva": 53674384,
+      "size": null
+    },
+    "?Deallocate@ScrapHeap@@QEAAXPEAX@Z": {
+      "rva": 13499488,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__ImageBase",
+        "rva": "0x0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function100ffe0@Renderer@BSGraphics@@QEAAPEAUPixelShader@2@PEAVBSIStream@@PEAVBSShader@@@Z",
+        "rva": "0x100ffe0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Read@BSIOStreamTraits@@QEAA_KPEAXI@Z",
+        "rva": "0xfe45a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_memoryManagerState@@3IA",
+        "rva": "0x369ac98",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_memoryManager@@3VMemoryManager@@A",
+        "rva": "0x369a810",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "rva": "0xcde810",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "rva": "0xcde250",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetThreadScrapHeap@@YAPEAVScrapHeap@@PEAVMemoryManager@@I@Z",
+        "rva": "0xcdd7e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Allocate@ScrapHeap@@QEAAPEAX_K0@Z",
+        "rva": "0xcdf660",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_spareConstants3334ff0@@3PAEA",
+        "rva": "0x3334ff0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_constantBuffers3331c80@@3PAPEAUID3D11Buffer@@A",
+        "rva": "0x3331c80",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_constantBuffers3331d20@@3PAPEAUID3D11Buffer@@A",
+        "rva": "0x3331d20",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_constantBuffers3331dc0@@3PAPEAUID3D11Buffer@@A",
+        "rva": "0x3331dc0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_device@BSGraphics@@3PEAUID3D11Device@@EA",
+        "rva": "0x3330190",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Deallocate@ScrapHeap@@QEAAXPEAX@Z",
+        "rva": "0xcdfc60",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

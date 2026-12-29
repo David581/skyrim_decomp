@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/1cdfff0517091d2698ffaab0ef088c5de9381086c1b3a51640f86776a330f1ca.json",
+  "versions": [
+    {
+      "sha256": "1cdfff0517091d2698ffaab0ef088c5de9381086c1b3a51640f86776a330f1ca",
+      "base": null,
+      "added": [
+        "__imp_strcat_s",
+        "__CxxFrameHandler3",
+        "?ProcessRequest@SaveThread_62a300@@QEAAXAEBV?$BSTSmartPointer@VRequest@saveload@bgs@@@@@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "memset",
+        "?GetSaveDataSystemUtility@@YAPEAVBSWin32SaveDataSystemUtility_62a300@@XZ",
+        "??_C@_00CNPNBAHC@@",
+        "??0BGSLoadGameBuffer_62a300@@QEAA@XZ",
+        "?ReadSaveHeader61f310@@YA_NPEAVSaveFile_62a300@@PEAVBGSLoadGameBuffer_62a300@@@Z",
+        "?Finish159b530@SaveFile_62a300@@QEAAXXZ",
+        "??1BGSLoadGameBuffer_62a300@@UEAA@XZ",
+        "?g_saveLoadManager3223e60@@3PEAVBGSSaveLoadManager@@EA",
+        "?Function623930@BGSSaveLoadManager@@QEAAXPEAV?$BSTArray@PEAVBGSSaveLoadFileEntry@@@@@Z",
+        "?SendEvent62f290@@YAXAEAV?$BSTEventSource@UBGSSaveLoadManagerEvent@@@@AEBUBGSSaveLoadManagerEvent@@@Z",
+        "?g_anyNamePattern17f5d58@@3QBDB",
+        "?g_saveFileExtension1b51d18@@3PEBDEB",
+        "?VisitSaveFiles62ac20@@YAXPEBDAEAUSaveFileVisitor_62a300@@@Z",
+        "?Function614660@@YAXPEAVBGSSaveLoadFileEntry@@@Z",
+        "?Function6236e0@BGSSaveLoadManager@@QEAAXPEBUCharacterKey@1@@Z",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??1SaveFilePointer_62a300@@QEAA@XZ"
+      ]
+    }
+  ]
+}

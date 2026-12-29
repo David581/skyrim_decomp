@@ -3,6 +3,7 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // GFxMovieRoot, GFxMovieRoot::InitFocusKeyInfo: CRASHLOGGER_PDB(59818@2026.10.24)
 // FillTabableParams, TabIndexed, InclFocusEnabled, TabIndexSortFunctor, KeyEntry, KeyboardIndex: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
+// GFxMovieRoot::FillTabableArray, pfocusInfo: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
 // ReadingOrderSortFunctor, QuickSortSliced: GUESS(low); the second is the name of the merged ReadingOrderLess_d3bec0.h
 // array, unk00, unk04, unk0A, unk0B, TabArray, g_tabIndexLess32765e7, g_readingOrderLess32765e8, a_info, a_keyEntry, a_inclFocusEnabled, a_focusGroup, a_root, a_params, a_array, a_left, a_right, a_start, a_end, a_less: GUESS(low)
 // ProcessFocusKeyInfo, the focus group and the fields of the movie: from GFxMovieRoot_d47b50.h, labelled there
@@ -66,13 +67,16 @@ struct KeyEntry
     std::uint8_t  KeyboardIndex;  // 08
 };
 
-// The merged view of the movie, with the function compared here.
+// The merged view of the movie, with the functions compared here.
 class GFxMovieRoot : public GFxMovieRoot_d47b50
 {
 public:
     // Readies the information about a focus key, and the tab order of its focus group when that is out of date.
     void InitFocusKeyInfo(ProcessFocusKeyInfo* a_info, const KeyEntry& a_keyEntry, bool a_inclFocusEnabled,
         GFxMovieRoot_d47b50FocusGroup* a_focusGroup);  // compared: 0xd4aa40
+
+    // Fills and sorts the tab order of a focus group when it is out of date.
+    void FillTabableArray(const ProcessFocusKeyInfo* pfocusInfo);  // compared: 0xd47a20
 };
 
 // Looks the modal clip's handle up and returns a counted reference to what it finds.

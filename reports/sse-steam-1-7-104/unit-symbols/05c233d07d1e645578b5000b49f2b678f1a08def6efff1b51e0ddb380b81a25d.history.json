@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/05c233d07d1e645578b5000b49f2b678f1a08def6efff1b51e0ddb380b81a25d.json",
+  "versions": [
+    {
+      "sha256": "05c233d07d1e645578b5000b49f2b678f1a08def6efff1b51e0ddb380b81a25d",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function6e4c20@@YAXXZ",
+        "?g_moviePlayer33508d0@@3PEAVMoviePlayer@@EA",
+        "?StopThread@MoviePlayer@@QEAAXXZ",
+        "?g_renderer3331f40@@3VRenderer@BSGraphics@@A",
+        "?IsBSTheadLockOwnedByThread@@YA_NI@Z",
+        "?Function1598ef0@BSWin32SystemUtility_6e4c20@@SAPEAV1@XZ",
+        "?Function15993c0@BSWin32SystemUtility_6e4c20@@QEAAXXZ",
+        "?g_counter33363f8@@3IA",
+        "?g_bool3258a20@@3_NA",
+        "?Function983e40@@YAXXZ",
+        "?g_renderTargetManager3335600@@3VRenderTargetManager@@A",
+        "?SetRenderTarget@RenderTargetManager@@QEAAXIHI_N@Z",
+        "?UpdateRenderTargetsAndStates@Renderer@BSGraphics@@QEAAXI@Z",
+        "?g_ui219e5c0@@3PEAVUI@@EA",
+        "?Function1169d20@UI@@QEAAXXZ",
+        "?Function116aa10@UI@@QEAAXXZ",
+        "?Function992740@EventSource_6e4c20@@SAPEAV1@XZ",
+        "?Function9928f0@EventSource_6e4c20@@QEAAXXZ",
+        "?Lock@Renderer@BSGraphics@@QEAAXXZ",
+        "?g_resolutionScaleOff33364c8@@3IA",
+        "?g_state33363a0@@3UState@BSGraphics@@A",
+        "?SetPSTextureFilterMode@@YAXAEAUState@BSGraphics@@_N@Z",
+        "?Function1009d30@Renderer@BSGraphics@@QEAAXI@Z",
+        "?g_bool3336405@@3_NA",
+        "?SetClearColors@Renderer@BSGraphics@@QEAAXMMMM@Z",
+        "?Function153c900@@YAHXZ",
+        "?Function1015790@RenderTargetManager@@QEAAHXZ",
+        "?SetDepthStencilRenderTarget@RenderTargetManager@@QEAAXHII_N@Z",
+        "?Function116ac80@UI@@QEAAXXZ",
+        "?Function43c9d0@@YAXXZ",
+        "?End@Renderer@BSGraphics@@QEAAXXZ",
+        "?Unlock@Renderer@BSGraphics@@QEAAXXZ",
+        "?g_musicManager31a57a0@@3PEAVBSMusicManager@@EA",
+        "?Function11b48b0@BSMusicManager@@QEAAXXZ",
+        "?g_inputDeviceManager3204b30@@3PEAVBSInputDeviceManager@@EA",
+        "?g_uint3230774@@3IA",
+        "?g_frameSeconds327560c@@3MA",
+        "?PollInputDevices@BSInputDeviceManager@@QEAAXM@Z",
+        "??1RendererLock_6e4c20@@QEAA@XZ"
+      ]
+    }
+  ]
+}

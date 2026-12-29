@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/a2f8bfe0afbbfd2dfc6deb3cf138b711b7f1c1f18a5d36297e0a05b793bd69c3.json",
+  "versions": [
+    {
+      "sha256": "a2f8bfe0afbbfd2dfc6deb3cf138b711b7f1c1f18a5d36297e0a05b793bd69c3",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?Function549460@@YAXPEBDAEAV?$BSScrapArray@VBSFixedString129b610@@@@@Z",
+        "?OpenStreameceac0@@YAIPEBDAEAV?$BSTSmartPointer@VStream_549460@@@@_NPEAX@Z",
+        "??0TextReader_549460@@QEAA@AEBV?$BSTSmartPointer@VStream_549460@@@@_N1@Z",
+        "?ReadLine@TextReader_549460@@QEAAIPEADIH@Z",
+        "??_7?$BSTArrayAllocatorFunctor@VBSScrapArrayAllocator@@@@6B@",
+        "??_7IAllocatorFunctor@BSTArrayBase@@6B@",
+        "?Functionce7730@@YAPEADPEAD@Z",
+        "?AddUninitialized@BSTArrayBase@@QEAAIAEBVIAllocatorFunctor@1@II@Z",
+        "??0BSFixedString129b610@@QEAA@PEBD@Z",
+        "??1TextReader_549460@@UEAA@XZ",
+        "??1?$BSTSmartPointer@VStream_549460@@@@QEAA@XZ",
+        "??1?$BSTArrayAllocatorFunctor@VBSScrapArrayAllocator@@@@UEAA@XZ"
+      ]
+    }
+  ]
+}

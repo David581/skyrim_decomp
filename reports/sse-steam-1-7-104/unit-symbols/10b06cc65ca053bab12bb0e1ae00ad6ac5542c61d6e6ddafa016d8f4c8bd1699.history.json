@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/10b06cc65ca053bab12bb0e1ae00ad6ac5542c61d6e6ddafa016d8f4c8bd1699.json",
+  "versions": [
+    {
+      "sha256": "10b06cc65ca053bab12bb0e1ae00ad6ac5542c61d6e6ddafa016d8f4c8bd1699",
+      "base": null,
+      "added": [
+        "__imp_TlsGetValue",
+        "?Update@hkbModifierUtils@@SAXAEBVhkbContext@@PEAVhkbModifier@@MPEAUModifierState@@@Z",
+        "?g_hkMonitorStreamTlsIndex@@3IA",
+        "?g_timerModifierUpdate19e36f8@@3QBDB",
+        "?g_timerCopyToMembers19e3710@@3QBDB",
+        "?activateAndSyncVariableBindings@hkbBindable@@QEAAHAEBVhkbContext@@_N@Z",
+        "?g_timerActivate19e3730@@3QBDB",
+        "?Activate@hkbModifierUtils@@SAXAEBVhkbContext@@PEAVhkbModifier@@PEAUModifierState@@@Z",
+        "?g_timerUpdate19e3748@@3QBDB",
+        "?g_timerCopyFromMembers19e3760@@3QBDB",
+        "?g_timerDeactivate19e3780@@3QBDB",
+        "?Deactivate@hkbModifierUtils@@SA_NAEBVhkbContext@@PEAVhkbModifier@@PEAUModifierState@@@Z",
+        "?g_timerEndList_afe840@@3QBDB"
+      ]
+    }
+  ]
+}

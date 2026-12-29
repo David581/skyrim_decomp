@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/3a63b6c759391c170d4f93a09d079c0a6033a463650962fa1e6118843407e5b1.json",
+  "versions": [
+    {
+      "sha256": "3a63b6c759391c170d4f93a09d079c0a6033a463650962fa1e6118843407e5b1",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function901840@@YAXAEBVFxDelegateArgs@@@Z",
+        "??_7?$FxResponseArgs@$00@@6B@",
+        "??1GFxValue@@QEAA@XZ",
+        "??0GFxValue@@QEAA@XZ",
+        "??_L@YAXPEAX_K1P6AX0@Z2@Z",
+        "?g_warningFormat_20aea98@@3PEBDEB",
+        "?Format@BSString@@QEAAHPEBDZZ",
+        "?g_emptyText1b58020@@3QBDB",
+        "?ObjectRelease@ObjectInterface@GFxValue@@QEAAXPEAV2@PEAX@Z",
+        "?ObjectAddRef@ObjectInterface@GFxValue@@QEAAXPEAV2@PEAX@Z",
+        "?Respond@FxDelegateArgs@@QEBAXAEAVFxResponseArgsBase@@@Z",
+        "??_M@YAXPEAX_K1P6AX0@Z@Z",
+        "??_7FxResponseArgsBase@@6B@",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Deallocate@MemoryManager@@QEAAXPEAX_N@Z",
+        "??1BSString@@QEAA@XZ",
+        "??1?$FxResponseArgs@$00@@UEAA@XZ",
+        "??1FxResponseArgsBase@@UEAA@XZ"
+      ]
+    }
+  ]
+}

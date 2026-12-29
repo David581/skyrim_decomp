@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/ee5486174ff8306e6580e8efecb41c0c9ed135a9a7b4106148b8bde5a055c9d0.json",
+  "versions": [
+    {
+      "sha256": "ee5486174ff8306e6580e8efecb41c0c9ed135a9a7b4106148b8bde5a055c9d0",
+      "base": null,
+      "added": [
+        "__real@3c6a161e",
+        "__real@3f000000",
+        "__real@40400000",
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function802310@FlameProjectile@@QEAAXAEBVNiPoint3@@0PEBVhkpCollidable@@@Z",
+        "?IsMovingMotion105a590@@YA_NAEBW4MotionType@hkpMotion@@@Z",
+        "?Function4047c0@@YAMMPEAVbhkRigidBody@@_N@Z",
+        "?LockForWrite@bhkWorld@@QEAAXXZ",
+        "?activate@hkpRigidBody@@QEAAXXZ",
+        "?UnlockForWrite@bhkWorld@@QEAAXXZ",
+        "??1WorldLock@@QEAA@XZ"
+      ]
+    }
+  ]
+}

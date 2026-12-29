@@ -1,98 +1,95 @@
-// Source exposure: mixed (community declarations and the contributor-owned pack; CrashLogger PDB names).
-// Code origin: original; written from the pinned image listing and the community PDB layout.
+// Source exposure: mixed (community declarations; CrashLogger PDB names; the pinned image listing; sibling sources through TESForm_3f2180.h).
+// Code origin: original reconstruction from the pinned image listing; names as labelled in the header
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// Base form: shared header declarations/TESForm.h for TESForm.
-// TESTopicInfo, TESTopicInfo::Function3f2b00, TESTopicInfo::~TESTopicInfo, TESTopicInfo::InitializeData, TESTopicInfo::ClearData, TESTopicInfo::Load, TESTopicInfo::LoadGame, TESTopicInfo::Revert, TESTopicInfo::InitItemImpl, TESTopicInfo::GetFormDetailedString, TESTopicInfo::SetAltered, TESTopicInfo::BelongsInGroup, TESTopicInfo::CreateGroupData: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// TESTopicInfo, parentTopic, dataInfo, objConditions, infoIndex, saidOnce, favorLevel, dataFlags, timeUntilReset, fileOffset, TESTopic::ownerQuest: CRASHLOGGER_PDB(59818@2026.10.24)
-// ConditionContext, ConditionContext::ConditionContext, TESCondition::IsTrue, TESFormFlagsView: GUESS(low)
+// TESTopicInfo, TESTopic, TESQuest, ConditionCheckParams, TESCondition: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); partial views
+// parentTopic, dataInfo, objConditions, infoIndex, saidOnce, favorLevel, TESTopicInfo::data, TOPIC_INFO_DATA, TOPIC_INFO_DATA::flags, timeUntilReset, TESTopicInfo::fileOffset, TESForm::IsDeleted, a_actionRef, a_targetRef, actionRef, targetRef, quest, questStartEvent, unk20, unk28, packageDataList, head, BGSStoryEvent, BGSPackageDataList: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// TESTopic::ownerQuest: CRASHLOGGER_PDB(59818@2026.10.24)
+// TESCondition::IsTrue: CRASHLOGGER_PDB(59818@2026.10.24)
+// TESTopicInfo::Function3f2b00, IsSaidOnce, kDeletedBit, kSayOnceBit, ConditionCheckParams::ConditionCheckParams, a_quest, a_params, a_unk28Out: GUESS(low); the constructor in the library has no quest; bit 5 is the deleted flag in the library's record flags of the class
+// TESForm, formFlags: from skyrim_shared/forms/TESForm_3f2180.h, labelled there
 #pragma once
 
-#include <cstdint>
 #include <cstddef>
-#include "declarations/TESForm.h"
+#include <cstdint>
 
-class TESTopicInfo;
+#include "skyrim_shared/forms/TESForm_3f2180.h"
+
+class BGSStoryEvent;
 class TESQuest;
+struct BGSPackageDataList;
+struct TESConditionItem;
 
-// TESFormFlagsView: GUESS(low); names the flags dword inside the shared TESForm storage.
-struct TESFormFlagsView
+// What a condition is evaluated against.
+struct ConditionCheckParams
 {
-    std::uint8_t unk00[0x10];
-    std::uint32_t formFlags;  // 10
-};
-static_assert(offsetof(TESFormFlagsView, formFlags) == 0x10, "form flags offset");
+    ConditionCheckParams(TESObjectREFR* a_actionRef, TESObjectREFR* a_targetRef, TESQuest* a_quest);  // callee at 0x4a6660
 
-// Only ownerQuest is read from a TESTopic here.
-struct TESTopic
+    TESObjectREFR*      actionRef;        // 00
+    TESObjectREFR*      targetRef;        // 08
+    TESQuest*           quest;            // 10
+    BGSStoryEvent*      questStartEvent;  // 18
+    void*               unk20;            // 20
+    bool                unk28;            // 28
+    BGSPackageDataList* packageDataList;  // 30
+};
+static_assert(sizeof(ConditionCheckParams) == 0x38, "ConditionCheckParams size");
+
+// A list of conditions.
+class TESCondition
 {
-    std::uint8_t unk00[0x40];
-    TESQuest* ownerQuest;  // 40
+public:
+    bool IsTrue(ConditionCheckParams& a_params) const;  // callee at 0x4a6e70
+
+    TESConditionItem* head;  // 00
 };
-static_assert(offsetof(TESTopic, ownerQuest) == 0x40, "owner quest offset");
 
-struct ConditionContext;
-
-// A condition list: the head pointer the evaluator walks.
-struct TESCondition
+class TESQuest : public TESForm
 {
-    void* head;  // 00
-
-    bool IsTrue(ConditionContext* a_context) const;
+public:
+    std::uint64_t unk20[29];      // 020
+    TESCondition  objConditions;  // 108
 };
+static_assert(offsetof(TESQuest, objConditions) == 0x108, "TESQuest::objConditions offset");
 
-// Evaluation context filled by its constructor; the body reads unk10 and unk28.
-struct ConditionOwner
+class TESTopic : public TESForm
 {
-    std::uint8_t unk00[0x108];
-    TESCondition conditions;  // 108
+public:
+    std::uint64_t unk20[4];    // 20
+    TESQuest*     ownerQuest;  // 40
 };
-static_assert(offsetof(ConditionOwner, conditions) == 0x108, "owner conditions offset");
+static_assert(offsetof(TESTopic, ownerQuest) == 0x40, "TESTopic::ownerQuest offset");
 
-struct ConditionContext
+struct TOPIC_INFO_DATA
 {
-    ConditionContext(void* a_speaker, void* a_target, TESQuest* a_quest);
-
-    void* unk00;
-    void* unk08;
-    ConditionOwner* unk10;
-    void* unk18;
-    void* unk20;
-    std::uint8_t unk28;
-    void* unk30;
+    std::uint16_t flags;           // 0
+    std::uint16_t timeUntilReset;  // 2
 };
-static_assert(offsetof(ConditionContext, unk28) == 0x28, "context byte offset");
-static_assert(offsetof(ConditionContext, unk30) == 0x30, "context pointer offset");
-static_assert(sizeof(ConditionContext) == 0x38, "condition context size");
 
+// One response of a dialogue topic.
 class TESTopicInfo : public TESForm
 {
 public:
-    virtual ~TESTopicInfo() ;  // 00
-    virtual void InitializeData() ;  // 04
-    virtual void ClearData() ;  // 05
-    virtual bool Load(TESFile* a_mod) ;  // 06
-    virtual void LoadGame(BGSLoadFormBuffer* a_buf) ;  // 0F
-    virtual void Revert(BGSLoadFormBuffer* a_buf) ;  // 12
-    virtual void InitItemImpl() ;  // 13
-    virtual void GetFormDetailedString(char* a_buf, std::uint32_t a_bufLen) ;  // 16
-    virtual void SetAltered(bool a_set) ;  // 24
-    virtual bool BelongsInGroup(FORM* a_form, bool a_allowParentGroups, bool a_currentOnly) ;  // 30
-    virtual void CreateGroupData(FORM* a_form, FORM_GROUP* a_group) ;  // 31
-    bool Function3f2b00(std::uint8_t* a_out, void* a_arg2, void* a_arg3);  // compared: 0x3f2b00
+    static constexpr std::uint32_t kDeletedBit = 5;
+    static constexpr std::uint32_t kSayOnceBit = 2;
 
-    TESTopic* parentTopic;        // 20
-    void* dataInfo;               // 28
-    TESCondition objConditions;   // 30
-    std::uint16_t infoIndex;      // 38
-    bool saidOnce;                // 3A
-    std::uint8_t favorLevel;      // 3B
-    std::uint16_t dataFlags;      // 3C
-    std::uint16_t timeUntilReset;  // 3E
-    std::uint32_t fileOffset;     // 40
+    bool Function3f2b00(bool* a_unk28Out, TESObjectREFR* a_actionRef, TESObjectREFR* a_targetRef);  // compared: 0x3f2b00
+
+    // Whether the data files took the info away.
+    bool IsDeleted() const { return (formFlags >> kDeletedBit) & 1; }
+
+    // Whether the info is to be said only once.
+    bool IsSaidOnce() const { return (data.flags >> kSayOnceBit) & 1; }
+
+    TESTopic*       parentTopic;    // 20
+    TESTopicInfo*   dataInfo;       // 28
+    TESCondition    objConditions;  // 30
+    std::uint16_t   infoIndex;      // 38
+    bool            saidOnce;       // 3A
+    std::uint8_t    favorLevel;     // 3B
+    TOPIC_INFO_DATA data;           // 3C
+    std::uint32_t   fileOffset;     // 40
 };
+static_assert(offsetof(TESTopicInfo, parentTopic) == 0x20, "parentTopic offset");
+static_assert(offsetof(TESTopicInfo, saidOnce) == 0x3A, "saidOnce offset");
+static_assert(offsetof(TESTopicInfo, data) == 0x3C, "data offset");
 static_assert(sizeof(TESTopicInfo) == 0x48, "TESTopicInfo size");
-static_assert(offsetof(TESTopicInfo, parentTopic) == 0x20, "parent topic offset");
-static_assert(offsetof(TESTopicInfo, objConditions) == 0x30, "conditions offset");
-static_assert(offsetof(TESTopicInfo, saidOnce) == 0x3A, "said once offset");
-static_assert(offsetof(TESTopicInfo, dataFlags) == 0x3C, "data flags offset");
-static_assert(offsetof(TESTopicInfo, fileOffset) == 0x40, "file offset offset");

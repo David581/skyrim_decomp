@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/fb28a99da19f998c3cccc6211228a5f8e9ece3f951981853a1cc4f098c42713e.json",
+  "versions": [
+    {
+      "sha256": "fb28a99da19f998c3cccc6211228a5f8e9ece3f951981853a1cc4f098c42713e",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?PutWeapon@BipedAnim_21a350@@QEAAXPEAVWeaponForm_21a350@@_N@Z",
+        "?GetSmartPointer@?$HandleManager17ebe0@VTESObjectREFR@@@@SA_NAEBV?$BSPointerHandle@VTESObjectREFR@@@@AEAV?$NiPointer@VTESObjectREFR@@@@@Z",
+        "?GetShieldObjectSlot@TESObjectREFR@@QEAAHXZ",
+        "?g_weaponSlots_21a350@@3QBHB",
+        "?g_bipedRefreshBlocked31df320@@3_NA",
+        "?RefreshPart@BipedAnim@@QEAAXAEAUBIPOBJECT@@_NPEAX@Z",
+        "?g_player_21a350@@3PEAVWearer_21a350@@EA",
+        "??1?$BSPointerHandleSmartPointer@V?$HandleManager17ebe0@VTESObjectREFR@@@@@@QEAA@XZ",
+        "??1?$NiPointer@VTESObjectREFR@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

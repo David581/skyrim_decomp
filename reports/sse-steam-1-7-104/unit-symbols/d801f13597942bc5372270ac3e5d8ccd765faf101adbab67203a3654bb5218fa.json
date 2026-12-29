@@ -1,0 +1,177 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "__std_terminate": {
+      "rva": 22714318,
+      "size": 6
+    },
+    "?Functionbdec20@@YAHPEBDPEAVCharacter_bdec20@@_NPEAX3@Z": {
+      "rva": 12446752,
+      "size": 422
+    },
+    "??_7NullAssetLoader_bdec20@@6B@": {
+      "rva": 27299416,
+      "size": null
+    },
+    "??0BSResourceAssetLoader_bdec20@@QEAA@PEAX@Z": {
+      "rva": 12463216,
+      "size": null
+    },
+    "?GetOrMakeAnimationBindingSet@Character_bdec20@@QEAAPEAUAnimationBindingSet_bdec20@@XZ": {
+      "rva": 11369792,
+      "size": null
+    },
+    "?Join@FilePathUtilities@@YA_NPEBD0AEAV?$BSStaticStringT@$0BAE@@@@Z": {
+      "rva": 15470160,
+      "size": null
+    },
+    "??_C@_00CNPNBAHC@@": {
+      "rva": 28672032,
+      "size": null
+    },
+    "?Functionbe5db0@@YAXPEAVCharacterStringData_bdec20@@PEAUAnimationBindingSet_bdec20@@PEAVhkbAssetLoader_bdec20@@PEAVBehaviorGraph_bdec20@@PEBDPEAX5@Z": {
+      "rva": 12475824,
+      "size": null
+    },
+    "?Functionbe4800@@YAXPEAVBehaviorGraph_bdec20@@PEAVCharacter_bdec20@@PEAX@Z": {
+      "rva": 12470272,
+      "size": null
+    },
+    "??1BSResourceAssetLoader_bdec20@@UEAA@XZ": {
+      "rva": 12457184,
+      "size": null
+    },
+    "??_7hkbAssetLoader_bdec20@@6B@": {
+      "rva": 27299320,
+      "size": null
+    },
+    "?s_alloc@hkContainerHeapAllocator@@2UAllocator@1@A": {
+      "rva": 34328072,
+      "size": null
+    },
+    "??1NullAssetLoader_bdec20@@UEAA@XZ": {
+      "rva": 12465792,
+      "size": null
+    },
+    "??1?$BSStaticStringT@$0BAE@@@QEAA@XZ": {
+      "rva": 1681936,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__std_terminate",
+        "rva": "0x15a97ce",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Functionbdec20@@YAHPEBDPEAVCharacter_bdec20@@_NPEAX3@Z",
+        "rva": "0xbdec20",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7NullAssetLoader_bdec20@@6B@",
+        "rva": "0x1a08e58",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0BSResourceAssetLoader_bdec20@@QEAA@PEAX@Z",
+        "rva": "0xbe2c70",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetOrMakeAnimationBindingSet@Character_bdec20@@QEAAPEAUAnimationBindingSet_bdec20@@XZ",
+        "rva": "0xad7d40",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Join@FilePathUtilities@@YA_NPEBD0AEAV?$BSStaticStringT@$0BAE@@@@Z",
+        "rva": "0xec0e50",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_C@_00CNPNBAHC@@",
+        "rva": "0x1b58020",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Functionbe5db0@@YAXPEAVCharacterStringData_bdec20@@PEAUAnimationBindingSet_bdec20@@PEAVhkbAssetLoader_bdec20@@PEAVBehaviorGraph_bdec20@@PEBDPEAX5@Z",
+        "rva": "0xbe5db0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Functionbe4800@@YAXPEAVBehaviorGraph_bdec20@@PEAVCharacter_bdec20@@PEAX@Z",
+        "rva": "0xbe4800",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1BSResourceAssetLoader_bdec20@@UEAA@XZ",
+        "rva": "0xbe14e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7hkbAssetLoader_bdec20@@6B@",
+        "rva": "0x1a08df8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?s_alloc@hkContainerHeapAllocator@@2UAllocator@1@A",
+        "rva": "0x20bce08",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1NullAssetLoader_bdec20@@UEAA@XZ",
+        "rva": "0xbe3680",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$BSStaticStringT@$0BAE@@@QEAA@XZ",
+        "rva": "0x19aa10",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__real@40400000": {
+      "rva": 28687968,
+      "size": null
+    },
+    "__real@3f000000": {
+      "rva": 28687892,
+      "size": null
+    },
+    "__xmm@000000000000000000000000bf800000": {
+      "rva": 26351360,
+      "size": null
+    },
+    "__xmm@0000000000000000bf80000000000000": {
+      "rva": 27743120,
+      "size": null
+    },
+    "?TurnTo@bhkCharacterController_1066290@@QEAAXAEBUhkVector4@@@Z": {
+      "rva": 17195664,
+      "size": 344
+    },
+    "?SetRotation@@YAXAEAUhkTransform@@AEBUhkVector4@@@Z": {
+      "rva": 11157312,
+      "size": null
+    },
+    "?SetAxisAngle@@YAXAEAURotation_1066290@@AEBUhkVector4@@M@Z": {
+      "rva": 11157472,
+      "size": null
+    },
+    "?MultiplyRotation@@YAXAEAUhkTransform@@AEBURotation_1066290@@@Z": {
+      "rva": 11186592,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__real@40400000",
+        "rva": "0x1b5be60",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__real@3f000000",
+        "rva": "0x1b5be14",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__xmm@000000000000000000000000bf800000",
+        "rva": "0x1921700",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__xmm@0000000000000000bf80000000000000",
+        "rva": "0x1a75390",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?TurnTo@bhkCharacterController_1066290@@QEAAXAEBUhkVector4@@@Z",
+        "rva": "0x1066290",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetRotation@@YAXAEAUhkTransform@@AEBUhkVector4@@@Z",
+        "rva": "0xaa3f40",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetAxisAngle@@YAXAEAURotation_1066290@@AEBUhkVector4@@M@Z",
+        "rva": "0xaa3fe0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?MultiplyRotation@@YAXAEAUhkTransform@@AEBURotation_1066290@@@Z",
+        "rva": "0xaab1a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__imp_TlsGetValue": {
+      "rva": 24937496,
+      "size": null
+    },
+    "?FindSpanOfIds@hkbGeneratorSyncInfo@@QEBAXMPEBHHAEAUSyncSpan@@@Z": {
+      "rva": 11388592,
+      "size": 528
+    },
+    "?getSizeInBytesFor@hkPointerMap@@SAHH@Z": {
+      "rva": 11168048,
+      "size": null
+    },
+    "?g_hkMemoryRouterTlsSlot@@3IA": {
+      "rva": 52799556,
+      "size": null
+    },
+    "?AllocateFromNewSlab@hkLifoAllocator@@QEAAPEAXH@Z": {
+      "rva": 11153824,
+      "size": null
+    },
+    "?init@hkPointerMap@@QEAAXPEAXH@Z": {
+      "rva": 11168240,
+      "size": null
+    },
+    "?s_alloc@hkContainerHeapAllocator@@2UAllocator@1@A": {
+      "rva": 34328072,
+      "size": null
+    },
+    "?Insert@hkPointerMap@@QEAAXAEAVhkMemoryAllocator@@_K1@Z": {
+      "rva": 11168352,
+      "size": null
+    },
+    "?findKey@SyncIdSet_adc6b0@@QEBAH_K@Z": {
+      "rva": 11167488,
+      "size": null
+    },
+    "?FindSpan@hkbGeneratorSyncInfo@@QEBAXMAEAUSyncSpan@@@Z": {
+      "rva": 11388192,
+      "size": null
+    },
+    "?ClearAndDeallocate@hkPointerMap@@QEAAXAEAVhkMemoryAllocator@@@Z": {
+      "rva": 11167408,
+      "size": null
+    },
+    "?BlockFreeSlow@hkLifoAllocator@@QEAAXPEAXH@Z": {
+      "rva": 11154480,
+      "size": null
+    },
+    "?destroy@hkPointerMap@@QEAAXXZ": {
+      "rva": 11166992,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__imp_TlsGetValue",
+        "rva": "0x17c8418",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?FindSpanOfIds@hkbGeneratorSyncInfo@@QEBAXMPEBHHAEAUSyncSpan@@@Z",
+        "rva": "0xadc6b0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?getSizeInBytesFor@hkPointerMap@@SAHH@Z",
+        "rva": "0xaa6930",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_hkMemoryRouterTlsSlot@@3IA",
+        "rva": "0x325a844",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AllocateFromNewSlab@hkLifoAllocator@@QEAAPEAXH@Z",
+        "rva": "0xaa31a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?init@hkPointerMap@@QEAAXPEAXH@Z",
+        "rva": "0xaa69f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?s_alloc@hkContainerHeapAllocator@@2UAllocator@1@A",
+        "rva": "0x20bce08",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Insert@hkPointerMap@@QEAAXAEAVhkMemoryAllocator@@_K1@Z",
+        "rva": "0xaa6a60",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?findKey@SyncIdSet_adc6b0@@QEBAH_K@Z",
+        "rva": "0xaa6700",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?FindSpan@hkbGeneratorSyncInfo@@QEBAXMAEAUSyncSpan@@@Z",
+        "rva": "0xadc520",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ClearAndDeallocate@hkPointerMap@@QEAAXAEAVhkMemoryAllocator@@@Z",
+        "rva": "0xaa66b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?BlockFreeSlow@hkLifoAllocator@@QEAAXPEAXH@Z",
+        "rva": "0xaa3430",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?destroy@hkPointerMap@@QEAAXXZ",
+        "rva": "0xaa6510",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

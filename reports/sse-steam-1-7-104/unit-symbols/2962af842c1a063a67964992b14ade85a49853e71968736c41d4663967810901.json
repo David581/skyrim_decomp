@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__xmm@80000000800000008000000080000000": {
+      "rva": 28690224,
+      "size": null
+    },
+    "?Update@NiRollController@@UEAAXAEBUNiUpdateData_f86180@@@Z": {
+      "rva": 16277888,
+      "size": 646
+    },
+    "?GetAnim@NiFloatController_f86180@@QEBAPEAVNiFloatKey@@AEAIAEAW4KeyType@NiAnimationKey@@AEAE@Z": {
+      "rva": 16352240,
+      "size": null
+    },
+    "?GenInterp@NiFloatKey@@SAMMPEBV1@W4KeyType@NiAnimationKey@@IAEAIE@Z": {
+      "rva": 16182448,
+      "size": null
+    },
+    "__libm_sse2_sincosf_": {
+      "rva": 22708304,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__xmm@80000000800000008000000080000000",
+        "rva": "0x1b5c730",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Update@NiRollController@@UEAAXAEBUNiUpdateData_f86180@@@Z",
+        "rva": "0xf86180",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetAnim@NiFloatController_f86180@@QEBAPEAVNiFloatKey@@AEAIAEAW4KeyType@NiAnimationKey@@AEAE@Z",
+        "rva": "0xf983f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GenInterp@NiFloatKey@@SAMMPEBV1@W4KeyType@NiAnimationKey@@IAEAIE@Z",
+        "rva": "0xf6ecb0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__libm_sse2_sincosf_",
+        "rva": "0x15a8050",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

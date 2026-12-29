@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/1b004c12be74dad175e2069919674ae82ae7748cb4091ff74d628edc8d036c60.json",
+  "versions": [
+    {
+      "sha256": "1b004c12be74dad175e2069919674ae82ae7748cb4091ff74d628edc8d036c60",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?AddCallback@CallbackListOwner_9ae710@@QEAAXAEBUEventName_9ae710@@AEBV?$BSTSmartPointer@VCallback_9ae710@@UBSTSmartPointerIntrusiveRefCount@@@@@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?Find@CallbackMap_9ae710@@QEBA_NAEBUEventName_9ae710@@AEAV?$BSTSmartPointer@VCallbackList_9ae710@@UBSTSmartPointerIntrusiveRefCount@@@@@Z",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??0CallbackList_9ae710@@QEAA@PEAXIAEBUEventName_9ae710@@@Z",
+        "??$SetAtImpl@UNoOpPreviousValueFunctor_9ae710@@@?$ScatterTable_9ae710@UEventName_9ae710@@V?$BSTSmartPointer@VCallbackList_9ae710@@UBSTSmartPointerIntrusiveRefCount@@@@@@QEAA_NAEBUEventName_9ae710@@AEBV?$BSTSmartPointer@VCallbackList_9ae710@@UBSTSmartPointerIntrusiveRefCount@@@@AEBUNoOpPreviousValueFunctor_9ae710@@@Z",
+        "?Add@CallbackArray_9ae710@@QEAAXAEBV?$BSTSmartPointer@VCallback_9ae710@@UBSTSmartPointerIntrusiveRefCount@@@@@Z",
+        "??1?$BSTSmartPointer@VCallbackList_9ae710@@UBSTSmartPointerIntrusiveRefCount@@@@QEAA@XZ",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

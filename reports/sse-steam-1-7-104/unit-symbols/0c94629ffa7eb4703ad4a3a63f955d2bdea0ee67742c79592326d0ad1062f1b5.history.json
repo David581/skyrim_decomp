@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/0c94629ffa7eb4703ad4a3a63f955d2bdea0ee67742c79592326d0ad1062f1b5.json",
+  "versions": [
+    {
+      "sha256": "0c94629ffa7eb4703ad4a3a63f955d2bdea0ee67742c79592326d0ad1062f1b5",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function57c360@@YA_NPEBD0@Z",
+        "??_7?$_Func_impl_no_alloc@P6AXW4BNetResult@BSPlatform@@_K@ZXW412@_K@std@@6B@",
+        "?Function57d410@@YAXW4BNetResult@BSPlatform@@_K@Z",
+        "?g_platform31e0138@@3PEAVPlatform31e0138@@EA",
+        "?Function1253010@@YA_KPEAVPlatform31e0138@@PEBD1V?$function@$$A6AXW4BNetResult@BSPlatform@@_K@Z@std@@@Z",
+        "?g_string3204d60@@3VBSString@@A",
+        "?Function10d710@@YAXPEAVBSString@@PEBDI@Z",
+        "?g_string3204d70@@3VBSString@@A",
+        "?g_string18eec78@@3QBDB",
+        "?Function57ce90@@YAXPEBD@Z",
+        "?g_result3204d10@@3IA",
+        "?g_string18eed80@@3QBDB",
+        "?g_value3204d20@@3VGFxValue@@A",
+        "?g_string18eed98@@3QBDB",
+        "?Invoke@ObjectInterface@GFxValue@@QEAA_NPEAXPEAV2@PEBDPEBV2@_K_N@Z",
+        "?ObjectRelease@ObjectInterface@GFxValue@@QEAAXPEAV2@PEAX@Z",
+        "?Function57bcb0@@YAXI@Z",
+        "??1GFxValue@@QEAA@XZ"
+      ]
+    }
+  ]
+}

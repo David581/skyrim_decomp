@@ -9,6 +9,10 @@
 // BSNavmeshVertex, BSNavmeshVertex::location, BSNavmeshTriangle, BSNavmeshTriangle::vertices, BSNavmeshTriangle::triangles, triangleFlags, traversalFlags: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // BSNavmesh_11b9630: STANDIN GUESS(low); BSNavmesh of BSPathingLocation.h with the two arrays that follow its count
 // GetEdgeVertices: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); as in the merged BSPathing_11ba150.h; the sibling hands the results out through pointers
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_1424b0000_2_f2_mnipoint3ops-nipoint3.cpp:60 (the name FindClosestOpenEdgeForLocation, by way of the merged BSNavmesh_11e3570.h)
+// FindClosestOpenEdgeForLocation: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); as in the merged BSNavmesh_11e3570.h
+// GetEdgeVertexPair, a_location, a_radius, a_flipForStartNode, a_corner, first, second: GUESS(low); as in the merged BSNavmesh_11e3570.h and BSNavmesh_11df780.h
+// VertexPair_11b9630: STANDIN GUESS(low); VertexPair of BSNavmesh_11df780.h, whose corners are of a type of their own
 // a_startOut, a_endOut: GUESS(low); as in the merged BSPathing_11ba150.h
 // NavMeshHolder_11b9630: STANDIN GUESS(low); a counted pointer like BSTSmartPointer, the shared one stays as it is for its other users
 // TriHandle_11b9630, EdgeHandle_11b9630, EdgeLocation_11b9630, IsOpenEdge, GetTriangle, GetVertex, AppendEdge: GUESS(low)
@@ -50,6 +54,14 @@ struct BSNavmeshTriangle
 };
 static_assert(sizeof(BSNavmeshTriangle) == 0x10, "BSNavmeshTriangle size");
 
+// The places of the two corners at the ends of an edge.
+struct VertexPair_11b9630
+{
+    const NiPoint3* first;   // 00
+    const NiPoint3* second;  // 08
+};
+static_assert(sizeof(VertexPair_11b9630) == 0x10, "VertexPair_11b9630 size");
+
 // A navmesh with its corners and triangles. Partial view: what follows them is left out.
 class BSNavmesh_11b9630 : public BSNavmesh
 {
@@ -65,6 +77,12 @@ public:
 
     // Gives the two ends of an edge of a triangle.
     bool GetEdgeVertices(std::uint16_t a_triangle, std::int32_t a_edge, NiPoint3& a_startOut, NiPoint3& a_endOut) const;  // callee at 0x11df7f0
+
+    // Points to the two ends of an edge of a triangle.
+    VertexPair_11b9630 GetEdgeVertexPair(std::uint16_t a_triangle, std::int32_t a_corner) const;  // callee at 0x11df780; its own body is compared in BSNavmesh_11df780.cpp
+
+    // Finds the open edge closest to a location; false when there is none.
+    bool FindClosestOpenEdgeForLocation(const NiPoint3& a_location, float a_radius, std::uint16_t& a_triangle, std::int32_t& a_edge, bool a_flipForStartNode) const;  // callee at 0x11e3570; its own body is compared in BSNavmesh_11e3570.cpp
 
     // The middle of a triangle.
     NiPoint3 GetCenter(std::uint16_t a_triangle) const

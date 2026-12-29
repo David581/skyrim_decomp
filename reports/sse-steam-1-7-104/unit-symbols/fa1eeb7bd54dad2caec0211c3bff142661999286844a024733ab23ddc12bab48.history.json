@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/fa1eeb7bd54dad2caec0211c3bff142661999286844a024733ab23ddc12bab48.json",
+  "versions": [
+    {
+      "sha256": "fa1eeb7bd54dad2caec0211c3bff142661999286844a024733ab23ddc12bab48",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?DispelAllSpells_140552E10@MagicTarget@@QEAAX_N@Z",
+        "??_7DispelVisitor@@6B@",
+        "??1DispelVisitor@@UEAA@XZ"
+      ]
+    }
+  ]
+}

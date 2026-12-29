@@ -2,7 +2,7 @@
 // Code origin: reconstructed from the pinned image listing with adapted bodies as listed under Adapted bodies; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // SPDX-License-Identifier: GPL-3.0-or-later (powerof3/CommonLibSSE declarations; full text: licenses/CommonLibSSE-GPL-3.0.txt)
-// Adapted bodies: the NiPoint3 default constructor and operator= have the bodies of the merged skyrim_shared/pathfinding/BSPathingLocation.h; the PathStepArray constructor, destructor and back follow BSScrapArray and BSTArray in bscore/BSScrapArray.h
+// Adapted bodies: the NiPoint3 default constructor and operator= have the bodies of the merged skyrim_shared/pathfinding/BSPathingLocation.h; BSPathingGoal::SetLocation has the body of the one there; the PathStepArray constructor, destructor and back follow BSScrapArray and BSTArray in bscore/BSScrapArray.h
 // BSIntrusiveRefCounted, BSTSmartPointer, BSTArray, BSTArrayBase, BSScrapArrayAllocator, BSTArrayAllocatorFunctor, BSTSmallArray: from bscore/BSScrapArray.h, labelled there
 // BSTHashMap: from bscore/BSTHashMap_1200650.h, labelled there
 // PathStepArray, PathStepArray::back: STANDIN GUESS(low); one of the engine's scratch arrays, after BSScrapArray in bscore/BSScrapArray.h
@@ -27,15 +27,20 @@
 // closePoint, minRadius, maxRadius, flag138, flag139, flag13A: GUESS(low); as in the merged unit PathingRequestClosePoint_4f20a0.h
 // Pathing: STANDIN EXE_RTTI; partial view
 // Function4d7ec0, a_request: GUESS(low); as in the merged Pathing.h, which names the request after another function
+// BSNavmeshTriangle::IsPreferred, BSNavmeshTriangle::kPreferredBit: GUESS(low); the bit is TriangleFlag::kPreferred in CharmedBaryon/CommonLibSSE-NG@b93280e include/RE/B/BSNavmesh.h (MIT)
+// BSNavmeshTriangle::flags, BSNavmesh::Function11deea0, Pathing::Function11be010, a_mesh, a_position: GUESS(low); the two functions as in the merged BSPathingLOSGridMap_1200960.h and Pathing_11be010.h
+// BSPathingGoal::SetLocation, a_newLocation, a_navMeshInfo, a_source, a_point: GUESS(low); the first four as in the merged BSPathingLocation.h and NavMeshSearchFitSphere_4eb2d0.h
+// a_location, a_radius: COMMUNITY(powerof3/CommonLibSSE@654e55f, GPL-3.0); a_location in the constructor of BSPathingLocation
 // Function11b7580, Function4e7920, GetRandomPointInTriangle, GetTriangleVertices, HasLocationFlag2, a_room, functor, kLocationFlag2, kNoTriangle, kPathingMemContext: GUESS(low)
 // mesh, position, iEdgeIndex, areaCenter, areaRadius: GUESS(low)
-// SetGoalLocation, a_location, a_source, a_other: GUESS(low)
+// SetGoalLocation, a_source, a_other: GUESS(low); also its a_location
 // Key4e5b10, Value4e5b10, AStarNodePage, firstPage, lastLink, lastPage, freePages, writePos, readPos, count, kBucketCount, maxFitness, buckets, nodeHeap, nodeMap, searchQueue, bestNodeSoFar, lastSearchedNode, startNode, connectedNodes, isRunningInTasklet: GUESS(low); as in the merged Pathing_4d98d0.h
 // a_start, a_trianglesOut, a_edgesOut, a_triangle, a_first, a_second, a_third, a_result, a_node, a_nodes: GUESS(low)
 // request, startTriangle, searchRadius, isRestricted: GUESS(low); set by the search at 0x4e7920
 // unk00C, unk0C, unk14, unk2C, unk34, unk4C, unk18C, unk198, unk1A4, unk1B0, unk1B8: GUESS(low); named by offset
 // Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_008e0000_o2.cpp:22380 resembles NiPoint3::operator= (found by the origin check; that file was not opened while drafting and nothing was adapted from it; CC0-1.0)
 // Sibling source: momusdigital/f4_decomp@ac7151ed include/NiPoint3.h:54 resembles NiPoint3::operator= (found by the origin check; that file was not opened while drafting and nothing was adapted from it; CC0-1.0)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140780000_f_f4.cpp:100 resembles BSPathingGoal::SetLocation (found by the origin check; not opened; nothing was adapted from it; CC0-1.0)
 #pragma once
 
 #include <cstddef>
@@ -90,10 +95,23 @@ static_assert(sizeof(BSNavmeshVertex) == 0xC, "BSNavmeshVertex size");
 // One triangle; triangleFlags and traversalFlags are bit sets.
 struct BSNavmeshTriangle
 {
-    std::uint16_t vertices[3];     // 00
-    std::uint16_t triangles[3];    // 06
-    std::uint16_t triangleFlags;   // 0C
-    std::uint16_t traversalFlags;  // 0E
+    // Position of the flag for a triangle that actors prefer to walk on.
+    static constexpr std::uint32_t kPreferredBit = 6;
+
+    // Tells whether actors prefer to walk on the triangle.
+    bool IsPreferred() const { return (flags >> kPreferredBit) & 1; }
+
+    std::uint16_t vertices[3];   // 00
+    std::uint16_t triangles[3];  // 06
+    union
+    {
+        struct
+        {
+            std::uint16_t triangleFlags;   // 0C
+            std::uint16_t traversalFlags;  // 0E
+        };
+        std::uint32_t flags;  // 0C; both sets as the one number that the game tests
+    };
 };
 static_assert(sizeof(BSNavmeshTriangle) == 0x10, "BSNavmeshTriangle size");
 
@@ -103,6 +121,9 @@ class BSNavmesh : public BSIntrusiveRefCounted
 public:
     virtual ~BSNavmesh();                    // 00
     virtual std::uint32_t QNavmeshID() = 0;  // 01
+
+    // guess: gives the entry of this navmesh in the list of all navmeshes.
+    BSNavmeshInfo* Function11deea0() const;  // callee at 0x11deea0
 
     // Gives the three corners of a triangle.
     void GetTriangleVertices(std::uint16_t a_triangle, NiPoint3& a_first, NiPoint3& a_second, NiPoint3& a_third) const
@@ -127,15 +148,17 @@ public:
     virtual ~BSPathingCell();  // 00
 };
 
-// A place in the world and, once worked out, the navmesh triangle it lies on.
 struct BSFastNavmeshTriLocation;
 
+// A place in the world and, once worked out, the navmesh triangle it lies on.
 class BSPathingLocation
 {
 public:
     // One bit of the flags; its meaning is not established.
     static constexpr std::uint32_t kLocationFlag2 = 1 << 1;
 
+    BSPathingLocation();  // callee at 0x11b65c0
+    BSPathingLocation(const NiPoint3& a_location, BSNavmeshInfo* a_navMeshInfo);  // callee at 0x11b68b0
     ~BSPathingLocation();  // callee at 0x11b6ab0
     // A place on a triangle of a navmesh.
     BSPathingLocation(const BSFastNavmeshTriLocation& a_source);  // callee at 0x11b66b0
@@ -168,6 +191,15 @@ static_assert(sizeof(BSPathingLocation) == 0x30, "BSPathingLocation size");
 struct BSFastNavmeshTriLocation
 {
     static constexpr std::uint16_t kNoTriangle = 0xFFFF;
+
+    // Leaves the triangle to be filled in.
+    BSFastNavmeshTriLocation() {}
+
+    // Names a triangle and a point in it.
+    BSFastNavmeshTriLocation(BSNavmesh* a_mesh, std::uint16_t a_triangle, const NiPoint3& a_position) : mesh(a_mesh), triangle(a_triangle)
+    {
+        position = a_position;
+    }
 
     BSNavmesh*    mesh;      // 00
     std::uint16_t triangle;  // 08
@@ -229,6 +261,14 @@ static_assert(sizeof(BSPathingStart) == 0x38, "BSPathingStart size");
 // Where a path should end.
 struct BSPathingGoal
 {
+    // Takes over a location but keeps the client data that was there. SetGoalLocation below does the same for a whole request.
+    void SetLocation(const BSPathingLocation& a_newLocation)
+    {
+        const std::uint8_t clientData = location.clientData;
+        location = a_newLocation;
+        location.clientData = clientData;
+    }
+
     NiPoint3          targetPoint;           // 00
     float             targetAngleTolerance;  // 0C
     BSPathingLocation location;              // 10
@@ -415,4 +455,7 @@ class Pathing
 public:
     // guess: gives a point that suits a close point request; false when the start is on no loaded navmesh or the search fails.
     bool Function4d7ec0(const BSTSmartPointer<PathingRequestClosePoint>& a_request, NiPoint3& a_pointOut);  // compared: 0x4d7ec0
+
+    // guess: tells whether there is room for a radius around a point.
+    bool Function11be010(const NiPoint3& a_point, float a_radius);  // callee at 0x11be010
 };

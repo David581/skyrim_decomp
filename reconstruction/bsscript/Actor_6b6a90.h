@@ -5,10 +5,13 @@
 // Other units that need a path request include this header.
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_1406a6f80.cpp:43
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140dc0000_5_f4.cpp:147
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_1406e0000_5_f4.cpp:709 (declares BSPathingGoal::SetFaceTarget and BSPathingFaceTarget)
 // Adapted bodies: FindEntry follows the lookup in f4g_1406a6f80.cpp:43 (CC0-1.0).
 // BSPathingRequest, PathingRequest, ActorMover: STANDIN EXE_RTTI; partial views, only the first slots of a request are declared
 // BSPathingRequest::GetType, BSPathingRequest::start: COMMUNITY(powerof3/CommonLibSSE@654e55f, GPL-3.0)
 // BSPathingRequest::CopyTo: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
+// BSPathingGoal::SetFaceTarget, BSPathingFaceTarget: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
+// a_target: GUESS(low)
 // BSPathingStart, BSPathingStart::location, tangent, BSPathingGoal, targetPoint, targetAngleTolerance, BSPathingGoal::location, zDelta, goalRadius, normalizeSpeedAtGoal, goal: CRASHLOGGER_PDB(59818@2026.10.24)
 // restrictions, searchParameters, actorAttributes, movementActorAvoidanceParameters, defaultParameters, BSPathingRestrictions, avoidNodeArray, BSPathingActorAttributes, radius, height, lockData, BSPathingActorAttributes::data, IMovementParameters: CRASHLOGGER_PDB(59818@2026.10.24); parts that nothing here reads are kept as words
 // ActorMover::actor: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
@@ -26,6 +29,7 @@
 #include "../skyrim_shared/pathfinding/PathingDoor_4e1950.h"
 
 class IMovementParameters;
+struct BSPathingFaceTarget;
 
 // Where a path begins and which way the mover faces there.
 class BSPathingStart
@@ -43,6 +47,8 @@ class BSPathingGoal
 public:
     // The heading a path should end with at a point.
     float Function11cb160(const NiPoint3& a_point);  // callee at 0x11cb160
+    // Sets which way the mover should face at the end of the path.
+    void SetFaceTarget(const BSPathingFaceTarget& a_target);  // callee at 0x11cb0e0
 
     NiPoint3          targetPoint;           // 00
     float             targetAngleTolerance;  // 0C

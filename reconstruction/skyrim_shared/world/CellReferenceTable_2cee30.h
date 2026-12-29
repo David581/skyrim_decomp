@@ -14,7 +14,7 @@
 // CellReferenceTable, CellReferenceTable::Entry, CellReferenceTable::Entry::key, capacity, entries, current, end, Shim, visit, a_visit, a_start, a_end, a_current, a_other, it, last, first, start, occupied, result, unk00, unk08, unk0C, unk10, unk18: GUESS(low) STANDIN; the reference set of a cell from its counters on, the same class as in the open unit named above, which is not merged and so cannot be included
 // GetOccupied, BeginImpl, EndImpl, ForEachImpl, ConstIterator: SYMBOLS(tesv-2013-map); as the merged header bsscript/SkyrimVM_9e5540.h names them
 // CellReferenceTable::Entry::next: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); the member of the BSTScatterTable entry
-// BSContainer, BSContainer::ForEachResult, kStop, kContinue: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// BSContainer, BSContainer::ForEachResult, BSContainer::Continue, BSScrapArray, BSScrapArray::Function2cdac0: from bscore/BSTArray_3c39c0.h, labelled there
 // BSHandleRefObject, BSHandleRefObject::DeleteThis, BSHandleRefObject::IncRefCount, BSHandleRefObject::DecRefCount, BSHandleRefObject::kRefCountMask, NiPointer, a_rhs: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); declared again because the shared header skyrim_shared/refs/BSPointerHandleLookup.h has a NiPointer without a copy constructor, and the merged CombatGroup_81f390.h, which has one, also declares TESForm without its flags and type
 // BSHandleRefObject::refCount, BSHandleRefObject::unk0C, NiPointer::ptr, NiPointer::Retain, a_object: STANDIN GUESS(low); as in the merged header skyrim/ai/combat/CombatGroup_81f390.h
 // TESForm, TESBoundObject, TESObjectREFR, Actor, OBJ_REFR, FormType, FormType::Door, FormType::ActorCharacter, formFlags, formID, formType, data, objectReference, angle, location, TESForm::RecordFlags, TESForm::RecordFlags::RecordFlag, kDeleted, kDisabled: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); only the members the compared code uses are declared. Declared again because the shared skyrim_shared/refs/TESObjectREFR.h has a BSHandleRefObject without DeleteThis
@@ -29,8 +29,6 @@
 // MarkerBases, MarkerBases::IsMarkerBase, MarkerBases::first, MarkerBases::second, MarkerBases::unk08, gMarkerBases, a_base: STANDIN GUESS(low); declared again because the merged skyrim_shared/refs/TESObjectREFR_301a20.h also defines a TESObjectREFR without a reference count
 // LOADED_CELL_DATA, LOADED_CELL_DATA::activatingRefs, TESObjectCELL, TESObjectCELL::loadedData: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); declared again because no merged definition types the list at 0xF0
 // LOADED_CELL_DATA::unk000, TESObjectCELL::unk020, TESObjectCELL::Function2d9a90: GUESS(low); the callee is the merged unit skyrim_shared/world/TESObjectCELL_2d9a90.h, which gives its parameter an unnamed type
-// BSScrapArray: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); declared again because no merged header declares the callee at 0x2cdac0
-// BSScrapArray::Function2cdac0, a_value: GUESS(low); the callee at 0x2cdac0 appends the reference and gives back the count it was passed, so it takes the pointer by value
 // NearbyLinkedDoorCollector, center, radiusSquared, doors, ActivatingReferenceCollector, cell, actor, a_ref: GUESS(low) STANDIN; the visitors have no names in any source
 // BSSimpleList: from skyrim/controls/TESDataHandler_1be500.h, labelled there
 // Sibling source: momusdigital/fnv_decomp@2b07cb3e src/bsmenu/debugtext_ob1_variant.cpp:1535 resembles NiPointer::~NiPointer (not opened while drafting; nothing was adapted from it; CC0-1.0)
@@ -45,16 +43,8 @@
 #include <cstdint>
 #include <intrin.h>
 
+#include "bscore/BSTArray_3c39c0.h"
 #include "skyrim/controls/TESDataHandler_1be500.h"
-
-namespace BSContainer
-{
-    enum class ForEachResult
-    {
-        kStop = 0,
-        kContinue = 1
-    };
-}
 
 class BSHandleRefObject
 {
@@ -262,13 +252,6 @@ public:
 };
 static_assert(offsetof(TESObjectCELL, loadedData) == 0x130, "TESObjectCELL::loadedData offset");
 
-template <class T>
-class BSScrapArray
-{
-public:
-    void Function2cdac0(T a_value);  // callee at 0x2cdac0
-};
-
 // The references of a cell: a scatter table of counted pointers without values. An entry is in use when it has a next one.
 class CellReferenceTable
 {
@@ -352,8 +335,8 @@ public:
     {
         ConstIterator it = BeginImpl();
         const ConstIterator last = EndImpl();
-        auto result = BSContainer::ForEachResult::kContinue;
-        while (it != last && result == BSContainer::ForEachResult::kContinue) {
+        auto result = BSContainer::Continue;
+        while (it != last && result == BSContainer::Continue) {
             result = a_visit((*it).key);
             ++it;
         }
@@ -386,7 +369,7 @@ public:
                 doors.Function2cdac0(a_ref);
             }
         }
-        return BSContainer::ForEachResult::kContinue;
+        return BSContainer::Continue;
     }
 
     const NiPoint3&                         center;         // 00
@@ -411,7 +394,7 @@ public:
                 cell->loadedData->activatingRefs.AddHead(a_ref->CreateRefHandle());
             }
         }
-        return BSContainer::ForEachResult::kContinue;
+        return BSContainer::Continue;
     }
 
     TESObjectCELL* cell;  // 00

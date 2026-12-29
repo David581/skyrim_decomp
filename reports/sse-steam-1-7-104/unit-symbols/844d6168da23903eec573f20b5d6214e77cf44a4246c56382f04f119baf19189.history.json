@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/844d6168da23903eec573f20b5d6214e77cf44a4246c56382f04f119baf19189.json",
+  "versions": [
+    {
+      "sha256": "844d6168da23903eec573f20b5d6214e77cf44a4246c56382f04f119baf19189",
+      "base": null,
+      "added": [
+        "__xmm@7fffffff7fffffff7fffffff7fffffff",
+        "__real@3f800000",
+        "__CxxFrameHandler3",
+        "??0PathSamples122e8c0@@QEAA@PEBVPath122e8c0@@MMM@Z",
+        "??0BSTArrayBase@@QEAA@XZ",
+        "??_7?$BSTArrayAllocatorFunctor@VBSScrapArrayAllocator@@@@6B@",
+        "?InitialReserve@BSTArrayBase@@QEAA_NAEAVIAllocatorFunctor@1@II@Z",
+        "??_7IAllocatorFunctor@BSTArrayBase@@6B@",
+        "?AddUninitialized@BSTArrayBase@@QEAAIAEBVIAllocatorFunctor@1@II@Z",
+        "?Function11d8b00@@YA_NPEBVPath122e8c0@@MAEAUSamplePoint122e8c0@@@Z",
+        "?Function11d8c20@@YA_NPEBVPath122e8c0@@MM_NAEAMAEAUSamplePoint122e8c0@@M@Z",
+        "??1?$BSScrapArray@USamplePoint122e8c0@@@@QEAA@XZ",
+        "??1BSTArrayBase@@QEAA@XZ",
+        "??1?$BSTArrayAllocatorFunctor@VBSScrapArrayAllocator@@@@UEAA@XZ"
+      ]
+    }
+  ]
+}

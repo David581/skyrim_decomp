@@ -24,6 +24,25 @@
         "kind": "local",
         "ref": ".local/giveups/sse-steam-1-7-104/4b10e0/1"
       }
+    },
+    {
+      "category": "register-schedule",
+      "tried": [
+        "separate copies for the local and world rotations improved the alignment",
+        "a matrix column getter with an output point improved it again",
+        "nested inverse loops, a vector dot helper and a shared texture coordinate reference did not improve it"
+      ],
+      "still_differs": "The inverse scaling loop, the order of the sample calculation and the texture coordinate loop differ. The corrected draft is thirteen bytes shorter.",
+      "suspected_cause": "Matrix and point temporaries may affect the scheduling of independent operations and loop alignment.",
+      "best_similarity": 80.33,
+      "similarity_basis": "aligned matching bytes of the prepared draft (unverified)",
+      "model": "gpt-6.3-astra",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/4b10e0.cpp"
+      }
     }
   ]
 }

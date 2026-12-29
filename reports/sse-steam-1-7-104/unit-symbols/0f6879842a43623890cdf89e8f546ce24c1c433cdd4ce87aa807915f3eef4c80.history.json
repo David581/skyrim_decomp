@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/0f6879842a43623890cdf89e8f546ce24c1c433cdd4ce87aa807915f3eef4c80.json",
+  "versions": [
+    {
+      "sha256": "0f6879842a43623890cdf89e8f546ce24c1c433cdd4ce87aa807915f3eef4c80",
+      "base": null,
+      "added": [
+        "?Function9691e0@@YAXAEBUFxDelegateArgs_9691e0@@@Z",
+        "?g_cameraMove20bb890@@3VCameraMove@@A",
+        "?Function9737c0@CameraMove@@QEBAXAEAUCameraPlace@@@Z",
+        "?g_nearPlace3258520@@3UCameraPlace@@A",
+        "?g_farPlace3258500@@3UCameraPlace@@A",
+        "?g_counterValue3275610@@3IA",
+        "?g_cameraMoveTime20bb828@@3V?$SettingT@VINISettingCollection@@@@A"
+      ]
+    }
+  ]
+}

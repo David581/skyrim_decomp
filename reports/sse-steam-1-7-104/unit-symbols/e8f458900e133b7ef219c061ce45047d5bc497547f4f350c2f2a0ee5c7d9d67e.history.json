@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/e8f458900e133b7ef219c061ce45047d5bc497547f4f350c2f2a0ee5c7d9d67e.json",
+  "versions": [
+    {
+      "sha256": "e8f458900e133b7ef219c061ce45047d5bc497547f4f350c2f2a0ee5c7d9d67e",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "??0TESRegionDataSound@@QEAA@XZ",
+        "??0TESRegionData@@QEAA@XZ",
+        "??_7TESRegionDataSound@@6B@",
+        "??0BSTArrayHeapAllocator@@QEAA@XZ",
+        "??0BSTArrayBase@@QEAA@XZ",
+        "??1TESRegionData@@UEAA@XZ",
+        "??1BSTArrayHeapAllocator@@QEAA@XZ"
+      ]
+    }
+  ]
+}

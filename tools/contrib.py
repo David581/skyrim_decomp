@@ -444,20 +444,38 @@ def function_table_rows(ctx, only=None):
     return claimable.load_table(path, only)
 
 
-def resolve_function(ctx, data, rva):
+def resolve_function(ctx, data, rva, *, missing_action=None):
     """The inventory entry, else an entry for a published function the inventory does not hold, else None.
 
     A published function is claimable without bulk mapping: record.py adds its entry when it is accepted.
+    Commands that require a result supply the next action to report if the lookup fails.
     """
     import claimable
     fn = find_function(data, rva)
     if fn is not None:
         return fn
     sizes = claimable.published_sizes(ctx.repo)
+    table = None
+    if rva in sizes:
+        table = function_table_rows(ctx, {rva})
+        fn = claimable.resolve_many(ctx.repo, data['target_build_id'], [rva], table, sizes=sizes).get(rva)
+    if fn is None and missing_action is not None:
+        raise Stop(USAGE, unresolved_function_message(rva, sizes, table), missing_action)
+    return fn
+
+
+def unresolved_function_message(rva, sizes, table):
+    """Explain a refusal using the same table and published bounds as the lookup."""
+    import claimable
     if rva not in sizes:
-        return None
-    return claimable.resolve_many(ctx.repo, data['target_build_id'], [rva],
-                                  function_table_rows(ctx, {rva}), sizes=sizes).get(rva)
+        return f'0x{rva:x} is not in data/progress.json or the published target-hash list'
+    row = (table or {}).get(rva)
+    prefix = f'0x{rva:x} has a published target hash, but the local function table '
+    if not row:
+        return prefix + 'has no entry for it'
+    if row.get('kind') not in claimable.ON_DEMAND_KINDS:
+        return prefix + 'lists an ineligible function kind'
+    return prefix + 'lists a different size'
 
 
 def community_label(name_source):
@@ -2681,17 +2699,18 @@ def claim_selection(ctx, args, data):
         if ranges:
             raise Stop(USAGE, 'the range has no unmatched functions, so there is nothing to claim', f'{ctx.cli} next')
         raise Stop(USAGE, 'select RVAs, --class, --list or --range')
+    sizes, table = {}, None
     if missing := addresses - by_rva.keys():
         sizes = claimable.published_sizes(ctx.repo)
         if offered := missing.intersection(sizes):
-            by_rva.update(claimable.resolve_many(ctx.repo, data['target_build_id'], offered,
-                                                function_table_rows(ctx, set(offered)), sizes=sizes))
+            table = function_table_rows(ctx, offered)
+            by_rva.update(claimable.resolve_many(ctx.repo, data['target_build_id'], offered, table, sizes=sizes))
     ordered = sorted(addresses)
     functions = []
     for address in ordered:
         fn = by_rva.get(address)
         if fn is None:
-            raise Stop(USAGE, f'0x{address:x} is not in data/progress.json or the published target-hash list')
+            raise Stop(USAGE, unresolved_function_message(address, sizes, table))
         if fn['status'] == 'matched':
             raise Stop(USAGE, f'0x{address:x} is already matched', f'{ctx.cli} next')
         functions.append(fn)
@@ -3473,10 +3492,7 @@ def start(ctx, args, quiet=False):
     prefetch = background(prefetch_overlap_inputs, ctx) if advise else (lambda: None)
     fns = []
     for text in args.rva:
-        fn = resolve_function(ctx, data, parse_rva(text))
-        if fn is None:
-            raise Stop(USAGE, f'{text} is not in data/progress.json or the published target-hash list',
-                       f'{ctx.cli} next')
+        fn = resolve_function(ctx, data, parse_rva(text), missing_action=f'{ctx.cli} next')
         if fn['status'] == 'matched' and not args.practice:
             raise Stop(USAGE, f'{text} is already matched; use --practice to try it as an exercise', f'{ctx.cli} next')
         fns.append(fn)
@@ -5980,9 +5996,10 @@ def cmd_lessons(ctx, args):
     rva = parse_rva(args.rva) if args.rva else None
     if rva is None and not args.tag:
         raise Stop(USAGE, 'give an RVA or at least one --tag')
-    fn = resolve_function(ctx, inventory(ctx.repo), rva) if rva is not None else None
-    if rva is not None and not fn and not args.task:
-        raise Stop(USAGE, f'{args.rva} is not in the function inventory or published target hashes; use --task')
+    fn = None
+    if rva is not None:
+        action = None if args.task else f'{ctx.cli} lessons {args.rva} --task <task-dir>'
+        fn = resolve_function(ctx, inventory(ctx.repo), rva, missing_action=action)
     tags = set(args.tag)
     if rva is not None:
         tags.update(drafter_lessons.tags_for(ctx.repo, ctx.local, rva, fn, args.task))

@@ -1,72 +1,85 @@
-// Source exposure: mixed (community headers; the pinned image listing; CrashLogger PDB names).
-// Code origin: original reconstruction from the pinned image listing; names as labelled below
+// Source exposure: mixed (community headers; the pinned image listing; the executable's run-time type information; the public Fallout 4 sibling decompilation, for names; sibling sources through NiPointer.h).
+// Code origin: original reconstruction from the pinned image listing; names as labelled in the header
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// BSFaceGenNiNode, BSFaceGenNiNode::~BSFaceGenNiNode, BSFaceGenNiNode::GetRTTI, BSFaceGenNiNode::CreateClone, BSFaceGenNiNode::UpdateDownwardPass, BSFaceGenNiNode::FixSkinInstances: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// BSFaceGenNiNode::dtor_deleting: CRASHLOGGER_PDB(59818@2026.10.24)
-// NiRefObject, NiNode, NiPointer, NiPointer::~NiPointer, DeleteThis: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// ownerRef, cachedValue, unk128, unk158, flags, unk162, unk164, DetachModelData, g_faceGenValue219e55c, refCount: GUESS(low)
-// unk08, unk0C, released: GUESS(low); storage and the dword address handed to DetachModelData
-// Sibling source: momusdigital/fnv_decomp@2b07cb3e src/gamebryo2.2/corelibs/nimain/nismartpointer.h:128 resembles NiPointer::~NiPointer (found by preflight similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
-// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/gamebryo2.2/corelibs/nimain/nismartpointer.h:145 resembles NiPointer::~NiPointer (found by preflight similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
+// BSFaceGenNiNode, NiNode, NiAVObject: EXE_RTTI
+// baseRotation, animationData, lastTime, BSFaceGenNiNode::flags, BSFaceGenAnimationData, ObjectRefHandle: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); partial views
+// BSVisit, BSVisitControl, kContinue, kStop, TraverseScenegraphGeometries, DoClearMorphingData: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); as in the merged unit skyrim_shared/facegen/DoClearMorphingData_43aac0.h, whose scene classes have no destructors
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140680000_6_o2.cpp:570 (names only; CC0-1.0)
+// actorHandle, g_invalidHandle219e55c, handle, a_object, a_visitor, a_geometry, unk10, unk110, unk14C: GUESS(low)
+// NiRefObject, NiPointer: from gamebryo/nimain/NiPointer.h, labelled there
 #pragma once
 
-#include <cstdint>
 #include <cstddef>
-#include <intrin.h>
+#include <cstdint>
 
-class NiRefObject
+#include "gamebryo/nimain/NiPointer.h"
+
+class BSGeometry;
+
+class NiAVObject : public NiRefObject
 {
 public:
-    virtual ~NiRefObject();
-    virtual void DeleteThis();
+    ~NiAVObject() override;  // 00
 
-    std::uint32_t refCount;  // 08
-    std::uint32_t unk0C;     // 0C
+    std::uint64_t unk10[32];  // 010
 };
+static_assert(sizeof(NiAVObject) == 0x110, "NiAVObject size");
 
-class NiNode
+class NiNode : public NiAVObject
 {
 public:
-    virtual ~NiNode();
+    ~NiNode() override;  // 00, callee at 0xee19d0
 
-    std::uint8_t unk08[0x120];  // 08
+    std::uint64_t unk110[3];  // 110
 };
-static_assert(sizeof(NiNode) == 0x128, "node size");
+static_assert(sizeof(NiNode) == 0x128, "NiNode size");
 
-// Intrusive reference holder, released when destroyed.
+class BSFaceGenAnimationData : public NiRefObject
+{
+};
+
+struct ObjectRefHandle
+{
+    std::uint32_t handle;  // 00
+};
+
+// The handle that stands for no object.
+extern const ObjectRefHandle g_invalidHandle219e55c;  // data at 0x219e55c
+
+namespace BSVisit
+{
+// What a visitor asks the walk to do next.
+enum BSVisitControl
+{
+    kContinue = 0,
+    kStop = 1
+};
+
+// Hands every geometry of a scene graph to the visitor; declared only.
 template <class T>
-struct NiPointer
-{
-    ~NiPointer()
-    {
-        T* held = ownerRef;
-        // Atomic decrement of the shared reference count.
-        if (held && _InterlockedDecrement(reinterpret_cast<volatile long*>(&held->refCount)) == 0) {
-            held->DeleteThis();
-        }
-    }
+BSVisitControl TraverseScenegraphGeometries(NiAVObject* a_object, T& a_visitor);  // callee at 0x43aac0 for DoClearMorphingData
+}
 
-    T* ownerRef;
+// Removes the morphing data from every geometry it is given.
+class DoClearMorphingData
+{
+public:
+    BSVisit::BSVisitControl operator()(BSGeometry* a_geometry);
 };
 
-// The same global appears in other units with their own stand-in types; this unit models only what it uses.
-extern std::uint32_t g_faceGenValue219e55c;
-
+// The head of an actor.
 class BSFaceGenNiNode : public NiNode
 {
 public:
-    ~BSFaceGenNiNode() override;
+    ~BSFaceGenNiNode() override;  // 00, compared through its deleting destructor: 0x43aba0
 
-    void DetachModelData(void** a_released);
-
-    std::uint8_t unk128[0x28];        // 128
-    NiPointer<NiRefObject> ownerRef;  // 150
-    std::uint32_t unk158;             // 158
-    std::uint32_t cachedValue;        // 15C
-    std::uint16_t flags;              // 160
-    std::uint16_t unk162;             // 162
-    std::uint32_t unk164;             // 164
+    float                             baseRotation[3][3];  // 128
+    std::uint32_t                     unk14C;              // 14C
+    NiPointer<BSFaceGenAnimationData> animationData;       // 150
+    float                             lastTime;            // 158
+    ObjectRefHandle                   actorHandle;         // 15C
+    std::uint16_t                     flags;               // 160
 };
-static_assert(offsetof(BSFaceGenNiNode, ownerRef) == 0x150, "ownerRef offset");
-static_assert(offsetof(BSFaceGenNiNode, cachedValue) == 0x15C, "cachedValue offset");
-static_assert(sizeof(BSFaceGenNiNode) == 0x168, "face node size");
+static_assert(offsetof(BSFaceGenNiNode, animationData) == 0x150, "animationData offset");
+static_assert(offsetof(BSFaceGenNiNode, actorHandle) == 0x15C, "actorHandle offset");
+static_assert(sizeof(BSFaceGenNiNode) == 0x168, "BSFaceGenNiNode size");

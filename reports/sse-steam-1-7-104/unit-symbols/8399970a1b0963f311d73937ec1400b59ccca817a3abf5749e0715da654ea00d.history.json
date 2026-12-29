@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/8399970a1b0963f311d73937ec1400b59ccca817a3abf5749e0715da654ea00d.json",
+  "versions": [
+    {
+      "sha256": "8399970a1b0963f311d73937ec1400b59ccca817a3abf5749e0715da654ea00d",
+      "base": null,
+      "added": [
+        "__xmm@7fffffff7fffffff7fffffff7fffffff",
+        "__real@38d1b717",
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function8b4520@CombatCasterData_8b4520@@QEAAXXZ",
+        "?g_currentThread_tls_0x6a0@@3PEAVCombatBehaviorThread@@EA",
+        "?GetSmartPointer@?$BSPointerHandleManagerInterface@VActor@@@@SA_NAEBV?$BSPointerHandle@VActor@@@@AEAV?$NiPointer@VActor@@@@@Z",
+        "?Function5c1270@ActorMagicCaster_8b4520@@QEAAPEAVBGSAction@@XZ",
+        "??0CombatAnimation_8b4520@@QEAA@PEAVActor@@PEAVBGSAction@@@Z",
+        "?Function80e1a0@CombatAnimation_8b4520@@QEAA_NXZ",
+        "?Function5c12a0@ActorMagicCaster_8b4520@@QEAAPEBDXZ",
+        "?Function80e1d0@CombatAnimation_8b4520@@QEAA_NPEBDAEAM@Z",
+        "??1UtilsClipData@@QEAA@XZ",
+        "?Free@BSScrapArrayAllocator@@QEAAXXZ",
+        "??1BSTArrayBase@@QEAA@XZ",
+        "??_7BGSActionData@@6B@",
+        "??1BSFixedString@@QEAA@XZ",
+        "??1ActionInput@@UEAA@XZ",
+        "??1CombatActorLock@@QEAA@XZ",
+        "??1CombatAnimation_8b4520@@UEAA@XZ",
+        "??1?$NiPointer@VActor@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

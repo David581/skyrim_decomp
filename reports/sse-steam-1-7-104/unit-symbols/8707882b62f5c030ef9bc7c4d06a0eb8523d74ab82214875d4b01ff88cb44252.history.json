@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/8707882b62f5c030ef9bc7c4d06a0eb8523d74ab82214875d4b01ff88cb44252.json",
+  "versions": [
+    {
+      "sha256": "8707882b62f5c030ef9bc7c4d06a0eb8523d74ab82214875d4b01ff88cb44252",
+      "base": null,
+      "added": [
+        "__imp_EnterCriticalSection",
+        "__imp_LeaveCriticalSection",
+        "?AllocateSmallSegment@@YAPEAXPEAUSmallBlockAllocator@@I@Z",
+        "?g_mgr_1194a80@@3PEAUManager_1194a80@@EA",
+        "?AllocateSegment@SmallBlockAllocator@@QEAAPEAUSmallSegment@@I_K00PEA_N@Z"
+      ]
+    }
+  ]
+}

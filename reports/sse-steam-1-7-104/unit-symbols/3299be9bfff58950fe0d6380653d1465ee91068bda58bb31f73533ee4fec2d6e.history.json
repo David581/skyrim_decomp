@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/3299be9bfff58950fe0d6380653d1465ee91068bda58bb31f73533ee4fec2d6e.json",
+  "versions": [
+    {
+      "sha256": "3299be9bfff58950fe0d6380653d1465ee91068bda58bb31f73533ee4fec2d6e",
+      "base": null,
+      "added": [
+        "__imp__stricmp",
+        "__real@3f800000",
+        "__CxxFrameHandler3",
+        "?PlayExplosion@handler@ConsoleFunc@@SA_NPEBUSCRIPT_PARAMETER@@PEAVScriptData@@PEAVTESObjectREFR@@2PEAVScript@@PEAVScriptLocals@@AEANAEAI@Z",
+        "_Init_thread_epoch",
+        "?g_rtti331dd58@@3VNiRTTI@@B",
+        "?$TSS0@?1??GetSingleton@FixedStrings@@SAAEAV2@XZ@4HA",
+        "?instance@?1??GetSingleton@FixedStrings@@SAAEAV2@XZ@4V2@A",
+        "??0BSFixedStringCS@@QEAA@AEBVBSFixedString@@@Z",
+        "?GetCRC32@@YAXAEAI_K@Z",
+        "??1BSFixedString@@QEAA@XZ",
+        "?g_text209a6c0@@3PEBDEB",
+        "?Activate@NiControllerSequence@@QEAA_NE_NMMPEAV1@0@Z",
+        "_Init_thread_header",
+        "??0FixedStrings@@QEAA@XZ",
+        "??__Finstance@?1??GetSingleton@FixedStrings@@SAAEAV1@XZ@YAXXZ",
+        "atexit",
+        "_Init_thread_footer",
+        "_Init_thread_abort",
+        "??1BSFixedStringCS@@QEAA@XZ"
+      ]
+    }
+  ]
+}

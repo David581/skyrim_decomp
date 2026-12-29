@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/75d230409568bda12b16992b7dd1c189ed1e9ef6f7071a207e24b275571257b6.json",
+  "versions": [
+    {
+      "sha256": "75d230409568bda12b16992b7dd1c189ed1e9ef6f7071a207e24b275571257b6",
+      "base": null,
+      "added": [
+        "__imp_strcpy_s",
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function972b20@RaceArgs_972b20@@QEAAIPEAVTESRace@@@Z",
+        "?GetDescription@TESDescription@@QEAAXAEAVBSString@@PEAVTESForm@@I@Z",
+        "?g_emptyText1b58020@@3QBDB",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?GetThreadScrapHeap@@YAPEAVScrapHeap@@PEAVMemoryManager@@I@Z",
+        "?Allocate@ScrapHeap@@QEAAPEAX_K0@Z",
+        "??_7?$BSTArrayAllocatorFunctor@VBSScrapArrayAllocator@@@@6B@",
+        "?AddUninitialized@BSTArrayBase@@QEAAIAEBVIAllocatorFunctor@1@II@Z",
+        "?PushBack@?$GArray@VGFxValue@@@@QEAAXAEBVGFxValue@@@Z",
+        "?ObjectRelease@ObjectInterface@GFxValue@@QEAAXPEAV2@PEAX@Z",
+        "?g_player3230778@@3PEAVPlayerCharacter@@EA",
+        "?GetBase69dcd0@PlayerCharacter@@QEBAPEAVTESNPC@@XZ",
+        "??0BSTArrayHeapAllocator@@QEAA@XZ",
+        "??0BSTArrayBase@@QEAA@XZ",
+        "?AddRace9732f0@@YAXPEAV?$BSTArray@URaceEntry_972b20@@VBSTArrayHeapAllocator@@@@AEBURaceEntry_972b20@@@Z",
+        "?Free@BSTArrayHeapAllocator@@QEAAXXZ",
+        "??1BSTArrayBase@@QEAA@XZ",
+        "??1BSTArrayHeapAllocator@@QEAA@XZ",
+        "?Deallocate@MemoryManager@@QEAAXPEAX_N@Z",
+        "??1BSString@@QEAA@XZ",
+        "??1GFxValue@@QEAA@XZ",
+        "??1RaceEntry_972b20@@QEAA@XZ",
+        "??1?$BSTArrayAllocatorFunctor@VBSScrapArrayAllocator@@@@UEAA@XZ"
+      ]
+    }
+  ]
+}

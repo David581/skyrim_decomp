@@ -4,7 +4,8 @@
 // MagicItem::Copy_140100A60: CRASHLOGGER_PDB(59818@2026.10.24)
 // MagicItem, MagicItem::CopyMagicItemData: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // MemoryManager, MemoryManager::EnsureInit, MemoryManager::Allocate, g_memoryManager369a810, g_memoryManagerState369ac98: CRASHLOGGER_PDB(59818@2026.10.24)
-// Function1e6a10, Function151700, Function151140, Effect, Effect::Effect, Effect::operator new, EffectArray, effects, data, size, unk08, unk0C, unk18, unk1C, unk70: GUESS(low); slots and offsets read from the listing; Unk_01..Unk_68
+// Effect, EffectSetting, TESConditionItem, magnitude, area, duration, baseEffect, cost, conditions, effects, hostileCount, avEffectSetting, preloadCount, preloadedItem: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// Function1e6a10, Function151700, Function151140, Effect::Effect, Effect::operator new, EffectArray, data, size, unk08, unk0C, unk14, unk1C, a_src, a_effect: GUESS(low); slots and offsets read from the listing; Unk_01..Unk_68
 #pragma once
 
 #include <cstddef>
@@ -19,6 +20,9 @@ public:
 
 extern MemoryManager g_memoryManager369a810;
 extern std::uint32_t g_memoryManagerState369ac98;
+
+class EffectSetting;
+struct TESConditionItem;
 
 struct Effect
 {
@@ -35,8 +39,10 @@ struct Effect
     std::uint32_t area;           // 04
     std::uint32_t duration;       // 08
     std::uint32_t unk0C;          // 0C
-    void* baseEffect;             // 10
-    std::uint8_t unk18[0x10];     // 18
+    EffectSetting* baseEffect;    // 10
+    float cost;                   // 18
+    std::uint32_t unk1C;          // 1C
+    TESConditionItem* conditions; // 20
 };
 static_assert(sizeof(Effect) == 0x28, "Effect size");
 
@@ -160,14 +166,17 @@ public:
     virtual void Unk_68();
     virtual void CopyMagicItemData(MagicItem* a_src);  // 69
 
-    void Function1e6a10();
+    void Function1e6a10(MagicItem* a_src);  // callee at 0x1e6a10
     void Function151700();
     void Function151140(Effect* a_effect);
     void Copy_140100A60(MagicItem* a_src);  // compared: 0x150700
 
-    std::uint8_t unk08[0x50];   // 08
-    EffectArray effects;        // 58
-    std::uint8_t unk70[0x20];   // 70
+    std::uint8_t unk08[0x50];        // 08
+    EffectArray effects;             // 58
+    std::int32_t hostileCount;       // 70
+    EffectSetting* avEffectSetting;  // 78
+    std::uint32_t preloadCount;      // 80
+    void* preloadedItem;             // 88
 };
 static_assert(offsetof(MagicItem, effects) == 0x58, "effects offset");
 static_assert(sizeof(MagicItem) == 0x90, "MagicItem size");

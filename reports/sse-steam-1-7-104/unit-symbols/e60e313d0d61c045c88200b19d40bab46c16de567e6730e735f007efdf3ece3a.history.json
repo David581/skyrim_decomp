@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/e60e313d0d61c045c88200b19d40bab46c16de567e6730e735f007efdf3ece3a.json",
+  "versions": [
+    {
+      "sha256": "e60e313d0d61c045c88200b19d40bab46c16de567e6730e735f007efdf3ece3a",
+      "base": null,
+      "added": [
+        "__real@3f800000",
+        "__imp__strnicmp",
+        "__imp_atof",
+        "__real@3dcccccd",
+        "__xmm@7fffffff7fffffff7fffffff7fffffff",
+        "__real@38d1b717",
+        "?CommandDynamicResolution380ee0@@YA_NPEBUSCRIPT_PARAMETER@@PEAUScriptData@@PEAVTESObjectREFR@@2PEAUScript@@PEAUScriptLocals@@AEANAEAI@Z",
+        "?ParseParameters@@YA_NPEBUSCRIPT_PARAMETER@@PEAUScriptData@@AEAIPEAVTESObjectREFR@@3PEAUScript@@PEAUScriptLocals@@ZZ",
+        "?gEmptyText380ee0@@3QBDB",
+        "?gGraphicsState380ee0@@3VGraphicsState380ee0@@A",
+        "?gConsoleLog380ee0@@3PEAVConsoleLog@@EA",
+        "?gStatusFormat380ee0@@3QBDB",
+        "?Function90f1b0@ConsoleLog@@QEAAHPEBDZZ",
+        "?gWidthShort380ee0@@3QBDB",
+        "?gWidthWord380ee0@@3QBDB",
+        "?gHeightShort380ee0@@3QBDB",
+        "?gHeightWord380ee0@@3QBDB",
+        "?gToggleWord380ee0@@3QBDB",
+        "?gEnabled380ee0@@3_NA",
+        "?gOnText380ee0@@3QBDB",
+        "?gOffText380ee0@@3QBDB",
+        "?gToggleFormat380ee0@@3QBDB",
+        "?gLastWord380ee0@@3QBDB",
+        "?gHeightFormat380ee0@@3QBDB",
+        "?gWidthFormat380ee0@@3QBDB"
+      ]
+    }
+  ]
+}

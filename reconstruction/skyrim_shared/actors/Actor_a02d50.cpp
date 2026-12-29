@@ -1,4 +1,4 @@
-// Source exposure: mixed (CrashLogger PDB names; the executable's RTTI; community declarations; the pinned image listing).
+// Source exposure: mixed (CrashLogger PDB names; the executable's RTTI; community declarations; sibling sources through the origin check; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // 0xa02d50 papyrus::Actor::SetVehicle
@@ -6,16 +6,16 @@
 // Adapted bodies: none
 #include "Actor_a02d50.h"
 
-void papyrus::Actor::SetVehicle(VM*, std::uint32_t, ::Actor* a_self, TESObjectREFR* a_vehicle)
+// Puts an actor on a mount or in a vehicle, or takes it off when there is none.
+void papyrus::Actor::SetVehicle(VM* a_vm, std::uint32_t a_stackId, ::Actor* a_self, TESObjectREFR* a_vehicle)
 {
     if (a_vehicle && a_self != a_vehicle) {
-        ::Actor* vehicleActor = a_vehicle->formType == 0x3E ? static_cast<::Actor*>(a_vehicle) : nullptr;
-        if (vehicleActor) {
-            a_self->extraList.Function172010(a_vehicle->Function2f60c0());
+        if (a_vehicle->AsActor()) {
+            a_self->extraList.SetHorseHandleId(a_vehicle->CreateRefHandle());
         } else {
-            a_self->Function6abc00(a_vehicle->Function2f60c0());
+            a_self->Function6abc00(a_vehicle->CreateRefHandle());
         }
     } else {
-        a_self->Function6abc00(g_invalidHandle);
+        a_self->Function6abc00(g_invalidHandle219e55c);
     }
 }

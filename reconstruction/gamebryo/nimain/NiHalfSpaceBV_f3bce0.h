@@ -1,35 +1,30 @@
-// Source exposure: binary-analysis (the pinned image listing).
-// Code origin: original reconstruction from the pinned image listing.
-// SPDX-License-Identifier: CC0-1.0
-// NiHalfSpaceBV, Functionf3bce0, Unk_14369ac98, Unk_14369a810, Unk_cde810, Unk_cde250, Unk_15a743c, Unk_331c458, Unk_20ced58: GUESS(low); placeholder spellings for the callees and globals read from the listing
+// Source exposure: mixed (the pinned image listing; names and declarations through gamebryo/nimain/FreeFunction_f3e560.h, labelled there; CommonLibSSE-NG and sibling declarations through NiHalfSpaceBV_f3bb80.h, which was read).
+// Code origin: original reconstruction from the pinned image listing; the class with its constructor follows the merged NiHalfSpaceBV_f3bb80.h, and Create follows NiBoxBV::Create in NiBoxBV_f383a0.cpp.
+// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
+// NiHalfSpaceBV: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
+// NiHalfSpaceBV::Create: GUESS(low); the slot has this name in the merged NiBoundingVolume
+// normal, constant: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); the members of NiPlane there
+// center, a_point, a_normal: GUESS(low)
+// NiBoundingVolume, NiPoint3, g_unitY20ced58: from gamebryo/nimain/FreeFunction_f3e560.h, labelled there
 #pragma once
+
 #include <cstddef>
-#include <cstdint>
 
-extern std::uint32_t Unk_14369ac98;
-extern char Unk_14369a810;
-extern char Unk_331c458;
-extern char Unk_20ced58;
+#include "gamebryo/nimain/FreeFunction_f3e560.h"
 
-void Unk_cde810(void* a_object, std::uint32_t* a_state);
-void* Unk_cde250(void* a_object, std::uint64_t a_size, std::uint32_t a_count, bool a_flag);
-void operator delete(void* a_ptr, std::size_t a_size) noexcept;
-
-class NiHalfSpaceBV
+// The bounding volume that is one side of a plane. The merged header of NiPlane declares a NiPoint3 of its own, so the two
+// members of the plane stand here by themselves.
+class NiHalfSpaceBV : public NiBoundingVolume
 {
 public:
-    static void* operator new(std::size_t a_size)
-    {
-        if (Unk_14369ac98 != 2) {
-            Unk_cde810(&Unk_14369a810, &Unk_14369ac98);
-        }
-        return Unk_cde250(&Unk_14369a810, a_size, 0, false);
-    }
+    // The plane through a point with the given direction; without arguments it goes through the origin.
+    NiHalfSpaceBV(const NiPoint3& a_point = NiPoint3::ZERO, const NiPoint3& a_normal = g_unitY20ced58);  // callee at 0xf3bb80
 
-    NiHalfSpaceBV(const void* a_point, void* a_arg);
-    static NiHalfSpaceBV* Functionf3bce0(NiHalfSpaceBV* a_other);
+    NiBoundingVolume* Create() const override;  // 06, compared: 0xf3bce0
 
 private:
-    char unk[0x28];
+    NiPoint3 normal;    // 08
+    float    constant;  // 14
+    NiPoint3 center;    // 18
 };
-static_assert(sizeof(NiHalfSpaceBV) == 0x28, "allocation size read from the listing");
+static_assert(sizeof(NiHalfSpaceBV) == 0x28, "NiHalfSpaceBV size");

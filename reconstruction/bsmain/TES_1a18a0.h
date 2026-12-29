@@ -1,14 +1,14 @@
 // Build sse-steam-1-7-104. Source exposure: mixed (community headers, CrashLogger PDB names, FO4 PDB hints, pinned image listing).
 // Code origin: original declarations from the pinned image listing; names and prototypes as labelled below
-// Names from the 2013 map and the Fallout 4 database are permitted by the 2026-11-22 decision in docs/authorizations.md.
+// Names from the Fallout 4 database are permitted by the 2026-11-22 decision in docs/authorizations.md.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Labels: v2
 // TES, TES::gridCells, TES::interiorCell, TES::exteriorBuffer, TES::worldSpace, TES::GetCell, GridCellArray, TESWorldSpace, TESWorldSpace::largeRefData, BGSLargeRefData, TESObjectCELL, TESObjectCELL::formFlags, TESObjectCELL::cellFlags, TESObjectCELL::cellState, TESObjectCELL::CellState, TESObjectCELL::worldSpace, TESDataHandler, CellState: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // TESWorldSpace::GetSkyCell: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // TES::GetLoadedCell, TESDataHandler::singleton, TESDataHandler::UnloadCell, TESObjectCELL::IsReferenceListLocked: CRASHLOGGER_PDB(59818@2026.10.24)
 // iTempExteriorBufferSize: SYMBOLS(fo4-pdb)
-// TES::Function1a18a0, TES::Function1ab460, TES::Function1ab530, TES::Function1a6bf0, TES::Function1ab800, GridCellArray::Function227810, TESObjectCELL::Function2ba5d0, BGSLargeRefData::Function291f50, TESObjectCELL::Function2c9600, TESWorldSpace::Function30d780, g_uGridsToLoad: GUESS(low)
-// kAttachRangeFirst, IsAttachingOrAttached: GUESS(low); first state of the attach range and the range test
+// TES::Function1a18a0, TES::Function1ab460, TES::Function1ab530, TES::PromoteBufferedCellsNearQueuedGrid, TES::Function1ab800, GridCellArray::UpdateManagedNodes, TESObjectCELL::Function2ba5d0, BGSLargeRefData::Function291f50, TESWorldSpace::DropHeightDataAndSkyCell, g_uGridsToLoad: GUESS(low)
+// CellState::kAttaching, IsAttachingOrAttached: GUESS(low); the state before kAttached, which the community enumeration does not name, and the test for both
 #pragma once
 
 
@@ -17,44 +17,43 @@
 #include <cstddef>
 #include <cstdint>
 
-// RULE-EXCEPTION: R1, partial view of the class: this unit declares only the members it uses; other units declare other parts.
+// Partial view: only the members this unit uses.
 class BGSLargeRefData
 {
 public:
-    void Function291f50();
+    void Function291f50();  // callee at 0x291f50
 };
 
 class TESObjectCELL;
 
-// RULE-EXCEPTION: R1, partial view of the class: this unit declares only the members it uses; other units declare other parts.
+// Partial view: only the members this unit uses.
 class TESWorldSpace
 {
 public:
-    TESObjectCELL* GetSkyCell();
-    void Function30d780();
+    TESObjectCELL* GetSkyCell();                // callee at 0x311640
+    void           DropHeightDataAndSkyCell();  // callee at 0x30d780
 
     std::uint8_t unk000[0x250];
     BGSLargeRefData largeRefData;  // 250
 };
 
-// RULE-EXCEPTION: R1, partial view of the class: this unit declares only the members it uses; other units declare other parts.
+// Partial view: only the members this unit uses.
 class TESObjectCELL
 {
 public:
     enum class CellState : std::uint8_t
     {
+        kAttaching = 6,
         kAttached = 7
     };
 
-    // first state of the attach range; the community enumeration does not name it
-    static constexpr CellState kAttachRangeFirst = static_cast<CellState>(6);
+    void Function2ba5d0();               // callee at 0x2ba5d0
+    bool IsReferenceListLocked() const;  // callee at 0x2c9600
 
-    void Function2ba5d0();
-    bool IsReferenceListLocked() const;
-
+    // Whether the cell is part of the shown world, or about to be.
     bool IsAttachingOrAttached() const
     {
-        if (cellState < kAttachRangeFirst) {
+        if (cellState < CellState::kAttaching) {
             return false;
         }
         return cellState <= CellState::kAttached;
@@ -72,33 +71,35 @@ public:
 static_assert(offsetof(TESObjectCELL, cellState) == 0x44, "cellState offset");
 static_assert(offsetof(TESObjectCELL, worldSpace) == 0x128, "worldSpace offset");
 
-// RULE-EXCEPTION: R1, partial view of the class: this unit declares only the members it uses; other units declare other parts.
+// Partial view: only the members this unit uses.
 class GridCellArray
 {
 public:
-    void Function227810();
+    void UpdateManagedNodes();  // callee at 0x227810
 };
 
-// RULE-EXCEPTION: R1, partial view of the class: this unit declares only the members it uses; other units declare other parts.
+// Partial view: only the members this unit uses.
 class TESDataHandler
 {
 public:
-    void UnloadCell(TESObjectCELL* a_cell);
+    void UnloadCell(TESObjectCELL* a_cell);  // callee at 0x1bbc80
 
     static TESDataHandler* singleton;
 };
+
+// How many exterior cells the buffer keeps.
 extern std::uint32_t iTempExteriorBufferSize;
 
 class TES
 {
 public:
-    void           Function1a18a0();
-    TESObjectCELL* GetCell(const NiPoint3& a_position) const;
-    TESObjectCELL* GetLoadedCell(std::int32_t a_x, std::int32_t a_y);
-    void           Function1ab460(TESObjectCELL* a_cell);
-    void           Function1ab530(TESObjectCELL* a_cell);
-    void           Function1a6bf0(TESObjectCELL* a_cell);
-    std::uint32_t  Function1ab800(bool a_flag, TESWorldSpace* a_worldSpace);
+    void           Function1a18a0();                                         // compared: 0x1a18a0
+    TESObjectCELL* GetCell(const NiPoint3& a_position) const;                // compared: 0x1a3c60
+    TESObjectCELL* GetLoadedCell(std::int32_t a_x, std::int32_t a_y);        // callee at 0x1a3a00
+    void           Function1ab460(TESObjectCELL* a_cell);                    // compared: 0x1ab460
+    void           Function1ab530(TESObjectCELL* a_cell);                    // callee at 0x1ab530
+    void           PromoteBufferedCellsNearQueuedGrid();                     // callee at 0x1a6bf0
+    std::uint32_t  Function1ab800(bool a_flag, TESWorldSpace* a_worldSpace);  // compared: 0x1ab800
 
     std::uint8_t    unk000[0x78];
     GridCellArray*  gridCells;       // 078

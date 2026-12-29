@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/c837cb588133b59ac7aafdf21761fccdb2b68b02663aa1baf7b46babc5781397.json",
+  "versions": [
+    {
+      "sha256": "c837cb588133b59ac7aafdf21761fccdb2b68b02663aa1baf7b46babc5781397",
+      "base": null,
+      "added": [
+        "?UpdateSync@BSOffsetAnimationGenerator@@QEAAXAEBVhkbContext@@AEAUhkbGeneratorSyncInfo@@@Z",
+        "?Functionace660@hkbBehaviorGraph@@QEBAPEBVhkbNode@@PEBV2@@Z",
+        "?Functionaa6960@Mapb2ebd0@@QEAAPEAXPEBXPEAX@Z",
+        "?Functionaa5f70@Owneraa5f70@@SAXPEAXPEBXI@Z",
+        "?Functionadc030@@YAXPEBX0PEAUhkbGeneratorSyncInfo@@@Z"
+      ]
+    }
+  ]
+}

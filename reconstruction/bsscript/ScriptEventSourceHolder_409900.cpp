@@ -1,8 +1,10 @@
-// Source exposure: mixed (community declarations; the executable's run-time type information; the pinned image listing; sibling source f3_decomp and fnv_decomp, cited for a resemblance only).
+// Source exposure: mixed (community declarations; the executable's run-time type information; the pinned image listing; sibling sources f3_decomp, fnv_decomp and f4_decomp, cited for a resemblance only).
 // Code origin: original reconstruction from the pinned image listing; names as labelled in the header
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // 0x409900 ScriptEventSourceHolder::SendTriggerLeaveEvent
+// CI hash: 0x409900 ?SendTriggerLeaveEvent@ScriptEventSourceHolder@@QEAAXAEBV?$NiPointer@VTESObjectREFR@@@@0@Z
 // 0x5bf000 ScriptEventSourceHolder::SendActiveEffectApplyRemoveEvent
+// CI hash: 0x5bf000 ?SendActiveEffectApplyRemoveEvent@ScriptEventSourceHolder@@QEAAXAEBV?$NiPointer@VTESObjectREFR@@@@0G_N@Z
 // Adapted bodies: none
 #include "ScriptEventSourceHolder_409900.h"
 

@@ -19,6 +19,25 @@
         "kind": "local",
         "ref": ".local/giveups/sse-steam-1-7-104/980760/2"
       }
+    },
+    {
+      "category": "control-flow",
+      "tried": [
+        "check completion at the top and break on a blocked child",
+        "combine the bounds and child conditions, or return the cached result on a blocked child",
+        "try the size-oriented recipe on the first version"
+      ],
+      "still_differs": "The best candidate splits the count check between loop entry and the back edge.",
+      "suspected_cause": "The compiler rotates the loop even with a separate completion branch.",
+      "best_similarity": 86.27,
+      "similarity_basis": "aligned matching bytes of the best comparison (unverified)",
+      "model": "gpt-6.3-astra",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/980760.cpp"
+      }
     }
   ]
 }

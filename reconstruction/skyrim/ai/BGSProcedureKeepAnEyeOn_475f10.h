@@ -3,6 +3,7 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_1406e0000_7_o2.cpp:142 (the compared function)
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_1406e0000_c_f5.cpp:485 (procedure, process context, parameters)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_1406e0000_5_f4.cpp:709 (declares SetNodeSucceeded)
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_1406d0000_a_f5.cpp:254 (GetDataList)
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_1407207b0.cpp:349 (IAITarget)
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_1406a0000_e_f5.cpp:8 (ObjectListItem)
@@ -18,6 +19,8 @@
 // AITargetContext, rUser, pQuest, GetRefOrContainer, GetObjectA, GetAcquireType, IsValidTarget, GetHasFurtherTargets, AdvanceToNextTarget, GetCount, GetIterInterface, ObjectListIterInterface, ObjectListIterInterface::Begin, ObjectListIterInterface::End: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
 // BGSProcessContext, BGSProcessParams, rParams, rExecState, pActor, BGSProcessParams::pQuest, pDataList, GetDataList, IProcedureTreeExecState: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); as the merged skyrim/ai/BGSProcedureFollow_46ee20.h has them
 // eProcessLevel, bNodeDone, bNodeSucceeded, bSuccessCompletesPackage, SetNodeFailed: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
+// SetNodeSucceeded: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
+// BGSProcedureBase::Function45c070, a_slot, a_location: GUESS(low); as in the merged skyrim/ai/BGSProcedureBase_45c070.h
 // ParameterArray, GetParam, Parameters, ParametersA, bPointerMode, uiFlags, pFlagOverrides, BGSPackageFlagOverrides, BGSPackageDataList: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
 // BGSProcedureBase::CreateExecState, BGSProcedureBase::InitExecState, BGSProcedureBase::Process, BGSProcedureBase::InitActorLocation, BGSVisitProceduresInitActorLocation: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); declared here on IProcedure, whose table already has these slots
 // ParameterArray::unk08, unk10, BGSProcessParams::unk18 to unk30, IProcedure::Unk01 to Unk0B, a_index, a_list, a_visitor, a_user, a_quest: GUESS(low)
@@ -177,7 +180,8 @@ public:
     bool                     bNodeSucceeded;            // 11
     bool                     bSuccessCompletesPackage;  // 12
 
-    void SetNodeFailed();  // callee at 0x496600
+    void SetNodeSucceeded();  // callee at 0x4965e0
+    void SetNodeFailed();     // callee at 0x496600
 };
 
 // The parameters a procedure was authored with; each names an entry of the package's data.
@@ -215,6 +219,10 @@ public:
 class BGSProcedureBase : public IProcedure
 {
 public:
+    // Gives back the location that a_location holds and puts the one there that the parameter names; the merged unit
+    // BGSProcedureBase_45c070 compares it, with a view of its own for the context and without const.
+    IAIWorldLocationHandle* Function45c070(BGSProcessContext* a_context, std::uint32_t a_slot, const IAIWorldLocation** a_location) const;  // callee at 0x45c070
+
     ParameterArray           Parameters;      // 08
     std::uint32_t            uiFlags;         // 28
     BGSPackageFlagOverrides* pFlagOverrides;  // 30

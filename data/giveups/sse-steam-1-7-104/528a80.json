@@ -25,6 +25,25 @@
         "kind": "draft",
         "ref": "drafts/sse-steam-1-7-104/528a80.cpp"
       }
+    },
+    {
+      "category": "register-schedule",
+      "tried": [
+        "replayed the published assignment and used a height accessor",
+        "passed the surface point by value to a property setter",
+        "added a memberwise copy constructor for the point"
+      ],
+      "still_differs": "The final copy of the height to the property still uses a different value transfer. The shorter form is four bytes short.",
+      "suspected_cause": "A by-value point changes the store but also introduces a temporary unless the copy is expanded by field.",
+      "best_similarity": 79.25,
+      "similarity_basis": "aligned matching bytes of the best comparison",
+      "model": "gpt-6.3-astra",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "note",
+        "ref": "docs/cookbook-notes/528a80-water-displacement-copy.md"
+      }
     }
   ]
 }

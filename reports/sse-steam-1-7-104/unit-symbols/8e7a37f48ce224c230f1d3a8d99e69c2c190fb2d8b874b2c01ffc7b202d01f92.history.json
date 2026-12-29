@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/8e7a37f48ce224c230f1d3a8d99e69c2c190fb2d8b874b2c01ffc7b202d01f92.json",
+  "versions": [
+    {
+      "sha256": "8e7a37f48ce224c230f1d3a8d99e69c2c190fb2d8b874b2c01ffc7b202d01f92",
+      "base": null,
+      "added": [
+        "?IsUnusableTriangle@@YA_NAEBUNiPoint3@@00M@Z",
+        "?g_degenerateTriangleTolerance@@3MA",
+        "?IsDegenerate@@YA?AUhkBool@@AEBUhkVector4@@00M@Z"
+      ]
+    }
+  ]
+}

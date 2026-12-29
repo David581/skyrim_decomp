@@ -1,106 +1,34 @@
-// Source exposure: mixed (community declarations and the contributor-owned pack; CrashLogger PDB names).
-// Code origin: original reconstruction from the pinned image listing
+// Source exposure: mixed (community declarations; CrashLogger PDB names; the pinned image listing; through ConeProjectile_7e16e0.h, the sources named there; sibling sources through the origin check).
+// Code origin: original reconstruction from the pinned image listing; the base classes now come from the merged skyrim_shared/refs/ConeProjectile_7e16e0.h.
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140fa0000_2_o2.cpp:1286 resembles BarrierProjectile::BarrierProjectile (found by the origin check after the unit was written; CC0-1.0)
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// Base form: shared header declarations/TESForm.h for TESForm.
-// TESForm: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // BarrierProjectile: CRASHLOGGER_PDB(59818@2026.10.24)
-// NiRefObject, DeleteThis, refCount, BSHandleRefObject, BSAnimationGraphEvent, BSTEventSink, ProcessEvent, IAnimationGraphManagerHolder, Unk01, TESObjectREFR, unk40, Projectile, unkA0, BSTArrayAllocator, BSTArraySize, data, capacity, size, unk04, CollisionDataArray, collisionData, width, unk1E4, BarrierProjectile, g_barrierWidthScale: GUESS(low)
+// width, collisionData, CollisionData: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// a_launchData, a_width, kBarrierProjectileForm, g_barrierWidthScale: GUESS(low)
+// TESForm, Projectile, LaunchData, BSTArray: from skyrim_shared/refs/ConeProjectile_7e16e0.h, labelled there
 #pragma once
 
-#include <cstdint>
 #include <cstddef>
-#include "declarations/TESForm.h"
+#include <cstdint>
 
-class NiRefObject
-{
-public:
-    virtual ~NiRefObject();
-    virtual void DeleteThis();
-    volatile std::uint32_t refCount;  // volatile: reference count shared across threads
-};
+#include "../skyrim_shared/refs/ConeProjectile_7e16e0.h"
 
-class BSHandleRefObject : public NiRefObject
-{
-public:
-    ~BSHandleRefObject() override;
-};
+extern const float g_barrierWidthScale;
 
-struct BSAnimationGraphEvent;
-
-template <class T>
-class BSTEventSink
-{
-public:
-    virtual ~BSTEventSink();
-    virtual void ProcessEvent();
-};
-
-class IAnimationGraphManagerHolder
-{
-public:
-    virtual ~IAnimationGraphManagerHolder();
-    virtual void Unk01();
-};
-
-class TESObjectREFR : public TESForm, public BSHandleRefObject, public BSTEventSink<BSAnimationGraphEvent>, public IAnimationGraphManagerHolder
-{
-public:
-    ~TESObjectREFR() override;
-
-    std::uint8_t unk40[0x60];
-};
-static_assert(sizeof(TESObjectREFR) == 0xA0, "TESObjectREFR size");
-
-class Projectile : public TESObjectREFR
-{
-public:
-    Projectile(void* a_arg);
-    ~Projectile() override;
-
-    std::uint8_t unkA0[0x140];
-};
-static_assert(sizeof(Projectile) == 0x1E0, "Projectile size");
-
-class BSTArrayAllocator
-{
-public:
-    BSTArrayAllocator();
-    ~BSTArrayAllocator();
-
-    void* data;
-    std::uint64_t capacity;
-};
-static_assert(sizeof(BSTArrayAllocator) == 0x10, "BSTArrayAllocator size");
-
-class BSTArraySize
-{
-public:
-    BSTArraySize();
-
-    std::uint32_t size;
-    std::uint32_t unk04;
-};
-static_assert(sizeof(BSTArraySize) == 0x8, "BSTArraySize size");
-
-class CollisionDataArray : public BSTArrayAllocator, public BSTArraySize
-{
-public:
-    CollisionDataArray() {}
-};
-static_assert(sizeof(CollisionDataArray) == 0x18, "CollisionDataArray size");
-
-extern float g_barrierWidthScale;
-
+// A wall of magic that stays for a while.
 class BarrierProjectile : public Projectile
 {
 public:
-    BarrierProjectile(void* a_arg, std::int32_t a_width);
+    struct CollisionData;
+
+    static constexpr std::uint8_t kBarrierProjectileForm = 0x45;
+
+    BarrierProjectile(const LaunchData& a_launchData, std::int32_t a_width);  // compared: 0x7deb30
     ~BarrierProjectile() override;
 
-    float width;
-    std::uint8_t unk1E4[0x4];
-    CollisionDataArray collisionData;
+    float                   width;          // 1E0
+    BSTArray<CollisionData> collisionData;  // 1E8
 };
-static_assert(sizeof(BarrierProjectile) == 0x200, "BarrierProjectile size");
 static_assert(offsetof(BarrierProjectile, width) == 0x1E0, "BarrierProjectile::width offset");
 static_assert(offsetof(BarrierProjectile, collisionData) == 0x1E8, "BarrierProjectile::collisionData offset");
+static_assert(sizeof(BarrierProjectile) == 0x200, "BarrierProjectile size");

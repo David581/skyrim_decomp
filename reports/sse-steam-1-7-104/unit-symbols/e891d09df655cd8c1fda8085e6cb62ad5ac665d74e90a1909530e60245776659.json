@@ -1,0 +1,144 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__real@3c23d70b": {
+      "rva": 25957640,
+      "size": null
+    },
+    "__real@358637bd": {
+      "rva": 28687792,
+      "size": null
+    },
+    "__real@3f800000": {
+      "rva": 28687912,
+      "size": null
+    },
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "?PickPathStartIdle@MovementSelectIdleUtils@@YA_NAEBVIMovementState@@AEAVIMovementSelectIdle@@AEBVIMovementQueryPathFollowing@@MMMMAEAUIdleResultMovementData@@AEAVMovementCorrection@@@Z": {
+      "rva": 19090496,
+      "size": 752
+    },
+    "?BuildSelectionData@PathStartIdleSelector@MovementSelectIdleUtils@@QEAA_NAEAUIdleSelectionMovementData@@@Z": {
+      "rva": 19098320,
+      "size": null
+    },
+    "??_7SelectClosestIdleToPath@MovementSelectIdleUtils@@6B@": {
+      "rva": 28090592,
+      "size": null
+    },
+    "?SetMatrixFromAngles120e350@@YAXMMMPEAVNiMatrix3@@@Z": {
+      "rva": 18932560,
+      "size": null
+    },
+    "?ComputeHeadingFromVector@MovementUtils@@YAMAEBVNiPoint3@@@Z": {
+      "rva": 18932896,
+      "size": null
+    },
+    "?g_zeroPoint331c458@@3VNiPoint3@@B": {
+      "rva": 53593176,
+      "size": null
+    },
+    "?Function1218a40@MovementCorrection@@QEAAXAEBUIdleResultMovementData@@AEBVNiPoint3@@111@Z": {
+      "rva": 18975296,
+      "size": null
+    },
+    "??1SelectClosestIdleToPath@MovementSelectIdleUtils@@UEAA@XZ": {
+      "rva": 19094560,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__real@3c23d70b",
+        "rva": "0x18c1508",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__real@358637bd",
+        "rva": "0x1b5bdb0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__real@3f800000",
+        "rva": "0x1b5be28",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?PickPathStartIdle@MovementSelectIdleUtils@@YA_NAEBVIMovementState@@AEAVIMovementSelectIdle@@AEBVIMovementQueryPathFollowing@@MMMMAEAUIdleResultMovementData@@AEAVMovementCorrection@@@Z",
+        "rva": "0x1234c40",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?BuildSelectionData@PathStartIdleSelector@MovementSelectIdleUtils@@QEAA_NAEAUIdleSelectionMovementData@@@Z",
+        "rva": "0x1236ad0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7SelectClosestIdleToPath@MovementSelectIdleUtils@@6B@",
+        "rva": "0x1aca0e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetMatrixFromAngles120e350@@YAXMMMPEAVNiMatrix3@@@Z",
+        "rva": "0x120e350",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ComputeHeadingFromVector@MovementUtils@@YAMAEBVNiPoint3@@@Z",
+        "rva": "0x120e4a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_zeroPoint331c458@@3VNiPoint3@@B",
+        "rva": "0x331c458",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function1218a40@MovementCorrection@@QEAAXAEBUIdleResultMovementData@@AEBVNiPoint3@@111@Z",
+        "rva": "0x1218a40",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1SelectClosestIdleToPath@MovementSelectIdleUtils@@UEAA@XZ",
+        "rva": "0x1235c20",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

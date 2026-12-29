@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/8e84990c9823aaf6166246d8221d40c6f36b719b4558fb18bd10559d8764cadc.json",
+  "versions": [
+    {
+      "sha256": "8e84990c9823aaf6166246d8221d40c6f36b719b4558fb18bd10559d8764cadc",
+      "base": null,
+      "added": [
+        "__imp_GetTickCount",
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function435ea0@BSFaceGenModelMap_435ea0@@QEAAXPEBDPEAVNiRefObject@@@Z",
+        "??0BSFixedString@@QEAA@PEBD@Z",
+        "?Function436700@BSFaceGenModelMap_435ea0@@QEAAXAEBVBSFixedStringCS@@@Z",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??_7CountedObject_435ea0@@6B@",
+        "?g_refObjectCount331c620@@3JC",
+        "??_7Entry@BSFaceGenModelMap_435ea0@@6B@",
+        "?LockForWrite@BSReadWriteLock@@QEAAXXZ",
+        "??$SetAt@UNoOpPreviousValueFunctor_436870@@@?$ScatterTable_435ea0@V?$NiPointer@VEntry@BSFaceGenModelMap_435ea0@@@@@@QEAA_NAEBVBSFixedStringCS@@AEBV?$NiPointer@VEntry@BSFaceGenModelMap_435ea0@@@@AEAUNoOpPreviousValueFunctor_436870@@@Z",
+        "?UnlockForWrite@BSReadWriteLock@@QEAAXXZ",
+        "??1BSFixedString@@QEAA@XZ",
+        "??1BSFixedStringCS@@QEAA@XZ",
+        "??1?$NiPointer@VEntry@BSFaceGenModelMap_435ea0@@@@QEAA@XZ",
+        "??1BSWriteLockGuard@@QEAA@XZ"
+      ]
+    }
+  ]
+}

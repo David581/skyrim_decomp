@@ -7,6 +7,7 @@
 #include "FreeFunction_1598720.h"
 
 // Reverses the byte order of the header and of the numbers at 10, A0 and A8 in a message of type 13; those at 0C and A4 stay as they are.
+// Each reversed field is handled in place.
 void Function1598720(SystemMonitorMessage13& a_message)
 {
     a_message.ReverseHeader();

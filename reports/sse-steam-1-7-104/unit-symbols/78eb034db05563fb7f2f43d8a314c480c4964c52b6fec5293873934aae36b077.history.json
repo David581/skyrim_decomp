@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/78eb034db05563fb7f2f43d8a314c480c4964c52b6fec5293873934aae36b077.json",
+  "versions": [
+    {
+      "sha256": "78eb034db05563fb7f2f43d8a314c480c4964c52b6fec5293873934aae36b077",
+      "base": null,
+      "added": [
+        "__imp_TlsGetValue",
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "??0TemporaryGeneratorOutput_bd72c0@@QEAA@AEBVCharacter_bd72c0@@PEBVBehaviorGraph_bd72c0@@PEAUTracks@hkbGeneratorOutput@@@Z",
+        "?getRagdoll@RagdollDriver_bd72c0@@QEBAPEAURagdoll_bd72c0@@XZ",
+        "?CountVariables@BehaviorGraph_bd72c0@@QEBAHXZ",
+        "?g_hkMemoryRouterTlsSlot@@3IA",
+        "?AllocateFromNewSlab@hkLifoAllocator@@QEAAPEAXH@Z",
+        "?initTrackInfos@hkbGeneratorOutputUtils@@SAXHHHHHHPEAUTrackInfo@1@@Z",
+        "?computeTrackBufferSizeBytes@hkbGeneratorOutputUtils@@SAHHPEBUTrackInfo@1@@Z",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?GetThreadScrapHeap_cdd7e0@@YAPEAVScrapHeap_ce10a0@@PEAVMemoryManager@@I@Z",
+        "?Allocate@ScrapHeap_ce10a0@@QEAAPEAX_K0@Z",
+        "?initTracks@hkbGeneratorOutputUtils@@SAXHHPEBUTrackInfo@1@PEAUTracks@hkbGeneratorOutput@@@Z",
+        "?BlockFree@hkLifoAllocator@@UEAAXPEAXH@Z",
+        "??1?$hkLocalBuffer@UTrackInfo@hkbGeneratorOutputUtils@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/439e3a8e759bc2eef56ca2ae54f73663bc5ce8f76d4fe147aecaf300365a5bc7.json",
+  "versions": [
+    {
+      "sha256": "439e3a8e759bc2eef56ca2ae54f73663bc5ce8f76d4fe147aecaf300365a5bc7",
+      "base": null,
+      "added": [
+        "?Function1598720@@YAXAEAUSystemMonitorMessage13@@@Z"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/cae1d6eb2f3ae1b94f9c7b0224108e4068d7af36e49d0cbfc2944790edae367f.json",
+  "versions": [
+    {
+      "sha256": "cae1d6eb2f3ae1b94f9c7b0224108e4068d7af36e49d0cbfc2944790edae367f",
+      "base": null,
+      "added": [
+        "__imp__stricmp",
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?BuildLoadOrder@TESDataHandler@@QEAA_N_N@Z",
+        "??0BSTArrayHeapAllocator@@QEAA@XZ",
+        "??0BSTArrayBase@@QEAA@XZ",
+        "??_7?$BSTArrayAllocatorFunctor@VBSTArrayHeapAllocator@@@@6B@",
+        "?InitialReserve@BSTArrayBase@@QEAA_NAEAVIAllocatorFunctor@1@II@Z",
+        "??_7IAllocatorFunctor@BSTArrayBase@@6B@",
+        "?ReadPluginsTxt@TESDataHandler@@SAXAEAV?$BSTArray@VBSFixedString@@VBSTArrayHeapAllocator@@@@_N@Z",
+        "??_7?$BSTArrayAllocatorFunctor@VBSScrapArrayAllocator@@@@6B@",
+        "?g_dataHandler219ded8@@3PEAVTESDataHandler@@EA",
+        "?CheckMastersPresent@TESFile@@QEBA_NXZ",
+        "?AddUninitialized@BSTArrayBase@@QEAAIAEBVIAllocatorFunctor@1@II@Z",
+        "?SetChecked@TESFile@@QEAAX_N@Z",
+        "?Function159a1d0@@YA_KI@Z",
+        "?ReadStatic159a090@StaticDataReaders@@SAIXZ",
+        "?Function159a1b0@@YAPEAXI@Z",
+        "?IsESM@TESFile@@QEBA_NXZ",
+        "?Deallocate@BSTArrayHeapAllocator@@QEAAXXZ",
+        "?RemoveAll@?$BSSimpleList@PEAVTESFile@@@@QEAAXP6AXPEAV1@PEAX@Z1@Z",
+        "??3@YAXPEAX_K@Z",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "?SortESMsByMasters@TESDataHandler@@QEAAXXZ",
+        "?ResolveMasters@TESFile@@QEAAXPEAV?$BSSimpleList@PEAVTESFile@@@@_N@Z",
+        "?Deallocate@BSScrapArrayAllocator@@QEAAXXZ",
+        "??1BSTArrayBase@@QEAA@XZ",
+        "??1BSFixedString@@QEAA@XZ",
+        "??1BSTArrayHeapAllocator@@QEAA@XZ",
+        "??1?$BSTArray@VBSFixedString@@VBSTArrayHeapAllocator@@@@QEAA@XZ",
+        "??1?$BSScrapArray@PEAVTESFile@@@@QEAA@XZ",
+        "??1?$BSTArrayAllocatorFunctor@VBSTArrayHeapAllocator@@@@UEAA@XZ",
+        "??1?$BSTArrayAllocatorFunctor@VBSScrapArrayAllocator@@@@UEAA@XZ"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/18935369480d78c94ca8d983e5da981fdf0a0a8f0c338113255dbcb0a7a8b45f.json",
+  "versions": [
+    {
+      "sha256": "18935369480d78c94ca8d983e5da981fdf0a0a8f0c338113255dbcb0a7a8b45f",
+      "base": null,
+      "added": [
+        "?SetVehicle@Actor@papyrus@@SAXPEAVVM@@IPEAV1@PEAVTESObjectREFR@@@Z",
+        "?CreateRefHandle@TESObjectREFR@@QEAA?AUObjectRefHandle@@XZ",
+        "?SetHorseHandleId@ExtraDataList@@QEAAXUObjectRefHandle@@@Z",
+        "?Function6abc00@Actor@@QEAAXUObjectRefHandle@@@Z",
+        "?g_invalidHandle219e55c@@3UObjectRefHandle@@B"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/664b6d346cd5b15e81d539fe83f3c620c0b3c99eab5dd2458265d47540d10c07.json",
+  "versions": [
+    {
+      "sha256": "664b6d346cd5b15e81d539fe83f3c620c0b3c99eab5dd2458265d47540d10c07",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?Functiona6aac0@Owner_a6aac0@@QEAAXAEAVRequest_a6aac0@@_N11@Z",
+        "??0ContentId_a6aac0@@QEAA@XZ",
+        "??0Number_a6aac0@@QEAA@I@Z",
+        "?Functiona6d1e0@Table_a6aac0@@QEBA_NPEAVFile_a6aac0@@AEAURecord_a6aac0@@@Z",
+        "?g_emptyText1b58020@@3QBDB",
+        "?Set@Text_a6aac0@@QEAA_NPEBDI@Z",
+        "??0Number_a6aac0@@QEAA@AEBV0@@Z",
+        "??4ContentId_a6aac0@@QEAAAEAV0@AEBV0@@Z",
+        "??1ContentId_a6aac0@@QEAA@XZ",
+        "?Function125b020@ContentId_a6aac0@@QEBA_NXZ",
+        "??0ContentId_a6aac0@@QEAA@AEBV0@@Z",
+        "?Functiona6dba0@Table_a6aac0@@QEBA_NPEAVFile_a6aac0@@@Z",
+        "?Functiona762e0@@YAXPEAVFile_a6aac0@@_KVContentId_a6aac0@@VNumber_a6aac0@@PEAUList_a6aac0@@_N5@Z",
+        "??1Number_a6aac0@@QEAA@XZ",
+        "?Functiona6a940@Owner_a6aac0@@QEAAXXZ",
+        "??1Record_a6aac0@@QEAA@XZ",
+        "??1Text_a6aac0@@QEAA@XZ"
+      ]
+    }
+  ]
+}

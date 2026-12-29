@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/07d2853988b461cd4e481ac3baba254a62becec36388c568afa1e4e2c47b35bb.json",
+  "versions": [
+    {
+      "sha256": "07d2853988b461cd4e481ac3baba254a62becec36388c568afa1e4e2c47b35bb",
+      "base": null,
+      "added": [
+        "__real@3f800000",
+        "__xmm@80000000800000008000000080000000",
+        "__CxxFrameHandler3",
+        "?Function54c830@SequenceClipPlayer_54c830@@QEAA_NPEAUContext_54c830@@PEAVClip_54c830@@MPEAX@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?GetRootbd02e0@Graph_54c830@@QEBAPEAVNiAVObject@@XZ",
+        "?g_rtti331dd58@@3VNiRTTI@@B",
+        "?GetController@NiAVObject@@QEBAPEAVNiTimeController@@PEBVNiRTTI@@@Z",
+        "??0BSFixedString_54c830@@QEAA@PEBD@Z",
+        "??0BSFixedString_54c830@@QEAA@AEBV0@@Z",
+        "?ComputeHashce25f0@@YAXAEAIPEBX@Z",
+        "??1BSFixedString_54c830@@QEAA@XZ",
+        "?Activate@Sequence_54c830@@QEAA_NE_NMMPEAV1@0@Z",
+        "?Function54cad0@SequenceClipPlayer_54c830@@QEAAXPEAVGraph_54c830@@PEAVSequence_54c830@@PEAX@Z",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??1BSFixedStringCS_54c830@@QEAA@XZ"
+      ]
+    }
+  ]
+}

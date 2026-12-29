@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/499bd8fbdd8ebc9f8e24009dc7da86f758dbc4b04474553c03a75ebeaa7ba8ab.json",
+  "versions": [
+    {
+      "sha256": "499bd8fbdd8ebc9f8e24009dc7da86f758dbc4b04474553c03a75ebeaa7ba8ab",
+      "base": null,
+      "added": [
+        "__real@3f800000",
+        "__CxxFrameHandler3",
+        "?ToggleEntry925f70@SmithingMenu925f70@@QEAAXI@Z",
+        "??1InventoryEntryData@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??0InventoryEntryData@@QEAA@AEBV0@@Z",
+        "??2ExtraDataList@@SAPEAX_K@Z",
+        "??0ExtraDataList@@QEAA@XZ",
+        "?AddExtraList@InventoryEntryData@@QEAAXPEAVExtraDataList@@_N@Z",
+        "?SetHealth@ExtraDataList@@QEAAXM@Z",
+        "?Function928b60@SmithingMenu925f70@@QEAAXXZ",
+        "?Function9187f0@SmithingMenu@CraftingSubMenus@@QEAAXAEBV?$BSTArrayWithAccess@USmithingItemEntry@SmithingMenu@CraftingSubMenus@@@@_N@Z"
+      ]
+    }
+  ]
+}

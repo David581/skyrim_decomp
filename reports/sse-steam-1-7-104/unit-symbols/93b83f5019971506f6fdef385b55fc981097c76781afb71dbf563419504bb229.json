@@ -1,0 +1,177 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?DoorTeleportPlayerArrivalCallback@TESObjectDOOR@@SAX_J@Z": {
+      "rva": 2637888,
+      "size": 384
+    },
+    "?g_player3230778@@3PEAVPlayerCharacter@@EA": {
+      "rva": 52627320,
+      "size": null
+    },
+    "?GetWorldSpace@TESObjectREFR@@QEBAPEAVTESWorldSpace@@XZ": {
+      "rva": 3096064,
+      "size": null
+    },
+    "?Function685360@PlayerCharacter@@QEAA_NPEAVTESObjectCELL@@PEAVTESWorldSpace@@MAEAVNiPoint3@@@Z": {
+      "rva": 6837088,
+      "size": null
+    },
+    "?Function677370@PlayerCharacter@@QEAAXPEBVNiPoint3@@MMPEAVTESObjectCELL@@PEAVTESWorldSpace@@_N@Z": {
+      "rva": 6779760,
+      "size": null
+    },
+    "?Function2841d0@@YAXXZ": {
+      "rva": 2638288,
+      "size": null
+    },
+    "?PlayMenuSound@BGSSoundDescriptorForm@@QEAAXXZ": {
+      "rva": 10035568,
+      "size": null
+    },
+    "?Function2c5d10@@YAXXZ": {
+      "rva": 2907408,
+      "size": null
+    },
+    "?g_cameraOwner3230740@@3PEAUCameraOwner3230740@@EA": {
+      "rva": 52627264,
+      "size": null
+    },
+    "?GetWorldTerrainManager@TESWorldSpace@@QEAAPEAVBGSTerrainManager@@XZ": {
+      "rva": 3201824,
+      "size": null
+    },
+    "?Function5160c0@BGSTerrainManager@@QEAAXPEBVNiPoint3@@PEAH@Z": {
+      "rva": 5333184,
+      "size": null
+    },
+    "?g_processLists219e570@@3PEAVProcessLists@@EA": {
+      "rva": 35251568,
+      "size": null
+    },
+    "?Function2c0a20@TESObjectCELL@@QEAAXXZ": {
+      "rva": 2886176,
+      "size": null
+    },
+    "?g_saveOnTravel20bc7c0@@3_NA": {
+      "rva": 34326464,
+      "size": null
+    },
+    "?Function7513a0@PlayerCharacter@@QEAAXXZ": {
+      "rva": 7672736,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?DoorTeleportPlayerArrivalCallback@TESObjectDOOR@@SAX_J@Z",
+        "rva": "0x284040",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_player3230778@@3PEAVPlayerCharacter@@EA",
+        "rva": "0x3230778",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetWorldSpace@TESObjectREFR@@QEBAPEAVTESWorldSpace@@XZ",
+        "rva": "0x2f3e00",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function685360@PlayerCharacter@@QEAA_NPEAVTESObjectCELL@@PEAVTESWorldSpace@@MAEAVNiPoint3@@@Z",
+        "rva": "0x685360",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function677370@PlayerCharacter@@QEAAXPEBVNiPoint3@@MMPEAVTESObjectCELL@@PEAVTESWorldSpace@@_N@Z",
+        "rva": "0x677370",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function2841d0@@YAXXZ",
+        "rva": "0x2841d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?PlayMenuSound@BGSSoundDescriptorForm@@QEAAXXZ",
+        "rva": "0x992170",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function2c5d10@@YAXXZ",
+        "rva": "0x2c5d10",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_cameraOwner3230740@@3PEAUCameraOwner3230740@@EA",
+        "rva": "0x3230740",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetWorldTerrainManager@TESWorldSpace@@QEAAPEAVBGSTerrainManager@@XZ",
+        "rva": "0x30db20",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function5160c0@BGSTerrainManager@@QEAAXPEBVNiPoint3@@PEAH@Z",
+        "rva": "0x5160c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_processLists219e570@@3PEAVProcessLists@@EA",
+        "rva": "0x219e570",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function2c0a20@TESObjectCELL@@QEAAXXZ",
+        "rva": "0x2c0a20",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_saveOnTravel20bc7c0@@3_NA",
+        "rva": "0x20bc7c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function7513a0@PlayerCharacter@@QEAAXXZ",
+        "rva": "0x7513a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

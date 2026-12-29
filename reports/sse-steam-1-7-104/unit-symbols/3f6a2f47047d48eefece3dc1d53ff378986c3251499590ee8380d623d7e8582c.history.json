@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/3f6a2f47047d48eefece3dc1d53ff378986c3251499590ee8380d623d7e8582c.json",
+  "versions": [
+    {
+      "sha256": "3f6a2f47047d48eefece3dc1d53ff378986c3251499590ee8380d623d7e8582c",
+      "base": null,
+      "added": [
+        "??0BSSystemMonitorMessageModelInfoSendPacket_15959c0@@QEAA@XZ",
+        "memset"
+      ]
+    }
+  ]
+}

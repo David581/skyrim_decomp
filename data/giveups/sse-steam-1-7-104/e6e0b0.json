@@ -18,6 +18,22 @@
       "best_code": {
         "kind": "none"
       }
+    },
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Instantiated the cache deleter against the shared cache manager header and compared several recipes."
+      ],
+      "still_differs": "An earlier register save and alignment difference remain in the deleting destructor.",
+      "suspected_cause": "The inlined cleanup sequence or the original compilation settings are uncertain.",
+      "best_similarity": 84.24,
+      "similarity_basis": "401 of 476 aligned bytes",
+      "model": "gpt-6.3-astra",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }

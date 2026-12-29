@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/f614852eed9a4f91febe588fefc8eb4858131649aaa388285dc3e1f4b77b7b7f.json",
+  "versions": [
+    {
+      "sha256": "f614852eed9a4f91febe588fefc8eb4858131649aaa388285dc3e1f4b77b7b7f",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?GetExternalCountCallback@@YAHXZ",
+        "?g_modelLoader219e5e8@@3PEAVModelLoader@@EA",
+        "?LockForRead@BSReadWriteLock@@QEAAXXZ",
+        "?UnlockForRead@BSReadWriteLock@@QEAAXXZ"
+      ]
+    }
+  ]
+}

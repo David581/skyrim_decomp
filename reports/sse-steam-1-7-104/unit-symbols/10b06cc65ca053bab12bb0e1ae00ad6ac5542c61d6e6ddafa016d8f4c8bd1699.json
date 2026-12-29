@@ -1,0 +1,155 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__imp_TlsGetValue": {
+      "rva": 24937496,
+      "size": null
+    },
+    "?Update@hkbModifierUtils@@SAXAEBVhkbContext@@PEAVhkbModifier@@MPEAUModifierState@@@Z": {
+      "rva": 11465072,
+      "size": 582
+    },
+    "?g_hkMonitorStreamTlsIndex@@3IA": {
+      "rva": 52799712,
+      "size": null
+    },
+    "?g_timerModifierUpdate19e36f8@@3QBDB": {
+      "rva": 27145976,
+      "size": null
+    },
+    "?g_timerCopyToMembers19e3710@@3QBDB": {
+      "rva": 27146000,
+      "size": null
+    },
+    "?activateAndSyncVariableBindings@hkbBindable@@QEAAHAEBVhkbContext@@_N@Z": {
+      "rva": 11385392,
+      "size": null
+    },
+    "?g_timerActivate19e3730@@3QBDB": {
+      "rva": 27146032,
+      "size": null
+    },
+    "?Activate@hkbModifierUtils@@SAXAEBVhkbContext@@PEAVhkbModifier@@PEAUModifierState@@@Z": {
+      "rva": 11465664,
+      "size": null
+    },
+    "?g_timerUpdate19e3748@@3QBDB": {
+      "rva": 27146056,
+      "size": null
+    },
+    "?g_timerCopyFromMembers19e3760@@3QBDB": {
+      "rva": 27146080,
+      "size": null
+    },
+    "?g_timerDeactivate19e3780@@3QBDB": {
+      "rva": 27146112,
+      "size": null
+    },
+    "?Deactivate@hkbModifierUtils@@SA_NAEBVhkbContext@@PEAVhkbModifier@@PEAUModifierState@@@Z": {
+      "rva": 11465760,
+      "size": null
+    },
+    "?g_timerEndList_afe840@@3QBDB": {
+      "rva": 26976832,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__imp_TlsGetValue",
+        "rva": "0x17c8418",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Update@hkbModifierUtils@@SAXAEBVhkbContext@@PEAVhkbModifier@@MPEAUModifierState@@@Z",
+        "rva": "0xaef170",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_hkMonitorStreamTlsIndex@@3IA",
+        "rva": "0x325a8e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_timerModifierUpdate19e36f8@@3QBDB",
+        "rva": "0x19e36f8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_timerCopyToMembers19e3710@@3QBDB",
+        "rva": "0x19e3710",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?activateAndSyncVariableBindings@hkbBindable@@QEAAHAEBVhkbContext@@_N@Z",
+        "rva": "0xadba30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_timerActivate19e3730@@3QBDB",
+        "rva": "0x19e3730",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Activate@hkbModifierUtils@@SAXAEBVhkbContext@@PEAVhkbModifier@@PEAUModifierState@@@Z",
+        "rva": "0xaef3c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_timerUpdate19e3748@@3QBDB",
+        "rva": "0x19e3748",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_timerCopyFromMembers19e3760@@3QBDB",
+        "rva": "0x19e3760",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_timerDeactivate19e3780@@3QBDB",
+        "rva": "0x19e3780",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Deactivate@hkbModifierUtils@@SA_NAEBVhkbContext@@PEAVhkbModifier@@PEAUModifierState@@@Z",
+        "rva": "0xaef420",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_timerEndList_afe840@@3QBDB",
+        "rva": "0x19ba240",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

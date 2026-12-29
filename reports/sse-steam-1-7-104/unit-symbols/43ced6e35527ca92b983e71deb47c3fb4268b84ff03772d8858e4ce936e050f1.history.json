@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/43ced6e35527ca92b983e71deb47c3fb4268b84ff03772d8858e4ce936e050f1.json",
+  "versions": [
+    {
+      "sha256": "43ced6e35527ca92b983e71deb47c3fb4268b84ff03772d8858e4ce936e050f1",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?CreateWireData@BSSphereConstructor@@UEAA_NAEAV?$BSTArray@VNiPoint3@@VBSScrapArrayAllocator@@@@AEAV?$BSTArray@UNiColorA@@VBSScrapArrayAllocator@@@@AEAV?$BSTArray@EVBSScrapArrayAllocator@@@@@Z",
+        "??0BSTArrayBase@@QEAA@XZ",
+        "?AddTriangles1590d50@BSSphereConstructor@@QEAAXAEAVTriangleCornerArray_15909c0@@@Z",
+        "??_7?$BSTArrayAllocatorFunctor@VBSScrapArrayAllocator@@@@6B@",
+        "?SetAllocSize@BSTArrayBase@@QEAA_NAEBVIAllocatorFunctor@1@III@Z",
+        "?AddUninitialized@BSTArrayBase@@QEAAIAEBVIAllocatorFunctor@1@II@Z",
+        "??_7IAllocatorFunctor@BSTArrayBase@@6B@",
+        "?Deallocatece11f0@TriangleCornerStorage_15909c0@@QEAAXXZ",
+        "??1BSTArrayBase@@QEAA@XZ",
+        "??1TriangleCornerArray_15909c0@@QEAA@XZ",
+        "??1?$BSTArrayAllocatorFunctor@VBSScrapArrayAllocator@@@@UEAA@XZ"
+      ]
+    }
+  ]
+}

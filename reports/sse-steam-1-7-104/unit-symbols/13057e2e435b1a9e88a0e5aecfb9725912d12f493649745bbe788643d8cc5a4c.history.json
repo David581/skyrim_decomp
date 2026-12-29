@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/13057e2e435b1a9e88a0e5aecfb9725912d12f493649745bbe788643d8cc5a4c.json",
+  "versions": [
+    {
+      "sha256": "13057e2e435b1a9e88a0e5aecfb9725912d12f493649745bbe788643d8cc5a4c",
+      "base": null,
+      "added": [
+        "?sub_140199900@TESObjectLIGH@@SAIPEAVTESForm@@@Z",
+        "??_R0?AVTESModel@@@8",
+        "??_R0?AVTESForm@@@8",
+        "__RTDynamicCast",
+        "??_R0?AVTESObjectREFR@@@8",
+        "?FindReferenceModel1df810@@YAPEAVTESModel@@PEAVTESForm@@PEAVTESObjectREFR@@@Z",
+        "?Functioneb1380@BSFixedString@@QEAAIXZ"
+      ]
+    }
+  ]
+}

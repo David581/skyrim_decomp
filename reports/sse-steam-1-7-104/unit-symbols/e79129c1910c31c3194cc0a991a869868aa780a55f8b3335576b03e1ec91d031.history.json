@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/e79129c1910c31c3194cc0a991a869868aa780a55f8b3335576b03e1ec91d031.json",
+  "versions": [
+    {
+      "sha256": "e79129c1910c31c3194cc0a991a869868aa780a55f8b3335576b03e1ec91d031",
+      "base": null,
+      "added": [
+        "?Allocate@?$BSTScatterTableHeapAllocator@U?$BSTScatterTableEntry@PEBVNiAVObject@@PEBVBSISoundOutputModel@@UBSTScatterTableDefaultKVStorage@@@@@@QEBAPEAU?$BSTScatterTableEntry@PEBVNiAVObject@@PEBVBSISoundOutputModel@@UBSTScatterTableDefaultKVStorage@@@@I@Z",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z"
+      ]
+    }
+  ]
+}

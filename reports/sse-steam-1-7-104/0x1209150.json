@@ -1,0 +1,242 @@
+{
+  "build": {
+    "added_flags": [
+      "/showIncludes"
+    ],
+    "claim": "Build facts are self-reported by each compile host (tools/verifier/unit_build.py build record). tools/check.py verifies only that they are present and consistent with the runs and the translation unit.",
+    "cleared_environment": [
+      "CL",
+      "EXTERNAL_INCLUDE",
+      "INCLUDE",
+      "LIB",
+      "LIBPATH",
+      "_CL_"
+    ],
+    "hosts": {
+      "mac-wine": {
+        "command_flags": [
+          "/nologo",
+          "/c",
+          "/O2",
+          "/MD",
+          "/GS-",
+          "/EHsc",
+          "/GR",
+          "/fp:fast",
+          "/Gy",
+          "/Ireconstruction",
+          "/showIncludes"
+        ],
+        "object_sha256": "c4b630ebe755cd45e93fe1a1783d725f5a1e6feae22bdc176d4b60b0be406642",
+        "opened_equals_closure": true,
+        "repository_files_opened": [
+          "reconstruction/bscore/BSScrapArray.h",
+          "reconstruction/bscore/MemoryManager.h",
+          "reconstruction/skyrim_shared/pathfinding/BSPathBuilder_1208400.h",
+          "reconstruction/skyrim_shared/pathfinding/BSPathBuilder_1209150.cpp",
+          "reconstruction/skyrim_shared/pathfinding/BSPathBuilder_1209150.h",
+          "reconstruction/skyrim_shared/pathfinding/BSPathingLocation.h",
+          "reconstruction/skyrim_shared/pathfinding/Pathing.h",
+          "reconstruction/skyrim_shared/pathfinding/Pathing_11b9630.h",
+          "reconstruction/unmapped/support/IPathBuilderTracker_1204500.h"
+        ]
+      }
+    }
+  },
+  "ci_confirmation": {
+    "base_sha": "16f3f22b1148568abcbc77490170cf8d2d88aa75",
+    "build_id": "sse-steam-1-7-104",
+    "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
+    "conclusion": "success",
+    "event": "pull_request",
+    "first_host": {
+      "host_id": "mac-wine",
+      "loader": "wine",
+      "machine": "maintainer-mac",
+      "os": "macos"
+    },
+    "head_sha": "927f361347866d8fcef929b00751b23ee637b72a",
+    "host_id": "github-windows-native",
+    "job": "hash",
+    "kind": "pr-check-hash",
+    "layout_sha256": "8f0baa86b26a6fcfba57929dd71eb69f700c866dc61af8f6c28695326644c8e1",
+    "loader": "native",
+    "machine": "github-hosted-windows",
+    "map_status": "pass",
+    "normalized_sha256": "1c3c3c573180b67e6eccbd1238ef59d5dbde85c49e6a2ca5dae05f57860b547e",
+    "os": "windows",
+    "recipe_sha256": "a6df3f3f1af44ec7ba9c6e181357718ee3fa4577d33abb58c3176ae33fd52d2c",
+    "result": "hash-match",
+    "run_attempt": 1,
+    "run_id": 52572263482,
+    "rva": "0x1209150",
+    "schema": 2,
+    "source_sha256": "bc92638a53b154ed957dce2ac6f4f6a8f324d73adbf60df530be7f991a2b3144",
+    "status": "pass",
+    "symbols": [
+      "?FindClosestOpenEdge@BSPathBuilder@@QEAA_NVBSPathingLocation@@AEAV2@_N@Z"
+    ],
+    "target": {
+      "extraction": "linked-reference-inference",
+      "layout_sha256": "8f0baa86b26a6fcfba57929dd71eb69f700c866dc61af8f6c28695326644c8e1",
+      "normalized_sha256": "1c3c3c573180b67e6eccbd1238ef59d5dbde85c49e6a2ca5dae05f57860b547e",
+      "rva": 18911568,
+      "size": 1017
+    },
+    "toolset": "MATCH",
+    "unit": "reconstruction/skyrim_shared/pathfinding/BSPathBuilder_1209150.cpp",
+    "workflow": ".github/workflows/pr-check.yml"
+  },
+  "drafter_model": "claude-opus-5-6 and muse-ember-1.1",
+  "function_id": "sse-steam-1-7-104-0x1209150",
+  "match_record_schema": 2,
+  "notes": [
+    "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
+  ],
+  "recipe": {
+    "path": "reconstruction/recipes/o2-fpfast-root-includes.json",
+    "sha256": "a6df3f3f1af44ec7ba9c6e181357718ee3fa4577d33abb58c3176ae33fd52d2c"
+  },
+  "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
+  "runs": [
+    {
+      "compared_on": "mac-wine",
+      "compiled_on": "mac-wine",
+      "report": {
+        "acceptance": "not-evaluated",
+        "candidate": {
+          "code_section_sha256": "9b0cb0bcbf34884adb662b652ed51c95b889b67a9c2e45abf78baec969e3e0f4",
+          "code_sections": 4,
+          "object_sha256": "c4b630ebe755cd45e93fe1a1783d725f5a1e6feae22bdc176d4b60b0be406642"
+        },
+        "comparator": {
+          "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
+          "version": "0.6.1-runtime"
+        },
+        "contract_version": 2,
+        "coverage": {
+          "aliases_declared": [],
+          "code_bytes_by_reference": 120,
+          "code_bytes_exact": 897,
+          "code_bytes_total": 1017,
+          "eh": {
+            "bytes": 192,
+            "handlers": {
+              "__CxxFrameHandler3": 1
+            },
+            "int_fields": 19,
+            "ref_fields": 19,
+            "structures": {
+              "funcinfo": 1,
+              "ip_to_state": 9,
+              "unwind_map_entry": 4
+            },
+            "type_names_compared": 0
+          },
+          "funclet_bytes_by_reference": 12,
+          "funclet_bytes_exact": 24,
+          "funclet_bytes_total": 36,
+          "funclet_end_evidence": {
+            "compared-code": 2,
+            "funclet-entry": 1
+          },
+          "funclet_ranges": [
+            [
+              24111560,
+              12
+            ],
+            [
+              24111572,
+              12
+            ],
+            [
+              24111584,
+              12
+            ]
+          ],
+          "funclet_sections": 3,
+          "relocations_by_type": {
+            "REL32": 33
+          },
+          "runtime_actions": [
+            {
+              "iat_rva": 24939104,
+              "import": "__std_terminate",
+              "module": "vcruntime140.dll",
+              "rva": 22714318,
+              "size": 6,
+              "symbol": "__std_terminate"
+            }
+          ],
+          "self_rva_fields": 0,
+          "unwind": "covered",
+          "unwind_bytes_exact": 40,
+          "unwind_chained_entries": 0,
+          "unwind_entries": 1
+        },
+        "detail": "all contract v2 checks passed",
+        "function": {
+          "build_id": "sse-steam-1-7-104",
+          "rva": 18911568,
+          "size": 1017,
+          "symbol": "?FindClosestOpenEdge@BSPathBuilder@@QEAA_NVBSPathingLocation@@AEAV2@_N@Z"
+        },
+        "reason": "all-checks-passed",
+        "recipe": {
+          "compiler_binary_sha256": "5d118b3d66dd574616ea5be3b74d20793a4f37a0fa067cf09c52388a8c492e7e",
+          "compiler_version": "19.16.27054 for x64 (toolset dir 14.16.27023, VS 2017 15.9.85 manifest)",
+          "flags": [
+            "/nologo",
+            "/c",
+            "/O2",
+            "/MD",
+            "/GS-",
+            "/EHsc",
+            "/GR",
+            "/fp:fast",
+            "/Gy",
+            "/Ireconstruction"
+          ],
+          "recipe_sha256": "a6df3f3f1af44ec7ba9c6e181357718ee3fa4577d33abb58c3176ae33fd52d2c"
+        },
+        "report_schema": 1,
+        "result": "pass",
+        "source": {
+          "path": "reconstruction/skyrim_shared/pathfinding/BSPathBuilder_1209150.cpp",
+          "source_revision": "bc92638a53b154ed957dce2ac6f4f6a8f324d73adbf60df530be7f991a2b3144"
+        },
+        "symbol_map_sha256": "76badcbcd5c92cf13b2cd541596560b135adcf1de5589e54b09fe0e558724bd5",
+        "target": {
+          "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
+          "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
+        },
+        "task_id": "sse-steam-1-7-104-0x1209150"
+      }
+    }
+  ],
+  "source": {
+    "compiled": "reconstruction/skyrim_shared/pathfinding/BSPathBuilder_1209150.cpp",
+    "digest": "bc92638a53b154ed957dce2ac6f4f6a8f324d73adbf60df530be7f991a2b3144",
+    "digest_method": "tu-sha256-v2",
+    "translation_unit": [
+      "reconstruction/bscore/BSScrapArray.h",
+      "reconstruction/bscore/MemoryManager.h",
+      "reconstruction/skyrim_shared/pathfinding/BSPathBuilder_1208400.h",
+      "reconstruction/skyrim_shared/pathfinding/BSPathBuilder_1209150.cpp",
+      "reconstruction/skyrim_shared/pathfinding/BSPathBuilder_1209150.h",
+      "reconstruction/skyrim_shared/pathfinding/BSPathingLocation.h",
+      "reconstruction/skyrim_shared/pathfinding/Pathing.h",
+      "reconstruction/skyrim_shared/pathfinding/Pathing_11b9630.h",
+      "reconstruction/unmapped/support/IPathBuilderTracker_1204500.h"
+    ]
+  },
+  "submitter": "redwatchwanderer",
+  "symbol_map": {
+    "path": "reports/sse-steam-1-7-104/unit-symbols/76badcbcd5c92cf13b2cd541596560b135adcf1de5589e54b09fe0e558724bd5.json",
+    "sha256": "76badcbcd5c92cf13b2cd541596560b135adcf1de5589e54b09fe0e558724bd5"
+  },
+  "toolchain_pin": {
+    "path": "tools/verifier/pinned.sha256",
+    "sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf"
+  }
+}

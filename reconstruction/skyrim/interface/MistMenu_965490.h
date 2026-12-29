@@ -74,7 +74,7 @@ class MistMenu
 {
 public:
     static void Function965490(const TESModel* a_model, float a_arg, NiPoint3 a_pos, NiPoint3 a_rot, const char* a_text, float a_unk108, float a_unk10C);  // compared: 0x965490
-    void Function965e80(float a_arg, NiPoint3 a_pos, NiPoint3 a_rot, const char* a_text);  // callee at 0x965e80
+    bool Function965e80(float a_arg, NiPoint3 a_pos, NiPoint3 a_rot, const char* a_text);  // callee at 0x965e80; its result is used at 0x965a90
 
     std::uint8_t             unk00[0xA4];   // 00
     std::uint32_t            unkA4;         // A4

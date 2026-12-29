@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/d27de5faf01a98aaa8fe1dcced12e5e3c793199d8c45ea74260ec6bda9fbe9d5.json",
+  "versions": [
+    {
+      "sha256": "d27de5faf01a98aaa8fe1dcced12e5e3c793199d8c45ea74260ec6bda9fbe9d5",
+      "base": null,
+      "added": [
+        "__imp_GetCurrentThreadId",
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function7ed3b0@HazardList_7ed3b0@@QEAAXM@Z",
+        "??0BSSpinLockGuard@@QEAA@AEAVBSSpinLock@@@Z",
+        "?GetSmartPointer@HandleManager5c8c10@@SA_NAEBV?$BSPointerHandle@VHazard@@@@AEAV?$NiPointer@VHazard@@@@@Z",
+        "?Update@Hazard@@QEAAXM@Z",
+        "?IsPersistent2e4ac0@@YA_NPEBVTESObjectREFR@@@Z",
+        "?IsTemporary1e6010@@YA_NPEBVTESForm@@@Z",
+        "?g_garbageCollector219e5d0@@3PEAVGarbageCollector@@EA",
+        "?Add@GarbageCollector@@QEAAXPEAVTESObjectREFR@@_N@Z",
+        "?MoveItems@BSTArrayBase@@QEAAXPEAXIIII@Z",
+        "??1BSSpinLockGuard@@QEAA@XZ",
+        "??1?$BSPointerHandleSmartPointer@VHandleManager5c8c10@@@@QEAA@XZ",
+        "??1?$NiPointer@VHazard@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

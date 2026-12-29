@@ -1,4 +1,4 @@
-// Source exposure: mixed (the pinned image listing; names and declarations come from the labelled header; CommonLibSSE-NG declarations; CrashLogger PDB names; sibling symbol-file names).
+// Build sse-steam-1-7-104. Source exposure: mixed (community headers, CrashLogger PDB names, FO4 PDB hints, pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled in the header
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Labels: v2
@@ -15,12 +15,13 @@
 #include "TES_1a18a0.h"
 #include "../skyrim_shared/world/FlagWord.h"
 
+// Refreshes the interior cell, or the cells of the grid and the sky cell of the world space.
 void TES::Function1a18a0()
 {
     if (interiorCell) {
         interiorCell->Function2ba5d0();
     } else {
-        gridCells->Function227810();
+        gridCells->UpdateManagedNodes();
         if (worldSpace) {
             if (TESObjectCELL* skyCell = worldSpace->GetSkyCell()) {
                 skyCell->Function2ba5d0();
@@ -30,6 +31,7 @@ void TES::Function1a18a0()
 }
 
 namespace {
+// The number of the cell that a coordinate lies in; a cell is 4096 units wide.
 inline std::int32_t WorldToCellCoord(float a_pos)
 {
     float truncated = static_cast<float>(static_cast<std::int32_t>(a_pos));
@@ -38,6 +40,7 @@ inline std::int32_t WorldToCellCoord(float a_pos)
 }
 }
 
+// The interior cell, or the shown exterior cell at a position; none when that cell is not shown.
 TESObjectCELL* TES::GetCell(const NiPoint3& a_position) const
 {
     if (interiorCell) {
@@ -54,6 +57,7 @@ TESObjectCELL* TES::GetCell(const NiPoint3& a_position) const
     return nullptr;
 }
 
+// Puts a cell into its buffer and moves the others back; the cell that falls out at the end is unloaded.
 void TES::Function1ab460(TESObjectCELL* a_cell)
 {
     if (!a_cell) {
@@ -63,9 +67,10 @@ void TES::Function1ab460(TESObjectCELL* a_cell)
         Function1ab530(a_cell);
         return;
     }
-    Function1a6bf0(a_cell);
+    PromoteBufferedCellsNearQueuedGrid();
 
-    bool front = (a_cell->cellState == TESObjectCELL::kAttachRangeFirst ||
+    // A cell of the shown world goes to the front, and so does any other while the grid has a free place at its end.
+    bool front = (a_cell->cellState == TESObjectCELL::CellState::kAttaching ||
                   a_cell->cellState == TESObjectCELL::CellState::kAttached);
     const std::uint32_t gridCount = g_uGridsToLoad * g_uGridsToLoad;
     if (!exteriorBuffer[gridCount - 1]) {
@@ -89,6 +94,8 @@ void TES::Function1ab460(TESObjectCELL* a_cell)
     }
 }
 
+// Unloads the buffered exterior cells that nothing holds, those of one world space when it is given, and returns how many.
+// With the flag set, shown cells stay. The world space is let go when the buffer is empty afterwards.
 std::uint32_t TES::Function1ab800(bool a_flag, TESWorldSpace* a_worldSpace)
 {
     std::uint32_t removed = 0;
@@ -137,7 +144,7 @@ std::uint32_t TES::Function1ab800(bool a_flag, TESWorldSpace* a_worldSpace)
     }
 
     if (remaining == 0 && worldSpace) {
-        worldSpace->Function30d780();
+        worldSpace->DropHeightDataAndSkyCell();
         worldSpace = nullptr;
     }
 

@@ -1,22 +1,14 @@
-// Source exposure: mixed (pinned-image observations; community declarations; permitted sibling algorithm lead).
-// Code origin: original; target observations and labelled declarations
+// Source exposure: mixed (community headers; CrashLogger PDB names; the pinned image listing).
+// Code origin: original reconstruction from the pinned image listing; the walk over the effects has the form of the merged MagicTarget_5d2ed0.cpp.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // 0x5d1400 MagicTarget::DispelAllSpells_140552E10
-// Adapted bodies: none
+// CI hash: 0x5d1400 ?DispelAllSpells_140552E10@MagicTarget@@QEAAX_N@Z
+// Adapted bodies: MagicTarget::VisitEffects in the header, from skyrim_shared/magic/MagicTarget_5d2ed0.cpp (CC0-1.0).
 #include "MagicTarget_5d1400.h"
 
-// The list walk takes the visitor by base reference, so each Accept stays a virtual call.
-static void VisitEffects(EffectNode* node, EffectVisitor& visitor)
+// Shows every active effect to a visitor that dispels it. guess: a_now asks for that to happen at once.
+void MagicTarget::DispelAllSpells_140552E10(bool a_now)
 {
-    std::uint32_t result = node && node->item ? 1 : 0;
-    while (node && result == 1) {
-        result = visitor.Accept(node->item);
-        node = node->next;
-    }
-}
-
-void MagicTarget::DispelAllSpells_140552E10(bool now)
-{
-    DispelVisitor visitor(now);
-    VisitEffects(GetActiveEffectList(), visitor);
+    DispelVisitor visitor(a_now);
+    VisitEffects(visitor);
 }

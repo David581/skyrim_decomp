@@ -18,17 +18,24 @@
 // TESFile::Function1cbd00: GUESS(low); the placeholder of the merged unit skyrim/magic/Owner1cbd00.h, presumably the number of masters
 // BSSimpleList, m_item, m_pkNext, RemoveAll, AddHead: STANDIN SIBLING(fo4-private@1b765c70, author-permission); declared again because no merged definition can take out an item by its value and put one in front
 // IsEmpty, IsInList, RemoveHead, Remove, a_item, a_delete, a_data, a_size, a_files, a_flag, a_index, added, second, current, previous, moved, file, index, master, TESDataHandler::unk000, TESDataHandler::unkD50, TESDataHandler::unkD70, TESDataHandler::Function1b6850: GUESS(low)
-// MemoryManager: from bscore/MemoryManager.h, labelled there
+// TESDataHandler::BuildLoadOrder, TESDataHandler::ReadPluginsTxt, TESFile::CheckMastersPresent, TESFile::SetChecked: CRASHLOGGER_PDB(59818@2026.10.24)
+// TESFile::fileName, BSFixedString: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// TESDataHandler::FindFile, TESFile::unk000, TESDataHandler::unkDA6, TESDataHandler::unkDC0, a_name, a_names, a_activeOnly, a_checked, a_keepChecked, node, next: GUESS(low)
+// BSTArray, MemoryManager: from bscore/BSTArray_3c39c0.h and bscore/MemoryManager.h, labelled there
 // Sibling source: momusdigital/fnv_decomp@2b07cb3e src/bscore/bssimplelist.cpp:97 resembles BSSimpleList::AddHead (not opened while drafting; nothing was adapted from it; CC0-1.0)
 // Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_00700000_o2.cpp:59286 resembles BSSimpleList::AddHead (not opened while drafting; nothing was adapted from it; CC0-1.0)
 // Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_00500000_o2.cpp:34843 resembles BSSimpleList::AddHead (not opened while drafting; nothing was adapted from it; CC0-1.0)
+// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/bssystem/archive.cpp:5561 resembles BSSimpleList::RemoveAll (found by the origin check after drafting; not opened; nothing was adapted from it; CC0-1.0)
 #pragma once
 
 #include <cstddef>
 #include <cstdint>
+#include <cstring>
 
+#include "bscore/BSTArray_3c39c0.h"
 #include "bscore/MemoryManager.h"
 
+class BSFixedString;
 class TESForm;
 
 // A singly linked list whose first node is the list object itself.
@@ -45,6 +52,18 @@ public:
     static void* operator new(std::size_t a_size) { return MemoryManager::Instance().Allocate(a_size, 0, false); }
 
     void RemoveAll(void (*a_delete)(BSSimpleList*, void*), void* a_data);  // callee at 0x1c9200
+
+    // Frees the nodes after this one and leaves the list without an item.
+    void RemoveAll()
+    {
+        while (m_pkNext) {
+            BSSimpleList* const next = m_pkNext->m_pkNext;
+            m_pkNext->m_pkNext = nullptr;
+            delete m_pkNext;
+            m_pkNext = next;
+        }
+        m_item = nullptr;
+    }
 
     // True when no node holds an item.
     bool IsEmpty() const { return !m_pkNext && !m_item; }
@@ -132,7 +151,13 @@ public:
     void          ResolveMasters(BSSimpleList<TESFile*>* a_files, bool a_flag);  // callee at 0x1cbaf0
     std::uint32_t Function1cbd00() const;                                         // callee at 0x1cbd00
     TESFile*      GetEntry(std::uint32_t a_index);                                // callee at 0x1cbc90
+    bool          CheckMastersPresent() const;                                    // callee at 0x1cc4e0
+    void          SetChecked(bool a_checked);                                     // callee at 0x1ce4e0
+
+    std::uint8_t unk000[0x58];   // 000
+    char         fileName[260];  // 058
 };
+static_assert(offsetof(TESFile, fileName) == 0x58, "TESFile::fileName offset");
 static_assert(sizeof(BSSimpleList<TESFile*>) == 0x10, "BSSimpleList size");
 
 // One node of a list.
@@ -184,13 +209,37 @@ public:
     void Function1b6850();     // compared in TESDataHandler_1b6850.cpp
     void SortESMsByMasters();  // compared: 0x1be500
 
+    bool BuildLoadOrder(bool a_keepChecked);  // compared: 0x1bfa80
+
+    static void ReadPluginsTxt(BSTArray<BSFixedString>& a_names, bool a_activeOnly);  // callee at 0x1c09c0
+
+    // The file with this name, in any case; null when there is none.
+    TESFile* FindFile(const char* a_name) const
+    {
+        const BSSimpleList<TESFile*>* node = &files;
+        if (!a_name) {
+            return nullptr;
+        }
+        while (node && node->m_item) {
+            TESFile* const file = node->m_item;
+            if (_stricmp(a_name, file->fileName) == 0) {
+                return file;
+            }
+            node = node->m_pkNext;
+        }
+        return nullptr;
+    }
+
     std::uint8_t           unk000[0xD38];  // 000
     NiTList<TESForm*>      badForms;       // D38
     std::uint8_t           unkD50[0x10];   // D50
     BSSimpleList<TESFile*> files;          // D60
     std::uint8_t           unkD70[0x35];   // D70
     bool                   clearingData;   // DA5
+    std::uint8_t           unkDA6[0x1A];   // DA6
+    BSTArray<TESFile*>     unkDC0;         // DC0
 };
 static_assert(offsetof(TESDataHandler, badForms) == 0xD38, "TESDataHandler::badForms offset");
 static_assert(offsetof(TESDataHandler, files) == 0xD60, "TESDataHandler::files offset");
 static_assert(offsetof(TESDataHandler, clearingData) == 0xDA5, "TESDataHandler::clearingData offset");
+static_assert(offsetof(TESDataHandler, unkDC0) == 0xDC0, "TESDataHandler::unkDC0 offset");

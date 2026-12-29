@@ -1,0 +1,155 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "??0?$BSTHashMap@UFixedString_7c7cb0@@USmartPointer_7c7cb0@@$1?g_scatterTableSentinel20b8aec@@3QBEB@@QEAA@AEBV0@@Z": {
+      "rva": 8158896,
+      "size": 387
+    },
+    "??0?$BSTHashMap@PEAVWeaponForm824850@@H$1?g_scatterTableSentinel20b9818@@3QBEB@@QEAA@AEBV0@@Z": {
+      "rva": 8565216,
+      "size": 387
+    },
+    "?g_scatterTableSentinel20b8aec@@3QBEB": {
+      "rva": 34310892,
+      "size": null
+    },
+    "?g_memoryManagerState@@3IA": {
+      "rva": 57257112,
+      "size": null
+    },
+    "?g_memoryManager@@3VMemoryManager@@A": {
+      "rva": 57255952,
+      "size": null
+    },
+    "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z": {
+      "rva": 13494288,
+      "size": null
+    },
+    "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z": {
+      "rva": 13492816,
+      "size": null
+    },
+    "??$SetAtImpl@UNoOpPreviousValueFunctor@@@?$BSTScatterTableBase@UFixedString_7c7cb0@@USmartPointer_7c7cb0@@$1?g_scatterTableSentinel20b8aec@@3QBEB@@QEAA_NAEBUFixedString_7c7cb0@@AEBUSmartPointer_7c7cb0@@AEAUNoOpPreviousValueFunctor@@@Z": {
+      "rva": 8158384,
+      "size": null
+    },
+    "??1?$BSTScatterTable@UFixedString_7c7cb0@@USmartPointer_7c7cb0@@$1?g_scatterTableSentinel20b8aec@@3QBEB@@QEAA@XZ": {
+      "rva": 8159376,
+      "size": null
+    },
+    "?g_scatterTableSentinel20b9818@@3QBEB": {
+      "rva": 34314264,
+      "size": null
+    },
+    "??$SetAtImpl@UNoOpPreviousValueFunctor@@@?$BSTScatterTableBase@PEAVWeaponForm824850@@H$1?g_scatterTableSentinel20b9818@@3QBEB@@QEAA_NAEBQEAVWeaponForm824850@@AEBHAEAUNoOpPreviousValueFunctor@@@Z": {
+      "rva": 8562256,
+      "size": null
+    },
+    "??1?$BSTScatterTable@PEAVWeaponForm824850@@H$1?g_scatterTableSentinel20b9818@@3QBEB@@QEAA@XZ": {
+      "rva": 8566096,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0?$BSTHashMap@UFixedString_7c7cb0@@USmartPointer_7c7cb0@@$1?g_scatterTableSentinel20b8aec@@3QBEB@@QEAA@AEBV0@@Z",
+        "rva": "0x7c7eb0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0?$BSTHashMap@PEAVWeaponForm824850@@H$1?g_scatterTableSentinel20b9818@@3QBEB@@QEAA@AEBV0@@Z",
+        "rva": "0x82b1e0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_scatterTableSentinel20b8aec@@3QBEB",
+        "rva": "0x20b8aec",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_memoryManagerState@@3IA",
+        "rva": "0x369ac98",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_memoryManager@@3VMemoryManager@@A",
+        "rva": "0x369a810",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "rva": "0xcde810",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "rva": "0xcde250",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??$SetAtImpl@UNoOpPreviousValueFunctor@@@?$BSTScatterTableBase@UFixedString_7c7cb0@@USmartPointer_7c7cb0@@$1?g_scatterTableSentinel20b8aec@@3QBEB@@QEAA_NAEBUFixedString_7c7cb0@@AEBUSmartPointer_7c7cb0@@AEAUNoOpPreviousValueFunctor@@@Z",
+        "rva": "0x7c7cb0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$BSTScatterTable@UFixedString_7c7cb0@@USmartPointer_7c7cb0@@$1?g_scatterTableSentinel20b8aec@@3QBEB@@QEAA@XZ",
+        "rva": "0x7c8090",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_scatterTableSentinel20b9818@@3QBEB",
+        "rva": "0x20b9818",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??$SetAtImpl@UNoOpPreviousValueFunctor@@@?$BSTScatterTableBase@PEAVWeaponForm824850@@H$1?g_scatterTableSentinel20b9818@@3QBEB@@QEAA_NAEBQEAVWeaponForm824850@@AEBHAEAUNoOpPreviousValueFunctor@@@Z",
+        "rva": "0x82a650",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$BSTScatterTable@PEAVWeaponForm824850@@H$1?g_scatterTableSentinel20b9818@@3QBEB@@QEAA@XZ",
+        "rva": "0x82b550",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

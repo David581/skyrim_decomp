@@ -41,6 +41,22 @@
         "kind": "draft",
         "ref": "drafts/sse-steam-1-7-104/1533bf0.cpp"
       }
+    },
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Inline geometry update, positive count guard, named capacity, explicit upper bound and 113 private variants."
+      ],
+      "still_differs": "The shared clamp value uses a different register.",
+      "suspected_cause": "The lifetime of the capacity and clamped count may affect scheduling.",
+      "best_similarity": 87.77,
+      "similarity_basis": "165 of 188 aligned bytes",
+      "model": "gpt-6.3-astra",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }

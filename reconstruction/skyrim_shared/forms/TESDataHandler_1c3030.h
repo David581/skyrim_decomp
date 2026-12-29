@@ -5,7 +5,7 @@
 // BSResource, StreamBase, Stream, DoOpen, DoClose, IncRef, DecRef, Close, QFlags, AndUserFlags, uiTotalSize, uiFlags, auiMask: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
 // BSTSmartPointer, pPtr, arRhs, BSTScatterTableEntry, Key, Value, pNext, QKey, QValue: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
 // BSTScatterTable, HashToIndex, Iterator, pCurr, pEnd, Begin, End, RemoveAt, uiSize, uiFree, uiLastFree, pTerminator, pTable, aWhere, GetAt: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
-// kUserFlag8, kUserFlags, kOneReference, kReferences, FirstInUse, bFound, pEntry, pFirst, pLast, pEntries, GenerateCRC64, SpinLockGuard, rLock, unk<offset>, uiLock, pCleared, g_archiveLock, g_registeredArchives: GUESS(low); names chosen here
+// kUserFlag8, kUserFlags, kOneReference, kReferences, FirstInUse, Contains, bFound, pEntry, pFirst, pLast, pEntries, GenerateCRC64, SpinLockGuard, rLock, unk<offset>, uiLock, pCleared, g_archiveLock, g_registeredArchives: GUESS(low); names chosen here
 // Sleep: GUESS(low); platform function, known from the imports of the image
 // BSFixedString: from bscore/BSFixedString.h, labelled there
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_140e503b0.cpp:456 holds the same helper as BSTSmartPointer::operator= (found by the origin check; CC0-1.0)
@@ -226,6 +226,25 @@ public:
     {
         EntryType* pLast = pTable ? pTable + uiSize : nullptr;
         return Iterator(pLast, pLast);
+    }
+
+    // Whether there is an entry with this key.
+    bool Contains(const TKey& arKey) const
+    {
+        std::uint32_t uiCRC;
+        GenerateCRC64(uiCRC, reinterpret_cast<std::uint64_t>(arKey.value));
+        if (pTable) {
+            const EntryType* pEntry = &pTable[uiCRC & (uiSize - 1)];
+            if (pEntry->pNext) {
+                do {
+                    if (pEntry->QKey().value == arKey.value) {
+                        return true;
+                    }
+                    pEntry = pEntry->pNext;
+                } while (pEntry != pTerminator);
+            }
+        }
+        return false;
     }
 
     // Copies the value of an entry; false when there is no entry.

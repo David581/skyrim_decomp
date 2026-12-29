@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xd458b0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Built the movie definition with optional borrowed load states, and varied the construction sequence and local lifetimes."
+      ],
+      "still_differs": "Register scheduling still differs during state creation.",
+      "suspected_cause": "The owning temporary for newly allocated states may have a different lifetime.",
+      "best_similarity": 94.07,
+      "similarity_basis": "428 of 455 aligned bytes",
+      "model": "gpt-6.3-astra",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

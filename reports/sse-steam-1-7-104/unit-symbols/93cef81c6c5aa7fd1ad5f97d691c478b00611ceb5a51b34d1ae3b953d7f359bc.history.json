@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/93cef81c6c5aa7fd1ad5f97d691c478b00611ceb5a51b34d1ae3b953d7f359bc.json",
+  "versions": [
+    {
+      "sha256": "93cef81c6c5aa7fd1ad5f97d691c478b00611ceb5a51b34d1ae3b953d7f359bc",
+      "base": null,
+      "added": [
+        "__real@40400000",
+        "__real@3f000000",
+        "__xmm@000000000000000000000000bf800000",
+        "__xmm@0000000000000000bf80000000000000",
+        "?TurnTo@bhkCharacterController_1066290@@QEAAXAEBUhkVector4@@@Z",
+        "?SetRotation@@YAXAEAUhkTransform@@AEBUhkVector4@@@Z",
+        "?SetAxisAngle@@YAXAEAURotation_1066290@@AEBUhkVector4@@M@Z",
+        "?MultiplyRotation@@YAXAEAUhkTransform@@AEBURotation_1066290@@@Z"
+      ]
+    }
+  ]
+}

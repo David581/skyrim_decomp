@@ -1,33 +1,8 @@
-// Source exposure: binary-analysis (the pinned image listing).
-// Code origin: original reconstruction from the pinned image listing.
+// Source exposure: mixed (the pinned image listing; the executable's run-time type information and CrashLogger PDB names, through the included header).
+// Code origin: original reconstruction from the pinned image listing; the class now comes from the merged BSWin32TaskletManager_ec59e0.h.
 // SPDX-License-Identifier: CC0-1.0
-// BSWin32TaskletManager, BSTaskletManagerBase, BSTaskletManagerBase::~BSTaskletManagerBase, CloseHandle, DeleteCriticalSection, a_handle, a_criticalSection, BSWin32TaskletManager::unk08, BSWin32TaskletManager::criticalSection80, BSWin32TaskletManager::unk81, BSWin32TaskletManager::handle4A8, BSWin32TaskletManager::unk4B0: GUESS(low)
 // BSWin32TaskletManager::~BSWin32TaskletManager: CRASHLOGGER_PDB(59818@2026.10.24)
+// BSWin32TaskletManager, criticalSection, handle, CloseHandle, DeleteCriticalSection: from BSWin32TaskletManager_ec59e0.h, labelled there
 #pragma once
 
-#include <cstddef>
-#include <cstdint>
-
-extern "C" __declspec(dllimport) int __stdcall CloseHandle(void* a_handle);
-extern "C" __declspec(dllimport) void __stdcall DeleteCriticalSection(void* a_criticalSection);
-
-class BSTaskletManagerBase
-{
-public:
-    virtual ~BSTaskletManagerBase();
-
-    std::uint8_t unk08[0x78];         // 08
-    std::uint8_t criticalSection80;   // 80
-    std::uint8_t unk81[0x427];        // 81
-    void* handle4A8;                  // 4A8
-    std::uint8_t unk4B0[0x600];       // 4B0
-};
-
-class BSWin32TaskletManager : public BSTaskletManagerBase
-{
-public:
-    ~BSWin32TaskletManager() override;  // compared: 0xec5250
-};
-static_assert(offsetof(BSWin32TaskletManager, criticalSection80) == 0x80, "criticalSection80 offset");
-static_assert(offsetof(BSWin32TaskletManager, handle4A8) == 0x4A8, "handle4A8 offset");
-static_assert(sizeof(BSWin32TaskletManager) == 0xAB0, "BSWin32TaskletManager size");
+#include "BSWin32TaskletManager_ec59e0.h"

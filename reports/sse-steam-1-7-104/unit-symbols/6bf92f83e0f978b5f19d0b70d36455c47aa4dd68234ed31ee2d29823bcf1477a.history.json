@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/6bf92f83e0f978b5f19d0b70d36455c47aa4dd68234ed31ee2d29823bcf1477a.json",
+  "versions": [
+    {
+      "sha256": "6bf92f83e0f978b5f19d0b70d36455c47aa4dd68234ed31ee2d29823bcf1477a",
+      "base": null,
+      "added": [
+        "__real@3f800000",
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "??RCharacterFileFinder@@QEAA?AW4ForEachResult@BSContainer@@PEAVBGSSaveLoadFileEntry@@@Z",
+        "strstr",
+        "?CopyNPC1dcf40@@YAPEAVTESNPC@@PEAVTESForm@@0@Z",
+        "?SetFlag3bc100@@YAXPEAVTESNPC@@_N@Z",
+        "?PlaceAtMe362ab0@@YAAEAV?$BSPointerHandle@VTESObjectREFR@@@@AEAV1@PEAVTESObjectREFR@@PEAVTESForm@@IHHM_N@Z",
+        "?GetSmartPointer@?$BSPointerHandleManagerInterface@VTESObjectREFR@@@@SA_NAEBV?$BSPointerHandle@VTESObjectREFR@@@@AEAV?$NiPointer@VTESObjectREFR@@@@@Z",
+        "?g_saveLoadManager3223e60@@3PEAVBGSSaveLoadManager@@EA",
+        "?LoadCharacter622ff0@BGSSaveLoadManager@@QEAA_NPEBDPEAVTESObjectREFR@@@Z",
+        "?Clear3DUpdateFlags724640@AIProcess@@QEAAXXZ",
+        "?g_player3230778@@3PEAVPlayerCharacter@@EA",
+        "?AttachReference@TESObjectCELL@@QEAAXPEAVTESObjectREFR@@_N@Z",
+        "?SetTeammate6a01c0@Actor@@QEAAX_N0@Z",
+        "?g_value1b5be68@@3MB",
+        "?g_value1b5be44@@3MB",
+        "?GetActorBase@Actor@@QEAAPEAVTESNPC@@XZ",
+        "?NumericValueToRelationship@BGSRelationship@@SA?AW4RELATIONSHIP_LEVEL@1@H@Z",
+        "?SetRelationshipLevel@BGSRelationship@@SAPEAV1@PEAVTESNPC@@0W4RELATIONSHIP_LEVEL@1@@Z",
+        "?LookupFormByID@@YAPEAVTESForm@@I@Z",
+        "?ForceRefIntoAlias@TESQuest@@QEAAXIPEAVTESObjectREFR@@@Z",
+        "?g_31dfb70@@3PEAVConsoleLog@@EA",
+        "?Function90f1b0@ConsoleLog@@QEAAHPEBDZZ",
+        "??1?$BSPointerHandleSmartPointer@V?$BSPointerHandleManagerInterface@VTESObjectREFR@@@@@@QEAA@XZ",
+        "??1?$NiPointer@VTESObjectREFR@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

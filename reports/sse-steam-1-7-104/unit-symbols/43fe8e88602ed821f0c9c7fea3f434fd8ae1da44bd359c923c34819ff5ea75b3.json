@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?OnVisible@BSMultiStreamInstanceTriShape@@QEAAXAEAVNiCullingProcess@@I@Z": {
+      "rva": 16660800,
+      "size": 497
+    },
+    "__xmm@80000000800000008000000080000000": {
+      "rva": 28690224,
+      "size": null
+    },
+    "??0NiPlane@@QEAA@AEBVNiPoint3@@0@Z": {
+      "rva": 15692960,
+      "size": null
+    },
+    "?Functionefc980@BSMultiStreamInstanceTriShape@@QEAAXAEAVNiCullingProcess@@I@Z": {
+      "rva": 15714688,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?OnVisible@BSMultiStreamInstanceTriShape@@QEAAXAEAVNiCullingProcess@@I@Z",
+        "rva": "0xfe3940",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__xmm@80000000800000008000000080000000",
+        "rva": "0x1b5c730",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0NiPlane@@QEAA@AEBVNiPoint3@@0@Z",
+        "rva": "0xef74a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Functionefc980@BSMultiStreamInstanceTriShape@@QEAAXAEAVNiCullingProcess@@I@Z",
+        "rva": "0xefc980",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

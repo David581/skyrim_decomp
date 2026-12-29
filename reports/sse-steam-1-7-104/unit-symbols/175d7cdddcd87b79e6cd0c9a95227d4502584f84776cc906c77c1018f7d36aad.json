@@ -1,0 +1,210 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__real@3f800000": {
+      "rva": 28687912,
+      "size": null
+    },
+    "?Function1a18a0@TES@@QEAAXXZ": {
+      "rva": 1710240,
+      "size": 71
+    },
+    "?GetCell@TES@@QEBAPEAVTESObjectCELL@@AEBUNiPoint3@@@Z": {
+      "rva": 1719392,
+      "size": 136
+    },
+    "?Function1ab460@TES@@QEAAXPEAVTESObjectCELL@@@Z": {
+      "rva": 1750112,
+      "size": 192
+    },
+    "?Function1ab800@TES@@QEAAI_NPEAVTESWorldSpace@@@Z": {
+      "rva": 1751040,
+      "size": 353
+    },
+    "?UpdateManagedNodes@GridCellArray@@QEAAXXZ": {
+      "rva": 2258960,
+      "size": null
+    },
+    "?GetSkyCell@TESWorldSpace@@QEAAPEAVTESObjectCELL@@XZ": {
+      "rva": 3216960,
+      "size": null
+    },
+    "?Function2ba5d0@TESObjectCELL@@QEAAXXZ": {
+      "rva": 2860496,
+      "size": null
+    },
+    "?GetLoadedCell@TES@@QEAAPEAVTESObjectCELL@@HH@Z": {
+      "rva": 1718784,
+      "size": null
+    },
+    "?Function1ab530@TES@@QEAAXPEAVTESObjectCELL@@@Z": {
+      "rva": 1750320,
+      "size": null
+    },
+    "?PromoteBufferedCellsNearQueuedGrid@TES@@QEAAXXZ": {
+      "rva": 1731568,
+      "size": null
+    },
+    "?g_uGridsToLoad@@3IA": {
+      "rva": 34053808,
+      "size": null
+    },
+    "?iTempExteriorBufferSize@@3IA": {
+      "rva": 34043752,
+      "size": null
+    },
+    "?singleton@TESDataHandler@@2PEAV1@EA": {
+      "rva": 35249880,
+      "size": null
+    },
+    "?UnloadCell@TESDataHandler@@QEAAXPEAVTESObjectCELL@@@Z": {
+      "rva": 1817728,
+      "size": null
+    },
+    "?Function291f50@BGSLargeRefData@@QEAAXXZ": {
+      "rva": 2694992,
+      "size": null
+    },
+    "?IsReferenceListLocked@TESObjectCELL@@QEBA_NXZ": {
+      "rva": 2921984,
+      "size": null
+    },
+    "?DropHeightDataAndSkyCell@TESWorldSpace@@QEAAXXZ": {
+      "rva": 3200896,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__real@3f800000",
+        "rva": "0x1b5be28",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function1a18a0@TES@@QEAAXXZ",
+        "rva": "0x1a18a0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetCell@TES@@QEBAPEAVTESObjectCELL@@AEBUNiPoint3@@@Z",
+        "rva": "0x1a3c60",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function1ab460@TES@@QEAAXPEAVTESObjectCELL@@@Z",
+        "rva": "0x1ab460",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function1ab800@TES@@QEAAI_NPEAVTESWorldSpace@@@Z",
+        "rva": "0x1ab800",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?UpdateManagedNodes@GridCellArray@@QEAAXXZ",
+        "rva": "0x227810",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetSkyCell@TESWorldSpace@@QEAAPEAVTESObjectCELL@@XZ",
+        "rva": "0x311640",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function2ba5d0@TESObjectCELL@@QEAAXXZ",
+        "rva": "0x2ba5d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetLoadedCell@TES@@QEAAPEAVTESObjectCELL@@HH@Z",
+        "rva": "0x1a3a00",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function1ab530@TES@@QEAAXPEAVTESObjectCELL@@@Z",
+        "rva": "0x1ab530",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?PromoteBufferedCellsNearQueuedGrid@TES@@QEAAXXZ",
+        "rva": "0x1a6bf0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_uGridsToLoad@@3IA",
+        "rva": "0x2079eb0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?iTempExteriorBufferSize@@3IA",
+        "rva": "0x2077768",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?singleton@TESDataHandler@@2PEAV1@EA",
+        "rva": "0x219ded8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?UnloadCell@TESDataHandler@@QEAAXPEAVTESObjectCELL@@@Z",
+        "rva": "0x1bbc80",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function291f50@BGSLargeRefData@@QEAAXXZ",
+        "rva": "0x291f50",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?IsReferenceListLocked@TESObjectCELL@@QEBA_NXZ",
+        "rva": "0x2c9600",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?DropHeightDataAndSkyCell@TESWorldSpace@@QEAAXXZ",
+        "rva": "0x30d780",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

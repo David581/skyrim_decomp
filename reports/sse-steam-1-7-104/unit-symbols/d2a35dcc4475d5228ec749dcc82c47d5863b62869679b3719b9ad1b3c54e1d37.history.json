@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/d2a35dcc4475d5228ec749dcc82c47d5863b62869679b3719b9ad1b3c54e1d37.json",
+  "versions": [
+    {
+      "sha256": "d2a35dcc4475d5228ec749dcc82c47d5863b62869679b3719b9ad1b3c54e1d37",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?MakeCopyOpec63e0@@YAXPEAUSharedFileec63e0@@AEAV?$CountedPointer63d100@VCopyOpec63e0@@@@PEBD@Z",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??0BSFixedString@@QEAA@PEBD@Z",
+        "??0CopyOpec63e0@@QEAA@AEBVBSFixedString@@AEAVLocation@BSResource@@@Z",
+        "??1BSFixedString@@QEAA@XZ",
+        "??_7SharedFileOpec63e0@@6B@",
+        "??1SharedFilePointerec63e0@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

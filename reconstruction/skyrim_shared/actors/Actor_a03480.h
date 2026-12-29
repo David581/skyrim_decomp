@@ -1,33 +1,57 @@
 // Source exposure: mixed (CrashLogger PDB names; the executable's RTTI; community declarations; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// papyrus::Actor::StopCombat: CRASHLOGGER_PDB(59818@2026.10.24)
-// Actor, VM: EXE_RTTI
-// Actor::extraList: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// CombatController03480, CombatController03480::stopFlag, Actor::combatController, ExtraDataList::Function16eaf0, Actor::Function6864b0, Actor::Unk_00 to Actor::Unk_E5, g_actor31df300: GUESS(low)
+// papyrus::Actor::StopCombat: CRASHLOGGER_PDB(59818@2026.10.24); the CrashLogger name with its namespace, without the address of another build
+// VM: GUESS(low) STANDIN
+// a_vm, a_stackId, a_self, controller: GUESS(low)
+// Actor: EXE_RTTI STANDIN; partial view
+// BaseExtraList, data, presence, PresenceBitfield, ExtraDataList, _extraData, _lock, BSExtraData: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); laid out as in the merged bsscript/Actor_6c5220.h
+// BSReadWriteLock: from bscore/BSReadWriteLock.h, labelled there
+// CombatController, CombatController::stoppedCombat, Actor::combatController, Actor::StopCombat, Actor::extraList: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// ExtraDataList::Function16eaf0, Actor::SetAngryWithPlayerFlag, a_angry, a_owner, Actor::unk08, Actor::unk90, CombatController::unk00, Actor::Unk_00 to Actor::Unk_E4, g_actor31df300: GUESS(low)
 #pragma once
 
 #include <cstddef>
 #include <cstdint>
 
+#include "../../bscore/BSReadWriteLock.h"
+
 class VM;
 class Actor;
 
+class BSExtraData;
+
+// The pieces of extra data and which kinds there are.
+class BaseExtraList
+{
+public:
+    struct PresenceBitfield;
+
+    virtual ~BaseExtraList();  // 00
+
+    BSExtraData*      data;      // 08
+    PresenceBitfield* presence;  // 10
+};
+static_assert(sizeof(BaseExtraList) == 0x18, "BaseExtraList size");
+
+// What an object has beyond its base object.
 class ExtraDataList
 {
 public:
-    void Function16eaf0(Actor* a_owner);
+    void Function16eaf0(Actor* a_owner);  // callee at 0x16eaf0
 
-    std::uint8_t data[0x18];
+    BaseExtraList   _extraData;  // 00
+    BSReadWriteLock _lock;       // 18
 };
+static_assert(sizeof(ExtraDataList) == 0x20, "ExtraDataList size");
 
-class CombatController03480
+class CombatController
 {
 public:
-    std::uint8_t pad00[0x40];
-    bool         stopFlag;  // 0x40
+    std::uint8_t unk00[0x40];    // 00
+    bool         stoppedCombat;  // 40
 };
-static_assert(offsetof(CombatController03480, stopFlag) == 0x40, "stop flag offset");
+static_assert(offsetof(CombatController, stoppedCombat) == 0x40, "CombatController::stoppedCombat offset");
 
 class Actor
 {
@@ -261,14 +285,14 @@ public:
     virtual void Unk_E2();
     virtual void Unk_E3();
     virtual void Unk_E4();
-    virtual void Unk_E5();
+    virtual void StopCombat();  // E5
 
-    void Function6864b0(std::uint32_t a_arg);
+    void SetAngryWithPlayerFlag(bool a_angry);  // callee at 0x6864b0
 
-    std::uint8_t           pad08[0x68];
-    ExtraDataList          extraList;  // 0x70
-    std::uint8_t           pad88[0xD8];
-    CombatController03480* combatController;  // 0x160
+    std::uint8_t      unk08[0x68];       // 008
+    ExtraDataList     extraList;         // 070
+    std::uint8_t      unk90[0xD0];       // 090
+    CombatController* combatController;  // 160
 };
 static_assert(offsetof(Actor, extraList) == 0x70, "extra list offset");
 static_assert(offsetof(Actor, combatController) == 0x160, "combat controller offset");
@@ -280,6 +304,6 @@ namespace papyrus
     class Actor
     {
     public:
-        static void StopCombat(VM* a_vm, std::uint32_t a_stackId, ::Actor* a_self);
+        static void StopCombat(VM* a_vm, std::uint32_t a_stackId, ::Actor* a_self);  // compared: 0xa03480
     };
 }

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/c5fa7ae0f3e6643a64048d65b8adb7a01778ac6ebb2b5ac8c4ed12addaae48d0.json",
+  "versions": [
+    {
+      "sha256": "c5fa7ae0f3e6643a64048d65b8adb7a01778ac6ebb2b5ac8c4ed12addaae48d0",
+      "base": null,
+      "added": [
+        "__imp__invalid_parameter_noinfo_noreturn",
+        "__CxxFrameHandler3",
+        "?Functiona6efd0@@YA_NPEAUOwner_a6efd0@@AEBVJsonValue_a6efd0@@@Z",
+        "?IsEmpty@JsonValue_a6efd0@@QEBA_NXZ",
+        "?GetMemberNames@JsonValue_a6efd0@@QEBA?AV?$vector@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@V?$allocator@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@2@@std@@XZ",
+        "??$_Allocate@$0BA@U_Default_allocate_traits@std@@$0A@@std@@YAPEAX_K@Z",
+        "memcpy",
+        "?g_catalogKey_19b3e78@@3QBDB",
+        "memcmp",
+        "?GetMember@JsonValue_a6efd0@@QEBAAEBV1@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+        "?Functiona6f1c0@@YA_NPEAUOwner_a6efd0@@PEBDAEBVJsonValue_a6efd0@@@Z",
+        "??3@YAXPEAX_K@Z",
+        "??1?$vector@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@V?$allocator@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@2@@std@@QEAA@XZ",
+        "??1?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAA@XZ"
+      ]
+    }
+  ]
+}

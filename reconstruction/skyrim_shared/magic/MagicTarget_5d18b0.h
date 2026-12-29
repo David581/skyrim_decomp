@@ -1,31 +1,83 @@
-// Source exposure: mixed (community declarations; pinned-image observations).
-// Code origin: original; declarations from labelled naming sources
-// SPDX-License-Identifier: CC0-1.0
-// MagicTarget, MagicTarget::HasMagicEffectThatCausesDamage: CRASHLOGGER_PDB(59818@2026.10.24)
-// ActiveEffect, EffectNode, DamageVisitor, remaining members: STANDIN GUESS(low)
+// Source exposure: mixed (community headers; CrashLogger PDB names; the pinned image listing).
+// Code origin: original reconstruction from the pinned image listing; the walk over the effects has the form of the merged MagicTarget_5d2ed0.cpp.
+// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
+// HasMagicEffectThatCausesDamage_1405532B0: CRASHLOGGER_PDB(59818@2026.10.24); its prototype there returns nothing, but the function returns what the visitor found
+// MagicTarget, ForEachActiveEffectVisitor: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); all slots, no members
+// Adapted bodies: MagicTarget::VisitEffects, from skyrim_shared/magic/MagicTarget_5d2ed0.cpp (CC0-1.0)
+// VisitEffects, Accept, AddTarget, GetTargetStatsObject, MagicTargetIsActor, IsInvulnerable, InvalidateCommandedActorEffect, CanAddActiveEffect, GetActiveEffectList, a_targetData, a_effect: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// BSContainer, ForEachResult, kStop, kContinue, BSSimpleList, item, next, ActiveEffect: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); BSSimpleList as in the merged MagicTarget_5d1760.h
+// DamageVisitor, found, a_visitor: GUESS(low)
 #pragma once
+
+#include <cstddef>
 #include <cstdint>
 
-struct ActiveEffect;
-struct EffectNode { ActiveEffect* effect; EffectNode* next; };
-class DamageVisitor
+class ActiveEffect;
+
+namespace BSContainer
+{
+// Whether a walk goes on after an element.
+enum class ForEachResult : std::uint32_t
+{
+    kStop = 0,
+    kContinue = 1
+};
+}
+
+// One node of a list; the list itself is its first node.
+template <class T>
+class BSSimpleList
 {
 public:
-    virtual ~DamageVisitor() {}
-    virtual std::uint32_t Accept(ActiveEffect*);
-    bool found = false;
+    T             item;  // 00
+    BSSimpleList* next;  // 08
 };
+static_assert(sizeof(BSSimpleList<ActiveEffect*>) == 0x10, "BSSimpleList size");
+
+// Something that magic can act on.
 class MagicTarget
 {
 public:
-    virtual ~MagicTarget();
-    virtual void Slot1();
-    virtual void Slot2();
-    virtual void Slot3();
-    virtual void Slot4();
-    virtual void Slot5();
-    virtual void Slot6();
-    virtual EffectNode* GetActiveEffectList();
-    void VisitEffects(DamageVisitor& visitor);
-    bool HasMagicEffectThatCausesDamage();
+    // Looks at the active effects one after the other.
+    class ForEachActiveEffectVisitor
+    {
+    public:
+        virtual ~ForEachActiveEffectVisitor() {}                                // 00
+        virtual BSContainer::ForEachResult Accept(ActiveEffect* a_effect) = 0;  // 01
+    };
+
+    virtual ~MagicTarget();                                                                       // 00
+    virtual bool                         AddTarget(void* a_targetData);                           // 01
+    virtual void*                        GetTargetStatsObject();                                  // 02
+    virtual bool                         MagicTargetIsActor() const;                              // 03
+    virtual bool                         IsInvulnerable();                                        // 04
+    virtual void                         InvalidateCommandedActorEffect(ActiveEffect* a_effect);  // 05
+    virtual bool                         CanAddActiveEffect() = 0;                                // 06
+    virtual BSSimpleList<ActiveEffect*>* GetActiveEffectList() = 0;                               // 07
+
+    void VisitEffects(ForEachActiveEffectVisitor& a_visitor);  // inlined here; its own copy is at 0x5d2ed0, compared in MagicTarget_5d2ed0
+    bool HasMagicEffectThatCausesDamage_1405532B0();           // compared: 0x5d18b0
 };
+
+// Shows the active effects to a_visitor until it asks to stop. A list whose first node holds no effect is empty.
+inline void MagicTarget::VisitEffects(ForEachActiveEffectVisitor& a_visitor)
+{
+    BSSimpleList<ActiveEffect*>* node = GetActiveEffectList();
+    BSContainer::ForEachResult result = node && node->item ? BSContainer::ForEachResult::kContinue : BSContainer::ForEachResult::kStop;
+    while (node && result == BSContainer::ForEachResult::kContinue) {
+        result = a_visitor.Accept(node->item);
+        node = node->next;
+    }
+}
+
+// Looks for an effect that causes damage.
+class DamageVisitor : public MagicTarget::ForEachActiveEffectVisitor
+{
+public:
+    DamageVisitor() : found(false) {}
+
+    BSContainer::ForEachResult Accept(ActiveEffect* a_effect) override;  // 01
+
+    bool found;  // 08
+};
+static_assert(offsetof(DamageVisitor, found) == 0x08, "DamageVisitor::found offset");

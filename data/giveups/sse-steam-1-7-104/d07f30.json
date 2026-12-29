@@ -45,6 +45,22 @@
       "best_code": {
         "kind": "none"
       }
+    },
+    {
+      "category": "control-flow",
+      "tried": [
+        "Used the shared lock and pin set with a separate lookup, tried an inline lookup and a size-optimized recipe, then tested 112 variants."
+      ],
+      "still_differs": "The final unlock still has different control flow.",
+      "suspected_cause": "The lookup and insertion helpers may expose different resource reference lifetimes to the compiler.",
+      "best_similarity": 94.21,
+      "similarity_basis": "114 of 121 aligned bytes",
+      "model": "gpt-6.3-astra",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }

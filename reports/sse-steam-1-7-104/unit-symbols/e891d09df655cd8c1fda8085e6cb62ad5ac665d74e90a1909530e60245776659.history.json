@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/e891d09df655cd8c1fda8085e6cb62ad5ac665d74e90a1909530e60245776659.json",
+  "versions": [
+    {
+      "sha256": "e891d09df655cd8c1fda8085e6cb62ad5ac665d74e90a1909530e60245776659",
+      "base": null,
+      "added": [
+        "__real@3c23d70b",
+        "__real@358637bd",
+        "__real@3f800000",
+        "__CxxFrameHandler3",
+        "?PickPathStartIdle@MovementSelectIdleUtils@@YA_NAEBVIMovementState@@AEAVIMovementSelectIdle@@AEBVIMovementQueryPathFollowing@@MMMMAEAUIdleResultMovementData@@AEAVMovementCorrection@@@Z",
+        "?BuildSelectionData@PathStartIdleSelector@MovementSelectIdleUtils@@QEAA_NAEAUIdleSelectionMovementData@@@Z",
+        "??_7SelectClosestIdleToPath@MovementSelectIdleUtils@@6B@",
+        "?SetMatrixFromAngles120e350@@YAXMMMPEAVNiMatrix3@@@Z",
+        "?ComputeHeadingFromVector@MovementUtils@@YAMAEBVNiPoint3@@@Z",
+        "?g_zeroPoint331c458@@3VNiPoint3@@B",
+        "?Function1218a40@MovementCorrection@@QEAAXAEBUIdleResultMovementData@@AEBVNiPoint3@@111@Z",
+        "??1SelectClosestIdleToPath@MovementSelectIdleUtils@@UEAA@XZ"
+      ]
+    }
+  ]
+}

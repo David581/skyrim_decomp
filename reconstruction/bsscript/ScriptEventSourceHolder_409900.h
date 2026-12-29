@@ -1,8 +1,13 @@
-// Source exposure: mixed (community declarations; the executable's run-time type information; the pinned image listing; sibling source f3_decomp and fnv_decomp, cited for a resemblance only).
+// Source exposure: mixed (community declarations; the executable's run-time type information; the pinned image listing; sibling sources f3_decomp, fnv_decomp and f4_decomp, cited for a resemblance only).
 // Code origin: original reconstruction from the pinned image listing; names as labelled in the header
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Sibling source: momusdigital/f3_decomp@f5bac1b5 src/bssystem/archive.cpp:2513; NiPointer::~NiPointer resembles it (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 // Sibling source: momusdigital/fnv_decomp@2b07cb3e src/bsmenu/debugtext_ob1_variant.cpp:1535; NiPointer::~NiPointer resembles it (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_1403754a0.cpp:53 resembles BSHandleRefObject::IncRefCount (found by the origin check; not opened; nothing was adapted from it; CC0-1.0)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140000000_9_f4.cpp:18 resembles BSHandleRefObject::DecRefCount (found by the origin check; not opened; nothing was adapted from it; CC0-1.0)
+// Sibling source: momusdigital/f4_decomp@ac7151ed include/NiPointer.h:19 resembles NiPointer::NiPointer (found by the origin check; not opened; nothing was adapted from it; CC0-1.0)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140300000_4_o2.cpp:963 resembles NiPointer::~NiPointer (found by the origin check; not opened; nothing was adapted from it; CC0-1.0)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140190000_6_o2.cpp:494 resembles NiPointer::Acquire (found by the origin check; not opened; nothing was adapted from it; CC0-1.0)
 // ScriptEventSourceHolder: EXE_RTTI
 // ScriptEventSourceHolder::SendActiveEffectApplyRemoveEvent: COMMUNITY(meh321/AddressLibraryDatabase@0379cb6, permission); the name fits the event kind this function sends; the id was not traced to the address
 // SendTriggerLeaveEvent, a_trigger, a_mover, a_caster, a_affected, a_effectID, a_isApplied: GUESS(low); the function is named after the event it sends, in the style of SendOpenCloseEvent in RE/S/ScriptEventSourceHolder.h, which also gives the base order and the event type names
@@ -12,9 +17,9 @@
 // BSTEventSource, BSTEventSink, BSTArray, BSSpinLock: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); declared as in the merged unit bsscript/ScriptEventSourceHolder_1da8f0.h, which is not included because it does not declare the callees
 // BSTEventSource::SendEvent, a_event: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); the merged unit leaves/EventSourceSend_01 compares both instantiations under opaque event names
 // sinks, pendingRegisters, pendingUnregisters, lock, notifying, data, capacity, size: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// BSHandleRefObject, BSHandleRefObject::~BSHandleRefObject, BSHandleRefObject::DeleteThis, BSHandleRefObject::IncRefCount, BSHandleRefObject::DecRefCount, BSHandleRefObject::kRefCountMask, TESForm, TESForm::~TESForm, TESObjectREFR, NiPointer, NiPointer::NiPointer, NiPointer::~NiPointer, NiPointer::_ptr, a_rhs: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); only the members the compared code uses are declared
+// BSHandleRefObject, BSHandleRefObject::~BSHandleRefObject, BSHandleRefObject::DeleteThis, BSHandleRefObject::IncRefCount, BSHandleRefObject::DecRefCount, BSHandleRefObject::kRefCountMask, TESForm, TESForm::~TESForm, sourceFiles, formFlags, formID, inGameFormFlags, formType, TESObjectREFR, NiPointer, NiPointer::NiPointer, NiPointer::~NiPointer, NiPointer::_ptr, a_rhs: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); only the members the compared code uses are declared
 // NiPointer::Acquire, a_object: GUESS(low); the copy has the shape of the merged ReferencePtr in bsscript/SkyrimVM_9e0340.h; the shared unmapped/support/NiPointer.h copies differently and does not match here
-// owningThread, lockCount, unk0C, unk14, unk51, unk52, unk54, TESForm::unk08, BSHandleRefObject::refCount, event: GUESS(low)
+// owningThread, lockCount, unk0C, unk14, unk51, unk52, unk54, unk1B, unk1C, BSHandleRefObject::refCount, event: GUESS(low)
 #pragma once
 
 #include <cstddef>
@@ -54,7 +59,13 @@ class TESForm
 public:
     virtual ~TESForm();  // 00
 
-    std::uint8_t unk08[0x18];  // 08
+    void*         sourceFiles;      // 08
+    std::uint32_t formFlags;        // 10
+    std::uint32_t formID;           // 14
+    std::uint16_t inGameFormFlags;  // 18
+    std::uint8_t  formType;         // 1A
+    std::uint8_t  unk1B;            // 1B
+    std::uint32_t unk1C;            // 1C
 };
 static_assert(sizeof(TESForm) == 0x20, "TESForm size");
 

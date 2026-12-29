@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/890a3aadfe60fd4a03ecd9425edbadcac667fe227a81076806ccf9ba67398bc3.json",
+  "versions": [
+    {
+      "sha256": "890a3aadfe60fd4a03ecd9425edbadcac667fe227a81076806ccf9ba67398bc3",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?HasMagicEffectThatCausesDamage_1405532B0@MagicTarget@@QEAA_NXZ",
+        "??_7DamageVisitor@@6B@",
+        "??1DamageVisitor@@UEAA@XZ"
+      ]
+    }
+  ]
+}

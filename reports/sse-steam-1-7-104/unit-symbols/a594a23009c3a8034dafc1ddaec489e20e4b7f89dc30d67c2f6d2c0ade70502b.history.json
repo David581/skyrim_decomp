@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/a594a23009c3a8034dafc1ddaec489e20e4b7f89dc30d67c2f6d2c0ade70502b.json",
+  "versions": [
+    {
+      "sha256": "a594a23009c3a8034dafc1ddaec489e20e4b7f89dc30d67c2f6d2c0ade70502b",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?LoadScripts1e6640@@YAXPEAVForm1e6640@@PEAVFile1e6640@@@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?g_21a36e0@@3PEAVSkyrimVM@@EA",
+        "?g_chunkTooLarge1e6640@@3_NA",
+        "?Get_10b9b0@HeapOwner1e6640@@SAPEAV1@XZ",
+        "?GetHeap_cdd7e0@HeapOwner1e6640@@QEAAPEAVHeap1e6640@@I@Z",
+        "?Allocate_cdf660@Heap1e6640@@QEAAPEAX_K0@Z",
+        "?ReadBytes_1cdd10@File1e6640@@QEAA_NPEAXI@Z",
+        "?g_loadInTasks1e6640@@3_NA",
+        "?g_dataHandler@@3PEAVTESDataHandler@@EA",
+        "??2QueuedTask1e6640@@SAPEAX_K@Z",
+        "??_7QueuedTask1e6640@@6B@",
+        "?g_taskCount1e6640@@3JC",
+        "??_7LoadTask1e6640@@6B@",
+        "?g_ioManager331f570@@3PEAVIOManager@@EA",
+        "??_7MemoryStorage1e6640@@6B@",
+        "??_7FileFilter1e6640@@6B@",
+        "?Load_148a0c0@Loader1e6640@@QEAAX_KAEAVFilter1e6640@@AEAVStorage1e6640@@@Z",
+        "??1Filter1e6640@@UEAA@XZ",
+        "??1Storage1e6640@@UEAA@XZ",
+        "?Deallocate_cdfc60@Heap1e6640@@QEAAXPEAX@Z",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??1?$BSTSmartPointer@VIVirtualMachine@BSScript@@@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z",
+        "??1MemoryStorage1e6640@@UEAA@XZ",
+        "??1FileFilter1e6640@@UEAA@XZ"
+      ]
+    }
+  ]
+}

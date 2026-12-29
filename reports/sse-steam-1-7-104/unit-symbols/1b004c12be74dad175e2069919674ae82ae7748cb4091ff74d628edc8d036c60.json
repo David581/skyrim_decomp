@@ -1,0 +1,167 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "?AddCallback@CallbackListOwner_9ae710@@QEAAXAEBUEventName_9ae710@@AEBV?$BSTSmartPointer@VCallback_9ae710@@UBSTSmartPointerIntrusiveRefCount@@@@@Z": {
+      "rva": 10151696,
+      "size": 400
+    },
+    "?g_memoryContext_tls_0x768@@3IA": {
+      "kind": "thread-local",
+      "tls_offset": 1896,
+      "size": null
+    },
+    "?Find@CallbackMap_9ae710@@QEBA_NAEBUEventName_9ae710@@AEAV?$BSTSmartPointer@VCallbackList_9ae710@@UBSTSmartPointerIntrusiveRefCount@@@@@Z": {
+      "rva": 10163904,
+      "size": null
+    },
+    "?g_memoryManagerState@@3IA": {
+      "rva": 57257112,
+      "size": null
+    },
+    "?g_memoryManager@@3VMemoryManager@@A": {
+      "rva": 57255952,
+      "size": null
+    },
+    "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z": {
+      "rva": 13494288,
+      "size": null
+    },
+    "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z": {
+      "rva": 13492816,
+      "size": null
+    },
+    "??0CallbackList_9ae710@@QEAA@PEAXIAEBUEventName_9ae710@@@Z": {
+      "rva": 10161504,
+      "size": null
+    },
+    "??$SetAtImpl@UNoOpPreviousValueFunctor_9ae710@@@?$ScatterTable_9ae710@UEventName_9ae710@@V?$BSTSmartPointer@VCallbackList_9ae710@@UBSTSmartPointerIntrusiveRefCount@@@@@@QEAA_NAEBUEventName_9ae710@@AEBV?$BSTSmartPointer@VCallbackList_9ae710@@UBSTSmartPointerIntrusiveRefCount@@@@AEBUNoOpPreviousValueFunctor_9ae710@@@Z": {
+      "rva": 10160352,
+      "size": null
+    },
+    "?Add@CallbackArray_9ae710@@QEAAXAEBV?$BSTSmartPointer@VCallback_9ae710@@UBSTSmartPointerIntrusiveRefCount@@@@@Z": {
+      "rva": 10162832,
+      "size": null
+    },
+    "??1?$BSTSmartPointer@VCallbackList_9ae710@@UBSTSmartPointerIntrusiveRefCount@@@@QEAA@XZ": {
+      "rva": 10162192,
+      "size": null
+    },
+    "??1AutoMemContext@@QEAA@XZ": {
+      "rva": 1340448,
+      "size": null
+    },
+    "??3@YAXPEAX_K@Z": {
+      "rva": 22705212,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AddCallback@CallbackListOwner_9ae710@@QEAAXAEBUEventName_9ae710@@AEBV?$BSTSmartPointer@VCallback_9ae710@@UBSTSmartPointerIntrusiveRefCount@@@@@Z",
+        "rva": "0x9ae710",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_memoryContext_tls_0x768@@3IA",
+        "tls_offset": "0x768",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from a tls: bind hint or the tls_0x<offset> name; the offset is the one the target code adds to the TLS block, the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Find@CallbackMap_9ae710@@QEBA_NAEBUEventName_9ae710@@AEAV?$BSTSmartPointer@VCallbackList_9ae710@@UBSTSmartPointerIntrusiveRefCount@@@@@Z",
+        "rva": "0x9b16c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_memoryManagerState@@3IA",
+        "rva": "0x369ac98",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_memoryManager@@3VMemoryManager@@A",
+        "rva": "0x369a810",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "rva": "0xcde810",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "rva": "0xcde250",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0CallbackList_9ae710@@QEAA@PEAXIAEBUEventName_9ae710@@@Z",
+        "rva": "0x9b0d60",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??$SetAtImpl@UNoOpPreviousValueFunctor_9ae710@@@?$ScatterTable_9ae710@UEventName_9ae710@@V?$BSTSmartPointer@VCallbackList_9ae710@@UBSTSmartPointerIntrusiveRefCount@@@@@@QEAA_NAEBUEventName_9ae710@@AEBV?$BSTSmartPointer@VCallbackList_9ae710@@UBSTSmartPointerIntrusiveRefCount@@@@AEBUNoOpPreviousValueFunctor_9ae710@@@Z",
+        "rva": "0x9b08e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Add@CallbackArray_9ae710@@QEAAXAEBV?$BSTSmartPointer@VCallback_9ae710@@UBSTSmartPointerIntrusiveRefCount@@@@@Z",
+        "rva": "0x9b1290",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$BSTSmartPointer@VCallbackList_9ae710@@UBSTSmartPointerIntrusiveRefCount@@@@QEAA@XZ",
+        "rva": "0x9b1010",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1AutoMemContext@@QEAA@XZ",
+        "rva": "0x147420",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??3@YAXPEAX_K@Z",
+        "rva": "0x15a743c",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

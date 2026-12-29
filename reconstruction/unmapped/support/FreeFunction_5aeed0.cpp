@@ -3,6 +3,7 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Recipe: reconstruction/recipes/msvc-19.16.27054-o2-reconstruction.json
 // 0x5aeed0 RequestCollection_5aeed0
+// CI hash: 0x5aeed0 ?RequestCollection_5aeed0@@YAXVBSContentId@BSPlatform@@@Z
 // RequestCollection_5aeed0, CollectionHandler_31de5e3e: declared and labelled in the unit header
 #include "FreeFunction_5aeed0.h"
 

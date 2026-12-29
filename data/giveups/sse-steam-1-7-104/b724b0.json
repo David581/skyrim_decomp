@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xb724b0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Adapted the project constraint factory and selected a default frame before the conditional assignment."
+      ],
+      "still_differs": "Saved registers are preserved and restored at different points.",
+      "suspected_cause": "The order of initialization and lifetimes of the frame and constraint pointers may affect scheduling.",
+      "best_similarity": 73.0,
+      "similarity_basis": "292 of 400 aligned bytes",
+      "model": "gpt-6.3-astra",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

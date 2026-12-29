@@ -22,6 +22,25 @@
         "kind": "draft",
         "ref": "drafts/sse-steam-1-7-104/3b3a80.cpp"
       }
+    },
+    {
+      "category": "register-schedule",
+      "tried": [
+        "moved only the chunk reader and its guarded reads into a reaction member",
+        "extracted the editor ID reader and separately factored the repeated field reads",
+        "tried a reaction factory and ran a bounded search of 481 candidates"
+      ],
+      "still_differs": "Two accesses in the reaction case still form the same thread context address with the inputs in the opposite order.",
+      "suspected_cause": "The choice of addressing form may depend on how the compiler represents the shared context across switch cases.",
+      "best_similarity": 99.57,
+      "similarity_basis": "aligned matching bytes of the best comparison",
+      "model": "gpt-6.3-astra",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "note",
+        "ref": "docs/cookbook-notes/3b3a80-faction-reaction-context.md"
+      }
     }
   ]
 }

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/0a3b497fe622d60a059d4790e992b7acc7a00e6560851b371c5d4feebd181a32.json",
+  "versions": [
+    {
+      "sha256": "0a3b497fe622d60a059d4790e992b7acc7a00e6560851b371c5d4feebd181a32",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?Function59bc40@@YAXPEAX@Z",
+        "?g_waitingRequests3211008@@3V?$BSTArray@UContentRequest_59bc40@@VBSTArrayHeapAllocator@@@@A",
+        "??_C@_00CNPNBAHC@@",
+        "?FindContent_5889f0@@YA?AV?$shared_ptr@VContent_59bc40@@@std@@PEBD@Z",
+        "?g_requests32049c0@@3PEAUStoreOwner5f69e0@@EA",
+        "?RequestContent_5f63a0@@YAXPEAUStoreOwner5f69e0@@IPEBDIIV?$shared_ptr@VContent_59bc40@@@std@@@Z",
+        "?Set@BSString@@QEAA_NPEBDI@Z",
+        "?g_sentRequests3210ff0@@3V?$BSTArray@UContentRequest_59bc40@@VBSTArrayHeapAllocator@@@@A",
+        "?AddUnchecked@?$BSTArray@UContentRequest_59bc40@@VBSTArrayHeapAllocator@@@@QEAAIAEBUContentRequest_59bc40@@@Z",
+        "??1BSString@@QEAA@XZ",
+        "?MoveItems@BSTArrayBase@@QEAAXPEAXIIII@Z",
+        "??1?$shared_ptr@VContent_59bc40@@@std@@QEAA@XZ",
+        "??1ContentRequest_59bc40@@QEAA@XZ"
+      ]
+    }
+  ]
+}

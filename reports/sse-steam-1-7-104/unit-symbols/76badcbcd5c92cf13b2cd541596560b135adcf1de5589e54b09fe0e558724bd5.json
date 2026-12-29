@@ -1,0 +1,320 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__real@7f7fffff": {
+      "rva": 25089704,
+      "size": null
+    },
+    "__real@3eaaaa9f": {
+      "rva": 25315332,
+      "size": null
+    },
+    "__real@3dcccccd": {
+      "rva": 28687844,
+      "size": null
+    },
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "__std_terminate": {
+      "rva": 22714318,
+      "size": 6
+    },
+    "?FindClosestOpenEdge@BSPathBuilder@@QEAA_NVBSPathingLocation@@AEAV2@_N@Z": {
+      "rva": 18911568,
+      "size": 1017
+    },
+    "?FindClosestOpenEdge@BSPathBuilder@@QEAA_NPEAUBSVirtualPathingNode@@AEBUNiPoint3@@PEAVBSPathingLocation@@_N@Z": {
+      "rva": 18912592,
+      "size": 961
+    },
+    "?GetLog@BSPathBuilder@@QEAAPEAVIPathBuilderTracker@@XZ": {
+      "rva": 18916800,
+      "size": null
+    },
+    "?g_findingClosestEdgeText1ac3728@@3QBDB": {
+      "rva": 28063528,
+      "size": null
+    },
+    "?MessageWithPathingLocation@IPathBuilderTracker@@QEAAXPEBXPEBDZZ": {
+      "rva": 18892032,
+      "size": null
+    },
+    "?g_zeroPoint331c458@@3UNiPoint3@@B": {
+      "rva": 53593176,
+      "size": null
+    },
+    "??0BSTArrayBase@@QEAA@XZ": {
+      "rva": 13502832,
+      "size": null
+    },
+    "?GetNavMeshInfos@BSPathingLocation@@QEAA_NPEAV?$BSScrapArray@PEAVBSNavmeshInfo@@@@@Z": {
+      "rva": 18574832,
+      "size": null
+    },
+    "?GetLoadedNavmesh@BSNavmeshInfo_1208400@@QEBA_NAEAPEAVBSNavmesh_11b9630@@@Z": {
+      "rva": 18786976,
+      "size": null
+    },
+    "?FindClosestOpenEdgeForLocation@BSNavmesh_11b9630@@QEBA_NAEBUNiPoint3@@MAEAGAEAH_N@Z": {
+      "rva": 18756976,
+      "size": null
+    },
+    "?GetEdgeVertexPair@BSNavmesh_11b9630@@QEBA?AUVertexPair_11b9630@@GH@Z": {
+      "rva": 18741120,
+      "size": null
+    },
+    "?SegmentsCross_11fb320@@YA_NAEBUNiPoint3@@000AEAU1@@Z": {
+      "rva": 18854688,
+      "size": null
+    },
+    "??0BSPathingLocation@@QEAA@AEBUNiPoint3@@PEAVBSNavmeshInfo@@G@Z": {
+      "rva": 18573568,
+      "size": null
+    },
+    "??4BSPathingLocation@@QEAAAEAV0@AEBV0@@Z": {
+      "rva": 18574048,
+      "size": null
+    },
+    "??1BSPathingLocation@@QEAA@XZ": {
+      "rva": 18574000,
+      "size": null
+    },
+    "?g_closestEdgeText1ac3780@@3QBDB": {
+      "rva": 28063616,
+      "size": null
+    },
+    "?Deallocate@BSScrapArrayAllocator@@QEAAXXZ": {
+      "rva": 13505008,
+      "size": null
+    },
+    "??1BSTArrayBase@@QEAA@XZ": {
+      "rva": 13503648,
+      "size": null
+    },
+    "?g_noOpenEdgesText1ac3758@@3QBDB": {
+      "rva": 28063576,
+      "size": null
+    },
+    "?PostMessage2@IPathBuilderTracker@@QEAAXPEBDZZ": {
+      "rva": 18891968,
+      "size": null
+    },
+    "??1?$BSScrapArray@PEAVBSNavmeshInfo@@@@QEAA@XZ": {
+      "rva": 4729280,
+      "size": null
+    },
+    "?GetPathingCell@BSPathingLocation@@QEBAAEBV?$BSTSmartPointer@VBSPathingCell@@@@XZ": {
+      "rva": 18575472,
+      "size": null
+    },
+    "??0BSPathingLocation@@QEAA@AEBUNiPoint3@@AEBV?$BSTSmartPointer@VBSPathingCell@@@@@Z": {
+      "rva": 18573328,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__real@7f7fffff",
+        "rva": "0x17ed6a8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__real@3eaaaa9f",
+        "rva": "0x1824804",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__real@3dcccccd",
+        "rva": "0x1b5bde4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__std_terminate",
+        "rva": "0x15a97ce",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?FindClosestOpenEdge@BSPathBuilder@@QEAA_NVBSPathingLocation@@AEAV2@_N@Z",
+        "rva": "0x1209150",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?FindClosestOpenEdge@BSPathBuilder@@QEAA_NPEAUBSVirtualPathingNode@@AEBUNiPoint3@@PEAVBSPathingLocation@@_N@Z",
+        "rva": "0x1209550",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetLog@BSPathBuilder@@QEAAPEAVIPathBuilderTracker@@XZ",
+        "rva": "0x120a5c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_findingClosestEdgeText1ac3728@@3QBDB",
+        "rva": "0x1ac3728",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?MessageWithPathingLocation@IPathBuilderTracker@@QEAAXPEBXPEBDZZ",
+        "rva": "0x1204500",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_zeroPoint331c458@@3UNiPoint3@@B",
+        "rva": "0x331c458",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0BSTArrayBase@@QEAA@XZ",
+        "rva": "0xce0970",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetNavMeshInfos@BSPathingLocation@@QEAA_NPEAV?$BSScrapArray@PEAVBSNavmeshInfo@@@@@Z",
+        "rva": "0x11b6df0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetLoadedNavmesh@BSNavmeshInfo_1208400@@QEBA_NAEAPEAVBSNavmesh_11b9630@@@Z",
+        "rva": "0x11eaaa0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?FindClosestOpenEdgeForLocation@BSNavmesh_11b9630@@QEBA_NAEBUNiPoint3@@MAEAGAEAH_N@Z",
+        "rva": "0x11e3570",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetEdgeVertexPair@BSNavmesh_11b9630@@QEBA?AUVertexPair_11b9630@@GH@Z",
+        "rva": "0x11df780",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SegmentsCross_11fb320@@YA_NAEBUNiPoint3@@000AEAU1@@Z",
+        "rva": "0x11fb320",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0BSPathingLocation@@QEAA@AEBUNiPoint3@@PEAVBSNavmeshInfo@@G@Z",
+        "rva": "0x11b6900",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??4BSPathingLocation@@QEAAAEAV0@AEBV0@@Z",
+        "rva": "0x11b6ae0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1BSPathingLocation@@QEAA@XZ",
+        "rva": "0x11b6ab0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_closestEdgeText1ac3780@@3QBDB",
+        "rva": "0x1ac3780",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Deallocate@BSScrapArrayAllocator@@QEAAXXZ",
+        "rva": "0xce11f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1BSTArrayBase@@QEAA@XZ",
+        "rva": "0xce0ca0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_noOpenEdgesText1ac3758@@3QBDB",
+        "rva": "0x1ac3758",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?PostMessage2@IPathBuilderTracker@@QEAAXPEBDZZ",
+        "rva": "0x12044c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$BSScrapArray@PEAVBSNavmeshInfo@@@@QEAA@XZ",
+        "rva": "0x4829c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetPathingCell@BSPathingLocation@@QEBAAEBV?$BSTSmartPointer@VBSPathingCell@@@@XZ",
+        "rva": "0x11b7070",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0BSPathingLocation@@QEAA@AEBUNiPoint3@@AEBV?$BSTSmartPointer@VBSPathingCell@@@@@Z",
+        "rva": "0x11b6810",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/77c5c30bbc6c3fa23d60655ceded7521d0864ffa5e4dc5a9686f62c5c6efd4fc.json",
+  "versions": [
+    {
+      "sha256": "77c5c30bbc6c3fa23d60655ceded7521d0864ffa5e4dc5a9686f62c5c6efd4fc",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?Run@noCreationsDownloadedCallback@@UEAAXW4Message@IMessageBoxCallback@@@Z",
+        "_Init_thread_epoch",
+        "?g_contentOwner3220800@@3VContentOwner_606ec0@@A",
+        "?Function57ebe0@@YAXPEAVContentOwner_606ec0@@@Z",
+        "?g_selection20baf10@@3USelection_606ec0@@A",
+        "?g_interfaceStrings21a05c8_606ec0@@3PEAUInterfaceStrings_606ec0@@EA",
+        "?$TSS0@?1??CreateMessageData_606ec0@@YAPEAUMessageData_606ec0@@AEBQEBX@Z@4HA",
+        "?HashKey_ce25f0@@YAXPEAIPEBX@Z",
+        "?factory@?1??CreateMessageData_606ec0@@YAPEAUMessageData_606ec0@@AEBQEBX@Z@4UFactoryManager_90a680@@A",
+        "??4BSFixedString@@QEAAAEAV0@AEBV0@@Z",
+        "?g_messageQueue21a05c0_606ec0@@3PEAVMessageQueue_606ec0@@EA",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "?GetEmpty_17eed0@BSFixedString@@SAAEBV1@XZ",
+        "??0BSFixedString@@QEAA@AEBV0@@Z",
+        "??1BSFixedString@@QEAA@XZ",
+        "??3UIMessage@@SAXPEAX_K@Z",
+        "_Init_thread_header",
+        "memset",
+        "?Sentinel_207e584@@3PAPEAXA",
+        "??__Ffactory@?1??CreateMessageData_606ec0@@YAPEAUMessageData_606ec0@@AEBQEBX@Z@YAXXZ",
+        "atexit",
+        "_Init_thread_footer"
+      ]
+    }
+  ]
+}

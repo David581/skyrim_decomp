@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/320e36bc939610ce6a575eb49b83f7823364ce1fde06595d6daa2652a39c84e4.json",
+  "versions": [
+    {
+      "sha256": "320e36bc939610ce6a575eb49b83f7823364ce1fde06595d6daa2652a39c84e4",
+      "base": null,
+      "added": [
+        "__imp_GetCurrentThreadId",
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Functionf02360@@YAPEAVBSNiUpdateTracker@@XZ",
+        "?g_map_f02560@@3PEAV?$NiTMap@KPEAVBSNiUpdateTracker@@@@EA",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??_7?$NiTMapBase@V?$DFALL@V?$NiTMapItem@KPEAVBSNiUpdateTracker@@@@@@KPEAVBSNiUpdateTracker@@@@6B@",
+        "?NiMalloc@@YAPEAX_K@Z",
+        "memset",
+        "??_7?$NiTMap@KPEAVBSNiUpdateTracker@@@@6B@",
+        "??3@YAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/94f14e96d97cbc8813ff93f5ded89ab8843c8ec1e318c0e096e552a1ee7609e4.json",
+  "versions": [
+    {
+      "sha256": "94f14e96d97cbc8813ff93f5ded89ab8843c8ec1e318c0e096e552a1ee7609e4",
+      "base": null,
+      "added": [
+        "__real@3f800000",
+        "__real@bf800000",
+        "?SetVertexData@@YAXPEAVBSDynamicTriShape@@PEBUNiPoint3@@111PEBUNiColorA@@_N@Z",
+        "?CopyFloats_10193c0@@YAXPEAMIPEBMIIPEBG@Z",
+        "?PackFloats@@YAXPEAEIPEBMIIMMPEBG@Z",
+        "?ComputeFromData@NiBound@@QEAAXHPEBUNiPoint3@@@Z"
+      ]
+    }
+  ]
+}

@@ -27,6 +27,17 @@
 // Sibling source: momusdigital/fnv_decomp@2b07cb3e src/gamebryo2.2/corelibs/nicollision/nihalfspacebv.cpp:176 resembles NiPoint3::operator-= (found by the origin check after drafting; not opened while drafting; nothing was adapted from it; CC0-1.0)
 // Resembles powerof3/CommonLibSSE@654e55f include/RE/B/BSTSmartPointer.h:62, for BSTSmartPointer::BSTSmartPointer, and powerof3/CommonLibSSE@654e55f src/RE/N/NiPoint3.cpp:86, for NiPoint3::operator-= (found by the origin check after drafting; the body was not opened while drafting; nothing was adapted from it; GPL-3.0)
 // Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_005c0000_o2.cpp:25372 resembles NiPoint3::operator-= (found by the origin check after drafting; not opened while drafting; nothing was adapted from it; CC0-1.0)
+// AIProcess::ProcessObserveCombat, HighProcessData, pHigh, BSPathingStart, Start, SetLocation, SetPointToFace, spAvoidNodes, spDefaultParameters, PathingRequestFlee, BSPathingAvoidNodeArray, TESRace, pRace, pCurrentProcess, GetDistanceSqFromPoint, GetHeading, EndInterruptPackage, SetHeading, uiFlags, MakeMovementParametersRun: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140e30000_a_o2.cpp:790 (BSTSmartPointer::operator=, Assign there)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140e30000_a_o2.cpp:827 (BSPathingStart::SetLocation, and SetHeading at :832)
+// Adapted bodies: BSTSmartPointer::operator=, BSPathingStart::SetLocation and BSPathingStart::SetHeading, after the two lines above (CC0-1.0)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_1424d0000_8_f4_mbstarray.cpp:100 resembles BSTSmartPointer::operator= (found by the origin check after drafting; not opened while drafting; nothing was adapted from it; CC0-1.0)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_1406e0000_c_f2.cpp:165 resembles BSPathingStart::SetHeading (found by the origin check after drafting; not opened while drafting; nothing was adapted from it; CC0-1.0)
+// IMovementParameters: EXE_RTTI
+// ActorState, ActorState::DoSetMoveMode: CRASHLOGGER_PDB(59818@2026.10.24)
+// actorState: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// kHasHeading, fHeading, fZDelta, fGoalRadius, kLocationFlag2, ClearIndexList, DOOR_USE, DOOR_USE_NONE, DOOR_USE_OPEN, SetDoorUse, kDoorUseShift, kDoorUseMask, actorFlags, Function69c160, Function69fa40, kRunning, PTYPE_SPECTATOR: GUESS(low)
+// arspOther, pOld, pNew, arLoc, arDestination, afAngle, abArg, abCantOpenDoors, a_mode, abIgnoreRaceSettings, aspRequest, arspParameters, abKeepRunOnceDialogue, arPoint: GUESS(low)
 #pragma once
 
 #include <cstddef>
@@ -35,9 +46,15 @@
 
 #include "skyrim_shared/refs/BSPointerHandleLookup.h"
 
+class AIProcess;
 class Actor;
+class HighProcessData;
 class TESObjectREFR;
 class PackageLocation;
+class BSPathingAvoidNodeArray;
+class IMovementParameters;
+class PathingRequestFlee;
+class TESRace;
 
 // A point or a direction in the world.
 class NiPoint3
@@ -65,6 +82,7 @@ template <class T>
 class BSTSmartPointer
 {
 public:
+    BSTSmartPointer() : pPtr(nullptr) {}
     BSTSmartPointer(T* apPtr) : pPtr(apPtr) { Acquire(); }
     BSTSmartPointer(const BSTSmartPointer& arspOther) : pPtr(arspOther.pPtr) { Acquire(); }
     template <class U>
@@ -78,6 +96,23 @@ public:
         if (pHeld && pHeld->DecRef() == 0) {
             delete pHeld;
         }
+    }
+
+    // Takes a reference to the object of the other pointer before the old object is given back.
+    BSTSmartPointer& operator=(const BSTSmartPointer& arspOther)
+    {
+        T* const pOld = pPtr;
+        T* const pNew = arspOther.pPtr;
+        if (pNew != pOld) {
+            if (pNew) {
+                pNew->IncRef();
+            }
+            pPtr = pNew;
+            if (pOld && pOld->DecRef() == 0) {
+                delete pOld;
+            }
+        }
+        return *this;
     }
 
     T* GetPtr() const { return pPtr; }
@@ -98,7 +133,11 @@ private:
 class BSPathingLocation
 {
 public:
-    ~BSPathingLocation();  // external: 0x11b6ab0
+    // A flag of the location; what it means is not known.
+    static constexpr std::uint8_t kLocationFlag2 = 1 << 1;
+
+    ~BSPathingLocation();                                          // external: 0x11b6ab0
+    BSPathingLocation& operator=(const BSPathingLocation& arLoc);  // external: 0x11b6ae0
 
     std::uint8_t GetClientByte() const { return uiClientData; }
     void SetClientByte(std::uint8_t aiB) { uiClientData = aiB; }
@@ -106,11 +145,33 @@ public:
     // Replaces the bits of the mask.
     void SetClientByteMasked(std::uint8_t aiB, std::uint8_t aucMask) { SetClientByte((GetClientByte() & ~aucMask) | aiB); }
 
-    std::uint8_t unk00[0x2B];   // 00
+    std::uint8_t unk00[0x2A];   // 00
+    std::uint8_t uiFlags;       // 2A
     std::uint8_t uiClientData;  // 2B
     std::uint32_t unk2C;        // 2C
 };
 static_assert(sizeof(BSPathingLocation) == 0x30, "BSPathingLocation size");
+
+// Where a path begins and which way the mover faces there.
+class BSPathingStart
+{
+public:
+    // The client data of a start that has a direction.
+    static constexpr std::uint8_t kHasHeading = 1;
+
+    void SetLocation(const BSPathingLocation& arDestination) { Location = arDestination; }
+
+    void SetHeading(float afAngle)
+    {
+        fHeading = afAngle;
+        Location.SetClientByte(kHasHeading);
+    }
+
+    BSPathingLocation Location;  // 00
+    float fHeading;              // 30
+    std::uint32_t unk34;         // 34
+};
+static_assert(sizeof(BSPathingStart) == 0x38, "BSPathingStart size");
 
 // Where a path has to end.
 class BSPathingGoal
@@ -126,9 +187,16 @@ public:
 
     void SetRadiusType(GOAL_RADIUS_TYPE aeType) { Location.SetClientByteMasked(aeType, GOAL_RADIUS_MASK); }
 
+    // Has the mover face a point at the end of the path. The merged unit of the callee has no last parameter, but this caller passes one.
+    void SetPointToFace(const NiPoint3& arPoint, float afAngleTolerance, bool abArg);  // external: 0x11cb430
+
     std::uint32_t unk00[4];      // 00
     BSPathingLocation Location;  // 10
+    float fZDelta;               // 40
+    float fGoalRadius;           // 44
+    std::uint32_t unk48[2];      // 48
 };
+static_assert(sizeof(BSPathingGoal) == 0x50, "BSPathingGoal size");
 
 // What an actor asks of the path search.
 class BSPathingRequest
@@ -137,15 +205,36 @@ public:
     virtual ~BSPathingRequest();  // 00
 
     void SetActorAvoidanceParametersIgnoreOneActor(std::uint32_t auiActorID);  // external: 0x11cbef0
+    void ClearIndexList();                                                     // external: 0x11cbeb0, empties the list of the actors to avoid
+
+    // What the path may do with doors: two bits of the actor flags. That they mean doors is a guess after the race flag that picks the value.
+    enum DOOR_USE : std::uint32_t
+    {
+        DOOR_USE_NONE = 2,
+        DOOR_USE_OPEN = 3
+    };
+
+    void SetDoorUse(bool abCantOpenDoors)
+    {
+        actorFlags = (actorFlags & ~kDoorUseMask) | ((abCantOpenDoors ? DOOR_USE_NONE : DOOR_USE_OPEN) << kDoorUseShift);
+    }
+
+    static constexpr std::uint32_t kDoorUseShift = 2;
+    static constexpr std::uint32_t kDoorUseMask = 3 << kDoorUseShift;
 
     // The count is shared by several threads.
     void IncRef() { _InterlockedIncrement(&refCount); }
     long DecRef() { return _InterlockedDecrement(&refCount); }  // atomic: other threads release references too
 
-    long refCount;              // 008
-    std::uint32_t unk00C[15];   // 00C
-    BSPathingGoal Goal;         // 048
-    std::uint64_t unk088[15];   // 088
+    long refCount;                                             // 008
+    std::uint32_t unk00C;                                      // 00C
+    BSPathingStart Start;                                      // 010
+    BSPathingGoal Goal;                                        // 048
+    NiPointer<BSPathingAvoidNodeArray> spAvoidNodes;           // 098
+    std::uint64_t unk0A0[6];                                   // 0A0
+    std::uint32_t actorFlags;                                  // 0D0
+    std::uint32_t unk0D4[9];                                   // 0D4
+    BSTSmartPointer<IMovementParameters> spDefaultParameters;  // 0F8
 };
 static_assert(offsetof(BSPathingRequest, Goal) == 0x48, "BSPathingRequest::Goal offset");
 
@@ -362,6 +451,7 @@ public:
     virtual void Slot0A0();
     virtual void Slot0A1();
 
+    float GetDistanceSqFromPoint(const NiPoint3& arPoint) const;                                            // external: 0x2f40e0
     float GetDistanceSqFromReference(const TESObjectREFR* apRef, bool abDisabled, bool abSameSpace) const;  // external: 0x2f41e0
 
     std::uint64_t unk30[2];     // 30
@@ -376,12 +466,31 @@ enum SIT_SLEEP_STATE
     SIT_SLEEP_NORMAL = 0
 };
 
+// How an actor moves, sits and sleeps.
+class ActorState
+{
+public:
+    // The bit of the move mode for running.
+    static constexpr std::uint16_t kRunning = 1 << 7;
+
+    virtual ~ActorState();  // 00
+
+    // Changes nMoveMode.
+    bool DoSetMoveMode(std::uint16_t a_mode);  // external: 0x6e1490
+
+    std::uint32_t nMoveMode : 14;  // 08
+    std::uint32_t nSitSleepState : 4;
+    std::uint32_t unk08_18 : 14;
+    std::uint32_t unk0C;           // 0C
+};
+static_assert(sizeof(ActorState) == 0x10, "ActorState size");
+
 class Actor : public TESObjectREFR
 {
 public:
     virtual void Slot0A2();
     virtual void Slot0A3();
-    virtual void Slot0A4();
+    virtual float GetHeading(bool abIgnoreRaceSettings) const;  // A4
     virtual void Slot0A5();
     virtual void Slot0A6();
     virtual void Slot0A7();
@@ -450,13 +559,26 @@ public:
     bool SetPathfindingGoal(const BSTSmartPointer<BSPathingRequest>& aspRequest);                                                         // external: 0x6a56b0
     bool RequestRotate(NiPoint3 aLocation, float afAngleTolerance);                                                                         // external: 0x6a5bf0
 
-    SIT_SLEEP_STATE GetSitSleepState() const { return static_cast<SIT_SLEEP_STATE>(nSitSleepState); }
+    // Starts to look for the path of a request, like the function above.
+    bool SetPathfindingGoal(const BSTSmartPointer<PathingRequestFlee>& aspRequest);         // external: 0x6a5b00
+    // Makes the speeds and turn rates of a running actor.
+    void MakeMovementParametersRun(BSTSmartPointer<IMovementParameters>& arspParameters);  // external: 0x6a6750
+    void EndInterruptPackage(bool abKeepRunOnceDialogue);                                  // external: 0x687080
+    bool Function69c160();                                                                 // external: 0x69c160
+    bool Function69fa40(bool abArg);                                                       // external: 0x69fa40
 
-    std::uint64_t unk60[13];            // 60
-    std::uint32_t nMoveMode : 14;       // C8
-    std::uint32_t nSitSleepState : 4;
+    SIT_SLEEP_STATE GetSitSleepState() const { return static_cast<SIT_SLEEP_STATE>(actorState.nSitSleepState); }
+
+    std::uint64_t unk60[12];    // 060
+    ActorState actorState;      // 0C0
+    std::uint64_t unk0D0[5];    // 0D0
+    AIProcess* pCurrentProcess; // 0F8
+    std::uint64_t unk100[31];   // 100
+    TESRace* pRace;             // 1F8
 };
-static_assert(sizeof(Actor) == 0xD0, "the part of Actor that is declared here");
+static_assert(offsetof(Actor, actorState) == 0xC0, "Actor::actorState offset");
+static_assert(offsetof(Actor, pRace) == 0x1F8, "Actor::pRace offset");
+static_assert(sizeof(Actor) == 0x200, "the part of Actor that is declared here");
 
 inline Actor* TESForm::IsActor()
 {
@@ -465,6 +587,7 @@ inline Actor* TESForm::IsActor()
 
 enum PTYPE
 {
+    PTYPE_SPECTATOR = 0x18,
     PTYPE_IN_GAME_DIALOGUE = 0x1C
 };
 
@@ -529,10 +652,14 @@ public:
     void AddToProcedureIndexRunning(Actor* apActor, std::int32_t aiProcedureIndex);       // external: 0x6e9b70
 
 private:
+    // Has an actor watch a fight from afar, and flee when the fight comes too close.
+    void ProcessObserveCombat(Actor* apActor);  // compared: 0x6f4d10
     // Walks to the partner of a dialogue, turns to it and starts the talk; false when the scene of the dialogue is over
     // or when the partner is dead and the current package was given up. True without a partner.
     bool ProcessDialogueActivate_High(Actor* apActor);  // compared: 0x7146e0
 
-    std::uint8_t unk000[0x114];              // 000
+    std::uint64_t unk000[2];                 // 000
+    HighProcessData* pHigh;                  // 010, only while the actor is processed at the high level
+    std::uint8_t unk018[0xFC];               // 018
     BSPointerHandle<TESObjectREFR> hTarget;  // 114
 };

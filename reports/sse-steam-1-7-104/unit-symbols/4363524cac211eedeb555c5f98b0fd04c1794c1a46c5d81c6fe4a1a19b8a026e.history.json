@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/4363524cac211eedeb555c5f98b0fd04c1794c1a46c5d81c6fe4a1a19b8a026e.json",
+  "versions": [
+    {
+      "sha256": "4363524cac211eedeb555c5f98b0fd04c1794c1a46c5d81c6fe4a1a19b8a026e",
+      "base": null,
+      "added": [
+        "?Func7@BSTCommonScrapHeapMessageQueue_BSPackedTask_@@QEAA_NAEAUBSPackedTask@@@Z",
+        "?Deallocate@ScrapHeap@@QEAAXPEAX@Z"
+      ]
+    }
+  ]
+}

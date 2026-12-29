@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/a6aa2a76ff26507abf8b999d1d9ed4c58f26a533a6f93d57d979ceae14160026.json",
+  "versions": [
+    {
+      "sha256": "a6aa2a76ff26507abf8b999d1d9ed4c58f26a533a6f93d57d979ceae14160026",
+      "base": null,
+      "added": [
+        "?Unk_0E@VirtualMachine_14b8d20@@QEAA_NPEAVBSStorage@@AEA_K@Z"
+      ]
+    }
+  ]
+}

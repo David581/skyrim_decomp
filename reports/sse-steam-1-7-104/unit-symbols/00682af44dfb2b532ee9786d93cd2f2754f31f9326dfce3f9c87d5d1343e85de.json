@@ -1,0 +1,243 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__imp_WaitForSingleObject": {
+      "rva": 24937512,
+      "size": null
+    },
+    "__imp_CreateSemaphoreA": {
+      "rva": 24937064,
+      "size": null
+    },
+    "__imp_CreateEventA": {
+      "rva": 24936768,
+      "size": null
+    },
+    "__imp_OpenEventA": {
+      "rva": 24937328,
+      "size": null
+    },
+    "__imp_CreateMutexA": {
+      "rva": 24937336,
+      "size": null
+    },
+    "__imp_OpenMutexA": {
+      "rva": 24937320,
+      "size": null
+    },
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "?StartCaching@CacheDrive_ed7f90@@QEAA_NAEBVTaskPointer_ed7f90@1@I@Z": {
+      "rva": 15564688,
+      "size": 478
+    },
+    "?g_memoryManagerState@@3IA": {
+      "rva": 57257112,
+      "size": null
+    },
+    "?g_memoryManager@@3VMemoryManager@@A": {
+      "rva": 57255952,
+      "size": null
+    },
+    "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z": {
+      "rva": 13494288,
+      "size": null
+    },
+    "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z": {
+      "rva": 13492816,
+      "size": null
+    },
+    "??0ThreadBase_ed7f90@@QEAA@XZ": {
+      "rva": 13516704,
+      "size": null
+    },
+    "??_7Impl@CacheDrive_ed7f90@@6B@": {
+      "rva": 27547976,
+      "size": null
+    },
+    "?g_count331c3b0@@3HA": {
+      "rva": 53593008,
+      "size": null
+    },
+    "?g_eventName1a45910@@3QBDB": {
+      "rva": 27547920,
+      "size": null
+    },
+    "?g_mutexName1a45920@@3QBDB": {
+      "rva": 27547936,
+      "size": null
+    },
+    "?g_count331c3b4@@3HA": {
+      "rva": 53593012,
+      "size": null
+    },
+    "?g_threadName1a45960@@3QBDB": {
+      "rva": 27548000,
+      "size": null
+    },
+    "?Start@ThreadBase_ed7f90@@QEAA_NHPEBD@Z": {
+      "rva": 13516960,
+      "size": null
+    },
+    "??3@YAXPEAX_K@Z": {
+      "rva": 22705212,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__imp_WaitForSingleObject",
+        "rva": "0x17c8428",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__imp_CreateSemaphoreA",
+        "rva": "0x17c8268",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__imp_CreateEventA",
+        "rva": "0x17c8140",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__imp_OpenEventA",
+        "rva": "0x17c8370",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__imp_CreateMutexA",
+        "rva": "0x17c8378",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__imp_OpenMutexA",
+        "rva": "0x17c8368",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?StartCaching@CacheDrive_ed7f90@@QEAA_NAEBVTaskPointer_ed7f90@1@I@Z",
+        "rva": "0xed7f90",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_memoryManagerState@@3IA",
+        "rva": "0x369ac98",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_memoryManager@@3VMemoryManager@@A",
+        "rva": "0x369a810",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "rva": "0xcde810",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "rva": "0xcde250",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0ThreadBase_ed7f90@@QEAA@XZ",
+        "rva": "0xce3fa0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7Impl@CacheDrive_ed7f90@@6B@",
+        "rva": "0x1a45948",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_count331c3b0@@3HA",
+        "rva": "0x331c3b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_eventName1a45910@@3QBDB",
+        "rva": "0x1a45910",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_mutexName1a45920@@3QBDB",
+        "rva": "0x1a45920",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_count331c3b4@@3HA",
+        "rva": "0x331c3b4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_threadName1a45960@@3QBDB",
+        "rva": "0x1a45960",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Start@ThreadBase_ed7f90@@QEAA_NHPEBD@Z",
+        "rva": "0xce40a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??3@YAXPEAX_K@Z",
+        "rva": "0x15a743c",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

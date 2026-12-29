@@ -21,6 +21,25 @@
         "kind": "draft",
         "ref": "drafts/sse-steam-1-7-104/1116fc0.cpp"
       }
+    },
+    {
+      "category": "register-schedule",
+      "tried": [
+        "bound one projection per iteration and tried saving the primitive index",
+        "used a pointer width induction variable and a separate view of the remaining records",
+        "one bounded search of 481 candidates found no improvement"
+      ],
+      "still_differs": "At equal size the unrolled loop uses the second of four records as its anchor instead of the third.",
+      "suspected_cause": "Index widening and the placement of the induction variable may control the compiler choice of a common address.",
+      "best_similarity": 95.01,
+      "similarity_basis": "aligned matching bytes of the best comparison",
+      "model": "gpt-6.3-astra",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "note",
+        "ref": "docs/cookbook-notes/1116fc0-cached-projection-anchor.md"
+      }
     }
   ]
 }

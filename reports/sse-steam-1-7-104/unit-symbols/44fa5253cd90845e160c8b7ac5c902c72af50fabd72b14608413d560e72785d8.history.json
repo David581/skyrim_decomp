@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/44fa5253cd90845e160c8b7ac5c902c72af50fabd72b14608413d560e72785d8.json",
+  "versions": [
+    {
+      "sha256": "44fa5253cd90845e160c8b7ac5c902c72af50fabd72b14608413d560e72785d8",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "??ROneVariableArgument@Internal@BSScript@@UEBA_NAEAV?$BSScrapArray@VVariable@BSScript@@@@@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?ResizeScriptValues_9d5630@@YA_NAEAV?$BSScrapArray@VVariable@BSScript@@@@I@Z",
+        "??4Variable@BSScript@@QEAAAEAV01@AEBV01@@Z",
+        "??1AutoMemContext@@QEAA@XZ"
+      ]
+    }
+  ]
+}

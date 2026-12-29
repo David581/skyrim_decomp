@@ -3,7 +3,7 @@
 // Adapted bodies: loginMenu::loginMenu, loginMenu::KeepMovie, loginMenu::operator new, loginMenu::operator delete and loginMenu::Create, after the members of ModManagerMenu in skyrim/interface/ModManagerMenu_5b7f70.h and .cpp of pull request 4577 at 5a0fb00bf7 (same contributor, MIT)
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // LoginMenu, LoginMenu::loginMenu: EXE_RTTI STANDIN; the merged unmapped/support/FurnitureCameraState_57b830.h has the destructor of this class under another class name and without its bases
-// loginMenu::loginMenu, loginMenu::Create, loginMenu::KeepMovie, unk40: GUESS(low)
+// loginMenu::loginMenu, loginMenu::Create, loginMenu::KeepMovie, unk40, LoginMenu::Function57c860: GUESS(low)
 // loginMenu::Function57e180: GUESS(low); the merged unmapped/support/MainMenu_57e180.h has this function as a member of MainMenu, after CrashLogger, but here it is called on the login menu
 // GFxMovieView, GFxMovieView::Release, UIMessageQueue, UI_MESSAGE_TYPE, kHide, IUIMessageData, InterfaceStrings, a_menuName, a_type, a_data: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // UIMessageQueue::AddMessage: CRASHLOGGER_PDB(59818@2026.10.24)
@@ -138,6 +138,9 @@ constexpr std::uint32_t kMenuMemoryContext = 0x46;
 class LoginMenu
 {
 public:
+    // Lets go of everything the menu keeps between its functions.
+    static void Function57c860();  // compared: 0x57c860
+
     // The menu with the login dialog.
     class loginMenu : public IMenu, public GFxFunctionHandler
     {

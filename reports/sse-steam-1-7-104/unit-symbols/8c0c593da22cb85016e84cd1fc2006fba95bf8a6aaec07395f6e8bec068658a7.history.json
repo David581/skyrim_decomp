@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/8c0c593da22cb85016e84cd1fc2006fba95bf8a6aaec07395f6e8bec068658a7.json",
+  "versions": [
+    {
+      "sha256": "8c0c593da22cb85016e84cd1fc2006fba95bf8a6aaec07395f6e8bec068658a7",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function574730@ContentMenu_574730@@QEAAXV?$shared_ptr@UResponse_574730@@@std@@AEA_N@Z",
+        "?g_menu32049b8@@3PEAVContentMenu_574730@@EA",
+        "?GetProcessUtility@BSWin32SystemUtility@@SAPEAV1@XZ",
+        "?Function573e80@ContentMenu_574730@@SAXPEAX@Z",
+        "?Function1599430@BSWin32SystemUtility@@QEAAXXZ",
+        "?g_string18eede8@@3QBDB",
+        "?Invoke@ObjectInterface@GFxValue@@QEAA_NPEAXPEAV2@PEBDPEBV2@_K_N@Z",
+        "?g_setting20b4248@@3V?$SettingT@VINISettingCollection@@@@A",
+        "?g_string18eed48@@3QBDB",
+        "?ObjectRelease@ObjectInterface@GFxValue@@QEAAXPEAV2@PEAX@Z",
+        "?Function572460@ContentMenu_574730@@QEAAXXZ",
+        "??1GFxValue@@QEAA@XZ",
+        "??0GFxValue@@QEAA@XZ",
+        "??_L@YAXPEAX_K1P6AX0@Z2@Z",
+        "?g_emptyText1b58020@@3QBDB",
+        "?ObjectAddRef@ObjectInterface@GFxValue@@QEAAXPEAV2@PEAX@Z",
+        "?Function12580f0@@YAPEBDH@Z",
+        "??4GFxValue@@QEAAAEAV0@AEBV0@@Z",
+        "?g_string18eed30@@3QBDB",
+        "??_M@YAXPEAX_K1P6AX0@Z@Z",
+        "??1?$shared_ptr@UResponse_574730@@@std@@QEAA@XZ"
+      ]
+    }
+  ]
+}

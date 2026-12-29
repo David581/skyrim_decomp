@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?DestroyShapeInPlace@@YAXPEAVGFxShapeNoStyles@ShapeCleanup@@@Z": {
+      "rva": 14832720,
+      "size": 135
+    },
+    "?g_globalHeap@@3PEAVGMemoryHeap@@EA": {
+      "rva": 52910816,
+      "size": null
+    },
+    "??_7GFxShapeBase@ShapeCleanup@@6B@": {
+      "rva": 27518504,
+      "size": null
+    },
+    "?Detach@GFxMeshCache@ShapeCleanup@@QEAAXPEAVGFxShapeBase@2@@Z": {
+      "rva": 14621376,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?DestroyShapeInPlace@@YAXPEAVGFxShapeNoStyles@ShapeCleanup@@@Z",
+        "rva": "0xe25450",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_globalHeap@@3PEAVGMemoryHeap@@EA",
+        "rva": "0x3275ae0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7GFxShapeBase@ShapeCleanup@@6B@",
+        "rva": "0x1a3e628",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Detach@GFxMeshCache@ShapeCleanup@@QEAAXPEAVGFxShapeBase@2@@Z",
+        "rva": "0xdf1ac0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

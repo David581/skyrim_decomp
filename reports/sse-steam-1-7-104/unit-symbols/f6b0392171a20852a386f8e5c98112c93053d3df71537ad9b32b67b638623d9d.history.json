@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/f6b0392171a20852a386f8e5c98112c93053d3df71537ad9b32b67b638623d9d.json",
+  "versions": [
+    {
+      "sha256": "f6b0392171a20852a386f8e5c98112c93053d3df71537ad9b32b67b638623d9d",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function5fe750@@YA_KPEBUContent5fe750@@V?$function@$$A6AXW4BNetResult@BSPlatform@@_K@Z@std@@@Z",
+        "?g_platform31e0138@@3PEAVPlatform31e0138@@EA",
+        "?Function1257e50@Platform31e0138@@QEAA_KXZ",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??_7?$_Ref_count_resource@PEAEV<lambda_e9f59d3e2e2d4045ae65ad7ef4ab01ec>@@@std@@6B@",
+        "??_7?$_Func_impl_no_alloc@P6AXW4BNetResult@BSPlatform@@_KW4BNetStreamStatus@2@PEAE1@ZXW412@_KW432@PEAE_K@std@@6B@",
+        "?OnStreamData5fef20@@YAXW4BNetResult@BSPlatform@@_KW4BNetStreamStatus@2@PEAE1@Z",
+        "?Function1257c70@Platform31e0138@@QEAA_KPEBUContent5fe750@@PEAE_KV?$function@$$A6AXW4BNetResult@BSPlatform@@_KW4BNetStreamStatus@2@PEAE1@Z@std@@@Z",
+        "??0TextTarget_125ac30@@QEAA@XZ",
+        "?Function1257a20@Platform31e0138@@QEAAXPEBUContent5fe750@@PEAVTextTarget_125ac30@@@Z",
+        "?StartStream5fec90@@YAX_KV?$shared_ptr@E@std@@V?$function@$$A6AXW4BNetResult@BSPlatform@@_K@Z@2@AEBVTextTarget_125ac30@@@Z",
+        "??1TextTarget_125ac30@@QEAA@XZ",
+        "??1?$function@$$A6AXW4BNetResult@BSPlatform@@_K@Z@std@@QEAA@XZ",
+        "??1?$shared_ptr@E@std@@QEAA@XZ",
+        "??1?$_Func_class@XW4BNetResult@BSPlatform@@_K@std@@QEAA@XZ"
+      ]
+    }
+  ]
+}

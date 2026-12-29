@@ -7,6 +7,7 @@
 #include "FreeFunction_1598930.h"
 
 // Reverses the byte order of the header and of the numbers at 10, 18 and A0 in a message of type 16; the one at 0C stays as it is.
+// Each reversed field is handled in place.
 void Function1598930(SystemMonitorMessage16& a_message)
 {
     a_message.ReverseHeader();

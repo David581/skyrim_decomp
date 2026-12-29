@@ -1,0 +1,89 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?Function9691e0@@YAXAEBUFxDelegateArgs_9691e0@@@Z": {
+      "rva": 9867744,
+      "size": 374
+    },
+    "?g_cameraMove20bb890@@3VCameraMove@@A": {
+      "rva": 34322576,
+      "size": null
+    },
+    "?Function9737c0@CameraMove@@QEBAXAEAUCameraPlace@@@Z": {
+      "rva": 9910208,
+      "size": null
+    },
+    "?g_nearPlace3258520@@3UCameraPlace@@A": {
+      "rva": 52790560,
+      "size": null
+    },
+    "?g_farPlace3258500@@3UCameraPlace@@A": {
+      "rva": 52790528,
+      "size": null
+    },
+    "?g_counterValue3275610@@3IA": {
+      "rva": 52909584,
+      "size": null
+    },
+    "?g_cameraMoveTime20bb828@@3V?$SettingT@VINISettingCollection@@@@A": {
+      "rva": 34322472,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?Function9691e0@@YAXAEBUFxDelegateArgs_9691e0@@@Z",
+        "rva": "0x9691e0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_cameraMove20bb890@@3VCameraMove@@A",
+        "rva": "0x20bb890",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function9737c0@CameraMove@@QEBAXAEAUCameraPlace@@@Z",
+        "rva": "0x9737c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_nearPlace3258520@@3UCameraPlace@@A",
+        "rva": "0x3258520",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_farPlace3258500@@3UCameraPlace@@A",
+        "rva": "0x3258500",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_counterValue3275610@@3IA",
+        "rva": "0x3275610",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_cameraMoveTime20bb828@@3V?$SettingT@VINISettingCollection@@@@A",
+        "rva": "0x20bb828",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

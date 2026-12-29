@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/02f3d87de70ddc3a7d58377a2d3b6c0677a293eda393f97b78e60df4dd90aaff.json",
+  "versions": [
+    {
+      "sha256": "02f3d87de70ddc3a7d58377a2d3b6c0677a293eda393f97b78e60df4dd90aaff",
+      "base": null,
+      "added": [
+        "__imp_GetCurrentThreadId",
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Functionbe75d0@AnimationFileManagerSingleton@@QEAAPEAVAnimationLoad_be75d0@@IPEBULoadSource_be75d0@@IPEAX11_N@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "?g_largeLoadSetting20c5d08@@3V?$SettingT@VINISettingCollection@@@@A",
+        "??0LoadNames_be75d0@@QEAA@PEBULoadSource_be75d0@@@Z",
+        "??0LoadResults_be75d0@@QEAA@I@Z",
+        "?g_defaultLoadOwner20c5d20@@3PAEA",
+        "?Functionbebc80@@YAXPEAVAnimationLoad_be75d0@@@Z",
+        "?Functionbe9b10@@YAXPEAVAnimationLoad_be75d0@@@Z",
+        "?Lock@BSSpinLock@@QEAAXI@Z",
+        "?Push@LoadQueue_be75d0@@QEAA_NAEBUQueuedLoad_be75d0@@@Z",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??1LoadPointer_be75d0@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z",
+        "??1BSSpinLockGuard@@QEAA@XZ",
+        "??1QueuedLoad_be75d0@@QEAA@XZ",
+        "??1LoadNames_be75d0@@QEAA@XZ"
+      ]
+    }
+  ]
+}

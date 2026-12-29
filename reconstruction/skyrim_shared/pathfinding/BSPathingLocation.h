@@ -4,6 +4,7 @@
 // SPDX-License-Identifier: GPL-3.0-or-later (powerof3/CommonLibSSE declarations; full text: licenses/CommonLibSSE-GPL-3.0.txt)
 // The classes that the pathing units share. Slot numbers come from each class's virtual table in the image; SlotNN is a slot whose purpose is not known.
 // Adapted bodies: the NiPoint3 component constructor, operator+, operator- and SqrLength follow CharmedBaryon/CommonLibSSE-NG@b93280e include/RE/N/NiPoint3.h and src/RE/N/NiPoint3.cpp (MIT); the NiPoint3 copy constructor has the body of the one in BSPathingLocation_11b66b0.h; the default constructor zeroes the components, as the avoid node made in 0x4db970 shows; NiPoint3::operator= is treated as adapted from both sibling sources cited for it below, which have the same component assignment (CC0-1.0); the PathingCellInfo constructor is that of PathingCell_4dfe60.h, and BSPathingRequest::operator new has the body of the one there
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_142520000_6_f4.cpp:194 (the name BSPathingLocation::GetNavMeshInfos)
 // Sibling source: momusdigital/f4_decomp@ac7151ed include/NiPoint3.h:54 (NiPoint3::operator=)
 // Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_008e0000_o2.cpp:22380 (NiPoint3::operator=, by way of the solved unit BSNavmesh_11e22c0.h, which adapted it from there; the file itself was not opened)
 // Sibling source: fo4-private@1b765c70 src/Game/AI/Movement/MovementPlannerAgentWarp.cpp:110 (the name BSPathingLocation::Write, by way of the solved unit skyrim/ai/movement/MovementPlannerAgentWarp_7a9dd0.h; the file itself was not used)
@@ -34,6 +35,7 @@
 // GetNavMesh: SYMBOLS(tesv-2013-map); as in the solved unit unmapped/support/FreeFunction_4dd310.h
 // BSPathingLocation, location, navMeshInfo, navMeshInfoArray, pathingCell, triangle, flags, clientData, HasNavMeshData, GetNavMeshAndTriangle: CRASHLOGGER_PDB(59818@2026.10.24)
 // BSPathingLocation::Read: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); as in the solved unit BSPathingLocation_11b81e0.h
+// BSPathingLocation::GetNavMeshInfos: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); its own unit BSPathingLocation_11b6df0.h calls it Function11b6df0
 // BSNavmesh::ComputeTriangleZForLocation: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); the merged NavmeshEdgeStack1241770.h guesses GetTriangleHeight for this address
 // BSPathingLocation::Write: SIBLING(fo4-private@1b765c70, author-permission); as in the solved unit skyrim/ai/movement/MovementPlannerAgentWarp_7a9dd0.h
 // BSPathingNode, actionAtNode, MovementMessage, tangent, BSVirtualPathingNode, BSPathingSolution, virtualPathingNodes, firstLoadedVirtualNodeIndex, lastLoadedVirtualNodeIndex, currentPathingNodes, incompletePath, requestGoalUnused: CRASHLOGGER_PDB(59818@2026.10.24); the last two without the prefix the type has there
@@ -48,6 +50,8 @@
 // SetLocation, PathRequestSettings, ReadSettings, a_output, HasClientDataFlag4, kClientDataFlag4, kNoTriangle, g_instance31eccb8, a_value, a_navMesh, a_triangle, a_point, a_height, a_triangleOut, a_cells, a_newLocation, a_size: GUESS(low)
 // unk04, unk0C, unk2C, unk34, unk44, unk4C, Slot00, Slot02, Slot03: GUESS(low)
 // BSPathingLocation::GetPathingCell: GUESS(low); as in the solved unit BSPathingLocation_11b81e0.h
+// PathingCell::GetWorldSpace, BSPathingSolution::SetLoadedVirtualNodeIndices: CRASHLOGGER_PDB(59818@2026.10.24); the first as in the solved unit PathingCell.h
+// BSPathingSolution::AddVirtualPathingNode, a_first, a_last: from the solved unit Pathing_11be0f0.h, labelled there; BSPathingSolution::AddNode, a_tangent: from the solved unit Pathing_11be8f0.h, labelled there
 // BSNavmesh::Function11e2320, BSNavmesh::Function11e71f0, BSPathingLocation::Function11b6e50, BSPathingLocation::Function11b70b0: GUESS(low)
 #pragma once
 
@@ -61,6 +65,7 @@ class BSPathingSpace;
 class IDebugText;
 class IMovementParameters;
 class MovementMessage;
+class TESForm;
 class TESObjectCELL;
 class bhkWorld;
 struct BSCompressedNavmeshBounds;
@@ -164,6 +169,7 @@ class PathingCell : public BSPathingCell
 {
 public:
     TESObjectCELL* GetCell();
+    TESForm*       GetWorldSpace() const;  // null when the form of the cell is no world space
 
     PathingCellInfo pathingCellInfo;  // 10
 };
@@ -232,6 +238,9 @@ public:
     ~BSPathingLocation();                                                                         // callee at 0x11b6ab0
     BSPathingLocation& operator=(const BSPathingLocation& a_rhs);                                 // callee at 0x11b6ae0
 
+    // Fills the array with the navmesh of the location or, when that is not known, with its candidates; false when there are none.
+    bool GetNavMeshInfos(BSScrapArray<BSNavmeshInfo*>* a_output);  // callee at 0x11b6df0; its own body is compared in BSPathingLocation_11b6df0.cpp
+
     // Hands out the navmesh of the location; false when there is none.
     bool Function11b6e50(BSTSmartPointer<BSNavmesh>& a_navMesh) const;  // callee at 0x11b6e50
 
@@ -288,6 +297,13 @@ class BSPathingSolution : public BSIntrusiveRefCounted
 {
 public:
     ~BSPathingSolution();  // callee at 0x11d7300
+
+    // Appends a step to the coarse path and gives its index.
+    std::uint32_t AddVirtualPathingNode(const BSPathingLocation& a_location);  // callee at 0x4f3a10
+    // Appends a step to the path and gives its index.
+    std::int32_t AddNode(const BSPathingLocation& a_location, const NiPoint3& a_tangent);  // callee at 0x4f9830
+    // Names the two steps of the coarse path between which the navmeshes are loaded.
+    void SetLoadedVirtualNodeIndices(std::int32_t a_first, std::int32_t a_last);  // callee at 0x11d7bc0
 
     std::uint32_t                          unk04;                        // 04
     BSTSmallArray<BSVirtualPathingNode, 2> virtualPathingNodes;          // 08

@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/9264072eee2297b6ea1f4c883a5cc87ce4ed91a36d55f8e97ecb94cd68ab7f4f.json",
+  "versions": [
+    {
+      "sha256": "9264072eee2297b6ea1f4c883a5cc87ce4ed91a36d55f8e97ecb94cd68ab7f4f",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function56ffd0@ContentMenu_56ffd0@@QEAAXV?$function@$$A6AXW4BNetResult@BSPlatform@@@Z@std@@@Z",
+        "?_Reset_move@?$_Func_class@XW4BNetResult@BSPlatform@@@std@@IEAAX$$QEAV12@@Z",
+        "?Function576840@ContentList_56ffd0@@QEAAXIPEAVGFxValue@@@Z",
+        "?g_string18eec60@@3QBDB",
+        "?Invoke@ObjectInterface@GFxValue@@QEAA_NPEAXPEAV2@PEBDPEBV2@_K_N@Z",
+        "?g_string18eec78@@3QBDB",
+        "?Function570330@ContentMenu_56ffd0@@QEAAXPEBD@Z",
+        "?GetProcessUtility@BSWin32SystemUtility@@SAPEAV1@XZ",
+        "??_7?$_Func_impl_no_alloc@P6AXPEAXW4BNetResult@BSPlatform@@@ZXPEAXW412@@std@@6B@",
+        "?Function573bd0@ContentMenu_56ffd0@@SAXPEAXW4BNetResult@BSPlatform@@@Z",
+        "?Function60f560@@YAXV?$function@$$A6AXPEAXW4BNetResult@BSPlatform@@@Z@std@@PEAX@Z",
+        "?g_platform31e0138@@3PEAVPlatform31e0138@@EA",
+        "?Function1252f90@@YA_NPEBVPlatform31e0138@@@Z",
+        "?Function5738d0@ContentMenu_56ffd0@@QEAAXXZ",
+        "?Function5736c0@ContentMenu_56ffd0@@QEAAX_N@Z",
+        "??1?$function@$$A6AXW4BNetResult@BSPlatform@@@Z@std@@QEAA@XZ",
+        "??1?$_Func_class@XW4BNetResult@BSPlatform@@@std@@QEAA@XZ"
+      ]
+    }
+  ]
+}

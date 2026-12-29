@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/4a7c35cc6fb5cbcc94d5875fb76e1486224c87aaf2b8b292096120a5fd448bfd.json",
+  "versions": [
+    {
+      "sha256": "4a7c35cc6fb5cbcc94d5875fb76e1486224c87aaf2b8b292096120a5fd448bfd",
+      "base": null,
+      "added": [
+        "__real@3f800000",
+        "__real@358637bd",
+        "__real@40400000",
+        "__real@41100000",
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?UpdateSmallDelta@MovementPlannerAgentKeepOffset_7a8750@@UEAAXAEBVMovementPlannerUpdateDataSmallDelta@@AEAVMovementPlannerAgentReturnDataSmallDelta@@@Z",
+        "?LockForRead@BSReadWriteLock@@QEAAXXZ",
+        "?GetSmartPointer@?$HandleManager18ff80@VActor@@@@SA_NAEBV?$BSPointerHandle@VActor@@@@AEAV?$NiPointer@VActor@@@@@Z",
+        "?GetTransform@TESObjectREFR@@QEBAXAEAVNiTransform@@@Z",
+        "__xmm@80000000800000008000000080000000",
+        "atan2f",
+        "?UnlockForRead@BSReadWriteLock@@QEAAXXZ",
+        "??1BSReadLockGuard@@QEAA@XZ",
+        "??1?$BSPointerHandleSmartPointer@V?$HandleManager18ff80@VActor@@@@@@QEAA@XZ",
+        "??1?$NiPointer@VActor@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

@@ -13,7 +13,7 @@
       "_CL_"
     ],
     "hosts": {
-      "homelab-wine": {
+      "mac-wine": {
         "command_flags": [
           "/nologo",
           "/c",
@@ -27,10 +27,11 @@
           "/Ireconstruction",
           "/showIncludes"
         ],
-        "object_sha256": "5ceb3ebd2f3063db14c45db9150167dc1cb0b31ccc6dc9fca7322a0c235c5bf8",
+        "object_sha256": "68010cf1c448340fc2c2e115d655f39244b5258734d49d762bf58bf397380370",
         "opened_equals_closure": true,
         "repository_files_opened": [
           "reconstruction/bscore/BSScrapArray.h",
+          "reconstruction/bscore/BSSimpleList_183090.h",
           "reconstruction/bscore/MemoryManager.h",
           "reconstruction/bshavok/hkVector4_b06940.h",
           "reconstruction/gamebryo/nimain/NiRefObject_435d30.h",
@@ -44,18 +45,18 @@
     }
   },
   "ci_confirmation": {
-    "base_sha": "d9d5eaf0501fd9354efefada09b697f5ddfb9d63",
+    "base_sha": "16f3f22b1148568abcbc77490170cf8d2d88aa75",
     "build_id": "sse-steam-1-7-104",
     "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
     "conclusion": "success",
     "event": "pull_request",
     "first_host": {
-      "host_id": "homelab-wine",
+      "host_id": "mac-wine",
       "loader": "wine",
-      "machine": "homelab-podman",
-      "os": "linux"
+      "machine": "maintainer-mac",
+      "os": "macos"
     },
-    "head_sha": "a4cee3424467abc690652ebd0a5180a4a9671cc7",
+    "head_sha": "927f361347866d8fcef929b00751b23ee637b72a",
     "host_id": "github-windows-native",
     "job": "hash",
     "kind": "pr-check-hash",
@@ -68,10 +69,10 @@
     "recipe_sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc",
     "result": "hash-match",
     "run_attempt": 1,
-    "run_id": 52435951297,
+    "run_id": 52572263482,
     "rva": "0x711cc0",
     "schema": 2,
-    "source_sha256": "f05d43ed556c0ba9391d117e68134676003595b3daf67427dcd07c1908cad360",
+    "source_sha256": "1ce9e34fb3090d02c2076561ecead68ad08b8dad686096c26e11f6883c5d55e1",
     "status": "pass",
     "symbols": [
       "?ProcessAmbushWait_High@AIProcess@@AEAAXPEAVActor@@@Z"
@@ -100,14 +101,14 @@
   "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
   "runs": [
     {
-      "compared_on": "homelab-wine",
-      "compiled_on": "homelab-wine",
+      "compared_on": "mac-wine",
+      "compiled_on": "mac-wine",
       "report": {
         "acceptance": "not-evaluated",
         "candidate": {
           "code_section_sha256": "2b2ef594e89c6ffb749a69629f1cd226eb5a5e2ac82706b74772ae63e28f57f1",
           "code_sections": 7,
-          "object_sha256": "5ceb3ebd2f3063db14c45db9150167dc1cb0b31ccc6dc9fca7322a0c235c5bf8"
+          "object_sha256": "68010cf1c448340fc2c2e115d655f39244b5258734d49d762bf58bf397380370"
         },
         "comparator": {
           "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
@@ -215,7 +216,7 @@
         "result": "pass",
         "source": {
           "path": "reconstruction/skyrim/ai/AIProcess_709000.cpp",
-          "source_revision": "f05d43ed556c0ba9391d117e68134676003595b3daf67427dcd07c1908cad360"
+          "source_revision": "1ce9e34fb3090d02c2076561ecead68ad08b8dad686096c26e11f6883c5d55e1"
         },
         "symbol_map_sha256": "eb373af156e6bab17df269debb24c8ea58c6e4b85dfd3e0b56659532749cf85c",
         "target": {
@@ -228,10 +229,11 @@
   ],
   "source": {
     "compiled": "reconstruction/skyrim/ai/AIProcess_709000.cpp",
-    "digest": "f05d43ed556c0ba9391d117e68134676003595b3daf67427dcd07c1908cad360",
+    "digest": "1ce9e34fb3090d02c2076561ecead68ad08b8dad686096c26e11f6883c5d55e1",
     "digest_method": "tu-sha256-v2",
     "translation_unit": [
       "reconstruction/bscore/BSScrapArray.h",
+      "reconstruction/bscore/BSSimpleList_183090.h",
       "reconstruction/bscore/MemoryManager.h",
       "reconstruction/bshavok/hkVector4_b06940.h",
       "reconstruction/gamebryo/nimain/NiRefObject_435d30.h",

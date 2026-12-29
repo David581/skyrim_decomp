@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/947421619005a954ab60c23815d6697dd703e27d44e727da89342331d1b34eef.json",
+  "versions": [
+    {
+      "sha256": "947421619005a954ab60c23815d6697dd703e27d44e727da89342331d1b34eef",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?DetachChild1@BSParticleSystemManager@@QEAAXPEAVNiAVObject@@AEAV?$NiPointer@VNiAVObject@@@@@Z",
+        "?g_sceneGraphLock332e310@@3VBSReadWriteLock@@A",
+        "?LockForWrite@BSReadWriteLock@@QEAAXXZ",
+        "?DetachChild1@NiNode@@QEAAXPEAVNiAVObject@@AEAV?$NiPointer@VNiAVObject@@@@@Z",
+        "?UnlockForWrite@BSReadWriteLock@@QEAAXXZ",
+        "??1BSWriteLockGuard@@QEAA@XZ",
+        "??1?$NiPointer@VNiAVObject@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

@@ -3,10 +3,11 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // 0x4c6b60 NavMeshInfoMap::sub_140462A80
 // NavMeshInfoMap::sub_140462A80: CRASHLOGGER_PDB(59818@2026.10.24)
-// NavMeshInfoMap, BSNavmeshInfoMap, PrecomputedNavmeshInfoPathMap: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// BSNavmeshInfo: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// NavMeshInfoMap, BSNavmeshInfoMap: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// BSNavmeshInfo, PrecomputedNavmeshInfoPathMap: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // unknown28: GUESS(low); offsets read from the pinned image listing; ckNavMeshInfoMap layout fields
-// TESForm: GUESS(low)
+// TESForm, sourceFiles, formFlags, formID, inGameFormFlags, formType: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// NavMeshInfoMapEntry64, NavMeshInfoMapTable64, unk00, unk08, unk20, freeCount, good, sentinel, entries, unk1B, unk1C, unk79, unkE9, a_space, a_key: GUESS(low)
 #pragma once
 
 #include <cstdint>
@@ -26,13 +27,13 @@ static_assert(sizeof(NavMeshInfoMapEntry64) == 0x18, "NavMeshInfoMapEntry64 size
 
 struct NavMeshInfoMapTable64
 {
-    std::uint64_t pad00;      // 00
-    std::uint32_t pad08;      // 08
+    std::uint64_t unk00;      // 00
+    std::uint32_t unk08;      // 08
     std::uint32_t capacity;   // 0C
     std::uint32_t freeCount;  // 10
     std::uint32_t good;       // 14
     NavMeshInfoMapEntry64* sentinel; // 18
-    std::uint64_t allocatorPad;     // 20
+    std::uint64_t unk20;            // 20
     NavMeshInfoMapEntry64* entries;  // 28
 };
 static_assert(sizeof(NavMeshInfoMapTable64) == 0x30, "NavMeshInfoMapTable64 size");
@@ -47,8 +48,15 @@ class TESForm
 {
 public:
     virtual ~TESForm();              // 00
-    std::uint8_t unk08[0x18];        // 08
+    void*         sourceFiles;       // 08
+    std::uint32_t formFlags;         // 10
+    std::uint32_t formID;            // 14
+    std::uint16_t inGameFormFlags;   // 18
+    std::uint8_t  formType;          // 1A
+    std::uint8_t  unk1B;             // 1B
+    std::uint32_t unk1C;             // 1C
 };
+static_assert(offsetof(TESForm, formID) == 0x14, "TESForm::formID offset");
 static_assert(sizeof(TESForm) == 0x20, "TESForm size");
 
 class BSNavmeshInfoMap
@@ -67,17 +75,17 @@ static_assert(sizeof(PrecomputedNavmeshInfoPathMap) == 0x48, "PrecomputedNavmesh
 class NavMeshInfoMap : public TESForm, public BSNavmeshInfoMap
 {
 public:
-    BSNavmeshInfo* sub_140462A80(void* a_file, std::uint32_t a_id);
+    BSNavmeshInfo* sub_140462A80(const TESForm* a_space, std::uint32_t a_key);  // compared: 0x4c6b60
 
     std::uint8_t unknown28[8]; // 28
     PrecomputedNavmeshInfoPathMap precomputedNavmeshInfoPathMap; // 30
     bool updateAll; // 78
-    std::uint8_t pad79[7]; // 79
+    std::uint8_t unk79[7]; // 79
     NavMeshInfoMapTable64 infoMap; // 80
     NavMeshInfoMapTable64 ckNavMeshInfoMap; // B0
     BSReadWriteLock mapLock; // E0
     bool init; // E8
-    std::uint8_t padE9[7]; // E9
+    std::uint8_t unkE9[7]; // E9
 };
 static_assert(offsetof(NavMeshInfoMap, ckNavMeshInfoMap) == 0xB0, "NavMeshInfoMap::ckNavMeshInfoMap offset");
 static_assert(offsetof(NavMeshInfoMap, mapLock) == 0xE0, "NavMeshInfoMap::mapLock offset");

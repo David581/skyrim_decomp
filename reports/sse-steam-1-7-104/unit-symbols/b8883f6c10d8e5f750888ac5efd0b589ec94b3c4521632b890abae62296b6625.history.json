@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/b8883f6c10d8e5f750888ac5efd0b589ec94b3c4521632b890abae62296b6625.json",
+  "versions": [
+    {
+      "sha256": "b8883f6c10d8e5f750888ac5efd0b589ec94b3c4521632b890abae62296b6625",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "??0CombatBehaviorContextRanged_55d650@@QEAA@PEAVCombatInventoryItemRanged_55d650@@@Z",
+        "?g_behaviorThread_tls_0x6a0@@3PEAUCombatBehaviorThread_55d650@@EA",
+        "?GetSmartPointer@?$BSPointerHandleManagerInterface@VActor_55d650@@@@SA_NAEBV?$BSPointerHandle@VActor_55d650@@@@AEAV?$NiPointer@VActor_55d650@@@@@Z",
+        "?Function82d6e0@CombatInventoryItemRanged_55d650@@QEAAPEAUAmmoSource_55d650@@XZ",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "?Function692260@Actor_55d650@@QEAAPEAVNiAVObject@@PEAVTESObjectWEAP_55d650@@@Z",
+        "??0CombatProjectileAimController_55d650@@QEAA@PEAVCombatController_55d650@@PEAVBGSProjectile@@PEAXPEAVNiAVObject@@MI@Z",
+        "?g_value20a1c00@@3MA",
+        "??1?$NiPointer@VCombatProjectileAimController_55d650@@@@QEAA@XZ",
+        "??1ActorHolder_55d650@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z",
+        "??1?$NiPointer@VActor_55d650@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

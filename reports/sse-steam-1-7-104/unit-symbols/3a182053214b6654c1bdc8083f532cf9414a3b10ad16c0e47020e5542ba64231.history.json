@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/3a182053214b6654c1bdc8083f532cf9414a3b10ad16c0e47020e5542ba64231.json",
+  "versions": [
+    {
+      "sha256": "3a182053214b6654c1bdc8083f532cf9414a3b10ad16c0e47020e5542ba64231",
+      "base": null,
+      "added": [
+        "__imp_SetEvent",
+        "__CxxFrameHandler3",
+        "?Begin_impl@@YAXPEAVJobListLocalebbe30@@0_N@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "??_7?$BSTArrayAllocatorFunctor@VBSTArrayHeapAllocator@@@@6B@",
+        "?AddUninitialized@BSTArrayBase@@QEAAIAEBVIAllocatorFunctor@1@II@Z",
+        "?CopyCounts_ebcb40@@YAXPEAV?$BSTArray@UJobCountebbe30@@VBSTArrayHeapAllocator@@@@0@Z",
+        "?EndOfJobs_ebdea0@@YAXPEAX@Z",
+        "?JOB_LIST_DONE@JobListLocalebbe30@@2HA",
+        "?RunJobsInternal_ebc170@JobListLocalebbe30@@QEAAHIAEAUThreadJobListState@BSJobs@@_N@Z",
+        "?StartOnThreads_ebdeb0@@YAXPEAVJobListLocalebbe30@@@Z",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??1?$BSTArrayAllocatorFunctor@VBSTArrayHeapAllocator@@@@UEAA@XZ"
+      ]
+    }
+  ]
+}

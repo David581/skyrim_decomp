@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/83363db48a9a9c256e429a6501ee249efc1a5f7c8454b05f987f01268cdcd431.json",
+  "versions": [
+    {
+      "sha256": "83363db48a9a9c256e429a6501ee249efc1a5f7c8454b05f987f01268cdcd431",
+      "base": null,
+      "added": [
+        "__real@3727c5ac",
+        "__real@3f800000",
+        "?OrthonormalizeColumns@NiMatrix3@@QEAA_NXZ"
+      ]
+    }
+  ]
+}

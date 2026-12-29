@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/bc60bab68d15b8516b11565ec78799fc0f43bebb485904596923f322a2733657.json",
+  "versions": [
+    {
+      "sha256": "bc60bab68d15b8516b11565ec78799fc0f43bebb485904596923f322a2733657",
+      "base": null,
+      "added": [
+        "__imp_atoi",
+        "__real@3f800000",
+        "?Function1540780@@YA_NPEAVHelper1540780@@HHPEAVComputeShader1540780@@_N2@Z",
+        "?kMacroName1b38e98@@3QBDB",
+        "StrCompare15a990c",
+        "?Function15409a0@@YAXPEAVHelper1540780@@HH_N@Z",
+        "?g_renderer@BSGraphics@@3VRenderer@1@A",
+        "?UpdateOrAssignShadowCSTexture@Renderer@BSGraphics@@QEAAXIH@Z",
+        "?g_renderTargetManager@@3URenderTargetManager@@A",
+        "?Function1015790@@YAHPEBURenderTargetManager@@@Z",
+        "?Function100f8b0@@YAXPEAVRenderer@BSGraphics@@IH@Z",
+        "?SetComputeSamplerMode@Renderer@BSGraphics@@QEAAXIII@Z",
+        "?UpdateOrAssignCSUnorderedAccessView@Renderer@BSGraphics@@QEAAXIH@Z",
+        "?g_graphicsState@@3UState@BSGraphics@@A",
+        "?Function100f720@@YAXPEAVRenderer@BSGraphics@@IPEBX@Z"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__real@3f800000": {
+      "rva": 28687912,
+      "size": null
+    },
+    "?Render@ImageSpaceEffectFullScreenBlur_1584580@@UEAAXPEAVBSTriShape@@PEAVImageSpaceEffectParam@@@Z": {
+      "rva": 22562176,
+      "size": 633
+    },
+    "?g_imageSpaceManager33d40a0@@3PEAUImageSpaceManager_1551270@@EA": {
+      "rva": 54345888,
+      "size": null
+    },
+    "?g_previousDirection3699100@@3VNiPoint3@@A": {
+      "rva": 57250048,
+      "size": null
+    },
+    "?g_unitPoint20ced78@@3VNiPoint3@@B": {
+      "rva": 34401656,
+      "size": null
+    },
+    "?g_cameraMoved3698f14@@3_NA": {
+      "rva": 57249556,
+      "size": null
+    },
+    "?g_33d3da4@@3_NA": {
+      "rva": 54345124,
+      "size": null
+    },
+    "?Function1553cb0@ImageSpaceEffectFullScreenBlur_1584580@@QEAAXI@Z": {
+      "rva": 22363312,
+      "size": null
+    },
+    "?g_shadowState@BSGraphics@@3URendererShadowState@1@A": {
+      "rva": 34405376,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__real@3f800000",
+        "rva": "0x1b5be28",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Render@ImageSpaceEffectFullScreenBlur_1584580@@UEAAXPEAVBSTriShape@@PEAVImageSpaceEffectParam@@@Z",
+        "rva": "0x1584580",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_imageSpaceManager33d40a0@@3PEAUImageSpaceManager_1551270@@EA",
+        "rva": "0x33d40a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_previousDirection3699100@@3VNiPoint3@@A",
+        "rva": "0x3699100",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_unitPoint20ced78@@3VNiPoint3@@B",
+        "rva": "0x20ced78",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_cameraMoved3698f14@@3_NA",
+        "rva": "0x3698f14",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_33d3da4@@3_NA",
+        "rva": "0x33d3da4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function1553cb0@ImageSpaceEffectFullScreenBlur_1584580@@QEAAXI@Z",
+        "rva": "0x1553cb0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_shadowState@BSGraphics@@3URendererShadowState@1@A",
+        "rva": "0x20cfc00",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

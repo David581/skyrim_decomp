@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/2962af842c1a063a67964992b14ade85a49853e71968736c41d4663967810901.json",
+  "versions": [
+    {
+      "sha256": "2962af842c1a063a67964992b14ade85a49853e71968736c41d4663967810901",
+      "base": null,
+      "added": [
+        "__xmm@80000000800000008000000080000000",
+        "?Update@NiRollController@@UEAAXAEBUNiUpdateData_f86180@@@Z",
+        "?GetAnim@NiFloatController_f86180@@QEBAPEAVNiFloatKey@@AEAIAEAW4KeyType@NiAnimationKey@@AEAE@Z",
+        "?GenInterp@NiFloatKey@@SAMMPEBV1@W4KeyType@NiAnimationKey@@IAEAIE@Z",
+        "__libm_sse2_sincosf_"
+      ]
+    }
+  ]
+}

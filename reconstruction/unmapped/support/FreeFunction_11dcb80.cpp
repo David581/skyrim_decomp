@@ -1,19 +1,14 @@
-// SPDX-License-Identifier: CC0-1.0
-// Source exposure: binary-analysis (the pinned image listing).
-// Code origin: original reconstruction from the pinned image listing.
+// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
+// Source exposure: mixed (the pinned image listing; the public Fallout 4 sibling decompilation, community headers and CrashLogger names through the included header).
+// Code origin: written from the pinned image listing over the types of the merged BSPathingSolution_11d9080.h.
+// Recipe: reconstruction/recipes/msvc-19.16.27054-o2-root-includes.json
 // 0x11dcb80 Function11dcb80
-// Adapted bodies: none
+// CI hash: 0x11dcb80 ?Function11dcb80@@YAXPEAVVirtualNodeArray@@II@Z
+// Adapted bodies: none here; the loop is VirtualNodeArray::DestroyItems of the included header.
 #include "FreeFunction_11dcb80.h"
 
-// Invokes the element helper across a_count elements from inline or heap storage based on mode00.
-void Function11dcb80(Obj11dcb80* a_obj, std::uint32_t a_start, std::uint32_t a_count)
+// Ends the life of a run of nodes in a list that keeps its first two nodes in itself.
+void Function11dcb80(VirtualNodeArray* a_nodes, std::uint32_t a_start, std::uint32_t a_count)
 {
-    Elem11dcb80* base = a_obj->storage08.inlineBuf;
-    if (a_obj->mode00 >= 0) {
-        base = a_obj->storage08.heapPtr;
-    }
-    Elem11dcb80* it = &base[a_start];
-    for (std::uint32_t i = 0u; i < a_count; ++i) {
-        Call1203690(&it[i]);
-    }
+    a_nodes->DestroyItems(a_start, a_count);
 }

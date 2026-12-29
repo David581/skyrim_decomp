@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/727dfbc8ecc73f4c509114b2f4f3613f2e01dab7e2d6107ee4b21fdef8d1210e.json",
+  "versions": [
+    {
+      "sha256": "727dfbc8ecc73f4c509114b2f4f3613f2e01dab7e2d6107ee4b21fdef8d1210e",
+      "base": null,
+      "added": [
+        "__imp__errno",
+        "__imp__invalid_parameter_noinfo",
+        "?InsertSplit@?$PGFSEDL@PEBURecordecbc60@@UID@BSResource@@$0EAA@@BSBTreeFile@@SAXPEAULeafNode@12@0AEBQEBURecordecbc60@@IAEAUID@BSResource@@@Z",
+        "?Function10c240@@YAXPEAX_KPEBX1@Z",
+        "memmove"
+      ]
+    }
+  ]
+}

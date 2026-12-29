@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/9b80b53d8837258a7ba8d9b0d44b3986417f499330583f90d43f3570d8182384.json",
+  "versions": [
+    {
+      "sha256": "9b80b53d8837258a7ba8d9b0d44b3986417f499330583f90d43f3570d8182384",
+      "base": null,
+      "added": [
+        "__imp_GetCurrentThreadId",
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?ReleaseDeferredObjectsWithinBudget@@YAXXZ",
+        "?g_deferredReleaseLock331c630@@3VSpinLock6437f0@@A",
+        "?Lock@SpinLock6437f0@@QEAAXI@Z",
+        "?g_releaseTime@@3MA",
+        "?g_deferredReleases20cee08@@3VDeferredReleaseQueue@@A",
+        "?g_extraReleaseTime@@3MB",
+        "?ReadTimerTicks@@YA_JXZ",
+        "?g_releaseStart@@3_JA",
+        "?g_tickScale20ccad4@@3MA",
+        "?g_releaseBudget@@3_JA",
+        "?g_releasingDeferred331c628@@3_NA",
+        "?RemoveAt@DeferredReleaseQueue@@QEAA?AUDeferredReference@@G@Z",
+        "?SetSize@DeferredReleaseQueue@@QEAAXG@Z"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/c1510c2e39d9168c2ee9f777c66e47322fe9fd06ea71a6c118a355d74aba6641.json",
+  "versions": [
+    {
+      "sha256": "c1510c2e39d9168c2ee9f777c66e47322fe9fd06ea71a6c118a355d74aba6641",
+      "base": null,
+      "added": [
+        "?RunQueue@MovieActionFilter@@QEAAXH@Z",
+        "?FreeAction@MovieActionQueue@@QEAAXPEAUQueuedAction@@@Z"
+      ]
+    }
+  ]
+}

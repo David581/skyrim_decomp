@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/69be41a3f61679701bc83340186d5280847de8d6a74ba6dd681fb07d2aa9b8b0.json",
+  "versions": [
+    {
+      "sha256": "69be41a3f61679701bc83340186d5280847de8d6a74ba6dd681fb07d2aa9b8b0",
+      "base": null,
+      "added": [
+        "__real@3c6a161e",
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function105dd10@BhkContactCollector_105dd10@@QEAAHPEAVWorld_105dd10@@AEBUNiPoint3@@1M@Z",
+        "?g_collisionFilter21a3e00@@3PEAVbhkCollisionFilter@@EA",
+        "?Function107cb70@@YAXPEAVbhkCollisionFilter@@H_K@Z",
+        "?SetPosition@Phantom105dd10@@QEAAXAEBUhkVector4@@@Z",
+        "?LockForRead@bhkWorld@@QEAAXXZ",
+        "?LinearCast@HavokWorld_105dd10@@QEBAXPEBVhkpCollidable@@AEBULinearCastInput_105dd10@@AEAVAllCdPointCollector_105dd10@@PEAV4@@Z",
+        "?UnlockForRead@bhkWorld@@QEAAXXZ",
+        "??1WorldReadLock105dd10@@QEAA@XZ"
+      ]
+    }
+  ]
+}

@@ -1,36 +1,16 @@
 // SPDX-License-Identifier: CC0-1.0
-// Source exposure: binary-analysis (the pinned image listing).
-// Code origin: original reconstruction from the pinned image listing.
-// Function12ef960, Payload12ef960, data, Owner12ef960, Context12ef960, object, release, prefix, registry, g_allocate12ef960, Release12ef960, GetContext12ef960, Register12ef960: GUESS(low)
+// Source exposure: mixed (the pinned image listing; the executable's run-time type information and CrashLogger PDB names, only through the included headers).
+// Code origin: written from the pinned image listing; the hand-over of the request follows the merged unit unmapped/support/FreeFunction_1322c70.
+// Function12ef960, a_settings, a_document, a_sink, a_callback: GUESS(low)
+// SinkDocumentRequest, PathSettings, RequestDocument, ResponseSink, SinkPointer, ReplyCallback: from DocumentRequest_1377f50.h, labelled there
+// MakeRequest, GetContext_12fc5f0, Submit_13485b0, bnet::AsyncOperationProxy: from FreeFunction_1322c70.h and the headers it includes, labelled there
 #pragma once
 
-#include <cstddef>
-#include <new>
+#include "DocumentRequest_1377f50.h"
+#include "FreeFunction_1322c70.h"
 
-struct Payload12ef960 {
-    char data[0x23050];
-    Payload12ef960(void*, void*, void*, void*);
-};
+// noinline: the pinned image calls this constructor at 0x1378260; DocumentRequest_1377f50.cpp compares it.
+extern template SinkDocumentRequest::SinkDocumentRequest(const PathSettings&, const RequestDocument&, const ResponseSink&, const ReplyCallback<SinkPointer>&);
 
-struct Owner12ef960 {
-    void* object;
-    void (*release)(void*);
-
-    inline ~Owner12ef960()
-    {
-        if (release)
-            release(object);
-    }
-};
-
-struct Context12ef960 {
-    char prefix[0x1a70];
-    void* registry;
-};
-
-extern "C" void* (*g_allocate12ef960)(std::size_t);
-extern "C" void Release12ef960(void*);
-Context12ef960* GetContext12ef960();
-void Register12ef960(void*, void*, Owner12ef960*);
-
-void* Function12ef960(void* result, void* a, void* b, void* c, void* d);
+bnet::AsyncOperationProxy Function12ef960(const PathSettings& a_settings, const RequestDocument& a_document, const ResponseSink& a_sink,
+    const ReplyCallback<SinkPointer>& a_callback);  // compared: 0x12ef960

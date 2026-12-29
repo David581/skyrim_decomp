@@ -1,0 +1,122 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?UpdateExecState@BGSProcedureFlee@@QEBAXAEAVBGSProcessContext@@@Z": {
+      "rva": 4626800,
+      "size": 672
+    },
+    "?GetParam@ParameterArray@@QEBAPEBVIPackageData@@IPEBVBGSPackageDataList@@@Z": {
+      "rva": 4572032,
+      "size": null
+    },
+    "?Begin@ObjectListIterInterface@@QEAA?AVIterator@1@XZ": {
+      "rva": 4527696,
+      "size": null
+    },
+    "?End@ObjectListIterInterface@@QEBA?AVConstIterator@1@XZ": {
+      "rva": 4527744,
+      "size": null
+    },
+    "?AddEntry@BGSProcedureFleeExecState@@QEAAXAEBV?$BSPointerHandle@VTESObjectREFR@@@@@Z": {
+      "rva": 4635456,
+      "size": null
+    },
+    "?g_minLocationRadius@@3VSetting450e00@@A": {
+      "rva": 34210424,
+      "size": null
+    },
+    "?Get449860@BGSAIWorldLocationFactory@@SAPEAV1@XZ": {
+      "rva": 4495456,
+      "size": null
+    },
+    "?Find461a70@BGSAIWorldLocationFactory@@QEAAPEAU?$IBSTCreator@VIAIWorldLocation@@@@AEBVBSFixedString@@@Z": {
+      "rva": 4594288,
+      "size": null
+    },
+    "?Function45c070@BGSProcedureBase@@QEBAPEAVIAIWorldLocationHandle@@PEAVBGSProcessContext@@IPEAPEBVIAIWorldLocation@@@Z": {
+      "rva": 4571248,
+      "size": null
+    },
+    "?CreateRefHandle17e640@@YAXAEAV?$BSPointerHandle@VTESObjectREFR@@@@PEAVTESObjectREFR@@@Z": {
+      "rva": 1566272,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?UpdateExecState@BGSProcedureFlee@@QEBAXAEAVBGSProcessContext@@@Z",
+        "rva": "0x469970",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetParam@ParameterArray@@QEBAPEBVIPackageData@@IPEBVBGSPackageDataList@@@Z",
+        "rva": "0x45c380",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Begin@ObjectListIterInterface@@QEAA?AVIterator@1@XZ",
+        "rva": "0x451650",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?End@ObjectListIterInterface@@QEBA?AVConstIterator@1@XZ",
+        "rva": "0x451680",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AddEntry@BGSProcedureFleeExecState@@QEAAXAEBV?$BSPointerHandle@VTESObjectREFR@@@@@Z",
+        "rva": "0x46bb40",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_minLocationRadius@@3VSetting450e00@@A",
+        "rva": "0x20a0278",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Get449860@BGSAIWorldLocationFactory@@SAPEAV1@XZ",
+        "rva": "0x449860",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Find461a70@BGSAIWorldLocationFactory@@QEAAPEAU?$IBSTCreator@VIAIWorldLocation@@@@AEBVBSFixedString@@@Z",
+        "rva": "0x461a70",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function45c070@BGSProcedureBase@@QEBAPEAVIAIWorldLocationHandle@@PEAVBGSProcessContext@@IPEAPEBVIAIWorldLocation@@@Z",
+        "rva": "0x45c070",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?CreateRefHandle17e640@@YAXAEAV?$BSPointerHandle@VTESObjectREFR@@@@PEAVTESObjectREFR@@@Z",
+        "rva": "0x17e640",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

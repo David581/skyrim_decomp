@@ -20,6 +20,27 @@
         "kind": "draft",
         "ref": "drafts/sse-steam-1-7-104/330f20.cpp"
       }
+    },
+    {
+      "category": "register-schedule",
+      "tried": [
+        "direct player singleton call",
+        "commuted player comparison",
+        "player and actor local receivers",
+        "receiver casts",
+        "conditional expressions",
+        "local placement and call shape labs"
+      ],
+      "still_differs": "the player comparison and call setup still differ in register allocation; the function size agrees",
+      "suspected_cause": "the source expression that determines the player pointer live range remains unidentified",
+      "best_distance": 4.0,
+      "model": "mistral-5-0-flash",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/330f20.cpp"
+      }
     }
   ]
 }

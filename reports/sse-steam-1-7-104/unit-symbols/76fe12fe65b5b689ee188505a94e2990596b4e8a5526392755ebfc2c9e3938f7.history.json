@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/76fe12fe65b5b689ee188505a94e2990596b4e8a5526392755ebfc2c9e3938f7.json",
+  "versions": [
+    {
+      "sha256": "76fe12fe65b5b689ee188505a94e2990596b4e8a5526392755ebfc2c9e3938f7",
+      "base": null,
+      "added": [
+        "__real@30c90fdb",
+        "__xmm@80000000800000008000000080000000",
+        "__CxxFrameHandler3",
+        "?SpawnTurned4ae870@BSTempEffectParticle@@SAXPEAVTESObjectCELL@@MPEBDAEBUNiPoint3@@2MIPEAVNiAVObject@@@Z",
+        "_Init_thread_epoch",
+        "?$TSS0@?1??GetRandomNumber4ae870@@YAIXZ@4HA",
+        "?generator@?1??GetRandomNumber4ae870@@YAIXZ@4VGenerator_ce4400@@A",
+        "?Functionce44e0@Generator_ce4400@@QEAAII@Z",
+        "__libm_sse2_sincosf_",
+        "?GetMatrixAlongfddf10@@YAXAEBUNiPoint3@@AEAVNiMatrix3@@@Z",
+        "?SpawnParticle_4aeaf0@@YAXPEAVTESObjectCELL@@MPEBDAEBVNiMatrix3@@AEBUNiPoint3@@MIPEAVNiAVObject@@@Z",
+        "_Init_thread_header",
+        "??0Generator_ce4400@@QEAA@XZ",
+        "??__Fgenerator@?1??GetRandomNumber4ae870@@YAIXZ@YAXXZ",
+        "atexit",
+        "_Init_thread_footer",
+        "_Init_thread_abort"
+      ]
+    }
+  ]
+}

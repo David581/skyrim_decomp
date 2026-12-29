@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/459b15543a7ef0e289670e92000ca9eb70a9afcc7eafdaa56ae6c76fb0446ffc.json",
+  "versions": [
+    {
+      "sha256": "459b15543a7ef0e289670e92000ca9eb70a9afcc7eafdaa56ae6c76fb0446ffc",
+      "base": null,
+      "added": [
+        "__imp__stricmp",
+        "__CxxFrameHandler3",
+        "?LoadPluginBSA@@YAXPEBD@Z",
+        "?Functionec10e0@@YA_NPEBDAEAV?$BSStaticStringT@$0BAE@@@1@Z",
+        "?g_emptyText1b58020@@3QBDB",
+        "?g_ext1_1c4f30@@3QBDB",
+        "?g_ext2_1c4f30@@3QBDB",
+        "?g_ext3_1c4f30@@3QBDB",
+        "??_7ArchiveRegistrationListener@@6B@",
+        "?RegisterArchiveRegisteredEventSink@BSResource@@YAXPEAV?$BSTEventSink@UArchiveRegisteredEvent@BSResource@@@@@Z",
+        "memset",
+        "?g_archiveEnding2077c90@@3PEBDEB",
+        "?g_archiveNameFormat1c4cb0@@3QBDB",
+        "?Function118990@Unlock118990@@SAHPEAD_KPEBDZZ",
+        "??0BSFixedString@@QEAA@PEBD@Z",
+        "?GenerateCRC64@@YAXAEAI_K@Z",
+        "?g_registeredArchives@@3V?$BSTScatterTable@VBSFixedString@@V?$BSTSmartPointer@VStream@BSResource@@@@@@A",
+        "?PrepareStreamForBSAFile@@YAXPEBDPEAX1@Z",
+        "?g_archiveEnding2077c98@@3PEBDEB",
+        "??4BSFixedString@@QEAAAEAV0@PEBD@Z",
+        "?UnregisterArchiveRegisteredEventSink@BSResource@@YAXPEAV?$BSTEventSink@UArchiveRegisteredEvent@BSResource@@@@@Z",
+        "??1BSFixedString@@QEAA@XZ",
+        "??1?$BSStaticStringT@$0BAE@@@QEAA@XZ",
+        "??1ArchiveRegistrationListener@@UEAA@XZ"
+      ]
+    }
+  ]
+}

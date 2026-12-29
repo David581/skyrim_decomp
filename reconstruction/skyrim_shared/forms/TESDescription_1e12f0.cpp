@@ -1,24 +1,19 @@
-// Source exposure: mixed (community headers; the pinned image listing; CrashLogger PDB names).
+// Source exposure: mixed (community declarations; the pinned image listing; CrashLogger PDB names; the included merged headers, labelled there).
 // Code origin: original reconstruction from the pinned image listing
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Recipe: reconstruction/recipes/msvc-19.16.27054-o2-root-includes.json
 // 0x1e12f0 TESDescription::sub_1401903F0
+// CI hash: 0x1e12f0 ?sub_1401903F0@TESDescription@@SAXPEAV1@PEAVTESFile@@@Z
 // Adapted bodies: none
-// TESDescriptionLocalizedCopy: GUESS(low); helper at the call target, name unverified
-// tlsSlot, TESDescriptionTlsScope, TESDescriptionTlsScope::saved: GUESS(low); thread-local scope guard mirroring the sibling unit pattern
-// a_rhs, tlsScope: GUESS(low); parameter names are tentative
 #include "TESDescription_1e12f0.h"
+#include "../../bscore/AutoMemContext.h"
 
-void TESDescriptionLocalizedCopy(std::uint32_t* a_desc, void* a_rhs);
-
-static __declspec(thread) std::uint32_t tlsSlot;
-class TESDescriptionTlsScope { public: TESDescriptionTlsScope(): saved(tlsSlot) { tlsSlot = 0x65; } ~TESDescriptionTlsScope() { tlsSlot = saved; } private: std::uint32_t saved; };
-
-void TESDescription::sub_1401903F0(void* a_rhs)
+// Reads the description of a form from a data file and keeps the place in the file. Either argument may be missing.
+void TESDescription::sub_1401903F0(TESDescription* a_description, TESFile* a_file)
 {
-    TESDescriptionTlsScope tlsScope;
-    if (this && a_rhs) {
-        TESDescriptionLocalizedCopy(&unk0C, a_rhs);
-        fileOffset = *reinterpret_cast<std::uint32_t*>(reinterpret_cast<std::uintptr_t>(a_rhs) + 0x2a8);
+    AutoMemContext context(kDescriptionMemoryContext);
+    if (a_description && a_file) {
+        a_description->descriptionText.Function20d6c0(a_file);
+        a_description->fileOffset = a_file->fileOffset;
     }
 }
