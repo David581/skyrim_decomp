@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/83a953ceebb8a38fb88010626483c8adb7fa2e912b8c2c18f1e3737debd2c167.json",
+  "versions": [
+    {
+      "sha256": "83a953ceebb8a38fb88010626483c8adb7fa2e912b8c2c18f1e3737debd2c167",
+      "base": null,
+      "added": [
+        "__real@358637bd",
+        "__real@3f800000",
+        "__real@30c90fdb",
+        "__real@40490fdb",
+        "__CxxFrameHandler3",
+        "?BuildFleePathNoNavMesh@PathBuilderFlee@@SA_NAEBV?$BSTSmartPointer@VPathingRequestFlee@@@@AEBV?$BSTSmartPointer@VBSPathingSolution@@@@@Z",
+        "_Init_thread_epoch",
+        "?GetPathingCell@BSPathingLocation@@QEBAAEBV?$BSTSmartPointer@VBSPathingCell@@@@XZ",
+        "?GetCell@PathingCell@@QEAAPEAVTESObjectCELL@@XZ",
+        "?GetWorldSpace@PathingCell@@QEBAPEAVTESForm@@XZ",
+        "?ComputeCenter@BSPathingAvoidNodeArray@@QEBAMAEBUNiPoint3@@AEAU2@@Z",
+        "?$TSS0@?6??BuildFleePathNoNavMesh@PathBuilderFlee@@SA_NAEBV?$BSTSmartPointer@VPathingRequestFlee@@@@AEBV?$BSTSmartPointer@VBSPathingSolution@@@@@Z@4HA",
+        "?generator@?6??BuildFleePathNoNavMesh@PathBuilderFlee@@SA_NAEBV?$BSTSmartPointer@VPathingRequestFlee@@@@AEBV?$BSTSmartPointer@VBSPathingSolution@@@@@Z@4VGenerator_ce4400@@A",
+        "?Functionce44e0@Generator_ce4400@@QEAAII@Z",
+        "__libm_sse2_sincosf_",
+        "?g_unitY20ced58@@3UNiPoint3@@B",
+        "?g_unitX20ced48@@3UNiPoint3@@B",
+        "?GetLandHeight@TESObjectCELL@@QEAA_NAEBUNiPoint3@@AEAM@Z",
+        "?g_pathing31df208@@3PEAVPathing@@EA",
+        "?GetPathingCell@Pathing@@QEAA_NAEBUNiPoint3@@PEAVTESObjectCELL@@PEAVTESWorldSpace@@AEAV?$BSTSmartPointer@VBSPathingCell@@@@@Z",
+        "??0BSPathingLocation@@QEAA@AEBUNiPoint3@@AEBV?$BSTSmartPointer@VBSPathingCell@@@@@Z",
+        "?AddVirtualPathingNode@BSPathingSolution@@QEAAIAEBVBSPathingLocation@@@Z",
+        "?niPointZero@@3UNiPoint3@@B",
+        "?AddNode@BSPathingSolution@@QEAAHAEBVBSPathingLocation@@AEBUNiPoint3@@@Z",
+        "?SetLoadedVirtualNodeIndices@BSPathingSolution@@QEAAXHH@Z",
+        "??1BSPathingLocation@@QEAA@XZ",
+        "_Init_thread_header",
+        "??0Generator_ce4400@@QEAA@XZ",
+        "??__Fgenerator@?6??BuildFleePathNoNavMesh@PathBuilderFlee@@SA_NAEBV?$BSTSmartPointer@VPathingRequestFlee@@@@AEBV?$BSTSmartPointer@VBSPathingSolution@@@@@Z@YAXXZ",
+        "atexit",
+        "_Init_thread_footer",
+        "_Init_thread_abort",
+        "??1?$BSTSmartPointer@VBSPathingCell@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

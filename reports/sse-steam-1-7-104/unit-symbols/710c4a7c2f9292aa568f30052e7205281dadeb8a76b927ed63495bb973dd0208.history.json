@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/710c4a7c2f9292aa568f30052e7205281dadeb8a76b927ed63495bb973dd0208.json",
+  "versions": [
+    {
+      "sha256": "710c4a7c2f9292aa568f30052e7205281dadeb8a76b927ed63495bb973dd0208",
+      "base": null,
+      "added": [
+        "__real@3f800000",
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Load@SavedDecals201780@@QEAAXPEAUReader201780@@@Z",
+        "?LoadVariableSizedValue@Reader201780@@QEAAIXZ",
+        "??_7?$BSTArrayAllocatorFunctor@VBSTArrayHeapAllocator@@@@6B@",
+        "??_7IAllocatorFunctor@BSTArrayBase@@6B@",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "?g_zeroPoint331c458@@3UNiPoint3@@B",
+        "?g_invalidHandle219e55c@@3IB",
+        "?g_identityMatrix20ced98@@3UNiMatrix3@@B",
+        "?Function4b4240@Reader201780@@QEAAXPEAUDECAL_CREATION_DATA@@@Z",
+        "?AddUninitialized@BSTArrayBase@@QEAAIAEBVIAllocatorFunctor@1@II@Z",
+        "??1?$BSTArrayAllocatorFunctor@VBSTArrayHeapAllocator@@@@UEAA@XZ"
+      ]
+    }
+  ]
+}

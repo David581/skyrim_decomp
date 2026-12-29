@@ -1,5 +1,5 @@
-// Source exposure: mixed (community declarations; the pinned image listing).
-// Code origin: original; the class views come from the sibling TESObjectREFR_2eeec0.h
+// Source exposure: mixed (community declarations; CrashLogger PDB names; sibling sources seen only by the similarity scan, through TESObjectREFR_2eeec0.h; the pinned image listing).
+// Code origin: declarations only; the body in the .cpp is adapted from the merged 0x2eeec0, and the class views come from TESObjectREFR_2eeec0.h
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // TESObjectREFR_2eefc0::GetBoundMax: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); virtual slot 0x74
 // TESObjectREFR_2eefc0: STANDIN GUESS(low); a view of TESObjectREFR

@@ -8,6 +8,6 @@
 void BGSProcedureTreeProcedure::Function48a690(void** a_owner)
 {
     auto* owner = static_cast<ProcedureOwner*>(*a_owner);
-    BGSProcedureTreeLink* link = owner->unk28;
+    BGSProcedureTreeLink* link = owner->procedureTreeLink;
     link->Visit(unk10, a_owner);
 }

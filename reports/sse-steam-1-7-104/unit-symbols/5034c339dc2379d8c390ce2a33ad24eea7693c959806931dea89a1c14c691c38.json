@@ -1,0 +1,106 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__xmm@0000000000000000c11ccccd00000000": {
+      "rva": 27180080,
+      "size": null
+    },
+    "__xmm@0000000043fa000043fa000043fa0000": {
+      "rva": 27180096,
+      "size": null
+    },
+    "__xmm@00000000c3fa0000c3fa0000c3fa0000": {
+      "rva": 27180112,
+      "size": null
+    },
+    "??0hkpWorldCinfo@@QEAA@XZ": {
+      "rva": 11853728,
+      "size": 512
+    },
+    "??_7hkpWorldCinfo@@6B@": {
+      "rva": 25313224,
+      "size": null
+    },
+    "?RemoveReference@hkpCollisionFilter@@QEAAXXZ": {
+      "rva": 11151216,
+      "size": null
+    },
+    "?RemoveReference@hkpConvexListFilter@@QEAAXXZ": {
+      "rva": 11151216,
+      "size": null
+    },
+    "?RemoveReference@hkWorldMemoryAvailableWatchDog@@QEAAXXZ": {
+      "rva": 11151216,
+      "size": null
+    }
+  },
+  "folds": [
+    [
+      "?RemoveReference@hkpCollisionFilter@@QEAAXXZ",
+      "?RemoveReference@hkpConvexListFilter@@QEAAXXZ",
+      "?RemoveReference@hkWorldMemoryAvailableWatchDog@@QEAAXXZ"
+    ]
+  ],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__xmm@0000000000000000c11ccccd00000000",
+        "rva": "0x19ebc30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__xmm@0000000043fa000043fa000043fa0000",
+        "rva": "0x19ebc40",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__xmm@00000000c3fa0000c3fa0000c3fa0000",
+        "rva": "0x19ebc50",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0hkpWorldCinfo@@QEAA@XZ",
+        "rva": "0xb4dfa0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7hkpWorldCinfo@@6B@",
+        "rva": "0x1823fc8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?RemoveReference@hkpCollisionFilter@@QEAAXXZ",
+        "rva": "0xaa2770",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?RemoveReference@hkpConvexListFilter@@QEAAXXZ",
+        "rva": "0xaa2770",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?RemoveReference@hkWorldMemoryAvailableWatchDog@@QEAAXXZ",
+        "rva": "0xaa2770",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

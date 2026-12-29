@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/844dc7f80215fdaca7c4e3b4331a5dbe49ee98217f3a0be17893de9d1cd545e2.json",
+  "versions": [
+    {
+      "sha256": "844dc7f80215fdaca7c4e3b4331a5dbe49ee98217f3a0be17893de9d1cd545e2",
+      "base": null,
+      "added": [
+        "?Functiond00ad0@@YAXAEBUCornerMatrix@@PEAURectCorner@@AEBUCornerBounds@@_N@Z"
+      ]
+    }
+  ]
+}

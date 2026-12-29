@@ -1,0 +1,245 @@
+{
+  "build": {
+    "added_flags": [
+      "/showIncludes"
+    ],
+    "claim": "Build facts are self-reported by each compile host (tools/verifier/unit_build.py build record). tools/check.py verifies only that they are present and consistent with the runs and the translation unit.",
+    "cleared_environment": [
+      "CL",
+      "EXTERNAL_INCLUDE",
+      "INCLUDE",
+      "LIB",
+      "LIBPATH",
+      "_CL_"
+    ],
+    "hosts": {
+      "homelab-wine": {
+        "command_flags": [
+          "/nologo",
+          "/c",
+          "/O2",
+          "/MD",
+          "/GS-",
+          "/EHsc",
+          "/GR",
+          "/fp:fast",
+          "/Gy",
+          "/showIncludes"
+        ],
+        "object_sha256": "61b4cb0f4ae21ddb7821fb179fbbde22c267b4cdc5b54632f5f8344cd3fc9240",
+        "opened_equals_closure": true,
+        "repository_files_opened": [
+          "reconstruction/bscore/MemoryManager.h",
+          "reconstruction/gamebryo/nimain/NiPointer.h",
+          "reconstruction/skyrim/ai/combat/CombatBehaviorOrbitDistant_8ace00.cpp",
+          "reconstruction/skyrim/ai/combat/CombatBehaviorOrbitDistant_8ace00.h",
+          "reconstruction/skyrim/ai/combat/CombatBehaviorThread.h",
+          "reconstruction/skyrim/ai/combat/CombatController.h",
+          "reconstruction/skyrim/ai/combat/CombatInventory.h",
+          "reconstruction/skyrim/ai/combat/CombatPath.h",
+          "reconstruction/skyrim/ai/combat/Setting.h"
+        ]
+      }
+    }
+  },
+  "ci_confirmation": {
+    "base_sha": "71cf9d04cb7ab102fac65ae02e270bc60a4ef1ba",
+    "build_id": "sse-steam-1-7-104",
+    "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
+    "conclusion": "success",
+    "event": "pull_request",
+    "first_host": {
+      "host_id": "homelab-wine",
+      "loader": "wine",
+      "machine": "homelab-podman",
+      "os": "linux"
+    },
+    "head_sha": "b9533fedc08acd521384247dbcf3988a712ef196",
+    "host_id": "github-windows-native",
+    "job": "hash",
+    "kind": "pr-check-hash",
+    "layout_sha256": "6d304c2a6b39a1e988b99ffd5477e7cc4f93844198ae0b3d37974891afa47ef6",
+    "loader": "native",
+    "machine": "github-hosted-windows",
+    "map_status": "pass",
+    "normalized_sha256": "b493f97793cb01517ffd4be4485ae450e9ff17c1901d1425713487c9055ce5d0",
+    "os": "windows",
+    "recipe_sha256": "82cadfcb4415b21c1f923d1c9f2f49e7a72cf49fbb5c4765d3fe6f78ad23c4a3",
+    "result": "hash-match",
+    "run_attempt": 1,
+    "run_id": 52630491117,
+    "rva": "0x8ace00",
+    "schema": 2,
+    "source_sha256": "d5b47a6783814cec378686e0f8d6fc013bfdf80028eaaf96f0ca48a42bc8d7f8",
+    "status": "pass",
+    "symbols": [
+      "?Enter@CombatBehaviorOrbitDistant@@QEAAXXZ"
+    ],
+    "target": {
+      "extraction": "linked-reference-inference",
+      "layout_sha256": "6d304c2a6b39a1e988b99ffd5477e7cc4f93844198ae0b3d37974891afa47ef6",
+      "normalized_sha256": "b493f97793cb01517ffd4be4485ae450e9ff17c1901d1425713487c9055ce5d0",
+      "rva": 9096704,
+      "size": 743
+    },
+    "toolset": "MATCH",
+    "unit": "reconstruction/skyrim/ai/combat/CombatBehaviorOrbitDistant_8ace00.cpp",
+    "workflow": ".github/workflows/pr-check.yml"
+  },
+  "drafter_model": "claude-opus-5-6",
+  "function_id": "sse-steam-1-7-104-0x8ace00",
+  "match_record_schema": 2,
+  "notes": [
+    "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
+  ],
+  "recipe": {
+    "path": "reconstruction/recipes/o2-fpfast.json",
+    "sha256": "82cadfcb4415b21c1f923d1c9f2f49e7a72cf49fbb5c4765d3fe6f78ad23c4a3"
+  },
+  "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
+  "runs": [
+    {
+      "compared_on": "homelab-wine",
+      "compiled_on": "homelab-wine",
+      "report": {
+        "acceptance": "not-evaluated",
+        "candidate": {
+          "code_section_sha256": "26269830dea515ab81fef7424ad9b0ec0dad03c8addbeb1a9f24565af7857abc",
+          "code_sections": 5,
+          "object_sha256": "61b4cb0f4ae21ddb7821fb179fbbde22c267b4cdc5b54632f5f8344cd3fc9240"
+        },
+        "comparator": {
+          "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
+          "version": "0.6.1-runtime"
+        },
+        "contract_version": 2,
+        "coverage": {
+          "aliases_declared": [],
+          "code_bytes_by_reference": 68,
+          "code_bytes_exact": 675,
+          "code_bytes_total": 743,
+          "eh": {
+            "bytes": 196,
+            "handlers": {
+              "__CxxFrameHandler3": 1
+            },
+            "int_fields": 19,
+            "ref_fields": 19,
+            "structures": {
+              "funcinfo": 1,
+              "ip_to_state": 7,
+              "unwind_map_entry": 6
+            },
+            "type_names_compared": 0
+          },
+          "funclet_bytes_by_reference": 16,
+          "funclet_bytes_exact": 32,
+          "funclet_bytes_total": 48,
+          "funclet_end_evidence": {
+            "compared-code": 3,
+            "funclet-entry": 1
+          },
+          "funclet_ranges": [
+            [
+              23798908,
+              12
+            ],
+            [
+              23798920,
+              12
+            ],
+            [
+              23798932,
+              12
+            ],
+            [
+              23798944,
+              12
+            ]
+          ],
+          "funclet_sections": 4,
+          "relocations_by_type": {
+            "REL32": 20,
+            "SECREL": 1
+          },
+          "runtime_actions": [
+            {
+              "iat_rva": 24939104,
+              "import": "__std_terminate",
+              "module": "vcruntime140.dll",
+              "rva": 22714318,
+              "size": 6,
+              "symbol": "__std_terminate"
+            }
+          ],
+          "self_rva_fields": 0,
+          "unwind": "covered",
+          "unwind_bytes_exact": 44,
+          "unwind_chained_entries": 0,
+          "unwind_entries": 1
+        },
+        "detail": "all contract v2 checks passed",
+        "function": {
+          "build_id": "sse-steam-1-7-104",
+          "rva": 9096704,
+          "size": 743,
+          "symbol": "?Enter@CombatBehaviorOrbitDistant@@QEAAXXZ"
+        },
+        "reason": "all-checks-passed",
+        "recipe": {
+          "compiler_binary_sha256": "5d118b3d66dd574616ea5be3b74d20793a4f37a0fa067cf09c52388a8c492e7e",
+          "compiler_version": "19.16.27054 for x64 (toolset dir 14.16.27023, VS 2017 15.9.85 manifest)",
+          "flags": [
+            "/nologo",
+            "/c",
+            "/O2",
+            "/MD",
+            "/GS-",
+            "/EHsc",
+            "/GR",
+            "/fp:fast",
+            "/Gy"
+          ],
+          "recipe_sha256": "82cadfcb4415b21c1f923d1c9f2f49e7a72cf49fbb5c4765d3fe6f78ad23c4a3"
+        },
+        "report_schema": 1,
+        "result": "pass",
+        "source": {
+          "path": "reconstruction/skyrim/ai/combat/CombatBehaviorOrbitDistant_8ace00.cpp",
+          "source_revision": "d5b47a6783814cec378686e0f8d6fc013bfdf80028eaaf96f0ca48a42bc8d7f8"
+        },
+        "symbol_map_sha256": "3c09a92ff012d10e4aa03d313cd28848955cfaf7c13ccd32bb8bb24be6defd93",
+        "target": {
+          "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
+          "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
+        },
+        "task_id": "sse-steam-1-7-104-0x8ace00"
+      }
+    }
+  ],
+  "source": {
+    "compiled": "reconstruction/skyrim/ai/combat/CombatBehaviorOrbitDistant_8ace00.cpp",
+    "digest": "d5b47a6783814cec378686e0f8d6fc013bfdf80028eaaf96f0ca48a42bc8d7f8",
+    "digest_method": "tu-sha256-v2",
+    "translation_unit": [
+      "reconstruction/bscore/MemoryManager.h",
+      "reconstruction/gamebryo/nimain/NiPointer.h",
+      "reconstruction/skyrim/ai/combat/CombatBehaviorOrbitDistant_8ace00.cpp",
+      "reconstruction/skyrim/ai/combat/CombatBehaviorOrbitDistant_8ace00.h",
+      "reconstruction/skyrim/ai/combat/CombatBehaviorThread.h",
+      "reconstruction/skyrim/ai/combat/CombatController.h",
+      "reconstruction/skyrim/ai/combat/CombatInventory.h",
+      "reconstruction/skyrim/ai/combat/CombatPath.h",
+      "reconstruction/skyrim/ai/combat/Setting.h"
+    ]
+  },
+  "submitter": "bencorbin91",
+  "symbol_map": {
+    "path": "reports/sse-steam-1-7-104/unit-symbols/3c09a92ff012d10e4aa03d313cd28848955cfaf7c13ccd32bb8bb24be6defd93.json",
+    "sha256": "3c09a92ff012d10e4aa03d313cd28848955cfaf7c13ccd32bb8bb24be6defd93"
+  },
+  "toolchain_pin": {
+    "path": "tools/verifier/pinned.sha256",
+    "sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf"
+  }
+}

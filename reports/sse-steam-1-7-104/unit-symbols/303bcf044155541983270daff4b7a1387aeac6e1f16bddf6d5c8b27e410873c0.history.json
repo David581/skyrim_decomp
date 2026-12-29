@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/303bcf044155541983270daff4b7a1387aeac6e1f16bddf6d5c8b27e410873c0.json",
+  "versions": [
+    {
+      "sha256": "303bcf044155541983270daff4b7a1387aeac6e1f16bddf6d5c8b27e410873c0",
+      "base": null,
+      "added": [
+        "__real@41a00000",
+        "?ReadButtonProperty@@YA_NPEAUButton_dd8690@@IPEAVGASValue@@@Z",
+        "?BaseProperty@Button_dd8690@@QEAA_NIPEAVGASValue@@@Z",
+        "?DropRefs@GASValue@@QEAAXXZ",
+        "??0ScriptRectangle_dd8690@@QEAA@PEAVGASEnvironment@@@Z",
+        "?SetNumbers_da9780@ScriptRectangle_dd8690@@QEAAXPEAVGASEnvironment@@AEBUPixelEdges_dd8690@@@Z",
+        "?SetAsObject_d0d6d0@GASValue@@QEAAXPEAVGASObject@@@Z",
+        "?ReleaseInternal_cf6c80@GASRefCountBase@@QEAAXXZ"
+      ]
+    }
+  ]
+}

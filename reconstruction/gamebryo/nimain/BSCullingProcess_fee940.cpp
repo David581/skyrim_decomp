@@ -13,8 +13,7 @@ bool BSCullingProcess::TestBaseVisibility3(const NiBound& bound)
         if (!(activePlanes & mask))
             continue;
         const NiPlane& plane = planes[i];
-        float distance = plane.normal.x * bound.center.x + plane.normal.y * bound.center.y
-                       + plane.normal.z * bound.center.z - plane.constant;
+        float distance = plane.SignedDistance(bound.center);
         int side = !(distance > -bound.radius) ? 2 : distance >= bound.radius ? 1 : 0;
         visible = side != 2;
         if (side == 1 && enablePlaneOptimization)

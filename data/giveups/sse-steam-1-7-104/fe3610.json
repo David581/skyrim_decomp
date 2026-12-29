@@ -16,6 +16,22 @@
       "best_code": {
         "kind": "none"
       }
+    },
+    {
+      "category": "eh-frame",
+      "tried": [
+        "Tried direct queue growth, aggregate placement and copying a named entry. Tested 83 additional variants."
+      ],
+      "still_differs": "The size agrees but the unwind layout and local placement differ.",
+      "suspected_cause": "The lock guard and allocation temporary appear to have different lifetimes.",
+      "best_similarity": 93.91,
+      "similarity_basis": "370 of 394 aligned bytes",
+      "model": "gpt-6.3-astra",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }

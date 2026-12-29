@@ -9,16 +9,10 @@
 
 #include <cstdint>
 #include "declarations/NiAVObject.h"
+#include "NiPoint3_fe54f0.h"
 
 class BSMultiIndexTriShape;
 class BSSkinnedDecalTriShape;
-
-struct NiPoint3
-{
-    float x;                                  // 00
-    float y;                                  // 04
-    float z;                                  // 08
-};
 
 extern const NiPoint3 g_zeroPoint;
 

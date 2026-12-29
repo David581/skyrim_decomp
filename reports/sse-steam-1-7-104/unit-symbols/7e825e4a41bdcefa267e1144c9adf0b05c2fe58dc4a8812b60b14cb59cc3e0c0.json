@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?Functionb98100@@YA?AUhkBool@@PEAXPEBVhkClass@@PEAVhkStreamWriter@@UFlags_b98100@@PEBXPEAVConvertListener@hkpHavokSnapshot@@@Z": {
+      "rva": 12157184,
+      "size": 240
+    },
+    "??_7ConvertListener@hkpHavokSnapshot@@6B@": {
+      "rva": 27224392,
+      "size": null
+    },
+    "?Functionb2f430@Objb2f430@@QEAAAEAV1@XZ": {
+      "rva": 11727920,
+      "size": null
+    },
+    "?Functionc2b360@@YAHPEBXPEBVhkClass@@PEAVhkStreamWriter@@AEBUPackfileOptions_b98100@@PEAVConvertListener@hkpHavokSnapshot@@UFlags_b98100@@@Z": {
+      "rva": 12759904,
+      "size": null
+    },
+    "?ExportNativeWorld_c2b500@@YAHPEAXPEBX00I@Z": {
+      "rva": 12760320,
+      "size": null
+    },
+    "??1ConvertListener@hkpHavokSnapshot@@UEAA@XZ": {
+      "rva": 12155728,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?Functionb98100@@YA?AUhkBool@@PEAXPEBVhkClass@@PEAVhkStreamWriter@@UFlags_b98100@@PEBXPEAVConvertListener@hkpHavokSnapshot@@@Z",
+        "rva": "0xb98100",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7ConvertListener@hkpHavokSnapshot@@6B@",
+        "rva": "0x19f6948",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Functionb2f430@Objb2f430@@QEAAAEAV1@XZ",
+        "rva": "0xb2f430",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Functionc2b360@@YAHPEBXPEBVhkClass@@PEAVhkStreamWriter@@AEBUPackfileOptions_b98100@@PEAVConvertListener@hkpHavokSnapshot@@UFlags_b98100@@@Z",
+        "rva": "0xc2b360",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ExportNativeWorld_c2b500@@YAHPEAXPEBX00I@Z",
+        "rva": "0xc2b500",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1ConvertListener@hkpHavokSnapshot@@UEAA@XZ",
+        "rva": "0xb97b50",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

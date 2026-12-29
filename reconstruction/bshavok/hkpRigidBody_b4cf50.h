@@ -1,7 +1,8 @@
 // Source exposure: mixed (community declarations; CrashLogger PDB names and layout; sibling-build symbol names; the pinned image listing).
-// Code origin: original reconstruction from the pinned image listing; names as labelled below
+// Code origin: reconstruction by unwit1 in #6506 (ac9b35b0), updated to use the shared world declaration.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// hkpRigidBody_b4cf50: STANDIN CRASHLOGGER_PDB(59818@2026.10.24); hkpEntity there, the address suffix is added here
+// hkpRigidBody_b4cf50: GUESS(medium) STANDIN; the immediate path calls the rigid body setter.
+// The community prototype lists only the entity, but the queued operation copies both position and rotation arguments.
 // setPositionAndRotationAsCriticalOperation: CRASHLOGGER_PDB(59818@2026.10.24); without the address part of the name
 // PlacementOperation, Placement, kSetPositionAndRotation, entity, placement, position, rotation, AllocatePlacement, a_entity, a_position, a_rotation: GUESS(low); named after the call the operation stands for
 // hkMemoryAllocator_b4cf50, hkMemoryRouter_b4cf50, BlockAlloc, Slot00, a_numBytes, router, unk00, unk18, allocator58, g_hkMemoryRouterTlsSlot, TlsGetValue: GUESS(low) STANDIN; the thread's memory router and its block heap

@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/1445f96a8e86678c099c826a70eec3c281c281a2e5e42e56e0a5dd08958271e7.json",
+  "versions": [
+    {
+      "sha256": "1445f96a8e86678c099c826a70eec3c281c281a2e5e42e56e0a5dd08958271e7",
+      "base": null,
+      "added": [
+        "?Functione0b3e0@@YAXPEAVGFxLoadProcess@@AEBVGFxTagInfo@@@Z",
+        "?ReadU16_d4faa0@@YAGPEAVGFxLoadProcess@@@Z",
+        "?g_text1a3d060@@3QBDB",
+        "?LogParse_d2b8b0@@YAXPEBV?$GFxLogBase@VGFxLoadProcess@@@@PEBDZZ",
+        "??_7GFxResource@@6B@",
+        "??_7GFxConstShapeCharacterDef@@6B@",
+        "??0GFxConstShapeWithStyles@@QEAA@XZ",
+        "?ReadShape_e2a4b0@@YAXPEAVGFxConstShapeWithStyles@@PEAVGFxLoadProcess@@II_N@Z",
+        "??0GFxRenderConfig@@QEAA@III@Z",
+        "?Release@GRefCountImpl@@QEAAXXZ",
+        "??_7GFxState@@6B@",
+        "??1GRefCountImplCore@@UEAA@XZ",
+        "?g_text1a3d078@@3QBDB",
+        "?AddResource_d7da90@@YAXPEAVLoadTaskData@GFxMovieDataDef@@AEBUResourceId_e0b0c0@@PEAVGFxResource@@@Z",
+        "?Release@GFxResource@@QEAAXXZ"
+      ]
+    }
+  ]
+}

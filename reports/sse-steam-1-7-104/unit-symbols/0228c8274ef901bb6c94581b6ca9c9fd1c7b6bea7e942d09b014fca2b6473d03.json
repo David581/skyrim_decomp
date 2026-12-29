@@ -1,0 +1,243 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__ImageBase": {
+      "rva": 0,
+      "size": null
+    },
+    "__real@3f800000": {
+      "rva": 28687912,
+      "size": null
+    },
+    "?BuildAccumulators_b84620@@YAPEAUSolverAccumulator@@AEBVhkStepInfo@@PEBQEAXHHPEAU1@@Z": {
+      "rva": 12076576,
+      "size": 3032
+    },
+    "?hkRigidMotionUtilApplyForcesAndBuildAccumulators@@YAPEAUSolverAccumulator@@AEBVhkStepInfo@@PEBQEAXHHPEAU1@@Z": {
+      "rva": 12079616,
+      "size": 3808
+    },
+    "??BStoredMotionType@@QEBA?AW4MotionType@@XZ": {
+      "rva": 12086048,
+      "size": null
+    },
+    "??4StoredAccumulatorType@@QEAAXW4AccumulatorType@@@Z": {
+      "rva": 12086032,
+      "size": null
+    },
+    "?StoreContext@@YAXPEAEE@Z": {
+      "rva": 12086016,
+      "size": null
+    },
+    "?GetTransform@hkpMotion@@QEBAAEBVhkTransform@@XZ": {
+      "rva": 12086176,
+      "size": null
+    },
+    "?GetQuad@SolverVector@@QEBA?AT__m128@@XZ": {
+      "rva": 12086096,
+      "size": null
+    },
+    "?SetRotation@SolverAccumulator@@QEAAXAEBURotationAxes@@@Z": {
+      "rva": 12086208,
+      "size": null
+    },
+    "?GetSweptTransform@hkMotionState@@QEBAAEBVhkSweptTransform@@XZ": {
+      "rva": 12086160,
+      "size": null
+    },
+    "?g_one183dd50@@3T__m128@@B": {
+      "rva": 25419088,
+      "size": null
+    },
+    "?SetCenterOfMass@SolverAccumulator@@QEAAXAEBUSolverVector@@@Z": {
+      "rva": 12086192,
+      "size": null
+    },
+    "?GetDeactivationClass@hkpMotion@@QEBAIXZ": {
+      "rva": 12086144,
+      "size": null
+    },
+    "??BhkHalf@@QEBAMXZ": {
+      "rva": 12086064,
+      "size": null
+    },
+    "?Maximum@@YAMMM@Z": {
+      "rva": 12086000,
+      "size": null
+    },
+    "?GetUnitX@@YAAEBUSolverVector@@XZ": {
+      "rva": 12085952,
+      "size": null
+    },
+    "?GetUnitY@@YAAEBUSolverVector@@XZ": {
+      "rva": 12085968,
+      "size": null
+    },
+    "?GetUnitZ@@YAAEBUSolverVector@@XZ": {
+      "rva": 12085984,
+      "size": null
+    },
+    "?GetCenterOfMassInWorld@hkpMotion@@QEBAAEBUSolverVector@@XZ": {
+      "rva": 12086112,
+      "size": null
+    },
+    "?GetRotation@SolverAccumulator@@QEBAAEBURotationAxes@@XZ": {
+      "rva": 12086128,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__ImageBase",
+        "rva": "0x0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__real@3f800000",
+        "rva": "0x1b5be28",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?BuildAccumulators_b84620@@YAPEAUSolverAccumulator@@AEBVhkStepInfo@@PEBQEAXHHPEAU1@@Z",
+        "rva": "0xb84620",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?hkRigidMotionUtilApplyForcesAndBuildAccumulators@@YAPEAUSolverAccumulator@@AEBVhkStepInfo@@PEBQEAXHHPEAU1@@Z",
+        "rva": "0xb85200",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??BStoredMotionType@@QEBA?AW4MotionType@@XZ",
+        "rva": "0xb86b20",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??4StoredAccumulatorType@@QEAAXW4AccumulatorType@@@Z",
+        "rva": "0xb86b10",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?StoreContext@@YAXPEAEE@Z",
+        "rva": "0xb86b00",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetTransform@hkpMotion@@QEBAAEBVhkTransform@@XZ",
+        "rva": "0xb86ba0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetQuad@SolverVector@@QEBA?AT__m128@@XZ",
+        "rva": "0xb86b50",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetRotation@SolverAccumulator@@QEAAXAEBURotationAxes@@@Z",
+        "rva": "0xb86bc0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetSweptTransform@hkMotionState@@QEBAAEBVhkSweptTransform@@XZ",
+        "rva": "0xb86b90",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_one183dd50@@3T__m128@@B",
+        "rva": "0x183dd50",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetCenterOfMass@SolverAccumulator@@QEAAXAEBUSolverVector@@@Z",
+        "rva": "0xb86bb0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetDeactivationClass@hkpMotion@@QEBAIXZ",
+        "rva": "0xb86b80",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??BhkHalf@@QEBAMXZ",
+        "rva": "0xb86b30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Maximum@@YAMMM@Z",
+        "rva": "0xb86af0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetUnitX@@YAAEBUSolverVector@@XZ",
+        "rva": "0xb86ac0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetUnitY@@YAAEBUSolverVector@@XZ",
+        "rva": "0xb86ad0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetUnitZ@@YAAEBUSolverVector@@XZ",
+        "rva": "0xb86ae0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetCenterOfMassInWorld@hkpMotion@@QEBAAEBUSolverVector@@XZ",
+        "rva": "0xb86b60",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetRotation@SolverAccumulator@@QEBAAEBURotationAxes@@XZ",
+        "rva": "0xb86b70",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

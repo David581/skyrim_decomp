@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xca3460",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "forms of the loop",
+        "a pointer and a reference to the last entry"
+      ],
+      "still_differs": "three values stand in other registers",
+      "suspected_cause": "a shared sort template",
+      "best_similarity": 23.08,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

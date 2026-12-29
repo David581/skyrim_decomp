@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/f838bf481b56e97204abd18111cd7d16ae453be30c8f89312f732ec53027b18a.json",
+  "versions": [
+    {
+      "sha256": "f838bf481b56e97204abd18111cd7d16ae453be30c8f89312f732ec53027b18a",
+      "base": null,
+      "added": [
+        "??1InputControlIds@@QEAA@XZ",
+        "??1BSFixedString@@QEAA@XZ",
+        "g_inputControlIds"
+      ]
+    }
+  ]
+}

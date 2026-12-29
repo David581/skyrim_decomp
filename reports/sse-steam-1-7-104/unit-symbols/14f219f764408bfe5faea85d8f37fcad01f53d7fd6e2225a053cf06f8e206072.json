@@ -1,0 +1,145 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__ImageBase": {
+      "rva": 0,
+      "size": null
+    },
+    "?GetCurrentAIProcedureConditionFunction@Script@@SA_NPEAVTESObjectREFR@@PEAX1AEAN@Z": {
+      "rva": 3365024,
+      "size": 1220
+    },
+    "?Script_tls_0x600@@3_NA": {
+      "kind": "thread-local",
+      "tls_offset": 1536,
+      "size": null
+    },
+    "?CurrentPackage@Actor3358a0@@QEBAPEAUPackage3358a0@@XZ": {
+      "rva": 6952384,
+      "size": null
+    },
+    "?CurrentStep@Process3358a0@@QEBAHXZ": {
+      "rva": 7248560,
+      "size": null
+    },
+    "?g_procedureSteps@@3PAPEBHA": {
+      "rva": 34307520,
+      "size": null
+    },
+    "?Detail@Process3358a0@@QEBAPEAUProcedure3358a0@@XZ": {
+      "rva": 7248416,
+      "size": null
+    },
+    "?g_procedureSubtypes@@3QBMB": {
+      "rva": 25393456,
+      "size": null
+    },
+    "?g_procedureTypes@@3QBMB": {
+      "rva": 25393440,
+      "size": null
+    },
+    "?g_procedureFormat@@3QBDB": {
+      "rva": 25393488,
+      "size": null
+    },
+    "?g_procedureLog@@3PEAUConsole3358a0@@EA": {
+      "rva": 52296560,
+      "size": null
+    },
+    "?Print@Console3358a0@@QEAAXPEBDZZ": {
+      "rva": 9499056,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__ImageBase",
+        "rva": "0x0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetCurrentAIProcedureConditionFunction@Script@@SA_NPEAVTESObjectREFR@@PEAX1AEAN@Z",
+        "rva": "0x3358a0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Script_tls_0x600@@3_NA",
+        "tls_offset": "0x600",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from a tls: bind hint or the tls_0x<offset> name; the offset is the one the target code adds to the TLS block, the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?CurrentPackage@Actor3358a0@@QEBAPEAUPackage3358a0@@XZ",
+        "rva": "0x6a15c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?CurrentStep@Process3358a0@@QEBAHXZ",
+        "rva": "0x6e9ab0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_procedureSteps@@3PAPEBHA",
+        "rva": "0x20b7dc0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Detail@Process3358a0@@QEBAPEAUProcedure3358a0@@XZ",
+        "rva": "0x6e9a20",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_procedureSubtypes@@3QBMB",
+        "rva": "0x1837930",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_procedureTypes@@3QBMB",
+        "rva": "0x1837920",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_procedureFormat@@3QBDB",
+        "rva": "0x1837950",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_procedureLog@@3PEAUConsole3358a0@@EA",
+        "rva": "0x31dfb70",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Print@Console3358a0@@QEAAXPEBDZZ",
+        "rva": "0x90f1b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

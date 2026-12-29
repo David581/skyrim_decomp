@@ -18,6 +18,22 @@
       "best_code": {
         "kind": "none"
       }
+    },
+    {
+      "category": "eh-frame",
+      "tried": [
+        "the merged list class"
+      ],
+      "still_differs": "the target has one more clean-up state and another loop form",
+      "suspected_cause": "an object in the loop body",
+      "best_similarity": 82.64,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }

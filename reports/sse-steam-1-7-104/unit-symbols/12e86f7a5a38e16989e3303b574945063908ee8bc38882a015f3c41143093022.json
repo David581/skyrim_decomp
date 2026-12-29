@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "??0NestedArray@@QEAA@AEBV0@@Z": {
+      "rva": 17892576,
+      "size": 416
+    },
+    "?Assign@NestedArray@@QEAAAEAV1@AEBV1@@Z": {
+      "rva": 17893008,
+      "size": 416
+    },
+    "?s_alloc@hkContainerHeapAllocator@@2UAllocator@1@A": {
+      "rva": 34328072,
+      "size": null
+    },
+    "?_reserve@hkArrayUtil@@SAXAEAVhkMemoryAllocator@@PEAXHH@Z": {
+      "rva": 11155184,
+      "size": null
+    },
+    "??4NestedEntry@NestedArray@@QEAAAEAU01@AEBU01@@Z": {
+      "rva": 17893760,
+      "size": null
+    },
+    "??0NestedEntry@NestedArray@@QEAA@AEBU01@@Z": {
+      "rva": 17894192,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "??0NestedArray@@QEAA@AEBV0@@Z",
+        "rva": "0x11104e0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Assign@NestedArray@@QEAAAEAV1@AEBV1@@Z",
+        "rva": "0x1110690",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?s_alloc@hkContainerHeapAllocator@@2UAllocator@1@A",
+        "rva": "0x20bce08",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?_reserve@hkArrayUtil@@SAXAEAVhkMemoryAllocator@@PEAXHH@Z",
+        "rva": "0xaa36f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??4NestedEntry@NestedArray@@QEAAAEAU01@AEBU01@@Z",
+        "rva": "0x1110980",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0NestedEntry@NestedArray@@QEAA@AEBU01@@Z",
+        "rva": "0x1110b30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?Slot07@hkBsdSocket_abac00@@UEAAHPEBDH@Z": {
+      "rva": 11250688,
+      "size": 230
+    },
+    "?Functionaa5f90@Owneraa5f90@@SAXPEAXHI@Z": {
+      "rva": 11165584,
+      "size": null
+    },
+    "htons": {
+      "rva": 15386422,
+      "size": null
+    },
+    "?hkIsDigit@@YA?AUhkBool@@H@Z": {
+      "rva": 11252592,
+      "size": null
+    },
+    "inet_addr": {
+      "rva": 15386428,
+      "size": null
+    },
+    "gethostbyname": {
+      "rva": 15386482,
+      "size": null
+    },
+    "?Functionaa5f70@Owneraa5f70@@SAXPEAXPEBXI@Z": {
+      "rva": 11165552,
+      "size": null
+    },
+    "?Functionabb1f0@@YAHPEAVFunctionabb1f0Obj@@@Z": {
+      "rva": 11252208,
+      "size": null
+    },
+    "connect": {
+      "rva": 15386410,
+      "size": null
+    },
+    "WSAGetLastError": {
+      "rva": 15386500,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?Slot07@hkBsdSocket_abac00@@UEAAHPEBDH@Z",
+        "rva": "0xabac00",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Functionaa5f90@Owneraa5f90@@SAXPEAXHI@Z",
+        "rva": "0xaa5f90",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "htons",
+        "rva": "0xeac736",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?hkIsDigit@@YA?AUhkBool@@H@Z",
+        "rva": "0xabb370",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "inet_addr",
+        "rva": "0xeac73c",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "gethostbyname",
+        "rva": "0xeac772",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Functionaa5f70@Owneraa5f70@@SAXPEAXPEBXI@Z",
+        "rva": "0xaa5f70",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Functionabb1f0@@YAHPEAVFunctionabb1f0Obj@@@Z",
+        "rva": "0xabb1f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "connect",
+        "rva": "0xeac72a",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "WSAGetLastError",
+        "rva": "0xeac784",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

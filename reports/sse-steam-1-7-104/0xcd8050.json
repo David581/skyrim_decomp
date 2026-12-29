@@ -1,0 +1,224 @@
+{
+  "build": {
+    "added_flags": [
+      "/showIncludes"
+    ],
+    "claim": "Build facts are self-reported by each compile host (tools/verifier/unit_build.py build record). tools/check.py verifies only that they are present and consistent with the runs and the translation unit.",
+    "cleared_environment": [
+      "CL",
+      "EXTERNAL_INCLUDE",
+      "INCLUDE",
+      "LIB",
+      "LIBPATH",
+      "_CL_"
+    ],
+    "hosts": {
+      "mac-wine": {
+        "command_flags": [
+          "/nologo",
+          "/c",
+          "/O2",
+          "/MD",
+          "/GS-",
+          "/EHsc",
+          "/GR",
+          "/fp:precise",
+          "/Gy",
+          "/Ireconstruction",
+          "/showIncludes"
+        ],
+        "object_sha256": "9181c30b1efd2552685b6fa6591739f082afa17234fad7b8e82e96ed529158c8",
+        "opened_equals_closure": true,
+        "repository_files_opened": [
+          "reconstruction/bsaudio/BSAudio_cd7470.h",
+          "reconstruction/bsaudio/BSXAudio2Audio_cd7470.h",
+          "reconstruction/bsaudio/BSXAudio2Audio_cd8050.cpp",
+          "reconstruction/bsaudio/BSXAudio2Audio_cd8050.h",
+          "reconstruction/bsaudio/BSXAudio2Audio_cd81d0.h",
+          "reconstruction/bscore/AutoMemContext.h",
+          "reconstruction/bscore/BSAutoLock_4cb340.h",
+          "reconstruction/bscore/BSSpinLock.h",
+          "reconstruction/bscore/BSTArray_3c39c0.h"
+        ]
+      }
+    }
+  },
+  "ci_confirmation": {
+    "base_sha": "5157e92861bd0125d99edd8cbf5782ceb0051ae6",
+    "build_id": "sse-steam-1-7-104",
+    "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
+    "conclusion": "success",
+    "event": "pull_request",
+    "first_host": {
+      "host_id": "mac-wine",
+      "loader": "wine",
+      "machine": "maintainer-mac",
+      "os": "macos"
+    },
+    "head_sha": "0784275b24f1ae0d3e2e50ec00b4cc09803aacf6",
+    "host_id": "github-windows-native",
+    "job": "hash",
+    "kind": "pr-check-hash",
+    "layout_sha256": "24aa7d41cef379d771d5d0c0e5ae8897e36992317ee190397d2c9362ff2655c6",
+    "loader": "native",
+    "machine": "github-hosted-windows",
+    "map_status": "pass",
+    "normalized_sha256": "05cc56d6f788afe8eae02def2200c22e4ab3cd114a84a4f80659687cc8dab6e2",
+    "os": "windows",
+    "recipe_sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc",
+    "result": "hash-match",
+    "run_attempt": 1,
+    "run_id": 52593062285,
+    "rva": "0xcd8050",
+    "schema": 2,
+    "source_sha256": "e4e451f27386c76aa53f3402f541f21fef72d3f0af5c867a59be91ce83f5eb8b",
+    "status": "pass",
+    "symbols": [
+      "?ReleaseMonitor@BSXAudio2Audio@@UEAAXI@Z"
+    ],
+    "target": {
+      "extraction": "linked-reference-inference",
+      "layout_sha256": "24aa7d41cef379d771d5d0c0e5ae8897e36992317ee190397d2c9362ff2655c6",
+      "normalized_sha256": "05cc56d6f788afe8eae02def2200c22e4ab3cd114a84a4f80659687cc8dab6e2",
+      "rva": 13467728,
+      "size": 376
+    },
+    "toolset": "MATCH",
+    "unit": "reconstruction/bsaudio/BSXAudio2Audio_cd8050.cpp",
+    "workflow": ".github/workflows/pr-check.yml"
+  },
+  "drafter_model": "claude-sonnet-5-6 and claude-opus-5-6",
+  "function_id": "sse-steam-1-7-104-0xcd8050",
+  "match_record_schema": 2,
+  "notes": [
+    "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
+  ],
+  "recipe": {
+    "path": "reconstruction/recipes/msvc-19.16.27054-o2-root-includes.json",
+    "sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc"
+  },
+  "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
+  "runs": [
+    {
+      "compared_on": "mac-wine",
+      "compiled_on": "mac-wine",
+      "report": {
+        "acceptance": "not-evaluated",
+        "candidate": {
+          "code_section_sha256": "3a6465e7ef83e049f2027c6022bcf54c828fc43432e4ae3e0ab6150528036caa",
+          "code_sections": 2,
+          "object_sha256": "9181c30b1efd2552685b6fa6591739f082afa17234fad7b8e82e96ed529158c8"
+        },
+        "comparator": {
+          "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
+          "version": "0.6.1-runtime"
+        },
+        "contract_version": 2,
+        "coverage": {
+          "aliases_declared": [],
+          "code_bytes_by_reference": 100,
+          "code_bytes_exact": 276,
+          "code_bytes_total": 376,
+          "eh": {
+            "bytes": 84,
+            "handlers": {
+              "__CxxFrameHandler3": 1
+            },
+            "int_fields": 8,
+            "ref_fields": 8,
+            "structures": {
+              "funcinfo": 1,
+              "ip_to_state": 1,
+              "unwind_map_entry": 1
+            },
+            "type_names_compared": 0
+          },
+          "funclet_bytes_by_reference": 4,
+          "funclet_bytes_exact": 8,
+          "funclet_bytes_total": 12,
+          "funclet_end_evidence": {
+            "pdata-start": 1
+          },
+          "funclet_ranges": [
+            [
+              23995097,
+              12
+            ]
+          ],
+          "funclet_sections": 1,
+          "relocations_by_type": {
+            "REL32": 23,
+            "REL32_1": 3
+          },
+          "self_rva_fields": 0,
+          "unwind": "covered",
+          "unwind_bytes_exact": 20,
+          "unwind_chained_entries": 0,
+          "unwind_entries": 1
+        },
+        "detail": "all contract v2 checks passed",
+        "function": {
+          "build_id": "sse-steam-1-7-104",
+          "rva": 13467728,
+          "size": 376,
+          "symbol": "?ReleaseMonitor@BSXAudio2Audio@@UEAAXI@Z"
+        },
+        "reason": "all-checks-passed",
+        "recipe": {
+          "compiler_binary_sha256": "5d118b3d66dd574616ea5be3b74d20793a4f37a0fa067cf09c52388a8c492e7e",
+          "compiler_version": "19.16.27054 for x64 (toolset dir 14.16.27023, VS 2017 15.9.85 manifest)",
+          "flags": [
+            "/nologo",
+            "/c",
+            "/O2",
+            "/MD",
+            "/GS-",
+            "/EHsc",
+            "/GR",
+            "/fp:precise",
+            "/Gy",
+            "/Ireconstruction"
+          ],
+          "recipe_sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc"
+        },
+        "report_schema": 1,
+        "result": "pass",
+        "source": {
+          "path": "reconstruction/bsaudio/BSXAudio2Audio_cd8050.cpp",
+          "source_revision": "e4e451f27386c76aa53f3402f541f21fef72d3f0af5c867a59be91ce83f5eb8b"
+        },
+        "symbol_map_sha256": "ae30804cc66f1fd1ebfc8da23dd5e835cb46b2e2c20e31e1c80ef8ed5d118c41",
+        "target": {
+          "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
+          "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
+        },
+        "task_id": "sse-steam-1-7-104-0xcd8050"
+      }
+    }
+  ],
+  "source": {
+    "compiled": "reconstruction/bsaudio/BSXAudio2Audio_cd8050.cpp",
+    "digest": "e4e451f27386c76aa53f3402f541f21fef72d3f0af5c867a59be91ce83f5eb8b",
+    "digest_method": "tu-sha256-v2",
+    "translation_unit": [
+      "reconstruction/bsaudio/BSAudio_cd7470.h",
+      "reconstruction/bsaudio/BSXAudio2Audio_cd7470.h",
+      "reconstruction/bsaudio/BSXAudio2Audio_cd8050.cpp",
+      "reconstruction/bsaudio/BSXAudio2Audio_cd8050.h",
+      "reconstruction/bsaudio/BSXAudio2Audio_cd81d0.h",
+      "reconstruction/bscore/AutoMemContext.h",
+      "reconstruction/bscore/BSAutoLock_4cb340.h",
+      "reconstruction/bscore/BSSpinLock.h",
+      "reconstruction/bscore/BSTArray_3c39c0.h"
+    ]
+  },
+  "submitter": "schmuck176",
+  "symbol_map": {
+    "path": "reports/sse-steam-1-7-104/unit-symbols/ae30804cc66f1fd1ebfc8da23dd5e835cb46b2e2c20e31e1c80ef8ed5d118c41.json",
+    "sha256": "ae30804cc66f1fd1ebfc8da23dd5e835cb46b2e2c20e31e1c80ef8ed5d118c41"
+  },
+  "toolchain_pin": {
+    "path": "tools/verifier/pinned.sha256",
+    "sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf"
+  }
+}

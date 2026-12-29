@@ -16,17 +16,12 @@
 
 #include <cstddef>
 #include <cstdint>
+#include "NiPoint3_fe54f0.h"
 
 class BSGeometry;
 class NiNode;
 struct NiRTTI;
 
-struct NiPoint3
-{
-    float x;  // 00
-    float y;  // 04
-    float z;  // 08
-};
 static_assert(sizeof(NiPoint3) == 0x0C, "NiPoint3 size");
 
 struct NiTransform

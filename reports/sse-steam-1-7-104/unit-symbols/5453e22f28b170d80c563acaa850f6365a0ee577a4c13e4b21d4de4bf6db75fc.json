@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "?InsertAt@?$BSTArray@UBSFastNavmeshEdgeLocation@@VBSScrapArrayAllocator@@@@QEAA_NIAEBUBSFastNavmeshEdgeLocation@@@Z": {
+      "rva": 19153168,
+      "size": 169
+    },
+    "??_7?$BSTArrayAllocatorFunctor@VBSScrapArrayAllocator@@@@6B@": {
+      "rva": 25099072,
+      "size": null
+    },
+    "?InsertUninitialized@BSTArrayBase@@QEAA_NAEBVIAllocatorFunctor@1@PEAXIII@Z": {
+      "rva": 13503152,
+      "size": null
+    },
+    "??1?$BSTArrayAllocatorFunctor@VBSScrapArrayAllocator@@@@UEAA@XZ": {
+      "rva": 1113248,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?InsertAt@?$BSTArray@UBSFastNavmeshEdgeLocation@@VBSScrapArrayAllocator@@@@QEAA_NIAEBUBSFastNavmeshEdgeLocation@@@Z",
+        "rva": "0x1244110",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7?$BSTArrayAllocatorFunctor@VBSScrapArrayAllocator@@@@6B@",
+        "rva": "0x17efb40",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?InsertUninitialized@BSTArrayBase@@QEAA_NAEBVIAllocatorFunctor@1@PEAXIII@Z",
+        "rva": "0xce0ab0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$BSTArrayAllocatorFunctor@VBSScrapArrayAllocator@@@@UEAA@XZ",
+        "rva": "0x10fca0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

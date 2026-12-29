@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__xmm@000000003f8000003f8000003f800000": {
+      "rva": 25296480,
+      "size": null
+    },
+    "??0?$EmptyTree_1130cf0@UhkAabbTreeAabb16@hkAabbTreeData@@@@QEAA@XZ": {
+      "rva": 18025712,
+      "size": 93
+    },
+    "??0?$EmptyTree_1130cf0@UhkAabbTreeAabb@hkAabbTreeData@@@@QEAA@XZ": {
+      "rva": 18026176,
+      "size": 93
+    },
+    "??_7?$EmptyTree_1130cf0@UhkAabbTreeAabb16@hkAabbTreeData@@@@6B@": {
+      "rva": 27888792,
+      "size": null
+    },
+    "?g_zero19ba670@@3UhkVector4@@B": {
+      "rva": 26977904,
+      "size": null
+    },
+    "??_7?$EmptyTree_1130cf0@UhkAabbTreeAabb@hkAabbTreeData@@@@6B@": {
+      "rva": 27886712,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__xmm@000000003f8000003f8000003f800000",
+        "rva": "0x181fe60",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0?$EmptyTree_1130cf0@UhkAabbTreeAabb16@hkAabbTreeData@@@@QEAA@XZ",
+        "rva": "0x1130cf0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0?$EmptyTree_1130cf0@UhkAabbTreeAabb@hkAabbTreeData@@@@QEAA@XZ",
+        "rva": "0x1130ec0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7?$EmptyTree_1130cf0@UhkAabbTreeAabb16@hkAabbTreeData@@@@6B@",
+        "rva": "0x1a98c98",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_zero19ba670@@3UhkVector4@@B",
+        "rva": "0x19ba670",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7?$EmptyTree_1130cf0@UhkAabbTreeAabb@hkAabbTreeData@@@@6B@",
+        "rva": "0x1a98478",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

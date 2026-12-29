@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/3bbc6c19a4d2dbf99ec73eae93cdef2080f5757e9d9f08b4511d2b94e8c94c08.json",
+  "versions": [
+    {
+      "sha256": "3bbc6c19a4d2dbf99ec73eae93cdef2080f5757e9d9f08b4511d2b94e8c94c08",
+      "base": null,
+      "added": [
+        "?Function1585a20@ImageSpaceEffectNoise_1585a20@@QEAAXXZ",
+        "?g_frameSeconds20d68d4@@3MA",
+        "?kPermutation@@3QBEB"
+      ]
+    }
+  ]
+}

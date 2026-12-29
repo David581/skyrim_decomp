@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xbd9fa0",
+  "records": [
+    {
+      "category": "eh-frame",
+      "tried": [
+        "a loop and a fill",
+        "one local for the size"
+      ],
+      "still_differs": "the target has a clean-up state that the draft has not",
+      "suspected_cause": "an object with a destructor in an inner scope",
+      "best_similarity": 65.52,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

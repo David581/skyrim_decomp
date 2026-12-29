@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x11b1100",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Adapted tree insertion for size keys and equal-size rings. Tried a separate root read, inline insertion and direct key comparisons."
+      ],
+      "still_differs": "Register assignment and loop alignment differ during traversal.",
+      "suspected_cause": "The lifetime of the key and representative node may differ.",
+      "best_similarity": 46.51,
+      "similarity_basis": "60 of 129 aligned bytes",
+      "model": "gpt-6.3-astra",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

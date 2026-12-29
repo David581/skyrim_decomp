@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/48680c5d3eca74387d9d29b93e867aa0dc693e0477aabae7951f871b027969b3.json",
+  "versions": [
+    {
+      "sha256": "48680c5d3eca74387d9d29b93e867aa0dc693e0477aabae7951f871b027969b3",
+      "base": null,
+      "added": [
+        "__xmm@7fffffff7fffffff7fffffff7fffffff",
+        "__real@3f000000",
+        "?MergePair111cb00@@YAXAEBUMergeSettings@@PEAUMergeContext@@PEAXGAEBUChoice111cb00@@22AEAU?$hkArray@UEntry111cb00@@@@4@Z",
+        "?Combine111c8a0@@YAXPEAUMergeContext@@AEBUMergeSettings@@MPEAXPEAUPoint111cb00@@22AEAU?$hkArray@UEntry111cb00@@@@@Z",
+        "?s_alloc@hkContainerHeapAllocator@@2UAllocator@1@A"
+      ]
+    }
+  ]
+}

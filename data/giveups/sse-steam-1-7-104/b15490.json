@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xb15490",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Projected the position onto the plane perpendicular to the up vector using the shared proxy modifier layout."
+      ],
+      "still_differs": "Register choices differ in the projection and squared length calculations.",
+      "suspected_cause": "Intermediate vector lifetimes may differ around the projection.",
+      "best_similarity": 86.33,
+      "similarity_basis": "341 of 395 aligned bytes",
+      "model": "gpt-6.3-astra",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

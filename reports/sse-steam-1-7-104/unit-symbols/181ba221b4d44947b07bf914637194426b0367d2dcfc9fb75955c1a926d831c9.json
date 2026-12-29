@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?LabelComponents_1140590@@YAHPEAUMesh_1140590@@@Z": {
+      "rva": 18089360,
+      "size": 731
+    },
+    "?unk@Global20bce08@@2VHeapAllocator20bce08@@A": {
+      "rva": 34328072,
+      "size": null
+    },
+    "?Grow_1140590@@YAXPEAVAllocator20bce08@@PEAUEdgeFrontier_1140590@@H@Z": {
+      "rva": 11155328,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?LabelComponents_1140590@@YAHPEAUMesh_1140590@@@Z",
+        "rva": "0x1140590",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?unk@Global20bce08@@2VHeapAllocator20bce08@@A",
+        "rva": "0x20bce08",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Grow_1140590@@YAXPEAVAllocator20bce08@@PEAUEdgeFrontier_1140590@@H@Z",
+        "rva": "0xaa3780",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

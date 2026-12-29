@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?Slot02@ScenePhaseResultsCallBack@@UEAA_NPEAVBSStorage@@@Z": {
+      "rva": 3856304,
+      "size": 238
+    },
+    "?Slot02@IEventCallback@REFREventCallbacks@@UEAA_NPEAVBSStorage@@@Z": {
+      "rva": 3139696,
+      "size": null
+    },
+    "?SetNumericID@BGSNumericIDIndex@@QEAAII@Z": {
+      "rva": 6499600,
+      "size": null
+    },
+    "?Reserve@BSStorage@@QEAA?AW4ErrorCode@BSStorageDefs@@_K@Z": {
+      "rva": 3140608,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?Slot02@ScenePhaseResultsCallBack@@UEAA_NPEAVBSStorage@@@Z",
+        "rva": "0x3ad7b0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Slot02@IEventCallback@REFREventCallbacks@@UEAA_NPEAVBSStorage@@@Z",
+        "rva": "0x2fe870",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetNumericID@BGSNumericIDIndex@@QEAAII@Z",
+        "rva": "0x632d10",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Reserve@BSStorage@@QEAA?AW4ErrorCode@BSStorageDefs@@_K@Z",
+        "rva": "0x2fec00",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

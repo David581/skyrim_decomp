@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "__std_terminate": {
+      "rva": 22714318,
+      "size": 6
+    },
+    "??$ForEachImpl@V?$Shim@UActorLocationVisitor_2cec80@@@CellReferenceTable@@@CellReferenceTable@@QEBA?AW4ForEachResult@BSContainer@@AEAV?$Shim@UActorLocationVisitor_2cec80@@@0@@Z": {
+      "rva": 2944128,
+      "size": 420
+    },
+    "?IsOnLockList@Cell_2cec80@@QEAA_NPEAVTESObjectREFR@@@Z": {
+      "rva": 2877440,
+      "size": null
+    },
+    "??0PathingLocation_2cec80@@QEAA@XZ": {
+      "rva": 18572736,
+      "size": null
+    },
+    "?GetPathingLocation_2cec80@@YA_NPEAVTESObjectREFR@@PEAUPathingLocation_2cec80@@@Z": {
+      "rva": 6975520,
+      "size": null
+    },
+    "?GetPathingCell@PathingLocation_2cec80@@QEBAPEBXXZ": {
+      "rva": 18575472,
+      "size": null
+    },
+    "??1PathingLocation_2cec80@@QEAA@XZ": {
+      "rva": 18574000,
+      "size": null
+    },
+    "??1?$NiPointer@VTESObjectREFR@@@@QEAA@XZ": {
+      "rva": 1555616,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__std_terminate",
+        "rva": "0x15a97ce",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??$ForEachImpl@V?$Shim@UActorLocationVisitor_2cec80@@@CellReferenceTable@@@CellReferenceTable@@QEBA?AW4ForEachResult@BSContainer@@AEAV?$Shim@UActorLocationVisitor_2cec80@@@0@@Z",
+        "rva": "0x2cec80",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?IsOnLockList@Cell_2cec80@@QEAA_NPEAVTESObjectREFR@@@Z",
+        "rva": "0x2be800",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0PathingLocation_2cec80@@QEAA@XZ",
+        "rva": "0x11b65c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetPathingLocation_2cec80@@YA_NPEAVTESObjectREFR@@PEAUPathingLocation_2cec80@@@Z",
+        "rva": "0x6a7020",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetPathingCell@PathingLocation_2cec80@@QEBAPEBXXZ",
+        "rva": "0x11b7070",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1PathingLocation_2cec80@@QEAA@XZ",
+        "rva": "0x11b6ab0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$NiPointer@VTESObjectREFR@@@@QEAA@XZ",
+        "rva": "0x17bca0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

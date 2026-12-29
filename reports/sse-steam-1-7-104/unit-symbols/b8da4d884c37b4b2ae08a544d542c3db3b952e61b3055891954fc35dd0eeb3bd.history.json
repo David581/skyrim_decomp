@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/b8da4d884c37b4b2ae08a544d542c3db3b952e61b3055891954fc35dd0eeb3bd.json",
+  "versions": [
+    {
+      "sha256": "b8da4d884c37b4b2ae08a544d542c3db3b952e61b3055891954fc35dd0eeb3bd",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Functionfc8b40@@YAXXZ",
+        "?GetLocation_ece4c0@@YAXAEAPEAVLocation@BSResource@@_N@Z",
+        "?singleton@?$EntryDB@UTraits_fc8b40@@@BSResource@@2PEAV12@EA",
+        "?g_storage_fc8b40@@3PA_KA",
+        "??0IEntryDB@BSResource@@QEAA@XZ",
+        "?end@?$ArgsMap@UTraits_fc8b40@@@BSResource@@2IB",
+        "?AllocateTable@BSResource@@YAPEAXI@Z",
+        "memset",
+        "??1?$EntryQueue@UTraits_fc8b40@@@BSResource@@QEAA@XZ",
+        "??0?$EntryQueue@UTraits_fc8b40@@@BSResource@@QEAA@XZ",
+        "??_L@YAXPEAX_K1P6AX0@Z2@Z",
+        "??1DBPoolItem_fc8b40@?$EntryPool@UTraits_fc8b40@@@BSResource@@QEAA@XZ",
+        "??0DBPoolItem_fc8b40@?$EntryPool@UTraits_fc8b40@@@BSResource@@QEAA@XZ",
+        "??_7?$EntryDB@UTraits_fc8b40@@@BSResource@@6B@",
+        "?g_extension_fc8b40@@3IA",
+        "?RegisterDatabase@BSResource@@YAXIPEAVIEntryDB@1@@Z",
+        "??1IEntryDB@BSResource@@UEAA@XZ",
+        "??1?$ArgsMap@UTraits_fc8b40@@@BSResource@@QEAA@XZ",
+        "??1?$REntryCache@UTraits_fc8b40@@@BSResource@@QEAA@XZ",
+        "??1?$EntryQueueRing@UTraits_fc8b40@@$07@BSResource@@QEAA@XZ",
+        "??1?$EntryQueueRing@UTraits_fc8b40@@$01@BSResource@@QEAA@XZ"
+      ]
+    }
+  ]
+}

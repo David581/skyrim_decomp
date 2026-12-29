@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/85d1f3b4ee2dd5253ff585e781d5c19fec8e1414e0ca1f764004e0c661503fe0.json",
+  "versions": [
+    {
+      "sha256": "85d1f3b4ee2dd5253ff585e781d5c19fec8e1414e0ca1f764004e0c661503fe0",
+      "base": null,
+      "added": [
+        "?HandleButtons90df60@@YAIPEAXPEAPEAUEvent90df60@@@Z",
+        "?g_enabled90df60@@3_NA",
+        "?g_count90df60@@3IA",
+        "?g_menus90df60@@3PEAUActiveMenus90df60@@EA",
+        "?g_input90df60@@3PEAUInputState90df60@@EA",
+        "?g_modifiers90df60@@3UModifiers90df60@@A",
+        "?g_bindings90df60@@3PEAUBinding90df60@@EA",
+        "??_C@_00CNPNBAHC@@",
+        "?Function909f90@@YAXPEBD@Z"
+      ]
+    }
+  ]
+}

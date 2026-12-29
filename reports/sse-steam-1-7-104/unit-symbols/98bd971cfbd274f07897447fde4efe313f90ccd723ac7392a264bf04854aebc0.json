@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "??0ChildAgents_c8e460@@QEAA@AEBUhkpCdBody@@0AEBUInput@0@PEAVhkpContactMgr@@@Z": {
+      "rva": 13165664,
+      "size": 480
+    },
+    "??_7ChildAgents_c8e460@@6B@": {
+      "rva": 27373280,
+      "size": null
+    },
+    "?s_alloc@hkContainerHeapAllocator@@2UAllocator@1@A": {
+      "rva": 34328072,
+      "size": null
+    },
+    "?Grow@ChildAgents_c8e460@@SAXAEAVhkMemoryAllocator@@PEAUList@1@HH@Z": {
+      "rva": 11155184,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "??0ChildAgents_c8e460@@QEAA@AEBUhkpCdBody@@0AEBUInput@0@PEAVhkpContactMgr@@@Z",
+        "rva": "0xc8e460",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7ChildAgents_c8e460@@6B@",
+        "rva": "0x1a1aee0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?s_alloc@hkContainerHeapAllocator@@2UAllocator@1@A",
+        "rva": "0x20bce08",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Grow@ChildAgents_c8e460@@SAXAEAVhkMemoryAllocator@@PEAUList@1@HH@Z",
+        "rva": "0xaa36f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

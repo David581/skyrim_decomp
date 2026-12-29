@@ -5,12 +5,16 @@
 // unk08: GUESS(low); the members are named by offset
 // form, TESForm: CRASHLOGGER_PDB(59818@2026.10.24)
 // FormHeader, PackedId, byte0, byte1, byte2, header, unk00, unk03, unk07: GUESS(low)
+// GetChangeFlags, a_formID, a_changeFlags, a_formType, a_version: GUESS(low); as in the merged BGSSaveFormBuffer_6397e0.h, which calls the word unk03 changeFlags
+// SetHeader, BGSChangeFlags, ENUM_FORM_ID: from the merged BGSSaveFormBuffer_6397e0.h, labelled there
 #pragma once
 
 #include <cstddef>
 #include <cstdint>
 
 class TESForm;
+enum ENUM_FORM_ID : std::int32_t;
+struct BGSChangeFlags;
 
 // Three bytes that start as zero; a form's shortened id would fit.
 struct PackedId
@@ -60,7 +64,13 @@ class BGSSaveFormBuffer : public BGSSaveGameBuffer
 {
 public:
     BGSSaveFormBuffer();
-    ~BGSSaveFormBuffer() override;
+    // Nothing to do beside the base class; the game also has a copy of it at 0x61b190.
+    ~BGSSaveFormBuffer() override = default;
+
+    // Writes the number, the changes, the type and the version of the form into the header.
+    void SetHeader(std::uint32_t a_formID, BGSChangeFlags a_changeFlags, ENUM_FORM_ID a_formType, std::uint8_t a_version);  // callee at 0x6397e0
+    // The changes that the header names.
+    std::uint32_t GetChangeFlags() const { return header.unk03; }
 
     FormHeader header;  // 18
     TESForm*   form;  // 28

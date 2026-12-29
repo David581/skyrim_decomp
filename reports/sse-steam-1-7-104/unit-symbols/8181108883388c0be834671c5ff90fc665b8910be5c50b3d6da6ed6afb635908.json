@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?WriteSave@WaitQueue@@QEBA?AW4VisitResult@@AEAUWaitSave@@@Z": {
+      "rva": 10398032,
+      "size": 506
+    },
+    "?g_waitOffsetWarning@@3QBDB": {
+      "rva": 26814560,
+      "size": null
+    },
+    "?FormatWarning@@YAHPEAD_KPEBDZZ": {
+      "rva": 1149328,
+      "size": null
+    },
+    "?Reserve@BSStorage@@QEAA?AW4ErrorCode@BSStorageDefs@@_K@Z": {
+      "rva": 3140608,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?WriteSave@WaitQueue@@QEBA?AW4VisitResult@@AEAUWaitSave@@@Z",
+        "rva": "0x9ea950",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_waitOffsetWarning@@3QBDB",
+        "rva": "0x1992860",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?FormatWarning@@YAHPEAD_KPEBDZZ",
+        "rva": "0x118990",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Reserve@BSStorage@@QEAA?AW4ErrorCode@BSStorageDefs@@_K@Z",
+        "rva": "0x2fec00",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

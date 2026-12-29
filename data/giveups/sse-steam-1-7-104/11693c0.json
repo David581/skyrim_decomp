@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x11693c0",
+  "records": [
+    {
+      "category": "eh-frame",
+      "tried": [
+        "ten forms of the menu reference and the loop"
+      ],
+      "still_differs": "the saved registers",
+      "suspected_cause": "a variable that the compiler removed late",
+      "best_similarity": 96.0,
+      "similarity_basis": "share of equal instructions in a local variant checker",
+      "model": "claude-code",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

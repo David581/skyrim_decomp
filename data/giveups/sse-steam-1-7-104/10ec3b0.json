@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x10ec3b0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Tried scalar and SIMD lane assignments, buffer member ordering and two recipes."
+      ],
+      "still_differs": "The scalar load order and one intermediate store differ.",
+      "suspected_cause": "The original expression may use different intermediate values.",
+      "best_similarity": 80.87,
+      "similarity_basis": "93 of 115 aligned bytes",
+      "model": "gpt-6.3-astra",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

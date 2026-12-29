@@ -1,0 +1,188 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__ImageBase": {
+      "rva": 0,
+      "size": null
+    },
+    "?DispatchJob10db0c0@@YAHAEAUQueue10db0c0@@AEAUJob10db0c0@@@Z": {
+      "rva": 17674432,
+      "size": 416
+    },
+    "?Process1108a30@JobRouter10db0c0@@QEAAHAEAUQueue10db0c0@@AEAUJob10db0c0@@AEA_N@Z": {
+      "rva": 17861168,
+      "size": null
+    },
+    "?Process110aee0@JobRouter10db0c0@@QEAAHAEAUQueue10db0c0@@AEAUJob10db0c0@@@Z": {
+      "rva": 17870560,
+      "size": null
+    },
+    "?Process110ac40@JobRouter10db0c0@@QEAAHAEAUQueue10db0c0@@AEAUJob10db0c0@@@Z": {
+      "rva": 17869888,
+      "size": null
+    },
+    "?Process110afd0@JobRouter10db0c0@@QEAAHAEAUQueue10db0c0@@AEAUJob10db0c0@@@Z": {
+      "rva": 17870800,
+      "size": null
+    },
+    "?Process110b230@JobRouter10db0c0@@QEAAHAEAUQueue10db0c0@@AEAUJob10db0c0@@@Z": {
+      "rva": 17871408,
+      "size": null
+    },
+    "?Process110b450@JobRouter10db0c0@@QEAAHAEAUQueue10db0c0@@AEAUJob10db0c0@@@Z": {
+      "rva": 17871952,
+      "size": null
+    },
+    "?Process110b520@JobRouter10db0c0@@QEAAHAEAUQueue10db0c0@@AEAUJob10db0c0@@@Z": {
+      "rva": 17872160,
+      "size": null
+    },
+    "?Process110b650@JobRouter10db0c0@@QEAAHAEAUQueue10db0c0@@AEAUJob10db0c0@@@Z": {
+      "rva": 17872464,
+      "size": null
+    },
+    "?Process110b740@JobRouter10db0c0@@QEAAHAEAUQueue10db0c0@@AEAUJob10db0c0@@@Z": {
+      "rva": 17872704,
+      "size": null
+    },
+    "?Process110b820@JobRouter10db0c0@@QEAAHAEAUQueue10db0c0@@AEAUJob10db0c0@@@Z": {
+      "rva": 17872928,
+      "size": null
+    },
+    "?Process110b9d0@JobRouter10db0c0@@QEAAHAEAUQueue10db0c0@@AEAUJob10db0c0@@@Z": {
+      "rva": 17873360,
+      "size": null
+    },
+    "?Process110a1b0@JobRouter10db0c0@@QEAAHAEAUQueue10db0c0@@AEAUJob10db0c0@@@Z": {
+      "rva": 17867184,
+      "size": null
+    },
+    "?Process110ba80@JobRouter10db0c0@@QEAAHAEAUQueue10db0c0@@AEAUJob10db0c0@@@Z": {
+      "rva": 17873536,
+      "size": null
+    },
+    "?Process110c490@JobRouter10db0c0@@QEAAHAEAUQueue10db0c0@@AEAUJob10db0c0@@@Z": {
+      "rva": 17876112,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__ImageBase",
+        "rva": "0x0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?DispatchJob10db0c0@@YAHAEAUQueue10db0c0@@AEAUJob10db0c0@@@Z",
+        "rva": "0x10db0c0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Process1108a30@JobRouter10db0c0@@QEAAHAEAUQueue10db0c0@@AEAUJob10db0c0@@AEA_N@Z",
+        "rva": "0x1108a30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Process110aee0@JobRouter10db0c0@@QEAAHAEAUQueue10db0c0@@AEAUJob10db0c0@@@Z",
+        "rva": "0x110aee0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Process110ac40@JobRouter10db0c0@@QEAAHAEAUQueue10db0c0@@AEAUJob10db0c0@@@Z",
+        "rva": "0x110ac40",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Process110afd0@JobRouter10db0c0@@QEAAHAEAUQueue10db0c0@@AEAUJob10db0c0@@@Z",
+        "rva": "0x110afd0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Process110b230@JobRouter10db0c0@@QEAAHAEAUQueue10db0c0@@AEAUJob10db0c0@@@Z",
+        "rva": "0x110b230",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Process110b450@JobRouter10db0c0@@QEAAHAEAUQueue10db0c0@@AEAUJob10db0c0@@@Z",
+        "rva": "0x110b450",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Process110b520@JobRouter10db0c0@@QEAAHAEAUQueue10db0c0@@AEAUJob10db0c0@@@Z",
+        "rva": "0x110b520",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Process110b650@JobRouter10db0c0@@QEAAHAEAUQueue10db0c0@@AEAUJob10db0c0@@@Z",
+        "rva": "0x110b650",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Process110b740@JobRouter10db0c0@@QEAAHAEAUQueue10db0c0@@AEAUJob10db0c0@@@Z",
+        "rva": "0x110b740",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Process110b820@JobRouter10db0c0@@QEAAHAEAUQueue10db0c0@@AEAUJob10db0c0@@@Z",
+        "rva": "0x110b820",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Process110b9d0@JobRouter10db0c0@@QEAAHAEAUQueue10db0c0@@AEAUJob10db0c0@@@Z",
+        "rva": "0x110b9d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Process110a1b0@JobRouter10db0c0@@QEAAHAEAUQueue10db0c0@@AEAUJob10db0c0@@@Z",
+        "rva": "0x110a1b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Process110ba80@JobRouter10db0c0@@QEAAHAEAUQueue10db0c0@@AEAUJob10db0c0@@@Z",
+        "rva": "0x110ba80",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Process110c490@JobRouter10db0c0@@QEAAHAEAUQueue10db0c0@@AEAUJob10db0c0@@@Z",
+        "rva": "0x110c490",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

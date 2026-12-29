@@ -17,7 +17,6 @@
 // Sibling source: momusdigital/f3_decomp@f5bac1b5 src/bsshader/imagespacemanager.cpp:2346 ~ NiPoint3::operator- (not opened; CC0-1.0)
 // Sibling source: momusdigital/f4_decomp@ac7151ed include/NiPoint3.h:109 ~ NiPoint3::operator- (not opened; CC0-1.0)
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140f20000_1_f5_mbsfixedstring-bsscraparray-bstarray-nipoint3a-nipoint3copy-nipoint3math-nipoint3.cpp:128 ~ NiMatrix3::GetEntry (not opened; CC0-1.0)
-// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_1428c0000_0_f2_mbstarrayheap-nipoint3a-nipoint3.cpp:507 ~ ConstantGroup::Map (not opened; CC0-1.0)
 // Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_005c0000_o2.cpp:14296 ~ NiPoint2::operator-= (not opened; CC0-1.0)
 // Sibling source: momusdigital/f4_decomp@ac7151ed include/NiPoint2.h:17 ~ NiPoint2::operator-= (not opened; CC0-1.0)
 // Sibling source: momusdigital/fnv_decomp@2b07cb3e src/bsshader/shadowlightshader.cpp:4123 ~ NiPoint2::operator* (not opened; CC0-1.0)
@@ -46,6 +45,7 @@
 #include <cstring>
 
 #include "bsshader/BSShader_1578980.h"
+#include "bsshader/ConstantGroup.h"
 
 struct NiPoint3
 {
@@ -169,70 +169,6 @@ struct alignas(16) D3DXMATRIXA16 : D3DXMATRIX
     }
 };
 static_assert(sizeof(D3DXMATRIXA16) == 0x40, "D3DXMATRIXA16 size");
-
-struct MappedBuffer
-{
-    void*         data;
-    std::uint32_t rowPitch;
-    std::uint32_t depthPitch;
-};
-
-// The part of the D3D11 device context the shader calls.
-class DeviceContext
-{
-public:
-    virtual void Slot0();
-    virtual void Slot1();
-    virtual void Slot2();
-    virtual void Slot3();
-    virtual void Slot4();
-    virtual void Slot5();
-    virtual void Slot6();
-    virtual void VSSetConstantBuffers(std::uint32_t a_slot, std::uint32_t a_count, void* const* a_buffers);
-    virtual void Slot8();
-    virtual void Slot9();
-    virtual void Slot10();
-    virtual void Slot11();
-    virtual void Slot12();
-    virtual void Slot13();
-    virtual std::int32_t Map(void* a_resource, std::uint32_t a_subresource, std::uint32_t a_type, std::uint32_t a_flags, MappedBuffer* a_mapped);
-    virtual void Unmap(void* a_resource, std::uint32_t a_subresource);
-    virtual void PSSetConstantBuffers(std::uint32_t a_slot, std::uint32_t a_count, void* const* a_buffers);
-};
-extern DeviceContext* g_context;  // 0x3331f30
-
-struct ConstantGroup
-{
-    static constexpr std::uint32_t kWriteDiscard = 4;
-
-    // Opens the buffer for writing.
-    void Map()
-    {
-        if (buffer) {
-            MappedBuffer mapped;
-            g_context->Map(buffer, 0, kWriteDiscard, 0, &mapped);
-            data = static_cast<float*>(mapped.data);
-        }
-    }
-
-    // Closes the buffer again.
-    void Unmap()
-    {
-        if (buffer) {
-            g_context->Unmap(buffer, 0);
-        }
-    }
-
-    // Returns the float pointer at the shader constant table slot.
-    float* GetConstant(const std::uint8_t* a_constantTable, std::uint32_t a_index) const
-    {
-        const std::size_t offset = a_constantTable[a_index];
-        return &data[offset];
-    }
-
-    void*  buffer;  // 00
-    float* data;    // 08
-};
 
 struct VertexShader
 {

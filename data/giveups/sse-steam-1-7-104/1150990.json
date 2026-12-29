@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x1150990",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "a plain constructor",
+        "an accessor",
+        "two recipes"
+      ],
+      "still_differs": "the set-up of the static stands outside the main path in the draft",
+      "suspected_cause": "another version of the compiler",
+      "best_similarity": 42.86,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

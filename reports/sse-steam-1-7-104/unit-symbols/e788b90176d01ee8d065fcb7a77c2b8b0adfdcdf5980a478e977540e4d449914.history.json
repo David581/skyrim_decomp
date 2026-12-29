@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/e788b90176d01ee8d065fcb7a77c2b8b0adfdcdf5980a478e977540e4d449914.json",
+  "versions": [
+    {
+      "sha256": "e788b90176d01ee8d065fcb7a77c2b8b0adfdcdf5980a478e977540e4d449914",
+      "base": null,
+      "added": [
+        "?GetContact105e020@@YAXPEBVhkpAllCdPointCollector@@HAEAUNiPoint3@@1@Z",
+        "__real@428bfb85"
+      ]
+    }
+  ]
+}

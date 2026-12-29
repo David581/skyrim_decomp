@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/4778b2d48cdbe88491f3148f0d6795c85a6ffab5e074911e7bdbf2935ba33105.json",
+  "versions": [
+    {
+      "sha256": "4778b2d48cdbe88491f3148f0d6795c85a6ffab5e074911e7bdbf2935ba33105",
+      "base": null,
+      "added": [
+        "?UpdateWorldData@NiAVObject@@UEAAXPEAVNiUpdateData@@@Z",
+        "?g_accumulatedFrameCount@@3IA",
+        "??DNiTransform@@QEBA?AV0@AEBV0@@Z",
+        "?IsInvalid@@YA_NPEBVNiTransform@@@Z"
+      ]
+    }
+  ]
+}

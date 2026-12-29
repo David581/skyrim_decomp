@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/ac2b36b764df9f7d1ea1aa5bbe6ff31d4fe37c76d5080ccff4430a158b32e541.json",
+  "versions": [
+    {
+      "sha256": "ac2b36b764df9f7d1ea1aa5bbe6ff31d4fe37c76d5080ccff4430a158b32e541",
+      "base": null,
+      "added": [
+        "?ApplyPointImpulse@Motion_b69ab0@@QEAAXAEBT__m128@@0@Z"
+      ]
+    }
+  ]
+}

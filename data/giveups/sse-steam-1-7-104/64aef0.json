@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x64aef0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "a member, a free function and a wrapper"
+      ],
+      "still_differs": "the address of the list and the temporary are prepared in the other order",
+      "suspected_cause": "the type of the list",
+      "best_similarity": 97.14,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    },
+    {
+      "category": "eh-frame",
+      "tried": [
+        "several source forms in a local checker"
+      ],
+      "still_differs": "about 36% of the instructions",
+      "suspected_cause": "temporaries with destructors that the drafts do not have",
+      "best_similarity": 64.0,
+      "similarity_basis": "share of equal instructions in a local variant checker",
+      "model": "claude-code",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

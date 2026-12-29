@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/acd8c20c49a770a62d39b3c02f1326cb7f05d041d4d5118ebce27feae95bf5f9.json",
+  "versions": [
+    {
+      "sha256": "acd8c20c49a770a62d39b3c02f1326cb7f05d041d4d5118ebce27feae95bf5f9",
+      "base": null,
+      "added": [
+        "?Functionbadc90@@YAXMAEAUHavokBodySettings@@@Z"
+      ]
+    }
+  ]
+}

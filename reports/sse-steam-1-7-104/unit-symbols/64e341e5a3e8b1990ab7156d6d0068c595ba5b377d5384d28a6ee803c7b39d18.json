@@ -1,0 +1,122 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__imp_EnterCriticalSection": {
+      "rva": 24937048,
+      "size": null
+    },
+    "__imp_LeaveCriticalSection": {
+      "rva": 24937040,
+      "size": null
+    },
+    "?shutdownHeapEngine@GSysAllocPaged@@QEAAXXZ": {
+      "rva": 18342384,
+      "size": 335
+    },
+    "?g_heapRoot_117c620@@3PEAVHeapRoot_117c620@@EA": {
+      "rva": 53738992,
+      "size": null
+    },
+    "?g_pagedHeapForShutdown@@3PEAUPagedHeapForShutdown@@EA": {
+      "rva": 52910816,
+      "size": null
+    },
+    "?g_globalGranulator_117c620@@3PEAXEA": {
+      "rva": 53741744,
+      "size": null
+    },
+    "?DestroyArena_117ce90@HeapRoot_117c620@@QEAAH_K@Z": {
+      "rva": 18337424,
+      "size": null
+    },
+    "?FreeArenaArray_1192b60@@YAXPEAX0_K@Z": {
+      "rva": 18426720,
+      "size": null
+    },
+    "??1LockSafe_117c620@@QEAA@XZ": {
+      "rva": 14085008,
+      "size": null
+    },
+    "??_7SysAllocBase_117c620@@6B@": {
+      "rva": 27895984,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__imp_EnterCriticalSection",
+        "rva": "0x17c8258",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__imp_LeaveCriticalSection",
+        "rva": "0x17c8250",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?shutdownHeapEngine@GSysAllocPaged@@QEAAXXZ",
+        "rva": "0x117e1f0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_heapRoot_117c620@@3PEAVHeapRoot_117c620@@EA",
+        "rva": "0x333fdf0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_pagedHeapForShutdown@@3PEAUPagedHeapForShutdown@@EA",
+        "rva": "0x3275ae0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_globalGranulator_117c620@@3PEAXEA",
+        "rva": "0x33408b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?DestroyArena_117ce90@HeapRoot_117c620@@QEAAH_K@Z",
+        "rva": "0x117ce90",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?FreeArenaArray_1192b60@@YAXPEAX0_K@Z",
+        "rva": "0x1192b60",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1LockSafe_117c620@@QEAA@XZ",
+        "rva": "0xd6eb90",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7SysAllocBase_117c620@@6B@",
+        "rva": "0x1a9a8b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

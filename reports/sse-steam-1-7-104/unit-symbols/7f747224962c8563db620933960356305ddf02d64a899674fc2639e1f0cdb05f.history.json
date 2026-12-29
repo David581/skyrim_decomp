@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/7f747224962c8563db620933960356305ddf02d64a899674fc2639e1f0cdb05f.json",
+  "versions": [
+    {
+      "sha256": "7f747224962c8563db620933960356305ddf02d64a899674fc2639e1f0cdb05f",
+      "base": null,
+      "added": [
+        "__GSHandlerCheck",
+        "?CreateScriptTextField@@YAXAEBVGASFnCall@@@Z",
+        "__security_cookie",
+        "?DropRefs@GASValue@@QEAAXXZ",
+        "?GetTarget_d606c0@@YAPEAVGFxSprite@@AEBVGASFnCall@@@Z",
+        "?Arg@GASFnCall@@QEBAAEAVGASValue@@I@Z",
+        "?ToNumber_d0e090@GASValue@@QEBANPEAVGASEnvironment@@@Z",
+        "?g_identityCxform20cd868@@3UCxform@@B",
+        "?g_identityMatrix20cce50@@3VGMatrix2D@@B",
+        "?ToString_d0ead0@GASValue@@QEBA?AVASConstString@@PEAVGASEnvironment@@H_N@Z",
+        "?AddDisplayObject@GFxSprite@@QEAAPEAVGFxCharacter@@AEBUPlaceInfo@@AEBVASConstString@@PEAXPEBVGASObjectInterface@@HIPEBUCreateInfo@@PEAV2@@Z",
+        "?ReleaseNode@GASStringNode@@QEAAXXZ",
+        "?SetAsCharacter_d0d5c0@GASValue@@QEAAXPEAVGFxASCharacter@@@Z",
+        "?Release@GRefCountNTSImpl@@QEAAXXZ",
+        "?g_globalHeap3275ae0@@3PEAVGMemoryHeap@@EA",
+        "__security_check_cookie"
+      ]
+    }
+  ]
+}

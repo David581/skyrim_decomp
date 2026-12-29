@@ -9,22 +9,9 @@
 #include <cstddef>
 #include <cstdint>
 
+#include "NiPlane.h"
+
 class BSCullingProcess;
-
-struct NiPoint3
-{
-    float x;  // 00
-    float y;  // 04
-    float z;  // 08
-};
-static_assert(sizeof(NiPoint3) == 0x0C, "NiPoint3 size");
-
-struct NiPlane
-{
-    NiPoint3 normal;  // 00
-    float constant;   // 0C
-};
-static_assert(sizeof(NiPlane) == 0x10, "NiPlane size");
 
 struct NiBound
 {

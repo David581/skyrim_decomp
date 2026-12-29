@@ -21,6 +21,22 @@
       "best_code": {
         "kind": "none"
       }
+    },
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Used sized class array deletion and whole-record assignment. Tried fieldwise copy, a destination iterator and another floating-point recipe."
+      ],
+      "still_differs": "The order of operands in the copy loop address calculation still differs.",
+      "suspected_cause": "The compiler may choose the base and index from different iterator expressions.",
+      "best_similarity": 99.33,
+      "similarity_basis": "596 of 600 aligned bytes",
+      "model": "gpt-6.3-astra",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }

@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/13052f1ee13da83e47c4a61fad786e41e788a5656d875858e4013e6af102b105.json",
+  "versions": [
+    {
+      "sha256": "13052f1ee13da83e47c4a61fad786e41e788a5656d875858e4013e6af102b105",
+      "base": null,
+      "added": [
+        "?ReplaceModel@TESBoundObject@@UEAA_NXZ",
+        "?GetModel@TESModel@@SAPEBDPEAVTESForm@@@Z"
+      ]
+    }
+  ]
+}

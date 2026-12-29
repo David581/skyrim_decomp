@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xfd6850",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "Scoped the request arguments together. Tested a name constructor, a helper, conditional branches and 113 variants."
+      ],
+      "still_differs": "The final release still has different control flow.",
+      "suspected_cause": "The lifetime of the request or result object may prevent the final tail call.",
+      "best_similarity": 98.39,
+      "similarity_basis": "305 of 310 aligned bytes",
+      "model": "gpt-6.3-astra",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

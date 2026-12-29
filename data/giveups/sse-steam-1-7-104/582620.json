@@ -19,6 +19,22 @@
       "best_code": {
         "kind": "none"
       }
+    },
+    {
+      "category": "control-flow",
+      "tried": [
+        "Split entry adjustment from size commit, derived success from zero size and separated nonempty resize from clear."
+      ],
+      "still_differs": "Removing the repeated success assignment still changes the size branches and common exit.",
+      "suspected_cause": "The way the original resize helper shared the equal-size and empty paths remains unclear.",
+      "best_similarity": 57.68,
+      "similarity_basis": "139 of 241 aligned bytes",
+      "model": "gpt-6.3-astra",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }

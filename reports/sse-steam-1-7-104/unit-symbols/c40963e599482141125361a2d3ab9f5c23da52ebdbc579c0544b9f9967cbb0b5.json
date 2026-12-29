@@ -1,0 +1,254 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__ImageBase": {
+      "rva": 0,
+      "size": null
+    },
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "?FinishRange@FinishGlobalData@@SAXII@Z": {
+      "rva": 6408864,
+      "size": 487
+    },
+    "??0BGSLoadGameBuffer@@QEAA@XZ": {
+      "rva": 6518816,
+      "size": null
+    },
+    "?g_owner32303b8@@3PEAUDataOwner61caa0@@EA": {
+      "rva": 52626360,
+      "size": null
+    },
+    "?Finish1a7980@@YAXPEAUDataOwner61caa0@@PEAVBGSLoadGameBuffer@@@Z": {
+      "rva": 1735040,
+      "size": null
+    },
+    "?g_owner3254a78@@3PEAUDataOwner61caa0@@EA": {
+      "rva": 52775544,
+      "size": null
+    },
+    "?Finish8540a0@@YAXPEAUDataOwner61caa0@@PEAVBGSLoadGameBuffer@@@Z": {
+      "rva": 8732832,
+      "size": null
+    },
+    "?Finish991a10@@YAXPEAVBGSLoadGameBuffer@@@Z": {
+      "rva": 10033680,
+      "size": null
+    },
+    "?g_owner32113e8@@3PEAUDataOwner61caa0@@EA": {
+      "rva": 52499432,
+      "size": null
+    },
+    "?Finisha66fa0@@YAXPEAUDataOwner61caa0@@PEAVBGSLoadGameBuffer@@@Z": {
+      "rva": 10907552,
+      "size": null
+    },
+    "?g_owner219e588@@3PEAUDataOwner61caa0@@EA": {
+      "rva": 35251592,
+      "size": null
+    },
+    "?Finish63efc0@@YAXPEAUDataOwner61caa0@@@Z": {
+      "rva": 6549440,
+      "size": null
+    },
+    "?CurrentSky61caa0@@YAPEAUDataOwner61caa0@@XZ": {
+      "rva": 1867008,
+      "size": null
+    },
+    "?Finish4181d0@@YAXPEAUDataOwner61caa0@@PEAVBGSLoadGameBuffer@@@Z": {
+      "rva": 4293072,
+      "size": null
+    },
+    "?g_owner31a5698@@3PEAUDataOwner61caa0@@EA": {
+      "rva": 52057752,
+      "size": null
+    },
+    "?Finish7afb40@@YAXPEAUDataOwner61caa0@@PEAVBGSLoadGameBuffer@@@Z": {
+      "rva": 8059712,
+      "size": null
+    },
+    "?g_owner219e570@@3PEAUDataOwner61caa0@@EA": {
+      "rva": 35251568,
+      "size": null
+    },
+    "?Finish7874d0@@YAXPEAUDataOwner61caa0@@PEAVBGSLoadGameBuffer@@@Z": {
+      "rva": 7894224,
+      "size": null
+    },
+    "?g_text1908d40@@3QBDB": {
+      "rva": 26250560,
+      "size": null
+    },
+    "?LogLoadGameError@@YAXPEBDZZ": {
+      "rva": 6373632,
+      "size": null
+    },
+    "??1BGSLoadGameBuffer@@UEAA@XZ": {
+      "rva": 6518864,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__ImageBase",
+        "rva": "0x0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?FinishRange@FinishGlobalData@@SAXII@Z",
+        "rva": "0x61caa0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0BGSLoadGameBuffer@@QEAA@XZ",
+        "rva": "0x637820",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_owner32303b8@@3PEAUDataOwner61caa0@@EA",
+        "rva": "0x32303b8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Finish1a7980@@YAXPEAUDataOwner61caa0@@PEAVBGSLoadGameBuffer@@@Z",
+        "rva": "0x1a7980",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_owner3254a78@@3PEAUDataOwner61caa0@@EA",
+        "rva": "0x3254a78",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Finish8540a0@@YAXPEAUDataOwner61caa0@@PEAVBGSLoadGameBuffer@@@Z",
+        "rva": "0x8540a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Finish991a10@@YAXPEAVBGSLoadGameBuffer@@@Z",
+        "rva": "0x991a10",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_owner32113e8@@3PEAUDataOwner61caa0@@EA",
+        "rva": "0x32113e8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Finisha66fa0@@YAXPEAUDataOwner61caa0@@PEAVBGSLoadGameBuffer@@@Z",
+        "rva": "0xa66fa0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_owner219e588@@3PEAUDataOwner61caa0@@EA",
+        "rva": "0x219e588",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Finish63efc0@@YAXPEAUDataOwner61caa0@@@Z",
+        "rva": "0x63efc0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?CurrentSky61caa0@@YAPEAUDataOwner61caa0@@XZ",
+        "rva": "0x1c7d00",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Finish4181d0@@YAXPEAUDataOwner61caa0@@PEAVBGSLoadGameBuffer@@@Z",
+        "rva": "0x4181d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_owner31a5698@@3PEAUDataOwner61caa0@@EA",
+        "rva": "0x31a5698",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Finish7afb40@@YAXPEAUDataOwner61caa0@@PEAVBGSLoadGameBuffer@@@Z",
+        "rva": "0x7afb40",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_owner219e570@@3PEAUDataOwner61caa0@@EA",
+        "rva": "0x219e570",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Finish7874d0@@YAXPEAUDataOwner61caa0@@PEAVBGSLoadGameBuffer@@@Z",
+        "rva": "0x7874d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_text1908d40@@3QBDB",
+        "rva": "0x1908d40",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?LogLoadGameError@@YAXPEBDZZ",
+        "rva": "0x614100",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1BGSLoadGameBuffer@@UEAA@XZ",
+        "rva": "0x637850",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

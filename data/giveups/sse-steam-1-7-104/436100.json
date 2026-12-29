@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x436100",
+  "records": [
+    {
+      "category": "eh-frame",
+      "tried": [
+        "about 20 forms of the lifetime of the pooled name"
+      ],
+      "still_differs": "one state of the exception data; the code is equal",
+      "suspected_cause": "one more temporary that the compiler removed",
+      "best_similarity": 99.0,
+      "similarity_basis": "share of equal instructions in a local variant checker",
+      "model": "claude-code",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

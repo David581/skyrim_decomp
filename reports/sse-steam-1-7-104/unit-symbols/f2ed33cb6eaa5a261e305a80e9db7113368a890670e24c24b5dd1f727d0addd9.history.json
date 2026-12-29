@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/f2ed33cb6eaa5a261e305a80e9db7113368a890670e24c24b5dd1f727d0addd9.json",
+  "versions": [
+    {
+      "sha256": "f2ed33cb6eaa5a261e305a80e9db7113368a890670e24c24b5dd1f727d0addd9",
+      "base": null,
+      "added": [
+        "?MoveActions@World_b60d00@@QEAAXPEAUEntity_b60d00@@AEBU?$hkArray@PEAUAction_b60d00@@@@@Z",
+        "?Add@Island_b60d00@@QEAAXPEAUAction_b60d00@@@Z",
+        "?Release@Action_b60d00@@QEAAXXZ",
+        "?Merge@World_b60d00@@QEAAXPEAUEntity_b60d00@@0@Z",
+        "?s_alloc@hkContainerHeapAllocator@@2UAllocator@1@A"
+      ]
+    }
+  ]
+}

@@ -1,4 +1,4 @@
-// Source exposure: mixed (the pinned image listing; the image's RTTI; CrashLogger PDB names; CommonLibSSE-NG declarations).
+// Source exposure: mixed (Fallout 4 sibling source, cited for a resemblance only; the pinned image listing; the image's RTTI; CrashLogger PDB names; CommonLibSSE-NG declarations).
 // Code origin: written from the pinned image listing.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // 0x5f8e60 BNETRequester::QueueStringList

@@ -39,7 +39,7 @@ void TESObjectCELL_2c04e0::Function2c2730(TESObjectCELL_2c04e0* a_cell)
         return;
     }
     spinLock.Lock();
-    BSScrapArray<CellRefPointer_2c04e0> refs(0x80);
+    CellRefArray_2c2730 refs(0x80);
     std::int32_t x;
     std::int32_t y;
     if (const CellExteriorData_2c04e0* coordinates = a_cell->GetCoordinates()) {
@@ -99,7 +99,7 @@ void TESObjectCELL_2c04e0::Function65e440(TESObjectCELL_2c04e0* a_cell)
         }
         if (cell && cell->IsInterior()) {
             g_tes_65e440->Function1a28a0(cell, position);
-            cell->Function2d6f80(g_player_65e440, false);
+            cell->AttachReference(g_player_65e440, false);
             g_ioManager_65e440->Functionfc6be0(kIOOption);
         }
     }

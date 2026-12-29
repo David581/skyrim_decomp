@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xe536d0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "a test in both directions",
+        "a flag setter"
+      ],
+      "still_differs": "one store comes before the update of the flag",
+      "suspected_cause": "the setter of the cursor position",
+      "best_similarity": 70.69,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

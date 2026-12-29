@@ -1,0 +1,144 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__imp_CloseHandle": {
+      "rva": 24937072,
+      "size": null
+    },
+    "__imp_WaitForSingleObjectEx": {
+      "rva": 24936760,
+      "size": null
+    },
+    "__imp_SetEvent": {
+      "rva": 24936744,
+      "size": null
+    },
+    "__imp_Sleep": {
+      "rva": 24937544,
+      "size": null
+    },
+    "?ShutDownJobLists60e7f0@@YAXXZ": {
+      "rva": 6350832,
+      "size": 330
+    },
+    "?Helper6e4c10@@YAXXZ": {
+      "rva": 7228432,
+      "size": null
+    },
+    "?g_jobLists3220a10@@3PAV?$unique_ptr@VJobListWithEvent@@U?$default_delete@VJobListWithEvent@@@std@@@std@@A": {
+      "rva": 52562448,
+      "size": null
+    },
+    "?HelperEbb260@@YAXPEAX@Z": {
+      "rva": 15446624,
+      "size": null
+    },
+    "?g_jobLists3220a78@@3VJobListArray@@A": {
+      "rva": 52562552,
+      "size": null
+    },
+    "??1JobList_60d740@@QEAA@XZ": {
+      "rva": 15445536,
+      "size": null
+    },
+    "??3@YAXPEAX_K@Z": {
+      "rva": 22705212,
+      "size": null
+    },
+    "?liveInstance@?$BSTSingletonSDM@VServingThread@JobListManager@@UBSTSingletonSDMOpStaticBuffer@@@@2PEAVServingThread@JobListManager@@EA": {
+      "rva": 52562576,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__imp_CloseHandle",
+        "rva": "0x17c8270",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__imp_WaitForSingleObjectEx",
+        "rva": "0x17c8138",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__imp_SetEvent",
+        "rva": "0x17c8128",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__imp_Sleep",
+        "rva": "0x17c8448",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ShutDownJobLists60e7f0@@YAXXZ",
+        "rva": "0x60e7f0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Helper6e4c10@@YAXXZ",
+        "rva": "0x6e4c10",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_jobLists3220a10@@3PAV?$unique_ptr@VJobListWithEvent@@U?$default_delete@VJobListWithEvent@@@std@@@std@@A",
+        "rva": "0x3220a10",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?HelperEbb260@@YAXPEAX@Z",
+        "rva": "0xebb260",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_jobLists3220a78@@3VJobListArray@@A",
+        "rva": "0x3220a78",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1JobList_60d740@@QEAA@XZ",
+        "rva": "0xebae20",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??3@YAXPEAX_K@Z",
+        "rva": "0x15a743c",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?liveInstance@?$BSTSingletonSDM@VServingThread@JobListManager@@UBSTSingletonSDMOpStaticBuffer@@@@2PEAVServingThread@JobListManager@@EA",
+        "rva": "0x3220a90",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

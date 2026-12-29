@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x597800",
+  "records": [
+    {
+      "category": "other",
+      "tried": [
+        "several forms with the precise and the fast floating point recipes"
+      ],
+      "still_differs": "over a quarter of the instructions",
+      "suspected_cause": "unknown; the fast floating point recipe comes closest",
+      "best_similarity": 71.0,
+      "similarity_basis": "share of equal instructions in a local variant checker",
+      "model": "claude-code",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

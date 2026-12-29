@@ -1,4 +1,4 @@
-// Source exposure: mixed (local target analysis, public declarations and permitted sibling; CommonLibSSE-NG declarations; through TESForm_667ad0.h, community declarations).
+// Source exposure: mixed (local target analysis, public declarations and permitted sibling; CommonLibSSE-NG declarations; through TESForm_2b68d0.h, community declarations).
 // Origin: reconstructed from target and sibling hints.
 // names: GUESS(low); signatures and type names are hypotheses.
 // TaskQueueInterface::QueueNodeDetach: SIBLING(fo4-private@1b765c70, author-permission); adapted task construction.
@@ -11,7 +11,7 @@
 // RipplePoint: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); a minimal stand-in
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 #pragma once
-#include "../skyrim_shared/forms/TESForm_667ad0.h"
+#include "../skyrim_shared/forms/TESForm_2b68d0.h"
 #include <cstdint>
 class NiRefObject { public: virtual ~NiRefObject(); virtual void DeleteThis(); volatile long refCount; };
 class NiAVObject : public NiRefObject {};

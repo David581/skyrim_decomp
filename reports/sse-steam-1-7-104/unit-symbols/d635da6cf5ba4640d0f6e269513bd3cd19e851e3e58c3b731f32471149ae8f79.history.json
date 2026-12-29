@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/d635da6cf5ba4640d0f6e269513bd3cd19e851e3e58c3b731f32471149ae8f79.json",
+  "versions": [
+    {
+      "sha256": "d635da6cf5ba4640d0f6e269513bd3cd19e851e3e58c3b731f32471149ae8f79",
+      "base": null,
+      "added": [
+        "?GetBoundMax@TESObjectREFR_2eefc0@@QEBA?AUNiPoint3@@XZ",
+        "?RefrCurrent_tls_0x5f8@@3PEBVTESObjectREFR_2eeec0@@EB",
+        "?RefrNode_tls_0x5f0@@3PEBVNiAVObject@@EB",
+        "?g_boundName@@3VBSFixedString@@B",
+        "?GetExtraDataByName@NiAVObject@@QEBAPEAVNiExtraData@@AEBVBSFixedString@@@Z",
+        "?g_boundMax31df358@@3UNiPoint3@@A",
+        "?GetBoundMaximum@TESBoundObject_2eeec0@@QEBA?AUNiPoint3@@XZ"
+      ]
+    }
+  ]
+}

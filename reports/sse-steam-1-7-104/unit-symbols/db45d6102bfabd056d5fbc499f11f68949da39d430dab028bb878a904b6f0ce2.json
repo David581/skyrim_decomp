@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?Rebuild@?$RebuildTree@IUTreeBox@@@@QEAAXXZ": {
+      "rva": 18050464,
+      "size": 771
+    },
+    "?Gather@?$RebuildTree@IUTreeBox@@@@QEAAXIAEAU?$WorkArray@I@@0@Z": {
+      "rva": 18044304,
+      "size": null
+    },
+    "?Release@Pool@?$RebuildTree@IUTreeBox@@@@QEAAXI@Z": {
+      "rva": 18051904,
+      "size": null
+    },
+    "?unk@Global20bce08@@2VHeapAllocator20bce08@@A": {
+      "rva": 34328072,
+      "size": null
+    },
+    "?ReserveWorkArray@@YAXAEAVAllocator20bce08@@PEAXHH@Z": {
+      "rva": 11155184,
+      "size": null
+    },
+    "?Get@Pool@?$RebuildTree@IUTreeBox@@@@QEAAPEAUNode@2@I@Z": {
+      "rva": 18046608,
+      "size": null
+    },
+    "?Split@?$RebuildTree@IUTreeBox@@@@QEAAXPEAUTreeBox@@PEBQEAXHPEAUNode@1@AEAU?$WorkArray@I@@_N@Z": {
+      "rva": 18039776,
+      "size": null
+    },
+    "?Update@?$RebuildTree@IUTreeBox@@@@QEAAXPEAUNode@1@II@Z": {
+      "rva": 18046080,
+      "size": null
+    },
+    "?Walk@?$RebuildTree@IUTreeBox@@@@QEAAXPEAUNode@1@H@Z": {
+      "rva": 18042096,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?Rebuild@?$RebuildTree@IUTreeBox@@@@QEAAXXZ",
+        "rva": "0x1136da0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Gather@?$RebuildTree@IUTreeBox@@@@QEAAXIAEAU?$WorkArray@I@@0@Z",
+        "rva": "0x1135590",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Release@Pool@?$RebuildTree@IUTreeBox@@@@QEAAXI@Z",
+        "rva": "0x1137340",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?unk@Global20bce08@@2VHeapAllocator20bce08@@A",
+        "rva": "0x20bce08",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ReserveWorkArray@@YAXAEAVAllocator20bce08@@PEAXHH@Z",
+        "rva": "0xaa36f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Get@Pool@?$RebuildTree@IUTreeBox@@@@QEAAPEAUNode@2@I@Z",
+        "rva": "0x1135e90",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Split@?$RebuildTree@IUTreeBox@@@@QEAAXPEAUTreeBox@@PEBQEAXHPEAUNode@1@AEAU?$WorkArray@I@@_N@Z",
+        "rva": "0x11343e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Update@?$RebuildTree@IUTreeBox@@@@QEAAXPEAUNode@1@II@Z",
+        "rva": "0x1135c80",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Walk@?$RebuildTree@IUTreeBox@@@@QEAAXPEAUNode@1@H@Z",
+        "rva": "0x1134cf0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

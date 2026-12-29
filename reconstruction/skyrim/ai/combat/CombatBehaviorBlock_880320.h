@@ -6,6 +6,7 @@
 // Adapted bodies: none
 // CombatBehaviorThread, g_currentThread_tls_0x6a0: from the merged header CombatBehaviorThread.h, labelled there
 // CombatBehaviorBlock: EXE_RTTI STANDIN; only the members used here are declared, the bases between them are left out
+// CombatBehaviorBlock::Enter: GUESS(low); as in the merged CombatBehaviorContextMelee.h
 // CombatBehaviorBlock::Update, CombatBehaviorBlock::blockTimer, CombatBehaviorBlock::bashTimer, CombatBehaviorBlock::checkDistanceTimer: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); members are spelled there with a type prefix (spPath, fReach)
 #pragma once
 
@@ -14,6 +15,7 @@
 class CombatBehaviorBlock
 {
 public:
+    void Enter();  // compared: 0x880070
     void Update();
 
     AITimer blockTimer;  // 00

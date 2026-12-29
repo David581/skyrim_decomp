@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/a0ad54ad2ba903ea156ba581408fc6eea657252fc57e8524dc2018a7250e0c97.json",
+  "versions": [
+    {
+      "sha256": "a0ad54ad2ba903ea156ba581408fc6eea657252fc57e8524dc2018a7250e0c97",
+      "base": null,
+      "added": [
+        "?HasShadowCasterLight@ShadowSceneNode_150ffa0@@QEAA_NPEBVNiLight@@@Z"
+      ]
+    }
+  ]
+}

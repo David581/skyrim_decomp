@@ -1,0 +1,177 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__GSHandlerCheck": {
+      "rva": 22710484,
+      "size": null
+    },
+    "?TraceScriptValue@@YAXAEBUTraceCall_d18760@@@Z": {
+      "rva": 13731680,
+      "size": 550
+    },
+    "__security_cookie": {
+      "rva": 34448520,
+      "size": null
+    },
+    "?Arg@GASFnCall@@QEBAAEAVGASValue@@I@Z": {
+      "rva": 13682672,
+      "size": null
+    },
+    "?ToObjectInterface_d0e5f0@GASValue@@QEBAPEAVGASObjectInterface@@PEAVGASEnvironment@@@Z": {
+      "rva": 13690352,
+      "size": null
+    },
+    "?InvokeTraceMethod@@YA_NAEBVGASValue@@PEAV1@PEAVGASObjectInterface@@PEAVGASEnvironment@@HHPEBD@Z": {
+      "rva": 13789008,
+      "size": null
+    },
+    "?ToString_d0ead0@GASValue@@QEBA?AVASConstString@@PEAVGASEnvironment@@H_N@Z": {
+      "rva": 13691600,
+      "size": null
+    },
+    "?Format_1a28f84@@3QBDB": {
+      "rva": 27430788,
+      "size": null
+    },
+    "?Print@TraceCall_d18760@@QEBAXPEBDZZ": {
+      "rva": 13810480,
+      "size": null
+    },
+    "?ReleaseNode@GASStringNode@@QEAAXXZ": {
+      "rva": 13674464,
+      "size": null
+    },
+    "??1GASValue@@QEAA@XZ": {
+      "rva": 13680176,
+      "size": null
+    },
+    "__security_check_cookie": {
+      "rva": 22710752,
+      "size": null
+    },
+    "?CopyTraceText@@YAHPEAD_KPEBD1@Z": {
+      "rva": 22714498,
+      "size": null
+    },
+    "?Format_1a28f88@@3QBDB": {
+      "rva": 27430792,
+      "size": null
+    },
+    "__report_rangecheckfailure": {
+      "rva": 22709808,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__GSHandlerCheck",
+        "rva": "0x15a88d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?TraceScriptValue@@YAXAEBUTraceCall_d18760@@@Z",
+        "rva": "0xd18760",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__security_cookie",
+        "rva": "0x20da488",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Arg@GASFnCall@@QEBAAEAVGASValue@@I@Z",
+        "rva": "0xd0c7f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ToObjectInterface_d0e5f0@GASValue@@QEBAPEAVGASObjectInterface@@PEAVGASEnvironment@@@Z",
+        "rva": "0xd0e5f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?InvokeTraceMethod@@YA_NAEBVGASValue@@PEAV1@PEAVGASObjectInterface@@PEAVGASEnvironment@@HHPEBD@Z",
+        "rva": "0xd26750",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ToString_d0ead0@GASValue@@QEBA?AVASConstString@@PEAVGASEnvironment@@H_N@Z",
+        "rva": "0xd0ead0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Format_1a28f84@@3QBDB",
+        "rva": "0x1a28f84",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Print@TraceCall_d18760@@QEBAXPEBDZZ",
+        "rva": "0xd2bb30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ReleaseNode@GASStringNode@@QEAAXXZ",
+        "rva": "0xd0a7e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1GASValue@@QEAA@XZ",
+        "rva": "0xd0be30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__security_check_cookie",
+        "rva": "0x15a89e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?CopyTraceText@@YAHPEAD_KPEBD1@Z",
+        "rva": "0x15a9882",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Format_1a28f88@@3QBDB",
+        "rva": "0x1a28f88",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__report_rangecheckfailure",
+        "rva": "0x15a8630",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

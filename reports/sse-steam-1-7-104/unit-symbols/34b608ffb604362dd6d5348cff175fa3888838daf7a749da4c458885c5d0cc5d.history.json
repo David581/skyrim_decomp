@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/34b608ffb604362dd6d5348cff175fa3888838daf7a749da4c458885c5d0cc5d.json",
+  "versions": [
+    {
+      "sha256": "34b608ffb604362dd6d5348cff175fa3888838daf7a749da4c458885c5d0cc5d",
+      "base": null,
+      "added": [
+        "?RemoveObject@EquipManager6df300@@QEAAXPEAUActor6df300@@PEAVTESForm@@AEAUParams6df300@@@Z",
+        "?g_slotBeingReplaced_tls_0x680@@3PEAVBGSEquipSlot@@EA",
+        "?g_player31df300@@3PEAUActor6df300@@EA",
+        "?Function6c8830@Actor6df300@@QEAAXXZ",
+        "?FindEquipType1d7310@@YAPEAUType6df300@@PEAVTESForm@@@Z",
+        "?Function38fa30@@YAPEAVBGSEquipSlot@@XZ",
+        "?Function38fa40@@YAPEAVBGSEquipSlot@@XZ",
+        "?Function6eb260@Process6df300@@QEAAXPEAVTESForm@@PEAVBGSEquipSlot@@@Z",
+        "?IsHandEquipSlot@BGSEquipSlot@@SA_NPEBV1@@Z",
+        "?Function67e8d0@Actor6df300@@QEAAXPEAVBGSEquipSlot@@@Z",
+        "?ContainsSlot@BGSEquipSlot@@QEBA_NPEBVTESForm@@@Z",
+        "?Function6de040@EquipManager6df300@@QEAAXPEAUActor6df300@@PEAVTESForm@@AEAUParams6df300@@@Z",
+        "?g_hands3230778@@3PEAUHands6df300@@EA",
+        "?Function778d60@Hands6df300@@QEAAPEAVTESForm@@H@Z",
+        "?RememberHandItem778cd0@Hands6df300@@QEAAXHPEAVTESForm@@@Z",
+        "?Function6dd7b0@EquipManager6df300@@QEAAXPEAUActor6df300@@PEAVTESForm@@PEAVBGSEquipSlot@@@Z",
+        "?Function6c9110@Actor6df300@@QEAAXXZ"
+      ]
+    }
+  ]
+}

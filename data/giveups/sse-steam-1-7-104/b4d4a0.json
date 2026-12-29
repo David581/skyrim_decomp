@@ -18,6 +18,24 @@
       "best_code": {
         "kind": "none"
       }
+    },
+    {
+      "category": "register-schedule",
+      "tried": [
+        "a helper by value and by reference",
+        "offsets and corners moved in place",
+        "the size computed last"
+      ],
+      "still_differs": "every step agrees; the corners stand in other registers",
+      "suspected_cause": "the vector methods",
+      "best_similarity": 46.99,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }

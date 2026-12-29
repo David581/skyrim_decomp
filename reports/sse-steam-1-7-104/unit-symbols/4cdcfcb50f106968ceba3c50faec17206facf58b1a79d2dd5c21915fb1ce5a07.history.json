@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/4cdcfcb50f106968ceba3c50faec17206facf58b1a79d2dd5c21915fb1ce5a07.json",
+  "versions": [
+    {
+      "sha256": "4cdcfcb50f106968ceba3c50faec17206facf58b1a79d2dd5c21915fb1ce5a07",
+      "base": null,
+      "added": [
+        "?SetDynamic_1074bc0@bhkRagdollController@@QEAAX_N@Z",
+        "?SetMotionType@NiAVObject@@SA_NPEAV1@W4MotionType@@_N22@Z",
+        "?SetMotionType@hkpRigidBody_1073500@@QEAAXW4HavokMotionType@@II@Z",
+        "?Function1076180@bhkRagdollController@@QEAAX_N@Z"
+      ]
+    }
+  ]
+}

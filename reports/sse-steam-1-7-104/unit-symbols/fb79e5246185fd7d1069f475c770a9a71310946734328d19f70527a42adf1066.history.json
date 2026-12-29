@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/fb79e5246185fd7d1069f475c770a9a71310946734328d19f70527a42adf1066.json",
+  "versions": [
+    {
+      "sha256": "fb79e5246185fd7d1069f475c770a9a71310946734328d19f70527a42adf1066",
+      "base": null,
+      "added": [
+        "__xmm@80000000800000008000000080000000",
+        "?TestEdgePair01@@YA_NPEAUEdgePairSweep@@@Z"
+      ]
+    }
+  ]
+}

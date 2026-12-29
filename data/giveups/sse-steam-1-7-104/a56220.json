@@ -20,6 +20,22 @@
       "best_code": {
         "kind": "none"
       }
+    },
+    {
+      "category": "control-flow",
+      "tried": [
+        "Tests of the kind of item as a chain, as a choice by the object, and as two alternatives; six orders of them",
+        "One flag for the early exits in place of returns; an iterator class with a copy constructor"
+      ],
+      "still_differs": "One branch the other way round. Only a form with a test that can never fail gives all bytes, and it is not offered as source.",
+      "suspected_cause": "guess: another way of remembering which kind of item was added",
+      "best_similarity": 99.8,
+      "model": "claude-opus-5-6",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }

@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/e10bd8c32db0d2dd0db38b2430b954f722c7cdfbd620724e91a80a41b0cf3471.json",
+  "versions": [
+    {
+      "sha256": "e10bd8c32db0d2dd0db38b2430b954f722c7cdfbd620724e91a80a41b0cf3471",
+      "base": null,
+      "added": [
+        "__real@3f800000",
+        "__CxxFrameHandler3",
+        "?Function1bd1e0@@YAPEAUHandle_1bd1e0@@PEAXPEAU1@PEAUForm_1bd1e0@@PEBUVec3_1bd1e0@@3PEAUCell_1bd1e0@@PEBUWorldSpace_1bd1e0@@@Z",
+        "?g_nullHandle_1bd1e0@@3UHandle_1bd1e0@@A",
+        "?CellAtCoordinates@WorldSpace_1bd1e0@@QEBAPEAUCell_1bd1e0@@HH@Z",
+        "??_7LaunchData_1bd1e0@@6B@",
+        "?g_zeroPoint_1bd1e0@@3UVec3_1bd1e0@@B",
+        "?LaunchProjectile_1bd1e0@@YAPEAUHandle_1bd1e0@@PEAU1@PEAULaunchData_1bd1e0@@@Z",
+        "??1LaunchData_1bd1e0@@UEAA@XZ"
+      ]
+    }
+  ]
+}

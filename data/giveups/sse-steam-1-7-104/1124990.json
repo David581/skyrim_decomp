@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x1124990",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "about fifteen forms of the copy"
+      ],
+      "still_differs": "other registers in the copy, and one store of zero",
+      "suspected_cause": "the copy method of the job",
+      "best_similarity": 16.83,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

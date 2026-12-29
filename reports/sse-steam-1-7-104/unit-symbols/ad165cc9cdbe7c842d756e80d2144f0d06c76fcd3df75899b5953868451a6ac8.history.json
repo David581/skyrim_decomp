@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/ad165cc9cdbe7c842d756e80d2144f0d06c76fcd3df75899b5953868451a6ac8.json",
+  "versions": [
+    {
+      "sha256": "ad165cc9cdbe7c842d756e80d2144f0d06c76fcd3df75899b5953868451a6ac8",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?CreateBlendInterpolator@NiPoint3InterpController@@QEBAPEAVNiBlendInterpolator@@G_N0ME@Z",
+        "?CreateBlendInterpolator@NiFloatInterpController@@QEBAPEAVNiBlendInterpolator@@G_N0ME@Z",
+        "?CreateBlendInterpolator@NiBoolInterpController@@QEBAPEAVNiBlendInterpolator@@G_N0ME@Z",
+        "?CreateBlendInterpolator@NiPSysModifierFloatCtlr@@QEBAPEAVNiBlendInterpolator@@G_N0ME@Z",
+        "?CreateBlendInterpolator@NiPSysModifierBoolCtlr@@QEBAPEAVNiBlendInterpolator@@G_N0ME@Z",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??0NiBlendPoint3Interpolator@@QEAA@_NME@Z",
+        "??3@YAXPEAX_K@Z",
+        "??0NiBlendFloatInterpolator@@QEAA@_NME@Z",
+        "??0NiBlendBoolInterpolator@@QEAA@_NME@Z"
+      ]
+    }
+  ]
+}

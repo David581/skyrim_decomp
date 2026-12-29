@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/3e74ce02872a1e3908602c57ae4f8e4c60c5f1e9ef0554ab690a7a4f519c124f.json",
+  "versions": [
+    {
+      "sha256": "3e74ce02872a1e3908602c57ae4f8e4c60c5f1e9ef0554ab690a7a4f519c124f",
+      "base": null,
+      "added": [
+        "??0Ownere2c190@@QEAA@PEAUSettingsOwner_e2c190@@PEAVGRefCountImpl@@11PEAX2_N@Z",
+        "??_7GRefCountImplCore@@6B@",
+        "??_7Ownere2c190@@6B@",
+        "?AddRef@GRefCountImpl@@QEAAHXZ",
+        "?InitializeGrid_e84800@DataOperations@@SAPEAUGridState@DataOperationsData@@PEAU23@@Z",
+        "??0Ownere853c0@@QEAA@XZ"
+      ]
+    }
+  ]
+}

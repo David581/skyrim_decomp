@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/79ead0b4eb5f350962b1374eaee38046fb319c57f57406f76e77a2a11c69c900.json",
+  "versions": [
+    {
+      "sha256": "79ead0b4eb5f350962b1374eaee38046fb319c57f57406f76e77a2a11c69c900",
+      "base": null,
+      "added": [
+        "?SelectEntry@FavoritesMenu@@SAXAEBVFxDelegateArgs@@@Z",
+        "?g_interfaceStrings21a05c8@@3PEAVInterfaceStrings@@EA",
+        "?g_messageQueue21a05c0@@3PEAVUIMessageQueue@@EA",
+        "?AddMessage@UIMessageQueue@@QEAAXAEBUBSFixedString@@W4UI_MESSAGE_TYPE@@PEAVIUIMessageData@@@Z",
+        "?g_selectedFavoriteIndex3256408@@3IA",
+        "?g_selectedFavoriteItem3256400@@3PEAXEA"
+      ]
+    }
+  ]
+}

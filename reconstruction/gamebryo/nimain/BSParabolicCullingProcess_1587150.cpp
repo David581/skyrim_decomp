@@ -19,6 +19,7 @@ std::int32_t BSParabolicCullingProcess::GetHemisphereMask(NiBound* a_bound)
     sum += dz * dz;
     const float distance = sqrtf(sum) - a_bound->radius - lightRadius;
     if (distance < 0.0f) {
+        // RULE-EXCEPTION: R16, calling SignedDistance here changes the compiled code.
         const float plane = equatorialPlane.normal.x * a_bound->center.x
             + equatorialPlane.normal.y * a_bound->center.y
             + equatorialPlane.normal.z * a_bound->center.z - equatorialPlane.constant;

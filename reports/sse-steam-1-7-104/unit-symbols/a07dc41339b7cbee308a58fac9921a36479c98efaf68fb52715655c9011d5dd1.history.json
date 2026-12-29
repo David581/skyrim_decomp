@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/a07dc41339b7cbee308a58fac9921a36479c98efaf68fb52715655c9011d5dd1.json",
+  "versions": [
+    {
+      "sha256": "a07dc41339b7cbee308a58fac9921a36479c98efaf68fb52715655c9011d5dd1",
+      "base": null,
+      "added": [
+        "__imp_TlsGetValue",
+        "__real@3f000000",
+        "__real@40800000",
+        "__real@40000000",
+        "?Cast@SphereRay_b45f30@@SAHAEBURay@1@PEBT__m128@@HPEAMPEAH@Z",
+        "?g_hkMonitorStreamTlsIndex@@3IA",
+        "?g_spheres19eb330@@3QBDB",
+        "__xmm@80000000800000008000000080000000",
+        "?g_timerEnd@@3QBDB"
+      ]
+    }
+  ]
+}

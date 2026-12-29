@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/5fce783b68f5510d962072ff13976e88221a2b152c7066e735fffdafc5e27e69.json",
+  "versions": [
+    {
+      "sha256": "5fce783b68f5510d962072ff13976e88221a2b152c7066e735fffdafc5e27e69",
+      "base": null,
+      "added": [
+        "__ImageBase",
+        "__imp_atoi",
+        "__imp_atof",
+        "__imp_strtoul",
+        "?ChangeOption@OptionCommand_34f2f0@@SA_NPEBUSCRIPT_PARAMETER@@PEAVScriptData@@PEAVTESObjectREFR@@2PEAVScript@@PEAVScriptLocals@@AEANAEAI@Z",
+        "?Script_tls_0x600@@3_NA",
+        "?ParseParameters@Script@@SA_NPEBUSCRIPT_PARAMETER@@PEAVScriptData@@AEAIPEAVTESObjectREFR@@3PEAV1@PEAVScriptLocals@@ZZ",
+        "?Collection@OptionCommand_34f2f0@@SAPEAV1@XZ",
+        "?Lookup@OptionCommand_34f2f0@@QEAAPEAVSetting@@PEBD@Z",
+        "?Preferences@OptionCommand_34f2f0@@SAPEAV1@XZ",
+        "?g_optionText183df88@@3QBDB",
+        "?DataType@Setting@@SA?AW4Type@1@PEBD@Z",
+        "?g_optionText183def0@@3QBDB",
+        "?g_31dfb70@@3PEAVConsoleLog@@EA",
+        "?Function90f1b0@ConsoleLog@@QEAAHPEBDZZ",
+        "?g_optionText183df08@@3QBDB",
+        "?SetStringValue@Setting@@QEAAAEAV1@PEBD@Z",
+        "?g_optionText183df20@@3QBDB",
+        "?g_optionText183df38@@3QBDB",
+        "?g_optionText183df50@@3QBDB",
+        "?g_optionText183dfa8@@3QBDB",
+        "?g_optionText183dfc8@@3QBDB",
+        "?g_optionText183df68@@3QBDB"
+      ]
+    }
+  ]
+}

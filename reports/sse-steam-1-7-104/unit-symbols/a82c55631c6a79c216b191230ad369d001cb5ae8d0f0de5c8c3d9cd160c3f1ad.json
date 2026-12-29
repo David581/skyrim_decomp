@@ -1,0 +1,89 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?Clear@World_b5be80@@QEAAXXZ": {
+      "rva": 11910784,
+      "size": 468
+    },
+    "?RemovePhantomBatch@AhkpWorld_b56e40@@QEAAXPEBQEAXH@Z": {
+      "rva": 11888512,
+      "size": null
+    },
+    "?tempAllocator20bce00@@3VhkMemoryAllocator@@A": {
+      "rva": 34328064,
+      "size": null
+    },
+    "?Append@Batch_b5be80@@QEAAXAEAVhkMemoryAllocator@@PEBQEAXH@Z": {
+      "rva": 11914768,
+      "size": null
+    },
+    "?RemoveEntityBatch@AhkpWorld_b56e40@@QEAAXPEBQEAXH@Z": {
+      "rva": 11883776,
+      "size": null
+    },
+    "?Detach@World_b5be80@@QEAAXPEAUIsland_b5be80@@@Z": {
+      "rva": 11935536,
+      "size": null
+    },
+    "?Finish@World_b5be80@@QEAAXXZ": {
+      "rva": 11977712,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?Clear@World_b5be80@@QEAAXXZ",
+        "rva": "0xb5be80",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?RemovePhantomBatch@AhkpWorld_b56e40@@QEAAXPEBQEAXH@Z",
+        "rva": "0xb56780",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?tempAllocator20bce00@@3VhkMemoryAllocator@@A",
+        "rva": "0x20bce00",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Append@Batch_b5be80@@QEAAXAEAVhkMemoryAllocator@@PEBQEAXH@Z",
+        "rva": "0xb5ce10",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?RemoveEntityBatch@AhkpWorld_b56e40@@QEAAXPEBQEAXH@Z",
+        "rva": "0xb55500",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Detach@World_b5be80@@QEAAXPEAUIsland_b5be80@@@Z",
+        "rva": "0xb61f30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Finish@World_b5be80@@QEAAXXZ",
+        "rva": "0xb6c3f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

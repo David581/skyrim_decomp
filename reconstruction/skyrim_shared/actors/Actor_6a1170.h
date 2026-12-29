@@ -39,6 +39,16 @@
 // ExtraDataList::lockOwner, ExtraDataList::lockCount, ExtraDataList::presence, refCount: GUESS(low); members named as in merged units
 // g_playerHandle3230774, g_player3230778, g_nullHandle219e55c: GUESS(low); as in the merged units
 // g_essentialInvulnerableSetting20b71e0: GUESS(low); named after its use here
+// kIsSitting, kIsSleeping, GetSitSleepState, GetFaceGenAnimationData, BSFaceGenAnimationData: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// StopInteractingQuick, a_unk02: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); as in the merged skyrim_shared/actors/Actor_6d2a40.h
+// InitiateGetUpPackage: CRASHLOGGER_PDB(59818@2026.10.24); as in the merged skyrim/ai/ActorProcess_7016d0.h
+// InitiateMovementBlockedPackage: CRASHLOGGER_PDB(59818@2026.10.24); as in the merged skyrim_shared/actors/Actor_680db0.h
+// ClearFurniture: CRASHLOGGER_PDB(59818@2026.10.24); as in the merged skyrim_shared/actors/Actor_6d2a40.h
+// DidPathingFail: SIBLING(momusdigital/fnv_decomp@2b07cb3e, CC0-1.0); as in the merged skyrim/ai/ActorProcess_7016d0.h
+// GetPathingRequest6a5bc0, a_request: GUESS(low); as in the merged skyrim/ai/ActorProcess_6f5b00.h
+// SetTarget, a_target, SetCurrentActionComplete, a_complete: GUESS(low); as in the merged skyrim/ai/ActorProcess_6e9330.h, but SetTarget takes the handle by value as in the merged skyrim/ai/ActorProcess_3ac6e0.h
+// Function725300, Function2ff700, Function2ffa40, a_ignoreReservations: GUESS(low); the names of the merged units at these addresses
+// BSPathingRequest, BSTSmartPointer: declared only; the types are in the header of the unit that uses them
 // Slot001 through Slot0E4, unk*, a_*, event, killer, dying, kNoMarker: GUESS(low); undeclared virtual functions, unknown ranges, parameter and local names
 #pragma once
 
@@ -51,7 +61,14 @@ class BSExtraData;
 class CombatController;
 class TESObjectCELL;
 class TESObjectREFR;
+class BSFaceGenAnimationData;
+class BSPathingRequest;
 struct SpellDispelData;
+
+template <class T, template <class> class RefManager>
+class BSTSmartPointer;
+template <class T>
+struct BSTSmartPointerIntrusiveRefCount;
 
 enum class ACTOR_LIFE_STATE : std::uint32_t
 {
@@ -60,7 +77,9 @@ enum class ACTOR_LIFE_STATE : std::uint32_t
 
 enum class SIT_SLEEP_STATE : std::uint32_t
 {
-    kNormal = 0
+    kNormal = 0,
+    kIsSitting = 3,
+    kIsSleeping = 7
 };
 
 extern std::uint32_t g_nullHandle219e55c;  // data at 0x219e55c
@@ -158,6 +177,9 @@ public:
 
     explicit BSPointerHandleSmartPointer(BSPointerHandle<value_type>& a_handle) { Manager::GetSmartPointer(a_handle, *this); }
     explicit BSPointerHandleSmartPointer(const BSPointerHandle<value_type>& a_handle) { Manager::GetSmartPointer(a_handle, *this); }
+
+    // A new object can take the place of the one held.
+    using NiPointer<value_type>::operator=;
 };
 
 using ActorSmartPointer = BSPointerHandleSmartPointer<BSPointerHandleManagerInterface<Actor>>;
@@ -414,7 +436,7 @@ public:
     virtual void Slot060();  // 060
     virtual void Slot061();  // 061
     virtual void Slot062();  // 062
-    virtual void Slot063();  // 063
+    virtual BSFaceGenAnimationData* GetFaceGenAnimationData();  // 063
     virtual void Slot064();  // 064
     virtual void Slot065();  // 065
     virtual void Slot066();  // 066
@@ -471,6 +493,8 @@ public:
     virtual void Slot099();  // 099
 
     ObjectRefHandle CreateRefHandle();  // callee at 0x2f60c0
+    std::uint32_t   Function2ff700(const Actor* a_actor, bool a_ignoreReservations);  // callee at 0x2ff700
+    bool            Function2ffa40() const;                                           // callee at 0x2ffa40
 
     OBJ_REFR       data;          // 40
     TESObjectCELL* parentCell;    // 60
@@ -559,6 +583,10 @@ public:
     void ClearRunOncePackage(Actor* a_actor);  // callee at 0x722000
     void ClearCurrentPackage(Actor* a_actor);  // callee at 0x6e99e0
     void Function6f4b40();                     // callee at 0x6f4b40
+    ObjectRefHandle Function725300() const;    // callee at 0x725300; the furniture in use
+    void SetCurrentActionComplete(bool a_complete);  // callee at 0x6e96b0
+    void ClearFurniture(Actor* a_actor);             // callee at 0x71fec0
+    void SetTarget(Actor* a_actor, ObjectRefHandle a_target);  // callee at 0x6e9750
 };
 
 class MagicTarget
@@ -583,6 +611,9 @@ class ActorState
 {
 public:
     virtual ~ActorState();  // 00
+
+    // How far the actor is with sitting or sleeping.
+    SIT_SLEEP_STATE GetSitSleepState() const { return static_cast<SIT_SLEEP_STATE>((actorState1 >> 14) & 0xF); }
 
     std::uint32_t actorState1;  // 08
     std::uint32_t actorState2;  // 0C
@@ -693,7 +724,7 @@ public:
     virtual void Slot0DB();  // 0DB
     virtual void Slot0DC();  // 0DC
     virtual void Slot0DD();  // 0DD
-    virtual void Slot0DE();  // 0DE
+    virtual void InitiateGetUpPackage();  // 0DE
     virtual void Slot0DF();  // 0DF
     virtual void Slot0E0();  // 0E0
     virtual void Slot0E1();  // 0E1
@@ -722,6 +753,10 @@ public:
     void SetLifeState(ACTOR_LIFE_STATE a_state);        // callee at 0x693200
     void Function683550(Actor* a_killer);               // callee at 0x683550
     void EndCurrentPackage(bool a_keepRunOncePackage);  // callee at 0x687080
+    void StopInteractingQuick(bool a_unk02);            // callee at 0x6d2a40
+    bool DidPathingFail() const;                        // callee at 0x6a69e0
+    void InitiateMovementBlockedPackage();              // callee at 0x680db0
+    bool GetPathingRequest6a5bc0(BSTSmartPointer<BSPathingRequest, BSTSmartPointerIntrusiveRefCount>& a_request);  // callee at 0x6a5bc0
 
     std::uint32_t     boolBits;             // 0E8
     float             updateTargetTimer;    // 0EC

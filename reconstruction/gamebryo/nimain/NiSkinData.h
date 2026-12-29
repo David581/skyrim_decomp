@@ -10,6 +10,7 @@
 #include <cstdint>
 #include <cstddef>
 #include "declarations/NiObject.h"
+#include "NiPoint3_fe54f0.h"
 
 class NiSkinPartition;
 
@@ -18,13 +19,6 @@ class NiPointer
 {
 public:
     T* object;  // 00
-};
-
-struct NiPoint3
-{
-    float x;  // 00
-    float y;  // 04
-    float z;  // 08
 };
 
 struct NiTransform

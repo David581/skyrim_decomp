@@ -18,6 +18,22 @@
       "best_code": {
         "kind": "none"
       }
+    },
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Tested signed suffix offsets, a shared length limit and 113 variants of the range copy."
+      ],
+      "still_differs": "The register used for the copy length differs. The closest attempt also repeated a length check.",
+      "suspected_cause": "The suffix and range operations may have been separate helpers.",
+      "best_similarity": 95.28,
+      "similarity_basis": "303 of 318 aligned bytes",
+      "model": "gpt-6.3-astra",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }

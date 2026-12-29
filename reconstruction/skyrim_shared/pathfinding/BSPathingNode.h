@@ -95,6 +95,7 @@ public:
     BSPathingLocation();                                            // callee at 0x11b65c0
     BSPathingLocation(const BSPathingLocation& a_other);            // callee at 0x11b6600
     BSPathingLocation(const NiPoint3& a_location, const BSTSmartPointer<BSPathingCell>& a_cell);  // callee at 0x11b6810
+    BSPathingLocation(const NiPoint3& a_location, const BSPathingLocation& a_other);  // callee at 0x11b6950
     ~BSPathingLocation();                                           // callee at 0x11b6ab0
     BSPathingLocation& operator=(const BSPathingLocation& a_other);  // callee at 0x11b6ae0
 

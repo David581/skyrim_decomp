@@ -1,11 +1,14 @@
-// Source exposure: mixed (community declarations; names from the 2013 Skyrim map; CrashLogger PDB names; the pinned image listing).
-// Code origin: original reconstruction from the pinned image listing; the form follows the matched 0x108faa0 (reconstruction/bshavok/bhkLimitedHingeConstraint_108faa0.cpp).
+// Source exposure: mixed (community declarations; names from the 2013 Skyrim map; CrashLogger PDB names; sibling sources and sibling symbol-file names, through AutoMemContext.h; run-time type information, through bhkSerializable_1082510.h; the pinned image listing).
+// Code origin: adapted in form from the merged 0x108faa0 (bshavok/bhkLimitedHingeConstraint_108faa0.cpp), and written out from the pinned image listing.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // bhkWorld, bhkWorld::Unk_2E, bhkWorld::Unk_2F, bhkWorld::GetWorld1, hkpWorld: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// bhkWorldCinfo, hkpWorldCinfo: SYMBOLS(tesv-2013-map); the class with 0x100 bytes of members this function builds, taken for the settings record of the world
+// The merged bshavok/bhkWorldCinfo_1048aa0.h declares both settings classes for their constructor, without the second base that this function converts to; so it is not included
+// bhkWorldCinfo: SYMBOLS(tesv-2013-map); the class with 0x100 bytes of members this function builds, taken for the settings record of the world
 // MemoryManager, ScrapHeap, ScrapHeap::Allocate, a_size, a_alignment: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); as in the merged unit bshavok/bhkRigidBody_10568d0.h
-// bhkCinfo, GetThreadScrapHeap, GetWorldCinfo_b547d0, kWorldMemoryContext, kCinfoAlignment, a_created, a_cinfo, a_manager, a_reserved, a_storage, a_world: GUESS(low)
-// hkpWorldCinfo::gravity, hkpWorldCinfo::broadPhaseQuerySize, hkpWorldCinfo::contactRestingVelocity, hkpWorldCinfo::broadPhaseBorderBehaviour, hkpWorldCinfo::mtPostponeAndSortBroadPhaseBorderCallbacks, hkpWorldCinfo::broadPhaseWorldAabb, hkpWorldCinfo::useKdTree, hkpWorldCinfo::useMultipleTree, hkpWorldCinfo::treeUpdateType, hkpWorldCinfo::autoUpdateKdTree, hkpWorldCinfo::collisionTolerance, hkpWorldCinfo::collisionFilter, hkpWorldCinfo::convexListFilter, hkpWorldCinfo::expectedMaxLinearVelocity, hkpWorldCinfo::sizeOfToiEventQueue, hkpWorldCinfo::expectedMinPsiDeltaTime, hkpWorldCinfo::memoryWatchDog, hkpWorldCinfo::broadPhaseNumMarkers, hkpWorldCinfo::contactPointGeneration, hkpWorldCinfo::allowToSkipConfirmedCallbacks, hkpWorldCinfo::useHybridBroadphase, hkpWorldCinfo::solverTau, hkpWorldCinfo::solverDamp, hkpWorldCinfo::solverIterations, hkpWorldCinfo::solverMicrosteps, hkpWorldCinfo::maxConstraintViolation, hkpWorldCinfo::forceCoherentConstraintOrderingInSolver, hkpWorldCinfo::snapCollisionToConvexEdgeThreshold, hkpWorldCinfo::snapCollisionToConcaveEdgeThreshold, hkpWorldCinfo::enableToiWeldRejection, hkpWorldCinfo::enableDeprecatedWelding, hkpWorldCinfo::iterativeLinearCastEarlyOutDistance, hkpWorldCinfo::iterativeLinearCastMaxIterations, hkpWorldCinfo::deactivationNumInactiveFramesSelectFlag0, hkpWorldCinfo::deactivationNumInactiveFramesSelectFlag1, hkpWorldCinfo::deactivationIntegrateCounter, hkpWorldCinfo::shouldActivateOnRigidBodyTransformChange, hkpWorldCinfo::deactivationReferenceDistance, hkpWorldCinfo::toiCollisionResponseRotateNormal, hkpWorldCinfo::maxSectorsPerMidphaseCollideTask, hkpWorldCinfo::maxSectorsPerNarrowphaseCollideTask, hkpWorldCinfo::processToisMultithreaded, hkpWorldCinfo::maxEntriesPerToiMidphaseCollideTask, hkpWorldCinfo::maxEntriesPerToiNarrowphaseCollideTask, hkpWorldCinfo::maxNumToiCollisionPairsSinglethreaded, hkpWorldCinfo::numToisTillAllowedPenetrationSimplifiedToi, hkpWorldCinfo::numToisTillAllowedPenetrationToi, hkpWorldCinfo::numToisTillAllowedPenetrationToiHigher, hkpWorldCinfo::numToisTillAllowedPenetrationToiForced, hkpWorldCinfo::enableDeactivation, hkpWorldCinfo::simulationType, hkpWorldCinfo::enableSimulationIslands, hkpWorldCinfo::minDesiredIslandSize, hkpWorldCinfo::processActionsInSingleThread, hkpWorldCinfo::allowIntegrationOfIslandsWithoutConstraintsInASeparateJob, hkpWorldCinfo::frameMarkerPsiSnap, hkpWorldCinfo::fireCollisionCallbacks, hkAabb, hkAabb::min, hkAabb::max: CRASHLOGGER_PDB(59818@2026.10.24); the types of the three pointers and of the enumerations are simplified
+// bhkCinfo, GetThreadScrapHeap, hkpWorld::getCinfo, kWorldMemoryContext, kCinfoAlignment, a_created, a_cinfo, a_manager, a_reserved, a_storage, a_world: GUESS(low)
+// hkAabb, min, max: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// hkpWorldCinfo: CRASHLOGGER_PDB(59818@2026.10.24); the offsets and types of its members, with the types of the three pointers and of the enumerations simplified
+// unk10 to unkF8: GUESS(low); the settings themselves, named by offset. The generated layout names them; the names are left out on purpose, since this function uses none of them
 // hkReferencedObject, hkReferencedObject::memSizeAndFlags, hkReferencedObject::referenceCount, hkVector4: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // hkVector4::x, hkVector4::y, hkVector4::z, hkVector4::w: GUESS(low); the four lanes of the vector
 #pragma once
@@ -36,8 +39,9 @@ struct hkAabb
     hkVector4 max;  // 10
 };
 
-struct hkReferencedObject
+class hkReferencedObject
 {
+public:
     virtual ~hkReferencedObject();
 
     std::uint16_t memSizeAndFlags;  // 08
@@ -50,71 +54,72 @@ struct hkpWorldCinfo : public hkReferencedObject
 {
     ~hkpWorldCinfo() override;
 
-    hkVector4     gravity;                                                  // 10
-    std::int32_t  broadPhaseQuerySize;                                      // 20
-    float         contactRestingVelocity;                                   // 24
-    std::uint8_t  broadPhaseBorderBehaviour;                                // 28
-    bool          mtPostponeAndSortBroadPhaseBorderCallbacks;               // 29
-    hkAabb        broadPhaseWorldAabb;                                      // 30
-    bool          useKdTree;                                                // 50
-    bool          useMultipleTree;                                          // 51
-    std::uint8_t  treeUpdateType;                                           // 52
-    bool          autoUpdateKdTree;                                         // 53
-    float         collisionTolerance;                                       // 54
-    void*         collisionFilter;                                          // 58
-    void*         convexListFilter;                                         // 60
-    float         expectedMaxLinearVelocity;                                // 68
-    std::int32_t  sizeOfToiEventQueue;                                      // 6C
-    float         expectedMinPsiDeltaTime;                                  // 70
-    void*         memoryWatchDog;                                           // 78
-    std::int32_t  broadPhaseNumMarkers;                                     // 80
-    std::uint8_t  contactPointGeneration;                                   // 84
-    bool          allowToSkipConfirmedCallbacks;                            // 85
-    bool          useHybridBroadphase;                                      // 86
-    float         solverTau;                                                // 88
-    float         solverDamp;                                               // 8C
-    std::int32_t  solverIterations;                                         // 90
-    std::int32_t  solverMicrosteps;                                         // 94
-    float         maxConstraintViolation;                                   // 98
-    bool          forceCoherentConstraintOrderingInSolver;                  // 9C
-    float         snapCollisionToConvexEdgeThreshold;                       // A0
-    float         snapCollisionToConcaveEdgeThreshold;                      // A4
-    bool          enableToiWeldRejection;                                   // A8
-    bool          enableDeprecatedWelding;                                  // A9
-    float         iterativeLinearCastEarlyOutDistance;                      // AC
-    std::int32_t  iterativeLinearCastMaxIterations;                         // B0
-    std::uint8_t  deactivationNumInactiveFramesSelectFlag0;                 // B4
-    std::uint8_t  deactivationNumInactiveFramesSelectFlag1;                 // B5
-    std::uint8_t  deactivationIntegrateCounter;                             // B6
-    bool          shouldActivateOnRigidBodyTransformChange;                 // B7
-    float         deactivationReferenceDistance;                            // B8
-    float         toiCollisionResponseRotateNormal;                         // BC
-    std::int32_t  maxSectorsPerMidphaseCollideTask;                         // C0
-    std::int32_t  maxSectorsPerNarrowphaseCollideTask;                      // C4
-    bool          processToisMultithreaded;                                 // C8
-    std::int32_t  maxEntriesPerToiMidphaseCollideTask;                      // CC
-    std::int32_t  maxEntriesPerToiNarrowphaseCollideTask;                   // D0
-    std::int32_t  maxNumToiCollisionPairsSinglethreaded;                    // D4
-    float         numToisTillAllowedPenetrationSimplifiedToi;               // D8
-    float         numToisTillAllowedPenetrationToi;                         // DC
-    float         numToisTillAllowedPenetrationToiHigher;                   // E0
-    float         numToisTillAllowedPenetrationToiForced;                   // E4
-    bool          enableDeactivation;                                       // E8
-    std::uint8_t  simulationType;                                           // E9
-    bool          enableSimulationIslands;                                  // EA
-    std::uint32_t minDesiredIslandSize;                                     // EC
-    bool          processActionsInSingleThread;                             // F0
-    bool          allowIntegrationOfIslandsWithoutConstraintsInASeparateJob;  // F1
-    float         frameMarkerPsiSnap;                                       // F4
-    bool          fireCollisionCallbacks;                                   // F8
+    hkVector4     unk10;    // 10
+    std::int32_t  unk20;    // 20
+    float         unk24;    // 24
+    std::uint8_t  unk28;    // 28
+    bool          unk29;    // 29
+    hkAabb        unk30;    // 30
+    bool          unk50;    // 50
+    bool          unk51;    // 51
+    std::uint8_t  unk52;    // 52
+    bool          unk53;    // 53
+    float         unk54;    // 54
+    void*         unk58;    // 58
+    void*         unk60;    // 60
+    float         unk68;    // 68
+    std::int32_t  unk6C;    // 6C
+    float         unk70;    // 70
+    void*         unk78;    // 78
+    std::int32_t  unk80;    // 80
+    std::uint8_t  unk84;    // 84
+    bool          unk85;    // 85
+    bool          unk86;    // 86
+    float         unk88;    // 88
+    float         unk8C;    // 8C
+    std::int32_t  unk90;    // 90
+    std::int32_t  unk94;    // 94
+    float         unk98;    // 98
+    bool          unk9C;    // 9C
+    float         unkA0;    // A0
+    float         unkA4;    // A4
+    bool          unkA8;    // A8
+    bool          unkA9;    // A9
+    float         unkAC;    // AC
+    std::int32_t  unkB0;    // B0
+    std::uint8_t  unkB4;    // B4
+    std::uint8_t  unkB5;    // B5
+    std::uint8_t  unkB6;    // B6
+    bool          unkB7;    // B7
+    float         unkB8;    // B8
+    float         unkBC;    // BC
+    std::int32_t  unkC0;    // C0
+    std::int32_t  unkC4;    // C4
+    bool          unkC8;    // C8
+    std::int32_t  unkCC;    // CC
+    std::int32_t  unkD0;    // D0
+    std::int32_t  unkD4;    // D4
+    float         unkD8;    // D8
+    float         unkDC;    // DC
+    float         unkE0;    // E0
+    float         unkE4;    // E4
+    bool          unkE8;    // E8
+    std::uint8_t  unkE9;    // E9
+    bool          unkEA;    // EA
+    std::uint32_t unkEC;    // EC
+    bool          unkF0;    // F0
+    bool          unkF1;    // F1
+    float         unkF4;    // F4
+    bool          unkF8;    // F8
 };
-static_assert(offsetof(hkpWorldCinfo, collisionTolerance) == 0x54, "hkpWorldCinfo::collisionTolerance offset");
-static_assert(offsetof(hkpWorldCinfo, solverTau) == 0x88, "hkpWorldCinfo::solverTau offset");
-static_assert(offsetof(hkpWorldCinfo, fireCollisionCallbacks) == 0xF8, "hkpWorldCinfo::fireCollisionCallbacks offset");
+static_assert(offsetof(hkpWorldCinfo, unk54) == 0x54, "hkpWorldCinfo::unk54 offset");
+static_assert(offsetof(hkpWorldCinfo, unk88) == 0x88, "hkpWorldCinfo::unk88 offset");
+static_assert(offsetof(hkpWorldCinfo, unkF8) == 0xF8, "hkpWorldCinfo::unkF8 offset");
 static_assert(sizeof(hkpWorldCinfo) == 0x100, "hkpWorldCinfo size");
 
-struct bhkWorldCinfo : public hkpWorldCinfo, public bhkCinfo
+class bhkWorldCinfo : public hkpWorldCinfo, public bhkCinfo
 {
+public:
     // Builds a record in storage the caller already has.
     static void* operator new(std::size_t, void* a_storage) { return a_storage; }
 
@@ -131,8 +136,13 @@ public:
 
 ScrapHeap* GetThreadScrapHeap(MemoryManager* a_manager, std::uint32_t a_reserved);  // callee at 0xcdd7e0
 
-// Writes the settings of a running world into a record.
-void GetWorldCinfo_b547d0(hkpWorld* a_world, hkpWorldCinfo* a_cinfo);  // callee at 0xb547d0
+// Only the function that this unit calls, as in the merged hkpCollisionCallbackUtil_b5c5c0.h.
+class hkpWorld
+{
+public:
+    // Writes the settings of a running world into a record.
+    void getCinfo(hkpWorldCinfo* a_cinfo) const;  // callee at 0xb547d0
+};
 
 class bhkWorld : public bhkSerializable_1082510
 {

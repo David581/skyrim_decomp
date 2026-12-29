@@ -1,9 +1,9 @@
-// SPDX-License-Identifier: CC0-1.0
-// Source exposure: binary-analysis (pinned image listing only).
-// Code origin: original reconstruction of a TESDataHandler-like projectile spawn helper that resolves the target exterior cell from world coordinates, builds a LaunchData descriptor on the stack, and launches the projectile.
-// Function1bd1e0, Handle_1bd1e0, Form_1bd1e0, Vec3_1bd1e0, Cell_1bd1e0, WorldSpace_1bd1e0, LaunchData_1bd1e0: GUESS(low) STANDIN; original names unknown.
-// Adapted bodies: none
+// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
+// Source exposure: mixed (community declarations; the pinned image listing).
+// Code origin: reconstruction from the pinned image listing, with one adapted constructor; the fields of the launch data follow the community declaration named in the header.
+// Adapted bodies: the constructor of LaunchData_1bd1e0 in the header, from LaunchData of skyrim_shared/refs/GrenadeProjectile_7f9ae0.h
 // 0x1bd1e0 Function1bd1e0
+// CI hash: 0x1bd1e0 ?Function1bd1e0@@YAPEAUHandle_1bd1e0@@PEAXPEAU1@PEAUForm_1bd1e0@@PEBUVec3_1bd1e0@@3PEAUCell_1bd1e0@@PEBUWorldSpace_1bd1e0@@@Z
 
 #include "FreeFunction_1bd1e0.h"
 
@@ -17,7 +17,7 @@ Handle_1bd1e0* Function1bd1e0(
     Cell_1bd1e0* a_cell,
     const WorldSpace_1bd1e0* a_world) {
     *a_out = g_nullHandle_1bd1e0;
-    if (a_form && a_form->formType1A == 0x32u) {
+    if (a_form && a_form->formType1A == kProjectileFormType_1bd1e0) {
         Cell_1bd1e0* cell;
         if (a_world) {
             const std::int32_t cellX =
@@ -30,11 +30,11 @@ Handle_1bd1e0* Function1bd1e0(
         }
         if (cell) {
             LaunchData_1bd1e0 data;
-            data.projectileBase20 = a_form;
-            data.origin08 = *a_origin;
-            data.angleZ48 = a_angles->z;
-            data.angleX4C = a_angles->x;
-            data.parentCell68 = cell;
+            data.projectileBase = a_form;
+            data.origin = *a_origin;
+            data.angleZ = a_angles->z;
+            data.angleX = a_angles->x;
+            data.parentCell = cell;
             Handle_1bd1e0 launched;
             *a_out = *LaunchProjectile_1bd1e0(&launched, &data);
         }

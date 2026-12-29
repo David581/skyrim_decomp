@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/8181108883388c0be834671c5ff90fc665b8910be5c50b3d6da6ed6afb635908.json",
+  "versions": [
+    {
+      "sha256": "8181108883388c0be834671c5ff90fc665b8910be5c50b3d6da6ed6afb635908",
+      "base": null,
+      "added": [
+        "?WriteSave@WaitQueue@@QEBA?AW4VisitResult@@AEAUWaitSave@@@Z",
+        "?g_waitOffsetWarning@@3QBDB",
+        "?FormatWarning@@YAHPEAD_KPEBDZZ",
+        "?Reserve@BSStorage@@QEAA?AW4ErrorCode@BSStorageDefs@@_K@Z"
+      ]
+    }
+  ]
+}

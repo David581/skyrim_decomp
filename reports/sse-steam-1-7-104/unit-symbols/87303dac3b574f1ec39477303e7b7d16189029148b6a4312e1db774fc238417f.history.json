@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/87303dac3b574f1ec39477303e7b7d16189029148b6a4312e1db774fc238417f.json",
+  "versions": [
+    {
+      "sha256": "87303dac3b574f1ec39477303e7b7d16189029148b6a4312e1db774fc238417f",
+      "base": null,
+      "added": [
+        "??MCZString@Value@Json@@QEBA_NAEBV012@@Z",
+        "??R?$less@VCZString@Value@Json@@@std@@QEBA_NAEBVCZString@Value@Json@@0@Z",
+        "memcmp"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/2159598337422730848decc0c7c66102d02fdfe6e599d2e0db83a7064d7c8eb7.json",
+  "versions": [
+    {
+      "sha256": "2159598337422730848decc0c7c66102d02fdfe6e599d2e0db83a7064d7c8eb7",
+      "base": null,
+      "added": [
+        "__ImageBase",
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function930390@GiftMenu@@QEAAXXZ",
+        "?Function903920@ItemList@@QEAAXAEBQEAVTESBoundObject@@@Z",
+        "?g_gifterHandle3256688@@3V?$BSPointerHandle@VActor@@@@A",
+        "?GetSmartPointer@?$HandleManager18ff80@VActor@@@@SA_NAEBV?$BSPointerHandle@VActor@@@@AEAV?$NiPointer@VActor@@@@@Z",
+        "?GetInventoryChanges@TESObjectREFR@@QEBAPEAVInventoryChanges@@XZ",
+        "?Function930c80@ItemList@@QEAAXPEAVInventoryChanges@@PEAVTESBoundObject@@AEBUItemFilter930c80@@@Z",
+        "?Free@BSTArrayHeapAllocator@@QEAAXXZ",
+        "?ClearItems@ItemList@@QEAAXXZ",
+        "?MakeInventoryChanges@TESObjectREFR@@QEAAPEAVInventoryChanges@@XZ",
+        "?FillItemList930a00@@YAXPEAUItemList@@PEAVInventoryChanges@@AEBUItemFilter930a00@@@Z",
+        "?RemoveElements@ObjectInterface@GFxValue@@QEAA_NPEAXIH@Z",
+        "?QuickSortItems@@YAXAEAV?$BSTArray@PEAUItem@ItemList@@VBSTArrayHeapAllocator@@@@AEAUItemSorter903340@@II@Z",
+        "?PushBack@ObjectInterface@GFxValue@@QEAA_NPEAXAEBV2@@Z",
+        "?Prepare@ItemSorter9030c0@@QEAAXPEAUItem@ItemList@@@Z",
+        "?QuickSortItems@@YAXAEAV?$BSTArray@PEAUItem@ItemList@@VBSTArrayHeapAllocator@@@@AEAUItemSorter9030c0@@II@Z",
+        "?Prepare@ItemSorter903200@@QEAAXPEAUItem@ItemList@@@Z",
+        "?QuickSortItems@@YAXAEAV?$BSTArray@PEAUItem@ItemList@@VBSTArrayHeapAllocator@@@@AEAUItemSorter903200@@II@Z",
+        "?g_receiverHandle325668c@@3V?$BSPointerHandle@VActor@@@@A",
+        "??0GiftBuyer@@QEAA@PEBV?$BSPointerHandle@VActor@@@@0@Z",
+        "?Function90f870@GiftBuyer@@QEAA?AW4ForEachResult@BSContainer@@PEAUItem@ItemList@@@Z",
+        "??_7?$FxResponseArgs@$0A@@@6B@",
+        "??1GFxValue@@QEAA@XZ",
+        "??0GFxValue@@QEAA@XZ",
+        "??_L@YAXPEAX_K1P6AX0@Z2@Z",
+        "?kListMethodName196f638@@3QBDB",
+        "?Invoke2@FxDelegate@@SAXPEAVGFxMovieView@@PEBDAEAVFxResponseArgsBase@@@Z",
+        "??_M@YAXPEAX_K1P6AX0@Z@Z",
+        "??1?$BSPointerHandleSmartPointer@V?$HandleManager18ff80@VActor@@@@@@QEAA@XZ",
+        "??1?$NiPointer@VActor@@@@QEAA@XZ",
+        "??1?$FxResponseArgs@$0A@@@UEAA@XZ",
+        "??1FxResponseArgsBase@@UEAA@XZ"
+      ]
+    }
+  ]
+}

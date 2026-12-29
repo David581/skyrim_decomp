@@ -1,24 +1,23 @@
 // Source exposure: mixed (names and declarations from the sibling decompilation; the pinned image listing).
 // Code origin: adapted from the sibling decompilation; adapted bodies: MapView::ClearAll.
-// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/bscore/memorymanager.cpp:11
+// SPDX-License-Identifier: CC0-1.0
 // 0x2d5db0 MapView::ClearAll
-// Sibling source: momusdigital/fnv_decomp@2b07cb3e src/bscore/memorymanager.cpp:398
-// Sibling source: momusdigital/fnv_decomp@2b07cb3e src/bscore/memorymanager.cpp:362
-// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/bscore/memorymanager.cpp:381
-// Adapted helpers: ClearAll, operatordelete
+// Sibling source: momusdigital/fnv_decomp@2b07cb3e src/bscore/memorymanager.cpp:397
+// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/bscore/memorymanager.cpp:416
 #include "MapView_2d5db0.h"
 
+// Unlink each node before either virtual callback can inspect the bucket.
 void MapView::ClearAll()
 {
-    for (unsigned int bucket = 0; bucket < unk04; ++bucket)
+    for (unsigned int bucket = 0; bucket < bucketCount; ++bucket)
     {
-        while (unk08[bucket])
+        while (buckets[bucket])
         {
-            WeightedMapNode* node = unk08[bucket];
-            unk08[bucket] = unk08[bucket]->unk00;
+            WeightedMapNode* node = buckets[bucket];
+            buckets[bucket] = node->next;
             slot4(node);
             slot6(node);
         }
     }
-    unk0C = 0;
+    entryCount = 0;
 }

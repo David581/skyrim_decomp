@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/992c3f8b13f273ee7e7dc21bee249cc5b45a245f7c486c6d2d7afac3f72b2a93.json",
+  "versions": [
+    {
+      "sha256": "992c3f8b13f273ee7e7dc21bee249cc5b45a245f7c486c6d2d7afac3f72b2a93",
+      "base": null,
+      "added": [
+        "?Slot07@hkBsdSocket_abac00@@UEAAHPEBDH@Z",
+        "?Functionaa5f90@Owneraa5f90@@SAXPEAXHI@Z",
+        "htons",
+        "?hkIsDigit@@YA?AUhkBool@@H@Z",
+        "inet_addr",
+        "gethostbyname",
+        "?Functionaa5f70@Owneraa5f70@@SAXPEAXPEBXI@Z",
+        "?Functionabb1f0@@YAHPEAVFunctionabb1f0Obj@@@Z",
+        "connect",
+        "WSAGetLastError"
+      ]
+    }
+  ]
+}

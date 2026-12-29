@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x11cf0b0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "bool result local; nested guarded block; early returns; parameter-name order; void* and const float* parameter types; 369 bounded permuter candidates"
+      ],
+      "still_differs": "Target keeps the second incoming argument in the first callee-saved register and the first argument in the second; ours assigns them the other way around, shifting the exception state map",
+      "suspected_cause": "MSVC callee-saved register assignment order for two incoming pointer arguments of equal use count",
+      "best_similarity": 79.02,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "hy4-flash",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

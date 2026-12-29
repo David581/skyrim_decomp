@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x106b110",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "Tried an inline owner lookup, motion predicates and an inverted guard with both compilers."
+      ],
+      "still_differs": "The conditions fold into different branches.",
+      "suspected_cause": "The relationship between the owner lookup and motion checks is uncertain.",
+      "best_similarity": 33.33,
+      "similarity_basis": "22 of 66 aligned bytes",
+      "model": "gpt-6.3-astra",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

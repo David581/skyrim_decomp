@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/1e9db26bab4ecacbd859cbea7a74bbded6e1687482522118024e795314aca429.json",
+  "versions": [
+    {
+      "sha256": "1e9db26bab4ecacbd859cbea7a74bbded6e1687482522118024e795314aca429",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?RemoveEntity@bhkWorld@@QEAA_NPEAVhkpEntity@@@Z",
+        "?RemovePhantom@bhkWorld@@QEAA_NPEAVhkpPhantom@@@Z",
+        "?AddSceneObject@bhkWorld@@UEAA_NPEAVNiAVObject@@_N1I1@Z",
+        "?g_worldLockEnabled@@3_NA",
+        "?LockForWrite@BSReadWriteLock@@QEAAXXZ",
+        "?Function104e070@bhkWorld@@QEAAX_N@Z",
+        "?AddReference@hkReferencedObject@@QEAAXXZ",
+        "?UnlockForWrite@BSReadWriteLock@@QEAAXXZ",
+        "?removeEntity@hkpWorld@@QEAA?AUhkBool@@PEAVhkpEntity@@@Z",
+        "??1WorldLock@@QEAA@XZ",
+        "??_7?$BSTArrayAllocatorFunctor@VBSTArrayHeapAllocator@@@@6B@",
+        "?AddUninitialized@BSTArrayBase@@QEAAIAEBVIAllocatorFunctor@1@II@Z",
+        "?RemovePhantom@hkpWorld@@QEAAXPEAVhkpPhantom@@@Z",
+        "??1?$BSTArrayAllocatorFunctor@VBSTArrayHeapAllocator@@@@UEAA@XZ",
+        "?GetBSXFlags@NiAVObject@@QEAAPEAVBSXFlags@@XZ",
+        "?g_sendCommandA3336530@@3_NA",
+        "?g_collisionCommands20d16b0@@3PAP6AXPEAVbhkWorldObject@@PEAUCollisionVisitorData@@@ZA",
+        "?VisitCollisionObjectTree@NiAVObject@@SAXPEAV1@PEAUCollisionVisitorData@@P6AXPEAVbhkWorldObject@@1@Z@Z"
+      ]
+    }
+  ]
+}

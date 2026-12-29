@@ -1,0 +1,144 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?Add@RecordTable1fbbf0@@QEAAXAEBUFormKey1fbbf0@@I@Z": {
+      "rva": 2079728,
+      "size": 706
+    },
+    "?LookupForm1e5860@@YAPEAUFormRecord1fbbf0@@I@Z": {
+      "rva": 1988704,
+      "size": null
+    },
+    "?FindFile@RecordTable1fbbf0@@QEAAPEAVTESFile@@I@Z": {
+      "rva": 2081552,
+      "size": null
+    },
+    "?SizeOf64@CRC32Calculator@@SAXAEAI_K@Z": {
+      "rva": 13510128,
+      "size": null
+    },
+    "?g_memoryManagerState@@3IA": {
+      "rva": 57257112,
+      "size": null
+    },
+    "?g_memoryManager@@3VMemoryManager@@A": {
+      "rva": 57255952,
+      "size": null
+    },
+    "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z": {
+      "rva": 13494288,
+      "size": null
+    },
+    "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z": {
+      "rva": 13492816,
+      "size": null
+    },
+    "?chainEnd@?$ScatterTable1f8e80@IPEAX@@2U?$ScatterTableEntry@IPEAX@@A": {
+      "rva": 34050556,
+      "size": null
+    },
+    "??$SetAtImpl@UNoOpPreviousValueFunctor@@@?$BSTScatterTable@U?$Traits1f8e80@PEAVTESFile@@PEAUFileEntry1fbbf0@@@@@@QEAA_NAEBQEAVTESFile@@AEBQEAUFileEntry1fbbf0@@AEAUNoOpPreviousValueFunctor@@@Z": {
+      "rva": 2085520,
+      "size": null
+    },
+    "?AddTo@FileEntry1fbbf0@@QEAAXPEAUFormRecord1fbbf0@@PEAXII@Z": {
+      "rva": 2073584,
+      "size": null
+    },
+    "?AddAt@FileEntry1fbbf0@@QEAAXPEAUFormRecord1fbbf0@@IIPEAXII@Z": {
+      "rva": 2074224,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?Add@RecordTable1fbbf0@@QEAAXAEBUFormKey1fbbf0@@I@Z",
+        "rva": "0x1fbbf0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?LookupForm1e5860@@YAPEAUFormRecord1fbbf0@@I@Z",
+        "rva": "0x1e5860",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?FindFile@RecordTable1fbbf0@@QEAAPEAVTESFile@@I@Z",
+        "rva": "0x1fc310",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SizeOf64@CRC32Calculator@@SAXAEAI_K@Z",
+        "rva": "0xce25f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_memoryManagerState@@3IA",
+        "rva": "0x369ac98",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_memoryManager@@3VMemoryManager@@A",
+        "rva": "0x369a810",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "rva": "0xcde810",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "rva": "0xcde250",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?chainEnd@?$ScatterTable1f8e80@IPEAX@@2U?$ScatterTableEntry@IPEAX@@A",
+        "rva": "0x20791fc",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??$SetAtImpl@UNoOpPreviousValueFunctor@@@?$BSTScatterTable@U?$Traits1f8e80@PEAVTESFile@@PEAUFileEntry1fbbf0@@@@@@QEAA_NAEBQEAVTESFile@@AEBQEAUFileEntry1fbbf0@@AEAUNoOpPreviousValueFunctor@@@Z",
+        "rva": "0x1fd290",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AddTo@FileEntry1fbbf0@@QEAAXPEAUFormRecord1fbbf0@@PEAXII@Z",
+        "rva": "0x1fa3f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AddAt@FileEntry1fbbf0@@QEAAXPEAUFormRecord1fbbf0@@IIPEAXII@Z",
+        "rva": "0x1fa670",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

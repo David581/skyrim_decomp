@@ -25,6 +25,23 @@
         "kind": "local",
         "ref": ".local/giveups/sse-steam-1-7-104/27c210/1"
       }
+    },
+    {
+      "category": "other",
+      "tried": [
+        "After separating the model paths and spelling out legacy defaults, I tried reading the extra race through a named form ID. That change tied the best run."
+      ],
+      "still_differs": "Separate buffers, direct model setters and byte flags together raised alignment from 1726/2142 to 1837/2142. Memberwise legacy defaults and a by-value flag test raised it to 1932/2142. The candidate was four bytes short.",
+      "suspected_cause": "Both DNAM short-read checks reach the expected cases. Argument setup and legacy DATA field copies still differ in order. Naming the extra race produced identical code. Check how its value is preserved across array growth before changing the read conditions.",
+      "best_similarity": 90.2,
+      "similarity_basis": "1932/2142 aligned matching bytes in the best local comparison",
+      "model": "gpt-6.3-astra",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "note",
+        "ref": "docs/cookbook-notes/27c210-armor-model-paths.md"
+      }
     }
   ]
 }

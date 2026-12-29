@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/c9d57cadf07150d2e887e98301a3b726557c173401887acc86c58031133a9ac4.json",
+  "versions": [
+    {
+      "sha256": "c9d57cadf07150d2e887e98301a3b726557c173401887acc86c58031133a9ac4",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?InsertEntry14991b0@@YA_NAEAV?$BSTBTreePolicy@VBSFixedString@@V1@UEntry@?$BSTScrapSet@VBSFixedString@@@@UBSTObjectArenaScrapAlloc@@$0IA@$0A@@@PEAUNode@1@AEAIAEAUStringSplit14991b0@@AEBVBSFixedString@@4AEAUInsertResult14991b0@@_N@Z",
+        "?GetEmptyString@@YAAEBVBSFixedString@@XZ",
+        "??0BSFixedString@@QEAA@AEBV0@@Z",
+        "??4BSFixedString@@QEAAAEAV0@AEBV0@@Z",
+        "?MakeRoom1499be0@@YAXPEAUNode@?$BSTBTreePolicy@VBSFixedString@@V1@UEntry@?$BSTScrapSet@VBSFixedString@@@@UBSTObjectArenaScrapAlloc@@$0IA@$0A@@@II@Z",
+        "?NewNode1499b90@@YAPEAUNode@?$BSTBTreePolicy@VBSFixedString@@V1@UEntry@?$BSTScrapSet@VBSFixedString@@@@UBSTObjectArenaScrapAlloc@@$0IA@$0A@@@PEAV2@@Z",
+        "?TakeEntry14997e0@@YAXPEAUStringSplit14991b0@@PEBUNode@?$BSTBTreePolicy@VBSFixedString@@V1@UEntry@?$BSTScrapSet@VBSFixedString@@@@UBSTObjectArenaScrapAlloc@@$0IA@$0A@@@I@Z",
+        "?Function10c240@@YAXPEAX_KPEBX1@Z",
+        "?CopyEntries1499b10@@YAXPEAUNode@?$BSTBTreePolicy@VBSFixedString@@V1@UEntry@?$BSTScrapSet@VBSFixedString@@@@UBSTObjectArenaScrapAlloc@@$0IA@$0A@@@IPEBU12@II@Z",
+        "??1BSFixedString@@QEAA@XZ",
+        "??1StringSplit14991b0@@QEAA@XZ"
+      ]
+    }
+  ]
+}

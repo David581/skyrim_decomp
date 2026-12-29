@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x10ddd20",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "Tried a listener local and explicit switch with two recipes."
+      ],
+      "still_differs": "The null guard and filtering logic still differ.",
+      "suspected_cause": "The predicate structure in the original loop is uncertain.",
+      "best_similarity": 59.52,
+      "similarity_basis": "75 of 126 aligned bytes",
+      "model": "gpt-6.3-astra",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

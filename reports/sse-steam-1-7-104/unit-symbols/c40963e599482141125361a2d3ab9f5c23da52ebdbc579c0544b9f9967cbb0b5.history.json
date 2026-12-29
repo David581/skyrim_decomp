@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/c40963e599482141125361a2d3ab9f5c23da52ebdbc579c0544b9f9967cbb0b5.json",
+  "versions": [
+    {
+      "sha256": "c40963e599482141125361a2d3ab9f5c23da52ebdbc579c0544b9f9967cbb0b5",
+      "base": null,
+      "added": [
+        "__ImageBase",
+        "__CxxFrameHandler3",
+        "?FinishRange@FinishGlobalData@@SAXII@Z",
+        "??0BGSLoadGameBuffer@@QEAA@XZ",
+        "?g_owner32303b8@@3PEAUDataOwner61caa0@@EA",
+        "?Finish1a7980@@YAXPEAUDataOwner61caa0@@PEAVBGSLoadGameBuffer@@@Z",
+        "?g_owner3254a78@@3PEAUDataOwner61caa0@@EA",
+        "?Finish8540a0@@YAXPEAUDataOwner61caa0@@PEAVBGSLoadGameBuffer@@@Z",
+        "?Finish991a10@@YAXPEAVBGSLoadGameBuffer@@@Z",
+        "?g_owner32113e8@@3PEAUDataOwner61caa0@@EA",
+        "?Finisha66fa0@@YAXPEAUDataOwner61caa0@@PEAVBGSLoadGameBuffer@@@Z",
+        "?g_owner219e588@@3PEAUDataOwner61caa0@@EA",
+        "?Finish63efc0@@YAXPEAUDataOwner61caa0@@@Z",
+        "?CurrentSky61caa0@@YAPEAUDataOwner61caa0@@XZ",
+        "?Finish4181d0@@YAXPEAUDataOwner61caa0@@PEAVBGSLoadGameBuffer@@@Z",
+        "?g_owner31a5698@@3PEAUDataOwner61caa0@@EA",
+        "?Finish7afb40@@YAXPEAUDataOwner61caa0@@PEAVBGSLoadGameBuffer@@@Z",
+        "?g_owner219e570@@3PEAUDataOwner61caa0@@EA",
+        "?Finish7874d0@@YAXPEAUDataOwner61caa0@@PEAVBGSLoadGameBuffer@@@Z",
+        "?g_text1908d40@@3QBDB",
+        "?LogLoadGameError@@YAXPEBDZZ",
+        "??1BGSLoadGameBuffer@@UEAA@XZ"
+      ]
+    }
+  ]
+}

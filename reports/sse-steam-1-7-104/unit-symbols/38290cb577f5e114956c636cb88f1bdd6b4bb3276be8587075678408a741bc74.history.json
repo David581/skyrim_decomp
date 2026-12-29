@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/38290cb577f5e114956c636cb88f1bdd6b4bb3276be8587075678408a741bc74.json",
+  "versions": [
+    {
+      "sha256": "38290cb577f5e114956c636cb88f1bdd6b4bb3276be8587075678408a741bc74",
+      "base": null,
+      "added": [
+        "?GetCurrentDialogueItem@AIProcess@@QEBA?AV?$BSTSmartPointer@VDialogueItem@@@@XZ",
+        "??1DialogueItem@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

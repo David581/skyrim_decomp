@@ -1,0 +1,122 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "??1MovementPlannerAgentNavmeshBounds@@UEAA@XZ": {
+      "rva": 19059904,
+      "size": 238
+    },
+    "??_7MovementPlannerAgentNavmeshBounds@@6BNavmeshBoundsAgentBase@@@": {
+      "rva": 28086256,
+      "size": null
+    },
+    "??_7MovementPlannerAgentNavmeshBounds@@6BNavmeshBoundsIface18@@@": {
+      "rva": 28086368,
+      "size": null
+    },
+    "??_7MovementPlannerAgentNavmeshBounds@@6BNavmeshBoundsIface20@@@": {
+      "rva": 28086408,
+      "size": null
+    },
+    "??1NavmeshBoundsStateB0@@QEAA@XZ": {
+      "rva": 18707200,
+      "size": null
+    },
+    "??3@YAXPEAX_K@Z": {
+      "rva": 22705212,
+      "size": null
+    },
+    "??1NavmeshBoundsGrid@@QEAA@XZ": {
+      "rva": 18951152,
+      "size": null
+    },
+    "??1NavmeshBoundsTail@@QEAA@XZ": {
+      "rva": 18574000,
+      "size": null
+    },
+    "??1NavmeshBoundsInterface@@UEAA@XZ": {
+      "rva": 18964416,
+      "size": null
+    },
+    "??1NavmeshBoundsAgentBase@@UEAA@XZ": {
+      "rva": 19005632,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "??1MovementPlannerAgentNavmeshBounds@@UEAA@XZ",
+        "rva": "0x122d4c0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7MovementPlannerAgentNavmeshBounds@@6BNavmeshBoundsAgentBase@@@",
+        "rva": "0x1ac8ff0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7MovementPlannerAgentNavmeshBounds@@6BNavmeshBoundsIface18@@@",
+        "rva": "0x1ac9060",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7MovementPlannerAgentNavmeshBounds@@6BNavmeshBoundsIface20@@@",
+        "rva": "0x1ac9088",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1NavmeshBoundsStateB0@@QEAA@XZ",
+        "rva": "0x11d7300",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??3@YAXPEAX_K@Z",
+        "rva": "0x15a743c",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1NavmeshBoundsGrid@@QEAA@XZ",
+        "rva": "0x1212bf0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1NavmeshBoundsTail@@QEAA@XZ",
+        "rva": "0x11b6ab0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1NavmeshBoundsInterface@@UEAA@XZ",
+        "rva": "0x1215fc0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1NavmeshBoundsAgentBase@@UEAA@XZ",
+        "rva": "0x12200c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

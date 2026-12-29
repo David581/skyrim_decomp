@@ -8,12 +8,9 @@
 #pragma once
 #include <cstddef>
 #include <cstdint>
+#include "NiPoint3_fe54f0.h"
 
 class NiUpdateData;
-struct NiPoint3
-{
-    float x, y, z;
-};
 struct NiMatrix3
 {
     float entry[3][3];

@@ -555,6 +555,7 @@ record.build_match_records(sys.argv[1], json.load(sys.stdin), sys.argv[2])
 """
 
 
+RECORD_LINT_SHOWN = 20  # lint findings a fault report lists; the bot's log has them all
 HASH_ERROR_TITLE = 'hash check could not complete'  # tools/ci_target_hash_check.py ERROR_TITLE
 
 
@@ -564,6 +565,12 @@ def refusal_reason(raw):
     line = stderr_tail(raw, 1000).split(' [entry ')[0]  # the suffix `check.validate_match` puts on every message
     found = re.fullmatch(r"(?:\w+(?:Error|Exit): )?(?:CI confirmation: |Match record: )?([A-Za-z ,;'()-]{1,120})", line)
     return found[1] if found else ''
+
+
+def lint_lines(raw):
+    """The source-lint findings in the stderr of a refused record (`record.lint_findings`), uncensored."""
+    lines = (line.strip() for line in raw.decode(errors='replace').splitlines())
+    return list(dict.fromkeys(line for line in lines if line.startswith('reconstruction/')))
 
 
 def stderr_tail(raw, limit=160):
@@ -2941,6 +2948,18 @@ def dropped_claims_text(rvas):
             'start of the pinned build, or not a function the project can compare). If one of these is a function you '
             'reconstruct, check its address in the `// 0x<rva> <Name>` line; if it is a data address or another '
             'function that a header comment mentions, no action is needed.')
+
+
+def unnamed_functions_text(found, shown=10):
+    """The sticky comment for functions with a `// CI hash:` line that no header line names."""
+    rows = [f'- `{unit}`: 0x{rva:x}' for unit, rvas in sorted(found.items()) for rva in rvas]
+    lines = ['These functions have a `// CI hash:` line, but no `// 0x<rva> <Name>` line in the comment block at the '
+             'top of the unit names them, so they would be neither compared nor reviewed:', *rows[:shown]]
+    if len(rows) > shown:
+        lines.append(f'- and {len(rows) - shown} more')
+    lines.append('Add that line for each one to the `//` lines at the very top of the unit (a line below any code, '
+                 '`#pragma` or `#include` does not count) and push; the bot checks again on the next push.')
+    return '\n'.join(lines)
 
 
 def header_rejection(problems, shown=10):
@@ -6728,8 +6747,8 @@ class Bot:
     def affected_accepted(self, units, files, functions):
         """Return unnamed stale companions by unit and all stale RVAs, including those the PR names.
 
-        A matched function's record binds the digest of its unit's include closure, so any change to
-        that closure leaves the record stale, whether or not the PR lists the function. The unit is
+        A matched function's record binds the paths and digest of its unit's include closure, so a
+        change to either makes it stale, whether or not the PR lists the function. The unit is
         known from the record, which also covers a changed header shared by several units.
         """
         from check_source_digest import fresh_closure as include_closure
@@ -6745,8 +6764,12 @@ class Bot:
             unit = source['compiled']
             key = (unit, source.get('digest_method'))
             if key not in current:
-                current[key] = tu_digest(tree, include_closure(tree, unit), key[1]) if (tree / unit).is_file() else None
-            if current[key] is not None and current[key] != source.get('digest'):
+                if not (tree / unit).is_file():
+                    continue
+                closure = include_closure(tree, unit)
+                current[key] = tu_digest(tree, closure, key[1]), closure
+            # The v2 digest survives a header move, but the recorded list of files opened does not.
+            if current[key] != (source.get('digest'), sorted(source.get('translation_unit') or ())):
                 stale.add(fn['rva'])
                 if fn['rva'] not in named:
                     out.setdefault(unit, []).append(fn['rva'])
@@ -6817,7 +6840,8 @@ class Bot:
         member of a class template is.
 
         With `credit_beyond`, the RVAs already found this way, it lists the others whose code `credit_unchanged`
-        finds unchanged. That list only decides who gets the credit, never what may skip a review.
+        finds unchanged. That list decides who gets the credit and which approvals cannot merge a head beside a
+        failure, never what may skip a review.
         """
         from check_source_digest import fresh_closure as include_closure
         tree = self.tree
@@ -8105,6 +8129,7 @@ class Bot:
             raise Stop('no hash run evidence to build records from')
         out, failed, built = self.work / 'records' / tag, set(), set()
         why = {}  # rva -> the record step's own reason, for the PR status
+        lint = {}  # rva -> the censored source-lint findings behind a refusal, for the log and the fault report
         # A carried function has no hash row to build a record from; its own accepted record moves to the new text.
         reasons = {**(state.get('carried') or {}), **(state.get('carried-c') or {})}
         carried = {int(r) for r in reasons} & set(rvas)
@@ -8191,6 +8216,10 @@ class Bot:
             if built_run.returncode or not made.is_file():
                 print(f'{stamp()} record 0x{rva:x} refused (exit {built_run.returncode}): {stderr_tail(built_run.stderr)}', file=sys.stderr, flush=True)
                 why[rva] = refusal_reason(built_run.stderr) or "the record step failed; its error is in the bot's log"
+                if found := lint_lines(built_run.stderr):
+                    private = leakgrep.load_private(Path(self.root) / '.local/leakgrep-private.txt')
+                    lint[rva] = self.censored_block('\n'.join(found), private)
+                    print('\n'.join(f'  {line}' for line in lint[rva]), file=sys.stderr, flush=True)
                 return rva, False  # the validator's refusal leaves the function drafted
             return rva, True
         for job in jobs:
@@ -8222,6 +8251,7 @@ class Bot:
         why.update(dict.fromkeys(missing, 'no compare task of this run holds it'))
         failed |= missing
         state.set('record_why', {r: text for r, text in why.items() if text})
+        state.set('record_lint', lint)
         return out, failed
 
     # ---- one PR head ----
@@ -8682,6 +8712,8 @@ class Bot:
         if not functions:
             raise Rejected('functions', 'No function headers were found in the changed units, so there is nothing '
                            'to compare. Each function needs its `// RVA 0x..., N bytes` header; fix that and push.')
+        if unnamed := self.unnamed_functions(base, files):
+            raise Rejected('rva-headers', unnamed_functions_text(unnamed))
         # The earlier check had only the description's claim block; the linked claims must cover what the units
         # actually define, and the 15-minute rule counts those functions.
         self.check_claim_first(pr, state)
@@ -8813,6 +8845,13 @@ class Bot:
                                  {r: '; '.join(lines) for r, lines in refused.items() if r not in behind}, [])
         reused = sorted(r for r in passed if r in unchanged)
         passed = [r for r in passed if r not in unchanged]
+        alone = reused and not passed and decide(everything, host1, host2, dict.fromkeys(reused, 'approve'),
+                                                 companions=extra, stale=stale, refused=refused)
+        if alone and alone['merge'] and not any(v.startswith('fail:') for v in alone['verdicts'].values()):
+            # No changed function is left to review, yet the unchanged ones alone would merge the PR (the others may
+            # be debt only). Nothing merges unread and records need a review file, so review those. Beside a failed or
+            # refused function they are not reviewed: they must not merge the PR (the check after `decide` below).
+            passed, reused = reused, []
         leak, verdict, notes, evidence_kinds, grounds, places = 'no', {}, {}, [], {}, []
         if passed and 'regressed' not in list(host1.values()) + list(host2.values()):
             progress.begin('review', 1)  # `review` counts its parts when there are several
@@ -8880,9 +8919,13 @@ class Bot:
         removed = state.once('removed', lambda: self.removed_accepted(units, files, everything))
         decision = decide(everything, host1, host2, verdict, leak=leak, companions=extra, stale=stale,
                           leak_evidence=evidence_kinds, refused=set(refused))
-        # With no review run, only untouched accepted functions can be `matched`. Recording those again must not
-        # merge a PR whose own functions failed; there is no review file to land it with either.
-        if not passed and any(v.startswith('fail:') for v in decision['verdicts'].values()):
+        # When the review approved none of the functions it was given, or did not run, only untouched accepted ones can
+        # be `matched`. Recording those again must not merge a PR whose own functions failed: the squash carries the
+        # whole head, so the rejected source would land on main. An untouched one that the review comparison could
+        # not locate was reviewed again; the credit comparison still knows it, so it does not count here.
+        credited = set(state.get('credit-unchanged' + sfx) or ())
+        if (not any(decision['verdicts'].get(r) == 'matched' and r not in credited for r in passed)
+                and any(v.startswith('fail:') for v in decision['verdicts'].values())):
             decision['merge'] = False
         if author_must_merge and all(r in behind for r, v in decision['verdicts'].items() if v == 'fail:precheck'):
             decision['author_must_merge'] = True
@@ -8961,6 +9004,19 @@ class Bot:
         print(f'{stamp()} precheck: hand-written virtual tables not checked: {why}', file=sys.stderr, flush=True)
         return None
 
+    def included_lint(self, name, build, changed):
+        """Source-lint findings of a file the PR does not change, said so that its author knows where to look.
+
+        Only a file that itself includes one of `changed` counts: any other finding was on main before the PR."""
+        try:
+            closure = check_source_digest.fresh_closure(self.tree, name)
+        except ValueError:  # it resolves only through its includer, so nothing shows that the PR reaches it
+            return []
+        if not set(closure) & set(changed):
+            return []
+        return [f'{line} (this PR does not change that file; it changes a file which that one includes)'
+                for line in lint_reconstruction.lint_file(self.tree, name, build)]
+
     def hand_vtables(self, image, closure, reports, sides):
         """Finding lines for the virtual tables the PR sets up by hand in one unit, from the symbols its compares verified.
         `sides()` gives the texts of the PR's files now and at the base."""
@@ -9007,7 +9063,10 @@ class Bot:
 
         `unchanged` are accepted functions whose definition the PR leaves as it was. The source and origin
         findings are about the text the PR wrote, so they are not held against those functions; the binding
-        check stays, because it says whether the compare evidence is of the unit as pushed.
+        check stays, because it says whether the compare evidence is of the unit as pushed. So does the source lint
+        of the files the PR leaves alone, when a unit of the PR includes them and they include a file the PR changes:
+        the record step refuses a record over a finding there (#7085, #6236). A function that only needs main merged
+        gets that said alone, because this tree lacks main's side of a file both changed; the next head is linted again.
         """
         import check
         import prereview
@@ -9029,6 +9088,7 @@ class Bot:
         out, bot_side, image = {}, [], self.vtable_image()
         sides = functools.cache(lambda: self.pr_sides(files, state.get('base_sha')))
         moved = functools.cache(lambda: self.changed_on_main(files, state.get('base_sha')))
+        broken = functools.cache(lambda name: self.included_lint(name, build, changed))
         for cpp, rvas in sorted(units.items()):
             closure = include_closure(tree, cpp)
             digest = tu_digest(tree, closure)
@@ -9036,6 +9096,7 @@ class Bot:
             unit_lines = [line for file, line in findings if file in closure or file.rsplit('.', 1)[0] == stem]
             if image is not None:
                 unit_lines += self.hand_vtables(image, closure, [evidence[r]['report'] for r in rvas if r in evidence], sides)
+            included = [line for name in sorted(set(closure) - set(changed)) for line in broken(name)]
             for rva in rvas:
                 if rva not in passed:
                     continue
@@ -9048,6 +9109,8 @@ class Bot:
                 bot_side += [f'0x{rva:x}: {fact}' for fact in theirs]
                 lines = ([] if rva in unchanged else list(unit_lines)) + [
                     f'0x{rva:x}: {prereview.BINDING_ADVICE[fact]}' for fact in mine]
+                if not old_base_only({rva: lines}):
+                    lines = included + lines
                 if lines:
                     out[rva] = lines
         if bot_side:
@@ -10282,6 +10345,31 @@ class Bot:
                            + (('\n' + dropped_claims_text(dropped)) if dropped else ''))
         return {u: sorted(rs) for u, rs in units.items()}
 
+    def unnamed_functions(self, base, files):
+        """{unit .cpp: [rva]} that a `// CI hash:` line the PR adds binds while no header line names the function.
+
+        The bot compares and reviews what the headers name, so such a function would be neither, and the PR would
+        look like one that adds nothing (#6278, #6252). Accepted functions are left out: their records name them.
+        """
+        from ci_target_hash_check import REQUEST  # the lines the CI hash job compiles and compares
+        claims = self.unit_claims(files)
+        before = {f['filename']: f.get('previous_filename') or f['filename'] for f in files}
+        bound = {}
+        for cpp in claims:
+            text = (self.tree / cpp).read_text(encoding='utf-8-sig', errors='replace')
+            if rvas := {int(m[1], 16) for m in REQUEST.finditer(text)} - claims[cpp]:
+                bound[cpp] = rvas
+        if not bound:
+            return {}
+        old = self.blob_texts(base, [before.get(cpp, cpp) for cpp in bound])
+        accepted = {fn['rva'] for fn in self.progress_inventory()['functions'] if fn['status'] == 'matched'}
+        out = {}
+        for cpp, rvas in sorted(bound.items()):
+            text = (old.get(before.get(cpp, cpp)) or '').lstrip('\ufeff')
+            if left := rvas - accepted - {int(m[1], 16) for m in REQUEST.finditer(text)}:
+                out[cpp] = sorted(left)
+        return out
+
     def dropped_claims(self, files):
         """Claimed RVAs that have no target row and so are not compared; [] when the shards are absent."""
         targets = self.target_rvas()
@@ -10420,13 +10508,21 @@ class Bot:
             # Not done: the next tick runs the record step again. Raising makes `attempt` count the error, so
             # the same refusal on this head three times opens the circuit breaker instead of looping.
             state.drop('done')  # a head left done by an older run is looked at again
-            why = decision.get('record_why') or {}
-            detail = [f'0x{int(r):x}: {why.get(r) or why.get(str(r)) or "the record step gave no reason"}'
-                      for r in decision.get('record_refused') or ()]
-            raise Stop('record could not be written for accepted functions; merge blocked, retrying',
-                       detail='\n'.join(detail))
+            raise self.record_fault(state, decision)
         self.mark_done(state)
         return summary
+
+    def record_fault(self, state, decision):
+        """The Stop for accepted functions without a record: the reason for each, then the lint findings behind them."""
+        why, lint = decision.get('record_why') or {}, int_keys(state.get('record_lint'))
+        refused = [int(r) for r in decision.get('record_refused') or ()]
+        detail = [f'0x{r:x}: {why.get(r) or why.get(str(r)) or "the record step gave no reason"}' for r in refused]
+        found = list(dict.fromkeys(line for r in refused for line in lint.get(r) or ()))
+        detail += found[:RECORD_LINT_SHOWN]
+        if len(found) > RECORD_LINT_SHOWN:
+            detail.append(f"({len(found) - RECORD_LINT_SHOWN} more lint findings in the bot's log)")
+        return Stop('record could not be written for accepted functions; merge blocked, retrying',
+                    detail='\n'.join(detail))
 
     def process_tooling(self, pr, state, started, files=()):
         """A PR with no reconstruction/ file: label it for the maintainer agent and say so; never merge it."""

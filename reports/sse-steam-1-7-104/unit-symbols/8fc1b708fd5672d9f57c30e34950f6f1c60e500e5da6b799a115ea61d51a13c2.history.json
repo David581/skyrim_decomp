@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/8fc1b708fd5672d9f57c30e34950f6f1c60e500e5da6b799a115ea61d51a13c2.json",
+  "versions": [
+    {
+      "sha256": "8fc1b708fd5672d9f57c30e34950f6f1c60e500e5da6b799a115ea61d51a13c2",
+      "base": null,
+      "added": [
+        "__imp_tolower",
+        "?hash_function@?$BSTCaseInsensitiveStringMap@PEAVSetting@@@@UEBAIPEBD@Z"
+      ]
+    }
+  ]
+}

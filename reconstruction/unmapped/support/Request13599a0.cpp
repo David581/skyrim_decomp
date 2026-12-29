@@ -10,7 +10,7 @@
 
 #include <utility>
 
-// Uses the session's language even when the path has no platform filter.
+// Set the default headers and the session's language header before attaching the session.
 Request13599a0::Request13599a0(std::shared_ptr<Session> a_session, const Params_135a930& a_input, RequestCallback<Reply13598f0>&& a_callback) :
     WebRequest<Reply13598f0>(kServiceMods, Function135a930(a_input).Get(), kMethodGet, std::move(a_callback), false, false)
 {

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x156e470",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "a clamp with a test and with a condition",
+        "helpers for the block size",
+        "one variable for both sizes"
+      ],
+      "still_differs": "the length and the padded size stand in other registers",
+      "suspected_cause": "the type of the sizes",
+      "best_similarity": 76.03,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

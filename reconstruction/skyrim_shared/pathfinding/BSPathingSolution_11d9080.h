@@ -6,6 +6,8 @@
 // BSPathingSolution::Clear: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_142490000_c_f4.cpp:168 BSPathingSolution::Clear
 // Adapted bodies: VirtualNodeArray::Clear, PathingNodeArray::Clear and the two DestroyItems follow the array members that body calls, momusdigital/f4_decomp@ac7151ed (CC0-1.0)
+// BSVirtualPathingNode::IsVirtualTeleportDoorNode, BSPathingSolution::FindPointOnVirtualPath: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); build/units/002.json and 000.json there name both
+// a_position, a_distance, a_forward, a_foundPosition, a_found: GUESS(low)
 // BSVirtualPathingNode, firstLoadedVirtualNodeIndex, lastLoadedVirtualNodeIndex, currentPathingNodes, bIncompletePath, bRequestGoalUnused: CRASHLOGGER_PDB(59818@2026.10.24)
 // BSIntrusiveRefCounted, BSTArrayHeapAllocator, BSTSmartPointer, BSPathing, g_pathing31eccb8: from the included headers, labelled there
 // NiPoint3, BSPathingLocation, BSPathingCell, MovementMessage, BSNavmeshMath: declared in BSPathingNode.h
@@ -24,6 +26,9 @@ extern const NiPoint3 g_zeroPoint20ced88;  // data at 0x20ced88
 struct BSVirtualPathingNode
 {
     ~BSVirtualPathingNode();  // callee at 0x1203690
+
+    // Whether the actor goes through a teleporting door at this node.
+    bool IsVirtualTeleportDoorNode() const;  // callee at 0x1203bc0
 
     BSPathingLocation location;                     // 00
     BSTSmartPointer<MovementMessage> actionAtNode;  // 30
@@ -110,6 +115,7 @@ public:
 
     void Clear();  // compared: 0x11d7930
     bool FindClosestPointOnVirtualPath(const BSPathingLocation& a_location, BSPathingLocation& a_closest, float& a_position) const;
+    bool FindPointOnVirtualPath(float a_position, float a_distance, bool a_forward, float& a_foundPosition, BSPathingLocation& a_found) const;  // compared: 0x11d9b70
 
 private:
     // Marks the end of a search among the nodes.

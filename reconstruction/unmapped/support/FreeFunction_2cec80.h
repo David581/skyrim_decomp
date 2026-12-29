@@ -1,7 +1,9 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// Source exposure: mixed (the pinned image listing; community declarations, sibling-build symbol names, and CrashLogger PDB names through the included CellReferenceTable_2ceac0.h, labelled there).
-// Code origin: original reconstruction from the pinned image listing; the table walk follows CellReferenceTable::ForEachImpl in CellReferenceTable_2ceac0.h (MIT).
-// Function2cec80, Cell_2cec80, PathingLocation_2cec80, LocationTester_2cec80, ActorLocationVisitor_2cec80, CellRefTable_2cec80, GetPathingLocation_2cec80, AsActor_2cec80: GUESS(low) STANDIN
+// Source exposure: mixed (the pinned image listing; community declarations, 2013 symbol map names, sibling-build symbol names, permitted sibling game code, and CrashLogger PDB names through the included CellReferenceTable_2ceac0.h, labelled there).
+// Code origin: original reconstruction from the pinned image listing; the table and its walk come from CellReferenceTable_2ceac0.h, and only the visitor is written here.
+// Cell_2cec80, PathingLocation_2cec80, LocationTester_2cec80, ActorLocationVisitor_2cec80, GetPathingLocation_2cec80, AsActor_2cec80, kActorType_2cec80: GUESS(low) STANDIN
+// Main compares the callee at 0x2be800 as TESObjectCELL::IsOnLockList2be800; the class is declared differently in that header, so a view is used here
+// PathingLocation_2cec80 is the BSPathingLocation of the merged skyrim_shared/pathfinding/BSPathingLocation.h, a view with what is used here
 // BSContainer, CellReferenceTable, NiPointer, TESObjectREFR, FormType: declared and labelled in the included header
 #pragma once
 
@@ -12,7 +14,7 @@
 
 struct Cell_2cec80
 {
-    bool CheckRef(TESObjectREFR* a_ref);  // external: 0x2be800
+    bool IsOnLockList(TESObjectREFR* a_ref);  // external: 0x2be800
 };
 
 struct PathingLocation_2cec80
@@ -20,7 +22,7 @@ struct PathingLocation_2cec80
     PathingLocation_2cec80();   // external: 0x11b65c0
     ~PathingLocation_2cec80();  // external: 0x11b6ab0
 
-    void* GetNavData();  // external: 0x11b7070
+    const void* GetPathingCell() const;  // external: 0x11b7070
 
     float         x00;      // 00
     float         y04;      // 04
@@ -46,29 +48,33 @@ struct LocationTester_2cec80
     virtual void VFunc07();                  // 38
     virtual void VFunc08();                  // 40
     virtual void VFunc09();                  // 48
-    virtual bool TestLocation(void* a_nav);  // 50
+    virtual bool TestLocation(const void* a_cell);  // 50
 };
 
 bool GetPathingLocation_2cec80(TESObjectREFR* a_actor, PathingLocation_2cec80* a_outLoc);  // external: 0x6a7020
 
+// The form type of a placed actor.
+constexpr FormType kActorType_2cec80 = static_cast<FormType>(0x3E);
+
 inline TESObjectREFR* AsActor_2cec80(TESObjectREFR* a_ref)
 {
-    return a_ref->formType == static_cast<FormType>(0x3E) ? a_ref : nullptr;
+    return a_ref->formType == kActorType_2cec80 ? a_ref : nullptr;
 }
 
+// Checks where each actor stands that is not the ignored one and that is on the lock list of the cell; one without a known place, or whose place passes the test, stops the walk.
 struct ActorLocationVisitor_2cec80
 {
     BSContainer::ForEachResult operator()(NiPointer<TESObjectREFR> a_ref) const
     {
         if (a_ref) {
             TESObjectREFR* const actor = AsActor_2cec80(a_ref.get());
-            if (actor && actor != ignoreRef08 && cell00->CheckRef(actor)) {
+            if (actor && actor != ignoreRef08 && cell00->IsOnLockList(actor)) {
                 PathingLocation_2cec80 loc;
                 if (!GetPathingLocation_2cec80(actor, &loc)) {
                     canProceed18 = false;
                 } else {
                     LocationTester_2cec80* const tester = tester10;
-                    if (tester->TestLocation(loc.GetNavData())) {
+                    if (tester->TestLocation(loc.GetPathingCell())) {
                         canProceed18 = false;
                     }
                 }
@@ -83,79 +89,3 @@ struct ActorLocationVisitor_2cec80
     bool&                   canProceed18;  // 18
 };
 static_assert(sizeof(ActorLocationVisitor_2cec80) == 0x20, "ActorLocationVisitor_2cec80 size");
-
-struct CellRefTable_2cec80
-{
-    struct Entry
-    {
-        NiPointer<TESObjectREFR> key;   // 00
-        Entry*                   next;  // 08
-    };
-    static_assert(sizeof(Entry) == 0x10, "CellRefTable_2cec80::Entry size");
-
-    struct ConstIterator
-    {
-        ConstIterator() : current(nullptr), end(nullptr) {}
-        ConstIterator(Entry* a_current, const Entry* a_end) : current(a_current), end(a_end) {}
-
-        bool operator!=(const ConstIterator& a_other) const { return current != a_other.current; }
-        const Entry& operator*() const { return *current; }
-        const ConstIterator& operator++()
-        {
-            do {
-                ++current;
-            } while (current < end && !current->next);
-            return *this;
-        }
-
-        Entry*       current;  // 00
-        const Entry* end;      // 08
-    };
-
-    static Entry* GetOccupied(Entry* a_start, const Entry* a_end)
-    {
-        bool   occupied = false;
-        Entry* current = a_start;
-        while (!occupied && current < a_end) {
-            if (current->next) {
-                occupied = true;
-            } else {
-                ++current;
-            }
-        }
-        return current;
-    }
-
-    ConstIterator BeginImpl() const
-    {
-        ConstIterator first;
-        Entry*        start = entries;
-        if (start) {
-            const Entry* last = start + capacity;
-            first = ConstIterator(GetOccupied(start, last), last);
-        }
-        return first;
-    }
-
-    ConstIterator EndImpl() const
-    {
-        if (Entry* start = entries) {
-            Entry* last = start + capacity;
-            return ConstIterator(last, last);
-        }
-        return ConstIterator();
-    }
-
-    std::uint32_t unk00;     // 00
-    std::uint32_t capacity;  // 04
-    std::uint32_t unk08;     // 08
-    std::uint32_t unk0C;     // 0C
-    std::uint64_t unk10;     // 10
-    std::uint64_t unk18;     // 18
-    Entry*        entries;   // 20
-};
-static_assert(offsetof(CellRefTable_2cec80, capacity) == 0x04, "CellRefTable_2cec80::capacity offset");
-static_assert(offsetof(CellRefTable_2cec80, entries) == 0x20, "CellRefTable_2cec80::entries offset");
-static_assert(sizeof(CellRefTable_2cec80) == 0x28, "CellRefTable_2cec80 size");
-
-BSContainer::ForEachResult Function2cec80(const CellRefTable_2cec80* a_table, CellReferenceTable::Shim<ActorLocationVisitor_2cec80>& a_visit);  // compared: 0x2cec80

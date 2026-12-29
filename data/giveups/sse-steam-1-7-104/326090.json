@@ -30,6 +30,24 @@
         "kind": "draft",
         "ref": "drafts/sse-steam-1-7-104/326090.cpp"
       }
+    },
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Used the shared ByteOrder helper for cue points and loop data with the fast floating point recipe",
+        "Bound the destination by reference after swapping the source in place"
+      ],
+      "still_differs": "Using the shared ByteOrder helper for the cue points and loop data gave the correct function size. The first difference is in the cue loop, where the destination address is formed differently. Matching the length alone did not resolve the loop.",
+      "suspected_cause": "The way the source cursor and destination base are advanced may determine the remaining scheduling difference.",
+      "best_similarity": 93.42,
+      "similarity_basis": "980/1049 aligned matching bytes in prepared task",
+      "model": "gpt-6.3-astra",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "note",
+        "ref": "docs/cookbook-notes/326090-cue-point-byte-order.md"
+      }
     }
   ]
 }

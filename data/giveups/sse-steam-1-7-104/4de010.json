@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x4de010",
+  "records": [
+    {
+      "category": "eh-frame",
+      "tried": [
+        "several source forms in a local checker"
+      ],
+      "still_differs": "about 35% of the instructions",
+      "suspected_cause": "temporaries with destructors that the drafts do not have",
+      "best_similarity": 65.0,
+      "similarity_basis": "share of equal instructions in a local variant checker",
+      "model": "claude-code",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

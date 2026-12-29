@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/059055db5516caeb1dbc0f86a6d6074baede614503adc985f22172ade8977757.json",
+  "versions": [
+    {
+      "sha256": "059055db5516caeb1dbc0f86a6d6074baede614503adc985f22172ade8977757",
+      "base": null,
+      "added": [
+        "?Functione0b0c0@@YAXPEAVGFxLoadProcess@@AEBVGFxTagInfo@@@Z",
+        "?ReadU16_d4faa0@@YAGPEAVGFxLoadProcess@@@Z",
+        "?g_text1a3cf18@@3QBDB",
+        "?LogParse_d2b8b0@@YAXPEBV?$GFxLogBase@VGFxLoadProcess@@@@PEBDZZ",
+        "?g_text1a3cf50@@3QBDB",
+        "?LogWarning_e0ebb0@@YAXPEBV?$GFxLogBase@VGFxLoadProcess@@@@PEBDZZ",
+        "?GetImageCreator_df9620@@YAPEAXPEBVGFxLoadStates@@I@Z",
+        "?g_scaleformHeap3275ae0@@3PEAVScaleformHeape43af0@@EA",
+        "?GetImageHeap_d80510@@YAPEAVScaleformHeape43af0@@PEAVLoadTaskData@GFxMovieDataDef@@@Z",
+        "?SyncFile_d79d80@@YAXPEAVGFxStream@@@Z",
+        "?AddImageResource_df8400@@YAXPEAVGFxLoadProcess@@AEBUResourceId_e0b0c0@@PEAVGImage@@@Z",
+        "?Release@GRefCountNTSImpl@@QEAAXXZ"
+      ]
+    }
+  ]
+}

@@ -7,6 +7,7 @@
 // Setting::Data: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT) STANDIN; only the members used here are declared
 // Setting, Setting::~Setting: EXE_RTTI STANDIN; only the members used here are declared, the bases between them are left out
 // fCombatAnticipateTime, fCombatBlockAttackStrikeAngleMult, fCombatBlockAttackReachMult, fCombatCloseRangeTrackTargetDistance, fCombatRangedDistance, fCombatMaintainOptimalDistanceMaxAngle, fCombatMaintainRangeDistanceMin, fCombatFlankingStalkRange, fCombatTargetLocationRepositionAngleMult, fCombatCoverWaitLookOffsetDistance, fCombatCoverAttackMaxWaitTime, fCombatOrbitDistance, fCombatFlyingAttackTargetDistanceThreshold, fCombatMagicDefaultLongDuration, fCombatMagicDefaultShortDuration, fCombatMagicProjectileFiringArc, fCombatMagicTacticalDuration, fCombatMagicImmediateAimVariance, fCombatMagicConcentrationAimVariance, fCombatMagicWardMagickaEquipLimit, fCombatMagicWardAttackRangeDistance, fCombatRestoreStopCastThreshold, fCombatMagicStaggerDistance, fCombatMagicBoundItemDistance, fCombatMagicArmorDistanceMin, fCombatShoutHeadTrackingAngleMult, fCombatShoutHeadTrackingAngleMovingMult, fCombatShoutMaxHeadTrackingAngle, fCombatShoutReleaseTime, fCombatInventoryRangedScoreMult, fCombatFleeTargetAvoidRadius, fCombatFleeTargetGatherRadius, fCombatSearchCheckDestinationDistanceMin, fCombatSearchCheckDestinationDistanceMid, fCombatSearchCheckDestinationDistanceMax, fCombatSearchCheckDestinationTime, fCombatSearchLocationCheckTime, fCombatSearchLocationInitialCheckTime, fCombatAcquireWeaponReachDistance, fCombatBoundWeaponDPSBonus: OBSERVED; the setting's own name string in the image
+// fCombatBlockMaxTargetRetreatVelocity: OBSERVED; the setting name the image stores with this object
 #pragma once
 
 #include <cstddef>
@@ -73,3 +74,4 @@ extern Setting fCombatSearchLocationCheckTime;  // data at 0x20a3ba8
 extern Setting fCombatSearchLocationInitialCheckTime;  // data at 0x20a3bc0
 extern Setting fCombatAcquireWeaponReachDistance;  // data at 0x20a4028
 extern Setting fCombatBoundWeaponDPSBonus;  // data at 0x20a7c20
+extern Setting fCombatBlockMaxTargetRetreatVelocity;  // data at 0x20a1a48

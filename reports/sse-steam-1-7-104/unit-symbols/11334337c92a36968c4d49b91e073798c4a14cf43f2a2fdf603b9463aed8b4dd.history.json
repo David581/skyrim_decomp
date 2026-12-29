@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/11334337c92a36968c4d49b91e073798c4a14cf43f2a2fdf603b9463aed8b4dd.json",
+  "versions": [
+    {
+      "sha256": "11334337c92a36968c4d49b91e073798c4a14cf43f2a2fdf603b9463aed8b4dd",
+      "base": null,
+      "added": [
+        "__real@2f800000",
+        "__CxxFrameHandler3",
+        "?GetStrafeDistance_8f3550@@YAMPEBVActor@@@Z",
+        "_Init_thread_epoch",
+        "?fCombatStrafeDistanceMax@@3VSetting@@A",
+        "?fCombatStrafeDistanceMin@@3VSetting@@A",
+        "?Functionce44e0@Generator_ce4400@@QEAAII@Z",
+        "?fCombatStrafeMinDistanceRadiusMult@@3VSetting@@A",
+        "?GetBoundRadius@Actor@@QEBAMXZ",
+        "_Init_thread_header",
+        "??0Generator_ce4400@@QEAA@XZ",
+        "atexit",
+        "_Init_thread_footer",
+        "_Init_thread_abort",
+        "?$TSS0@?1??RandomBetween_8f3550@?A0x1676d063@@YAMMM@Z@4HA",
+        "?generator@?1??RandomBetween_8f3550@?A0x1676d063@@YAMMM@Z@4VGenerator_ce4400@@A",
+        "??__Fgenerator@?1??RandomBetween_8f3550@?A0x1676d063@@YAMMM@Z@YAXXZ"
+      ]
+    }
+  ]
+}

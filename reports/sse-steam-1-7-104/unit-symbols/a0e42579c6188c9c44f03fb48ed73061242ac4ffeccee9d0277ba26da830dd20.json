@@ -1,0 +1,166 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__xmm@3f8000003f8000003f8000003f800000": {
+      "rva": 25334848,
+      "size": null
+    },
+    "?Function1540ae0@@YAHPEAUCompositePass1540ae0@@HH@Z": {
+      "rva": 22285024,
+      "size": 575
+    },
+    "?g_enabled3435f44@@3_NA": {
+      "rva": 54746948,
+      "size": null
+    },
+    "?singleton@ImageSpace@@3PEAUImageSpaceManager_1540ae0@@EA": {
+      "rva": 54345888,
+      "size": null
+    },
+    "?GetLightingConfig@@YAPEAULightingConfig1540ae0@@XZ": {
+      "rva": 22219856,
+      "size": null
+    },
+    "?g_renderer@BSGraphics@@3VRenderer@1@A": {
+      "rva": 53681984,
+      "size": null
+    },
+    "?g_shadowState@BSGraphics@@3URendererShadowState@1@A": {
+      "rva": 34405376,
+      "size": null
+    },
+    "?g_renderTargetManager3335600@@3VRenderTargetManager_1540fc0@@A": {
+      "rva": 53696000,
+      "size": null
+    },
+    "?SetRenderTarget_10155b0@RenderTargetManager_1540fc0@@QEAAXIHI_N@Z": {
+      "rva": 16864688,
+      "size": null
+    },
+    "?BlendTowardTarget@@YAXAEBUBlendTarget@@AEAM11@Z": {
+      "rva": 22220240,
+      "size": null
+    },
+    "?SetCombined@CompositeShader1540ae0@@QEAAXPEBUCombinedConstants1540ae0@@@Z": {
+      "rva": 22590080,
+      "size": null
+    },
+    "?SetLighting@CompositeShader1540ae0@@QEAAXPEBULightingConstants1540ae0@@@Z": {
+      "rva": 22589664,
+      "size": null
+    },
+    "?SetFlare@CompositeShader1540ae0@@QEAAXPEBUFlareConstants1540ae0@@@Z": {
+      "rva": 22589872,
+      "size": null
+    },
+    "?Render@BSImagespaceShader@@QEAAXPEAVBSGeometry@@@Z": {
+      "rva": 22433936,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__xmm@3f8000003f8000003f8000003f800000",
+        "rva": "0x1829440",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function1540ae0@@YAHPEAUCompositePass1540ae0@@HH@Z",
+        "rva": "0x1540ae0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_enabled3435f44@@3_NA",
+        "rva": "0x3435f44",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?singleton@ImageSpace@@3PEAUImageSpaceManager_1540ae0@@EA",
+        "rva": "0x33d40a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetLightingConfig@@YAPEAULightingConfig1540ae0@@XZ",
+        "rva": "0x1530c50",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_renderer@BSGraphics@@3VRenderer@1@A",
+        "rva": "0x3331f40",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_shadowState@BSGraphics@@3URendererShadowState@1@A",
+        "rva": "0x20cfc00",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_renderTargetManager3335600@@3VRenderTargetManager_1540fc0@@A",
+        "rva": "0x3335600",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetRenderTarget_10155b0@RenderTargetManager_1540fc0@@QEAAXIHI_N@Z",
+        "rva": "0x10155b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?BlendTowardTarget@@YAXAEBUBlendTarget@@AEAM11@Z",
+        "rva": "0x1530dd0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetCombined@CompositeShader1540ae0@@QEAAXPEBUCombinedConstants1540ae0@@@Z",
+        "rva": "0x158b280",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetLighting@CompositeShader1540ae0@@QEAAXPEBULightingConstants1540ae0@@@Z",
+        "rva": "0x158b0e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetFlare@CompositeShader1540ae0@@QEAAXPEBUFlareConstants1540ae0@@@Z",
+        "rva": "0x158b1b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Render@BSImagespaceShader@@QEAAXPEAVBSGeometry@@@Z",
+        "rva": "0x1565090",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

@@ -1,0 +1,177 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?Functione0b3e0@@YAXPEAVGFxLoadProcess@@AEBVGFxTagInfo@@@Z": {
+      "rva": 14726112,
+      "size": 381
+    },
+    "?ReadU16_d4faa0@@YAGPEAVGFxLoadProcess@@@Z": {
+      "rva": 13957792,
+      "size": null
+    },
+    "?g_text1a3d060@@3QBDB": {
+      "rva": 27512928,
+      "size": null
+    },
+    "?LogParse_d2b8b0@@YAXPEBV?$GFxLogBase@VGFxLoadProcess@@@@PEBDZZ": {
+      "rva": 13809840,
+      "size": null
+    },
+    "??_7GFxResource@@6B@": {
+      "rva": 27441464,
+      "size": null
+    },
+    "??_7GFxConstShapeCharacterDef@@6B@": {
+      "rva": 27512344,
+      "size": null
+    },
+    "??0GFxConstShapeWithStyles@@QEAA@XZ": {
+      "rva": 14829328,
+      "size": null
+    },
+    "?ReadShape_e2a4b0@@YAXPEAVGFxConstShapeWithStyles@@PEAVGFxLoadProcess@@II_N@Z": {
+      "rva": 14853296,
+      "size": null
+    },
+    "??0GFxRenderConfig@@QEAA@III@Z": {
+      "rva": 15170912,
+      "size": null
+    },
+    "?Release@GRefCountImpl@@QEAAXXZ": {
+      "rva": 13578832,
+      "size": null
+    },
+    "??_7GFxState@@6B@": {
+      "rva": 27896216,
+      "size": null
+    },
+    "??1GRefCountImplCore@@UEAA@XZ": {
+      "rva": 13578496,
+      "size": null
+    },
+    "?g_text1a3d078@@3QBDB": {
+      "rva": 27512952,
+      "size": null
+    },
+    "?AddResource_d7da90@@YAXPEAVLoadTaskData@GFxMovieDataDef@@AEBUResourceId_e0b0c0@@PEAVGFxResource@@@Z": {
+      "rva": 14146192,
+      "size": null
+    },
+    "?Release@GFxResource@@QEAAXXZ": {
+      "rva": 13664176,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?Functione0b3e0@@YAXPEAVGFxLoadProcess@@AEBVGFxTagInfo@@@Z",
+        "rva": "0xe0b3e0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ReadU16_d4faa0@@YAGPEAVGFxLoadProcess@@@Z",
+        "rva": "0xd4faa0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_text1a3d060@@3QBDB",
+        "rva": "0x1a3d060",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?LogParse_d2b8b0@@YAXPEBV?$GFxLogBase@VGFxLoadProcess@@@@PEBDZZ",
+        "rva": "0xd2b8b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7GFxResource@@6B@",
+        "rva": "0x1a2b938",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7GFxConstShapeCharacterDef@@6B@",
+        "rva": "0x1a3ce18",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0GFxConstShapeWithStyles@@QEAA@XZ",
+        "rva": "0xe24710",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ReadShape_e2a4b0@@YAXPEAVGFxConstShapeWithStyles@@PEAVGFxLoadProcess@@II_N@Z",
+        "rva": "0xe2a4b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0GFxRenderConfig@@QEAA@III@Z",
+        "rva": "0xe77d60",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Release@GRefCountImpl@@QEAAXXZ",
+        "rva": "0xcf3250",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7GFxState@@6B@",
+        "rva": "0x1a9a998",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1GRefCountImplCore@@UEAA@XZ",
+        "rva": "0xcf3100",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_text1a3d078@@3QBDB",
+        "rva": "0x1a3d078",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AddResource_d7da90@@YAXPEAVLoadTaskData@GFxMovieDataDef@@AEBUResourceId_e0b0c0@@PEAVGFxResource@@@Z",
+        "rva": "0xd7da90",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Release@GFxResource@@QEAAXXZ",
+        "rva": "0xd07fb0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/0c6c8618afd903152ae64090ad46601dc9c121f62b67669817d07e04da6e3c37.json",
+  "versions": [
+    {
+      "sha256": "0c6c8618afd903152ae64090ad46601dc9c121f62b67669817d07e04da6e3c37",
+      "base": null,
+      "added": [
+        "__real@3f800000",
+        "__xmm@80000000800000008000000080000000",
+        "?Functionba7db0@hkpGravityGun@@QEAAXAEBUhkTransform@@AEBUEntityTransform@@PEAX@Z",
+        "?FindTargetBody@hkpGravityGun@@QEAAPEAVhkpRigidBody@@AEBUhkTransform@@AEBUEntityTransform@@PEAX@Z",
+        "?GrabObject@hkpGravityGun@@QEAAXPEAVhkpRigidBody@@@Z",
+        "?activate@hkpRigidBody@@QEAAXXZ"
+      ]
+    }
+  ]
+}

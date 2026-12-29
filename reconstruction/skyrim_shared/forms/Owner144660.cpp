@@ -6,7 +6,7 @@
 // CI hash: 0x144660 ??0Owner144660@@QEAA@XZ
 #include "Owner144660.h"
 
-// Constructs the heap storage followed by the element count.
+// Starts with empty heap storage and no elements.
 Owner144660::Owner144660() : storage(), count()
 {
 }

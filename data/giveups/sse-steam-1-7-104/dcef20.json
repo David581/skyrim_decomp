@@ -17,6 +17,22 @@
       "best_code": {
         "kind": "none"
       }
+    },
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Tried early exits, different index widths, temporary text storage and an explicit conversion."
+      ],
+      "still_differs": "The call, receiver and string release still use different registers.",
+      "suspected_cause": "The lifetime of the temporary string or the receiver across the call may differ.",
+      "best_similarity": 44.73,
+      "similarity_basis": "157 of 351 aligned bytes",
+      "model": "gpt-6.3-astra",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }

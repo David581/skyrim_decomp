@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/4b2e45b6ec0f40b0d98e22574cf506a6cc56c02c5b10a4c06169d91ddde5d055.json",
+  "versions": [
+    {
+      "sha256": "4b2e45b6ec0f40b0d98e22574cf506a6cc56c02c5b10a4c06169d91ddde5d055",
+      "base": null,
+      "added": [
+        "?CastScriptObject@@YAXPEAUScriptExecution_d1dfd0@@@Z",
+        "?ToFunction_d0df40@GASValue@@QEBA?AVBoundFunction@@PEAVGASEnvironment@@@Z",
+        "?ToObjectInterface_d0e5f0@GASValue@@QEBAPEAVGASObjectInterface@@PEAVGASEnvironment@@@Z",
+        "?ToObject_d0e3b0@GASValue@@QEBAPEAVGASObject@@PEAVGASEnvironment@@@Z",
+        "?SetAsObjectInterface_d0d810@GASValue@@QEAAXPEAVGASObjectInterface@@@Z",
+        "??1GASValue@@QEAA@XZ",
+        "?ReleaseInternal_cf6c80@GASRefCountBase@@QEAAXXZ",
+        "?LeavePage@?$PagedStackcf69d0@VGASValue@@@@QEAAXXZ",
+        "?EnterPage@?$PagedStackcf69d0@VGASValue@@@@QEAAXXZ",
+        "?AssignFrom_d0b700@GASValue@@QEAAXAEBV1@@Z"
+      ]
+    }
+  ]
+}

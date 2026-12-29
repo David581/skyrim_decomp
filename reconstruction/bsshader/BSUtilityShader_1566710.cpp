@@ -4,7 +4,6 @@
 // Recipe: reconstruction/recipes/o2-fpfast-root-includes.json
 // 0x1566710 BSUtilityShader::SetupTechnique
 // Adapted bodies: none
-// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_1428c0000_0_f2_mbstarrayheap-nipoint3a-nipoint3.cpp:507 resembles ConstantGroup::Map (not opened while drafting; nothing was adapted from it; CC0-1.0)
 #include "BSUtilityShader_1566710.h"
 
 #include <cmath>

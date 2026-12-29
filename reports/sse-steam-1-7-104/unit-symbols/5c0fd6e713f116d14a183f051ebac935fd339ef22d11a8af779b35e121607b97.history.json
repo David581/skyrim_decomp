@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/5c0fd6e713f116d14a183f051ebac935fd339ef22d11a8af779b35e121607b97.json",
+  "versions": [
+    {
+      "sha256": "5c0fd6e713f116d14a183f051ebac935fd339ef22d11a8af779b35e121607b97",
+      "base": null,
+      "added": [
+        "__real@3f800000",
+        "__real@bf800000",
+        "?sub_140AA2770@hkpDefaultWorldMaintenanceMgr@@QEAAXPEAVhkpWorld@@AEAVhkStepInfo@@@Z",
+        "?UpdateToi@hkpSimulationIsland@@QEAAXMMPEAX@Z"
+      ]
+    }
+  ]
+}

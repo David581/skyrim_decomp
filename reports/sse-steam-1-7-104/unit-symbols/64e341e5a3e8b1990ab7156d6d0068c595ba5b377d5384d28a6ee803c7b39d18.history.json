@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/64e341e5a3e8b1990ab7156d6d0068c595ba5b377d5384d28a6ee803c7b39d18.json",
+  "versions": [
+    {
+      "sha256": "64e341e5a3e8b1990ab7156d6d0068c595ba5b377d5384d28a6ee803c7b39d18",
+      "base": null,
+      "added": [
+        "__imp_EnterCriticalSection",
+        "__imp_LeaveCriticalSection",
+        "?shutdownHeapEngine@GSysAllocPaged@@QEAAXXZ",
+        "?g_heapRoot_117c620@@3PEAVHeapRoot_117c620@@EA",
+        "?g_pagedHeapForShutdown@@3PEAUPagedHeapForShutdown@@EA",
+        "?g_globalGranulator_117c620@@3PEAXEA",
+        "?DestroyArena_117ce90@HeapRoot_117c620@@QEAAH_K@Z",
+        "?FreeArenaArray_1192b60@@YAXPEAX0_K@Z",
+        "??1LockSafe_117c620@@QEAA@XZ",
+        "??_7SysAllocBase_117c620@@6B@"
+      ]
+    }
+  ]
+}

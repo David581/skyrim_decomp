@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/ac381d0e5215acfe9022b88eb0276727b80bde1cc1e2832ef9f8187a7167bc6d.json",
+  "versions": [
+    {
+      "sha256": "ac381d0e5215acfe9022b88eb0276727b80bde1cc1e2832ef9f8187a7167bc6d",
+      "base": null,
+      "added": [
+        "__xmm@000000003f8000003f80000000000000",
+        "__xmm@3f8000003f8000000000000000000000",
+        "__xmm@3f800000000000000000000000000000",
+        "__real@46a00000",
+        "__CxxFrameHandler3",
+        "??0BSSceneGraph@@QEAA@PEBD_NPEAVNiCamera@@@Z",
+        "??0NiNode@@QEAA@I@Z",
+        "??_7BSSceneGraph@@6B@",
+        "?g_rootNodeName1a70a80@@3QBDB",
+        "sprintf_s",
+        "??0BSFixedString@@QEAA@PEBD@Z",
+        "?SetName@NiObjectNET@@QEAAXAEBVBSFixedString@@@Z",
+        "??1BSFixedString@@QEAA@XZ",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "?g_rootCameraNodeName1a70a90@@3QBDB",
+        "?AttachChild@NiNode@@UEAAXPEAVNiAVObject@@_N@Z",
+        "??0NiCamera@@QEAA@XZ",
+        "?g_rootCameraName1a70aa8@@3QBDB",
+        "?g_noLODFarDistanceMax20cf980@@3MA",
+        "?g_noLODFarDistanceMin20cf968@@3MA",
+        "?g_noLODFarDistancePct20cf998@@3MA",
+        "?g_nearDistance20cf9b0@@3MA",
+        "?UpdateObjectUpwards@NiAVObject@@QEAAXAEAVNiUpdateData@@@Z",
+        "??1NiNode@@UEAA@XZ",
+        "??1?$NiPointer@VNiCamera@@@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

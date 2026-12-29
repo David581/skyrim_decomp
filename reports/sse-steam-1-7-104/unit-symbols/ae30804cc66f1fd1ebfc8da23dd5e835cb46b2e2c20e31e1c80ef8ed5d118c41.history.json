@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/ae30804cc66f1fd1ebfc8da23dd5e835cb46b2e2c20e31e1c80ef8ed5d118c41.json",
+  "versions": [
+    {
+      "sha256": "ae30804cc66f1fd1ebfc8da23dd5e835cb46b2e2c20e31e1c80ef8ed5d118c41",
+      "base": null,
+      "added": [
+        "__imp_GetCurrentThreadId",
+        "__imp_Sleep",
+        "__CxxFrameHandler3",
+        "?ReleaseMonitor@BSXAudio2Audio@@UEAAXI@Z",
+        "?g_monitorLock3273af8@@3VBSSpinLock@@A",
+        "?g_monitorSlots20cc7e0@@3V?$BSTSmallArray@UXAudio2Monitor@@$07@@A",
+        "?g_monitorSlots20cc870@@3V?$BSTSmallArray@UXAudio2Monitor@@$07@@A",
+        "?AddMonitor_cd8620@@YAIAEAV?$BSTSmallArray@UXAudio2Monitor@@$07@@AEBUXAudio2Monitor@@@Z",
+        "??1?$BSAutoLock@VBSSpinLock@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

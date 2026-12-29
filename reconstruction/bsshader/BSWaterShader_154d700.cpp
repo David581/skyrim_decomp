@@ -5,7 +5,6 @@
 // 0x154d700 BSWaterShader::SetupMaterial
 // Adapted bodies: none
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_1428a0000_0_o2.cpp:21 resembles NiColorA::Set (not opened while drafting; nothing was adapted from it; CC0-1.0)
-// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_1428c0000_0_f2_mbstarrayheap-nipoint3a-nipoint3.cpp:507 resembles ConstantGroup::Map (not opened while drafting; nothing was adapted from it; CC0-1.0)
 #include "BSWaterShader_154d700.h"
 
 namespace

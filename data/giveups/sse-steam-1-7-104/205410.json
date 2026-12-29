@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x205410",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "about 35 forms of the lock guard and the item"
+      ],
+      "still_differs": "the order around the lock",
+      "suspected_cause": "the item and the lock are taken in one expression of unknown form",
+      "best_similarity": 98.0,
+      "similarity_basis": "share of equal instructions in a local variant checker",
+      "model": "claude-code",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

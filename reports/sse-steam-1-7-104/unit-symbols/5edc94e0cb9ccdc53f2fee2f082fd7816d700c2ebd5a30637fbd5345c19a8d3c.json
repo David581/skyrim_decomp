@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__GSHandlerCheck_EH": {
+      "rva": 22710608,
+      "size": null
+    },
+    "??0ThreadGroup1345dd0@@QEAA@P6AXPEAUWorker1345dd0@@@ZPEAUWorkerPool1345dd0@@AEBUThreadOptions1345dd0@@@Z": {
+      "rva": 20209104,
+      "size": 232
+    },
+    "__security_cookie": {
+      "rva": 34448520,
+      "size": null
+    },
+    "??0ThreadOptions1345dd0@@QEAA@AEBU0@@Z": {
+      "rva": 20209344,
+      "size": null
+    },
+    "?Start@ThreadStarter1345dd0@@QEAAPEAUStartedThread1345dd0@@_K@Z": {
+      "rva": 20217680,
+      "size": null
+    },
+    "??1Buffer13463c0@@QEAA@XZ": {
+      "rva": 20210624,
+      "size": null
+    },
+    "??1Buffer1281e30@@QEAA@XZ": {
+      "rva": 19406384,
+      "size": null
+    },
+    "__security_check_cookie": {
+      "rva": 22710752,
+      "size": null
+    },
+    "??1ThreadStarter1345dd0@@QEAA@XZ": {
+      "rva": 20212304,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__GSHandlerCheck_EH",
+        "rva": "0x15a8950",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0ThreadGroup1345dd0@@QEAA@P6AXPEAUWorker1345dd0@@@ZPEAUWorkerPool1345dd0@@AEBUThreadOptions1345dd0@@@Z",
+        "rva": "0x1345dd0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__security_cookie",
+        "rva": "0x20da488",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0ThreadOptions1345dd0@@QEAA@AEBU0@@Z",
+        "rva": "0x1345ec0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Start@ThreadStarter1345dd0@@QEAAPEAUStartedThread1345dd0@@_K@Z",
+        "rva": "0x1347f50",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1Buffer13463c0@@QEAA@XZ",
+        "rva": "0x13463c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1Buffer1281e30@@QEAA@XZ",
+        "rva": "0x1281e30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__security_check_cookie",
+        "rva": "0x15a89e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1ThreadStarter1345dd0@@QEAA@XZ",
+        "rva": "0x1346a50",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

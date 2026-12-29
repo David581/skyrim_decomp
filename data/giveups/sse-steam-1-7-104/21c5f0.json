@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x21c5f0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "early returns and nested conditions",
+        "two classes for the memory context",
+        "the root returned instead of nothing",
+        "other orders of the locals"
+      ],
+      "still_differs": "same size and the same clean-up states; two values stand in other registers",
+      "suspected_cause": "the shape of the outer conditions",
+      "best_similarity": 58.01,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

@@ -4,7 +4,7 @@ A move keeps every tu-sha256-v2 digest: files keep their bytes except that an `#
 path is rewritten to reach the target's new place, in the same order and the same graph, and a
 file that would put its path into the code (`__FILE__`, `#line`) is refused. The match records
 get their `source.translation_unit`, `source.compiled` and `build.hosts.*.repository_files_opened`
-rewritten in place (text edits, so the rest of each record stays byte for byte); the paths a
+rewritten as loose records (overriding packed entries, preserving unrelated fields); the paths a
 comparator or CI run embedded stay as they were and are read through `data/source-moves.json`
 (tools/source_moves.py). The map is extended on every run, so a unit moved twice still resolves.
 
@@ -26,6 +26,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import digest_v2  # noqa: E402
+import record_store  # noqa: E402
 import source_digest as v1  # noqa: E402
 import source_moves  # noqa: E402
 import unit_paths as up  # noqa: E402
@@ -75,7 +76,7 @@ def resolve(path, target, fileset):
 
 
 def includes_of(root, path, fileset):
-    """[(line index, prefix, target, suffix, resolved, tier)] for the file's include lines."""
+    """Return text, quoted include lines with resolved targets, and root-relative angle includes."""
     text = (Path(root) / path).read_bytes().decode('utf-8')
     found = []
     for index, line in enumerate(text.split('\n')):
@@ -83,29 +84,31 @@ def includes_of(root, path, fileset):
         if m:
             resolved, tier = resolve(path, m.group(2), fileset)
             found.append((index, m.group(1), m.group(2), m.group(3), resolved, tier))
-    wanted = [t for kind, t in v1.quoted_includes(text.encode(), path) if kind == '"']
+    includes = v1.quoted_includes(text.encode(), path)
+    wanted = [t for kind, t in includes if kind == '"']
     if wanted != [f[2] for f in found]:
         raise Refusal(f'{path}: an include line this tool cannot rewrite safely')
     for found_line in found:
         if found_line[4] is None:
             raise Refusal(f'{path}: include "{found_line[2]}" is not a file of the tree')
-    return text, found
+    return text, found, [posixpath.normpath(posixpath.join(BASE, t)) for kind, t in includes if kind == '<']
+
+
+def match_records(root):
+    """Read each effective match once, with loose records taking precedence over packs."""
+    paths = ((build / name).relative_to(root).as_posix()
+             for build in record_store.build_dirs(root) for name in record_store.names(build, 'match'))
+    yield from record_store.read_many(root, paths)
 
 
 def load_units(root):
     """({compiled: {rva}}, {file: {compiled}}) from the match records."""
     comp, units_of = collections.defaultdict(set), collections.defaultdict(set)
-    for path in sorted((Path(root) / 'reports').glob('*/0x*.json')):
-        if path.name.endswith('.review.json'):
-            continue
-        record = json.loads(path.read_text())
-        source = record.get('source')
+    for path, text in match_records(root):
+        source = json.loads(text).get('source')
         if not isinstance(source, dict) or 'compiled' not in source:
             continue
-        match = re.fullmatch(r'0x([0-9a-f]+)', path.stem)
-        if not match:
-            continue
-        comp[source['compiled']].add(int(match.group(1), 16))
+        comp[source['compiled']].add(int(Path(path).stem, 16))
         for name in source['translation_unit']:
             units_of[name].add(source['compiled'])
     return comp, units_of
@@ -123,11 +126,13 @@ def pin_closure(root, pins, files, fileset):
             continue
         pinned.add(f)
         work += sorted(by_stem[(posixpath.dirname(f), posixpath.splitext(posixpath.basename(f))[0])])
-        work += [r for *_x, r, _t in includes_of(root, f, fileset)[1]]
+        _, found, angles = includes_of(root, f, fileset)
+        work += [r for *_x, r, _t in found]
+        work += [r for r in angles if r in fileset]
     return pinned
 
 
-def target_dir(path):
+def target_dir(path, root=ROOT):
     area = legacy_dir(path)
     name = posixpath.basename(path)
     stem = name.rsplit('.', 1)[0]
@@ -136,7 +141,9 @@ def target_dir(path):
     family = up.family_dir(stem)
     if family:
         return family
-    placed = up.unit_dir(up.owner_of(stem), ROOT)
+    placed = up.unit_dir(up.owner_of(stem), root)
+    if placed is None and up.RVA_TAG.search(stem):
+        placed = up.unit_dir(up.owner_of(up.RVA_TAG.sub('', stem)), root)
     if placed is None:
         raise Refusal(f'{path}: no area rule for class {up.owner_of(stem)}; add it to {up.OVERRIDES}')
     return placed
@@ -165,7 +172,7 @@ def make_plan(root, pins, extra_pins=()):
     groups = collections.defaultdict(lambda: collections.defaultdict(list))
     for f in movers:
         stem = posixpath.basename(f).rsplit('.', 1)[0]
-        groups[(target_dir(f), stem)][posixpath.dirname(f)].append(f)
+        groups[(target_dir(f, root), stem)][posixpath.dirname(f)].append(f)
     new_of, tagged = {}, []
     for (dest, stem), members in sorted(groups.items()):
         taken = any(o.startswith(f'{BASE}/{dest}/{stem}.') for o in occupied)
@@ -197,17 +204,54 @@ def make_plan(root, pins, extra_pins=()):
     return {'files': files, 'pinned': sorted(pinned), 'new_of': new_of, 'tagged': tagged}
 
 
-def rewritten_text(root, path, new_of, fileset):
-    """The file's text with every include path rewritten for the new places, and whether it changed."""
-    text, found = includes_of(root, path, fileset)
+def projected_dirs(sources, new_of, destinations):
+    """Every directory that can participate in a quoted lookup after moving the files."""
+    dirs = {p: {posixpath.dirname(new_of.get(p, p)), *v1.INCLUDE_ROOTS} for p in sources}
+    # An angle include that misses by case can still open a repository file on Windows.
+    folded = {name.casefold() for name in destinations}
+    edges = {}
+    for path, (_, found, angles) in sources.items():
+        edges[path] = {resolved for *_, resolved, _tier in found}
+        for rooted in angles:
+            if rooted in new_of or (rooted in sources) != (rooted.casefold() in folded):
+                raise Refusal(f'{path}: move would change an angle include of {rooted}')
+            if rooted in sources:
+                edges[path].add(rooted)
+    # A spelling must resolve directly and have no other hit on any includer chain.
+    # Propagate the union of ancestor directories to a fixed point, including cycles.
+    work = list(sources)
+    while work:
+        parent = work.pop()
+        for child in edges[parent]:
+            if not dirs[parent] <= dirs[child]:
+                dirs[child].update(dirs[parent])
+                work.append(child)
+    return dirs
+
+
+def rewritten_text(path, source, new_of, destinations, dirs):
+    """Keep the original spelling whenever it resolves uniquely in the projected tree."""
+    text, found, _angles = source
     lines = text.split('\n')
     here = posixpath.dirname(new_of.get(path, path))
+
+    def unique(base, spelling, expected):
+        if posixpath.normpath(posixpath.join(base, spelling)) != expected:
+            return False
+        for directory in dirs:
+            hit = posixpath.normpath(posixpath.join(directory, spelling))
+            if hit in destinations and hit != expected:
+                return False
+        return True
+
     for index, prefix, target, suffix, resolved, tier in found:
         new_target = new_of.get(resolved, resolved)
-        if tier == 'root':
-            spelled = posixpath.relpath(new_target, BASE)
-        else:
-            spelled = posixpath.relpath(new_target, here)
+        base = BASE if tier == 'root' else here
+        if unique(base, target, new_target):
+            continue
+        spelled = posixpath.relpath(new_target, base)
+        if not unique(base, spelled, new_target):
+            raise Refusal(f'{path}: rewritten include "{spelled}" would resolve to another file')
         lines[index] = f'{prefix}"{spelled}"{suffix}'
     out = '\n'.join(lines)
     if digest_v2.FORBIDDEN_V2.search(digest_v2.strip_comments(out.encode(), path)):
@@ -215,70 +259,72 @@ def rewritten_text(root, path, new_of, fileset):
     return out, out != text
 
 
-BLOCK = re.compile(r'("(?P<key>translation_unit|repository_files_opened)": \[\n)(?P<items>(?:[ \t]+"[^"\n]*",?\n)+)(?P<close>[ \t]*\])')
-SOURCE_OPEN = '\n  "source": {\n'
-
-
 def rewrite_record(text, new_of):
-    """The record text with the unit's paths moved, or the text unchanged; refuses what it cannot edit."""
-    start = text.find(SOURCE_OPEN)
-    if start < 0:
+    """Move current paths only. Refuse edits that would reformat unrelated evidence."""
+    record = json.loads(text)
+    source = record.get('source')
+    if not isinstance(source, dict):
         return text
-    end = text.find('\n  }', start + len(SOURCE_OPEN))
-    head, source, tail = text[:start], text[start:end], text[end:]
 
-    def swap_list(m):
-        names = [json.loads(line.strip().rstrip(',')) for line in m.group('items').splitlines()]
+    def move_list(obj, key):
+        names = obj.get(key)
+        if not names or not any(n in new_of for n in names):
+            return False
         mapped = [new_of.get(n, n) for n in names]
-        if m.group('key') == 'repository_files_opened' or names == sorted(names):
-            mapped = sorted(mapped)
-        indent = re.match(r'[ \t]*', m.group('items')).group(0)
-        body = ',\n'.join(f'{indent}{json.dumps(n)}' for n in mapped) + '\n'
-        return m.group(1) + body + m.group('close')
+        obj[key] = sorted(mapped) if key == 'repository_files_opened' or names == sorted(names) else mapped
+        return True
 
-    def swap_compiled(m):
-        return m.group(1) + json.dumps(new_of.get(json.loads(m.group(2)), json.loads(m.group(2)))) + m.group(3)
-
-    source = BLOCK.sub(swap_list, source)
-    source = re.sub(r'(\n    "compiled": )("[^"\n]*")(,?\n)', swap_compiled, source, count=1)
-    head = BLOCK.sub(swap_list, head)
-    tail = BLOCK.sub(swap_list, tail)
-    return head + source + tail
+    changed = move_list(source, 'translation_unit')
+    if source.get('compiled') in new_of:
+        source['compiled'] = new_of[source['compiled']]
+        changed = True
+    for host in record.get('build', {}).get('hosts', {}).values():
+        changed |= move_list(host, 'repository_files_opened')
+    if not changed:
+        return text
+    # Round-trip the original first so a move cannot also change formatting or drop duplicate keys.
+    if json.dumps(json.loads(text), indent=2) + '\n' != text:
+        raise Refusal('unrecognised match record formatting')
+    return json.dumps(record, indent=2) + '\n'
 
 
 def apply_plan(root, plan, dry=False):
     root = Path(root)
     files, new_of = plan['files'], plan['new_of']
     fileset = set(files)
-    written = changed = 0
-    for old in files:
-        text, differs = rewritten_text(root, old, new_of, fileset)
-        new = new_of.get(old, old)
-        if dry:
-            continue
-        if new != old:
-            (root / new).parent.mkdir(parents=True, exist_ok=True)
-            (root / new).write_bytes(text.encode('utf-8'))
-            (root / old).unlink()
-            written += 1
-        elif differs:
-            (root / old).write_bytes(text.encode('utf-8'))
-            changed += 1
-    for dirpath, dirs, names in os.walk(root / BASE, topdown=False):
-        if not names and not dirs and Path(dirpath) != root / BASE:
-            os.rmdir(dirpath)
-    records = 0
-    if not dry:
-        for path in sorted((root / 'reports').glob('*/0x*.json')):
-            if path.name.endswith('.review.json'):
-                continue
-            before = path.read_text()
+    destinations = {new_of.get(f, f) for f in files}
+    edits, records = {}, {}
+    sources = {path: includes_of(root, path, fileset) for path in files}
+    dirs = projected_dirs(sources, new_of, destinations)
+    for old, source in sources.items():
+        text, differs = rewritten_text(old, source, new_of, destinations, dirs[old])
+        if differs or old in new_of:
+            edits[old] = text
+    for path, before in match_records(root):
+        try:
             after = rewrite_record(before, new_of)
-            if after != before:
-                json.loads(after)
-                path.write_text(after)
-                records += 1
-    return written, changed, records
+        except (Refusal, ValueError) as exc:
+            raise Refusal(f'{path}: {exc}') from exc
+        if after != before:
+            records[path] = after
+
+    # Validate every source and record before moving the first file.
+    if dry:
+        return 0, 0, 0
+    old_dirs = set()
+    for old, text in edits.items():
+        new = new_of.get(old, old)
+        (root / new).parent.mkdir(parents=True, exist_ok=True)
+        (root / new).write_bytes(text.encode('utf-8'))
+        if new != old:
+            (root / old).unlink()
+            old_dirs.add((root / old).parent)
+    for directory in old_dirs:
+        if not any(directory.iterdir()):
+            directory.rmdir()
+    for path, text in records.items():
+        (root / path).write_bytes(text.encode('utf-8'))
+    return len(new_of), len(edits) - len(new_of), len(records)
 
 
 def update_moves(root, plan):

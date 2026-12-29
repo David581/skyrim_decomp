@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/ea21e5326c625eb0b41c89c0ff9558ba26b0df527fcfeee5fda7222f910e6242.json",
+  "versions": [
+    {
+      "sha256": "ea21e5326c625eb0b41c89c0ff9558ba26b0df527fcfeee5fda7222f910e6242",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?Function107fc30@@YAPEAVWeaponObject@@UCFilter@@PEAVNiAVObject@@1_N@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?FindCollisionObjectRecursive@@YAPEAVNiCollisionObject@@PEAVNiAVObject@@@Z",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??0bhkBlendCollisionObject@@QEAA@XZ",
+        "??_7WeaponObject@@6B@",
+        "?Init@WeaponObject@@AEAAXUCFilter@@PEAVNiAVObject@@1PEAVbhkCollisionObject@@_N@Z",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z",
+        "??1bhkBlendCollisionObject@@UEAA@XZ"
+      ]
+    }
+  ]
+}

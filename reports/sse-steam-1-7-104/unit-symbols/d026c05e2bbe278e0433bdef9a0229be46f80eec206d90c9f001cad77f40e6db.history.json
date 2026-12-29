@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/d026c05e2bbe278e0433bdef9a0229be46f80eec206d90c9f001cad77f40e6db.json",
+  "versions": [
+    {
+      "sha256": "d026c05e2bbe278e0433bdef9a0229be46f80eec206d90c9f001cad77f40e6db",
+      "base": null,
+      "added": [
+        "__real@40800000",
+        "?CollectEdges111c4f0@@YAXAEBUMergeSettings@@AEBUMesh111c4f0@@PEAXGAEBUEdge111c4f0@@2PEAPEAUMergeContext@@AEAU?$ContainerArray@UEntry111c4f0@@UhkContainerHeapAllocator@@_K@@@Z",
+        "?Measure1118ea0@@YAMAEBUMergeSettings@@AEBUhkVector4@@PEAX2PEAPEAUMergeContext@@@Z",
+        "?s_alloc@hkContainerHeapAllocator@@2UAllocator@1@A",
+        "?_reserve@hkArrayUtil@@SAXAEAVhkMemoryAllocator@@PEAXHH@Z",
+        "?Less111f750@@YA?AUhkBool@@AEBUEntry111c4f0@@0@Z",
+        "?Sort111f970@@YAXPEAUEntry111c4f0@@HHP6A?AUhkBool@@AEBU1@1@Z@Z",
+        "?Merge111c6b0@@YAXAEBUMergeSettings@@AEBUMesh111c4f0@@PEAXAEBUEdge111c4f0@@2PEAPEAUMergeContext@@AEAU?$ContainerArray@UEntry111c4f0@@UhkContainerHeapAllocator@@_K@@@Z"
+      ]
+    }
+  ]
+}

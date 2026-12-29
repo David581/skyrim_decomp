@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x1490ac0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "two forms of the array test"
+      ],
+      "still_differs": "the target reads the type again for each test",
+      "suspected_cause": "the type class",
+      "best_similarity": 39.04,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

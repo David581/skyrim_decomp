@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/7e9ee44a27a3b0051f81d26b4198a978d4524903992057923943c1a4f2ba2255.json",
+  "versions": [
+    {
+      "sha256": "7e9ee44a27a3b0051f81d26b4198a978d4524903992057923943c1a4f2ba2255",
+      "base": null,
+      "added": [
+        "?GetDataAsString@BGSPackageDataBool@@UEBA_NPEAVBSString@@@Z",
+        "?g_clear1839848@@3QBDB",
+        "?g_set1839840@@3QBDB",
+        "?SetStringLiteral@@YA_NPEAVBSString@@PEBDI@Z"
+      ]
+    }
+  ]
+}

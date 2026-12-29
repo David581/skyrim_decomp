@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x2e2a50",
+  "records": [
+    {
+      "category": "eh-frame",
+      "tried": [
+        "look-ups direct and through a helper",
+        "the first test in the body and in a helper",
+        "the flag set before and after"
+      ],
+      "still_differs": "same size and the same clean-up states; the names share their places on the stack in another way",
+      "suspected_cause": "the type of one name or the layers of the look-up",
+      "best_similarity": 95.7,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

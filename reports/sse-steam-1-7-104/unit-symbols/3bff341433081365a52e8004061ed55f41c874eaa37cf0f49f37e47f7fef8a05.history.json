@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/3bff341433081365a52e8004061ed55f41c874eaa37cf0f49f37e47f7fef8a05.json",
+  "versions": [
+    {
+      "sha256": "3bff341433081365a52e8004061ed55f41c874eaa37cf0f49f37e47f7fef8a05",
+      "base": null,
+      "added": [
+        "__ImageBase",
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?GetSecondLocationCell@@YAPEAVTESObjectCELL@@PEAVTESPackage@@PEAVActor@@@Z",
+        "?Function4a3480@PackageLocation@@QEAAHXZ",
+        "?Function4a35f0@PackageLocation@@QEAAPEAXXZ",
+        "?Function4a3550@PackageLocation@@QEBAPEAVTESObjectREFR@@XZ",
+        "?GetEditorInteriorCell@Actor@@QEAAPEAVTESObjectCELL@@XZ",
+        "?GetLinkedRef@TESObjectREFR@@QEAAPEAV1@PEAVBGSKeyword@@@Z",
+        "?GetPackageThatIsRunning@ActorProcess@@QEAAPEAVTESPackage@@XZ",
+        "?Function6ea950@ActorProcess@@QEBA?AV?$BSPointerHandle@VTESObjectREFR@@@@XZ",
+        "?GetSmartPointer@?$BSPointerHandleManagerInterface@VTESObjectREFR@@@@SA_NAEBV?$BSPointerHandle@VTESObjectREFR@@@@AEAV?$NiPointer@VTESObjectREFR@@@@@Z",
+        "?g_player3230778@@3PEAVActor@@EA",
+        "?GetSmartPointer@?$HandleManager17ebe0@VTESObjectREFR@@@@SA_NAEBV?$BSPointerHandle@VTESObjectREFR@@@@AEAV?$NiPointer@VTESObjectREFR@@@@@Z",
+        "?Function303b30@TESObjectREFR@@QEAAPEAVTESObjectCELL@@XZ",
+        "??1?$NiPointer@VTESObjectREFR@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

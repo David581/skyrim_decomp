@@ -1,7 +1,7 @@
 // Source exposure: mixed (community headers; sibling sources; the pinned image listing; the executable's run-time type information).
 // Code origin: declarations as labelled below; the bodies follow the merged header named below.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// Adapted bodies: BSHandleRefObject::DecRefCount, BSPointerHandleLookup::Lookup, both GetSmartPointer and the BSPointerHandleSmartPointer constructor from the merged skyrim_shared/refs/BSPointerHandleLookup.h
+// Adapted bodies: BSHandleRefObject::DecRefCount, BSPointerHandleLookup::Lookup, both GetSmartPointer and the BSPointerHandleSmartPointer constructor from the merged skyrim_shared/refs/BSPointerHandleLookup.h; BSPointerHandle::operator= from the merged skyrim/ai/movement/ActorMover_78fd60.h (it resembles CharmedBaryon/CommonLibSSE-NG@b93280e include/RE/B/BSPointerHandle.h:146, MIT, which was not opened for it)
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_140343840.cpp:19 resembles BSHandleRefObject::DecRefCount (found by the origin check; nothing was adapted from it; CC0-1.0)
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_1406f7dc0.cpp:75 resembles BSPointerHandleManagerInterface::GetSmartPointer (found by the origin check; nothing was adapted from it; CC0-1.0)
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_1401c0040.cpp:458 resembles BSPointerHandleSmartPointer::BSPointerHandleSmartPointer (found by the origin check; nothing was adapted from it; CC0-1.0)
@@ -11,6 +11,7 @@
 // BSPointerHandle::handle, BSPointerHandleSmartPointer, HandleManager17ebe0, HandleEntry, HandleEntry::flags, HandleEntry::unk04, HandleEntry::ptr, g_handleTable, BSPointerHandleLookup, Lookup, kIndexMask, kAgeMask, kInUseBit, kIndexShift, index, age, entry, a_object, a_out, T, Manager: STANDIN GUESS(low); the names of the merged skyrim_shared/refs/BSPointerHandleLookup.h
 // That merged header has the handle without constructors, and brings a pointer that cannot be copied and a counted base without its own base; the units here copy pointers and pass handles by value.
 // DeleteThis, NiPointer, NiRefObject: from the included headers, labelled there
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140010000_9_f4_mbstarray.cpp:35 resembles BSPointerHandle::operator= (found by the origin check; nothing was adapted from it; CC0-1.0)
 #pragma once
 
 #include <cstdint>
@@ -47,6 +48,12 @@ public:
     explicit BSPointerHandle(T* a_object);  // callee at 0x17e640 for TESObjectREFR
     explicit BSPointerHandle(std::uint32_t a_handle) : handle(a_handle) {}
     BSPointerHandle(const BSPointerHandle& a_rhs) : handle(a_rhs.handle) {}
+    // Names what the other handle names.
+    BSPointerHandle& operator=(const BSPointerHandle& a_rhs)
+    {
+        handle = a_rhs.handle;
+        return *this;
+    }
 
     std::uint32_t handle;  // 00
 };

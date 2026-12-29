@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xd3bc30",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "a held pointer and a plain one"
+      ],
+      "still_differs": "the target tests the character after it has used it",
+      "suspected_cause": "the pointer class of the display entry",
+      "best_similarity": 48.83,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

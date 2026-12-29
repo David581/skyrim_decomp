@@ -11,15 +11,10 @@
 #pragma once
 
 #include <cstdint>
+#include "NiPoint3_fe54f0.h"
 
 class NiObject;
 
-struct NiPoint3
-{
-    float x;  // 0
-    float y;  // 4
-    float z;  // 8
-};
 static_assert(sizeof(NiPoint3) == 0xc, "NiPoint3 size");
 
 // IsEqualBase: GUESS(low); the shared shape comparison at 0xfe4f60

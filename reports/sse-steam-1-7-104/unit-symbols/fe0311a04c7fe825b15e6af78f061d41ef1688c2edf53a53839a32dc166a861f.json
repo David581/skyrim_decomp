@@ -1,0 +1,166 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?NotifyStageListeners@@YAXPEAVGASObject@@PEAUStageEnvironment_db0e10@@@Z": {
+      "rva": 14355984,
+      "size": 586
+    },
+    "?GetMovieRoot@StageEnvironment_db0e10@@QEAAPEAUMovieRoot_db0e10@@XZ": {
+      "rva": 13794672,
+      "size": null
+    },
+    "?NewRectangle@StageEnvironment_db0e10@@QEAAPEAURectangle_db0e10@@PEAVGASObject@@AEBUGASString@@HH@Z": {
+      "rva": 13813216,
+      "size": null
+    },
+    "?SetNumbers@Rectangle_db0e10@@QEAAXPEAVGASEnvironment@@AEBUScriptRect_db0e10@@@Z": {
+      "rva": 14325632,
+      "size": null
+    },
+    "?SetObject@StageValue_db0e10@@QEAAXPEAVGASObject@@@Z": {
+      "rva": 13686480,
+      "size": null
+    },
+    "?ReleaseNodecf6c80@CollectedBase@@QEAAXXZ": {
+      "rva": 13593728,
+      "size": null
+    },
+    "?NextPagecf6b80@ValueStack@@AEAAXXZ": {
+      "rva": 13593472,
+      "size": null
+    },
+    "??0GASValue@@QEAA@AEBV0@@Z": {
+      "rva": 13678336,
+      "size": null
+    },
+    "?EventName_1a33158@@3QBDB": {
+      "rva": 27472216,
+      "size": null
+    },
+    "?StringBased09b20@GASStringManager@@QEAAPEAUGASStringNode@@PEBD_KI@Z": {
+      "rva": 13671200,
+      "size": null
+    },
+    "?BroadcastMessage@GASAsBroadcaster@@SA_NPEAVGASEnvironment@@PEAVGASObjectInterface@@AEBUGASString@@II@Z": {
+      "rva": 14389072,
+      "size": null
+    },
+    "?ReleaseNode@GASStringNode@@QEAAXXZ": {
+      "rva": 13674464,
+      "size": null
+    },
+    "??1GASValue@@QEAA@XZ": {
+      "rva": 13680176,
+      "size": null
+    },
+    "?PreviousPagecf69d0@ValueStack@@AEAAXXZ": {
+      "rva": 13593040,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?NotifyStageListeners@@YAXPEAVGASObject@@PEAUStageEnvironment_db0e10@@@Z",
+        "rva": "0xdb0e10",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetMovieRoot@StageEnvironment_db0e10@@QEAAPEAUMovieRoot_db0e10@@XZ",
+        "rva": "0xd27d70",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?NewRectangle@StageEnvironment_db0e10@@QEAAPEAURectangle_db0e10@@PEAVGASObject@@AEBUGASString@@HH@Z",
+        "rva": "0xd2c5e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetNumbers@Rectangle_db0e10@@QEAAXPEAVGASEnvironment@@AEBUScriptRect_db0e10@@@Z",
+        "rva": "0xda9780",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetObject@StageValue_db0e10@@QEAAXPEAVGASObject@@@Z",
+        "rva": "0xd0d6d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ReleaseNodecf6c80@CollectedBase@@QEAAXXZ",
+        "rva": "0xcf6c80",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?NextPagecf6b80@ValueStack@@AEAAXXZ",
+        "rva": "0xcf6b80",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0GASValue@@QEAA@AEBV0@@Z",
+        "rva": "0xd0b700",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?EventName_1a33158@@3QBDB",
+        "rva": "0x1a33158",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?StringBased09b20@GASStringManager@@QEAAPEAUGASStringNode@@PEBD_KI@Z",
+        "rva": "0xd09b20",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?BroadcastMessage@GASAsBroadcaster@@SA_NPEAVGASEnvironment@@PEAVGASObjectInterface@@AEBUGASString@@II@Z",
+        "rva": "0xdb8f50",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ReleaseNode@GASStringNode@@QEAAXXZ",
+        "rva": "0xd0a7e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1GASValue@@QEAA@XZ",
+        "rva": "0xd0be30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?PreviousPagecf69d0@ValueStack@@AEAAXXZ",
+        "rva": "0xcf69d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

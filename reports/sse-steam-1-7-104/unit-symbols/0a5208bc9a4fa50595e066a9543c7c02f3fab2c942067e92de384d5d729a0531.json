@@ -1,0 +1,133 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "__std_terminate": {
+      "rva": 22714318,
+      "size": 6
+    },
+    "?Load@LibraryLoader1346cd0@@QEAA?AV?$shared_ptr@PEAUHINSTANCE__@@@std@@XZ": {
+      "rva": 20212944,
+      "size": 758
+    },
+    "?GetSecurityFunctions@LibraryOwner1346cd0@@QEAA?AV?$shared_ptr@$$CBU_SECURITY_FUNCTION_TABLE_A@@@std@@XZ": {
+      "rva": 20216192,
+      "size": 206
+    },
+    "?EnterShared_13486a0@@YAXPEAUCriticalSection@@@Z": {
+      "rva": 19846288,
+      "size": null
+    },
+    "?LeaveShared_13486a0@@YAXPEAUCriticalSection@@@Z": {
+      "rva": 19846304,
+      "size": null
+    },
+    "?LoadLibrary1347cd0@LibraryOwner1346cd0@@QEAA?AV?$shared_ptr@PEAUHINSTANCE__@@@std@@XZ": {
+      "rva": 20217040,
+      "size": null
+    },
+    "??$_Setpda@$$TU?$MemoryDeleter@PEAUHINSTANCE__@@@impl@bnet@@V?$StdAllocator12dba20@PEAUHINSTANCE__@@@@@?$shared_ptr@PEAUHINSTANCE__@@@std@@AEAAX$$TU?$MemoryDeleter@PEAUHINSTANCE__@@@impl@bnet@@V?$StdAllocator12dba20@PEAUHINSTANCE__@@@@@Z": {
+      "rva": 20206560,
+      "size": null
+    },
+    "??1?$shared_ptr@PEAUHINSTANCE__@@@std@@QEAA@XZ": {
+      "rva": 20211136,
+      "size": null
+    },
+    "??1ScopedLock_13486a0@@QEAA@XZ": {
+      "rva": 19847568,
+      "size": null
+    },
+    "??$_Setpda@$$TU?$MemoryDeleter@$$CBU_SECURITY_FUNCTION_TABLE_A@@@impl@bnet@@V?$StdAllocator12dba20@U_SECURITY_FUNCTION_TABLE_A@@@@@?$shared_ptr@$$CBU_SECURITY_FUNCTION_TABLE_A@@@std@@AEAAX$$TU?$MemoryDeleter@$$CBU_SECURITY_FUNCTION_TABLE_A@@@impl@bnet@@V?$StdAllocator12dba20@U_SECURITY_FUNCTION_TABLE_A@@@@@Z": {
+      "rva": 20206464,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__std_terminate",
+        "rva": "0x15a97ce",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Load@LibraryLoader1346cd0@@QEAA?AV?$shared_ptr@PEAUHINSTANCE__@@@std@@XZ",
+        "rva": "0x1346cd0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetSecurityFunctions@LibraryOwner1346cd0@@QEAA?AV?$shared_ptr@$$CBU_SECURITY_FUNCTION_TABLE_A@@@std@@XZ",
+        "rva": "0x1347980",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?EnterShared_13486a0@@YAXPEAUCriticalSection@@@Z",
+        "rva": "0x12ed490",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?LeaveShared_13486a0@@YAXPEAUCriticalSection@@@Z",
+        "rva": "0x12ed4a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?LoadLibrary1347cd0@LibraryOwner1346cd0@@QEAA?AV?$shared_ptr@PEAUHINSTANCE__@@@std@@XZ",
+        "rva": "0x1347cd0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??$_Setpda@$$TU?$MemoryDeleter@PEAUHINSTANCE__@@@impl@bnet@@V?$StdAllocator12dba20@PEAUHINSTANCE__@@@@@?$shared_ptr@PEAUHINSTANCE__@@@std@@AEAAX$$TU?$MemoryDeleter@PEAUHINSTANCE__@@@impl@bnet@@V?$StdAllocator12dba20@PEAUHINSTANCE__@@@@@Z",
+        "rva": "0x13453e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$shared_ptr@PEAUHINSTANCE__@@@std@@QEAA@XZ",
+        "rva": "0x13465c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1ScopedLock_13486a0@@QEAA@XZ",
+        "rva": "0x12ed990",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??$_Setpda@$$TU?$MemoryDeleter@$$CBU_SECURITY_FUNCTION_TABLE_A@@@impl@bnet@@V?$StdAllocator12dba20@U_SECURITY_FUNCTION_TABLE_A@@@@@?$shared_ptr@$$CBU_SECURITY_FUNCTION_TABLE_A@@@std@@AEAAX$$TU?$MemoryDeleter@$$CBU_SECURITY_FUNCTION_TABLE_A@@@impl@bnet@@V?$StdAllocator12dba20@U_SECURITY_FUNCTION_TABLE_A@@@@@Z",
+        "rva": "0x1345380",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?CollectAgents_10d95f0@@YAXPEBVhkpEntity@@HMAEAU?$hkArray@E@@AEAU?$hkArray@PEAUhkpAgentNnEntry@@@@@Z": {
+      "rva": 17667568,
+      "size": 385
+    },
+    "?CopyCollisionEntries@@YAXAEBVhkpLinkedCollidable@@AEAU?$hkArray@UhkpCollisionEntry@@@@@Z": {
+      "rva": 12597360,
+      "size": null
+    },
+    "?SampleTransform_c023c0@@YAXAEBUhkSweptTransform@@MAEAUhkTransform@@@Z": {
+      "rva": 12592064,
+      "size": null
+    },
+    "?g_containerHeapAllocator@@3VhkMemoryAllocator@@A": {
+      "rva": 34328072,
+      "size": null
+    },
+    "?ReserveOneMore@@YAXAEAVhkMemoryAllocator@@PEAXH@Z": {
+      "rva": 11155328,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?CollectAgents_10d95f0@@YAXPEBVhkpEntity@@HMAEAU?$hkArray@E@@AEAU?$hkArray@PEAUhkpAgentNnEntry@@@@@Z",
+        "rva": "0x10d95f0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?CopyCollisionEntries@@YAXAEBVhkpLinkedCollidable@@AEAU?$hkArray@UhkpCollisionEntry@@@@@Z",
+        "rva": "0xc03870",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SampleTransform_c023c0@@YAXAEBUhkSweptTransform@@MAEAUhkTransform@@@Z",
+        "rva": "0xc023c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_containerHeapAllocator@@3VhkMemoryAllocator@@A",
+        "rva": "0x20bce08",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ReserveOneMore@@YAXAEAVhkMemoryAllocator@@PEAXH@Z",
+        "rva": "0xaa3780",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

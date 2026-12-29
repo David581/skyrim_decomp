@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/238386a848cd2d3d6759a5617529084d2716536173308acdde953a39a22a4054.json",
+  "versions": [
+    {
+      "sha256": "238386a848cd2d3d6759a5617529084d2716536173308acdde953a39a22a4054",
+      "base": null,
+      "added": [
+        "?MakeUppercase@@YAPEAVGASString@@PEBV1@PEAV1@@Z",
+        "??0CaseString@@QEAA@PEBD@Z",
+        "?ToUpper@CaseString@@QEBA?AVGString@@XZ",
+        "?g_globalHeap@@3PEAVGMemoryHeap@@EA",
+        "?CreateStringNode@GASStringManager@@QEAAPEAUGASStringNode@@PEBD_K@Z"
+      ]
+    }
+  ]
+}

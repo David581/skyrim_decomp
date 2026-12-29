@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/423cf2e3570390a90c4f0224c92fa1e54a50178654da86c7874f09cc17962744.json",
+  "versions": [
+    {
+      "sha256": "423cf2e3570390a90c4f0224c92fa1e54a50178654da86c7874f09cc17962744",
+      "base": null,
+      "added": [
+        "__imp_GetCurrentThreadId",
+        "__CxxFrameHandler3",
+        "?SaveScheduledEvents@SkyrimVM@@QEAA_NPEAVSaveFileHandleReaderWriter@SkyrimScript@@PEAVBSStorage@@@Z",
+        "?GetCurrentVMTime@SkyrimVM@@AEAAIXZ",
+        "?GetCurrentVMMenuModeTime@SkyrimVM@@AEAAIXZ",
+        "?GetCurrentVMGameTime@SkyrimVM@@AEAAIXZ",
+        "?Lock@BSSpinLock@@QEAAXI@Z",
+        "?SaveEntries@WaitQueue@@QEAAXAEAUSaveWaitState@@@Z",
+        "??$WriteValue@I@BSStorage@@QEAA?AW4ErrorCode@BSStorageDefs@@I@Z",
+        "?SaveEntry@SaveUpdateState@@QEAA?AW4ForEachResult@BSContainer@@AEBQEAVUpdateDataEvent@@@Z",
+        "??1BSSpinLockGuard@@QEAA@XZ",
+        "?Reserve@BSStorage@@QEAA?AW4ErrorCode@BSStorageDefs@@_K@Z"
+      ]
+    }
+  ]
+}

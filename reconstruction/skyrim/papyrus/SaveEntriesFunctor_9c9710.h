@@ -57,8 +57,8 @@ public:
     BSContainer::ForEachResult ForEach(F& a_functor) const
     {
         ConstIterator              it = Begin();
-        BSContainer::ForEachResult result = BSContainer::ForEachResult::kContinue;
         const ConstIterator        last = End();
+        BSContainer::ForEachResult result = BSContainer::ForEachResult::kContinue;
         for (; it != last && result == BSContainer::ForEachResult::kContinue; ++it) {
             result = a_functor(it.pCurr->GetKey(), it.pCurr->Value);
         }

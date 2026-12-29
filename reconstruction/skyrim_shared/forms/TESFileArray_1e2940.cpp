@@ -7,11 +7,8 @@
 
 bool TESFileArray::WouldEqualMinusEnd(const TESFileArray& a_array) const
 {
-    std::uint32_t count = uiNumElements;
-    bool result = count == a_array.uiNumElements - 1;
-    for (std::uint32_t i = 0; result; ++i) {
-        if (i >= count)
-            break;
+    bool result = uiNumElements == a_array.uiNumElements - 1;
+    for (std::uint32_t i = 0; result && i < uiNumElements; ++i) {
         result = pElements[i] == a_array.pElements[i];
     }
     return result;

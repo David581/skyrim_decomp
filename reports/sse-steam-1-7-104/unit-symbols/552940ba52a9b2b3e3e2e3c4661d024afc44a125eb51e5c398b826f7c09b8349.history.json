@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/552940ba52a9b2b3e3e2e3c4661d024afc44a125eb51e5c398b826f7c09b8349.json",
+  "versions": [
+    {
+      "sha256": "552940ba52a9b2b3e3e2e3c4661d024afc44a125eb51e5c398b826f7c09b8349",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "??$SetValue@VAITimer@@@CombatBlackboard@@QEAAXAEBV?$CombatBlackboardKey@VAITimer@@@@AEBVAITimer@@@Z",
+        "?SizeOf64@CRC32Calculator@@SAXAEAI_K@Z",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "?Function10c240@@YAXPEAX_KPEBX1@Z",
+        "?Deallocate@MemoryManager@@QEAAXPEAX_N@Z",
+        "?Insert@CombatBlackboardOffsets@@QEAA_NAEBQEBVCombatBlackboardKeyBase@@AEBIPEA_N@Z"
+      ]
+    }
+  ]
+}

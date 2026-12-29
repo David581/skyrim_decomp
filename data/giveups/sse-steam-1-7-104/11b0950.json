@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x11b0950",
+  "records": [
+    {
+      "category": "inline-set",
+      "tried": [
+        "several source forms in a local checker"
+      ],
+      "still_differs": "about 41% of the instructions",
+      "suspected_cause": "a helper that the target has inline has another form",
+      "best_similarity": 59.0,
+      "similarity_basis": "share of equal instructions in a local variant checker",
+      "model": "claude-code",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    },
+    {
+      "category": "control-flow",
+      "tried": [
+        "Read the block shift before size lookup. Tried different alignment expressions, ring traversal and shared or separate search paths."
+      ],
+      "still_differs": "The exits for empty results merge differently. Register allocation and loop alignment still differ.",
+      "suspected_cause": "The sharing of the aligned and unaligned search paths is uncertain.",
+      "best_similarity": 70.24,
+      "similarity_basis": "288 of 410 aligned bytes",
+      "model": "gpt-6.3-astra",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

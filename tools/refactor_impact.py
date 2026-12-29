@@ -16,7 +16,7 @@ into an ambiguous quote or replace an SDK header. Re-resolve every unit that
 probed the path, including misses, before selecting affected units.
 """
 import argparse
-from contextlib import closing
+from contextlib import closing, contextmanager
 from functools import lru_cache
 import hashlib
 import io
@@ -205,11 +205,12 @@ def advance(db, repo, previous, current):
     return sorted(affected - removed), sorted(removed)
 
 
-def impact(repo, base, head='HEAD'):
+@contextmanager
+def _snapshot(repo, base):
+    """Hold the index at the resolved commit for the whole query."""
     repo = Path(repo).resolve()
     if Path(git(repo, 'rev-parse', '--show-toplevel').decode().strip()).resolve() != repo:
         raise ValueError('--repo must name the Git working tree root')
-    base, head = revision(repo, base), revision(repo, head)
     cache = repo / '.local/refactor-impact'
     version = hashlib.sha256(Path(__file__).read_bytes() + Path(gate.__file__).read_bytes()).hexdigest()
     path = cache / (version + '.sqlite')
@@ -234,6 +235,24 @@ def impact(repo, base, head='HEAD'):
                 saved = None
         if not saved or saved[0] != base:
             advance(db, repo, saved[0] if saved else None, base)
+        yield db
+
+
+def consumers(repo, ref, sources):
+    """All committed units including each exact input, without a CLI path limit."""
+    commit = revision(repo, ref)
+    for name, raw in sources.items():
+        if git(repo, 'cat-file', 'blob', f'{commit}:{name}') != raw:
+            raise ValueError(f'{name}: stale input for consumer check')
+    with _snapshot(repo, commit) as db:
+        query = 'SELECT unit FROM probe WHERE key=? AND resolved ORDER BY unit'
+        return commit, {name: [row[0] for row in db.execute(query, (name.casefold(),))]
+                        for name in sources}
+
+
+def impact(repo, base, head='HEAD'):
+    base, head = revision(repo, base), revision(repo, head)
+    with _snapshot(repo, base) as db:
         units, removed = advance(db, repo, base, head)
     return dict(base=base, head=head, units=units, total=len(units), removed=removed,
                 removed_total=len(removed), truncated=False)

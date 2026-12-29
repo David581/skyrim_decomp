@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x1073640",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "Typed constraint views and a loop over the motor list with type-dependent dispatch."
+      ],
+      "still_differs": "Motor dispatch exits and the surrounding allocation logic still differ.",
+      "suspected_cause": "The lifetime of the allocation context across the dispatch paths is uncertain.",
+      "best_similarity": 73.96,
+      "similarity_basis": "355 of 480 aligned bytes",
+      "model": "gpt-6.3-astra",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

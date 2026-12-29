@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/8212500aff5a578ea1c9b43d21cbbe86a6e62a0174319b2cbae5fd8078ff4ed4.json",
+  "versions": [
+    {
+      "sha256": "8212500aff5a578ea1c9b43d21cbbe86a6e62a0174319b2cbae5fd8078ff4ed4",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?WriteNoneStack149f530@@YA_NAEAVBSStorage@@AEBVIVMSaveLoadInterface@@AEAVStackSaveHandler@@@Z",
+        "?GetNoneVariable@@YAAEBVVariable@@XZ",
+        "?Write@Variable@@QEBA_NAEAVBSStorage@@AEBVIVMSaveLoadInterface@@@Z",
+        "??1?$BSTSmartPointer@VCountedObject@@@@QEAA@XZ",
+        "?Reserve@BSStorage@@QEAA?AW4ErrorCode@BSStorageDefs@@_K@Z"
+      ]
+    }
+  ]
+}

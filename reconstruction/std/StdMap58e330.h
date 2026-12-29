@@ -10,5 +10,9 @@
 // 40 bytes remain for the pair. The equal split and the field types are guesses.
 struct StdMap58e330
 {
-    int unk00, unk04, unk08, unk0C, unk10;
+    int unk00;
+    int unk04;
+    int unk08;
+    int unk0C;
+    int unk10;
 };

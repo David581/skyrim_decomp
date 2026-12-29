@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?GetCurrentBiped@TESObjectREFR@@UEBAAEBV?$BSTSmartPointer@VBipedAnim@@@@XZ": {
+      "rva": 3077744,
+      "size": 10
+    },
+    "?Get3D@TESObjectREFR@@QEBAPEAVNiAVObject@@XZ": {
+      "rva": 3120960,
+      "size": 10
+    },
+    "?MoveHavok@TESObjectREFR@@QEAAX_N@Z": {
+      "rva": 3084496,
+      "size": 34
+    },
+    "?ResetSim@bhkNPCollisionObject@@SAXPEAVNiAVObject@@_N@Z": {
+      "rva": 17216848,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?GetCurrentBiped@TESObjectREFR@@UEBAAEBV?$BSTSmartPointer@VBipedAnim@@@@XZ",
+        "rva": "0x2ef670",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Get3D@TESObjectREFR@@QEBAPEAVNiAVObject@@XZ",
+        "rva": "0x2f9f40",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?MoveHavok@TESObjectREFR@@QEAAX_N@Z",
+        "rva": "0x2f10d0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ResetSim@bhkNPCollisionObject@@SAXPEAVNiAVObject@@_N@Z",
+        "rva": "0x106b550",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

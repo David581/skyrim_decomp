@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?ApplyAction@hkpMotorAction@@UEAAXAEBUhkStepInfo@@@Z": {
+      "rva": 12201360,
+      "size": 330
+    },
+    "?TransformDirection_aa7140@VectorTransforms@@SAXPEAT__m128@@PEBUBasis@TransformData@@PEBT2@@Z": {
+      "rva": 11170112,
+      "size": null
+    },
+    "?TransformDirection_aa7180@VectorTransforms@@SAXPEAT__m128@@PEBUBasis@TransformData@@PEBT2@@Z": {
+      "rva": 11170176,
+      "size": null
+    },
+    "?Activate@hkpRigidBody@@QEAAXXZ": {
+      "rva": 11841520,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?ApplyAction@hkpMotorAction@@UEAAXAEBUhkStepInfo@@@Z",
+        "rva": "0xba2d90",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?TransformDirection_aa7140@VectorTransforms@@SAXPEAT__m128@@PEBUBasis@TransformData@@PEBT2@@Z",
+        "rva": "0xaa7140",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?TransformDirection_aa7180@VectorTransforms@@SAXPEAT__m128@@PEBUBasis@TransformData@@PEBT2@@Z",
+        "rva": "0xaa7180",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Activate@hkpRigidBody@@QEAAXXZ",
+        "rva": "0xb4aff0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

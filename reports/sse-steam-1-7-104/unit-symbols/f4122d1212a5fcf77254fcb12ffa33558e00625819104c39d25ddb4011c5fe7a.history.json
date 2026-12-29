@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/f4122d1212a5fcf77254fcb12ffa33558e00625819104c39d25ddb4011c5fe7a.json",
+  "versions": [
+    {
+      "sha256": "f4122d1212a5fcf77254fcb12ffa33558e00625819104c39d25ddb4011c5fe7a",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function563320@@YA_NPEAVCombatController@@M@Z",
+        "??$GetSmartPointer@VActor@@@BSPointerHandleManagerInterface@@SA_NAEBV?$BSPointerHandle@VActor@@@@AEAV?$NiPointer@VActor@@@@@Z",
+        "?GetWorldLocation@TESObjectREFR@@QEBA?AUBGSWorldLocation@@XZ",
+        "?g_combatBlackboardKey20b9ff0@@3V?$CombatBlackboardKey@M@@A",
+        "?SizeOf64@CRC32Calculator@@SAXAEAI_K@Z",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "?Function10c240@@YAXPEAX_KPEBX1@Z",
+        "?Deallocate@MemoryManager@@QEAAXPEAX_N@Z",
+        "?Insert@CombatBlackboardOffsets@@QEAA_NAEBQEBVCombatBlackboardKeyBase@@AEBIPEA_N@Z",
+        "??1CombatActorLock@@QEAA@XZ",
+        "??1?$NiPointer@VActor@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

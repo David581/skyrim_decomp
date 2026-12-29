@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x12ed340",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "a temporary and a named text",
+        "two orders"
+      ],
+      "still_differs": "the entry is read before the temporary text is made",
+      "suspected_cause": "the comparison operator of the text class",
+      "best_similarity": 40.5,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    },
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Selected the entry before creating a search key, then compared inline. Tried by-value arguments and a named const temporary."
+      ],
+      "still_differs": "The buffer pointer is reloaded across the string comparison.",
+      "suspected_cause": "Aliasing through the temporary key may affect the lifetime of the saved pointer.",
+      "best_similarity": 81.36,
+      "similarity_basis": "227 of 279 aligned bytes",
+      "model": "gpt-6.3-astra",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

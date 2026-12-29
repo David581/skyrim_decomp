@@ -15,8 +15,7 @@ bool BSParabolicCullingProcess::TestSphere(const NiBound& bound)
     float dz = bound.center.z - lightPosition.z;
 
     if (sqrtf(dx * dx + dy * dy + dz * dz) - bound.radius - lightRadius < 0.0f) {
-        float distance = equatorialPlane.normal.x * bound.center.x + equatorialPlane.normal.y * bound.center.y
-                       + equatorialPlane.normal.z * bound.center.z - equatorialPlane.constant;
+        float distance = equatorialPlane.SignedDistance(bound.center);
         if (distance - bound.radius < 0.0f)
             return true;
         int side = distance < 0.0f ? 2 : distance > 0.0f;

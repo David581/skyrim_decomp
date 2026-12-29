@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/7e95646503f5d8324240238ccb6115f1fad2a380b2cef228fe77009e22dd9225.json",
+  "versions": [
+    {
+      "sha256": "7e95646503f5d8324240238ccb6115f1fad2a380b2cef228fe77009e22dd9225",
+      "base": null,
+      "added": [
+        "?Unk_0C@bhkCharProxyController@@UEAAXXZ",
+        "?g_havokToGame17f423c@@3MB",
+        "?SendEvent@?$BSTEventSource@VbhkCharacterMoveFinishEvent@@@@QEAAXPEBVbhkCharacterMoveFinishEvent@@@Z"
+      ]
+    }
+  ]
+}

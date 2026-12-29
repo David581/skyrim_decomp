@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x11f51f0",
+  "records": [
+    {
+      "category": "other",
+      "tried": [
+        "an assignment from a pointer",
+        "an assignment from a temporary handle"
+      ],
+      "still_differs": "the target reads the handle again and keeps the code that releases it",
+      "suspected_cause": "the class of the counted handle",
+      "best_similarity": 18.75,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

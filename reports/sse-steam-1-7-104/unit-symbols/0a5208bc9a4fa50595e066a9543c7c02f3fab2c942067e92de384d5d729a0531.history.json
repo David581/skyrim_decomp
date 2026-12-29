@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/0a5208bc9a4fa50595e066a9543c7c02f3fab2c942067e92de384d5d729a0531.json",
+  "versions": [
+    {
+      "sha256": "0a5208bc9a4fa50595e066a9543c7c02f3fab2c942067e92de384d5d729a0531",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Load@LibraryLoader1346cd0@@QEAA?AV?$shared_ptr@PEAUHINSTANCE__@@@std@@XZ",
+        "?GetSecurityFunctions@LibraryOwner1346cd0@@QEAA?AV?$shared_ptr@$$CBU_SECURITY_FUNCTION_TABLE_A@@@std@@XZ",
+        "?EnterShared_13486a0@@YAXPEAUCriticalSection@@@Z",
+        "?LeaveShared_13486a0@@YAXPEAUCriticalSection@@@Z",
+        "?LoadLibrary1347cd0@LibraryOwner1346cd0@@QEAA?AV?$shared_ptr@PEAUHINSTANCE__@@@std@@XZ",
+        "??$_Setpda@$$TU?$MemoryDeleter@PEAUHINSTANCE__@@@impl@bnet@@V?$StdAllocator12dba20@PEAUHINSTANCE__@@@@@?$shared_ptr@PEAUHINSTANCE__@@@std@@AEAAX$$TU?$MemoryDeleter@PEAUHINSTANCE__@@@impl@bnet@@V?$StdAllocator12dba20@PEAUHINSTANCE__@@@@@Z",
+        "??1?$shared_ptr@PEAUHINSTANCE__@@@std@@QEAA@XZ",
+        "??1ScopedLock_13486a0@@QEAA@XZ",
+        "??$_Setpda@$$TU?$MemoryDeleter@$$CBU_SECURITY_FUNCTION_TABLE_A@@@impl@bnet@@V?$StdAllocator12dba20@U_SECURITY_FUNCTION_TABLE_A@@@@@?$shared_ptr@$$CBU_SECURITY_FUNCTION_TABLE_A@@@std@@AEAAX$$TU?$MemoryDeleter@$$CBU_SECURITY_FUNCTION_TABLE_A@@@impl@bnet@@V?$StdAllocator12dba20@U_SECURITY_FUNCTION_TABLE_A@@@@@Z"
+      ]
+    }
+  ]
+}

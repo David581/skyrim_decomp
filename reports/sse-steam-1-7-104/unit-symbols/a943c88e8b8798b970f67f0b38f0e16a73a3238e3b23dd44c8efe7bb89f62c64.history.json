@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/a943c88e8b8798b970f67f0b38f0e16a73a3238e3b23dd44c8efe7bb89f62c64.json",
+  "versions": [
+    {
+      "sha256": "a943c88e8b8798b970f67f0b38f0e16a73a3238e3b23dd44c8efe7bb89f62c64",
+      "base": null,
+      "added": [
+        "__real@3f800000",
+        "?Step@EaseContacts_c422a0@@QEAAXAEBUTimeStep@1@@Z",
+        "?unk@Global20bce08@@2VHeapAllocator20bce08@@A",
+        "?Remove@World@EaseContacts_c422a0@@QEAAXPEAU2@@Z"
+      ]
+    }
+  ]
+}

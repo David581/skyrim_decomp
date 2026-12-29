@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/ae4ad3c90ec8404ea1624852e02584c863238e5cddef9251f05e2807704772ff.json",
+  "versions": [
+    {
+      "sha256": "ae4ad3c90ec8404ea1624852e02584c863238e5cddef9251f05e2807704772ff",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?ProcessHigh@BGSProcedureSitSleepExecState@@QEAAXAEAVBGSProcessContext@@@Z",
+        "?SetNodeFailed@BGSProcessContext@@QEAAXXZ",
+        "?Function725300@ActorProcess@@QEBA?AV?$BSPointerHandle@VTESObjectREFR@@@@XZ",
+        "?GetSmartPointer@?$BSPointerHandleManagerInterface@VTESObjectREFR@@@@SA_NAEBV?$BSPointerHandle@VTESObjectREFR@@@@AEAV?$NiPointer@VTESObjectREFR@@@@@Z",
+        "?SetCurrentActionComplete@ActorProcess@@QEAAX_N@Z",
+        "?Function424410@BSFaceGenAnimationData@@QEAAX_N0@Z",
+        "?SetNodeSucceeded@BGSProcessContext@@QEAAXXZ",
+        "?StopInteractingQuick@Actor@@QEAAX_N@Z",
+        "?ClearFurniture@ActorProcess@@QEAAXPEAVActor@@@Z",
+        "?GetSmartPointer@?$BSPointerHandleManagerInterface@VTESObjectREFR@@@@SA_NAEAV?$BSPointerHandle@VTESObjectREFR@@@@AEAV?$NiPointer@VTESObjectREFR@@@@@Z",
+        "?Function2ff700@TESObjectREFR@@QEAAIPEBVActor@@_N@Z",
+        "?Function2ffa40@TESObjectREFR@@QEBA_NXZ",
+        "?SetTarget@ActorProcess@@QEAAXPEAVActor@@V?$BSPointerHandle@VTESObjectREFR@@@@@Z",
+        "?Function487600@BGSProcedureSitSleepExecState@@QEAAXAEAVBGSProcessContext@@@Z",
+        "?DidPathingFail@Actor@@QEBA_NXZ",
+        "?GetPathingRequest6a5bc0@Actor@@QEAA_NAEAV?$BSTSmartPointer@VBSPathingRequest@@UBSTSmartPointerIntrusiveRefCount@@@@@Z",
+        "?Function45f4d0@BGSProcedureActivateExecState@@QEBAXAEAV?$BSTSmartPointer@VBSPathingRequest@@UBSTSmartPointerIntrusiveRefCount@@@@@Z",
+        "?InitiateMovementBlockedPackage@Actor@@QEAAXXZ",
+        "??1?$BSPointerHandleSmartPointer@V?$BSPointerHandleManagerInterface@VTESObjectREFR@@@@@@QEAA@XZ",
+        "??1?$BSTSmartPointer@VBSPathingRequest@@UBSTSmartPointerIntrusiveRefCount@@@@QEAA@XZ",
+        "??1?$NiPointer@VTESObjectREFR@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

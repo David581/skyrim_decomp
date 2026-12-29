@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/a82c55631c6a79c216b191230ad369d001cb5ae8d0f0de5c8c3d9cd160c3f1ad.json",
+  "versions": [
+    {
+      "sha256": "a82c55631c6a79c216b191230ad369d001cb5ae8d0f0de5c8c3d9cd160c3f1ad",
+      "base": null,
+      "added": [
+        "?Clear@World_b5be80@@QEAAXXZ",
+        "?RemovePhantomBatch@AhkpWorld_b56e40@@QEAAXPEBQEAXH@Z",
+        "?tempAllocator20bce00@@3VhkMemoryAllocator@@A",
+        "?Append@Batch_b5be80@@QEAAXAEAVhkMemoryAllocator@@PEBQEAXH@Z",
+        "?RemoveEntityBatch@AhkpWorld_b56e40@@QEAAXPEBQEAXH@Z",
+        "?Detach@World_b5be80@@QEAAXPEAUIsland_b5be80@@@Z",
+        "?Finish@World_b5be80@@QEAAXXZ"
+      ]
+    }
+  ]
+}

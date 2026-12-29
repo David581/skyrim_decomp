@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?Unk_0C@bhkCharProxyController@@UEAAXXZ": {
+      "rva": 17403424,
+      "size": 100
+    },
+    "?g_havokToGame17f423c@@3MB": {
+      "rva": 25117244,
+      "size": null
+    },
+    "?SendEvent@?$BSTEventSource@VbhkCharacterMoveFinishEvent@@@@QEAAXPEBVbhkCharacterMoveFinishEvent@@@Z": {
+      "rva": 7079024,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?Unk_0C@bhkCharProxyController@@UEAAXXZ",
+        "rva": "0x1098e20",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_havokToGame17f423c@@3MB",
+        "rva": "0x17f423c",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SendEvent@?$BSTEventSource@VbhkCharacterMoveFinishEvent@@@@QEAAXPEBVbhkCharacterMoveFinishEvent@@@Z",
+        "rva": "0x6c0470",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/60c0a7d92d2589370b3495b56a074bef4ed899b7fcdb7aab96d150b9102ae629.json",
+  "versions": [
+    {
+      "sha256": "60c0a7d92d2589370b3495b56a074bef4ed899b7fcdb7aab96d150b9102ae629",
+      "base": null,
+      "added": [
+        "?MergeAxis@Sweep_c106f0@@QEAAXPEAVhkpBpNode@hkp3AxisSweep@@HHHPEAVhkpBpEndPoint@3@@Z",
+        "?g_members20c6f28@@3QBQEQhkpBpNode@hkp3AxisSweep@@GB"
+      ]
+    }
+  ]
+}

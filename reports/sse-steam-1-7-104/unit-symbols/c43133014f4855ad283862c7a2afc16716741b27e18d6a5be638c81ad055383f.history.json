@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/c43133014f4855ad283862c7a2afc16716741b27e18d6a5be638c81ad055383f.json",
+  "versions": [
+    {
+      "sha256": "c43133014f4855ad283862c7a2afc16716741b27e18d6a5be638c81ad055383f",
+      "base": null,
+      "added": [
+        "?SaveGame@MovementPlannerAgentNavmeshBounds@@UEAAXAEAVBSPathingStreamWrite@@@Z",
+        "?Function1248320@@YAXPEAUShape_1248320@@PEAVStream_1248320@@@Z"
+      ]
+    }
+  ]
+}

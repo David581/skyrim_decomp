@@ -10,13 +10,7 @@
 #include <cstddef>
 #include <cstdint>
 #include <cstring>
-
-struct NiPoint3
-{
-    float x;
-    float y;
-    float z;
-};
+#include "NiPoint3_fe54f0.h"
 
 extern const NiPoint3 ZERO;
 

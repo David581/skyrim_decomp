@@ -30,6 +30,23 @@
         "kind": "local",
         "ref": ".local/giveups/sse-steam-1-7-104/156570/2"
       }
+    },
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Named the type comparison, split the two type queries into separate locals, then used an early null return and a short-circuit test."
+      ],
+      "still_differs": "The best candidate differs in the placement of the second virtual type query relative to keeping the first result. Its return sequence agrees.",
+      "suspected_cause": "Naming each result separately produced identical output at 78/88. The short-circuit form changed the return path as well and dropped to 72/88.",
+      "best_similarity": 88.64,
+      "similarity_basis": "78/88 aligned matching bytes in the best local comparison",
+      "model": "gpt-6.3-astra",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "note",
+        "ref": "docs/cookbook-notes/156570-extra-data-type-queries.md"
+      }
     }
   ]
 }

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/698e45df87c849a6c107a5c44c737780175698822ccebcb59ffe1265e0b49dda.json",
+  "versions": [
+    {
+      "sha256": "698e45df87c849a6c107a5c44c737780175698822ccebcb59ffe1265e0b49dda",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?CollectModelSwapNodes@BGSDestructibleObjectForm_1d4fe0@@QEAAXPEAVNiAVObject@@AEAV?$BSTArray@PEAVNiNode@@VBSTArrayHeapAllocator@@@@@Z",
+        "_Init_thread_epoch",
+        "?$TSS0@?1??GetFixedStrings1d4fe0@@YAAEAVFixedStrings@@XZ@4HA",
+        "?fixedStrings@?1??GetFixedStrings1d4fe0@@YAAEAVFixedStrings@@XZ@4V2@A",
+        "??_7?$BSTArrayAllocatorFunctor@VBSTArrayHeapAllocator@@@@6B@",
+        "?AddUninitialized@BSTArrayBase@@QEAAIAEBVIAllocatorFunctor@1@II@Z",
+        "_Init_thread_header",
+        "??0FixedStrings@@QEAA@XZ",
+        "??__FfixedStrings@?1??GetFixedStrings1d4fe0@@YAAEAVFixedStrings@@XZ@YAXXZ",
+        "atexit",
+        "_Init_thread_footer",
+        "_Init_thread_abort",
+        "??1?$BSTArrayAllocatorFunctor@VBSTArrayHeapAllocator@@@@UEAA@XZ"
+      ]
+    }
+  ]
+}

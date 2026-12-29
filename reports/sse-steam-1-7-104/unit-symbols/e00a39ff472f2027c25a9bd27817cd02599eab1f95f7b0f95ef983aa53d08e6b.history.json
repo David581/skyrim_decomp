@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/e00a39ff472f2027c25a9bd27817cd02599eab1f95f7b0f95ef983aa53d08e6b.json",
+  "versions": [
+    {
+      "sha256": "e00a39ff472f2027c25a9bd27817cd02599eab1f95f7b0f95ef983aa53d08e6b",
+      "base": null,
+      "added": [
+        "__imp_GetCurrentThreadId",
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?StackFramePopped@Profiler@SkyrimScript@@UEAAXIIAEBVVariable@BSScript@@AEBVPooledString@@11@Z",
+        "??_7RawProfileCallQuery@@6B@",
+        "?Assign@Variable@BSScript@@QEAAXAEBV12@@Z",
+        "??0PooledString@@QEAA@AEBV0@@Z",
+        "??0BSSpinLockGuard@@QEAA@AEAVBSSpinLock@@@Z",
+        "?kText198c3cc@@3QBDB",
+        "?WriteQuery9c4590@Profiler@SkyrimScript@@QEAAXPEBDIIPEAVIProfileCallQuery@Internal@2@@Z",
+        "?HashKeyce2570@@YAXPEAII@Z",
+        "?Remove9c6040@StackLogMap_9c43f0@@QEAA_NAEBI@Z",
+        "??1StackLog_9c43f0@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z",
+        "?Release@PooledString@@QEAAXXZ",
+        "?Cleanup@Variable@BSScript@@QEAAXXZ",
+        "??1RawProfileCallQuery@@QEAA@XZ",
+        "??1BSSpinLockGuard@@QEAA@XZ",
+        "??1Variable@BSScript@@QEAA@XZ",
+        "??1PooledString@@QEAA@XZ"
+      ]
+    }
+  ]
+}

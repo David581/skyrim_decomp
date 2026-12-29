@@ -1,0 +1,658 @@
+{
+  "build": {
+    "added_flags": [
+      "/showIncludes"
+    ],
+    "claim": "Build facts are self-reported by each compile host (tools/verifier/unit_build.py build record). tools/check.py verifies only that they are present and consistent with the runs and the translation unit.",
+    "cleared_environment": [
+      "CL",
+      "EXTERNAL_INCLUDE",
+      "INCLUDE",
+      "LIB",
+      "LIBPATH",
+      "_CL_"
+    ],
+    "hosts": {
+      "mac-wine": {
+        "command_flags": [
+          "/nologo",
+          "/c",
+          "/O2",
+          "/MD",
+          "/GS-",
+          "/EHsc",
+          "/GR",
+          "/fp:precise",
+          "/Gy",
+          "/showIncludes"
+        ],
+        "object_sha256": "0989dbfa10438ae53d561f50136d34289a4119e2095cb0f60f15e893e36d51c4",
+        "opened_equals_closure": true,
+        "repository_files_opened": [
+          "reconstruction/bscore/BSStringT_10d660.h",
+          "reconstruction/bscore/BSStringT_10d710.h",
+          "reconstruction/bscore/BSTArray.h",
+          "reconstruction/bscore/MemoryManager.h",
+          "reconstruction/unmapped/support/BSStringT_5f8e60.h",
+          "reconstruction/unmapped/support/BSUserContent.h",
+          "reconstruction/unmapped/support/FreeFunction_10c1d0.h",
+          "reconstruction/unmapped/support/FreeFunction_10c240.h",
+          "reconstruction/unmapped/support/LocalizedText_1792af0.h",
+          "reconstruction/unmapped/support/LocalizedText_1792af0_93eb0.cpp",
+          "reconstruction/unmapped/support/LocalizedText_1792af0_93eb0.h",
+          "reconstruction/unmapped/support/TextTarget_125ac30.h"
+        ]
+      }
+    }
+  },
+  "ci_confirmation": {
+    "base_sha": "5e218900ae676adf2be18962fb2a83f5d7358c14",
+    "build_id": "sse-steam-1-7-104",
+    "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
+    "conclusion": "success",
+    "event": "pull_request",
+    "first_host": {
+      "host_id": "mac-wine",
+      "loader": "wine",
+      "machine": "maintainer-mac",
+      "os": "macos"
+    },
+    "head_sha": "8d1c069b84dbb2472bde4dca18ed0c50b0a85f17",
+    "host_id": "github-windows-native",
+    "job": "hash",
+    "kind": "pr-check-hash",
+    "layout_sha256": "419f0fe1ff795e360a5f9985339821f28562055c9a2d8a87e31f22ee423f56f5",
+    "loader": "native",
+    "machine": "github-hosted-windows",
+    "map_status": "pass",
+    "normalized_sha256": "d21cea9dff2c0d69d8f67a8cbbe170338e60f78ba664f21e1296284b6a328d69",
+    "os": "windows",
+    "recipe_sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838",
+    "result": "hash-match",
+    "run_attempt": 1,
+    "run_id": 52607863634,
+    "rva": "0x93eb0",
+    "schema": 2,
+    "source_sha256": "c43cd0b970c47f1a4c0b3b1e5aa33676eb327d99e2f4232f56cf34b9bc00a046",
+    "status": "pass",
+    "symbols": [
+      "??__Eg_localizedTexts3211bb0@@YAXXZ"
+    ],
+    "target": {
+      "extraction": "linked-reference-inference",
+      "layout_sha256": "419f0fe1ff795e360a5f9985339821f28562055c9a2d8a87e31f22ee423f56f5",
+      "normalized_sha256": "d21cea9dff2c0d69d8f67a8cbbe170338e60f78ba664f21e1296284b6a328d69",
+      "rva": 605872,
+      "size": 12389
+    },
+    "toolset": "MATCH",
+    "unit": "reconstruction/unmapped/support/LocalizedText_1792af0_93eb0.cpp",
+    "workflow": ".github/workflows/pr-check.yml"
+  },
+  "drafter_model": "claude-opus-5-6",
+  "function_id": "sse-steam-1-7-104-0x93eb0",
+  "match_record_schema": 3,
+  "notes": [
+    "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
+  ],
+  "recipe": {
+    "path": "reconstruction/recipes/msvc-19.16.27054-o2.json",
+    "sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838"
+  },
+  "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
+  "runs": [
+    {
+      "compared_on": "mac-wine",
+      "compiled_on": "mac-wine",
+      "report": {
+        "acceptance": "not-evaluated",
+        "candidate": {
+          "code_section_sha256": "b4637929dd7ecd181fd3d67a51fa6204daf387bcde36306de1034804736ad0cb",
+          "code_sections": 106,
+          "object_sha256": "0989dbfa10438ae53d561f50136d34289a4119e2095cb0f60f15e893e36d51c4"
+        },
+        "comparator": {
+          "source_sha256": "cf7e68c444f92558792952b6032ed3f9aeb48a6264d881ef2946a025bd1ca643",
+          "version": "0.7.1-internal"
+        },
+        "contract_version": 3,
+        "coverage": {
+          "aliases_declared": [],
+          "code_bytes_by_reference": 4692,
+          "code_bytes_exact": 7697,
+          "code_bytes_total": 12389,
+          "eh": {
+            "bytes": 1928,
+            "handlers": {
+              "__CxxFrameHandler3": 1
+            },
+            "int_fields": 237,
+            "ref_fields": 237,
+            "structures": {
+              "funcinfo": 1,
+              "ip_to_state": 118,
+              "unwind_map_entry": 113
+            },
+            "type_names_compared": 0
+          },
+          "funclet_bytes_by_reference": 792,
+          "funclet_bytes_exact": 544,
+          "funclet_bytes_total": 1336,
+          "funclet_end_evidence": {
+            "compared-code": 12,
+            "int3-padding": 93
+          },
+          "funclet_ranges": [
+            [
+              23618896,
+              12
+            ],
+            [
+              23618912,
+              16
+            ],
+            [
+              23618928,
+              16
+            ],
+            [
+              23618944,
+              16
+            ],
+            [
+              23618960,
+              19
+            ],
+            [
+              23618992,
+              12
+            ],
+            [
+              23619008,
+              12
+            ],
+            [
+              23619024,
+              12
+            ],
+            [
+              23617728,
+              12
+            ],
+            [
+              23619040,
+              12
+            ],
+            [
+              23619056,
+              16
+            ],
+            [
+              23619072,
+              16
+            ],
+            [
+              23619088,
+              16
+            ],
+            [
+              23619104,
+              19
+            ],
+            [
+              23619136,
+              12
+            ],
+            [
+              23619152,
+              12
+            ],
+            [
+              23619168,
+              12
+            ],
+            [
+              23617744,
+              12
+            ],
+            [
+              23619184,
+              12
+            ],
+            [
+              23619200,
+              16
+            ],
+            [
+              23619216,
+              16
+            ],
+            [
+              23619232,
+              16
+            ],
+            [
+              23619248,
+              19
+            ],
+            [
+              23619280,
+              12
+            ],
+            [
+              23619296,
+              12
+            ],
+            [
+              23619312,
+              12
+            ],
+            [
+              23617760,
+              12
+            ],
+            [
+              23619328,
+              12
+            ],
+            [
+              23619344,
+              16
+            ],
+            [
+              23619360,
+              16
+            ],
+            [
+              23619376,
+              16
+            ],
+            [
+              23619392,
+              19
+            ],
+            [
+              23619424,
+              12
+            ],
+            [
+              23619440,
+              12
+            ],
+            [
+              23619456,
+              12
+            ],
+            [
+              23617776,
+              12
+            ],
+            [
+              23617792,
+              12
+            ],
+            [
+              23617808,
+              12
+            ],
+            [
+              23617824,
+              12
+            ],
+            [
+              23617840,
+              12
+            ],
+            [
+              23617856,
+              12
+            ],
+            [
+              23617872,
+              12
+            ],
+            [
+              23617888,
+              12
+            ],
+            [
+              23617904,
+              12
+            ],
+            [
+              23617920,
+              12
+            ],
+            [
+              23617936,
+              12
+            ],
+            [
+              23617952,
+              12
+            ],
+            [
+              23617968,
+              12
+            ],
+            [
+              23617984,
+              12
+            ],
+            [
+              23618000,
+              12
+            ],
+            [
+              23618016,
+              12
+            ],
+            [
+              23618032,
+              12
+            ],
+            [
+              23618048,
+              12
+            ],
+            [
+              23618064,
+              12
+            ],
+            [
+              23618080,
+              12
+            ],
+            [
+              23618096,
+              12
+            ],
+            [
+              23618112,
+              12
+            ],
+            [
+              23618128,
+              12
+            ],
+            [
+              23618144,
+              12
+            ],
+            [
+              23618160,
+              12
+            ],
+            [
+              23618176,
+              12
+            ],
+            [
+              23618192,
+              12
+            ],
+            [
+              23618208,
+              12
+            ],
+            [
+              23618224,
+              12
+            ],
+            [
+              23618240,
+              12
+            ],
+            [
+              23618256,
+              12
+            ],
+            [
+              23618272,
+              12
+            ],
+            [
+              23618288,
+              12
+            ],
+            [
+              23618304,
+              12
+            ],
+            [
+              23618320,
+              12
+            ],
+            [
+              23618336,
+              12
+            ],
+            [
+              23618352,
+              12
+            ],
+            [
+              23618368,
+              12
+            ],
+            [
+              23618384,
+              12
+            ],
+            [
+              23618400,
+              12
+            ],
+            [
+              23618416,
+              12
+            ],
+            [
+              23618432,
+              12
+            ],
+            [
+              23618448,
+              12
+            ],
+            [
+              23618464,
+              12
+            ],
+            [
+              23618480,
+              12
+            ],
+            [
+              23618496,
+              12
+            ],
+            [
+              23618512,
+              12
+            ],
+            [
+              23618528,
+              12
+            ],
+            [
+              23618544,
+              12
+            ],
+            [
+              23618560,
+              12
+            ],
+            [
+              23618576,
+              12
+            ],
+            [
+              23618592,
+              12
+            ],
+            [
+              23618608,
+              12
+            ],
+            [
+              23618624,
+              12
+            ],
+            [
+              23618640,
+              12
+            ],
+            [
+              23618656,
+              12
+            ],
+            [
+              23618672,
+              12
+            ],
+            [
+              23618688,
+              12
+            ],
+            [
+              23618704,
+              12
+            ],
+            [
+              23618720,
+              12
+            ],
+            [
+              23618736,
+              12
+            ],
+            [
+              23618752,
+              12
+            ],
+            [
+              23618768,
+              12
+            ],
+            [
+              23618784,
+              12
+            ],
+            [
+              23618800,
+              12
+            ],
+            [
+              23618816,
+              12
+            ],
+            [
+              23618832,
+              12
+            ],
+            [
+              23618848,
+              12
+            ],
+            [
+              23618864,
+              12
+            ],
+            [
+              23618880,
+              12
+            ]
+          ],
+          "funclet_sections": 105,
+          "relocations_by_type": {
+            "REL32": 1363,
+            "REL32_1": 8
+          },
+          "self_rva_fields": 0,
+          "unwind": "covered",
+          "unwind_bytes_exact": 32,
+          "unwind_chained_entries": 0,
+          "unwind_entries": 1
+        },
+        "detail": "all contract v3 checks passed",
+        "function": {
+          "build_id": "sse-steam-1-7-104",
+          "internal_identity": {
+            "entry_offset": 0,
+            "identity_schema": 1,
+            "map_key": "local-sm5js3oo-ntmsmek6-7kgxkiej-ggmv4kzb-tw7kp3e4-fw4lq4mn-2nuq",
+            "object_sha256": "0989dbfa10438ae53d561f50136d34289a4119e2095cb0f60f15e893e36d51c4",
+            "section_name": ".text$di",
+            "section_number": 64,
+            "source_digest_method": "tu-sha256-v1",
+            "source_path": "reconstruction/unmapped/support/LocalizedText_1792af0_93eb0.cpp",
+            "source_revision": "c43cd0b970c47f1a4c0b3b1e5aa33676eb327d99e2f4232f56cf34b9bc00a046",
+            "storage_class": 3,
+            "symbol_type": 32
+          },
+          "rva": 605872,
+          "size": 12389,
+          "symbol": "??__Eg_localizedTexts3211bb0@@YAXXZ"
+        },
+        "reason": "all-checks-passed",
+        "recipe": {
+          "compiler_binary_sha256": "5d118b3d66dd574616ea5be3b74d20793a4f37a0fa067cf09c52388a8c492e7e",
+          "compiler_version": "19.16.27054 for x64 (toolset dir 14.16.27023, VS 2017 15.9.85 manifest)",
+          "flags": [
+            "/nologo",
+            "/c",
+            "/O2",
+            "/MD",
+            "/GS-",
+            "/EHsc",
+            "/GR",
+            "/fp:precise",
+            "/Gy"
+          ],
+          "recipe_sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838"
+        },
+        "report_schema": 2,
+        "result": "pass",
+        "source": {
+          "path": "reconstruction/unmapped/support/LocalizedText_1792af0_93eb0.cpp",
+          "source_revision": "c43cd0b970c47f1a4c0b3b1e5aa33676eb327d99e2f4232f56cf34b9bc00a046"
+        },
+        "symbol_map_sha256": "5c02620333bbf993505ab9bea0d98ac9a9abffc6542911a93767cdafbea4df4e",
+        "target": {
+          "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
+          "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
+        },
+        "task_id": "sse-steam-1-7-104-0x93eb0"
+      }
+    }
+  ],
+  "source": {
+    "compiled": "reconstruction/unmapped/support/LocalizedText_1792af0_93eb0.cpp",
+    "digest": "c43cd0b970c47f1a4c0b3b1e5aa33676eb327d99e2f4232f56cf34b9bc00a046",
+    "digest_method": "tu-sha256-v2",
+    "translation_unit": [
+      "reconstruction/bscore/BSStringT_10d660.h",
+      "reconstruction/bscore/BSStringT_10d710.h",
+      "reconstruction/bscore/BSTArray.h",
+      "reconstruction/bscore/MemoryManager.h",
+      "reconstruction/unmapped/support/BSStringT_5f8e60.h",
+      "reconstruction/unmapped/support/BSUserContent.h",
+      "reconstruction/unmapped/support/FreeFunction_10c1d0.h",
+      "reconstruction/unmapped/support/FreeFunction_10c240.h",
+      "reconstruction/unmapped/support/LocalizedText_1792af0.h",
+      "reconstruction/unmapped/support/LocalizedText_1792af0_93eb0.cpp",
+      "reconstruction/unmapped/support/LocalizedText_1792af0_93eb0.h",
+      "reconstruction/unmapped/support/TextTarget_125ac30.h"
+    ]
+  },
+  "submitter": "schmuck176",
+  "symbol_map": {
+    "path": "reports/sse-steam-1-7-104/unit-symbols/5c02620333bbf993505ab9bea0d98ac9a9abffc6542911a93767cdafbea4df4e.json",
+    "sha256": "5c02620333bbf993505ab9bea0d98ac9a9abffc6542911a93767cdafbea4df4e"
+  },
+  "toolchain_pin": {
+    "path": "tools/verifier/pinned.sha256",
+    "sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf"
+  }
+}

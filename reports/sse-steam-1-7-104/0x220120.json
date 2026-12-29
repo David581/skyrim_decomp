@@ -1,0 +1,257 @@
+{
+  "build": {
+    "added_flags": [
+      "/showIncludes"
+    ],
+    "claim": "Build facts are self-reported by each compile host (tools/verifier/unit_build.py build record). tools/check.py verifies only that they are present and consistent with the runs and the translation unit.",
+    "cleared_environment": [
+      "CL",
+      "EXTERNAL_INCLUDE",
+      "INCLUDE",
+      "LIB",
+      "LIBPATH",
+      "_CL_"
+    ],
+    "hosts": {
+      "mac-wine": {
+        "command_flags": [
+          "/nologo",
+          "/c",
+          "/O2",
+          "/MD",
+          "/GS-",
+          "/EHsc",
+          "/GR",
+          "/fp:precise",
+          "/Gy",
+          "/showIncludes"
+        ],
+        "object_sha256": "0acd6b2c68c43953476ca7102ac44ed5d50d2b1dfcb73bb513e91559d8187330",
+        "opened_equals_closure": true,
+        "repository_files_opened": [
+          "reconstruction/bscore/BSFixedString.h",
+          "reconstruction/bscore/BSTHashMap_3d90a0.h",
+          "reconstruction/bscore/BSTScatterTable.h",
+          "reconstruction/bscore/BSTScatterTableKernel_12b7770.h",
+          "reconstruction/bscore/MemoryManager.h",
+          "reconstruction/gamebryo/nianimation/BSAnimGroupSequence_21ff50.cpp",
+          "reconstruction/gamebryo/nianimation/BSAnimGroupSequence_21ff50.h",
+          "reconstruction/gamebryo/nimain/NiAVObject_193770.h",
+          "reconstruction/gamebryo/nimain/NiCloningProcess_21ff50.h",
+          "reconstruction/gamebryo/nimain/NiPoint3_2dfa60.h",
+          "reconstruction/gamebryo/nimain/NiTransform_3508d0.h",
+          "reconstruction/skyrim_shared/refs/BSPointerHandle_2e7400.h"
+        ]
+      }
+    }
+  },
+  "ci_confirmation": {
+    "base_sha": "1bd0e0f4debdeebacc2b7a48a4763a8367f40c24",
+    "build_id": "sse-steam-1-7-104",
+    "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
+    "conclusion": "success",
+    "event": "pull_request",
+    "first_host": {
+      "host_id": "mac-wine",
+      "loader": "wine",
+      "machine": "maintainer-mac",
+      "os": "macos"
+    },
+    "head_sha": "cdec696f296801f9e92acd22a427b0e36f12949e",
+    "host_id": "github-windows-native",
+    "job": "hash",
+    "kind": "pr-check-hash",
+    "layout_sha256": "631018bc85cf6d95fa45542c29b86c484b751360ce47e46f0764d217355e421c",
+    "loader": "native",
+    "machine": "github-hosted-windows",
+    "map_status": "pass",
+    "normalized_sha256": "9ebd61564d8ab75a44a4302eb60ee40965e592230cb2601ccd77906181bdd65e",
+    "os": "windows",
+    "recipe_sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838",
+    "result": "hash-match",
+    "run_attempt": 1,
+    "run_id": 52615774277,
+    "rva": "0x220120",
+    "schema": 2,
+    "source_sha256": "1d5abc760e99170530f223ac391509dd5cc73c182855f32e50a8a5669f4a51e0",
+    "status": "pass",
+    "symbols": [
+      "?Function220120@SequenceSource@@QEAAXIAEAV?$NiPointer@VNiControllerSequence@@@@@Z"
+    ],
+    "target": {
+      "extraction": "linked-reference-inference",
+      "layout_sha256": "631018bc85cf6d95fa45542c29b86c484b751360ce47e46f0764d217355e421c",
+      "normalized_sha256": "9ebd61564d8ab75a44a4302eb60ee40965e592230cb2601ccd77906181bdd65e",
+      "rva": 2228512,
+      "size": 507
+    },
+    "toolset": "MATCH",
+    "unit": "reconstruction/gamebryo/nianimation/BSAnimGroupSequence_21ff50.cpp",
+    "workflow": ".github/workflows/pr-check.yml"
+  },
+  "drafter_model": "Claude Code",
+  "function_id": "sse-steam-1-7-104-0x220120",
+  "match_record_schema": 2,
+  "notes": [
+    "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
+  ],
+  "recipe": {
+    "path": "reconstruction/recipes/msvc-19.16.27054-o2.json",
+    "sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838"
+  },
+  "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
+  "runs": [
+    {
+      "compared_on": "mac-wine",
+      "compiled_on": "mac-wine",
+      "report": {
+        "acceptance": "not-evaluated",
+        "candidate": {
+          "code_section_sha256": "5e6c8e0f1b5986d00d2091ff642ac78c5e1bf059babaaeba3e1e28a38b01a674",
+          "code_sections": 6,
+          "object_sha256": "0acd6b2c68c43953476ca7102ac44ed5d50d2b1dfcb73bb513e91559d8187330"
+        },
+        "comparator": {
+          "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
+          "version": "0.6.1-runtime"
+        },
+        "contract_version": 2,
+        "coverage": {
+          "aliases_declared": [],
+          "code_bytes_by_reference": 68,
+          "code_bytes_exact": 439,
+          "code_bytes_total": 507,
+          "eh": {
+            "bytes": 192,
+            "handlers": {
+              "__CxxFrameHandler3": 1
+            },
+            "int_fields": 20,
+            "ref_fields": 20,
+            "structures": {
+              "funcinfo": 1,
+              "ip_to_state": 8,
+              "unwind_map_entry": 6
+            },
+            "type_names_compared": 0
+          },
+          "funclet_bytes_by_reference": 20,
+          "funclet_bytes_exact": 67,
+          "funclet_bytes_total": 87,
+          "funclet_end_evidence": {
+            "compared-code": 2,
+            "funclet-entry": 1,
+            "pdata-end": 1,
+            "pdata-start": 1
+          },
+          "funclet_ranges": [
+            [
+              23297707,
+              12
+            ],
+            [
+              23297719,
+              32
+            ],
+            [
+              23297751,
+              12
+            ],
+            [
+              23297763,
+              19
+            ],
+            [
+              23297782,
+              12
+            ]
+          ],
+          "funclet_sections": 5,
+          "relocations_by_type": {
+            "REL32": 21,
+            "REL32_1": 1
+          },
+          "runtime_actions": [
+            {
+              "iat_rva": 24939104,
+              "import": "__std_terminate",
+              "module": "vcruntime140.dll",
+              "rva": 22714318,
+              "size": 6,
+              "symbol": "__std_terminate"
+            }
+          ],
+          "self_rva_fields": 0,
+          "unwind": "covered",
+          "unwind_bytes_exact": 32,
+          "unwind_chained_entries": 0,
+          "unwind_entries": 2
+        },
+        "detail": "all contract v2 checks passed",
+        "function": {
+          "build_id": "sse-steam-1-7-104",
+          "rva": 2228512,
+          "size": 507,
+          "symbol": "?Function220120@SequenceSource@@QEAAXIAEAV?$NiPointer@VNiControllerSequence@@@@@Z"
+        },
+        "reason": "all-checks-passed",
+        "recipe": {
+          "compiler_binary_sha256": "5d118b3d66dd574616ea5be3b74d20793a4f37a0fa067cf09c52388a8c492e7e",
+          "compiler_version": "19.16.27054 for x64 (toolset dir 14.16.27023, VS 2017 15.9.85 manifest)",
+          "flags": [
+            "/nologo",
+            "/c",
+            "/O2",
+            "/MD",
+            "/GS-",
+            "/EHsc",
+            "/GR",
+            "/fp:precise",
+            "/Gy"
+          ],
+          "recipe_sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838"
+        },
+        "report_schema": 1,
+        "result": "pass",
+        "source": {
+          "path": "reconstruction/gamebryo/nianimation/BSAnimGroupSequence_21ff50.cpp",
+          "source_revision": "1d5abc760e99170530f223ac391509dd5cc73c182855f32e50a8a5669f4a51e0"
+        },
+        "symbol_map_sha256": "2c5f54fcc1dabb554013cc9735855f593a7976f6e745a81bc9ca01dcca7bcbb9",
+        "target": {
+          "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
+          "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
+        },
+        "task_id": "sse-steam-1-7-104-0x220120"
+      }
+    }
+  ],
+  "source": {
+    "compiled": "reconstruction/gamebryo/nianimation/BSAnimGroupSequence_21ff50.cpp",
+    "digest": "1d5abc760e99170530f223ac391509dd5cc73c182855f32e50a8a5669f4a51e0",
+    "digest_method": "tu-sha256-v2",
+    "translation_unit": [
+      "reconstruction/bscore/BSFixedString.h",
+      "reconstruction/bscore/BSTHashMap_3d90a0.h",
+      "reconstruction/bscore/BSTScatterTable.h",
+      "reconstruction/bscore/BSTScatterTableKernel_12b7770.h",
+      "reconstruction/bscore/MemoryManager.h",
+      "reconstruction/gamebryo/nianimation/BSAnimGroupSequence_21ff50.cpp",
+      "reconstruction/gamebryo/nianimation/BSAnimGroupSequence_21ff50.h",
+      "reconstruction/gamebryo/nimain/NiAVObject_193770.h",
+      "reconstruction/gamebryo/nimain/NiCloningProcess_21ff50.h",
+      "reconstruction/gamebryo/nimain/NiPoint3_2dfa60.h",
+      "reconstruction/gamebryo/nimain/NiTransform_3508d0.h",
+      "reconstruction/skyrim_shared/refs/BSPointerHandle_2e7400.h"
+    ]
+  },
+  "submitter": "dunwich",
+  "symbol_map": {
+    "path": "reports/sse-steam-1-7-104/unit-symbols/2c5f54fcc1dabb554013cc9735855f593a7976f6e745a81bc9ca01dcca7bcbb9.json",
+    "sha256": "2c5f54fcc1dabb554013cc9735855f593a7976f6e745a81bc9ca01dcca7bcbb9"
+  },
+  "toolchain_pin": {
+    "path": "tools/verifier/pinned.sha256",
+    "sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/6c0733fd8e024fc613e145fec59ec9f2ad6d10ce2936b3c78ca7a415e81fd3e0.json",
+  "versions": [
+    {
+      "sha256": "6c0733fd8e024fc613e145fec59ec9f2ad6d10ce2936b3c78ca7a415e81fd3e0",
+      "base": null,
+      "added": [
+        "__GSHandlerCheck",
+        "?TransformDelta@@YAXAEBVGASFnCall@@@Z",
+        "__security_cookie",
+        "?CheckThisPtr_d0c840@GASFnCall@@QEBA_NW4ScriptObjectType@@@Z",
+        "?g_className_1a2d4d4@@3QBDB",
+        "?ThisPtrError_d0dd80@GASFnCall@@QEBAXPEBD0H@Z",
+        "?Arg@GASFnCall@@QEBAAEAVGASValue@@I@Z",
+        "?ToObject_d0e3b0@GASValue@@QEBAPEAVGASObject@@PEAVGASEnvironment@@@Z",
+        "?GetMatrix_da2a90@GASMatrixObject@@QEBA?AVGMatrix2D@@PEAVGASEnvironment@@@Z",
+        "?ReadPoint@@YAXPEAVGASObject@@PEAVGASStringContext@@PEAVGASValue@@@Z",
+        "??0GASPointObject@@QEAA@PEAVGASEnvironment@@@Z",
+        "?ToNumber_d0e090@GASValue@@QEBANPEAVGASEnvironment@@@Z",
+        "?DropRefs@GASValue@@QEAAXXZ",
+        "??4GASValue@@QEAAXAEBV0@@Z",
+        "??1GASValue@@QEAA@XZ",
+        "?MultiplyValue@@YAXPEAVGASValue@@PEAVGASEnvironment@@AEBV1@@Z",
+        "?Add_d0c350@GASValue@@QEAAXPEAVGASEnvironment@@AEBV1@@Z",
+        "?WritePoint@@YAXPEAVGASPointObject@@PEAVGASStringContext@@PEBVGASValue@@@Z",
+        "?SetAsObject_d0d6d0@GASValue@@QEAAXPEAVGASObject@@@Z",
+        "?ReleaseInternal_cf6c80@GASRefCountBase@@QEAAXXZ",
+        "__security_check_cookie"
+      ]
+    }
+  ]
+}

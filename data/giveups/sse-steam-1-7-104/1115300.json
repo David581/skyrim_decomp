@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x1115300",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Tried SIMD and scalar reductions, references, reversed component assembly and both compilers."
+      ],
+      "still_differs": "The register assignments and comparison still differ.",
+      "suspected_cause": "The order of combining components for the reduction may differ.",
+      "best_similarity": 41.22,
+      "similarity_basis": "54 of 131 aligned bytes",
+      "model": "gpt-6.3-astra",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

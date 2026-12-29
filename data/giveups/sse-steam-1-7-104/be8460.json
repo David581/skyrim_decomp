@@ -17,6 +17,22 @@
       "best_code": {
         "kind": "none"
       }
+    },
+    {
+      "category": "inline-set",
+      "tried": [
+        "Tried scoped and raw ownership of the queue item, then split the item pointer from the cleanup owner."
+      ],
+      "still_differs": "Direct ownership reloads the item after a helper call. Separate ownership introduces another cleanup slot.",
+      "suspected_cause": "The helper body and the lifetime of the owned item are uncertain.",
+      "best_similarity": 69.35,
+      "similarity_basis": "310 of 447 aligned bytes",
+      "model": "gpt-6.3-astra",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }

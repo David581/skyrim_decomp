@@ -1,18 +1,16 @@
-// Source exposure: mixed (local target analysis, public declarations and permitted sibling).
-// Origin: independently reconstructed from target and sibling hints.
+// Source exposure: mixed (local target analysis, permitted sibling and community declarations, including TESForm through TESForm_2b68d0.h).
+// Code origin: projectile stand-ins use the cited community declarations. The two methods adapt the sibling bodies cited below.
 // names: GUESS(low); signatures and type names are hypotheses.
 // FlameProjectile::Handle3DLoaded: SIBLING(fo4-private@1b765c70, author-permission); adapted flag update.
 // FlameProjectile::Revert: SIBLING(fo4-private@1b765c70, author-permission); adapted state reset.
 // Sibling source: fo4-private@1b765c70 src/Game/AI/Combat/FlameProjectile.cpp:107
 // Sibling source: fo4-private@1b765c70 src/Game/AI/Combat/FlameProjectile.cpp:99
-// Source exposure: mixed (community headers and pinned-image analysis).
-// Drafted by gpt-6.1-sol, Engineer p105 box3. Adapted bodies: none.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // FlameProjectile: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT) EXE_RTTI
 #pragma once
 #include <cstdint>
 #include <cstddef>
-#include "../forms/TESForm_7eb240.h"
+#include "../forms/TESForm_2b68d0.h"
 // The following bases and members represent the AE object rather than allocation-size storage.
 // NiRefObject, BSHandleRefObject, BSTEventSink, IAnimationGraphManagerHolder, NiPoint3, NiTransform, OBJ_REFR, BaseExtraList, ReferenceExtraDataList, TESObjectREFR, Projectile: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 class NiRefObject { public: virtual ~NiRefObject(); virtual void DeleteThis(); volatile std::uint32_t refCount; };

@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?InsertEntry61a8f0@@YA_NAEAV?$BSTBTreePolicy@_KIUEntry61ae10@@UBSTObjectArenaScrapAlloc@@$0IA@$0A@@@PEAUNode@1@AEAIAEAUEntrySplit61a8f0@@AEB_JAEBIAEAUInsertResult61a8f0@@_N@Z": {
+      "rva": 6400240,
+      "size": 699
+    },
+    "?MakeRoom61b730@@YAXPEAUNode@?$BSTBTreePolicy@_KIUEntry61ae10@@UBSTObjectArenaScrapAlloc@@$0IA@$0A@@@II@Z": {
+      "rva": 6403888,
+      "size": null
+    },
+    "?NewNode61b380@@YAPEAUNode@?$BSTBTreePolicy@_KIUEntry61ae10@@UBSTObjectArenaScrapAlloc@@$0IA@$0A@@@PEAV2@@Z": {
+      "rva": 6402944,
+      "size": null
+    },
+    "?TakeEntry61b270@@YAXPEAUEntrySplit61a8f0@@PEBUNode@?$BSTBTreePolicy@_KIUEntry61ae10@@UBSTObjectArenaScrapAlloc@@$0IA@$0A@@@I@Z": {
+      "rva": 6402672,
+      "size": null
+    },
+    "?Function10c240@@YAXPEAX_KPEBX1@Z": {
+      "rva": 1098304,
+      "size": null
+    },
+    "?CopyEntries61b2e0@@YAXPEAUNode@?$BSTBTreePolicy@_KIUEntry61ae10@@UBSTObjectArenaScrapAlloc@@$0IA@$0A@@@IPEBU12@II@Z": {
+      "rva": 6402784,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?InsertEntry61a8f0@@YA_NAEAV?$BSTBTreePolicy@_KIUEntry61ae10@@UBSTObjectArenaScrapAlloc@@$0IA@$0A@@@PEAUNode@1@AEAIAEAUEntrySplit61a8f0@@AEB_JAEBIAEAUInsertResult61a8f0@@_N@Z",
+        "rva": "0x61a8f0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?MakeRoom61b730@@YAXPEAUNode@?$BSTBTreePolicy@_KIUEntry61ae10@@UBSTObjectArenaScrapAlloc@@$0IA@$0A@@@II@Z",
+        "rva": "0x61b730",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?NewNode61b380@@YAPEAUNode@?$BSTBTreePolicy@_KIUEntry61ae10@@UBSTObjectArenaScrapAlloc@@$0IA@$0A@@@PEAV2@@Z",
+        "rva": "0x61b380",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?TakeEntry61b270@@YAXPEAUEntrySplit61a8f0@@PEBUNode@?$BSTBTreePolicy@_KIUEntry61ae10@@UBSTObjectArenaScrapAlloc@@$0IA@$0A@@@I@Z",
+        "rva": "0x61b270",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function10c240@@YAXPEAX_KPEBX1@Z",
+        "rva": "0x10c240",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?CopyEntries61b2e0@@YAXPEAUNode@?$BSTBTreePolicy@_KIUEntry61ae10@@UBSTObjectArenaScrapAlloc@@$0IA@$0A@@@IPEBU12@II@Z",
+        "rva": "0x61b2e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

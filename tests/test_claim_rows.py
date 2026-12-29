@@ -213,6 +213,43 @@ class BotRowsTests(unittest.TestCase):
         self.assertEqual([c for c in self.calls if c[0] == 'regenerate'], [('regenerate', rvas)])
         self.assertEqual(self.bot.dropped_claims(self.files), [])
 
+    def unnamed(self, cpp, old=None, files=None, accepted=()):
+        (self.bot.tree / f'{self.UNIT}.cpp').write_text(cpp, encoding='utf-8')
+        self.asked = []
+        rows = [{'rva': r, 'status': 'matched'} for r in accepted]
+        self.bot.progress_inventory = lambda tree=None: {'functions': rows}
+
+        def blob_texts(ref, names):
+            self.asked.append((ref, list(names)))
+            return dict.fromkeys(names, old)
+        self.bot.blob_texts = blob_texts
+        return self.bot.unnamed_functions('base', files or self.files)
+
+    def test_a_bound_function_no_header_line_names_is_found_wherever_its_own_line_stands_below_the_includes(self):
+        late = '#include "U.h"\n// 0x1200 U::k\n// CI hash: 0x1200 ?k@U@@QEAAXXZ\n// CI hash: 0x1000 ?f@U@@QEAAXXZ\n'
+        self.assertEqual(self.unnamed(late), {f'{self.UNIT}.cpp': [0x1200]})
+        text = pr_bot.unnamed_functions_text({f'{self.UNIT}.cpp': [0x1200]})
+        self.assertIn(f'`{self.UNIT}.cpp`: 0x1200', text)
+        self.assertIn('at the very top of the unit', text)
+
+    def test_a_named_function_an_accepted_one_and_a_line_main_already_had_are_no_finding(self):
+        named = '// 0x1200 U::k\n// CI hash: 0x1200 ?k@U@@QEAAXXZ\n#include "U.h"\n'
+        self.assertEqual(self.unnamed(named), {})
+        self.assertEqual(self.asked, [])
+        late = '#include "U.h"\n// CI hash: 0x1200 ?k@U@@QEAAXXZ\n'
+        self.assertEqual(self.unnamed(late, old=late), {})
+        self.assertEqual(self.unnamed(late, accepted=[0x1200]), {})
+
+    def test_a_renamed_unit_is_compared_with_its_old_file(self):
+        late = '#include "U.h"\n// CI hash: 0x1200 ?k@U@@QEAAXXZ\n'
+        files = [{'filename': f'{self.UNIT}.cpp', 'previous_filename': 'reconstruction/a/Old.cpp', 'status': 'renamed'}]
+        self.assertEqual(self.unnamed(late, old=late, files=files), {})
+        self.assertEqual(self.asked, [('base', ['reconstruction/a/Old.cpp'])])
+
+    def test_a_ci_hash_line_is_read_in_every_spacing_the_ci_job_reads(self):
+        for line in ('// CI hash:0x1200 ?k@U@@QEAAXXZ', '// CI hash:  0x1200\t?k@U@@QEAAXXZ'):
+            self.assertEqual(self.unnamed(f'\ufeff#include "U.h"\n{line}\n'), {f'{self.UNIT}.cpp': [0x1200]}, line)
+
     def test_publication_happens_once_per_head(self):
         self.ensure()
         self.ensure()

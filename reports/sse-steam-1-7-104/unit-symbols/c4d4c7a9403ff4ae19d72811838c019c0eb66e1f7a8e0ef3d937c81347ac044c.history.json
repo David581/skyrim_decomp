@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/c4d4c7a9403ff4ae19d72811838c019c0eb66e1f7a8e0ef3d937c81347ac044c.json",
+  "versions": [
+    {
+      "sha256": "c4d4c7a9403ff4ae19d72811838c019c0eb66e1f7a8e0ef3d937c81347ac044c",
+      "base": null,
+      "added": [
+        "??$ResizeOwningArray@UArray582620@@@@YA_NPEAUArray582620@@I@Z",
+        "??$ResizeOwningArray@UArray79b5f0@@@@YA_NPEAUArray79b5f0@@I@Z",
+        "??$ResizeOwningArray@UArray79b700@@@@YA_NPEAUArray79b700@@I@Z",
+        "??$ResizeOwningArray@UArray11c7850@@@@YA_NPEAUArray11c7850@@I@Z",
+        "??$ResizeOwningArray@UArray1224470@@@@YA_NPEAUArray1224470@@I@Z",
+        "??$ResizeOwningArray@UArray12730a0@@@@YA_NPEAUArray12730a0@@I@Z",
+        "??$ResizeOwningArray@UArray12731c0@@@@YA_NPEAUArray12731c0@@I@Z",
+        "??$ResizeOwningArray@UArray12c2580@@@@YA_NPEAUArray12c2580@@I@Z",
+        "??$ResizeOwningArray@UArray133b880@@@@YA_NPEAUArray133b880@@I@Z",
+        "??$ResizeOwningArray@UArray14cd540@@@@YA_NPEAUArray14cd540@@I@Z",
+        "??1EventHandle@@QEAA@XZ",
+        "ArrayAlloc_ce0cd0",
+        "ArrayRealloc_ce0d50",
+        "?Function582580@Array582620@@QEAAXII@Z",
+        "ArrayAlloc_ce1010",
+        "ArrayRealloc_ce10a0",
+        "?Function79abe0@@YAXPEAURange79abe0@@II@Z",
+        "?Function79ac40@@YAXPEAUArray_79ac40@@II@Z",
+        "?Function11c6f70@Array11c7850@@QEAAXII@Z",
+        "?Function12242a0@Array1224470@@QEAAXII@Z",
+        "?Clear@Obj1272440@@QEAAXII@Z",
+        "?Function12727d0@@YAXPEAPEAUSlot_12727d0@@II@Z",
+        "?Clear@Obj1272480@@QEAAXII@Z",
+        "?Function1272850@Array12731c0@@QEAAXII@Z",
+        "?Function12c2190@Array12c2580@@QEAAXII@Z",
+        "?DestroyRange@Owner12c23b0@@SAXPEAUArray12c23b0@@II@Z",
+        "?Function1339520@Array133b880@@QEAAXII@Z",
+        "?DestroyRange@Owner133a030@@SAXPEAUArray133a030@@II@Z",
+        "??1Part383b70@@QEAA@XZ",
+        "?Function14c9bc0@Array14cd540@@QEAAXII@Z"
+      ]
+    }
+  ]
+}

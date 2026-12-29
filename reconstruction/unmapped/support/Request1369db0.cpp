@@ -10,7 +10,7 @@
 
 #include <utility>
 
-// Applies the session language to the filtered list request.
+// Set the default headers and the session's language header before attaching the session.
 Request1369db0::Request1369db0(std::shared_ptr<Session> a_session, const ListParams136a5e0& a_input, RequestCallback<Reply1369d00>&& a_callback) :
     WebRequest<Reply1369d00>(kServiceMods, Function136a5e0(a_input).Get(), kMethodGet, std::move(a_callback), false, false)
 {

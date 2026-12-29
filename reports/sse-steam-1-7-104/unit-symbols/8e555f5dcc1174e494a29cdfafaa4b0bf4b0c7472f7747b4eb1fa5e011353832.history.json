@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/8e555f5dcc1174e494a29cdfafaa4b0bf4b0c7472f7747b4eb1fa5e011353832.json",
+  "versions": [
+    {
+      "sha256": "8e555f5dcc1174e494a29cdfafaa4b0bf4b0c7472f7747b4eb1fa5e011353832",
+      "base": null,
+      "added": [
+        "?AddFileCell@@YAXPEAUFileCells1fa3f0@@PEAVTESObjectCELL@@PEAVTESForm@@II@Z",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "?chainEnd@?$ScatterTable1f8e80@_KPEAX@@2U?$ScatterTableEntry@_KPEAX@@A",
+        "?AddCell@CellGroup1fa3f0@@QEAAXPEAVTESObjectCELL@@PEAVTESForm@@II@Z",
+        "?chainEnd@?$ScatterTable1f8e80@IPEAVCellGroup1fa3f0@@@@2U?$ScatterTableEntry@IPEAVCellGroup1fa3f0@@@@A",
+        "?SizeOf32@CRC32Calculator@@SAXAEAII@Z",
+        "??$SetAtImpl@UNoOpPreviousValueFunctor@@@?$BSTScatterTable@U?$Traits1f8e80@IPEAVCellGroup1fa3f0@@@@@@QEAA_NAEBIAEBQEAVCellGroup1fa3f0@@AEAUNoOpPreviousValueFunctor@@@Z"
+      ]
+    }
+  ]
+}

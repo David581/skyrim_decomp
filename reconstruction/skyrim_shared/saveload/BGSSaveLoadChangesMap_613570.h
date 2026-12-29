@@ -16,6 +16,9 @@
 // BGSChangeFlags::GetUnrevertibleChanges, BGSChangeFlags::IsSet, BGSSaveLoadChangesMap::GetChangeBuffer, BGSSaveLoadChangesMap::operator new: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
 // BGSUnloadedFormBuffer: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); only named in declarations
 // BGSSaveLoadChangesMap::GetChanges, arChanges: GUESS(low); names chosen here; the merged FreeFunction_6132c0.h has this function as Function6132c0 on a stand-in of the class
+// BGSSaveLoadBuffer::Initialize, apSaveFormBuffer, BGSSaveLoadChangesMap::SetChanges, BGSSaveLoadChangesMap::RemoveChanges: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); Initialize is a member of BGSUnloadedFormBuffer there and in the merged BGSUnloadedFormBuffer_63aee0.h, whose one member is this buffer; the merged FreeFunction_613850.h has RemoveChanges as Function613850 on a stand-in of the class
+// BGSSaveFormBuffer: EXE_RTTI; only named in declarations
+// auiBits: GUESS(low)
 // BGSSaveLoadChangesMap: CRASHLOGGER_PDB(59818@2026.10.24) STANDIN; only what the compared code uses is declared
 // BGSSaveLoadChangesMap::changes, BGSSaveLoadChangesMap::lock: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); the sibling spells the name with another prefix or case
 // TESDataHandler::IsTemporaryFormID: COMMUNITY(meh321/AddressLibraryDatabase@0379cb6, permission)
@@ -37,6 +40,8 @@
 // The allocation context that the save and load code uses while it changes its maps.
 constexpr std::uint32_t kContextSaveLoad = 0x5B;
 
+class BGSSaveFormBuffer;
+
 // Points to the saved bytes of one form. Copies share the pointer: whoever takes the entry out of the map frees it.
 struct BGSSaveLoadBuffer
 {
@@ -51,6 +56,9 @@ struct BGSSaveLoadBuffer
     }
 
     BGSSaveLoadBuffer& operator=(const BGSSaveLoadBuffer& arOther) = default;
+
+    // Keeps a copy of what a form saved, packed when that makes it smaller.
+    void Initialize(BGSSaveFormBuffer* apSaveFormBuffer);  // callee at 0x63aee0
 
     // Frees the saved bytes.
     // noexcept: the exception data of 0x613900 has a terminate state around exactly the two calls of this helper
@@ -71,6 +79,8 @@ struct BGSSaveLoadBuffer
 struct BGSChangeFlags
 {
     BGSChangeFlags() {}
+    // Starts with the given flags.
+    explicit BGSChangeFlags(std::uint32_t auiBits) : bits(auiBits) {}
 
     // Which of the new changes cannot be taken back.
     static BGSChangeFlags GetUnrevertibleChanges(BGSChangeFlags aOldFlags, BGSChangeFlags aNewFlags, std::uint32_t auiFormType, bool abReference);  // callee at 0x612e20
@@ -261,6 +271,11 @@ public:
 
     // Copies what is known of the form to arChanges; false when the form has no changes.
     bool GetChanges(std::uint32_t auiFormID, BGSFormChanges& arChanges);  // callee at 0x6132c0
+
+    // Notes what is known of the form, over what was noted before.
+    void SetChanges(std::uint32_t auiFormID, const BGSFormChanges& arChanges);  // callee at 0x6137b0
+    // Forgets the form and frees its saved bytes.
+    bool RemoveChanges(std::uint32_t auiFormID);  // callee at 0x613850
 
     FormChangesMap changes;  // 00
     BSReadWriteLock lock;    // 30

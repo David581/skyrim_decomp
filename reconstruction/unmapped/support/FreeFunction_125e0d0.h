@@ -1,8 +1,9 @@
-// Source exposure: mixed (CrashLogger PDB name for 0xce0980; the pinned image listing and its exception data).
-// Code origin: original reconstruction from the pinned image listing; iterator and array helpers follow FreeFunction_125dbc0.h (CC0-1.0).
+// Source exposure: mixed (CrashLogger PDB name for 0xce0980; sibling source f4_decomp, cited for a resemblance only; the pinned image listing and its exception data).
+// Code origin: the iterator and array helpers are adapted from the merged FreeFunction_125dbc0.h (CC0-1.0); the rest is an original reconstruction from the pinned image listing.
 // SPDX-License-Identifier: CC0-1.0
 // Function125e0d0, Entry_125e0d0, FixedString_125e0d0, ArrayBase_125e0d0, EntryArray_125e0d0, Owner_125e0d0: GUESS(low) STANDIN
 // ArrayBase_125e0d0::RemoveElements: CRASHLOGGER_PDB(59818@2026.10.24); BSTArray::RemoveElements at 0xce0980
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_140218320.cpp resembles EntryArray_125e0d0::iterator::operator* and EntryArray_125e0d0::iterator::operator++ (found by the origin check after drafting; that file was not opened; nothing was adapted from it; CC0-1.0)
 #pragma once
 
 #include <cstddef>

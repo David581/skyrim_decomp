@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x748750",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "both float recipes",
+        "two forms of the sine call",
+        "separate locals for the previous sample"
+      ],
+      "still_differs": "other float registers and one load in the loop",
+      "suspected_cause": "the order of the locals",
+      "best_similarity": 40.42,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

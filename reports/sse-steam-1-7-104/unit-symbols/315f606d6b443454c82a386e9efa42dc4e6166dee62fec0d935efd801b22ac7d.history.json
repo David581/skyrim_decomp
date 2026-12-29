@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/315f606d6b443454c82a386e9efa42dc4e6166dee62fec0d935efd801b22ac7d.json",
+  "versions": [
+    {
+      "sha256": "315f606d6b443454c82a386e9efa42dc4e6166dee62fec0d935efd801b22ac7d",
+      "base": null,
+      "added": [
+        "?Function1593fc0@BSParticleShaderMacros@@SAPEAUShaderMacro_158d770@@IPEAU2@@Z",
+        "?g_text1b51458@@3QBDB",
+        "?g_text1b4f72c@@3QBDB",
+        "?g_text1b51450@@3QBDB",
+        "?g_emptyText1b58020@@3QBDB",
+        "?g_text1b50790@@3QBDB",
+        "?g_text1b507a8@@3QBDB"
+      ]
+    }
+  ]
+}

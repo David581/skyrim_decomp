@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/b89b3945f41d4ebc879ae29ec3da75804359b2506bdd7184bddd94043889e309.json",
+  "versions": [
+    {
+      "sha256": "b89b3945f41d4ebc879ae29ec3da75804359b2506bdd7184bddd94043889e309",
+      "base": null,
+      "added": [
+        "__real@40a00000",
+        "__real@40c90fdb",
+        "__CxxFrameHandler3",
+        "?Attach@LightChain98c020@@QEAAXPEAX0@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??0Light98c020@@QEAA@XZ",
+        "?Update@Light98c020@@QEAAXAEA_K@Z",
+        "?g_attenuation98c020@@3MA",
+        "?g_bias98c020@@3MA",
+        "?g_scene98c020@@3PEAURoot98c020@@EA",
+        "?Add@Scene98c020@@QEAAPEAVNiRefObject@@PEAULight98c020@@PEAUParameters98c020@@@Z",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

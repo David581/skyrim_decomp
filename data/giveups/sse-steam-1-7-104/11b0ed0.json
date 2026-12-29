@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x11b0ed0",
+  "records": [
+    {
+      "category": "other",
+      "tried": [
+        "the two writes only at the end; the two writes only at the start; both places match but the first pair is never read"
+      ],
+      "still_differs": "with the writes in only one of the two places, two steps are missing",
+      "suspected_cause": "the original has a purpose for the first writes that was not found",
+      "best_similarity": 97.0,
+      "similarity_basis": "aligned steps in the project comparator",
+      "model": "claude-code",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

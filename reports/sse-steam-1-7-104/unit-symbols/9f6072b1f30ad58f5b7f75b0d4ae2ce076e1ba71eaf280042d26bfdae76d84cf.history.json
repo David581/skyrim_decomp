@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/9f6072b1f30ad58f5b7f75b0d4ae2ce076e1ba71eaf280042d26bfdae76d84cf.json",
+  "versions": [
+    {
+      "sha256": "9f6072b1f30ad58f5b7f75b0d4ae2ce076e1ba71eaf280042d26bfdae76d84cf",
+      "base": null,
+      "added": [
+        "__imp_TlsGetValue",
+        "?FindSphere_1113a30@@YA?AUhkSphere@@AEBUhkStridedVertices@@M@Z",
+        "?g_memoryRouterTlsSlot@@3IA",
+        "?AllocateBuffer@@YAPEAXPEAXH@Z",
+        "?FindSphere_11162b0@@YA?AUhkSphere@@PEAUhkVector4@@HHM@Z",
+        "?FreeBuffer@@YAXPEAX0@Z"
+      ]
+    }
+  ]
+}

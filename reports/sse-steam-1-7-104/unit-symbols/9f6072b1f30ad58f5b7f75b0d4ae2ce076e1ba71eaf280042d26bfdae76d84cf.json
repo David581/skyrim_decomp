@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__imp_TlsGetValue": {
+      "rva": 24937496,
+      "size": null
+    },
+    "?FindSphere_1113a30@@YA?AUhkSphere@@AEBUhkStridedVertices@@M@Z": {
+      "rva": 17906224,
+      "size": 232
+    },
+    "?g_memoryRouterTlsSlot@@3IA": {
+      "rva": 52799556,
+      "size": null
+    },
+    "?AllocateBuffer@@YAPEAXPEAXH@Z": {
+      "rva": 11155984,
+      "size": null
+    },
+    "?FindSphere_11162b0@@YA?AUhkSphere@@PEAUhkVector4@@HHM@Z": {
+      "rva": 17916592,
+      "size": null
+    },
+    "?FreeBuffer@@YAXPEAX0@Z": {
+      "rva": 11156080,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__imp_TlsGetValue",
+        "rva": "0x17c8418",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?FindSphere_1113a30@@YA?AUhkSphere@@AEBUhkStridedVertices@@M@Z",
+        "rva": "0x1113a30",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_memoryRouterTlsSlot@@3IA",
+        "rva": "0x325a844",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AllocateBuffer@@YAPEAXPEAXH@Z",
+        "rva": "0xaa3a10",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?FindSphere_11162b0@@YA?AUhkSphere@@PEAUhkVector4@@HHM@Z",
+        "rva": "0x11162b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?FreeBuffer@@YAXPEAX0@Z",
+        "rva": "0xaa3a70",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__imp_TlsGetValue": {
+      "rva": 24937496,
+      "size": null
+    },
+    "?postPhysics@hkbRagdollDriver@@QEAAXAEBVhkbContext@@AEAVhkbGeneratorOutput@@@Z": {
+      "rva": 11307904,
+      "size": 648
+    },
+    "?saveRagdollPoseHiResLocal@hkbRagdollDriver@@QEAAXAEBVhkbContext@@AEAVhkbGeneratorOutput@@@Z": {
+      "rva": 11312592,
+      "size": null
+    },
+    "?discardRagdollPoseWS@hkbRagdollDriver@@QEAAXXZ": {
+      "rva": 11313872,
+      "size": null
+    },
+    "?g_hkMemoryRouterTlsSlot@@3IA": {
+      "rva": 52799556,
+      "size": null
+    },
+    "?AllocateFromNewSlab@hkLifoAllocator@@QEAAPEAXH@Z": {
+      "rva": 11153824,
+      "size": null
+    },
+    "?blendPoses@hkaSkeletonUtils@@SAXIPEBUhkQsTransform@@0MPEAU2@@Z": {
+      "rva": 12524912,
+      "size": null
+    },
+    "?memCpy@hkString@@SAXPEAXPEBXH@Z": {
+      "rva": 11165552,
+      "size": null
+    },
+    "?BlockFree@hkLifoAllocator@@UEAAXPEAXH@Z": {
+      "rva": 11154480,
+      "size": null
+    },
+    "?sub_1409C7AF0@hkMemoryAllocator@@QEAAXPEAX@Z": {
+      "rva": 11156080,
+      "size": null
+    },
+    "?updateRagdollPoseWS@hkbRagdollDriver@@QEAAXXZ": {
+      "rva": 11313152,
+      "size": null
+    },
+    "?extractRagdollPoseInternal@hkbRagdollDriver@@QEAAXAEBVhkbContext@@AEAVhkbGeneratorOutput@@MM_N2HHH@Z": {
+      "rva": 11314240,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__imp_TlsGetValue",
+        "rva": "0x17c8418",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?postPhysics@hkbRagdollDriver@@QEAAXAEBVhkbContext@@AEAVhkbGeneratorOutput@@@Z",
+        "rva": "0xac8b80",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?saveRagdollPoseHiResLocal@hkbRagdollDriver@@QEAAXAEBVhkbContext@@AEAVhkbGeneratorOutput@@@Z",
+        "rva": "0xac9dd0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?discardRagdollPoseWS@hkbRagdollDriver@@QEAAXXZ",
+        "rva": "0xaca2d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_hkMemoryRouterTlsSlot@@3IA",
+        "rva": "0x325a844",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AllocateFromNewSlab@hkLifoAllocator@@QEAAPEAXH@Z",
+        "rva": "0xaa31a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?blendPoses@hkaSkeletonUtils@@SAXIPEBUhkQsTransform@@0MPEAU2@@Z",
+        "rva": "0xbf1d70",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?memCpy@hkString@@SAXPEAXPEBXH@Z",
+        "rva": "0xaa5f70",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?BlockFree@hkLifoAllocator@@UEAAXPEAXH@Z",
+        "rva": "0xaa3430",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?sub_1409C7AF0@hkMemoryAllocator@@QEAAXPEAX@Z",
+        "rva": "0xaa3a70",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?updateRagdollPoseWS@hkbRagdollDriver@@QEAAXXZ",
+        "rva": "0xaca000",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?extractRagdollPoseInternal@hkbRagdollDriver@@QEAAXAEBVhkbContext@@AEAVhkbGeneratorOutput@@MM_N2HHH@Z",
+        "rva": "0xaca440",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

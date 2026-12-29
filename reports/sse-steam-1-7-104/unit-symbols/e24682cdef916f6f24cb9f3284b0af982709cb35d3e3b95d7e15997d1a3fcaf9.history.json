@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/e24682cdef916f6f24cb9f3284b0af982709cb35d3e3b95d7e15997d1a3fcaf9.json",
+  "versions": [
+    {
+      "sha256": "e24682cdef916f6f24cb9f3284b0af982709cb35d3e3b95d7e15997d1a3fcaf9",
+      "base": null,
+      "added": [
+        "__real@bf800000",
+        "?TestFirstTriangleFaceContact@@YA_NPEAUTriangleSweep@@@Z"
+      ]
+    }
+  ]
+}

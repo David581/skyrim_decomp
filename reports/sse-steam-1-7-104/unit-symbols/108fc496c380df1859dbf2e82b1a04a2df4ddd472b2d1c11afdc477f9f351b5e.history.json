@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/108fc496c380df1859dbf2e82b1a04a2df4ddd472b2d1c11afdc477f9f351b5e.json",
+  "versions": [
+    {
+      "sha256": "108fc496c380df1859dbf2e82b1a04a2df4ddd472b2d1c11afdc477f9f351b5e",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?CollectCells@TeleportDoorList@@QEAA?AW4ForEachResult@BSContainer@@AEBUTeleportCellCollection@@@Z",
+        "??_7?$BSTArrayAllocatorFunctor@VBSScrapArrayAllocator@@@@6B@",
+        "??_7IAllocatorFunctor@BSTArrayBase@@6B@",
+        "?GetTeleportData@TESObjectREFR@@QEAAPEAVDoorTeleportData@@XZ",
+        "?GetTeleportCell@DoorTeleportData@@QEBAPEAVTESObjectCELL@@XZ",
+        "?g_tes32303b8@@3PEAVTES@@EA",
+        "?Function1a2200@TES@@QEBA_NPEAVTESObjectCELL@@_N@Z",
+        "?SwapBufferedCell@TES@@QEAAXPEAVTESObjectCELL@@I@Z",
+        "?Function1a73c0@TES@@QEAAXPEAVTESObjectCELL@@@Z",
+        "?AddUninitialized@BSTArrayBase@@QEAAIAEBVIAllocatorFunctor@1@II@Z",
+        "?g_exteriorCellLoader@@3PEAVExteriorCellLoader@@EA",
+        "?Function2a2680@ExteriorCellLoader@@QEAAXI@Z",
+        "?Function1a6ec0@TES@@QEAAXPEAVTESObjectCELL@@@Z",
+        "??1?$BSTArrayAllocatorFunctor@VBSScrapArrayAllocator@@@@UEAA@XZ"
+      ]
+    }
+  ]
+}

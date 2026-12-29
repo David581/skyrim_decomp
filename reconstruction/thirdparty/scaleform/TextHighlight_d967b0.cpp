@@ -4,20 +4,18 @@
 // Recipe: reconstruction/recipes/msvc-19.16.27054-o2-noeh.json
 // 0xd967b0 TextHighlight::TextHighlight
 // CI hash: 0xd967b0 ??0TextHighlight@@QEAA@AEBVGASFnCall@@IAEBV0@@Z
-// IsText, IsNone, IsFinite, kExponentBits: GUESS(low)
+// IsNone, IsFinite, kExponentBits: GUESS(low)
 // Adapted bodies: none
 #include "TextHighlight_d967b0.h"
 
 namespace
 {
-    // Whether a script string has exactly this text.
-    inline bool IsText(const ASConstString& a_string, const char* a_text) { return std::strcmp(a_string.GetText(), a_text) == 0; }
-
     // Whether a script turns a colour off.
     inline bool IsNone(const ASConstString& a_string)
     {
-        // literal: OBSERVED; compared inline
-        return IsText(a_string, "none");
+        return std::strcmp(a_string.GetText(),
+                           // literal: OBSERVED; compared inline
+                           "none") == 0;
     }
 
     // All of these bits are set in an infinity and in what is not a number.
@@ -62,25 +60,25 @@ TextHighlight::TextHighlight(const GASFnCall& a_call, std::uint32_t a_argIndex, 
         }
         if (object->GetMemberRaw(a_call.env, a_call.env->stringContext.CreateConstString(g_underlineStyleName_1a306c8, 14), &value)) {
             const ASConstString style = value.ToString(a_call.env);
-            if (IsText(style,
-                       // literal: OBSERVED; compared inline
-                       "dotted")) {
+            if (std::strcmp(style.GetText(),
+                            // literal: OBSERVED; compared inline
+                            "dotted") == 0) {
                 SetStyle(kDotted);
-            } else if (IsText(style,
-                       // literal: OBSERVED; compared inline
-                       "single")) {
+            } else if (std::strcmp(style.GetText(),
+                            // literal: OBSERVED; compared inline
+                            "single") == 0) {
                 SetStyle(kSingle);
-            } else if (IsText(style,
-                       // literal: OBSERVED; compared inline
-                       "thick")) {
+            } else if (std::strcmp(style.GetText(),
+                            // literal: OBSERVED; compared inline
+                            "thick") == 0) {
                 SetStyle(kThick);
-            } else if (IsText(style,
-                       // literal: OBSERVED; compared inline
-                       "ditheredSingle")) {
+            } else if (std::strcmp(style.GetText(),
+                            // literal: OBSERVED; comparison selected by length
+                            "ditheredSingle") == 0) {
                 SetStyle(kDitheredSingle);
-            } else if (IsText(style,
-                       // literal: OBSERVED; compared inline
-                       "ditheredThick")) {
+            } else if (std::strcmp(style.GetText(),
+                            // literal: OBSERVED; comparison selected by length
+                            "ditheredThick") == 0) {
                 SetStyle(kDitheredThick);
             } else {
                 SetStyle(kNoUnderline);

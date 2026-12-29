@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/e9399ce0cdc601d9b1144e2d3a02055833de067d1c45248babdbb68448991001.json",
+  "versions": [
+    {
+      "sha256": "e9399ce0cdc601d9b1144e2d3a02055833de067d1c45248babdbb68448991001",
+      "base": null,
+      "added": [
+        "?WriteInvalidSaveMarker@@YAXPEAXPEAVBSStorage@@@Z",
+        "?Reserve@BSStorage@@QEAA?AW4ErrorCode@BSStorageDefs@@_K@Z"
+      ]
+    }
+  ]
+}

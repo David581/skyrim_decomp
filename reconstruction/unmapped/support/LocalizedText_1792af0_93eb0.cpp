@@ -2,6 +2,9 @@
 // SPDX-License-Identifier: CC0-1.0
 // Code origin: original reconstruction from the pinned image listing, except what is named under Adapted bodies.
 // Adapted bodies: BSStringT_5f8e60::Set, BSStringT_5f8e60::BSStringT_5f8e60 for a text of known length, MakeRoom93eb0, PutText93eb0 and CopyFrom93eb0, from the Set of the string (the sibling of 0x10d710) and its storage policy in momusdigital/f4_decomp@ac7151ed src/f4global/f4g_14014fcb0.cpp (CC0-1.0)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_14014fcb0.cpp:75 BSStringT::Set, for BSStringT_5f8e60::Set, its constructor for a text of known length, MakeRoom93eb0 and PutText93eb0 (CC0-1.0)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_14014fcb0.cpp:131 BSStringT::CopyFrom, for CopyFrom93eb0 (CC0-1.0)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_14014fcb0.cpp:54 DynamicMemoryManagementPol, for the steps that take and give back a block (CC0-1.0)
 // 0x93eb0 g_localizedTexts3211bb0 (initialiser)
 // CI hash: 0x93eb0 ??__Eg_localizedTexts3211bb0@@YAXXZ
 #include "LocalizedText_1792af0_93eb0.h"

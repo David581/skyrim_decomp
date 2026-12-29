@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/5623eab423084af2fe15f30ad62a63e9673ff31c7f61168d07d25f45781a935a.json",
+  "versions": [
+    {
+      "sha256": "5623eab423084af2fe15f30ad62a63e9673ff31c7f61168d07d25f45781a935a",
+      "base": null,
+      "added": [
+        "?ContainsName6101c0@@YA_NPEAUManager6101c0@@PEBD@Z",
+        "makeKey610950",
+        "registry610950",
+        "releaseKey610950"
+      ]
+    }
+  ]
+}

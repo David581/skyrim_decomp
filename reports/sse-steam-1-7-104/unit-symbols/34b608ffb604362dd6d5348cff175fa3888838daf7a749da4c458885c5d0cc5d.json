@@ -1,0 +1,200 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?RemoveObject@EquipManager6df300@@QEAAXPEAUActor6df300@@PEAVTESForm@@AEAUParams6df300@@@Z": {
+      "rva": 7205632,
+      "size": 583
+    },
+    "?g_slotBeingReplaced_tls_0x680@@3PEAVBGSEquipSlot@@EA": {
+      "kind": "thread-local",
+      "tls_offset": 1664,
+      "size": null
+    },
+    "?g_player31df300@@3PEAUActor6df300@@EA": {
+      "rva": 52294400,
+      "size": null
+    },
+    "?Function6c8830@Actor6df300@@QEAAXXZ": {
+      "rva": 7112752,
+      "size": null
+    },
+    "?FindEquipType1d7310@@YAPEAUType6df300@@PEAVTESForm@@@Z": {
+      "rva": 1930000,
+      "size": null
+    },
+    "?Function38fa30@@YAPEAVBGSEquipSlot@@XZ": {
+      "rva": 3734064,
+      "size": null
+    },
+    "?Function38fa40@@YAPEAVBGSEquipSlot@@XZ": {
+      "rva": 3734080,
+      "size": null
+    },
+    "?Function6eb260@Process6df300@@QEAAXPEAVTESForm@@PEAVBGSEquipSlot@@@Z": {
+      "rva": 7254624,
+      "size": null
+    },
+    "?IsHandEquipSlot@BGSEquipSlot@@SA_NPEBV1@@Z": {
+      "rva": 3734128,
+      "size": null
+    },
+    "?Function67e8d0@Actor6df300@@QEAAXPEAVBGSEquipSlot@@@Z": {
+      "rva": 6809808,
+      "size": null
+    },
+    "?ContainsSlot@BGSEquipSlot@@QEBA_NPEBVTESForm@@@Z": {
+      "rva": 3733776,
+      "size": null
+    },
+    "?Function6de040@EquipManager6df300@@QEAAXPEAUActor6df300@@PEAVTESForm@@AEAUParams6df300@@@Z": {
+      "rva": 7200832,
+      "size": null
+    },
+    "?g_hands3230778@@3PEAUHands6df300@@EA": {
+      "rva": 52627320,
+      "size": null
+    },
+    "?Function778d60@Hands6df300@@QEAAPEAVTESForm@@H@Z": {
+      "rva": 7834976,
+      "size": null
+    },
+    "?RememberHandItem778cd0@Hands6df300@@QEAAXHPEAVTESForm@@@Z": {
+      "rva": 7834832,
+      "size": null
+    },
+    "?Function6dd7b0@EquipManager6df300@@QEAAXPEAUActor6df300@@PEAVTESForm@@PEAVBGSEquipSlot@@@Z": {
+      "rva": 7198640,
+      "size": null
+    },
+    "?Function6c9110@Actor6df300@@QEAAXXZ": {
+      "rva": 7115024,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?RemoveObject@EquipManager6df300@@QEAAXPEAUActor6df300@@PEAVTESForm@@AEAUParams6df300@@@Z",
+        "rva": "0x6df300",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_slotBeingReplaced_tls_0x680@@3PEAVBGSEquipSlot@@EA",
+        "tls_offset": "0x680",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from a tls: bind hint or the tls_0x<offset> name; the offset is the one the target code adds to the TLS block, the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_player31df300@@3PEAUActor6df300@@EA",
+        "rva": "0x31df300",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function6c8830@Actor6df300@@QEAAXXZ",
+        "rva": "0x6c8830",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?FindEquipType1d7310@@YAPEAUType6df300@@PEAVTESForm@@@Z",
+        "rva": "0x1d7310",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function38fa30@@YAPEAVBGSEquipSlot@@XZ",
+        "rva": "0x38fa30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function38fa40@@YAPEAVBGSEquipSlot@@XZ",
+        "rva": "0x38fa40",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function6eb260@Process6df300@@QEAAXPEAVTESForm@@PEAVBGSEquipSlot@@@Z",
+        "rva": "0x6eb260",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?IsHandEquipSlot@BGSEquipSlot@@SA_NPEBV1@@Z",
+        "rva": "0x38fa70",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function67e8d0@Actor6df300@@QEAAXPEAVBGSEquipSlot@@@Z",
+        "rva": "0x67e8d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ContainsSlot@BGSEquipSlot@@QEBA_NPEBVTESForm@@@Z",
+        "rva": "0x38f910",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function6de040@EquipManager6df300@@QEAAXPEAUActor6df300@@PEAVTESForm@@AEAUParams6df300@@@Z",
+        "rva": "0x6de040",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_hands3230778@@3PEAUHands6df300@@EA",
+        "rva": "0x3230778",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function778d60@Hands6df300@@QEAAPEAVTESForm@@H@Z",
+        "rva": "0x778d60",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?RememberHandItem778cd0@Hands6df300@@QEAAXHPEAVTESForm@@@Z",
+        "rva": "0x778cd0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function6dd7b0@EquipManager6df300@@QEAAXPEAUActor6df300@@PEAVTESForm@@PEAVBGSEquipSlot@@@Z",
+        "rva": "0x6dd7b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function6c9110@Actor6df300@@QEAAXXZ",
+        "rva": "0x6c9110",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

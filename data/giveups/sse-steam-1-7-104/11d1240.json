@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x11d1240",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "another const form of the interface look-up",
+        "a local for the actor state",
+        "a helper for the speed",
+        "several shapes of the result"
+      ],
+      "still_differs": "a little shorter; the final result passes through one more temporary in the target",
+      "suspected_cause": "the source of the last condition",
+      "best_similarity": 72.46,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

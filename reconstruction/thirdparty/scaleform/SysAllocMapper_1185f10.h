@@ -1,8 +1,14 @@
 // Source exposure: mixed (names and declarations from the sibling decompilation; the pinned image listing).
 // Code origin: adapted from the sibling decompilation; adapted bodies are named in the .cpp.
 // SPDX-License-Identifier: CC0-1.0
-// SysAllocMapper_1185f10::reserveSegment, reserveSegment, GetPageSize, ReserveAddrSpace, ReleaseAddrSpace, MapPages, UnmapPages, Clear, SetBit, getBitSize, getBitSet, getEndBit, binarySearch, pMapper, PageSize, PageShift, SegmSize, Granularity, Footprint, Segments, NumSegments, LastSegment, BestFit, LastUsed, Memory, Size, PageCount, MaxSegments: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); body and declarations adapted from the file named in the .cpp; where the sibling only has an address, the name is chosen here
+// The sibling class names below have a local _1185f10 suffix in this header.
+// SysAllocMapper::reserveSegment, SysAllocMapper::getBitSize, SysAllocMapper::getBitSet, SysAllocMapper::getEndBit, SysAllocMapper::binarySearch: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); declarations from the file cited in SysAllocMapper_1185f10.cpp
+// SysAllocMapper::pMapper, SysAllocMapper::PageSize, SysAllocMapper::PageShift, SysAllocMapper::SegmSize, SysAllocMapper::Granularity, SysAllocMapper::Footprint, SysAllocMapper::Segments, SysAllocMapper::NumSegments, SysAllocMapper::LastSegment, SysAllocMapper::BestFit, SysAllocMapper::LastUsed, SysAllocMapper::MaxSegments: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); declarations from the file cited in SysAllocMapper_1185f10.cpp
+// SysMemMapper::GetPageSize, SysMemMapper::ReserveAddrSpace, SysMemMapper::ReleaseAddrSpace, SysMemMapper::MapPages, SysMemMapper::UnmapPages: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); declarations from the file cited in SysAllocMapper_1185f10.cpp
+// BitSet1::Clear, BitSet1::SetBit: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); declarations from the file cited in SysAllocMapper_1185f10.cpp
+// Segment::Memory, Segment::Size, Segment::PageCount: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); declarations from the file cited in SysAllocMapper_1185f10.cpp
 // SysAllocMapper_1185f10, SysMemMapper_1185f10, SysAllocPaged_1185f10, BitSet1_1185f10, Segment_1185f10, size, segSize, ptr, bitSet, bitSize, pos, seg, buf, numWords, num, start: GUESS(low); reserves and maps a new allocator segment and inserts it in address order
+// unmapRange, FindSegment_1185b80, address: GUESS(medium); unmaps pages and returns their segment index
 #pragma once
 
 #include <cstddef>
@@ -53,6 +59,7 @@ class SysAllocMapper_1185f10 : public SysAllocPaged_1185f10
 
 public:
     bool reserveSegment(std::uint64_t size);
+    std::uint64_t unmapRange(std::uint8_t* address, std::uint64_t size);
 
 private:
     std::uint64_t getBitSize(std::uint64_t size) const
@@ -71,6 +78,8 @@ private:
     }
 
     std::uint64_t binarySearch(const std::uint8_t* ptr) const;  // callee at 0x1185b20
+
+    std::uint64_t FindSegment_1185b80(const std::uint8_t* address) const;
 
     SysMemMapper_1185f10* pMapper;                // 08
     std::uint64_t         PageSize;               // 10

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/34358d5d6febbab2962e96e67548a7c3b362f0cabd50287adf27e44a12ee46a6.json",
+  "versions": [
+    {
+      "sha256": "34358d5d6febbab2962e96e67548a7c3b362f0cabd50287adf27e44a12ee46a6",
+      "base": null,
+      "added": [
+        "?initHeapEngine@GSysAllocPaged@@QEAA_NPEAX@Z",
+        "?g_heapArenaSlot117e0a0@@3PEAPEAXEA",
+        "?g_heapEnginePtr117e0a0@@3PEAXEA",
+        "?InitStatics117e0a0@@YAXXZ",
+        "?g_heapEngineObj117e0a0@@3PAEA",
+        "?InitHeapEngine117e0a0@@YAXPEAXPEAVGSysAllocPaged@@@Z",
+        "?g_arenaObj117e0a0@@3PAEA",
+        "?InitArena117e0a0@@YAXPEAX0II@Z",
+        "?g_pageMgrObj117e0a0@@3PAEA",
+        "?InitPageMgr117e0a0@@YAXPEAX0I@Z",
+        "?g_critSec117e0a0@@3PAEA",
+        "?InitCritSec117e0a0@@YAXPEAXI@Z",
+        "?g_zeroSlot117e0a0@@3T__m128i@@A",
+        "?CreateRootHeap117e0a0@@YAPEAXPEAX@Z"
+      ]
+    }
+  ]
+}

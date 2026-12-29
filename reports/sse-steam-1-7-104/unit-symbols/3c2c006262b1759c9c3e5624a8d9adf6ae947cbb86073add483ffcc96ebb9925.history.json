@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/3c2c006262b1759c9c3e5624a8d9adf6ae947cbb86073add483ffcc96ebb9925.json",
+  "versions": [
+    {
+      "sha256": "3c2c006262b1759c9c3e5624a8d9adf6ae947cbb86073add483ffcc96ebb9925",
+      "base": null,
+      "added": [
+        "?Rebuild@?$RebuildTree@GUPackedTreeBox@@@@QEAAXXZ",
+        "?Gather@?$RebuildTree@GUPackedTreeBox@@@@QEAAXGAEAU?$WorkArray@G@@0@Z",
+        "?Release@Pool@?$RebuildTree@GUPackedTreeBox@@@@QEAAXG@Z",
+        "?unk@Global20bce08@@2VHeapAllocator20bce08@@A",
+        "?ReserveWorkArray@@YAXAEAVAllocator20bce08@@PEAXHH@Z",
+        "?Get@Pool@?$RebuildTree@GUPackedTreeBox@@@@QEAAPEAUNode@2@G@Z",
+        "?Split@?$RebuildTree@GUPackedTreeBox@@@@QEAAXPEAUPackedTreeBox@@PEBQEAXHPEAUNode@1@AEAU?$WorkArray@G@@_N@Z",
+        "?Update@?$RebuildTree@GUPackedTreeBox@@@@QEAAXPEAUNode@1@GG@Z",
+        "?Walk@?$RebuildTree@GUPackedTreeBox@@@@QEAAXPEAUNode@1@H@Z"
+      ]
+    }
+  ]
+}

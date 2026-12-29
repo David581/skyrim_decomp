@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x13726b0",
+  "records": [
+    {
+      "category": "eh-frame",
+      "tried": [
+        "nine forms of the initialisation"
+      ],
+      "still_differs": "two places of the frame are exchanged, and the list is cleared in two steps",
+      "suspected_cause": "the class of the header list",
+      "best_similarity": 78.37,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    },
+    {
+      "category": "eh-frame",
+      "tried": [
+        "Used aggregate initialization and the shared payload type. Tried a conditional accessor, a scoped temporary and a named result."
+      ],
+      "still_differs": "One exception frame slot differs and the assignment to the text pointer is split.",
+      "suspected_cause": "The text temporary may have a different lifetime.",
+      "best_similarity": 81.63,
+      "similarity_basis": "200 of 245 aligned bytes",
+      "model": "gpt-6.3-astra",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

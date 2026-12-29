@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/4bb9b0e5c80cac8265d3f19f042fcdf42add8cdf2fcb10f6b2b102aa5dbb54bf.json",
+  "versions": [
+    {
+      "sha256": "4bb9b0e5c80cac8265d3f19f042fcdf42add8cdf2fcb10f6b2b102aa5dbb54bf",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function58c5e0@@YAPEAVMarketplaceContent@@PEAVBSUserContent@BSPlatform@@@Z",
+        "??_C@_00CNPNBAHC@@",
+        "?Set@BSString@@QEAA_NPEBDI@Z",
+        "?FindContent5869a0@@YAPEAVMarketplaceContent@@AEBUTextPairKey@BSPlatform@@@Z",
+        "??1TextPairKey@BSPlatform@@QEAA@XZ",
+        "?Update@MarketplaceContent@@QEAAXPEAVBSUserContent@BSPlatform@@@Z",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??0MarketplaceBundleContent@@QEAA@AEAVBSUserContent@BSPlatform@@@Z",
+        "??_7?$BSTArrayAllocatorFunctor@VBSTArrayHeapAllocator@@@@6B@",
+        "?g_bundles3210e98@@3V?$BSTArray@PEAVMarketplaceBundleContent@@VBSTArrayHeapAllocator@@@@A",
+        "?AddUninitialized@BSTArrayBase@@QEAAIAEBVIAllocatorFunctor@1@II@Z",
+        "??0MarketplaceContent@@QEAA@AEAVBSUserContent@BSPlatform@@@Z",
+        "??2@YAPEAX_K@Z",
+        "?g_items3210e88@@3V?$map@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@PEAVMarketplaceContent@@U?$less@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@2@V?$allocator@U?$pair@$$CBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@PEAVMarketplaceContent@@@std@@@2@@std@@A",
+        "?assign@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAAEAV12@QEBD_K@Z",
+        "??$_Insert_nohint@AEAU?$pair@$$CBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@PEAVMarketplaceContent@@@std@@PEAU?$_Tree_node@U?$pair@$$CBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@PEAVMarketplaceContent@@@std@@PEAX@2@@?$_Tree@V?$_Tmap_traits@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@PEAVMarketplaceContent@@U?$less@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@2@V?$allocator@U?$pair@$$CBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@PEAVMarketplaceContent@@@std@@@2@$0A@@std@@@std@@IEAA?AU?$pair@V?$_Tree_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@PEAVMarketplaceContent@@@std@@@std@@@std@@@std@@_N@1@_NAEAU?$pair@$$CBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@PEAVMarketplaceContent@@@1@PEAU?$_Tree_node@U?$pair@$$CBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@PEAVMarketplaceContent@@@std@@PEAX@1@@Z",
+        "??3@YAXPEAX_K@Z",
+        "??1BSString@@QEAA@XZ",
+        "??1?$BSTArrayAllocatorFunctor@VBSTArrayHeapAllocator@@@@UEAA@XZ"
+      ]
+    }
+  ]
+}

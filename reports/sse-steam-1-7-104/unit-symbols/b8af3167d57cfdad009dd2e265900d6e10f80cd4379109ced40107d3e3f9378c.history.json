@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/b8af3167d57cfdad009dd2e265900d6e10f80cd4379109ced40107d3e3f9378c.json",
+  "versions": [
+    {
+      "sha256": "b8af3167d57cfdad009dd2e265900d6e10f80cd4379109ced40107d3e3f9378c",
+      "base": null,
+      "added": [
+        "??$ForEach@U?$SaveEntriesFunctor@VOwner9c86d0@@@@@?$SavedTable@IPEAVOwner9c86d0@@@@QEBA?AW4ForEachResult@BSContainer@@AEAU?$SaveEntriesFunctor@VOwner9c86d0@@@@@Z",
+        "??$ForEach@U?$SaveEntriesFunctor@VOwner9c9b90@@@@@?$SavedTable@IPEAVOwner9c9b90@@@@QEBA?AW4ForEachResult@BSContainer@@AEAU?$SaveEntriesFunctor@VOwner9c9b90@@@@@Z",
+        "??$ForEach@U?$SaveEntriesFunctor@VOwner9c92e0@@@@@?$SavedTable@IPEAVOwner9c92e0@@@@QEBA?AW4ForEachResult@BSContainer@@AEAU?$SaveEntriesFunctor@VOwner9c92e0@@@@@Z",
+        "?WriteFormIDToSave@GameScript@@YA_NAEAVBSStorage@@I@Z",
+        "?Function9c94f0@Table9c86d0@@QEAAXAEAUSaver9c86d0@@@Z",
+        "?SaveEntries@Table9c9940@@QEBA?AW4ForEachResult@BSContainer@@AEAU?$SaveEntriesFunctor@VEntry9c9940@@@@@Z",
+        "?Reserve@BSStorage@@QEAA?AW4ErrorCode@BSStorageDefs@@_K@Z"
+      ]
+    }
+  ]
+}

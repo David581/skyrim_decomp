@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/a3fdfbac6a51f4e9c1a1e35057f824cd7133334d8a6c6d108ddb2e498a9c6572.json",
+  "versions": [
+    {
+      "sha256": "a3fdfbac6a51f4e9c1a1e35057f824cd7133334d8a6c6d108ddb2e498a9c6572",
+      "base": null,
+      "added": [
+        "__imp__stricmp",
+        "__imp_atof",
+        "?ConfigureSAO@ConsoleConfigSAO@@SA_NPEBUSCRIPT_PARAMETER@@PEAVScriptData@@PEAVTESObjectREFR@@2PEAVScript@@PEAVScriptLocals@@AEANAEAI@Z",
+        "memset",
+        "?ParseParameters@Script@@SA_NPEBUSCRIPT_PARAMETER@@PEAVScriptData@@AEAIPEAVTESObjectREFR@@3PEAV1@PEAVScriptLocals@@ZZ",
+        "?g_emptyText1b58020@@3QBDB",
+        "?g_31dfb70@@3PEAVConsoleLog@@EA",
+        "?g_help1843800@@3QBDB",
+        "?Function90f1b0@ConsoleLog@@QEAAHPEBDZZ",
+        "?g_option1842900@@3QBDB",
+        "?CompareOption@@YAHPEBD0@Z",
+        "??_C@_00CNPNBAHC@@",
+        "?g_setting343637c@@3MA",
+        "??_C@_04NBAGBPGE@bias@",
+        "?g_setting3436380@@3MA",
+        "??_C@_06KGHINEPG@radius@",
+        "?g_setting3436384@@3MA",
+        "?g_option1843858@@3QBDB",
+        "?g_setting3436388@@3MA",
+        "?g_option1843868@@3QBDB",
+        "?g_setting343638c@@3MA",
+        "?g_option1843878@@3QBDB",
+        "?g_feature3436398@@3_NA",
+        "?g_status1843888@@3QBDB",
+        "?g_format1843898@@3QBDB",
+        "?g_preview@@3PEAUEffectPreview@@EA",
+        "??_C@_05FPBGKCKL@final@",
+        "??_C@_05PBBNOCDB@rawao@",
+        "??_C@_06IKLLLDHL@normal@",
+        "?g_feature3436399@@3_NA",
+        "?g_status18438b8@@3QBDB",
+        "?g_status18438c8@@3QBDB",
+        "?g_format18438e0@@3QBDB"
+      ]
+    }
+  ]
+}

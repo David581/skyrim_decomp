@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?Function1585a20@ImageSpaceEffectNoise_1585a20@@QEAAXXZ": {
+      "rva": 22567456,
+      "size": 115
+    },
+    "?g_frameSeconds20d68d4@@3MA": {
+      "rva": 34433236,
+      "size": null
+    },
+    "?kPermutation@@3QBEB": {
+      "rva": 34444624,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?Function1585a20@ImageSpaceEffectNoise_1585a20@@QEAAXXZ",
+        "rva": "0x1585a20",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_frameSeconds20d68d4@@3MA",
+        "rva": "0x20d68d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kPermutation@@3QBEB",
+        "rva": "0x20d9550",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

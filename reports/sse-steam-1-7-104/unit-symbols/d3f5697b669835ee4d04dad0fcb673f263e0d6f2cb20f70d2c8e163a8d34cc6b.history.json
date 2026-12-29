@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/d3f5697b669835ee4d04dad0fcb673f263e0d6f2cb20f70d2c8e163a8d34cc6b.json",
+  "versions": [
+    {
+      "sha256": "d3f5697b669835ee4d04dad0fcb673f263e0d6f2cb20f70d2c8e163a8d34cc6b",
+      "base": null,
+      "added": [
+        "??1GFxIMEManager@@UEAA@XZ",
+        "??_7GFxIMEManager@@6B@",
+        "?g_globalHeap@@3PEAVGMemoryHeap@@EA",
+        "?Release@GRefCountNTSImpl@@QEAAXXZ",
+        "??_7GFxState@@6B@",
+        "??1GRefCountImplCore@@UEAA@XZ"
+      ]
+    }
+  ]
+}

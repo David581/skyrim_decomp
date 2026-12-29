@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/44ec42356a9dac196cabaeb5fceca0fad56767f5d07692f91c006819f3b897a1.json",
+  "versions": [
+    {
+      "sha256": "44ec42356a9dac196cabaeb5fceca0fad56767f5d07692f91c006819f3b897a1",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?WriteQuery@IFuncCallQuery@Internal@BSScript@@QEBA_NAEAVBSStorage@@AEBVIVMSaveLoadInterface@3@@Z",
+        "?QClassType@BSFixedStringCS@@SAAEBVBSFixedString@@XZ",
+        "??0BSFixedString@@QEAA@AEBV0@@Z",
+        "??0BSTArrayBase@@QEAA@XZ",
+        "?WriteString@WritableStringTable@BSScript@@QEBA_NAEAVBSStorage@@AEBVBSFixedString@@@Z",
+        "?WriteVariable@Variable@BSScript@@QEBA_NAEAVBSStorage@@AEBVIVMSaveLoadInterface@2@@Z",
+        "?Cleanup@Variable@BSScript@@AEAAXXZ",
+        "?Deallocate@BSScrapArrayAllocator@@QEAAXXZ",
+        "??1BSTArrayBase@@QEAA@XZ",
+        "??1BSFixedString@@QEAA@XZ",
+        "??1ObjectTypeInfo@BSScript@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z",
+        "?QClassType@ClassTypeLeaf545380@@SAAEBVBSFixedString@@XZ",
+        "??1?$BSTSmartPointer@VObjectTypeInfo@BSScript@@UBSTSmartPointerIntrusiveRefCount@@@@QEAA@XZ",
+        "??1BSFixedStringCS@@QEAA@XZ",
+        "??1Variable@BSScript@@QEAA@XZ",
+        "??1?$BSScrapArray@VVariable@BSScript@@@@QEAA@XZ",
+        "?Reserve@BSStorage@@QEAA?AW4ErrorCode@BSStorageDefs@@_K@Z"
+      ]
+    }
+  ]
+}

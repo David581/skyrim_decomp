@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/a43dace194988bcd1294a41c7c576e8b77ca9a7dbe5d79282bced7ceb2f31e02.json",
+  "versions": [
+    {
+      "sha256": "a43dace194988bcd1294a41c7c576e8b77ca9a7dbe5d79282bced7ceb2f31e02",
+      "base": null,
+      "added": [
+        "__std_terminate",
+        "?_Copy@?$_Func_impl_no_alloc@ULambdaa7a558bc@@XW4BNetResult@BSPlatform@@_KAEBV?$BSTArray@VBSUserContent@BSPlatform@@VBSTArrayHeapAllocator@@@@@std@@EEBAPEAV?$_Func_base@XW4BNetResult@BSPlatform@@_KAEBV?$BSTArray@VBSUserContent@BSPlatform@@VBSTArrayHeapAllocator@@@@@2@PEAX@Z",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??_7?$_Func_impl_no_alloc@ULambdaa7a558bc@@XW4BNetResult@BSPlatform@@_KAEBV?$BSTArray@VBSUserContent@BSPlatform@@VBSTArrayHeapAllocator@@@@@std@@6B@",
+        "??0Capture584b00@@QEAA@AEBU0@@Z"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/d1e7a7ec04493fe115f8c476f76461afa19109e5f5a29ac0c0a033742a5911f1.json",
+  "versions": [
+    {
+      "sha256": "d1e7a7ec04493fe115f8c476f76461afa19109e5f5a29ac0c0a033742a5911f1",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?InsertInto@ObjectSet14c8ec0@@AEAA_NPEAUObjectSetNode14c8ec0@@AEAIAEAUObjectSplit14c8ec0@@AEBVObjectHandle14c8ec0@@3AEAUInsertResult14c8ec0@@_N@Z",
+        "?IncRef@ScriptObject14c8ec0@@QEAAXXZ",
+        "?ReleaseObject385410@@YAXPEAVScriptObject14c8ec0@@@Z",
+        "?MakeRoom14cd7e0@@YAXPEAUObjectSetNode14c8ec0@@II@Z",
+        "?NewNode14ca890@@YAPEAUObjectSetNode14c8ec0@@PEAVObjectSet14c8ec0@@@Z",
+        "?TakeKey14c97c0@@YAXPEAUObjectSplit14c8ec0@@PEBUObjectSetNode14c8ec0@@I@Z",
+        "?Function10c240@@YAXPEAX_KPEBX1@Z",
+        "?CopyKeys14ca7c0@@YAXPEAUObjectSetNode14c8ec0@@IPEBU1@II@Z",
+        "??1ObjectHandle14c8ec0@@QEAA@XZ",
+        "??1ObjectSplit14c8ec0@@QEAA@XZ"
+      ]
+    }
+  ]
+}

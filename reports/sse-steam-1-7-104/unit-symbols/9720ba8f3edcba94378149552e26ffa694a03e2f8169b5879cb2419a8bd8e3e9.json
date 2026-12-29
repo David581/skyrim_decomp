@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__imp__strnicmp": {
+      "rva": 24940912,
+      "size": null
+    },
+    "?Prepare1f3b80@@YA_NPEAVBGSActionData@@@Z": {
+      "rva": 2046848,
+      "size": 175
+    },
+    "?g_skippedPrefix17fc0f8@@3QBDB": {
+      "rva": 25149688,
+      "size": null
+    },
+    "??$SetAtImpl@UNoOpPreviousValueFunctor_1f4020@@@ScatterTable_1f4020@@QEAA_NAEBUFixedString_1f4020@@AEBQEAXAEAUNoOpPreviousValueFunctor_1f4020@@@Z": {
+      "rva": 2048032,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__imp__strnicmp",
+        "rva": "0x17c9170",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Prepare1f3b80@@YA_NPEAVBGSActionData@@@Z",
+        "rva": "0x1f3b80",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_skippedPrefix17fc0f8@@3QBDB",
+        "rva": "0x17fc0f8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??$SetAtImpl@UNoOpPreviousValueFunctor_1f4020@@@ScatterTable_1f4020@@QEAA_NAEBUFixedString_1f4020@@AEBQEAXAEAUNoOpPreviousValueFunctor_1f4020@@@Z",
+        "rva": "0x1f4020",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

@@ -13,7 +13,7 @@
       "_CL_"
     ],
     "hosts": {
-      "mac-wine": {
+      "homelab-wine": {
         "command_flags": [
           "/nologo",
           "/c",
@@ -27,7 +27,7 @@
           "/Ireconstruction",
           "/showIncludes"
         ],
-        "object_sha256": "f996ae7e93cb53689572ea12d80569324bb341a299037edba4af2d07e5e9b673",
+        "object_sha256": "a3b6051407d861a644e414bd66844da46ca7bd83443ef0d1d14432248f4e709f",
         "opened_equals_closure": true,
         "repository_files_opened": [
           "reconstruction/bscore/BSReadWriteLock.h",
@@ -57,18 +57,18 @@
     }
   },
   "ci_confirmation": {
-    "base_sha": "86f4c20465e91fdcb7331d135009e5591b2dcd25",
+    "base_sha": "71cf9d04cb7ab102fac65ae02e270bc60a4ef1ba",
     "build_id": "sse-steam-1-7-104",
     "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
     "conclusion": "success",
     "event": "pull_request",
     "first_host": {
-      "host_id": "mac-wine",
+      "host_id": "homelab-wine",
       "loader": "wine",
-      "machine": "maintainer-mac",
-      "os": "macos"
+      "machine": "homelab-podman",
+      "os": "linux"
     },
-    "head_sha": "6776bbe08b5fca90c8b0b54e0572b51802a1f7a7",
+    "head_sha": "b9533fedc08acd521384247dbcf3988a712ef196",
     "host_id": "github-windows-native",
     "job": "hash",
     "kind": "pr-check-hash",
@@ -81,10 +81,10 @@
     "recipe_sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc",
     "result": "hash-match",
     "run_attempt": 1,
-    "run_id": 52597302151,
+    "run_id": 52630491117,
     "rva": "0x80b240",
     "schema": 2,
-    "source_sha256": "e296501a8210b7d99af35fbbde7a90854536d43065c21eff5f1952146de3dc46",
+    "source_sha256": "c618ca17d2c1c2f16f96d10720697aca8b196adecad9c1164c8ea5e4d5c815ad",
     "status": "pass",
     "symbols": [
       "?CheckAim@CombatMeleeAimController@@UEAA_NAEBVNiPoint3@@@Z"
@@ -113,14 +113,14 @@
   "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
   "runs": [
     {
-      "compared_on": "mac-wine",
-      "compiled_on": "mac-wine",
+      "compared_on": "homelab-wine",
+      "compiled_on": "homelab-wine",
       "report": {
         "acceptance": "not-evaluated",
         "candidate": {
           "code_section_sha256": "cf0f84062c0bcd5d59bcd0d65e90c9bb31ae12b10507f19c21d7b3e609227e1b",
           "code_sections": 3,
-          "object_sha256": "f996ae7e93cb53689572ea12d80569324bb341a299037edba4af2d07e5e9b673"
+          "object_sha256": "a3b6051407d861a644e414bd66844da46ca7bd83443ef0d1d14432248f4e709f"
         },
         "comparator": {
           "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
@@ -212,7 +212,7 @@
         "result": "pass",
         "source": {
           "path": "reconstruction/skyrim/ai/combat/CombatMeleeAimController_80b240.cpp",
-          "source_revision": "e296501a8210b7d99af35fbbde7a90854536d43065c21eff5f1952146de3dc46"
+          "source_revision": "c618ca17d2c1c2f16f96d10720697aca8b196adecad9c1164c8ea5e4d5c815ad"
         },
         "symbol_map_sha256": "882d2b606824f594be52e28199d954500e38c56bb97232652b6287fd98eca5ff",
         "target": {
@@ -225,7 +225,7 @@
   ],
   "source": {
     "compiled": "reconstruction/skyrim/ai/combat/CombatMeleeAimController_80b240.cpp",
-    "digest": "e296501a8210b7d99af35fbbde7a90854536d43065c21eff5f1952146de3dc46",
+    "digest": "c618ca17d2c1c2f16f96d10720697aca8b196adecad9c1164c8ea5e4d5c815ad",
     "digest_method": "tu-sha256-v2",
     "translation_unit": [
       "reconstruction/bscore/BSReadWriteLock.h",

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x147ad10",
+  "records": [
+    {
+      "category": "eh-frame",
+      "tried": [
+        "Varied ownership of temporary text, the construction order and an inline helper."
+      ],
+      "still_differs": "The exception cleanup for temporary text still differs.",
+      "suspected_cause": "The construction and destruction scopes may not correspond to the original callback.",
+      "best_similarity": 81.98,
+      "similarity_basis": "373 of 455 aligned bytes",
+      "model": "gpt-6.3-astra",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/0347801794ee1c07a5e9636f1c01250339124842a3b756d5c5867ec2695a8071.json",
+  "versions": [
+    {
+      "sha256": "0347801794ee1c07a5e9636f1c01250339124842a3b756d5c5867ec2695a8071",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "??$ForEachImpl@V?$Shim@UActorLocationVisitor_2cec80@@@CellReferenceTable@@@CellReferenceTable@@QEBA?AW4ForEachResult@BSContainer@@AEAV?$Shim@UActorLocationVisitor_2cec80@@@0@@Z",
+        "?IsOnLockList@Cell_2cec80@@QEAA_NPEAVTESObjectREFR@@@Z",
+        "??0PathingLocation_2cec80@@QEAA@XZ",
+        "?GetPathingLocation_2cec80@@YA_NPEAVTESObjectREFR@@PEAUPathingLocation_2cec80@@@Z",
+        "?GetPathingCell@PathingLocation_2cec80@@QEBAPEBXXZ",
+        "??1PathingLocation_2cec80@@QEAA@XZ",
+        "??1?$NiPointer@VTESObjectREFR@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

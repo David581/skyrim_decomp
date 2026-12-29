@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?Query@BoundsQuery_113c2a0@@QEAAHAEBUBounds@1@PEAUVisitor@1@PEAULeafBuffer@1@PEAPEAPEAXH@Z": {
+      "rva": 18072224,
+      "size": 770
+    },
+    "?Get@Pool@BoundsQuery_113c2a0@@QEAAPEAUNode@2@I@Z": {
+      "rva": 18046544,
+      "size": null
+    },
+    "?g_treeHeap20bce08@@3EA": {
+      "rva": 34328072,
+      "size": null
+    },
+    "?GrowTreeLeafBuffer_aa3780@@YAXPEAX0H@Z": {
+      "rva": 11155328,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?Query@BoundsQuery_113c2a0@@QEAAHAEBUBounds@1@PEAUVisitor@1@PEAULeafBuffer@1@PEAPEAPEAXH@Z",
+        "rva": "0x113c2a0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Get@Pool@BoundsQuery_113c2a0@@QEAAPEAUNode@2@I@Z",
+        "rva": "0x1135e50",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_treeHeap20bce08@@3EA",
+        "rva": "0x20bce08",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GrowTreeLeafBuffer_aa3780@@YAXPEAX0H@Z",
+        "rva": "0xaa3780",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

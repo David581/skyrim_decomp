@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x1376e60",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "Specialized the constructor and callback for the second request using the same loop as the first."
+      ],
+      "still_differs": "The loop tests are duplicated as in the related request.",
+      "suspected_cause": "The two request specializations appear to share the same loop structure.",
+      "best_similarity": 71.4,
+      "similarity_basis": "312 of 437 aligned bytes",
+      "model": "gpt-6.3-astra",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/bbeef466703394c412abfcbba79e0c662e503862bd82ae365a5bc1016d82b65a.json",
+  "versions": [
+    {
+      "sha256": "bbeef466703394c412abfcbba79e0c662e503862bd82ae365a5bc1016d82b65a",
+      "base": null,
+      "added": [
+        "__imp_strncmp",
+        "__CxxFrameHandler3",
+        "?Function20d760@@YAPEBDPEBIPEAUFile_20d760@@PEAUScrapBuffer_20d760@@I@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?IsLocalized@File_20d760@@QEBA_NXZ",
+        "??0ScrapBuffer_20d760@@QEAA@_K0@Z",
+        "??1ScrapBuffer_20d760@@QEAA@XZ",
+        "??0FixedString_20d760@@QEAA@PEBD@Z",
+        "?g_tableFlag_20d760@@3_NA",
+        "?g_tableArg_20d760@@3PEAXEA",
+        "?g_tableMgr_20d760@@3UTableMgr_20d760@@A",
+        "?FindTable_2102a0@@YAPEAUTable_20d760@@PEAUTableMgr_20d760@@PEBUFixedString_20d760@@PEAX_N@Z",
+        "?ReadEntry_211980@@YAXPEAUTable_20d760@@IPEAUScrapBuffer_20d760@@I@Z",
+        "??1FixedString_20d760@@QEAA@XZ",
+        "?ReadData@File_20d760@@QEAAXPEAX@Z",
+        "?g_prefix_20d760@@3QBDB",
+        "??1AutoMemContext@@QEAA@XZ"
+      ]
+    }
+  ]
+}

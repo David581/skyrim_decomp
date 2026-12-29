@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/2a35c7d684e16639358b88127339d5b2c84dbb19b332c3efa7c240f896b03c5f.json",
+  "versions": [
+    {
+      "sha256": "2a35c7d684e16639358b88127339d5b2c84dbb19b332c3efa7c240f896b03c5f",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?Function691fe0@Actor@@QEAAX_N@Z",
+        "?Function692100@Actor@@QEAAXV?$BSTSmartPointer@VBipedAnim@@@@_N@Z",
+        "?g_player31df300@@3PEAVPlayerCharacter@@EA",
+        "?g_player3230778@@3PEAVPlayerCharacter@@EA",
+        "??1BipedAnim@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z",
+        "??1?$BSTSmartPointer@VBipedAnim@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/127ea1956ba9ceaf3f676240bf0e559038c6aa07a26ad187645ea8d6ee5b3418.json",
+  "versions": [
+    {
+      "sha256": "127ea1956ba9ceaf3f676240bf0e559038c6aa07a26ad187645ea8d6ee5b3418",
+      "base": null,
+      "added": [
+        "__real@4034000000000000",
+        "__GSHandlerCheck",
+        "?GetScriptLineMetrics@@YAXAEBVGASFnCall@@@Z",
+        "__security_cookie",
+        "?Arg@GASFnCall@@QEBAAEAVGASValue@@I@Z",
+        "?ToInt32_d0dfc0@GASValue@@QEBAHPEAVGASEnvironment@@@Z",
+        "?GetLine@TextDocument_d8a600@@QEAA_NHPEAULineMetrics_d8a600@@@Z",
+        "??0GASObject@@QEAA@PEAVGASEnvironment@@@Z",
+        "?Metric_1a30330@@3QBDB",
+        "?CreateConstNode_d09b20@GASStringManager@@QEAAPEAUGASStringNode@@PEBD_KI@Z",
+        "?ReleaseNode@GASStringNode@@QEAAXXZ",
+        "??1GASValue@@QEAA@XZ",
+        "?Metric_1a30338@@3QBDB",
+        "?Metric_18448e8@@3QBDB",
+        "?Metric_1844928@@3QBDB",
+        "?Metric_1a30340@@3QBDB",
+        "?Metric_1a28fc0@@3QBDB",
+        "?SetAsObject_d0d6d0@GASValue@@QEAAXPEAVGASObject@@@Z",
+        "?ReleaseInternal_cf6c80@GASRefCountBase@@QEAAXXZ",
+        "__security_check_cookie",
+        "?DropRefs@GASValue@@QEAAXXZ"
+      ]
+    }
+  ]
+}

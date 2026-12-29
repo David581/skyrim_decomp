@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/6aa7dce77a8b91a56411f5414a95f4e59e365b6bc22ba297d8f45d20033d2bb1.json",
+  "versions": [
+    {
+      "sha256": "6aa7dce77a8b91a56411f5414a95f4e59e365b6bc22ba297d8f45d20033d2bb1",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?Functionbe94d0@AnimationFileManagerSingleton@@QEAAXXZ",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "??_7?$BSTArrayAllocatorFunctor@VBSTArrayHeapAllocator@@@@6B@",
+        "?AddUninitialized@BSTArrayBase@@QEAAIAEBVIAllocatorFunctor@1@II@Z",
+        "?g_unk20c5ce0@@3_KB",
+        "?Functionce0980@Unlockce0980@@SAXPEAX0IIII@Z",
+        "?Functionce0f40@Unlockce0f40@@SAXPEAX00I@Z",
+        "?SiftDown@?$BinaryHeap9f1520@UItembeb640@@UHighestFirstbeb640@@@@QEAAII@Z",
+        "?Functionbc5230@@YAHPEBXPEAPEAXPEAX2PEB_K@Z",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??1?$BSTArrayAllocatorFunctor@VBSTArrayHeapAllocator@@@@UEAA@XZ"
+      ]
+    }
+  ]
+}

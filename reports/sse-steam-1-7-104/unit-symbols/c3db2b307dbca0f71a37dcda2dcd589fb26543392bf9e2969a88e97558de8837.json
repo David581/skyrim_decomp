@@ -1,0 +1,89 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__xmm@80000000800000008000000080000000": {
+      "rva": 28690224,
+      "size": null
+    },
+    "?ProcessButton@InputHandler@LocalMapMenu@@QEAA_NPEAUMapButton@@@Z": {
+      "rva": 10046000,
+      "size": 397
+    },
+    "?g_mapActions@@3PEAUMapActions@@EA": {
+      "rva": 52447440,
+      "size": null
+    },
+    "?g_mapCursor@@3PEAUCursorPosition@@EA": {
+      "rva": 52497976,
+      "size": null
+    },
+    "?g_mouseScale@@3MB": {
+      "rva": 34325240,
+      "size": null
+    },
+    "?g_padScale@@3MB": {
+      "rva": 34325216,
+      "size": null
+    },
+    "?Zoom@ZoomCamera@@QEAAXM@Z": {
+      "rva": 5606832,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__xmm@80000000800000008000000080000000",
+        "rva": "0x1b5c730",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ProcessButton@InputHandler@LocalMapMenu@@QEAA_NPEAUMapButton@@@Z",
+        "rva": "0x994a30",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_mapActions@@3PEAUMapActions@@EA",
+        "rva": "0x32048d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_mapCursor@@3PEAUCursorPosition@@EA",
+        "rva": "0x3210e38",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_mouseScale@@3MB",
+        "rva": "0x20bc2f8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_padScale@@3MB",
+        "rva": "0x20bc2e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Zoom@ZoomCamera@@QEAAXM@Z",
+        "rva": "0x558db0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

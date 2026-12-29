@@ -1,4 +1,4 @@
-// Source exposure: mixed (binary-analysis of the pinned image, community-headers).
+// Source exposure: mixed (binary-analysis of the pinned image, community-headers; the New Vegas sibling decompilation, a name only).
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Bodies adapted from community sources: none; tools/check_origin.py reports none above its threshold at the pinned checkouts.
 // BGSCameraShot, BGSCameraShot::InitializeData, BGSCameraShot::~BGSCameraShot, BGSCameraShot::data: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
@@ -8,6 +8,8 @@
 // TESImageSpaceModifiableForm, TESImageSpaceModifiableForm::imageSpaceModifying: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); BaseFormComponent base and one pointer, size 0x10
 // BGSCameraShot::unk84: GUESS(low); opaque bytes for pad84 and the unk88 to unkB8 members (offset 0x84 to 0xC0)
 // BGSCameraShot::BGSCameraShot: SIBLING(momusdigital/fnv_decomp@91e1b6e8, no-licence); name only, defined only so the unit emits the vftables and the deleting destructor
+// TESModel::LoadSubrecord, a_model, a_file: GUESS(low); as the merged unit unmapped/support/TESModel_1eade0.cpp declares it
+// BGSCameraShot::Load, a_mod: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); vtable slot 06, compared 0x318ca0
 #pragma once
 
 #include <cstdint>
@@ -25,6 +27,8 @@ public:
     virtual const char* GetModel() const;                    // 04
     virtual void        SetModel(const char* a_model);       // 05
     virtual void*       GetAsModelTextureSwap();             // 06
+
+    static void LoadSubrecord(TESModel* a_model, TESFile* a_file);  // callee at 0x1eade0
 
     std::uint8_t modelData[0x20];  // 08
 };
@@ -71,6 +75,7 @@ public:
     ~BGSCameraShot() override;  // 00
 
     void InitializeData() override;  // 04
+    bool Load(TESFile* a_mod) override;  // 06
     // InitItemImpl: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); vtable slot 13, compared 0x318c50
     void InitItemImpl() override;  // 13
     // SetInitialized: GUESS(low); the TESForm member at 0x1e60b0 that marks the form initialised, not declared in TESForm.h

@@ -15,6 +15,7 @@
 // IsPackageDoneOnce, SetPackageDoneOnce, GetTarget, GetFollowTarget, Function6ea950: GUESS(low)
 // Function6ea9c0, SetFollowTarget, SetTarget, IsProcessTimerExpired, Function6ea970: GUESS(low)
 // Function6ea9e0, AddTrackedDamage: GUESS(low)
+// SetMovementSpeed, ComputeSpeedIndex, a_value, a_actor, a_speedIdx, a_usePreferredSpeed, a_distanceSq, a_shortDistSq, a_longDistSq, a_alarmCombat, a_pureTravel: GUESS(low); the first as in the merged unit that holds it, the second as in the merged skyrim/ai/ActorProcess_7016d0.h
 #pragma once
 
 #include <cstdint>
@@ -25,6 +26,7 @@ struct MiddleHighProcessData;
 
 struct RefHandle
 {
+    explicit RefHandle(std::uint32_t a_value) noexcept : value(a_value) {}
     RefHandle(const RefHandle& other) noexcept : value(other.value) {}
     RefHandle& operator=(const RefHandle&) noexcept = default;
 
@@ -78,6 +80,12 @@ public:
     void SetDeathTime(float value);
     void AddTrackedDamage(const void* source, float damage);
     TESForm* GetEquippedRightHand() const;
+
+    // Sets how the actor walks or runs.
+    void SetMovementSpeed(Actor* a_actor, std::uint32_t a_speedIdx, bool a_usePreferredSpeed);  // compared elsewhere: 0x6f5b00
+
+    // Picks the speed for a distance that is still to go.
+    std::uint32_t ComputeSpeedIndex(Actor* a_actor, float a_distanceSq, float a_shortDistSq, float a_longDistSq, bool a_alarmCombat, bool a_pureTravel);  // callee at 0x6f59a0
 
 private:
     void Function720440(Actor* actor, const RefHandle& handle);

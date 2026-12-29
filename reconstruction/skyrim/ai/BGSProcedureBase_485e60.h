@@ -10,6 +10,8 @@
 // BGSProcessParams, GetDataList, rParams, rExecState, pQuest, pDataList, ParameterArray, GetParam: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); as the merged unit BGSProcedureFollow_46ee20 has them
 // Actor: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); partial views
 // Function4964f0, a_target: GUESS(low); named after their addresses, as the merged units of these addresses do
+// SetNodeSucceeded: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); as in the merged skyrim/ai/BGSProcedureActivateExecState_461550.h
+// SetNodeFailed: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); as in that header
 // bStop, bResult: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
 // a_index, a_list, unk08, unk18: GUESS(low)
 // ParameterArray::parameters, ParameterArray::unk08, ParameterArray::resolved: GUESS(low); the layout of the same array in the merged unit unmapped/support/FreeFunction_45c350.h
@@ -49,6 +51,9 @@ public:
 class BGSProcessContext
 {
 public:
+    void SetNodeSucceeded();  // callee at 0x4965e0
+    void SetNodeFailed();     // callee at 0x496600
+
     BGSProcessParams&        rParams;     // 00
     IProcedureTreeExecState& rExecState;  // 08
 };

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/b552e46c400b246b5fccd1676439c2dca5cbcf0b0a06b79dffc01d895b7604bb.json",
+  "versions": [
+    {
+      "sha256": "b552e46c400b246b5fccd1676439c2dca5cbcf0b0a06b79dffc01d895b7604bb",
+      "base": null,
+      "added": [
+        "__GSHandlerCheck",
+        "?CloneMatrix@@YAXAEBVGASFnCall@@@Z",
+        "__security_cookie",
+        "?CheckThisPtr_d0c840@GASFnCall@@QEBA_NW4ScriptObjectType@@@Z",
+        "?g_className_1a2d4d4@@3QBDB",
+        "?ThisPtrError_d0dd80@GASFnCall@@QEBAXPEBD0H@Z",
+        "__security_check_cookie",
+        "?DropRefs@GASValue@@QEAAXXZ",
+        "??0GASMatrixObject@@QEAA@PEAVGASEnvironment@@@Z",
+        "?GetMatrix_da2a90@GASMatrixObject@@QEBA?AVGMatrix2D@@PEAVGASEnvironment@@@Z",
+        "?SetMatrix_da38b0@GASMatrixObject@@QEAAXPEAVGASEnvironment@@AEBVGMatrix2D@@@Z",
+        "?SetAsObject_d0d6d0@GASValue@@QEAAXPEAVGASObject@@@Z",
+        "?ReleaseInternal_cf6c80@GASRefCountBase@@QEAAXXZ"
+      ]
+    }
+  ]
+}

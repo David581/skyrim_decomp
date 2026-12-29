@@ -41,6 +41,7 @@
 // AIProcess::GetCharController, AIProcess::middleHigh, AIProcess::high, AIProcess::currentPackage, AIProcess::unk048, AIProcess::processLevel (all six in ActorProcess here), ActorPackage, ActorPackage::package: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // ActorProcess::GetTarget, ActorProcess::GetFollowTarget, ActorProcess::SetPlantedExplosiveFlag, a_set: GUESS(low); as in the merged units for these addresses
 // ActorProcess::Function701e60, ActorProcess::Function726ce0, a_actor, a_commanderHandle, a_commanded: GUESS(low)
+// TESObjectREFR::Function2e6a40, TESObjectREFR::Function2f3980: GUESS(low); the names of the merged units for these addresses
 // ObjectRefHandle, ActorHandle: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // ObjectRefHandlePtr, ReferencePtr: GUESS(low); short names for the shared smart pointer over the two copies of the lookup
 // g_actor31df300, g_player3230778: GUESS(low); as in the merged units skyrim/ai/FleePackage_7ba6b0.h and bsscript/Actor_a02de0.h
@@ -175,6 +176,8 @@ public:
     InventoryChanges* GetInventoryChanges() const;  // callee at 0x22b2c0; the merged body has a FormType parameter it does not use
     std::int32_t      GetShieldObjectSlot();        // callee at 0x2e5ba0
     void              Function2e7570(NiLight* a_light);  // callee at 0x2e7570
+    bool              Function2e6a40() const;       // callee at 0x2e6a40
+    void              Function2f3980();             // callee at 0x2f3980
     void              VisitWorn5d5af0();            // callee at 0x5d5af0, does something for each worn item
     static ReferencePositionInSpace& GetReferencePositionInSpace(const TESObjectREFR& a_ref, ReferencePositionInSpace& a_out);  // callee at 0x2f0b70
 

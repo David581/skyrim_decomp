@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xb91170",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "the forms of 0xb91060"
+      ],
+      "still_differs": "the same as in 0xb91060",
+      "suspected_cause": "the constructor of the query",
+      "best_similarity": 71.19,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

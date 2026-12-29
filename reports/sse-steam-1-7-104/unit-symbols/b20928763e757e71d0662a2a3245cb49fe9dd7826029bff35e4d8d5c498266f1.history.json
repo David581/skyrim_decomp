@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/b20928763e757e71d0662a2a3245cb49fe9dd7826029bff35e4d8d5c498266f1.json",
+  "versions": [
+    {
+      "sha256": "b20928763e757e71d0662a2a3245cb49fe9dd7826029bff35e4d8d5c498266f1",
+      "base": null,
+      "added": [
+        "?Functionc2f2e0@@YAXPEAVhkpCollisionDispatcher_b34f20@@@Z",
+        "?Callbackc2eba0@@YAPEAXAEBUInputc2eba0@@AEAUEntryc2eba0@@PEAURecordc2eba0@@@Z",
+        "?Agent_c2ebf0@@YAXXZ",
+        "?Callbackc2f050@@YAXXZ",
+        "?DestroyAgents@hkpAgent1nTrack@@SAPEAUAgentTrackEntry@@PEAXPEAU2@AEAVhkpAgentRegistry@@0@Z",
+        "?Functionc2f250@@YAXPEAXPEAGG@Z",
+        "?Functionc2f280@@YAXPEAXPEAGG@Z",
+        "?Callbackc2f2c0@@YAXXZ",
+        "?Functionc2f2d0@@YAXXZ",
+        "?Functionb34f20@hkpCollisionDispatcher_b34f20@@QEAAXAEBUAgent3FuncsIntern_c31020@@HH@Z"
+      ]
+    }
+  ]
+}

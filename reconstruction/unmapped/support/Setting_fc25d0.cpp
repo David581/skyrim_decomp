@@ -3,6 +3,7 @@
 // SPDX-License-Identifier: CC0-1.0
 // Recipe: reconstruction/recipes/msvc-19.16.27054-o2.json
 // 0xfc25d0 Setting::DataType
+// CI hash: 0xfc25d0 ?DataType@Setting@@SA?AW4Type@1@PEBD@Z
 // Adapted bodies: none
 #include "Setting_fc25d0.h"
 

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x54f110",
+  "records": [
+    {
+      "category": "eh-frame",
+      "tried": [
+        "Handle lookup visible in the unit, smart pointer from skyrim/ai/BSPointerHandleManagerInterface.h: code and exception states agree",
+        "Array element that stores its pointer before and after counting, as in ProcessLists_219e570.h",
+        "Filter class with a constructor instead of a plain number",
+        "Iterators compared by value, parts moved to inline helpers, extra local objects"
+      ],
+      "still_differs": "One unused eight-byte stack slot; one register is saved a slot further on.",
+      "suspected_cause": "guess: a register that the compiler first meant to keep on the stack. One more local object of any kind turns the order of all stack slots around, so it is not a removed object.",
+      "similarity_basis": "bytes of size difference",
+      "best_distance": 0.0,
+      "model": "claude-opus-5-6",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

@@ -10,6 +10,7 @@
 // Get3D1, Get3D2, GetBiped2, BipedAnim, GetFireNode, GetCurrent3D, AsProjectile, Projectile, NiAVObject, BSTSmartPointer, a_firstPerson, ObjectRefHandle, TESObjectREFR::FinishLoadGame, a_buf, CreateAnimNoteReceiver, GetCurrentAmmo: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // UpdateInDialogue, DialogueResponse, TESTopic, TESTopicInfo, a_response, a_unused: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // Function300c30, Function300c60: GUESS(low)
+// GetParentCell: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
 // GetFormID, TESObjectREFR::GetHandle, TESObjectREFR::GetScale, a_pos: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // TESObjectREFR::GetWorldSpace, MoveRefToNewSpace: CRASHLOGGER_PDB(59818@2026.10.24)
 // SetCurrentSceneActionComplete: CRASHLOGGER_PDB(59818@2026.10.24); the merged unit skyrim_shared/actors/SceneActor.cpp calls the function UpdateScene, on a view of its own
@@ -176,6 +177,8 @@ public:
 
     // The number that names the form.
     FormID GetFormID() const { return formID; }
+    // The cell that the reference is in.
+    TESObjectCELL* GetParentCell() const { return parentCell; }
     // The reference as an actor, if it is one.
     Actor* AsActor();
     // The 3D of the reference, which is the new clone while the thread makes one.

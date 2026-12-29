@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/87df3656e0e2501df677dc99eecd05835ed96f65c3796d8aa47a39dfd4ecd9a6.json",
+  "versions": [
+    {
+      "sha256": "87df3656e0e2501df677dc99eecd05835ed96f65c3796d8aa47a39dfd4ecd9a6",
+      "base": null,
+      "added": [
+        "__real@46800000",
+        "__real@40800000",
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?ProcessHigh@BGSProcedureUseIdleMarkerExecState@@QEAAXAEAUBGSProcessContext@@@Z",
+        "?SetNodeFailed@BGSProcessContext@@QEAAXXZ",
+        "?GetSmartPointer@?$HandleManager17ebe0@VTESObjectREFR@@@@SA_NAEBV?$BSPointerHandle@VTESObjectREFR@@@@AEAV?$NiPointer@VTESObjectREFR@@@@@Z",
+        "?SetTarget@ActorProcess@@QEAAXPEAVActor@@AEBURefHandle@@@Z",
+        "?GetPathingRequest6a5bc0@Actor@@QEAA_NAEAV?$BSTSmartPointer@VBSPathingRequest@@@@@Z",
+        "?DidPathingFail@Actor@@QEBA_NXZ",
+        "?UpdateAtTarget@BGSProcedureUseIdleMarkerExecState@@QEAAXAEAUBGSProcessContext@@@Z",
+        "?IsPathing@Actor@@QEBA_NXZ",
+        "?g_aiMarkerDestinationRadius209f9d8@@3UGameSetting@@A",
+        "?GetDistanceBetweenSquared@TESObjectREFR@@QEBAMPEBV1@_N1@Z",
+        "?ComputeSpeedIndex@ActorProcess@@QEAAIPEAVActor@@MMM_N1@Z",
+        "?SetMovementSpeed@ActorProcess@@QEAAXPEAVActor@@I_N@Z",
+        "?IsPathingComplete@Actor@@QEBA_NXZ",
+        "?StartMoving@BGSProcedureUseIdleMarkerExecState@@QEAAXAEAUBGSProcessContext@@@Z",
+        "??1?$BSPointerHandleSmartPointer@V?$HandleManager17ebe0@VTESObjectREFR@@@@@@QEAA@XZ",
+        "??1?$BSTSmartPointer@VBSPathingRequest@@@@QEAA@XZ",
+        "??1?$NiPointer@VTESObjectREFR@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

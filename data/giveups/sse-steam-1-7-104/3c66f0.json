@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x3c66f0",
+  "records": [
+    {
+      "category": "inline-set",
+      "tried": [
+        "the helper inline",
+        "the helper as a function of its own",
+        "the start value in a local"
+      ],
+      "still_differs": "the target calls the helper in the skill loop and inlines it for the attributes",
+      "suspected_cause": "the size of the helper",
+      "best_similarity": 12.62,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

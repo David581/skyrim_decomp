@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/4092b907c4cdc0ed7cb8cfe42843568a15963a8245cc7d1d9962f0e90f1fa8f9.json",
+  "versions": [
+    {
+      "sha256": "4092b907c4cdc0ed7cb8cfe42843568a15963a8245cc7d1d9962f0e90f1fa8f9",
+      "base": null,
+      "added": [
+        "?LogCondition@@YAXPEAXPEBDZZ",
+        "?conditionLogger@@3PEAXEA",
+        "?keywordLogFormat@@3QBDB",
+        "_tls_index",
+        "?conditionLoggingEnabled@@3_NA",
+        "?HasKeyword@ConditionFunctions@@SA_NPEAVTESObjectREFR@@PEAVBGSKeyword@@PEAXPEAN@Z"
+      ]
+    }
+  ]
+}

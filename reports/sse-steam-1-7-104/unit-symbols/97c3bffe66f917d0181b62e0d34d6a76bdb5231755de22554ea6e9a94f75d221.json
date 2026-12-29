@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?Rebuild@?$RebuildTree@IUPackedTreeBox@@@@QEAAXXZ": {
+      "rva": 18048896,
+      "size": 771
+    },
+    "?Gather@?$RebuildTree@IUPackedTreeBox@@@@QEAAXIAEAU?$WorkArray@I@@0@Z": {
+      "rva": 18043296,
+      "size": null
+    },
+    "?Release@Pool@?$RebuildTree@IUPackedTreeBox@@@@QEAAXI@Z": {
+      "rva": 18051744,
+      "size": null
+    },
+    "?unk@Global20bce08@@2VHeapAllocator20bce08@@A": {
+      "rva": 34328072,
+      "size": null
+    },
+    "?ReserveWorkArray@@YAXAEAVAllocator20bce08@@PEAXHH@Z": {
+      "rva": 11155184,
+      "size": null
+    },
+    "?Get@Pool@?$RebuildTree@IUPackedTreeBox@@@@QEAAPEAUNode@2@I@Z": {
+      "rva": 18046544,
+      "size": null
+    },
+    "?Split@?$RebuildTree@IUPackedTreeBox@@@@QEAAXPEAUPackedTreeBox@@PEBQEAXHPEAUNode@1@AEAU?$WorkArray@I@@_N@Z": {
+      "rva": 18037056,
+      "size": null
+    },
+    "?Update@?$RebuildTree@IUPackedTreeBox@@@@QEAAXPEAUNode@1@II@Z": {
+      "rva": 18045600,
+      "size": null
+    },
+    "?Walk@?$RebuildTree@IUPackedTreeBox@@@@QEAAXPEAUNode@1@H@Z": {
+      "rva": 18041456,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?Rebuild@?$RebuildTree@IUPackedTreeBox@@@@QEAAXXZ",
+        "rva": "0x1136780",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Gather@?$RebuildTree@IUPackedTreeBox@@@@QEAAXIAEAU?$WorkArray@I@@0@Z",
+        "rva": "0x11351a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Release@Pool@?$RebuildTree@IUPackedTreeBox@@@@QEAAXI@Z",
+        "rva": "0x11372a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?unk@Global20bce08@@2VHeapAllocator20bce08@@A",
+        "rva": "0x20bce08",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ReserveWorkArray@@YAXAEAVAllocator20bce08@@PEAXHH@Z",
+        "rva": "0xaa36f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Get@Pool@?$RebuildTree@IUPackedTreeBox@@@@QEAAPEAUNode@2@I@Z",
+        "rva": "0x1135e50",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Split@?$RebuildTree@IUPackedTreeBox@@@@QEAAXPEAUPackedTreeBox@@PEBQEAXHPEAUNode@1@AEAU?$WorkArray@I@@_N@Z",
+        "rva": "0x1133940",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Update@?$RebuildTree@IUPackedTreeBox@@@@QEAAXPEAUNode@1@II@Z",
+        "rva": "0x1135aa0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Walk@?$RebuildTree@IUPackedTreeBox@@@@QEAAXPEAUNode@1@H@Z",
+        "rva": "0x1134a70",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

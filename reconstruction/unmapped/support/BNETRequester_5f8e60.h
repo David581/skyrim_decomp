@@ -1,6 +1,7 @@
-// Source exposure: mixed (the pinned image listing; the image's RTTI; CrashLogger PDB names; CommonLibSSE-NG declarations).
+// Source exposure: mixed (Fallout 4 sibling source, cited for a resemblance only; the pinned image listing; the image's RTTI; CrashLogger PDB names; CommonLibSSE-NG declarations).
 // Code origin: written from the pinned image listing.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_1400872f0.cpp:10 resembles BNETRequester::operatornew (found by the origin check after drafting; not opened while drafting; nothing was adapted from it; CC0-1.0)
 // Adapted bodies: none
 // BSStringT_5f8e60, BSPlatform::BNetResult, BSPlatform::BSUserContent, BSPlatform::BSUserContentCollection: declared in the included BSUserContent.h, labelled there
 // BSPlatform::Vccs::BundlePreviewInfo: EXE_RTTI; the name comes from a std::function table
@@ -10,7 +11,7 @@
 // MemoryManager, MemoryManager::Allocate: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT) STANDIN; declared in the included header
 // BNETRequester::Details, BNETRequester::Request, BNETRequester::ResponseQueue, BNETRequester::ResponseQueue::Push, BNETRequester::PendingRequests, BNETRequester::PendingRequests::Take_5f7950, BNETRequester::instance_32049c0, Form32049c0, BNETRequester::pending, BNETRequester::responses, first, unk08, lock, name, result, details, items: GUESS(low)
 // BNETRequester::QueueStringList, BNETRequester::QueueEntitlementList, BNETRequester::QueueModList, BNETRequester::QueueCreationList, BNETRequester::QueueModResponse, BNETRequester::QueueCreationResponse, BNETRequester::QueueCollectionResponse, BNETRequester::QueueBundlePreviewResponse: GUESS(low); no symbol names them, each queues the response its name mentions
-// a_unk00, a_name: GUESS(low)
+// a_unk00, a_name, BNETRequester::RequestPreview, a_kind, a_item, a_arg3, a_arg4, a_arg5: GUESS(low)
 // Entitlement_5fbbc0, Content_5fbd30: GUESS(low); the elements of the lists, never defined here
 #pragma once
 
@@ -133,6 +134,9 @@ public:
     void QueueCreationResponse(BSPlatform::BNetResult a_result, const Request& a_request, const BSPlatform::BSUserContent& a_content);                   // compared: 0x5f95e0
     void QueueCollectionResponse(BSPlatform::BNetResult a_result, const Request& a_request, const BSPlatform::BSUserContentCollection& a_content);       // compared: 0x5f9920
     void QueueBundlePreviewResponse(BSPlatform::BNetResult a_result, const Request& a_request, const BSPlatform::Vccs::BundlePreviewInfo& a_content);  // compared: 0x5f9d00
+
+    // Asks for the preview of a content and returns the number of the request. The merged unit compares it as RequestManager::RequestPreview.
+    std::uint64_t RequestPreview(std::uint32_t a_kind, const void* a_item, const void* a_arg3, const void* a_arg4, std::uint32_t a_arg5);  // compared callee: 0x5f55d0
 
     static BNETRequester* instance_32049c0;
 

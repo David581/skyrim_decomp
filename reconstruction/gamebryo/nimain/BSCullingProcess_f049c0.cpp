@@ -19,10 +19,7 @@ void BSCullingProcess::CullNodeAgainstFrustum(NiAVObject* a_object, std::uint32_
     for (; planeIdx < 6; ++planeIdx, planeBit = (planeBit << 1) | (planeBit >> 31)) {
         if ((planes.activePlanes & planeBit) != 0) {
             const NiPlane& plane = planes.cullingPlanes[planeIdx];
-            const float dist = (plane.normal.x * a_object->worldBound.center.x +
-                                plane.normal.y * a_object->worldBound.center.y +
-                                plane.normal.z * a_object->worldBound.center.z) -
-                               plane.constant;
+            const float dist = plane.SignedDistance(a_object->worldBound.center);
             const float radius = a_object->worldBound.radius;
             if (dist > -radius) {
                 if (dist >= radius && enablePlaneOptimization) {

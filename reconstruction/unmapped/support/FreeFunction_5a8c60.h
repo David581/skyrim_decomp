@@ -4,6 +4,7 @@
 // Function5a8c60, Function5a8d30, Reply5a8c60, ContentName5a8c60, SetFlag: GUESS(low) STANDIN; the two functions differ in the flag only
 // ReplyKind5a8c60, kDone, kUnanswered02, kUnanswered31, kUnanswered4B: GUESS(low) STANDIN; what the kinds mean is not known
 // unk00, unk04, name, unk10, kind, unk08, text, a_name, a_flag, a_reply, content: GUESS(low)
+// Function5a8e00, Function588fb0, kContentReplyEvent, kDoneResult: GUESS(low) STANDIN; Function588fb0 is the merged Owner588fb0::Function588fb0, declared here as its neighbour Function588ff0 is, because Owner588fb0 is an empty view without constructor
 // Function5a9060, Content5a9060, Function588ff0, FindContent5869a0, contents, kContentEvent, kFailedResult: GUESS(low) STANDIN; what the flag of the content stands for is not known
 // Function15bb460, a_kind, a_contents, a_result: GUESS(low) STANDIN; named in unmapped/support/FreeFunction_15bb460.h, declared again because that header has the last parameter without a sign and this caller passes a negative number
 // Function5a9220, Platform5a9220, Function12552b0, Function1255380, kRequestCF, kRequestD0: GUESS(low) STANDIN; the flag chooses between the two requests, which are named by their numbers and whose methods the merged Obj12552b0.h and Obj1255380.h have on views of their own
@@ -54,10 +55,11 @@ public:
 };
 static_assert(sizeof(ContentName5a8c60) == 0x28, "ContentName size");
 
-// The piece of content that a name stands for. Function5a9060 and Function5a9220 only pass its address on.
+// The piece of content that a name stands for. Function5a8e00, Function5a9060 and Function5a9220 only pass its address on.
 class Content5a9060;
 
 void           Function588ff0(ContentName5a8c60& a_name, bool a_flag);  // callee at 0x588ff0; looks the content up and passes the flag to it
+void           Function588fb0(ContentName5a8c60& a_name, bool a_flag);  // callee at 0x588fb0; the same for another slot of the content
 Content5a9060* FindContent5869a0(const ContentName5a8c60& a_name);      // callee at 0x5869a0; null when there is none
 
 // Sends requests to the online service.
@@ -79,5 +81,6 @@ void Function15bb460(std::uint32_t a_kind, std::vector<Content5a9060*>& a_conten
 
 bool Function5a8c60(std::shared_ptr<Reply5a8c60> a_reply);
 bool Function5a8d30(std::shared_ptr<Reply5a8c60> a_reply);
+bool Function5a8e00(std::shared_ptr<Reply5a8c60> a_reply, bool a_flag);
 bool Function5a9060(std::shared_ptr<Reply5a8c60> a_reply, bool a_flag);
 bool Function5a9220(std::shared_ptr<Reply5a8c60> a_reply, bool a_flag);

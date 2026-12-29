@@ -26,8 +26,8 @@ bool NiCamera::WorldPtToScrPt(const NiPoint3& in, float& xOut, float& yOut, floa
         return false;
     }
 
-    xOut *= (port.right - port.left) * 0.5f;
-    yOut *= (port.top - port.bottom) * 0.5f;
+    xOut *= port.HalfWidth();
+    yOut *= port.HalfHeight();
     xOut += (port.right + port.left) * 0.5f;
     yOut += (port.top + port.bottom) * 0.5f;
     return true;

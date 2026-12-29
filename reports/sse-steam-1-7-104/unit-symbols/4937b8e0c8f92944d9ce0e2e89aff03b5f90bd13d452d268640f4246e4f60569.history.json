@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/4937b8e0c8f92944d9ce0e2e89aff03b5f90bd13d452d268640f4246e4f60569.json",
+  "versions": [
+    {
+      "sha256": "4937b8e0c8f92944d9ce0e2e89aff03b5f90bd13d452d268640f4246e4f60569",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function9390e0@EnemyHealth@@QEAAXPEAUEnemyHealthData9390e0@@@Z",
+        "?GetSmartPointer@?$BSPointerHandleManagerInterface@VTESObjectREFR@@@@SA_NAEAV?$BSPointerHandle@VTESObjectREFR@@@@AEAV?$NiPointer@VTESObjectREFR@@@@@Z",
+        "?g_player3230778@@3PEAVPlayerCharacter@@EA",
+        "?GetSmartPointer@?$BSPointerHandleManagerInterface@VActor@@@@SA_NAEBV?$BSPointerHandle@VActor@@@@AEAV?$NiPointer@VActor@@@@@Z",
+        "?IsOnFlyingMount@Actor@@QEAA_NXZ",
+        "?ResetDisplay@EnemyHealth@@QEAAXXZ",
+        "?IsCombatTarget@Actor@@QEAA_NPEAV1@@Z",
+        "?Function6c44f0@Actor@@QEAA_NI@Z",
+        "??1?$BSPointerHandleSmartPointer@V?$BSPointerHandleManagerInterface@VTESObjectREFR@@@@@@QEAA@XZ",
+        "??1?$BSPointerHandleSmartPointer@V?$BSPointerHandleManagerInterface@VActor@@@@@@QEAA@XZ",
+        "??1?$NiPointer@VTESObjectREFR@@@@QEAA@XZ",
+        "??1?$NiPointer@VActor@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

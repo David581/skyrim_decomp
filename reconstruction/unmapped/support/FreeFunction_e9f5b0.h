@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: CC0-1.0
 // 0xe9f5b0 Functione9f5b0
 // Adapted bodies: none
-// Functione9f5b0, SlotTarget_e9f5b0, SlotEntry_e9f5b0, TableOwner_e9f5b0, Selector_e9f5b0, target_00, width_00, height_04, entries_58, owner_08, index_10, vfn_00, vfn_01, vfn_02: GUESS(low) STANDIN
+// Functione9f5b0, SlotTarget_e9f5b0, SlotEntry_e9f5b0, TableOwner_e9f5b0, Selector_e9f5b0, target_00, width_00, height_04, GetEntries, owner_08, index_10, vfn_00, vfn_01, vfn_02: GUESS(low) STANDIN
 #pragma once
 
 #include <cstdint>
@@ -23,11 +23,14 @@ struct SlotEntry_e9f5b0
 
 struct TableOwner_e9f5b0
 {
+    // The entries stand right behind this header; how many there are is not known.
+    SlotEntry_e9f5b0* GetEntries() { return reinterpret_cast<SlotEntry_e9f5b0*>(this + 1); }
+
     std::uint32_t width_00;
     std::uint32_t height_04;
     std::uint8_t unk_08[0x50];
-    SlotEntry_e9f5b0 entries_58[1];
 };
+static_assert(sizeof(TableOwner_e9f5b0) == 0x58, "TableOwner_e9f5b0 size");
 
 struct Selector_e9f5b0
 {

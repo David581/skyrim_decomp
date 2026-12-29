@@ -8,6 +8,7 @@
 
 #include <cstddef>
 #include <cstdint>
+#include "NiPoint3_fe54f0.h"
 
 class NiCloningProcess;
 
@@ -21,13 +22,6 @@ extern std::int32_t g_memoryManagerGuard;
 void InitMemoryManager(MemoryManager* manager, std::int32_t* guard);
 
 extern __declspec(thread) unsigned int g_memoryContext_tls_0x768;
-
-struct NiPoint3
-{
-    float x;
-    float y;
-    float z;
-};
 
 struct NiFrustum
 {

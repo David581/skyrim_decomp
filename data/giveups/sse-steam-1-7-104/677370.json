@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x677370",
+  "records": [
+    {
+      "category": "other",
+      "tried": [
+        "the usual copy constructor",
+        "a copy by assignment",
+        "a helper that attaches",
+        "an event with a constructor",
+        "the pointer passed by value",
+        "the event filled member by member"
+      ],
+      "still_differs": "it matches only when the copy stores the pointer twice, which the review does not accept",
+      "suspected_cause": "the pointer class of the event",
+      "best_similarity": 89.81,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

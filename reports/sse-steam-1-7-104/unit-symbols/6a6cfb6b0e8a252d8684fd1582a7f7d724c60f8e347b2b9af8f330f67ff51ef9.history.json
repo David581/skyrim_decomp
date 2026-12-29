@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/6a6cfb6b0e8a252d8684fd1582a7f7d724c60f8e347b2b9af8f330f67ff51ef9.json",
+  "versions": [
+    {
+      "sha256": "6a6cfb6b0e8a252d8684fd1582a7f7d724c60f8e347b2b9af8f330f67ff51ef9",
+      "base": null,
+      "added": [
+        "__imp_GetCurrentThreadId",
+        "__CxxFrameHandler3",
+        "?Save@?$CallbackMgr9c1e60@UKindA9c1e60@@@@QEAA_NAEAVBSStorage@@@Z",
+        "?Save@?$CallbackMgr9c1e60@UKindB9c1e60@@@@QEAA_NAEAVBSStorage@@@Z",
+        "??0BSSpinLockGuard@@QEAA@AEAVBSSpinLock@@@Z",
+        "?Visit@?$Table9c1e60@UKindA9c1e60@@@@QEBAXAEAUSaveVisitor9c1e60@@@Z",
+        "??1BSSpinLockGuard@@QEAA@XZ",
+        "?Visit@?$Table9c1e60@UKindB9c1e60@@@@QEBAXAEAUSaveVisitor9c1e60@@@Z",
+        "?Reserve@BSStorage@@QEAA?AW4ErrorCode@BSStorageDefs@@_K@Z"
+      ]
+    }
+  ]
+}

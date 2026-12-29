@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/68e31df7ec1b8723d91a48987a4e18d7071338cb87397a3ed84390195fe85836.json",
+  "versions": [
+    {
+      "sha256": "68e31df7ec1b8723d91a48987a4e18d7071338cb87397a3ed84390195fe85836",
+      "base": null,
+      "added": [
+        "__imp_GetCurrentThreadId",
+        "__CxxFrameHandler3",
+        "?SaveGame@SkyrimVM@@QEAA_NPEAVBSStorage@@_N@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?g_text_19925a0@@3QBDB",
+        "?g_text_19925c0@@3QBDB",
+        "?PostMessage@ScriptLogger@@QEAAXPEBDH@Z",
+        "??_7SaveFileHandleReaderWriter@SkyrimScript@@6B@",
+        "??$WriteValue@G@BSStorage@@QEAA?AW4ErrorCode@BSStorageDefs@@G@Z",
+        "?SaveScheduledEvents@SkyrimVM@@QEAA_NPEAVSaveFileHandleReaderWriter@SkyrimScript@@PEAVBSStorage@@@Z",
+        "?Lock@BSSpinLock@@QEAAXI@Z",
+        "?SaveEntries@UserLogMap@@QEAAXAEAUSaveMapState@@@Z",
+        "?SaveDeferredQueue@SkyrimVM@@AEAA_NPEAVBSStorage@@PEAUDeferredQueue@@@Z",
+        "?SaveEntries@LOSCheckArray@@QEAAXAEAUSaveHandleState@@@Z",
+        "?SaveSleepRegistrations@SkyrimVM@@QEAA_NPEAVSaveFileHandleReaderWriter@SkyrimScript@@PEAVBSStorage@@@Z",
+        "?SaveStatsRegistrations@SkyrimVM@@QEAA_NPEAVSaveFileHandleReaderWriter@SkyrimScript@@PEAVBSStorage@@@Z",
+        "?SaveEntries@InventoryFilterMap@@QEAAXAEAUSaveHandleState@@@Z",
+        "?SaveAdditionalState@@YA_NPEAVBSStorage@@@Z",
+        "?g_savedHandles@@3PEAUSavedHandleSection@@EA",
+        "?Save@SavedHandleSection@@QEAA_NPEAVSaveFileHandleReaderWriter@SkyrimScript@@PEAVBSStorage@@@Z",
+        "?g_savedSectionB@@3PEAUSavedSectionB@@EA",
+        "?Save@SavedSectionB@@QEAA_NPEAVBSStorage@@@Z",
+        "?g_savedSectionC@@3PEAUSavedSectionC@@EA",
+        "?Save@SavedSectionC@@QEAA_NPEAVBSStorage@@@Z",
+        "?g_savedSectionD@@3PEAUSavedSectionD@@EA",
+        "?Save@SavedSectionD@@QEAA_NPEAVBSStorage@@@Z",
+        "??1IHandleReaderWriter@BSScript@@UEAA@XZ",
+        "??1SaveFileHandleReaderWriter@SkyrimScript@@UEAA@XZ",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??1BSSpinLockGuard@@QEAA@XZ",
+        "?Reserve@BSStorage@@QEAA?AW4ErrorCode@BSStorageDefs@@_K@Z"
+      ]
+    }
+  ]
+}

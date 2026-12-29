@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?Attach@BGSStoryManager_534ae0@@QEAAXPEAUStoryKey534ae0@@PEAUStoryEntry534ae0@@@Z": {
+      "rva": 5458656,
+      "size": 94
+    },
+    "?Insert@StoryTable534ae0@@QEAA_NAEBQEAUStoryKey534ae0@@AEBQEAUStoryEntry534ae0@@PEA_N@Z": {
+      "rva": 5459376,
+      "size": null
+    },
+    "?AddChildNode_535660@@YAXPEAUTree534ae0@@PEAUStoryEntry534ae0@@H_N@Z": {
+      "rva": 5461600,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?Attach@BGSStoryManager_534ae0@@QEAAXPEAUStoryKey534ae0@@PEAUStoryEntry534ae0@@@Z",
+        "rva": "0x534ae0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Insert@StoryTable534ae0@@QEAA_NAEBQEAUStoryKey534ae0@@AEBQEAUStoryEntry534ae0@@PEA_N@Z",
+        "rva": "0x534db0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AddChildNode_535660@@YAXPEAUTree534ae0@@PEAUStoryEntry534ae0@@H_N@Z",
+        "rva": "0x535660",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

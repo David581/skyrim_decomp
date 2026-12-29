@@ -8,9 +8,7 @@
 bool TESFileArray::Matches(const TESFile* const* a_files, std::uint32_t a_size) const
 {
     bool result = uiNumElements == a_size;
-    for (std::uint32_t i = 0; result; ++i) {
-        if (i >= a_size)
-            break;
+    for (std::uint32_t i = 0; result && i < a_size; ++i) {
         result = pElements[i] == a_files[i];
     }
     return result;

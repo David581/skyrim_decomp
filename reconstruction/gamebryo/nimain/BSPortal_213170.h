@@ -15,6 +15,7 @@
 #include <cstddef>
 #include <cstdint>
 #include <intrin.h>
+#include "NiPoint3_fe54f0.h"
 
 extern __declspec(thread) std::uint32_t g_memoryContext_tls_0x768;
 
@@ -39,13 +40,6 @@ struct NiPoint2
     NiPoint2(float a_x, float a_y) : x(a_x), y(a_y) {}
     float x;
     float y;
-};
-
-struct NiPoint3
-{
-    float x;
-    float y;
-    float z;
 };
 
 struct NiMatrix3

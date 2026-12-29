@@ -1,29 +1,15 @@
-// Source exposure: mixed (pinned image listing and labelled declarations; 2013 map names).
-// Code origin: original reconstruction from the pinned image listing.
+// Source exposure: mixed (pinned image listing; the executable's RTTI; community declarations; 2013 map names; CrashLogger PDB names; through AutoMemContext.h, sibling sources and sibling symbol-file names).
+// Code origin: the three inline helpers are adapted from merged units, as below; the rest is an original reconstruction from the pinned image listing.
 // 0x9da9f0 SkyrimVM::UnregisterForAllEvents
 // CI hash: 0x9da9f0 ?UnregisterForAllEvents@SkyrimVM@@QEAAX_K@Z
-// Adapted bodies: none
+// Adapted bodies: UnregisterForSleepEvents, UnregisterForTrackedStatsEvents and RemoveAllInventoryEventFilters, from bsscript/SkyrimVM_9da280.cpp, SkyrimVM_9da4d0.cpp and SkyrimVM_9da960.cpp; in the header, BSSpinLock::Unlock follows the community Unlock, CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/B/BSAtomic.cpp (MIT)
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 #include "SkyrimVM_9da9f0.h"
 
 namespace
 {
-    class ScriptMemoryScope
-    {
-    public:
-        ScriptMemoryScope() : previous(allocationContext_tls_0x768)
-        {
-            allocationContext_tls_0x768 = 20;
-        }
-
-        ~ScriptMemoryScope()
-        {
-            allocationContext_tls_0x768 = previous;
-        }
-
-    private:
-        std::uint32_t previous;
-    };
+    // The allocation context of the script system.
+    constexpr std::uint32_t kScriptMemoryContext = 20;
 }
 
 // The three helpers below are SkyrimVM members of the same original translation unit; their
@@ -32,26 +18,28 @@ namespace
 // Drops the sleep event registration of a handle and releases the handle.
 inline void SkyrimVM::UnregisterForSleepEvents(VMHandle handle)
 {
+    const VMHandle registeredHandle = handle;
     BSAutoLock<BSSpinLock> guard(registeredSleepEventsLock);
     std::uint32_t hash;
-    CRC32Calculator::SizeOf64(&hash, handle);
-    if (registeredSleepEvents.Contains(hash, handle)) {
-        ScriptMemoryScope scope;
+    CRC32Calculator::SizeOf64(&hash, registeredHandle);
+    if (registeredSleepEvents.Contains(hash, registeredHandle)) {
+        AutoMemContext scope(kScriptMemoryContext);
         registeredSleepEvents.RemoveElement(handle);
-        handlePolicy.ReleaseHandle(handle);
+        handlePolicy.ReleaseHandle(registeredHandle);
     }
 }
 
 // Drops the tracked stats registration of a handle and releases the handle.
 inline void SkyrimVM::UnregisterForTrackedStatsEvents(VMHandle handle)
 {
+    const VMHandle registeredHandle = handle;
     BSAutoLock<BSSpinLock> guard(registeredStatsEventsLock);
     std::uint32_t hash;
-    CRC32Calculator::SizeOf64(&hash, handle);
-    if (registeredStatsEvents.Contains(hash, handle)) {
-        ScriptMemoryScope scope;
+    CRC32Calculator::SizeOf64(&hash, registeredHandle);
+    if (registeredStatsEvents.Contains(hash, registeredHandle)) {
+        AutoMemContext scope(kScriptMemoryContext);
         registeredStatsEvents.RemoveElement(handle);
-        handlePolicy.ReleaseHandle(handle);
+        handlePolicy.ReleaseHandle(registeredHandle);
     }
 }
 
@@ -62,11 +50,11 @@ inline void SkyrimVM::RemoveAllInventoryEventFilters(VMHandle handle)
     inventoryEventFilters.Remove(handle);
 }
 
-// Removes every script event registration and filter held for a handle.
+// Removes the event registrations and filters that the script system holds for a handle, then puts the handle on a list.
 void SkyrimVM::UnregisterForAllEvents(VMHandle handle)
 {
     {
-        ScriptMemoryScope scope;
+        AutoMemContext scope(kScriptMemoryContext);
         BSAutoLock<BSSpinLock> guard(queuedOnUpdateEventLock);
         HandleRemoval removal{handle, false};
         queuedOnUpdateEvents.RemoveRegistration(removal);
@@ -76,7 +64,7 @@ void SkyrimVM::UnregisterForAllEvents(VMHandle handle)
     }
 
     {
-        ScriptMemoryScope scope;
+        AutoMemContext scope(kScriptMemoryContext);
         BSAutoLock<BSSpinLock> guard(queuedOnUpdateEventLock);
         HandleRemoval removal{handle, false};
         queuedOnUpdateGameEvents.RemoveRegistration(removal);
@@ -90,5 +78,5 @@ void SkyrimVM::UnregisterForAllEvents(VMHandle handle)
     UnregisterForTrackedStatsEvents(handle);
     RemoveAllInventoryEventFilters(handle);
 
-    registrationRegistry->Remove(handle);
+    handleQueue->Append(handle);
 }

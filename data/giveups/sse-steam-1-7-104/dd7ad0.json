@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xdd7ad0",
+  "records": [
+    {
+      "category": "other",
+      "tried": [
+        "Compared direct resolution and a helper that takes a smart pointer by value and returns the borrowed pointer."
+      ],
+      "still_differs": "The helper passes comparison but retains the redundant copy flagged in #7005. It was discarded.",
+      "suspected_cause": "No separate ownership transfer is supported by the current evidence.",
+      "best_similarity": 100.0,
+      "similarity_basis": "126 of 126 aligned bytes, excluded for redundant ownership",
+      "model": "gpt-6.3-astra",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

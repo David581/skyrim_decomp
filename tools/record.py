@@ -100,6 +100,16 @@ def assemble_record(root, task, unit, fn, report, build, ci):
     return record
 
 
+def lint_findings(root, closure, build):
+    """The source-lint findings of a unit's files, also printed: the refusal has fixed words, which the PR bot quotes,
+    and the bot reads the findings from stderr for its log and fault report (`pr_bot.lint_lines`)."""
+    import lint_reconstruction
+    found = [line for name in closure for line in lint_reconstruction.lint_file(root, name, build)]
+    if found:
+        print('\n'.join(found), file=sys.stderr)
+    return found
+
+
 def build_match_record(root, task_dir, ci_run, out):
     """Write reports/<build>/0x<rva>.json under `out` for a one-function task the Mac compared.
 
@@ -110,7 +120,6 @@ def build_match_record(root, task_dir, ci_run, out):
     sys.path[:0] = [str(root / 'tools/verifier'), str(root / 'tools')]
     import ci_confirm as client
     import ci_confirmation
-    import lint_reconstruction
     import pipeline
     task = pipeline.load_task(task_dir, repo=root)
     ci_confirmation.require(task['symbols_repo'] is not None and len(task['functions']) == 1,
@@ -120,9 +129,7 @@ def build_match_record(root, task_dir, ci_run, out):
     unit, reports, build = client.local_inputs(root, task, base)
     fn = task['functions'][0]
     target = _load(root, TARGET)
-    for name in unit['closure']:
-        ci_confirmation.require(not lint_reconstruction.lint_file(root, name, target['build_id']),
-                                'source lint failed')
+    ci_confirmation.require(not lint_findings(root, unit['closure'], target['build_id']), 'source lint failed')
     ci = ci_confirmation.pr_check_evidence(root, ci_run['run'], ci_run['report'], ci_run['row'],
                                            ci_run['map_status'], unit['first_host'])
     record = assemble_record(root, task, unit, fn, json.loads(Path(reports[fn['rva']]).read_text()), build, ci)
@@ -320,12 +327,12 @@ def apply(root, build_id, rvas, review_blob, *, model, task_id, author=None, rec
             # A stacked PR re-confirms functions of a unit that grew; only the identical source is a repeat.
             previous = _json_or_none(review_path) if fn['status'] == 'matched' else None
             if previous and review_binds(previous.get('source_digest_method'), previous.get('source_digest'), record['source']):
-                # A carried record keeps its runs' own digest, which the standing review still binds, so the
-                # binding alone cannot tell a repeat from a record moved to edited text; only the digest the
-                # record on main already carries can.
+                # A carried review can bind the old run digest, and v2 ignores file moves. Compare
+                # the recorded digest and paths before refusing a repeat. Replacements must validate below.
                 held = (_json_or_none(root / report) or {}).get('source') or {}
-                if (held.get('digest_method'), held.get('digest')) == (record['source'].get('digest_method'),
-                                                                       record['source'].get('digest')):
+                incoming = record['source']
+                if (all(held.get(k) == incoming.get(k) for k in ('digest_method', 'digest', 'compiled'))
+                        and sorted(held.get('translation_unit') or ()) == sorted(incoming.get('translation_unit') or ())):
                     raise ValueError('already matched')
             if records is not None or author or drafter:
                 prior[root / report] = record_store.read_bytes(root / report) if record_store.is_file(root / report) else None

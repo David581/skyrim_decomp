@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/d6693d7f52b3bfeea23d508049d4ac67a151fa1207eb234e33e607f5134275a3.json",
+  "versions": [
+    {
+      "sha256": "d6693d7f52b3bfeea23d508049d4ac67a151fa1207eb234e33e607f5134275a3",
+      "base": null,
+      "added": [
+        "__real@bf000000",
+        "__real@3c6a161e",
+        "?Handle@GetUpStartHandler@@UEAA_NAEAVActor@@AEBVBSFixedStringCI@@@Z",
+        "?GetSingleton@FixedStrings@@SAPEAV1@XZ",
+        "?GetbhkWorld@TESObjectCELL@@QEBAPEAVbhkWorld@@XZ",
+        "?GetCharController@Actor@@QEBAPEAVbhkCharacterController@@XZ",
+        "__libm_sse2_sincosf_",
+        "?TurnTo@bhkCharacterController@@QEAAXAEBUhkQuaternion@@@Z",
+        "?g_value20d1988@@3MA",
+        "?IsTaskPoolRequired@@YA_NXZ",
+        "?singleton@TaskQueueInterface@@2PEAV1@EA",
+        "?Function668e60@TaskQueueInterface@@QEAAXPEAVActor@@PEAVbhkWorld@@@Z",
+        "?SetWorld@bhkCharacterController@@QEAAXPEAVbhkWorld@@@Z"
+      ]
+    }
+  ]
+}

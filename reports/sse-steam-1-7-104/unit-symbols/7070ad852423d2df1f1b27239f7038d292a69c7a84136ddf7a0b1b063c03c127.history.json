@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/7070ad852423d2df1f1b27239f7038d292a69c7a84136ddf7a0b1b063c03c127.json",
+  "versions": [
+    {
+      "sha256": "7070ad852423d2df1f1b27239f7038d292a69c7a84136ddf7a0b1b063c03c127",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Slot05@SocketJob147af90@@UEAAX_K@Z",
+        "?AcquireSRWLockExclusive_13821f0@@YAXPEAULock13821d0@@@Z",
+        "?ReleaseSRWLockExclusive_1382250@@YAXPEAULock13821d0@@@Z",
+        "??1LockGuard_12f9b10@@QEAA@XZ"
+      ]
+    }
+  ]
+}

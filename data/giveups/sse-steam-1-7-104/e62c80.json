@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xe62c80",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Appended the starting coordinate pair with direct reads, inline accessors, a point copy and early destination sizing."
+      ],
+      "still_differs": "Page index allocation and coordinate read order differ.",
+      "suspected_cause": "The lifetime of the source point across the append is uncertain.",
+      "best_similarity": 72.63,
+      "similarity_basis": "130 of 179 aligned bytes",
+      "model": "gpt-6.3-astra",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

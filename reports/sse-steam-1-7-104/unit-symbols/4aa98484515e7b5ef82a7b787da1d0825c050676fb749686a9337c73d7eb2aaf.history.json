@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/4aa98484515e7b5ef82a7b787da1d0825c050676fb749686a9337c73d7eb2aaf.json",
+  "versions": [
+    {
+      "sha256": "4aa98484515e7b5ef82a7b787da1d0825c050676fb749686a9337c73d7eb2aaf",
+      "base": null,
+      "added": [
+        "__imp_TlsGetValue",
+        "?Create@LoadedScene_ba1dc0@@QEBAPEAUWorld@1@UhkBool@@@Z",
+        "??0Settings@LoadedScene_ba1dc0@@QEAA@XZ",
+        "?g_hkMemoryRouterTlsSlot@@3IA",
+        "??0World@LoadedScene_ba1dc0@@QEAA@AEBUSettings@1@I@Z",
+        "?Register@LoadedScene_ba1dc0@@SAXPEAX@Z",
+        "?AddSystem@World@LoadedScene_ba1dc0@@QEAAXPEAUSystem@2@@Z",
+        "?Import@Contacts@LoadedScene_ba1dc0@@QEAAXPEAUSystem@2@PEAUWorld@2@@Z",
+        "?Refresh@World@LoadedScene_ba1dc0@@QEAAXHH@Z",
+        "??_7Settings@LoadedScene_ba1dc0@@6B@",
+        "?removeReference@hkReferencedObject@@QEBAXXZ"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/1308ae003e386769d47a57a54468f51e348f497449b2d17a18e06a0d815f0186.json",
+  "versions": [
+    {
+      "sha256": "1308ae003e386769d47a57a54468f51e348f497449b2d17a18e06a0d815f0186",
+      "base": null,
+      "added": [
+        "__imp_EnterCriticalSection",
+        "__imp_LeaveCriticalSection",
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?ProcessReferences346090@@YAXXZ",
+        "?gRefListLock@@3UCRITICAL_SECTION@@A",
+        "?g_refList31dfbc8@@3V?$BSSimpleList@PEAVTESObjectREFR@@@@A",
+        "?RemoveAll@?$BSSimpleList@PEAVTESObjectREFR@@@@QEAAXP6AXPEAV1@PEAX@Z1@Z",
+        "??3@YAXPEAX_K@Z",
+        "?Enable2f2840@@YAXPEAVTESObjectREFR@@@Z",
+        "?g_refList31dfbb8@@3V?$BSSimpleList@PEAVTESObjectREFR@@@@A",
+        "?g_refList31dfbe8@@3V?$BSSimpleList@PEAVTESObjectREFR@@@@A",
+        "?g_wait20d663c@@3_NA",
+        "?g_refList31dfbd8@@3V?$BSSimpleList@PEAVTESObjectREFR@@@@A",
+        "?g_queue219e5d0@@3PEAVQueue346090@@EA",
+        "?Add@Queue346090@@QEAAXPEAVTESObjectREFR@@_N@Z"
+      ]
+    }
+  ]
+}

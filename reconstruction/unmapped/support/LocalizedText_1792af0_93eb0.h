@@ -2,6 +2,9 @@
 // SPDX-License-Identifier: CC0-1.0
 // Code origin: original reconstruction from the pinned image listing, except what is named under Adapted bodies.
 // Adapted bodies: BSStringT_5f8e60::Set, BSStringT_5f8e60::BSStringT_5f8e60 for a text of known length, MakeRoom93eb0, PutText93eb0 and CopyFrom93eb0, from the Set of the string (the sibling of 0x10d710) and its storage policy in momusdigital/f4_decomp@ac7151ed src/f4global/f4g_14014fcb0.cpp (CC0-1.0)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_14014fcb0.cpp:75 BSStringT::Set, for BSStringT_5f8e60::Set, its constructor for a text of known length, MakeRoom93eb0 and PutText93eb0 (CC0-1.0)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_14014fcb0.cpp:131 BSStringT::CopyFrom, for CopyFrom93eb0 (CC0-1.0)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_14014fcb0.cpp:54 DynamicMemoryManagementPol, for the steps that take and give back a block (CC0-1.0)
 // CountedText_93eb0, KnownText_93eb0, Known93eb0, MinOf93eb0, ReadKey93eb0: GUESS(low)
 // MakeRoom93eb0, PutText93eb0: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0) GUESS(low); two steps of the Set there, under names of this unit
 // CopyFrom93eb0: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); CopyFrom there, with the suffix of this unit

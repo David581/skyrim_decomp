@@ -1,0 +1,89 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__xmm@7f7fffee000000000000000000000000": {
+      "rva": 27883984,
+      "size": null
+    },
+    "__xmm@7f7fffee7f7fffee7f7fffee7f7fffee": {
+      "rva": 25588864,
+      "size": null
+    },
+    "__xmm@ff7fffeeff7fffeeff7fffeeff7fffee": {
+      "rva": 25588880,
+      "size": null
+    },
+    "?clear@hkgpConvexHullImpl@@QEAAX_N@Z": {
+      "rva": 17828832,
+      "size": 340
+    },
+    "?g_identityTransform325a850@@3UhkTransform@@B": {
+      "rva": 52799568,
+      "size": null
+    },
+    "?g_vector19ba670@@3UhkVector4@@B": {
+      "rva": 26977904,
+      "size": null
+    },
+    "?getIdentity@hkMatrix3@@SAAEBU1@XZ": {
+      "rva": 11184704,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__xmm@7f7fffee000000000000000000000000",
+        "rva": "0x1a979d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__xmm@7f7fffee7f7fffee7f7fffee7f7fffee",
+        "rva": "0x1867480",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__xmm@ff7fffeeff7fffeeff7fffeeff7fffee",
+        "rva": "0x1867490",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?clear@hkgpConvexHullImpl@@QEAAX_N@Z",
+        "rva": "0x1100be0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_identityTransform325a850@@3UhkTransform@@B",
+        "rva": "0x325a850",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_vector19ba670@@3UhkVector4@@B",
+        "rva": "0x19ba670",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?getIdentity@hkMatrix3@@SAAEBU1@XZ",
+        "rva": "0xaaaa40",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

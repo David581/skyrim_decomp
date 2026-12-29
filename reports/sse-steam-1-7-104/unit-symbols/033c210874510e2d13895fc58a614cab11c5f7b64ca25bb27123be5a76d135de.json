@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?Save@Owner9aed60@@QEAA_NPEAXAEAVBSStorage@@@Z": {
+      "rva": 10153312,
+      "size": 272
+    },
+    "?WriteFormIDToSave@GameScript@@YA_NAEAVBSStorage@@I@Z": {
+      "rva": 10287536,
+      "size": null
+    },
+    "??$WriteValue@I@BSStorage@@QEAA?AW4ErrorCode@BSStorageDefs@@I@Z": {
+      "rva": 10161376,
+      "size": null
+    },
+    "?Function9adfc0@Item9adfc0@@QEAA_NPEAXAEAVBSStorage@@@Z": {
+      "rva": 10149824,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?Save@Owner9aed60@@QEAA_NPEAXAEAVBSStorage@@@Z",
+        "rva": "0x9aed60",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?WriteFormIDToSave@GameScript@@YA_NAEAVBSStorage@@I@Z",
+        "rva": "0x9cf9b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??$WriteValue@I@BSStorage@@QEAA?AW4ErrorCode@BSStorageDefs@@I@Z",
+        "rva": "0x9b0ce0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function9adfc0@Item9adfc0@@QEAA_NPEAXAEAVBSStorage@@@Z",
+        "rva": "0x9adfc0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

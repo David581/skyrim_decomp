@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/0228c8274ef901bb6c94581b6ca9c9fd1c7b6bea7e942d09b014fca2b6473d03.json",
+  "versions": [
+    {
+      "sha256": "0228c8274ef901bb6c94581b6ca9c9fd1c7b6bea7e942d09b014fca2b6473d03",
+      "base": null,
+      "added": [
+        "__ImageBase",
+        "__real@3f800000",
+        "?BuildAccumulators_b84620@@YAPEAUSolverAccumulator@@AEBVhkStepInfo@@PEBQEAXHHPEAU1@@Z",
+        "?hkRigidMotionUtilApplyForcesAndBuildAccumulators@@YAPEAUSolverAccumulator@@AEBVhkStepInfo@@PEBQEAXHHPEAU1@@Z",
+        "??BStoredMotionType@@QEBA?AW4MotionType@@XZ",
+        "??4StoredAccumulatorType@@QEAAXW4AccumulatorType@@@Z",
+        "?StoreContext@@YAXPEAEE@Z",
+        "?GetTransform@hkpMotion@@QEBAAEBVhkTransform@@XZ",
+        "?GetQuad@SolverVector@@QEBA?AT__m128@@XZ",
+        "?SetRotation@SolverAccumulator@@QEAAXAEBURotationAxes@@@Z",
+        "?GetSweptTransform@hkMotionState@@QEBAAEBVhkSweptTransform@@XZ",
+        "?g_one183dd50@@3T__m128@@B",
+        "?SetCenterOfMass@SolverAccumulator@@QEAAXAEBUSolverVector@@@Z",
+        "?GetDeactivationClass@hkpMotion@@QEBAIXZ",
+        "??BhkHalf@@QEBAMXZ",
+        "?Maximum@@YAMMM@Z",
+        "?GetUnitX@@YAAEBUSolverVector@@XZ",
+        "?GetUnitY@@YAAEBUSolverVector@@XZ",
+        "?GetUnitZ@@YAAEBUSolverVector@@XZ",
+        "?GetCenterOfMassInWorld@hkpMotion@@QEBAAEBUSolverVector@@XZ",
+        "?GetRotation@SolverAccumulator@@QEBAAEBURotationAxes@@XZ"
+      ]
+    }
+  ]
+}

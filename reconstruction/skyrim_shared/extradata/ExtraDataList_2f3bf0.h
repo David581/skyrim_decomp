@@ -10,6 +10,10 @@
 // ExtraDataList::GetExtraDataUnsafe, ExtraDataList::GetLocation, ExtraDataList::RemoveExtraDataUnsafe: CRASHLOGGER_PDB(59818@2026.10.24)
 // ExtraDataList::GetEditorLocation: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
 // ExtraDataList::RemoveExtra, ExtraDataList::IsEmpty: SIBLING(momusdigital/fnv_decomp@2b07cb3e, CC0-1.0)
+// ExtraDataList::AddDroppedItem, ExtraDataList::InitLoadGame: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
+// a_buffer, a_baseObject: GUESS(low)
+// ExtraDataList::RemoveByType, kPackage, kTresPassPackage, kPlayerCrimeList, kItemDropper, kPackageData: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// BGSLoadFormBuffer, TESForm, TESObjectREFR: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); only named
 // ExtraDataList::GetLeveledItem: GUESS(low); the names the merged units for these addresses use
 // BGSLocation: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); only named
 // a_extra, a_destroy, guard: GUESS(low)
@@ -21,11 +25,19 @@
 
 #include "bscore/BSReadWriteLock.h"
 
+class BGSLoadFormBuffer;
 class BGSLocation;
+class TESForm;
+class TESObjectREFR;
 
 enum class ExtraDataType
 {
-    kStartingPosition = 0x0E
+    kStartingPosition = 0x0E,
+    kPackage = 0x19,
+    kTresPassPackage = 0x1A,
+    kPlayerCrimeList = 0x34,
+    kItemDropper = 0x38,
+    kPackageData = 0x6C
 };
 
 // One record of a list.
@@ -58,6 +70,9 @@ public:
     BSExtraData* GetExtraDataUnsafe(ExtraDataType a_type) const;            // callee at 0x1571c0
     BGSLocation* GetEditorLocation() const;                                 // callee at 0x16a340
     BGSLocation* GetLocation() const;                                       // callee at 0x16a1f0
+    void         AddDroppedItem(TESObjectREFR* a_item);                     // callee at 0x166310
+    bool         RemoveByType(ExtraDataType a_type);                        // callee at 0x17f8b0
+    void         InitLoadGame(BGSLoadFormBuffer* a_buffer, TESForm* a_baseObject);  // compared: 0x178f70
     BSExtraData* GetLeveledItem() const;                                    // callee at 0x164830
     void         RemoveExtraDataUnsafe(BSExtraData* a_extra, bool a_destroy);  // callee at 0x156ea0; unlinks a record, the lock is held
 

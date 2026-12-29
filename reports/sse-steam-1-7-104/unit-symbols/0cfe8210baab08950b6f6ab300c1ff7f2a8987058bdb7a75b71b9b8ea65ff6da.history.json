@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/0cfe8210baab08950b6f6ab300c1ff7f2a8987058bdb7a75b71b9b8ea65ff6da.json",
+  "versions": [
+    {
+      "sha256": "0cfe8210baab08950b6f6ab300c1ff7f2a8987058bdb7a75b71b9b8ea65ff6da",
+      "base": null,
+      "added": [
+        "__imp_strcpy_s",
+        "__imp_isupper",
+        "__imp_toupper",
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "??$ReplaceTagsWithText@VActiveEffectReplaceTagsFunc@@@@YAXAEAVBSString@@AEAVActiveEffectReplaceTagsFunc@@@Z",
+        "??_C@_00CNPNBAHC@@",
+        "strchr",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?GetThreadScrapHeap@@YAPEAVScrapHeap@@PEAVMemoryManager@@I@Z",
+        "?Allocate@ScrapHeap@@QEAAPEAX_K0@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "?Function10c1d0@@YAHPEAX_KPEBX1@Z",
+        "?Function10c240@@YAXPEAX_KPEBX1@Z",
+        "?Deallocate@MemoryManager@@QEAAXPEAX_N@Z",
+        "?g_text17e1070@@3QBDB",
+        "strstr",
+        "??RActiveEffectReplaceTagsFunc@@QEAAPEBDPEBD00@Z",
+        "??YBSString@@QEAAAEAV0@PEBD@Z",
+        "?GetLength@BSString@@QEBAIXZ",
+        "?Set@BSString@@QEAA_NPEBDI@Z",
+        "??_C@_01MNNFJEPP@?$DM@",
+        "?Deallocate@ScrapHeap@@QEAAXPEAX@Z",
+        "??$CopyText@$1?EndAt@BSString@@QEAAXI@Z@BSString@@AEAA_NPEBDI@Z"
+      ]
+    }
+  ]
+}

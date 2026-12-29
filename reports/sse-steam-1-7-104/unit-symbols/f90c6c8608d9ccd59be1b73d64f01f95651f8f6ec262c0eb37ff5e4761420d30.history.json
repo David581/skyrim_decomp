@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/f90c6c8608d9ccd59be1b73d64f01f95651f8f6ec262c0eb37ff5e4761420d30.json",
+  "versions": [
+    {
+      "sha256": "f90c6c8608d9ccd59be1b73d64f01f95651f8f6ec262c0eb37ff5e4761420d30",
+      "base": null,
+      "added": [
+        "__real@40000000",
+        "__real@3f000000",
+        "__xmm@80000000800000008000000080000000",
+        "?CreateCapsule@CombatMathUtilities@@YAXPEAVActor_566ce0@@AEAUCapsule_566ce0@1@@Z",
+        "?CreateCapsule@CombatMathUtilities@@YAXPEAVActor_566ce0@@AEBUNiPoint3@@AEAUCapsule_566ce0@1@@Z",
+        "?GetBodyRadius685900@Actor_566ce0@@QEBAMXZ",
+        "?GetHeight@Actor_566ce0@@QEBAMXZ",
+        "__libm_sse2_sincosf_",
+        "?GetRotationX@Actor_566ce0@@QEBAMXZ",
+        "sinf",
+        "?g_value32049a4@@3IA"
+      ]
+    }
+  ]
+}

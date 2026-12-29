@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/87741c377ac6a2b296b1f59fadc89a6cf76307b4ce27579a848df1f54bff268a.json",
+  "versions": [
+    {
+      "sha256": "87741c377ac6a2b296b1f59fadc89a6cf76307b4ce27579a848df1f54bff268a",
+      "base": null,
+      "added": [
+        "__GSHandlerCheck",
+        "?Functiond47350@@YAXPEAUPlacementTag_d47350@@PEAUPlacementSprite_d47350@@@Z",
+        "__security_cookie",
+        "??0Cxform_d47580@@QEAA@XZ",
+        "??0Matrix2D_d47580@@QEAA@XZ",
+        "?CreateNode_d09c80@GASStringManager@@QEAAPEAUGASStringNode@@PEBD@Z",
+        "?ReleaseNode@GASStringNode@@QEAAXXZ",
+        "?Replace@PlacementSprite_d47350@@QEAAXPEBUPlacement_d47350@@AEBVASConstString@@@Z",
+        "?Move@PlacementSprite_d47350@@QEAAXPEBUPlacement_d47350@@@Z",
+        "?Add@PlacementSprite_d47350@@QEAAXPEBUPlacement_d47350@@AEBVASConstString@@PEAX2HI22@Z",
+        "?g_globalHeap3275ae0@@3PEAVGMemoryHeap@@EA",
+        "__security_check_cookie"
+      ]
+    }
+  ]
+}

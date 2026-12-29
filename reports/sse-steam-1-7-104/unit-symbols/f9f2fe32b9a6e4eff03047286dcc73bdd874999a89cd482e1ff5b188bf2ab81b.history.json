@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/f9f2fe32b9a6e4eff03047286dcc73bdd874999a89cd482e1ff5b188bf2ab81b.json",
+  "versions": [
+    {
+      "sha256": "f9f2fe32b9a6e4eff03047286dcc73bdd874999a89cd482e1ff5b188bf2ab81b",
+      "base": null,
+      "added": [
+        "__ImageBase",
+        "?DispatchJob10db0c0@@YAHAEAUQueue10db0c0@@AEAUJob10db0c0@@@Z",
+        "?Process1108a30@JobRouter10db0c0@@QEAAHAEAUQueue10db0c0@@AEAUJob10db0c0@@AEA_N@Z",
+        "?Process110aee0@JobRouter10db0c0@@QEAAHAEAUQueue10db0c0@@AEAUJob10db0c0@@@Z",
+        "?Process110ac40@JobRouter10db0c0@@QEAAHAEAUQueue10db0c0@@AEAUJob10db0c0@@@Z",
+        "?Process110afd0@JobRouter10db0c0@@QEAAHAEAUQueue10db0c0@@AEAUJob10db0c0@@@Z",
+        "?Process110b230@JobRouter10db0c0@@QEAAHAEAUQueue10db0c0@@AEAUJob10db0c0@@@Z",
+        "?Process110b450@JobRouter10db0c0@@QEAAHAEAUQueue10db0c0@@AEAUJob10db0c0@@@Z",
+        "?Process110b520@JobRouter10db0c0@@QEAAHAEAUQueue10db0c0@@AEAUJob10db0c0@@@Z",
+        "?Process110b650@JobRouter10db0c0@@QEAAHAEAUQueue10db0c0@@AEAUJob10db0c0@@@Z",
+        "?Process110b740@JobRouter10db0c0@@QEAAHAEAUQueue10db0c0@@AEAUJob10db0c0@@@Z",
+        "?Process110b820@JobRouter10db0c0@@QEAAHAEAUQueue10db0c0@@AEAUJob10db0c0@@@Z",
+        "?Process110b9d0@JobRouter10db0c0@@QEAAHAEAUQueue10db0c0@@AEAUJob10db0c0@@@Z",
+        "?Process110a1b0@JobRouter10db0c0@@QEAAHAEAUQueue10db0c0@@AEAUJob10db0c0@@@Z",
+        "?Process110ba80@JobRouter10db0c0@@QEAAHAEAUQueue10db0c0@@AEAUJob10db0c0@@@Z",
+        "?Process110c490@JobRouter10db0c0@@QEAAHAEAUQueue10db0c0@@AEAUJob10db0c0@@@Z"
+      ]
+    }
+  ]
+}

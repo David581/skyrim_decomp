@@ -1,0 +1,166 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "?CreateBlendInterpolator@NiPoint3InterpController@@QEBAPEAVNiBlendInterpolator@@G_N0ME@Z": {
+      "rva": 16350608,
+      "size": 117
+    },
+    "?CreateBlendInterpolator@NiFloatInterpController@@QEBAPEAVNiBlendInterpolator@@G_N0ME@Z": {
+      "rva": 16351296,
+      "size": 117
+    },
+    "?CreateBlendInterpolator@NiBoolInterpController@@QEBAPEAVNiBlendInterpolator@@G_N0ME@Z": {
+      "rva": 16353488,
+      "size": 117
+    },
+    "?CreateBlendInterpolator@NiPSysModifierFloatCtlr@@QEBAPEAVNiBlendInterpolator@@G_N0ME@Z": {
+      "rva": 16518240,
+      "size": 117
+    },
+    "?CreateBlendInterpolator@NiPSysModifierBoolCtlr@@QEBAPEAVNiBlendInterpolator@@G_N0ME@Z": {
+      "rva": 16521600,
+      "size": 117
+    },
+    "?g_memoryManagerState@@3IA": {
+      "rva": 57257112,
+      "size": null
+    },
+    "?g_memoryManager@@3VMemoryManager@@A": {
+      "rva": 57255952,
+      "size": null
+    },
+    "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z": {
+      "rva": 13494288,
+      "size": null
+    },
+    "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z": {
+      "rva": 13492816,
+      "size": null
+    },
+    "??0NiBlendPoint3Interpolator@@QEAA@_NME@Z": {
+      "rva": 16203104,
+      "size": null
+    },
+    "??3@YAXPEAX_K@Z": {
+      "rva": 22705212,
+      "size": null
+    },
+    "??0NiBlendFloatInterpolator@@QEAA@_NME@Z": {
+      "rva": 16157136,
+      "size": null
+    },
+    "??0NiBlendBoolInterpolator@@QEAA@_NME@Z": {
+      "rva": 16198592,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?CreateBlendInterpolator@NiPoint3InterpController@@QEBAPEAVNiBlendInterpolator@@G_N0ME@Z",
+        "rva": "0xf97d90",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?CreateBlendInterpolator@NiFloatInterpController@@QEBAPEAVNiBlendInterpolator@@G_N0ME@Z",
+        "rva": "0xf98040",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?CreateBlendInterpolator@NiBoolInterpController@@QEBAPEAVNiBlendInterpolator@@G_N0ME@Z",
+        "rva": "0xf988d0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?CreateBlendInterpolator@NiPSysModifierFloatCtlr@@QEBAPEAVNiBlendInterpolator@@G_N0ME@Z",
+        "rva": "0xfc0c60",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?CreateBlendInterpolator@NiPSysModifierBoolCtlr@@QEBAPEAVNiBlendInterpolator@@G_N0ME@Z",
+        "rva": "0xfc1980",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_memoryManagerState@@3IA",
+        "rva": "0x369ac98",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_memoryManager@@3VMemoryManager@@A",
+        "rva": "0x369a810",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "rva": "0xcde810",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "rva": "0xcde250",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0NiBlendPoint3Interpolator@@QEAA@_NME@Z",
+        "rva": "0xf73d60",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??3@YAXPEAX_K@Z",
+        "rva": "0x15a743c",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0NiBlendFloatInterpolator@@QEAA@_NME@Z",
+        "rva": "0xf689d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0NiBlendBoolInterpolator@@QEAA@_NME@Z",
+        "rva": "0xf72bc0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

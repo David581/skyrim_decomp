@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/d96c3ee12f80a73215a8fa60b4b5a52014ad4e2165b43145faaaeaba04de84be.json",
+  "versions": [
+    {
+      "sha256": "d96c3ee12f80a73215a8fa60b4b5a52014ad4e2165b43145faaaeaba04de84be",
+      "base": null,
+      "added": [
+        "__real@40c90fdb",
+        "__real@40490fdb",
+        "__real@c0c90fdb",
+        "__real@c0490fdb",
+        "__real@3f000000",
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?FindFreeArc@@YA_NPEBVCombatTargetReservation@@V?$BSPointerHandle@VActor@@@@MAEAVCombatTargetLocationAngle@@@Z",
+        "??0BSTArrayBase@@QEAA@XZ",
+        "?CopyTo@CombatArcArray@@QEBA_NAEAV?$BSScrapArray@VCombatTargetArc@@@@@Z",
+        "?ReleaseArc@@YAXAEAV?$BSScrapArray@VCombatTargetArc@@@@I@Z",
+        "__xmm@7fffffff7fffffff7fffffff7fffffff",
+        "?Deallocate@BSScrapArrayAllocator@@QEAAXXZ",
+        "??1BSTArrayBase@@QEAA@XZ",
+        "??1?$BSScrapArray@VCombatTargetArc@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

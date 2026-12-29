@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xc79ff0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Adapted box preparation and the existing pair layout for overlap collection."
+      ],
+      "still_differs": "Rotation products differ in order and register allocation.",
+      "suspected_cause": "The order of the intermediate products and their reuse may differ.",
+      "best_similarity": 92.13,
+      "similarity_basis": "468 of 508 aligned bytes",
+      "model": "gpt-6.3-astra",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/998b9b162fdce32c88df4b1b9c2d8ef24ce87b585ff347cde545880c9c621b43.json",
+  "versions": [
+    {
+      "sha256": "998b9b162fdce32c88df4b1b9c2d8ef24ce87b585ff347cde545880c9c621b43",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "??$ForEachImpl@V?$Shim@VCharacterCollector2ce680@@@CellReferenceTable@@@CellReferenceTable@@QEBA?AW4ForEachResult@BSContainer@@AEAV?$Shim@VCharacterCollector2ce680@@@0@@Z",
+        "?g_multiBoundBase31df250@@3PEAVTESBoundObject@@EA",
+        "?g_multiBoundBase31df240@@3PEAVTESBoundObject@@EA",
+        "?g_static31df258@@3PEAVTESBoundObject@@EA",
+        "?push_back@?$BSTArray@V?$NiPointer@VTESObjectREFR@@@@@@QEAAXAEBV?$NiPointer@VTESObjectREFR@@@@@Z",
+        "?Function2ee6d0@TESObjectREFR@@QEAAXXZ",
+        "?GetVisibleDistant@TESObjectREFR@@QEBA_NXZ",
+        "??1?$NiPointer@VTESObjectREFR@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

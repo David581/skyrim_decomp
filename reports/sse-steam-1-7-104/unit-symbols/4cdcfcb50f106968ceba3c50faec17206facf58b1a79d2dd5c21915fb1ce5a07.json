@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?SetDynamic_1074bc0@bhkRagdollController@@QEAAX_N@Z": {
+      "rva": 17255360,
+      "size": 326
+    },
+    "?SetMotionType@NiAVObject@@SA_NPEAV1@W4MotionType@@_N22@Z": {
+      "rva": 17091472,
+      "size": null
+    },
+    "?SetMotionType@hkpRigidBody_1073500@@QEAAXW4HavokMotionType@@II@Z": {
+      "rva": 11850736,
+      "size": null
+    },
+    "?Function1076180@bhkRagdollController@@QEAAX_N@Z": {
+      "rva": 17260928,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?SetDynamic_1074bc0@bhkRagdollController@@QEAAX_N@Z",
+        "rva": "0x1074bc0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetMotionType@NiAVObject@@SA_NPEAV1@W4MotionType@@_N22@Z",
+        "rva": "0x104cb90",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetMotionType@hkpRigidBody_1073500@@QEAAXW4HavokMotionType@@II@Z",
+        "rva": "0xb4d3f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function1076180@bhkRagdollController@@QEAAX_N@Z",
+        "rva": "0x1076180",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

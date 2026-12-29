@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/ac799f91b400375bf1e25e6e6d29f4359a2ec39ce71d4f7c4ad51b83255358fd.json",
+  "versions": [
+    {
+      "sha256": "ac799f91b400375bf1e25e6e6d29f4359a2ec39ce71d4f7c4ad51b83255358fd",
+      "base": null,
+      "added": [
+        "__imp_GetCurrentThreadId",
+        "__CxxFrameHandler3",
+        "?UnregisterForAllEvents@SkyrimVM@@QEAAX_K@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?Lock@BSSpinLock@@QEAAXI@Z",
+        "?RemoveRegistration@UpdateList@@QEAAXAEAUHandleRemoval@@@Z",
+        "?UnregisterForAllLOSEvents@SkyrimVM@@QEAAX_K@Z",
+        "?SizeOf64@CRC32Calculator@@YAXPEAI_K@Z",
+        "?RemoveElement@HandleRegistrationSet@@QEAA_NAEB_K@Z",
+        "?Remove@InventoryEventFilterMap@@QEAA_NAEB_K@Z",
+        "?handleQueue@@3PEAVHandleQueue@@EA",
+        "?Append@HandleQueue@@QEAAX_K@Z",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??1?$BSAutoLock@VBSSpinLock@@UBSAutoLockDefaultPolicy@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

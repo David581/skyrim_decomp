@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/4f43f5cd09f3bef1822e15dbfabf02a950d07954e500d3debd5427c526c8bb72.json",
+  "versions": [
+    {
+      "sha256": "4f43f5cd09f3bef1822e15dbfabf02a950d07954e500d3debd5427c526c8bb72",
+      "base": null,
+      "added": [
+        "?Find@QueuedPathTable@@QEBA_NAEB_KAEAUQueuedPathData@CombatPathManager@@@Z",
+        "?SizeOf64@CRC32Calculator@@SAXAEAI_K@Z",
+        "??1Inner_71c030@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z",
+        "??1Shared11d7300@@QEAA@XZ"
+      ]
+    }
+  ]
+}

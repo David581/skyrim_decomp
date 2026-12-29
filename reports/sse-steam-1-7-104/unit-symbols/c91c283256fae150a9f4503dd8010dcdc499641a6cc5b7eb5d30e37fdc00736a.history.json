@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/c91c283256fae150a9f4503dd8010dcdc499641a6cc5b7eb5d30e37fdc00736a.json",
+  "versions": [
+    {
+      "sha256": "c91c283256fae150a9f4503dd8010dcdc499641a6cc5b7eb5d30e37fdc00736a",
+      "base": null,
+      "added": [
+        "?TranslateIPToLineNumber@ScriptFunction@Internal@BSScript@@UEBA_NIAEAI@Z",
+        "?Function14a3350@@YAHPEAUStream14a3350@@I@Z"
+      ]
+    }
+  ]
+}

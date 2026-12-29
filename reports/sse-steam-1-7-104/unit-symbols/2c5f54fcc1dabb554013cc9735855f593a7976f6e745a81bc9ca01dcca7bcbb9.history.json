@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/2c5f54fcc1dabb554013cc9735855f593a7976f6e745a81bc9ca01dcca7bcbb9.json",
+  "versions": [
+    {
+      "sha256": "2c5f54fcc1dabb554013cc9735855f593a7976f6e745a81bc9ca01dcca7bcbb9",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "??0BSAnimGroupSequence@@QEAA@PEAVNiRefObject@@PEAVNiControllerSequence@@@Z",
+        "??0NiControllerSequence@@QEAA@AEBVBSFixedString@@II@Z",
+        "??_7BSAnimGroupSequence@@6B@",
+        "?Copy@BSFixedString@@QEAAXAEBV1@@Z",
+        "?kSentinel@?$PointerMapTable@PEAVNiObject@@PEAV1@@@2EB",
+        "?kSentinel@?$PointerMapTable@PEAVNiObject@@_N@@2EB",
+        "?kDefaultCopyType@@3IB",
+        "?kDefaultAppendChar@@3DB",
+        "?Functionf59170@NiControllerSequence@@QEAAXPEAV1@AEAVNiCloningProcess@@@Z",
+        "??1?$PointerMapTable@PEAVNiObject@@_N@@QEAA@XZ",
+        "??1?$PointerMapTable@PEAVNiObject@@PEAV1@@@QEAA@XZ",
+        "??1NiControllerSequence@@UEAA@XZ",
+        "??1?$NiPointer@VNiRefObject@@@@QEAA@XZ",
+        "??1NiCloningProcess@@QEAA@XZ",
+        "__std_terminate",
+        "?Function220120@SequenceSource@@QEAAXIAEAV?$NiPointer@VNiControllerSequence@@@@@Z",
+        "?Functionf55750@@YAXPEAVSequenceSource@@IPEAV?$NiPointer@VNiControllerSequence@@@@@Z",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??1?$NiPointer@VNiControllerSequence@@@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,236 @@
+{
+  "build": {
+    "added_flags": [
+      "/showIncludes"
+    ],
+    "claim": "Build facts are self-reported by each compile host (tools/verifier/unit_build.py build record). tools/check.py verifies only that they are present and consistent with the runs and the translation unit.",
+    "cleared_environment": [
+      "CL",
+      "EXTERNAL_INCLUDE",
+      "INCLUDE",
+      "LIB",
+      "LIBPATH",
+      "_CL_"
+    ],
+    "hosts": {
+      "mac-wine": {
+        "command_flags": [
+          "/nologo",
+          "/c",
+          "/O2",
+          "/MD",
+          "/GS-",
+          "/EHsc",
+          "/GR",
+          "/fp:precise",
+          "/Gy",
+          "/Ireconstruction",
+          "/showIncludes"
+        ],
+        "object_sha256": "ed27d16442ed545ddb96b66fdff4dac07575b747b639bcd9309924af8ed5d541",
+        "opened_equals_closure": true,
+        "repository_files_opened": [
+          "reconstruction/bscore/AllocationInterface.h",
+          "reconstruction/bscore/AutoMemContext.h",
+          "reconstruction/bscore/BSTArray.h",
+          "reconstruction/bscore/MemoryManager.h",
+          "reconstruction/bscore/NiAllocator.h",
+          "reconstruction/bscore/Unlockeac790.h",
+          "reconstruction/bscore/Unlockeaca30.h",
+          "reconstruction/bsshader/ImageSpaceEffectDepthOfField_1550d20.h",
+          "reconstruction/bsshader/ImageSpaceEffectFullScreenBlur_1583fa0.cpp",
+          "reconstruction/bsshader/ImageSpaceEffectFullScreenBlur_1583fa0.h",
+          "reconstruction/bsshader/ImageSpaceEffectRefraction_15655b0.h",
+          "reconstruction/bsshader/ImageSpaceShaderParam_150b630.h",
+          "reconstruction/unmapped/support/ImageSpaceShaderParam_152ae10.h"
+        ]
+      }
+    }
+  },
+  "ci_confirmation": {
+    "base_sha": "808ade0ef1e614bc0146561038916713cd4e811c",
+    "build_id": "sse-steam-1-7-104",
+    "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
+    "conclusion": "success",
+    "event": "pull_request",
+    "first_host": {
+      "host_id": "mac-wine",
+      "loader": "wine",
+      "machine": "maintainer-mac",
+      "os": "macos"
+    },
+    "head_sha": "4f764b788ae23347773662ed83b02b8f860df1cb",
+    "host_id": "github-windows-native",
+    "job": "hash",
+    "kind": "pr-check-hash",
+    "layout_sha256": "dc418c9f97dc169862a18197142eae6d6aa6b41c72cd967be4d7994788af6d6c",
+    "loader": "native",
+    "machine": "github-hosted-windows",
+    "map_status": "pass",
+    "normalized_sha256": "a687180dbeeeb398a3493acaf873aee925a3166cdb24fe5b528c760a3b3bb66a",
+    "os": "windows",
+    "recipe_sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc",
+    "result": "hash-match",
+    "run_attempt": 1,
+    "run_id": 52610555347,
+    "rva": "0x1583fa0",
+    "schema": 2,
+    "source_sha256": "ba7961769392bd7bff9e30ffc0f241f6b700ec38b08c0439f5b62d274b28d9d0",
+    "status": "pass",
+    "symbols": [
+      "?Setup@ImageSpaceEffectFullScreenBlur@@UEAAXPEAVImageSpaceManager@@PEAVImageSpaceEffectParam@@@Z"
+    ],
+    "target": {
+      "extraction": "linked-reference-inference",
+      "layout_sha256": "dc418c9f97dc169862a18197142eae6d6aa6b41c72cd967be4d7994788af6d6c",
+      "normalized_sha256": "a687180dbeeeb398a3493acaf873aee925a3166cdb24fe5b528c760a3b3bb66a",
+      "rva": 22560672,
+      "size": 1488
+    },
+    "toolset": "MATCH",
+    "unit": "reconstruction/bsshader/ImageSpaceEffectFullScreenBlur_1583fa0.cpp",
+    "workflow": ".github/workflows/pr-check.yml"
+  },
+  "drafter_model": "claude-sonnet-5-6 and claude-opus-5-6",
+  "function_id": "sse-steam-1-7-104-0x1583fa0",
+  "match_record_schema": 2,
+  "notes": [
+    "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
+  ],
+  "recipe": {
+    "path": "reconstruction/recipes/msvc-19.16.27054-o2-root-includes.json",
+    "sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc"
+  },
+  "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
+  "runs": [
+    {
+      "compared_on": "mac-wine",
+      "compiled_on": "mac-wine",
+      "report": {
+        "acceptance": "not-evaluated",
+        "candidate": {
+          "code_section_sha256": "2dd4145534065e8c8f9f20304212a5e67240942287ad4c27b22f852c262885ca",
+          "code_sections": 3,
+          "object_sha256": "ed27d16442ed545ddb96b66fdff4dac07575b747b639bcd9309924af8ed5d541"
+        },
+        "comparator": {
+          "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
+          "version": "0.6.1-runtime"
+        },
+        "contract_version": 2,
+        "coverage": {
+          "aliases_declared": [],
+          "code_bytes_by_reference": 180,
+          "code_bytes_exact": 1308,
+          "code_bytes_total": 1488,
+          "eh": {
+            "bytes": 148,
+            "handlers": {
+              "__CxxFrameHandler3": 1
+            },
+            "int_fields": 13,
+            "ref_fields": 13,
+            "structures": {
+              "funcinfo": 1,
+              "ip_to_state": 5,
+              "unwind_map_entry": 2
+            },
+            "type_names_compared": 0
+          },
+          "funclet_bytes_by_reference": 8,
+          "funclet_bytes_exact": 50,
+          "funclet_bytes_total": 58,
+          "funclet_end_evidence": {
+            "pdata-end": 2
+          },
+          "funclet_ranges": [
+            [
+              24334531,
+              29
+            ],
+            [
+              24334560,
+              29
+            ]
+          ],
+          "funclet_sections": 2,
+          "relocations_by_type": {
+            "REL32": 46,
+            "REL32_1": 1
+          },
+          "self_rva_fields": 0,
+          "unwind": "covered",
+          "unwind_bytes_exact": 44,
+          "unwind_chained_entries": 0,
+          "unwind_entries": 3
+        },
+        "detail": "all contract v2 checks passed",
+        "function": {
+          "build_id": "sse-steam-1-7-104",
+          "rva": 22560672,
+          "size": 1488,
+          "symbol": "?Setup@ImageSpaceEffectFullScreenBlur@@UEAAXPEAVImageSpaceManager@@PEAVImageSpaceEffectParam@@@Z"
+        },
+        "reason": "all-checks-passed",
+        "recipe": {
+          "compiler_binary_sha256": "5d118b3d66dd574616ea5be3b74d20793a4f37a0fa067cf09c52388a8c492e7e",
+          "compiler_version": "19.16.27054 for x64 (toolset dir 14.16.27023, VS 2017 15.9.85 manifest)",
+          "flags": [
+            "/nologo",
+            "/c",
+            "/O2",
+            "/MD",
+            "/GS-",
+            "/EHsc",
+            "/GR",
+            "/fp:precise",
+            "/Gy",
+            "/Ireconstruction"
+          ],
+          "recipe_sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc"
+        },
+        "report_schema": 1,
+        "result": "pass",
+        "source": {
+          "path": "reconstruction/bsshader/ImageSpaceEffectFullScreenBlur_1583fa0.cpp",
+          "source_revision": "ba7961769392bd7bff9e30ffc0f241f6b700ec38b08c0439f5b62d274b28d9d0"
+        },
+        "symbol_map_sha256": "0d0c563d35030aa476d2731fa3be6a9b6b74208e3eb858c84aa6f8a0f1709117",
+        "target": {
+          "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
+          "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
+        },
+        "task_id": "sse-steam-1-7-104-0x1583fa0"
+      }
+    }
+  ],
+  "source": {
+    "compiled": "reconstruction/bsshader/ImageSpaceEffectFullScreenBlur_1583fa0.cpp",
+    "digest": "ba7961769392bd7bff9e30ffc0f241f6b700ec38b08c0439f5b62d274b28d9d0",
+    "digest_method": "tu-sha256-v2",
+    "translation_unit": [
+      "reconstruction/bscore/AllocationInterface.h",
+      "reconstruction/bscore/AutoMemContext.h",
+      "reconstruction/bscore/BSTArray.h",
+      "reconstruction/bscore/MemoryManager.h",
+      "reconstruction/bscore/NiAllocator.h",
+      "reconstruction/bscore/Unlockeac790.h",
+      "reconstruction/bscore/Unlockeaca30.h",
+      "reconstruction/bsshader/ImageSpaceEffectDepthOfField_1550d20.h",
+      "reconstruction/bsshader/ImageSpaceEffectFullScreenBlur_1583fa0.cpp",
+      "reconstruction/bsshader/ImageSpaceEffectFullScreenBlur_1583fa0.h",
+      "reconstruction/bsshader/ImageSpaceEffectRefraction_15655b0.h",
+      "reconstruction/bsshader/ImageSpaceShaderParam_150b630.h",
+      "reconstruction/unmapped/support/ImageSpaceShaderParam_152ae10.h"
+    ]
+  },
+  "submitter": "schmuck176",
+  "symbol_map": {
+    "path": "reports/sse-steam-1-7-104/unit-symbols/0d0c563d35030aa476d2731fa3be6a9b6b74208e3eb858c84aa6f8a0f1709117.json",
+    "sha256": "0d0c563d35030aa476d2731fa3be6a9b6b74208e3eb858c84aa6f8a0f1709117"
+  },
+  "toolchain_pin": {
+    "path": "tools/verifier/pinned.sha256",
+    "sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf"
+  }
+}

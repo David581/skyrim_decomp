@@ -15,42 +15,23 @@ NiBSplineCompTransformInterpolator::NiBSplineCompTransformInterpolator() = defau
 void NiBSplineCompTransformInterpolator::CopyMembers(NiBSplineCompTransformInterpolator* dest, NiCloningProcess& cloning)
 {
     NiBSplineTransformInterpolator::CopyMembers(dest, cloning);
-    dest->compressionParameters[0] = compressionParameters[0];
-    dest->compressionParameters[1] = compressionParameters[1];
-    dest->compressionParameters[2] = compressionParameters[2];
-    dest->compressionParameters[3] = compressionParameters[3];
-    dest->compressionParameters[4] = compressionParameters[4];
-    dest->compressionParameters[5] = compressionParameters[5];
+    CopySplineParameters(dest->compressionParameters, compressionParameters);
 }
 
 void NiBSplineCompTransformInterpolator::LoadBinary(NiStream& stream)
 {
     NiBSplineTransformInterpolator::LoadBinary(stream);
-    auto* binary = stream.iStr;
-    std::uint32_t width = sizeof(float);
-    const auto transferred = binary->_readFn(binary, compressionParameters, sizeof(compressionParameters), &width, 1);
-    binary->_absoluteCurrentPos += transferred;
+    ReadSplineParameters(stream, compressionParameters);
 }
 
 void NiBSplineCompTransformInterpolator::SaveBinary(NiStream& stream)
 {
     NiBSplineTransformInterpolator::SaveBinary(stream);
-    auto* binary = stream.oStr;
-    std::uint32_t width = sizeof(float);
-    const auto transferred = binary->_writeFn(binary, compressionParameters, sizeof(compressionParameters), &width, 1);
-    binary->_absoluteCurrentPos += transferred;
+    WriteSplineParameters(stream, compressionParameters);
 }
 
 bool NiBSplineCompTransformInterpolator::IsEqual(NiObject* other)
 {
-    if (!NiBSplineTransformInterpolator::IsEqual(other)) {
-        return false;
-    }
-    const auto* spline = static_cast<const NiBSplineCompTransformInterpolator*>(other);
-    for (std::uint32_t i = 0; i < 6; ++i) {
-        if (compressionParameters[i] != spline->compressionParameters[i]) {
-            return false;
-        }
-    }
-    return true;
+    return NiBSplineTransformInterpolator::IsEqual(other) &&
+           EqualSplineParameters(compressionParameters, static_cast<const NiBSplineCompTransformInterpolator*>(other)->compressionParameters);
 }

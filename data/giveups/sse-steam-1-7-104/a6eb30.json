@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xa6eb30",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "an accessor with an index",
+        "the loop in a member"
+      ],
+      "still_differs": "the object and the index stand in each other's register",
+      "suspected_cause": "the class of the group list",
+      "best_similarity": 60.63,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

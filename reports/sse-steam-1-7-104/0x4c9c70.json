@@ -1,0 +1,259 @@
+{
+  "build": {
+    "added_flags": [
+      "/showIncludes"
+    ],
+    "claim": "Build facts are self-reported by each compile host (tools/verifier/unit_build.py build record). tools/check.py verifies only that they are present and consistent with the runs and the translation unit.",
+    "cleared_environment": [
+      "CL",
+      "EXTERNAL_INCLUDE",
+      "INCLUDE",
+      "LIB",
+      "LIBPATH",
+      "_CL_"
+    ],
+    "hosts": {
+      "homelab-wine": {
+        "command_flags": [
+          "/nologo",
+          "/c",
+          "/O2",
+          "/MD",
+          "/GS-",
+          "/EHsc",
+          "/GR",
+          "/fp:precise",
+          "/Gy",
+          "/showIncludes"
+        ],
+        "object_sha256": "871119e095cef1a65368d83f5802b08c29997ec60d1160ca4946af42abe2830f",
+        "opened_equals_closure": true,
+        "repository_files_opened": [
+          "reconstruction/bscore/AutoMemContext.h",
+          "reconstruction/bscore/BSFixedString.h",
+          "reconstruction/bscore/BSReadWriteLock.h",
+          "reconstruction/bscore/BSTArray_3def40.h",
+          "reconstruction/bscore/BSTArray_4c9920.h",
+          "reconstruction/bscore/BSTHashMap_4c9920.h",
+          "reconstruction/bscore/CRC32Calculator_3f5e10.h",
+          "reconstruction/declarations/BSTEventSink.h",
+          "reconstruction/declarations/BaseFormComponent.h",
+          "reconstruction/gamebryo/nimain/NiPoint3_7ab700.h",
+          "reconstruction/gamebryo/nimain/NiPointer_2df840.h",
+          "reconstruction/skyrim_shared/extradata/ExtraDataList_6b3a20.h",
+          "reconstruction/skyrim_shared/forms/TESForm_6b3a20.h",
+          "reconstruction/skyrim_shared/pathfinding/NavMeshObstacleManager_4c9c70.cpp",
+          "reconstruction/skyrim_shared/pathfinding/NavMeshObstacleManager_4c9c70.h",
+          "reconstruction/skyrim_shared/refs/BSPointerHandle_4792c0.h",
+          "reconstruction/skyrim_shared/refs/TESObjectREFR_785fe0.h",
+          "reconstruction/skyrim_shared/world/NavMeshObstacleManager_4c9920.h"
+        ]
+      }
+    }
+  },
+  "ci_confirmation": {
+    "base_sha": "71cf9d04cb7ab102fac65ae02e270bc60a4ef1ba",
+    "build_id": "sse-steam-1-7-104",
+    "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
+    "conclusion": "success",
+    "event": "pull_request",
+    "first_host": {
+      "host_id": "homelab-wine",
+      "loader": "wine",
+      "machine": "homelab-podman",
+      "os": "linux"
+    },
+    "head_sha": "b9533fedc08acd521384247dbcf3988a712ef196",
+    "host_id": "github-windows-native",
+    "job": "hash",
+    "kind": "pr-check-hash",
+    "layout_sha256": "5ce7506165ead97ef9314e2d95a0980efb081c3276beb272e3f0ba1a91f0c5a8",
+    "loader": "native",
+    "machine": "github-hosted-windows",
+    "map_status": "pass",
+    "normalized_sha256": "d954020039216c152a76fdb12322a3671fb2c1e2c4bcf8bb5695c25f45c1a002",
+    "os": "windows",
+    "recipe_sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838",
+    "result": "hash-match",
+    "run_attempt": 1,
+    "run_id": 52630491117,
+    "rva": "0x4c9c70",
+    "schema": 2,
+    "source_sha256": "70e9dc49446aa1380980117284aafa29041a1e94cd677f4ead70869d0baaf5a8",
+    "status": "pass",
+    "symbols": [
+      "?OnDoorRemove@NavMeshObstacleManager@@QEAAXPEAVTESObjectREFR@@@Z"
+    ],
+    "target": {
+      "extraction": "linked-reference-inference",
+      "layout_sha256": "5ce7506165ead97ef9314e2d95a0980efb081c3276beb272e3f0ba1a91f0c5a8",
+      "normalized_sha256": "d954020039216c152a76fdb12322a3671fb2c1e2c4bcf8bb5695c25f45c1a002",
+      "rva": 5020784,
+      "size": 446
+    },
+    "toolset": "MATCH",
+    "unit": "reconstruction/skyrim_shared/pathfinding/NavMeshObstacleManager_4c9c70.cpp",
+    "workflow": ".github/workflows/pr-check.yml"
+  },
+  "drafter_model": "claude-opus-5-6",
+  "function_id": "sse-steam-1-7-104-0x4c9c70",
+  "match_record_schema": 2,
+  "notes": [
+    "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
+  ],
+  "recipe": {
+    "path": "reconstruction/recipes/msvc-19.16.27054-o2.json",
+    "sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838"
+  },
+  "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
+  "runs": [
+    {
+      "compared_on": "homelab-wine",
+      "compiled_on": "homelab-wine",
+      "report": {
+        "acceptance": "not-evaluated",
+        "candidate": {
+          "code_section_sha256": "aa493bcfba3aa490962f0dd04149df30f1e5b11166afeb626ca565fd6de8aa8f",
+          "code_sections": 4,
+          "object_sha256": "871119e095cef1a65368d83f5802b08c29997ec60d1160ca4946af42abe2830f"
+        },
+        "comparator": {
+          "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
+          "version": "0.6.1-runtime"
+        },
+        "contract_version": 2,
+        "coverage": {
+          "aliases_declared": [],
+          "code_bytes_by_reference": 48,
+          "code_bytes_exact": 398,
+          "code_bytes_total": 446,
+          "eh": {
+            "bytes": 144,
+            "handlers": {
+              "__CxxFrameHandler3": 1
+            },
+            "int_fields": 15,
+            "ref_fields": 15,
+            "structures": {
+              "funcinfo": 1,
+              "ip_to_state": 5,
+              "unwind_map_entry": 4
+            },
+            "type_names_compared": 0
+          },
+          "funclet_bytes_by_reference": 12,
+          "funclet_bytes_exact": 24,
+          "funclet_bytes_total": 36,
+          "funclet_end_evidence": {
+            "compared-code": 2,
+            "funclet-entry": 1
+          },
+          "funclet_ranges": [
+            [
+              23534715,
+              12
+            ],
+            [
+              23534727,
+              12
+            ],
+            [
+              23534739,
+              12
+            ]
+          ],
+          "funclet_sections": 3,
+          "relocations_by_type": {
+            "REL32": 14,
+            "SECREL": 1
+          },
+          "runtime_actions": [
+            {
+              "iat_rva": 24939104,
+              "import": "__std_terminate",
+              "module": "vcruntime140.dll",
+              "rva": 22714318,
+              "size": 6,
+              "symbol": "__std_terminate"
+            }
+          ],
+          "self_rva_fields": 0,
+          "unwind": "covered",
+          "unwind_bytes_exact": 24,
+          "unwind_chained_entries": 0,
+          "unwind_entries": 1
+        },
+        "detail": "all contract v2 checks passed",
+        "function": {
+          "build_id": "sse-steam-1-7-104",
+          "rva": 5020784,
+          "size": 446,
+          "symbol": "?OnDoorRemove@NavMeshObstacleManager@@QEAAXPEAVTESObjectREFR@@@Z"
+        },
+        "reason": "all-checks-passed",
+        "recipe": {
+          "compiler_binary_sha256": "5d118b3d66dd574616ea5be3b74d20793a4f37a0fa067cf09c52388a8c492e7e",
+          "compiler_version": "19.16.27054 for x64 (toolset dir 14.16.27023, VS 2017 15.9.85 manifest)",
+          "flags": [
+            "/nologo",
+            "/c",
+            "/O2",
+            "/MD",
+            "/GS-",
+            "/EHsc",
+            "/GR",
+            "/fp:precise",
+            "/Gy"
+          ],
+          "recipe_sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838"
+        },
+        "report_schema": 1,
+        "result": "pass",
+        "source": {
+          "path": "reconstruction/skyrim_shared/pathfinding/NavMeshObstacleManager_4c9c70.cpp",
+          "source_revision": "70e9dc49446aa1380980117284aafa29041a1e94cd677f4ead70869d0baaf5a8"
+        },
+        "symbol_map_sha256": "f118f97c5468861e5ead0ece00998dabe00e4b9aa4b1e555ec4aca0f0f68fa4b",
+        "target": {
+          "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
+          "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
+        },
+        "task_id": "sse-steam-1-7-104-0x4c9c70"
+      }
+    }
+  ],
+  "source": {
+    "compiled": "reconstruction/skyrim_shared/pathfinding/NavMeshObstacleManager_4c9c70.cpp",
+    "digest": "70e9dc49446aa1380980117284aafa29041a1e94cd677f4ead70869d0baaf5a8",
+    "digest_method": "tu-sha256-v2",
+    "translation_unit": [
+      "reconstruction/bscore/AutoMemContext.h",
+      "reconstruction/bscore/BSFixedString.h",
+      "reconstruction/bscore/BSReadWriteLock.h",
+      "reconstruction/bscore/BSTArray_3def40.h",
+      "reconstruction/bscore/BSTArray_4c9920.h",
+      "reconstruction/bscore/BSTHashMap_4c9920.h",
+      "reconstruction/bscore/CRC32Calculator_3f5e10.h",
+      "reconstruction/declarations/BSTEventSink.h",
+      "reconstruction/declarations/BaseFormComponent.h",
+      "reconstruction/gamebryo/nimain/NiPoint3_7ab700.h",
+      "reconstruction/gamebryo/nimain/NiPointer_2df840.h",
+      "reconstruction/skyrim_shared/extradata/ExtraDataList_6b3a20.h",
+      "reconstruction/skyrim_shared/forms/TESForm_6b3a20.h",
+      "reconstruction/skyrim_shared/pathfinding/NavMeshObstacleManager_4c9c70.cpp",
+      "reconstruction/skyrim_shared/pathfinding/NavMeshObstacleManager_4c9c70.h",
+      "reconstruction/skyrim_shared/refs/BSPointerHandle_4792c0.h",
+      "reconstruction/skyrim_shared/refs/TESObjectREFR_785fe0.h",
+      "reconstruction/skyrim_shared/world/NavMeshObstacleManager_4c9920.h"
+    ]
+  },
+  "submitter": "bastard07",
+  "symbol_map": {
+    "path": "reports/sse-steam-1-7-104/unit-symbols/f118f97c5468861e5ead0ece00998dabe00e4b9aa4b1e555ec4aca0f0f68fa4b.json",
+    "sha256": "f118f97c5468861e5ead0ece00998dabe00e4b9aa4b1e555ec4aca0f0f68fa4b"
+  },
+  "toolchain_pin": {
+    "path": "tools/verifier/pinned.sha256",
+    "sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf"
+  }
+}

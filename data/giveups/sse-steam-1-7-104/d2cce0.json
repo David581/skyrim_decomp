@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xd2cce0",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "Recomputed the stack top, reversed type tests, returned a member by value and tried scoped reference cleanup."
+      ],
+      "still_differs": "Stack indexing, branches by type and saved registers differ.",
+      "suspected_cause": "The original stack helper and ownership of the result are uncertain.",
+      "best_similarity": 38.96,
+      "similarity_basis": "90 of 231 aligned bytes",
+      "model": "gpt-6.3-astra",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

@@ -9,13 +9,8 @@
 #pragma once
 
 #include <cstdint>
+#include "NiPoint3_fe54f0.h"
 
-struct NiPoint3
-{
-    float x;  // 0
-    float y;  // 4
-    float z;  // 8
-};
 static_assert(sizeof(NiPoint3) == 0xc, "NiPoint3 size");
 
 class BSMultiBoundSphere

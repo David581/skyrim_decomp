@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/98cad33a313602550c1447cf28fa51221a07dcc1d5c42d429da71cb4c48c7269.json",
+  "versions": [
+    {
+      "sha256": "98cad33a313602550c1447cf28fa51221a07dcc1d5c42d429da71cb4c48c7269",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?Function616430@BGSSaveLoadGame@@QEAAXPEAVTESForm@@_N@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?g_dataHandler219ded8@@3PEAVTESDataHandler@@EA",
+        "?IsClearingData@TESDataHandler@@QEAA_NXZ",
+        "?g_main3230530@@3PEAVMain@@EA",
+        "?GetChanges@BGSSaveLoadChangesMap@@QEAA_NIAEAUBGSFormChanges@@@Z",
+        "?g_format19084c0@@3QBDB",
+        "?LogLoadGameError@@YAXPEBDZZ",
+        "??0BGSSaveFormBuffer@@QEAA@XZ",
+        "?g_saveLoadManager3223e60@@3PEAVBGSSaveLoadManager@@EA",
+        "?GetMinorVersion@BGSSaveLoadManager@@QEAAEXZ",
+        "?SetHeader@BGSSaveFormBuffer@@QEAAXIUBGSChangeFlags@@W4ENUM_FORM_ID@@E@Z",
+        "?RemoveChanges@BGSSaveLoadChangesMap@@QEAA_NI@Z",
+        "?RemoveChangeFlags@BGSSaveLoadChangesMap@@QEAA_NIUBGSChangeFlags@@@Z",
+        "?SaveInitialData@BGSSaveLoadInitialData@@SA?AW4InitialDataType@1@PEAVBGSSaveFormBuffer@@PEAVTESForm@@UBGSChangeFlags@@@Z",
+        "?Initialize@BGSSaveLoadBuffer@@QEAAXPEAVBGSSaveFormBuffer@@@Z",
+        "?SetChanges@BGSSaveLoadChangesMap@@QEAAXIAEBUBGSFormChanges@@@Z",
+        "?GetWorldSpace@TESObjectREFR@@QEBAPEAVTESWorldSpace@@XZ",
+        "?AddReference@BGSCellFormIDArrayMap@@QEAAXII@Z",
+        "?AddReference@BGSSaveLoadReferencesMap@@QEAAXIIAEBUNiPoint3@@@Z",
+        "?g_format1908530@@3QBDB",
+        "??$SetAtImpl@UNoOpPreviousValueFunctor@@@?$BSTScatterTable@U?$FormIDTableTraits@I@@@@QEAA_NAEBI0AEAUNoOpPreviousValueFunctor@@@Z",
+        "??1BGSSaveGameBuffer@@UEAA@XZ",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??1BGSSaveFormBuffer@@UEAA@XZ"
+      ]
+    }
+  ]
+}

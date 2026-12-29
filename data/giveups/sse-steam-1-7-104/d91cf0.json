@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xd91cf0",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "Tried returning the resolved weak pointer directly and resolving through an output parameter."
+      ],
+      "still_differs": "The cleanup paths differ when the redundant pointer copy is removed.",
+      "suspected_cause": "The consumer of the resolved strong reference is unknown.",
+      "best_similarity": 60.32,
+      "similarity_basis": "76 of 126 aligned bytes",
+      "model": "gpt-6.3-astra",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/1aaae45b7e4d3af2a2f3037fe441d1432f19607f7a078caa4419800a7a2bc95a.json",
+  "versions": [
+    {
+      "sha256": "1aaae45b7e4d3af2a2f3037fe441d1432f19607f7a078caa4419800a7a2bc95a",
+      "base": null,
+      "added": [
+        "__imp_TlsGetValue",
+        "?Advance@StepItems_adafb0@@QEAAXPEBUEntry@1@PEAUState@1@MH@Z",
+        "?g_rayAllocator325a844@@3KA",
+        "?SlowAllocate@RayBatchAllocator@@QEAAPEADH@Z",
+        "??0Context@StepItems_adafb0@@QEAA@XZ",
+        "?unk@Global20bce08@@2VHeapAllocator20bce08@@A",
+        "?Insert@Map@StepItems_adafb0@@QEAAXAEAVAllocator20bce08@@PEBXPEAULink@2@@Z",
+        "?Functionaff070@Owneraff070@@QEAAXPEAPEAVItemaff070@@HM@Z",
+        "?SlowRelease@RayBatchAllocator@@QEAAXPEADH@Z",
+        "?ClearStorage@Map@StepItems_adafb0@@QEAAXAEAVAllocator20bce08@@@Z",
+        "??1Map@StepItems_adafb0@@QEAA@XZ"
+      ]
+    }
+  ]
+}

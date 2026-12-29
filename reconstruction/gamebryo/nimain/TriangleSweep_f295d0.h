@@ -11,7 +11,8 @@
 // SortProjections: GUESS(low); chosen here, some after similar names of the sibling
 // NiMemcpy: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); with apDest, apSrc and auiBytes as in the merged gamebryo/nianimation/NiBezPosKey_f8e860.h
 // g_number20cf200: GUESS(low); as in the merged unmapped/support/FreeFunction_f2bf40.h
-// ContactAxis, kSecondNormal, kFirstNormalCrossEdge, kFirstNormalCrossThirdEdge, kSecondNormalCrossEdge, kSecondNormalCrossOtherEdge, TestInterval, speed, sorted, TestSecondTriangleNormalCrossEdge1, FindFaceContactPoint, corner, otherCorner, unk058, unk110, unk134: GUESS(low); names chosen here
+// otherFirstSideAxes, firstFaceProjection, firstFaceOrigin, firstFaceSpeed: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
+// ContactAxis, kFirstNormal, kSecondNormal, kFirstNormalCrossEdge, kFirstNormalCrossOtherEdge, kFirstNormalCrossThirdEdge, kSecondNormalCrossEdge, kSecondNormalCrossOtherEdge, TestInterval, speed, sorted, TestSecondTriangleNormalCrossEdge1, FindFaceContactPoint, corner, otherCorner, unk058: GUESS(low); names chosen here
 // NiPoint3: from gamebryo/nimain/NiPoint3_f23b90.h, labelled there
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_141c40000_e_f4.cpp:166 resembles NiMemcpy (found by the origin check after drafting; not opened while drafting; nothing was adapted from it; CC0-1.0)
 // Sibling source: momusdigital/fnv_decomp@2b07cb3e src/gamebryo2.2/corelibs/niconsolerenderer/console/nid3dshaderprogramcreatorasm_console.cpp:26 resembles NiMemcpy (found by the origin check after drafting; not opened while drafting; nothing was adapted from it; CC0-1.0)
@@ -27,8 +28,10 @@
 // The axis on which two moving triangles touched; every axis that is tested has a value of its own.
 enum ContactAxis : std::uint32_t
 {
+    kFirstNormal = 0x1,
     kSecondNormal = 0x2,
     kFirstNormalCrossEdge = 0x800,
+    kFirstNormalCrossOtherEdge = 0x1000,
     kFirstNormalCrossThirdEdge = 0x2000,
     kSecondNormalCrossEdge = 0x4000,
     kSecondNormalCrossOtherEdge = 0x8000
@@ -89,10 +92,12 @@ struct TriangleSweep
     NiPoint3        otherFirstEdge;            // 0EC
     NiPoint3        firstNormal;               // 0F8
     NiPoint3        firstSideAxis;             // 104
-    float           unk110[6];                 // 110
+    NiPoint3        otherFirstSideAxes[2];     // 110
     float           firstNormalSquared;        // 128
     float           edgeProjection[2];         // 12C
-    float           unk134[3];                 // 134
+    float           firstFaceProjection;       // 134
+    float           firstFaceOrigin;           // 138
+    float           firstFaceSpeed;            // 13C
     float           firstOrigin;               // 140, places of the second triangle's first corner along the axes of the first triangle's edges
     float           otherFirstOrigins[2];      // 144
     float           firstSpeed;                // 14C, its speeds along them

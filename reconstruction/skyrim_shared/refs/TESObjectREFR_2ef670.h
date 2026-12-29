@@ -1,4 +1,4 @@
-// Source exposure: mixed (local target analysis, public declarations and permitted sibling).
+// Source exposure: mixed (local target analysis, permitted sibling and community declarations, including TESForm through TESForm_2b68d0.h).
 // Origin: reconstructed from target and sibling hints.
 // names: GUESS(low); signatures and type names are hypotheses.
 // TESObjectREFR::GetCurrentBiped: SIBLING(fo4-private@1b765c70, author-permission); adapted virtual forwarding.
@@ -9,7 +9,7 @@
 // TESObjectREFR and virtual declarations: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); adapted declarations.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 #pragma once
-#include "../forms/TESForm_2ef670.h"
+#include "../forms/TESForm_2b68d0.h"
 #include <cstdint>
 class BGSLocation; struct NiPoint3; class TESObjectCELL; class TESTopicInfo; class BGSAnimationSequencer;
 class BGSKeyword; class TESPackage; class BGSScene; class DialogueResponse; class BGSDialogueBranch;

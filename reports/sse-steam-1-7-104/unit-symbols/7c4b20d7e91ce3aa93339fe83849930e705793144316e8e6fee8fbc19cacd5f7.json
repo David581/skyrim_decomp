@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?ReadCoordinates@@YAXPEAUEnv_dae9e0@@AEAUBase_dae9e0@@AEAUCoordinatePair_daefc0@@@Z": {
+      "rva": 14348224,
+      "size": 221
+    },
+    "?Read@PointSource_daf2a0@@QEAAXPEAUEnv_dae9e0@@AEAUCoordinatePair_daefc0@@@Z": {
+      "rva": 14348960,
+      "size": 221
+    },
+    "?ToNumber_daefc0@@YANAEBUValue_dae9e0@@PEAUEnv_dae9e0@@@Z": {
+      "rva": 13688976,
+      "size": null
+    },
+    "??1Value_dae9e0@@QEAA@XZ": {
+      "rva": 13680176,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?ReadCoordinates@@YAXPEAUEnv_dae9e0@@AEAUBase_dae9e0@@AEAUCoordinatePair_daefc0@@@Z",
+        "rva": "0xdaefc0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Read@PointSource_daf2a0@@QEAAXPEAUEnv_dae9e0@@AEAUCoordinatePair_daefc0@@@Z",
+        "rva": "0xdaf2a0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ToNumber_daefc0@@YANAEBUValue_dae9e0@@PEAUEnv_dae9e0@@@Z",
+        "rva": "0xd0e090",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1Value_dae9e0@@QEAA@XZ",
+        "rva": "0xd0be30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

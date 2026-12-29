@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/386a06016fbfda1ee6a403093af02f8b24e97b09b8169948df7d35476a9c3d7b.json",
+  "versions": [
+    {
+      "sha256": "386a06016fbfda1ee6a403093af02f8b24e97b09b8169948df7d35476a9c3d7b",
+      "base": null,
+      "added": [
+        "__imp__invalid_parameter_noinfo_noreturn",
+        "__CxxFrameHandler3",
+        "?UpdateCollection5884e0@@YAXAEBVBSUserContentCollection@BSPlatform@@@Z",
+        "??_C@_00CNPNBAHC@@",
+        "?Set@BSStringT_5f8e60@@QEAA_NPEBDI@Z",
+        "?Function5869a0@@YAPEAVMarketplaceContentCollection@@AEBUTextPair@BSPlatform@@@Z",
+        "??1TextPair@BSPlatform@@QEAA@XZ",
+        "?Function58c8b0@@YAPEAVMarketplaceContentCollection@@AEBVBSUserContentCollection@BSPlatform@@@Z",
+        "??0CollectionInfo5884e0@@QEAA@VPartName@@@Z",
+        "?FillCollectionInfo@@YAXAEBVBSUserContentCollection@BSPlatform@@AEAVCollectionView58bd60@@@Z",
+        "??$_Emplace_reallocate@PEAVCollectionInfo5884e0@@@?$vector@PEAVCollectionInfo5884e0@@V?$allocator@PEAVCollectionInfo5884e0@@@std@@@std@@QEAAPEAPEAVCollectionInfo5884e0@@QEAPEAV2@$$QEAPEAV2@@Z",
+        "?Function15bb460@@YAXIAEAV?$vector@PEAVCollectionInfo5884e0@@V?$allocator@PEAVCollectionInfo5884e0@@@std@@@std@@H@Z",
+        "??3@YAXPEAX_K@Z",
+        "??1CollectionInfo5884e0@@QEAA@XZ",
+        "??1BSStringT_5f8e60@@QEAA@XZ",
+        "??1?$vector@PEAVCollectionInfo5884e0@@V?$allocator@PEAVCollectionInfo5884e0@@@std@@@std@@QEAA@XZ"
+      ]
+    }
+  ]
+}

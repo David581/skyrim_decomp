@@ -21,40 +21,25 @@ constexpr float invalidCompressionParameter = std::numeric_limits<float>::max();
 void NiBSplineCompFloatInterpolator::CopyMembers(NiBSplineCompFloatInterpolator* dest, NiCloningProcess& cloning)
 {
     NiBSplineFloatInterpolator::CopyMembers(dest, cloning);
-    dest->compressionParameters[0] = compressionParameters[0];
-    dest->compressionParameters[1] = compressionParameters[1];
+    CopySplineParameters(dest->compressionParameters, compressionParameters);
 }
 
 void NiBSplineCompFloatInterpolator::LoadBinary(NiStream& stream)
 {
     NiBSplineFloatInterpolator::LoadBinary(stream);
-    auto* binary = stream.iStr;
-    std::uint32_t width = sizeof(float);
-    const auto transferred = binary->_readFn(binary, compressionParameters, sizeof(compressionParameters), &width, 1);
-    binary->_absoluteCurrentPos += transferred;
+    ReadSplineParameters(stream, compressionParameters);
 }
 
 void NiBSplineCompFloatInterpolator::SaveBinary(NiStream& stream)
 {
     NiBSplineFloatInterpolator::SaveBinary(stream);
-    auto* binary = stream.oStr;
-    std::uint32_t width = sizeof(float);
-    const auto transferred = binary->_writeFn(binary, compressionParameters, sizeof(compressionParameters), &width, 1);
-    binary->_absoluteCurrentPos += transferred;
+    WriteSplineParameters(stream, compressionParameters);
 }
 
 bool NiBSplineCompFloatInterpolator::IsEqual(NiObject* other)
 {
-    if (!NiBSplineFloatInterpolator::IsEqual(other)) {
-        return false;
-    }
-    const auto* spline = static_cast<const NiBSplineCompFloatInterpolator*>(other);
-    for (std::uint32_t i = 0; i < 2; ++i) {
-        if (compressionParameters[i] != spline->compressionParameters[i]) {
-            return false;
-        }
-    }
-    return true;
+    return NiBSplineFloatInterpolator::IsEqual(other) &&
+           EqualSplineParameters(compressionParameters, static_cast<const NiBSplineCompFloatInterpolator*>(other)->compressionParameters);
 }
 
 NiBSplineCompFloatInterpolator::NiBSplineCompFloatInterpolator(NiBSplineData* data, std::uint32_t handle, NiBSplineBasisData* basis) :

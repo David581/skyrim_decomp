@@ -4,6 +4,7 @@
 // NiBSplineInterpolator: EXE_RTTI
 // NiInterpolator, NiObject, NiCloningProcess, NiStream, NiBinaryStream: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // NiBSplineData, NiBSplineBasisData, CopyMembers, Slot39, GetControlPointCount, padding: STANDIN GUESS(low)
+// CopySplineParameters, ReadSplineParameters, WriteSplineParameters, EqualSplineParameters: GUESS(low); repeated array operations
 #pragma once
 
 #include "NiInterpolator.h"
@@ -50,3 +51,44 @@ public:
 };
 static_assert(offsetof(NiStream, iStr) == 0x298, "stream input offset");
 static_assert(offsetof(NiStream, oStr) == 0x2A0, "stream output offset");
+
+// Copy all compression parameters for this interpolator.
+template <std::uint32_t N>
+inline void CopySplineParameters(float (&dest)[N], const float (&source)[N])
+{
+    for (std::uint32_t i = 0; i < N; ++i) {
+        dest[i] = source[i];
+    }
+}
+
+// Read the parameters as one block and advance by the bytes received.
+template <std::uint32_t N>
+inline void ReadSplineParameters(NiStream& stream, float (&parameters)[N])
+{
+    auto* binary = stream.iStr;
+    std::uint32_t width = sizeof(float);
+    const auto transferred = binary->_readFn(binary, parameters, sizeof(parameters), &width, 1);
+    binary->_absoluteCurrentPos += transferred;
+}
+
+// Write the same block and account for partial writes.
+template <std::uint32_t N>
+inline void WriteSplineParameters(NiStream& stream, const float (&parameters)[N])
+{
+    auto* binary = stream.oStr;
+    std::uint32_t width = sizeof(float);
+    const auto transferred = binary->_writeFn(binary, parameters, sizeof(parameters), &width, 1);
+    binary->_absoluteCurrentPos += transferred;
+}
+
+// Compare float values so both signs of zero compare equal.
+template <std::uint32_t N>
+inline bool EqualSplineParameters(const float (&left)[N], const float (&right)[N])
+{
+    for (std::uint32_t i = 0; i < N; ++i) {
+        if (left[i] != right[i]) {
+            return false;
+        }
+    }
+    return true;
+}

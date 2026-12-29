@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/e35b36f37fbb874f504e95bc0b365757af990d53058a449a045999e0e34d9a8e.json",
+  "versions": [
+    {
+      "sha256": "e35b36f37fbb874f504e95bc0b365757af990d53058a449a045999e0e34d9a8e",
+      "base": null,
+      "added": [
+        "__real@3f800000",
+        "?SampleIndividualFloatTracks@hkaInterleavedUncompressedAnimationc4ab50@@UEBAXMPEBGIPEAM@Z"
+      ]
+    }
+  ]
+}

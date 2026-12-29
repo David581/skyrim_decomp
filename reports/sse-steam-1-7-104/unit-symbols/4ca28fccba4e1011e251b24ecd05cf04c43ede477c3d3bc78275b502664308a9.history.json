@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/4ca28fccba4e1011e251b24ecd05cf04c43ede477c3d3bc78275b502664308a9.json",
+  "versions": [
+    {
+      "sha256": "4ca28fccba4e1011e251b24ecd05cf04c43ede477c3d3bc78275b502664308a9",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?GetOrCreateOffsetData@TESWorldSpace@@QEAAPEAUOFFSET_DATA@@PEAVTESFile@@@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?GetLastParent@TESFile@@QEAAPEAV1@XZ",
+        "?SizeOf64@CRC32Calculator@@SAXAEAI_K@Z",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??$SetAtImpl@UNoOpPreviousValueFunctor@@@?$BSTScatterTable@U?$PointerMapTraits@PEAVTESFile@@PEAUOFFSET_DATA@@@@@@QEAA_NAEBQEAVTESFile@@AEBQEAUOFFSET_DATA@@AEAUNoOpPreviousValueFunctor@@@Z",
+        "??1AutoMemContext@@QEAA@XZ"
+      ]
+    }
+  ]
+}

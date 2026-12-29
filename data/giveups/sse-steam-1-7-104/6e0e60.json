@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x6e0e60",
+  "records": [
+    {
+      "category": "eh-frame",
+      "tried": [
+        "the release inline and as a member"
+      ],
+      "still_differs": "only the place of the guard in the frame",
+      "suspected_cause": "the guard class of the lock",
+      "best_similarity": 74.46,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

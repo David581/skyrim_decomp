@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/c284ed30ef4356269c558e1162569bc5f8ddc57881c7fc0cbca249ebbd7501a3.json",
+  "versions": [
+    {
+      "sha256": "c284ed30ef4356269c558e1162569bc5f8ddc57881c7fc0cbca249ebbd7501a3",
+      "base": null,
+      "added": [
+        "__imp_GetSystemTimeAsFileTime",
+        "__imp_GetCurrentThreadId",
+        "__imp_GetCurrentProcessId",
+        "__imp_QueryPerformanceCounter",
+        "__security_init_cookie",
+        "__security_cookie",
+        "__security_cookie_complement"
+      ]
+    }
+  ]
+}

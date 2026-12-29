@@ -1,8 +1,9 @@
-// Source exposure: binary-analysis
-// Code origin: written from the pinned image listing; MemoryManager is included from bscore/MemoryManager.h and the bounded copy callees from FreeFunction_10c1d0.h and FreeFunction_10c240.h; member layout follows sibling constructor FreeFunction_586410.h.
+// Source exposure: mixed (the pinned image listing; the executable's RTTI; community declarations and a sibling symbol-file name, through bscore/MemoryManager.h).
+// Code origin: the string is adapted from the merged FreeFunction_610d20.h, the rest is written from the pinned image listing; MemoryManager is included from bscore/MemoryManager.h and the bounded copy callees from FreeFunction_10c1d0.h and FreeFunction_10c240.h; the two constructors 0x5865d0 and 0x586410 share the member layout.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // MemoryManager, Instance, Allocate, Deallocate: from bscore/MemoryManager.h, labelled there; Function10c1d0, Function10c240: from FreeFunction_10c1d0.h and FreeFunction_10c240.h, labelled there
-// ClampLength_5865d0, BufferRelease_5865d0, CopyFrom_589ed0, String_5865d0, ContentID_5865d0, Version_5865d0, SharedPtr_5865d0, ArrayHeap_5865d0, ArrayBase_5865d0, ArrayC8_5865d0, ArrayE0_5865d0, Item_5865d0, AllocateBlock, Set, block, data, length, capacity, unk0C, id, flags, name, value, number, text, ptr, control, size, unk04, id08, str30, str40, ver50, unk68, unk70, str78, flag88, flag89, flag8A, flag8B, flag8C, flag8D, flag8E, flag8F, flag90, str98, ptrA8, ptrB8, arrC8, arrE0, a_block, a_length, a_size, a_out, a_text, a_maxLen, a_number, a_self, a_other: GUESS(low) STANDIN
+// BSPlatform::BSUserContent: EXE_RTTI; as in the merged bscore/BSUserContent_584ba0.h
+// ClampLength_5865d0, BufferRelease_5865d0, CopyFrom_589ed0, CopyFrom_5898c0, a_content, String_5865d0, ContentID_5865d0, Version_5865d0, SharedPtr_5865d0, ArrayHeap_5865d0, ArrayBase_5865d0, ArrayC8_5865d0, ArrayE0_5865d0, Item_5865d0, AllocateBlock, Set, block, data, length, capacity, unk0C, id, flags, name, value, number, text, ptr, control, size, unk04, id08, str30, str40, ver50, unk68, unk70, str78, flag88, flag89, flag8A, flag8B, flag8C, flag8D, flag8E, flag8F, flag90, str98, ptrA8, ptrB8, arrC8, arrE0, a_block, a_length, a_size, a_out, a_text, a_maxLen, a_number, a_self, a_other: GUESS(low) STANDIN
 #pragma once
 
 #include <cstddef>
@@ -13,7 +14,7 @@
 #include "FreeFunction_10c1d0.h"
 #include "FreeFunction_10c240.h"
 
-// Releases a heap buffer on scope exit via the global memory manager.
+// Releases a heap buffer on scope exit via the global memory manager. Other merged strings use it too.
 struct BufferRelease_5865d0
 {
     explicit BufferRelease_5865d0(void* a_block) : block(a_block) {}
@@ -94,6 +95,7 @@ struct String_5865d0
                 length = 0u;
             }
             if (oldData != data && oldData) {
+                // NOTE: original frees the old block in a scope of its own, which cannot throw
                 BufferRelease_5865d0 release(oldData);
             }
         }
@@ -187,10 +189,18 @@ struct ArrayE0_5865d0 : ArrayHeap_5865d0, ArrayBase_5865d0
 };
 static_assert(sizeof(ArrayE0_5865d0) == 0x18, "ArrayE0_5865d0 size");
 
-// Content item constructed from an external descriptor at 0x5865d0.
+namespace BSPlatform
+{
+    class BSUserContent;
+}
+
+// Content item constructed from an external descriptor at 0x5865d0, or from a piece of user content at 0x586410.
+// The merged FreeFunction_58c5e0.h declares it for its callers as MarketplaceContent, the name in the type information, built
+// from the merged string and key classes. The views here are older, and other merged units use this header.
 struct Item_5865d0
 {
-    explicit Item_5865d0(const void* a_other);  // compared: 0x5865d0
+    explicit Item_5865d0(const void* a_other);                   // compared: 0x5865d0
+    explicit Item_5865d0(BSPlatform::BSUserContent& a_content);  // compared: 0x586410
     virtual ~Item_5865d0();
 
     ContentID_5865d0 id08;    // 08
@@ -231,3 +241,6 @@ static_assert(offsetof(Item_5865d0, arrE0) == 0xE0, "Item_5865d0::arrE0 offset")
 
 // Populates an initialized Item_5865d0 from a_other.
 void CopyFrom_589ed0(Item_5865d0* a_self, const void* a_other);  // callee: 0x589ed0
+
+// The same from a piece of user content.
+void CopyFrom_5898c0(Item_5865d0* a_self, BSPlatform::BSUserContent& a_content);  // callee: 0x5898c0

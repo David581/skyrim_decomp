@@ -18,6 +18,7 @@
 
 #include <cstdint>
 #include <cstddef>
+#include "NiPoint3_fe54f0.h"
 
 class NiAVObject;
 class NiRTTI;
@@ -44,12 +45,6 @@ class bhkAttachmentCollisionObject;
 class bhkRigidBody;
 class bhkLimitedHingeConstraint;
 
-struct NiPoint3
-{
-	float x;  // 00
-	float y;  // 04
-	float z;  // 08
-};
 static_assert(sizeof(NiPoint3) == 0xC, "NiPoint3 size");
 
 // NiMatrix3: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)

@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/c3db2b307dbca0f71a37dcda2dcd589fb26543392bf9e2969a88e97558de8837.json",
+  "versions": [
+    {
+      "sha256": "c3db2b307dbca0f71a37dcda2dcd589fb26543392bf9e2969a88e97558de8837",
+      "base": null,
+      "added": [
+        "__xmm@80000000800000008000000080000000",
+        "?ProcessButton@InputHandler@LocalMapMenu@@QEAA_NPEAUMapButton@@@Z",
+        "?g_mapActions@@3PEAUMapActions@@EA",
+        "?g_mapCursor@@3PEAUCursorPosition@@EA",
+        "?g_mouseScale@@3MB",
+        "?g_padScale@@3MB",
+        "?Zoom@ZoomCamera@@QEAAXM@Z"
+      ]
+    }
+  ]
+}

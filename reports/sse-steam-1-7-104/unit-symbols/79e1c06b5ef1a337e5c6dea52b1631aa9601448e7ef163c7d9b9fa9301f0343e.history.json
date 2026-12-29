@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/79e1c06b5ef1a337e5c6dea52b1631aa9601448e7ef163c7d9b9fa9301f0343e.json",
+  "versions": [
+    {
+      "sha256": "79e1c06b5ef1a337e5c6dea52b1631aa9601448e7ef163c7d9b9fa9301f0343e",
+      "base": null,
+      "added": [
+        "__imp__stricmp",
+        "__imp_strcpy_s",
+        "__imp_FindFirstFileA",
+        "__imp_FindClose",
+        "__CxxFrameHandler3",
+        "?Add@FileList1cbd60@@QEAAXPEBD@Z",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "?g_pathFormat1cbd60@@3QBDB",
+        "?Format1cbd60@@YAHPEAD_KPEBDZZ",
+        "memset",
+        "??1MemoryContextScope@@QEAA@XZ",
+        "?t_memoryContext@@3IA"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/d2cc2edc68280c6bbe1e030d9310fa493c1d1ff025a7707e27a40e450745b4e0.json",
+  "versions": [
+    {
+      "sha256": "d2cc2edc68280c6bbe1e030d9310fa493c1d1ff025a7707e27a40e450745b4e0",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Spawn@Hazard@@SAPEAV1@AEBUHazardSpawnData@@@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?g_processLists219e570@@3PEAVProcessLists@@EA",
+        "?GetSystemTimeClock@ProcessLists@@QEBAMXZ",
+        "?g_lastHazardTime3252960@@3MA",
+        "?g_hazardSpawnDelay207a858@@3MA",
+        "?g_hazardManager3230a28@@3PEAVHazardManager@@EA",
+        "?Function7ef110@HazardManager@@QEAAXPEAUHazardOverlapCheck@@@Z",
+        "?GetSmartPointer@?$BSPointerHandleManagerInterface@VActor@@@@SA_NAEBV?$BSPointerHandle@VActor@@@@AEAV?$NiPointer@VActor@@@@@Z",
+        "?g_player31df300@@3PEAVActor@@EA",
+        "?Visit7eefd0@HazardManager@@QEAAXPEAUHazardSearch7ed530@@@Z",
+        "?Function7edef0@Hazard@@QEAAXXZ",
+        "??2Hazard@@SAPEAX_K@Z",
+        "??0TESObjectREFR@@QEAA@XZ",
+        "??_7Hazard@@6BTESForm@@@",
+        "??_7Hazard@@6BBSHandleRefObject@@@",
+        "??_7Hazard@@6B?$BSTEventSink@UBSAnimationGraphEvent@@@@@",
+        "??_7Hazard@@6BIAnimationGraphManagerHolder@@@",
+        "?SetObjectReference@TESObjectREFR@@UEAAXPEAVTESBoundObject@@@Z",
+        "?SetPosition@TESObjectREFR@@QEAAXAEBVNiPoint3@@@Z",
+        "?hNull@BSUntypedPointerHandle@@2V1@B",
+        "?SetActorCause@TESObjectREFR@@UEAAXPEAVActorCause@@@Z",
+        "?AttachReference@TESObjectCELL@@QEAAXPEAVTESObjectREFR@@_N@Z",
+        "?GetData@BGSHazard@@QEAAPEAVBGSHazardData@@XZ",
+        "?g_zeroPoint331c458@@3VNiPoint3@@B",
+        "?GetMatrixAlongfddf10@@YAXAEBVNiPoint3@@AEAVNiMatrix3@@@Z",
+        "?UnitCross@NiPoint3@@QEBA?AV1@AEBV1@@Z",
+        "__xmm@80000000800000008000000080000000",
+        "?Function2eedb0@Hazard@@QEAAXAEBVNiMatrix3@@@Z",
+        "?Function7ed000@@YAXPEAVHazardManager@@PEAVHazard@@@Z",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??1?$BSPointerHandleSmartPointer@V?$BSPointerHandleManagerInterface@VActor@@@@@@QEAA@XZ",
+        "??1?$NiPointer@VActor@@@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z",
+        "??1TESObjectREFR@@UEAA@XZ",
+        "??1ModelHandle@@QEAA@XZ",
+        "??1?$NiPointer@VNiLight@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

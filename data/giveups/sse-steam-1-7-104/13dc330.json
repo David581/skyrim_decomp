@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x13dc330",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "a named end",
+        "an inline helper",
+        "a conditional expression",
+        "the length compared first"
+      ],
+      "still_differs": "only the last steps after the search for a slash differ",
+      "suspected_cause": "a text view class with its own substring method",
+      "best_similarity": 83.52,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

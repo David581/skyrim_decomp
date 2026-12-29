@@ -1,0 +1,231 @@
+{
+  "build": {
+    "added_flags": [
+      "/showIncludes"
+    ],
+    "claim": "Build facts are self-reported by each compile host (tools/verifier/unit_build.py build record). tools/check.py verifies only that they are present and consistent with the runs and the translation unit.",
+    "cleared_environment": [
+      "CL",
+      "EXTERNAL_INCLUDE",
+      "INCLUDE",
+      "LIB",
+      "LIBPATH",
+      "_CL_"
+    ],
+    "hosts": {
+      "homelab-wine": {
+        "command_flags": [
+          "/nologo",
+          "/c",
+          "/O2",
+          "/MD",
+          "/GS-",
+          "/EHsc",
+          "/GR",
+          "/fp:precise",
+          "/Gy",
+          "/showIncludes"
+        ],
+        "object_sha256": "a4b6c28542843fba2536cc78eb1b17e580f9cef8e35c41edd2c7ea044fe722f2",
+        "opened_equals_closure": true,
+        "repository_files_opened": [
+          "reconstruction/bscore/BSFixedString.h",
+          "reconstruction/bscore/BSReadWriteLock.h",
+          "reconstruction/bscore/BSSimpleList_1870f0.h",
+          "reconstruction/bscore/BSTArray_3def40.h",
+          "reconstruction/bscore/MemoryManager.h",
+          "reconstruction/declarations/BSTEventSink.h",
+          "reconstruction/declarations/BaseFormComponent.h",
+          "reconstruction/skyrim_shared/actors/ActorState_785fe0.h",
+          "reconstruction/skyrim_shared/actors/Character_6d61e0.cpp",
+          "reconstruction/skyrim_shared/actors/Character_6d61e0.h",
+          "reconstruction/skyrim_shared/actors/TESNPC_675e50.h",
+          "reconstruction/skyrim_shared/actors/TESRace_3c5690.h",
+          "reconstruction/skyrim_shared/forms/BGSDefaultObjectManager_6a4840.h",
+          "reconstruction/skyrim_shared/forms/TESForm_6b3a20.h"
+        ]
+      }
+    }
+  },
+  "ci_confirmation": {
+    "base_sha": "71cf9d04cb7ab102fac65ae02e270bc60a4ef1ba",
+    "build_id": "sse-steam-1-7-104",
+    "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
+    "conclusion": "success",
+    "event": "pull_request",
+    "first_host": {
+      "host_id": "homelab-wine",
+      "loader": "wine",
+      "machine": "homelab-podman",
+      "os": "linux"
+    },
+    "head_sha": "b9533fedc08acd521384247dbcf3988a712ef196",
+    "host_id": "github-windows-native",
+    "job": "hash",
+    "kind": "pr-check-hash",
+    "layout_sha256": "c1265c1d8abd26835cf09ca8a4767a7c97a7e2ab4c99cfbd9b859c16bb57ed12",
+    "loader": "native",
+    "machine": "github-hosted-windows",
+    "map_status": "pass",
+    "normalized_sha256": "b814fdb6a17a1e87507f3c9d3a642d013755acbfbb0d79f82631071afd661c37",
+    "os": "windows",
+    "recipe_sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838",
+    "result": "hash-match",
+    "run_attempt": 1,
+    "run_id": 52630491117,
+    "rva": "0x6d61e0",
+    "schema": 2,
+    "source_sha256": "a020a4336186cf0b4d8c8fe53450b4d98fe8ec6a775456eb2ef2983398894b93",
+    "status": "pass",
+    "symbols": [
+      "?DispelPermanentMagic6d61e0@Actor@@QEAAX_N000@Z"
+    ],
+    "target": {
+      "extraction": "linked-reference-inference",
+      "layout_sha256": "c1265c1d8abd26835cf09ca8a4767a7c97a7e2ab4c99cfbd9b859c16bb57ed12",
+      "normalized_sha256": "b814fdb6a17a1e87507f3c9d3a642d013755acbfbb0d79f82631071afd661c37",
+      "rva": 7168480,
+      "size": 494
+    },
+    "toolset": "MATCH",
+    "unit": "reconstruction/skyrim_shared/actors/Character_6d61e0.cpp",
+    "workflow": ".github/workflows/pr-check.yml"
+  },
+  "drafter_model": "Claude Opus 5.5 (claude-opus-5-5)",
+  "function_id": "sse-steam-1-7-104-0x6d61e0",
+  "match_record_schema": 2,
+  "notes": [
+    "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
+  ],
+  "recipe": {
+    "path": "reconstruction/recipes/msvc-19.16.27054-o2.json",
+    "sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838"
+  },
+  "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
+  "runs": [
+    {
+      "compared_on": "homelab-wine",
+      "compiled_on": "homelab-wine",
+      "report": {
+        "acceptance": "not-evaluated",
+        "candidate": {
+          "code_section_sha256": "69704cff1af32edba199e60778c720ade35382ce00bfec879e94536344ac5f9b",
+          "code_sections": 2,
+          "object_sha256": "a4b6c28542843fba2536cc78eb1b17e580f9cef8e35c41edd2c7ea044fe722f2"
+        },
+        "comparator": {
+          "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
+          "version": "0.6.1-runtime"
+        },
+        "contract_version": 2,
+        "coverage": {
+          "aliases_declared": [],
+          "code_bytes_by_reference": 56,
+          "code_bytes_exact": 438,
+          "code_bytes_total": 494,
+          "eh": {
+            "bytes": 104,
+            "handlers": {
+              "__CxxFrameHandler3": 1
+            },
+            "int_fields": 10,
+            "ref_fields": 10,
+            "structures": {
+              "funcinfo": 1,
+              "ip_to_state": 3,
+              "unwind_map_entry": 1
+            },
+            "type_names_compared": 0
+          },
+          "funclet_bytes_by_reference": 4,
+          "funclet_bytes_exact": 8,
+          "funclet_bytes_total": 12,
+          "funclet_end_evidence": {
+            "funclet-entry": 1
+          },
+          "funclet_ranges": [
+            [
+              23672653,
+              12
+            ]
+          ],
+          "funclet_sections": 1,
+          "relocations_by_type": {
+            "REL32": 15
+          },
+          "self_rva_fields": 0,
+          "unwind": "covered",
+          "unwind_bytes_exact": 24,
+          "unwind_chained_entries": 0,
+          "unwind_entries": 1
+        },
+        "detail": "all contract v2 checks passed",
+        "function": {
+          "build_id": "sse-steam-1-7-104",
+          "rva": 7168480,
+          "size": 494,
+          "symbol": "?DispelPermanentMagic6d61e0@Actor@@QEAAX_N000@Z"
+        },
+        "reason": "all-checks-passed",
+        "recipe": {
+          "compiler_binary_sha256": "5d118b3d66dd574616ea5be3b74d20793a4f37a0fa067cf09c52388a8c492e7e",
+          "compiler_version": "19.16.27054 for x64 (toolset dir 14.16.27023, VS 2017 15.9.85 manifest)",
+          "flags": [
+            "/nologo",
+            "/c",
+            "/O2",
+            "/MD",
+            "/GS-",
+            "/EHsc",
+            "/GR",
+            "/fp:precise",
+            "/Gy"
+          ],
+          "recipe_sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838"
+        },
+        "report_schema": 1,
+        "result": "pass",
+        "source": {
+          "path": "reconstruction/skyrim_shared/actors/Character_6d61e0.cpp",
+          "source_revision": "a020a4336186cf0b4d8c8fe53450b4d98fe8ec6a775456eb2ef2983398894b93"
+        },
+        "symbol_map_sha256": "f85c768e3c7cd58da24f5910a3a47f148a447a54e0ec48d91b811299aa8a1e0e",
+        "target": {
+          "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
+          "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
+        },
+        "task_id": "sse-steam-1-7-104-0x6d61e0"
+      }
+    }
+  ],
+  "source": {
+    "compiled": "reconstruction/skyrim_shared/actors/Character_6d61e0.cpp",
+    "digest": "a020a4336186cf0b4d8c8fe53450b4d98fe8ec6a775456eb2ef2983398894b93",
+    "digest_method": "tu-sha256-v2",
+    "translation_unit": [
+      "reconstruction/bscore/BSFixedString.h",
+      "reconstruction/bscore/BSReadWriteLock.h",
+      "reconstruction/bscore/BSSimpleList_1870f0.h",
+      "reconstruction/bscore/BSTArray_3def40.h",
+      "reconstruction/bscore/MemoryManager.h",
+      "reconstruction/declarations/BSTEventSink.h",
+      "reconstruction/declarations/BaseFormComponent.h",
+      "reconstruction/skyrim_shared/actors/ActorState_785fe0.h",
+      "reconstruction/skyrim_shared/actors/Character_6d61e0.cpp",
+      "reconstruction/skyrim_shared/actors/Character_6d61e0.h",
+      "reconstruction/skyrim_shared/actors/TESNPC_675e50.h",
+      "reconstruction/skyrim_shared/actors/TESRace_3c5690.h",
+      "reconstruction/skyrim_shared/forms/BGSDefaultObjectManager_6a4840.h",
+      "reconstruction/skyrim_shared/forms/TESForm_6b3a20.h"
+    ]
+  },
+  "submitter": "alphatech-development",
+  "symbol_map": {
+    "path": "reports/sse-steam-1-7-104/unit-symbols/f85c768e3c7cd58da24f5910a3a47f148a447a54e0ec48d91b811299aa8a1e0e.json",
+    "sha256": "f85c768e3c7cd58da24f5910a3a47f148a447a54e0ec48d91b811299aa8a1e0e"
+  },
+  "toolchain_pin": {
+    "path": "tools/verifier/pinned.sha256",
+    "sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf"
+  }
+}

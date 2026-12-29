@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/2329abdf81a3a9b223d326bf6e7f6d0569f394cfbb9430f8e2b005c8eef04b04.json",
+  "versions": [
+    {
+      "sha256": "2329abdf81a3a9b223d326bf6e7f6d0569f394cfbb9430f8e2b005c8eef04b04",
+      "base": null,
+      "added": [
+        "__imp_GetCurrentThreadId",
+        "__CxxFrameHandler3",
+        "?Start@Interaction6f2770@@QEAA_NPEAVActor@@PEAUInteractionAction6f2770@@@Z",
+        "??0BSSpinLockGuard@@QEAA@AEAVBSSpinLock@@@Z",
+        "?Length@@YAIAEBVBSFixedStringCI@@@Z",
+        "?g_interactionHeapState@@3IA",
+        "?g_interactionHeap@@3UInteractionHeap6f2770@@A",
+        "?StartHeap@InteractionHeap6f2770@@QEAAXPEAI@Z",
+        "?Allocate@InteractionHeap6f2770@@QEAAPEAX_KI_N@Z",
+        "??0InstantInteractionCallback@@QEAA@PEAVActor@@AEBVBSFixedStringCI@@@Z",
+        "?Assign@InteractionCallback6f2770@@QEAAAEAU1@PEAVInstantInteractionCallback@@@Z",
+        "?Queue@@YA_KAEBVBSFixedStringCI@@PEAVActor@@HHPEAVInstantInteractionCallback@@PEAVBSSpinLock@@_N@Z",
+        "??1BSSpinLockGuard@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

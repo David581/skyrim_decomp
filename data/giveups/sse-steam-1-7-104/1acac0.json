@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x1acac0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "many forms of the lock guard"
+      ],
+      "still_differs": "where two values are kept",
+      "suspected_cause": "the form of the lock guard and of its extra copy",
+      "best_similarity": 98.0,
+      "similarity_basis": "share of equal instructions in a local variant checker",
+      "model": "claude-code",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

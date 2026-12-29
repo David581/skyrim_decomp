@@ -15,6 +15,7 @@
 // Sibling source: fo4-private@1b765c70 src/Game/AI/Combat/CombatBehaviorThread.cpp:108
 // CombatBehaviorThread::SetCurrentNode, CombatBehaviorThread::operator new: GUESS(low); the first is declared only, for its callers
 // CombatBehaviorThread::Load, CombatBehaviorThread::CombatBehaviorThread: CRASHLOGGER_PDB(59818@2026.10.24); declared only, for their callers
+// CombatBehaviorThread::Abort: CRASHLOGGER_PDB(59818@2026.10.24); declared only, for its callers, as in the merged CombatBehaviorThread_873160.h
 // BGSLoadGameBuffer: COMMUNITY(powerof3/CommonLibSSE@654e55f7979c1733033d5dbef176e43827bac944, GPL-3.0)
 #pragma once
 #include "../../../bscore/MemoryManager.h"
@@ -72,6 +73,7 @@ public:
     void Push(const CombatBehaviorTreeNode* const* node);
     void Descend(unsigned int index);
     void SetFailed(bool a_failed);  // callee at 0x8732d0
+    void Abort();  // callee at 0x873160
     void SetCurrentNode(const CombatBehaviorTreeNode* a_node);  // callee at 0x873020
     static void Load(BGSLoadGameBuffer* a_buffer, CombatBehaviorThread* a_thread);  // callee at 0x8734d0
     static void* operator new(std::size_t a_size) { return MemoryManager::Instance().Allocate(a_size, 0, false); }

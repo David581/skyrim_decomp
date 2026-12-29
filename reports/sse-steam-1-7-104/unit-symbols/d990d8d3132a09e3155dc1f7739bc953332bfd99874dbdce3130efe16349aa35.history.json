@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/d990d8d3132a09e3155dc1f7739bc953332bfd99874dbdce3130efe16349aa35.json",
+  "versions": [
+    {
+      "sha256": "d990d8d3132a09e3155dc1f7739bc953332bfd99874dbdce3130efe16349aa35",
+      "base": null,
+      "added": [
+        "__imp__stricmp",
+        "__imp_atof",
+        "?ConfigureIL@@YA_NPEBUSCRIPT_PARAMETER@@PEAVScriptData@@PEAVTESObjectREFR@@2PEAVScript@@PEAVScriptLocals@@AEANAEAI@Z",
+        "memset",
+        "?ParseParameters@Script@@SA_NPEBUSCRIPT_PARAMETER@@PEAVScriptData@@AEAIPEAVTESObjectREFR@@3PEAV1@PEAVScriptLocals@@ZZ",
+        "?g_emptyText1b58020@@3QBDB",
+        "?g_31dfb70@@3PEAVConsoleLog@@EA",
+        "?g_text1843800@@3QBDB",
+        "?Function90f1b0@ConsoleLog@@QEAAHPEBDZZ",
+        "?g_text1842900@@3QBDB",
+        "?CompareOptions15a990c@@YAHPEBD0@Z",
+        "??_C@_00CNPNBAHC@@",
+        "?g_setting34363b8@@3MA",
+        "??_C@_04NBAGBPGE@bias@",
+        "?g_setting34363b4@@3MA",
+        "??_C@_06KGHINEPG@radius@",
+        "?g_setting34363b0@@3MA",
+        "?g_text1843878@@3QBDB",
+        "?g_setting34363bc@@3_NA",
+        "?g_text1843888@@3QBDB",
+        "?g_text1843b08@@3QBDB",
+        "??_C@_05FPBGKCKL@final@",
+        "?g_request37efd0@@3PEAUDisplayRequest37efd0@@EA",
+        "??_C@_06JEMIPBKD@rawind@",
+        "??_C@_06IKLLLDHL@normal@",
+        "?g_setting34363bd@@3_NA",
+        "?g_text18438b8@@3QBDB",
+        "?g_text18438c8@@3QBDB",
+        "?g_text1843b28@@3QBDB"
+      ]
+    }
+  ]
+}

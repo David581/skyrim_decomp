@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/0d0c563d35030aa476d2731fa3be6a9b6b74208e3eb858c84aa6f8a0f1709117.json",
+  "versions": [
+    {
+      "sha256": "0d0c563d35030aa476d2731fa3be6a9b6b74208e3eb858c84aa6f8a0f1709117",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Setup@ImageSpaceEffectFullScreenBlur@@UEAAXPEAVImageSpaceManager@@PEAVImageSpaceEffectParam@@@Z",
+        "?Function1553df0@ImageSpaceEffect@@QEAAXI@Z",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??0ImageSpaceShaderParam@@QEAA@XZ",
+        "?Function152b1e0@ImageSpaceShaderParam@@QEAAXXZ",
+        "?ResizeConstantGroup@ImageSpaceShaderParam@@QEAAXHH@Z",
+        "?g_dofParams20d7410@@3PAMA",
+        "?Function152b1b0@ImageSpaceShaderParam@@QEAAXHPEBMH@Z",
+        "?Function1554150@ImageSpaceEffect@@QEAAXIPEAV1@PEAVImageSpaceShaderParam@@I@Z",
+        "?Function1554270@ImageSpaceEffect@@QEAAXIII@Z",
+        "?Function1554310@ImageSpaceEffect@@QEAAXIIIII@Z",
+        "??3@YAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

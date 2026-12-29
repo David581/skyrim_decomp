@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/a2dcd414b5b288bc805e33fafcd440b5569edc87b7912fbff62de15c911bc111.json",
+  "versions": [
+    {
+      "sha256": "a2dcd414b5b288bc805e33fafcd440b5569edc87b7912fbff62de15c911bc111",
+      "base": null,
+      "added": [
+        "__real@7f7fffff",
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?ProcessLow@BGSProcedureFlightGrab@@AEBAXAEAVBGSProcessContext@@@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?UpdateExecState@BGSProcedureFlightGrab@@AEBAXAEAVBGSProcessContext@@@Z",
+        "?GetSmartPointer@?$HandleManager17ebe0@VTESObjectREFR@@@@SA_NAEBV?$BSPointerHandle@VTESObjectREFR@@@@AEAV?$NiPointer@VTESObjectREFR@@@@@Z",
+        "?Function673b40@Actor@@QEBA_NXZ",
+        "?SetFlyState@Actor@@QEAA_NW4FLY_STATE@@@Z",
+        "?Function4f5400@PathingRequestFly@@SAIXZ",
+        "?QMovementControllerNPC@Actor@@QEBAAEBV?$BSTSmartPointer@VMovementControllerNPC@@UBSTSmartPointerIntrusiveRefCount@@@@XZ",
+        "?g_movementInterfaceKey3350988@@3UMovementInterfaceKey@@B",
+        "?Kill_impl2@Actor@@QEAAXPEAV1@M_N1@Z",
+        "?SetNodeSucceeded@BGSProcessContext@@QEAAXXZ",
+        "??2PathingRequestFly@@SAPEAX_K@Z",
+        "??0PathingRequestFly@@QEAA@XZ",
+        "?GetHandle@TESObjectREFR@@QEAA?AV?$BSPointerHandle@VTESObjectREFR@@@@XZ",
+        "?g_operationsMeter31e7768@@3PEAVBGSAIOperationsMeter@@EA",
+        "?LogPathing@BGSAIOperationsMeter@@QEAAXXZ",
+        "?GetWorldSpace@TESObjectREFR@@QEBAPEAVTESWorldSpace@@XZ",
+        "?BuildRequest@Actor@@QEAAXAEBV?$BSTSmartPointer@VBSPathingRequest@@UBSTSmartPointerIntrusiveRefCount@@@@AEBVNiPoint3@@PEAVTESObjectCELL@@PEAVTESWorldSpace@@MPEAVBSPathingAvoidNodeArray@@@Z",
+        "?SetPathfindingGoal@Actor@@QEAA_NAEBV?$BSTSmartPointer@VBSPathingRequest@@UBSTSmartPointerIntrusiveRefCount@@@@@Z",
+        "??1?$BSPointerHandleSmartPointer@V?$HandleManager17ebe0@VTESObjectREFR@@@@@@QEAA@XZ",
+        "??1?$BSTSmartPointer@VMovementControllerNPC@@UBSTSmartPointerIntrusiveRefCount@@@@QEAA@XZ",
+        "??1?$BSTSmartPointer@VBSPathingRequest@@UBSTSmartPointerIntrusiveRefCount@@@@QEAA@XZ",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z",
+        "??1?$BSTSmartPointer@VPathingRequestFly@@UBSTSmartPointerIntrusiveRefCount@@@@QEAA@XZ",
+        "??1?$NiPointer@VTESObjectREFR@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

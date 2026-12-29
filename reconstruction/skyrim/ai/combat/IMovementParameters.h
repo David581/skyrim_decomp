@@ -6,6 +6,9 @@
 // CombatPath::GetRequest, CombatPathingRequest::defaultParameters, CombatPath::actor, IMovementParameters::GetMaxSpeed, IMovementParameters::GetAcceleration, IMovementParameters::GetDeceleration, IMovementParameters::GetAngleAcceleration, IMovementParameters::GetRotationSpeedMult, IMovementParameters::GetType: GUESS(low); the name is ours, the Fallout 4 source has none of that name in that scope
 // BSTSmartPointer, BSTSmartPointer::_ptr, BSIntrusiveRefCounted, ActorState, ActorValueOwner, MagicTarget, TESForm: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); only the sizes and bases used here are declared
 // CombatPath::Slot01, CombatPath::Slot02, CombatPath::Slot03, CombatPath::Slot04, CombatPath::unk08, CombatPathingRequest::unk010, BSTSmartPointer::Attach, IMovementParameters::unk0C, TESForm::unk08, TESObjectREFR::unk30, MagicTarget::unk08, ActorState::unk08, ActorRefPtr: GUESS(low)
+// RACE_DATA::accelerate, RACE_DATA::decelerate, RACE_DATA::angleAccelerate: CRASHLOGGER_PDB(59818@2026.10.24)
+// RACE_DATA, TESRace, TESRace::data, Actor::race: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); offsets from the pinned image listing
+// RACE_DATA::unk00, RACE_DATA::unk40, TESRace::unk20, Actor::unkD0, Actor::Function6a65b0, a_parameters: GUESS(low)
 // BSPointerHandleManagerInterface, BSPointerHandleSmartPointer, BSPointerHandle, BSHandleRefObject, NiPointer: from skyrim_shared/refs/BSPointerHandleLookup.h, labelled there
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_1408b0000_6_f4.cpp:185
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_14070f300.cpp:76
@@ -20,6 +23,10 @@
 #include <intrin.h>
 
 #include "../../../skyrim_shared/refs/BSPointerHandleLookup.h"
+
+template <class T>
+class BSTSmartPointer;
+class IMovementParameters;
 
 class TESForm
 {
@@ -36,6 +43,26 @@ public:
     std::uint8_t unk30[0x70];  // 30
 };
 static_assert(sizeof(TESObjectREFR) == 0xA0, "TESObjectREFR size");
+
+// The numbers of a race record. Partial view, with the three rates that are read.
+struct RACE_DATA
+{
+    std::uint8_t unk00[0x38];      // 00
+    float        accelerate;       // 38
+    float        decelerate;       // 3C
+    std::uint8_t unk40[0x34];      // 40
+    float        angleAccelerate;  // 74
+};
+static_assert(offsetof(RACE_DATA, accelerate) == 0x38, "RACE_DATA::accelerate offset");
+static_assert(offsetof(RACE_DATA, angleAccelerate) == 0x74, "RACE_DATA::angleAccelerate offset");
+
+class TESRace : public TESForm
+{
+public:
+    std::uint8_t unk20[0xC8];  // 20
+    RACE_DATA    data;         // E8
+};
+static_assert(offsetof(TESRace, data) == 0xE8, "TESRace::data offset");
 
 class MagicTarget
 {
@@ -70,7 +97,14 @@ public:
     float GetNormalizedDeceleration() const;       // callee at 0x6861e0, declared only
     float GetNormalizedAngleAcceleration() const;  // callee at 0x686220, declared only
     bool  GetWantSprinting() const;                // callee at 0x6aec50, declared only
+
+    // Makes the movement parameters that belong to the rates of the race.
+    void Function6a65b0(BSTSmartPointer<IMovementParameters>& a_parameters) const;  // compared: 0x6a65b0
+
+    std::uint8_t unkD0[0x128];  // 0D0
+    TESRace*     race;          // 1F8
 };
+static_assert(offsetof(Actor, race) == 0x1F8, "Actor::race offset");
 
 using ActorHandle = BSPointerHandle<Actor>;
 using ActorRefPtr = BSPointerHandleSmartPointer<BSPointerHandleManagerInterface<Actor>>;

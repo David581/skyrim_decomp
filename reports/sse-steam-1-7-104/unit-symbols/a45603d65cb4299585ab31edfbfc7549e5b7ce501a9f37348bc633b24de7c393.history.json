@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/a45603d65cb4299585ab31edfbfc7549e5b7ce501a9f37348bc633b24de7c393.json",
+  "versions": [
+    {
+      "sha256": "a45603d65cb4299585ab31edfbfc7549e5b7ce501a9f37348bc633b24de7c393",
+      "base": null,
+      "added": [
+        "__real@3f800000",
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "??$ForEachImpl@V?$Shim@UCellRefGridCollector_2c2730@@@CellRefTable_2c04e0@@@CellRefTable_2c04e0@@QEBA?AW4ForEachResult@@AEAV?$Shim@UCellRefGridCollector_2c2730@@@0@@Z",
+        "?Add@CellRefArray_2c2730@@QEAAIAEBVCellRefPointer_2c04e0@@@Z",
+        "?AttachReference@TESObjectCELL_2c04e0@@QEAAXPEAVCellRef_2c04e0@@_N@Z",
+        "??1CellRefPointer_2c04e0@@QEAA@XZ"
+      ]
+    }
+  ]
+}

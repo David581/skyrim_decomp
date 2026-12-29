@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/190d05f6531b5c596a44f5435c7d27941d2fc5faa66ce704f6cdef7687bbd28a.json",
+  "versions": [
+    {
+      "sha256": "190d05f6531b5c596a44f5435c7d27941d2fc5faa66ce704f6cdef7687bbd28a",
+      "base": null,
+      "added": [
+        "??0CompressedArchiveStream_ec7160@@QEAA@AEBV0@@Z",
+        "??0ArchiveStream_ec6be0@@QEAA@AEBV0@@Z",
+        "??_7CompressedArchiveStream_ec7160@@6B@"
+      ]
+    }
+  ]
+}

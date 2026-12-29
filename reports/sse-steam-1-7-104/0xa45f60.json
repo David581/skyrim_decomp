@@ -1,0 +1,198 @@
+{
+  "build": {
+    "added_flags": [
+      "/showIncludes"
+    ],
+    "claim": "Build facts are self-reported by each compile host (tools/verifier/unit_build.py build record). tools/check.py verifies only that they are present and consistent with the runs and the translation unit.",
+    "cleared_environment": [
+      "CL",
+      "EXTERNAL_INCLUDE",
+      "INCLUDE",
+      "LIB",
+      "LIBPATH",
+      "_CL_"
+    ],
+    "hosts": {
+      "homelab-wine": {
+        "command_flags": [
+          "/nologo",
+          "/c",
+          "/O2",
+          "/MD",
+          "/GS-",
+          "/EHsc",
+          "/GR",
+          "/fp:precise",
+          "/Gy",
+          "/showIncludes"
+        ],
+        "object_sha256": "2b4f0a8d82e64b417739c9a6a7d62a9e71f0fa59499ba477c288603d50b255ae",
+        "opened_equals_closure": true,
+        "repository_files_opened": [
+          "reconstruction/skyrim/papyrus/PapyrusObjectReference_a45f60.cpp",
+          "reconstruction/skyrim/papyrus/PapyrusObjectReference_a45f60.h",
+          "reconstruction/skyrim_shared/forms/TESForm_2b68d0.h",
+          "reconstruction/skyrim_shared/refs/TESObjectREFR_2ef670.h"
+        ]
+      }
+    }
+  },
+  "ci_confirmation": {
+    "base_sha": "107b7d846750bcd2654cf48081d5c3f00f032d1f",
+    "build_id": "sse-steam-1-7-104",
+    "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
+    "conclusion": "success",
+    "event": "pull_request",
+    "first_host": {
+      "host_id": "homelab-wine",
+      "loader": "wine",
+      "machine": "homelab-podman",
+      "os": "linux"
+    },
+    "head_sha": "69577be514343a39c0797e69b119615f7004d8c5",
+    "host_id": "github-windows-native",
+    "job": "hash",
+    "kind": "pr-check-hash",
+    "layout_sha256": "9f7de630d75aff0922ca58870f4b6e4bed1b05b59b6cb3dbe29590df03b21d66",
+    "loader": "native",
+    "machine": "github-hosted-windows",
+    "map_status": "pass",
+    "normalized_sha256": "370cbf93dbfba10210f8a1d230c5ca295e086c1720b8f3642bf6b316b7026d7e",
+    "os": "windows",
+    "recipe_sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838",
+    "result": "hash-match",
+    "run_attempt": 1,
+    "run_id": 52630272924,
+    "rva": "0xa45f60",
+    "schema": 2,
+    "source_sha256": "37f59cc9c7746df19387b320e753f2a2c4984e9a04b47dafc7b72ddb345a6267",
+    "status": "pass",
+    "symbols": [
+      "?IgnoreFriendlyHits@PapyrusObjectReference@@SAXPEAVIVirtualMachine@BSScript@@IPEAVTESObjectREFR@@_N@Z"
+    ],
+    "target": {
+      "extraction": "linked-reference-inference",
+      "layout_sha256": "9f7de630d75aff0922ca58870f4b6e4bed1b05b59b6cb3dbe29590df03b21d66",
+      "normalized_sha256": "370cbf93dbfba10210f8a1d230c5ca295e086c1720b8f3642bf6b316b7026d7e",
+      "rva": 10772320,
+      "size": 41
+    },
+    "toolset": "MATCH",
+    "unit": "reconstruction/skyrim/papyrus/PapyrusObjectReference_a45f60.cpp",
+    "workflow": ".github/workflows/pr-check.yml"
+  },
+  "drafter_model": "OpenAI Codex (GPT-6)",
+  "function_id": "sse-steam-1-7-104-0xa45f60",
+  "match_record_schema": 2,
+  "notes": [
+    "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
+  ],
+  "recipe": {
+    "path": "reconstruction/recipes/msvc-19.16.27054-o2.json",
+    "sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838"
+  },
+  "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
+  "runs": [
+    {
+      "compared_on": "homelab-wine",
+      "compiled_on": "homelab-wine",
+      "report": {
+        "acceptance": "not-evaluated",
+        "candidate": {
+          "code_section_sha256": "132c4b104e8a31eb0c871d33177a41d48340fa6da0e330b4c5d0613638d9049c",
+          "code_sections": 1,
+          "object_sha256": "2b4f0a8d82e64b417739c9a6a7d62a9e71f0fa59499ba477c288603d50b255ae"
+        },
+        "comparator": {
+          "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
+          "version": "0.6.1-runtime"
+        },
+        "contract_version": 2,
+        "coverage": {
+          "aliases_declared": [],
+          "code_bytes_by_reference": 4,
+          "code_bytes_exact": 37,
+          "code_bytes_total": 41,
+          "eh": {
+            "bytes": 8,
+            "handlers": {},
+            "int_fields": 0,
+            "ref_fields": 0,
+            "structures": {},
+            "type_names_compared": 0
+          },
+          "funclet_bytes_by_reference": 0,
+          "funclet_bytes_exact": 0,
+          "funclet_bytes_total": 0,
+          "funclet_end_evidence": {},
+          "funclet_ranges": [],
+          "funclet_sections": 0,
+          "relocations_by_type": {
+            "REL32": 1
+          },
+          "self_rva_fields": 0,
+          "unwind": "covered",
+          "unwind_bytes_exact": 8,
+          "unwind_chained_entries": 0,
+          "unwind_entries": 1
+        },
+        "detail": "all contract v2 checks passed",
+        "function": {
+          "build_id": "sse-steam-1-7-104",
+          "rva": 10772320,
+          "size": 41,
+          "symbol": "?IgnoreFriendlyHits@PapyrusObjectReference@@SAXPEAVIVirtualMachine@BSScript@@IPEAVTESObjectREFR@@_N@Z"
+        },
+        "reason": "all-checks-passed",
+        "recipe": {
+          "compiler_binary_sha256": "5d118b3d66dd574616ea5be3b74d20793a4f37a0fa067cf09c52388a8c492e7e",
+          "compiler_version": "19.16.27054 for x64 (toolset dir 14.16.27023, VS 2017 15.9.85 manifest)",
+          "flags": [
+            "/nologo",
+            "/c",
+            "/O2",
+            "/MD",
+            "/GS-",
+            "/EHsc",
+            "/GR",
+            "/fp:precise",
+            "/Gy"
+          ],
+          "recipe_sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838"
+        },
+        "report_schema": 1,
+        "result": "pass",
+        "source": {
+          "path": "reconstruction/skyrim/papyrus/PapyrusObjectReference_a45f60.cpp",
+          "source_revision": "37f59cc9c7746df19387b320e753f2a2c4984e9a04b47dafc7b72ddb345a6267"
+        },
+        "symbol_map_sha256": "60fb7870f3784b6a80d8b4af59a4a349e8a83ea8f22a233ea3b3af6680a86d3d",
+        "target": {
+          "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
+          "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
+        },
+        "task_id": "sse-steam-1-7-104-0xa45f60"
+      }
+    }
+  ],
+  "source": {
+    "compiled": "reconstruction/skyrim/papyrus/PapyrusObjectReference_a45f60.cpp",
+    "digest": "37f59cc9c7746df19387b320e753f2a2c4984e9a04b47dafc7b72ddb345a6267",
+    "digest_method": "tu-sha256-v2",
+    "translation_unit": [
+      "reconstruction/skyrim/papyrus/PapyrusObjectReference_a45f60.cpp",
+      "reconstruction/skyrim/papyrus/PapyrusObjectReference_a45f60.h",
+      "reconstruction/skyrim_shared/forms/TESForm_2b68d0.h",
+      "reconstruction/skyrim_shared/refs/TESObjectREFR_2ef670.h"
+    ]
+  },
+  "submitter": "pondturtle",
+  "symbol_map": {
+    "path": "reports/sse-steam-1-7-104/unit-symbols/60fb7870f3784b6a80d8b4af59a4a349e8a83ea8f22a233ea3b3af6680a86d3d.json",
+    "sha256": "60fb7870f3784b6a80d8b4af59a4a349e8a83ea8f22a233ea3b3af6680a86d3d"
+  },
+  "toolchain_pin": {
+    "path": "tools/verifier/pinned.sha256",
+    "sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf"
+  }
+}

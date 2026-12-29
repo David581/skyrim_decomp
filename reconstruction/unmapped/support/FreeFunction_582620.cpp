@@ -25,6 +25,7 @@
 #include "FreeFunction_582620.h"
 
 // Gives the array a_newSize entries: entries past the new size are destroyed, and new ones are default-constructed.
+// Growth constructs only the new range; shrinking destroys the range past a_newSize.
 template <class Array>
 bool ResizeOwningArray(Array* a_array, std::uint32_t a_newSize)
 {

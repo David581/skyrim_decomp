@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/b1b503a29d2122637d1ccaee854b02352fcbb5f265ee62bc0a231cf5cff7c8db.json",
+  "versions": [
+    {
+      "sha256": "b1b503a29d2122637d1ccaee854b02352fcbb5f265ee62bc0a231cf5cff7c8db",
+      "base": null,
+      "added": [
+        "??1MovementPlannerAgentNavmeshBounds@@UEAA@XZ",
+        "??_7MovementPlannerAgentNavmeshBounds@@6BNavmeshBoundsAgentBase@@@",
+        "??_7MovementPlannerAgentNavmeshBounds@@6BNavmeshBoundsIface18@@@",
+        "??_7MovementPlannerAgentNavmeshBounds@@6BNavmeshBoundsIface20@@@",
+        "??1NavmeshBoundsStateB0@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z",
+        "??1NavmeshBoundsGrid@@QEAA@XZ",
+        "??1NavmeshBoundsTail@@QEAA@XZ",
+        "??1NavmeshBoundsInterface@@UEAA@XZ",
+        "??1NavmeshBoundsAgentBase@@UEAA@XZ"
+      ]
+    }
+  ]
+}

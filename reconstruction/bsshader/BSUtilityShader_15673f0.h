@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // BSUtilityShader, BSUtilityShader::SetupGeometry, BSRenderPass, BSShaderProperty, NiCamera, NiAlphaProperty, GetAlphaBlending, BSShadowLight, BSLight, NiLight, AsParticlesGeom, rendererTexture: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // BSShaderAccumulator, GetCurrentAccumulator, fadeNodeMap, silhouetteColor, eyePosition, BSFadeNode, currentFade, BSLeafAnimNode, AsLeafAnimNode, sqrDistanceToCamera, leafAmplitudeRefr, leafFrequency, runningTime, BSLightingShaderProperty, envmapLODFade, ShadowSceneNode, windMagnitude, BSGeometry, NiBound, modelBound, passEnum, accumulationHint, extraParam, lodMode, numLights, sceneLights, shaderProperty, fadeNode, effectData, lodFade, currentTechnique, currentTechniqueMask, SetScissorRect, D3DXMatrixTranspose, D3DXVec3TransformCoord, BSEffectShaderData, BSEffectShaderProperty, NiSourceTexture, NiPoint3, NiMatrix3, NiTransform, NiColor, NiColorA, NiObjectNET, NiAVObject, D3DXMATRIX: CRASHLOGGER_PDB(59818@2026.10.24)
-// Function*, GetSceneLights, GetAlphaProperty, HasFlag, VertexShader, PixelShader, ConstantGroup and its members, constantGroups, GetConstantGroup, constantTable, DeviceContext, MappedBuffer, Renderer, RendererShadowState, RendererTexture, baseTexture, alphaThreshold, emittanceColor, BSFadeNodeMap, BSFadeNodeMapItem, GetAt, KeyToHashIndex, IsKeysEqual, fadeNodeCount, nearPlane, farPlane, radius, depthRange, scissor* members, Technique value names, kStencilFade, slot names, g_* globals, unk*, unrecovered*: GUESS(low)
+// Function*, GetSceneLights, GetAlphaProperty, HasFlag, VertexShader, PixelShader, ConstantGroup, ConstantGroup::Map, ConstantGroup::Unmap, ConstantGroup::GetConstant, constantGroups, GetConstantGroup, constantTable, DeviceContext, MappedBuffer, Renderer, RendererShadowState, RendererTexture, baseTexture, alphaThreshold, emittanceColor, BSFadeNodeMap, BSFadeNodeMapItem, GetAt, KeyToHashIndex, IsKeysEqual, fadeNodeCount, nearPlane, farPlane, radius, depthRange, scissor* members, Technique value names, kStencilFade, slot names, g_* globals, unk*, unrecovered*: GUESS(low)
 // Limitation: NiMatrix3::operator* is written here as a loop over the rows, while the unit of 0x1557090 writes it per component. The original spelling is unknown.
 #pragma once
 
@@ -11,6 +11,7 @@
 #include <cstdint>
 
 #include "bsshader/BSShader_1578980.h"
+#include "bsshader/ConstantGroup.h"
 
 struct NiPoint3
 {
@@ -134,70 +135,6 @@ struct NiColorA
 struct alignas(16) D3DXMATRIX
 {
     float m[4][4];
-};
-
-struct MappedBuffer
-{
-    void*         data;
-    std::uint32_t rowPitch;
-    std::uint32_t depthPitch;
-};
-
-// The part of the D3D11 device context the shader calls.
-class DeviceContext
-{
-public:
-    virtual void Slot0();
-    virtual void Slot1();
-    virtual void Slot2();
-    virtual void Slot3();
-    virtual void Slot4();
-    virtual void Slot5();
-    virtual void Slot6();
-    virtual void VSSetConstantBuffers(std::uint32_t a_slot, std::uint32_t a_count, void* const* a_buffers);
-    virtual void Slot8();
-    virtual void Slot9();
-    virtual void Slot10();
-    virtual void Slot11();
-    virtual void Slot12();
-    virtual void Slot13();
-    virtual std::int32_t Map(void* a_resource, std::uint32_t a_subresource, std::uint32_t a_type, std::uint32_t a_flags, MappedBuffer* a_mapped);
-    virtual void Unmap(void* a_resource, std::uint32_t a_subresource);
-    virtual void PSSetConstantBuffers(std::uint32_t a_slot, std::uint32_t a_count, void* const* a_buffers);
-};
-extern DeviceContext* g_context;  // 0x3331f30
-
-struct ConstantGroup
-{
-    static constexpr std::uint32_t kWriteDiscard = 4;
-
-    // Opens the buffer for writing.
-    void Map()
-    {
-        if (buffer) {
-            MappedBuffer mapped;
-            g_context->Map(buffer, 0, kWriteDiscard, 0, &mapped);
-            data = static_cast<float*>(mapped.data);
-        }
-    }
-
-    // Closes the buffer again.
-    void Unmap()
-    {
-        if (buffer) {
-            g_context->Unmap(buffer, 0);
-        }
-    }
-
-    // The constant at an index of a shader's constant table.
-    float* GetConstant(const std::uint8_t* a_constantTable, std::uint32_t a_index) const
-    {
-        const std::size_t offset = a_constantTable[a_index];
-        return &data[offset];
-    }
-
-    void*  buffer;  // 00
-    float* data;    // 08
 };
 
 struct VertexShader

@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/c9fbead8edd6197e2bf4883e0fbaceb485e5b594ccd863267fd1e4872a925863.json",
+  "versions": [
+    {
+      "sha256": "c9fbead8edd6197e2bf4883e0fbaceb485e5b594ccd863267fd1e4872a925863",
+      "base": null,
+      "added": [
+        "__real@3f800000",
+        "?CopyMembers@bhkConvexTransformShape_10ad170@@UEAAXPEAVbhkShape@@AEAVNiCloningProcess@@@Z",
+        "?CopyMembers@bhkShape@@UEAAXPEAV1@AEAVNiCloningProcess@@@Z"
+      ]
+    }
+  ]
+}

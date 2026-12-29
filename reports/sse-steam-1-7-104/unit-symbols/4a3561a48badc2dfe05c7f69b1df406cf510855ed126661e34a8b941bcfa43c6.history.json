@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/4a3561a48badc2dfe05c7f69b1df406cf510855ed126661e34a8b941bcfa43c6.json",
+  "versions": [
+    {
+      "sha256": "4a3561a48badc2dfe05c7f69b1df406cf510855ed126661e34a8b941bcfa43c6",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function57d510@LoginMenu@@SAXPEBD@Z",
+        "?g_value3204d20@@3VGFxValue@@A",
+        "?Set@BSString@@QEAA_NPEBDI@Z",
+        "?g_emptyText1b58020@@3QBDB",
+        "?g_string3204d90@@3VBSString@@A",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Deallocate@MemoryManager@@QEAAXPEAX_N@Z",
+        "?g_movie3204d18@@3V?$GPtr@VGFxMovieView@@@@A",
+        "?Function116f100@@YAXPEAVGFxMovieView@@AEAVGFxValue@@PEBD@Z",
+        "?g_defaultEmailName18eeca0@@3QBDB",
+        "?SetMember@ObjectInterface@GFxValue@@QEAA_NPEAXPEBDAEBV2@_N@Z",
+        "?Function57b9c0@LoginMenu@@SAX_N@Z",
+        "?ObjectRelease@ObjectInterface@GFxValue@@QEAAXPEAV2@PEAX@Z",
+        "??1BSString@@QEAA@XZ",
+        "??1GFxValue@@QEAA@XZ"
+      ]
+    }
+  ]
+}

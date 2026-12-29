@@ -9,6 +9,12 @@
 // a_pos: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // IsTaskPoolRequired, TaskQueueInterface, Function668bd0, g_taskQueue3242650: GUESS(low); the names of the merged units PlayerCharacter_7dd840, GameFunctions_364650, TaskQueueInterface and Character_67c0d0
 // a_ref, a_heading, a_flag: GUESS(low)
+// ProcessLow: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
+// PathingRequest: EXE_RTTI STANDIN; as in the merged skyrim_shared/actors/Actor_6a4530.h
+// PathingRequest::SetFlightFlags: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); a member of BSPathingRequest there
+// kClientFlag1, kClientFlag2: GUESS(low); as in the merged skyrim_shared/pathfinding/PathingRequestStopMoving_4f94a0.h
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_1406d0000_9_f4.cpp:376 (SetFlightFlags, ProcessLow)
+// Adapted bodies: PathingRequest::SetFlightFlags
 // BGSProcedureBase, BGSProcessContext, BGSVisitProceduresInitActorLocation, BSPathingRequest, BSTSmartPointer, IProcedureTreeExecState, NiPoint3, ObjectRefHandle, TESObjectREFR: from the included headers, labelled there
 #pragma once
 
@@ -31,12 +37,28 @@ public:
 };
 extern TaskQueueInterface* g_taskQueue3242650;  // data at 0x3242650
 
+// A request of the game's own for a path.
+class PathingRequest : public BSPathingRequest
+{
+public:
+    static constexpr std::uint8_t kClientFlag1 = 1;
+    static constexpr std::uint8_t kClientFlag2 = 2;
+
+    // Marks the goal as one for a flight.
+    void SetFlightFlags()
+    {
+        goal.location.clientData |= kClientFlag2;
+        goal.location.clientData &= ~kClientFlag1;
+    }
+};
+static_assert(sizeof(PathingRequest) == 0x100, "PathingRequest size");
+
 // What a running flight grab remembers between steps. The template between these two classes is left out.
 class BGSProcedureFlightGrabExecState : public IProcedureTreeExecState
 {
 public:
-    ObjectRefHandle                   hTarget;    // 08
-    BSTSmartPointer<BSPathingRequest> spRequest;  // 10
+    ObjectRefHandle                 hTarget;    // 08
+    BSTSmartPointer<PathingRequest> spRequest;  // 10
 };
 static_assert(offsetof(BGSProcedureFlightGrabExecState, spRequest) == 0x10, "BGSProcedureFlightGrabExecState::spRequest offset");
 
@@ -49,4 +71,5 @@ public:
 
 private:
     void UpdateExecState(BGSProcessContext& arContext) const;  // 0x46d870
+    void ProcessLow(BGSProcessContext& arContext) const;       // compared: 0x46de80
 };

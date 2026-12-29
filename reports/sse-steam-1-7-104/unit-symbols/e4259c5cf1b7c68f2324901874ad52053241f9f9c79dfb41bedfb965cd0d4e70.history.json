@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/e4259c5cf1b7c68f2324901874ad52053241f9f9c79dfb41bedfb965cd0d4e70.json",
+  "versions": [
+    {
+      "sha256": "e4259c5cf1b7c68f2324901874ad52053241f9f9c79dfb41bedfb965cd0d4e70",
+      "base": null,
+      "added": [
+        "?ConstructMatrix@@YAXAEBUMatrixCall_da31a0@@@Z",
+        "??0MatrixScript_da31a0@@QEAA@PEAVGASEnvironment@@@Z",
+        "?SetObject@MatrixResult_da31a0@@QEAAXPEAVMatrixScript_da31a0@@@Z",
+        "?Arg@MatrixCall_da31a0@@QEBAAEBVGASValue@@I@Z",
+        "?Text_1a2b3c8@@3QBDB",
+        "?CreateConstNode_d09b20@GASStringManager@@QEAAPEAUGASStringNode@@PEBD_KI@Z",
+        "?ReleaseNode@GASStringNode@@QEAAXXZ",
+        "?Text_1a2b3d4@@3QBDB",
+        "?Text_1a31208@@3QBDB",
+        "?Text_1a2b3cc@@3QBDB",
+        "?Text_18498dc@@3QBDB",
+        "?Text_1a3120c@@3QBDB",
+        "?ReleaseInternal_cf6c80@GASRefCountBase@@QEAAXXZ"
+      ]
+    }
+  ]
+}

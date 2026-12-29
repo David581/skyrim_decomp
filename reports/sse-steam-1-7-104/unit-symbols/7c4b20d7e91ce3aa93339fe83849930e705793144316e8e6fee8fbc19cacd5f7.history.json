@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/7c4b20d7e91ce3aa93339fe83849930e705793144316e8e6fee8fbc19cacd5f7.json",
+  "versions": [
+    {
+      "sha256": "7c4b20d7e91ce3aa93339fe83849930e705793144316e8e6fee8fbc19cacd5f7",
+      "base": null,
+      "added": [
+        "?ReadCoordinates@@YAXPEAUEnv_dae9e0@@AEAUBase_dae9e0@@AEAUCoordinatePair_daefc0@@@Z",
+        "?Read@PointSource_daf2a0@@QEAAXPEAUEnv_dae9e0@@AEAUCoordinatePair_daefc0@@@Z",
+        "?ToNumber_daefc0@@YANAEBUValue_dae9e0@@PEAUEnv_dae9e0@@@Z",
+        "??1Value_dae9e0@@QEAA@XZ"
+      ]
+    }
+  ]
+}

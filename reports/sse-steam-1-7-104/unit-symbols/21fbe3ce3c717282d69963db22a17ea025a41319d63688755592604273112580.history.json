@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/21fbe3ce3c717282d69963db22a17ea025a41319d63688755592604273112580.json",
+  "versions": [
+    {
+      "sha256": "21fbe3ce3c717282d69963db22a17ea025a41319d63688755592604273112580",
+      "base": null,
+      "added": [
+        "?GetEdgeVertexIndices@BSNavmesh@@QEBA_NGIAEAG0@Z"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__imp_EnterCriticalSection": {
+      "rva": 24937048,
+      "size": null
+    },
+    "__imp_LeaveCriticalSection": {
+      "rva": 24937040,
+      "size": null
+    },
+    "?Functiondea400@@YAXPEAUSession@Metrics_dea400@@PEBX_N@Z": {
+      "rva": 14590976,
+      "size": 559
+    },
+    "?g_heap@Metrics_dea400@@3PEAUHeap@1@EA": {
+      "rva": 52910816,
+      "size": null
+    },
+    "??0MetricCounters_de9a10@@QEAA@XZ": {
+      "rva": 15039040,
+      "size": null
+    },
+    "?Accumulate@Metrics_dea400@@YAXPEAUSession@1@_KHPEAUMetricCounters_de9a10@@@Z": {
+      "rva": 14596864,
+      "size": null
+    },
+    "?Visit@Metrics_dea400@@YAXPEAUNode_de9a10@@PEAUVisitor@1@@Z": {
+      "rva": 14574384,
+      "size": null
+    },
+    "?Release@MetricCounters_de9a10@@QEAAXXZ": {
+      "rva": 13578832,
+      "size": null
+    },
+    "?Resize@Roots@Metrics_dea400@@QEAAXPEBX_K@Z": {
+      "rva": 14595632,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__imp_EnterCriticalSection",
+        "rva": "0x17c8258",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__imp_LeaveCriticalSection",
+        "rva": "0x17c8250",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Functiondea400@@YAXPEAUSession@Metrics_dea400@@PEBX_N@Z",
+        "rva": "0xdea400",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_heap@Metrics_dea400@@3PEAUHeap@1@EA",
+        "rva": "0x3275ae0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0MetricCounters_de9a10@@QEAA@XZ",
+        "rva": "0xe57a40",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Accumulate@Metrics_dea400@@YAXPEAUSession@1@_KHPEAUMetricCounters_de9a10@@@Z",
+        "rva": "0xdebb00",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Visit@Metrics_dea400@@YAXPEAUNode_de9a10@@PEAUVisitor@1@@Z",
+        "rva": "0xde6330",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Release@MetricCounters_de9a10@@QEAAXXZ",
+        "rva": "0xcf3250",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Resize@Roots@Metrics_dea400@@QEAAXPEBX_K@Z",
+        "rva": "0xdeb630",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

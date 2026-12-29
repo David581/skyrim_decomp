@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/27ed8c6de6f87cbe59e91c442c0ac3c099eb609a6821caf5ba65243791fadd0a.json",
+  "versions": [
+    {
+      "sha256": "27ed8c6de6f87cbe59e91c442c0ac3c099eb609a6821caf5ba65243791fadd0a",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?ReadAllSettings@SettingCollectionMap@@UEAA_NXZ",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "??1AutoMemContext@@QEAA@XZ"
+      ]
+    }
+  ]
+}

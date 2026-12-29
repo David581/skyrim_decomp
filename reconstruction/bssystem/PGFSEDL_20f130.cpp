@@ -15,6 +15,8 @@
 // CI hash: 0x20f130 ?BalancedInsert@?$PGFSEDL@UEntry20f130@@_K$0EAA@@BSBTreeFile@@SA_NPEAULeafNode@12@00AEBUEntry20f130@@IPEAUInteriorNode@?$PageBasics@_K$0EAA@@2@IAEAI@Z
 // 0x20ed40 BSBTreeFile::PGFSEDL<Entry20ed40,unsigned __int64,1024>::BalancedInsert
 // CI hash: 0x20ed40 ?BalancedInsert@?$PGFSEDL@UEntry20ed40@@_K$0EAA@@BSBTreeFile@@SA_NPEAULeafNode@12@00AEBUEntry20ed40@@IPEAUInteriorNode@?$PageBasics@_K$0EAA@@2@IAEAI@Z
+// 0xeca980 BSBTreeFile::PGFSEDL<Entryeca980,BSResource::ID,1024>::BalancedInsert
+// CI hash: 0xeca980 ?BalancedInsert@?$PGFSEDL@UEntryeca980@@UID@BSResource@@$0EAA@@BSBTreeFile@@SA_NPEAULeafNode@12@00AEBUEntryeca980@@IPEAUInteriorNode@?$PageBasics@UID@BSResource@@$0EAA@@2@IAEAI@Z
 #include "PGFSEDL_20f130.h"
 
 #include <cstring>
@@ -95,7 +97,7 @@ namespace BSBTreeFile
             }
             SetActiveCount(a_node, kept + 1);
             SetActiveCount(a_right, rightCount + moved);
-            a_parent->keys[a_parentPosition] = a_node->entries[kept].GetKey();
+            AssignKey(a_parent->keys[a_parentPosition], a_node->entries[kept].GetKey());
             a_changed = kRightChanged;
             done = true;
         } else if (leftCount < rightCount) {
@@ -115,7 +117,7 @@ namespace BSBTreeFile
             }
             SetActiveCount(a_node, kept + 1);
             SetActiveCount(a_left, leftCount + moved);
-            a_parent->keys[a_parentPosition - 1] = a_left->entries[leftCount + moved - 1].GetKey();
+            AssignKey(a_parent->keys[a_parentPosition - 1], a_left->entries[leftCount + moved - 1].GetKey());
             a_changed = kLeftChanged;
             done = true;
         } else {
@@ -126,4 +128,5 @@ namespace BSBTreeFile
 
     template bool PGFSEDL<Entry20f130, std::uint64_t, 1024>::BalancedInsert(LeafNode*, LeafNode*, LeafNode*, const Entry20f130&, std::uint32_t, InteriorNode*, std::uint32_t, std::uint32_t&);
     template bool PGFSEDL<Entry20ed40, std::uint64_t, 1024>::BalancedInsert(LeafNode*, LeafNode*, LeafNode*, const Entry20ed40&, std::uint32_t, InteriorNode*, std::uint32_t, std::uint32_t&);
+    template bool PGFSEDL<Entryeca980, BSResource::ID, 1024>::BalancedInsert(LeafNode*, LeafNode*, LeafNode*, const Entryeca980&, std::uint32_t, InteriorNode*, std::uint32_t, std::uint32_t&);
 }

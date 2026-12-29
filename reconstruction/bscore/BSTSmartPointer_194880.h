@@ -29,7 +29,9 @@
 // BSTSmartPointerIntrusiveRefCount::Release resembles CharmedBaryon/CommonLibSSE-NG@b93280e include/RE/B/BSTSmartPointer.h:14 (MIT; found by the origin check; nothing was adapted from it)
 // BSTSmartPointer, BSTSmartPointer::_ptr, BSTSmartPointer::get, BSTSmartPointer::reset, a_rhs, Acquire, Release, BSTSmartPointerIntrusiveRefCount: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); that the pointer class derives from the counting one is a guess, as in the merged skyrim/ai/combat/CombatPathT_8e8f40.h
 // RefManager, BSTSmartPointerGamebryoRefCount, Set: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
-// a_object, a_value, old: GUESS(low)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_140c7c490.cpp:195 resembles BSTSmartPointer::operator= (found by the origin check; nothing was adapted from it; CC0-1.0)
+// The two members for a pointer to a derived class follow the merged skyrim/ai/movement/ActorMover_78fd60.h and the first sibling file above.
+// a_object, a_value, old, Y: GUESS(low)
 #pragma once
 
 #include <cstdint>
@@ -89,6 +91,9 @@ public:
     BSTSmartPointer() : _ptr(nullptr) {}
     explicit BSTSmartPointer(T* a_rhs) : _ptr(a_rhs) { RefManager<T>::Acquire(a_rhs); }
     BSTSmartPointer(const BSTSmartPointer& a_rhs) : _ptr(a_rhs._ptr) { RefManager<T>::Acquire(a_rhs._ptr); }
+    // Shares an object that another pointer holds as a class derived from T.
+    template <class Y>
+    BSTSmartPointer(const BSTSmartPointer<Y, RefManager>& a_rhs) : _ptr(a_rhs._ptr) { RefManager<T>::Acquire(a_rhs._ptr); }
     ~BSTSmartPointer() { RefManager<T>::Release(_ptr); }
 
     BSTSmartPointer& operator=(T* a_rhs);  // callee at 0x11d28e0 for PathIdleData
@@ -99,6 +104,16 @@ public:
             _ptr = RefManager<T>::Acquire(a_rhs._ptr);
             RefManager<T>::Release(old);
         }
+        return *this;
+    }
+
+    // Takes an object that another pointer holds as a class derived from T. The image has no test for the same object here.
+    template <class Y>
+    BSTSmartPointer& operator=(const BSTSmartPointer<Y, RefManager>& a_rhs)
+    {
+        T* const old = _ptr;
+        _ptr = RefManager<T>::Acquire(a_rhs._ptr);
+        RefManager<T>::Release(old);
         return *this;
     }
 

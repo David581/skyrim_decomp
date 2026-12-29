@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?Functioncc7a50@hkXmlLexAnalyzer@@QEAAHXZ": {
+      "rva": 13400656,
+      "size": 159
+    },
+    "?ReadMore@hkParserBuffer@@QEAAHH@Z": {
+      "rva": 13372032,
+      "size": null
+    },
+    "?g_text1a1f1e8@@3QBDB": {
+      "rva": 27390440,
+      "size": null
+    },
+    "?Functioncc8030@hkXmlLexAnalyzer@@QEAAHPEBD@Z": {
+      "rva": 13402160,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?Functioncc7a50@hkXmlLexAnalyzer@@QEAAHXZ",
+        "rva": "0xcc7a50",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ReadMore@hkParserBuffer@@QEAAHH@Z",
+        "rva": "0xcc0a80",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_text1a1f1e8@@3QBDB",
+        "rva": "0x1a1f1e8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Functioncc8030@hkXmlLexAnalyzer@@QEAAHPEBD@Z",
+        "rva": "0xcc8030",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

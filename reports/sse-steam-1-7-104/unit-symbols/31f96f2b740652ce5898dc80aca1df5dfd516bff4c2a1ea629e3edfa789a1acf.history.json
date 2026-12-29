@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/31f96f2b740652ce5898dc80aca1df5dfd516bff4c2a1ea629e3edfa789a1acf.json",
+  "versions": [
+    {
+      "sha256": "31f96f2b740652ce5898dc80aca1df5dfd516bff4c2a1ea629e3edfa789a1acf",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?Functionbdedd0@@YAPEAVhkbBehaviorGraph_accb40@@PEAVhkbCharacter@@PEAV1@@Z",
+        "_Init_thread_epoch",
+        "?Functionaccb40@hkbBehaviorGraph_accb40@@QEAAPEAV1@PEAVhkReferencedObject@@@Z",
+        "?g_graphSeedSetting20c5cc0@@3V?$SettingT@VINISettingCollection@@@@A",
+        "?$TSS0@?1??GetSharedGenerator@@YAAEAVGenerator_ce4400@@XZ@4HA",
+        "?generator@?1??GetSharedGenerator@@YAAEAVGenerator_ce4400@@XZ@4V2@A",
+        "?Functionce44e0@Generator_ce4400@@QEAAII@Z",
+        "?SetBehaviorGraph@hkbCharacter@@QEAAXPEAVhkReferencedObject@@@Z",
+        "_Init_thread_header",
+        "??0Generator_ce4400@@QEAA@XZ",
+        "??__Fgenerator@?1??GetSharedGenerator@@YAAEAVGenerator_ce4400@@XZ@YAXXZ",
+        "atexit",
+        "_Init_thread_footer",
+        "_Init_thread_abort"
+      ]
+    }
+  ]
+}

@@ -4,7 +4,7 @@
 // BSScript::IStore, IStore::Open, IStore::Close, IStore::GetRelPath, IStore::HasOpenFile, IStore::FileIsGood, IStore::Unk_0B, a_fileName: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // SkyrimScript::Store, Store::GetSize, Store::GetPosition, Store::Seek, Store::Read, Store::unk20, Store::stream: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // a_seekMode, a_bytes: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// a_offset, a_numBytes: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT) OBSERVED; NG declares both as std::size_t, here the offset of Seek is declared as std::int32_t and the count of Read as std::uint32_t, as in the merged bscore/BSStorage.h
+// a_offset, a_numBytes: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT) OBSERVED; NG declares both as std::size_t, here the offset of Seek is declared as std::int32_t and the counts of Read and Write as std::uint32_t, as in the merged bscore/BSStorage.h
 // PDB note: the CrashLogger name of 0x9ceeb0 is SkyrimScript::Store::SetFilePointer; the community name of the slot is kept.
 #pragma once
 
@@ -25,7 +25,7 @@ namespace BSScript
     {
     public:
         ~IStore() override;                                                                             // 00
-        BSStorageDefs::ErrorCode Write(std::size_t a_numBytes, const std::uint8_t* a_bytes) override;   // 05
+        BSStorageDefs::ErrorCode Write(std::uint32_t a_numBytes, const std::uint8_t* a_bytes) override; // 05
         virtual bool Open(const char* a_fileName) = 0;                                                  // 06
         virtual void Close() = 0;                                                                       // 07
         virtual const BSFixedString& GetRelPath() = 0;                                                  // 08

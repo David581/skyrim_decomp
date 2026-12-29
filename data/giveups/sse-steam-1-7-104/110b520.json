@@ -18,6 +18,22 @@
       "best_code": {
         "kind": "none"
       }
+    },
+    {
+      "category": "control-flow",
+      "tried": [
+        "Reused job dispatch with scratch storage sizing and an indexed block clear loop."
+      ],
+      "still_differs": "Scratch buffer rounding and the vector clear loop still differ.",
+      "suspected_cause": "The expression for the rounded block count and its use in the loop are uncertain.",
+      "best_similarity": 92.15,
+      "similarity_basis": "270 of 293 aligned bytes",
+      "model": "gpt-6.3-astra",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }

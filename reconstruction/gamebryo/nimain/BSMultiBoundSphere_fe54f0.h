@@ -2,7 +2,7 @@
 // Code origin: original reconstruction from the pinned image listing; the class layout follows the
 // accepted BSMultiBoundSphere_fe54d0 unit.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// BSMultiBoundSphere, NiPoint3: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// BSMultiBoundSphere: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // NiBound, center, radius, GetType: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // offsets 0x18 and 0x24: OBSERVED; read from the listing
 // Functionfe54f0: GUESS(low); the sphere-overlap test this address performs
@@ -10,15 +10,9 @@
 // The class is a stand-in without its bases; the two virtual slots it declares are not the image's slot numbers.
 #pragma once
 
-#include <cstdint>
+#include "NiPoint3_fe54f0.h"
 
-struct NiPoint3
-{
-    float x;  // 0
-    float y;  // 4
-    float z;  // 8
-};
-static_assert(sizeof(NiPoint3) == 0xc, "NiPoint3 size");
+#include <cstdint>
 
 struct NiBound
 {

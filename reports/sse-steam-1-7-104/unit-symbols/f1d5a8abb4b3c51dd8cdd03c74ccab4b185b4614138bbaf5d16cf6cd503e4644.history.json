@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/f1d5a8abb4b3c51dd8cdd03c74ccab4b185b4614138bbaf5d16cf6cd503e4644.json",
+  "versions": [
+    {
+      "sha256": "f1d5a8abb4b3c51dd8cdd03c74ccab4b185b4614138bbaf5d16cf6cd503e4644",
+      "base": null,
+      "added": [
+        "?AddSearchNode@@YAPEAUAStarNode@@PEAVAStarSearch@@_KAEBQEBVBSNavmeshInfo@@MM@Z",
+        "?HashKey_11c9980@@YAXAEAI_K@Z",
+        "?Reserve@AStarNodeHeap@@QEAAPEAXXZ",
+        "?SetAtImpl@AStarNodeMap@@QEAA_NAEB_KAEBQEAUAStarNode@@AEA_N@Z",
+        "?AddNode@AStarQueue@@QEAAXPEAUAStarNode@@@Z"
+      ]
+    }
+  ]
+}

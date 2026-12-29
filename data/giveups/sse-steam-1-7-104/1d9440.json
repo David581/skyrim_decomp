@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x1d9440",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "about 30 forms of the test on the form type"
+      ],
+      "still_differs": "without the extra types the second way out is missing",
+      "suspected_cause": "the original tells three more types apart, by a step that the compiler removed",
+      "best_similarity": 51.0,
+      "similarity_basis": "share of equal instructions in a local variant checker",
+      "model": "claude-code",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

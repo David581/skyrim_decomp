@@ -16,6 +16,22 @@
       "best_code": {
         "kind": "none"
       }
+    },
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Replaced an inactive union read with memcpy, early exponent and fraction checks, a const reference, a low-lane conversion and early exit from the caller."
+      ],
+      "still_differs": "The straightforward memcpy version with separate checks still has different register choices.",
+      "suspected_cause": "The compiler may preserve different temporaries across the two dimension checks.",
+      "best_similarity": 92.46,
+      "similarity_basis": "417 of 451 aligned bytes for the best version without an inactive union read",
+      "model": "gpt-6.3-astra",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }

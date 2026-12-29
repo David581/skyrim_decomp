@@ -21,6 +21,25 @@
         "kind": "draft",
         "ref": "drafts/sse-steam-1-7-104/2b82b0.cpp"
       }
+    },
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Used the shared allocator and an external water height threshold",
+        "Read the threshold once before the subrecord loop",
+        "Used the shared ByteOrder helper for grid coordinates, then for the lighting template ID and water height"
+      ],
+      "still_differs": "The best cell loader remained five bytes longer. The extra data helper still lacked a confirmed binding. Check that target independently before treating an alignment gain as a behavior match.",
+      "suspected_cause": "Check the extra data helper binding first. The remaining subrecord branches and local lifetimes may also affect scheduling.",
+      "best_similarity": 67.17,
+      "similarity_basis": "2007/2988 aligned matching bytes in prepared task",
+      "model": "gpt-6.3-astra",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "note",
+        "ref": "docs/cookbook-notes/2b82b0-cell-grid-byte-order.md"
+      }
     }
   ]
 }

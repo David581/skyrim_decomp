@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x1249580",
+  "records": [
+    {
+      "category": "inline-set",
+      "tried": [
+        "the merged copy and one of its own"
+      ],
+      "still_differs": "the target reads both ends of the array together",
+      "suspected_cause": "the copy method of the merged array header",
+      "best_similarity": 59.69,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

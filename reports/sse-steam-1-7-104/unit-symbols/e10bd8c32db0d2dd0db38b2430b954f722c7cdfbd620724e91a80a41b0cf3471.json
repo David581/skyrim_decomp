@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__real@3f800000": {
+      "rva": 28687912,
+      "size": null
+    },
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "?Function1bd1e0@@YAPEAUHandle_1bd1e0@@PEAXPEAU1@PEAUForm_1bd1e0@@PEBUVec3_1bd1e0@@3PEAUCell_1bd1e0@@PEBUWorldSpace_1bd1e0@@@Z": {
+      "rva": 1823200,
+      "size": 439
+    },
+    "?g_nullHandle_1bd1e0@@3UHandle_1bd1e0@@A": {
+      "rva": 35251548,
+      "size": null
+    },
+    "?CellAtCoordinates@WorldSpace_1bd1e0@@QEBAPEAUCell_1bd1e0@@HH@Z": {
+      "rva": 1788752,
+      "size": null
+    },
+    "??_7LaunchData_1bd1e0@@6B@": {
+      "rva": 25125808,
+      "size": null
+    },
+    "?g_zeroPoint_1bd1e0@@3UVec3_1bd1e0@@B": {
+      "rva": 53593176,
+      "size": null
+    },
+    "?LaunchProjectile_1bd1e0@@YAPEAUHandle_1bd1e0@@PEAU1@PEAULaunchData_1bd1e0@@@Z": {
+      "rva": 8360704,
+      "size": null
+    },
+    "??1LaunchData_1bd1e0@@UEAA@XZ": {
+      "rva": 8352160,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__real@3f800000",
+        "rva": "0x1b5be28",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function1bd1e0@@YAPEAUHandle_1bd1e0@@PEAXPEAU1@PEAUForm_1bd1e0@@PEBUVec3_1bd1e0@@3PEAUCell_1bd1e0@@PEBUWorldSpace_1bd1e0@@@Z",
+        "rva": "0x1bd1e0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_nullHandle_1bd1e0@@3UHandle_1bd1e0@@A",
+        "rva": "0x219e55c",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?CellAtCoordinates@WorldSpace_1bd1e0@@QEBAPEAUCell_1bd1e0@@HH@Z",
+        "rva": "0x1b4b50",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7LaunchData_1bd1e0@@6B@",
+        "rva": "0x17f63b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_zeroPoint_1bd1e0@@3UVec3_1bd1e0@@B",
+        "rva": "0x331c458",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?LaunchProjectile_1bd1e0@@YAPEAUHandle_1bd1e0@@PEAU1@PEAULaunchData_1bd1e0@@@Z",
+        "rva": "0x7f9300",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1LaunchData_1bd1e0@@UEAA@XZ",
+        "rva": "0x7f71a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

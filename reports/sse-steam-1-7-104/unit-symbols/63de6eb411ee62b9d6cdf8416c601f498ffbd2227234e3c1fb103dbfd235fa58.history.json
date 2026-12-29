@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/63de6eb411ee62b9d6cdf8416c601f498ffbd2227234e3c1fb103dbfd235fa58.json",
+  "versions": [
+    {
+      "sha256": "63de6eb411ee62b9d6cdf8416c601f498ffbd2227234e3c1fb103dbfd235fa58",
+      "base": null,
+      "added": [
+        "__real@38000100",
+        "__imp_rand",
+        "__real@3f800000",
+        "?Functionfe1590@@YAXAEBUBSPSysArrayEmitter_fe1590@@AEAUNiPoint3@@1@Z",
+        "?ZERO@NiPoint3@@2U1@B"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/a25b931c70c3429a154fefd2fa640f64b5aa28dbabc98edf08f0fc00630b58ab.json",
+  "versions": [
+    {
+      "sha256": "a25b931c70c3429a154fefd2fa640f64b5aa28dbabc98edf08f0fc00630b58ab",
+      "base": null,
+      "added": [
+        "??$ForEach@USaveFlagsFunctor@@@?$SavedTable@IE@@QEBA?AW4ForEachResult@BSContainer@@AEAUSaveFlagsFunctor@@@Z",
+        "?Reserve@BSStorage@@QEAA?AW4ErrorCode@BSStorageDefs@@_K@Z"
+      ]
+    }
+  ]
+}

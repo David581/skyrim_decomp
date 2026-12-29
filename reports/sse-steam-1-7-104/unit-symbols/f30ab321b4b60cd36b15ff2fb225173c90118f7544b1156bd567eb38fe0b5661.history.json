@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/f30ab321b4b60cd36b15ff2fb225173c90118f7544b1156bd567eb38fe0b5661.json",
+  "versions": [
+    {
+      "sha256": "f30ab321b4b60cd36b15ff2fb225173c90118f7544b1156bd567eb38fe0b5661",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Setup@ImageSpaceEffectHDR@@UEAAXPEAVImageSpaceManager@@PEAVImageSpaceEffectParam@@@Z",
+        "?Function1553df0@ImageSpaceEffect@@QEAAXI@Z",
+        "?SetSize@?$NiTPrimitiveArray@PEAVImageSpaceTexture@@@@QEAAXI@Z",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??0ImageSpaceShaderParam@@QEAA@XZ",
+        "?Function152b1e0@ImageSpaceShaderParam@@QEAAXXZ",
+        "?ResizeConstantGroup@ImageSpaceShaderParam@@QEAAXHH@Z",
+        "?g_dofParams20d7410@@3PAMA",
+        "?Function152b1b0@ImageSpaceShaderParam@@QEAAXHPEBMH@Z",
+        "?Function1554150@ImageSpaceEffect@@QEAAXIPEAV1@PEAVImageSpaceShaderParam@@I@Z",
+        "?g_hdrParams20d7450@@3PAMA",
+        "??3@YAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

@@ -2,6 +2,7 @@
 // Code origin: original reconstruction from the pinned image listing.
 // SPDX-License-Identifier: CC0-1.0
 // ObjectSet14c8ec0, ObjectSetNode14c8ec0, ObjectSplit14c8ec0, ObjectHandle14c8ec0, InsertResult14c8ec0, IgnorePrevious14c8ec0, ScriptObject14c8ec0, Insert, InsertInto, NewNode, AllocateNode, IncRef, keys, children, keyCount, count, capacity, root, freeNodes, allocator, previous, added, key, right, object, hasSplit, wasAdded, kNodeKeys14c8ec0, a_key, a_node, a_hasSplit, a_split, a_value, a_result, a_replace, a_size, unk70: GUESS(low) STANDIN; the original class is not known, and what the members mean is read from the code
+// ReleaseObject385410, a_object, a_other, old, next, ObjectHandle14c8ec0 from an object, ObjectHandle14c8ec0::operator=: GUESS(low); 0x385410 stands in the merged bsscript/VirtualMachine_14b2600.h as BSTSmartPointer<BSScript::Object>::TryRelease, the same function under the class of its owner
 #pragma once
 
 #include <cstddef>
@@ -14,6 +15,9 @@ class ScriptObject14c8ec0
 public:
     void IncRef();  // callee at 0x148eeb0
 };
+
+// Gives back one hold on a script object, if there is one.
+void ReleaseObject385410(ScriptObject14c8ec0* a_object);  // callee at 0x385410
 
 // Shares a script object.
 class ObjectHandle14c8ec0
@@ -30,7 +34,30 @@ public:
         }
     }
 
+    // Shares a_object, if there is one.
+    explicit ObjectHandle14c8ec0(ScriptObject14c8ec0* a_object) : object(a_object)
+    {
+        if (a_object) {
+            a_object->IncRef();
+        }
+    }
+
     ~ObjectHandle14c8ec0();  // callee at 0x383b70
+
+    // Shares the object of a_other and gives back the one held before.
+    ObjectHandle14c8ec0& operator=(const ObjectHandle14c8ec0& a_other)
+    {
+        ScriptObject14c8ec0* const old = object;
+        ScriptObject14c8ec0* const next = a_other.object;
+        if (next != old) {
+            if (next) {
+                next->IncRef();
+            }
+            object = next;
+            ReleaseObject385410(old);
+        }
+        return *this;
+    }
 
     ScriptObject14c8ec0* object;  // 00
 };

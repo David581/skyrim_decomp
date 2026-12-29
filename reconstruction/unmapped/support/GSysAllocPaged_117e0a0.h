@@ -2,6 +2,7 @@
 // Code origin: original, from the pinned image listing.
 // SPDX-License-Identifier: CC0-1.0
 // GSysAllocPaged, GSysAllocPaged::initHeapEngine: CRASHLOGGER_PDB(59818@2026.10.24)
+// GSysAllocPaged::shutdownHeapEngine: CRASHLOGGER_PDB(59818@2026.10.24)
 // HeapZeroPair117e0a0, g_heapArenaSlot117e0a0, g_heapEnginePtr117e0a0, g_heapEngineObj117e0a0, g_arenaObj117e0a0, g_pageMgrObj117e0a0, g_critSec117e0a0, g_zeroSlot117e0a0, InitStatics117e0a0, InitHeapEngine117e0a0, InitArena117e0a0, InitPageMgr117e0a0, InitCritSec117e0a0, CreateRootHeap117e0a0: GUESS(low) STANDIN
 #pragma once
 
@@ -30,4 +31,5 @@ class GSysAllocPaged
 {
 public:
     bool initHeapEngine(void* a_heapDesc);  // compared: 0x117e0a0
+    void shutdownHeapEngine();  // compared: 0x117e1f0
 };

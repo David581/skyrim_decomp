@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/f4e2738cafceac74eac0e2708386e2a8b0f92ed3725b3039efabb633a3b59be7.json",
+  "versions": [
+    {
+      "sha256": "f4e2738cafceac74eac0e2708386e2a8b0f92ed3725b3039efabb633a3b59be7",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?QueueModels@QueuedCharacter@@UEAAXXZ",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?GetSmartPointer@?$BSPointerHandleManagerInterface@VTESObjectREFR@@@@SA_NAEBV?$BSPointerHandle@VTESObjectREFR@@@@AEAV?$NiPointer@VTESObjectREFR@@@@@Z",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??0BipedAnim@@QEAA@PEAVTESObjectREFR@@_N@Z",
+        "??1BipedAnim@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z",
+        "?UpdateSkyCellSkin@Actor@@QEAA_NXZ",
+        "?Function724660@AIProcess@@QEAA_NI@Z",
+        "?InitParts@TESNPC@@QEAAXPEAVTESObjectREFR@@AEBV?$BSTSmartPointer@VBipedAnim@@@@_N@Z",
+        "?Function219e20@BipedAnim@@QEAAXIPEAXPEAVQueuedFile@@@Z",
+        "?Clear3DUpdateFlags@AIProcess@@QEAAXXZ",
+        "?GetHandle@TESObjectREFR@@QEBA?AV?$BSPointerHandle@VTESObjectREFR@@@@XZ",
+        "??0QueuedFile@@QEAA@IPEAV0@@Z",
+        "??_7QueuedHead@@6B@",
+        "?BeginProcessing@QueuedFile@@QEAAXXZ",
+        "?PreloadPermanentMagic@Actor@@QEAAXXZ",
+        "?QueueModels@QueuedReference@@UEAAXXZ",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??1?$BSPointerHandleSmartPointer@V?$BSPointerHandleManagerInterface@VTESObjectREFR@@@@@@QEAA@XZ",
+        "??1?$BSTSmartPointer@VBipedAnim@@@@QEAA@XZ",
+        "??1?$NiPointer@VTESObjectREFR@@@@QEAA@XZ",
+        "??1?$BSTSmartPointer@VQueuedHead@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

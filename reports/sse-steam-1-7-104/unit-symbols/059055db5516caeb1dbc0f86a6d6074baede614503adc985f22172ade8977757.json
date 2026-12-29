@@ -1,0 +1,144 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?Functione0b0c0@@YAXPEAVGFxLoadProcess@@AEBVGFxTagInfo@@@Z": {
+      "rva": 14725312,
+      "size": 260
+    },
+    "?ReadU16_d4faa0@@YAGPEAVGFxLoadProcess@@@Z": {
+      "rva": 13957792,
+      "size": null
+    },
+    "?g_text1a3cf18@@3QBDB": {
+      "rva": 27512600,
+      "size": null
+    },
+    "?LogParse_d2b8b0@@YAXPEBV?$GFxLogBase@VGFxLoadProcess@@@@PEBDZZ": {
+      "rva": 13809840,
+      "size": null
+    },
+    "?g_text1a3cf50@@3QBDB": {
+      "rva": 27512656,
+      "size": null
+    },
+    "?LogWarning_e0ebb0@@YAXPEBV?$GFxLogBase@VGFxLoadProcess@@@@PEBDZZ": {
+      "rva": 14740400,
+      "size": null
+    },
+    "?GetImageCreator_df9620@@YAPEAXPEBVGFxLoadStates@@I@Z": {
+      "rva": 14652960,
+      "size": null
+    },
+    "?g_scaleformHeap3275ae0@@3PEAVScaleformHeape43af0@@EA": {
+      "rva": 52910816,
+      "size": null
+    },
+    "?GetImageHeap_d80510@@YAPEAVScaleformHeape43af0@@PEAVLoadTaskData@GFxMovieDataDef@@@Z": {
+      "rva": 14157072,
+      "size": null
+    },
+    "?SyncFile_d79d80@@YAXPEAVGFxStream@@@Z": {
+      "rva": 14130560,
+      "size": null
+    },
+    "?AddImageResource_df8400@@YAXPEAVGFxLoadProcess@@AEBUResourceId_e0b0c0@@PEAVGImage@@@Z": {
+      "rva": 14648320,
+      "size": null
+    },
+    "?Release@GRefCountNTSImpl@@QEAAXXZ": {
+      "rva": 13578864,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?Functione0b0c0@@YAXPEAVGFxLoadProcess@@AEBVGFxTagInfo@@@Z",
+        "rva": "0xe0b0c0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ReadU16_d4faa0@@YAGPEAVGFxLoadProcess@@@Z",
+        "rva": "0xd4faa0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_text1a3cf18@@3QBDB",
+        "rva": "0x1a3cf18",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?LogParse_d2b8b0@@YAXPEBV?$GFxLogBase@VGFxLoadProcess@@@@PEBDZZ",
+        "rva": "0xd2b8b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_text1a3cf50@@3QBDB",
+        "rva": "0x1a3cf50",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?LogWarning_e0ebb0@@YAXPEBV?$GFxLogBase@VGFxLoadProcess@@@@PEBDZZ",
+        "rva": "0xe0ebb0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetImageCreator_df9620@@YAPEAXPEBVGFxLoadStates@@I@Z",
+        "rva": "0xdf9620",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_scaleformHeap3275ae0@@3PEAVScaleformHeape43af0@@EA",
+        "rva": "0x3275ae0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetImageHeap_d80510@@YAPEAVScaleformHeape43af0@@PEAVLoadTaskData@GFxMovieDataDef@@@Z",
+        "rva": "0xd80510",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SyncFile_d79d80@@YAXPEAVGFxStream@@@Z",
+        "rva": "0xd79d80",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AddImageResource_df8400@@YAXPEAVGFxLoadProcess@@AEBUResourceId_e0b0c0@@PEAVGImage@@@Z",
+        "rva": "0xdf8400",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Release@GRefCountNTSImpl@@QEAAXXZ",
+        "rva": "0xcf3270",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

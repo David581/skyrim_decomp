@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/67a7a1d182382e1d6c5781baceafe41c231c14ae4557de9a0e87155341bf9078.json",
+  "versions": [
+    {
+      "sha256": "67a7a1d182382e1d6c5781baceafe41c231c14ae4557de9a0e87155341bf9078",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?CollectPaths@QueuedReference@@QEAA_NPEAUQueuePathSource@@PEAX@Z",
+        "?HasGraph@GraphHolder@QueuePathSource@@QEBA_NXZ",
+        "??0BSTArrayBase@@QEAA@XZ",
+        "??_7?$BSTArrayAllocatorFunctor@VBSScrapArrayAllocator@@@@6B@",
+        "?InitialReserve@BSTArrayBase@@QEAA_NAEAVIAllocatorFunctor@1@II@Z",
+        "??_7IAllocatorFunctor@BSTArrayBase@@6B@",
+        "??_C@_00CNPNBAHC@@",
+        "?Assign@QueuePath@@QEAA_NPEBDI@Z",
+        "?Deallocate@BSScrapArrayAllocator@@QEAAXXZ",
+        "??1BSTArrayBase@@QEAA@XZ",
+        "??1?$BSScrapArray@UQueuePath@@@@QEAA@XZ",
+        "??1?$BSTArrayAllocatorFunctor@VBSScrapArrayAllocator@@@@UEAA@XZ"
+      ]
+    }
+  ]
+}

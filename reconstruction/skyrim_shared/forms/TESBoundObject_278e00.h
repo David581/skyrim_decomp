@@ -1,4 +1,4 @@
-// Source exposure: mixed (local target analysis, public declarations and permitted sibling).
+// Source exposure: mixed (local target analysis, permitted sibling and community declarations, including TESForm through TESForm_2b68d0.h).
 // Origin: reconstructed from target and sibling hints.
 // names: GUESS(low); signatures and type names are hypotheses.
 // TESBoundObject::Clone3D: SIBLING(fo4-private@1b765c70, author-permission); adapted virtual forwarding.
@@ -8,7 +8,7 @@
 // TESObject and TESBoundObject: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); adapted declarations.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 #pragma once
-#include "TESForm_278e00.h"
+#include "TESForm_2b68d0.h"
 class NiAVObject; class TESObjectREFR; class TESWaterForm; class BGSVoiceType;
 class TESModel { public: static const char* GetModel(TESForm*); };
 class TESObject : public TESForm {

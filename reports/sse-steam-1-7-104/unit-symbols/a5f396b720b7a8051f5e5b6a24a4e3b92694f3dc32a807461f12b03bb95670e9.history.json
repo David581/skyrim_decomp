@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/a5f396b720b7a8051f5e5b6a24a4e3b92694f3dc32a807461f12b03bb95670e9.json",
+  "versions": [
+    {
+      "sha256": "a5f396b720b7a8051f5e5b6a24a4e3b92694f3dc32a807461f12b03bb95670e9",
+      "base": null,
+      "added": [
+        "__xmm@80000000800000008000000080000000",
+        "__real@bf800000",
+        "?TestFirstTriangleNormalCrossEdge1@@YA_NPEAUTriangleSweep@@@Z"
+      ]
+    }
+  ]
+}

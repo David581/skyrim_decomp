@@ -1,4 +1,4 @@
-// Source exposure: mixed (CrashLogger PDB names; the pinned image listing and its RTTI; community declarations through the included headers).
+// Source exposure: mixed (CrashLogger PDB names; the pinned image listing and its RTTI; community declarations, sibling decompilation code and sibling symbol-file names through the included headers).
 // Code origin: the scrap-release steps are those of the merged leaves/ScopedScrapDtor.cpp; the types come from the pinned image listing and its RTTI.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // bhkCharacterRigidBody_10df370::Unk_2B: CRASHLOGGER_PDB(59818@2026.10.24); there bhkCharacterRigidBody::Unk_2B
@@ -49,7 +49,8 @@ class hkSerializableCinfo_10df370
 {
 };
 
-// The game's settings for a character body; the empty base comes last.
+// The game's settings for a character body; the empty base comes last. The merged bhkCharacterRigidBody_10df430.h
+// is built on this header; bhkCharacterRigidBody_10df200.h declares the settings again.
 struct bhkCharacterRigidBodyCinfo : hkpCharacterRigidBodyCinfo_10df370, hkSerializableCinfo_10df370
 {
 };

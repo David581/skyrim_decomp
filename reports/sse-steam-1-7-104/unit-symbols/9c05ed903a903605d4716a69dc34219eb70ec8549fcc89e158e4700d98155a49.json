@@ -1,0 +1,475 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__real@37fba882": {
+      "rva": 26770568,
+      "size": null
+    },
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "?Function9a03e0@@YAXXZ": {
+      "rva": 10093536,
+      "size": 524
+    },
+    "_Init_thread_epoch": {
+      "kind": "thread-local",
+      "tls_offset": 10760,
+      "size": null
+    },
+    "?g_cameraTransition@@3_NA": {
+      "rva": 52441922,
+      "size": null
+    },
+    "?g_cameraTerrainReady@@3_NA": {
+      "rva": 52792609,
+      "size": null
+    },
+    "?PrepareTerrain@@YAXXZ": {
+      "rva": 10095168,
+      "size": null
+    },
+    "?g_cameraImage@@3PEAUCameraImage9a03e0@@EA": {
+      "rva": 54345888,
+      "size": null
+    },
+    "?g_cameraOptionC@@3MA": {
+      "rva": 34326096,
+      "size": null
+    },
+    "?g_cameraOptionA@@3MA": {
+      "rva": 34326048,
+      "size": null
+    },
+    "?g_cameraParams@@3PAMA": {
+      "rva": 57248616,
+      "size": null
+    },
+    "?g_cameraOptionB@@3MA": {
+      "rva": 34326072,
+      "size": null
+    },
+    "?g_cameraOptionD@@3MA": {
+      "rva": 34326120,
+      "size": null
+    },
+    "?g_cameraOverride@@3_NA": {
+      "rva": 53666880,
+      "size": null
+    },
+    "?g_cameraWorld@@3PEAUCameraWorld9a03e0@@EA": {
+      "rva": 52626360,
+      "size": null
+    },
+    "?g_cameraWeather@@3PEAUCameraWeather9a03e0@@EA": {
+      "rva": 35272432,
+      "size": null
+    },
+    "?g_cameraPriorWeather@@3PEAVTESForm@@EA": {
+      "rva": 52792616,
+      "size": null
+    },
+    "?Begin@CameraSky9a03e0@@QEAAXXZ": {
+      "rva": 4294240,
+      "size": null
+    },
+    "?Save@CameraSky9a03e0@@QEAAXH@Z": {
+      "rva": 4262144,
+      "size": null
+    },
+    "?SetMode@CameraSky9a03e0@@QEAAXH@Z": {
+      "rva": 4265568,
+      "size": null
+    },
+    "?$TSS0@?7??Function9a03e0@@YAXXZ@4HA": {
+      "rva": 35249848,
+      "size": null
+    },
+    "?table@?7??Function9a03e0@@YAXXZ@4VDefaultObjects154440@@A": {
+      "rva": 35246464,
+      "size": null
+    },
+    "?ApplyWeather@CameraSky9a03e0@@QEAAXPEAVTESForm@@_N@Z": {
+      "rva": 4281664,
+      "size": null
+    },
+    "?g_cameraWater@@3PEAUCameraWater9a03e0@@EA": {
+      "rva": 35259880,
+      "size": null
+    },
+    "?Surface@CameraWater9a03e0@@QEAAPEAUCameraSurface9a03e0@@_N@Z": {
+      "rva": 5427040,
+      "size": null
+    },
+    "?g_cameraPriorLighting@@3PEAXEA": {
+      "rva": 52792624,
+      "size": null
+    },
+    "?Update@CameraSky9a03e0@@QEAAXM@Z": {
+      "rva": 4267712,
+      "size": null
+    },
+    "?g_cameraScene@@3UCameraScene9a03e0@@A": {
+      "rva": 52294768,
+      "size": null
+    },
+    "?SetBase@CameraImage9a03e0@@QEAAXPEAX@Z": {
+      "rva": 21949184,
+      "size": null
+    },
+    "?Reset@CameraImage9a03e0@@QEAAXXZ": {
+      "rva": 21949456,
+      "size": null
+    },
+    "?Refresh@CameraImage9a03e0@@QEAAXXZ": {
+      "rva": 21949696,
+      "size": null
+    },
+    "?g_cameraTreeState@@3PEAXEA": {
+      "rva": 34433312,
+      "size": null
+    },
+    "?g_cameraObjectState@@3PEAXEA": {
+      "rva": 34433320,
+      "size": null
+    },
+    "?SetTrees@@YAX_N@Z": {
+      "rva": 5314096,
+      "size": null
+    },
+    "?SetObjects@@YAX_N@Z": {
+      "rva": 5265696,
+      "size": null
+    },
+    "?FinishTransition@@YAXXZ": {
+      "rva": 6537072,
+      "size": null
+    },
+    "_Init_thread_header": {
+      "rva": 22707468,
+      "size": null
+    },
+    "??0DefaultObjects154440@@QEAA@XZ": {
+      "rva": 3258416,
+      "size": null
+    },
+    "??__Ftable@?7??Function9a03e0@@YAXXZ@YAXXZ": {
+      "rva": 24363136,
+      "size": null
+    },
+    "atexit": {
+      "rva": 22706480,
+      "size": null
+    },
+    "_Init_thread_footer": {
+      "rva": 22707372,
+      "size": null
+    },
+    "_Init_thread_abort": {
+      "rva": 22707324,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__real@37fba882",
+        "rva": "0x1987c88",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function9a03e0@@YAXXZ",
+        "rva": "0x9a03e0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "_Init_thread_epoch",
+        "tls_offset": "0x2a08",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from a tls: bind hint or the tls_0x<offset> name; the offset is the one the target code adds to the TLS block, the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_cameraTransition@@3_NA",
+        "rva": "0x3203342",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_cameraTerrainReady@@3_NA",
+        "rva": "0x3258d21",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?PrepareTerrain@@YAXXZ",
+        "rva": "0x9a0a40",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_cameraImage@@3PEAUCameraImage9a03e0@@EA",
+        "rva": "0x33d40a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_cameraOptionC@@3MA",
+        "rva": "0x20bc650",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_cameraOptionA@@3MA",
+        "rva": "0x20bc620",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_cameraParams@@3PAMA",
+        "rva": "0x3698b68",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_cameraOptionB@@3MA",
+        "rva": "0x20bc638",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_cameraOptionD@@3MA",
+        "rva": "0x20bc668",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_cameraOverride@@3_NA",
+        "rva": "0x332e440",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_cameraWorld@@3PEAUCameraWorld9a03e0@@EA",
+        "rva": "0x32303b8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_cameraWeather@@3PEAUCameraWeather9a03e0@@EA",
+        "rva": "0x21a36f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_cameraPriorWeather@@3PEAVTESForm@@EA",
+        "rva": "0x3258d28",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Begin@CameraSky9a03e0@@QEAAXXZ",
+        "rva": "0x418660",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Save@CameraSky9a03e0@@QEAAXH@Z",
+        "rva": "0x410900",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetMode@CameraSky9a03e0@@QEAAXH@Z",
+        "rva": "0x411660",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?$TSS0@?7??Function9a03e0@@YAXXZ@4HA",
+        "rva": "0x219deb8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?table@?7??Function9a03e0@@YAXXZ@4VDefaultObjects154440@@A",
+        "rva": "0x219d180",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ApplyWeather@CameraSky9a03e0@@QEAAXPEAVTESForm@@_N@Z",
+        "rva": "0x415540",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_cameraWater@@3PEAUCameraWater9a03e0@@EA",
+        "rva": "0x21a05e8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Surface@CameraWater9a03e0@@QEAAPEAUCameraSurface9a03e0@@_N@Z",
+        "rva": "0x52cf60",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_cameraPriorLighting@@3PEAXEA",
+        "rva": "0x3258d30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Update@CameraSky9a03e0@@QEAAXM@Z",
+        "rva": "0x411ec0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_cameraScene@@3UCameraScene9a03e0@@A",
+        "rva": "0x31df470",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetBase@CameraImage9a03e0@@QEAAXPEAX@Z",
+        "rva": "0x14eeb00",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Reset@CameraImage9a03e0@@QEAAXXZ",
+        "rva": "0x14eec10",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Refresh@CameraImage9a03e0@@QEAAXXZ",
+        "rva": "0x14eed00",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_cameraTreeState@@3PEAXEA",
+        "rva": "0x20d6920",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_cameraObjectState@@3PEAXEA",
+        "rva": "0x20d6928",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetTrees@@YAX_N@Z",
+        "rva": "0x511630",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetObjects@@YAX_N@Z",
+        "rva": "0x505920",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?FinishTransition@@YAXXZ",
+        "rva": "0x63bf70",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "_Init_thread_header",
+        "rva": "0x15a7d0c",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0DefaultObjects154440@@QEAA@XZ",
+        "rva": "0x31b830",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??__Ftable@?7??Function9a03e0@@YAXXZ@YAXXZ",
+        "rva": "0x173c080",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "atexit",
+        "rva": "0x15a7930",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "_Init_thread_footer",
+        "rva": "0x15a7cac",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "_Init_thread_abort",
+        "rva": "0x15a7c7c",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

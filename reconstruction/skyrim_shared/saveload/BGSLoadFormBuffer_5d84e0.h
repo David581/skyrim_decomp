@@ -5,6 +5,8 @@
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_1403f0000_0_f4_mhkmasktocmpfdat142c87890.cpp:217
 // BGSLoadGameBuffer, BGSLoadFormData, BGSLoadFormBuffer, BGSSaveGameBuffer, BGSSaveFormBuffer: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); one view for all units that read or write saves
 // BGSLoadGameBuffer::buffer, unk10, unk18, unk1C, unk20, bufferPosition, GetVersion, LoadDataEndian, SaveDataEndian, a_data, a_size, formID, BGSLoadFormData::size, uncompressedSize, form, changeFlags, oldChangeFlags, version: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// BGSLoadFormData::GetActor: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
+// Actor: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); only named
 // ReadFormID: COMMUNITY(meh321/AddressLibraryDatabase@0379cb6, permission); the name the merged unit uses
 // SaveVariableSizedValue, aiVariableValue, SaveData, apData, auiSize: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); SaveVariable in the merged skyrim_shared/saveload/BGSSaveGameBuffer.h
 // BGSLoadFormData::GetForm, BGSLoadFormData::GetReference: GUESS(low); the names of the merged unit skyrim_shared/saveload/BGSLoadFormData_637490.h
@@ -15,6 +17,7 @@
 #include <cstddef>
 #include <cstdint>
 
+class Actor;
 class TESForm;
 class TESObjectREFR;
 
@@ -53,6 +56,7 @@ public:
 
     TESForm*       GetForm();       // callee at 0x637490
     TESObjectREFR* GetReference();  // callee at 0x6374d0
+    Actor*         GetActor();      // callee at 0x637520
 
     std::uint32_t formID;            // 00
     std::uint32_t size;              // 04

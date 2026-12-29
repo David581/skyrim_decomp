@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/d56349bff1fd4470ec12bff0c2718e532718ad3395c7877e93276977beb2659f.json",
+  "versions": [
+    {
+      "sha256": "d56349bff1fd4470ec12bff0c2718e532718ad3395c7877e93276977beb2659f",
+      "base": null,
+      "added": [
+        "?Add@RecordTable1fbbf0@@QEAAXAEBUFormKey1fbbf0@@I@Z",
+        "?LookupForm1e5860@@YAPEAUFormRecord1fbbf0@@I@Z",
+        "?FindFile@RecordTable1fbbf0@@QEAAPEAVTESFile@@I@Z",
+        "?SizeOf64@CRC32Calculator@@SAXAEAI_K@Z",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "?chainEnd@?$ScatterTable1f8e80@IPEAX@@2U?$ScatterTableEntry@IPEAX@@A",
+        "??$SetAtImpl@UNoOpPreviousValueFunctor@@@?$BSTScatterTable@U?$Traits1f8e80@PEAVTESFile@@PEAUFileEntry1fbbf0@@@@@@QEAA_NAEBQEAVTESFile@@AEBQEAUFileEntry1fbbf0@@AEAUNoOpPreviousValueFunctor@@@Z",
+        "?AddTo@FileEntry1fbbf0@@QEAAXPEAUFormRecord1fbbf0@@PEAXII@Z",
+        "?AddAt@FileEntry1fbbf0@@QEAAXPEAUFormRecord1fbbf0@@IIPEAXII@Z"
+      ]
+    }
+  ]
+}

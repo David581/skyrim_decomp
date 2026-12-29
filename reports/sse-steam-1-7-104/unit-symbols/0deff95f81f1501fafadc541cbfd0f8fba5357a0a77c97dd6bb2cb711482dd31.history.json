@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/0deff95f81f1501fafadc541cbfd0f8fba5357a0a77c97dd6bb2cb711482dd31.json",
+  "versions": [
+    {
+      "sha256": "0deff95f81f1501fafadc541cbfd0f8fba5357a0a77c97dd6bb2cb711482dd31",
+      "base": null,
+      "added": [
+        "?GetTargetCount@BGSZoneTargetListener_3f7240@@QEBAIAEBV?$BSPointerHandle@VTESObjectREFR@@V?$BSUntypedPointerHandle@$0BE@$04@@@@@Z"
+      ]
+    }
+  ]
+}

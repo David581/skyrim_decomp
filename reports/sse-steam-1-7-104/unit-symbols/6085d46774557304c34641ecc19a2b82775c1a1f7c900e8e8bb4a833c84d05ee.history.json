@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/6085d46774557304c34641ecc19a2b82775c1a1f7c900e8e8bb4a833c84d05ee.json",
+  "versions": [
+    {
+      "sha256": "6085d46774557304c34641ecc19a2b82775c1a1f7c900e8e8bb4a833c84d05ee",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Lookup@ThreatObjects864770@@QEAAPEAVCombatObject@@I@Z",
+        "?SizeOf32@CRC32Calculator@@SAXAEAII@Z",
+        "??1CombatObjectPtr855450@@QEAA@XZ"
+      ]
+    }
+  ]
+}

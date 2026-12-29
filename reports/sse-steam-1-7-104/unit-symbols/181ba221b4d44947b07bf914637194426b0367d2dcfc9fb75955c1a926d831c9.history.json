@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/181ba221b4d44947b07bf914637194426b0367d2dcfc9fb75955c1a926d831c9.json",
+  "versions": [
+    {
+      "sha256": "181ba221b4d44947b07bf914637194426b0367d2dcfc9fb75955c1a926d831c9",
+      "base": null,
+      "added": [
+        "?LabelComponents_1140590@@YAHPEAUMesh_1140590@@@Z",
+        "?unk@Global20bce08@@2VHeapAllocator20bce08@@A",
+        "?Grow_1140590@@YAXPEAVAllocator20bce08@@PEAUEdgeFrontier_1140590@@H@Z"
+      ]
+    }
+  ]
+}

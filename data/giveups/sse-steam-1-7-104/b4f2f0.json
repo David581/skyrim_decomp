@@ -18,6 +18,22 @@
       "best_code": {
         "kind": "none"
       }
+    },
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Used the neighboring constructor layout and grouped deactivation fields before and after position and orientation resets."
+      ],
+      "still_differs": "The first position reset still precedes the counters and orientation reset.",
+      "suspected_cause": "The compiler may schedule independent stores differently after the damping conversions.",
+      "best_similarity": 96.57,
+      "similarity_basis": "197 of 204 aligned bytes",
+      "model": "gpt-6.3-astra",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }

@@ -1,0 +1,262 @@
+{
+  "build": {
+    "added_flags": [
+      "/showIncludes"
+    ],
+    "claim": "Build facts are self-reported by each compile host (tools/verifier/unit_build.py build record). tools/check.py verifies only that they are present and consistent with the runs and the translation unit.",
+    "cleared_environment": [
+      "CL",
+      "EXTERNAL_INCLUDE",
+      "INCLUDE",
+      "LIB",
+      "LIBPATH",
+      "_CL_"
+    ],
+    "hosts": {
+      "homelab-wine": {
+        "command_flags": [
+          "/nologo",
+          "/c",
+          "/O2",
+          "/MD",
+          "/GS-",
+          "/EHsc",
+          "/GR",
+          "/fp:precise",
+          "/Gy",
+          "/Ireconstruction",
+          "/showIncludes"
+        ],
+        "object_sha256": "ef6f71dfddf48aefc314a80ce42b8300e97b46d1d2bd3d96397b20a15ac7ab98",
+        "opened_equals_closure": true,
+        "repository_files_opened": [
+          "reconstruction/bscore/BSFixedString.h",
+          "reconstruction/bscore/BSReadWriteLock.h",
+          "reconstruction/bscore/BSSimpleList_3f31b0.h",
+          "reconstruction/bscore/BSSpinLock.h",
+          "reconstruction/bscore/BSTArray_3aa130.h",
+          "reconstruction/bscore/MemoryManager.h",
+          "reconstruction/bssystem/ModelHandle_5e0220.h",
+          "reconstruction/declarations/BSTEventSink.h",
+          "reconstruction/declarations/BaseFormComponent.h",
+          "reconstruction/gamebryo/nianimation/IAnimationGraphManagerHolder_6f6240.h",
+          "reconstruction/gamebryo/nimain/NiAVObject_8fcd50.h",
+          "reconstruction/gamebryo/nimain/NiPoint3_8fcd50.h",
+          "reconstruction/gamebryo/nimain/NiPointer_f54030.h",
+          "reconstruction/gamebryo/nimain/NiRefObject_435d30.h",
+          "reconstruction/skyrim/ai/movement/IMovementState_122cb80.h",
+          "reconstruction/skyrim_shared/actors/ActorValueOwner_69ff80.h",
+          "reconstruction/skyrim_shared/extradata/ExtraDataList_2f3bf0.h",
+          "reconstruction/skyrim_shared/forms/BGSDebris_5e0220.h",
+          "reconstruction/skyrim_shared/forms/TESForm_3f2180.h",
+          "reconstruction/skyrim_shared/refs/BSPointerHandle_5e4540.h",
+          "reconstruction/skyrim_shared/refs/TESObjectREFR_69ff80.h",
+          "reconstruction/skyrim_shared/tempeffects/ReferenceEffect_784ad0.h",
+          "reconstruction/skyrim_shared/tempeffects/ShaderReferenceEffect_5e0220.cpp",
+          "reconstruction/skyrim_shared/tempeffects/ShaderReferenceEffect_5e0220.h",
+          "reconstruction/unmapped/support/Objce3eb0.h",
+          "reconstruction/unmapped/support/Owner21eab0_21eab0.h"
+        ]
+      }
+    }
+  },
+  "ci_confirmation": {
+    "base_sha": "71cf9d04cb7ab102fac65ae02e270bc60a4ef1ba",
+    "build_id": "sse-steam-1-7-104",
+    "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
+    "conclusion": "success",
+    "event": "pull_request",
+    "first_host": {
+      "host_id": "homelab-wine",
+      "loader": "wine",
+      "machine": "homelab-podman",
+      "os": "linux"
+    },
+    "head_sha": "b9533fedc08acd521384247dbcf3988a712ef196",
+    "host_id": "github-windows-native",
+    "job": "hash",
+    "kind": "pr-check-hash",
+    "layout_sha256": "1b11a37d3f2e3b99d7d9dd6d6e2d2e838685d42fcae5aa45140751df8f094018",
+    "loader": "native",
+    "machine": "github-hosted-windows",
+    "map_status": "pass",
+    "normalized_sha256": "b34957cec77c4dfadaf0256db3c4af563dbe5c1e71f8c30a90f9324fd41879b1",
+    "os": "windows",
+    "recipe_sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc",
+    "result": "hash-match",
+    "run_attempt": 1,
+    "run_id": 52630491117,
+    "rva": "0x5e0220",
+    "schema": 2,
+    "source_sha256": "8404e016e9c76b4e8a9e5c45609801b3760da3aecc97ad7b54286f857f824db9",
+    "status": "pass",
+    "symbols": [
+      "?Function5e0220@ShaderReferenceEffect@@QEAAXXZ"
+    ],
+    "target": {
+      "extraction": "linked-reference-inference",
+      "layout_sha256": "1b11a37d3f2e3b99d7d9dd6d6e2d2e838685d42fcae5aa45140751df8f094018",
+      "normalized_sha256": "b34957cec77c4dfadaf0256db3c4af563dbe5c1e71f8c30a90f9324fd41879b1",
+      "rva": 6160928,
+      "size": 289
+    },
+    "toolset": "MATCH",
+    "unit": "reconstruction/skyrim_shared/tempeffects/ShaderReferenceEffect_5e0220.cpp",
+    "workflow": ".github/workflows/pr-check.yml"
+  },
+  "drafter_model": "claude-opus-5-6",
+  "function_id": "sse-steam-1-7-104-0x5e0220",
+  "match_record_schema": 2,
+  "notes": [
+    "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
+  ],
+  "recipe": {
+    "path": "reconstruction/recipes/msvc-19.16.27054-o2-root-includes.json",
+    "sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc"
+  },
+  "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
+  "runs": [
+    {
+      "compared_on": "homelab-wine",
+      "compiled_on": "homelab-wine",
+      "report": {
+        "acceptance": "not-evaluated",
+        "candidate": {
+          "code_section_sha256": "6e998ac1efb50430bac9d5f90d52aeebe15a28029c19706100d837100e3f42a8",
+          "code_sections": 3,
+          "object_sha256": "ef6f71dfddf48aefc314a80ce42b8300e97b46d1d2bd3d96397b20a15ac7ab98"
+        },
+        "comparator": {
+          "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
+          "version": "0.6.1-runtime"
+        },
+        "contract_version": 2,
+        "coverage": {
+          "aliases_declared": [],
+          "code_bytes_by_reference": 20,
+          "code_bytes_exact": 269,
+          "code_bytes_total": 289,
+          "eh": {
+            "bytes": 104,
+            "handlers": {
+              "__CxxFrameHandler3": 1
+            },
+            "int_fields": 10,
+            "ref_fields": 10,
+            "structures": {
+              "funcinfo": 1,
+              "ip_to_state": 2,
+              "unwind_map_entry": 2
+            },
+            "type_names_compared": 0
+          },
+          "funclet_bytes_by_reference": 8,
+          "funclet_bytes_exact": 16,
+          "funclet_bytes_total": 24,
+          "funclet_end_evidence": {
+            "compared-code": 1,
+            "funclet-entry": 1
+          },
+          "funclet_ranges": [
+            [
+              23607018,
+              12
+            ],
+            [
+              23607030,
+              12
+            ]
+          ],
+          "funclet_sections": 2,
+          "relocations_by_type": {
+            "REL32": 7
+          },
+          "self_rva_fields": 0,
+          "unwind": "covered",
+          "unwind_bytes_exact": 24,
+          "unwind_chained_entries": 0,
+          "unwind_entries": 1
+        },
+        "detail": "all contract v2 checks passed",
+        "function": {
+          "build_id": "sse-steam-1-7-104",
+          "rva": 6160928,
+          "size": 289,
+          "symbol": "?Function5e0220@ShaderReferenceEffect@@QEAAXXZ"
+        },
+        "reason": "all-checks-passed",
+        "recipe": {
+          "compiler_binary_sha256": "5d118b3d66dd574616ea5be3b74d20793a4f37a0fa067cf09c52388a8c492e7e",
+          "compiler_version": "19.16.27054 for x64 (toolset dir 14.16.27023, VS 2017 15.9.85 manifest)",
+          "flags": [
+            "/nologo",
+            "/c",
+            "/O2",
+            "/MD",
+            "/GS-",
+            "/EHsc",
+            "/GR",
+            "/fp:precise",
+            "/Gy",
+            "/Ireconstruction"
+          ],
+          "recipe_sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc"
+        },
+        "report_schema": 1,
+        "result": "pass",
+        "source": {
+          "path": "reconstruction/skyrim_shared/tempeffects/ShaderReferenceEffect_5e0220.cpp",
+          "source_revision": "8404e016e9c76b4e8a9e5c45609801b3760da3aecc97ad7b54286f857f824db9"
+        },
+        "symbol_map_sha256": "276a35b7f8631ae30f02f530c9c5b7289227adf2712cd77978828773cf0448c9",
+        "target": {
+          "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
+          "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
+        },
+        "task_id": "sse-steam-1-7-104-0x5e0220"
+      }
+    }
+  ],
+  "source": {
+    "compiled": "reconstruction/skyrim_shared/tempeffects/ShaderReferenceEffect_5e0220.cpp",
+    "digest": "8404e016e9c76b4e8a9e5c45609801b3760da3aecc97ad7b54286f857f824db9",
+    "digest_method": "tu-sha256-v2",
+    "translation_unit": [
+      "reconstruction/bscore/BSFixedString.h",
+      "reconstruction/bscore/BSReadWriteLock.h",
+      "reconstruction/bscore/BSSimpleList_3f31b0.h",
+      "reconstruction/bscore/BSSpinLock.h",
+      "reconstruction/bscore/BSTArray_3aa130.h",
+      "reconstruction/bscore/MemoryManager.h",
+      "reconstruction/bssystem/ModelHandle_5e0220.h",
+      "reconstruction/declarations/BSTEventSink.h",
+      "reconstruction/declarations/BaseFormComponent.h",
+      "reconstruction/gamebryo/nianimation/IAnimationGraphManagerHolder_6f6240.h",
+      "reconstruction/gamebryo/nimain/NiAVObject_8fcd50.h",
+      "reconstruction/gamebryo/nimain/NiPoint3_8fcd50.h",
+      "reconstruction/gamebryo/nimain/NiPointer_f54030.h",
+      "reconstruction/gamebryo/nimain/NiRefObject_435d30.h",
+      "reconstruction/skyrim/ai/movement/IMovementState_122cb80.h",
+      "reconstruction/skyrim_shared/actors/ActorValueOwner_69ff80.h",
+      "reconstruction/skyrim_shared/extradata/ExtraDataList_2f3bf0.h",
+      "reconstruction/skyrim_shared/forms/BGSDebris_5e0220.h",
+      "reconstruction/skyrim_shared/forms/TESForm_3f2180.h",
+      "reconstruction/skyrim_shared/refs/BSPointerHandle_5e4540.h",
+      "reconstruction/skyrim_shared/refs/TESObjectREFR_69ff80.h",
+      "reconstruction/skyrim_shared/tempeffects/ReferenceEffect_784ad0.h",
+      "reconstruction/skyrim_shared/tempeffects/ShaderReferenceEffect_5e0220.cpp",
+      "reconstruction/skyrim_shared/tempeffects/ShaderReferenceEffect_5e0220.h",
+      "reconstruction/unmapped/support/Objce3eb0.h",
+      "reconstruction/unmapped/support/Owner21eab0_21eab0.h"
+    ]
+  },
+  "submitter": "bastard07",
+  "symbol_map": {
+    "path": "reports/sse-steam-1-7-104/unit-symbols/276a35b7f8631ae30f02f530c9c5b7289227adf2712cd77978828773cf0448c9.json",
+    "sha256": "276a35b7f8631ae30f02f530c9c5b7289227adf2712cd77978828773cf0448c9"
+  },
+  "toolchain_pin": {
+    "path": "tools/verifier/pinned.sha256",
+    "sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf"
+  }
+}

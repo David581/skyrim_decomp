@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x1058280",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "two statements and one expression in every order",
+        "locals of two widths",
+        "a helper"
+      ],
+      "still_differs": "the flags of the two bodies are read in the other order",
+      "suspected_cause": "the member that merges the flags",
+      "best_similarity": 97.5,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

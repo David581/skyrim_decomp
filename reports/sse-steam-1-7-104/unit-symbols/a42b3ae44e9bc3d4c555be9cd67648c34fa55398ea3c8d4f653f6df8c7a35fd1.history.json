@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/a42b3ae44e9bc3d4c555be9cd67648c34fa55398ea3c8d4f653f6df8c7a35fd1.json",
+  "versions": [
+    {
+      "sha256": "a42b3ae44e9bc3d4c555be9cd67648c34fa55398ea3c8d4f653f6df8c7a35fd1",
+      "base": null,
+      "added": [
+        "?WriteSelectionProperty@@YA_NPEAVGASObjectInterface@@PEAVGASEnvironment@@AEBVASConstString@@AEBVGASValue@@PEBE@Z",
+        "?GetMovieRoot_d27d70@GASEnvironment@@QEBAPEAVGFxMovieRoot@@XZ",
+        "?Property_1a36bd0@@3QBDB",
+        "?CompareName@@YAHPEBD0@Z",
+        "?ToBool_d0dde0@GASValue@@QEBA_NPEAVGASEnvironment@@@Z",
+        "?Property_1a36be8@@3QBDB",
+        "?Property_1a36c00@@3QBDB",
+        "?Property_1a36c20@@3QBDB",
+        "?Property_1a36c40@@3QBDB",
+        "?Property_1a36c58@@3QBDB",
+        "?ToCharacter_d0dda0@GASValue@@QEBAPEAVGFxASCharacter@@PEAVGASEnvironment@@@Z",
+        "?SetSelectionTarget@GFxMovieRoot@@QEAAXPEAUSelectionSprite_dc61a0@@I@Z",
+        "?AssignMember@@YA_NPEAVGASObjectInterface@@PEAVGASEnvironment@@AEBVASConstString@@AEBVGASValue@@PEBE@Z"
+      ]
+    }
+  ]
+}

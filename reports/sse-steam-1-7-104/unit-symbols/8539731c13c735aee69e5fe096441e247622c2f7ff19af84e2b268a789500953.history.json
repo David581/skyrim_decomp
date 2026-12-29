@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/8539731c13c735aee69e5fe096441e247622c2f7ff19af84e2b268a789500953.json",
+  "versions": [
+    {
+      "sha256": "8539731c13c735aee69e5fe096441e247622c2f7ff19af84e2b268a789500953",
+      "base": null,
+      "added": [
+        "__imp__errno",
+        "__imp__invalid_parameter_noinfo",
+        "?Function3f5b80@TESTopicInfo@@QEAAXPEAX@Z",
+        "?SizeOf64@CRC32Calculator@@SAXAEAI_K@Z",
+        "?g_objects209df10@@3VInfoValueTable3f5b80@@A",
+        "?SetAt@InfoValueTable3f5b80@@QEAA_NAEBQEAVTESTopicInfo@@AEBQEAXPEA_N@Z"
+      ]
+    }
+  ]
+}

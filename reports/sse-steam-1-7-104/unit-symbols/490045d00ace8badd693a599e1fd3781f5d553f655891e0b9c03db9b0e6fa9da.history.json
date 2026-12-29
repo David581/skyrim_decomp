@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/490045d00ace8badd693a599e1fd3781f5d553f655891e0b9c03db9b0e6fa9da.json",
+  "versions": [
+    {
+      "sha256": "490045d00ace8badd693a599e1fd3781f5d553f655891e0b9c03db9b0e6fa9da",
+      "base": null,
+      "added": [
+        "?Attach@BGSStoryManager_534ae0@@QEAAXPEAUStoryKey534ae0@@PEAUStoryEntry534ae0@@@Z",
+        "?Insert@StoryTable534ae0@@QEAA_NAEBQEAUStoryKey534ae0@@AEBQEAUStoryEntry534ae0@@PEA_N@Z",
+        "?AddChildNode_535660@@YAXPEAUTree534ae0@@PEAUStoryEntry534ae0@@H_N@Z"
+      ]
+    }
+  ]
+}

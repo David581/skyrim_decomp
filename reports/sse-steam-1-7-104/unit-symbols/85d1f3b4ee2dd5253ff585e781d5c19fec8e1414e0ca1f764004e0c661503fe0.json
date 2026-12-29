@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?HandleButtons90df60@@YAIPEAXPEAPEAUEvent90df60@@@Z": {
+      "rva": 9494368,
+      "size": 549
+    },
+    "?g_enabled90df60@@3_NA": {
+      "rva": 34318680,
+      "size": null
+    },
+    "?g_count90df60@@3IA": {
+      "rva": 52781152,
+      "size": null
+    },
+    "?g_menus90df60@@3PEAUActiveMenus90df60@@EA": {
+      "rva": 35251648,
+      "size": null
+    },
+    "?g_input90df60@@3PEAUInputState90df60@@EA": {
+      "rva": 52057744,
+      "size": null
+    },
+    "?g_modifiers90df60@@3UModifiers90df60@@A": {
+      "rva": 34318696,
+      "size": null
+    },
+    "?g_bindings90df60@@3PEAUBinding90df60@@EA": {
+      "rva": 52781136,
+      "size": null
+    },
+    "??_C@_00CNPNBAHC@@": {
+      "rva": 28672032,
+      "size": null
+    },
+    "?Function909f90@@YAXPEBD@Z": {
+      "rva": 9478032,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?HandleButtons90df60@@YAIPEAXPEAPEAUEvent90df60@@@Z",
+        "rva": "0x90df60",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_enabled90df60@@3_NA",
+        "rva": "0x20ba958",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_count90df60@@3IA",
+        "rva": "0x3256060",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_menus90df60@@3PEAUActiveMenus90df60@@EA",
+        "rva": "0x219e5c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_input90df60@@3PEAUInputState90df60@@EA",
+        "rva": "0x31a5690",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_modifiers90df60@@3UModifiers90df60@@A",
+        "rva": "0x20ba968",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_bindings90df60@@3PEAUBinding90df60@@EA",
+        "rva": "0x3256050",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_C@_00CNPNBAHC@@",
+        "rva": "0x1b58020",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function909f90@@YAXPEBD@Z",
+        "rva": "0x909f90",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

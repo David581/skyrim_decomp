@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xa6ee30",
+  "records": [
+    {
+      "category": "callee-missing",
+      "tried": [
+        "several forms of the stream check"
+      ],
+      "still_differs": "the check of the stream state",
+      "suspected_cause": "the runtime header of the target declares it as an import",
+      "best_similarity": 90.0,
+      "similarity_basis": "share of equal instructions in a local variant checker",
+      "model": "claude-code",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

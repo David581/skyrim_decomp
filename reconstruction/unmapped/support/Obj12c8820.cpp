@@ -6,4 +6,5 @@
 // 0x12c8820 Obj12c8820::~Obj12c8820
 #include "Obj12c8820.h"
 
+// Destroy the request's optional fields and entry list before its content base.
 Obj12c8820::~Obj12c8820() = default;

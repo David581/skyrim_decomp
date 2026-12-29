@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/994fe036dada614e5f2041576dc1b3cfa0df19caa285ac08101e4036c7da14fd.json",
+  "versions": [
+    {
+      "sha256": "994fe036dada614e5f2041576dc1b3cfa0df19caa285ac08101e4036c7da14fd",
+      "base": null,
+      "added": [
+        "__imp_strcpy_s",
+        "__imp_isupper",
+        "__imp_toupper",
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "??$ReplaceTagsWithText@UDescriptionTags148b40@@@@YAXAEAVBSString@@AEAUDescriptionTags148b40@@@Z",
+        "??_C@_00CNPNBAHC@@",
+        "strchr",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?GetThreadScrapHeap@@YAPEAVScrapHeap@@PEAVMemoryManager@@I@Z",
+        "?Allocate@ScrapHeap@@QEAAPEAX_K0@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "?Function10c1d0@@YAHPEAX_KPEBX1@Z",
+        "?Function10c240@@YAXPEAX_KPEBX1@Z",
+        "?Deallocate@MemoryManager@@QEAAXPEAX_N@Z",
+        "?g_text17e1070@@3QBDB",
+        "strstr",
+        "??RDescriptionTags148b40@@QEAAPEBDPEBD00@Z",
+        "??YBSString@@QEAAAEAV0@PEBD@Z",
+        "?GetLength@BSString@@QEBAIXZ",
+        "?Set@BSString@@QEAA_NPEBDI@Z",
+        "??_C@_01MNNFJEPP@?$DM@",
+        "?Deallocate@ScrapHeap@@QEAAXPEAX@Z",
+        "??$CopyText@$1?EndAt@BSString@@QEAAXI@Z@BSString@@AEAA_NPEBDI@Z"
+      ]
+    }
+  ]
+}

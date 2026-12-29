@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/9fc63cd9ae10a0ed80ff0a9d90777659fc3b984cdca36d77c846f24f7577406c.json",
+  "versions": [
+    {
+      "sha256": "9fc63cd9ae10a0ed80ff0a9d90777659fc3b984cdca36d77c846f24f7577406c",
+      "base": null,
+      "added": [
+        "?SetScriptFocus@@YAXAEBVGASFnCall@@@Z",
+        "?DropRefs@GASValue@@QEAAXXZ",
+        "?Arg@GASFnCall@@QEBAAEAVGASValue@@I@Z",
+        "?ToString_d0ead0@GASValue@@QEBA?AVASConstString@@PEAVGASEnvironment@@H_N@Z",
+        "?Lookup@FocusEnvironment_dc3280@@QEAA_NAEBUNameQuery_dc3280@@IPEAX@Z",
+        "?ReleaseNode@GASStringNode@@QEAAXXZ",
+        "?ToFocusTarget@@YAPEAUFocusTarget_dc3280@@AEBVGASValue@@PEAVGASEnvironment@@@Z",
+        "??1GASValue@@QEAA@XZ",
+        "?ToUInt32_d0eff0@GASValue@@QEBAIPEAVGASEnvironment@@@Z",
+        "?GetMovieRoot_d27d70@GASEnvironment@@QEBAPEAVGFxMovieRoot@@XZ",
+        "?SetKeyboardFocusTo@@YAXPEAVGFxMovieRoot@@PEAUFocusTarget_dc3280@@I@Z",
+        "?Release@GRefCountNTSImpl@@QEAAXXZ"
+      ]
+    }
+  ]
+}

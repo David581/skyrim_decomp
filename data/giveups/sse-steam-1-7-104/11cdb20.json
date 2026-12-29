@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x11cdb20",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "the comparison in both orders",
+        "comparison operators of the pointer class",
+        "nested conditions",
+        "another start value of the parameter"
+      ],
+      "still_differs": "the path argument and the object stand in each other's register",
+      "suspected_cause": "something late in the function",
+      "best_similarity": 65.17,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

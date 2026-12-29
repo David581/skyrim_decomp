@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/14627f32062c3efe4849066a07d27cdedcfdfa3d9d03106bb29a571a19415cf9.json",
+  "versions": [
+    {
+      "sha256": "14627f32062c3efe4849066a07d27cdedcfdfa3d9d03106bb29a571a19415cf9",
+      "base": null,
+      "added": [
+        "__GSHandlerCheck",
+        "?UploadRects@Texture1190320@@QEAAXIHPEBUUploadRect1190320@@PEBUImage1190320@@@Z",
+        "__security_cookie",
+        "?GradeFore6a430@Ownere6a430@@SAHH@Z",
+        "__security_check_cookie"
+      ]
+    }
+  ]
+}

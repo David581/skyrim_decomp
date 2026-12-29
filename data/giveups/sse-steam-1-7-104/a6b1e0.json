@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xa6b1e0",
+  "records": [
+    {
+      "category": "signature-wrong",
+      "tried": [
+        "the key by value, by reference and with a copy"
+      ],
+      "still_differs": "the early return",
+      "suspected_cause": "the form of the key parameter",
+      "best_similarity": 74.0,
+      "similarity_basis": "share of equal instructions in a local variant checker",
+      "model": "claude-code",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

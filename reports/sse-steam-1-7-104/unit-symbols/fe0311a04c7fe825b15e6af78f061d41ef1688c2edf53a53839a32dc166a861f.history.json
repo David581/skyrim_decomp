@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/fe0311a04c7fe825b15e6af78f061d41ef1688c2edf53a53839a32dc166a861f.json",
+  "versions": [
+    {
+      "sha256": "fe0311a04c7fe825b15e6af78f061d41ef1688c2edf53a53839a32dc166a861f",
+      "base": null,
+      "added": [
+        "?NotifyStageListeners@@YAXPEAVGASObject@@PEAUStageEnvironment_db0e10@@@Z",
+        "?GetMovieRoot@StageEnvironment_db0e10@@QEAAPEAUMovieRoot_db0e10@@XZ",
+        "?NewRectangle@StageEnvironment_db0e10@@QEAAPEAURectangle_db0e10@@PEAVGASObject@@AEBUGASString@@HH@Z",
+        "?SetNumbers@Rectangle_db0e10@@QEAAXPEAVGASEnvironment@@AEBUScriptRect_db0e10@@@Z",
+        "?SetObject@StageValue_db0e10@@QEAAXPEAVGASObject@@@Z",
+        "?ReleaseNodecf6c80@CollectedBase@@QEAAXXZ",
+        "?NextPagecf6b80@ValueStack@@AEAAXXZ",
+        "??0GASValue@@QEAA@AEBV0@@Z",
+        "?EventName_1a33158@@3QBDB",
+        "?StringBased09b20@GASStringManager@@QEAAPEAUGASStringNode@@PEBD_KI@Z",
+        "?BroadcastMessage@GASAsBroadcaster@@SA_NPEAVGASEnvironment@@PEAVGASObjectInterface@@AEBUGASString@@II@Z",
+        "?ReleaseNode@GASStringNode@@QEAAXXZ",
+        "??1GASValue@@QEAA@XZ",
+        "?PreviousPagecf69d0@ValueStack@@AEAAXXZ"
+      ]
+    }
+  ]
+}

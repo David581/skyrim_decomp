@@ -26,11 +26,7 @@ void NiCullingProcess::Process1(NiAVObject* object, std::uint32_t alphaGroupInde
             for (; planeIndex < 6; ++planeIndex, bit = (bit << 1) | (bit >> 31)) {
                 if ((planes.activePlanes & bit) != 0) {
                     const NiPlane& plane = planes.cullingPlanes[planeIndex];
-                    const float distance =
-                        plane.normal.x * object->worldBound.center.x +
-                        plane.normal.y * object->worldBound.center.y +
-                        plane.normal.z * object->worldBound.center.z -
-                        plane.constant;
+                    const float distance = plane.SignedDistance(object->worldBound.center);
                     if (!(distance > -object->worldBound.radius)) {
                         break;
                     }

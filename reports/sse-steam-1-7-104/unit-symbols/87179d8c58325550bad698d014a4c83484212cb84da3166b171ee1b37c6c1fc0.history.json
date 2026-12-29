@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/87179d8c58325550bad698d014a4c83484212cb84da3166b171ee1b37c6c1fc0.json",
+  "versions": [
+    {
+      "sha256": "87179d8c58325550bad698d014a4c83484212cb84da3166b171ee1b37c6c1fc0",
+      "base": null,
+      "added": [
+        "__real@4034000000000000",
+        "__GSHandlerCheck",
+        "?ScriptGetRect@@YAXAEBVGASFnCall@@@Z",
+        "__security_cookie",
+        "?GetTarget@BoundsSprite_d56e50@@SAPEAVGFxASCharacter@@AEBVGASFnCall@@@Z",
+        "?Arg@GASFnCall@@QEBAAEAVGASValue@@I@Z",
+        "?ToCharacter_d0dda0@GASValue@@QEBAPEAVGFxASCharacter@@PEAVGASEnvironment@@@Z",
+        "?GetSprite@ObjectPart_d56e50@@QEAAPEAUBoundsSprite_d56e50@@XZ",
+        "??0Matrix2D_d53d10@@QEAA@XZ",
+        "?GetWorldMatrix@BoundsSprite_d56e50@@QEBAXPEAUMatrix2D_d53d10@@@Z",
+        "?SetInverse@BoundsMatrix_d56e50@@QEAAXAEBUMatrix2D_d53d10@@@Z",
+        "?Prepend@Matrix2D_d53d10@@QEAAXAEBU1@@Z",
+        "?TransformBounds@BoundsMatrix_d56e50@@QEBAXPEAURect_d53e20@@AEBU2@@Z",
+        "??0GASObject@@QEAA@PEAVGASEnvironment@@@Z",
+        "??1GASValue@@QEAA@XZ",
+        "?SetAsObject_d0d6d0@GASValue@@QEAAXPEAVGASObject@@@Z",
+        "?ReleaseInternal_cf6c80@GASRefCountBase@@QEAAXXZ",
+        "__security_check_cookie"
+      ]
+    }
+  ]
+}

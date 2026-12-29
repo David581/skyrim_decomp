@@ -11,18 +11,9 @@
 
 #include <cstddef>
 #include <cstdint>
+#include "NiPoint3_fe54f0.h"
 
 class NiNode;
-
-struct NiPoint3
-{
-    // 00
-    float x;
-    // 04
-    float y;
-    // 08
-    float z;
-};
 
 struct NiTransform
 {

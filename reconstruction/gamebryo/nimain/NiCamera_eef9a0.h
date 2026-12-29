@@ -7,13 +7,7 @@
 #pragma once
 
 #include <cstdint>
-
-struct NiPoint3
-{
-    float x;
-    float y;
-    float z;
-};
+#include "NiPoint3_fe54f0.h"
 
 struct NiMatrix3
 {

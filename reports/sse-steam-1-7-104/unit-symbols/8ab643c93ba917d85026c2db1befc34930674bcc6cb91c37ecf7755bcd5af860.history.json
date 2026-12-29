@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/8ab643c93ba917d85026c2db1befc34930674bcc6cb91c37ecf7755bcd5af860.json",
+  "versions": [
+    {
+      "sha256": "8ab643c93ba917d85026c2db1befc34930674bcc6cb91c37ecf7755bcd5af860",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Enter@CombatBehaviorOrbit@@QEAAXXZ",
+        "?g_currentThread_tls_0x6a0@@3PEAVCombatBehaviorThread@@EA",
+        "??$GetSmartPointer@VActor@@@BSPointerHandleManagerInterface@@SA_NAEBV?$BSPointerHandle@VActor@@@@AEAV?$NiPointer@VActor@@@@@Z",
+        "?fCombatOrbitDistance@@3VSetting@@A",
+        "?GetWorldLocation@TESObjectREFR@@QEBA?AUBGSWorldLocation@@XZ",
+        "?CreateOrbitPath@CombatPathUtilities@@SAPEAVCombatPath@@PEAVActor@@AEBUBGSWorldLocation@@MI@Z",
+        "?Start@CombatPath@@QEAAXXZ",
+        "?CalculateOrbitTime@@YAMPEAVActor@@@Z",
+        "?g_clock324430c@@3MA",
+        "??1CombatActorLock@@QEAA@XZ",
+        "??1?$NiPointer@VActor@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

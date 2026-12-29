@@ -1,0 +1,254 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__real@3a83126f": {
+      "rva": 28687812,
+      "size": null
+    },
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "?MoveToInteractionLocation@ObjectReference@@SA_NPEAVVM@@IPEAVTESObjectREFR@@PEAVMarkerReference@@@Z": {
+      "rva": 10774144,
+      "size": 710
+    },
+    "?g_player31df300@@3PEAVActor@@EA": {
+      "rva": 52294400,
+      "size": null
+    },
+    "?CanBeMoved@TESObjectREFR@@QEAA_NXZ": {
+      "rva": 3044256,
+      "size": null
+    },
+    "?kText1995730@@3QBDB": {
+      "rva": 26826544,
+      "size": null
+    },
+    "?g_markerName332e3f8@@3VBSFixedString@@B": {
+      "rva": 53666808,
+      "size": null
+    },
+    "?GetExtraDataByName@NiAVObject@@QEBAPEBUInteractionMarker@@AEBVBSFixedString@@@Z": {
+      "rva": 15642256,
+      "size": null
+    },
+    "?GetRotationMatrix@MarkerReference@@QEBAPEAUMarkerRotation@@AEAU2@@Z": {
+      "rva": 3075536,
+      "size": null
+    },
+    "?MemoryAllocDynamic@@YAPEAX_K@Z": {
+      "rva": 1096176,
+      "size": null
+    },
+    "?CreateRefHandle@TESObjectREFR@@QEAAPEAV?$BSPointerHandle@VTESObjectREFR@@@@PEAV2@@Z": {
+      "rva": 3104960,
+      "size": null
+    },
+    "??_7MoveToFunctor@SkyrimScript@@6B@": {
+      "rva": 26902536,
+      "size": null
+    },
+    "?g_skyrimVM21a36e0@@3PEAVSkyrimVM@@EA": {
+      "rva": 35272416,
+      "size": null
+    },
+    "?QueuePostRenderCall@SkyrimVM@@QEAA_NAEBV?$BSTSmartPointer@VDelayFunctor@SkyrimScript@@@@@Z": {
+      "rva": 10333712,
+      "size": null
+    },
+    "?kText19ab438@@3QBDB": {
+      "rva": 26915896,
+      "size": null
+    },
+    "?kText19ab460@@3QBDB": {
+      "rva": 26915936,
+      "size": null
+    },
+    "?kText19aad30@@3QBDB": {
+      "rva": 26914096,
+      "size": null
+    },
+    "?kText1995720@@3QBDB": {
+      "rva": 26826528,
+      "size": null
+    },
+    "?WritePapyrusLog@@YAXPEAVTESForm@@PEBDPEAVVM@@IW4Severity@@@Z": {
+      "rva": 10286816,
+      "size": null
+    },
+    "?GetNoneVariable@BSScript@@YAAEBVVariable@1@XZ": {
+      "rva": 10427952,
+      "size": null
+    },
+    "??3@YAXPEAX_K@Z": {
+      "rva": 22705212,
+      "size": null
+    },
+    "??1?$BSTSmartPointer@VDelayFunctor@SkyrimScript@@@@QEAA@XZ": {
+      "rva": 10407120,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__real@3a83126f",
+        "rva": "0x1b5bdc4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?MoveToInteractionLocation@ObjectReference@@SA_NPEAVVM@@IPEAVTESObjectREFR@@PEAVMarkerReference@@@Z",
+        "rva": "0xa46680",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_player31df300@@3PEAVActor@@EA",
+        "rva": "0x31df300",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?CanBeMoved@TESObjectREFR@@QEAA_NXZ",
+        "rva": "0x2e73a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kText1995730@@3QBDB",
+        "rva": "0x1995730",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_markerName332e3f8@@3VBSFixedString@@B",
+        "rva": "0x332e3f8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetExtraDataByName@NiAVObject@@QEBAPEBUInteractionMarker@@AEBVBSFixedString@@@Z",
+        "rva": "0xeeae90",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetRotationMatrix@MarkerReference@@QEBAPEAUMarkerRotation@@AEAU2@@Z",
+        "rva": "0x2eedd0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?MemoryAllocDynamic@@YAPEAX_K@Z",
+        "rva": "0x10b9f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?CreateRefHandle@TESObjectREFR@@QEAAPEAV?$BSPointerHandle@VTESObjectREFR@@@@PEAV2@@Z",
+        "rva": "0x2f60c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7MoveToFunctor@SkyrimScript@@6B@",
+        "rva": "0x19a8008",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_skyrimVM21a36e0@@3PEAVSkyrimVM@@EA",
+        "rva": "0x21a36e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?QueuePostRenderCall@SkyrimVM@@QEAA_NAEBV?$BSTSmartPointer@VDelayFunctor@SkyrimScript@@@@@Z",
+        "rva": "0x9dae10",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kText19ab438@@3QBDB",
+        "rva": "0x19ab438",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kText19ab460@@3QBDB",
+        "rva": "0x19ab460",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kText19aad30@@3QBDB",
+        "rva": "0x19aad30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kText1995720@@3QBDB",
+        "rva": "0x1995720",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?WritePapyrusLog@@YAXPEAVTESForm@@PEBDPEAVVM@@IW4Severity@@@Z",
+        "rva": "0x9cf6e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetNoneVariable@BSScript@@YAAEBVVariable@1@XZ",
+        "rva": "0x9f1e30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??3@YAXPEAX_K@Z",
+        "rva": "0x15a743c",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$BSTSmartPointer@VDelayFunctor@SkyrimScript@@@@QEAA@XZ",
+        "rva": "0x9eccd0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

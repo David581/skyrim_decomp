@@ -18,6 +18,22 @@
       "best_code": {
         "kind": "none"
       }
+    },
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Widened the exclusive range length for the bounded copy, varied the destination local and tested 113 variants."
+      ],
+      "still_differs": "Register allocation still differs around the range copy.",
+      "suspected_cause": "The conversion between index and copy length types may have occurred in a separate helper.",
+      "best_similarity": 91.01,
+      "similarity_basis": "253 of 278 aligned bytes",
+      "model": "gpt-6.3-astra",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }

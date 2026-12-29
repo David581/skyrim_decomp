@@ -16,6 +16,22 @@
       "best_code": {
         "kind": "none"
       }
+    },
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Varied view construction, used a typed input header and separated the available-size calculation."
+      ],
+      "still_differs": "Register selection and the shared return path differ.",
+      "suspected_cause": "The temporary view and size may have different lifetimes.",
+      "best_similarity": 43.59,
+      "similarity_basis": "85 of 195 aligned bytes",
+      "model": "gpt-6.3-astra",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }

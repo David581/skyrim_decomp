@@ -1,0 +1,228 @@
+{
+  "build": {
+    "added_flags": [
+      "/showIncludes"
+    ],
+    "claim": "Build facts are self-reported by each compile host (tools/verifier/unit_build.py build record). tools/check.py verifies only that they are present and consistent with the runs and the translation unit.",
+    "cleared_environment": [
+      "CL",
+      "EXTERNAL_INCLUDE",
+      "INCLUDE",
+      "LIB",
+      "LIBPATH",
+      "_CL_"
+    ],
+    "hosts": {
+      "homelab-wine": {
+        "command_flags": [
+          "/nologo",
+          "/c",
+          "/O2",
+          "/MD",
+          "/GS-",
+          "/EHsc",
+          "/GR",
+          "/fp:precise",
+          "/Gy",
+          "/showIncludes"
+        ],
+        "object_sha256": "24478ad9585ca1b3c5310510e6a1055083c57c96de268cf8f82c03d55ebc81d3",
+        "opened_equals_closure": true,
+        "repository_files_opened": [
+          "reconstruction/declarations/NiRefObject.h",
+          "reconstruction/gamebryo/nimain/NiAVObject_1061340.h",
+          "reconstruction/gamebryo/nimain/NiPoint3_fe54f0.h",
+          "reconstruction/skyrim/ai/combat/CombatEquipment_823250.cpp",
+          "reconstruction/skyrim/ai/combat/CombatEquipment_823250.h",
+          "reconstruction/skyrim/ai/combat/CombatInventoryItem.h",
+          "reconstruction/skyrim/ai/combat/CombatObject.h",
+          "reconstruction/skyrim_shared/actors/Character_3b9a20.h"
+        ]
+      }
+    }
+  },
+  "ci_confirmation": {
+    "base_sha": "7264a6f197ce2db328e8c33a85ceede4aa3175d0",
+    "build_id": "sse-steam-1-7-104",
+    "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
+    "conclusion": "success",
+    "event": "pull_request",
+    "first_host": {
+      "host_id": "homelab-wine",
+      "loader": "wine",
+      "machine": "homelab-podman",
+      "os": "linux"
+    },
+    "head_sha": "f8cf561b17a370767c19a3e8bb8edd981ab6e8bd",
+    "host_id": "github-windows-native",
+    "job": "hash",
+    "kind": "pr-check-hash",
+    "layout_sha256": "e4b0277b4693242211b888e799c42b5d4f592afc9b6067c151ee67c6e1e9d77e",
+    "loader": "native",
+    "machine": "github-hosted-windows",
+    "map_status": "pass",
+    "normalized_sha256": "be6d22fd95bcf69ffd2916de61419492c562d967bf134d6061150aadb9097c01",
+    "os": "windows",
+    "recipe_sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838",
+    "result": "hash-match",
+    "run_attempt": 1,
+    "run_id": 52630116977,
+    "rva": "0x823250",
+    "schema": 2,
+    "source_sha256": "0a00ac6a35d61140536f7e89a36b7d13770862d097f24672082fd923a8a8c243",
+    "status": "pass",
+    "symbols": [
+      "??0CombatEquipment@@QEAA@XZ"
+    ],
+    "target": {
+      "extraction": "linked-reference-inference",
+      "layout_sha256": "e4b0277b4693242211b888e799c42b5d4f592afc9b6067c151ee67c6e1e9d77e",
+      "normalized_sha256": "be6d22fd95bcf69ffd2916de61419492c562d967bf134d6061150aadb9097c01",
+      "rva": 8532560,
+      "size": 139
+    },
+    "toolset": "MATCH",
+    "unit": "reconstruction/skyrim/ai/combat/CombatEquipment_823250.cpp",
+    "workflow": ".github/workflows/pr-check.yml"
+  },
+  "drafter_model": "claude-sonnet-5-6",
+  "function_id": "sse-steam-1-7-104-0x823250",
+  "match_record_schema": 2,
+  "notes": [
+    "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
+  ],
+  "recipe": {
+    "path": "reconstruction/recipes/msvc-19.16.27054-o2.json",
+    "sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838"
+  },
+  "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
+  "runs": [
+    {
+      "compared_on": "homelab-wine",
+      "compiled_on": "homelab-wine",
+      "report": {
+        "acceptance": "not-evaluated",
+        "candidate": {
+          "code_section_sha256": "c43217aaccf379058d68572b7d18a3c6bb002c709812ecaa527c3d7550bb7395",
+          "code_sections": 4,
+          "object_sha256": "24478ad9585ca1b3c5310510e6a1055083c57c96de268cf8f82c03d55ebc81d3"
+        },
+        "comparator": {
+          "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
+          "version": "0.6.1-runtime"
+        },
+        "contract_version": 2,
+        "coverage": {
+          "aliases_declared": [],
+          "code_bytes_by_reference": 24,
+          "code_bytes_exact": 115,
+          "code_bytes_total": 139,
+          "eh": {
+            "bytes": 108,
+            "handlers": {
+              "__CxxFrameHandler3": 1
+            },
+            "int_fields": 12,
+            "ref_fields": 12,
+            "structures": {
+              "funcinfo": 1,
+              "ip_to_state": 3,
+              "unwind_map_entry": 3
+            },
+            "type_names_compared": 0
+          },
+          "funclet_bytes_by_reference": 12,
+          "funclet_bytes_exact": 28,
+          "funclet_bytes_total": 40,
+          "funclet_end_evidence": {
+            "compared-code": 2,
+            "funclet-entry": 1
+          },
+          "funclet_ranges": [
+            [
+              23756960,
+              12
+            ],
+            [
+              23756972,
+              16
+            ],
+            [
+              23756988,
+              12
+            ]
+          ],
+          "funclet_sections": 3,
+          "relocations_by_type": {
+            "REL32": 9
+          },
+          "self_rva_fields": 0,
+          "unwind": "covered",
+          "unwind_bytes_exact": 12,
+          "unwind_chained_entries": 0,
+          "unwind_entries": 1
+        },
+        "detail": "all contract v2 checks passed",
+        "function": {
+          "build_id": "sse-steam-1-7-104",
+          "rva": 8532560,
+          "size": 139,
+          "symbol": "??0CombatEquipment@@QEAA@XZ"
+        },
+        "reason": "all-checks-passed",
+        "recipe": {
+          "compiler_binary_sha256": "5d118b3d66dd574616ea5be3b74d20793a4f37a0fa067cf09c52388a8c492e7e",
+          "compiler_version": "19.16.27054 for x64 (toolset dir 14.16.27023, VS 2017 15.9.85 manifest)",
+          "flags": [
+            "/nologo",
+            "/c",
+            "/O2",
+            "/MD",
+            "/GS-",
+            "/EHsc",
+            "/GR",
+            "/fp:precise",
+            "/Gy"
+          ],
+          "recipe_sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838"
+        },
+        "report_schema": 1,
+        "result": "pass",
+        "source": {
+          "path": "reconstruction/skyrim/ai/combat/CombatEquipment_823250.cpp",
+          "source_revision": "0a00ac6a35d61140536f7e89a36b7d13770862d097f24672082fd923a8a8c243"
+        },
+        "symbol_map_sha256": "94d421d09e963f6d0dc3239efcc48b4e05edfc7c4aeddcc12a91c34435da77bd",
+        "target": {
+          "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
+          "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
+        },
+        "task_id": "sse-steam-1-7-104-0x823250"
+      }
+    }
+  ],
+  "source": {
+    "compiled": "reconstruction/skyrim/ai/combat/CombatEquipment_823250.cpp",
+    "digest": "0a00ac6a35d61140536f7e89a36b7d13770862d097f24672082fd923a8a8c243",
+    "digest_method": "tu-sha256-v2",
+    "translation_unit": [
+      "reconstruction/declarations/NiRefObject.h",
+      "reconstruction/gamebryo/nimain/NiAVObject_1061340.h",
+      "reconstruction/gamebryo/nimain/NiPoint3_fe54f0.h",
+      "reconstruction/skyrim/ai/combat/CombatEquipment_823250.cpp",
+      "reconstruction/skyrim/ai/combat/CombatEquipment_823250.h",
+      "reconstruction/skyrim/ai/combat/CombatInventoryItem.h",
+      "reconstruction/skyrim/ai/combat/CombatObject.h",
+      "reconstruction/skyrim_shared/actors/Character_3b9a20.h"
+    ]
+  },
+  "submitter": "camerongbell",
+  "symbol_map": {
+    "path": "reports/sse-steam-1-7-104/unit-symbols/94d421d09e963f6d0dc3239efcc48b4e05edfc7c4aeddcc12a91c34435da77bd.json",
+    "sha256": "94d421d09e963f6d0dc3239efcc48b4e05edfc7c4aeddcc12a91c34435da77bd"
+  },
+  "toolchain_pin": {
+    "path": "tools/verifier/pinned.sha256",
+    "sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf"
+  }
+}

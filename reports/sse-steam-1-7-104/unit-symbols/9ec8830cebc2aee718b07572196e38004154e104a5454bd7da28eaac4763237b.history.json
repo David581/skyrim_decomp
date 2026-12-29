@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/9ec8830cebc2aee718b07572196e38004154e104a5454bd7da28eaac4763237b.json",
+  "versions": [
+    {
+      "sha256": "9ec8830cebc2aee718b07572196e38004154e104a5454bd7da28eaac4763237b",
+      "base": null,
+      "added": [
+        "?GetCurrentBiped@TESObjectREFR@@UEBAAEBV?$BSTSmartPointer@VBipedAnim@@@@XZ",
+        "?Get3D@TESObjectREFR@@QEBAPEAVNiAVObject@@XZ",
+        "?MoveHavok@TESObjectREFR@@QEAAX_N@Z",
+        "?ResetSim@bhkNPCollisionObject@@SAXPEAVNiAVObject@@_N@Z"
+      ]
+    }
+  ]
+}

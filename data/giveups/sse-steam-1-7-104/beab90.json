@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xbeab90",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Cached the item base and set the exit index before the found flag. Tried a pop helper, count setter and separate sift."
+      ],
+      "still_differs": "The last element index and count decrement are scheduled differently. One exception region boundary also moves.",
+      "suspected_cause": "The array update and cleanup lifetimes may differ where the final element is removed.",
+      "best_similarity": 91.87,
+      "similarity_basis": "463 of 504 aligned bytes",
+      "model": "gpt-6.3-astra",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

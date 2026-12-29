@@ -13,7 +13,7 @@
 // TESForm::Activate, TESForm::GetEnchantment: CRASHLOGGER_PDB(59818@2026.10.24)
 // TESSpellList::HasShout, TESSpellList::GetShout, a_index: GUESS(low)
 // TESForm::unk*, TESBoundObject::unk*, TESObjectDOOR::IsSliding, SpellData::unk*, a_extraList: GUESS(low)
-// FormType::Weapon, FormType::Tree: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// FormType::Weapon, FormType::Tree, FormType::IdleMarker: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 #pragma once
 
 #include <cstddef>
@@ -45,6 +45,7 @@ enum class FormType : std::uint8_t
     Door = 29,
     Tree = 38,
     Weapon = 41,
+    IdleMarker = 47,
     ActorCharacter = 62,
     Shout = 119
 };

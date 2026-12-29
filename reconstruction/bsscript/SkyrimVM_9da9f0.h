@@ -1,20 +1,27 @@
-// Source exposure: mixed (pinned image listing and labelled declarations; 2013 map names).
-// Code origin: original declaration view.
+// Source exposure: mixed (pinned image listing; the executable's RTTI; community declarations; 2013 map names; CrashLogger PDB names; through AutoMemContext.h, sibling sources and sibling symbol-file names).
+// Code origin: declarations written from the pinned image listing; Unlock is adapted, as below.
+// Adapted bodies: BSSpinLock::Unlock follows the community Unlock, CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/B/BSAtomic.cpp (MIT)
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // SkyrimVM: EXE_RTTI
 // SkyrimVM::UnregisterForAllEvents, UnregisterForSleepEvents, UnregisterForTrackedStatsEvents, UnregisterForAllLOSEvents, RemoveAllInventoryEventFilters, RemoveElement: SYMBOLS(tesv-2013-map)
-// The RemoveElement body reconstructs the set template code; only UnregisterForAllEvents is compared.
-// HandleRegistrationSet::Entry, handle, next, Contains, freeCount, previous, HandleRegistrationSet::Table, table, Table::Contains: GUESS(low)
-// allocationContext_tls_0x768, ScriptMemoryScope, previous, key, events, hash, unknown fields: GUESS(low)
+// HandleRegistrationSet::Entry, handle, next, Contains, freeCount, HandleRegistrationSet::Table, table, Table::Contains: GUESS(low)
+// AutoMemContext: from bscore/AutoMemContext.h, labelled there
+// kScriptMemoryContext, registeredHandle, key, events, hash, unknown fields: GUESS(low)
 // registeredStatsEventsLock, registeredStatsEvents, VMHandle: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // queuedOnUpdateEventLock, queuedOnUpdateEvents, queuedOnUpdateGameEvents: CRASHLOGGER_PDB(59818@2026.10.24)
 // registeredSleepEventsLock, registeredSleepEvents, InventoryEventFilterMapLock: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // UpdateList, RemoveRegistration, HandleRemoval, removal, removed: GUESS(low)
-// InventoryEventFilterMap, inventoryEventFilters, ScriptRegistrationRegistry, registrationRegistry, Remove: GUESS(low)
+// UpdateDataEvent: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// The callees at 0x9eb820, 0x9f6380 and 0x9af7c0 are compared in bsscript/SkyrimVM_9eb820.cpp, BSTSetHashPolicy_9f6380.cpp and unmapped/support/FreeFunction_9af7c0.cpp, whose headers name the same containers as other types; only calls are needed here
+// UpdateList::entries, capacityState, count: GUESS(low); as in the array of the merged bsscript/SkyrimVM_9d6580.h
+// InventoryEventFilter, allocatorState, capacity, nextFree, endMarker: GUESS(low); as in InventoryFilters of the merged bsscript/SkyrimVM_9d5760.h
+// InventoryEventFilterMap, inventoryEventFilters, HandleQueue, handleQueue, Append, lock, reserved, Remove: GUESS(low)
 #pragma once
 
 #include <cstdint>
 #include <intrin.h>
+
+#include "../bscore/AutoMemContext.h"
 
 // BSSpinLock, Lock, Unlock: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // BSAutoLock, BSAutoLockDefaultPolicy: SYMBOLS(tesv-2013-map)
@@ -25,6 +32,8 @@ extern "C" __declspec(dllimport) unsigned long __stdcall GetCurrentThreadId();
 class BSSpinLock
 {
 public:
+    // noexcept: a memory context is live at the call, the release of the handle after it has an entry of its own in the
+    // exception data and this call has none; the callee only spins and sleeps, so it cannot throw.
     void Lock(std::uint32_t pauseAttempts = 0) noexcept;
     void Unlock()
     {
@@ -93,7 +102,6 @@ public:
     virtual void ReleaseHandle(VMHandle handle);                             // 0A
 };
 
-extern __declspec(thread) std::uint32_t allocationContext_tls_0x768;
 
 // CRC32Calculator::SizeOf64: CRASHLOGGER_PDB(59818@2026.10.24)
 namespace CRC32Calculator
@@ -146,43 +154,7 @@ public:
 
     bool Contains(std::uint32_t hash, VMHandle handle) const { return table.Contains(hash, handle); }
 
-    // noinline: out-of-line calls to this member in the pinned image
-    __declspec(noinline) bool RemoveElement(const VMHandle& handle)
-    {
-        std::uint32_t hash;
-        CRC32Calculator::SizeOf64(&hash, handle);
-        if (!table.entries) {
-            return false;
-        }
-
-        Entry* entry = &table.entries[hash & (table.capacity - 1)];
-        if (!entry->next) {
-            return false;
-        }
-
-        Entry* previous = nullptr;
-        while (entry->handle != handle) {
-            previous = entry;
-            entry = entry->next;
-            if (entry == table.sentinel) {
-                return false;
-            }
-        }
-
-        Entry* const next = entry->next;
-        if (next == table.sentinel) {
-            if (previous) {
-                previous->next = next;
-            }
-            entry->next = nullptr;
-        } else {
-            entry->next = nullptr;
-            *entry = *next;
-            next->next = nullptr;
-        }
-        ++table.freeCount;
-        return true;
-    }
+    bool RemoveElement(const VMHandle& handle);  // callee at 0x9f6380
 
 private:
     std::uint64_t unknown00;  // 00
@@ -195,28 +167,58 @@ struct HandleRemoval
     bool removed;     // 08
 };
 
+struct UpdateDataEvent;
+
+// An array of the update events that wait.
 class UpdateList
 {
 public:
-    void RemoveRegistration(HandleRemoval& removal) noexcept;
+    // noexcept: the lock and a memory context are live at the call, the release of the handle after it has an entry of its
+    // own in the exception data and this call has none; the callee moves entries, frees memory and reports bad arguments to the C runtime, none of which throws.
+    void RemoveRegistration(HandleRemoval& removal) noexcept;  // callee at 0x9eb820
 
 private:
-    std::uint8_t unknown000[0x18];
+    UpdateDataEvent** entries;        // 00
+    std::uint64_t     capacityState;  // 08
+    std::uint32_t     count;          // 10
 };
+static_assert(sizeof(UpdateList) == 0x18, "UpdateList size");
 
+struct InventoryEventFilter;
+
+// The item filters of each registered handle, in a scatter table.
 class InventoryEventFilterMap
 {
 public:
-    bool Remove(const VMHandle& handle);
-};
+    bool Remove(const VMHandle& handle);  // callee at 0x9f6180
 
-class ScriptRegistrationRegistry
+private:
+    std::uint64_t         allocatorState;  // 00
+    std::uint32_t         unknown08;       // 08
+    std::uint32_t         capacity;        // 0C
+    std::uint32_t         freeCount;       // 10
+    std::uint32_t         nextFree;        // 14
+    const void*           endMarker;       // 18
+    std::uint64_t         unknown20;       // 20
+    InventoryEventFilter* entries;         // 28
+};
+static_assert(sizeof(InventoryEventFilterMap) == 0x30, "InventoryEventFilterMap size");
+
+// Keeps a list of handles behind a lock; laid out as Object_9af7c0 of the merged unmapped/support/FreeFunction_9af7c0.h.
+class HandleQueue
 {
 public:
-    void Remove(VMHandle handle);
+    // Puts a handle at the end of the list.
+    void Append(VMHandle handle);  // callee at 0x9af7c0
+
+private:
+    std::uint8_t unknown00[0x10];  // 00
+    BSSpinLock   lock;             // 10
+    void*        reserved;         // 18
+    void*        entries;          // 20
 };
 
-extern ScriptRegistrationRegistry* registrationRegistry;
+extern HandleQueue* handleQueue;
 
 class SkyrimVM
 {

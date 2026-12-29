@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/962a6929d7ced56e1a2b9f74f0961bda8d5d72101af9d351f9cdf23e1a6bddf9.json",
+  "versions": [
+    {
+      "sha256": "962a6929d7ced56e1a2b9f74f0961bda8d5d72101af9d351f9cdf23e1a6bddf9",
+      "base": null,
+      "added": [
+        "__real@428bfb85",
+        "?ReadVelocity2fa050@@YAXPEBVbhkRigidBody@@AEAUNiPoint3@@@Z",
+        "?g_vector19ba670@@3UhkVector4@@B"
+      ]
+    }
+  ]
+}

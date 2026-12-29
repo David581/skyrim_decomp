@@ -1,0 +1,133 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__imp_TlsGetValue": {
+      "rva": 24937496,
+      "size": null
+    },
+    "?Advance@StepItems_adafb0@@QEAAXPEBUEntry@1@PEAUState@1@MH@Z": {
+      "rva": 11382704,
+      "size": 568
+    },
+    "?g_rayAllocator325a844@@3KA": {
+      "rva": 52799556,
+      "size": null
+    },
+    "?SlowAllocate@RayBatchAllocator@@QEAAPEADH@Z": {
+      "rva": 11153824,
+      "size": null
+    },
+    "??0Context@StepItems_adafb0@@QEAA@XZ": {
+      "rva": 11526416,
+      "size": null
+    },
+    "?unk@Global20bce08@@2VHeapAllocator20bce08@@A": {
+      "rva": 34328072,
+      "size": null
+    },
+    "?Insert@Map@StepItems_adafb0@@QEAAXAEAVAllocator20bce08@@PEBXPEAULink@2@@Z": {
+      "rva": 11168352,
+      "size": null
+    },
+    "?Functionaff070@Owneraff070@@QEAAXPEAPEAVItemaff070@@HM@Z": {
+      "rva": 11530352,
+      "size": null
+    },
+    "?SlowRelease@RayBatchAllocator@@QEAAXPEADH@Z": {
+      "rva": 11154480,
+      "size": null
+    },
+    "?ClearStorage@Map@StepItems_adafb0@@QEAAXAEAVAllocator20bce08@@@Z": {
+      "rva": 11167408,
+      "size": null
+    },
+    "??1Map@StepItems_adafb0@@QEAA@XZ": {
+      "rva": 11166992,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__imp_TlsGetValue",
+        "rva": "0x17c8418",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Advance@StepItems_adafb0@@QEAAXPEBUEntry@1@PEAUState@1@MH@Z",
+        "rva": "0xadafb0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_rayAllocator325a844@@3KA",
+        "rva": "0x325a844",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SlowAllocate@RayBatchAllocator@@QEAAPEADH@Z",
+        "rva": "0xaa31a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0Context@StepItems_adafb0@@QEAA@XZ",
+        "rva": "0xafe110",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?unk@Global20bce08@@2VHeapAllocator20bce08@@A",
+        "rva": "0x20bce08",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Insert@Map@StepItems_adafb0@@QEAAXAEAVAllocator20bce08@@PEBXPEAULink@2@@Z",
+        "rva": "0xaa6a60",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Functionaff070@Owneraff070@@QEAAXPEAPEAVItemaff070@@HM@Z",
+        "rva": "0xaff070",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SlowRelease@RayBatchAllocator@@QEAAXPEADH@Z",
+        "rva": "0xaa3430",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ClearStorage@Map@StepItems_adafb0@@QEAAXAEAVAllocator20bce08@@@Z",
+        "rva": "0xaa66b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1Map@StepItems_adafb0@@QEAA@XZ",
+        "rva": "0xaa6510",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/a85fda580a366bc1ebe9ea3349a94d44fac80eb17a12e2f4cd8d649c72b631e9.json",
+  "versions": [
+    {
+      "sha256": "a85fda580a366bc1ebe9ea3349a94d44fac80eb17a12e2f4cd8d649c72b631e9",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "??$CopyTo@VBSTArrayHeapAllocator@@@?$BSTArray@VHeapText10dd10@@VBSTArrayHeapAllocator@@@@QEBA_NAEAV0@@Z",
+        "??_C@_00CNPNBAHC@@",
+        "?Set@?$BSStringT@D$0?0VDynamicMemoryManagementPol@@@@QEAA_NPEBDI@Z",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Deallocate@MemoryManager@@QEAAXPEAX_N@Z",
+        "?Allocate@BSTArrayHeapAllocator@@QEAA_NII@Z",
+        "?Reallocate@BSTArrayHeapAllocator@@QEAA_NIIIII@Z",
+        "?ConstructItems@?$BSTArray@VHeapText10dd10@@VBSTArrayHeapAllocator@@@@QEAAXII@Z",
+        "?DestructItems@?$BSTArray@VHeapText10dd10@@VBSTArrayHeapAllocator@@@@QEAAXII@Z",
+        "??_7?$BSTArrayAllocatorFunctor@VBSTArrayHeapAllocator@@@@6B@",
+        "?SetAllocSize@BSTArrayBase@@QEAA_NAEBVIAllocatorFunctor@1@III@Z",
+        "?Add@?$BSTArray@VHeapText10dd10@@VBSTArrayHeapAllocator@@@@QEAAIAEBVHeapText10dd10@@@Z",
+        "??1?$BSTArrayAllocatorFunctor@VBSTArrayHeapAllocator@@@@UEAA@XZ"
+      ]
+    }
+  ]
+}

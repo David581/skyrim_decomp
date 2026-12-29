@@ -11,6 +11,7 @@
 #include <cstddef>
 #include <cstdint>
 #include "declarations/NiObject.h"
+#include "NiPoint3_fe54f0.h"
 
 extern std::uint32_t g_memoryManagerState369ac98;
 // The engine memory manager and its once-init state; each unit declares only the members it uses.
@@ -18,13 +19,6 @@ class MemoryManager;
 extern MemoryManager g_memoryManager369a810;
 void  InitHeap_cde810(void* a_heap, std::uint32_t* a_guard);
 void* AllocateFromHeap_cde250(void* a_heap, std::size_t a_size, std::uint32_t a_alignment, bool a_alignRequired);
-
-struct NiPoint3
-{
-    float x;
-    float y;
-    float z;
-};
 
 // The shape base of the multi-bound volumes; only the members are declared, its own virtuals are not used here.
 class BSMultiBoundShape : public NiObject

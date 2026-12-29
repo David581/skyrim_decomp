@@ -21,7 +21,7 @@ inline UrlPath13e5980 MakePath135b3f0(const Input135b3f0& a_input)
     return path;
 }
 
-// A session is optional. Only requests that ask for a language get that header.
+// Always call SetDefaultHeaders and SetSession, then call SetLanguageHeader if includeLanguage is set.
 Request135b3f0::Request135b3f0(std::shared_ptr<Session> a_session, const Input135b3f0& a_input, RequestCallback<Reply135b200>&& a_callback) :
     WebRequest<Reply135b200>(kServiceMods, MakePath135b3f0(a_input).text.Get(), kMethodGet, std::move(a_callback), false, false)
 {

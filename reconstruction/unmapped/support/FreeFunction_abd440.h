@@ -8,6 +8,7 @@
 
 #include "bshavok/AllocationTable_abd7b0.h"
 #include "bshavok/hkArray.h"
+#include <cstring>
 
 struct RemovalResult_abd440
 {
@@ -19,10 +20,11 @@ struct BlockTracker_abd440
     RemovalResult_abd440 Remove(const void* a_start);
 
     // Copy whole words forward so that a lower destination can overlap the source.
-    static void CopyWords(std::uint64_t* a_to, const std::uint64_t* a_from, std::int32_t a_bytes)
+    static void CopyWords(unsigned char* a_to, const unsigned char* a_from, std::int32_t a_bytes)
     {
         for (std::int32_t i = 0, offset = 0; offset < a_bytes; ++i, offset += sizeof(std::uint64_t)) {
-            a_to[i] = a_from[i];
+            std::memcpy(a_to + i * sizeof(std::uint64_t),
+                a_from + i * sizeof(std::uint64_t), sizeof(std::uint64_t));
         }
     }
 
@@ -30,8 +32,8 @@ struct BlockTracker_abd440
     static void RemoveAt(hkArray<Allocation>& a_blocks, std::int32_t a_index)
     {
         --a_blocks._size;
-        CopyWords(reinterpret_cast<std::uint64_t*>(a_blocks._data + a_index),
-            reinterpret_cast<const std::uint64_t*>(a_blocks._data + a_index + 1),
+        CopyWords(reinterpret_cast<unsigned char*>(a_blocks._data + a_index),
+            reinterpret_cast<const unsigned char*>(a_blocks._data + a_index + 1),
             (a_blocks._size - a_index) * static_cast<std::int32_t>(sizeof(Allocation)));
     }
 

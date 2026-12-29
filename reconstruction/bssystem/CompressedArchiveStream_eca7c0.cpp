@@ -3,6 +3,8 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // SPDX-License-Identifier: GPL-3.0-or-later (powerof3/CommonLibSSE declarations; full text: licenses/CommonLibSSE-GPL-3.0.txt)
 // Recipe: reconstruction/recipes/msvc-19.16.27054-o2-noeh-root-includes.json
+// 0xec70f0 BSResource::CompressedArchiveStream::~CompressedArchiveStream
+// CI hash: 0xec70f0 ??1CompressedArchiveStream@BSResource@@UEAA@XZ
 // 0xeca7c0 BSResource::CompressedArchiveStream::`scalar deleting destructor'
 // CI hash: 0xeca7c0 ??_GCompressedArchiveStream@BSResource@@UEAAPEAXI@Z
 // Adapted bodies: none

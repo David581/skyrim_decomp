@@ -18,6 +18,22 @@
       "best_code": {
         "kind": "none"
       }
+    },
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Clamped the end index, handled the remaining-length sentinel and varied the copy length expression. Tested 113 variants."
+      ],
+      "still_differs": "Register selection still differs for the copy length.",
+      "suspected_cause": "The original may have computed the end and length in different helper scopes.",
+      "best_similarity": 94.04,
+      "similarity_basis": "284 of 302 aligned bytes",
+      "model": "gpt-6.3-astra",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }

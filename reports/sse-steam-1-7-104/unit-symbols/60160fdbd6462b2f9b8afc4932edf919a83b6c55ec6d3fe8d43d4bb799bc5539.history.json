@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/60160fdbd6462b2f9b8afc4932edf919a83b6c55ec6d3fe8d43d4bb799bc5539.json",
+  "versions": [
+    {
+      "sha256": "60160fdbd6462b2f9b8afc4932edf919a83b6c55ec6d3fe8d43d4bb799bc5539",
+      "base": null,
+      "added": [
+        "__real@3f400000",
+        "?UnkState0D@Actor_6b5a10@@UEBAMXZ",
+        "?GetHeight@Actor_6b5a10@@QEBAMXZ"
+      ]
+    }
+  ]
+}

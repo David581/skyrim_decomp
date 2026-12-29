@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/adac1bc0c4735459da674896af9ffe4d92f8f651df3639f2c68ae7038d0b9e24.json",
+  "versions": [
+    {
+      "sha256": "adac1bc0c4735459da674896af9ffe4d92f8f651df3639f2c68ae7038d0b9e24",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?AddUnchecked@?$BSTArray@UElement7a20d0@@V?$BSTSmallArrayHeapAllocator@$0EAA@@@@@QEAAIAEBUElement7a20d0@@@Z",
+        "??_7?$BSTArrayAllocatorFunctor@V?$BSTSmallArrayHeapAllocator@$0EAA@@@@@6B@",
+        "?AddUninitialized@BSTArrayBase@@QEAAIAEBVIAllocatorFunctor@1@II@Z",
+        "??_7IAllocatorFunctor@BSTArrayBase@@6B@",
+        "??0BSFixedString@@QEAA@AEBV0@@Z",
+        "??1?$BSTArrayAllocatorFunctor@V?$BSTSmallArrayHeapAllocator@$0EAA@@@@@UEAA@XZ",
+        "??1BSFixedString@@QEAA@XZ",
+        "?AddUnchecked@?$BSTArray@UElement7a20d0@@V?$BSTSmallArrayHeapAllocator@$0BAA@@@@@QEAAIAEBUElement7a20d0@@@Z",
+        "??_7?$BSTArrayAllocatorFunctor@V?$BSTSmallArrayHeapAllocator@$0BAA@@@@@6B@",
+        "??1?$BSTArrayAllocatorFunctor@V?$BSTSmallArrayHeapAllocator@$0BAA@@@@@UEAA@XZ"
+      ]
+    }
+  ]
+}

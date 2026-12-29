@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xb3b840",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "twelve forms of the loop and the sum"
+      ],
+      "still_differs": "the target steps through the source points",
+      "suspected_cause": "a shared method that places a list of points",
+      "best_similarity": 59.17,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

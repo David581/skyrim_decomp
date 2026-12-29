@@ -7,15 +7,9 @@
 #pragma once
 
 #include <cstdint>
+#include "NiPoint3_fe54f0.h"
 
 class NiCamera;
-
-struct NiPoint3
-{
-    float x;
-    float y;
-    float z;
-};
 
 struct NiBound
 {

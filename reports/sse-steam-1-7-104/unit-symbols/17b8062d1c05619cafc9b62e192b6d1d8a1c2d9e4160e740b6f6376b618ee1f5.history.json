@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/17b8062d1c05619cafc9b62e192b6d1d8a1c2d9e4160e740b6f6376b618ee1f5.json",
+  "versions": [
+    {
+      "sha256": "17b8062d1c05619cafc9b62e192b6d1d8a1c2d9e4160e740b6f6376b618ee1f5",
+      "base": null,
+      "added": [
+        "?CanProcess@InputHandler@LocalMapMenu@@UEAA_NPEAVInputEvent@@@Z",
+        "?g_userEvents32048d0@@3PEAVUserEvents@@EA"
+      ]
+    }
+  ]
+}

@@ -8,6 +8,7 @@
 
 #include <cstddef>
 #include <cstdint>
+#include "NiPoint3_fe54f0.h"
 
 class NiObject
 {
@@ -18,13 +19,6 @@ public:
     std::uint8_t unknown08[0x8];  // 08
 };
 static_assert(sizeof(NiObject) == 0x10, "NiObject size");
-
-struct NiPoint3
-{
-    float x;  // 00
-    float y;  // 04
-    float z;  // 08
-};
 
 struct NiBound
 {

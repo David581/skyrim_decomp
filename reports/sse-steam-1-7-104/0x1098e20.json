@@ -1,0 +1,204 @@
+{
+  "build": {
+    "added_flags": [
+      "/showIncludes"
+    ],
+    "claim": "Build facts are self-reported by each compile host (tools/verifier/unit_build.py build record). tools/check.py verifies only that they are present and consistent with the runs and the translation unit.",
+    "cleared_environment": [
+      "CL",
+      "EXTERNAL_INCLUDE",
+      "INCLUDE",
+      "LIB",
+      "LIBPATH",
+      "_CL_"
+    ],
+    "hosts": {
+      "homelab-wine": {
+        "command_flags": [
+          "/nologo",
+          "/c",
+          "/O2",
+          "/MD",
+          "/GS-",
+          "/EHsc",
+          "/GR",
+          "/fp:precise",
+          "/Gy",
+          "/showIncludes"
+        ],
+        "object_sha256": "028dda6fcc67b6b762dd26c593c55c22d7141e0eea610d6bd00761666783e2e2",
+        "opened_equals_closure": true,
+        "repository_files_opened": [
+          "reconstruction/bscore/BSSpinLock.h",
+          "reconstruction/bscore/BSTArray_675110.h",
+          "reconstruction/bshavok/bhkCharProxyController_1098e20.cpp",
+          "reconstruction/bshavok/bhkCharProxyController_1098e20.h",
+          "reconstruction/bshavok/hkVector4_b06940.h",
+          "reconstruction/declarations/BSTEventSink.h",
+          "reconstruction/gamebryo/nimain/NiRefObject_435d30.h"
+        ]
+      }
+    }
+  },
+  "ci_confirmation": {
+    "base_sha": "f75f606a2ff252329fbcb3644088b6e889b9a0f1",
+    "build_id": "sse-steam-1-7-104",
+    "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
+    "conclusion": "success",
+    "event": "pull_request",
+    "first_host": {
+      "host_id": "homelab-wine",
+      "loader": "wine",
+      "machine": "homelab-podman",
+      "os": "linux"
+    },
+    "head_sha": "f348802d33847835a3e3d5a8c9e9befd034f03e7",
+    "host_id": "github-windows-native",
+    "job": "hash",
+    "kind": "pr-check-hash",
+    "layout_sha256": "15c72f6f512428eceb26c76b4e6170021b577bb4c2ef35188c35c7351742cbee",
+    "loader": "native",
+    "machine": "github-hosted-windows",
+    "map_status": "pass",
+    "normalized_sha256": "e84a254b273f4eb67582c645f4a0a30b21cc45700bf57d38aba2f860c44d68d2",
+    "os": "windows",
+    "recipe_sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838",
+    "result": "hash-match",
+    "run_attempt": 1,
+    "run_id": 52608315348,
+    "rva": "0x1098e20",
+    "schema": 2,
+    "source_sha256": "1f13041a8256811723eaba75b878f9ca6d6e82602b9ffc56915673f7c23779bc",
+    "status": "pass",
+    "symbols": [
+      "?Unk_0C@bhkCharProxyController@@UEAAXXZ"
+    ],
+    "target": {
+      "extraction": "linked-reference-inference",
+      "layout_sha256": "15c72f6f512428eceb26c76b4e6170021b577bb4c2ef35188c35c7351742cbee",
+      "normalized_sha256": "e84a254b273f4eb67582c645f4a0a30b21cc45700bf57d38aba2f860c44d68d2",
+      "rva": 17403424,
+      "size": 100
+    },
+    "toolset": "MATCH",
+    "unit": "reconstruction/bshavok/bhkCharProxyController_1098e20.cpp",
+    "workflow": ".github/workflows/pr-check.yml"
+  },
+  "drafter_model": "claude-opus-5-6",
+  "function_id": "sse-steam-1-7-104-0x1098e20",
+  "match_record_schema": 2,
+  "notes": [
+    "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
+  ],
+  "recipe": {
+    "path": "reconstruction/recipes/msvc-19.16.27054-o2.json",
+    "sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838"
+  },
+  "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
+  "runs": [
+    {
+      "compared_on": "homelab-wine",
+      "compiled_on": "homelab-wine",
+      "report": {
+        "acceptance": "not-evaluated",
+        "candidate": {
+          "code_section_sha256": "031e812f8454a6a02251d06992263dd8bcac172c24deb126b7fd02ae14570591",
+          "code_sections": 1,
+          "object_sha256": "028dda6fcc67b6b762dd26c593c55c22d7141e0eea610d6bd00761666783e2e2"
+        },
+        "comparator": {
+          "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
+          "version": "0.6.1-runtime"
+        },
+        "contract_version": 2,
+        "coverage": {
+          "aliases_declared": [],
+          "code_bytes_by_reference": 8,
+          "code_bytes_exact": 92,
+          "code_bytes_total": 100,
+          "eh": {
+            "bytes": 8,
+            "handlers": {},
+            "int_fields": 0,
+            "ref_fields": 0,
+            "structures": {},
+            "type_names_compared": 0
+          },
+          "funclet_bytes_by_reference": 0,
+          "funclet_bytes_exact": 0,
+          "funclet_bytes_total": 0,
+          "funclet_end_evidence": {},
+          "funclet_ranges": [],
+          "funclet_sections": 0,
+          "relocations_by_type": {
+            "REL32": 2
+          },
+          "self_rva_fields": 0,
+          "unwind": "covered",
+          "unwind_bytes_exact": 8,
+          "unwind_chained_entries": 0,
+          "unwind_entries": 1
+        },
+        "detail": "all contract v2 checks passed",
+        "function": {
+          "build_id": "sse-steam-1-7-104",
+          "rva": 17403424,
+          "size": 100,
+          "symbol": "?Unk_0C@bhkCharProxyController@@UEAAXXZ"
+        },
+        "reason": "all-checks-passed",
+        "recipe": {
+          "compiler_binary_sha256": "5d118b3d66dd574616ea5be3b74d20793a4f37a0fa067cf09c52388a8c492e7e",
+          "compiler_version": "19.16.27054 for x64 (toolset dir 14.16.27023, VS 2017 15.9.85 manifest)",
+          "flags": [
+            "/nologo",
+            "/c",
+            "/O2",
+            "/MD",
+            "/GS-",
+            "/EHsc",
+            "/GR",
+            "/fp:precise",
+            "/Gy"
+          ],
+          "recipe_sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838"
+        },
+        "report_schema": 1,
+        "result": "pass",
+        "source": {
+          "path": "reconstruction/bshavok/bhkCharProxyController_1098e20.cpp",
+          "source_revision": "1f13041a8256811723eaba75b878f9ca6d6e82602b9ffc56915673f7c23779bc"
+        },
+        "symbol_map_sha256": "7e95646503f5d8324240238ccb6115f1fad2a380b2cef228fe77009e22dd9225",
+        "target": {
+          "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
+          "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
+        },
+        "task_id": "sse-steam-1-7-104-0x1098e20"
+      }
+    }
+  ],
+  "source": {
+    "compiled": "reconstruction/bshavok/bhkCharProxyController_1098e20.cpp",
+    "digest": "1f13041a8256811723eaba75b878f9ca6d6e82602b9ffc56915673f7c23779bc",
+    "digest_method": "tu-sha256-v2",
+    "translation_unit": [
+      "reconstruction/bscore/BSSpinLock.h",
+      "reconstruction/bscore/BSTArray_675110.h",
+      "reconstruction/bshavok/bhkCharProxyController_1098e20.cpp",
+      "reconstruction/bshavok/bhkCharProxyController_1098e20.h",
+      "reconstruction/bshavok/hkVector4_b06940.h",
+      "reconstruction/declarations/BSTEventSink.h",
+      "reconstruction/gamebryo/nimain/NiRefObject_435d30.h"
+    ]
+  },
+  "submitter": "computergiraffics",
+  "symbol_map": {
+    "path": "reports/sse-steam-1-7-104/unit-symbols/7e95646503f5d8324240238ccb6115f1fad2a380b2cef228fe77009e22dd9225.json",
+    "sha256": "7e95646503f5d8324240238ccb6115f1fad2a380b2cef228fe77009e22dd9225"
+  },
+  "toolchain_pin": {
+    "path": "tools/verifier/pinned.sha256",
+    "sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf"
+  }
+}

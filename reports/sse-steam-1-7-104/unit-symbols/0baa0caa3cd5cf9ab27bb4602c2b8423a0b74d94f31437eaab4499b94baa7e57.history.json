@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/0baa0caa3cd5cf9ab27bb4602c2b8423a0b74d94f31437eaab4499b94baa7e57.json",
+  "versions": [
+    {
+      "sha256": "0baa0caa3cd5cf9ab27bb4602c2b8423a0b74d94f31437eaab4499b94baa7e57",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?RegisterExtension_ece7f0@@YAXI_K@Z",
+        "?g_extensionTable331b540@@3PEAUExtensionTable_ecf090@@EA",
+        "?LockForWrite@BSReadWriteLock@@QEAAXXZ",
+        "??$SetAtImpl@UNoOpPreviousValueFunctor@@@?$BSTScatterTable@UScatterTableTraits_ecfb80@@@@QEAA_NAEBIAEB_KAEAUNoOpPreviousValueFunctor@@@Z",
+        "?UnlockForWrite@BSReadWriteLock@@QEAAXXZ"
+      ]
+    }
+  ]
+}

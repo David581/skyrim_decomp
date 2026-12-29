@@ -12,15 +12,9 @@
 #pragma once
 
 #include <cstdint>
+#include "NiPoint3_fe54f0.h"
 
 class NiCloningProcess;
-
-struct NiPoint3
-{
-    float x;
-    float y;
-    float z;
-};
 
 class NiObject
 {

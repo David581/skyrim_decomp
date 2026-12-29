@@ -1,0 +1,354 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__imp_GetCurrentThreadId": {
+      "rva": 24937536,
+      "size": null
+    },
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "?SaveGame@SkyrimVM@@QEAA_NPEAVBSStorage@@_N@Z": {
+      "rva": 10372960,
+      "size": 1307
+    },
+    "?g_memoryContext_tls_0x768@@3IA": {
+      "kind": "thread-local",
+      "tls_offset": 1896,
+      "size": null
+    },
+    "?g_text_19925a0@@3QBDB": {
+      "rva": 26813856,
+      "size": null
+    },
+    "?g_text_19925c0@@3QBDB": {
+      "rva": 26813888,
+      "size": null
+    },
+    "?PostMessage@ScriptLogger@@QEAAXPEBDH@Z": {
+      "rva": 21601680,
+      "size": null
+    },
+    "??_7SaveFileHandleReaderWriter@SkyrimScript@@6B@": {
+      "rva": 26808216,
+      "size": null
+    },
+    "??$WriteValue@G@BSStorage@@QEAA?AW4ErrorCode@BSStorageDefs@@G@Z": {
+      "rva": 10203904,
+      "size": null
+    },
+    "?SaveScheduledEvents@SkyrimVM@@QEAA_NPEAVSaveFileHandleReaderWriter@SkyrimScript@@PEAVBSStorage@@@Z": {
+      "rva": 10374288,
+      "size": null
+    },
+    "?Lock@BSSpinLock@@QEAAXI@Z": {
+      "rva": 1789312,
+      "size": null
+    },
+    "?SaveEntries@UserLogMap@@QEAAXAEAUSaveMapState@@@Z": {
+      "rva": 10400112,
+      "size": null
+    },
+    "?SaveDeferredQueue@SkyrimVM@@AEAA_NPEAVBSStorage@@PEAUDeferredQueue@@@Z": {
+      "rva": 10386352,
+      "size": null
+    },
+    "?SaveEntries@LOSCheckArray@@QEAAXAEAUSaveHandleState@@@Z": {
+      "rva": 10397280,
+      "size": null
+    },
+    "?SaveSleepRegistrations@SkyrimVM@@QEAA_NPEAVSaveFileHandleReaderWriter@SkyrimScript@@PEAVBSStorage@@@Z": {
+      "rva": 10376048,
+      "size": null
+    },
+    "?SaveStatsRegistrations@SkyrimVM@@QEAA_NPEAVSaveFileHandleReaderWriter@SkyrimScript@@PEAVBSStorage@@@Z": {
+      "rva": 10376512,
+      "size": null
+    },
+    "?SaveEntries@InventoryFilterMap@@QEAAXAEAUSaveHandleState@@@Z": {
+      "rva": 10399344,
+      "size": null
+    },
+    "?SaveAdditionalState@@YA_NPEAVBSStorage@@@Z": {
+      "rva": 10693040,
+      "size": null
+    },
+    "?g_savedHandles@@3PEAUSavedHandleSection@@EA": {
+      "rva": 52793064,
+      "size": null
+    },
+    "?Save@SavedHandleSection@@QEAA_NPEAVSaveFileHandleReaderWriter@SkyrimScript@@PEAVBSStorage@@@Z": {
+      "rva": 10156112,
+      "size": null
+    },
+    "?g_savedSectionB@@3PEAUSavedSectionB@@EA": {
+      "rva": 52793416,
+      "size": null
+    },
+    "?Save@SavedSectionB@@QEAA_NPEAVBSStorage@@@Z": {
+      "rva": 10231392,
+      "size": null
+    },
+    "?g_savedSectionC@@3PEAUSavedSectionC@@EA": {
+      "rva": 52793520,
+      "size": null
+    },
+    "?Save@SavedSectionC@@QEAA_NPEAVBSStorage@@@Z": {
+      "rva": 10252384,
+      "size": null
+    },
+    "?g_savedSectionD@@3PEAUSavedSectionD@@EA": {
+      "rva": 52793648,
+      "size": null
+    },
+    "?Save@SavedSectionD@@QEAA_NPEAVBSStorage@@@Z": {
+      "rva": 10278416,
+      "size": null
+    },
+    "??1IHandleReaderWriter@BSScript@@UEAA@XZ": {
+      "rva": 21560336,
+      "size": null
+    },
+    "??1SaveFileHandleReaderWriter@SkyrimScript@@UEAA@XZ": {
+      "rva": 10409408,
+      "size": null
+    },
+    "??1AutoMemContext@@QEAA@XZ": {
+      "rva": 1340448,
+      "size": null
+    },
+    "??1BSSpinLockGuard@@QEAA@XZ": {
+      "rva": 1553872,
+      "size": null
+    },
+    "?Reserve@BSStorage@@QEAA?AW4ErrorCode@BSStorageDefs@@_K@Z": {
+      "rva": 3140608,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__imp_GetCurrentThreadId",
+        "rva": "0x17c8440",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SaveGame@SkyrimVM@@QEAA_NPEAVBSStorage@@_N@Z",
+        "rva": "0x9e4760",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_memoryContext_tls_0x768@@3IA",
+        "tls_offset": "0x768",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from a tls: bind hint or the tls_0x<offset> name; the offset is the one the target code adds to the TLS block, the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_text_19925a0@@3QBDB",
+        "rva": "0x19925a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_text_19925c0@@3QBDB",
+        "rva": "0x19925c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?PostMessage@ScriptLogger@@QEAAXPEBDH@Z",
+        "rva": "0x1499d90",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7SaveFileHandleReaderWriter@SkyrimScript@@6B@",
+        "rva": "0x1990f98",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??$WriteValue@G@BSStorage@@QEAA?AW4ErrorCode@BSStorageDefs@@G@Z",
+        "rva": "0x9bb300",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SaveScheduledEvents@SkyrimVM@@QEAA_NPEAVSaveFileHandleReaderWriter@SkyrimScript@@PEAVBSStorage@@@Z",
+        "rva": "0x9e4c90",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Lock@BSSpinLock@@QEAAXI@Z",
+        "rva": "0x1b4d80",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SaveEntries@UserLogMap@@QEAAXAEAUSaveMapState@@@Z",
+        "rva": "0x9eb170",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SaveDeferredQueue@SkyrimVM@@AEAA_NPEAVBSStorage@@PEAUDeferredQueue@@@Z",
+        "rva": "0x9e7bb0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SaveEntries@LOSCheckArray@@QEAAXAEAUSaveHandleState@@@Z",
+        "rva": "0x9ea660",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SaveSleepRegistrations@SkyrimVM@@QEAA_NPEAVSaveFileHandleReaderWriter@SkyrimScript@@PEAVBSStorage@@@Z",
+        "rva": "0x9e5370",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SaveStatsRegistrations@SkyrimVM@@QEAA_NPEAVSaveFileHandleReaderWriter@SkyrimScript@@PEAVBSStorage@@@Z",
+        "rva": "0x9e5540",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SaveEntries@InventoryFilterMap@@QEAAXAEAUSaveHandleState@@@Z",
+        "rva": "0x9eae70",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SaveAdditionalState@@YA_NPEAVBSStorage@@@Z",
+        "rva": "0xa329b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_savedHandles@@3PEAUSavedHandleSection@@EA",
+        "rva": "0x3258ee8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Save@SavedHandleSection@@QEAA_NPEAVSaveFileHandleReaderWriter@SkyrimScript@@PEAVBSStorage@@@Z",
+        "rva": "0x9af850",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_savedSectionB@@3PEAUSavedSectionB@@EA",
+        "rva": "0x3259048",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Save@SavedSectionB@@QEAA_NPEAVBSStorage@@@Z",
+        "rva": "0x9c1e60",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_savedSectionC@@3PEAUSavedSectionC@@EA",
+        "rva": "0x32590b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Save@SavedSectionC@@QEAA_NPEAVBSStorage@@@Z",
+        "rva": "0x9c7060",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_savedSectionD@@3PEAUSavedSectionD@@EA",
+        "rva": "0x3259130",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Save@SavedSectionD@@QEAA_NPEAVBSStorage@@@Z",
+        "rva": "0x9cd610",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1IHandleReaderWriter@BSScript@@UEAA@XZ",
+        "rva": "0x148fc10",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1SaveFileHandleReaderWriter@SkyrimScript@@UEAA@XZ",
+        "rva": "0x9ed5c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1AutoMemContext@@QEAA@XZ",
+        "rva": "0x147420",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1BSSpinLockGuard@@QEAA@XZ",
+        "rva": "0x17b5d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Reserve@BSStorage@@QEAA?AW4ErrorCode@BSStorageDefs@@_K@Z",
+        "rva": "0x2fec00",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

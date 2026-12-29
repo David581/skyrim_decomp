@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/3bf21bc2d2356f13d00abff074a806f0758187f32977e7bdf16dd8141a021f50.json",
+  "versions": [
+    {
+      "sha256": "3bf21bc2d2356f13d00abff074a806f0758187f32977e7bdf16dd8141a021f50",
+      "base": null,
+      "added": [
+        "?SetLayerPairCollisionEnabled@@YAXPEAVbhkCollisionFilter@@HH_N@Z"
+      ]
+    }
+  ]
+}

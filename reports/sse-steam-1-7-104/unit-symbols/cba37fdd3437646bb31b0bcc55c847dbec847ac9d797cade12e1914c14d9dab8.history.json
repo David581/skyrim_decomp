@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/cba37fdd3437646bb31b0bcc55c847dbec847ac9d797cade12e1914c14d9dab8.json",
+  "versions": [
+    {
+      "sha256": "cba37fdd3437646bb31b0bcc55c847dbec847ac9d797cade12e1914c14d9dab8",
+      "base": null,
+      "added": [
+        "__imp_CloseHandle",
+        "__imp_WaitForSingleObjectEx",
+        "__imp_SetEvent",
+        "__imp_Sleep",
+        "?ShutDownJobLists60e7f0@@YAXXZ",
+        "?Helper6e4c10@@YAXXZ",
+        "?g_jobLists3220a10@@3PAV?$unique_ptr@VJobListWithEvent@@U?$default_delete@VJobListWithEvent@@@std@@@std@@A",
+        "?HelperEbb260@@YAXPEAX@Z",
+        "?g_jobLists3220a78@@3VJobListArray@@A",
+        "??1JobList_60d740@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z",
+        "?liveInstance@?$BSTSingletonSDM@VServingThread@JobListManager@@UBSTSingletonSDMOpStaticBuffer@@@@2PEAVServingThread@JobListManager@@EA"
+      ]
+    }
+  ]
+}

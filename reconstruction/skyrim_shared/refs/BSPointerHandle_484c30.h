@@ -190,16 +190,48 @@ public:
 };
 
 // TESForm: from skyrim_shared/forms/TESForm_6b3a20.h, labelled there
-// TESObjectREFR, Actor, ObjectRefHandle, ActorHandle: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); only the bases are declared, because the merged headers of the two classes stand on the other counted base, the one of BSHandleRefObject.h
+// TESObjectREFR, Actor, ObjectRefHandle, ActorHandle: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); partial views with the bases and what the units that include this header use, because the merged headers of the two classes stand on the other counted base, the one of BSHandleRefObject.h
+// objectReference, Actor::boolBits, Actor::kShouldRotateToTrack, Actor::currentProcess: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// TESObjectREFR::GetDistanceBetweenSquared: COMMUNITY(meh321/AddressLibraryDatabase@0379cb6, permission); the merged declaration in skyrim_shared/refs/TESObjectREFR.h, with the same parameter names
+// Actor::IsPathing: CRASHLOGGER_PDB(59818@2026.10.24)
+// IsPathingComplete, DidPathingFail: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); as in the merged skyrim/ai/AIProcess_6f13b0.h
+// Actor::GetPathingRequest6a5bc0, a_request, a_other, a_ignoreDisabled, a_ignoreWorldspace: GUESS(low); as in the merged units that call these functions
+// TESObjectREFR::unk30, Actor::unk48, Actor::unkEC: GUESS(low)
 static_assert(sizeof(TESForm) == 0x20, "TESForm size");
+
+class ActorProcess;
+class BSPathingRequest;
+template <class T>
+class BSTSmartPointer;
 
 class TESObjectREFR : public TESForm, public BSHandleRefObject
 {
+public:
+    float GetDistanceBetweenSquared(const TESObjectREFR* a_other, bool a_ignoreDisabled, bool a_ignoreWorldspace) const;  // compared elsewhere: 0x2f41e0
+
+    std::uint8_t    unk30[0x10];      // 30
+    TESBoundObject* objectReference;  // 40
 };
+static_assert(offsetof(TESObjectREFR, objectReference) == 0x40, "TESObjectREFR::objectReference offset");
 
 class Actor : public TESObjectREFR
 {
+public:
+    // The bit of boolBits that has the actor turn to what it tracks.
+    static constexpr std::uint32_t kShouldRotateToTrack = 1 << 22;
+
+    bool GetPathingRequest6a5bc0(BSTSmartPointer<BSPathingRequest>& a_request);  // compared elsewhere: 0x6a5bc0
+    bool IsPathing() const;                                                      // compared elsewhere: 0x6a6980
+    bool IsPathingComplete() const;                                              // compared elsewhere: 0x6a6940
+    bool DidPathingFail() const;                                                 // compared elsewhere: 0x6a69e0
+
+    std::uint8_t  unk48[0xA0];     // 48
+    std::uint32_t boolBits;        // E8
+    std::uint8_t  unkEC[0xC];      // EC
+    ActorProcess* currentProcess;  // F8
 };
+static_assert(offsetof(Actor, boolBits) == 0xE8, "Actor::boolBits offset");
+static_assert(offsetof(Actor, currentProcess) == 0xF8, "Actor::currentProcess offset");
 
 using ObjectRefHandle = BSPointerHandle<TESObjectREFR>;
 using ActorHandle = BSPointerHandle<Actor>;

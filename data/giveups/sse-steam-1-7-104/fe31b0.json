@@ -20,6 +20,22 @@
       "best_code": {
         "kind": "none"
       }
+    },
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Tried placement construction, aggregate insertion through the queue, explicit construction and separate field assignments."
+      ],
+      "still_differs": "The register saves and function exit still differ.",
+      "suspected_cause": "The lock and allocation temporaries may occupy different stack locations.",
+      "best_similarity": 83.57,
+      "similarity_basis": "300 of 359 aligned bytes",
+      "model": "gpt-6.3-astra",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }

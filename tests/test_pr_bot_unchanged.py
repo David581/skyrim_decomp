@@ -30,6 +30,53 @@ class FlowTests(unittest.TestCase):
         self.assertEqual(out['verdicts'], {'0x10': 'matched', '0x20': 'matched'})
         self.assertEqual(bot.seen('review'), [['review', [0x20]]])
 
+    def test_a_pr_that_leaves_every_function_unchanged_is_still_reviewed_before_it_merges(self):
+        bot = FakeBot(self.work)
+        bot.unchanged = {0x10, 0x20}
+        bot.process(PR)
+        self.assertEqual(bot.seen('review'), [['review', [0x10, 0x20]]])
+        self.assertEqual(len(bot.seen('gh', 'pr', 'merge')), 1)
+
+    def test_a_rejected_review_of_unchanged_functions_blocks_the_merge(self):
+        bad = json.dumps({'leak': 'no', 'functions': {r: {'verdict': 'reject', 'ground': 'plausibility'}
+                                                      for r in ('0x10', '0x20')}})
+        bot = FakeBot(self.work, review=bad)
+        bot.unchanged = {0x10, 0x20}
+        self.assertEqual(set(bot.process(PR)['verdicts'].values()), {'fail:review'})
+        self.assertEqual(bot.seen('gh', 'pr', 'merge'), [])
+
+    def test_unchanged_functions_are_reviewed_when_they_would_merge_beside_a_debt_one(self):
+        for other in ('fail', 'preexisting-fail', None):
+            with self.subTest(host2=other), tempfile.TemporaryDirectory() as work:
+                h2 = {0x10: 'pass', **({0x20: other} if other else {})}
+                bot = FakeBot(Path(work), h1={0x10: 'pass', 0x20: 'preexisting-fail'}, h2=h2)
+                bot.h2 = h2
+                bot.unchanged = {0x10}
+                out = bot.process(PR)
+                self.assertEqual(out['verdicts'], {'0x10': 'matched', '0x20': 'debt'})
+                self.assertEqual(bot.seen('review'), [['review', [0x10]]])
+
+    def test_unchanged_functions_alone_neither_merge_nor_are_reviewed_beside_a_failed_or_refused_one(self):
+        for verdict, h2, pre in (('fail:host2', 'fail', {}), ('fail:precheck', 'pass', {0x20: [LINT]})):
+            with self.subTest(verdict=verdict), tempfile.TemporaryDirectory() as work:
+                bot = FakeBot(Path(work), h2={0x10: 'pass', 0x20: h2})
+                bot.unchanged = {0x10}
+                bot.pre = pre
+                out = bot.process(PR)
+                self.assertEqual(out['verdicts'], {'0x10': 'matched', '0x20': verdict})
+                self.assertFalse(out['merge'])
+                self.assertEqual(bot.seen('review'), [])
+                self.assertEqual(bot.seen('gh', 'pr', 'merge'), [])
+
+    def test_a_function_no_header_line_names_is_rejected_before_any_review_or_merge(self):
+        bot = FakeBot(self.work)
+        bot.unnamed_functions = lambda base, files: {'reconstruction/a/B.cpp': [0x30]}
+        with self.assertRaises(pr_bot.Rejected) as caught:
+            bot.process(PR)
+        self.assertEqual(caught.exception.args[0], 'rva-headers')
+        self.assertEqual(bot.seen('review'), [])
+        self.assertEqual(bot.seen('gh', 'pr', 'merge'), [])
+
     def test_the_comment_names_functions_that_were_not_re_reviewed(self):
         bot = FakeBot(self.work, h2={0x10: 'pass', 0x20: 'fail'})
         bot.unchanged = {0x10}
@@ -57,6 +104,32 @@ class FlowTests(unittest.TestCase):
         out = bot.process(PR)
         self.assertEqual(out['verdicts']['0x10'], 'matched')
         self.assertEqual(out['verdicts']['0x20'], 'fail:review')
+        self.assertFalse(out['merge'])
+        self.assertEqual(bot.seen('gh', 'pr', 'merge'), [])
+        self.assertIn('Nothing was merged. Matched: 0x10.', bot.comments[0]['body'])
+
+    def test_an_untouched_function_only_the_credit_comparison_locates_does_not_merge_beside_a_rejected_one(self):
+        bad = json.dumps({'leak': 'no', 'functions': {'0x10': {'verdict': 'approve', 'ground': 'none'},
+                                                      '0x20': {'verdict': 'reject', 'ground': 'plausibility'}}})
+        bot = FakeBot(self.work, review=bad)
+        bot.unchanged_accepted = lambda base, files, units, credit_beyond=None: (
+            set() if credit_beyond is None else {0x10})
+        out = bot.process(PR)
+        self.assertEqual(out['verdicts'], {'0x10': 'matched', '0x20': 'fail:review'})
+        self.assertEqual(bot.seen('review'), [['review', [0x10, 0x20]]])
+        self.assertFalse(out['merge'])
+        self.assertEqual(bot.seen('gh', 'pr', 'merge'), [])
+
+    def test_an_approved_changed_function_still_merges_beside_a_rejected_one(self):
+        mixed = json.dumps({'leak': 'no', 'functions': {'0x20': {'verdict': 'approve', 'ground': 'none'},
+                                                        '0x30': {'verdict': 'reject', 'ground': 'plausibility'}}})
+        hosts = {0x10: 'pass', 0x20: 'pass', 0x30: 'pass'}
+        bot = FakeBot(self.work, h1=hosts, h2=hosts, review=mixed)
+        bot.units = lambda files: {'reconstruction/a/B.cpp': [0x10, 0x20, 0x30]}
+        bot.unchanged = {0x10}
+        out = bot.process(PR)
+        self.assertEqual(out['verdicts'], {'0x10': 'matched', '0x20': 'matched', '0x30': 'fail:review'})
+        self.assertEqual(len(bot.seen('gh', 'pr', 'merge')), 1)
 
     def test_a_precheck_refusal_of_the_changed_function_is_kept_and_the_unchanged_one_is_not_refused(self):
         bot = FakeBot(self.work)
@@ -84,11 +157,11 @@ class PrecheckUnchangedTests(unittest.TestCase):
     evidence = ReviewContextTests.evidence
     fake_run = ReviewContextTests.fake_run
 
-    def run_precheck(self, evidence, unchanged, findings=(LINT,)):
+    def run_precheck(self, evidence, unchanged, findings=(LINT,), names=('reconstruction/a/B.cpp',)):
         state = pr_bot.State(self.tree / '.w' / 'state', 7, HEAD)
         state.set('ci', dict(run={'run_id': 555, 'head_sha': HEAD}, rows={'16': evidence[0x10]['row']}))
         self.bot.origin_hits = lambda units: ([], {}, False)
-        files = [{'filename': 'reconstruction/a/B.cpp', 'status': 'modified'}]
+        files = [{'filename': name, 'status': 'modified'} for name in names]
         units = {'reconstruction/a/B.cpp': [0x10]}
         found = [('reconstruction/a/B.cpp', line) for line in findings]
         with mock.patch.object(prereview, 'unit_findings', return_value=found):
@@ -100,6 +173,37 @@ class PrecheckUnchangedTests(unittest.TestCase):
 
     def test_the_same_finding_does_not_refuse_an_unchanged_function(self):
         self.assertEqual(self.run_precheck(self.evidence(), frozenset({0x10})), {})
+
+    BROKEN = 'reconstruction/a/B.h: header must declare class B'
+
+    def included_precheck(self, header='#include "C.h"\n', old_base=False):
+        """The precheck of a PR that changes B.cpp and C.h; B.h, which it leaves alone, fails the lint."""
+        (self.tree / 'reconstruction/a/B.h').write_text(header + '// RVA 0x10\nint f();\n')
+        (self.tree / 'reconstruction/a/C.h').write_text('int g();\n')
+
+        evidence = self.evidence()
+        if old_base:
+            evidence[0x10]['row']['source_sha256'] = '0' * 64
+
+        def lint_file(root, name, build):
+            return [self.BROKEN] if name == 'reconstruction/a/B.h' else ['a finding in a file the PR changes']
+        del self.bot.included_lint  # the real one
+        with mock.patch('lint_reconstruction.lint_file', lint_file):
+            return self.run_precheck(evidence, frozenset({0x10}), findings=(),
+                                     names=('reconstruction/a/B.cpp', 'reconstruction/a/C.h'))
+
+    def test_a_lint_finding_the_pr_causes_in_a_file_it_leaves_alone_refuses_an_unchanged_function_too(self):
+        found = self.included_precheck()
+        self.assertEqual(len(found[0x10]), 1)
+        self.assertIn(self.BROKEN, found[0x10][0])
+        self.assertIn('this PR does not change that file', found[0x10][0])
+
+    def test_a_lint_finding_in_an_included_file_the_pr_does_not_reach_is_not_held_against_it(self):
+        self.assertEqual(self.included_precheck(header=''), {})
+
+    def test_an_old_base_is_named_alone_so_that_merging_main_still_cures_it(self):
+        found = self.included_precheck(old_base=True)
+        self.assertEqual(pr_bot.old_base_only(found), {0x10})
 
     def test_a_binding_that_is_not_the_unit_as_pushed_still_refuses_an_unchanged_function(self):
         bad = self.evidence()

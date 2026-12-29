@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/c62098b4efb7e44650defac6941ded1b910382e8de78d4dea4865ab6203951ac.json",
+  "versions": [
+    {
+      "sha256": "c62098b4efb7e44650defac6941ded1b910382e8de78d4dea4865ab6203951ac",
+      "base": null,
+      "added": [
+        "__real@40c90fdb",
+        "__real@c0c90fdb",
+        "?SetRotation@TESObjectREFR_2f0c30@@QEAAXAEBUNiPoint3@@@Z",
+        "?ResetStartingPosition2e7310@TESObjectREFR_2f0e20@@QEAAXXZ"
+      ]
+    }
+  ]
+}

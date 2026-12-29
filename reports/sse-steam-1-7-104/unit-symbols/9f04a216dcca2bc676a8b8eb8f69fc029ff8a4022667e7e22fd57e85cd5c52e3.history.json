@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/9f04a216dcca2bc676a8b8eb8f69fc029ff8a4022667e7e22fd57e85cd5c52e3.json",
+  "versions": [
+    {
+      "sha256": "9f04a216dcca2bc676a8b8eb8f69fc029ff8a4022667e7e22fd57e85cd5c52e3",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Restore@Persistent63fa50@@QEAAXPEAUBuffer63fa50@@_N@Z",
+        "??0Storage63fa50@@QEAA@XZ",
+        "??0Length63fa50@@QEAA@XZ",
+        "?ReadID@Buffer63fa50@@QEAAXAEAI@Z",
+        "?ReadValue@Buffer63fa50@@QEAAXPEAXII@Z",
+        "?ReadCount@Buffer63fa50@@QEAAIXZ",
+        "?Resize@Effects63fa50@@QEAAXI@Z",
+        "?Read@Effect63fa50@@QEAAXPEAUBuffer63fa50@@@Z",
+        "??1Effect63fa50@@QEAA@XZ",
+        "?Move@Length63fa50@@QEAAXPEAXIIII@Z",
+        "?Lookup63fa50@@YAPEAUForm63fa50@@I@Z",
+        "?Different@Effect63fa50@@QEAA_NPEBU1@@Z",
+        "?Keep@Saved63fa50@@QEAAXAEBQEAX@Z",
+        "?g_changes63fa50@@3PEAUChanges63fa50@@EA",
+        "?Forget@Changes63fa50@@QEAAXPEAUForm63fa50@@@Z",
+        "?ForgetID@Changes63fa50@@QEAAXI@Z",
+        "?Create63fa50@@YAPEAUForm63fa50@@AEAUEffects63fa50@@_N@Z",
+        "?Add@Group63fa50@@QEAAXPEAUForm63fa50@@I@Z",
+        "?Free@Storage63fa50@@QEAAXXZ",
+        "??1Length63fa50@@QEAA@XZ",
+        "??1Storage63fa50@@QEAA@XZ",
+        "??1Effects63fa50@@QEAA@XZ"
+      ]
+    }
+  ]
+}

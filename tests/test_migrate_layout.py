@@ -9,6 +9,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'tools'))
 import digest_v2  # noqa: E402
 import migrate_layout as ml  # noqa: E402
+import record_store  # noqa: E402
 import source_digest  # noqa: E402
 import source_moves  # noqa: E402
 import unit_paths as up  # noqa: E402
@@ -153,6 +154,133 @@ class MigrationTests(unittest.TestCase):
         plan = ml.make_plan(self.root, [])
         with self.assertRaises(ml.Refusal):
             ml.apply_plan(self.root, plan, dry=True)
+
+    def test_tagged_stems_prefer_exact_rules_then_inherit_the_owner(self):
+        self.put('contrib_x', 'Example_123')
+        self.put('contrib_x', 'Example_456')
+        (self.root / 'data').mkdir()
+        (self.root / up.OVERRIDES).write_text(json.dumps({
+            'classes': {'Example': 'skyrim_shared/refs', 'Example_123': 'bscore'}}))
+        plan = ml.make_plan(self.root, [])
+        self.assertEqual(plan['new_of']['reconstruction/contrib_x/Example_123.cpp'],
+                         'reconstruction/bscore/Example_123.cpp')
+        self.assertEqual(plan['new_of']['reconstruction/contrib_x/Example_456.cpp'],
+                         'reconstruction/skyrim_shared/refs/Example_456.cpp')
+
+    def test_packed_and_loose_records_share_one_effective_view(self):
+        self.put('forms', 'TESForm')
+        self.put('skyrim_shared/forms', 'TESForm')
+        self.put('skyrim_shared/refs', 'Neighbor', ['../../forms/TESForm.h', '../forms/./TESForm.h'])
+        old = 'reconstruction/forms/TESForm.cpp'
+        existing = 'reconstruction/skyrim_shared/forms/TESForm.cpp'
+        neighbor = 'reconstruction/skyrim_shared/refs/Neighbor'
+        build = self.root / 'reports/test'
+        build.mkdir(parents=True)
+
+        def record(path):
+            files = [path, path[:-4] + '.h']
+            return json.dumps({'build': {'hosts': {'one': {'repository_files_opened': files}}},
+                               'source': {'compiled': path, 'translation_unit': files},
+                               'runs': [{'report': {'source': {'path': path, 'translation_unit': files}}}],
+                               'ci_confirmation': {'unit': path}}, indent=2) + '\n'
+
+        packed, override, loose = [build / name for name in ('0x200.json', '0x100.json', '0x300.json')]
+        packed.write_text(record(old))
+        override.write_text(record(old))
+        (build / '0x200.review.json').write_text(record(old))
+        record_store.pack_build(build)
+        override.write_text(record(existing))
+        loose.write_text(record(old))
+        before = {p: p.read_bytes() for p in self.root.rglob('*') if p.is_file()}
+        empty = self.root / 'reconstruction/empty'
+        empty.mkdir()
+        plan = ml.make_plan(self.root, [])
+        new = plan['new_of'][old]
+        self.assertEqual(new, 'reconstruction/skyrim_shared/forms/TESForm_200.cpp')
+        ml.apply_plan(self.root, plan, dry=True)
+        self.assertEqual(before, {p: p.read_bytes() for p in self.root.rglob('*') if p.is_file()})
+        self.assertTrue(empty.is_dir())
+
+        self.assertEqual(ml.apply_plan(self.root, plan), (2, 1, 2))
+        expected = json.loads(record(old))
+        expected['source'] = json.loads(record(new))['source']
+        expected['build'] = json.loads(record(new))['build']
+        for path in (packed, loose):
+            self.assertEqual(json.loads(record_store.read_text(path)), expected)
+        self.assertEqual(record_store.read_text(override), record(existing))
+        self.assertEqual(record_store.read_text(build / '0x200.review.json'), record(old))
+        for path in before:
+            if path.suffix == '.xz':
+                self.assertEqual(path.read_bytes(), before[path])
+        header = self.root / (neighbor + '.h')
+        self.assertEqual(header.read_bytes(), before[header].replace(
+            b'../../forms/TESForm.h', b'../forms/TESForm_200.h'))
+        self.assertEqual(ml.load_units(self.root)[0][new], {0x200, 0x300})
+
+    def test_move_resolves_ambiguity_from_a_moved_includer(self):
+        self.put('magic', 'Actor', ['ActiveEffect.h'])
+        self.put('magic', 'ActiveEffect', ['../magic/SomeEffect.h'], only_header=True)
+        self.put('magic', 'SomeEffect', only_header=True)
+        self.put('skyrim_shared/magic', 'SomeEffect', only_header=True)
+        old = 'reconstruction/magic/Actor.cpp'
+        before = self.digests()[old]
+        plan = ml.make_plan(self.root, [])
+        ml.apply_plan(self.root, plan, dry=True)
+        ml.apply_plan(self.root, plan)
+        self.assertEqual(self.digests()[plan['new_of'][old]], before)
+        moved = plan['new_of']['reconstruction/magic/ActiveEffect.h']
+        self.assertIn('#include "SomeEffect.h"', (self.root / moved).read_text())
+
+    def test_chain_and_root_shadowing_refuse_before_any_write(self):
+        self.put('magic', 'Actor')
+        actor = self.root / 'reconstruction/magic/Actor.h'
+        actor.write_text('#include <declarations/Bridge.h>\n' + actor.read_text())
+        self.put('declarations', 'Bridge', ['../magic/ActiveEffect.h'], only_header=True)
+        self.put('magic', 'ActiveEffect', ['../magic/SomeEffect.h'], only_header=True)
+        self.put('magic', 'SomeEffect', only_header=True)
+        self.put('skyrim_shared/magic', 'SomeEffect', only_header=True)
+        self.put('', 'SomeEffect', only_header=True)
+        before = self.digests()
+        plan = ml.make_plan(self.root, [])
+        for dry in (True, False):
+            with self.assertRaisesRegex(ml.Refusal, 'ActiveEffect.h.*SomeEffect.h'):
+                ml.apply_plan(self.root, plan, dry=dry)
+            self.assertEqual(ml.tree_files(self.root), plan['files'])
+            self.assertEqual(self.digests(), before)
+
+    def test_move_cannot_shadow_an_angle_include_by_case(self):
+        self.put('magic', 'ActiveEffect', only_header=True)
+        self.put('skyrim_shared/actors', 'Actor')
+        actor = self.root / 'reconstruction/skyrim_shared/actors/Actor.h'
+        actor.write_text('#include <skyrim/magic/activeeffect.h>\n' + actor.read_text())
+        before = self.digests()
+        plan = ml.make_plan(self.root, [])
+        for dry in (True, False):
+            with self.assertRaisesRegex(ml.Refusal, 'angle include.*activeeffect.h'):
+                ml.apply_plan(self.root, plan, dry=dry)
+            self.assertEqual(ml.tree_files(self.root), plan['files'])
+            self.assertEqual(self.digests(), before)
+
+    def test_move_cannot_shadow_an_include_from_the_root(self):
+        self.put('forms', 'TESForm', ['declarations/Shared.h'])
+        self.put('declarations', 'Shared', only_header=True)
+        self.put('skyrim_shared/forms/declarations', 'Shared', only_header=True)
+        plan = ml.make_plan(self.root, [])
+        with self.assertRaisesRegex(ml.Refusal, 'would resolve to another file'):
+            ml.apply_plan(self.root, plan)
+        self.assertEqual(ml.tree_files(self.root), plan['files'])
+
+    def test_unrecognised_record_format_refuses_before_any_write(self):
+        self.put('forms', 'TESForm')
+        old = 'reconstruction/forms/TESForm.cpp'
+        path = self.root / 'reports/test/0x100.json'
+        path.parent.mkdir(parents=True)
+        path.write_text(json.dumps({'source': {'compiled': old, 'translation_unit': [old]}}, indent=7))
+        plan = ml.make_plan(self.root, [])
+        for dry in (True, False):
+            with self.assertRaisesRegex(ml.Refusal, '0x100.json'):
+                ml.apply_plan(self.root, plan, dry=dry)
+            self.assertEqual(ml.tree_files(self.root), plan['files'])
 
     def test_record_paths_are_edited_in_place(self):
         record = ('{\n  "build": {\n    "hosts": {\n      "h": {\n        "repository_files_opened": [\n'

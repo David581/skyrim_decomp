@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/843b1d26a282fcb741746ff4dd8b4d00b6fe992b7b0856815856050e12f3ac0a.json",
+  "versions": [
+    {
+      "sha256": "843b1d26a282fcb741746ff4dd8b4d00b6fe992b7b0856815856050e12f3ac0a",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?CastPermanentMagic@Actor@@QEAAX_N000@Z",
+        "?sub_140556E30@TESObjectREFR@@QEAAXXZ",
+        "?Function5cfde0@CastPermanentMagicFunctor@@QEAA?AW4ForEachResult@BSContainer@@PEAVMagicItem@@@Z",
+        "?GetAliasInstanceArray@ExtraDataList@@QEAAPEAVExtraAliasInstanceArray@@XZ",
+        "?ForEachAlias@ExtraAliasInstanceArray@@QEAAXAEAVAliasFunctor@@@Z",
+        "?GetDefaultObject@BGSDefaultObjectManager@@SAPEAVTESForm@@I@Z",
+        "??_R0?AVSpellItem@@@8",
+        "??_R0?AVTESForm@@@8",
+        "__RTDynamicCast",
+        "?Function5ca480@MagicCaster@@QEAAXPEAVMagicItem@@_N@Z",
+        "??_7CastAliasSpellVisitor@?A0x77242239@@6B@",
+        "??1CastAliasSpellVisitor@?A0x77242239@@UEAA@XZ"
+      ]
+    }
+  ]
+}

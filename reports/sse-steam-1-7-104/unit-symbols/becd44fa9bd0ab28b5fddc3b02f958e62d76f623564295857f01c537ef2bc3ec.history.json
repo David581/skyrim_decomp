@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/becd44fa9bd0ab28b5fddc3b02f958e62d76f623564295857f01c537ef2bc3ec.json",
+  "versions": [
+    {
+      "sha256": "becd44fa9bd0ab28b5fddc3b02f958e62d76f623564295857f01c537ef2bc3ec",
+      "base": null,
+      "added": [
+        "??0TextHighlight@@QEAA@AEBVGASFnCall@@IAEBV0@@Z",
+        "?Arg@GASFnCall@@QEBAAEAVGASValue@@I@Z",
+        "?ToObject_d0e3b0@GASValue@@QEBAPEAVGASObject@@PEAVGASEnvironment@@@Z",
+        "?g_textColorName_1a28fd0@@3QBDB",
+        "?CreateConstNode_d09b20@GASStringManager@@QEAAPEAUGASStringNode@@PEBD_KI@Z",
+        "?ReleaseNode@GASStringNode@@QEAAXXZ",
+        "??_C@_04CGFJFPFD@none@",
+        "?ToString_d0ead0@GASValue@@QEBA?AVASConstString@@PEAVGASEnvironment@@H_N@Z",
+        "?ToNumber_d0e090@GASValue@@QEBANPEAVGASEnvironment@@@Z",
+        "?ToUInt32_d0eff0@GASValue@@QEBAIPEAVGASEnvironment@@@Z",
+        "?g_backgroundColorName_1a28fe0@@3QBDB",
+        "?g_underlineColorName_1a306b8@@3QBDB",
+        "?g_underlineStyleName_1a306c8@@3QBDB",
+        "??_C@_06EDEKCDFE@dotted@",
+        "??_C@_06EJFMBPJF@single@",
+        "??_C@_05PNHKFCJL@thick@",
+        "??_C@_0P@ODOOKDOI@ditheredSingle@",
+        "strcmp",
+        "??_C@_0O@EFIKHAPF@ditheredThick@",
+        "??1GASValue@@QEAA@XZ",
+        "?ReleaseInternal_cf6c80@GASRefCountBase@@QEAAXXZ"
+      ]
+    }
+  ]
+}

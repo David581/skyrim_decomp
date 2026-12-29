@@ -16,6 +16,7 @@ from pathlib import Path
 import re
 import subprocess
 import sys
+from tempfile import TemporaryDirectory
 
 from check_code_rules import blank_comments_and_literals
 from refactor_patch import apply_edits
@@ -24,11 +25,11 @@ from refactor_patch import apply_edits
 IDENTIFIER = re.compile(r'[a-zA-Z_]\w*', re.ASCII)
 
 
-def _parse(source):
+def _parse(source, cwd=None):
     try:
         result = subprocess.run(['clang++', '-x', 'c++', '-std=c++17', '-fsyntax-only',
                                  '-nostdinc', '-pedantic-errors', '-Xclang', '-ast-dump=json', '-'],
-                                input=source, capture_output=True, timeout=15)
+                                input=source, cwd=cwd, capture_output=True, timeout=15)
     except (OSError, subprocess.TimeoutExpired) as exc:
         raise ValueError('host clang++ unavailable or timed out') from exc
     if result.returncode:
@@ -36,8 +37,7 @@ def _parse(source):
     return json.loads(result.stdout)
 
 
-def _bindings(source, names):
-    """Resolve Clang's per-parse declaration IDs to stable source positions."""
+def _code(source):
     source.decode('utf-8')
     if re.search(rb'#(?![ \t]*pragma[ \t]+once\b)|%:|\\[ \t\v\f]*[\r\n]|\x00', source):
         raise ValueError('expected self-contained source without includes, macros or line splices')
@@ -49,6 +49,28 @@ def _bindings(source, names):
     code, _ = blank_comments_and_literals(source.decode('latin1'))
     if not code.isascii() or '\\' in code:
         raise ValueError('expected plain ASCII identifiers')
+    return code
+
+
+def _bindings(source, names, pair=None):
+    """Resolve Clang IDs to positions, numbering the unit immediately after its header."""
+    code = _code(source)
+    if pair is None:
+        tree = _parse(source)
+    else:
+        filename, unit = pair
+        if not re.fullmatch(r'[\w+-]+\.h', filename, re.ASCII):
+            raise ValueError('expected a header basename')
+        # Allow only the actual sibling include after blank lines or line comments.
+        # Keep all other input subject to the single-buffer lexer restrictions.
+        include = re.match(rb'(?:[ \t]*(?://[^\r\n]*)?\r?\n)*[ \t]*(#[ \t]*include[ \t]*"'
+                           + re.escape(filename.encode()) + rb'")[ \t]*\r?\n', unit)
+        if not include:
+            raise ValueError('expected the paired header as the first directive')
+        code += '\n' + _code(unit[:include.start(1)] + b' ' * len(include[1]) + unit[include.end(1):])
+        with TemporaryDirectory() as directory:
+            (Path(directory) / filename).write_bytes(source)
+            tree = _parse(unit, cwd=directory)
     declarations = {}
     by_id = {}
     targets = set()
@@ -56,10 +78,27 @@ def _bindings(source, names):
 
     def offset(location):
         pos = location.get('offset')
-        if (type(pos) is not int or not 0 <= pos < len(source)
-                or location.get('file', '<stdin>') != '<stdin>' or 'includedFrom' in location):
-            raise ValueError('missing or indirect source location')
+        if pair is not None and 'includedFrom' in location:
+            if (location['includedFrom'] != {'file': '<stdin>'}
+                    or location.get('file', filename).replace('\\', '/') not in (filename, './' + filename)):
+                raise ValueError('unexpected included file')
+        else:
+            if 'includedFrom' in location or location.get('file', '<stdin>') != '<stdin>':
+                raise ValueError('missing or indirect source location')
+            if pair is not None:
+                if type(pos) is not int or not 0 <= pos < len(unit):
+                    raise ValueError('invalid unit location')
+                return len(source) + 1 + pos
+        if type(pos) is not int or not 0 <= pos < len(source):
+            raise ValueError('invalid source location')
         return pos
+
+    def position(pos):
+        if pair is None:
+            return f'byte {pos}'
+        if pos < len(source):
+            return f'{filename} byte {pos}'
+        return f'{filename[:-2]}.cpp byte {pos - len(source) - 1}'
 
     def walk(node, parent):
         kind = node.get('kind', '')
@@ -71,7 +110,7 @@ def _bindings(source, names):
         if kind.endswith('Decl') and IDENTIFIER.fullmatch(name):
             pos = offset(node['loc'])
             if pos in declarations or node['id'] in by_id:
-                raise ValueError(f'ambiguous declaration at byte {pos}')
+                raise ValueError(f'ambiguous declaration at {position(pos)}')
             declarations[pos] = kind, name, node.get('type', {}).get('qualType')
             by_id[node['id']] = pos
             if kind in ('ParmVarDecl', 'FieldDecl') or (kind == 'VarDecl' and parent == 'DeclStmt'
@@ -80,13 +119,13 @@ def _bindings(source, names):
         elif kind in ('DeclRefExpr', 'MemberExpr'):
             pos = offset(node['range']['end'])
             if pos in uses:
-                raise ValueError(f'ambiguous reference at byte {pos}')
+                raise ValueError(f'ambiguous reference at {position(pos)}')
             uses[pos] = node['referencedDecl']['id'] if kind == 'DeclRefExpr' else node['referencedMemberDecl']
         for child in node.get('inner', []):
             walk(child, kind)
 
     try:
-        walk(_parse(source), None)
+        walk(tree, None)
         references = {pos: by_id[decl] for pos, decl in uses.items()}
     except (KeyError, TypeError, AttributeError, RecursionError) as exc:
         raise ValueError('incomplete Clang declaration or reference information') from exc
@@ -98,12 +137,16 @@ def _bindings(source, names):
             pos = token.start()
             decl = declarations.get(references.get(pos, pos))
             if not decl or decl[1] != token[0]:
-                raise ValueError(f'unresolved identifier at byte {pos}')
-    return declarations, references, targets
+                raise ValueError(f'unresolved identifier at {position(pos)}')
+    return declarations, references, targets, position
 
 
-def preview(source, start, after):
-    """Generate ordered edits and refuse any change to a reference's target."""
+def checked_plans(source, start, after, pair=None):
+    """Return pinned edits after checking all explicit references.
+
+    With pair=(header basename, implementation bytes), source is the header
+    and the result is two plans. Only the combined pair has a reference count.
+    """
     if not isinstance(source, bytes) or type(start) is not int or not 0 <= start < len(source):
         raise ValueError('expected source bytes and a declaration byte offset')
     token = re.match(rb'[A-Za-z_]\w*', source[start:])
@@ -111,13 +154,25 @@ def preview(source, start, after):
         raise ValueError('expected two ASCII identifiers')
     before = token[0].decode('ascii')
     names = {before, after}
-    declarations, references, targets = _bindings(source, names)
+    declarations, references, targets, original = _bindings(source, names, pair)
     if start not in targets or declarations[start][1] != before:
         raise ValueError('select the start of a local, parameter or field declaration')
     positions = sorted([start] + [pos for pos, target in references.items() if target == start])
     edits = [dict(start=pos, end=pos + len(before), before=before, after=after) for pos in positions]
-    candidate = apply_edits(source, edits)
-    new_decls, new_refs, _ = _bindings(candidate, names)
+    if pair is None:
+        candidate = apply_edits(source, edits)
+        new_decls, new_refs, _, _ = _bindings(candidate, names)
+    else:
+        filename, unit = pair
+        split = len(source) + 1
+        unit_edits = [dict(e, start=e['start'] - split, end=e['end'] - split)
+                      for e in edits if e['start'] >= split]
+        if not unit_edits:
+            raise ValueError('expected a reference in the paired unit')
+        edits = [e for e in edits if e['start'] < split]
+        candidate = apply_edits(source, edits)
+        new_unit = apply_edits(unit, unit_edits)
+        new_decls, new_refs, _, _ = _bindings(candidate, names, (filename, new_unit))
 
     def shifted(pos):
         return pos + bisect_left(positions, pos) * (len(after) - len(before))
@@ -128,12 +183,24 @@ def preview(source, start, after):
         raise ValueError('proposed rename changes other declarations or types')
     for pos, target in references.items():
         if new_refs.get(shifted(pos)) != shifted(target):
-            raise ValueError(f'binding changed at original byte {pos}, expected declaration at byte {target}')
+            raise ValueError(f'binding changed at original {original(pos)}, '
+                             f'expected declaration at {original(target)}')
     if len(new_refs) != len(references):
         raise ValueError('proposed rename adds references')
-    return dict(sha256=hashlib.sha256(source).hexdigest(),
-                candidate_sha256=hashlib.sha256(candidate).hexdigest(),
-                references=len(edits) - 1, edits=edits)
+
+    def plan(raw, changed, replacements):
+        return dict(sha256=hashlib.sha256(raw).hexdigest(),
+                    candidate_sha256=hashlib.sha256(changed).hexdigest(), edits=replacements)
+
+    first = plan(source, candidate, edits)
+    if pair is None:
+        return dict(first, references=len(edits) - 1)
+    return first, plan(unit, new_unit, unit_edits)
+
+
+def preview(source, start, after):
+    """Check a single self-contained source buffer."""
+    return checked_plans(source, start, after)
 
 
 def main():

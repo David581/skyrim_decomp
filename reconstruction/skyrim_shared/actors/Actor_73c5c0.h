@@ -15,6 +15,14 @@
 // RememberPackageStartLocation: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); Function6a2150 of Character in merged Character_6a2150.h
 // InitiateWaitForDialoguePackage: SYMBOLS(tesv-2013-map)
 // GetActorMover: CRASHLOGGER_PDB(59818@2026.10.24)
+// QMovementControllerNPC, BuildRequest, aspRequest, aGoalLocation, apCell, apWorldSpace, afTargetRadius, apAvoidNodes, BSPathingAvoidNodeArray: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); as in the merged Actor_6a9950.h and skyrim/ai/movement/ActorMover_790400.h
+// SetPathfindingGoal: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); as in the merged Actor_6a42f0.h
+// a_request: GUESS(low); as in the merged Actor_6a42f0.h
+// BSPathingRequest, MovementControllerNPC: EXE_RTTI; as in the merged skyrim/ai/movement/ActorMover_790400.h
+// Kill_impl2: CRASHLOGGER_PDB(59818@2026.10.24); as in the merged Actor_6cc840.h
+// a_attacker, a_damage, a_sendEvent, a_ragdollInstant: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); as in the merged Actor_6cc840.h
+// GetFlyState: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); the body as in the merged Actor_6a8d40.h
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140ea0000_b_f4.cpp:106 resembles Actor::GetFlyState (found by the origin check; nothing was adapted from it; CC0-1.0)
 // Function672e00, Function673b40, Function675310, Function687450, Function6874a0, Function691aa0, Function697450, GetEquippedItemArray: GUESS(low); the names of the merged units at these addresses; some of those have the function in Character, PlayerCharacter or a class of its own
 // ActorMover, HitData, NiNode, TESPackage, bhkCharacterController: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // BSTransformDeltaEvent, bhkCharacterMoveFinishEvent: EXE_RTTI
@@ -31,8 +39,11 @@
 #include "ActorState_73c5c0.h"
 
 class ActorMover;
+class BSPathingAvoidNodeArray;
+class BSPathingRequest;
 class BSTransformDeltaEvent;
 class HitData;
+class MovementControllerNPC;
 class NiNode;
 class TESPackage;
 class bhkCharacterController;
@@ -132,6 +143,9 @@ public:
     virtual void SlotE2();  // E2
     virtual bool IsInCombat() const;  // E3
 
+    // How the actor flies.
+    FLY_STATE GetFlyState() const { return static_cast<FLY_STATE>((actorState1 >> 18) & 7); }
+
     void        StartFlight(FLY_STATE newState);                                                // compared: 0x6a4530
     void        DoWeaponKillForce(const HitData& arData, bool abRanged);                        // compared: 0x6ceb40
     void        InitiateWaitForDialoguePackage();                                               // compared: 0x6812a0
@@ -147,6 +161,12 @@ public:
     float       Function6874a0();                                                               // callee at 0x6874a0; guess: the reach without a weapon, before the scale
     void        Function697450(NiNode* a_node, bool a_flag);                                    // callee at 0x697450
     void        RememberPackageStartLocation();                                                 // callee at 0x6a2150
+    const BSTSmartPointer<MovementControllerNPC>& QMovementControllerNPC() const;               // callee at 0x6a51b0
+    void        Kill_impl2(Actor* a_attacker, float a_damage, bool a_sendEvent, bool a_ragdollInstant);  // callee at 0x6779c0
+    bool        SetPathfindingGoal(const BSTSmartPointer<BSPathingRequest>& a_request);         // callee at 0x6a56b0
+    // callee at 0x6a6330
+    void BuildRequest(const BSTSmartPointer<BSPathingRequest>& aspRequest, const NiPoint3& aGoalLocation, TESObjectCELL* apCell, TESWorldSpace* apWorldSpace,
+        float afTargetRadius, BSPathingAvoidNodeArray* apAvoidNodes);
     // Everything the actor has equipped; null for an actor without a process.
     const BSTArray<ActorProcess::EquippedObject>* GetEquippedItemArray() const { return currentProcess ? &currentProcess->equippedForms : nullptr; }
     // The handle of the current target: the combat target while fighting without a run-once package, else the process's own.

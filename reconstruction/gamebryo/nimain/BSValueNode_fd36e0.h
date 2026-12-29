@@ -8,6 +8,7 @@
 #pragma once
 
 #include <cstdint>
+#include "NiPoint3_fe54f0.h"
 
 class NiUpdateData;
 
@@ -16,13 +17,6 @@ struct NiMatrix3
     static const NiMatrix3 kIdentityMatrix;
 
     float cells[0x3][0x3];
-};
-
-struct NiPoint3
-{
-    float x;
-    float y;
-    float z;
 };
 
 struct NiTransform

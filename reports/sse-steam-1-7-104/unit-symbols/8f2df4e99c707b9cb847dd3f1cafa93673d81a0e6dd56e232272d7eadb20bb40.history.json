@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/8f2df4e99c707b9cb847dd3f1cafa93673d81a0e6dd56e232272d7eadb20bb40.json",
+  "versions": [
+    {
+      "sha256": "8f2df4e99c707b9cb847dd3f1cafa93673d81a0e6dd56e232272d7eadb20bb40",
+      "base": null,
+      "added": [
+        "?ReadItemState@ItemFlagReader143a0c0@@QEAA?AUOptionalItemState143a0c0@@PEBD0@Z",
+        "??$Read@_N@JsonFieldReader@@QEAA_NPEBDPEA_N_N2@Z",
+        "Text_1b17070",
+        "?Format@FixedBuffer13a06d0@@QEAAAEAU1@PEBDZZ",
+        "gLogChannel_20d5040",
+        "LogFilter_128c360",
+        "LogConsoleEn_128c380",
+        "LogVerbosity_128c340",
+        "Text_1b01740",
+        "?Function12d7c70@Obj12d7c70@@SAXIPEBDZZ",
+        "LogSinkEn_128c1a0",
+        "?Function12d7cb0@Obj12d7cb0@@SAXIPEBDZZ"
+      ]
+    }
+  ]
+}

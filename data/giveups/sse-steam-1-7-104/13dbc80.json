@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x13dbc80",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Tried std::search with direct bounds, accessors, a by-value helper and reversed end addition."
+      ],
+      "still_differs": "The search loop reuses the end pointer and assigns registers differently throughout.",
+      "suspected_cause": "The original bounds may come from separate sources.",
+      "best_similarity": 21.86,
+      "similarity_basis": "47 of 215 aligned bytes",
+      "model": "gpt-6.3-astra",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

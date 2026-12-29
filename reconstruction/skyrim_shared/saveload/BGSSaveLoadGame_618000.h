@@ -20,6 +20,7 @@
 // TESFileCollection::files, TESFileCollection::smallFiles, BGSSaveLoadGame::worldspaceFormIDMap, BGSSaveLoadQueuedSubBufferMap::queuedSubBuffers, BGSSaveLoadGame::queuedSubBuffers, BGSSaveLoadGame::formIDMap, BGSSaveLoadGame::saveLoadChanges, BGSSaveLoadGame::currentMinorVersion: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // g_format19086d0: GUESS(low); data named after its use, with its address
 // BGSSaveLoadGame::Function615af0, BGSSaveLoadGame::Function616430, LoadFormDataArray::QItems, LoadFormDataArray::Clear, a_flag: GUESS(low)
+// BGSSaveLoadGame::ShouldUnloadForm: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
 // BGSSaveLoadGame::kInitingForms: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // BGSSaveLoadQueuedSubBufferMap::LoadAllQueuedSubBuffers: CRASHLOGGER_PDB(59818@2026.10.24)
 // BGSLoadFormData: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); only named in declarations
@@ -243,7 +244,8 @@ public:
 
     std::uint32_t CheckInitialData(Win32FileType* apFile, BGSLoadFormData* apLoadFormData, BGSSaveLoadFormIDMap* apOldFormIDMap);  // compared: 0x619cd0
     void Function615af0(bool a_flag);  // compared: 0x615af0
-    void Function616430(TESForm* apForm, bool a_unk);  // callee at 0x616430
+    bool ShouldUnloadForm(const TESForm* apForm) const;  // defined in BGSSaveLoadGame_616430.h
+    void Function616430(TESForm* apForm, bool a_unk);  // compared: 0x616430
     void QueueInitPackageLocations(Actor* apActor);
 
     // The number that a form of the save has in the plugins of now; zero without its plugin.

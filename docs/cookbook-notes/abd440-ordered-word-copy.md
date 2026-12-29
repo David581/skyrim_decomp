@@ -25,10 +25,16 @@ The scores below are aligned matching bytes across seven local comparisons. The 
 
 Keep the pointer additions. Use an increasing word index for the copy and a separate increasing byte offset for the bound.
 This loop adapts the project's `copyWords` in `bshavok/hkbStateMachine_af82d0.h` at 12198dfe3d (CC0-1.0).
-Each allocation occupies three whole words.
+The original seven attempts used word pointers. A later revision kept the two counters and copied
+through byte pointers with `std::memcpy` to avoid indexing across distinct members as an array of words.
+Using a single byte offset lost the match. The two-counter version below still passed at 179/179.
+
+Each allocation occupies three words. The ranges for the whole shift can overlap, but the source
+and destination of each one-word copy are three words apart. Copying forward preserves unread data.
 
 ```cpp
 for (std::int32_t i = 0, offset = 0; offset < a_bytes; ++i, offset += sizeof(std::uint64_t)) {
-    a_to[i] = a_from[i];
+    std::memcpy(a_to + i * sizeof(std::uint64_t),
+        a_from + i * sizeof(std::uint64_t), sizeof(std::uint64_t));
 }
 ```

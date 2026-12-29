@@ -4,8 +4,8 @@
 // TestSphere, distance, side: GUESS(low) STANDIN
 #pragma once
 
-struct NiPoint3 { float x, y, z; };
-struct NiPlane { NiPoint3 normal; float constant; };
+#include "NiPlane.h"
+
 struct NiBound { NiPoint3 center; float radius; };
 
 struct BSParabolicCullingProcess {

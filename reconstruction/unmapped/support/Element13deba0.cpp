@@ -7,6 +7,7 @@
 // Adapted bodies: deallocate and destroy, from bnet::impl::StdAllocator in unmapped/support/StdAllocator.h through GrowthAllocator.h.
 #include "Element13deba0.h"
 
+// Reallocate the vector and insert a copy of the element at the requested position.
 // The community size stops after the length-error call. The pinned function
 // boundary also covers the end of that non-returning path.
 template Element13deba0* std::vector<Element13deba0, GrowthAllocator<Element13deba0>>::_Emplace_reallocate<const Element13deba0&>(Element13deba0* const, const Element13deba0&);

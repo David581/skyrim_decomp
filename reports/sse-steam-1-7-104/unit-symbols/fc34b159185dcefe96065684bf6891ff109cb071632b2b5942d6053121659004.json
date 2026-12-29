@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?TransformPhantom@@YAXPEAVhkpPhantom@@AEBUhkTransform@@@Z": {
+      "rva": 12038816,
+      "size": 178
+    },
+    "?setMulEq@hkTransform@@QEAAXAEBU1@@Z": {
+      "rva": 11158848,
+      "size": null
+    },
+    "?SetTransform@hkpShapePhantom@@QEAAXAEBUhkTransform@@@Z": {
+      "rva": 11951664,
+      "size": null
+    },
+    "?setAabb@hkpAabbPhantom@@QEAAXAEBUhkAabb@@@Z": {
+      "rva": 11857680,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?TransformPhantom@@YAXPEAVhkpPhantom@@AEBUhkTransform@@@Z",
+        "rva": "0xb7b2a0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?setMulEq@hkTransform@@QEAAXAEBU1@@Z",
+        "rva": "0xaa4540",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetTransform@hkpShapePhantom@@QEAAXAEBUhkTransform@@@Z",
+        "rva": "0xb65e30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?setAabb@hkpAabbPhantom@@QEAAXAEBUhkAabb@@@Z",
+        "rva": "0xb4ef10",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

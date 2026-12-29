@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/54e48d568f64e16ea992f2562cae72743edac8d926f4d56d46537a14f53383b1.json",
+  "versions": [
+    {
+      "sha256": "54e48d568f64e16ea992f2562cae72743edac8d926f4d56d46537a14f53383b1",
+      "base": null,
+      "added": [
+        "__imp_EnterCriticalSection",
+        "__imp_LeaveCriticalSection",
+        "?Functiondea400@@YAXPEAUSession@Metrics_dea400@@PEBX_N@Z",
+        "?g_heap@Metrics_dea400@@3PEAUHeap@1@EA",
+        "??0MetricCounters_de9a10@@QEAA@XZ",
+        "?Accumulate@Metrics_dea400@@YAXPEAUSession@1@_KHPEAUMetricCounters_de9a10@@@Z",
+        "?Visit@Metrics_dea400@@YAXPEAUNode_de9a10@@PEAUVisitor@1@@Z",
+        "?Release@MetricCounters_de9a10@@QEAAXXZ",
+        "?Resize@Roots@Metrics_dea400@@QEAAXPEBX_K@Z"
+      ]
+    }
+  ]
+}

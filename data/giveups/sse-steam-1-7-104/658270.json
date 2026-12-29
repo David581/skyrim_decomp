@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x658270",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "a pointer assignment that reads its source again",
+        "other orders of the locals"
+      ],
+      "still_differs": "other float registers, and one local lies lower on the stack",
+      "suspected_cause": "the shared classes for culling and pointers",
+      "best_similarity": 64.4,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

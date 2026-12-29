@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/033c210874510e2d13895fc58a614cab11c5f7b64ca25bb27123be5a76d135de.json",
+  "versions": [
+    {
+      "sha256": "033c210874510e2d13895fc58a614cab11c5f7b64ca25bb27123be5a76d135de",
+      "base": null,
+      "added": [
+        "?Save@Owner9aed60@@QEAA_NPEAXAEAVBSStorage@@@Z",
+        "?WriteFormIDToSave@GameScript@@YA_NAEAVBSStorage@@I@Z",
+        "??$WriteValue@I@BSStorage@@QEAA?AW4ErrorCode@BSStorageDefs@@I@Z",
+        "?Function9adfc0@Item9adfc0@@QEAA_NPEAXAEAVBSStorage@@@Z"
+      ]
+    }
+  ]
+}

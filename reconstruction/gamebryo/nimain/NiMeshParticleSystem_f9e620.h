@@ -17,6 +17,7 @@
 
 #include <cstddef>
 #include <cstdint>
+#include "NiPoint3_fe54f0.h"
 
 struct NiRTTI
 {
@@ -161,13 +162,6 @@ public:
 };
 static_assert(sizeof(NiObjectNET) == 0x30, "NiObjectNET size");
 static_assert(offsetof(NiObjectNET, controllers) == 0x18, "NiObjectNET::controllers offset");
-
-struct NiPoint3
-{
-    float x;  // 0
-    float y;  // 4
-    float z;  // 8
-};
 
 struct NiMatrix3
 {

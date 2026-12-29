@@ -1,0 +1,133 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__imp_TlsGetValue": {
+      "rva": 24937496,
+      "size": null
+    },
+    "?Create@LoadedScene_ba1dc0@@QEBAPEAUWorld@1@UhkBool@@@Z": {
+      "rva": 12197312,
+      "size": 429
+    },
+    "??0Settings@LoadedScene_ba1dc0@@QEAA@XZ": {
+      "rva": 11853728,
+      "size": null
+    },
+    "?g_hkMemoryRouterTlsSlot@@3IA": {
+      "rva": 52799556,
+      "size": null
+    },
+    "??0World@LoadedScene_ba1dc0@@QEAA@AEBUSettings@1@I@Z": {
+      "rva": 11874752,
+      "size": null
+    },
+    "?Register@LoadedScene_ba1dc0@@SAXPEAX@Z": {
+      "rva": 12772752,
+      "size": null
+    },
+    "?AddSystem@World@LoadedScene_ba1dc0@@QEAAXPEAUSystem@2@@Z": {
+      "rva": 11889776,
+      "size": null
+    },
+    "?Import@Contacts@LoadedScene_ba1dc0@@QEAAXPEAUSystem@2@PEAUWorld@2@@Z": {
+      "rva": 12228944,
+      "size": null
+    },
+    "?Refresh@World@LoadedScene_ba1dc0@@QEAAXHH@Z": {
+      "rva": 11893296,
+      "size": null
+    },
+    "??_7Settings@LoadedScene_ba1dc0@@6B@": {
+      "rva": 25313224,
+      "size": null
+    },
+    "?removeReference@hkReferencedObject@@QEBAXXZ": {
+      "rva": 11151216,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__imp_TlsGetValue",
+        "rva": "0x17c8418",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Create@LoadedScene_ba1dc0@@QEBAPEAUWorld@1@UhkBool@@@Z",
+        "rva": "0xba1dc0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0Settings@LoadedScene_ba1dc0@@QEAA@XZ",
+        "rva": "0xb4dfa0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_hkMemoryRouterTlsSlot@@3IA",
+        "rva": "0x325a844",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0World@LoadedScene_ba1dc0@@QEAA@AEBUSettings@1@I@Z",
+        "rva": "0xb531c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Register@LoadedScene_ba1dc0@@SAXPEAX@Z",
+        "rva": "0xc2e590",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AddSystem@World@LoadedScene_ba1dc0@@QEAAXPEAUSystem@2@@Z",
+        "rva": "0xb56c70",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Import@Contacts@LoadedScene_ba1dc0@@QEAAXPEAUSystem@2@PEAUWorld@2@@Z",
+        "rva": "0xba9950",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Refresh@World@LoadedScene_ba1dc0@@QEAAXHH@Z",
+        "rva": "0xb57a30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7Settings@LoadedScene_ba1dc0@@6B@",
+        "rva": "0x1823fc8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?removeReference@hkReferencedObject@@QEBAXXZ",
+        "rva": "0xaa2770",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

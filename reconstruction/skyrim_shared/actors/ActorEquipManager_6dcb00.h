@@ -12,6 +12,8 @@
 // GetLeftHandEquip, GetRightHandEquip: COMMUNITY(meh321/AddressLibraryDatabase@0379cb6, permission)
 // BGSDefaultObjectManager: STANDIN GUESS(low); partial view, only what this function reads, as the merged units at 0x38fa30 and 0x38fa40 name them
 // Adapted bodies: BSSpinLock::Lock, BSSpinLock::Unlock, BSSpinLockGuard::BSSpinLockGuard and BSSpinLockGuard::~BSSpinLockGuard follow the merged skyrim_shared/actors/PlayerCharacter_75b510.h, itself adapted from CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/B/BSAtomic.cpp:105 and :110 (MIT)
+// ActorEquipManager::EquipObject, ActorEquipManager::Equip: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
+// ActorEquipManager::GetNewEquipSlot: GUESS(low)
 #pragma once
 
 #include <cstddef>
@@ -145,10 +147,14 @@ static_assert(sizeof(ObjectEquipParams) == 0x28, "ObjectEquipParams size");
 class ActorEquipManager
 {
 public:
+    // compared: 0x6dc310
+    void EquipObject(Actor* a_actor, TESBoundObject* a_object, ExtraDataList* a_extraData, std::uint32_t a_count, const BGSEquipSlot* a_slot, bool a_queueEquip, bool a_forceEquip, bool a_playSounds, bool a_applyNow);
     // compared: 0x6dcb00
     bool UnequipObject(Actor* a_actor, TESBoundObject* a_object, ExtraDataList* a_extraData, std::uint32_t a_count, const BGSEquipSlot* a_slot, bool a_queueEquip, bool a_forceEquip, bool a_playSounds, bool a_applyNow, const BGSEquipSlot* a_slotBeingReplaced);
 
 private:
     const BGSEquipSlot* GetItemEquipSlot(Actor* a_actor, TESBoundObject* a_object);       // compared callee: 0x6dd720
     void Unequip(Actor* a_actor, TESBoundObject* a_object, ObjectEquipParams& a_params);  // callee at 0x6df300, declared only
+    const BGSEquipSlot* GetNewEquipSlot(Actor* a_actor, TESBoundObject* a_object);        // callee at 0x6dd610, declared only
+    void Equip(Actor* a_actor, TESBoundObject* a_object, ObjectEquipParams& a_params);    // callee at 0x6de920, declared only
 };

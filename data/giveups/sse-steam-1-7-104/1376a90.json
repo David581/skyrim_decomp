@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x1376a90",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "Separated base construction and tried a list end helper, a lambda and an iterator."
+      ],
+      "still_differs": "The loop tests are duplicated and the saved registers differ.",
+      "suspected_cause": "Loop rotation or the list helper may account for the repeated tests.",
+      "best_similarity": 71.4,
+      "similarity_basis": "312 of 437 aligned bytes",
+      "model": "gpt-6.3-astra",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

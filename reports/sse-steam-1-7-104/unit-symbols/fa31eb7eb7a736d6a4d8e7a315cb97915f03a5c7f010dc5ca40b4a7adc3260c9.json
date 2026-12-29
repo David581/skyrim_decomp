@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?UpdateLeafBounds@@YAXAEAUBoundsTree1138700@@IAEBUBox1138700@@@Z": {
+      "rva": 18056960,
+      "size": 156
+    },
+    "?Get@NodePool32@@QEAAPEAUTreeNode32@@I@Z": {
+      "rva": 18046608,
+      "size": null
+    },
+    "?UnlinkLeaf@BoundsTree1138700@@QEAAXIPEAI@Z": {
+      "rva": 18053984,
+      "size": null
+    },
+    "?InsertLeaf@BoundsTree1138700@@QEAAXIII@Z": {
+      "rva": 18032656,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?UpdateLeafBounds@@YAXAEAUBoundsTree1138700@@IAEBUBox1138700@@@Z",
+        "rva": "0x1138700",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Get@NodePool32@@QEAAPEAUTreeNode32@@I@Z",
+        "rva": "0x1135e90",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?UnlinkLeaf@BoundsTree1138700@@QEAAXIPEAI@Z",
+        "rva": "0x1137b60",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?InsertLeaf@BoundsTree1138700@@QEAAXIII@Z",
+        "rva": "0x1132810",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

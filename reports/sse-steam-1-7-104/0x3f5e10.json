@@ -1,0 +1,265 @@
+{
+  "build": {
+    "added_flags": [
+      "/showIncludes"
+    ],
+    "claim": "Build facts are self-reported by each compile host (tools/verifier/unit_build.py build record). tools/check.py verifies only that they are present and consistent with the runs and the translation unit.",
+    "cleared_environment": [
+      "CL",
+      "EXTERNAL_INCLUDE",
+      "INCLUDE",
+      "LIB",
+      "LIBPATH",
+      "_CL_"
+    ],
+    "hosts": {
+      "homelab-wine": {
+        "command_flags": [
+          "/nologo",
+          "/c",
+          "/O2",
+          "/MD",
+          "/GS-",
+          "/EHsc",
+          "/GR",
+          "/fp:precise",
+          "/Gy",
+          "/Ireconstruction",
+          "/showIncludes"
+        ],
+        "object_sha256": "f98b578482baf58c10003e93eedb37b4c0acb8f36bd4ef0f4de7a7071b45467f",
+        "opened_equals_closure": true,
+        "repository_files_opened": [
+          "reconstruction/bscore/BSCriticalSection_cea7e0.h",
+          "reconstruction/bscore/BSFixedString.h",
+          "reconstruction/bscore/BSIntrusiveRefCounted.h",
+          "reconstruction/bscore/BSReadWriteLock.h",
+          "reconstruction/bscore/BSTArray_3def40.h",
+          "reconstruction/bscore/BSTSmallArray_670c60.h",
+          "reconstruction/bscore/BSTSmartPointer_739a40.h",
+          "reconstruction/bscore/CRC32Calculator_3f5e10.h",
+          "reconstruction/bshavok/bhkRigidBody_3f5e10.h",
+          "reconstruction/declarations/BSTEventSink.h",
+          "reconstruction/declarations/BaseFormComponent.h",
+          "reconstruction/gamebryo/nimain/NiAVObject_6a30c0.h",
+          "reconstruction/gamebryo/nimain/NiPoint3_7ab700.h",
+          "reconstruction/gamebryo/nimain/NiPointer_2df840.h",
+          "reconstruction/skyrim/ai/ActorProcess_785fe0.h",
+          "reconstruction/skyrim/camera/PlayerCamera_3f5e10.h",
+          "reconstruction/skyrim_shared/actors/ActorState_785fe0.h",
+          "reconstruction/skyrim_shared/actors/Actor_785fe0.h",
+          "reconstruction/skyrim_shared/actors/PlayerCharacter_761490.h",
+          "reconstruction/skyrim_shared/audio/BGSAcousticSpaceListener_3f5e10.cpp",
+          "reconstruction/skyrim_shared/audio/BGSAcousticSpaceListener_3f5e10.h",
+          "reconstruction/skyrim_shared/extradata/ExtraDataList_6b3a20.h",
+          "reconstruction/skyrim_shared/forms/TESForm_6b3a20.h",
+          "reconstruction/skyrim_shared/refs/BSPointerHandle_4792c0.h",
+          "reconstruction/skyrim_shared/refs/TESObjectREFR_785fe0.h"
+        ]
+      }
+    }
+  },
+  "ci_confirmation": {
+    "base_sha": "71cf9d04cb7ab102fac65ae02e270bc60a4ef1ba",
+    "build_id": "sse-steam-1-7-104",
+    "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
+    "conclusion": "success",
+    "event": "pull_request",
+    "first_host": {
+      "host_id": "homelab-wine",
+      "loader": "wine",
+      "machine": "homelab-podman",
+      "os": "linux"
+    },
+    "head_sha": "b9533fedc08acd521384247dbcf3988a712ef196",
+    "host_id": "github-windows-native",
+    "job": "hash",
+    "kind": "pr-check-hash",
+    "layout_sha256": "998ebbfb6a7a1dec4ee682a17e4304bfd1eececba15c15d97131cb06ecac0901",
+    "loader": "native",
+    "machine": "github-hosted-windows",
+    "map_status": "pass",
+    "normalized_sha256": "6a5bde5e00a7e55bcf3e2cbdc19aff02a2b54578a0cdcaacc54df54c61cab9ab",
+    "os": "windows",
+    "recipe_sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc",
+    "result": "hash-match",
+    "run_attempt": 1,
+    "run_id": 52630491117,
+    "rva": "0x3f5e10",
+    "schema": 2,
+    "source_sha256": "f9e36cd8887934f0a906eaee7bd428ef46779f36900e883f8caf94da7671028b",
+    "status": "pass",
+    "symbols": [
+      "?ContactPointAddedCallback@BGSAcousticSpaceListener@@UEAA_NAEAUhkpRootCdPoint@@@Z"
+    ],
+    "target": {
+      "extraction": "linked-reference-inference",
+      "layout_sha256": "998ebbfb6a7a1dec4ee682a17e4304bfd1eececba15c15d97131cb06ecac0901",
+      "normalized_sha256": "6a5bde5e00a7e55bcf3e2cbdc19aff02a2b54578a0cdcaacc54df54c61cab9ab",
+      "rva": 4152848,
+      "size": 443
+    },
+    "toolset": "MATCH",
+    "unit": "reconstruction/skyrim_shared/audio/BGSAcousticSpaceListener_3f5e10.cpp",
+    "workflow": ".github/workflows/pr-check.yml"
+  },
+  "drafter_model": "claude-opus-5-6",
+  "function_id": "sse-steam-1-7-104-0x3f5e10",
+  "match_record_schema": 2,
+  "notes": [
+    "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
+  ],
+  "recipe": {
+    "path": "reconstruction/recipes/msvc-19.16.27054-o2-root-includes.json",
+    "sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc"
+  },
+  "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
+  "runs": [
+    {
+      "compared_on": "homelab-wine",
+      "compiled_on": "homelab-wine",
+      "report": {
+        "acceptance": "not-evaluated",
+        "candidate": {
+          "code_section_sha256": "502890f1b18047036db96cb0695d81b0551cc402e1e81e1b66efea8ac1bfdbf6",
+          "code_sections": 2,
+          "object_sha256": "f98b578482baf58c10003e93eedb37b4c0acb8f36bd4ef0f4de7a7071b45467f"
+        },
+        "comparator": {
+          "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
+          "version": "0.6.1-runtime"
+        },
+        "contract_version": 2,
+        "coverage": {
+          "aliases_declared": [],
+          "code_bytes_by_reference": 40,
+          "code_bytes_exact": 403,
+          "code_bytes_total": 443,
+          "eh": {
+            "bytes": 132,
+            "handlers": {
+              "__CxxFrameHandler3": 1
+            },
+            "int_fields": 13,
+            "ref_fields": 13,
+            "structures": {
+              "funcinfo": 1,
+              "ip_to_state": 5,
+              "unwind_map_entry": 2
+            },
+            "type_names_compared": 0
+          },
+          "funclet_bytes_by_reference": 4,
+          "funclet_bytes_exact": 34,
+          "funclet_bytes_total": 38,
+          "funclet_end_evidence": {
+            "pdata-end": 1
+          },
+          "funclet_ranges": [
+            [
+              23389952,
+              38
+            ]
+          ],
+          "funclet_sections": 1,
+          "relocations_by_type": {
+            "REL32": 11
+          },
+          "runtime_actions": [
+            {
+              "iat_rva": 24939104,
+              "import": "__std_terminate",
+              "module": "vcruntime140.dll",
+              "rva": 22714318,
+              "size": 6,
+              "symbol": "__std_terminate"
+            }
+          ],
+          "self_rva_fields": 0,
+          "unwind": "covered",
+          "unwind_bytes_exact": 28,
+          "unwind_chained_entries": 0,
+          "unwind_entries": 2
+        },
+        "detail": "all contract v2 checks passed",
+        "function": {
+          "build_id": "sse-steam-1-7-104",
+          "rva": 4152848,
+          "size": 443,
+          "symbol": "?ContactPointAddedCallback@BGSAcousticSpaceListener@@UEAA_NAEAUhkpRootCdPoint@@@Z"
+        },
+        "reason": "all-checks-passed",
+        "recipe": {
+          "compiler_binary_sha256": "5d118b3d66dd574616ea5be3b74d20793a4f37a0fa067cf09c52388a8c492e7e",
+          "compiler_version": "19.16.27054 for x64 (toolset dir 14.16.27023, VS 2017 15.9.85 manifest)",
+          "flags": [
+            "/nologo",
+            "/c",
+            "/O2",
+            "/MD",
+            "/GS-",
+            "/EHsc",
+            "/GR",
+            "/fp:precise",
+            "/Gy",
+            "/Ireconstruction"
+          ],
+          "recipe_sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc"
+        },
+        "report_schema": 1,
+        "result": "pass",
+        "source": {
+          "path": "reconstruction/skyrim_shared/audio/BGSAcousticSpaceListener_3f5e10.cpp",
+          "source_revision": "f9e36cd8887934f0a906eaee7bd428ef46779f36900e883f8caf94da7671028b"
+        },
+        "symbol_map_sha256": "1396d1ded578a2a3052d419ed03ad057e6c691db6b053292d7af9bc67144a67f",
+        "target": {
+          "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
+          "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
+        },
+        "task_id": "sse-steam-1-7-104-0x3f5e10"
+      }
+    }
+  ],
+  "source": {
+    "compiled": "reconstruction/skyrim_shared/audio/BGSAcousticSpaceListener_3f5e10.cpp",
+    "digest": "f9e36cd8887934f0a906eaee7bd428ef46779f36900e883f8caf94da7671028b",
+    "digest_method": "tu-sha256-v2",
+    "translation_unit": [
+      "reconstruction/bscore/BSCriticalSection_cea7e0.h",
+      "reconstruction/bscore/BSFixedString.h",
+      "reconstruction/bscore/BSIntrusiveRefCounted.h",
+      "reconstruction/bscore/BSReadWriteLock.h",
+      "reconstruction/bscore/BSTArray_3def40.h",
+      "reconstruction/bscore/BSTSmallArray_670c60.h",
+      "reconstruction/bscore/BSTSmartPointer_739a40.h",
+      "reconstruction/bscore/CRC32Calculator_3f5e10.h",
+      "reconstruction/bshavok/bhkRigidBody_3f5e10.h",
+      "reconstruction/declarations/BSTEventSink.h",
+      "reconstruction/declarations/BaseFormComponent.h",
+      "reconstruction/gamebryo/nimain/NiAVObject_6a30c0.h",
+      "reconstruction/gamebryo/nimain/NiPoint3_7ab700.h",
+      "reconstruction/gamebryo/nimain/NiPointer_2df840.h",
+      "reconstruction/skyrim/ai/ActorProcess_785fe0.h",
+      "reconstruction/skyrim/camera/PlayerCamera_3f5e10.h",
+      "reconstruction/skyrim_shared/actors/ActorState_785fe0.h",
+      "reconstruction/skyrim_shared/actors/Actor_785fe0.h",
+      "reconstruction/skyrim_shared/actors/PlayerCharacter_761490.h",
+      "reconstruction/skyrim_shared/audio/BGSAcousticSpaceListener_3f5e10.cpp",
+      "reconstruction/skyrim_shared/audio/BGSAcousticSpaceListener_3f5e10.h",
+      "reconstruction/skyrim_shared/extradata/ExtraDataList_6b3a20.h",
+      "reconstruction/skyrim_shared/forms/TESForm_6b3a20.h",
+      "reconstruction/skyrim_shared/refs/BSPointerHandle_4792c0.h",
+      "reconstruction/skyrim_shared/refs/TESObjectREFR_785fe0.h"
+    ]
+  },
+  "submitter": "bastard07",
+  "symbol_map": {
+    "path": "reports/sse-steam-1-7-104/unit-symbols/1396d1ded578a2a3052d419ed03ad057e6c691db6b053292d7af9bc67144a67f.json",
+    "sha256": "1396d1ded578a2a3052d419ed03ad057e6c691db6b053292d7af9bc67144a67f"
+  },
+  "toolchain_pin": {
+    "path": "tools/verifier/pinned.sha256",
+    "sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf"
+  }
+}

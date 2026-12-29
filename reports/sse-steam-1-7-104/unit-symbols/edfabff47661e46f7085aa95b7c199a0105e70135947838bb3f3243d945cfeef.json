@@ -1,0 +1,156 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__imp_GetCurrentThreadId": {
+      "rva": 24937536,
+      "size": null
+    },
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "?Functionbe8940@@YAXPEAVAnimationFileManagerSingleton_be87d0@@AEBVhkbContext@@PEAVhkbClipGenerator@@PEAX@Z": {
+      "rva": 12486976,
+      "size": 409
+    },
+    "?g_memoryContext_tls_0x768@@3IA": {
+      "kind": "thread-local",
+      "tls_offset": 1896,
+      "size": null
+    },
+    "?Functionbd0660@@YAAEBUAnimationFileInfo@AnimationFileManagerSingleton_be87d0@@PEAVBShkbAnimationGraph@@G@Z": {
+      "rva": 12387936,
+      "size": null
+    },
+    "?Lock@BSSpinLock@@QEAAXI@Z": {
+      "rva": 1789312,
+      "size": null
+    },
+    "?Functionbe90e0@@YAXPEAVAnimationFileManagerSingleton_be87d0@@AEBUAnimationFileInfo@1@@Z": {
+      "rva": 12488928,
+      "size": null
+    },
+    "?Functionbca110@@YAXPEAVBShkbAnimationGraph@@GPEAXAEAVHandlebeb180@@@Z": {
+      "rva": 12362000,
+      "size": null
+    },
+    "?unk@Global32045f0@@2PEAXEA": {
+      "rva": 52446704,
+      "size": null
+    },
+    "?Functionbc8620@Queuebeb180@@QEAAXPEAVEntrybeb180@@H@Z": {
+      "rva": 12355104,
+      "size": null
+    },
+    "??1AutoMemContext@@QEAA@XZ": {
+      "rva": 1340448,
+      "size": null
+    },
+    "??1AnimationHandle_be8b30@@QEAA@XZ": {
+      "rva": 12346016,
+      "size": null
+    },
+    "??1?$BSAutoLock@VBSSpinLock@@@@QEAA@XZ": {
+      "rva": 1553872,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__imp_GetCurrentThreadId",
+        "rva": "0x17c8440",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Functionbe8940@@YAXPEAVAnimationFileManagerSingleton_be87d0@@AEBVhkbContext@@PEAVhkbClipGenerator@@PEAX@Z",
+        "rva": "0xbe8940",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_memoryContext_tls_0x768@@3IA",
+        "tls_offset": "0x768",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from a tls: bind hint or the tls_0x<offset> name; the offset is the one the target code adds to the TLS block, the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Functionbd0660@@YAAEBUAnimationFileInfo@AnimationFileManagerSingleton_be87d0@@PEAVBShkbAnimationGraph@@G@Z",
+        "rva": "0xbd0660",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Lock@BSSpinLock@@QEAAXI@Z",
+        "rva": "0x1b4d80",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Functionbe90e0@@YAXPEAVAnimationFileManagerSingleton_be87d0@@AEBUAnimationFileInfo@1@@Z",
+        "rva": "0xbe90e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Functionbca110@@YAXPEAVBShkbAnimationGraph@@GPEAXAEAVHandlebeb180@@@Z",
+        "rva": "0xbca110",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?unk@Global32045f0@@2PEAXEA",
+        "rva": "0x32045f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Functionbc8620@Queuebeb180@@QEAAXPEAVEntrybeb180@@H@Z",
+        "rva": "0xbc8620",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1AutoMemContext@@QEAA@XZ",
+        "rva": "0x147420",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1AnimationHandle_be8b30@@QEAA@XZ",
+        "rva": "0xbc62a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$BSAutoLock@VBSSpinLock@@@@QEAA@XZ",
+        "rva": "0x17b5d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

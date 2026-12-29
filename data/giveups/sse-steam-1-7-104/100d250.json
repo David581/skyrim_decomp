@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x100d250",
+  "records": [
+    {
+      "category": "other",
+      "tried": [
+        "Returned zero directly. No evidence was found for a local object."
+      ],
+      "still_differs": "The otherwise unused frame is absent.",
+      "suspected_cause": "The original local state is unknown.",
+      "best_similarity": 27.27,
+      "similarity_basis": "3 of 11 aligned bytes",
+      "model": "gpt-6.3-astra",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

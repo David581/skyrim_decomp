@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/c460b4fcb441906f2fbfa7fc1dd88822887bb9171fe9172d51a901f6113a3680.json",
+  "versions": [
+    {
+      "sha256": "c460b4fcb441906f2fbfa7fc1dd88822887bb9171fe9172d51a901f6113a3680",
+      "base": null,
+      "added": [
+        "__real@3f800000",
+        "__CxxFrameHandler3",
+        "?FindPointOnVirtualPath@BSPathingSolution@@QEBA_NMM_NAEAMAEAVBSPathingLocation@@@Z",
+        "?IsVirtualTeleportDoorNode@BSVirtualPathingNode@@QEBA_NXZ",
+        "__xmm@80000000800000008000000080000000",
+        "?GetPathingCell@BSPathingLocation@@QEBAAEBV?$BSTSmartPointer@VBSPathingCell@@@@XZ",
+        "??0BSPathingLocation@@QEAA@AEBVNiPoint3@@AEBV0@@Z",
+        "??4BSPathingLocation@@QEAAAEAV0@AEBV0@@Z",
+        "??1BSPathingLocation@@QEAA@XZ",
+        "??1PathingCellReference@@QEAA@XZ"
+      ]
+    }
+  ]
+}

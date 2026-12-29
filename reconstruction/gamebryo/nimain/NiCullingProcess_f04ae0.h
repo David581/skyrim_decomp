@@ -1,24 +1,21 @@
-// Source exposure: mixed (local pinned-image analysis and community PDB facts).
+// Source exposure: mixed (local pinned-image analysis and community PDB facts, with a sibling resemblance noted).
 // Code origin: original reconstruction from the contributor-owned image.
 // NiCullingProcess, Process1, NiAVObject, NiAVObjectFlag, NiFrustumPlanes, NiPlane, NiPoint3, NiBound, OnVisible: CRASHLOGGER_PDB(59818@2026.10.24)
 // planes, updateAccumulateFlag, ignorePreprocess, enablePlaneOptimization, cullingPlanes, activePlanes, worldBound, flags, center, radius, normal, constant: CRASHLOGGER_PDB(59818@2026.10.24)
 // kAlwaysDraw, kPreProcessedNode, kNotVisible, kAccumulated: CRASHLOGGER_PDB(59818@2026.10.24)
 // TestBit, VisibleMethods, preceding, methods, radiusRaw, unrecovered000, unrecovered008, unrecovered064, unrecovered0AC: GUESS(low) STANDIN
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_140d95240.cpp:1117 resembles TestBit (existing helper unchanged, sibling file not opened for this refactor, CC0-1.0)
 #pragma once
 
 #include <cstddef>
 #include <cstdint>
 
+#include "NiPlane.h"
+
 inline bool TestBit(std::uint32_t flagWord, std::uint32_t bitIndex)
 {
     return ((flagWord >> bitIndex) & 1u) != 0;
 }
-
-struct NiPoint3 {
-    float x;
-    float y;
-    float z;
-};
 
 struct NiBound {
     NiPoint3 center;
@@ -26,11 +23,6 @@ struct NiBound {
         float radius;
         std::uint32_t radiusRaw;
     };
-};
-
-struct NiPlane {
-    NiPoint3 normal;
-    float constant;
 };
 
 struct NiFrustumPlanes {

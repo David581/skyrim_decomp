@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/aa534cbc3ab4d04dcbb4b796f4d57d8305dd2823c45043880bce5ba1a3938a08.json",
+  "versions": [
+    {
+      "sha256": "aa534cbc3ab4d04dcbb4b796f4d57d8305dd2823c45043880bce5ba1a3938a08",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?Process@Hover474d60@@UEBAXAEAVBGSProcessContext@@@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?CanFly@@YA_NPEBVActor@@@Z",
+        "?GetParam@ParameterArray@@QEBAPEBVIPackageData@@IPEBVBGSPackageDataList@@@Z",
+        "?QMovementControllerNPC@@YAAEBV?$BSTSmartPointer@VMovementControllerNPC@@UBSTSmartPointerIntrusiveRefCount@@@@PEBVActor@@@Z",
+        "?TypeString@IMovementQueryPathingState@@2VBSFixedString@@B",
+        "?SetNodeSucceeded@BGSProcessContext@@QEAAXXZ",
+        "?Function6cba30@@YA_NPEAVActor@@@Z",
+        "?pathingCounter@@3PEAVUnk447920@@EA",
+        "?Function447920@Unk447920@@QEAAXXZ",
+        "??2PathingRequestFlyHover@@SAPEAX_K@Z",
+        "??0PathingRequestFlyHover@@QEAA@XZ",
+        "?BuildRequest@@YAXPEAVActor@@AEBV?$BSTSmartPointer@VBSPathingRequest@@UBSTSmartPointerIntrusiveRefCount@@@@AEBUNiPoint3@@PEAVTESObjectCELL@@PEAVTESWorldSpace@@MPEAVBSPathingAvoidNodeArray@@@Z",
+        "?CreateRefHandle@TESObjectREFR@@QEAA?AV?$BSPointerHandle@VTESObjectREFR@@@@XZ",
+        "?g_noPoint20ced88@@3UNiPoint3@@B",
+        "?SetFaceTarget@BSPathingGoal@@QEAAXAEBUBSPathingFaceTarget@@@Z",
+        "?SetPathfindingGoal@@YA_NPEAVActor@@AEBV?$BSTSmartPointer@VBSPathingRequest@@UBSTSmartPointerIntrusiveRefCount@@@@@Z",
+        "??1?$BSTSmartPointer@VMovementControllerNPC@@UBSTSmartPointerIntrusiveRefCount@@@@QEAA@XZ",
+        "??1?$BSTSmartPointer@VBSPathingRequest@@UBSTSmartPointerIntrusiveRefCount@@@@QEAA@XZ",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z",
+        "??1?$BSTSmartPointer@VPathingRequestFlyHover@@UBSTSmartPointerIntrusiveRefCount@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

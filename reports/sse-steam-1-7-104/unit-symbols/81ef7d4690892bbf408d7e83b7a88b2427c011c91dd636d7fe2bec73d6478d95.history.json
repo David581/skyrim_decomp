@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/81ef7d4690892bbf408d7e83b7a88b2427c011c91dd636d7fe2bec73d6478d95.json",
+  "versions": [
+    {
+      "sha256": "81ef7d4690892bbf408d7e83b7a88b2427c011c91dd636d7fe2bec73d6478d95",
+      "base": null,
+      "added": [
+        "?Function725c00@ActorProcess@@QEAAXPEAVActor@@MMM@Z",
+        "?Function675310@Actor@@QEBAPEAVbhkCharacterController@@XZ",
+        "?SetEulerAnglesZXY@NiMatrix3@@QEAAXMMM@Z"
+      ]
+    }
+  ]
+}

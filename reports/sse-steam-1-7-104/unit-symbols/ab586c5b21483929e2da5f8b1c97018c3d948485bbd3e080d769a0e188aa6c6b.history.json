@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/ab586c5b21483929e2da5f8b1c97018c3d948485bbd3e080d769a0e188aa6c6b.json",
+  "versions": [
+    {
+      "sha256": "ab586c5b21483929e2da5f8b1c97018c3d948485bbd3e080d769a0e188aa6c6b",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?InitLoadGame@ExtraDataList@@QEAAXPEAVBGSLoadFormBuffer@@PEAVTESForm@@@Z",
+        "?GetReference@BGSLoadFormData@@QEAAPEAVTESObjectREFR@@XZ",
+        "?GetActor@BGSLoadFormData@@QEAAPEAVActor@@XZ",
+        "?hNull@BSUntypedPointerHandle@@2V1@B",
+        "??0?$BSPointerHandle@VTESObjectREFR@@@@QEAA@PEAVTESObjectREFR@@@Z",
+        "?GetSmartPointer@?$HandleManager17ebe0@VTESObjectREFR@@@@SA_NAEBV?$BSPointerHandle@VTESObjectREFR@@@@AEAV?$NiPointer@VTESObjectREFR@@@@@Z",
+        "?g_extraChangeFlags2076db0@@3QBIB",
+        "?GetByType@ExtraDataList@@QEBAPEAVBSExtraData@@W4ExtraDataType@@@Z",
+        "?AddDroppedItem@ExtraDataList@@QEAAXPEAVTESObjectREFR@@@Z",
+        "?RemoveByType@ExtraDataList@@QEAA_NW4ExtraDataType@@@Z",
+        "?Function2e6a40@TESObjectREFR@@QEBA_NXZ",
+        "?Function2f3980@TESObjectREFR@@QEAAXXZ",
+        "??0ActorPackageLoadFormBuffer@@QEAA@PEAVBGSLoadFormBuffer@@PEAVTESPackage@@@Z",
+        "??0?$BSPointerHandle@VActor@@@@QEAA@PEAVActor@@@Z",
+        "?AddActorToKnowList@Crime@@QEAAXAEBV?$BSPointerHandle@VActor@@@@@Z",
+        "??1?$BSPointerHandleSmartPointer@V?$HandleManager17ebe0@VTESObjectREFR@@@@@@QEAA@XZ",
+        "??1?$NiPointer@VTESObjectREFR@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

@@ -8,7 +8,7 @@
 #include "MovementControllerNPC_798980.h"
 
 // Forgets the loaded animation sets, switches the motion-driven control for the new movement type
-// and then sets that type up.
+// and then sets that type up. The two switches are separate steps, and a type that neither names changes nothing more.
 void MovementControllerNPC::ForceCurrentMovementType(MOVEMENT_TYPE a_type)
 {
     bSetLoaded = false;

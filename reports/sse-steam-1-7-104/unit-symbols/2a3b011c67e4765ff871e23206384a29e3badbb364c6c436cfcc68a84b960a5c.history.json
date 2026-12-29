@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/2a3b011c67e4765ff871e23206384a29e3badbb364c6c436cfcc68a84b960a5c.json",
+  "versions": [
+    {
+      "sha256": "2a3b011c67e4765ff871e23206384a29e3badbb364c6c436cfcc68a84b960a5c",
+      "base": null,
+      "added": [
+        "__imp_TlsGetValue",
+        "?setPositionAndRotationAsCriticalOperation@hkpRigidBody_b4cf50@@QEAAXAEBUhkVector4@@AEBUhkQuaternion@@@Z",
+        "?g_hkMemoryRouterTlsSlot@@3IA",
+        "?queueOperation@hkpWorld@@QEAAXAEBUBaseOperation@hkWorldOperation@@@Z",
+        "?setPositionAndRotation@hkpRigidBody@@QEAAXAEBUhkVector4@@AEBUhkQuaternion@@@Z"
+      ]
+    }
+  ]
+}

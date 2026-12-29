@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/31e6cffb667fa88a6f778a0a8365c4c0baf82b94390d534e31b921196e305b91.json",
+  "versions": [
+    {
+      "sha256": "31e6cffb667fa88a6f778a0a8365c4c0baf82b94390d534e31b921196e305b91",
+      "base": null,
+      "added": [
+        "__imp__stricmp",
+        "?HasMaster1cc390@@YA_NPEBVTESFile@@PEBD@Z"
+      ]
+    }
+  ]
+}

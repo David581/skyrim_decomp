@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/46bfaad90f334c643a9e4e1b5082151d079615ecf6ce3711b255201215a90caf.json",
+  "versions": [
+    {
+      "sha256": "46bfaad90f334c643a9e4e1b5082151d079615ecf6ce3711b255201215a90caf",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "??0ReleaseNoteRecord1298720@@QEAA@VContentKey5f59a0@@AEBVNoteSource1298720@@@Z",
+        "??0ContentKey5f59a0@@QEAA@XZ",
+        "??0BSTArrayHeapAllocator_ce0cb0@@QEAA@XZ",
+        "??0BSTArrayBase_ce0970@@QEAA@XZ",
+        "??4ContentKey5f59a0@@QEAAAEAV0@AEBV0@@Z",
+        "?Function12985c0@ReleaseNoteRecord1298720@@QEAAXXZ",
+        "?Set@BSStringT_5f8e60@@QEAA_NPEBDI@Z",
+        "?WriteTime12b4880@@YAXAEBUNoteTime1298720@@PEAVBSStringT_5f8e60@@@Z",
+        "??1ContentKey5f59a0@@QEAA@XZ",
+        "??1BSStringT_5f8e60@@QEAA@XZ",
+        "??1?$BSTArray_ce0cb0@I@@QEAA@XZ",
+        "??1BSTArrayHeapAllocator_ce0cb0@@QEAA@XZ"
+      ]
+    }
+  ]
+}

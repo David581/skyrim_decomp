@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/9af33268a8d2c0d59be2df69749b4294bdb8b73b014128f4da6e45f0249432f5.json",
+  "versions": [
+    {
+      "sha256": "9af33268a8d2c0d59be2df69749b4294bdb8b73b014128f4da6e45f0249432f5",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "??1BufferGuard_383eb0@@QEAA@XZ",
+        "??1OutputGuard_383eb0@@QEAA@XZ",
+        "__imp_?rdbuf@StreamState_383eb0@@QEBAPEAUBuffer_383eb0@@XZ",
+        "__imp_?_Osfx@Stream_383eb0@@QEAAXXZ"
+      ]
+    }
+  ]
+}

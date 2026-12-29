@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xc3a770",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "fifteen forms of the interpolation",
+        "the part by value and as a vector"
+      ],
+      "still_differs": "two constants are loaded in the other order",
+      "suspected_cause": "the vector class of the constants",
+      "best_similarity": 88.52,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

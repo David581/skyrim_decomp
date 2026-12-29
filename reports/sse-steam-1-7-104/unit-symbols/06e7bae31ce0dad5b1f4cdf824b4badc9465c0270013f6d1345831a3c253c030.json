@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?AppendTriangle_10eae30@@YAXHHHHAEBT__m128@@00AEAUMesh_10eae30@@AEAU?$HkArray_108da10@H@@@Z": {
+      "rva": 17739312,
+      "size": 431
+    },
+    "?g_alloc_108da10@@3UAllocator_108da10@@A": {
+      "rva": 34328072,
+      "size": null
+    },
+    "?ReserveMore_108da10@@YAXPEAUAllocator_108da10@@PEAXH@Z": {
+      "rva": 11155328,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?AppendTriangle_10eae30@@YAXHHHHAEBT__m128@@00AEAUMesh_10eae30@@AEAU?$HkArray_108da10@H@@@Z",
+        "rva": "0x10eae30",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_alloc_108da10@@3UAllocator_108da10@@A",
+        "rva": "0x20bce08",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ReserveMore_108da10@@YAXPEAUAllocator_108da10@@PEAXH@Z",
+        "rva": "0xaa3780",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

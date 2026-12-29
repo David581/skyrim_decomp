@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/a0e42579c6188c9c44f03fb48ed73061242ac4ffeccee9d0277ba26da830dd20.json",
+  "versions": [
+    {
+      "sha256": "a0e42579c6188c9c44f03fb48ed73061242ac4ffeccee9d0277ba26da830dd20",
+      "base": null,
+      "added": [
+        "__xmm@3f8000003f8000003f8000003f800000",
+        "?Function1540ae0@@YAHPEAUCompositePass1540ae0@@HH@Z",
+        "?g_enabled3435f44@@3_NA",
+        "?singleton@ImageSpace@@3PEAUImageSpaceManager_1540ae0@@EA",
+        "?GetLightingConfig@@YAPEAULightingConfig1540ae0@@XZ",
+        "?g_renderer@BSGraphics@@3VRenderer@1@A",
+        "?g_shadowState@BSGraphics@@3URendererShadowState@1@A",
+        "?g_renderTargetManager3335600@@3VRenderTargetManager_1540fc0@@A",
+        "?SetRenderTarget_10155b0@RenderTargetManager_1540fc0@@QEAAXIHI_N@Z",
+        "?BlendTowardTarget@@YAXAEBUBlendTarget@@AEAM11@Z",
+        "?SetCombined@CompositeShader1540ae0@@QEAAXPEBUCombinedConstants1540ae0@@@Z",
+        "?SetLighting@CompositeShader1540ae0@@QEAAXPEBULightingConstants1540ae0@@@Z",
+        "?SetFlare@CompositeShader1540ae0@@QEAAXPEBUFlareConstants1540ae0@@@Z",
+        "?Render@BSImagespaceShader@@QEAAXPEAVBSGeometry@@@Z"
+      ]
+    }
+  ]
+}

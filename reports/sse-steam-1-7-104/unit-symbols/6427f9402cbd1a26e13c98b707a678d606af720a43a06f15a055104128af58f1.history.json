@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/6427f9402cbd1a26e13c98b707a678d606af720a43a06f15a055104128af58f1.json",
+  "versions": [
+    {
+      "sha256": "6427f9402cbd1a26e13c98b707a678d606af720a43a06f15a055104128af58f1",
+      "base": null,
+      "added": [
+        "__real@3a83126f",
+        "__CxxFrameHandler3",
+        "?MoveToInteractionLocation@ObjectReference@@SA_NPEAVVM@@IPEAVTESObjectREFR@@PEAVMarkerReference@@@Z",
+        "?g_player31df300@@3PEAVActor@@EA",
+        "?CanBeMoved@TESObjectREFR@@QEAA_NXZ",
+        "?kText1995730@@3QBDB",
+        "?g_markerName332e3f8@@3VBSFixedString@@B",
+        "?GetExtraDataByName@NiAVObject@@QEBAPEBUInteractionMarker@@AEBVBSFixedString@@@Z",
+        "?GetRotationMatrix@MarkerReference@@QEBAPEAUMarkerRotation@@AEAU2@@Z",
+        "?MemoryAllocDynamic@@YAPEAX_K@Z",
+        "?CreateRefHandle@TESObjectREFR@@QEAAPEAV?$BSPointerHandle@VTESObjectREFR@@@@PEAV2@@Z",
+        "??_7MoveToFunctor@SkyrimScript@@6B@",
+        "?g_skyrimVM21a36e0@@3PEAVSkyrimVM@@EA",
+        "?QueuePostRenderCall@SkyrimVM@@QEAA_NAEBV?$BSTSmartPointer@VDelayFunctor@SkyrimScript@@@@@Z",
+        "?kText19ab438@@3QBDB",
+        "?kText19ab460@@3QBDB",
+        "?kText19aad30@@3QBDB",
+        "?kText1995720@@3QBDB",
+        "?WritePapyrusLog@@YAXPEAVTESForm@@PEBDPEAVVM@@IW4Severity@@@Z",
+        "?GetNoneVariable@BSScript@@YAAEBVVariable@1@XZ",
+        "??3@YAXPEAX_K@Z",
+        "??1?$BSTSmartPointer@VDelayFunctor@SkyrimScript@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

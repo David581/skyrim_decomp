@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x1540540",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Changed numerator evaluation order and grouping around the target height calculation. Tested 113 variants."
+      ],
+      "still_differs": "The order of dispatch arguments and register choices still differ.",
+      "suspected_cause": "The lifetimes of width and height temporaries may differ.",
+      "best_similarity": 95.14,
+      "similarity_basis": "529 of 556 aligned bytes",
+      "model": "gpt-6.3-astra",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

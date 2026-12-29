@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/d1a307c011cabb5eab6c1920d5af1974208e00534cecbb582fb68940c8dcb633.json",
+  "versions": [
+    {
+      "sha256": "d1a307c011cabb5eab6c1920d5af1974208e00534cecbb582fb68940c8dcb633",
+      "base": null,
+      "added": [
+        "__real@38d1b717",
+        "__real@461c4000",
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function7cf6d0@Character@@QEAA_NAEBVBSFixedString@@_N@Z",
+        "?GetPathingRequest6a5bc0@Actor@@QEAA_NAEAV?$BSTSmartPointer@VBSPathingRequest@@@@@Z",
+        "?PathingRequestFlyActionType_4f5b00@@YAIXZ",
+        "?GetSmartPointer@?$BSPointerHandleManagerInterface@VTESObjectREFR@@@@SA_NAEBV?$BSPointerHandle@VTESObjectREFR@@@@AEAV?$NiPointer@VTESObjectREFR@@@@@Z",
+        "?Get3D2@TESObjectREFR@@QEBAPEAVNiAVObject@@XZ",
+        "??0BSFixedString@@QEAA@AEBV0@@Z",
+        "??1BSFixedString@@QEAA@XZ",
+        "?GetCollisionObject@NiAVObject@@QEAAPEAVbhkNiCollisionObject@@XZ",
+        "?GetbhkWorld@TESObjectCELL@@QEBAPEAVbhkWorld@@XZ",
+        "?Function671b40@Actor@@QEAAPEAVNiAVObject@@I@Z",
+        "?FindCollisionObjectRecursive@NiAVObject@@SAPEAVbhkNiCollisionObject@@PEAV1@@Z",
+        "?Function6cc970@Character@@QEAA_NXZ",
+        "?EndDeferredKill@Actor@@QEAAX_N@Z",
+        "?Kill_impl2@Actor@@QEAAXPEAV1@M_N1@Z",
+        "?g_pointOrigin331c458@@3VNiPoint3@@B",
+        "?GetSingleton@FixedStrings@@SAPEAV1@XZ",
+        "?GetGraphVariableNiPoint3@IAnimationGraphManagerHolder@@QEBA_NAEBVBSFixedString@@AEAVNiPoint3@@@Z",
+        "?IsTaskPoolRequired@@YA_NXZ",
+        "?g_taskQueueInterface3242650@@3PEAVTaskQueueInterface@@EA",
+        "?Function6687c0@TaskQueueInterface@@QEAAXIPEAVActor@@PEAVTESObjectREFR@@PEAVNiAVObject@@2PEBVNiPoint3@@3IM_N@Z",
+        "?Function1053d20@@YA_NIPEAVNiAVObject@@000AEBVNiPoint3@@1PEAVbhkWorld@@_N@Z",
+        "?Function1053300@NiAVObject@@QEAAXM@Z",
+        "?CreateRefHandle@TESObjectREFR@@QEAA?AV?$BSPointerHandle@VTESObjectREFR@@@@XZ",
+        "?AddGroupConstraint@ExtraDataList@@QEAAXHAEBV?$BSPointerHandle@VTESObjectREFR@@@@AEBVBSFixedString@@1AEBVNiPoint3@@2IM@Z",
+        "?LockForWrite@BSReadWriteLock@@QEAAXXZ",
+        "?RemoveExtraDataByTypeUnsafe@ExtraDataList@@QEAAXW4ExtraDataType@@@Z",
+        "?UnlockForWrite@BSReadWriteLock@@QEAAXXZ",
+        "??1?$BSTSmartPointer@VBSPathingRequest@@@@QEAA@XZ",
+        "??1?$BSPointerHandleSmartPointer@V?$BSPointerHandleManagerInterface@VTESObjectREFR@@@@@@QEAA@XZ",
+        "??1?$NiPointer@VTESObjectREFR@@@@QEAA@XZ",
+        "??1BSWriteLockGuard@@QEAA@XZ"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/bfab2b9f4e218feff09ef22ee37df87c433be54d3da9d3fb897a3c81d6d4776a.json",
+  "versions": [
+    {
+      "sha256": "bfab2b9f4e218feff09ef22ee37df87c433be54d3da9d3fb897a3c81d6d4776a",
+      "base": null,
+      "added": [
+        "__xmm@80000000800000008000000080000000",
+        "__real@40400000",
+        "??R?$NodeAndTangentFunctor@VKeepNodeFunctor12437f0@@@@QEAA_NAEBUAngleSinCos@@W4ANGLE_DIRECTION@@AEBUBSPathSmootherPOV@@AEBUBSFastNavmeshEdgeLocation@@@Z",
+        "??R?$NodeAndTangentFunctor@VWaterNodeAndTangentModifyFunctor@@@@QEAA_NAEBUAngleSinCos@@W4ANGLE_DIRECTION@@AEBUBSPathSmootherPOV@@AEBUBSFastNavmeshEdgeLocation@@@Z",
+        "?niPointZero@@3UNiPoint3@@B",
+        "??0BSPathingLocation@@QEAA@AEBUBSNavmeshEdgeLocation@@@Z",
+        "?Add@PathingNodeArray_12418c0@@QEAAIVBSPathingLocation@@UNiPoint3@@@Z",
+        "??RWaterNodeAndTangentModifyFunctor@@QEBA_NAEAVBSPathingNode@@@Z",
+        "??1BSPathingNode@@QEAA@XZ"
+      ]
+    }
+  ]
+}

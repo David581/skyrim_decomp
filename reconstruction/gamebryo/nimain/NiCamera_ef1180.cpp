@@ -28,8 +28,8 @@ bool NiCamera::WorldPtToScreenPt3(
         xOut *= invW;
         yOut *= invW;
 
-        xOut *= (port.right - port.left) * 0.5f;
-        yOut *= (port.top - port.bottom) * 0.5f;
+        xOut *= port.HalfWidth();
+        yOut *= port.HalfHeight();
         xOut += (port.left + port.right) * 0.5f;
         yOut += (port.bottom + port.top) * 0.5f;
 

@@ -1,0 +1,193 @@
+{
+  "build": {
+    "added_flags": [
+      "/showIncludes"
+    ],
+    "claim": "Build facts are self-reported by each compile host (tools/verifier/unit_build.py build record). tools/check.py verifies only that they are present and consistent with the runs and the translation unit.",
+    "cleared_environment": [
+      "CL",
+      "EXTERNAL_INCLUDE",
+      "INCLUDE",
+      "LIB",
+      "LIBPATH",
+      "_CL_"
+    ],
+    "hosts": {
+      "homelab-wine": {
+        "command_flags": [
+          "/nologo",
+          "/c",
+          "/O2",
+          "/MD",
+          "/GS-",
+          "/EHsc",
+          "/GR",
+          "/fp:precise",
+          "/Gy",
+          "/showIncludes"
+        ],
+        "object_sha256": "121c3ea1dbb41878bd33893ee2ad5fa63ace2336112a86132eeb42d68b6501c3",
+        "opened_equals_closure": true,
+        "repository_files_opened": [
+          "reconstruction/bscore/MapView.h",
+          "reconstruction/bscore/MapView_fed410.cpp",
+          "reconstruction/bscore/MapView_fed410.h"
+        ]
+      }
+    }
+  },
+  "ci_confirmation": {
+    "base_sha": "ef0d5f0b12223bbe92c7b95f3e235138efdf3c99",
+    "build_id": "sse-steam-1-7-104",
+    "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
+    "conclusion": "success",
+    "event": "pull_request",
+    "first_host": {
+      "host_id": "homelab-wine",
+      "loader": "wine",
+      "machine": "homelab-podman",
+      "os": "linux"
+    },
+    "head_sha": "2b5ddd8f24e70439280f19563348ed5bb9f86e02",
+    "host_id": "github-windows-native",
+    "job": "hash",
+    "kind": "pr-check-hash",
+    "layout_sha256": "1244ef4e2a3d9901a1b87402532d3168857013624e580c959447bc731b0720ad",
+    "loader": "native",
+    "machine": "github-hosted-windows",
+    "map_status": "pass",
+    "normalized_sha256": "3ca0b197450860671b48d48bebf5678448c26aad406c928a89064bafc67ae51a",
+    "os": "windows",
+    "recipe_sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838",
+    "result": "hash-match",
+    "run_attempt": 1,
+    "run_id": 52628293176,
+    "rva": "0xfed410",
+    "schema": 2,
+    "source_sha256": "8b34ff0ffef25818914f088e74ed142d12f40ff0e8726b7327cfb2d87a802b7b",
+    "status": "pass",
+    "symbols": [
+      "?ClearAll@MapView@@QEAAXXZ"
+    ],
+    "target": {
+      "extraction": "linked-reference-inference",
+      "layout_sha256": "1244ef4e2a3d9901a1b87402532d3168857013624e580c959447bc731b0720ad",
+      "normalized_sha256": "3ca0b197450860671b48d48bebf5678448c26aad406c928a89064bafc67ae51a",
+      "rva": 16700432,
+      "size": 163
+    },
+    "toolset": "MATCH",
+    "unit": "reconstruction/bscore/MapView_fed410.cpp",
+    "workflow": ".github/workflows/pr-check.yml"
+  },
+  "function_id": "sse-steam-1-7-104-0xfed410",
+  "match_record_schema": 2,
+  "notes": [
+    "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
+  ],
+  "recipe": {
+    "path": "reconstruction/recipes/msvc-19.16.27054-o2.json",
+    "sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838"
+  },
+  "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
+  "runs": [
+    {
+      "compared_on": "homelab-wine",
+      "compiled_on": "homelab-wine",
+      "report": {
+        "acceptance": "not-evaluated",
+        "candidate": {
+          "code_section_sha256": "a1656591787f46910bf5d586337622184940fa07fe6dfde01d223a9b62dd8e4a",
+          "code_sections": 1,
+          "object_sha256": "121c3ea1dbb41878bd33893ee2ad5fa63ace2336112a86132eeb42d68b6501c3"
+        },
+        "comparator": {
+          "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
+          "version": "0.6.1-runtime"
+        },
+        "contract_version": 2,
+        "coverage": {
+          "aliases_declared": [],
+          "code_bytes_by_reference": 0,
+          "code_bytes_exact": 163,
+          "code_bytes_total": 163,
+          "eh": {
+            "bytes": 52,
+            "handlers": {},
+            "int_fields": 0,
+            "ref_fields": 6,
+            "structures": {},
+            "type_names_compared": 0
+          },
+          "funclet_bytes_by_reference": 0,
+          "funclet_bytes_exact": 0,
+          "funclet_bytes_total": 0,
+          "funclet_end_evidence": {},
+          "funclet_ranges": [],
+          "funclet_sections": 0,
+          "relocations_by_type": {},
+          "self_rva_fields": 0,
+          "unwind": "covered",
+          "unwind_bytes_exact": 28,
+          "unwind_chained_entries": 2,
+          "unwind_entries": 3
+        },
+        "detail": "all contract v2 checks passed",
+        "function": {
+          "build_id": "sse-steam-1-7-104",
+          "rva": 16700432,
+          "size": 163,
+          "symbol": "?ClearAll@MapView@@QEAAXXZ"
+        },
+        "reason": "all-checks-passed",
+        "recipe": {
+          "compiler_binary_sha256": "5d118b3d66dd574616ea5be3b74d20793a4f37a0fa067cf09c52388a8c492e7e",
+          "compiler_version": "19.16.27054 for x64 (toolset dir 14.16.27023, VS 2017 15.9.85 manifest)",
+          "flags": [
+            "/nologo",
+            "/c",
+            "/O2",
+            "/MD",
+            "/GS-",
+            "/EHsc",
+            "/GR",
+            "/fp:precise",
+            "/Gy"
+          ],
+          "recipe_sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838"
+        },
+        "report_schema": 1,
+        "result": "pass",
+        "source": {
+          "path": "reconstruction/bscore/MapView_fed410.cpp",
+          "source_revision": "8b34ff0ffef25818914f088e74ed142d12f40ff0e8726b7327cfb2d87a802b7b"
+        },
+        "symbol_map_sha256": "fb84cfb8062a4597cd44b2a53dd7508fd767129a637e673dc83bd4b425f01101",
+        "target": {
+          "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
+          "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
+        },
+        "task_id": "sse-steam-1-7-104-0xfed410"
+      }
+    }
+  ],
+  "source": {
+    "compiled": "reconstruction/bscore/MapView_fed410.cpp",
+    "digest": "8b34ff0ffef25818914f088e74ed142d12f40ff0e8726b7327cfb2d87a802b7b",
+    "digest_method": "tu-sha256-v2",
+    "translation_unit": [
+      "reconstruction/bscore/MapView.h",
+      "reconstruction/bscore/MapView_fed410.cpp",
+      "reconstruction/bscore/MapView_fed410.h"
+    ]
+  },
+  "submitter": "awarebayes",
+  "symbol_map": {
+    "path": "reports/sse-steam-1-7-104/unit-symbols/fb84cfb8062a4597cd44b2a53dd7508fd767129a637e673dc83bd4b425f01101.json",
+    "sha256": "fb84cfb8062a4597cd44b2a53dd7508fd767129a637e673dc83bd4b425f01101"
+  },
+  "toolchain_pin": {
+    "path": "tools/verifier/pinned.sha256",
+    "sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf"
+  }
+}

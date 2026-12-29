@@ -18,6 +18,24 @@
       "best_code": {
         "kind": "none"
       }
+    },
+    {
+      "category": "register-schedule",
+      "tried": [
+        "the position by value and by reference",
+        "locals for the time and the owner",
+        "forms of the insertion"
+      ],
+      "still_differs": "every step agrees; two values stand in each other's register",
+      "suspected_cause": "the order in which the locals are made",
+      "best_similarity": 84.42,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }

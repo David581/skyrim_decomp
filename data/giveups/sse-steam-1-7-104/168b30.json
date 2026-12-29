@@ -28,6 +28,23 @@
         "kind": "draft",
         "ref": "drafts/sse-steam-1-7-104/168b30.cpp"
       }
+    },
+    {
+      "category": "eh-frame",
+      "tried": [
+        "Restored the earlier list cleanup and a mutable handle lookup together. Passing the handle by output parameter then tied the returned handle."
+      ],
+      "still_differs": "The shared list version reached 433/1061. Keeping the list destructor out of line and exposing the mutable lookup recovered 798/1061. The guard, allocation context and temporary still occupy different frame locations.",
+      "suspected_cause": "Both handle forms had the same alignment. Check the three list destruction calls independently of sized delete before trusting positional bindings. The size mismatch prevents a conclusion about unwind equivalence.",
+      "best_similarity": 75.21,
+      "similarity_basis": "798/1061 aligned matching bytes in the best local comparison",
+      "model": "gpt-6.3-astra",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "note",
+        "ref": "docs/cookbook-notes/168b30-child-link-cleanup.md"
+      }
     }
   ]
 }

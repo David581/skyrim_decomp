@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/5a200d1b71930734c3b9759244c0a6870931abc9053064c99a7e26148eb1d4d1.json",
+  "versions": [
+    {
+      "sha256": "5a200d1b71930734c3b9759244c0a6870931abc9053064c99a7e26148eb1d4d1",
+      "base": null,
+      "added": [
+        "__imp_TlsGetValue",
+        "?postPhysics@hkbRagdollDriver@@QEAAXAEBVhkbContext@@AEAVhkbGeneratorOutput@@@Z",
+        "?saveRagdollPoseHiResLocal@hkbRagdollDriver@@QEAAXAEBVhkbContext@@AEAVhkbGeneratorOutput@@@Z",
+        "?discardRagdollPoseWS@hkbRagdollDriver@@QEAAXXZ",
+        "?g_hkMemoryRouterTlsSlot@@3IA",
+        "?AllocateFromNewSlab@hkLifoAllocator@@QEAAPEAXH@Z",
+        "?blendPoses@hkaSkeletonUtils@@SAXIPEBUhkQsTransform@@0MPEAU2@@Z",
+        "?memCpy@hkString@@SAXPEAXPEBXH@Z",
+        "?BlockFree@hkLifoAllocator@@UEAAXPEAXH@Z",
+        "?sub_1409C7AF0@hkMemoryAllocator@@QEAAXPEAX@Z",
+        "?updateRagdollPoseWS@hkbRagdollDriver@@QEAAXXZ",
+        "?extractRagdollPoseInternal@hkbRagdollDriver@@QEAAXAEBVhkbContext@@AEAVhkbGeneratorOutput@@MM_N2HHH@Z"
+      ]
+    }
+  ]
+}

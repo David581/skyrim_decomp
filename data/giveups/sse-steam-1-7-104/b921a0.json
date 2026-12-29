@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xb921a0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "the helpers of the matched 0xc3b510",
+        "a helper that gives both corners",
+        "the middle by value and by reference"
+      ],
+      "still_differs": "the sign mask or the middle is loaded too early",
+      "suspected_cause": "the helper that moves the box",
+      "best_similarity": 69.05,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

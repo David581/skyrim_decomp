@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/fa31eb7eb7a736d6a4d8e7a315cb97915f03a5c7f010dc5ca40b4a7adc3260c9.json",
+  "versions": [
+    {
+      "sha256": "fa31eb7eb7a736d6a4d8e7a315cb97915f03a5c7f010dc5ca40b4a7adc3260c9",
+      "base": null,
+      "added": [
+        "?UpdateLeafBounds@@YAXAEAUBoundsTree1138700@@IAEBUBox1138700@@@Z",
+        "?Get@NodePool32@@QEAAPEAUTreeNode32@@I@Z",
+        "?UnlinkLeaf@BoundsTree1138700@@QEAAXIPEAI@Z",
+        "?InsertLeaf@BoundsTree1138700@@QEAAXIII@Z"
+      ]
+    }
+  ]
+}

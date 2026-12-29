@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/6ce3362e13cd27adcdda175e2ee9df988114cfddf2795491211ce21be0ffe6d6.json",
+  "versions": [
+    {
+      "sha256": "6ce3362e13cd27adcdda175e2ee9df988114cfddf2795491211ce21be0ffe6d6",
+      "base": null,
+      "added": [
+        "?SaveCallbacks@StackCallbackArchive@@QEAA_NAEAVBSStorage@@AEAVCallbackList@@@Z",
+        "?Reserve@BSStorage@@QEAA?AW4ErrorCode@BSStorageDefs@@_K@Z"
+      ]
+    }
+  ]
+}

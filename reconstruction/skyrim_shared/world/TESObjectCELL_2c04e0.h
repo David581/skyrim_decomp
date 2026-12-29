@@ -5,7 +5,7 @@
 // AutoMemContext: declared and labelled in the included bscore/AutoMemContext.h
 // TESObjectCELL_2c04e0, CellRef_2c04e0, CellBaseForm_2c04e0, CellRefCount_2c04e0, CellRefPointer_2c04e0, CellRefHandle_2c04e0, CellRefTable_2c04e0, CellLock_2c04e0, CellLockGuard_2c04e0, CellExteriorData_2c04e0, CellWorldSpace_2c04e0, CellSystem_2c04e0: GUESS(low) STANDIN
 // CellHelper_2cc620, CellPhysicsWorld_2cc620, CellPhysicsWorldSlot_2cc620, CellPhysicsWorldSlotBase_2cc620, CellGrid_65e440, CellTes_65e440, CellTeleportTarget_65e440, CellPlayer_65e440, CellIOManager_65e440: GUESS(low) STANDIN
-// CellRefNotifier_2c04e0, CellRefGridCollector_2c2730, kDoorFormType: GUESS(low) STANDIN
+// CellRefArray_2c2730, CellRefArray_2c2730::Add, a_capacity, CellRefNotifier_2c04e0, CellRefGridCollector_2c2730, kDoorFormType: GUESS(low) STANDIN
 // ForEachResult, kStop, kContinue, next: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); BSContainer::ForEachResult and the scatter-table entry link, as the merged skyrim_shared/world/TESObjectCELL_2c0c70.h has them
 // IncRefCount, DecRefCount, DeleteThis, Retain, get, Entry, key, ConstIterator, current, end, GetOccupied, BeginImpl, EndImpl, Shim, visit, ForEach, ForEachImpl, Lock, Unlock: GUESS(low); the shapes of the merged unit skyrim_shared/world/TESObjectCELL_2c0c70.h under neutral type names
 // occupied, first, start, last, it, result, shim, owningThread, lockCount, threadID, lock, refCount, ptr, handle, capacity, entries, cell, refs, x, y: GUESS(low)
@@ -19,7 +19,10 @@
 // formFlags, formType, objectReference, refTable: GUESS(low); the CrashLogger record has these members under other spellings or at another start
 // Slot01, Slot02, Slot03, Slot04, Slot05, Slot06, Slot07, Slot08, Slot09, Slot0A, Slot0B, Slot0C, Slot0D, Slot0E, Slot0F, Slot10, Slot11, Slot12, Slot13, Slot14, Slot15, Slot16, Slot17, Slot18, Slot19, Slot1A, Slot1B, Slot1C, Slot1D: GUESS(low)
 // unk08, unk14, unk42, unk70, unkB8, unk0C, unk30, unk00, unk10, unk18, unk80, unk28, unk38, unk3C, unk40, unk41: GUESS(low)
-// Function2cc620, Function2c04e0, Function65e440, Function2c2730, Function2d6f80: GUESS(low)
+// Function2cc620, Function2c04e0, Function65e440, Function2c2730: GUESS(low)
+// TESObjectCELL_2c04e0::AttachReference: CRASHLOGGER_PDB(59818@2026.10.24)
+// parentCell: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// Slot1E to Slot43, angle, CellRef_2c04e0::position, HasRecordFlag, a_bit: GUESS(low)
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140120000_0_o2.cpp:327 resembles ConstIterator::operator* (not opened while drafting; nothing was adapted from it; CC0-1.0)
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140d10000_3_o2.cpp:921 resembles ConstIterator::operator++ (not opened while drafting; nothing was adapted from it; CC0-1.0)
 #pragma once
@@ -76,6 +79,8 @@ public:
 };
 static_assert(offsetof(CellBaseForm_2c04e0, formType) == 0x1A, "CellBaseForm_2c04e0::formType offset");
 
+class TESObjectCELL_2c04e0;
+
 // A reference placed in a cell: the form part, then the shared count.
 class CellRef_2c04e0 : public CellBaseForm_2c04e0, public CellRefCount_2c04e0
 {
@@ -88,12 +93,28 @@ public:
     virtual void Slot15(); virtual void Slot16(); virtual void Slot17(); virtual void Slot18();
     virtual void Slot19(); virtual void Slot1A(); virtual void Slot1B(); virtual void Slot1C();
     virtual bool Slot1D();  // 1D
+    virtual void Slot1E(); virtual void Slot1F(); virtual void Slot20(); virtual void Slot21();
+    virtual void Slot22(); virtual void Slot23(); virtual void Slot24(); virtual void Slot25();
+    virtual void Slot26(); virtual void Slot27(); virtual void Slot28(); virtual void Slot29();
+    virtual void Slot2A(); virtual void Slot2B(); virtual void Slot2C(); virtual void Slot2D();
+    virtual void Slot2E(); virtual void Slot2F(); virtual void Slot30(); virtual void Slot31();
+    virtual void Slot32(); virtual void Slot33(); virtual void Slot34(); virtual void Slot35();
+    virtual void Slot36(); virtual void Slot37(); virtual void Slot38(); virtual void Slot39();
+    virtual void Slot3A(); virtual void Slot3B(); virtual void Slot3C(); virtual void Slot3D();
+    virtual void Slot3E(); virtual void Slot3F(); virtual void Slot40(); virtual void Slot41();
+    virtual void Slot42();
+    virtual bool Slot43();  // 43
 
     std::uint8_t         unk30[0x10];      // 30
     CellBaseForm_2c04e0* objectReference;  // 40
+    NiPoint3             angle;            // 48
+    NiPoint3             position;         // 54
+    TESObjectCELL_2c04e0* parentCell;      // 60
 };
 static_assert(offsetof(CellRef_2c04e0, refCount) == 0x28, "CellRef_2c04e0::refCount offset");
 static_assert(offsetof(CellRef_2c04e0, objectReference) == 0x40, "CellRef_2c04e0::objectReference offset");
+static_assert(offsetof(CellRef_2c04e0, position) == 0x54, "CellRef_2c04e0::position offset");
+static_assert(offsetof(CellRef_2c04e0, parentCell) == 0x60, "CellRef_2c04e0::parentCell offset");
 
 // A counted pointer to a reference.
 class CellRefPointer_2c04e0
@@ -413,7 +434,7 @@ struct CellTeleportTarget_65e440
 };
 static_assert(offsetof(CellTeleportTarget_65e440, unk42) == 0x42, "CellTeleportTarget_65e440::unk42 offset");
 
-class CellPlayer_65e440
+class CellPlayer_65e440 : public CellRef_2c04e0
 {
 public:
     void Function743e50(const CellTeleportTarget_65e440& a_target);  // callee at 0x743e50
@@ -445,8 +466,10 @@ public:
     static void Function65e440(TESObjectCELL_2c04e0* a_cell);
 
     bool IsInterior() const { return (cellFlags & 1) != 0; }
+    // Tests a record flag by its bit number.
+    bool HasRecordFlag(std::uint32_t a_bit) const { return ((formFlags >> a_bit) & 1) != 0; }
     void GetGroundPoint(NiPoint3& a_position, NiPoint3& a_rotation, bool a_option);  // callee at 0x2c35c0
-    void Function2d6f80(CellPlayer_65e440* a_player, bool a_option);  // callee at 0x2d6f80
+    void AttachReference(CellRef_2c04e0* a_ref, bool a_option);  // callee at 0x2d6f80
 
     CellWorldSpace_2c04e0* GetWorldSpaceOfExteriorCell();  // callee at 0x294230
 
@@ -489,19 +512,28 @@ struct CellRefNotifier_2c04e0
     static constexpr std::uint8_t kDoorFormType = 0x1D;
 };
 
+// A scrap array of references. The merged unmapped/support/BSTArray_2d3d80.h compares its Add over another array class.
+class CellRefArray_2c2730 : public BSScrapArray<CellRefPointer_2c04e0>
+{
+public:
+    explicit CellRefArray_2c2730(std::uint32_t a_capacity) : BSScrapArray<CellRefPointer_2c04e0>(a_capacity) {}
+
+    std::uint32_t Add(const CellRefPointer_2c04e0& a_ref);  // callee at 0x2d3d80
+};
+
 // Collects the references of a cell at its grid position; its walk is out of line.
 struct CellRefGridCollector_2c2730
 {
-    ForEachResult operator()(const CellRefPointer_2c04e0& a_ref);
+    ForEachResult operator()(CellRefPointer_2c04e0 a_ref) const;
 
     TESObjectCELL_2c04e0**   cell;  // 00
-    BSScrapArray<CellRefPointer_2c04e0>* refs;  // 08
+    CellRefArray_2c2730*     refs;  // 08
     std::int32_t*            x;     // 10
     std::int32_t*            y;     // 18
 };
 
-template <>
-ForEachResult CellRefTable_2c04e0::ForEachImpl<CellRefTable_2c04e0::Shim<CellRefGridCollector_2c2730>>(
+// noinline: the target calls this instantiation out of line at 0x2cdb80; the unit skyrim_shared/world/CellRefGridCollector_2c2730.cpp compares it.
+extern template ForEachResult CellRefTable_2c04e0::ForEachImpl<CellRefTable_2c04e0::Shim<CellRefGridCollector_2c2730>>(
     CellRefTable_2c04e0::Shim<CellRefGridCollector_2c2730>& a_visit) const;  // callee at 0x2cdb80
 
 inline CellTeleportTarget_65e440::CellTeleportTarget_65e440(TESObjectCELL_2c04e0* a_cell, const NiPoint3& a_position,

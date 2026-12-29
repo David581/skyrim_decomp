@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__real@3f800000": {
+      "rva": 28687912,
+      "size": null
+    },
+    "__xmm@80000000800000008000000080000000": {
+      "rva": 28690224,
+      "size": null
+    },
+    "?Functionba7db0@hkpGravityGun@@QEAAXAEBUhkTransform@@AEBUEntityTransform@@PEAX@Z": {
+      "rva": 12221872,
+      "size": 174
+    },
+    "?FindTargetBody@hkpGravityGun@@QEAAPEAVhkpRigidBody@@AEBUhkTransform@@AEBUEntityTransform@@PEAX@Z": {
+      "rva": 12220896,
+      "size": null
+    },
+    "?GrabObject@hkpGravityGun@@QEAAXPEAVhkpRigidBody@@@Z": {
+      "rva": 12221600,
+      "size": null
+    },
+    "?activate@hkpRigidBody@@QEAAXXZ": {
+      "rva": 11841520,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__real@3f800000",
+        "rva": "0x1b5be28",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__xmm@80000000800000008000000080000000",
+        "rva": "0x1b5c730",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Functionba7db0@hkpGravityGun@@QEAAXAEBUhkTransform@@AEBUEntityTransform@@PEAX@Z",
+        "rva": "0xba7db0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?FindTargetBody@hkpGravityGun@@QEAAPEAVhkpRigidBody@@AEBUhkTransform@@AEBUEntityTransform@@PEAX@Z",
+        "rva": "0xba79e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GrabObject@hkpGravityGun@@QEAAXPEAVhkpRigidBody@@@Z",
+        "rva": "0xba7ca0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?activate@hkpRigidBody@@QEAAXXZ",
+        "rva": "0xb4aff0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

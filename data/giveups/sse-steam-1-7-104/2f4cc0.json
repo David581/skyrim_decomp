@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x2f4cc0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "three forms of the angles of an actor",
+        "a copy of the position as the origin"
+      ],
+      "still_differs": "the order of the vector operations",
+      "suspected_cause": "the operators of the point and the matrix",
+      "best_similarity": 42.78,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

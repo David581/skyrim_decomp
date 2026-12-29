@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xd795c0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "a growing array of its own",
+        "a visible reserve"
+      ],
+      "still_differs": "the target keeps copies of the size",
+      "suspected_cause": "the array class of the reader",
+      "best_similarity": 47.01,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

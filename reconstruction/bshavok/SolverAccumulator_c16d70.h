@@ -8,11 +8,11 @@
 // type, context, deactivationClass, gravityFactor: CRASHLOGGER_PDB(59818@2026.10.24)
 // SolverAccumulator: GUESS(low) STANDIN; models hkpVelocityAccumulator from the CrashLogger PDB (which ends at 0x10) and VelocityExport_10d9270.h
 // RotationAxes, StepSums: GUESS(low); the two uses of the space at 0x40
-// linearVelocity, angularVelocity, weight, axes, sums, linear, angular, rotation, unk70, columnX, columnY, columnZ, GetColumn, storage: GUESS(low)
+// linearVelocity, angularVelocity, weight, axes, sums, linear, angular, rotation, centerOfMass, columnX, columnY, columnZ, GetColumn, storage: GUESS(low)
 // AccumulatorType, kMoving, kKeyframed, kWeightless, kEnd, StoredAccumulatorType: GUESS(low)
 // g_zero19ba670: GUESS(low); a constant in the image, named by address as in HullBuilder_11401a0.h
-// Load, Store, GetFloat, GetX, GetY, GetZ, GetW, SetZero, Add, Sub, Mul, quad: GUESS(low)
-// SolverReal, SolverVector, SolverMask, MakeVector, AndNot, Select, a_lanes, a_value, a_left, a_right, a_scale, a_vector, a_from, a_mask: GUESS(low)
+// Load, Store, GetFloat, GetLane, GetQuad, GetX, GetY, GetZ, GetW, SetZero, Add, Sub, Mul, quad, GetRotation, SetCenterOfMass, SetRotation: GUESS(low)
+// SolverReal, SolverVector, SolverMask, MakeVector, AndNot, Select, a_lanes, a_value, a_left, a_right, a_scale, a_vector, a_from, a_mask, a_index, a_type, a_center, a_axes: GUESS(low)
 #pragma once
 
 #include <cstddef>
@@ -59,6 +59,10 @@ struct SolverVector
         quad = a_from.quad;
         return *this;
     }
+
+    float GetLane(int a_index) const { return quad.m128_f32[a_index]; }  // one of the four numbers
+
+    __m128 GetQuad() const;  // callee at 0xb86b50
 
     SolverReal GetX() const { return SolverReal(quad); }
     SolverReal GetY() const { return SolverReal(_mm_shuffle_ps(quad, quad, _MM_SHUFFLE(1, 1, 1, 1))); }  // y in every lane
@@ -164,6 +168,7 @@ enum AccumulatorType
 struct StoredAccumulatorType
 {
     operator AccumulatorType() const { return static_cast<AccumulatorType>(storage); }
+    void operator=(AccumulatorType a_type);  // callee at 0xb86b10
 
     std::uint8_t storage;  // 00
 };
@@ -191,6 +196,10 @@ static_assert(sizeof(StepSums) == 0x30, "StepSums size");
 // What the solver works on for one body.
 struct SolverAccumulator
 {
+    const RotationAxes& GetRotation() const;                            // callee at 0xb86b70
+    void                SetCenterOfMass(const SolverVector& a_center);  // callee at 0xb86bb0
+    void                SetRotation(const RotationAxes& a_axes);        // callee at 0xb86bc0
+
     StoredAccumulatorType type;               // 00
     std::uint8_t          context;            // 01
     std::uint32_t         deactivationClass;  // 04
@@ -203,8 +212,9 @@ struct SolverAccumulator
         RotationAxes axes;  // 40, until InitAccumulators turns them into a quaternion
         StepSums     sums;  // 40, from then on
     };
-    SolverVector unk70;  // 70
+    SolverVector centerOfMass;  // 70, in the world
 };
 static_assert(offsetof(SolverAccumulator, linearVelocity) == 0x10, "linearVelocity offset");
 static_assert(offsetof(SolverAccumulator, sums) == 0x40, "sums offset");
+static_assert(offsetof(SolverAccumulator, centerOfMass) == 0x70, "centerOfMass offset");
 static_assert(sizeof(SolverAccumulator) == 0x80, "SolverAccumulator size");

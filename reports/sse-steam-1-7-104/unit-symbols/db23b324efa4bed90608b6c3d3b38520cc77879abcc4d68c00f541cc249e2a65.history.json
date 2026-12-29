@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/db23b324efa4bed90608b6c3d3b38520cc77879abcc4d68c00f541cc249e2a65.json",
+  "versions": [
+    {
+      "sha256": "db23b324efa4bed90608b6c3d3b38520cc77879abcc4d68c00f541cc249e2a65",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "??0CdPointQuery_3ff4d0@@QEAA@MI@Z",
+        "??_7hkpAllCdPointCollector@@6B@",
+        "?CreateSpherePhantom_3ff650@@YAXPEAVCdPointQuery_3ff4d0@@MI@Z",
+        "??1hkpAllCdPointCollector@@UEAA@XZ",
+        "??1?$NiPointer@VNiRefObject@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x122a480",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Tried smart pointer reset, explicit clear, a member function and an early return."
+      ],
+      "still_differs": "The registers chosen for the owner and decrement constant still differ.",
+      "suspected_cause": "The lifetime of the owner across the reference count updates may affect register selection.",
+      "best_similarity": 66.84,
+      "similarity_basis": "129 of 193 aligned bytes",
+      "model": "gpt-6.3-astra",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

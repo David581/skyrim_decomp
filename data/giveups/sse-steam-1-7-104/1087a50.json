@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x1087a50",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "locals in two orders",
+        "a scope for the lock"
+      ],
+      "still_differs": "every byte but two exchanged registers",
+      "suspected_cause": "the lock class",
+      "best_similarity": 51.71,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

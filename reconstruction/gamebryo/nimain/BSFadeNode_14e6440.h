@@ -11,15 +11,9 @@
 
 #include <cstddef>
 #include <cstdint>
+#include "NiPoint3_fe54f0.h"
 
 struct NiRTTI;
-
-struct NiPoint3
-{
-    float x;
-    float y;
-    float z;
-};
 
 struct NiBound
 {

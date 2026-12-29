@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xce1940",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Read the thread-local level directly, through named locals and through an accessor. Tried a variadic dispatch helper."
+      ],
+      "still_differs": "Register selection and scheduling differ around the thread-local access and argument reload.",
+      "suspected_cause": "The caller may keep a different set of arguments live while retrieving the level.",
+      "best_similarity": 62.37,
+      "similarity_basis": "58 of 93 aligned bytes",
+      "model": "gpt-6.3-astra",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

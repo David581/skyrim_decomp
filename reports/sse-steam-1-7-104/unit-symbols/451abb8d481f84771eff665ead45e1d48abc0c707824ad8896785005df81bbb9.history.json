@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/451abb8d481f84771eff665ead45e1d48abc0c707824ad8896785005df81bbb9.json",
+  "versions": [
+    {
+      "sha256": "451abb8d481f84771eff665ead45e1d48abc0c707824ad8896785005df81bbb9",
+      "base": null,
+      "added": [
+        "__ImageBase",
+        "?unmapRange@SysAllocMapper_1185f10@@QEAA_KPEAE_K@Z",
+        "?FindSegment_1185b80@SysAllocMapper_1185f10@@AEBA_KPEBE@Z",
+        "?keepBelow@@3QBIB",
+        "?keepAbove@@3QBIB"
+      ]
+    }
+  ]
+}

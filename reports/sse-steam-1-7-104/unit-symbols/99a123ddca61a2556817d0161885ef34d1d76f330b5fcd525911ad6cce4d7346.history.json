@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/99a123ddca61a2556817d0161885ef34d1d76f330b5fcd525911ad6cce4d7346.json",
+  "versions": [
+    {
+      "sha256": "99a123ddca61a2556817d0161885ef34d1d76f330b5fcd525911ad6cce4d7346",
+      "base": null,
+      "added": [
+        "__imp_GetCurrentThreadId",
+        "__CxxFrameHandler3",
+        "?SaveUserLogMap@SkyrimVM@@QEAA_NPEAVBSStorage@@@Z",
+        "?Lock@BSSpinLock@@QEAAXI@Z",
+        "?SaveEntries@UserLogMap@@QEAAXAEAUSaveMapState@@@Z",
+        "??1BSSpinLockGuard@@QEAA@XZ",
+        "?Reserve@BSStorage@@QEAA?AW4ErrorCode@BSStorageDefs@@_K@Z"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,200 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__imp_strncmp": {
+      "rva": 24940832,
+      "size": null
+    },
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "?Function20d760@@YAPEBDPEBIPEAUFile_20d760@@PEAUScrapBuffer_20d760@@I@Z": {
+      "rva": 2152288,
+      "size": 437
+    },
+    "?g_memoryContext_tls_0x768@@3IA": {
+      "kind": "thread-local",
+      "tls_offset": 1896,
+      "size": null
+    },
+    "?IsLocalized@File_20d760@@QEBA_NXZ": {
+      "rva": 1893968,
+      "size": null
+    },
+    "??0ScrapBuffer_20d760@@QEAA@_K0@Z": {
+      "rva": 13492032,
+      "size": null
+    },
+    "??1ScrapBuffer_20d760@@QEAA@XZ": {
+      "rva": 13492176,
+      "size": null
+    },
+    "??0FixedString_20d760@@QEAA@PEBD@Z": {
+      "rva": 15404944,
+      "size": null
+    },
+    "?g_tableFlag_20d760@@3_NA": {
+      "rva": 34051504,
+      "size": null
+    },
+    "?g_tableArg_20d760@@3PEAXEA": {
+      "rva": 34051368,
+      "size": null
+    },
+    "?g_tableMgr_20d760@@3UTableMgr_20d760@@A": {
+      "rva": 34051400,
+      "size": null
+    },
+    "?FindTable_2102a0@@YAPEAUTable_20d760@@PEAUTableMgr_20d760@@PEBUFixedString_20d760@@PEAX_N@Z": {
+      "rva": 2163360,
+      "size": null
+    },
+    "?ReadEntry_211980@@YAXPEAUTable_20d760@@IPEAUScrapBuffer_20d760@@I@Z": {
+      "rva": 2169216,
+      "size": null
+    },
+    "??1FixedString_20d760@@QEAA@XZ": {
+      "rva": 15405312,
+      "size": null
+    },
+    "?ReadData@File_20d760@@QEAAXPEAX@Z": {
+      "rva": 1892144,
+      "size": null
+    },
+    "?g_prefix_20d760@@3QBDB": {
+      "rva": 25163824,
+      "size": null
+    },
+    "??1AutoMemContext@@QEAA@XZ": {
+      "rva": 1340448,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__imp_strncmp",
+        "rva": "0x17c9120",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function20d760@@YAPEBDPEBIPEAUFile_20d760@@PEAUScrapBuffer_20d760@@I@Z",
+        "rva": "0x20d760",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_memoryContext_tls_0x768@@3IA",
+        "tls_offset": "0x768",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from a tls: bind hint or the tls_0x<offset> name; the offset is the one the target code adds to the TLS block, the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?IsLocalized@File_20d760@@QEBA_NXZ",
+        "rva": "0x1ce650",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0ScrapBuffer_20d760@@QEAA@_K0@Z",
+        "rva": "0xcddf40",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1ScrapBuffer_20d760@@QEAA@XZ",
+        "rva": "0xcddfd0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0FixedString_20d760@@QEAA@PEBD@Z",
+        "rva": "0xeb0f90",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_tableFlag_20d760@@3_NA",
+        "rva": "0x20795b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_tableArg_20d760@@3PEAXEA",
+        "rva": "0x2079528",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_tableMgr_20d760@@3UTableMgr_20d760@@A",
+        "rva": "0x2079548",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?FindTable_2102a0@@YAPEAUTable_20d760@@PEAUTableMgr_20d760@@PEBUFixedString_20d760@@PEAX_N@Z",
+        "rva": "0x2102a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ReadEntry_211980@@YAXPEAUTable_20d760@@IPEAUScrapBuffer_20d760@@I@Z",
+        "rva": "0x211980",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1FixedString_20d760@@QEAA@XZ",
+        "rva": "0xeb1100",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ReadData@File_20d760@@QEAAXPEAX@Z",
+        "rva": "0x1cdf30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_prefix_20d760@@3QBDB",
+        "rva": "0x17ff830",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1AutoMemContext@@QEAA@XZ",
+        "rva": "0x147420",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

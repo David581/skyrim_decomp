@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/2461365f9422751203506d5cc73407f40aff26d53b0ca77e0bf37c2a76d475b9.json",
+  "versions": [
+    {
+      "sha256": "2461365f9422751203506d5cc73407f40aff26d53b0ca77e0bf37c2a76d475b9",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function854300@CombatGroupManager854230@@QEAAPEAVCombatGroup@@PEAVActor@@@Z",
+        "?g_player3230778@@3PEAVActor@@EA",
+        "?Function819190@CombatGroup@@QEAAXPEAVActor@@@Z",
+        "?CreateGroup@CombatGroupManager854230@@QEAAPEAVCombatGroup@@XZ",
+        "?Function818f00@CombatGroup@@QEAA_NPEAVActor@@@Z",
+        "?Function818e80@CombatGroup@@QEAAXPEAV1@@Z",
+        "?GetSmartPointer@?$BSPointerHandleManagerInterface@VActor@@@@SA_NAEBV?$BSPointerHandle@VActor@@@@AEAV?$NiPointer@VActor@@@@@Z",
+        "?Function818870@CombatGroup@@QEAAXPEAVActor@@@Z",
+        "??1?$BSPointerHandleSmartPointer@V?$BSPointerHandleManagerInterface@VActor@@@@@@QEAA@XZ",
+        "??1?$NiPointer@VActor@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

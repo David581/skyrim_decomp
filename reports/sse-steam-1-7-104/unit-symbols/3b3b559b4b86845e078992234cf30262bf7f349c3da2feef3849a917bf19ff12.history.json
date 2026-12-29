@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/3b3b559b4b86845e078992234cf30262bf7f349c3da2feef3849a917bf19ff12.json",
+  "versions": [
+    {
+      "sha256": "3b3b559b4b86845e078992234cf30262bf7f349c3da2feef3849a917bf19ff12",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Slot03@ProcessListMovementInterface@@UEAAXAEAUMovementControllerFunctor779f00@@@Z",
+        "?g_processLists219e570@@3PEAVProcessLists@@EA",
+        "??_7MovementControllerAIAdapter@@6B@",
+        "?GetSmartPointer@?$BSPointerHandleManagerInterface@VActor@@@@SA_NAEBV?$BSPointerHandle@VActor@@@@AEAV?$NiPointer@VActor@@@@@Z",
+        "?Function6a51b0@@YAAEBV?$BSTSmartPointer@VMovementControllerNPC@@@@PEBVActor@@@Z",
+        "??1MovementControllerAIAdapter@@UEAA@XZ",
+        "??1?$BSPointerHandleSmartPointer@V?$BSPointerHandleManagerInterface@VActor@@@@@@QEAA@XZ",
+        "??1?$BSTSmartPointer@VMovementControllerNPC@@@@QEAA@XZ",
+        "??1?$NiPointer@VActor@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}
