@@ -2,7 +2,7 @@
 // Code origin: original reconstruction from the pinned image listing.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Function116f100, IsValidText: GUESS(low); Function116f100 as in the merged skyrim/interface/FreeFunction_5b1cd0.h, whose first argument is the movie view too
-// GFxMovieView, GFxValue, CreateString: from ../../skyrim/interface/GFxMovieView_91c1f0.h, labelled there
+// GFxMovieView, GFxValue, CreateString: from skyrim/interface/GFxMovieView_91c1f0.h, labelled there
 // AutoScrapBuffer: from bscore/AutoScrapBuffer_117f070.h, labelled there
 // DecodeNextCharacterd048a0, kMalformedd048a0, EncodeChar_d05040, Objd05a60: from the included headers, labelled there
 // a_movie, a_value, a_text, a_cursor, valid, first, next, character, length, size, position, buffer, i: GUESS(low)
